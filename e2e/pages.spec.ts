@@ -163,3 +163,46 @@ test('shared reading preserves filters and clears motion preference when leaving
     await expect(page.locator('html')).not.toHaveClass(/atlas-reduced-motion/);
   }
 });
+
+test('both readings share the twelve canonical chapters, one index and no nested scroll', async ({
+  page,
+}) => {
+  const canonical = [
+    'introducao',
+    'origens',
+    'principios',
+    'conceitos',
+    'epocas',
+    'pensadores',
+    'vertentes',
+    'experiencias',
+    'debates',
+    'conexoes',
+    'leituras',
+    'fontes',
+  ];
+  for (const path of ['/marxismo/', '/liberalismo/']) {
+    await page.setViewportSize({ width: 1280, height: 900 });
+    await page.goto(`${path}#correntes`);
+    await expect(page).toHaveURL(/#vertentes$/);
+    expect(
+      await page.locator('article .ideology-chapter').evaluateAll((s) => s.map((e) => e.id)),
+    ).toEqual(canonical);
+    await expect(page.locator('.desktop-nav a')).toHaveCount(12);
+    await expect(page.locator('.index-group')).toHaveText([
+      'Entender',
+      'Situar',
+      'Avaliar e continuar',
+    ]);
+    const nested = await page.evaluate(() =>
+      [...document.querySelectorAll('.chapter-sequence *')]
+        .filter(
+          (e) =>
+            /(auto|scroll)/.test(getComputedStyle(e).overflowY) &&
+            e.scrollHeight > e.clientHeight + 5,
+        )
+        .map((e) => e.className),
+    );
+    expect(nested).toEqual([]);
+  }
+});
