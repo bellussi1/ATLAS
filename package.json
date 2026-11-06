@@ -52,7 +52,10 @@
     "infra:switch-cdn": "node scripts/infra/switch-content-domain.mjs",
     "test:e2e": "playwright test",
     "prepare": "husky",
-    "verify": "npm audit --omit=dev --audit-level=moderate && npm run lint && npm run typecheck && npm test && npm run test:ingestion && npm run test:content && npm run ingest:fetch-raw && npm run ingest:verify && npm run build && npm run check:links && npm run test:e2e"
+    "verify": "npm audit --omit=dev --audit-level=moderate && npm run lint && npm run typecheck && npm test && npm run test:ingestion && npm run test:content && npm run ingest:fetch-raw && npm run ingest:verify && npm run build && npm run check:links && npm run test:e2e",
+    "release:prepare": "node scripts/release/version.mjs prepare",
+    "release:check": "node scripts/release/version.mjs check",
+    "test:release": "node --test scripts/release/*.spec.mjs"
   },
   "private": true,
   "packageManager": "npm@11.6.2",

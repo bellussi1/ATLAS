@@ -1,3 +1,5 @@
+<!-- Destino padrão: develop. Release e hotfix: master, conforme docs/GITFLOW.md. -->
+
 ## O que muda
 
 <!-- Um assunto por PR. Descreva a mudança e por que ela é necessária. -->

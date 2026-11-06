@@ -40,3 +40,5 @@ O escopo público inclui Home, Marxismo, Liberalismo e Knowledge Explorer: busca
 ## Arquivo
 
 As pastas `archive/architecture/`, `archive/design/`, `archive/marxismo/` e `archive/previous-implementations/` estão reservadas e vazias, com `.gitkeep` apenas para preservá-las no Git. Os documentos fora da lista solicitada foram excluídos, sem transferência para o arquivo.
+
+- [Fluxo de branches e releases](GITFLOW.md)

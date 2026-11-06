@@ -1,0 +1,54 @@
+name: Release
+on:
+  push:
+    branches: [master]
+permissions:
+  contents: write
+  pull-requests: write
+concurrency:
+  group: release-master
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Ler versão e notas
+        id: release
+        run: |
+          node --input-type=module <<'NODE'
+          import { readFile, appendFile, writeFile } from 'node:fs/promises';
+          import { parseVersion } from './scripts/release/version.mjs';
+          const { version } = JSON.parse(await readFile('package.json', 'utf8'));
+          parseVersion(version);
+          const changelog = await readFile('CHANGELOG.md', 'utf8');
+          const section = changelog.split('## ' + version + '\n')[1]?.split('\n## ')[0]?.trim();
+          if (!section) throw Error('Notas desta versão ausentes');
+          await writeFile(process.env.RUNNER_TEMP + '/release-notes.md', section);
+          await appendFile(process.env.GITHUB_OUTPUT, 'tag=v' + version + '\n');
+          NODE
+      - name: Criar tag e GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ steps.release.outputs.tag }}
+        run: |
+          if git show-ref --verify --quiet "refs/tags/$TAG"; then
+            test "$(git rev-list -n 1 "$TAG")" = "$GITHUB_SHA"
+          else
+            git tag "$TAG" "$GITHUB_SHA"
+            git push origin "$TAG"
+          fi
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --verify-tag --title "$TAG" --notes-file "$RUNNER_TEMP/release-notes.md"
+      - name: Abrir retorno para develop
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git ls-remote --exit-code --heads origin develop
+          if [ "$(gh pr list --base develop --head master --state open --json number --jq length)" = 0 ]; then
+            gh pr create --base develop --head master --title "chore(release): sincroniza master em develop" --body "Retorno da release publicada. Revise e faça merge commit para preservar a ancestralidade."
+          fi

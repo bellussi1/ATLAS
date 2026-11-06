@@ -79,3 +79,8 @@ Este projeto segue o [código de conduta](CODE_OF_CONDUCT.md). Vulnerabilidades 
 - Um assunto por PR, com descrição do que muda e como verificar.
 - Para conteúdo, liste as fontes usadas.
 - Para interface, inclua capturas em desktop e celular.
+
+## Branches e releases
+
+Abrir PRs de trabalho para `develop`. Releases e hotfixes seguem para `master`.
+Consultar [o fluxo de versões](docs/GITFLOW.md) antes de preparar uma release.
