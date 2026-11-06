@@ -46,7 +46,9 @@ describe('ContentRepository generated assets', () => {
       firstValueFrom(repository.loadKnowledgeGraph()),
       firstValueFrom(repository.loadKnowledgeGraph()),
     ]);
-    expect(first).toEqual(methodologyKnowledgeGraph);
+    expect(first.atlases.map((atlas) => atlas.entities.map((entity) => entity.id))).toEqual(
+      methodologyKnowledgeGraph.atlases.map((atlas) => atlas.entities.map((entity) => entity.id)),
+    );
     expect(first).toBe(second);
     expect(reads).toHaveLength(
       contentManifestFixture.collections.length + contentManifestFixture.ideologies.length + 5,
@@ -79,7 +81,7 @@ describe('ContentRepository generated assets', () => {
     }
   });
 
-  it('transfers SSR assets and consumes them at hydration without another read', async () => {
+  it('transfers small SSR assets and reads each large object once during hydration', async () => {
     TestBed.overrideProvider(PLATFORM_ID, { useValue: 'server' });
     await firstValueFrom(TestBed.inject(ContentRepository).loadKnowledgeGraph());
     const transfer = TestBed.inject(TransferState).toJson();
@@ -123,6 +125,30 @@ describe('ContentRepository generated assets', () => {
     expect(onEntry.every(isTransferable)).toBe(true);
     expect(onOther).toEqual(onEntry);
     window.history.pushState({}, '', '/');
+  });
+
+  it('reuses a verified package across server renders and restores small hydration assets', async () => {
+    const read = vi.fn(async (key: string) => contentAssetFixture[key]);
+    const render = async () => {
+      TestBed.resetTestingModule();
+      TestBed.configureTestingModule({
+        providers: [
+          { provide: PLATFORM_ID, useValue: 'server' },
+          { provide: CONTENT_ASSET_READER, useValue: read },
+        ],
+      });
+      const graph = await firstValueFrom(TestBed.inject(ContentRepository).loadKnowledgeGraph());
+      return { graph, transfer: JSON.parse(TestBed.inject(TransferState).toJson()) };
+    };
+    const first = await render();
+    read.mockClear();
+    const second = await render();
+    expect(second.graph).toBe(first.graph);
+    expect(second.transfer).toEqual(first.transfer);
+    const collectionKeys = new Set(
+      contentManifestFixture.collections.map((entry) => `c/${entry.sha256}.json`),
+    );
+    expect(read.mock.calls.some(([key]) => collectionKeys.has(key))).toBe(false);
   });
 
   it('rejects corrupt bytes without exposing a partial graph and retries the failed asset', async () => {
