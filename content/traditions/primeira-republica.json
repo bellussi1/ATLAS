@@ -1,0 +1,37 @@
+{
+  "slug": "primeira-republica",
+  "subjectType": "periodo",
+  "kind": "periodo",
+  "rootQid": "Q1351478",
+  "titles": {
+    "pt": "Primeira República",
+    "en": "First Brazilian Republic"
+  },
+  "palette": "nacionalismo",
+  "icon": "event",
+  "scope": {
+    "classificationNote": "Período da história republicana brasileira (1889–1930), incluindo República da Espada, Constituição de 1891, federalismo oligárquico, coronelismo, cidadania excludente, conflitos sociais, tenentismo e Revolução de 1930.",
+    "period": "1889–1930",
+    "geography": "Brasil",
+    "includes": [
+      "Proclamação da República, Constituição de 1891 e separação entre Igreja e Estado",
+      "Política dos Governadores, coronelismo, voto de cabresto e limites da cidadania",
+      "Economia cafeeira, industrialização inicial, movimentos sociais, tenentismo e crise de 1930"
+    ],
+    "excludes": [
+      "Período imperial anterior a 1889 e Era Vargas após outubro de 1930 fora de conexões contextuais"
+    ]
+  },
+  "belonging": {
+    "qids": ["Q155", "Q7275", "Q8778", "Q1351478"],
+    "note": "Registro inicial da Onda 3 integrando o eixo República e cidadania."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Primeira_Rep%C3%BAblica_Brasileira"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:First Brazilian Republic"
+  }
+}

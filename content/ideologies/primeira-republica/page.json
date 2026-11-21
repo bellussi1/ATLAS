@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-primeira-republica",
+  "slug": "primeira-republica",
+  "kind": "ideologia",
+  "classificationNote": "Rascunho inicial da Onda 3. Recorte histórico da Primeira República brasileira (1889–1930), integrando o eixo República e cidadania, sem revisão humana registrada.",
+  "title": "Primeira República",
+  "kicker": "Período histórico",
+  "summary": "O regime republicano instaurado em 1889 e encerrado pela Revolução de 1930: federalismo oligárquico, Constituição de 1891, coronelismo, exclusão eleitoral, conflitos sociais, tenentismo e crise da economia cafeeira.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "nacionalismo",
+    "signature": "Rascunho inicial · Onda 3",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 3,
+      "narrative": [
+        "A Primeira República — também chamada pela historiografia de República Velha — designa o período da história do Brasil compreendido entre a Proclamação da República, em 15 de novembro de 1889, e a Revolução de 1930, que depôs o presidente Washington Luís e levou Getúlio Vargas ao poder.",
+        "Durante essas quatro décadas, o país substituiu a monarquia unitária por uma república federativa e presidencialista, separou formalmente a Igreja Católica do Estado e consagrou na Constituição de 1891 um modelo liberal de divisão de poderes. Na prática, contudo, o sistema político estruturou-se em torno do predomínio das oligarquias agrárias estaduais, especialmente de São Paulo e Minas Gerais.",
+        "Estudar a Primeira República permite compreender como a ampliação formal das instituições republicanas conviveu com a restrição efetiva da cidadania política, com o voto aberto controlado localmente e com intensas disputas sociais no campo e nas cidades."
+      ],
+      "question": "O que caracterizou a Primeira República brasileira entre 1889 e 1930?",
+      "bridge": "Definido o período, o capítulo seguinte acompanha a queda do Império e a montagem do novo regime.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 3,
+      "narrative": [
+        "A transição da monarquia para a república resultou da convergência de crises que corroeram as bases do Império do Brasil ao longo das décadas de 1870 e 1880. A questão militar aproximou oficiais positivistas e republicanos, insatisfeitos com a falta de autonomia e prestígio corporativo; a questão religiosa tensionou as relações entre a Coroa e setores da Igreja Católica; e a abolição da escravidão em 1888 sem indenização afastou os cafeicultores fluminenses da sustentação ao trono.",
+        "No plano partidário, o Manifesto Republicano de 1870 e a fundação do Partido Republicano Paulista em 1873 articularam o projeto federativo das elites cafeeiras do Oeste Paulista, interessadas em maior autonomia fiscal e política para os estados. Em 15 de novembro de 1889, um movimento militar chefiado pelo marechal Deodoro da Fonseca instaurou o Governo Provisório.",
+        "Entre 1889 e 1894, a chamada República da Espada — sob os governos de Deodoro da Fonseca e Floriano Peixoto — enfrentou o Encilhamento, a crise financeira, a Revolta da Armada e a Revolução Federalista no Rio Grande do Sul, até a transferência do poder aos presidentes civis ligados às oligarquias estaduais."
+      ],
+      "question": "Como a crise do Império levou à Proclamação da República e à República da Espada?",
+      "bridge": "Consolidado o regime civil, o próximo capítulo examina os princípios da Constituição de 1891 e da cidadania.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-deodoro-da-fonseca",
+        "src-wiki-topic-igreja-catolica"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "origem-federalismo",
+              "title": "Federalismo e autonomia estadual",
+              "kicker": "Arquitetura institucional",
+              "summary": "A Constituição de 1891 transformou as antigas províncias em estados com ampla autonomia fiscal, capacidade de contrair empréstimos externos e forças policiais próprias.",
+              "paragraphs": [
+                "Esse desenho institucional atendeu às demandas das elites exportadoras, sobretudo de São Paulo e Minas Gerais, mas consolidou assimetrias regionais profundas entre os estados."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-primeira-republica-brasileira",
+                "src-wiki-topic-estado"
+              ],
+              "entityIds": ["wiki-topic-primeira-republica-brasileira", "wiki-topic-estado"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Ideias e posições",
+      "kicker": "Ideias e posições",
+      "minutes": 3,
+      "narrative": [
+        "A Constituição de 1891 adotou o presidencialismo, o voto direto e o princípio federalista, além de instituir o casamento civil, o registro civil e a laicidade do Estado. Inspirada no constitucionalismo norte-americano, procurou equilibrar Executivo, Legislativo bicameral e Judiciário independente.",
+        "Contudo, a cidadania política permaneceu fortemente restrita. A carta constitucional manteve o veto ao voto dos analfabetos — que compunham a imensa maioria da população adulta no pós-abolição —, excluiu mulheres, mendigos, praças militares e religiosos sujeitos a voto de obediência, e preservou o voto descoberto (não secreto).",
+        "Na prática, o pacto conhecido como Política dos Governadores, formulado no governo Campos Sales, articulou o Executivo federal, as bancadas estaduais no Congresso (por meio da Comissão de Verificação de Poderes) e os chefes políticos locais, reduzindo a competição eleitoral efetiva."
+      ],
+      "question": "Como a Constituição de 1891 definiu a república e restringiu a cidadania?",
+      "bridge": "Com as regras do pacto oligárquico descritas, o próximo capítulo organiza os conceitos centrais.",
+      "sourceIds": [
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "principio-cidadania-excludente",
+              "title": "República e cidadania limitada",
+              "kicker": "Eixo República e cidadania",
+              "summary": "A extinção do voto censitário imperial não universalizou o sufrágio: a barreira da alfabetização e o voto aberto mantiveram baixíssima participação eleitoral.",
+              "paragraphs": [
+                "Durante quase toda a Primeira República, menos de 5% da população total participava das eleições presidenciais, concentrando a representação política nas redes clientelistas."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-primeira-republica-brasileira",
+                "src-wiki-topic-republicanismo"
+              ],
+              "entityIds": [
+                "wiki-topic-primeira-republica-brasileira",
+                "wiki-topic-republicanismo"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "O vocabulário analítico da Primeira República inclui coronelismo, voto de cabresto, Política dos Governadores, política do café com leite, oligarquia estadual, tenentismo e cidadania limitada.",
+        "Como demonstrou Victor Nunes Leal, o coronelismo não foi mera sobrevivência rural isolada, mas um sistema de compromissos entre o poder público central e os chefes locais em decadência ou dependência financeira frente ao Estado."
+      ],
+      "question": "Quais conceitos explicam o funcionamento político da Primeira República?",
+      "bridge": "Definidos os conceitos, o capítulo seguinte traça a linha do tempo do período.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-republicanismo"
+      ],
+      "review": null,
+      "gap": "Verbetes específicos de coronelismo e Política dos Governadores aguardam criação no grafo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-primeira-republica-brasileira",
+            "wiki-topic-republicanismo",
+            "wiki-topic-estado",
+            "wiki-topic-tenentismo"
+          ],
+          "mode": "concepts",
+          "notes": {
+            "wiki-topic-tenentismo": "Movimento político-militar de jovens oficiais na década de 1920 crítico às fraudes eleitorais e às oligarquias estaduais."
+          }
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "Marcos e épocas",
+      "kicker": "Marcos e épocas",
+      "minutes": 3,
+      "narrative": [
+        "A periodização clássica divide a Primeira República em três momentos principais: a fase de consolidação e conflitos militares iniciais (1889–1894), o apogeu do pacto oligárquico e da política de valorização do café (1894–1922) e a década de crise política, social e econômica que desemboca na Revolução de 1930 (1922–1930).",
+        "Na década de 1920, a combinação entre a crise de sucessão presidencial de 1922, as revoltas tenentistas (18 do Forte, Revolta Paulista de 1924 e Coluna Prestes), a fundação do Partido Comunista e do movimento modernista e o impacto da crise de 1929 sobre o café inviabilizou a continuidade do arranjo oligárquico."
+      ],
+      "question": "Quais fases marcaram a ascensão e a crise da Primeira República?",
+      "bridge": "Situados os marcos cronológicos, o próximo capítulo apresenta os protagonistas políticos.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-deodoro-da-fonseca",
+        "src-wiki-topic-revolucao-de-1930"
+      ],
+      "review": null,
+      "gap": "Cronologia provisória apoiada nas entidades disponíveis no grafo.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "chronology",
+          "entityIds": [
+            "wiki-topic-deodoro-da-fonseca",
+            "wiki-topic-primeira-republica-brasileira",
+            "wiki-topic-revolucao-de-1930"
+          ],
+          "epochs": [
+            {
+              "itemId": "marco-primeira-republica-1",
+              "start": 1889,
+              "end": 1930
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
+        },
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-primeira-republica-1",
+              "title": "Da Proclamação à Revolução de 1930 (1889–1930)",
+              "kicker": "Arco republicano",
+              "summary": "Quatro décadas marcadas pela Constituição de 1891, pelo domínio dos partidos republicanos estaduais e pela ruptura de outubro de 1930.",
+              "paragraphs": [
+                "O rompimento do acordo sucessório entre São Paulo e Minas Gerais em 1929–1930 dividiu as elites regionais e abriu caminho para a Aliança Liberal e o movimento armado de outubro de 1930."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-primeira-republica-brasileira",
+                "src-wiki-topic-revolucao-de-1930"
+              ],
+              "entityIds": [
+                "wiki-topic-primeira-republica-brasileira",
+                "wiki-topic-revolucao-de-1930"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "wiki-topic-deodoro-da-fonseca",
+            "wiki-topic-primeira-republica-brasileira",
+            "wiki-topic-tenentismo",
+            "wiki-topic-julio-prestes",
+            "wiki-topic-revolucao-de-1930",
+            "wiki-topic-getulio-vargas"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Atores e autores",
+      "kicker": "Atores e autores",
+      "minutes": 2,
+      "narrative": [
+        "Entre as lideranças políticas e militares de destaque estiveram Deodoro da Fonseca e Floriano Peixoto na fundação do regime; presidentes e articuladores oligárquicos como Prudente de Morais, Campos Sales e Washington Luís; além de Júlio Prestes, eleito em 1930 mas impedido de assumir pela Revolução de 1930.",
+        "Na oposição e na crítica ao sistema atuaram figuras como Rui Barbosa, líderes operários anarquistas e comunistas, oficiais tenentistas e Getúlio Vargas, candidato derrotado pela Aliança Liberal em março de 1930 e chefe do Governo Provisório a partir de novembro."
+      ],
+      "question": "Quem protagonizou o poder oligárquico e suas oposições?",
+      "bridge": "Dos atores às correntes, o capítulo seguinte analisa as vertentes políticas do período.",
+      "sourceIds": [
+        "src-wiki-topic-deodoro-da-fonseca",
+        "src-wiki-topic-julio-prestes",
+        "src-wiki-topic-getulio-vargas"
+      ],
+      "review": null,
+      "gap": "Verbetes individuais de Campos Sales, Rui Barbosa e Washington Luís pendentes de ingestão.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-deodoro-da-fonseca",
+            "wiki-topic-julio-prestes",
+            "wiki-topic-getulio-vargas"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Vertentes e movimentos",
+      "kicker": "Vertentes e movimentos",
+      "minutes": 2,
+      "narrative": [
+        "O campo político da Primeira República comportou projetos distintos: o republicanismo oligárquico e liberal conservador dos partidos republicanos estaduais (PRP e PRM); o positivismo castilhista no Rio Grande do Sul, favorável a um Executivo forte e centralizado; e as oposições urbanas e militares.",
+        "Nos grandes centros fabris de São Paulo e Rio de Janeiro, imigrantes e trabalhadores nacionais organizaram sindicatos, jornais operários e greves — com destaque para a Greve Geral de 1917 — sob forte influência anarcossindicalista e, após 1922, comunista."
+      ],
+      "question": "Quais correntes políticas disputaram o sentido da República?",
+      "bridge": "Das vertentes às experiências sociais, segue o capítulo sobre conflitos no campo e na cidade.",
+      "sourceIds": [
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-tenentismo",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-oligarquica",
+              "title": "Republicanismo oligárquico",
+              "kicker": "Hegemonia estadual",
+              "summary": "Baseado nos partidos republicanos estaduais únicos, na defesa do café e no controle das mesas eleitorais.",
+              "paragraphs": [
+                "Manteve estabilidade institucional para os grupos agrários dominantes ao preço da exclusão de oposições regionais e populares."
+              ],
+              "sourceIds": ["src-wiki-topic-primeira-republica-brasileira"],
+              "entityIds": ["wiki-topic-primeira-republica-brasileira"],
+              "classification": "interpretação"
+            },
+            {
+              "id": "vertente-tenentista",
+              "title": "Tenentismo",
+              "kicker": "Oposição político-militar",
+              "summary": "Movimento de oficiais de baixa patente que exigia voto secreto, moralização eleitoral e reforma centralizadora do Estado.",
+              "paragraphs": [
+                "Embora sem programa social uniforme, os levantes tenentistas de 1922 a 1927 desgastaram a legitimidade do regime oligárquico."
+              ],
+              "sourceIds": ["src-wiki-topic-tenentismo"],
+              "entityIds": ["wiki-topic-tenentismo"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A Primeira República foi atravessada por conflitos sociais de grande escala no campo e nas cidades. No sertão baiano e no sul do país, a Guerra de Canudos (1896–1897) e a Guerra do Contestado (1912–1916) revelaram a distância entre o Estado republicano e populações rurais expulsas ou desassistidas.",
+        "Nas cidades, a reforma urbana higienista no Rio de Janeiro detonou a Revolta da Vacina (1904), enquanto marinheiros negros liderados por João Cândido protagonizaram a Revolta da Chibata (1910) contra os castigos corporais na Marinha."
+      ],
+      "question": "Como a população reagiu às exclusões econômicas e políticas do período?",
+      "bridge": "Examinados os conflitos sociais, o capítulo seguinte aborda os debates historiográficos.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-igreja-catolica",
+        "src-wiki-topic-brasil"
+      ],
+      "review": null,
+      "gap": "Aguarda verbetes de Canudos, Contestado, Revolta da Vacina e Revolta da Chibata no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-primeira-republica-brasileira",
+            "wiki-topic-tenentismo",
+            "wiki-topic-igreja-catolica"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "A historiografia superou a leitura simplista da expressão 'café com leite', mostrando que o domínio de São Paulo e Minas Gerais não foi automático nem livre de atritos com o Rio Grande do Sul, a Bahia e o Distrito Federal, exigindo negociações constantes no Congresso.",
+        "Outro debate central envolve o sentido da Revolução de 1930: enquanto interpretações clássicas a viram como ruptura burguesa ou ascensão das camadas médias urbanas contra a oligarquia cafeeira, análises posteriores destacam as continuidades agrárias e o rearranjo intra-oligárquico sob direção centralizada."
+      ],
+      "question": "O que divide os historiadores sobre o pacto oligárquico e a crise de 1930?",
+      "bridge": "Dos debates historiográficos, o capítulo seguinte mapeia as conexões no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-revolucao-de-1930",
+        "src-wiki-topic-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-1930-ruptura",
+              "title": "1930: ruptura estrutural ou rearranjo das elites?",
+              "question": "A Revolução de 1930 representou uma ruptura profunda com a ordem oligárquica da Primeira República ou uma reacomodação entre frações regionais?",
+              "scope": "Interpretações historiográficas sobre o fim da Primeira República (1930).",
+              "defence": {
+                "id": "debate-1930-defesa",
+                "title": "Ênfase na ruptura institucional e trabalhista",
+                "kicker": "Transformação do Estado",
+                "summary": "A ruptura de 1930 centralizou o Estado nacional, criou o Ministério do Trabalho, rompeu o monopólio político paulista e abriu espaço à industrialização.",
+                "paragraphs": [
+                  "A ruptura de 1930 centralizou o Estado nacional, criou o Ministério do Trabalho, rompeu o monopólio político paulista e abriu espaço à industrialização."
+                ],
+                "sourceIds": ["src-wiki-topic-revolucao-de-1930", "src-wiki-topic-getulio-vargas"],
+                "entityIds": ["wiki-topic-revolucao-de-1930", "wiki-topic-getulio-vargas"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-1930-critica",
+                "title": "Ênfase nas continuidades agrárias",
+                "kicker": "Compromisso pós-1930",
+                "summary": "O novo governo preservou a propriedade fundiária, protegeu os estoques de café e manteve oligarquias regionais aliadas no controle dos estados.",
+                "paragraphs": [
+                  "O novo governo preservou a propriedade fundiária, protegeu os estoques de café e manteve oligarquias regionais aliadas no controle dos estados."
+                ],
+                "sourceIds": ["src-wiki-topic-primeira-republica-brasileira"],
+                "entityIds": ["wiki-topic-primeira-republica-brasileira"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-1930-resposta",
+                "title": "Estado de compromisso sem hegemonia única",
+                "kicker": "Síntese de Boris Fausto",
+                "summary": "Nenhuma classe ou fração isolada assumiu o poder em 1930; formou-se um Estado de compromisso que redefiniu o papel do poder central sem reforma agrária.",
+                "paragraphs": [
+                  "Nenhuma classe ou fração isolada assumiu o poder em 1930; formou-se um Estado de compromisso que redefiniu o papel do poder central sem reforma agrária."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-revolucao-de-1930",
+                  "src-wiki-topic-primeira-republica-brasileira"
+                ],
+                "entityIds": [
+                  "wiki-topic-revolucao-de-1930",
+                  "wiki-topic-primeira-republica-brasileira"
+                ],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-1930-limites",
+                "title": "Falta de dados eleitorais primários no acervo",
+                "kicker": "Limitação editorial",
+                "summary": "O acervo ainda não reúne séries estatísticas eleitorais estaduais nem o texto integral da Constituição de 1891 em bloco dedicado.",
+                "paragraphs": [
+                  "O acervo ainda não reúne séries estatísticas eleitorais estaduais nem o texto integral da Constituição de 1891 em bloco dedicado."
+                ],
+                "sourceIds": ["src-wiki-topic-brasil"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 2,
+      "narrative": [
+        "A Primeira República liga diretamente o pós-abolição de 1888 à Era Vargas iniciada em 1930, conectando-se também ao itinerário sobre a Constituição de 1891 e cidadania limitada.",
+        "No mapa do acervo, o período dialoga ainda com as trajetórias do republicanismo, do positivismo, do sindicalismo operário urbano e da centralização administrativa que redefiniu o federalismo brasileiro a partir da década de 1930."
+      ],
+      "question": "Como a Primeira República se conecta a outras leituras e temas no acervo?",
+      "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-era-vargas",
+        "src-wiki-topic-estado"
+      ],
+      "review": null,
+      "gap": "Rede local baseada nas entidades já publicadas; aguarda novos verbetes do período.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-primeira-republica-brasileira"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 2,
+      "narrative": [
+        "A lista abaixo reúne referências clássicas da historiografia e da ciência política brasileira sobre coronelismo, cidadania republicana e crise de 1930."
+      ],
+      "question": "Quais obras aprofundam o estudo da Primeira República?",
+      "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
+      "sourceIds": ["src-wiki-topic-primeira-republica-brasileira", "src-wiki-topic-brasil"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Coronelismo, Enxada e Voto",
+              "author": "Victor Nunes Leal",
+              "year": "1949",
+              "edition": "Rio de Janeiro, Forense, 1949",
+              "level": "introdutório",
+              "theme": "Sistema político e poder local",
+              "why": "Formula a interpretação clássica do coronelismo como compromisso entre o poder público e chefes locais.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "Os Bestializados: o Rio de Janeiro e a República que não foi",
+              "author": "José Murilo de Carvalho",
+              "year": "1987",
+              "edition": "São Paulo, Companhia das Letras, 1987",
+              "level": "intermediário",
+              "theme": "Cidadania e participação urbana",
+              "why": "Analisa os limites da cidadania política e as formas populares de participação na capital federal.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "A Revolução de 1930: historiografia e história",
+              "author": "Boris Fausto",
+              "year": "1970",
+              "edition": "São Paulo, Brasiliense, 1970",
+              "level": "intermediário",
+              "theme": "Crise da Primeira República",
+              "why": "Revê as interpretações sobre a queda do pacto oligárquico e a formação do Estado de compromisso.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial da Onda 3 apoiado nas entidades publicadas do grafo canônico, integrando o eixo República e cidadania. Revisão humana não registrada."
+      ],
+      "question": "Quais fontes sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-deodoro-da-fonseca",
+        "src-wiki-topic-tenentismo",
+        "src-wiki-topic-revolucao-de-1930",
+        "src-wiki-topic-julio-prestes",
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-igreja-catolica",
+        "src-wiki-topic-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-primeira-republica-brasileira",
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-deodoro-da-fonseca",
+            "src-wiki-topic-tenentismo",
+            "src-wiki-topic-revolucao-de-1930",
+            "src-wiki-topic-julio-prestes",
+            "src-wiki-topic-getulio-vargas",
+            "src-wiki-topic-imperio-do-brasil",
+            "src-wiki-topic-estado",
+            "src-wiki-topic-igreja-catolica",
+            "src-wiki-topic-brasil"
+          ]
+        }
+      ]
+    }
+  ]
+}
