@@ -8,6 +8,8 @@ import { execFileSync } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 
+import prettier from 'prettier';
+
 const CATEGORY_MAP = new Map([
   ['feat', 'Novidades'],
   ['content', 'Conteúdo'],
@@ -171,6 +173,11 @@ export interface ChangelogRelease {
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = ${JSON.stringify(releases, null, 2)};
 `;
 
+const prettierConfig = (await prettier.resolveConfig(outPath)) ?? {};
+const formatted = await prettier.format(content, {
+  ...prettierConfig,
+  filepath: outPath,
+});
 await mkdir(dirname(outPath), { recursive: true });
-await writeFile(outPath, content, 'utf8');
+await writeFile(outPath, formatted, 'utf8');
 console.log(`Changelog sincronizado: ${releases.length} releases em ${outPath}`);
