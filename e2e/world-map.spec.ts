@@ -9,10 +9,7 @@ test('renders fullscreen 3D globe without shell header/footer, zero external til
 
   await page.route(
     (url) =>
-      url.hostname === 'cloudflareinsights.com' ||
-      url.hostname.endsWith('.cloudflareinsights.com') ||
-      url.hostname === 'gc.zgo.at' ||
-      url.hostname.endsWith('.gc.zgo.at'),
+      url.hostname === 'cloudflareinsights.com' || url.hostname.endsWith('.cloudflareinsights.com'),
     (route) => route.fulfill({ status: 204, body: '' }),
   );
   page.on('request', (req) => {
