@@ -52,15 +52,30 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 | **Contexto por demanda** | Termos e nós abrem fichas com fontes por hover, foco, toque ou clique. |
 | **Tipo de afirmação à vista** | Fato documentado, interpretação, controvérsia ou lacuna, sempre marcados. |
 
+## O conteúdo, em números
+
+Do release publicado `v0.4.0` (grafo de 18/11/2026):
+
+| | |
+| --- | --- |
+| **1.318** entidades | pessoas, obras, conceitos, acontecimentos, instituições, partidos, lugares, ideologias (`1.316` nós visíveis no grafo) |
+| **12.146** afirmações | todas com citação |
+| **1.482** fontes | |
+| **3.003** relações tipadas | `2.508` ligações visíveis em `/grafos` |
+| **8** leituras listadas, **20** itinerários | 9 leituras no release (12 capítulos cada) |
+
 ## Rotas
 
 | Rota | Conteúdo |
 | --- | --- |
-| `/` | Página inicial: busca universal, entrada para as leituras e mesa de pesquisa |
-| `/leitura/:slug` | Leituras contínuas por tradição (`/marxismo`, `/liberalismo`, `/social-democracia` e `/anarquismo` redirecionam) |
+| `/` | Página inicial: busca universal, entrada para as leituras, mapa, grafo e itinerários |
+| `/leituras` | Catálogo de leituras contínuas por tradição e tema |
+| `/leitura/:slug` | Leituras contínuas em capítulos (`/marxismo`, `/liberalismo`, `/social-democracia`, `/anarquismo`, `/nazismo`, `/stalinismo` e `/trabalhismo` redirecionam) |
+| `/itinerarios` e `/itinerario/:slug` | Percursos guiados ligando leituras, verbetes e nós do grafo |
 | `/acervo` | Busca no acervo, com filtros que ficam na URL |
 | `/acervo/<catálogo>` | Catálogos por tipo: entidades, ideologias, pessoas, obras, conceitos, países, estados, cidades, locais, regimes, partidos, instituições, acontecimentos, lugares e fontes. As antigas rotas de catálogo respondem 301 para cá |
-| `/grafos` | Mapa de ligações em tela cheia (`/grafo` e `/rede` redirecionam para cá) |
+| `/grafos` | Rede de ligações em tela cheia (`/grafo` e `/rede` redirecionam para cá) |
+| `/mapa` | Mapa-múndi histórico com linha do tempo de 1750 a 2026 (`/mapa-mundi` redireciona para cá) |
 | `/verbete/:slug` | Página permanente de uma entidade, com contexto, fontes e conexões |
 
 `/conhecimento` e `/comparar` redirecionam para `/acervo`. Caminhos desconhecidos mostram "Página não encontrada", sem redirecionar.
@@ -155,7 +170,6 @@ docs/                 arquitetura, design, editorial, pesquisa e qualidade
 |---|---|---|
 | `src/`, `content/`, `public/`, `scripts/`, `e2e/` | Código, conteúdo-fonte, marca e pipeline | sim |
 | `docs/` | Arquitetura, design, operação, pesquisas e histórico | sim |
-| `referencias/` | Três imagens de direção de arte e o `LEIA-ME` | sim; não são ativos de publicação |
 | `AGENTS.md`, `README.md`, `LICENSE*`, `SECURITY.md`, `CITATION.cff` | Contrato, apresentação, licenças e citação | sim |
 | `angular.json`, `package*.json`, `tsconfig*.json`, `eslint.config.js`, `biome.json`, `*.config.*` | Configuração de build, tipos e qualidade | sim |
 | `generated/` | Cache de conteúdo, respostas pagas, avaliações e capturas locais | não; recriável |
@@ -164,7 +178,7 @@ docs/                 arquitetura, design, editorial, pesquisa e qualidade
 | `.claude/worktrees/` | Worktrees de sessões paralelas | não; podem ser removidos após o merge |
 | `prompts/`, `templates/`, `animation-plans/` | Antigos artefatos de trabalho | agora em `docs/archive/2026-11/` e `docs/design/animation-plans/` |
 
-Limpeza segura de build e testes: `npm run clean` mostra o que sairia; `npm run clean -- --yes` remove. O comando não toca em `content/`, `docs/`, `referencias/` nem em `output/`.
+Limpeza segura de build e testes: `npm run clean` mostra o que sairia; `npm run clean -- --yes` remove. O comando não toca em `content/`, `docs/` nem em `output/`.
 
 Regras de dependência: `core` não importa apresentação; `shared` não importa features; features não acessam a implementação interna umas das outras. Imports entre responsabilidades usam os aliases de `tsconfig.json`. A regra `architecture/boundaries` do ESLint verifica os limites e a ausência de ciclos.
 
@@ -210,4 +224,4 @@ Detalhes, regras de reutilização e o aviso sobre conteúdo assistido por IA em
 
 ## Créditos
 
-Imagens do [Wikimedia Commons](https://commons.wikimedia.org), com autoria e licença registradas em cada uma. Textos e dados de descoberta da Wikipedia (CC BY-SA 4.0) e do Wikidata (CC0), lidos de capturas reproduzíveis versionadas. Tipografia IBM Plex e Source Serif 4 sob a SIL Open Font License.
+Imagens do [Wikimedia Commons](https://commons.wikimedia.org), com autoria e licença registradas em cada uma. Textos e dados de descoberta da Wikipedia (CC BY-SA 4.0) e do Wikidata (CC0), lidos de capturas reproduzíveis versionadas. Tipografia Zilla Slab, Archivo, Source Serif 4 e IBM Plex Mono sob a SIL Open Font License.

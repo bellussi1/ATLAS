@@ -1,0 +1,38 @@
+{
+  "slug": "colonialismo-e-imperialismo",
+  "subjectType": "conceito",
+  "kind": "conceito",
+  "rootQid": "Q7167",
+  "titles": {
+    "pt": "Colonialismo e imperialismo",
+    "en": "Colonialism and imperialism"
+  },
+  "palette": "nacionalismo",
+  "icon": "concept",
+  "scope": {
+    "classificationNote": "Processos históricos de dominação colonial moderna (séculos XV–XVIII) e de expansão imperialista (séculos XIX–XX): Partilha da África, domínio na Índia, América Latina, descolonização e pan-africanismo.",
+    "period": "Séculos XV–XX",
+    "geography": "África, Ásia, Américas, Europa",
+    "includes": [
+      "Colonialismo mercantil moderno nas Américas e trabalho compulsório",
+      "Neocolonialismo do século XIX, Partilha da África, domínio britânico na Índia e teorias do imperialismo",
+      "Descolonização afro-asiática, pan-africanismo, anti-imperialismo e legados na América Latina e no Brasil"
+    ],
+    "excludes": ["Impérios da Antiguidade clássica fora de comparações conceituais pontuais"]
+  },
+  "belonging": {
+    "qids": ["Q7167", "Q7260", "Q15", "Q668"],
+    "note": "Registro inicial da Onda 4A para a leitura de Colonialismo e imperialismo."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Colonialismo"
+    },
+    {
+      "url": "https://pt.wikipedia.org/wiki/Imperialismo"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Colonialism"
+  }
+}
