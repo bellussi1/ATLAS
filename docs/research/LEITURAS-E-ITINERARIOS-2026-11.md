@@ -42,17 +42,19 @@ Decisão editorial registrada (21/11): **República e cidadania** foi integrada 
 | República e cidadania | conceito | `republicanismo`, `constituicoes-e-republica-no-brasil` | integrada em `primeira-republica` (decisão editorial) |
 | Getúlio Vargas | pessoa | `era-vargas`, `trabalhismo`, `karl-marx` como contraste | `page.json` criado (`2.008` palavras, `8` tipos, rascunho biográfico distinto de `era-vargas`) |
 
-## Wave 4: conceitos e processos globais (4A concluída em rascunho; 4B pendente)
+## Wave 4: conceitos e processos globais (fechada em rascunho editorial)
 
-| Leitura | Tipo | Base existente | Estado / O que falta |
+Decisão editorial registrada (21/11): **Democracia** foi criada como leitura própria (não incorporada a `estado`), pela centralidade nos currículos e pela base disponível no grafo.
+
+| Leitura | Tipo | Base existente | Estado |
 |---|---|---|---|
 | Revolução Francesa | acontecimento | `revolucao`, `liberalismo`, `revolucoes-e-contrarrevolucoes` | `page.json` criado (`2.044` palavras, `8` tipos, rascunho; 4A) |
 | Iluminismo | conceito | `liberalismo`, `adam-smith`, `karl-marx`, SEP no corpus | `page.json` criado (`2.002` palavras, `8` tipos, rascunho; 4A) |
 | Nacionalismo | conceito | tradição `nacionalismo`, `nacao-nacionalismo-e-imperio` | `page.json` criado (`2.003` palavras, `8` tipos, rascunho; 4A) |
 | Colonialismo e imperialismo | processo | grafo, corpus de documentos e Wikipédia | `page.json` criado (`2.006` palavras, `8` tipos, rascunho; 4A) |
-| Guerra Fria | período | `guerra-fria-e-ordem-internacional`, ONU, OTAN, URSS | leitura com blocos, conflitos periféricos e fim da URSS (4B) |
-| Democracia | conceito | `estado`, `liberalismo`, `social-democracia` | decidir entre leitura própria e capítulo de Estado (4B) |
-| Fascismo | ideologia | `nazismo`, `stalinismo`, `corporativismo`, `integralismo-brasileiro` | leitura comparada, sem confundir com nazismo (4B) |
+| Guerra Fria | período | `guerra-fria-e-ordem-internacional`, ONU, OTAN, URSS | `page.json` criado (`2.078` palavras, `8` tipos, rascunho; 4B) |
+| Democracia | conceito | `estado`, `liberalismo`, `social-democracia` | `page.json` criado (`2.001` palavras, `8` tipos, rascunho autônomo; 4B) |
+| Fascismo | ideologia | `nazismo`, `stalinismo`, `corporativismo`, `integralismo-brasileiro` | `page.json` criado (`2.000` palavras, `8` tipos, rascunho comparado; 4B) |
 
 ## Wave 5: temas contemporâneos
 
