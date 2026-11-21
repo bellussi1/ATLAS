@@ -1,0 +1,35 @@
+{
+  "slug": "populismos",
+  "subjectType": "conceito",
+  "kind": "conceito",
+  "rootQid": "Q180490",
+  "titles": {
+    "pt": "Populismos",
+    "en": "Populisms"
+  },
+  "palette": "atlas",
+  "icon": "concept",
+  "scope": {
+    "classificationNote": "Leitura comparada unificada sobre populismos (decisão editorial da Onda 5): abordagem ideacional ('povo puro' versus 'elite corrupta'), populismo clássico latino-americano (Vargas e Perón), populismos de esquerda e de direita e relação ambivalente com a democracia representativa.",
+    "period": "Século XIX–XXI",
+    "geography": "América Latina, Europa e Estados Unidos",
+    "includes": [
+      "Definições conceituais (ideacional, discursiva e estratégica) do populismo",
+      "Populismo clássico latino-americano (varguismo e peronismo) e neopopulismos",
+      "Populismo de direita, populismo de esquerda, populismo digital e tensões com a democracia liberal"
+    ],
+    "excludes": ["Biografias individuais completas já tratadas em Getúlio Vargas e Era Vargas"]
+  },
+  "belonging": {
+    "qids": ["Q180490", "Q7174", "Q155", "Q414"],
+    "note": "Registro inicial da Onda 5 para a leitura comparada de Populismos."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Populismo"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Populism"
+  }
+}
