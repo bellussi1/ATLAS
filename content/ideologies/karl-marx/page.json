@@ -10,7 +10,7 @@
   "published": false,
   "atlasId": "atlas-karl-marx",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
     "updatedAt": "2026-11-21"
   },
@@ -38,7 +38,10 @@
       ],
       "question": "Quem foi Karl Marx e qual o eixo de sua crítica à economia política?",
       "bridge": "Situado o ponto de partida, o capítulo seguinte acompanha sua formação intelectual e política.",
-      "sourceIds": ["src-wiki-topic-karl-marx", "source-marx-marx-bio"],
+      "sourceIds": [
+        "src-wiki-topic-karl-marx",
+        "source-marx-marx-bio"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -59,7 +62,9 @@
       ],
       "question": "Como e em que contexto Karl Marx surgiu?",
       "bridge": "Visto o contexto de formação, seguem os eixos e processos centrais.",
-      "sourceIds": ["source-marx-marx-bio"],
+      "sourceIds": [
+        "source-marx-marx-bio"
+      ],
       "review": null,
       "gap": "Usa passagens de contexto histórico porque a fonte principal não separa uma seção de origens.",
       "coverage": "partial",
@@ -77,8 +82,12 @@
               "paragraphs": [
                 "Filósofo e crítico da economia política; publicou o primeiro volume de O capital em 1867."
               ],
-              "sourceIds": ["source-marx-marx-bio"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "source-marx-marx-bio"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -102,7 +111,9 @@
       ],
       "question": "Quais ideias, escolhas e posições políticas marcaram Karl Marx?",
       "bridge": "Com os eixos principais definidos, o próximo capítulo organiza os conceitos-chave.",
-      "sourceIds": ["src-wiki-topic-karl-marx"],
+      "sourceIds": [
+        "src-wiki-topic-karl-marx"
+      ],
       "review": null,
       "gap": "Reúne passagens descritivas registradas na fonte principal; síntese doutrinária estruturada ainda pendente.",
       "coverage": "partial",
@@ -120,8 +131,12 @@
               "paragraphs": [
                 "Marx nasceu em Tréveris, na Prússia, e estudou direito e filosofia nas universidades de Bona e Berlim, aproximando-se depois dos hegelianos de esquerda."
               ],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -132,8 +147,12 @@
               "paragraphs": [
                 "Segundo as teorias de Marx, as sociedades humanas se desenvolvem através da luta de classes, entre a burguesia, que controla os meios de produção, e o proletariado."
               ],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "tese atribuída"
             },
             {
@@ -144,8 +163,12 @@
               "paragraphs": [
                 "A obra de Marx teve grande influência sobre intelectuais, sindicatos e partidos políticos em todo o mundo, e muitos a modificaram ou adaptaram."
               ],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -156,8 +179,12 @@
               "paragraphs": [
                 "Uma das obras listadas na bibliografia do verbete é Classical Sociological Theory, de Craig J. Calhoun, publicada em 2002."
               ],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -190,7 +217,11 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-estado", "wiki-conceito-revolucao", "wiki-topic-advogado"],
+          "entityIds": [
+            "wiki-topic-estado",
+            "wiki-conceito-revolucao",
+            "wiki-topic-advogado"
+          ],
           "mode": "concepts",
           "notes": {}
         }
@@ -210,7 +241,10 @@
       ],
       "question": "Em que períodos históricos Karl Marx se formou e mudou?",
       "bridge": "Da cronologia, passamos aos atores, protagonistas e obras ligadas ao recorte.",
-      "sourceIds": ["src-wiki-topic-karl-marx", "source-marx-marx-bio"],
+      "sourceIds": [
+        "src-wiki-topic-karl-marx",
+        "source-marx-marx-bio"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -225,9 +259,15 @@
               "title": "1872",
               "kicker": "Marco datado",
               "summary": "Publicação da primeira tradução do Tomo I de O Capital, na Rússia.",
-              "paragraphs": ["Publicação da primeira tradução do Tomo I de O Capital, na Rússia."],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "paragraphs": [
+                "Publicação da primeira tradução do Tomo I de O Capital, na Rússia."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -238,8 +278,12 @@
               "paragraphs": [
                 "Filósofo e crítico da economia política; publicou o primeiro volume de O capital em 1867."
               ],
-              "sourceIds": ["source-marx-marx-bio"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "source-marx-marx-bio"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -253,7 +297,9 @@
               "end": 1872
             }
           ],
-          "entityIds": ["person-karl-marx"],
+          "entityIds": [
+            "person-karl-marx"
+          ],
           "markerIds": [],
           "markerNotes": {}
         },
@@ -522,7 +568,9 @@
       ],
       "question": "Quais críticas e controvérsias cercam Karl Marx?",
       "bridge": "Mapeadas as disputas, o próximo capítulo abre as conexões no grafo.",
-      "sourceIds": ["src-wiki-topic-karl-marx"],
+      "sourceIds": [
+        "src-wiki-topic-karl-marx"
+      ],
       "review": null,
       "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
       "coverage": "partial",
@@ -540,8 +588,12 @@
               "paragraphs": [
                 "Opositores culpam Marx por milhões de mortes ligadas a regimes marxistas, o que é contestado por muitos marxistas."
               ],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             }
           ]
