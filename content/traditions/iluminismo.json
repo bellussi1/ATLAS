@@ -1,0 +1,35 @@
+{
+  "slug": "iluminismo",
+  "subjectType": "conceito",
+  "kind": "conceito",
+  "rootQid": "Q12539",
+  "titles": {
+    "pt": "Iluminismo",
+    "en": "Age of Enlightenment"
+  },
+  "palette": "liberal",
+  "icon": "concept",
+  "scope": {
+    "classificationNote": "Movimento intelectual e cultural do século XVIII (Ilustração/Luzes), abrangendo razão crítica, esfera pública, contratualismo, separação de poderes, secularismo, economia política e contradições coloniais.",
+    "period": "Século XVIII (c. 1688–1789)",
+    "geography": "Europa, Américas e mundo luso-brasileiro",
+    "includes": [
+      "Racionalismo, empirismo, Enciclopédia e formação da esfera pública moderna",
+      "Contratualismo, separação de poderes, tolerância religiosa e crítica ao absolutismo",
+      "Economia política clássica, contradições com colonialismo/escravidão e Ilustração luso-brasileira"
+    ],
+    "excludes": ["História da ciência moderna anterior ao século XVII fora de antecedentes diretos"]
+  },
+  "belonging": {
+    "qids": ["Q12539", "Q7275", "Q6534", "Q9355"],
+    "note": "Registro inicial da Onda 4A para a leitura de Iluminismo."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Iluminismo"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Age of Enlightenment"
+  }
+}
