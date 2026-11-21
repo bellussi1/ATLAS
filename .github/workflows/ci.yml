@@ -118,6 +118,11 @@ jobs:
           name: site
           path: dist/atlas/browser
           retention-days: 7
+      - uses: actions/upload-artifact@v7
+        with:
+          name: content-fixture
+          path: generated/testing/content-fixture.json
+          retention-days: 7
 
   e2e:
     needs: [build]
@@ -142,6 +147,10 @@ jobs:
         with:
           name: site
           path: dist/atlas/browser
+      - uses: actions/download-artifact@v8
+        with:
+          name: content-fixture
+          path: generated/testing
       - name: Garantir cache local de conteúdo para o preview
         run: node -e "const fs = require('fs'); if (!fs.existsSync('generated/content-cache/pointer.json')) process.exit(1);" || npm run content:fetch
       - name: Cache do navegador Playwright
@@ -182,6 +191,10 @@ jobs:
         with:
           name: site
           path: dist/atlas/browser
+      - uses: actions/download-artifact@v8
+        with:
+          name: content-fixture
+          path: generated/testing
       - uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}

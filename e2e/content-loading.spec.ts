@@ -9,8 +9,12 @@ import { expect, test } from './content-fixture';
 const previewPort = process.env['ATLAS_PREVIEW_PORT'] ?? '4305';
 const base = `http://127.0.0.1:${previewPort}/content`;
 
+async function loadPointer() {
+  return JSON.parse(await readFile('generated/content-cache/pointer.json', 'utf8'));
+}
+
 async function loadManifest() {
-  const pointer = JSON.parse(await readFile('generated/content-cache/pointer.json', 'utf8'));
+  const pointer = await loadPointer();
   return JSON.parse(
     await readFile(`generated/content-cache/c/${pointer.manifest.sha256}.json`, 'utf8'),
   );
@@ -35,12 +39,18 @@ test('home loads no graph; SPA navigation uses hashed assets once across both re
     .click();
   await expect(page.locator('h1')).toHaveText('Marxismo', { timeout: 20000 });
   const compiled = resources.filter((path) => /^\/c\/[a-f0-9]{64}\.json$/.test(path));
+  const pointer = await loadPointer();
   const manifest = await loadManifest();
   if (manifest.bundle) {
     // The reading route downloads one packaged object: the lean bundle when the release has it,
     // which leaves out the explorer's full-text index and backlinks.
     const reading = manifest.readingBundle ?? manifest.bundle;
-    expect(compiled).toEqual([`/c/${reading.sha256}.json`]);
+    const expected = [
+      `/c/${reading.sha256}.json`,
+      ...(pointer.mirror ? [`/c/${pointer.mirror.sha256}.json`] : []),
+    ];
+    expect(compiled).toHaveLength(expected.length);
+    expect(new Set(compiled)).toEqual(new Set(expected));
     expect(resources.filter((path) => path === '/pointer.json')).toHaveLength(1);
     await page.locator('.site-header').getByRole('link', { name: 'Leituras', exact: true }).click();
     await expect(page.locator('h1')).toHaveText('Leituras contínuas');
@@ -75,13 +85,19 @@ test('the graph loads the network bundle without the search and adjacency indexe
   });
   await page.goto('/grafos');
   await expect(page.locator('svg.canvas')).toBeVisible();
+  const pointer = await loadPointer();
   const manifest = await loadManifest();
   const compiled = resources.filter((path) => /^\/c\/[a-f0-9]{64}\.json$/.test(path));
   expect(compiled).not.toContain(`/c/${manifest.search.sha256}.json`);
   expect(compiled).not.toContain(`/c/${manifest.adjacency.sha256}.json`);
   if (manifest.networkBundle) {
     // The packaged projection already carries the compiled layouts.
-    expect(compiled).toEqual([`/c/${manifest.networkBundle.sha256}.json`]);
+    const expected = [
+      `/c/${manifest.networkBundle.sha256}.json`,
+      ...(pointer.mirror ? [`/c/${pointer.mirror.sha256}.json`] : []),
+    ];
+    expect(compiled).toHaveLength(expected.length);
+    expect(new Set(compiled)).toEqual(new Set(expected));
     // A hard load gets the pointer from the prerender; an SPA arrival fetches it once.
     expect(resources.filter((path) => path === '/pointer.json').length).toBeLessThanOrEqual(1);
     return;
