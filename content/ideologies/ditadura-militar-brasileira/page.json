@@ -254,11 +254,38 @@
       "layout": "timeline",
       "blocks": [
         {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-1",
+              "title": "1964–1985",
+              "kicker": "Marco datado",
+              "summary": "Vigência do regime militar brasileiro, do golpe de 1964 à eleição de Tancredo Neves em 1985.",
+              "paragraphs": [
+                "Vigência do regime militar brasileiro, do golpe de 1964 à eleição de Tancredo Neves em 1985."
+              ],
+              "sourceIds": ["src-wiki-topic-ditadura-militar-brasileira"],
+              "entityIds": ["wiki-topic-ditadura-militar-brasileira"],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
           "type": "chronology",
           "entityIds": [
             "wiki-topic-ditadura-militar-brasileira",
             "wiki-topic-golpe-de-estado-no-brasil-em-1964"
-          ]
+          ],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 1964,
+              "end": 1985
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
         },
         {
           "type": "timeline",
@@ -383,7 +410,7 @@
               ],
               "sourceIds": ["src-wiki-topic-ditadura-militar-brasileira"],
               "entityIds": ["wiki-topic-sindicato"],
-              "classification": "fato documentado"
+              "classification": "alegação empírica"
             }
           ]
         }

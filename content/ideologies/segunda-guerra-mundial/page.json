@@ -205,7 +205,16 @@
         },
         {
           "type": "chronology",
-          "entityIds": ["wiki-topic-segunda-guerra-mundial"]
+          "entityIds": ["wiki-topic-segunda-guerra-mundial"],
+          "epochs": [
+            {
+              "itemId": "contexto-1",
+              "start": 1939,
+              "end": 1945
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
         },
         {
           "type": "timeline",
@@ -336,7 +345,7 @@
               ],
               "sourceIds": ["src-wiki-topic-segunda-guerra-mundial"],
               "entityIds": ["wiki-topic-potencias-do-eixo"],
-              "classification": "fato documentado"
+              "classification": "alegação empírica"
             },
             {
               "id": "frente-aliados",
@@ -348,7 +357,7 @@
               ],
               "sourceIds": ["src-wiki-topic-segunda-guerra-mundial"],
               "entityIds": ["wiki-topic-aliados-da-segunda-guerra-mundial"],
-              "classification": "fato documentado"
+              "classification": "alegação empírica"
             }
           ]
         }
