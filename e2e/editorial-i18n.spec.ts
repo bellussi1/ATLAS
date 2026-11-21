@@ -61,7 +61,10 @@ test('reviewed English text preserves identity, original evidence, review method
   await expect(page).toHaveTitle('Brazil — ATLAS');
   await expect(page.locator('.record')).toContainText('assistida por IA');
   await expect(page.locator('.record')).toContainText('Sem revisão humana registrada');
-  await expect(page.locator('app-claim-references')).toContainText('Revisão editorial pendente');
+  // The merged Brasil record lists several claims; each one carries the pending-review marker.
+  await expect(page.locator('app-claim-references').first()).toContainText(
+    'Revisão editorial pendente',
+  );
   await expect(page.getByRole('button', { name: 'Copiar link', exact: true })).toBeVisible();
   await expect(page.locator('link[rel=canonical]')).toHaveAttribute(
     'href',
