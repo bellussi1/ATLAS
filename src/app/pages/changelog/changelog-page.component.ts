@@ -1,10 +1,12 @@
 import { ChangeDetectionStrategy, Component } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 
 import { CHANGELOG_RELEASES } from './changelog-data';
 
 @Component({
   selector: 'app-changelog-page',
-  imports: [],
+  imports: [RouterLink, AtlasIconComponent],
   templateUrl: './changelog-page.component.html',
   styleUrl: './changelog-page.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

@@ -1,5 +1,5 @@
 .changelog {
-  max-inline-size: var(--measure-index);
+  max-inline-size: var(--grid-max);
   margin: 0 auto;
   padding: var(--space-8) var(--grid-gutter) var(--space-16);
 }
@@ -36,9 +36,9 @@
 
 .release {
   display: grid;
-  grid-template-columns: minmax(9rem, 12rem) minmax(0, 1fr);
-  gap: var(--space-6) var(--space-8);
-  padding-block: var(--space-8);
+  grid-template-columns: minmax(11rem, 15rem) minmax(0, 1fr);
+  gap: var(--space-6) var(--space-12);
+  padding-block: var(--space-12);
   border-block-end: 1px solid var(--color-border);
 
   &:last-child {
@@ -52,18 +52,18 @@
   align-self: start;
   display: flex;
   flex-direction: column;
-  gap: var(--space-1);
+  gap: var(--space-2);
 }
 
 .release__version {
   display: inline-block;
   align-self: start;
-  padding: var(--space-1) var(--space-3);
+  padding: var(--space-2) var(--space-4);
   border: 2px solid var(--color-ink);
   border-radius: var(--radius-tight);
   background: var(--color-surface-raised);
   color: var(--color-ink);
-  font: 700 var(--text-subhead) / 1.1 var(--font-numeric);
+  font: 700 var(--text-lead) / 1.1 var(--font-numeric);
   text-decoration: none;
   box-shadow: var(--shadow-offset-sm) var(--color-ink);
 
@@ -78,7 +78,6 @@
 }
 
 .release__date {
-  margin-block-start: var(--space-2);
   color: var(--color-ink-muted);
   font: 600 var(--text-meta) / 1.3 var(--font-numeric);
   font-variation-settings: 'wdth' 75;
@@ -90,12 +89,31 @@
   display: flex;
   flex-direction: column;
   gap: var(--space-6);
+  max-inline-size: 62rem;
   min-inline-size: 0;
 }
 
-.release__section {
+.release__header {
   h2 {
+    margin: 0 0 var(--space-2);
+    color: var(--color-ink);
+    font: 700 var(--text-section) / 1.15 var(--font-primary);
+    letter-spacing: -0.015em;
+  }
+}
+
+.release__summary {
+  max-inline-size: var(--measure-reading);
+  margin: 0;
+  color: var(--color-ink-muted);
+  font: 400 var(--text-subhead) / 1.6 var(--font-primary);
+}
+
+.release__section {
+  h3 {
     margin: 0 0 var(--space-3);
+    padding-block-end: var(--space-2);
+    border-block-end: 1px solid var(--color-border);
     color: var(--color-ink);
     font: 700 var(--text-meta) / 1.2 var(--font-numeric);
     font-variation-settings: 'wdth' 75;
@@ -106,36 +124,71 @@
   ul {
     display: flex;
     flex-direction: column;
-    gap: var(--space-2);
+    gap: var(--space-3);
     margin: 0;
-    padding-inline-start: var(--space-4);
+    padding: 0;
+    list-style: none;
   }
 
   li {
+    padding-inline-start: var(--space-4);
+    border-inline-start: 2px solid var(--color-border-strong);
     color: var(--color-ink);
-    font: 400 var(--text-body) / 1.6 var(--font-primary);
+    font: 400 var(--text-body) / 1.65 var(--font-primary);
   }
+}
+
+.release__item {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-2);
 }
 
 .release__scope {
   display: inline-block;
-  margin-inline-end: var(--space-2);
+  flex: none;
   padding: 0.1rem var(--space-2);
   border: 1px solid var(--color-border-strong);
   border-radius: var(--radius-tight);
   background: var(--color-surface-subtle);
-  color: var(--color-ink-muted);
+  color: var(--color-ink);
   font: 600 var(--text-caption) / 1.3 var(--font-numeric);
   font-variation-settings: 'wdth' 75;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  vertical-align: 0.05em;
 }
 
-@media (max-width: 48rem) {
+.release__text {
+  flex: 1 1 20rem;
+}
+
+.release__link {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-1);
+  color: var(--color-accent);
+  font: 600 var(--text-small) / 1.2 var(--font-primary);
+  text-decoration: none;
+  white-space: nowrap;
+
+  &:hover {
+    color: var(--color-accent-hover);
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+  }
+
+  &:focus-visible {
+    outline: var(--focus-width) solid var(--color-focus);
+    outline-offset: var(--focus-offset);
+  }
+}
+
+@media (max-width: 56rem) {
   .release {
     grid-template-columns: 1fr;
     gap: var(--space-4);
+    padding-block: var(--space-8);
   }
 
   .release__meta {
@@ -143,9 +196,5 @@
     flex-direction: row;
     align-items: center;
     gap: var(--space-3);
-  }
-
-  .release__date {
-    margin-block-start: 0;
   }
 }
