@@ -22,6 +22,8 @@ const SIMPLE_SHOTS = [
   { file: 'leitura.jpg', url: `${BASE}/leitura/marxismo/`, wait: 1800, scrollY: 1350 },
   { file: 'karl-marx.jpg', url: `${BASE}/verbete/karl-marx/`, wait: 1800, scrollY: 0 },
   { file: 'fontes.jpg', url: `${BASE}/acervo/fontes/`, wait: 1800, scrollY: 0 },
+  { file: 'privacidade.jpg', url: `${BASE}/privacidade/`, wait: 1800, scrollY: 0 },
+  { file: 'itinerarios-v2.jpg', url: `${BASE}/itinerarios/`, wait: 1800, scrollY: 0 },
 ];
 
 async function closePanels(page, { closeLegend = true } = {}) {
@@ -110,7 +112,10 @@ try {
 
   // Mapa recorte 1914-1945 (evidência do 10-mapa: globo + régua de marcos + presets, sem painel direito)
   console.log(`[capture] ${BASE}/mapa/?anoDe=1914&anoAte=1945 (painéis fechados)`);
-  await cPage.goto(`${BASE}/mapa/?anoDe=1914&anoAte=1945`, { waitUntil: 'networkidle', timeout: 60000 });
+  await cPage.goto(`${BASE}/mapa/?anoDe=1914&anoAte=1945`, {
+    waitUntil: 'networkidle',
+    timeout: 60000,
+  });
   await cPage.waitForTimeout(3000);
   await closePanels(cPage, { closeLegend: true });
   await cPage.waitForTimeout(700);
