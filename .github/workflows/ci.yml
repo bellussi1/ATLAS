@@ -176,6 +176,22 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+  # Gate agregador exigido pela branch protection de master (`verify`).
+  verify:
+    needs: [quality, ingestion, build, e2e]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Conferir resultado dos jobs de verificação
+        run: |
+          if [ "${{ needs.quality.result }}" != "success" ] || \
+             [ "${{ needs.ingestion.result }}" != "success" ] || \
+             [ "${{ needs.build.result }}" != "success" ] || \
+             [ "${{ needs.e2e.result }}" != "success" ]; then
+            echo "Falha em verificação: quality=${{ needs.quality.result }}, ingestion=${{ needs.ingestion.result }}, build=${{ needs.build.result }}, e2e=${{ needs.e2e.result }}"
+            exit 1
+          fi
+
   # Publicação no Cloudflare Pages a partir do build já verificado. O projeto usa Direct Upload:
   # os headers de segurança, a CSP com hashes e os redirecionamentos vêm de `_headers` e
   # `_redirects`, gerados no build. Credenciais só como segredos do GitHub.
@@ -191,10 +207,6 @@ jobs:
         with:
           name: site
           path: dist/atlas/browser
-      - uses: actions/download-artifact@v8
-        with:
-          name: content-fixture
-          path: generated/testing
       - uses: cloudflare/wrangler-action@v4
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
