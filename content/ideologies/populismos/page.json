@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-populismos",
+  "slug": "populismos",
+  "kind": "ideologia",
+  "classificationNote": "Rascunho inicial da Onda 5. Leitura comparada unificada sobre os populismos históricos e contemporâneos, sem revisão humana registrada.",
+  "title": "Populismos",
+  "kicker": "Conceito e fenômeno político",
+  "summary": "O populismo em perspectiva comparada: a oposição entre 'povo puro' e 'elite corrupta', o populismo clássico latino-americano, as variantes contemporâneas de direita e de esquerda e a tensão com a democracia liberal.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Rascunho inicial · Onda 5",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 3,
+      "narrative": [
+        "Poucos termos na ciência política são tão utilizados no debate público — e tão disputados na academia — quanto 'populismo'. No uso jornalístico corrente, o rótulo costuma ser empregado de forma pejorativa para designar promessas econômicas irresponsáveis, apelos emocionais ou lideranças carismáticas fora dos partidos tradicionais.",
+        "Na literatura comparada contemporânea, entretanto, o populismo é analisado de maneira mais precisa como uma 'ideologia fina' (thin-centered ideology) ou um repertório discursivo que divide a sociedade em dois campos homogêneos e antagônicos — o 'povo puro' contra a 'elite corrupta' — e sustenta que a política deve ser a expressão imediata da vontade geral popular.",
+        "Por ser uma moldura fina, o populismo não oferece um programa econômico completo por si só: acopla-se a projetos de direita ou de esquerda, podendo assumir feições nacional-trabalhistas na América Latina do século XX, xenófobas na direita radical europeia ou antineoliberais na esquerda contemporânea.",
+        "Estudá-lo de forma comparada permite identificar o que há em comum entre fenômenos geograficamente distantes — a invocação moral de um povo homogêneo e o ataque a mediações institucionais — sem apagar as diferenças decisivas entre projetos de inclusão redistributiva e projetos excludentes, nativistas ou autoritários."
+      ],
+      "question": "Como a ciência política define o populismo além do uso pejorativo no debate público?",
+      "bridge": "Definido o conceito, o capítulo seguinte acompanha suas raízes históricas nos séculos XIX e XX.",
+      "sourceIds": [
+        "src-wiki-topic-populismo",
+        "src-wiki-topic-populismo-de-direita",
+        "src-wiki-topic-populismo-de-esquerda",
+        "src-wiki-topic-democracia-representativa"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 3,
+      "narrative": [
+        "As primeiras manifestações históricas associadas ao termo surgiram no final do século XIX em dois contextos distintos: o movimento agrário narodnik na Rússia czarista — intelectuais que idealizavam a comunidade camponesa — e o People's Party (Partido Populista) nos Estados Unidos da década de 1890, coalizão de pequenos agricultores contra bancos, ferrovias e elites financeiras da Costa Leste.",
+        "Na América Latina entre as décadas de 1930 e 1960, o conceito ganhou sentido específico com a urbanização acelerada, a industrialização por substituição de importações e a incorporação política das massas trabalhadoras urbanas sob lideranças carismáticas e nacionalistas, como Getúlio Vargas no Brasil, Juan Domingo Perón na Argentina e Lázaro Cárdenas no México.",
+        "A partir da década de 1990 e, sobretudo, após a crise financeira de 2008, o populismo expandiu-se fortemente nas democracias consolidadas da Europa e dos Estados Unidos e ganhou nova escala com as redes sociais digitais, que favorecem a comunicação direta entre líderes e seguidores sem mediação partidária ou jornalística tradicional."
+      ],
+      "question": "Quais contextos históricos deram origem aos populismos agrário, latino-americano e contemporâneo?",
+      "bridge": "Vistas as origens, o próximo capítulo examina os elementos estruturais do discurso e da prática populista.",
+      "sourceIds": [
+        "src-wiki-topic-populismo",
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-peronismo",
+        "src-wiki-topic-trabalhismo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "origem-latino-americana",
+              "title": "Incorporação urbana na América Latina (1930–1960)",
+              "kicker": "Matriz clássica",
+              "summary": "Governos como os de Vargas e Perón combinaram ampliação de direitos trabalhistas, nacionalismo econômico e vínculo direto entre líder e massas.",
+              "paragraphs": [
+                "A sociologia política latino-americana debate até hoje se o rótulo 'populismo' descreve bem esses governos ou se apaga a organização autônoma e os ganhos materiais reais dos trabalhadores."
+              ],
+              "sourceIds": ["src-wiki-topic-peronismo", "src-wiki-topic-getulio-vargas"],
+              "entityIds": ["wiki-topic-peronismo", "wiki-topic-getulio-vargas"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Lógica política e mecanismos",
+      "kicker": "Lógica política e mecanismos",
+      "minutes": 3,
+      "narrative": [
+        "Segundo a abordagem ideacional (formulada por Cas Mudde), três elementos compõem o núcleo do populismo: a idealização de um 'povo' moralmente virtuoso e unificado; a denúncia de uma 'elite' política, econômica, judicial ou cultural vista como egoísta e traidora; e a exigência de soberania popular sem freios intermediários.",
+        "Essa lógica explica a tensão recorrente do populismo com a democracia liberal: embora os populistas geralmente aceitem eleições e invoquem o voto popular, tendem a desconfiar de instituições contramajoritárias — como tribunais constitucionais, imprensa independente, bancos centrais e agências reguladoras — tratadas como barreiras ilegítimas à vontade do povo.",
+        "No plano organizacional, lideranças populistas frequentemente privilegiam a relação personalista e plebiscitária com seus apoiadores em detrimento da construção de partidos programáticos estáveis."
+      ],
+      "question": "Por que o populismo aceita o princípio eleitoral mas entra em atrito com instituições liberais?",
+      "bridge": "Examinada a lógica interna, o capítulo seguinte organiza os conceitos-chave do tema.",
+      "sourceIds": [
+        "src-wiki-topic-populismo",
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-democracia-representativa",
+        "src-wiki-topic-eleicao"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "principio-povo-elite",
+              "title": "Antagonismo moral entre povo e elite",
+              "kicker": "Núcleo ideacional",
+              "summary": "Conflitos políticos complexos são reduzidos a uma disputa moral binária entre a maioria autêntica e um establishment corrupto.",
+              "paragraphs": [
+                "Ao reivindicar o monopólio da representação do 'povo verdadeiro', o discurso populista tende a deslegitimar adversários políticos não como oponentes legítimos, mas como inimigos morais."
+              ],
+              "sourceIds": ["src-wiki-topic-populismo", "src-wiki-topic-democracia-liberal"],
+              "entityIds": ["wiki-topic-populismo", "wiki-topic-democracia-liberal"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Os conceitos indispensáveis para evitar generalizações incluem ideologia fina, abordagem ideacional, abordagem discursiva (Ernesto Laclau), populismo clássico, neopopulismo, populismo de direita, populismo de esquerda, iliberalismo e democracia plebiscitária.",
+        "Distinguir populismo de autoritarismo pleno é também essencial: muitos movimentos populistas competem em eleições democráticas e preservam o pluralismo, enquanto outros evoluem para regimes autoritários eleitorais."
+      ],
+      "question": "Que categorias distinguem os diferentes usos teóricos de populismo?",
+      "bridge": "Definido o vocabulário, o próximo capítulo situa os marcos históricos e ondas populistas.",
+      "sourceIds": [
+        "src-wiki-topic-populismo",
+        "src-wiki-topic-populismo-de-direita",
+        "src-wiki-topic-populismo-de-esquerda",
+        "src-wiki-topic-autoritarismo"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Cas Mudde e Ernesto Laclau aguardam criação no grafo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-populismo",
+            "wiki-topic-populismo-de-direita",
+            "wiki-topic-populismo-de-esquerda",
+            "wiki-topic-autoritarismo"
+          ],
+          "mode": "concepts",
+          "notes": {
+            "wiki-topic-populismo": "Matriz política que contrapõe um povo considerado virtuoso a elites vistas como corruptas ou desconectadas da vontade popular."
+          }
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "Marcos e ondas",
+      "kicker": "Marcos e ondas",
+      "minutes": 3,
+      "narrative": [
+        "A cronologia comparada identifica quatro ondas principais: os populismos agrários do final do século XIX nos EUA e na Rússia; o populismo clássico nacional-desenvolvimentista na América Latina (1930–1964); o chamado neopopulismo liberal da década de 1990 na América Latina (como Alberto Fujimori no Peru e Carlos Menem na Argentina), que combinou discurso antissistêmico com reformas de mercado; e a onda global do século XXI.",
+        "Nas duas últimas décadas, o populismo ganhou força simultânea na esquerda sul-europeia e latino-americana e na direita nacional-conservadora na Europa, nos Estados Unidos e no Brasil."
+      ],
+      "question": "Quais ondas históricas marcaram a transformação dos populismos?",
+      "bridge": "Situados os marcos temporais, o capítulo seguinte reúne referências teóricas e figuras associadas.",
+      "sourceIds": [
+        "src-wiki-topic-populismo",
+        "src-wiki-topic-peronismo",
+        "src-wiki-topic-getulio-vargas"
+      ],
+      "review": null,
+      "gap": "Cronologia provisória apoiada nas entidades disponíveis no grafo.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "chronology",
+          "entityIds": [
+            "wiki-topic-getulio-vargas",
+            "wiki-topic-peronismo",
+            "wiki-topic-populismo"
+          ],
+          "epochs": [
+            {
+              "itemId": "marco-populismo-1",
+              "start": 1930,
+              "end": 2020
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
+        },
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-populismo-1",
+              "title": "Do nacional-populismo clássico à era digital (1930–2020)",
+              "kicker": "Mutações do fenômeno",
+              "summary": "Da mobilização sindical e radiofônica do século XX às redes sociais algorítmicas e à polarização identitária contemporânea.",
+              "paragraphs": [
+                "Embora os meios de comunicação e as pautas econômicas tenham mudado radicalmente, permaneceu o apelo direto contra instituições intermediárias."
+              ],
+              "sourceIds": ["src-wiki-topic-populismo", "src-wiki-topic-peronismo"],
+              "entityIds": ["wiki-topic-populismo", "wiki-topic-peronismo"],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "wiki-topic-getulio-vargas",
+            "wiki-topic-peronismo",
+            "wiki-topic-populismo",
+            "wiki-topic-populismo-de-esquerda",
+            "wiki-topic-populismo-de-direita"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Intérpretes e experiências",
+      "kicker": "Intérpretes e experiências",
+      "minutes": 2,
+      "narrative": [
+        "Na ciência política brasileira e latino-americana, Gino Germani, Francisco Weffort e Octavio Ianni analisaram o populismo clássico em relação à crise da oligarquia e à emergência das massas urbanas, interpretação posteriormente revisada por historiadores como Ângela de Castro Gomes e Jorge Ferreira.",
+        "No plano internacional, destacam-se as formulações teóricas de Ernesto Laclau e Chantal Mouffe (que veem o populismo como lógica discursiva capaz de ampliar a democracia à esquerda) e de Cas Mudde, Jan-Werner Müller e Nadia Urbinati (que alertam para seus riscos antipluralistas)."
+      ],
+      "question": "Quais autores formularam as principais chaves de leitura sobre o populismo?",
+      "bridge": "Dos intérpretes às variantes políticas, o capítulo seguinte compara populismos de direita e de esquerda.",
+      "sourceIds": [
+        "src-wiki-topic-populismo",
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-peronismo"
+      ],
+      "review": null,
+      "gap": "Verbetes de Ernesto Laclau, Francisco Weffort e Cas Mudde pendentes de ingestão.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-getulio-vargas",
+            "wiki-topic-peronismo",
+            "wiki-topic-trabalhismo"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Populismo de direita e de esquerda",
+      "kicker": "Populismo de direita e de esquerda",
+      "minutes": 3,
+      "narrative": [
+        "A distinção entre populismo de direita e populismo de esquerda depende da 'ideologia hospedeira' que preenche quem é o 'povo' e quem é a 'elite'. No populismo de esquerda, o conflito é estruturado verticalmente em termos socioeconômicos: o povo trabalhador e os setores excluídos enfrentam elites financeiras, grandes corporações e políticas de austeridade.",
+        "No populismo de direita, a oposição vertical contra elites políticas, midiáticas e acadêmicas ('globalistas') combina-se a uma exclusão horizontal de grupos externos — imigrantes, minorias étnicas ou religiosas — percebidos como ameaça à identidade nacional tradicional."
+      ],
+      "question": "O que diferencia o populismo de direita do populismo de esquerda?",
+      "bridge": "Comparadas as variantes, segue o capítulo sobre o caso brasileiro e latino-americano.",
+      "sourceIds": [
+        "src-wiki-topic-populismo-de-direita",
+        "src-wiki-topic-populismo-de-esquerda",
+        "src-wiki-topic-direita-politica",
+        "src-wiki-topic-esquerda-politica"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-populismo-direita",
+              "title": "Populismo de direita (excludente)",
+              "kicker": "Eixo identitário e nacional",
+              "summary": "Combina retórica antielite com nativismo, defesa de valores morais tradicionais e hostilidade a imigrantes ou minorias.",
+              "paragraphs": [
+                "Frequentemente ataca instituições multilaterais, imprensa profissional e decisões judiciais sobre direitos civis em nome de uma maioria silenciosa."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-populismo-de-direita",
+                "src-wiki-topic-direita-politica"
+              ],
+              "entityIds": ["wiki-topic-populismo-de-direita", "wiki-topic-direita-politica"],
+              "classification": "interpretação"
+            },
+            {
+              "id": "vertente-populismo-esquerda",
+              "title": "Populismo de esquerda (inclusivo)",
+              "kicker": "Eixo redistributivo",
+              "summary": "Define o povo por critérios socioeconômicos e cívicos, confrontando oligarquias financeiras e defendendo redistribuição e serviços públicos.",
+              "paragraphs": [
+                "Ganhou expressão em movimentos como Podemos (Espanha), Syriza (Grécia) e governos latino-americanos da chamada onda rosa."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-populismo-de-esquerda",
+                "src-wiki-topic-esquerda-politica"
+              ],
+              "entityIds": ["wiki-topic-populismo-de-esquerda", "wiki-topic-esquerda-politica"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "América Latina e Brasil",
+      "kicker": "América Latina e Brasil",
+      "minutes": 2,
+      "narrative": [
+        "Na América Latina, a desigualdade social persistente e a fragilidade histórica dos sistemas partidários favoreceram ciclos recorrentes de lideranças populistas. Na Argentina, o peronismo tornou-se uma identidade política duradoura de massas desde 1945.",
+        "No Brasil, o conceito foi aplicado historicamente ao período 1945–1964 (Vargas, Adhemar de Barros, Jânio Quadros, João Goulart) e reapareceu no debate contemporâneo tanto na análise de lideranças conservadoras antissistema quanto na crítica a personalismos na esquerda e no centro político."
+      ],
+      "question": "Por que o populismo teve presença recorrente na política latino-americana e brasileira?",
+      "bridge": "Examinadas as experiências regionais, o capítulo seguinte aborda o principal debate normativo.",
+      "sourceIds": [
+        "src-wiki-topic-peronismo",
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-trabalhismo"
+      ],
+      "review": null,
+      "gap": "Aguarda verbetes dedicados de Jânio Quadros e Francisco Weffort no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-peronismo",
+            "wiki-topic-getulio-vargas",
+            "wiki-topic-trabalhismo",
+            "wiki-topic-eleicao"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "O principal debate contemporâneo gira em torno da relação entre populismo e democracia: para críticos como Jan-Werner Müller e Nadia Urbinati, o populismo é intrinsecamente antipluralista porque afirma que apenas uma parcela representa o povo legítimo, abrindo caminho à erosão de freios institucionais.",
+        "Por outro lado, teóricos como Chantal Mouffe e analistas da inclusão política argumentam que surtos populistas frequentemente funcionam como sintoma de déficit representativo — quando partidos tradicionais convergem em consensos tecnocráticos — e podem reintroduzir demandas populares ignoradas na agenda democrática."
+      ],
+      "question": "O populismo é uma ameaça estrutural à democracia ou um corretivo para crises de representação?",
+      "bridge": "Dos debates normativos, o capítulo seguinte mapeia as conexões no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-populismo",
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-democracia-representativa"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-populismo-democracia",
+              "title": "Ameaça antipluralista ou sintoma de déficit representativo?",
+              "question": "O populismo corrói inevitavelmente as instituições democráticas ou pode reativar a participação popular diante de sistemas políticos fechados?",
+              "scope": "Debate contemporâneo na ciência política sobre populismo e democracia constitucional.",
+              "defence": {
+                "id": "debate-pop-defesa",
+                "title": "Risco antipluralista e personalista",
+                "kicker": "Crítica liberal-institucional",
+                "summary": "Ao atacar tribunais, imprensa e oposição como inimigos do povo, governos populistas reduzem garantias de alternância e concentram poder no Executivo.",
+                "paragraphs": [
+                  "Ao atacar tribunais, imprensa e oposição como inimigos do povo, governos populistas reduzem garantias de alternância e concentram poder no Executivo."
+                ],
+                "sourceIds": ["src-wiki-topic-democracia-liberal", "src-wiki-topic-autoritarismo"],
+                "entityIds": ["wiki-topic-democracia-liberal", "wiki-topic-autoritarismo"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-pop-critica",
+                "title": "Função de alerta contra a tecnocracia fechada",
+                "kicker": "Teoria democrática agonística",
+                "summary": "Quando partidos tradicionais excluem conflitos distributivos reais, movimentos populistas inclusivos podem recolocar maiorias marginalizadas no centro do debate público.",
+                "paragraphs": [
+                  "Quando partidos tradicionais excluem conflitos distributivos reais, movimentos populistas inclusivos podem recolocar maiorias marginalizadas no centro do debate público."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-populismo-de-esquerda",
+                  "src-wiki-topic-democracia-representativa"
+                ],
+                "entityIds": [
+                  "wiki-topic-populismo-de-esquerda",
+                  "wiki-topic-democracia-representativa"
+                ],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-pop-resposta",
+                "title": "Efeitos dependem do projeto hospedeiro e da força institucional",
+                "kicker": "Síntese comparada",
+                "summary": "O populismo na oposição costuma expor falhas reais de representação, mas no governo pode ameaçar o pluralismo se enfraquecer controles independentes.",
+                "paragraphs": [
+                  "O populismo na oposição costuma expor falhas reais de representação, mas no governo pode ameaçar o pluralismo se enfraquecer controles independentes."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-populismo",
+                  "src-wiki-topic-democracia-representativa"
+                ],
+                "entityIds": ["wiki-topic-populismo", "wiki-topic-democracia-representativa"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-pop-limites",
+                "title": "Ausência de passagens primárias da literatura comparada no grafo",
+                "kicker": "Limitação editorial",
+                "summary": "Este rascunho ainda não incorpora citações literais de Mudde, Müller, Laclau ou Weffort vinculadas ao corpus local.",
+                "paragraphs": [
+                  "Este rascunho ainda não incorpora citações literais de Mudde, Müller, Laclau ou Weffort vinculadas ao corpus local."
+                ],
+                "sourceIds": ["src-wiki-topic-populismo"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura conecta Democracia, Fascismo, Getúlio Vargas, Trabalhismo, Peronismo, Populismo de direita, Populismo de esquerda e o itinerário Esquerda, direita e populismos.",
+        "Ajuda ainda a situar por que crises de representação partidária, choques econômicos, desigualdade persistente e transformações comunicacionais costumam abrir espaço para lideranças que prometem restaurar diretamente a voz popular contra instituições estabelecidas e consensos tecnocráticos."
+      ],
+      "question": "Como os populismos se conectam a outras leituras e itinerários no acervo?",
+      "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-populismo",
+        "src-wiki-topic-populismo-de-direita",
+        "src-wiki-topic-populismo-de-esquerda"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-populismo"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 2,
+      "narrative": [
+        "O roteiro reúne introduções comparadas contemporâneas sobre o populismo global e obras de referência sobre o caso brasileiro e latino-americano, permitindo contrastar a abordagem ideacional com a historiografia social do trabalho e dos movimentos populares."
+      ],
+      "question": "Quais livros oferecem a melhor base teórica e histórica sobre populismos?",
+      "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
+      "sourceIds": ["src-wiki-topic-populismo", "src-wiki-topic-democracia-liberal"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Populismo: uma brevíssima introdução",
+              "author": "Cas Mudde e Cristóbal Rovira Kaltwasser",
+              "year": "2017",
+              "edition": "Lisboa / Oxford University Press",
+              "level": "introdutório",
+              "theme": "Abordagem ideacional comparada",
+              "why": "Apresenta de forma clara o conceito de ideologia fina e compara casos da Europa, EUA e América Latina.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "O Populismo na Política Brasileira",
+              "author": "Francisco Weffort",
+              "year": "1978",
+              "edition": "Rio de Janeiro, Paz e Terra",
+              "level": "intermediário",
+              "theme": "Caso brasileiro (1945–1964)",
+              "why": "Análise clássica das bases sociais e institucionais da política de massas no Brasil pré-1964.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "O que é o Populismo?",
+              "author": "Jan-Werner Müller",
+              "year": "2016",
+              "edition": "São Paulo, Todavia",
+              "level": "introdutório",
+              "theme": "Populismo e antipluralismo",
+              "why": "Discute por que a reivindicação populista de representar exclusivamente o povo ameaça a democracia constitucional.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial da Onda 5 para a leitura comparada unificada de Populismos, apoiado nas entidades já publicadas no grafo canônico sobre representação política, democracia liberal, trabalhismo, peronismo e variantes contemporâneas de direita e esquerda no mundo. Revisão humana não registrada."
+      ],
+      "question": "Quais fontes sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-populismo",
+        "src-wiki-topic-populismo-de-direita",
+        "src-wiki-topic-populismo-de-esquerda",
+        "src-wiki-topic-peronismo",
+        "src-wiki-topic-trabalhismo",
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-democracia-representativa",
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-autoritarismo",
+        "src-wiki-topic-direita-politica",
+        "src-wiki-topic-esquerda-politica",
+        "src-wiki-topic-eleicao"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-populismo",
+            "src-wiki-topic-populismo-de-direita",
+            "src-wiki-topic-populismo-de-esquerda",
+            "src-wiki-topic-peronismo",
+            "src-wiki-topic-trabalhismo",
+            "src-wiki-topic-getulio-vargas",
+            "src-wiki-topic-democracia-representativa",
+            "src-wiki-topic-democracia-liberal",
+            "src-wiki-topic-autoritarismo",
+            "src-wiki-topic-direita-politica",
+            "src-wiki-topic-esquerda-politica",
+            "src-wiki-topic-eleicao"
+          ]
+        }
+      ]
+    }
+  ]
+}
