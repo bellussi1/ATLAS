@@ -59,6 +59,7 @@ Este documento é o mapa das instruções que orientam agentes no repositório. 
 - **OpenCode**: `build` executa; `plan` mapeia e decide sem editar; `explore` busca; `general` pesquisa. Use `plan` antes de mudanças grandes.
 - **Codex**: papéis `frontend`, `editorial`, `qa` e `architecture` em `.codex/agents/`; concorrência 1.
 - **Claude**: agentes globais `reviewer` e `test-engineer`; skills globais em `~/.claude/skills`.
+- **OpenBot**: perfis isolados (`atlas-rag-triage`, `atlas-devlog`, `atlas-qa`) documentados em [`OPENBOT.md`](OPENBOT.md).
 
 ## Protocolo de handoff
 
