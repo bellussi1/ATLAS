@@ -1,0 +1,37 @@
+{
+  "slug": "democracia",
+  "subjectType": "conceito",
+  "kind": "conceito",
+  "rootQid": "Q7174",
+  "titles": {
+    "pt": "Democracia",
+    "en": "Democracy"
+  },
+  "palette": "liberal",
+  "icon": "concept",
+  "scope": {
+    "classificationNote": "Conceito, instituições e história da democracia como leitura própria (decisão editorial da Onda 4B): democracia direta e representativa, sufrágio universal, Estado de direito, parlamentarismo e presidencialismo, redemocratização brasileira e debates contemporâneos.",
+    "period": "Antiguidade Clássica e Séculos XVIII–XXI",
+    "geography": "Global e Brasil",
+    "includes": [
+      "Distinção entre democracia direta antiga e democracia representativa moderna",
+      "Sufrágio universal, direitos civis e políticos, Estado de direito e separação de poderes",
+      "Ondas de democratização, Constituição de 1988 no Brasil e debates sobre erosão democrática"
+    ],
+    "excludes": [
+      "Teoria geral da soberania estatal já tratada em Estado fora de interseções diretas"
+    ]
+  },
+  "belonging": {
+    "qids": ["Q7174", "Q7275", "Q7755", "Q155"],
+    "note": "Registro inicial da Onda 4B para a leitura autônoma de Democracia."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Democracia"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Democracy"
+  }
+}
