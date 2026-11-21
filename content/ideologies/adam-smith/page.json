@@ -10,7 +10,7 @@
   "published": false,
   "atlasId": "atlas-adam-smith",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
     "updatedAt": "2026-11-21"
   },
@@ -38,7 +38,10 @@
       ],
       "question": "Quem foi Adam Smith e qual o lugar de sua obra na economia política?",
       "bridge": "Situado o ponto de partida, o capítulo seguinte acompanha sua formação no Iluminismo escocês.",
-      "sourceIds": ["src-wiki-topic-adam-smith", "source-marx-smith-bio"],
+      "sourceIds": [
+        "src-wiki-topic-adam-smith",
+        "source-marx-smith-bio"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -59,7 +62,10 @@
       ],
       "question": "Como e em que contexto Adam Smith surgiu?",
       "bridge": "Visto o contexto de formação, seguem os eixos e processos centrais.",
-      "sourceIds": ["source-marx-smith-bio", "src-wiki-topic-adam-smith"],
+      "sourceIds": [
+        "source-marx-smith-bio",
+        "src-wiki-topic-adam-smith"
+      ],
       "review": null,
       "gap": "Usa fatos documentados da fonte principal porque não há seção separada de origens no grafo.",
       "coverage": "partial",
@@ -77,8 +83,12 @@
               "paragraphs": [
                 "Filósofo escocês e autor de A riqueza das nações, publicada em 1776."
               ],
-              "sourceIds": ["source-marx-smith-bio"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "source-marx-smith-bio"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -89,8 +99,12 @@
               "paragraphs": [
                 "Smith nasceu em Kirkcaldy, em Fife, e foi batizado em 5 de junho de 1723; a data exata do nascimento não é conhecida."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -98,9 +112,15 @@
               "title": "Marco histórico 3",
               "kicker": "Origens e formação",
               "summary": "Batismo de Smith na Igreja da Escócia. (1723-06-05).",
-              "paragraphs": ["Batismo de Smith na Igreja da Escócia. (1723-06-05)."],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "paragraphs": [
+                "Batismo de Smith na Igreja da Escócia. (1723-06-05)."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -123,7 +143,10 @@
       ],
       "question": "Quais ideias, escolhas e posições políticas marcaram Adam Smith?",
       "bridge": "Com os eixos principais definidos, o próximo capítulo organiza os conceitos-chave.",
-      "sourceIds": ["source-marx-smith-bio", "src-wiki-topic-adam-smith"],
+      "sourceIds": [
+        "source-marx-smith-bio",
+        "src-wiki-topic-adam-smith"
+      ],
       "review": null,
       "gap": "Reúne passagens descritivas registradas na fonte principal; síntese doutrinária estruturada ainda pendente.",
       "coverage": "partial",
@@ -141,8 +164,12 @@
               "paragraphs": [
                 "Filósofo escocês e autor de A riqueza das nações, publicada em 1776."
               ],
-              "sourceIds": ["source-marx-smith-bio"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "source-marx-smith-bio"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -153,8 +180,12 @@
               "paragraphs": [
                 "Smith nasceu em Kirkcaldy, em Fife, e foi batizado em 5 de junho de 1723; a data exata do nascimento não é conhecida."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -165,8 +196,12 @@
               "paragraphs": [
                 "Na Teoria dos Sentimentos Morais, Smith tratou da simpatia como base dos sentimentos morais."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "tese atribuída"
             },
             {
@@ -177,8 +212,12 @@
               "paragraphs": [
                 "Smith sustentou que o trabalho, e não a quantidade de ouro e prata, era a origem do aumento da riqueza, em desacordo com o mercantilismo."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "tese atribuída"
             }
           ]
@@ -199,7 +238,9 @@
       ],
       "question": "Que termos e conceitos ajudam a compreender Adam Smith?",
       "bridge": "Com o vocabulário em mãos, a leitura situa os marcos e épocas históricas.",
-      "sourceIds": ["src-wiki-topic-estado"],
+      "sourceIds": [
+        "src-wiki-topic-estado"
+      ],
       "review": null,
       "gap": "Termos e conceitos ligados à tradição; discussão conceitual ainda pendente.",
       "coverage": "partial",
@@ -207,7 +248,9 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-estado"],
+          "entityIds": [
+            "wiki-topic-estado"
+          ],
           "mode": "concepts",
           "notes": {}
         }
@@ -228,7 +271,9 @@
       ],
       "question": "Em que períodos históricos Adam Smith se formou e mudou?",
       "bridge": "Da cronologia, passamos aos atores, protagonistas e obras ligadas ao recorte.",
-      "sourceIds": ["src-wiki-topic-adam-smith"],
+      "sourceIds": [
+        "src-wiki-topic-adam-smith"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -243,9 +288,15 @@
               "title": "1752",
               "kicker": "Marco datado",
               "summary": "Assumiu a cadeira de filosofia moral em Glasgow.",
-              "paragraphs": ["Assumiu a cadeira de filosofia moral em Glasgow."],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "paragraphs": [
+                "Assumiu a cadeira de filosofia moral em Glasgow."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -253,9 +304,15 @@
               "title": "1759",
               "kicker": "Marco datado",
               "summary": "Publicação da Teoria dos Sentimentos Morais.",
-              "paragraphs": ["Publicação da Teoria dos Sentimentos Morais."],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "paragraphs": [
+                "Publicação da Teoria dos Sentimentos Morais."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -263,9 +320,15 @@
               "title": "1776",
               "kicker": "Marco datado",
               "summary": "Publicação de A Riqueza das Nações.",
-              "paragraphs": ["Publicação de A Riqueza das Nações."],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "paragraphs": [
+                "Publicação de A Riqueza das Nações."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -289,7 +352,9 @@
               "end": 1776
             }
           ],
-          "entityIds": ["person-adam-smith"],
+          "entityIds": [
+            "person-adam-smith"
+          ],
           "markerIds": [],
           "markerNotes": {}
         },
@@ -360,7 +425,10 @@
         },
         {
           "type": "entities",
-          "entityIds": ["work-wealth-of-nations", "wiki-obra-teoria-dos-sentimentos-morais"],
+          "entityIds": [
+            "work-wealth-of-nations",
+            "wiki-obra-teoria-dos-sentimentos-morais"
+          ],
           "mode": "documents",
           "notes": {
             "wiki-obra-teoria-dos-sentimentos-morais": "Smith escreveu a Teoria dos Sentimentos Morais, publicada em 1759."
@@ -381,7 +449,10 @@
       ],
       "question": "Que correntes dialogam ou disputam espaço com Adam Smith?",
       "bridge": "Vistos os desdobramentos, o capítulo seguinte examina experiências, partidos e instituições.",
-      "sourceIds": ["source-sep-smith", "src-wiki-topic-georgismo"],
+      "sourceIds": [
+        "source-sep-smith",
+        "src-wiki-topic-georgismo"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -389,7 +460,10 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["ideology-classical-liberalism", "wiki-topic-georgismo"],
+          "entityIds": [
+            "ideology-classical-liberalism",
+            "wiki-topic-georgismo"
+          ],
           "mode": "concepts",
           "notes": {
             "ideology-classical-liberalism": "A riqueza das nações tornou-se referência para a defesa liberal do comércio livre, embora Smith admitisse funções importantes ao Estado. Tema: Mercado e divisão do trabalho.",
@@ -496,7 +570,9 @@
       ],
       "question": "Quais críticas e controvérsias cercam Adam Smith?",
       "bridge": "Mapeadas as disputas, o próximo capítulo abre as conexões no grafo.",
-      "sourceIds": ["src-wiki-topic-adam-smith"],
+      "sourceIds": [
+        "src-wiki-topic-adam-smith"
+      ],
       "review": null,
       "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
       "coverage": "partial",
@@ -514,8 +590,12 @@
               "paragraphs": [
                 "A relação de Smith com o deísmo é debatida: Ronald Coase questionou essa interpretação."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -526,8 +606,12 @@
               "paragraphs": [
                 "A interpretação de que a análise de Smith sobre comércio internacional era baseada na vantagem absoluta é debatida pelos historiadores da economia."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -538,8 +622,12 @@
               "paragraphs": [
                 "A influência imediata de A Riqueza das Nações nas decisões de governo é debatida pelos historiadores."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -559,7 +647,9 @@
       ],
       "question": "Como Adam Smith se liga ao restante do grafo?",
       "bridge": "Para aprofundar além do mapa, seguem as referências de leitura.",
-      "sourceIds": ["src-wiki-topic-adam-smith"],
+      "sourceIds": [
+        "src-wiki-topic-adam-smith"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -601,7 +691,9 @@
       ],
       "question": "Que obras e documentos aprofundam o estudo de Adam Smith?",
       "bridge": "Por fim, o inventário completo das fontes citadas nesta leitura.",
-      "sourceIds": ["src-wiki-topic-economia-politica"],
+      "sourceIds": [
+        "src-wiki-topic-economia-politica"
+      ],
       "review": null,
       "gap": "Obras ligadas à tradição; edição e nível de leitura ainda pendentes.",
       "coverage": "partial",
@@ -609,7 +701,10 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-economia-politica", "work-wealth-of-nations"],
+          "entityIds": [
+            "wiki-topic-economia-politica",
+            "work-wealth-of-nations"
+          ],
           "mode": "documents",
           "notes": {}
         },
