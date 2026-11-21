@@ -16,6 +16,7 @@ import { absoluteSiteUrl } from '@core/routing/site-url';
 import { SiteFooterComponent } from '@layouts/site-footer/site-footer.component';
 import { SiteHeaderComponent } from '@layouts/site-header/site-header.component';
 import { BreadcrumbsComponent } from '@shared/ui/breadcrumbs/breadcrumbs.component';
+import { CookieBannerComponent } from '@shared/ui/cookie-banner/cookie-banner.component';
 
 import {
   NavigationFailureComponent,
@@ -31,6 +32,7 @@ const fullscreenPath = /^\/(grafos|grafo|rede|mapa|mapa-mundi)(?:\/|$)/;
     SiteHeaderComponent,
     NavigationFailureComponent,
     BreadcrumbsComponent,
+    CookieBannerComponent,
     RouterLink,
     RouterOutlet,
   ],

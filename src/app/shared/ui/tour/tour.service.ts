@@ -10,13 +10,13 @@ import {
   signal,
 } from '@angular/core';
 import { NavigationEnd, NavigationStart, Router } from '@angular/router';
+import { CookieConsentService } from '@core/privacy/cookie-consent.service';
 
 import { TourStylesComponent } from './tour.styles.component';
 import type { TourId, TourStep } from './tour.types';
 import { TourLauncherComponent } from './tour-launcher.component';
 import { tourIdForUrl, TOURS } from './tours';
 
-const STORAGE_PREFIX = 'atlas:tour:v1:';
 /** Longest the first visit waits for the page to have something to point at. */
 const AUTO_WAIT_MS = 8000;
 /** Once the first target shows, the page gets a moment to settle before the tour opens. */
@@ -40,6 +40,7 @@ export class TourService {
   private readonly router = inject(Router);
   private readonly appRef = inject(ApplicationRef);
   private readonly injector = inject(EnvironmentInjector);
+  private readonly consent = inject(CookieConsentService);
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
 
   /** Tour that belongs to the page in view, or null where there is none. */
@@ -74,30 +75,16 @@ export class TourService {
   }
 
   seen(id: TourId): boolean {
-    try {
-      return localStorage.getItem(STORAGE_PREFIX + id) === '1';
-    } catch {
-      return false;
-    }
+    return this.consent.isRouteSeen(id);
   }
 
   markSeen(id: TourId): void {
-    try {
-      localStorage.setItem(STORAGE_PREFIX + id, '1');
-    } catch {
-      // Storage can be blocked; the tour then simply offers itself again next visit.
-    }
+    this.consent.markRouteSeen(id);
   }
 
   /** Forgets every "already shown" flag, so each page offers its tour again on the next visit. */
   resetAll(): void {
-    try {
-      for (const key of Object.keys(localStorage)) {
-        if (key.startsWith(STORAGE_PREFIX)) localStorage.removeItem(key);
-      }
-    } catch {
-      // Storage can be blocked; there is then nothing to forget.
-    }
+    this.consent.clearSeenRoutes();
   }
 
   /** Runs the tour of the page in view (or of `id`). Steps whose target is absent are skipped. */
@@ -180,7 +167,15 @@ export class TourService {
   private scheduleAuto(url: string): void {
     this.cancelAuto();
     const id = this.current();
-    if (!id || this.seen(id) || navigator.webdriver || isSharedView(url)) return;
+    if (
+      !id ||
+      this.seen(id) ||
+      this.consent.needsBanner() ||
+      navigator.webdriver ||
+      isSharedView(url)
+    ) {
+      return;
+    }
     const token = ++this.autoToken;
     const first = Date.now();
     const poll = (): void => {

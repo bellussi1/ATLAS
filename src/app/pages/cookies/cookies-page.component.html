@@ -1,9 +1,32 @@
 <article class="cookies">
   <h1>Cookies e armazenamento.</h1>
   <p class="cookies__deck">
-    O ATLAS não define nenhum cookie. Guarda no seu navegador apenas dois recados, que servem ao
-    próprio funcionamento do site e não identificam ninguém.
+    O ATLAS usa apenas cookies técnicos de preferência e histórico de rotas do tour guiado. Você
+    escolhe se aceita os opcionais ou mantém somente o funcionamento essencial.
   </p>
+
+  <section>
+    <h2>Preferência atual</h2>
+    <p>{{ decisionLabel() }}</p>
+    <div class="cookies__actions">
+      <button
+        type="button"
+        class="cookies__reset"
+        [class.is-active]="consent.decision() === 'all'"
+        (click)="acceptAll()"
+      >
+        Aceitar todos
+      </button>
+      <button
+        type="button"
+        class="cookies__reset"
+        [class.is-active]="consent.decision() === 'essential'"
+        (click)="acceptEssential()"
+      >
+        Apenas essenciais
+      </button>
+    </div>
+  </section>
 
   <section>
     <h2>O que fica guardado</h2>
@@ -24,13 +47,19 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row"><code>atlas:tour:v1:…</code></th>
-            <td>Armazenamento local</td>
+            <th scope="row"><code>atlas_consent</code></th>
+            <td>Cookie essencial</td>
+            <td>Guardar a sua escolha entre aceitar todos os cookies ou apenas os essenciais.</td>
+            <td>1 ano</td>
+          </tr>
+          <tr>
+            <th scope="row"><code>atlas_seen_routes</code></th>
+            <td>Cookie opcional</td>
             <td>
-              Lembrar que o tour guiado de cada página já foi mostrado, para não abri-lo de novo na
+              Lembrar quais rotas você já conheceu no tour guiado, para não abri-lo de novo na
               próxima visita.
             </td>
-            <td>Até você limpar os dados do site</td>
+            <td>1 ano (apagado se escolher essenciais)</td>
           </tr>
           <tr>
             <th scope="row"><code>atlas:chunk-reload</code></th>
@@ -45,24 +74,28 @@
       </table>
     </div>
     <p>
-      Esses itens são necessários ao que você usa no site e ficam só no seu aparelho: o ATLAS não os
-      envia a ninguém. Por isso não há faixa de aceitar cookies.
+      As preferências ficam no seu aparelho; sem o seu consentimento em <code>atlas_consent</code>,
+      o histórico de rotas não é salvo entre visitas e a medição de visitas não é carregada.
     </p>
   </section>
 
   <section>
     <h2>Medição de visitas</h2>
     <p>
-      A medição é agregada e sem cookies. Veja como funciona, quem processa e como desligar em
-      <a routerLink="/privacidade">Privacidade</a>.
+      Quando autorizada, a medição é agregada e sem perfil individual. Veja como funciona e quem
+      processa em <a routerLink="/privacidade">Privacidade</a>.
     </p>
   </section>
 
   <section>
     <h2>Rever os tours</h2>
     <p>
-      Cada página abre o tour guiado na primeira visita. Para vê-los de novo em todas as páginas,
-      apague o recado acima.
+      Cada rota oferece o tour guiado na primeira visita.
+      @if (consent.seenRoutes().length) {
+        Rotas já vistas: <code>{{ consent.seenRoutes().join(', ') }}</code>.
+      } @else {
+        Nenhuma rota marcada como vista no momento.
+      }
     </p>
     <button type="button" class="cookies__reset" (click)="resetTours()">
       Mostrar os tours de novo
@@ -77,13 +110,13 @@
   <section>
     <h2>Como apagar tudo</h2>
     <p>
-      Nas configurações do navegador, limpe os dados do site. Nada de importante se perde: você só
-      volta a ver os tours.
+      Nas configurações do navegador, limpe os cookies e dados do site. Nada de importante se perde:
+      você só volta a escolher as preferências e a ver os tours.
     </p>
   </section>
 
   <p class="cookies__note">
-    Última atualização: 20/11/2026. Dúvidas ou pedido de remoção: abra uma issue no
+    Última atualização: 21/11/2026. Dúvidas ou pedido de remoção: abra uma issue no
     <a href="https://github.com/bellussi1/ATLAS/issues" rel="noopener">repositório</a>.
   </p>
 </article>

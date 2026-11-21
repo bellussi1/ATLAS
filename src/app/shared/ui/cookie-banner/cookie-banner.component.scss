@@ -1,0 +1,81 @@
+.cookie-banner {
+  position: fixed;
+  inset-block-end: max(var(--space-4), env(safe-area-inset-bottom));
+  inset-inline-end: max(var(--space-4), env(safe-area-inset-right));
+  z-index: var(--z-overlay);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  max-inline-size: min(28rem, calc(100vw - 2 * var(--space-4)));
+  padding: var(--space-4);
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-tight);
+  background: var(--color-surface-raised);
+  color: var(--color-ink);
+  box-shadow: var(--shadow-offset-md) var(--color-ink);
+}
+
+.cookie-banner__text {
+  margin: 0;
+  font: 400 var(--text-small) / 1.5 var(--font-sans);
+}
+
+.cookie-banner__link {
+  color: var(--color-accent);
+  font-weight: 600;
+  text-underline-offset: 0.2em;
+
+  &:focus-visible {
+    outline: var(--focus-width) solid var(--color-focus);
+    outline-offset: var(--focus-offset);
+  }
+}
+
+.cookie-banner__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.cookie-banner__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-block-size: var(--control-min-size);
+  padding: 0 var(--space-4);
+  border: 1px solid var(--color-ink);
+  border-radius: var(--radius-tight);
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font: 600 var(--text-small) / 1 var(--font-sans);
+  cursor: pointer;
+  transition:
+    background-color var(--motion-fast) var(--ease-out),
+    color var(--motion-fast) var(--ease-out);
+
+  &:hover {
+    background: var(--color-surface-subtle);
+  }
+
+  &:focus-visible {
+    outline: var(--focus-width) solid var(--color-focus);
+    outline-offset: var(--focus-offset);
+  }
+
+  &--primary {
+    border-color: var(--color-accent);
+    background: var(--color-accent);
+    color: var(--color-accent-contrast);
+
+    &:hover {
+      border-color: var(--color-accent-hover);
+      background: var(--color-accent-hover);
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cookie-banner__btn {
+    transition: none;
+  }
+}
