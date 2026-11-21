@@ -14,7 +14,10 @@
     "sha256": "56fe4eb0a7633f909196cde2d5cb51bc4619981da2a97bec5394a1de40bdfd11",
     "bytes": 5123943
   },
-  "mirror": null,
+  "mirror": {
+    "sha256": "96de55c4df6839277421d77e68e68485ae87ac0c7ec33b65121a030daf66830d",
+    "bytes": 91229
+  },
   "readingBundle": {
     "sha256": "abea08f477b4198ed528533b643f306564c309572a9bd0e94b067801af9060cd",
     "bytes": 22923447
@@ -319,6 +322,11 @@
       "sha256": "abea08f477b4198ed528533b643f306564c309572a9bd0e94b067801af9060cd",
       "bytes": 22923447,
       "file": "reading-bundle.abea08f477b4198ed528533b643f306564c309572a9bd0e94b067801af9060cd.json"
+    },
+    {
+      "sha256": "96de55c4df6839277421d77e68e68485ae87ac0c7ec33b65121a030daf66830d",
+      "bytes": 91229,
+      "file": "media-mirror.96de55c4df6839277421d77e68e68485ae87ac0c7ec33b65121a030daf66830d.json"
     }
   ],
   "media": [
