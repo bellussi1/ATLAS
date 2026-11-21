@@ -46,7 +46,7 @@ Known gaps are declared at chapter level instead of being filled with generic te
 
 ## The content, in numbers
 
-From the published `v0.4.0` release (graph of 2026-11-18):
+From the published `v0.5.0` release ([changelog](https://atlas-bellussi.pages.dev/changelog), graph of 2026-11-18):
 
 | | |
 | --- | --- |
@@ -54,7 +54,7 @@ From the published `v0.4.0` release (graph of 2026-11-18):
 | **12,146** claims | every one with a citation |
 | **1,482** sources | |
 | **3,003** typed relations | `2,508` visible links in `/grafos` |
-| **8** listed readings, **20** itineraries | 9 readings in the release (12 chapters each) |
+| **8** listed readings, **21** itineraries | 9 readings in the release (12 chapters each) |
 
 ## Four views of the same graph
 
