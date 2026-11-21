@@ -11,15 +11,23 @@
       O que mudou em cada versão publicada do ATLAS — novas leituras, recursos de exploração,
       melhorias de acesso e correções.
     </p>
-    @if (latestVersion) {
-      <div class="changelog__seal">
-        <app-seal [label]="'Versão atual · ' + latestVersion" tone="accent" />
-      </div>
-    }
+    <div class="changelog__seal">
+      @if (latestVersion()) {
+        <app-seal [label]="'Versão atual · ' + latestVersion()" tone="accent" />
+      }
+      <a
+        class="changelog__github-link"
+        [href]="githubReleasesUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Releases no GitHub <app-icon name="arrow-right" />
+      </a>
+    </div>
   </header>
 
   <ol class="changelog__list">
-    @for (release of releases; track release.version) {
+    @for (release of releases(); track release.version) {
       <li class="release" [attr.id]="release.version">
         <div class="release__meta">
           <a class="release__version" [href]="'#' + release.version">
@@ -28,6 +36,16 @@
             </app-stamp>
           </a>
           <time class="release__date" [attr.datetime]="release.isoDate">{{ release.date }}</time>
+          @if (release.githubUrl) {
+            <a
+              class="release__github-link"
+              [href]="release.githubUrl"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Ver no GitHub <app-icon name="arrow-right" />
+            </a>
+          }
         </div>
 
         <div class="release__body">
