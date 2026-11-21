@@ -1,0 +1,35 @@
+{
+  "slug": "direitos-humanos",
+  "subjectType": "conceito",
+  "kind": "conceito",
+  "rootQid": "Q8458",
+  "titles": {
+    "pt": "Direitos humanos",
+    "en": "Human rights"
+  },
+  "palette": "social-democracia",
+  "icon": "concept",
+  "scope": {
+    "classificationNote": "História, fundamentos e efetividade dos direitos humanos: declarações de 1789 e 1948, dimensões civis/políticas/sociais/difusas, sistema ONU e interamericano, Constituição de 1988 no Brasil e debates sobre universalismo e efetividade.",
+    "period": "Século XVIII–XXI",
+    "geography": "Global e Brasil",
+    "includes": [
+      "Declaração dos Direitos do Homem e do Cidadão (1789) e Declaração Universal dos Direitos Humanos (1948)",
+      "Dimensões de direitos (civis, políticos, econômicos, sociais, culturais e difusos) e tratados internacionais",
+      "Abolição, Constituição brasileira de 1988, sistema interamericano e debates sobre universalismo e efetividade"
+    ],
+    "excludes": ["Direito penal processual específico fora de garantias fundamentais"]
+  },
+  "belonging": {
+    "qids": ["Q8458", "Q1065", "Q155", "Q7755"],
+    "note": "Registro inicial da Onda 5 para a leitura de Direitos humanos."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Direitos_humanos"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Human rights"
+  }
+}
