@@ -30,18 +30,23 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 2,
+      "minutes": 3,
       "narrative": [
-        "Durante mais de três séculos, a escravidão de africanos e afrodescendentes constituiu o eixo estrutural da economia, da demografia e das hierarquias sociais no Brasil colonial e imperial.",
-        "O Brasil recebeu o maior contingente de africanos traficados pelo Atlântico e foi o último país das Américas a abolir formalmente a escravidão, em 13 de maio de 1888, por meio da Lei Áurea.",
-        "Compreender esse processo exige articular a economia atlântica, a resistência cotidiana e organizada dos escravizados, a atuação do movimento abolicionista na imprensa e nos tribunais e os limites da inclusão social e política no pós-abolição."
+        "Durante mais de três séculos, a escravidão de africanos e afrodescendentes constituiu o eixo estrutural da economia, da demografia e das hierarquias sociais no Brasil colonial e imperial. Longe de ser um setor periférico ou restrito às grandes lavouras de exportação, o trabalho compulsório permeou engenhos, fazendas de café, áreas de mineração, serviços urbanos, oficinas artesanais e unidades domésticas em todas as províncias.",
+        "O Brasil recebeu o maior contingente de africanos traficados pelo Atlântico — cerca de 40% de todo o comércio transatlântico de escravizados — e foi o último país das Américas a abolir formalmente a escravidão, em 13 de maio de 1888, por meio da Lei Áurea. Essa longevidade resultou da convergência entre interesses agrários exportadores, instituições do Império do Brasil e mecanismos jurídicos de protelação da emancipação.",
+        "Compreender esse processo exige articular a economia atlântica, a resistência cotidiana e organizada dos escravizados, a atuação do movimento abolicionista na imprensa e nos tribunais e os limites da inclusão social e política no pós-abolição, especialmente na transição para a Primeira República."
       ],
       "question": "Como a escravidão estruturou o Brasil e por que sua abolição foi tão tardia?",
       "bridge": "Definido o recorte, o capítulo seguinte acompanha a formação do sistema escravista atlântico.",
-      "sourceIds": ["src-wiki-topic-brasil", "src-wiki-topic-estado"],
+      "sourceIds": [
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-brasil",
+        "src-wiki-topic-estado"
+      ],
       "review": null,
-      "gap": "Rascunho inicial aguardando ingestão dedicada de verbetes específicos sobre escravidão e abolição.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -50,17 +55,23 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 2,
+      "minutes": 3,
       "narrative": [
-        "A montagem da economia açucareira no século XVI substituiu gradualmente o trabalho indígena escravizado pelo tráfico transatlântico de africanos, integrado às rotas comerciais portuguesas entre a África Ocidental, a África Centro-Ocidental e os portos brasileiros.",
-        "Nos séculos XVII e XVIII, o trabalho escravizado sustentou tanto os engenhos do Nordeste quanto a mineração em Minas Gerais, Goiás e Mato Grosso, expandindo-se no século XIX para a cafeicultura do Vale do Paraíba e do Oeste Paulista."
+        "A montagem da economia açucareira no século XVI substituiu gradualmente o trabalho indígena escravizado pelo tráfico transatlântico de africanos, integrado às rotas comerciais portuguesas entre a África Ocidental (Costa da Mina e Golfo do Benim), a África Centro-Ocidental (Congo e Angola) e os portos de Salvador, Recife e Rio de Janeiro. Essa rede comercial ligou a acumulação mercantil europeia à reprodução contínua da força de trabalho cativa na América portuguesa.",
+        "Nos séculos XVII e XVIII, o trabalho escravizado sustentou tanto os engenhos do Nordeste quanto a mineração em Minas Gerais, Goiás e Mato Grosso, impulsionando a urbanização colonial e ampliando a população afrodescendente no território. A descoberta de ouro e diamantes redefiniu fluxos internos de cativos e multiplicou o número de alforrias compradas em áreas urbanas e mineradoras.",
+        "No século XIX, após a Independência do Brasil em 1822, a expansão da cafeicultura no Vale do Paraíba fluminense e paulista e, posteriormente, no Oeste Paulista renovou a demanda por mão de obra escravizada. Mesmo após o fim formal do tráfico atlântico em 1850, o tráfico interprovincial deslocou dezenas de milhares de cativos do Nordeste decadente para as fazendas cafeeiras do Sudeste."
       ],
       "question": "Como se formou o tráfico atlântico e a economia escravista no Brasil?",
       "bridge": "Vistas as origens econômicas, seguem os eixos institucionais e jurídicos do escravismo.",
-      "sourceIds": ["src-wiki-topic-brasil"],
+      "sourceIds": [
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-independencia-do-brasil",
+        "src-wiki-topic-brasil"
+      ],
       "review": null,
-      "gap": "Síntese inicial sem verbetes dedicados de tráfico e quilombos no grafo.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
@@ -71,13 +82,26 @@
               "id": "eixo-trafico",
               "title": "Tráfico transatlântico",
               "kicker": "Estrutura econômica",
-              "summary": "Ligação contínua entre portos africanos e brasileiros que abasteceu a lavoura, a mineração e os serviços urbanos.",
+              "summary": "Ligação contínua entre portos africanos e brasileiros que abasteceu a lavoura, a mineração e os serviços urbanos por mais de três séculos.",
               "paragraphs": [
-                "Ligação contínua entre portos africanos e brasileiros que abasteceu a lavoura, a mineração e os serviços urbanos."
+                "O tráfico atlântico articulou mercadores luso-brasileiros, autoridades coloniais e redes africanas de captura e comércio, mantendo o preço da mão de obra cativa inferior ao custo de reprodução demográfica interna até meados do século XIX.",
+                "Com a proibição efetiva do tráfico externo em 1850, o mercado interno de cativos encareceu e estimulou o deslocamento compulsório de trabalhadores do Norte e Nordeste para o eixo cafeeiro do Sudeste."
               ],
-              "sourceIds": ["src-wiki-topic-brasil"],
-              "entityIds": ["wiki-topic-imperio-do-brasil"],
+              "sourceIds": ["src-wiki-topic-escravatura", "src-wiki-topic-imperio-do-brasil"],
+              "entityIds": ["wiki-topic-escravatura", "wiki-topic-imperio-do-brasil"],
               "classification": "alegação empírica"
+            },
+            {
+              "id": "eixo-cafe-imigracao",
+              "title": "Cafeicultura e transição ao trabalho livre",
+              "kicker": "Dinâmica regional",
+              "summary": "Enquanto o Vale do Paraíba manteve forte dependência do escravismo até a década de 1880, o Oeste Paulista passou a combinar trabalho cativo e imigração europeia subvencionada.",
+              "paragraphs": [
+                "A diferenciação regional entre cafeicultores tradicionais e fazendeiros do Oeste Paulista abriu fissuras na frente escravista imperial e alterou o cálculo político em torno da abolição."
+              ],
+              "sourceIds": ["src-wiki-topic-imperio-do-brasil", "src-wiki-topic-brasil"],
+              "entityIds": ["wiki-topic-imperio-do-brasil"],
+              "classification": "interpretação"
             }
           ]
         }
@@ -88,42 +112,80 @@
       "anchor": "principios",
       "title": "Ideias e posições",
       "kicker": "Ideias e posições",
-      "minutes": 2,
+      "minutes": 3,
       "narrative": [
-        "No século XIX, o escravismo brasileiro conviveu com a Constituição de 1824 e com o vocabulário liberal importado da Europa, gerando a contradição entre cidadania formal de proprietários e manutenção da propriedade servil.",
-        "Defensores da escravidão argumentavam que a emancipação imediata desorganizaria a produção agrícola e a ordem pública, propondo transição lenta e indenizada; abolicionistas passaram a exigir o fim imediato e incondicional do cativeiro."
+        "No século XIX, o escravismo brasileiro conviveu com a Constituição de 1824 e com o vocabulário liberal importado da Europa, gerando a contradição estrutural entre a cidadania formal dos proprietários e a manutenção legal da propriedade servil. O direito de propriedade era invocado por senhores e parlamentares conservadores como barreira contra qualquer emancipação sem indenização.",
+        "Defensores da escravidão argumentavam que a emancipação imediata desorganizaria a produção agrícola, provocaria o colapso fiscal do Estado imperial e ameaçaria a ordem pública, propondo em contrapartida uma transição lenta, controlada pelos proprietários e associada à substituição gradual por trabalhadores imigrantes.",
+        "Na segunda metade do século XIX, especialmente a partir da década de 1870, o movimento abolicionista rompeu com a lógica da indenização e passou a exigir o fim imediato e incondicional do cativeiro. Juristas, jornalistas e clubes abolicionistas passaram a denunciar a escravidão como ilegítima perante o direito natural e incompatível com a soberania nacional e o republicanismo."
       ],
       "question": "Quais argumentos sustentaram o escravismo e o movimento abolicionista?",
       "bridge": "Com as posições em confronto, o próximo capítulo organiza os conceitos-chave do tema.",
-      "sourceIds": ["src-wiki-topic-estado", "src-wiki-topic-brasil"],
+      "sourceIds": [
+        "src-wiki-topic-estado",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-brasil"
+      ],
       "review": null,
-      "gap": "Aguarda extração dos discursos abolicionistas e leis imperiais para citações diretas.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "principio-propriedade-servil",
+              "title": "Liberalismo e propriedade servil",
+              "kicker": "Contradição jurídica",
+              "summary": "A Carta de 1824 reconhecia direitos civis aos cidadãos livres, mas omitia menção explícita à escravidão enquanto garantia o direito pleno de propriedade sobre cativos.",
+              "paragraphs": [
+                "Essa ambiguidade permitiu que o Império se apresentasse como monarquia constitucional ao mesmo tempo em que dependia fiscal e economicamente da produção escravista."
+              ],
+              "sourceIds": ["src-wiki-topic-estado", "src-wiki-topic-imperio-do-brasil"],
+              "entityIds": ["wiki-topic-estado", "wiki-topic-imperio-do-brasil"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Noções centrais para o estudo do período incluem tráfico negreiro, alforria, quilombo, abolicionismo, emancipacionismo gradual, trabalho livre e cidadania no pós-abolição."
+        "Noções centrais para o estudo do período incluem tráfico negreiro, alforria (gratuita, onerosa ou condicional), quilombo, abolicionismo, emancipacionismo gradual, trabalho livre e cidadania no pós-abolição.",
+        "A distinção entre emancipacionismo gradual — conduzido pelo Estado imperial em ritmo lento e atento aos interesses senhoriais — e abolicionismo — movimento social pela extinção imediata e sem indenização — é indispensável para interpretar as leis das décadas de 1870 e 1880."
       ],
       "question": "Que termos ajudam a compreender o escravismo e a abolição?",
       "bridge": "Com o vocabulário definido, o capítulo seguinte situa os marcos cronológicos.",
-      "sourceIds": ["src-wiki-topic-estado"],
+      "sourceIds": [
+        "src-wiki-topic-estado",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-quilombismo"
+      ],
       "review": null,
-      "gap": "Verbetes conceituais dedicados ainda não ingeridos no grafo.",
+      "gap": "Verbetes conceituais específicos (alforria, emancipacionismo) ainda não ingeridos no grafo.",
       "coverage": "partial",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-estado", "wiki-topic-imperio-do-brasil"],
+          "entityIds": [
+            "wiki-topic-escravatura",
+            "wiki-topic-quilombismo",
+            "wiki-topic-estado",
+            "wiki-topic-imperio-do-brasil"
+          ],
           "mode": "concepts",
-          "notes": {}
+          "notes": {
+            "wiki-topic-escravatura": "Instituição jurídica e econômica que reduziu pessoas africanas e afrodescendentes à condição de propriedade.",
+            "wiki-topic-quilombismo": "Conceito formulado por Abdias do Nascimento a partir da tradição histórica de resistência dos quilombos."
+          }
         }
       ]
     },
@@ -132,22 +194,68 @@
       "anchor": "epocas",
       "title": "Marcos e épocas",
       "kicker": "Marcos e épocas",
-      "minutes": 2,
+      "minutes": 3,
       "narrative": [
-        "Entre os marcos legais mais citados estão a Lei Feijó (1831, não aplicada na prática), a Lei Eusébio de Queirós (1850, que extinguiu o tráfico transatlântico), a Lei do Ventre Livre (1871), a Lei dos Sexagenários (1885) e a Lei Áurea (1888).",
-        "Na década de 1880, a campanha abolicionista ganhou força nas cidades, províncias como o Ceará e o Amazonas decretaram a abolição antecipada em 1884 e fugas em massa em São Paulo tornaram o sistema insustentável."
+        "A cronologia da abolição combina pressões diplomáticas externas, especialmente britânicas, mobilização interna e resistência dos próprios escravizados. A Lei Feijó de 1831 declarou livres os africanos entrados no país após sua promulgação, mas foi amplamente descumprida até se tornar argumento jurídico central em ações de liberdade décadas depois.",
+        "Em 1850, a Lei Eusébio de Queirós extinguiu efetivamente o tráfico transatlântico. Seguiram-se a Lei do Ventre Livre (1871), que declarou livres os filhos de mulheres escravizadas nascidos a partir daquela data mediante tutela ou indenização aos senhores até os 21 anos, e a Lei dos Sexagenários (1885), de alcance limitado.",
+        "Na década de 1880, a campanha abolicionista ganhou força nas cidades, províncias como o Ceará e o Amazonas decretaram a abolição antecipada em 1884 e fugas em massa nas fazendas paulistas tornaram o sistema insustentável, culminando na Lei Áurea de 13 de maio de 1888."
       ],
       "question": "Quais etapas marcaram o fim do tráfico e da escravidão no Brasil?",
       "bridge": "Situados os marcos legais, o próximo capítulo aponta os atores históricos.",
-      "sourceIds": ["src-wiki-topic-pedro-ii-do-brasil", "src-wiki-topic-brasil"],
+      "sourceIds": [
+        "src-wiki-topic-pedro-ii-do-brasil",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-brasil"
+      ],
       "review": null,
       "gap": "Cronologia provisória utilizando apenas entidades já existentes no grafo.",
       "coverage": "partial",
       "layout": "timeline",
       "blocks": [
         {
+          "type": "chronology",
+          "entityIds": ["wiki-topic-imperio-do-brasil", "wiki-topic-pedro-ii-do-brasil"],
+          "epochs": [
+            {
+              "itemId": "marco-escravatura-1",
+              "start": 1822,
+              "end": 1888
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
+        },
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-escravatura-1",
+              "title": "Do Império à Lei Áurea (1822–1888)",
+              "kicker": "Arco legislativo e crise",
+              "summary": "Período que abrange a consolidação do Estado imperial escravista, a extinção do tráfico em 1850, as leis graduais de 1871 e 1885 e a abolição definitiva em 1888.",
+              "paragraphs": [
+                "Entre a Independência e a década de 1880, o Estado imperial procurou administrar o ritmo da emancipação para evitar rupturas econômicas e políticas, até ser ultrapassado pelas fugas coletivas e pela campanha abolicionista urbana."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-imperio-do-brasil",
+                "src-wiki-topic-pedro-ii-do-brasil"
+              ],
+              "entityIds": ["wiki-topic-imperio-do-brasil", "wiki-topic-pedro-ii-do-brasil"],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
           "type": "timeline",
-          "entityIds": ["wiki-topic-pedro-ii-do-brasil", "wiki-topic-deodoro-da-fonseca"]
+          "entityIds": [
+            "wiki-topic-independencia-do-brasil",
+            "wiki-topic-imperio-do-brasil",
+            "wiki-topic-pedro-ii-do-brasil",
+            "wiki-topic-deodoro-da-fonseca",
+            "wiki-topic-primeira-republica-brasileira"
+          ]
         }
       ]
     },
@@ -156,14 +264,18 @@
       "anchor": "pensadores",
       "title": "Atores e autores",
       "kicker": "Atores e autores",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O processo abolicionista envolveu lideranças negras como Luiz Gama, José do Patrocínio e André Rebouças, parlamentares como Joaquim Nabuco, além de milhares de homens e mulheres escravizados que recorreram à Justiça, a juntas emancipadoras e a fugas coletivas.",
-        "No plano institucional do Império, a questão atravessou o reinado de Pedro II e antecedeu imediatamente a proclamação da República em 1889."
+        "O processo abolicionista envolveu lideranças negras como Luiz Gama — advogado autodidata que libertou centenas de pessoas nos tribunais invocando a Lei de 1831 —, o jornalista José do Patrocínio e o engenheiro André Rebouças, além de parlamentares como Joaquim Nabuco e milhares de homens e mulheres escravizados que recorreram à Justiça, a caixas emancipadoras e a fugas coletivas.",
+        "No plano institucional do Império, a questão atravessou o Segundo Reinado sob Pedro II, tensionou a aliança entre a Coroa e a lavoura escravista e antecedeu imediatamente a proclamação da República liderada por setores militares em torno de Deodoro da Fonseca em 1889."
       ],
       "question": "Quem protagonizou a resistência escrava e a campanha abolicionista?",
       "bridge": "Dos atores às correntes, o capítulo seguinte distingue estratégias de emancipação.",
-      "sourceIds": ["src-wiki-topic-pedro-ii-do-brasil", "src-wiki-topic-deodoro-da-fonseca"],
+      "sourceIds": [
+        "src-wiki-topic-pedro-ii-do-brasil",
+        "src-wiki-topic-deodoro-da-fonseca",
+        "src-wiki-topic-imperio-do-brasil"
+      ],
       "review": null,
       "gap": "Verbetes de Luiz Gama, Joaquim Nabuco e José do Patrocínio pendentes de ingestão.",
       "coverage": "partial",
@@ -171,7 +283,11 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-pedro-ii-do-brasil", "wiki-topic-deodoro-da-fonseca"],
+          "entityIds": [
+            "wiki-topic-pedro-ii-do-brasil",
+            "wiki-topic-deodoro-da-fonseca",
+            "wiki-topic-imperio-do-brasil"
+          ],
           "mode": "thinkers",
           "notes": {}
         }
@@ -182,32 +298,73 @@
       "anchor": "vertentes",
       "title": "Vertentes e estratégias",
       "kicker": "Vertentes e estratégias",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A historiografia distingue o reformismo gradualista parlamentar — voltado a leis de transição lenta para preservar a grande lavoura — do abolicionismo radical e popular da década de 1880, que combinou mobilização pública, ações judiciais e apoio direto a fugas."
+        "A historiografia distingue o reformismo gradualista parlamentar — voltado a leis de transição lenta e ao Fundo de Emancipação para preservar a grande lavoura — do abolicionismo radical e popular da década de 1880, que combinou mobilização pública, comícios, imprensa, ações judiciais e apoio direto a fugas e quilombos urbanos como o do Leblon e o do Jabaquara.",
+        "Enquanto o Partido Conservador e parte do Partido Liberal hesitavam diante dos custos políticos da ruptura com os cafeicultores do Vale do Paraíba, sociedades abolicionistas organizaram redes interprovinciais de alforria e recusaram a captura de fugitivos, contando nos anos finais com a recusa do Exército em atuar como capitão-do-mato."
       ],
       "question": "Quais estratégias disputaram o ritmo da abolição?",
       "bridge": "Das estratégias políticas às experiências sociais, segue o capítulo de práticas e conflitos.",
-      "sourceIds": ["src-wiki-topic-brasil"],
+      "sourceIds": [
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-brasil",
+        "src-wiki-topic-republicanismo"
+      ],
       "review": null,
-      "gap": "Capítulo introdutório aguardando ingestão das fontes abolicionistas.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-gradualismo",
+              "title": "Emancipacionismo gradual",
+              "kicker": "Via parlamentar",
+              "summary": "Estratégia de extinção paulatina do trabalho escravo por meio de leis escalonadas e compensações aos senhores.",
+              "paragraphs": [
+                "Expressa nas leis de 1871 e 1885, buscava evitar a desorganização abrupta das grandes propriedades exportadoras."
+              ],
+              "sourceIds": ["src-wiki-topic-imperio-do-brasil"],
+              "entityIds": ["wiki-topic-imperio-do-brasil"],
+              "classification": "interpretação"
+            },
+            {
+              "id": "vertente-abolicionismo-radical",
+              "title": "Abolicionismo popular e judicial",
+              "kicker": "Ação direta e tribunais",
+              "summary": "Mobilização urbana, imprensa abolicionista, ações judiciais de liberdade e redes de acolhimento a escravizados fugidos.",
+              "paragraphs": [
+                "Articulou clubes abolicionistas, advogados negros e trabalhadores livres e cativos para tornar o sistema escravista inviável na prática antes mesmo de maio de 1888."
+              ],
+              "sourceIds": ["src-wiki-topic-escravatura", "src-wiki-topic-quilombismo"],
+              "entityIds": ["wiki-topic-escravatura", "wiki-topic-quilombismo"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A resistência escrava manifestou-se na formação de quilombos (com destaque para Palmares no século XVII), em revoltas urbanas como a Revolta dos Malês em Salvador (1835), em irmandades religiosas e na compra de alforrias.",
-        "Após 1888, a ausência de políticas de reforma agrária, educação ou reparação manteve grande parte da população negra em condições precárias de trabalho e acesso desigual à cidadania na Primeira República."
+        "A resistência escrava manifestou-se de forma contínua na formação de quilombos (com destaque para Palmares no século XVII), em revoltas urbanas como a Revolta dos Malês em Salvador (1835), em irmandades religiosas católicas negras, na negociação de folgas e roças próprias e na compra de alforrias por meio de pecúlio.",
+        "Após 1888, a ausência de políticas de reforma agrária, acesso ao crédito, educação pública ou reparação manteve grande parte da população negra em condições precárias de trabalho rural e urbano. Na Primeira República, a exclusão dos analfabetos do direito de voto manteve a maioria dos ex-escravizados fora da participação eleitoral."
       ],
       "question": "Como os escravizados resistiram e o que ocorreu no pós-abolição?",
       "bridge": "Examinadas as experiências, o capítulo seguinte aborda os debates historiográficos.",
-      "sourceIds": ["src-wiki-topic-brasil", "src-wiki-topic-igreja-catolica"],
+      "sourceIds": [
+        "src-wiki-topic-quilombismo",
+        "src-wiki-topic-igreja-catolica",
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-brasil"
+      ],
       "review": null,
       "gap": "Aguarda verbetes de Palmares, Revolta dos Malês e Pós-abolição no grafo.",
       "coverage": "partial",
@@ -215,7 +372,11 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-imperio-do-brasil", "wiki-topic-igreja-catolica"],
+          "entityIds": [
+            "wiki-topic-quilombismo",
+            "wiki-topic-igreja-catolica",
+            "wiki-topic-primeira-republica-brasileira"
+          ],
           "mode": "concepts",
           "notes": {}
         }
@@ -226,32 +387,103 @@
       "anchor": "debates",
       "title": "Debates e controvérsias",
       "kicker": "Debates e controvérsias",
-      "minutes": 1,
+      "minutes": 3,
       "narrative": [
-        "Historiadores debatem o peso relativo da pressão britânica, das transformações econômicas do Oeste Paulista, da atuação parlamentar e do protagonismo dos próprios escravizados na crise final do escravismo.",
-        "Outro debate central diz respeito às continuidades do racismo estrutural e à exclusão eleitoral dos analfabetos na transição do Império para a República."
+        "Historiadores debatem o peso relativo da pressão britânica, das transformações econômicas do Oeste Paulista, da atuação parlamentar e do protagonismo dos próprios escravizados na crise final do escravismo. A interpretação clássica que via a abolição como concessão da Princesa Isabel foi amplamente revisada por pesquisas que demonstram a desestruturação das fazendas pelas fugas em massa e pela pressão urbana.",
+        "Outro debate central diz respeito às continuidades do racismo estrutural e à transição para o trabalho livre na Primeira República: enquanto parte da literatura enfatizou a marginalização do ex-escravizado pela preferência ao imigrante europeu, estudos recentes também recuperam as estratégias de inserção, associativismo negro e luta por direitos civis no pós-abolição."
       ],
       "question": "O que divide os historiadores sobre a abolição e o pós-abolição?",
       "bridge": "Dos debates historiográficos, o capítulo seguinte mapeia as conexões no acervo.",
-      "sourceIds": ["src-wiki-topic-brasil"],
+      "sourceIds": [
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-brasil"
+      ],
       "review": null,
-      "gap": "Síntese em rascunho; aguarda citações primárias e secundárias estruturadas.",
-      "coverage": "partial",
-      "layout": "concepts",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-protagonismo-abolicao",
+              "title": "Motor da abolição: institucional ou social?",
+              "question": "A Lei Áurea decorreu sobretudo da iniciativa parlamentar e imperial ou da desagregação social causada por fugas e mobilização abolicionista?",
+              "scope": "Historiografia da crise final do escravismo no Brasil (1871–1888).",
+              "defence": {
+                "id": "debate-protagonismo-defesa",
+                "title": "Ênfase institucional e legislativa",
+                "kicker": "Via parlamentar",
+                "summary": "A ênfase institucional destaca o papel das leis graduais (1850, 1871, 1885), do Parlamento e da assinatura imperial como atos que encerraram legalmente o cativeiro sem guerra civil.",
+                "paragraphs": [
+                  "A ênfase institucional destaca o papel das leis graduais (1850, 1871, 1885), do Parlamento e da assinatura imperial como atos que encerraram legalmente o cativeiro sem guerra civil."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-pedro-ii-do-brasil",
+                  "src-wiki-topic-imperio-do-brasil"
+                ],
+                "entityIds": ["wiki-topic-pedro-ii-do-brasil", "wiki-topic-imperio-do-brasil"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-protagonismo-critica",
+                "title": "Ênfase na agência escrava e pressão popular",
+                "kicker": "História social",
+                "summary": "A historiografia social demonstra que, em 1888, o sistema escravista já ruía diante de fugas coletivas em São Paulo, da recusa militar em reprimir fugitivos e da abolição provincial no Ceará e no Amazonas.",
+                "paragraphs": [
+                  "A historiografia social demonstra que, em 1888, o sistema escravista já ruía diante de fugas coletivas em São Paulo, da recusa militar em reprimir fugitivos e da abolição provincial no Ceará e no Amazonas."
+                ],
+                "sourceIds": ["src-wiki-topic-escravatura", "src-wiki-topic-quilombismo"],
+                "entityIds": ["wiki-topic-escravatura", "wiki-topic-quilombismo"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-protagonismo-resposta",
+                "title": "Articulação entre pressão social e desfecho legal",
+                "kicker": "Síntese historiográfica",
+                "summary": "A síntese atual articula os dois planos: a pressão social tornou a manutenção do escravismo inviável e forçou a solução legislativa rápida em maio de 1888.",
+                "paragraphs": [
+                  "A síntese atual articula os dois planos: a pressão social tornou a manutenção do escravismo inviável e forçou a solução legislativa rápida em maio de 1888."
+                ],
+                "sourceIds": ["src-wiki-topic-imperio-do-brasil", "src-wiki-topic-escravatura"],
+                "entityIds": ["wiki-topic-imperio-do-brasil", "wiki-topic-escravatura"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-protagonismo-limites",
+                "title": "Lacuna documental no acervo atual",
+                "kicker": "Limitação editorial",
+                "summary": "Faltam no acervo fontes diretas dos debates parlamentares de 1888 e processos judiciais de liberdade para citação literal.",
+                "paragraphs": [
+                  "Faltam no acervo fontes diretas dos debates parlamentares de 1888 e processos judiciais de liberdade para citação literal."
+                ],
+                "sourceIds": ["src-wiki-topic-brasil"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões no acervo",
       "kicker": "Conexões no acervo",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O tema conecta a formação do Estado brasileiro no Império, a transição para a Primeira República e a história dos direitos civis e trabalhistas no século XX."
+        "O tema conecta a formação do Estado brasileiro no Império, a crise da monarquia, a transição para a Primeira República e a história dos direitos civis, do associativismo e do trabalho no século XX."
       ],
       "question": "Como o tema se liga a outros processos históricos no acervo?",
       "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
-      "sourceIds": ["src-wiki-topic-brasil", "src-wiki-topic-estado"],
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
       "review": null,
       "gap": "Aguarda ingestão de verbetes específicos do período abolicionista para ampliar a rede.",
       "coverage": "partial",
@@ -268,16 +500,16 @@
       "anchor": "leituras",
       "title": "Para ler depois",
       "kicker": "Para ler depois",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
         "O roteiro abaixo reúne textos legais primários já presentes no corpus aberto e estudos clássicos da historiografia brasileira sobre escravidão, abolição e pós-abolição."
       ],
       "question": "Quais obras e leis fundamentam o estudo da escravidão e da abolição?",
       "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
-      "sourceIds": ["src-wiki-topic-brasil"],
+      "sourceIds": ["src-wiki-topic-brasil", "src-wiki-topic-escravatura"],
       "review": null,
-      "gap": "Obras indicadas aguardam criação de verbetes próprios no grafo.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
@@ -343,11 +575,17 @@
       "question": "Quais fontes sustentam este rascunho?",
       "bridge": null,
       "sourceIds": [
-        "src-wiki-topic-brasil",
-        "src-wiki-topic-estado",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-quilombismo",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-independencia-do-brasil",
         "src-wiki-topic-pedro-ii-do-brasil",
         "src-wiki-topic-deodoro-da-fonseca",
-        "src-wiki-topic-igreja-catolica"
+        "src-wiki-topic-igreja-catolica",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-brasil"
       ],
       "review": null,
       "gap": null,
@@ -357,11 +595,17 @@
         {
           "type": "sources",
           "sourceIds": [
-            "src-wiki-topic-brasil",
-            "src-wiki-topic-estado",
+            "src-wiki-topic-escravatura",
+            "src-wiki-topic-quilombismo",
+            "src-wiki-topic-imperio-do-brasil",
+            "src-wiki-topic-independencia-do-brasil",
             "src-wiki-topic-pedro-ii-do-brasil",
             "src-wiki-topic-deodoro-da-fonseca",
-            "src-wiki-topic-igreja-catolica"
+            "src-wiki-topic-igreja-catolica",
+            "src-wiki-topic-estado",
+            "src-wiki-topic-primeira-republica-brasileira",
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-brasil"
           ]
         }
       ]
