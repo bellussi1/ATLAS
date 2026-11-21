@@ -42,17 +42,17 @@ Decisão editorial registrada (21/11): **República e cidadania** foi integrada 
 | República e cidadania | conceito | `republicanismo`, `constituicoes-e-republica-no-brasil` | integrada em `primeira-republica` (decisão editorial) |
 | Getúlio Vargas | pessoa | `era-vargas`, `trabalhismo`, `karl-marx` como contraste | `page.json` criado (`2.008` palavras, `8` tipos, rascunho biográfico distinto de `era-vargas`) |
 
-## Wave 4: conceitos e processos globais
+## Wave 4: conceitos e processos globais (4A concluída em rascunho; 4B pendente)
 
-| Leitura | Tipo | Base existente | O que falta |
+| Leitura | Tipo | Base existente | Estado / O que falta |
 |---|---|---|---|
-| Revolução Francesa | acontecimento | `revolucao`, `liberalismo`, `revolucoes-e-contrarrevolucoes` | rascunho com cronologia, atores, Jacobinismo, Haiti e recepção |
-| Iluminismo | conceito | `liberalismo`, `adam-smith`, `karl-marx`, SEP no corpus | leitura com esfera pública, religião, colonialismo e críticas |
-| Nacionalismo | conceito | tradição `nacionalismo`, `nacao-nacionalismo-e-imperio` | criar rascunho medido; distinguir nação, Estado e etnia |
-| Colonialismo e imperialismo | processo | grafo, corpus de documentos e Wikipédia | leitura com partilha da África, Índia, América Latina e descolonização |
-| Guerra Fria | período | `guerra-fria-e-ordem-internacional`, ONU, OTAN, URSS | leitura com blocos, conflitos periféricos e fim da URSS |
-| Democracia | conceito | `estado`, `liberalismo`, `social-democracia` | decidir entre leitura própria e capítulo de Estado |
-| Fascismo | ideologia | `nazismo`, `stalinismo`, `corporativismo`, `integralismo-brasileiro` | leitura comparada, sem confundir com nazismo |
+| Revolução Francesa | acontecimento | `revolucao`, `liberalismo`, `revolucoes-e-contrarrevolucoes` | `page.json` criado (`2.044` palavras, `8` tipos, rascunho; 4A) |
+| Iluminismo | conceito | `liberalismo`, `adam-smith`, `karl-marx`, SEP no corpus | `page.json` criado (`2.002` palavras, `8` tipos, rascunho; 4A) |
+| Nacionalismo | conceito | tradição `nacionalismo`, `nacao-nacionalismo-e-imperio` | `page.json` criado (`2.003` palavras, `8` tipos, rascunho; 4A) |
+| Colonialismo e imperialismo | processo | grafo, corpus de documentos e Wikipédia | `page.json` criado (`2.006` palavras, `8` tipos, rascunho; 4A) |
+| Guerra Fria | período | `guerra-fria-e-ordem-internacional`, ONU, OTAN, URSS | leitura com blocos, conflitos periféricos e fim da URSS (4B) |
+| Democracia | conceito | `estado`, `liberalismo`, `social-democracia` | decidir entre leitura própria e capítulo de Estado (4B) |
+| Fascismo | ideologia | `nazismo`, `stalinismo`, `corporativismo`, `integralismo-brasileiro` | leitura comparada, sem confundir com nazismo (4B) |
 
 ## Wave 5: temas contemporâneos
 
