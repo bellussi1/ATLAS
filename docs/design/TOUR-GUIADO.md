@@ -1,5 +1,5 @@
 Status: atual
-Última verificação: 20/11/2026
+Última verificação: 21/11/2026
 
 # Tour guiado por página
 
@@ -15,11 +15,11 @@ Tour para sete páginas: `/leituras`, `/leitura/:slug`, `/itinerarios`, `/itiner
 - **Início automático**: na primeira visita, o `TourService` espera a página ter algo para apontar (até 8 s), dá 0,7 s para assentar e abre o tour. Não abre em link compartilhado (qualquer query que escolha algo, como `?no=`, `?pais=`, `?de=`; `camada` e `pagina` não contam), em páginas já vistas nem em navegador automatizado (`navigator.webdriver`, para não atrapalhar os E2E).
 - **Um botão por página, fora do cabeçalho**: no grafo e no mapa é o chip **Tour guiado**, o primeiro da barra de ferramentas; nas outras cinco, um botão fixo **Tour guiado** no canto inferior esquerdo (`TourLauncherComponent`), escondido enquanto o tour roda.
 - **Passos ausentes ou recolhidos são pulados**: o mesmo roteiro serve ao desktop e ao celular (por exemplo, "Nesta leitura" no desktop e "Capítulos" no celular). Um passo pode declarar `reveal`, o controle que abre o alvo quando ele está recolhido (a legenda do grafo e a do mapa); o serviço abre antes e recolhe ao final. `centered` explica alvos que ocupam a tela inteira (o globo, a rede) em um cartão central, sem recorte.
-- **Memória**: `localStorage`, chave `atlas:tour:v1:<página>`. A página `/cookies` explica o que o site guarda e tem o botão "Mostrar os tours de novo" (`TourService.resetAll()`).
+- **Memória e consentimento**: `CookieConsentService` (`src/app/core/privacy/cookie-consent.service.ts`) gerencia `atlas_consent` (`all` ou `essential`) e `atlas_seen_routes` (lista de rotas vistas em cookie opcional). Com `essential`, o histórico de rotas fica apenas na sessão atual e a medição de visitas não é carregada. `CookieBannerComponent` exibe o banner de escolha quando `atlas_consent` ainda não foi definido (oculto em `navigator.webdriver`). A página `/cookies` permite alterar a escolha, exibe as rotas vistas e mantém o botão "Mostrar os tours de novo" (`TourService.resetAll()`).
 
 ## Cookies e armazenamento
 
-O ATLAS não define cookies. O registro de que um tour foi mostrado fica só no navegador, serve à própria função pedida pelo leitor e não identifica ninguém; por isso não há faixa de consentimento. `/cookies` lista cada item guardado (esse e o `atlas:chunk-reload`, da aba), o motivo e a duração, e remete à página de privacidade para a medição sem cookies. Revisar com o responsável se a política mudar (um item novo exige uma linha nova na tabela).
+O site define `atlas_consent` (essencial, 1 ano) para guardar a preferência do leitor e, quando autorizado, `atlas_seen_routes` (opcional, 1 ano) para lembrar os tours já vistos entre visitas, além de `atlas:chunk-reload` em `sessionStorage`. `/cookies` lista cada item, duração e controles, e `/privacidade` documenta a medição agregada condicionada ao consentimento. Revisar com o responsável se um item novo for adicionado.
 
 ## Rolagem
 

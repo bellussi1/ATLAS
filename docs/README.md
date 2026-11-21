@@ -1,5 +1,5 @@
 Status: atual
-Última verificação: 18/11/2026
+Última verificação: 21/11/2026
 
 # Documentação do ATLAS
 
@@ -12,6 +12,7 @@ Mapa da documentação. Comece pelo [contexto vivo](ACTIVE_CONTEXT.md); ele regi
 | [Contexto vivo](ACTIVE_CONTEXT.md) | Handoff curto: estado, verificações, pendências e próxima ação |
 | [Contrato do projeto](../AGENTS.md) | Regras obrigatórias de arquitetura, conteúdo, testes e integração |
 | [Sistema de prompt](agents/PROMPT-SYSTEM.md) | Que camada carregar, quando e em que ordem |
+| [OpenBot](agents/OPENBOT.md) | Perfis isolados recomendados e travas de segurança |
 
 ## Estado atual
 
@@ -24,11 +25,14 @@ Mapa da documentação. Comece pelo [contexto vivo](ACTIVE_CONTEXT.md); ele regi
 | [Fluxo Firecrawl + RAG](architecture/FLUXO-FIRECRAWL.md) | Descoberta, corpus local, indexação incremental e rascunhos Ollama | atual |
 | [Diagnóstico da exploração](architecture/EXPLORACAO-CONTEXTUAL.md) | Contratos e decisões da exploração contextual | atual |
 | [Ingestão reproduzível](architecture/INGESTAO-REPRODUZIVEL.md) | Capturas, hashes e replay | atual |
+| [ADR-001 Busca semântica e RAG](architecture/ADR-001-BUSCA-SEMANTICA-E-RAG.md) | Decisão de arquitetura de embeddings e RAG local | atual |
 | [Padrão de páginas](design/PAGE_STANDARD.md) | Contrato editorial e visual das leituras | atual |
 | [Sistema de design](design/SISTEMA-DE-DESIGN.md) | Primitivas, tipografia, cores e acessibilidade | atual |
 | [Guia de voz](design/GUIA-DE-VOZ.md) | Como escrever para o leitor, atribuição e revisão | atual |
 | [Tipos do grafo](design/GRAFO-TIPOS.md) | Nós, formas e famílias de relação | atual |
 | [Rótulos do grafo](design/GRAFO-ROTULOS.md) | Colocação, orçamento e leitura dos nomes | atual |
+| [Grafo e mapa — UX](design/GRAFO-MAPA-UX.md) | Avaliação de UI/UX, mudanças e próximos passos | atual |
+| [Tour guiado](design/TOUR-GUIADO.md) | Tour por página, consentimento de cookies e rolagem | atual |
 | [Imagens de abertura](design/IMAGENS-DE-ABERTURA.md) | Curadoria, licença e fallback visual | atual |
 | [Revisão de capítulos](design/REVISAO-DE-CAPITULOS.md) | Perguntas editoriais e fichas por capítulo | atual |
 | [Retenção de leitura](design/READING_RETENTION.md) | Como o ponto de leitura e o retorno são preservados | atual |
