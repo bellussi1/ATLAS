@@ -113,8 +113,8 @@ Atualizado em 21/11/2026. Handoff curto entre sessões (regra em [`README.md`](R
 
 ## Próxima ação
 
-1. Abrir PR de `develop` → `master` quando desejar publicar o pacote pós-v0.4.0 (tag Amazon, CI paralelo em 6 jobs, Cookies + Tour por rota, `/changelog`, `/privacidade` unificada, Onda 2 fechada e espelho Wikimedia no R2).
-2. Expandir a Onda 3: `escravidao-e-abolicao` iniciada em rascunho (`published: false`, `rascunho`); ingerir verbetes e fontes de escravidão/abolição para destravar o itinerário `escravidao-abolicionismo-e-cidadania`.
+1. Abrir PR de `develop` → `master` quando desejar publicar o pacote pós-v0.4.0 (tag Amazon, CI paralelo em 6 jobs, Cookies + Tour por rota, `/changelog`, `/privacidade` unificada, Ondas 2 e 3 em rascunho editorial e espelho Wikimedia no R2).
+2. Iniciar a **Onda 4** (`revolucao-francesa`, `iluminismo`, `nacionalismo`, `colonialismo-e-imperialismo`, `guerra-fria`, `democracia`, `fascismo`) ou ingerir os verbetes/fontes pendentes da Onda 3 para promoção a `com-fontes`.
 3. Publicar os posts `09-slider`, `10-mapa` e `11-lacunas` (notas unificadas em `docs/social/linkedin/devlog/`); falta token e revisão do PDF.
 4. Conferência humana: fontes dos dossiês (#9), 30 perguntas do benchmark (#95), teste em Android/iOS (#93) e backup seguro de `~/.atlas/r2.env`.
 
@@ -126,7 +126,7 @@ Atualizado em 21/11/2026. Handoff curto entre sessões (regra em [`README.md`](R
 - **Changelog (`/changelog`):** `npm run changelog:sync` (`scripts/release/sync-changelog.mjs`), página em 2 colunas, link no rodapé e ícone discreto no canto superior direito do header (34/34 testes; `build:local` 1.400 rotas prerenderizadas).
 - **Globo em canvas:** `GlobePalette` em `globe-canvas.ts` resolvida pelos tokens semânticos em `world-map-page.component.ts` (13/13 testes do mapa, `typecheck` e `lint` verdes).
 - **Onda 2 fechada (21/11):** todas as 6 leituras da Onda 2 (`estado`, `revolucao`, `karl-marx`, `adam-smith`, `segunda-guerra-mundial` e `ditadura-militar-brasileira`) atingiram o piso de cobertura em `tradicao:coverage` (`published: false`, `rascunho`), com `chronology.epochs` corrigidos.
-- **Onda 3 iniciada (21/11):** rascunho inicial de `escravidao-e-abolicao` criado (`published: false`, `rascunho`, validado em `ideology-pages.spec.mjs`).
+- **Onda 3 fechada no piso editorial (21/11):** `escravidao-e-abolicao` (`2.344` palavras, `8` tipos), `primeira-republica` (`2.010` palavras, `8` tipos; integra *República e cidadania*) e `getulio-vargas` (`2.008` palavras, `8` tipos) criadas/expandidas em rascunho (`published: false`, `rascunho`); criado o itinerário `escravidao-abolicionismo-e-cidadania` (6 paradas, `reviewed-ai`). Faltam no grafo verbetes/fontes específicos da Onda 3 para zerar as métricas de entidades/relações/fontes antes de publicar.
 - **Espelho Wikimedia no R2 (21/11):** `npm run infra:mirror-media` espelhou `1.078` de `1.083` imagens (`5` falhas HTTP 404 na origem Wikimedia) em `content/media-mirror.json`; `npm run content:publish` verificou os `1.078` objetos e atualizou `content/content-pointer.json` (release `4c091248905e1125177a1ca0551061d4bc8eddb57df063485f9f44ab992be641`).
 - **Limpeza de disco e Git:** `27.320` blobs JSON locais (`24,25 GB`) removidos após confirmação 100% no R2 (`missing: 0`; `1.512` blobs HTML / `884,1 MB` mantidos; `test:ingestion` 85/85). Removidas `5` worktrees limpas já mescladas e `65` branches locais mescladas (backup em `docs/social/linkedin/backup-branches-2026-11-21.txt`). `docs/devlog/` adicionado ao `.gitignore` e notas copiadas para `docs/social/linkedin/devlog/`.
 

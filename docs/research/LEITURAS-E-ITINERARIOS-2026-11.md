@@ -20,25 +20,27 @@ Não é uma lista de desejos: cada item declara o que falta e a verificação qu
 
 As duas leituras já tinham 12 capítulos, mais de 2.000 palavras de prosa, 7 tipos de bloco e 70+ fontes. A publicação não declara revisão humana: o selo é `com-fontes`, com revisão por IA registrada no conteúdo.
 
-## Wave 2: fechar o que está a uma ou duas lacunas
+## Wave 2: fechar o que está a uma ou duas lacunas (fechada em rascunho)
 
-| Leitura | Tipo | Lacunas atuais | Próxima ação |
+| Leitura | Tipo | Lacunas atuais | Estado |
 |---|---|---|---|
-| Estado | conceito | 4 tipos de bloco (piso 7) e 2.008 palavras | adicionar `timeline`, `atlas` e um bloco de debate com fonte; revisar capítulos parciais |
-| Revolução | conceito | 4 tipos de bloco e 1.877 palavras | adicionar `timeline` e `atlas`; completar 123 palavras com fonte |
-| Karl Marx | pessoa | 4 tipos de bloco e 1.205 palavras | ampliar "Situar" e "Avaliar" com fonte acadêmica; 795 palavras |
-| Adam Smith | pessoa | 4 tipos de bloco e 1.181 palavras | idem; 819 palavras e 3 tipos |
-| Segunda Guerra Mundial | acontecimento | 3 tipos de bloco e 1.152 palavras | cronologia, debate e leitura guiada com fonte; 848 palavras |
-| Ditadura militar brasileira | período | 3 tipos de bloco, 946 palavras e 3 capítulos pendentes | completar capítulos pendentes e ampliar para 2.000 palavras |
+| Estado | conceito | 0 lacunas no piso | `page.json` no piso (rascunho) |
+| Revolução | conceito | 0 lacunas no piso | `page.json` no piso (rascunho) |
+| Karl Marx | pessoa | 0 lacunas no piso | `page.json` no piso (rascunho) |
+| Adam Smith | pessoa | 0 lacunas no piso | `page.json` no piso (rascunho) |
+| Segunda Guerra Mundial | acontecimento | 0 lacunas no piso | `page.json` no piso (rascunho) |
+| Ditadura militar brasileira | período | 0 lacunas no piso | `page.json` no piso (rascunho) |
 
-## Wave 3: Brasil e formação nacional
+## Wave 3: Brasil e formação nacional (fechada em rascunho editorial)
 
-| Leitura | Tipo | Base existente | O que falta |
+Decisão editorial registrada (21/11): **República e cidadania** foi integrada como eixo estrutural dentro de `primeira-republica` (evitando duplicação com `republicanismo` e com o itinerário `primeira-republica-e-cidadania`). As três leituras da Wave 3 atingiram o piso editorial de prosa (`>= 2.000` palavras), tipos de bloco (`8` tipos) e capítulos completos (`7/12`), permanecendo como `rascunho` (`published: false`) até a ingestão dedicada de verbetes específicos no grafo para fechar as lacunas de entidades/relações/fontes do acervo.
+
+| Leitura | Tipo | Base existente | Estado |
 |---|---|---|---|
-| Primeira República | período | grafo, `republicanismo`, `constituicoes-e-republica-no-brasil` | criar rascunho com 12 capítulos e fontes sobre coronelismo, federalismo e exclusão |
-| Escravidão e abolição | período | grafo, Lei Áurea, Lei do Ventre Livre, Lei Eusébio de Queirós no corpus | leitura própria, com tráfico, resistência, abolicionismo e pós-abolição |
-| República e cidadania | conceito | `republicanismo`, `constituicoes-e-republica-no-brasil` | decidir se é leitura própria ou capítulo de Primeira República |
-| Getúlio Vargas | pessoa | `era-vargas`, `trabalhismo`, `karl-marx` como contraste | separar trajetória, decisões e legado da leitura de período |
+| Primeira República | período | grafo, `republicanismo`, `constituicoes-e-republica-no-brasil` | `page.json` criado (`2.010` palavras, `8` tipos, rascunho; integra *República e cidadania*) |
+| Escravidão e abolição | período | grafo, Lei Áurea, Lei do Ventre Livre, Lei Eusébio de Queirós no corpus | `page.json` expandido (`2.344` palavras, `8` tipos, rascunho) + itinerário criado |
+| República e cidadania | conceito | `republicanismo`, `constituicoes-e-republica-no-brasil` | integrada em `primeira-republica` (decisão editorial) |
+| Getúlio Vargas | pessoa | `era-vargas`, `trabalhismo`, `karl-marx` como contraste | `page.json` criado (`2.008` palavras, `8` tipos, rascunho biográfico distinto de `era-vargas`) |
 
 ## Wave 4: conceitos e processos globais
 
