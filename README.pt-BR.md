@@ -54,7 +54,7 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 
 ## O conteúdo, em números
 
-Do release publicado `v0.4.0` (grafo de 18/11/2026):
+Do release publicado `v0.5.0` ([changelog](https://atlas-bellussi.pages.dev/changelog), grafo de 18/11/2026):
 
 | | |
 | --- | --- |
@@ -62,7 +62,7 @@ Do release publicado `v0.4.0` (grafo de 18/11/2026):
 | **12.146** afirmações | todas com citação |
 | **1.482** fontes | |
 | **3.003** relações tipadas | `2.508` ligações visíveis em `/grafos` |
-| **8** leituras listadas, **20** itinerários | 9 leituras no release (12 capítulos cada) |
+| **8** leituras listadas, **21** itinerários | 9 leituras no release (12 capítulos cada) |
 
 ## Rotas
 
@@ -77,6 +77,7 @@ Do release publicado `v0.4.0` (grafo de 18/11/2026):
 | `/grafos` | Rede de ligações em tela cheia (`/grafo` e `/rede` redirecionam para cá) |
 | `/mapa` | Mapa-múndi histórico com linha do tempo de 1750 a 2026 (`/mapa-mundi` redireciona para cá) |
 | `/verbete/:slug` | Página permanente de uma entidade, com contexto, fontes e conexões |
+| `/changelog` | Histórico público de versões e novidades do ATLAS |
 
 `/conhecimento` e `/comparar` redirecionam para `/acervo`. Caminhos desconhecidos mostram "Página não encontrada", sem redirecionar.
 
