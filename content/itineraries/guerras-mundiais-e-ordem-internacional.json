@@ -39,6 +39,19 @@
       "sourceIds": ["src-acervo"]
     },
     {
+      "id": "leitura-segunda-guerra",
+      "title": "Segunda Guerra Mundial: guerra total e nova ordem",
+      "reason": "Sintetiza frentes militares, regimes em confronto, Holocausto, participação brasileira na FEB e o rearranjo geopolítico que abriu o pós-1945.",
+      "question": "Como a experiência da guerra total redefiniu soberania, direitos humanos e arquitetura diplomática?",
+      "destination": {
+        "type": "leitura",
+        "slug": "segunda-guerra-mundial",
+        "anchor": "introducao"
+      },
+      "justification": "Aprofunda em leitura contínua o evento central que conecta o colapso de Versalhes à fundação da ONU.",
+      "sourceIds": ["src-acervo"]
+    },
+    {
       "id": "wiki-topic-organizacao-das-nacoes-unidas",
       "title": "A Organização das Nações Unidas: Uma Nova Esperança",
       "reason": "A ONU foi criada após a Segunda Guerra Mundial com o objetivo de promover a paz e a segurança internacional. Este ponto analisa sua estrutura e funcionamento.",
@@ -99,10 +112,24 @@
         "slug": "guerra-fria"
       },
       "justification": "Analisa a atuação da ONU em um contexto de tensão geopolítica.",
-      "exit": "true"
+      "exit": "Saída para o verbete da Guerra Fria no acervo."
     }
   ],
   "connections": [
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "segunda-guerra-mundial"
+      },
+      "reason": "Aprofunda origens, frentes, participação brasileira e desdobramentos do conflito de 1939–1945."
+    },
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "nazismo"
+      },
+      "reason": "Examina a ideologia e a estrutura do regime que deflagrou a guerra na Europa."
+    },
     {
       "destination": {
         "type": "catalogo",
@@ -117,6 +144,6 @@
       "title": "ATLAS — Registros e verbetes compilados no acervo"
     }
   ],
-  "updatedAt": "2026-11-19",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-21",
+  "version": "1.1.0"
 }
