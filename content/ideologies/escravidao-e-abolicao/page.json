@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-escravidao-e-abolicao",
+  "slug": "escravidao-e-abolicao",
+  "kind": "ideologia",
+  "classificationNote": "Rascunho inicial da Onda 3. Recorte histórico do sistema escravista e do processo abolicionista no Brasil, sem revisão humana registrada.",
+  "title": "Escravidão e abolição",
+  "kicker": "Período e processo histórico",
+  "summary": "O sistema escravista no Brasil (séculos XVI–XIX), as formas de resistência negra, a pressão abolicionista e as leis de emancipação gradual até a Lei Áurea de 1888 e os impasses da cidadania no pós-abolição.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "nacionalismo",
+    "signature": "Rascunho inicial · Onda 3",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Durante mais de três séculos, a escravidão de africanos e afrodescendentes constituiu o eixo estrutural da economia, da demografia e das hierarquias sociais no Brasil colonial e imperial.",
+        "O Brasil recebeu o maior contingente de africanos traficados pelo Atlântico e foi o último país das Américas a abolir formalmente a escravidão, em 13 de maio de 1888, por meio da Lei Áurea.",
+        "Compreender esse processo exige articular a economia atlântica, a resistência cotidiana e organizada dos escravizados, a atuação do movimento abolicionista na imprensa e nos tribunais e os limites da inclusão social e política no pós-abolição."
+      ],
+      "question": "Como a escravidão estruturou o Brasil e por que sua abolição foi tão tardia?",
+      "bridge": "Definido o recorte, o capítulo seguinte acompanha a formação do sistema escravista atlântico.",
+      "sourceIds": ["src-wiki-topic-brasil", "src-wiki-topic-estado"],
+      "review": null,
+      "gap": "Rascunho inicial aguardando ingestão dedicada de verbetes específicos sobre escravidão e abolição.",
+      "coverage": "partial",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "A montagem da economia açucareira no século XVI substituiu gradualmente o trabalho indígena escravizado pelo tráfico transatlântico de africanos, integrado às rotas comerciais portuguesas entre a África Ocidental, a África Centro-Ocidental e os portos brasileiros.",
+        "Nos séculos XVII e XVIII, o trabalho escravizado sustentou tanto os engenhos do Nordeste quanto a mineração em Minas Gerais, Goiás e Mato Grosso, expandindo-se no século XIX para a cafeicultura do Vale do Paraíba e do Oeste Paulista."
+      ],
+      "question": "Como se formou o tráfico atlântico e a economia escravista no Brasil?",
+      "bridge": "Vistas as origens econômicas, seguem os eixos institucionais e jurídicos do escravismo.",
+      "sourceIds": ["src-wiki-topic-brasil"],
+      "review": null,
+      "gap": "Síntese inicial sem verbetes dedicados de tráfico e quilombos no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "eixo-trafico",
+              "title": "Tráfico transatlântico",
+              "kicker": "Estrutura econômica",
+              "summary": "Ligação contínua entre portos africanos e brasileiros que abasteceu a lavoura, a mineração e os serviços urbanos.",
+              "paragraphs": [
+                "Ligação contínua entre portos africanos e brasileiros que abasteceu a lavoura, a mineração e os serviços urbanos."
+              ],
+              "sourceIds": ["src-wiki-topic-brasil"],
+              "entityIds": ["wiki-topic-imperio-do-brasil"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Ideias e posições",
+      "kicker": "Ideias e posições",
+      "minutes": 2,
+      "narrative": [
+        "No século XIX, o escravismo brasileiro conviveu com a Constituição de 1824 e com o vocabulário liberal importado da Europa, gerando a contradição entre cidadania formal de proprietários e manutenção da propriedade servil.",
+        "Defensores da escravidão argumentavam que a emancipação imediata desorganizaria a produção agrícola e a ordem pública, propondo transição lenta e indenizada; abolicionistas passaram a exigir o fim imediato e incondicional do cativeiro."
+      ],
+      "question": "Quais argumentos sustentaram o escravismo e o movimento abolicionista?",
+      "bridge": "Com as posições em confronto, o próximo capítulo organiza os conceitos-chave do tema.",
+      "sourceIds": ["src-wiki-topic-estado", "src-wiki-topic-brasil"],
+      "review": null,
+      "gap": "Aguarda extração dos discursos abolicionistas e leis imperiais para citações diretas.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": []
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 1,
+      "narrative": [
+        "Noções centrais para o estudo do período incluem tráfico negreiro, alforria, quilombo, abolicionismo, emancipacionismo gradual, trabalho livre e cidadania no pós-abolição."
+      ],
+      "question": "Que termos ajudam a compreender o escravismo e a abolição?",
+      "bridge": "Com o vocabulário definido, o capítulo seguinte situa os marcos cronológicos.",
+      "sourceIds": ["src-wiki-topic-estado"],
+      "review": null,
+      "gap": "Verbetes conceituais dedicados ainda não ingeridos no grafo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-estado", "wiki-topic-imperio-do-brasil"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "Marcos e épocas",
+      "kicker": "Marcos e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Entre os marcos legais mais citados estão a Lei Feijó (1831, não aplicada na prática), a Lei Eusébio de Queirós (1850, que extinguiu o tráfico transatlântico), a Lei do Ventre Livre (1871), a Lei dos Sexagenários (1885) e a Lei Áurea (1888).",
+        "Na década de 1880, a campanha abolicionista ganhou força nas cidades, províncias como o Ceará e o Amazonas decretaram a abolição antecipada em 1884 e fugas em massa em São Paulo tornaram o sistema insustentável."
+      ],
+      "question": "Quais etapas marcaram o fim do tráfico e da escravidão no Brasil?",
+      "bridge": "Situados os marcos legais, o próximo capítulo aponta os atores históricos.",
+      "sourceIds": ["src-wiki-topic-pedro-ii-do-brasil", "src-wiki-topic-brasil"],
+      "review": null,
+      "gap": "Cronologia provisória utilizando apenas entidades já existentes no grafo.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "timeline",
+          "entityIds": ["wiki-topic-pedro-ii-do-brasil", "wiki-topic-deodoro-da-fonseca"]
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Atores e autores",
+      "kicker": "Atores e autores",
+      "minutes": 1,
+      "narrative": [
+        "O processo abolicionista envolveu lideranças negras como Luiz Gama, José do Patrocínio e André Rebouças, parlamentares como Joaquim Nabuco, além de milhares de homens e mulheres escravizados que recorreram à Justiça, a juntas emancipadoras e a fugas coletivas.",
+        "No plano institucional do Império, a questão atravessou o reinado de Pedro II e antecedeu imediatamente a proclamação da República em 1889."
+      ],
+      "question": "Quem protagonizou a resistência escrava e a campanha abolicionista?",
+      "bridge": "Dos atores às correntes, o capítulo seguinte distingue estratégias de emancipação.",
+      "sourceIds": ["src-wiki-topic-pedro-ii-do-brasil", "src-wiki-topic-deodoro-da-fonseca"],
+      "review": null,
+      "gap": "Verbetes de Luiz Gama, Joaquim Nabuco e José do Patrocínio pendentes de ingestão.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pedro-ii-do-brasil", "wiki-topic-deodoro-da-fonseca"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Vertentes e estratégias",
+      "kicker": "Vertentes e estratégias",
+      "minutes": 1,
+      "narrative": [
+        "A historiografia distingue o reformismo gradualista parlamentar — voltado a leis de transição lenta para preservar a grande lavoura — do abolicionismo radical e popular da década de 1880, que combinou mobilização pública, ações judiciais e apoio direto a fugas."
+      ],
+      "question": "Quais estratégias disputaram o ritmo da abolição?",
+      "bridge": "Das estratégias políticas às experiências sociais, segue o capítulo de práticas e conflitos.",
+      "sourceIds": ["src-wiki-topic-brasil"],
+      "review": null,
+      "gap": "Capítulo introdutório aguardando ingestão das fontes abolicionistas.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 1,
+      "narrative": [
+        "A resistência escrava manifestou-se na formação de quilombos (com destaque para Palmares no século XVII), em revoltas urbanas como a Revolta dos Malês em Salvador (1835), em irmandades religiosas e na compra de alforrias.",
+        "Após 1888, a ausência de políticas de reforma agrária, educação ou reparação manteve grande parte da população negra em condições precárias de trabalho e acesso desigual à cidadania na Primeira República."
+      ],
+      "question": "Como os escravizados resistiram e o que ocorreu no pós-abolição?",
+      "bridge": "Examinadas as experiências, o capítulo seguinte aborda os debates historiográficos.",
+      "sourceIds": ["src-wiki-topic-brasil", "src-wiki-topic-igreja-catolica"],
+      "review": null,
+      "gap": "Aguarda verbetes de Palmares, Revolta dos Malês e Pós-abolição no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-imperio-do-brasil", "wiki-topic-igreja-catolica"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 1,
+      "narrative": [
+        "Historiadores debatem o peso relativo da pressão britânica, das transformações econômicas do Oeste Paulista, da atuação parlamentar e do protagonismo dos próprios escravizados na crise final do escravismo.",
+        "Outro debate central diz respeito às continuidades do racismo estrutural e à exclusão eleitoral dos analfabetos na transição do Império para a República."
+      ],
+      "question": "O que divide os historiadores sobre a abolição e o pós-abolição?",
+      "bridge": "Dos debates historiográficos, o capítulo seguinte mapeia as conexões no acervo.",
+      "sourceIds": ["src-wiki-topic-brasil"],
+      "review": null,
+      "gap": "Síntese em rascunho; aguarda citações primárias e secundárias estruturadas.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 1,
+      "narrative": [
+        "O tema conecta a formação do Estado brasileiro no Império, a transição para a Primeira República e a história dos direitos civis e trabalhistas no século XX."
+      ],
+      "question": "Como o tema se liga a outros processos históricos no acervo?",
+      "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
+      "sourceIds": ["src-wiki-topic-brasil", "src-wiki-topic-estado"],
+      "review": null,
+      "gap": "Aguarda ingestão de verbetes específicos do período abolicionista para ampliar a rede.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-imperio-do-brasil"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 1,
+      "narrative": [
+        "O roteiro abaixo reúne textos legais primários já presentes no corpus aberto e estudos clássicos da historiografia brasileira sobre escravidão, abolição e pós-abolição."
+      ],
+      "question": "Quais obras e leis fundamentam o estudo da escravidão e da abolição?",
+      "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
+      "sourceIds": ["src-wiki-topic-brasil"],
+      "review": null,
+      "gap": "Obras indicadas aguardam criação de verbetes próprios no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "O Abolicionismo",
+              "author": "Joaquim Nabuco",
+              "year": "1883",
+              "edition": "Londres, Abraham Kingdon & Co., 1883",
+              "level": "introdutório",
+              "theme": "Pensamento abolicionista",
+              "why": "Manifesto político e diagnóstico social dos efeitos da escravidão sobre a sociedade brasileira.",
+              "kind": "primária",
+              "entityId": null
+            },
+            {
+              "title": "Da Senzala à Colônia",
+              "author": "Emília Viotti da Costa",
+              "year": "1966",
+              "edition": "São Paulo, Difel, 1966",
+              "level": "intermediário",
+              "theme": "Transição ao trabalho livre",
+              "why": "Estudo clássico sobre a crise do escravismo nas áreas cafeeiras e a transição para o trabalho assalariado.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "O Trato dos Viventes: formação do Brasil no Atlântico Sul",
+              "author": "Luiz Felipe de Alencastro",
+              "year": "2000",
+              "edition": "São Paulo, Companhia das Letras, 2000",
+              "level": "avançado",
+              "theme": "Economia e tráfico atlântico",
+              "why": "Analisa a articulação estrutural entre a África Centro-Ocidental e a formação social brasileira.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "Visões da Liberdade: uma história das últimas décadas da escravidão na corte",
+              "author": "Sidney Chalhoub",
+              "year": "1990",
+              "edition": "São Paulo, Companhia das Letras, 1990",
+              "level": "intermediário",
+              "theme": "Agência dos escravizados",
+              "why": "Examina processos judiciais, alforrias e estratégias cotidianas de resistência na corte imperial.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial da Onda 3 apoiado em entidades já publicadas no grafo enquanto a ingestão específica de verbetes sobre escravidão e abolição é preparada. Revisão humana não registrada."
+      ],
+      "question": "Quais fontes sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-brasil",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-pedro-ii-do-brasil",
+        "src-wiki-topic-deodoro-da-fonseca",
+        "src-wiki-topic-igreja-catolica"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-brasil",
+            "src-wiki-topic-estado",
+            "src-wiki-topic-pedro-ii-do-brasil",
+            "src-wiki-topic-deodoro-da-fonseca",
+            "src-wiki-topic-igreja-catolica"
+          ]
+        }
+      ]
+    }
+  ]
+}
