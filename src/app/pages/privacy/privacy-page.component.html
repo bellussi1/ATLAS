@@ -1,50 +1,81 @@
 <article class="privacy">
-  <h1>O que o ATLAS mede.</h1>
-  <p class="privacy__deck">
-    O site não tem login, anúncio nem perfil de leitor. A medição existe para entender quais
-    leituras e itinerários são úteis e para corrigir o que quebra.
-  </p>
-
-  <section>
-    <h2>O que é medido</h2>
-    <p>
-      Page views por rota, visitantes únicos por dia e cliques em links. Nada de texto de página,
-      nome, e-mail ou identificador de pessoa. Os números são agregados.
+  <header class="privacy__head">
+    <div class="privacy__pigments" aria-hidden="true">
+      <span class="privacy__swatch privacy__swatch--accent"></span>
+      <span class="privacy__swatch privacy__swatch--ochre"></span>
+      <span class="privacy__swatch privacy__swatch--indigo"></span>
+    </div>
+    <p class="privacy__kicker">Transparência</p>
+    <h1>O que o ATLAS mede.</h1>
+    <p class="privacy__deck">
+      O site não tem login, anúncio nem perfil de leitor. A medição existe para entender quais
+      leituras e itinerários são úteis e para corrigir o que quebra.
     </p>
-  </section>
+    <div class="privacy__seal">
+      <app-seal label="Sem login · sem perfil individual" tone="mata" />
+    </div>
+  </header>
 
-  <section>
-    <h2>Quem processa</h2>
-    <p>
-      GoatCounter e Cloudflare Web Analytics. Os dois são cookieless e não fazem perfil entre sites.
-      O endereço IP é processado pelo fornecedor para contar a visita; o ATLAS não guarda o IP.
-    </p>
-  </section>
+  <div class="privacy__grid">
+    <aside class="privacy__summary">
+      <section class="privacy__panel">
+        <h2>Em resumo</h2>
+        <ul class="privacy__facts">
+          <li>Nenhuma conta, cadastro ou identificação pessoal.</li>
+          <li>Medição agregada carregada apenas após o seu consentimento.</li>
+          <li>Sem venda de dados, anúncios ou rastreamento entre sites.</li>
+        </ul>
+        <a class="privacy__cta" routerLink="/cookies">
+          Gerenciar cookies <app-icon name="arrow-right" />
+        </a>
+      </section>
+    </aside>
 
-  <section>
-    <h2>Por quanto tempo</h2>
-    <p>
-      Relatórios agregados ficam por até 12 meses. O histórico é usado para comparar períodos e
-      decidir a ordem de leituras e itinerários.
-    </p>
-  </section>
+    <div class="privacy__details">
+      <section class="privacy__section">
+        <h2>O que é medido</h2>
+        <p>
+          Page views por rota, visitantes únicos por dia e cliques em links. Nada de texto de
+          página, nome, e-mail ou identificador de pessoa. Os números são agregados.
+        </p>
+      </section>
 
-  <section>
-    <h2>Como desligar</h2>
-    <p>
-      Bloqueadores de script impedem a medição sem afetar o conteúdo. O site funciona completo sem
-      analytics.
-    </p>
-  </section>
+      <section class="privacy__section">
+        <h2>Quem processa</h2>
+        <p>
+          GoatCounter e Cloudflare Web Analytics. Os dois são cookieless e não fazem perfil entre
+          sites. O endereço IP é processado pelo fornecedor para contar a visita; o ATLAS não guarda
+          o IP.
+        </p>
+      </section>
 
-  <section>
-    <h2>Cookies</h2>
-    <p>
-      A medição e o histórico de rotas do tour só são ativados após o seu consentimento. O que o
-      site guarda no navegador, e como alterar a sua escolha, está em
-      <a routerLink="/cookies">Cookies e armazenamento</a>.
-    </p>
-  </section>
+      <section class="privacy__section">
+        <h2>Por quanto tempo</h2>
+        <p>
+          Relatórios agregados ficam por até 12 meses. O histórico é usado para comparar períodos e
+          decidir a ordem de leituras e itinerários.
+        </p>
+      </section>
+
+      <section class="privacy__section">
+        <h2>Como desligar</h2>
+        <p>
+          Na página de <a routerLink="/cookies">Cookies e armazenamento</a>, escolha "Apenas
+          essenciais" para impedir o carregamento da medição. Bloqueadores de script também impedem
+          a medição sem afetar o conteúdo.
+        </p>
+      </section>
+
+      <section class="privacy__section">
+        <h2>Cookies</h2>
+        <p>
+          A medição e o histórico de rotas do tour só são ativados após o seu consentimento. O que o
+          site guarda no navegador, e como alterar a sua escolha, está em
+          <a routerLink="/cookies">Cookies e armazenamento</a>.
+        </p>
+      </section>
+    </div>
+  </div>
 
   <p class="privacy__note">
     Última atualização: 21/11/2026. Dúvidas ou pedido de remoção: abra uma issue no

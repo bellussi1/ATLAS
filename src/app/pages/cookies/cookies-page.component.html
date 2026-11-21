@@ -1,10 +1,19 @@
 <article class="cookies">
   <header class="cookies__head">
+    <div class="cookies__pigments" aria-hidden="true">
+      <span class="cookies__swatch cookies__swatch--accent"></span>
+      <span class="cookies__swatch cookies__swatch--ochre"></span>
+      <span class="cookies__swatch cookies__swatch--indigo"></span>
+    </div>
+    <p class="cookies__kicker">Armazenamento e preferências</p>
     <h1>Cookies e armazenamento.</h1>
     <p class="cookies__deck">
       O ATLAS usa apenas cookies técnicos de preferência e histórico de rotas do tour guiado. Você
       escolhe se aceita os opcionais ou mantém somente o funcionamento essencial.
     </p>
+    <div class="cookies__seal">
+      <app-seal [label]="sealLabel()" [tone]="sealTone()" />
+    </div>
   </header>
 
   <div class="cookies__grid">
