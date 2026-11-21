@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-getulio-vargas",
+  "slug": "getulio-vargas",
+  "kind": "ideologia",
+  "classificationNote": "Rascunho inicial da Onda 3. Leitura centrada na trajetória política, decisões e legado de Getúlio Vargas (1882–1954), sem revisão humana registrada.",
+  "title": "Getúlio Vargas",
+  "kicker": "Trajetória e atuação política",
+  "summary": "A trajetória política de Getúlio Vargas (1882–1954): da formação republicana gaúcha e da Revolução de 1930 ao Estado Novo, à construção do trabalhismo, ao retorno eleito em 1950 e à crise de agosto de 1954.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "nacionalismo",
+    "signature": "Rascunho inicial · Onda 3",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "Quem foi?",
+      "kicker": "Quem foi?",
+      "minutes": 3,
+      "narrative": [
+        "Getúlio Dornelles Vargas (São Borja, 1882 – Rio de Janeiro, 1954) foi o estadista brasileiro que mais tempo exerceu a presidência da República, governando de 1930 a 1945 — em regimes provisório, constitucional e ditatorial — e novamente entre 1951 e 1954, eleito pelo voto direto.",
+        "Diferentemente da leitura sobre a Era Vargas, que examina a estrutura econômica, cultural e institucional do período 1930–1945, esta leitura acompanha a trajetória pessoal e política de Vargas: sua formação positivista no Rio Grande do Sul, seu estilo de conciliação e arbítrio, sua relação ambivalente com trabalhadores, empresários e Forças Armadas e o impacto duradouro de seu suicídio.",
+        "Poucas figuras da história republicana condensam tantas tensões: modernizador do Estado e arquiteto da legislação trabalhista, foi ao mesmo tempo chefe de uma ditadura censória e policial entre 1937 e 1945 e líder popular cujo legado redefiniu os partidos brasileiros até 1964."
+      ],
+      "question": "Quem foi Getúlio Vargas e por que sua atuação redefiniu a política brasileira?",
+      "bridge": "Definido o recorte biográfico, o capítulo seguinte acompanha sua formação política no Rio Grande do Sul.",
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-era-vargas",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Formação e ascensão",
+      "kicker": "Formação e ascensão",
+      "minutes": 3,
+      "narrative": [
+        "Nascido em São Borja, na fronteira oeste gaúcha, em família de estancieiros ligados ao Partido Republicano Rio-Grandense, Vargas formou-se em Direito em Porto Alegre em 1907, após breve passagem pelo Exército. Desde a juventude absorveu o positivismo castilhista liderado por Júlio de Castilhos e Borges de Medeiros, que valorizava um Executivo forte, tecnicamente orientado e acima das disputas facciosas.",
+        "Após atuar como deputado estadual, deputado federal e ministro da Fazenda de Washington Luís (1926–1927), assumiu o governo do Rio Grande do Sul em 1928, promovendo a pacificação entre chimangos e maragatos. Em 1929, com a ruptura do acordo sucessório entre São Paulo e Minas Gerais em torno da candidatura de Júlio Prestes, Vargas aceitou concorrer à presidência pela Aliança Liberal.",
+        "Derrotado nas urnas em março de 1930 em pleito marcado por acusações mútuas de fraude, Vargas articulou-se com tenentes, oligarquias dissidentes de Minas Gerais e da Paraíba e setores militares para liderar a Revolução de 1930, assumindo o Governo Provisório em novembro daquele ano."
+      ],
+      "question": "Como a política gaúcha e a Aliança Liberal levaram Vargas ao poder em 1930?",
+      "bridge": "Da ascensão em 1930 às ideias de governo, seguem os eixos de sua prática política.",
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-revolucao-de-1930",
+        "src-wiki-topic-julio-prestes",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "vargas-castilhismo",
+              "title": "Matriz positivista gaúcha",
+              "kicker": "Formação política",
+              "summary": "A escola política de Júlio de Castilhos e Borges de Medeiros moldou a preferência de Vargas por um Estado centralizado, interventor e mediador de conflitos.",
+              "paragraphs": [
+                "Mesmo quando operou em regimes constitucionais, Vargas manteve a concepção de que o Executivo deveria tutelar a modernização econômica e enquadrar as disputas partidárias."
+              ],
+              "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-estado"],
+              "entityIds": ["wiki-topic-getulio-vargas", "wiki-topic-estado"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Projeto e decisões",
+      "kicker": "Projeto e decisões",
+      "minutes": 3,
+      "narrative": [
+        "A ação governamental de Vargas combinou nacionalismo econômico, centralização administrativa e incorporação tutelada dos trabalhadores urbanos. Ao criar o Ministério do Trabalho, Indústria e Comércio em 1930 e instituir a Justiça do Trabalho, buscou substituir o conflito autônomo entre capital e trabalho pela regulação estatal e pelo sindicalismo corporativo.",
+        "No plano econômico, Vargas direcionou o crédito e a política cambial para a industrialização de base — simbolizada pela Companhia Siderúrgica Nacional e pela criação da Petrobras já em seu segundo governo —, ao mesmo tempo em que evitou alterar a estrutura fundiária no campo, mantendo fora da CLT os trabalhadores rurais.",
+        "No plano político, sua marca foi a flexibilidade tática: negociou com liberais constitucionalistas em 1934, reprimiu a Aliança Nacional Libertadora após 1935, aliou-se a setores autoritários das Forças Armadas para instaurar o Estado Novo em 1937 e, em 1945, impulsionou a criação do PSD e do PTB para disputar a redemocratização."
+      ],
+      "question": "Quais princípios e estratégias orientaram as decisões de Vargas no poder?",
+      "bridge": "Examinadas suas decisões, o capítulo seguinte organiza os conceitos ligados à sua trajetória.",
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-trabalhismo",
+        "src-wiki-topic-justica-do-trabalho",
+        "src-wiki-topic-estado"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "vargas-trabalhismo-tutela",
+              "title": "Trabalhismo e enquadramento sindical",
+              "kicker": "Pacto social",
+              "summary": "Reconhecimento legal de direitos trabalhistas (jornada, férias, salário mínimo, Justiça do Trabalho) articulado ao controle estatal dos sindicatos.",
+              "paragraphs": [
+                "Ao converter demandas históricas do operariado em legislação estatal, Vargas construiu sólida base popular sem abrir mão do controle sobre greves e direções sindicais."
+              ],
+              "sourceIds": ["src-wiki-topic-trabalhismo", "src-wiki-topic-justica-do-trabalho"],
+              "entityIds": ["wiki-topic-trabalhismo", "wiki-topic-justica-do-trabalho"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Para analisar a trajetória de Vargas são centrais os conceitos de getulismo, trabalhismo, corporativismo, nacional-desenvolvimentismo, populismo e Estado de compromisso.",
+        "A historiografia contemporânea evita reduzir o getulismo a manipulação unilateral, sublinhando que trabalhadores e sindicatos disputaram e ressignificaram os direitos da CLT e a própria imagem de Vargas."
+      ],
+      "question": "Que categorias ajudam a interpretar a atuação e o legado de Vargas?",
+      "bridge": "Com o vocabulário definido, o próximo capítulo situa os marcos cronológicos de sua vida pública.",
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-trabalhismo",
+        "src-wiki-topic-era-vargas"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de CLT e DIP aguardam criação no grafo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-getulio-vargas",
+            "wiki-topic-trabalhismo",
+            "wiki-ideologia-trabalhismo-brasileiro",
+            "wiki-topic-justica-do-trabalho"
+          ],
+          "mode": "concepts",
+          "notes": {
+            "wiki-topic-trabalhismo": "Tradição política estruturada no Brasil em torno da legislação trabalhista e do PTB a partir de 1945."
+          }
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "Marcos e épocas",
+      "kicker": "Marcos e épocas",
+      "minutes": 3,
+      "narrative": [
+        "A trajetória presidencial de Vargas divide-se em quatro momentos principais: o Governo Provisório (1930–1934), marcado pela centralização e pela Revolução Constitucionalista de 1932; o Governo Constitucional (1934–1937); a ditadura do Estado Novo (1937–1945), encerrada com sua deposição militar em outubro de 1945; e o segundo governo eleito (1951–1954).",
+        "Entre 1945 e 1950, recolhido em São Borja e eleito senador pelo PTB e pelo PSD, manteve liderança decisiva até retornar ao Palácio do Catete em 1951. Em agosto de 1954, acuado por grave crise político-militar após o atentado da Rua Tonelero contra Carlos Lacerda, suicidou-se deixando a Carta-Testamento."
+      ],
+      "question": "Quais fases marcaram o percurso de Vargas entre 1930 e 1954?",
+      "bridge": "Situados os marcos temporais, o capítulo seguinte reúne aliados e adversários.",
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-revolucao-de-1930",
+        "src-wiki-topic-era-vargas"
+      ],
+      "review": null,
+      "gap": "Cronologia provisória apoiada nas entidades disponíveis no grafo.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "chronology",
+          "entityIds": [
+            "wiki-topic-getulio-vargas",
+            "wiki-topic-revolucao-de-1930",
+            "wiki-topic-era-vargas"
+          ],
+          "epochs": [
+            {
+              "itemId": "marco-vargas-1",
+              "start": 1930,
+              "end": 1954
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
+        },
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-vargas-1",
+              "title": "Da Revolução de 1930 à crise de 1954",
+              "kicker": "Arco de atuação nacional",
+              "summary": "Vinte e quatro anos no centro do sistema político brasileiro, alternando comando ditatorial, articulação partidária e presidência eleita.",
+              "paragraphs": [
+                "Mesmo fora do poder entre 1945 e 1950, Vargas permaneceu como eixo organizador da disputa partidária entre trabalhistas, pessedistas e antigetulistas da UDN."
+              ],
+              "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-era-vargas"],
+              "entityIds": ["wiki-topic-getulio-vargas", "wiki-topic-era-vargas"],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "wiki-topic-julio-prestes",
+            "wiki-topic-revolucao-de-1930",
+            "wiki-topic-getulio-vargas",
+            "wiki-topic-era-vargas",
+            "wiki-topic-partido-trabalhista-brasileiro-1945",
+            "wiki-topic-1945"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Aliados, críticos e interlocutores",
+      "kicker": "Aliados, críticos e interlocutores",
+      "minutes": 2,
+      "narrative": [
+        "O campo político ao redor de Vargas envolveu colaboradores e quadros como Osvaldo Aranha, Lindolfo Collor, Alexandre Marcondes Filho e João Goulart, além de instituições técnicas criadas ou fortalecidas em seus governos, como o DASP e a Fundação Getúlio Vargas.",
+        "Entre seus opositores situaram-se correntes liberais da UDN (como Carlos Lacerda), lideranças paulistas de 1932, a Ação Integralista Brasileira após 1938 e o Partido Comunista liderado por Luís Carlos Prestes — que em 1945, contudo, adotou a tática da 'Constituinte com Getúlio'."
+      ],
+      "question": "Quem apoiou e quem combateu Getúlio Vargas ao longo de sua carreira?",
+      "bridge": "Dos interlocutores às correntes, o capítulo seguinte compara as vertentes do getulismo.",
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-julio-prestes",
+        "src-wiki-topic-fundacao-getulio-vargas"
+      ],
+      "review": null,
+      "gap": "Verbetes de Carlos Lacerda, Osvaldo Aranha e João Goulart aguardam ingestão dedicada.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-getulio-vargas",
+            "person-luiz-carlos-prestes",
+            "wiki-topic-julio-prestes"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Bases políticas e partidárias",
+      "kicker": "Bases políticas e partidárias",
+      "minutes": 2,
+      "narrative": [
+        "Em 1945, diante da iminente abertura democrática, Vargas patrocinou a criação simultânea de dois partidos complementares: o Partido Social Democrático (PSD), reunindo interventores, elites agrárias e burocracia estatal, e o Partido Trabalhista Brasileiro (PTB), voltado aos sindicatos e trabalhadores urbanos.",
+        "Essa engenharia partidária permitiu a Vargas operar simultaneamente nos meios conservadores regionais e no eleitorado operário, sustentando a coalizão que moldaria a democracia de 1946–1964."
+      ],
+      "question": "Como Vargas organizou sua base partidária após o Estado Novo?",
+      "bridge": "Das bases partidárias às experiências de governo, segue o capítulo sobre o segundo mandato.",
+      "sourceIds": [
+        "src-wiki-topic-partido-trabalhista-brasileiro-1945",
+        "src-wiki-topic-trabalhismo",
+        "src-wiki-topic-getulio-vargas"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-ptb",
+              "title": "PTB e base sindical trabalhista",
+              "kicker": "Mobilização urbana",
+              "summary": "Braço partidário voltado ao operariado urbano e à defesa da legislação social da Era Vargas.",
+              "paragraphs": [
+                "O PTB tornou-se o principal veículo de nacionalismo econômico e trabalhismo reformista até o golpe de 1964."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-partido-trabalhista-brasileiro-1945",
+                "src-wiki-topic-trabalhismo"
+              ],
+              "entityIds": [
+                "wiki-topic-partido-trabalhista-brasileiro-1945",
+                "wiki-topic-trabalhismo"
+              ],
+              "classification": "interpretação"
+            },
+            {
+              "id": "vertente-estado-tecnico",
+              "title": "Burocracia e planejamento estatal",
+              "kicker": "Modernização administrativa",
+              "summary": "Estruturação de órgãos técnicos, empresas estatais e institutos de pesquisa econômica e administrativa.",
+              "paragraphs": [
+                "A criação da Fundação Getúlio Vargas em 1944 e das companhias estatais de base consolidou quadros técnicos duradouros no Estado brasileiro."
+              ],
+              "sourceIds": ["src-wiki-topic-fundacao-getulio-vargas"],
+              "entityIds": ["wiki-topic-fundacao-getulio-vargas"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "O governo eleito e 1954",
+      "kicker": "O governo eleito e 1954",
+      "minutes": 2,
+      "narrative": [
+        "Eleito em outubro de 1950 com quase metade dos votos válidos, Vargas iniciou em 1951 um governo democrático marcado por tensões entre o projeto nacional-estatista — com a criação da Petrobras em 1953 e a proposta da Eletrobras — e a pressão inflacionária, greves operárias como a dos 300 mil em São Paulo e a oposição cerrada da imprensa conservadora e da UDN.",
+        "Em agosto de 1954, o envolvimento de integrantes de sua guarda pessoal no atentado da Rua Tonelero desencadeou exigências militares de renúncia. Em 24 de agosto, Vargas suicidou-se no Palácio do Catete; a divulgação da Carta-Testamento provocou comoção nacional e adiou por uma década a ruptura institucional."
+      ],
+      "question": "Como transcorreu o segundo governo Vargas e a crise de agosto de 1954?",
+      "bridge": "Examinada a crise de 1954, o capítulo seguinte aborda os debates historiográficos sobre Vargas.",
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-partido-trabalhista-brasileiro-1945",
+        "src-wiki-topic-brasil"
+      ],
+      "review": null,
+      "gap": "Aguarda verbetes dedicados da Petrobras, UDN e Carta-Testamento no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-getulio-vargas",
+            "wiki-topic-partido-trabalhista-brasileiro-1945",
+            "wiki-topic-fundacao-getulio-vargas"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Poucos líderes políticos brasileiros suscitam avaliações tão polarizadas quanto Getúlio Vargas. De um lado, críticos liberais e historiadores das instituições enfatizam o autoritarismo do Estado Novo, a censura do DIP, a perseguição a opositores e o caráter tutelar e corporativo do sindicalismo oficial.",
+        "De outro, estudiosos do trabalho e da economia política destacam a construção da soberania industrial, a consolidação dos direitos trabalhistas urbanos e o fato de que os trabalhadores não foram massa passiva de manobra, mas atores que cobraram e ampliaram as promessas do trabalhismo."
+      ],
+      "question": "Como a historiografia avalia o equilíbrio entre autoritarismo e construção social em Vargas?",
+      "bridge": "Dos debates historiográficos, o capítulo seguinte mapeia as conexões no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-trabalhismo",
+        "src-wiki-topic-era-vargas"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-vargas-populismo",
+              "title": "Autoritarismo tutelar ou pacto trabalhista negociado?",
+              "question": "A relação de Vargas com os trabalhadores foi sobretudo de cooptação autoritária pelo alto ou um pacto político com agência e ganhos reais para o operariado?",
+              "scope": "Interpretações sobre o trabalhismo e o Estado Novo na trajetória de Getúlio Vargas.",
+              "defence": {
+                "id": "debate-vargas-defesa",
+                "title": "Ênfase na cooptação e no controle corporativo",
+                "kicker": "Crítica ao corporativismo",
+                "summary": "A estrutura sindical vinculada ao Ministério do Trabalho, a censura e a repressão a sindicatos independentes subordinaram o movimento operário ao Estado.",
+                "paragraphs": [
+                  "A estrutura sindical vinculada ao Ministério do Trabalho, a censura e a repressão a sindicatos independentes subordinaram o movimento operário ao Estado."
+                ],
+                "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-era-vargas"],
+                "entityIds": ["wiki-topic-getulio-vargas", "wiki-topic-era-vargas"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-vargas-critica",
+                "title": "Ênfase no pacto trabalhista e na agência operária",
+                "kicker": "História social do trabalho",
+                "summary": "Trabalhadores utilizaram a Justiça do Trabalho, a CLT e o voto no PTB como instrumentos reais de proteção salarial, cidadania social e barganha política.",
+                "paragraphs": [
+                  "Trabalhadores utilizaram a Justiça do Trabalho, a CLT e o voto no PTB como instrumentos reais de proteção salarial, cidadania social e barganha política."
+                ],
+                "sourceIds": ["src-wiki-topic-trabalhismo", "src-wiki-topic-justica-do-trabalho"],
+                "entityIds": ["wiki-topic-trabalhismo", "wiki-topic-justica-do-trabalho"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-vargas-resposta",
+                "title": "Dualidade entre tutela estatal e conquista de direitos",
+                "kicker": "Síntese historiográfica",
+                "summary": "Vargas combinou repressão política e controle sindical no Estado Novo com institucionalização de direitos materiais que redefiniram a cidadania urbana brasileira.",
+                "paragraphs": [
+                  "Vargas combinou repressão política e controle sindical no Estado Novo com institucionalização de direitos materiais que redefiniram a cidadania urbana brasileira."
+                ],
+                "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-trabalhismo"],
+                "entityIds": ["wiki-topic-getulio-vargas", "wiki-topic-trabalhismo"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-vargas-limites",
+                "title": "Ausência da Carta-Testamento na íntegra no acervo",
+                "kicker": "Limitação editorial",
+                "summary": "Este rascunho ainda não incorpora citações literais dos diários de Vargas nem o texto integral da Carta-Testamento de 1954.",
+                "paragraphs": [
+                  "Este rascunho ainda não incorpora citações literais dos diários de Vargas nem o texto integral da Carta-Testamento de 1954."
+                ],
+                "sourceIds": ["src-wiki-topic-brasil"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 2,
+      "narrative": [
+        "A biografia política de Vargas conecta diretamente o fim da Primeira República em 1930, a leitura do período Era Vargas, a tradição do trabalhismo brasileiro e a crise democrática que desembocou no Golpe de 1964."
+      ],
+      "question": "Como a trajetória de Vargas se liga a outras leituras e entidades do acervo?",
+      "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-era-vargas",
+        "src-wiki-topic-trabalhismo"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades publicadas; aguarda ampliação de verbetes do segundo governo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-getulio-vargas"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 2,
+      "narrative": [
+        "As obras abaixo permitem aprofundar a biografia política de Vargas, a construção do trabalhismo e os impasses do segundo governo, combinando sínteses interpretativas clássicas com reconstruções documentais recentes sobre o período 1930–1954."
+      ],
+      "question": "Quais biografias e estudos fundamentam o conhecimento sobre Getúlio Vargas?",
+      "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
+      "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-brasil"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Getúlio (3 volumes: 1882–1930, 1930–1945, 1945–1954)",
+              "author": "Lira Neto",
+              "year": "2012",
+              "edition": "São Paulo, Companhia das Letras, 2012–2014",
+              "level": "introdutório",
+              "theme": "Biografia política",
+              "why": "Reconstrução documental abrangente da trajetória pessoal e política de Vargas do Rio Grande do Sul ao Catete.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "A Invenção do Trabalhismo",
+              "author": "Ângela de Castro Gomes",
+              "year": "1988",
+              "edition": "Rio de Janeiro, IUPERJ / Relume Dumará, 1988",
+              "level": "intermediário",
+              "theme": "Trabalhismo e pacto social",
+              "why": "Demonstra como o projeto trabalhista articulou direitos materiais e construção simbólica sem reduzir os trabalhadores à passividade.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "Getúlio Vargas: o poder e o sorriso",
+              "author": "Boris Fausto",
+              "year": "2006",
+              "edition": "São Paulo, Companhia das Letras, 2006",
+              "level": "introdutório",
+              "theme": "Perfil político e Estado",
+              "why": "Ensaio sintético sobre o estilo político de Vargas, sua relação com as Forças Armadas e o sentido de seus governos.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial da Onda 3 centrado na trajetória política de Getúlio Vargas e apoiado nas entidades já publicadas no grafo canônico. Revisão humana não registrada."
+      ],
+      "question": "Quais fontes sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-era-vargas",
+        "src-wiki-topic-revolucao-de-1930",
+        "src-wiki-topic-trabalhismo",
+        "src-wiki-topic-justica-do-trabalho",
+        "src-wiki-topic-partido-trabalhista-brasileiro-1945",
+        "src-wiki-topic-fundacao-getulio-vargas",
+        "src-wiki-topic-julio-prestes",
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-getulio-vargas",
+            "src-wiki-topic-era-vargas",
+            "src-wiki-topic-revolucao-de-1930",
+            "src-wiki-topic-trabalhismo",
+            "src-wiki-topic-justica-do-trabalho",
+            "src-wiki-topic-partido-trabalhista-brasileiro-1945",
+            "src-wiki-topic-fundacao-getulio-vargas",
+            "src-wiki-topic-julio-prestes",
+            "src-wiki-topic-primeira-republica-brasileira",
+            "src-wiki-topic-estado",
+            "src-wiki-topic-brasil"
+          ]
+        }
+      ]
+    }
+  ]
+}

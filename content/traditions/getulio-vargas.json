@@ -1,0 +1,37 @@
+{
+  "slug": "getulio-vargas",
+  "subjectType": "pessoa",
+  "kind": "pessoa",
+  "rootQid": "Q310489",
+  "titles": {
+    "pt": "Getúlio Vargas",
+    "en": "Getúlio Vargas"
+  },
+  "palette": "nacionalismo",
+  "icon": "person",
+  "scope": {
+    "classificationNote": "Trajetória política, decisões de governo e legado de Getúlio Vargas (1882–1954), distinta da leitura de período Era Vargas ao centrar-se na biografia política, nas alianças e nas disputas historiográficas sobre o personagem.",
+    "period": "1882–1954",
+    "geography": "Brasil (Rio Grande do Sul e Distrito Federal)",
+    "includes": [
+      "Formação política no castilhismo gaúcho e atuação na Aliança Liberal e na Revolução de 1930",
+      "Chefia do Governo Provisório, governo constitucional, golpe do Estado Novo (1937–1945) e trabalhismo",
+      "Retorno eleito em 1950, crise política de 1954, suicídio, Carta-Testamento e disputas sobre seu legado"
+    ],
+    "excludes": [
+      "História geral do período 1930–1945 fora da atuação e das decisões políticas de Vargas"
+    ]
+  },
+  "belonging": {
+    "qids": ["Q310489", "Q155", "Q7275", "Q1351478"],
+    "note": "Registro inicial da Onda 3 para a leitura biográfica de Getúlio Vargas."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Get%C3%BAlio_Vargas"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Getúlio Vargas"
+  }
+}
