@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atlas-bellussi.pages.dev"><b>atlas-bellussi.pages.dev</b></a> ·
+  <a href="https://atlas.bellussi.dev"><b>atlas.bellussi.dev</b></a> ·
   <a href="README.pt-BR.md">Português</a> ·
   <a href="CONTRIBUTING.md">Contribute</a>
 </p>
@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atlas-bellussi.pages.dev"><img src="docs/readme/atlas-home.webp" alt="ATLAS home page: the headline 'Tudo se liga' next to a geometric composition, with entry points to readings, graph, world map and itineraries." width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-home.webp" alt="ATLAS home page: the headline 'Tudo se liga' next to a geometric composition, with entry points to readings, graph, world map and itineraries." width="100%" /></a>
 </p>
 
 ---
@@ -46,7 +46,7 @@ Known gaps are declared at chapter level instead of being filled with generic te
 
 ## The content, in numbers
 
-From the published `v0.5.0` release ([changelog](https://atlas-bellussi.pages.dev/changelog), graph of 2026-11-18):
+From the published `v0.5.0` release ([changelog](https://atlas.bellussi.dev/changelog), graph of 2026-11-18):
 
 | | |
 | --- | --- |

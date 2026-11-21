@@ -127,6 +127,8 @@ jobs:
   e2e:
     needs: [build]
     runs-on: ubuntu-latest
+    env:
+      ATLAS_SITE_URL: ${{ vars.ATLAS_SITE_URL }}
     strategy:
       fail-fast: false
       matrix:
