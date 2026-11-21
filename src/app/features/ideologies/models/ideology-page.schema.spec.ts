@@ -63,6 +63,7 @@ describe('Public pages', () => {
       'mapa',
       'privacidade',
       'cookies',
+      'changelog',
     ]);
     expect(routes.find((r) => r.path === '**')?.title).toBe('Página não encontrada — ATLAS');
   });

@@ -40,6 +40,12 @@ export const routes: Routes = [
     title: 'Cookies e armazenamento — ATLAS',
   },
   {
+    path: 'changelog',
+    loadComponent: () =>
+      import('./pages/changelog/changelog-page.component').then((m) => m.ChangelogPageComponent),
+    title: 'Novidades — ATLAS',
+  },
+  {
     path: '**',
     loadComponent: () =>
       import('@shared/ui/not-found-message/not-found-message.component').then(

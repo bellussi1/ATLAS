@@ -1,0 +1,41 @@
+<article class="changelog">
+  <header class="changelog__head">
+    <h1>Novidades.</h1>
+    <p class="changelog__deck">
+      Registro das versões publicadas do ATLAS, com o que entrou no acervo, nas rotas de leitura, no
+      desempenho e nas correções.
+      @if (latestVersion) {
+        Versão atual: <strong>{{ latestVersion }}</strong>.
+      }
+    </p>
+  </header>
+
+  <ol class="changelog__list">
+    @for (release of releases; track release.version) {
+      <li class="release" [attr.id]="release.version">
+        <div class="release__meta">
+          <a class="release__version" [href]="'#' + release.version">{{ release.version }}</a>
+          <time class="release__date" [attr.datetime]="release.isoDate">{{ release.date }}</time>
+        </div>
+
+        <div class="release__body">
+          @for (section of release.sections; track section.title) {
+            <section class="release__section">
+              <h2>{{ section.title }}</h2>
+              <ul>
+                @for (item of section.items; track $index) {
+                  <li>
+                    @if (item.scope) {
+                      <span class="release__scope">{{ item.scope }}</span>
+                    }
+                    <span>{{ item.text }}</span>
+                  </li>
+                }
+              </ul>
+            </section>
+          }
+        </div>
+      </li>
+    }
+  </ol>
+</article>
