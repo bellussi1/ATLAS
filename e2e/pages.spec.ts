@@ -18,6 +18,7 @@ const declaredDestinations = [
   '/mapa',
   '/privacidade',
   '/cookies',
+  '/changelog',
   ...explorerCatalogues.map((catalogue) => catalogueUrl(catalogue.path)),
 ];
 
