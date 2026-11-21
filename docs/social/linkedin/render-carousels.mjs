@@ -984,7 +984,7 @@ const POSTS = [
   {
     dir: '01-itinerarios',
     headerLabel: 'NOTAS DE CONSTRUÇÃO · #01',
-    footerCover: 'atlas-bellussi.pages.dev/itinerarios/',
+    footerCover: 'atlas.bellussi.dev/itinerarios/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.itinerario,
@@ -1034,7 +1034,7 @@ const POSTS = [
       cardTitle: 'Explore as trilhas e confira as fontes de Trabalhismo',
       cardBody:
         'Cada parada (~1 h para o lote de 6) traz trecho citado, vizinhos do grafo e bibliografia verificada.',
-      prodUrl: 'atlas-bellussi.pages.dev/itinerarios/',
+      prodUrl: 'atlas.bellussi.dev/itinerarios/',
       githubUrl: 'github.com/bellussi1/ATLAS/issues/92',
       footer: 'ATLAS · código aberto',
     },
@@ -1042,7 +1042,7 @@ const POSTS = [
   {
     dir: '02-leituras',
     headerLabel: 'NOTAS DE CONSTRUÇÃO · #02',
-    footerCover: 'atlas-bellussi.pages.dev/leituras/',
+    footerCover: 'atlas.bellussi.dev/leituras/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.leiturasAtual,
@@ -1104,7 +1104,7 @@ const POSTS = [
       cardTitle: 'Explore uma leitura contínua em produção',
       cardBody:
         'Abra Marxismo ou Liberalismo, navegue pelos 12 capítulos no teclado e teste as fichas com fonte ao lado.',
-      prodUrl: 'atlas-bellussi.pages.dev/leituras/',
+      prodUrl: 'atlas.bellussi.dev/leituras/',
       githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
@@ -1112,7 +1112,7 @@ const POSTS = [
   {
     dir: '03-grafos',
     headerLabel: 'NOTAS DE CONSTRUÇÃO · #03',
-    footerCover: 'atlas-bellussi.pages.dev/grafos/',
+    footerCover: 'atlas.bellussi.dev/grafos/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.grafoLocal,
@@ -1174,7 +1174,7 @@ const POSTS = [
       cardTitle: 'Trace uma rota histórica no Knowledge Graph',
       cardBody:
         'Escolha dois personagens ou ideias distantes, teste o zoom até 1200% e abra as fontes de cada ligação.',
-      prodUrl: 'atlas-bellussi.pages.dev/grafos/',
+      prodUrl: 'atlas.bellussi.dev/grafos/',
       githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
@@ -1182,7 +1182,7 @@ const POSTS = [
   {
     dir: '04-dados',
     headerLabel: 'NOTAS DE CONSTRUÇÃO · #04',
-    footerCover: 'atlas-bellussi.pages.dev/acervo/',
+    footerCover: 'atlas.bellussi.dev/acervo/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.karlMarx,
@@ -1244,7 +1244,7 @@ const POSTS = [
       cardTitle: 'Explore o acervo filtrado e ajude na auditoria (#94)',
       cardBody:
         'Abra fichas como Karl Marx, compare conexões de catálogo com fontes diretas e reporte desvios na issue #94.',
-      prodUrl: 'atlas-bellussi.pages.dev/acervo/',
+      prodUrl: 'atlas.bellussi.dev/acervo/',
       githubUrl: 'github.com/bellussi1/ATLAS/issues/94',
       footer: 'ATLAS · código aberto',
     },
@@ -1252,7 +1252,7 @@ const POSTS = [
   {
     dir: '05-proveniencia',
     headerLabel: 'NOTAS DE CONSTRUÇÃO · #05',
-    footerCover: 'atlas-bellussi.pages.dev/acervo/fontes/',
+    footerCover: 'atlas.bellussi.dev/acervo/fontes/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.fontes,
@@ -1314,7 +1314,7 @@ const POSTS = [
       cardTitle: 'Inspecione o catálogo de fontes ou audite 20 imagens (#94)',
       cardBody:
         'Confira revisões, licenças CC BY-SA e domínio público no ar e sinalize qualquer ajuste no repositório.',
-      prodUrl: 'atlas-bellussi.pages.dev/acervo/fontes/',
+      prodUrl: 'atlas.bellussi.dev/acervo/fontes/',
       githubUrl: 'github.com/bellussi1/ATLAS/issues/94',
       footer: 'ATLAS · código aberto',
     },
@@ -1323,7 +1323,7 @@ const POSTS = [
     dir: '06-ia-local',
     headerLabel: 'IA LOCAL NO BUILD · #06',
     headerBadge: 'US$ 0 EM NUVEM',
-    footerCover: 'atlas-bellussi.pages.dev · pipeline local',
+    footerCover: 'atlas.bellussi.dev · pipeline local',
     ctaTheme: 'indigo',
     cover: {
       kind: 'pipeline',
@@ -1401,7 +1401,7 @@ const POSTS = [
       cardTitle: 'Veja o ATLAS no ar e leia o benchmark dos 20 artigos',
       cardBody:
         'Prompts, critérios dos guardas e comparações entre modelos estão abertos na íntegra no repositório.',
-      prodUrl: 'atlas-bellussi.pages.dev/',
+      prodUrl: 'atlas.bellussi.dev/',
       githubUrl: 'github.com/.../RAG-BENCHMARK-EXTRATOR-LOCAL-20-ARTIGOS.md',
       footer: 'ATLAS · código aberto',
     },
@@ -1410,7 +1410,7 @@ const POSTS = [
     dir: '07-rag',
     headerLabel: 'ENGENHARIA DE BUSCA · #07',
     headerBadge: 'ADR-001',
-    footerCover: 'atlas-bellussi.pages.dev · busca em produção',
+    footerCover: 'atlas.bellussi.dev · busca em produção',
     ctaTheme: 'indigo',
     cover: {
       kind: 'pipeline',
@@ -1488,7 +1488,7 @@ const POSTS = [
       cardTitle: 'Teste a busca BM25 instantânea no navegador',
       cardBody:
         'Pesquise conceitos, autores ou acontecimentos no ATLAS e confira a velocidade direto no cliente Angular.',
-      prodUrl: 'atlas-bellussi.pages.dev/',
+      prodUrl: 'atlas.bellussi.dev/',
       githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
@@ -1496,7 +1496,7 @@ const POSTS = [
   {
     dir: '08-estatico',
     headerLabel: 'NOTAS DE CONSTRUÇÃO · #08',
-    footerCover: 'atlas-bellussi.pages.dev/',
+    footerCover: 'atlas.bellussi.dev/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.home,
@@ -1567,7 +1567,7 @@ const POSTS = [
       cardTitle: 'Teste a velocidade static-first em produção',
       cardBody:
         'Confira pointer.json, build-content e ContentRepository com verificação criptográfica no código aberto.',
-      prodUrl: 'atlas-bellussi.pages.dev/',
+      prodUrl: 'atlas.bellussi.dev/',
       githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
@@ -1575,7 +1575,7 @@ const POSTS = [
   {
     dir: '09-slider',
     headerLabel: 'NOTAS DE CONSTRUÇÃO · #09',
-    footerCover: 'atlas-bellussi.pages.dev/grafos/',
+    footerCover: 'atlas.bellussi.dev/grafos/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.grafoLocal,
@@ -1637,7 +1637,7 @@ const POSTS = [
       cardTitle: 'Experimente o zoom contínuo no grafo em produção',
       cardBody:
         'Puxe a barra de zoom de ponta a ponta no celular ou no desktop e conte como respondeu no seu aparelho.',
-      prodUrl: 'atlas-bellussi.pages.dev/grafos/',
+      prodUrl: 'atlas.bellussi.dev/grafos/',
       githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
@@ -1645,7 +1645,7 @@ const POSTS = [
   {
     dir: '10-mapa',
     headerLabel: 'MAPA-MÚNDI · #10',
-    footerCover: 'atlas-bellussi.pages.dev/mapa/',
+    footerCover: 'atlas.bellussi.dev/mapa/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.mapa1930,
@@ -1709,7 +1709,7 @@ const POSTS = [
       cardTitle: 'Explore o mapa-múndi histórico no ar',
       cardBody:
         'Arraste a linha do tempo, clique num país e conte nos comentários qual ano você escolheria para ver o mundo.',
-      prodUrl: 'atlas-bellussi.pages.dev/mapa/',
+      prodUrl: 'atlas.bellussi.dev/mapa/',
       githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
@@ -1717,7 +1717,7 @@ const POSTS = [
   {
     dir: '11-lacunas',
     headerLabel: 'GRAFO · #11',
-    footerCover: 'atlas-bellussi.pages.dev/grafos/',
+    footerCover: 'atlas.bellussi.dev/grafos/',
     ctaTheme: 'indigo',
     cover: {
       image: ASSETS.grafoLacunas,
@@ -1781,7 +1781,7 @@ const POSTS = [
       cardTitle: 'Escolha um par da lista e abra seu primeiro PR',
       cardBody:
         'Consulte GRAFO-TIPOS.md, encontre a citação com fonte e rode npm run test:content antes de enviar.',
-      prodUrl: 'atlas-bellussi.pages.dev/grafos/',
+      prodUrl: 'atlas.bellussi.dev/grafos/',
       githubUrl: 'github.com/bellussi1/ATLAS/blob/master/docs/design/GRAFO-TIPOS.md',
       footer: 'ATLAS · código aberto',
     },
@@ -1789,7 +1789,7 @@ const POSTS = [
   {
     dir: '12-itinerarios-v2',
     headerLabel: 'ITINERÁRIOS · #12',
-    footerCover: 'atlas-bellussi.pages.dev/itinerarios/',
+    footerCover: 'atlas.bellussi.dev/itinerarios/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.itinerariosV2,
@@ -1852,7 +1852,7 @@ const POSTS = [
       cardTitle: 'Explore os 21 itinerários em produção',
       cardBody:
         'Abra um percurso comparativo ou histórico e conte nos comentários qual tema você gostaria de percorrer.',
-      prodUrl: 'atlas-bellussi.pages.dev/itinerarios/',
+      prodUrl: 'atlas.bellussi.dev/itinerarios/',
       githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
@@ -1860,7 +1860,7 @@ const POSTS = [
   {
     dir: '13-privacidade-changelog',
     headerLabel: 'PRIVACIDADE · #13',
-    footerCover: 'atlas-bellussi.pages.dev/privacidade/',
+    footerCover: 'atlas.bellussi.dev/privacidade/',
     ctaTheme: 'indigo',
     cover: {
       image: ASSETS.privacidade,
@@ -1923,7 +1923,7 @@ const POSTS = [
       cardTitle: 'Veja a página de privacidade e os releases do ATLAS',
       cardBody:
         'Confira o que é medido e conte nos comentários o que você considera essencial medir sem invadir privacidade.',
-      prodUrl: 'atlas-bellussi.pages.dev/privacidade/',
+      prodUrl: 'atlas.bellussi.dev/privacidade/',
       githubUrl: 'github.com/bellussi1/ATLAS/releases',
       footer: 'ATLAS · código aberto',
     },
@@ -1931,7 +1931,7 @@ const POSTS = [
   {
     dir: '14-identidade-visual',
     headerLabel: 'DESIGN SYSTEM · #14',
-    footerCover: 'atlas-bellussi.pages.dev/',
+    footerCover: 'atlas.bellussi.dev/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.home,
@@ -1994,7 +1994,7 @@ const POSTS = [
       cardTitle: 'Navegue pelo visual v2 em produção',
       cardBody:
         'Abra a home, uma leitura e o mapa no celular ou desktop e diga o que mais faz diferença na sua leitura.',
-      prodUrl: 'atlas-bellussi.pages.dev/',
+      prodUrl: 'atlas.bellussi.dev/',
       githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },

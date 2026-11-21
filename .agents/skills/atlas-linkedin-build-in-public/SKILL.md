@@ -32,9 +32,9 @@ Alinhado ao Post 00:
 - Transparência honesta sobre escopo ou estado editorial, sem autodepreciação.
 - **Proibido:** emojis, clichês performáticos ("bora", "concorda?"), frases picotadas artificiais, estruturas binárias ("X não é Y"), travessões (`—`) no texto visível e "Link na descrição".
 - **3 links explícitos ao final do texto:**
-  1. Produção com **barra final antes da query UTM**: `https://atlas-bellussi.pages.dev/<rota>/?utm_source=linkedin&utm_medium=social&utm_campaign=<campanha>`
+  1. Produção com **barra final antes da query UTM**: `https://atlas.bellussi.dev/<rota>/?utm_source=linkedin&utm_medium=social&utm_campaign=<campanha>`
   2. Link limpo da issue ou documento no GitHub (sem UTM): `https://github.com/bellussi1/ATLAS/...`
-  3. Portfólio (sem UTM): `https://bellussi.vercel.app`
+  3. Portfólio (sem UTM): `https://bellussi.dev/`
 - **Carrossel:** no LinkedIn, 4 `.jpg` soltos viram grade 2×2; subir sempre `carrossel.pdf` como **Documento** (`1 de 4` .. `4 de 4`). Os JPGs (`1080 × 1350`, `4:5`) servem para conferência visual rápida.
 
 ## 4. Fluxo de execução

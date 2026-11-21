@@ -24,7 +24,7 @@ const args = process.argv.slice(2);
 const dryRun = args.includes('--dry-run');
 const limitIndex = args.indexOf('--limit');
 const limit = limitIndex >= 0 ? Number(args[limitIndex + 1]) : Infinity;
-const userAgent = 'atlas-media-mirror/1.0 (+https://atlas-bellussi.pages.dev)';
+const userAgent = 'atlas-media-mirror/1.0 (+https://atlas.bellussi.dev)';
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
 
 async function download(url) {

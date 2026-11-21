@@ -3,7 +3,7 @@ Status: atual
 
 # Produção: roteiro de infraestrutura
 
-Site: `https://atlas-bellussi.pages.dev` (Cloudflare Pages, Direct Upload). O CI publica o build verificado na `master`; o R2 continua sendo a origem do conteúdo. O Vercel não é mais usado como origem.
+Site: `https://atlas.bellussi.dev` (domínio customizado no projeto `atlas-bellussi` do Cloudflare Pages, Direct Upload). O CI publica o build verificado na `master`; o R2 continua sendo a origem do conteúdo. O Vercel não é mais usado como origem.
 
 **O repositório é público.** Nada sensível entra nele: tokens, chaves, IDs de conta e e-mails ficam em segredos do GitHub, em `~/.atlas/*.env` ou no painel do provedor. O CI roda o gitleaks sobre todo o histórico, o hook de pré-commit roda `gitleaks protect --staged` quando o gitleaks está instalado, e `.gitignore` bloqueia `.env*`, `*.pem`, `*.key` e `.vercel`.
 
@@ -44,7 +44,7 @@ Sem o comando, o equivalente manual é `npm version X.Y.Z --no-git-tag-version`,
 ```bash
 gh secret set CLOUDFLARE_API_TOKEN
 gh secret set CLOUDFLARE_ACCOUNT_ID
-gh variable set ATLAS_SITE_URL --body https://atlas-bellussi.pages.dev
+gh variable set ATLAS_SITE_URL --body https://atlas.bellussi.dev
 ```
 
 3. **Vercel:** se o projeto antigo ainda existir, desconectar a integração Git e excluir o projeto no painel para não manter uma segunda origem.
@@ -193,7 +193,7 @@ avança. Para publicar manualmente em uma emergência:
 ```bash
 npm run build
 npm run infra:pages:check   # valida limites e mostra o comando
-npm run infra:pages         # publica em atlas-bellussi.pages.dev
+npm run infra:pages         # publica no projeto atlas-bellussi (atlas.bellussi.dev)
 ```
 
 O projeto é Direct Upload, criado com:
@@ -204,7 +204,7 @@ npx wrangler pages project create atlas-bellussi --production-branch master
 
 O Pages usa barra final nas rotas de diretório (`/fontes/`). O `scripts/seo.mjs` gera canonical
 e sitemap nessa mesma forma para não duplicar a URL, usando
-`https://atlas-bellussi.pages.dev` como origem padrão. Para usar domínio próprio, adicione o
+`https://atlas.bellussi.dev` como origem padrão. Para usar outro domínio, adicione o
 domínio ao projeto no painel e defina `ATLAS_SITE_URL`; o `ATLAS_CDN_URL` continua apontando
 para o Worker de conteúdo.
 

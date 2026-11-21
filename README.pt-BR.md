@@ -20,12 +20,12 @@
 </p>
 
 <p align="center">
-  <a href="https://atlas-bellussi.pages.dev">atlas-bellussi.pages.dev</a> ·
+  <a href="https://atlas.bellussi.dev">atlas.bellussi.dev</a> ·
   <a href="README.md">English</a>
 </p>
 
 <p align="center">
-  <a href="https://atlas-bellussi.pages.dev"><img src="docs/readme/atlas-home.webp" alt="Página inicial do ATLAS: a chamada &quot;Tudo se liga&quot; ao lado de uma composição geométrica." width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-home.webp" alt="Página inicial do ATLAS: a chamada &quot;Tudo se liga&quot; ao lado de uma composição geométrica." width="100%" /></a>
 </p>
 
 ---
@@ -54,7 +54,7 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 
 ## O conteúdo, em números
 
-Do release publicado `v0.5.0` ([changelog](https://atlas-bellussi.pages.dev/changelog), grafo de 18/11/2026):
+Do release publicado `v0.5.0` ([changelog](https://atlas.bellussi.dev/changelog), grafo de 18/11/2026):
 
 | | |
 | --- | --- |

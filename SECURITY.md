@@ -2,7 +2,7 @@
 
 ## Versões com suporte
 
-Mantemos apenas a versão em `master`, publicada em [atlas-bellussi.pages.dev](https://atlas-bellussi.pages.dev).
+Mantemos apenas a versão em `master`, publicada em [atlas.bellussi.dev](https://atlas.bellussi.dev).
 
 ## Como reportar uma vulnerabilidade
 

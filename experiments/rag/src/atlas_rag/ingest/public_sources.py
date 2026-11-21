@@ -479,7 +479,7 @@ def fetch_wikipedia_article(
     )
     url = f"https://{lang}.wikipedia.org/w/api.php?{params}"
     headers = {
-        "User-Agent": "ATLAS-Educational-Project/1.0 (https://atlas-bellussi.pages.dev; static-first research)",
+        "User-Agent": "ATLAS-Educational-Project/1.0 (https://atlas.bellussi.dev; static-first research)",
     }
     resp = httpx.get(url, headers=headers, timeout=timeout)
     resp.raise_for_status()
