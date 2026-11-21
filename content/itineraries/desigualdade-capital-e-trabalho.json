@@ -39,6 +39,19 @@
       "sourceIds": ["src-acervo"]
     },
     {
+      "id": "leitura-karl-marx",
+      "title": "Karl Marx e a crítica da economia política",
+      "reason": "Examina a análise marxiana sobre valor-trabalho, acumulação de capital, alienação e conflito de classes na sociedade industrial.",
+      "question": "Como Marx formulou a crítica ao capitalismo a partir do diálogo e da ruptura com a economia política clássica?",
+      "destination": {
+        "type": "leitura",
+        "slug": "karl-marx",
+        "anchor": "introducao"
+      },
+      "justification": "Conecta a emergência do proletariado industrial à principal tradição crítica do século XIX.",
+      "sourceIds": ["src-acervo"]
+    },
+    {
       "id": "sindicatos-e-luta-por-direitos",
       "title": "Sindicatos e a Luta por Direitos",
       "reason": "A organização sindical representou uma resposta aos desafios enfrentados pelos trabalhadores e impulsionou a busca por direitos trabalhistas.",
@@ -99,16 +112,30 @@
         "slug": "libertarianismo"
       },
       "justification": "Esta ramificação explora uma visão contrária ao Estado social e à intervenção estatal na economia.",
-      "exit": "true"
+      "exit": "Saída para o verbete sobre libertarianismo no acervo."
     }
   ],
   "connections": [
     {
       "destination": {
-        "type": "catalogo",
-        "path": "acontecimentos"
+        "type": "leitura",
+        "slug": "adam-smith"
       },
-      "reason": "Para aprofundar o estudo dos eventos históricos relacionados ao tema."
+      "reason": "Compara a divisão do trabalho, o mercado e o papel do Estado na economia política clássica."
+    },
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "karl-marx"
+      },
+      "reason": "Aprofunda a crítica da economia política e a teoria da acumulação capitalista."
+    },
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
+      "reason": "Mostra como direitos do trabalho e Estado social se institucionalizaram no Brasil."
     }
   ],
   "sources": [
@@ -117,6 +144,6 @@
       "title": "ATLAS — Registros e verbetes compilados no acervo"
     }
   ],
-  "updatedAt": "2026-11-19",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-21",
+  "version": "1.1.0"
 }
