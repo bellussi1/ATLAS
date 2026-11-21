@@ -328,6 +328,204 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'estado',
+    label: 'Estado',
+    metaDescription:
+      'Soberania, monopólio da força, contratualismo, formas históricas e disputas teóricas sobre o Estado.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como o liberalismo busca limitar o poder soberano?',
+        reason: 'Explora separação de poderes, constitucionalismo e direitos individuais.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Por que o marxismo interpreta o Estado como expressão de classe?',
+        reason: 'Confronta a visão contratualista com a crítica materialista do Estado.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'divergencia',
+        question: 'É possível organizar a sociedade sem autoridade estatal?',
+        reason: 'Examina a recusa radical do Estado e as propostas de autogestão.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        question: 'Como o Estado social amplia direitos sem romper a democracia?',
+        reason: 'Acompanha a construção do Estado de bem-estar no século XX.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao',
+    label: 'Revolução',
+    metaDescription:
+      'Rupturas políticas e sociais: ciclos revolucionários modernos, teorias, impasses e legado.',
+    palette: 'marx',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como o marxismo teorizou a transição revolucionária?',
+        reason: 'Conecta lutas de classes, crise do Estado e estratégia revolucionária.',
+      },
+      {
+        slug: 'estado',
+        relation: 'contraste',
+        question: 'O que acontece com o aparelho de Estado depois de uma ruptura?',
+        reason: 'Examina como revoluções destroem ou recompõem a soberania estatal.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'divergencia',
+        question: 'A revolução precisa de partido e governo provisório?',
+        reason: 'Contrasta o caminho insurreicional libertário com a tomada do poder.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'Reformas graduais substituem a ruptura revolucionária?',
+        reason: 'Retoma o debate histórico entre reforma eleitoral e revolução.',
+      },
+    ],
+  },
+  {
+    slug: 'karl-marx',
+    label: 'Karl Marx',
+    metaDescription:
+      'Trajetória intelectual, crítica da economia política, obras centrais, militância e recepção de Karl Marx.',
+    palette: 'marx',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a obra de Marx se desdobrou em tradições políticas distintas?',
+        reason: 'Acompanha a sistematização e as disputas em torno do legado marxista.',
+      },
+      {
+        slug: 'adam-smith',
+        relation: 'contraste',
+        question: 'Onde Marx parte de Adam Smith e onde rompe com a economia política clássica?',
+        reason: 'Compara teoria do valor-trabalho, mercado e exploração.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'aprofundamento',
+        question: 'Como as revoluções de 1848 e a Comuna de Paris moldaram seu pensamento?',
+        reason: 'Situa a militância de Marx nos ciclos revolucionários europeus.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'divergencia',
+        question: 'Por que Marx e Bakunin romperam na Primeira Internacional?',
+        reason: 'Examina a divisão sobre partido, Estado e organização operária.',
+      },
+    ],
+  },
+  {
+    slug: 'adam-smith',
+    label: 'Adam Smith',
+    metaDescription:
+      'Iluminismo escocês, sentimentos morais, divisão do trabalho, mercado e papel do Estado em Adam Smith.',
+    palette: 'liberal',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a economia política de Smith fundamentou a tradição liberal?',
+        reason: 'Conecta liberdade de comércio, instituições e limites da intervenção estatal.',
+      },
+      {
+        slug: 'karl-marx',
+        relation: 'contraste',
+        question: 'Como Marx leu e criticou A Riqueza das Nações?',
+        reason: 'Contrasta divisão do trabalho, valor e conflito distributivo.',
+      },
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        question: 'Quais funções públicas Smith atribui ao soberano?',
+        reason: 'Desfaz a caricatura do Estado mínimo absoluto e mostra suas atribuições.',
+      },
+    ],
+  },
+  {
+    slug: 'segunda-guerra-mundial',
+    label: 'Segunda Guerra Mundial',
+    metaDescription:
+      'Origens, frentes, regimes em confronto, Holocausto, participação brasileira e nova ordem global.',
+    palette: 'fascismo',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como o projeto expansionista e racial nazista levou à guerra total?',
+        reason: 'Detalha a ideologia e a estrutura do regime que deflagrou o conflito na Europa.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        question: 'Qual foi o papel da URSS na frente oriental e na ordem pós-1945?',
+        reason: 'Examina o regime soviético, o pacto de 1939 e a vitória sobre o Eixo.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        question: 'Como a entrada do Brasil na guerra abalou o Estado Novo?',
+        reason: 'Liga a FEB na Itália à crise interna da ditadura varguista.',
+      },
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        question: 'Como o pós-guerra redesenhou a soberania e as instituições internacionais?',
+        reason: 'Conecta o fim do conflito à ONU e ao Estado de bem-estar social.',
+      },
+    ],
+  },
+  {
+    slug: 'ditadura-militar-brasileira',
+    label: 'Ditadura militar brasileira',
+    metaDescription:
+      'Regime de 1964–1985: Atos Institucionais, censura, repressão, economia, resistência e transição democrática.',
+    palette: 'conservadorismo',
+    connections: [
+      {
+        slug: 'golpe-de-1964',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a derrubada de João Goulart abriu 21 anos de regime militar?',
+        reason: 'Recua à crise de 1964 e aos atores civis e militares da ruptura.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'contraste',
+        question: 'O que aproxima e o que separa o Estado Novo da ditadura de 1964?',
+        reason: 'Compara dois regimes autoritários brasileiros em projetos e bases sociais.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question: 'Como o regime reprimiu sindicatos e o legado trabalhista?',
+        reason: 'Mostra intervenções sindicais, arrocho salarial e reorganização operária.',
+      },
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        question: 'Como os Atos Institucionais subordinaram o Congresso e o Judiciário?',
+        reason: 'Analisa a fachada constitucional e a doutrina de segurança nacional.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

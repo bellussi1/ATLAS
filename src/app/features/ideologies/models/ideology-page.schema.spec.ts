@@ -40,6 +40,12 @@ describe('Public pages', () => {
       'leitura/trabalhismo',
       'leitura/era-vargas',
       'leitura/golpe-de-1964',
+      'leitura/estado',
+      'leitura/revolucao',
+      'leitura/karl-marx',
+      'leitura/adam-smith',
+      'leitura/segunda-guerra-mundial',
+      'leitura/ditadura-militar-brasileira',
       'grafos',
       'acervo',
       'acervo/entidades',
@@ -63,6 +69,7 @@ describe('Public pages', () => {
       'mapa',
       'privacidade',
       'cookies',
+      'changelog',
     ]);
     expect(routes.find((r) => r.path === '**')?.title).toBe('Página não encontrada — ATLAS');
   });

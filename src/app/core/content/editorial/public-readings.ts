@@ -58,6 +58,42 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'A ruptura democrática de 1964: crise política, atores, justificativas e consequências.',
   },
+  {
+    slug: 'estado',
+    title: 'Estado',
+    summary:
+      'Soberania, monopólio da força, contratualismo, formas históricas e disputas teóricas sobre o Estado.',
+  },
+  {
+    slug: 'revolucao',
+    title: 'Revolução',
+    summary:
+      'Rupturas políticas e sociais: ciclos revolucionários modernos, teorias, impasses e legado.',
+  },
+  {
+    slug: 'karl-marx',
+    title: 'Karl Marx',
+    summary:
+      'Trajetória intelectual, crítica da economia política, obras centrais, militância e recepção.',
+  },
+  {
+    slug: 'adam-smith',
+    title: 'Adam Smith',
+    summary:
+      'Iluminismo escocês, sentimentos morais, divisão do trabalho, mercado e papel do Estado.',
+  },
+  {
+    slug: 'segunda-guerra-mundial',
+    title: 'Segunda Guerra Mundial',
+    summary:
+      'Origens, frentes, regimes em confronto, Holocausto, participação brasileira e nova ordem global.',
+  },
+  {
+    slug: 'ditadura-militar-brasileira',
+    title: 'Ditadura militar brasileira',
+    summary:
+      'Regime de 1964–1985: Atos Institucionais, censura, repressão, economia, resistência e transição.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

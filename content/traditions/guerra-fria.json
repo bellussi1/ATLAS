@@ -1,0 +1,35 @@
+{
+  "slug": "guerra-fria",
+  "subjectType": "periodo",
+  "kind": "periodo",
+  "rootQid": "Q8683",
+  "titles": {
+    "pt": "Guerra Fria",
+    "en": "Cold War"
+  },
+  "palette": "atlas",
+  "icon": "event",
+  "scope": {
+    "classificationNote": "Período da ordem internacional bipolar (1947–1991) marcado pela rivalidade geopolítica, ideológica, militar e tecnológica entre Estados Unidos e União Soviética, conflitos periféricos, descolonização e dissolução da URSS.",
+    "period": "1947–1991",
+    "geography": "Global (EUA, URSS, Europa, Ásia, África e América Latina)",
+    "includes": [
+      "Bipolaridade EUA-URSS, Doutrina Truman, Plano Marshall, OTAN e Pacto de Varsóvia",
+      "Conflitos periféricos (Coreia, Vietnã, Cuba), corrida nuclear e espacial, desestalinização e distensão",
+      "Impacto na América Latina e no Brasil de 1964, crise dos anos 1980 e dissolução da União Soviética"
+    ],
+    "excludes": ["Relações internacionais posteriores a 1991 fora de desdobramentos diretos"]
+  },
+  "belonging": {
+    "qids": ["Q8683", "Q30", "Q15180", "Q1065"],
+    "note": "Registro inicial da Onda 4B para a leitura de Guerra Fria."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Guerra_Fria"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Cold War"
+  }
+}

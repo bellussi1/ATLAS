@@ -33,6 +33,7 @@ function asset(name) {
 
 const ASSETS = {
   itinerario: asset('itinerario.jpg'),
+  leiturasAtual: asset('leituras-atual.jpg'),
   leituraTop: asset('leitura-top.jpg'),
   leitura: asset('leitura.jpg'),
   grafoLocal: asset('grafo-local.jpg'),
@@ -44,6 +45,8 @@ const ASSETS = {
   mapa1930: asset('mapa-1930.jpg'),
   mapaRecorte: asset('mapa-recorte.jpg'),
   grafoLacunas: asset('grafo-lacunas.jpg'),
+  privacidade: asset('privacidade.jpg'),
+  itinerariosV2: asset('itinerarios-v2.jpg'),
 };
 
 const esc = (text) =>
@@ -638,6 +641,19 @@ const BASE_CSS = `
   .slide--ink .ftr { border-top-color: rgba(251, 248, 241, 0.22); color: rgba(251, 248, 241, 0.8); }
   .slide--red .ftr, .slide--indigo .ftr { border-top-color: rgba(251, 248, 241, 0.3); color: rgba(251, 248, 241, 0.92); }
 
+  .ftr__right {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .swipe-cue {
+    font-family: var(--mono);
+    font-size: 16px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--red);
+    font-weight: 600;
+  }
   .page-pill {
     font-family: var(--mono);
     font-size: 18px;
@@ -666,10 +682,11 @@ function headerHtml({ dark, label, badgeText }) {
 }
 
 function footerHtml({ left, pageNum }) {
+  const swipeCue = pageNum === 1 ? '<span class="swipe-cue">Deslize →</span>' : '';
   return `
     <footer class="ftr">
       <span>${esc(left)}</span>
-      <span class="page-pill">${pageNum} de 4</span>
+      <div class="ftr__right">${swipeCue}<span class="page-pill">${pageNum} de 4</span></div>
     </footer>
   `;
 }
@@ -826,13 +843,13 @@ function renderSlide2(post) {
         <div class="paper-card" style="padding: 28px; box-shadow: 8px 8px 0 var(--ink);">
           <div class="callout-strip__kicker">ANTES (INPUT DIRETO)</div>
           <div style="font-family: var(--serif); font-size: 25px; line-height: 1.38;">
-            Cada pixel movido no range recalculava 1.318 nós e 2.775 arestas fora de .stage--busy.
+            Cada pixel movido no range recalculava 1.316 nós e 2.508 ligações fora de .stage--busy.
           </div>
         </div>
         <div class="paper-card" style="padding: 28px; box-shadow: 8px 8px 0 var(--red);">
           <div class="callout-strip__kicker">DEPOIS (RAF + BUSY)</div>
           <div style="font-family: var(--serif); font-size: 25px; line-height: 1.38;">
-            Um update por quadro durante o arraste, GPU em translate3d e assentamento exato no change.
+            Um frame por vez durante o arraste em translate3d na GPU, e nitidez exata ao soltar no change.
           </div>
         </div>
       </div>
@@ -1019,7 +1036,7 @@ const POSTS = [
         'Cada parada (~1 h para o lote de 6) traz trecho citado, vizinhos do grafo e bibliografia verificada.',
       prodUrl: 'atlas-bellussi.pages.dev/itinerarios/',
       githubUrl: 'github.com/bellussi1/ATLAS/issues/92',
-      footer: 'Post 01 · campanha itinerarios',
+      footer: 'ATLAS · código aberto',
     },
   },
   {
@@ -1028,57 +1045,68 @@ const POSTS = [
     footerCover: 'atlas-bellussi.pages.dev/leituras/',
     ctaTheme: 'red',
     cover: {
-      image: ASSETS.leituraTop,
-      pos: 'center 2%',
-      stamp: ['6 LEITURAS', '72 CAPÍTULOS'],
+      image: ASSETS.leiturasAtual,
+      pos: 'center top',
+      stamp: ['8 LEITURAS', '96 CAPÍTULOS'],
       titleBefore: '12 ',
       titleRed: 'capítulos.',
-      subtitle: 'Engine única em Angular com fonte ao lado, caso brasileiro e divergências.',
+      subtitle:
+        'Em vez de esconder notas no rodapé, construí uma engine de leitura em Angular com a fonte aberta ao lado do texto.',
     },
     evidence: {
       kind: 'screenshot',
       titleBefore: 'A fonte fica ',
       titleRed: 'ao lado.',
       image: ASSETS.leitura,
-      pos: 'center 28%',
-      noteKicker: 'MARXISMO · CAPÍTULO E REVISÃO',
-      noteText: 'Termos sublinhados abrem fichas no diálogo sem tirar a pessoa da leitura.',
-      footer: 'Leitura contínua · /leitura/marxismo/',
+      pos: 'center top',
+      noteKicker: 'LEITURA EM PRODUÇÃO · /LEITURA/MARXISMO/',
+      noteText:
+        'Cada termo sublinhado abre uma ficha no próprio contexto, mantendo o fio da leitura e ligando direto ao grafo.',
+      footer: '8 leituras listadas · 96 capítulos pré-renderizados',
     },
     mechanics: {
       titleBefore: 'Quatro marcas ',
       titleOchre: 'por frase.',
       colA: 'CLASSIFICAÇÃO',
-      colB: 'USO NO TEXTO',
+      colB: 'USO PRÁTICO NA LEITURA',
       rows: [
-        { left: 'Fato documentado', right: 'evento, obra e data' },
-        { left: 'Interpretação', right: 'leitura com autoria' },
-        { left: 'Controvérsia', right: 'disputa entre correntes' },
-        { left: 'Lacuna aberta', right: 'ponto em revisão' },
+        { left: 'Fato documentado', right: 'evento, obra e data verificáveis' },
+        { left: 'Interpretação', right: 'leitura analítica com autoria' },
+        { left: 'Controvérsia', right: 'disputa aberta entre correntes' },
+        { left: 'Lacuna aberta', right: 'ponto sinalizado para revisão' },
       ],
       steps: [
-        { title: '1. Entender (1–4)', desc: 'Definição, contexto histórico e perguntas centrais.' },
-        { title: '2. Situar (5–8)', desc: 'Épocas, vertentes, divergências e geografia.' },
-        { title: '3. Avaliar (9–12)', desc: 'Críticas, acervo conectado e bibliografia.' },
+        {
+          title: '1. Entender (1 a 4)',
+          desc: 'Definição, contexto histórico e perguntas centrais do tema.',
+        },
+        {
+          title: '2. Situar (5 a 8)',
+          desc: 'Épocas, vertentes, divergências e recorte brasileiro.',
+        },
+        {
+          title: '3. Avaliar (9 a 12)',
+          desc: 'Críticas, acervo conectado e bibliografia comentada.',
+        },
       ],
-      takeawayKicker: 'DOSSIÊS EM PRODUÇÃO',
+      takeawayKicker: 'TECNOLOGIA E ACESSIBILIDADE',
       takeaway:
-        '6 leituras públicas (72 capítulos pré-renderizados) ligadas direto aos verbetes e ao grafo.',
-      footer: 'Padrão V4 · 12 capítulos canônicos',
+        'Engine única em Angular com prerender estático, navegação por âncoras, foco em teclado e integração ao grafo.',
+      footer: 'Release v0.4.0 · 9 leituras no pacote, 8 no catálogo',
     },
     cta: {
-      titleBefore: '72 capítulos com ',
+      titleBefore: '96 capítulos com ',
       titleOchre: 'fonte ao lado.',
       subtitle:
-        'Navegação rápida por âncoras, foco em teclado e síntese interativa sem perder o contexto.',
+        'Feito para quem quer estudar uma tradição política inteira sem abrir dezenas de abas para checar cada citação.',
       scope:
-        'Trechos assistidos por IA trazem selo editorial explícito enquanto a revisão humana segue capítulo a capítulo.',
-      cardTitle: 'Leia uma tradição contínua ou revise um capítulo (#92)',
+        'Trechos com apoio inicial de IA trazem selo explícito no topo enquanto a revisão humana segue capítulo a capítulo.',
+      cardTitle: 'Explore uma leitura contínua em produção',
       cardBody:
-        'Escolha Marxismo ou Liberalismo, teste as fichas contextuais e aponte qualquer fonte fraca.',
+        'Abra Marxismo ou Liberalismo, navegue pelos 12 capítulos no teclado e teste as fichas com fonte ao lado.',
       prodUrl: 'atlas-bellussi.pages.dev/leituras/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues/92',
-      footer: 'Post 02 · campanha leituras',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      footer: 'ATLAS · código aberto',
     },
   },
   {
@@ -1088,59 +1116,67 @@ const POSTS = [
     ctaTheme: 'red',
     cover: {
       image: ASSETS.grafoLocal,
-      pos: '88% 48%',
-      stamp: ['1.318 NÓS', '2.775 LIGAÇÕES'],
-      titleBefore: '2.775 ',
+      pos: 'center center',
+      stamp: ['1.316 NÓS', '2.508 LIGAÇÕES'],
+      titleBefore: '2.508 ',
       titleRed: 'ligações.',
-      subtitle: 'Dijkstra ponderado por peso histórico e escala em GPU durante arrasto e zoom.',
+      subtitle:
+        'Como organizei 1.316 verbetes em rede usando Dijkstra ponderado por peso histórico e escala SVG em GPU.',
     },
     evidence: {
       kind: 'screenshot',
       titleBefore: 'Toda aresta tem ',
       titleRed: 'peso.',
       image: ASSETS.grafoDetalhe,
-      pos: 'center 8%',
-      noteKicker: 'GRAFO · LIBERALISMO, 22 CONEXÕES',
-      noteText: 'Conexões históricas e de ação aparecem antes de vínculos genéricos de catálogo.',
-      footer: 'Grafo · painel lateral de conexões',
+      pos: 'center top',
+      noteKicker: 'GRAFO EM PRODUÇÃO · PAINEL DE CONEXÕES',
+      noteText:
+        'Ao clicar num verbete, conexões históricas e de atuação aparecem primeiro, com a frase citada logo abaixo.',
+      footer: 'Grafo v0.4.0 · 3.003 relações tipadas, 2.508 visíveis',
     },
     mechanics: {
-      titleBefore: 'Caminho mínimo, ',
-      titleOchre: 'não mais curto.',
+      titleBefore: 'Caminho histórico ',
+      titleOchre: 'no Dijkstra.',
       colA: 'PESO DA ARESTA',
-      colB: 'EXEMPLOS',
+      colB: 'O QUE PRIORIZA NA ROTA',
       rows: [
-        { left: 'Histórico', right: 'influência e ruptura' },
-        { left: 'Ação', right: 'fundou, participou' },
-        { left: 'Administrativo', right: 'sede e sucessão' },
-        { left: 'Catálogo', right: 'contexto, não causalidade' },
+        { left: 'Histórico', right: 'influência e ruptura com citação' },
+        { left: 'Atuação e criação', right: 'fundou, escreveu, participou' },
+        { left: 'Administrativo', right: 'filiação, sede e sucessão' },
+        { left: 'Catálogo', right: 'contexto geral, sem forçar atalho' },
       ],
       steps: [
         {
-          title: '1. Dijkstra ponderado',
-          desc: 'Caminhos seguem pessoas e obras antes de países.',
+          title: '1. Rota com sentido',
+          desc: 'Dijkstra ponderado liga pessoas e obras antes de cruzar por país.',
         },
-        { title: '2. .stage--busy', desc: 'Desliga non-scaling-stroke e halos no movimento.' },
-        { title: '3. Mundo em GPU', desc: 'translate3d escala rápido; rótulos só no repouso.' },
+        {
+          title: '2. Modo .stage--busy',
+          desc: 'Desliga non-scaling-stroke e halos enquanto você arrasta ou dá zoom.',
+        },
+        {
+          title: '3. Escala em GPU',
+          desc: 'translate3d move o mapa a 60 fps e reassenta rótulos no repouso.',
+        },
       ],
-      takeawayKicker: 'VALIDADO EM DESKTOP E MOBILE',
+      takeawayKicker: 'USO PRÁTICO NO DESKTOP E CELULAR',
       takeaway:
-        'Testado a 60 fps no desktop e no meu celular Android, com alternância para lista acessível no mobile.',
-      footer: 'Dijkstra ponderado + SVG em GPU',
+        'Testado a 60 fps no desktop e no meu Android, com vista em lista acessível para quem prefere navegar sem arrastar.',
+      footer: 'Angular + SVG + Dijkstra ponderado',
     },
     cta: {
-      titleBefore: '60 fps no desktop e ',
-      titleOchre: 'no Android.',
+      titleBefore: '60 fps no desktop ',
+      titleOchre: 'e no Android.',
       subtitle:
-        'Relações pesadas semanticamente e mapa SVG responsivo com modo rápido e vista em lista.',
+        'Pesos semânticos evitam caminhos artificiais e o modo rápido mantém o mapa fluido até 1200% de zoom.',
       scope:
-        'Validado em desktop e no meu Android; feedback em iOS/Safari e telas variadas segue aberto na issue #93.',
-      cardTitle: 'Navegue pelo grafo em produção ou conte como rodou no seu aparelho',
+        'Validado a 60 fps no desktop e no Android, com vista em lista acessível para quem prefere navegar pelo teclado.',
+      cardTitle: 'Trace uma rota histórica no Knowledge Graph',
       cardBody:
-        'Trace rotas históricas entre verbetes e teste toque, pinça, zoom e painel de conexões.',
+        'Escolha dois personagens ou ideias distantes, teste o zoom até 1200% e abra as fontes de cada ligação.',
       prodUrl: 'atlas-bellussi.pages.dev/grafos/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues/93',
-      footer: 'Post 03 · campanha grafos',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      footer: 'ATLAS · código aberto',
     },
   },
   {
@@ -1154,54 +1190,63 @@ const POSTS = [
       stamp: ['928 QIDS', '448 DATAS'],
       titleBefore: '+648 ',
       titleRed: 'relações.',
-      subtitle: 'Reconciliação pelo QID do Wikidata filtrando ruído semântico e alvos órfãos.',
+      subtitle:
+        'Como cruzei os verbetes do ATLAS com o Wikidata sem deixar inversões semânticas e nós órfãos poluírem o grafo.',
     },
     evidence: {
       kind: 'screenshot',
-      titleBefore: '36 conexões em ',
+      titleBefore: 'Ficha real de ',
       titleRed: 'Karl Marx.',
       image: ASSETS.karlMarx,
-      pos: 'center bottom',
-      noteKicker: 'PROVENIÊNCIA NO VERBETE',
-      noteText: 'Cada bloco distingue revisão da Wikipédia, descrição CC0 do Wikidata e contexto.',
-      footer: 'Verbete · fontes e vínculos separados',
+      pos: 'center 62%',
+      noteKicker: 'VERBETE EM PRODUÇÃO · /VERBETE/KARL-MARX/',
+      noteText:
+        'Cada ficha separa claramente o que veio de citação direta do que entrou como associação de catálogo via Wikidata.',
+      footer: 'Reconciliação conservadora · schema validado por Zod',
     },
     mechanics: {
-      titleBefore: 'O que entrou e o que ',
-      titleOchre: 'ficou fora.',
-      colA: 'PROPRIEDADE / REGRA',
-      colB: 'DECISÃO NO FILTRO',
+      titleBefore: 'O que entrou e o ',
+      titleOchre: 'que ficou fora.',
+      colA: 'PROPRIEDADE WIKIDATA',
+      colB: 'DECISÃO NO PIPELINE',
       rows: [
-        { left: 'P800 (obra notável)', right: 'invertido para criador -> obra' },
-        { left: 'P276 (localização)', right: '22 conceitos/obras removidos' },
-        { left: 'P361 (parte de)', right: 'descartado por ruído amplo' },
-        { left: 'Alvos externos', right: '4.036 fora do grafo' },
+        { left: 'P800 (obra notável)', right: 'direção invertida para autor -> obra' },
+        { left: 'P276 (localização)', right: '22 conceitos abstratos removidos' },
+        { left: 'P361 (parte de)', right: 'descartado por ruído amplo demais' },
+        { left: 'Alvos externos', right: '4.036 bloqueados fora do acervo' },
       ],
       steps: [
         {
           title: '1. Pontas fechadas',
-          desc: 'Só entra aresta se os dois lados já estão no acervo.',
+          desc: 'A aresta só entra se os dois verbetes já existem no acervo.',
         },
-        { title: '2. Precisão temporal', desc: 'Datas entram apenas com precisão mínima de ano.' },
-        { title: '3. Rótulo honesto', desc: 'P1142 e P737 viram associação de catálogo.' },
+        {
+          title: '2. Precisão de ano',
+          desc: 'Datas históricas exigem precisão mínima de ano para entrar.',
+        },
+        {
+          title: '3. Rótulo separado',
+          desc: 'Vínculos de catálogo ficam apartados das provas com trecho citado.',
+        },
       ],
-      takeawayKicker: 'CONTRASTE COM IMPORTAÇÃO CRUA',
+      takeawayKicker: 'ENGENHARIA DE DADOS NO BUILD',
       takeaway:
-        '4.036 alvos externos barrados automaticamente para manter o grafo fechado e coerente.',
-      footer: 'Wikidata · reconciliação conservadora',
+        'Barrar 4.036 alvos externos automaticamente manteve o grafo fechado, legível e validado por Zod antes do deploy.',
+      footer: 'Wikidata + validação determinística no build',
     },
     cta: {
       titleBefore: 'Dados abertos sem ',
       titleOchre: 'ruído órfão.',
       subtitle:
-        'Pipeline próprio corrige inversões semânticas e protege o grafo antes de entrar no build.',
+        'Base pública bruta traz ouro junto com ruído; o filtro próprio corrige direção e protege a leitura antes de ir ao ar.',
       scope:
-        'Vínculos de catálogo entram rotulados em grupo próprio, separados das relações com citação direta.',
-      cardTitle: 'Explore o acervo filtrado e ajude na auditoria de registros (#94)',
-      cardBody: 'Compare conexões estruturadas com as fontes citadas em cada ficha do acervo.',
+        'Todo vínculo vindo de base estruturada aparece identificado como catálogo, sem se misturar às citações diretas.',
+      cardTitle: 'Explore o acervo filtrado e ajude na auditoria (#94)',
+      cardBody:
+        'Abra fichas como Karl Marx, compare conexões de catálogo com fontes diretas e reporte desvios na issue #94.',
       prodUrl: 'atlas-bellussi.pages.dev/acervo/',
       githubUrl: 'github.com/bellussi1/ATLAS/issues/94',
-      footer: 'Post 04 · campanha dados-abertos',
+      footer: 'ATLAS · código aberto',
     },
   },
   {
@@ -1211,59 +1256,67 @@ const POSTS = [
     ctaTheme: 'red',
     cover: {
       image: ASSETS.fontes,
-      pos: 'center 76%',
-      stamp: ['SHA-256', 'CC BY-SA 4.0'],
-      titleBefore: '1.481 ',
+      pos: 'center top',
+      stamp: ['1.482 FONTES', 'SHA-256'],
+      titleBefore: '1.482 ',
       titleRed: 'fontes.',
-      subtitle: 'Objetos imutáveis no R2, contrato Zod no build e licença declarada por mídia.',
+      subtitle:
+        'Objetos imutáveis no Cloudflare R2, contrato Zod no build e licença declarada para cada texto e imagem no ar.',
     },
     evidence: {
       kind: 'screenshot',
-      titleBefore: 'Licença e origem na ',
-      titleRed: 'ficha.',
+      titleBefore: 'Licença e origem ',
+      titleRed: 'na ficha.',
       image: ASSETS.fontes,
-      pos: 'center 82%',
-      noteKicker: 'CATÁLOGO /ACERVO/FONTES/',
+      pos: 'center 52%',
+      noteKicker: 'CATÁLOGO EM PRODUÇÃO · /ACERVO/FONTES/',
       noteText:
-        'Cada referência exibe número de revisão, licença de texto e quantos registros a citam.',
-      footer: '1.320 entidades · 2.778 relações · 1.481 fontes',
+        'Quem consulta qualquer tema consegue conferir a revisão, a licença livre e exatamente quais verbetes citam cada fonte.',
+      footer: 'v0.4.0 · 1.318 entidades · 12.146 afirmações · 1.482 fontes',
     },
     mechanics: {
       titleBefore: 'Hash antes de ',
       titleOchre: 'publicar.',
-      colA: 'CAMADA',
-      colB: 'GARANTIA',
+      colA: 'CAMADA TÉCNICA',
+      colB: 'O QUE GARANTE NO DEPLOY',
       rows: [
-        { left: 'Cloudflare R2', right: 'objetos c/<sha256>.json' },
-        { left: 'pointer.json', right: 'único ponteiro mutável' },
-        { left: 'content:fetch', right: 'confere tamanho e SHA-256' },
-        { left: 'Imagens Wikimedia', right: 'só entra licença compatível' },
+        { left: 'Cloudflare R2', right: 'objetos imutáveis c/<sha256>.json' },
+        { left: 'pointer.json', right: 'único ponteiro versionado do release' },
+        { left: 'content:fetch + Zod', right: 'confere bytes, SHA-256 e schema' },
+        { left: 'Mídia Wikimedia', right: 'autor, URL e licença compatível' },
       ],
       steps: [
-        { title: '1. Frase na relação', desc: 'Relações documentadas guardam a citação de apoio.' },
-        { title: '2. Bloqueio no build', desc: 'Divergência de hash ou schema Zod para o deploy.' },
         {
-          title: '3. Mídia separada',
-          desc: 'Autor, origem e licença ficam visíveis sob a imagem.',
+          title: '1. Trecho guardado',
+          desc: 'As 12.146 afirmações carregam a referência de onde saíram.',
+        },
+        {
+          title: '2. Trava no CI',
+          desc: 'Se um hash ou campo Zod divergir, o build para antes de subir.',
+        },
+        {
+          title: '3. Crédito visível',
+          desc: 'Retratos, mapas e bandeiras exibem origem e licença na página.',
         },
       ],
       takeawayKicker: 'RASTREABILIDADE PONTA A PONTA',
-      takeaway: 'Qualquer erro de integridade criptográfica ou schema bloqueia a publicação no CI.',
-      footer: 'R2 imutável + verificação de integridade',
+      takeaway:
+        'Qualquer pessoa pode auditar a cadeia completa entre a fonte original, o hash publicado e a frase na tela.',
+      footer: 'Cloudflare R2 imutável + verificação SHA-256',
     },
     cta: {
       titleBefore: 'Integridade por ',
       titleOchre: 'hash SHA-256.',
       subtitle:
-        'Arquitetura de conteúdo imutável garante que nenhum texto ou imagem apareça sem origem registrada.',
+        'Conteúdo imutável no R2 e validação rígida no build impedem que textos ou imagens entrem sem origem registrada.',
       scope:
-        'Atribuições importadas permanecem abertas para auditoria contínua de créditos e licenças na issue #94.',
+        'As atribuições e licenças importadas ficam abertas para conferência humana contínua na issue #94.',
       cardTitle: 'Inspecione o catálogo de fontes ou audite 20 imagens (#94)',
       cardBody:
-        'Verifique revisões, licenças CC BY-SA/domínio público e links originais publicados no ar.',
+        'Confira revisões, licenças CC BY-SA e domínio público no ar e sinalize qualquer ajuste no repositório.',
       prodUrl: 'atlas-bellussi.pages.dev/acervo/fontes/',
       githubUrl: 'github.com/bellussi1/ATLAS/issues/94',
-      footer: 'Post 05 · campanha proveniencia',
+      footer: 'ATLAS · código aberto',
     },
   },
   {
@@ -1276,23 +1329,25 @@ const POSTS = [
       kind: 'pipeline',
       kicker: 'PIPELINE LOCAL NO BUILD · SEM LLM REMOTO POR VISITA',
       summary:
-        'Mineração de relações em GPU própria (RTX 4060) alimenta o acervo estático em produção com custo zero de API.',
+        'Minerei relações na minha própria GPU (RTX 4060) com Ollama e travas determinísticas, mantendo o site público 100% estático.',
       stats: [
         { label: 'HARDWARE', value: 'RTX 4060 8GB' },
         { label: 'MODELOS', value: 'qwen3 / gemma2' },
         { label: 'CUSTO NUVEM', value: 'US$ 0,00' },
       ],
-      flow: ['Artigo fonte', 'Ollama local', 'Trava literal', 'Build em produção'],
-      note: 'O site público roda 100% estático porque toda extração e validação acontecem antes do deploy.',
+      flow: ['Artigo fonte', 'Ollama local', 'Trava literal', 'Build estático'],
+      note: 'Quem acessa o ATLAS abre HTML e JSON pré-compilados; toda a triagem com IA acontece antes do deploy.',
       titleBefore: 'US$ ',
       titleRed: '0,00.',
-      subtitle: 'Mesmo recorte de 20 artigos com trava de citação literal e IDs do grafo.',
+      subtitle:
+        'Mesmo recorte de 20 artigos rodando em GPU doméstica com citação literal obrigatória e IDs fechados do grafo.',
     },
     evidence: {
       kind: 'table',
       titleBefore: 'Mesma amostra, ',
       titleRed: 'outro custo.',
-      subtitle: 'Benchmark controlado em 20 artigos com verificação estrita de citação literal.',
+      subtitle:
+        'Benchmark controlado em 20 artigos medindo quantas relações passam nas travas de citação literal.',
       colA: 'EXECUÇÃO TESTADA',
       colB: 'ACEITAS · CUSTO',
       rows: [
@@ -1301,10 +1356,10 @@ const POSTS = [
         { title: 'claude-haiku-low (20 artigos)', right: '7 aceitas · US$ 0,0296' },
         { title: 'gemma2:9b local (20 artigos)', right: '5 aceitas · US$ 0,00' },
       ],
-      noteKicker: 'BENCHMARK EM PRODUÇÃO (MASTER)',
+      noteKicker: 'BENCHMARK REPRODUCÍVEL NA MASTER',
       noteText:
-        'qwen3:8b superou o modo econômico da API em recall literal mantendo custo zero em nuvem.',
-      footer: 'Benchmark local · scripts/tradicao + experiments/rag',
+        'Com tarefa curta e guarda rígido, o qwen3:8b local superou o modo econômico da API mantendo custo zero em nuvem.',
+      footer: 'Ollama + bge-m3 + guardas em Node/Python',
     },
     mechanics: {
       titleBefore: 'Tarefa estreita, ',
@@ -1313,31 +1368,42 @@ const POSTS = [
       colB: 'SE FALHAR',
       rows: [
         { left: 'Cópia literal da passagem', right: 'descarta na hora' },
-        { left: 'IDs existentes no grafo', right: 'bloqueia entidade nova' },
-        { left: 'Embeddings bge-m3', right: 'filtra candidatos antes' },
-        { left: 'Selo obrigatório', right: '[conferência de IA]' },
+        { left: 'IDs existentes no grafo', right: 'bloqueia entidade inventada' },
+        { left: 'Embeddings bge-m3', right: 'filtra candidatos antes do LLM' },
+        { left: 'Selo obrigatório', right: '[conferência de IA] na interface' },
       ],
       steps: [
-        { title: '1. Escopo curto', desc: 'Modelo só localiza passagem e copia a frase exata.' },
-        { title: '2. Zero invenção', desc: 'Qualquer palavra alterada na citação reprova o item.' },
-        { title: '3. Publicação segura', desc: 'Só o que passa nos guardas entra no release.' },
+        {
+          title: '1. Escopo curto',
+          desc: 'O modelo só localiza a passagem e copia a frase exata.',
+        },
+        {
+          title: '2. Zero paráfrase',
+          desc: 'Alterou uma palavra do texto original, o verificador reprova.',
+        },
+        {
+          title: '3. Release limpo',
+          desc: 'Só o que passa nos guardas entra no pacote publicado no R2.',
+        },
       ],
-      takeawayKicker: 'ONDE MODELO MENOR ERRA MAIS',
-      takeaway: 'Ironia e contexto implícito seguem exigindo revisão humana após a triagem local.',
+      takeawayKicker: 'LIMITE CLARO DE MODELO LOCAL',
+      takeaway:
+        'Ironia e contexto implícito ainda pedem olho humano, por isso o selo de IA fica visível até a revisão manual.',
       footer: 'Travas determinísticas · guards.mjs',
     },
     cta: {
       titleBefore: 'IA local no build, ',
       titleOchre: 'custo zero no ar.',
       subtitle:
-        'Site estático rápido para quem visita e pipeline inteligente rodando localmente antes do deploy.',
+        'Experiência instantânea para quem lê no navegador e extração controlada rodando localmente antes do deploy.',
       scope:
-        'Toda relação extraída localmente carrega marcação de IA para manter transparência até a revisão humana.',
+        'Todo registro minerado localmente carrega marcação explícita de IA para manter transparência até a revisão humana.',
       cardTitle: 'Veja o ATLAS no ar e leia o benchmark dos 20 artigos',
-      cardBody: 'Metodologia, prompts e comparações de modelo abertos na íntegra no repositório.',
+      cardBody:
+        'Prompts, critérios dos guardas e comparações entre modelos estão abertos na íntegra no repositório.',
       prodUrl: 'atlas-bellussi.pages.dev/',
       githubUrl: 'github.com/.../RAG-BENCHMARK-EXTRATOR-LOCAL-20-ARTIGOS.md',
-      footer: 'Post 06 · campanha ia-local',
+      footer: 'ATLAS · código aberto',
     },
   },
   {
@@ -1350,25 +1416,26 @@ const POSTS = [
       kind: 'pipeline',
       kicker: 'BENCHMARK DE RECUPERAÇÃO · DECISÃO APLICADA NO AR',
       summary:
-        'Avaliei busca lexical, BM25, bge-m3, reranker e expansão no grafo para decidir a arquitetura em produção.',
+        'Comparei busca lexical, BM25, bge-m3, reranker e expansão no grafo para escolher a arquitetura da busca em produção.',
       stats: [
         { label: 'PERGUNTAS', value: '86 (dev+test)' },
         { label: 'MULTI-HOP', value: '0,8056 R@10' },
         { label: 'INJEÇÕES', value: '8/8 bloqueadas' },
       ],
       flow: ['Benchmark Python', 'BM25 = 0,7442', 'ADR-001', 'BM25 no Angular'],
-      note: 'Sem servidor remoto de LLM: o estudo guiou a adoção do BM25 direto no navegador.',
+      note: 'O estudo mostrou o ganho do BM25 direto no navegador, sem precisar pagar servidor de LLM nem proxy.',
       heroSize: 'display--xl',
       titleBefore: '0,8663 ',
       titleRed: 'R@10.',
-      subtitle: 'Medição rigorosa antes de escolher manter o runtime público 100% estático.',
+      subtitle:
+        'Medi antes de decidir e levei o ganho real de busca direto para o cliente estático em Angular.',
     },
     evidence: {
       kind: 'bars',
       titleBefore: 'Recall@10 por ',
       titleRed: 'método.',
       subtitle:
-        '86 perguntas sobre 11.145 afirmações; busca lexical estrita zerava em perguntas abertas.',
+        '86 perguntas avaliadas em Python sobre 11.145 afirmações da rodada; busca lexical estrita zerava em perguntas abertas.',
       bars: [
         { label: 'Lexical estrita', pct: 3, value: '0,0000' },
         { label: 'BM25 (afirmações)', pct: 74.4, value: '0,7442' },
@@ -1378,43 +1445,52 @@ const POSTS = [
       ],
       noteKicker: 'GANHO EM MÚLTIPLOS SALTOS',
       noteText:
-        'Expandir vizinhos editoriais do grafo levou perguntas multi-hop de 0,6667 para 0,8056.',
-      footer: '86 perguntas · 11.145 afirmações indexadas',
+        'Expandir vizinhos editoriais do grafo levou perguntas multi-hop de 0,6667 para 0,8056 de Recall@10.',
+      footer: 'Benchmark Python · 86 perguntas · 11.145 afirmações',
     },
     mechanics: {
       titleBefore: 'Por que escolhi ',
       titleOchre: 'BM25 no ar.',
       colA: 'CRITÉRIO',
-      colB: 'DECISÃO DO ADR-001',
+      colB: 'DECISÃO REGISTRADA NO ADR-001',
       rows: [
-        { left: 'Arquitetura static-first', right: 'zero backend nem API no request' },
-        { left: 'Custo e chave secreta', right: 'gratuito e aberto sem proxy' },
-        { left: 'Fidelidade política', right: 'evita síntese alucinada ao vivo' },
-        { left: 'Ganho em produção', right: 'BM25 sem stop words no cliente' },
+        { left: 'Arquitetura static-first', right: 'zero backend nem API por busca' },
+        { left: 'Custo e latência', right: 'resposta instantânea no navegador' },
+        { left: 'Rigor em política', right: 'evita síntese inventada ao vivo' },
+        { left: 'Entrega imediata', right: 'BM25 sem stop words no Angular' },
       ],
       steps: [
-        { title: '1. Extrativo 1,0000', desc: 'Fidelidade total quando copia e cita o acervo.' },
-        { title: '2. Defesa 8/8', desc: 'Guardas bloquearam todas as injeções testadas.' },
-        { title: '3. Código enxuto', desc: 'Solução que roda no navegador em milissegundos.' },
+        {
+          title: '1. Extrativo 1,0000',
+          desc: 'Fidelidade total quando devolve o trecho citado do acervo.',
+        },
+        {
+          title: '2. Defesa 8/8',
+          desc: 'Guardas bloquearam todas as tentativas de prompt injection.',
+        },
+        {
+          title: '3. Busca enxuta',
+          desc: 'Roda em milissegundos no cliente sobre o acervo em memória.',
+        },
       ],
       takeawayKicker: 'DECISÃO ORIENTADA A DADOS',
       takeaway:
-        'O benchmark mostrou o salto de 0,0000 para 0,7442 já no BM25 sem precisar de GPU em nuvem.',
-      footer: 'ADR-001 · busca semântica e RAG',
+        'O maior salto prático veio de 0,0000 para 0,7442 já no BM25, mantendo o projeto aberto e sem custo de servidor.',
+      footer: 'ADR-001 · BM25 no cliente Angular',
     },
     cta: {
       titleBefore: 'Busca guiada ',
       titleOchre: 'por benchmark.',
       subtitle:
-        'Medir primeiro evitou acoplar chat caro e trouxe ganho imediato para a busca no cliente Angular.',
+        'Medir primeiro evitou acoplar chat caro e trouxe ganho imediato para quem pesquisa direto no site.',
       scope:
-        'As 100 perguntas de avaliação (dev/test) aguardam calibração humana dos rótulos na issue #95.',
-      cardTitle: 'Teste a busca no site ou ajude a rotular 30 perguntas (#95)',
+        'O benchmark de 86 perguntas, os scripts em Python e o ADR-001 estão abertos para consulta no repositório.',
+      cardTitle: 'Teste a busca BM25 instantânea no navegador',
       cardBody:
-        'Leia pergunta e resposta esperada em questions.jsonl e registre human_ok com nota curta.',
+        'Pesquise conceitos, autores ou acontecimentos no ATLAS e confira a velocidade direto no cliente Angular.',
       prodUrl: 'atlas-bellussi.pages.dev/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues/95',
-      footer: 'Post 07 · campanha rag',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      footer: 'ATLAS · código aberto',
     },
   },
   {
@@ -1430,24 +1506,26 @@ const POSTS = [
       titleBefore: '2 ',
       titleRed: 'requisições.',
       subtitle:
-        'Após bater 186 mil req/dia no Worker, redesenhei o delivery para ponteiro + pacote.',
+        'Depois de bater 186 mil req/dia no Worker gratuito, redesenhei o delivery para ponteiro versionado + pacote imutável.',
     },
     evidence: {
       kind: 'table',
       titleBefore: 'A página chega ',
       titleRed: 'pronta.',
-      subtitle: 'O navegador baixa objetos imutáveis por hash SHA-256 apenas quando precisa.',
+      subtitle:
+        'O navegador recebe HTML pré-renderizado no build e baixa objetos SHA-256 do R2 apenas sob demanda.',
       colA: 'ROTA / CARGA',
       colB: 'OBJETOS · PESO',
       rows: [
-        { title: 'Home (/)', right: '0 req conteúdo · JSON no build' },
+        { title: 'Home (/)', right: '0 req de conteúdo · JSON no build' },
         { title: 'Leitura direta', right: '1 req · pointer no prerender' },
         { title: 'SPA -> Acervo / Leitura', right: '2 req · ~3,3 MB Brotli (35,1 MB)' },
         { title: 'Grafo (/grafos/)', right: '2 req · só o networkBundle' },
       ],
       noteKicker: 'GANHO DE ESCALA NO CLOUDFLARE',
-      noteText: 'Cada navegação caiu de ~17 JSONs para no máximo 2; na mesma sessão cai para zero.',
-      footer: 'Cloudflare Pages + R2 imutável',
+      noteText:
+        'Cada navegação caiu de ~17 JSONs soltos para no máximo 2 chamadas; na mesma sessão cai para zero.',
+      footer: 'Cloudflare Pages + R2 imutável + Angular prerender',
     },
     mechanics: {
       titleBefore: 'Dois objetos, ',
@@ -1455,34 +1533,43 @@ const POSTS = [
       colA: 'ARTEFATO',
       colB: 'PAPEL NO CARREGAMENTO',
       rows: [
-        { left: 'HTML estático', right: '1.260+ rotas prerenderizadas' },
-        { left: 'pointer.json', right: 'aponta o release e os hashes' },
-        { left: 'bundle', right: 'grafo, busca, leituras e layouts' },
+        { left: 'HTML estático', right: '1.260+ rotas pré-renderizadas' },
+        { left: 'pointer.json', right: 'aponta release v0.4.0 e hashes' },
+        { left: 'bundle', right: 'acervo, busca, leituras e layouts' },
         { left: 'networkBundle', right: 'só o grafo + posições prontas' },
       ],
       steps: [
-        { title: '1. Zero servidor', desc: 'Sem banco em execução nem custo por query.' },
-        { title: '2. TransferState', desc: 'Evita baixar na hidratação o que veio do SSR.' },
-        { title: '3. Memória cacheada', desc: 'Depois da primeira carga, verbetes custam 0 req.' },
+        {
+          title: '1. Zero servidor',
+          desc: 'Sem banco rodando nem custo por consulta do visitante.',
+        },
+        {
+          title: '2. TransferState',
+          desc: 'Evita baixar de novo na hidratação o que já veio no HTML.',
+        },
+        {
+          title: '3. Cache em memória',
+          desc: 'Depois da primeira carga, abrir novos verbetes custa 0 req.',
+        },
       ],
-      takeawayKicker: 'PRÓXIMA EVOLUÇÃO MAPEADA',
+      takeawayKicker: 'PRÓXIMO PASSO MAPEADO',
       takeaway:
-        'Fatiar o bundle por catálogo mantendo verificação SHA-256 reduzirá os 35,1 MB em memória.',
-      footer: 'Arquitetura static-first · content-repository',
+        'Fatiar o pacote por catálogo mantendo verificação SHA-256 vai reduzir os 35,1 MB abertos em memória.',
+      footer: 'Arquitetura static-first · ContentRepository',
     },
     cta: {
       titleBefore: '1.263 páginas ',
       titleOchre: 'sem banco no ar.',
       subtitle:
-        'Prerender em Angular + objetos imutáveis no R2 mantêm uma enciclopédia inteira gratuita e rápida.',
+        'Prerender em Angular e objetos imutáveis no R2 mantêm uma enciclopédia inteira rápida e gratuita de hospedar.',
       scope:
-        'Com Brotli trafega ~3,3 MB na rede; fatiar o pacote de 35,1 MB por rota já está aberto na issue #96.',
-      cardTitle: 'Navegue em produção ou discuta a divisão por rota (#96)',
+        'Com Brotli trafega ~3,3 MB na primeira carga completa; depois tudo fica em memória na sessão com 0 chamadas extras.',
+      cardTitle: 'Teste a velocidade static-first em produção',
       cardBody:
-        'Analise pointer.json, build-content e ContentRepository com verificação criptográfica.',
+        'Confira pointer.json, build-content e ContentRepository com verificação criptográfica no código aberto.',
       prodUrl: 'atlas-bellussi.pages.dev/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues/96',
-      footer: 'Post 08 · campanha estatico',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      footer: 'ATLAS · código aberto',
     },
   },
   {
@@ -1492,71 +1579,83 @@ const POSTS = [
     ctaTheme: 'red',
     cover: {
       image: ASSETS.grafoLocal,
-      pos: '88% 66%',
-      stamp: ['50% – 1200%', 'RAF + BUSY'],
+      pos: 'center 46%',
+      stamp: ['50% A 1200%', 'RAF + BUSY'],
       insetImage: ASSETS.zoomBar,
       insetLabel: 'BARRA DE ZOOM REAL DO GRAFO · SLIDER UNIFICADO',
       titleBefore: '1 ',
       titleRed: 'frame.',
-      subtitle: 'O slider de zoom agora compartilha o mesmo modo rápido da roda, pinça e arrasto.',
+      subtitle:
+        'Coloquei o slider de zoom no mesmo modo rápido da roda, da pinça e do arrasto para eliminar o engasgo no SVG.',
     },
     evidence: {
       kind: 'slider',
       titleBefore: 'O slider era a ',
       titleRed: 'exceção.',
-      subtitle: 'Roda e arrasto entravam em .stage--busy; o input range ficava fora e travava.',
+      subtitle:
+        'Roda e arrasto entravam em .stage--busy; o input range ficava de fora e travava o Chromium.',
       image: ASSETS.zoomBar,
-      footer: 'KnowledgeNetworkComponent · zoom 50% a 1200%',
+      footer: 'KnowledgeNetworkComponent · zoom contínuo de 50% a 1200%',
     },
     mechanics: {
       titleBefore: 'rAF + busy + ',
       titleOchre: 'settle no change.',
       colA: 'ETAPA DO GESTO',
-      colB: 'COMPORTAMENTO',
+      colB: 'O QUE ACONTECE NO NAVEGADOR',
       rows: [
-        { left: 'input no slider', right: 'ativa busy + agenda 1 rAF' },
-        { left: 'Em movimento', right: 'só escala camada em GPU' },
-        { left: 'Ignorado no arraste', right: 'culling e colisão de rótulos' },
+        { left: 'input no slider', right: 'ativa .stage--busy e agenda 1 rAF' },
+        { left: 'Em movimento', right: 'só escala a camada em GPU' },
+        { left: 'Pausado no arraste', right: 'culling e colisão de rótulos' },
         { left: 'Evento change', right: 'aplica valor exato e redesenha' },
       ],
       steps: [
-        { title: '1. Causa real', desc: 'non-scaling-stroke em 1.318 nós travava o Chromium.' },
-        { title: '2. Mesmo contrato', desc: 'Roda, pinça, pan e slider usam .stage--busy.' },
-        { title: '3. Sem thrashing', desc: 'Um frame por atualização, nunca dezenas em fila.' },
+        {
+          title: '1. Causa real',
+          desc: 'non-scaling-stroke em 1.316 nós forçava redesenho total por pixel.',
+        },
+        {
+          title: '2. Mesmo contrato',
+          desc: 'Roda, pinça, pan e slider passaram a dividir .stage--busy.',
+        },
+        {
+          title: '3. Sem fila',
+          desc: 'Um único requestAnimationFrame por quadro, sem acumular trabalho.',
+        },
       ],
       takeawayKicker: 'RESULTADO EM DESKTOP E ANDROID',
       takeaway:
-        'Deslize contínuo de 50% a 1200% no desktop e no meu Android, com nitidez instantânea ao soltar.',
-      footer: 'Performance SVG · zoom unificado',
+        'Arraste suave de 50% a 1200% no desktop e no meu Android, com nitidez instantânea ao soltar o controle.',
+      footer: 'Performance SVG · requestAnimationFrame + GPU',
     },
     cta: {
       titleBefore: 'Zoom contínuo de ',
       titleOchre: '50% a 1200%.',
       subtitle:
-        'Sincronizar eventos input, requestAnimationFrame e GPU eliminou o engasgo no controle de escala.',
+        'Sincronizar input, requestAnimationFrame e GPU tirou o engasgo do controle de escala sem reduzir o mapa.',
       scope:
-        'Validado em desktop e no meu Android; medições de INP em outros aparelhos e iOS são bem-vindas na issue #93.',
-      cardTitle: 'Experimente o slider no grafo em produção (#93)',
-      cardBody: 'Puxe a barra de zoom de ponta a ponta no celular ou desktop e compare a fluidez.',
+        'Validado de 50% a 1200% no desktop e no Android usando Angular Signals, requestAnimationFrame e GPU.',
+      cardTitle: 'Experimente o zoom contínuo no grafo em produção',
+      cardBody:
+        'Puxe a barra de zoom de ponta a ponta no celular ou no desktop e conte como respondeu no seu aparelho.',
       prodUrl: 'atlas-bellussi.pages.dev/grafos/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues/93',
-      footer: 'Post 09 · campanha slider',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      footer: 'ATLAS · código aberto',
     },
   },
   {
     dir: '10-mapa',
-    headerLabel: 'MAPA-MÚNDI — #10',
+    headerLabel: 'MAPA-MÚNDI · #10',
     footerCover: 'atlas-bellussi.pages.dev/mapa/',
     ctaTheme: 'red',
     cover: {
       image: ASSETS.mapa1930,
-      pos: 'center 42%',
-      stamp: ['129 TERRITÓRIOS', '1930'],
+      pos: 'center center',
+      stamp: ['140 TERRITÓRIOS', '1930'],
       heroSize: 'display--xl',
       titleBefore: 'O mundo em ',
       titleRed: '1930.',
       subtitle:
-        'Um globo com países, impérios e cidades ativos no recorte, ligados por influência, ruptura e atuação.',
+        'Um globo interativo com países, impérios e cidades ativos no ano escolhido, ligados por influências, rupturas e atuações.',
     },
     evidence: {
       kind: 'screenshot',
@@ -1564,120 +1663,340 @@ const POSTS = [
       titleRed: 'tempo.',
       subtitle: 'Doze marcos na régua e quatro recortes prontos, de 1789 a 2026.',
       image: ASSETS.mapaRecorte,
-      pos: 'center 60%',
-      noteKicker: 'RECORTE 1914–1945',
+      pos: 'center center',
+      noteKicker: 'RECORTE 1914 A 1945 · TELA EM PRODUÇÃO',
       noteText:
-        '133 territórios e 65 conexões no recorte; itens sem datação estrita ficam declarados fora.',
-      footer: 'Mapa-múndi — Natural Earth 1:50m + Wikidata',
+        'Você escolhe um ano exato ou um intervalo histórico; itens sem datação estrita ficam declarados fora do recorte.',
+      footer: 'Natural Earth 1:50m + coordenadas do Wikidata',
     },
     mechanics: {
       titleBefore: 'Clique num ',
       titleOchre: 'país.',
-      colA: 'CAMADA',
-      colB: 'O QUE ABRE',
+      colA: 'CAMADA NO GLOBO',
+      colB: 'O QUE ABRE NA FICHA',
       rows: [
-        { left: 'Países atuais', right: '76 em 1930' },
-        { left: 'Entidades históricas', right: '12 em 1930' },
-        { left: 'Cidades e lugares', right: '41 no globo' },
-        { left: 'Conexões', right: '7 famílias de relação' },
+        { left: 'Países atuais', right: 'regimes da época e verbetes ligados' },
+        { left: 'Entidades históricas', right: 'impérios e blocos ativos no período' },
+        { left: 'Cidades e lugares', right: 'pontos com coordenadas no globo' },
+        { left: 'Conexões tipadas', right: '7 famílias de relação com fonte' },
       ],
       steps: [
         {
           title: '1. Escolha o recorte',
-          desc: 'Ano exato ou intervalo; a legenda mostra o que ficou de fora.',
+          desc: 'Arraste o ano ou clique num marco; a legenda mostra o que ficou fora.',
         },
-        { title: '2. Leia a ficha', desc: 'Regimes, conexões e verbetes ancorados no território.' },
         {
-          title: '3. Confira a base',
-          desc: 'Contornos contemporâneos de referência e dados do Wikidata.',
+          title: '2. Abra a ficha',
+          desc: 'Veja regimes, conexões e verbetes ancorados naquele território.',
+        },
+        {
+          title: '3. Navegue em lista',
+          desc: 'O globo tem alternância para lista com abas e teclado.',
         },
       ],
-      takeawayKicker: 'TRANSPARÊNCIA DE RECORTE',
+      takeawayKicker: 'TRANSPARÊNCIA NA PROJEÇÃO',
       takeaway:
-        'Divisas seguem contornos atuais; entidades históricas respondem a coordenadas e vigência documental.',
-      footer: 'Globo interativo — acessível por lista',
+        'As divisas seguem contornos contemporâneos de referência (Natural Earth 1:50m) e isso está declarado na própria tela.',
+      footer: 'Globo interativo em Angular · acessível por lista',
     },
     cta: {
-      titleBefore: 'Que período ou ',
-      titleOchre: 'país falta?',
+      titleBefore: 'Que ano você ',
+      titleOchre: 'abriria primeiro?',
       subtitle:
-        'O mapa cresce por sugestão de quem estuda e ensina história, com o Brasil como ponto de partida.',
+        'Um globo em Angular 21 e TypeScript com o Brasil como ponto de partida e cobertura crescente de todos os continentes.',
       scope:
-        'A cobertura é crescente e declarada na tela; sugestões viram issue e entram depois de fonte conferida.',
-      cardTitle: 'Explore o mapa e sugira um recorte',
+        'As divisas seguem contornos contemporâneos de referência (Natural Earth 1:50m) e a cobertura é declarada na tela.',
+      cardTitle: 'Explore o mapa-múndi histórico no ar',
       cardBody:
-        'Arraste a linha do tempo, selecione um país e verifique os limites do recorte na própria página.',
+        'Arraste a linha do tempo, clique num país e conte nos comentários qual ano você escolheria para ver o mundo.',
       prodUrl: 'atlas-bellussi.pages.dev/mapa/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues',
-      footer: 'Post 10 — campanha mapa',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      footer: 'ATLAS · código aberto',
     },
   },
   {
     dir: '11-lacunas',
-    headerLabel: 'GRAFO — #11',
+    headerLabel: 'GRAFO · #11',
     footerCover: 'atlas-bellussi.pages.dev/grafos/',
     ctaTheme: 'indigo',
     cover: {
       image: ASSETS.grafoLacunas,
-      pos: 'center 46%',
-      stamp: ['1.318 REGISTROS', '2.512 LIGAÇÕES'],
+      pos: 'center center',
+      stamp: ['1.316 NÓS', '2.508 LIGAÇÕES'],
       heroSize: 'display--xl',
       titleBefore: 'Hitler e o ',
       titleRed: 'nazismo.',
       subtitle:
-        'Parece óbvio que estejam ligados num mapa de história. O grafo ainda não liga, porque falta a frase com fonte.',
+        'Parece óbvio que estejam ligados num mapa de história. O grafo ainda espera a frase com fonte para ligar os dois.',
     },
     evidence: {
       kind: 'screenshot',
       titleBefore: 'Toda ligação tem ',
       titleRed: 'fonte.',
       image: ASSETS.grafoDetalhe,
-      pos: 'center 12%',
-      noteKicker: 'GRAFO — PAINEL DE CONEXÕES',
+      pos: 'center top',
+      noteKicker: 'GRAFO EM PRODUÇÃO · PAINEL DE CONEXÕES',
       noteText:
-        'Cada aresta visível aponta para uma afirmação com citação e fonte; o resto sai da rede.',
-      footer: '1.318 registros — 2.512 ligações visíveis',
+        'Cada aresta visível aponta para uma afirmação com citação e referência; ligações genéricas sem fonte saíram da rede.',
+      footer: 'v0.4.0 · 3.003 relações tipadas · 2.508 ligações visíveis',
     },
     mechanics: {
       titleBefore: 'Sete tipos de ',
       titleOchre: 'ligação.',
-      colA: 'FAMÍLIA',
-      colB: 'LIGAÇÕES',
+      colA: 'FAMÍLIA DE RELAÇÃO',
+      colB: 'O QUE REPRESENTA',
       rows: [
-        { left: 'Influência', right: '850' },
-        { left: 'Atuação', right: '679' },
-        { left: 'Filiação', right: '287' },
-        { left: 'Criação', right: '242' },
-        { left: 'Ruptura', right: '186' },
-        { left: 'Lugar', right: '147' },
+        { left: 'Influência', right: 'ideia ou obra que moldou outra' },
+        { left: 'Atuação', right: 'militância, cargo ou governo' },
+        { left: 'Filiação', right: 'vínculo a partido ou corrente' },
+        { left: 'Criação e ruptura', right: 'fundação, autoria ou oposição' },
+        { left: 'Continuidade e lugar', right: 'sucessão e ancoragem geográfica' },
       ],
       steps: [
         {
           title: '1. Escolha um par',
-          desc: 'A lista prioriza Brasil, Europa, EUA, Ásia e África.',
+          desc: 'A lista aberta prioriza Brasil, Europa, EUA, Ásia e África.',
         },
         {
-          title: '2. Ache a fonte',
-          desc: 'A afirmação precisa citar os dois registros, não só o tema.',
+          title: '2. Ache a citação',
+          desc: 'A frase precisa citar os dois verbetes com fonte verificável.',
         },
-        { title: '3. Abra o PR', desc: 'Cerca de uma hora por par; a validação é determinística.' },
+        {
+          title: '3. Abra o PR',
+          desc: 'Cerca de uma hora por par; o script test:content valida o formato.',
+        },
       ],
-      takeawayKicker: 'PISO EDITORIAL',
-      takeaway: '512 relações genéricas saíram da rede em vez de fingir conexão sem evidência.',
-      footer: '19 pares e 28 verbetes em aberto',
+      takeawayKicker: 'PISO EDITORIAL DO PROJETO',
+      takeaway:
+        'Mais de 500 relações genéricas saíram da rede para cada aresta visível carregar tipo claro e citação real.',
+      footer: 'Lista de lacunas aberta · docs/design/GRAFO-TIPOS.md',
     },
     cta: {
       titleBefore: '19 pares, ',
       titleOchre: '28 verbetes.',
-      subtitle: 'A lista de lacunas é pública e cada item cabe numa tarde de leitura com fonte.',
+      subtitle:
+        'A lista de lacunas do grafo é pública e cada item cabe numa hora de leitura com fonte verificada.',
       scope:
-        'Números conferidos no release em produção; a revisão editorial continua humana e aberta no repositório.',
-      cardTitle: 'Escolha um par e abra o primeiro PR',
+        'Números conferidos no release v0.4.0 em produção; a revisão editorial segue aberta para contribuição no GitHub.',
+      cardTitle: 'Escolha um par da lista e abra seu primeiro PR',
       cardBody:
-        'Leia a lista em GRAFO-TIPOS.md, encontre a citação e rode test:content antes de enviar.',
+        'Consulte GRAFO-TIPOS.md, encontre a citação com fonte e rode npm run test:content antes de enviar.',
       prodUrl: 'atlas-bellussi.pages.dev/grafos/',
       githubUrl: 'github.com/bellussi1/ATLAS/blob/master/docs/design/GRAFO-TIPOS.md',
-      footer: 'Post 11 — campanha lacunas',
+      footer: 'ATLAS · código aberto',
+    },
+  },
+  {
+    dir: '12-itinerarios-v2',
+    headerLabel: 'ITINERÁRIOS · #12',
+    footerCover: 'atlas-bellussi.pages.dev/itinerarios/',
+    ctaTheme: 'red',
+    cover: {
+      image: ASSETS.itinerariosV2,
+      pos: 'center top',
+      stamp: ['20 PERCURSOS', '4 TIPOS'],
+      heroSize: 'display--xl',
+      titleBefore: '20 ',
+      titleRed: 'percursos.',
+      subtitle:
+        'Caminhos de estudo guiados que ligam leituras, verbetes e Knowledge Graph sem você se perder em dezenas de abas.',
+    },
+    evidence: {
+      kind: 'screenshot',
+      titleBefore: 'Paradas e ',
+      titleRed: 'desvios.',
+      image: ASSETS.itinerario,
+      pos: 'center 56%',
+      noteKicker: 'TRILHA EM PRODUÇÃO · MAPA SVG INTERATIVO',
+      noteText:
+        'Cada parada traz a fonte citada e permite abrir ramos opcionais que convergem de volta para o eixo principal.',
+      footer: 'v0.4.0 · 20 itinerários pré-renderizados',
+    },
+    mechanics: {
+      titleBefore: 'Quatro tipos ',
+      titleOchre: 'de trilha.',
+      colA: 'CATEGORIA',
+      colB: 'PERCURSOS NO AR',
+      rows: [
+        { left: 'Comparativos', right: '7 trilhas entre tradições' },
+        { left: 'Históricos', right: '6 processos no tempo' },
+        { left: 'Conceituais', right: '5 usos de um conceito' },
+        { left: 'Institucionais', right: '2 regras e rupturas' },
+      ],
+      steps: [
+        {
+          title: '1. Angular + Signals',
+          desc: 'Navegação fluida entre paradas, desvios e fichas.',
+        },
+        {
+          title: '2. Contrato Zod',
+          desc: 'Validador bloqueia slug ou fonte inexistente no build.',
+        },
+        {
+          title: '3. Playwright + WCAG',
+          desc: 'Testes conferem rotas, links e navegação por teclado.',
+        },
+      ],
+      takeawayKicker: 'ARQUITETURA EDITORIAL',
+      takeaway:
+        'Cada trilha é compilada no build com Prerender estático e ligada diretamente ao acervo e ao grafo.',
+      footer: 'Angular 21 · TypeScript · Zod · Playwright',
+    },
+    cta: {
+      titleBefore: '20 trilhas ',
+      titleOchre: 'prontas no ar.',
+      subtitle:
+        'Escolha uma pergunta histórica, siga as paradas com fonte ao lado e explore os desvios no seu ritmo.',
+      scope:
+        'Trilhas com apoio inicial de IA carregam selo explícito no topo enquanto a curadoria humana segue aberta.',
+      cardTitle: 'Explore os 20 itinerários em produção',
+      cardBody:
+        'Abra um percurso comparativo ou histórico e conte nos comentários qual tema você gostaria de percorrer.',
+      prodUrl: 'atlas-bellussi.pages.dev/itinerarios/',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      footer: 'ATLAS · código aberto',
+    },
+  },
+  {
+    dir: '13-privacidade-changelog',
+    headerLabel: 'PRIVACIDADE · #13',
+    footerCover: 'atlas-bellussi.pages.dev/privacidade/',
+    ctaTheme: 'indigo',
+    cover: {
+      image: ASSETS.privacidade,
+      pos: 'center top',
+      stamp: ['ZERO COOKIES', 'SEM LOGIN'],
+      heroSize: 'display--xl',
+      titleBefore: 'Zero ',
+      titleRed: 'cookies.',
+      subtitle:
+        'Sem banner invasivo, sem anúncio e sem perfil de leitor: uma página pública explica exatamente o que o ATLAS mede.',
+    },
+    evidence: {
+      kind: 'screenshot',
+      titleBefore: 'O que o ATLAS ',
+      titleRed: 'mede.',
+      image: ASSETS.privacidade,
+      pos: 'center 52%',
+      noteKicker: 'TELA EM PRODUÇÃO · /PRIVACIDADE/',
+      noteText:
+        'Apenas page views por rota, visitantes agregados por dia e cliques em links, sem gravar dados pessoais.',
+      footer: 'GoatCounter + Cloudflare Web Analytics',
+    },
+    mechanics: {
+      titleBefore: 'Medição leve e ',
+      titleOchre: 'releases claros.',
+      colA: 'CAMADA',
+      colB: 'COMO FUNCIONA',
+      rows: [
+        { left: 'GoatCounter', right: 'métricas agregadas sem cookie' },
+        { left: 'Cloudflare Analytics', right: 'desempenho real sem rastreio' },
+        { left: 'Cloudflare R2', right: 'releases imutáveis com SHA-256' },
+        { left: 'GitHub Releases', right: 'histórico público de mudanças' },
+      ],
+      steps: [
+        {
+          title: '1. Sem banner chato',
+          desc: 'Leitura imediata sem pedir consentimento de rastreio.',
+        },
+        {
+          title: '2. Dado mínimo',
+          desc: 'Mede só o necessário para melhorar rotas e corrigir erros.',
+        },
+        {
+          title: '3. Código aberto',
+          desc: 'Qualquer pessoa pode auditar scripts e releases publicados.',
+        },
+      ],
+      takeawayKicker: 'TRANSPARÊNCIA DE PRODUTO',
+      takeaway:
+        'Dá para entender o uso real de um produto web respeitando quem lê e publicando cada mudança às claras.',
+      footer: 'Privacidade sem cookies · releases versionados',
+    },
+    cta: {
+      titleBefore: 'Transparência ',
+      titleOchre: 'de ponta a ponta.',
+      subtitle:
+        'Leitura limpa sem rastreadores invasivos e histórico público de cada versão que vai ao ar.',
+      scope:
+        'A página /privacidade/ está em produção e o histórico detalhado de versões fica público nos releases do GitHub.',
+      cardTitle: 'Veja a página de privacidade e os releases do ATLAS',
+      cardBody:
+        'Confira o que é medido e conte nos comentários o que você considera essencial medir sem invadir privacidade.',
+      prodUrl: 'atlas-bellussi.pages.dev/privacidade/',
+      githubUrl: 'github.com/bellussi1/ATLAS/releases',
+      footer: 'ATLAS · código aberto',
+    },
+  },
+  {
+    dir: '14-identidade-visual',
+    headerLabel: 'DESIGN SYSTEM · #14',
+    footerCover: 'atlas-bellussi.pages.dev/',
+    ctaTheme: 'red',
+    cover: {
+      image: ASSETS.home,
+      pos: 'center top',
+      stamp: ['VISUAL V2', 'WCAG'],
+      heroSize: 'display--xl',
+      titleBefore: 'Visual ',
+      titleRed: 'v2.',
+      subtitle:
+        'Redesenhei o ATLAS com paleta de pigmentos brasileiros, tipografia editorial e contraste WCAG testado no build.',
+    },
+    evidence: {
+      kind: 'screenshot',
+      titleBefore: 'Leitura sem ',
+      titleRed: 'cansaço.',
+      image: ASSETS.leitura,
+      pos: 'center top',
+      noteKicker: 'IDENTIDADE EDITORIAL · ZILLA SLAB + ARCHIVO',
+      noteText:
+        'Papel claro, hierarquia tipográfica firme e notas laterais pensadas para páginas densas no desktop e no celular.',
+      footer: 'Sistema de tokens CSS · contraste verificado',
+    },
+    mechanics: {
+      titleBefore: 'Tokens, WCAG ',
+      titleOchre: 'e Playwright.',
+      colA: 'PILAR DO DESIGN',
+      colB: 'APLICAÇÃO NO PROJETO',
+      rows: [
+        { left: 'Paleta brasileira', right: 'papel claro, tinta, urucum e ocre' },
+        { left: 'Tipografia', right: 'Archivo, Zilla Slab e IBM Plex Mono' },
+        { left: 'Acessibilidade WCAG', right: 'contraste e foco em teclado testados' },
+        { left: 'Playwright no CI', right: 'valida layout e regressões visuais' },
+      ],
+      steps: [
+        {
+          title: '1. Identidade própria',
+          desc: 'Cara de publicação editorial, longe de painel genérico.',
+        },
+        {
+          title: '2. Mobile primeiro',
+          desc: 'Mapa, grafo e leituras adaptados para telas pequenas.',
+        },
+        {
+          title: '3. Qualidade no build',
+          desc: 'Testes automatizados protegem contraste e navegação.',
+        },
+      ],
+      takeawayKicker: 'DESIGN COMO ENGENHARIA',
+      takeaway:
+        'Tratar tipografia, tokens e acessibilidade WCAG como código testável mantém o produto consistente a cada release.',
+      footer: 'Angular 21 · CSS Tokens · WCAG · Playwright',
+    },
+    cta: {
+      titleBefore: 'Design testado ',
+      titleOchre: 'no código.',
+      subtitle:
+        'Paleta editorial, leitura confortável e acessibilidade verificada antes de cada deploy estático.',
+      scope:
+        'Todo o sistema visual v2 já está publicado em produção no release v0.4.0 com código aberto.',
+      cardTitle: 'Navegue pelo visual v2 em produção',
+      cardBody:
+        'Abra a home, uma leitura e o mapa no celular ou desktop e diga o que mais faz diferença na sua leitura.',
+      prodUrl: 'atlas-bellussi.pages.dev/',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      footer: 'ATLAS · código aberto',
     },
   },
 ];

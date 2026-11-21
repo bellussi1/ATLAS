@@ -12,9 +12,10 @@ import { takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterLink } from '@angular/router';
 import { readingPath } from '@core/routing/reading-routes';
 import { HomeLinkDirective } from '@layouts/home-link.directive';
+import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 import { filter, map } from 'rxjs';
 
-type Section = 'leituras' | 'itinerarios' | 'acervo' | 'grafos' | 'mapa' | null;
+type Section = 'leituras' | 'itinerarios' | 'acervo' | 'grafos' | 'mapa' | 'changelog' | null;
 
 export const headerReadings = [
   {
@@ -55,12 +56,13 @@ const sectionOf = (url: string): Section => {
   if (path.startsWith('/mapa')) return 'mapa';
   if (path.startsWith('/itinerario')) return 'itinerarios';
   if (path === '/leituras' || path.startsWith('/leitura/')) return 'leituras';
+  if (path === '/changelog') return 'changelog';
   return 'acervo';
 };
 
 @Component({
   selector: 'app-site-header',
-  imports: [HomeLinkDirective, RouterLink],
+  imports: [HomeLinkDirective, RouterLink, AtlasIconComponent],
   templateUrl: './site-header.component.html',
   styleUrl: './site-header.component.scss',
   host: {

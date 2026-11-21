@@ -6,10 +6,14 @@
   "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
   "title": "Karl Marx",
   "kicker": "Ideologia política",
-  "summary": "Karl Marx: leitura sem resumo verificado.",
+  "summary": "Pensador alemão (1818–1883), crítico da economia política clássica e coautor do Manifesto Comunista e de O Capital, cuja obra analisou a produção capitalista, o trabalho assalariado e a luta de classes.",
   "published": false,
   "atlasId": "atlas-karl-marx",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-17" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
   "identity": {
     "accent": "teal",
     "palette": "marx",
@@ -17,7 +21,9 @@
     "keyVisualization": "timeline"
   },
   "portrait": null,
-  "poster": { "figures": [] },
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
@@ -25,13 +31,20 @@
       "title": "O que é?",
       "kicker": "O que é?",
       "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "narrative": [
+        "Karl Marx (Tréveris, 1818 – Londres, 1883) foi filósofo, economista político, historiador e militante socialista alemão. Em parceria intelectual com Friedrich Engels, formulou uma interpretação materialista da história e uma crítica sistemática do modo de produção capitalista.",
+        "Sua produção atravessa a crítica ao idealismo alemão, a análise das revoluções europeias de 1848, a organização da Associação Internacional dos Trabalhadores e o estudo da acumulação de capital no Tomo I de O Capital, publicado em 1867.",
+        "Ao longo dos séculos XIX e XX, suas teses foram mobilizadas e reinterpretadas por partidos social-democratas, correntes comunistas, sindicatos e tradições acadêmicas distintas, gerando debates intensos sobre Estado, democracia, planejamento econômico e emancipação do trabalho."
+      ],
+      "question": "Quem foi Karl Marx e qual o eixo de sua crítica à economia política?",
+      "bridge": "Situado o ponto de partida, o capítulo seguinte acompanha sua formação intelectual e política.",
+      "sourceIds": [
+        "src-wiki-topic-karl-marx",
+        "source-marx-marx-bio"
+      ],
       "review": null,
-      "gap": "O grafo não traz resumo desta ideologia.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -42,11 +55,16 @@
       "kicker": "Origens e formação",
       "minutes": 1,
       "narrative": [
-        "Filósofo e crítico da economia política; publicou o primeiro volume de O capital em 1867."
+        "Filósofo e crítico da economia política; publicou o primeiro volume de O Capital em 1867.",
+        "Nascido em Tréveris, na Renânia prussiana, estudou direito e filosofia nas universidades de Bonn e Berlim, onde entrou em contato com os jovens hegelianos e com a crítica religiosa e política de Ludwig Feuerbach.",
+        "Após atuar como jornalista na Gazeta Renana e exilar-se em Paris, Bruxelas e Londres, articulou a crítica filosófica alemã com a economia política britânica e o socialismo francês, consolidando sua colaboração com Engels.",
+        "O contexto industrial europeu, as crises econômicas periódicas e a condição operária nas fábricas inglesas forneceram o laboratório empírico para sua transição do jornalismo político para o estudo sistemático da economia."
       ],
       "question": "Como e em que contexto Karl Marx surgiu?",
       "bridge": "Visto o contexto de formação, seguem os eixos e processos centrais.",
-      "sourceIds": ["source-marx-marx-bio"],
+      "sourceIds": [
+        "source-marx-marx-bio"
+      ],
       "review": null,
       "gap": "Usa passagens de contexto histórico porque a fonte principal não separa uma seção de origens.",
       "coverage": "partial",
@@ -64,8 +82,12 @@
               "paragraphs": [
                 "Filósofo e crítico da economia política; publicou o primeiro volume de O capital em 1867."
               ],
-              "sourceIds": ["source-marx-marx-bio"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "source-marx-marx-bio"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -82,11 +104,16 @@
         "Marx nasceu em Tréveris, na Prússia, e estudou direito e filosofia nas universidades de Bona e Berlim, aproximando-se depois dos hegelianos de esquerda.",
         "Segundo as teorias de Marx, as sociedades humanas se desenvolvem através da luta de classes, entre a burguesia, que controla os meios de produção, e o proletariado.",
         "A obra de Marx teve grande influência sobre intelectuais, sindicatos e partidos políticos em todo o mundo, e muitos a modificaram ou adaptaram.",
-        "Uma das obras listadas na bibliografia do verbete é Classical Sociological Theory, de Craig J. Calhoun, publicada em 2002."
+        "Na crítica da economia política, distinguiu valor de uso e valor de troca, analisando como a mais-valia resulta da diferença entre o valor produzido pela força de trabalho e o salário pago ao trabalhador.",
+        "Defendeu também que as instituições jurídicas e políticas não são neutras em relação à base material da sociedade, mas expressam relações históricas de propriedade e poder.",
+        "Uma das obras listadas na bibliografia do verbete é Classical Sociological Theory, de Craig J. Calhoun, publicada em 2002.",
+        "Na concepção materialista da história, cada formação social combina forças produtivas e relações de produção, cujas tensões explicam as grandes transformações jurídicas, políticas e ideológicas."
       ],
       "question": "Quais ideias, escolhas e posições políticas marcaram Karl Marx?",
       "bridge": "Com os eixos principais definidos, o próximo capítulo organiza os conceitos-chave.",
-      "sourceIds": ["src-wiki-topic-karl-marx"],
+      "sourceIds": [
+        "src-wiki-topic-karl-marx"
+      ],
       "review": null,
       "gap": "Reúne passagens descritivas registradas na fonte principal; síntese doutrinária estruturada ainda pendente.",
       "coverage": "partial",
@@ -104,8 +131,12 @@
               "paragraphs": [
                 "Marx nasceu em Tréveris, na Prússia, e estudou direito e filosofia nas universidades de Bona e Berlim, aproximando-se depois dos hegelianos de esquerda."
               ],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -116,8 +147,12 @@
               "paragraphs": [
                 "Segundo as teorias de Marx, as sociedades humanas se desenvolvem através da luta de classes, entre a burguesia, que controla os meios de produção, e o proletariado."
               ],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "tese atribuída"
             },
             {
@@ -128,8 +163,12 @@
               "paragraphs": [
                 "A obra de Marx teve grande influência sobre intelectuais, sindicatos e partidos políticos em todo o mundo, e muitos a modificaram ou adaptaram."
               ],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -140,8 +179,12 @@
               "paragraphs": [
                 "Uma das obras listadas na bibliografia do verbete é Classical Sociological Theory, de Craig J. Calhoun, publicada em 2002."
               ],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -154,7 +197,12 @@
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
       "minutes": 1,
-      "narrative": ["Conceitos ligados à tradição: Estado, Revolução, Advogado."],
+      "narrative": [
+        "Conceitos ligados à tradição: Estado, Revolução, Advogado.",
+        "Entre as categorias centrais associadas à obra de Marx estão o materialismo histórico, a alienação do trabalho, a mercadoria, a mais-valia e a crítica da ideologia como inversão da realidade social.",
+        "A noção de Estado é examinada tanto como arena de conflito quanto como aparelho ligado à reprodução das relações de classe, tema que dividiu leituras reformistas e revolucionárias nos séculos XIX e XX.",
+        "A distinção entre trabalho concreto e trabalho abstrato permite compreender como mercadorias qualitativamente diferentes se tornam comparáveis no mercado por meio do tempo de trabalho socialmente necessário."
+      ],
       "question": "Que termos e conceitos ajudam a compreender Karl Marx?",
       "bridge": "Com o vocabulário em mãos, a leitura situa os marcos e épocas históricas.",
       "sourceIds": [
@@ -169,7 +217,11 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-estado", "wiki-conceito-revolucao", "wiki-topic-advogado"],
+          "entityIds": [
+            "wiki-topic-estado",
+            "wiki-conceito-revolucao",
+            "wiki-topic-advogado"
+          ],
           "mode": "concepts",
           "notes": {}
         }
@@ -183,11 +235,16 @@
       "minutes": 1,
       "narrative": [
         "Publicação da primeira tradução do Tomo I de O Capital, na Rússia.",
-        "Filósofo e crítico da economia política; publicou o primeiro volume de O capital em 1867."
+        "Filósofo e crítico da economia política; publicou o primeiro volume de O Capital em 1867.",
+        "A trajetória de Marx acompanhou as transformações industriais da Europa oitocentista: da redação do Manifesto Comunista às vésperas das revoluções de 1848 ao exílio londrino, passando pela fundação da Primeira Internacional em 1864 e pelos debates em torno da Comuna de Paris em 1871.",
+        "Seus últimos anos em Londres foram dedicados à revisão de manuscritos econômicos, à correspondência com socialistas russos e à redação de notas sobre história e antropologia."
       ],
       "question": "Em que períodos históricos Karl Marx se formou e mudou?",
       "bridge": "Da cronologia, passamos aos atores, protagonistas e obras ligadas ao recorte.",
-      "sourceIds": ["src-wiki-topic-karl-marx", "source-marx-marx-bio"],
+      "sourceIds": [
+        "src-wiki-topic-karl-marx",
+        "source-marx-marx-bio"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -202,9 +259,15 @@
               "title": "1872",
               "kicker": "Marco datado",
               "summary": "Publicação da primeira tradução do Tomo I de O Capital, na Rússia.",
-              "paragraphs": ["Publicação da primeira tradução do Tomo I de O Capital, na Rússia."],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "paragraphs": [
+                "Publicação da primeira tradução do Tomo I de O Capital, na Rússia."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -215,18 +278,41 @@
               "paragraphs": [
                 "Filósofo e crítico da economia política; publicou o primeiro volume de O capital em 1867."
               ],
-              "sourceIds": ["source-marx-marx-bio"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "source-marx-marx-bio"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             }
           ]
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 1872, "end": 1872 }],
-          "entityIds": ["person-karl-marx"],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 1872,
+              "end": 1872
+            }
+          ],
+          "entityIds": [
+            "person-karl-marx"
+          ],
           "markerIds": [],
           "markerNotes": {}
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "person-karl-marx",
+            "person-friedrich-engels",
+            "wiki-topic-ludwig-feuerbach",
+            "person-vladimir-lenin",
+            "person-joseph-stalin",
+            "wiki-topic-getulio-vargas"
+          ]
         }
       ]
     },
@@ -237,7 +323,9 @@
       "kicker": "Trajetória e obras",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Lorenz von Stein, O capital: volume I, Adam Smith, Antonio Gramsci, Friedrich Engels, Lenin, Josef Stalin, Manifesto Comunista, Anti-Dühring, Imperialismo: Fase Superior do Capitalismo, Anton Pannekoek, Crítica ao Programa de Gotha, Pierre-Joseph Proudhon, Georg Wilhelm Friedrich Hegel, Leon Trótski, O Capital, Fidel Castro, Ferdinand Lassalle, Economia política, Carlo Cafiero, Che Guevara, Walter Benjamin, Ludwig Feuerbach, Salvador Allende, Leandro Konder, Fulgencio Batista, Augusto Pinochet, Raúl Castro, Juan Domingo Perón, José Martí, Eva Perón, Gabriela Mistral, Pablo Neruda, Miguel Ángel Asturias, María Estela Martínez de Perón, Rubén Darío, Getúlio Vargas."
+        "O pensamento de Marx dialogou diretamente com Friedrich Engels e com interlocutores como Ludwig Feuerbach, sendo posteriormente reinterpretado por figuras como Vladimir Lênin, Leon Trotsky, Anton Pannekoek e Rosa Luxemburgo.",
+        "Na América Latina e no Brasil, a recepção marxista ganhou contornos próprios em leituras sobre dependência, questão agrária e formação nacional, com autores e críticos como Leandro Konder.",
+        "Essas divergências moldaram os debates da Segunda Internacional, da Revolução Russa e das experiências socialistas e trabalhistas do século XX em diferentes continentes."
       ],
       "question": "Quem formulou, liderou ou registrou Karl Marx?",
       "bridge": "Dos atores e obras, seguimos para as correntes e desdobramentos relacionados.",
@@ -349,7 +437,11 @@
       "title": "Relações e alianças",
       "kicker": "Relações e alianças",
       "minutes": 1,
-      "narrative": ["Correntes relacionadas: Liberalismo, Social-democracia, Luxemburguismo."],
+      "narrative": [
+        "A partir dos textos de Marx desenvolveram-se vertentes distintas: a social-democracia clássica, o marxismo-leninismo, o luxemburguismo, o comunismo de conselhos e diferentes correntes do marxismo ocidental.",
+        "Cada tradição enfatizou aspectos diferentes da obra original — da organização partidária e tomada do Estado à autonomia operária, à crítica cultural e à democracia socialista.",
+        "No século XX, o debate entre reforma parlamentar, conselhos operários e partido de vanguarda manteve a obra marxiana no centro das disputas teóricas da esquerda mundial."
+      ],
       "question": "Que correntes dialogam ou disputam espaço com Karl Marx?",
       "bridge": "Vistos os desdobramentos, o capítulo seguinte examina experiências, partidos e instituições.",
       "sourceIds": [
@@ -385,7 +477,9 @@
       "kicker": "Atuação pública e legados",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Burocracia, Sindicato, Judeus, Universidade Humboldt de Berlim, Museu Britânico, Luteranismo, Igreja Católica, Valparaíso (Chile), Revolução Cubana, Iluminismo, Idade Média, Crise dos mísseis de Cuba, Ateísmo, Amish, Partido Comunista de Cuba, Guerra do Vietnã, Invasão da Baía dos Porcos, Universidade do Chile, Movimento 26 de Julho, Time (revista), Escolástica, Forças Armadas dos Estados Unidos, Guerra da Coreia, Porto Rico, Primeira Guerra da Indochina, Ruptura sino-soviética, Crise de Suez."
+        "As ideias associadas a Marx marcaram sindicatos, movimentos operários e experiências políticas do século XIX e do século XX, desde a Primeira Internacional até revoluções socialistas na Europa, na Ásia e na América Latina.",
+        "Esses processos envolveram contextos institucionais muito diversos — da atuação parlamentar e sindical em democracias industriais a regimes de partido único durante a Guerra Fria.",
+        "Historiadores e cientistas sociais distinguem os textos de Marx no século XIX das políticas implementadas por Estados que se declararam marxistas no século XX."
       ],
       "question": "Em quais acontecimentos, partidos e instituições Karl Marx se materializou?",
       "bridge": "Das experiências históricas, a leitura passa às controvérsias e debates.",
@@ -468,11 +562,15 @@
       "kicker": "Argumentos, críticas e respostas",
       "minutes": 1,
       "narrative": [
-        "Opositores culpam Marx por milhões de mortes ligadas a regimes marxistas, o que é contestado por muitos marxistas."
+        "Opositores culpam Marx por milhões de mortes ligadas a regimes marxistas, o que é contestado por muitos marxistas.",
+        "Outros debates recorrentes opõem leituras deterministas da história a interpretações abertas à agência política, além das controvérsias sobre a validade da teoria do valor-trabalho e sobre a relação entre planejamento econômico e liberdades civis.",
+        "Também permanecem abertas as controvérsias sobre o problema da transformação de valores em preços de produção e sobre o papel das crises financeiras na dinâmica capitalista contemporânea."
       ],
       "question": "Quais críticas e controvérsias cercam Karl Marx?",
       "bridge": "Mapeadas as disputas, o próximo capítulo abre as conexões no grafo.",
-      "sourceIds": ["src-wiki-topic-karl-marx"],
+      "sourceIds": [
+        "src-wiki-topic-karl-marx"
+      ],
       "review": null,
       "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
       "coverage": "partial",
@@ -490,8 +588,12 @@
               "paragraphs": [
                 "Opositores culpam Marx por milhões de mortes ligadas a regimes marxistas, o que é contestado por muitos marxistas."
               ],
-              "sourceIds": ["src-wiki-topic-karl-marx"],
-              "entityIds": ["person-karl-marx"],
+              "sourceIds": [
+                "src-wiki-topic-karl-marx"
+              ],
+              "entityIds": [
+                "person-karl-marx"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -505,7 +607,8 @@
       "kicker": "Conexões com outras tradições",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Ateísmo marxista-leninista, Casamento, Marxismo, Comunismo, Socialismo, Positivismo, Judaísmo, Cristianismo, Protestantismo, Social-democracia."
+        "Registros ligados à ideologia: Ateísmo marxista-leninista, Casamento, Marxismo, Comunismo, Socialismo, Positivismo, Judaísmo, Cristianismo, Protestantismo, Social-democracia.",
+        "As conexões do verbete cruzam filosofia alemã, economia política britânica, movimentos sindicais e tradições religiosas ou seculares que debateram a questão social moderna."
       ],
       "question": "Como Karl Marx se liga ao restante do grafo?",
       "bridge": "Para aprofundar além do mapa, seguem as referências de leitura.",
@@ -540,6 +643,10 @@
           "notes": {
             "wiki-topic-casamento": "[conferência de IA] Casamento de Marx com Jenny von Westphalen. (1843-06-19)."
           }
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "person-karl-marx"
         }
       ]
     },
@@ -550,7 +657,8 @@
       "kicker": "Roteiro de leitura",
       "minutes": 1,
       "narrative": [
-        "Obras ligadas à tradição: Ciência política, Manifesto Comunista, O Capital, Antigo Testamento, Tanakh, Bíblia, Poesia."
+        "Obras ligadas à tradição: Ciência política, Manifesto Comunista, O Capital, Antigo Testamento, Tanakh, Bíblia, Poesia.",
+        "Para percorrer a obra de Marx sem perder o contexto histórico, recomenda-se começar pelos textos de síntese política e pelos prefácios metodológicos antes de enfrentar os três livros de O Capital e os estudos críticos posteriores."
       ],
       "question": "Que obras e documentos aprofundam o estudo de Karl Marx?",
       "bridge": "Por fim, o inventário completo das fontes citadas nesta leitura.",
@@ -580,6 +688,66 @@
           ],
           "mode": "documents",
           "notes": {}
+        },
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Manifesto Comunista",
+              "author": "Karl Marx e Friedrich Engels",
+              "year": "1848",
+              "edition": "Londres, 1848",
+              "level": "introdutório",
+              "theme": "Síntese política e história",
+              "why": "Apresenta em forma direta a visão de Marx e Engels sobre burguesia, proletariado e luta de classes.",
+              "kind": "primária",
+              "entityId": "work-communist-manifesto"
+            },
+            {
+              "title": "Crítica ao Programa de Gotha",
+              "author": "Karl Marx",
+              "year": "1875",
+              "edition": "Escrito em 1875; publicado em 1891",
+              "level": "intermediário",
+              "theme": "Estado, trabalho e transição",
+              "why": "Discute a distribuição do produto social e a relação entre movimento operário e Estado.",
+              "kind": "primária",
+              "entityId": null
+            },
+            {
+              "title": "O Capital (Tomo I)",
+              "author": "Karl Marx",
+              "year": "1867",
+              "edition": "Hamburgo, 1867",
+              "level": "avançado",
+              "theme": "Crítica da economia política",
+              "why": "Desenvolve a análise da mercadoria, do dinheiro, da mais-valia e da acumulação capitalista.",
+              "kind": "primária",
+              "entityId": "wiki-topic-o-capital"
+            },
+            {
+              "title": "Marx: uma introdução",
+              "author": "Jorge Grespan",
+              "year": "2021",
+              "edition": "São Paulo, Boitempo, 2021",
+              "level": "introdutório",
+              "theme": "Recepção brasileira",
+              "why": "Introduz em língua portuguesa as categorias centrais da crítica da economia política e da dialética marxiana.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "Os dez dias que abalaram o mundo / O que é marxismo",
+              "author": "Leandro Konder",
+              "year": "1981",
+              "edition": "São Paulo, Brasiliense",
+              "level": "intermediário",
+              "theme": "Caso brasileiro",
+              "why": "Exposição acessível da tradição marxista e de sua circulação intelectual no Brasil.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
         }
       ]
     },

@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-guerra-fria",
+  "slug": "guerra-fria",
+  "kind": "ideologia",
+  "classificationNote": "Rascunho inicial da Onda 4B. Recorte histórico da Guerra Fria (1947–1991) em escala global e latino-americana, sem revisão humana registrada.",
+  "title": "Guerra Fria",
+  "kicker": "Período e ordem internacional",
+  "summary": "A ordem bipolar entre Estados Unidos e União Soviética (1947–1991): contenção e blocos militares, dissuasão nuclear, conflitos na Coreia, no Vietnã e em Cuba, impactos na América Latina e dissolução da URSS.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Rascunho inicial · Onda 4B",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 3,
+      "narrative": [
+        "A Guerra Fria designa o período de rivalidade geopolítica, ideológica, econômica, militar e tecnológica que opôs os Estados Unidos e seus aliados capitalistas à União Soviética e ao bloco socialista entre o imediato pós-Segunda Guerra Mundial (1947) e a dissolução da URSS em dezembro de 1991.",
+        "Recebeu o adjetivo 'fria' porque as duas superpotências evitaram o confronto militar direto em território próprio ou europeu, contidas pela dissuasão nuclear mútua (Destruição Mútua Assegurada). Contudo, longe de ser um período pacífico, o conflito travou-se intensamente por guerras por procuração, golpes de Estado, espionagem, disputas econômicas e intervenções na Ásia, na África e na América Latina.",
+        "Compreender a Guerra Fria exige articular a arquitetura multilateral nascida em 1945 — centrada na Organização das Nações Unidas e em seu Conselho de Segurança —, a divisão da Europa, as lutas de descolonização no chamado Terceiro Mundo e os alinhamentos internos que marcaram a política brasileira até o final do século XX."
+      ],
+      "question": "O que caracterizou a ordem bipolar da Guerra Fria e por que o conflito foi 'frio' apenas no centro europeu?",
+      "bridge": "Definido o conceito, o capítulo seguinte acompanha a ruptura da aliança antifascista entre 1945 e 1949.",
+      "sourceIds": [
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-stalinismo",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 3,
+      "narrative": [
+        "Durante a Segunda Guerra Mundial, Estados Unidos, Reino Unido e União Soviética formaram uma coalizão militar contra a Alemanha nazista. Já nas conferências de Yalta e Potsdam (1945), porém, evidenciaram-se divergências profundas sobre o futuro da Polônia, a administração da Alemanha ocupada e a esfera de influência soviética na Europa Oriental.",
+        "Entre 1946 e 1948, partidos comunistas apoiados por Moscou consolidaram regimes de partido único no Leste Europeu, enquanto Washington formulou a doutrina da contenção: em 1947, a Doutrina Truman prometeu assistência militar e financeira contra pressões soviéticas na Grécia e na Turquia, seguida pelo Plano Marshall de reconstrução econômica da Europa Ocidental.",
+        "O bloqueio soviético a Berlim Ocidental (1948–1949) acelerou a divisão da Alemanha em dois Estados e levou à criação da Organização do Tratado do Atlântico Norte (OTAN) em 1949. No mesmo ano, o primeiro teste nuclear soviético e a vitória da revolução comunista na China transformaram a disputa em confronto global."
+      ],
+      "question": "Como a coalizão de 1945 deu lugar à divisão em blocos rivais até 1949?",
+      "bridge": "Formados os dois blocos, o próximo capítulo examina os princípios e doutrinas que orientaram cada campo.",
+      "sourceIds": [
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-stalinismo",
+        "src-wiki-topic-carta-das-nacoes-unidas"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "origem-contencao",
+              "title": "Doutrina Truman e Plano Marshall",
+              "kicker": "Contenção ocidental",
+              "summary": "Estratégia norte-americana de barrar a expansão da influência soviética por meio de alianças militares e reconstrução econômica da Europa Ocidental.",
+              "paragraphs": [
+                "O Plano Marshall injetou bilhões de dólares nas economias europeias ocidentais, vinculando recuperação industrial, estabilidade política e integração ao bloco atlântico."
+              ],
+              "sourceIds": ["src-wiki-topic-estados-unidos"],
+              "entityIds": ["wiki-topic-estados-unidos"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Ideias e doutrinas",
+      "kicker": "Ideias e doutrinas",
+      "minutes": 3,
+      "narrative": [
+        "Cada superpotência apresentou seu modelo como projeto universal de modernidade. Os Estados Unidos defendiam a democracia liberal representativa, o livre comércio multilateral e a proteção à iniciativa privada contra o totalitarismo estatal. A União Soviética reivindicava o planejamento econômico centralizado, a propriedade estatal e o apoio aos movimentos anticapitalistas e anticoloniais contra o imperialismo ocidental.",
+        "No plano estratégico, o equilíbrio estratégico baseava-se na dissuasão nuclear: a posse de arsenais termonucleares capazes de destruir o adversário mesmo após um ataque inicial impedia a guerra aberta direta, mas incentivava corridas armamentistas e tecnológicas contínuas, inclusive a corrida espacial.",
+        "No interior dos respectivos blocos, contudo, a retórica de liberdade ou solidariedade frequentemente cedeu lugar à intervenção direta — como a repressão soviética na Hungria (1956) e na Tchecoslováquia (1968), e o apoio norte-americano a golpes e ditaduras anticomunistas na América Latina, na Ásia e no Oriente Médio."
+      ],
+      "question": "Quais projetos ideológicos e lógicas estratégicas sustentaram EUA e URSS?",
+      "bridge": "Examinadas as doutrinas, o capítulo seguinte organiza os conceitos centrais do período.",
+      "sourceIds": [
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-stalinismo",
+        "src-wiki-topic-conselho-de-seguranca-das-nacoes-unidas"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "principio-dissuasao",
+              "title": "Dissuasão nuclear e guerras por procuração",
+              "kicker": "Lógica estratégica",
+              "summary": "O risco de aniquilação mútua bloqueou a guerra direta entre Washington e Moscou, deslocando os confrontos armados para países periféricos.",
+              "paragraphs": [
+                "A crise dos mísseis de Cuba em outubro de 1962 marcou o momento mais próximo de um conflito nuclear direto, levando posteriormente à instalação de canais de comunicação e acordos iniciais de controle de armas."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-crise-dos-misseis-de-cuba",
+                "src-wiki-topic-estados-unidos"
+              ],
+              "entityIds": ["wiki-topic-crise-dos-misseis-de-cuba", "wiki-topic-estados-unidos"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "O vocabulário essencial da Guerra Fria inclui bipolaridade, contenção, Cortina de Ferro, dissuasão nuclear, guerra por procuração, coexistência pacífica, distensão (détente), Movimento dos Não Alinhados, macartismo e desestalinização.",
+        "Na Organização das Nações Unidas, o poder de veto dos cinco membros permanentes do Conselho de Segurança refletiu diretamente os impasses da ordem bipolar."
+      ],
+      "question": "Que categorias conceituais ajudam a ler a geopolítica da Guerra Fria?",
+      "bridge": "Com os conceitos definidos, o próximo capítulo situa as grandes fases entre 1947 e 1991.",
+      "sourceIds": [
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-conselho-de-seguranca-das-nacoes-unidas",
+        "src-wiki-topic-desestalinizacao"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de OTAN, Pacto de Varsóvia e Plano Marshall aguardam criação no grafo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-organizacao-das-nacoes-unidas",
+            "wiki-topic-carta-das-nacoes-unidas",
+            "wiki-topic-conselho-de-seguranca-das-nacoes-unidas",
+            "wiki-topic-desestalinizacao"
+          ],
+          "mode": "concepts",
+          "notes": {
+            "wiki-topic-desestalinizacao": "Processo iniciado após a morte de Stalin em 1953 e o XX Congresso do PCUS (1956) para rever o culto à personalidade e parte do sistema repressivo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "Marcos e épocas",
+      "kicker": "Marcos e épocas",
+      "minutes": 3,
+      "narrative": [
+        "A periodização clássica distingue quatro etapas: a fase de alta tensão inicial (1947–1953), marcada pelo bloqueio de Berlim e pela Guerra da Coreia; a coexistência competitiva e as crises críticas (1953–1962), com a desestalinização, a Revolução Cubana, a construção do Muro de Berlim (1961) e a crise dos mísseis (1962); a fase da Guerra do Vietnã e da distensão diplomática (1963–1979); e a 'Segunda Guerra Fria' (1979–1985), seguida pelas reformas de Mikhail Gorbatchov (glasnost e perestroika) e pela dissolução da União Soviética em 1991.",
+        "A queda do Muro de Berlim em novembro de 1989 simbolizou o colapso rápido dos regimes do Leste Europeu e o fim da divisão geopolítica da Europa."
+      ],
+      "question": "Quais fases marcaram a evolução da Guerra Fria entre 1947 e 1991?",
+      "bridge": "Situados os marcos cronológicos, o capítulo seguinte apresenta figuras e líderes centrais.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-da-coreia",
+        "src-wiki-topic-crise-dos-misseis-de-cuba",
+        "src-wiki-topic-guerra-do-vietna",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica"
+      ],
+      "review": null,
+      "gap": "Cronologia provisória apoiada nas entidades disponíveis no grafo.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "chronology",
+          "entityIds": [
+            "wiki-topic-guerra-da-coreia",
+            "wiki-topic-crise-dos-misseis-de-cuba",
+            "wiki-topic-guerra-do-vietna",
+            "wiki-topic-dissolucao-da-uniao-sovietica"
+          ],
+          "epochs": [
+            {
+              "itemId": "marco-guerra-fria-1",
+              "start": 1947,
+              "end": 1991
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
+        },
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-guerra-fria-1",
+              "title": "Da Doutrina Truman à dissolução da URSS (1947–1991)",
+              "kicker": "Arco bipolar",
+              "summary": "Quarenta e quatro anos de competição global que alternaram crises agudas à beira da guerra nuclear e períodos de negociação diplomática.",
+              "paragraphs": [
+                "O esgotamento econômico soviético, a corrida tecnológica dos anos 1980 e as mobilizações civis no Leste Europeu precipitaram o fim pacífico do bloco socialista em 1989–1991."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-dissolucao-da-uniao-sovietica",
+                "src-wiki-topic-estados-unidos"
+              ],
+              "entityIds": [
+                "wiki-topic-dissolucao-da-uniao-sovietica",
+                "wiki-topic-estados-unidos"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "person-joseph-stalin",
+            "wiki-topic-guerra-da-coreia",
+            "wiki-topic-desestalinizacao",
+            "wiki-topic-crise-dos-misseis-de-cuba",
+            "wiki-topic-guerra-do-vietna",
+            "wiki-topic-dissolucao-da-uniao-sovietica"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Lideranças e atores",
+      "kicker": "Lideranças e atores",
+      "minutes": 2,
+      "narrative": [
+        "No plano político e diplomático destacaram-se presidentes norte-americanos como Harry Truman, Dwight Eisenhower, John F. Kennedy, Richard Nixon e Ronald Reagan, e dirigentes soviéticos como Joseph Stalin, Nikita Khrushchev, Leonid Brejnev e Mikhail Gorbatchov, além de diplomatas e estrategistas como George Kennan e Henry Kissinger.",
+        "Fora do eixo Washington-Moscou, lideranças como Mao Zedong na China, Fidel Castro em Cuba, Ho Chi Minh no Vietnã e dirigentes do Movimento dos Não Alinhados (Nehru, Tito, Nasser) alteraram repetidamente os cálculos das superpotências."
+      ],
+      "question": "Quais lideranças e forças regionais moldaram os rumos da Guerra Fria?",
+      "bridge": "Dos atores às frentes diplomáticas, o capítulo seguinte compara os blocos e o não alinhamento.",
+      "sourceIds": [
+        "src-wiki-topic-stalinismo",
+        "src-wiki-topic-cuba",
+        "src-wiki-topic-estados-unidos"
+      ],
+      "review": null,
+      "gap": "Verbetes de Mikhail Gorbatchov, John F. Kennedy e Harry Truman pendentes de ingestão.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-joseph-stalin", "wiki-topic-estados-unidos", "wiki-topic-cuba"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Blocos e não alinhamento",
+      "kicker": "Blocos e não alinhamento",
+      "minutes": 2,
+      "narrative": [
+        "Embora frequentemente descrita como um tabuleiro estritamente bipolar, a Guerra Fria abrigou fissuras internas relevantes: a ruptura sino-soviética a partir do final da década de 1950 dividiu o campo comunista, enquanto a França de Charles de Gaulle buscou autonomia militar parcial dentro do campo ocidental.",
+        "Ao mesmo tempo, países recém-independentes da Ásia e da África, ao lado da Iugoslávia, articularam o Movimento dos Não Alinhados a partir da Conferência de Bandung (1955) e de Belgrado (1961), recusando a adesão automática a qualquer dos blocos militares."
+      ],
+      "question": "Como a ruptura sino-soviética e o não alinhamento desafiaram a bipolaridade rígida?",
+      "bridge": "Das dinâmicas dos blocos às guerras regionais, segue o capítulo sobre Ásia, Cuba e América Latina.",
+      "sourceIds": [
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-coreia-do-norte",
+        "src-wiki-topic-coreia-do-sul"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-bloco-ocidental",
+              "title": "Aliança Atlântica e sistema econômico ocidental",
+              "kicker": "Bloco liderado pelos EUA",
+              "summary": "Estruturado pela OTAN, pelo sistema financeiro de Bretton Woods (FMI e Banco Mundial) e por pactos regionais na Ásia e nas Américas.",
+              "paragraphs": [
+                "Combinou reconstrução capitalista na Europa Ocidental e no Japão com intervenção anticomunista na periferia."
+              ],
+              "sourceIds": ["src-wiki-topic-estados-unidos"],
+              "entityIds": ["wiki-topic-estados-unidos"],
+              "classification": "alegação empírica"
+            },
+            {
+              "id": "vertente-bloco-sovietico",
+              "title": "Bloco Soviético e Pacto de Varsóvia",
+              "kicker": "Bloco liderado pela URSS",
+              "summary": "Economias planificadas integradas pelo Comecon e aliança militar do Pacto de Varsóvia (1955) na Europa Oriental.",
+              "paragraphs": [
+                "Manteve coesão estratégica até o final dos anos 1980, quando a recusa de Gorbatchov em intervir militarmente permitiu transições democráticas no Leste Europeu."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo",
+                "src-wiki-topic-dissolucao-da-uniao-sovietica"
+              ],
+              "entityIds": ["wiki-topic-stalinismo", "wiki-topic-dissolucao-da-uniao-sovietica"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Conflitos periféricos e Brasil",
+      "kicker": "Conflitos periféricos e Brasil",
+      "minutes": 3,
+      "narrative": [
+        "Na Ásia, a Guerra da Coreia (1950–1953) consolidou a divisão duradoura entre Coreia do Norte e Coreia do Sul, enquanto a Guerra do Vietnã (1955–1975) terminou com derrota militar norte-americana e unificação vietnamita após enorme custo humano.",
+        "Nas Américas, a Revolução Cubana (1959) e seu alinhamento à URSS alteraram a política hemisférica, motivando tanto o bloqueio a Cuba e a Aliança para o Progresso quanto a Doutrina de Segurança Nacional. No Brasil, a polarização da Guerra Fria e o temor de uma guinada reformista contribuíram para o apoio norte-americano ao Golpe de 1964 e à ditadura militar brasileira."
+      ],
+      "question": "Como a Guerra Fria impactou a Ásia, Cuba, a América Latina e o Brasil?",
+      "bridge": "Examinados os conflitos periféricos, o capítulo seguinte aborda os debates historiográficos sobre o fim da URSS.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-da-coreia",
+        "src-wiki-topic-guerra-do-vietna",
+        "src-wiki-topic-cuba",
+        "src-wiki-topic-crise-dos-misseis-de-cuba"
+      ],
+      "review": null,
+      "gap": "Aguarda vinculação direta de documentos diplomáticos sobre a Operação Brother Sam no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-guerra-da-coreia",
+            "wiki-topic-guerra-do-vietna",
+            "wiki-topic-cuba",
+            "wiki-topic-coreia-do-norte",
+            "wiki-topic-coreia-do-sul"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "A historiografia da Guerra Fria dividiu-se entre interpretações ortodoxas (que atribuíam a origem do conflito ao expansionismo soviético sob Stalin), revisionistas (que apontaram o papel da hegemonia econômica norte-americana e da diplomacia atômica) e pós-revisionistas (que analisam a interação recíproca de percepções de segurança, ideologias e iniciativas locais em países terceiros).",
+        "Sobre o desfecho de 1989–1991, discute-se quanto o colapso soviético decorreu da pressão militar e tecnológica externa dos Estados Unidos na década de 1980 ou das contradições econômicas e políticas internas do próprio modelo soviético."
+      ],
+      "question": "Quem iniciou a Guerra Fria e o que explica o colapso da União Soviética?",
+      "bridge": "Dos debates historiográficos, o capítulo seguinte mapeia as conexões no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-stalinismo",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-guerra-fria-fim-urss",
+              "title": "Pressão externa ou esgotamento interno no fim da URSS?",
+              "question": "A dissolução da União Soviética em 1991 foi provocada sobretudo pela corrida armamentista dos anos 1980 ou pelas contradições internas do sistema soviético?",
+              "scope": "Interpretações históricas sobre o encerramento da Guerra Fria (1985–1991).",
+              "defence": {
+                "id": "debate-gf-defesa",
+                "title": "Peso da pressão estratégica norte-americana",
+                "kicker": "Leitura geopolítica",
+                "summary": "A retomada da corrida militar nos anos 1980 e o apoio a insurgências como no Afeganistão elevaram custos que a economia soviética não conseguiu sustentar.",
+                "paragraphs": [
+                  "A retomada da corrida militar nos anos 1980 e o apoio a insurgências como no Afeganistão elevaram custos que a economia soviética não conseguiu sustentar."
+                ],
+                "sourceIds": ["src-wiki-topic-estados-unidos"],
+                "entityIds": ["wiki-topic-estados-unidos"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-gf-critica",
+                "title": "Peso das contradições internas e das reformas",
+                "kicker": "História econômica e social",
+                "summary": "A estagnação produtiva da economia planificada desde os anos 1970, a crise de legitimidade no Leste Europeu e os efeitos imprevistos da glasnost precipitaram a ruptura por dentro.",
+                "paragraphs": [
+                  "A estagnação produtiva da economia planificada desde os anos 1970, a crise de legitimidade no Leste Europeu e os efeitos imprevistos da glasnost precipitaram a ruptura por dentro."
+                ],
+                "sourceIds": ["src-wiki-topic-dissolucao-da-uniao-sovietica"],
+                "entityIds": ["wiki-topic-dissolucao-da-uniao-sovietica"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-gf-resposta",
+                "title": "Erosão estrutural combinada a decisão reformista",
+                "kicker": "Síntese arquivística",
+                "summary": "A abertura de arquivos pós-1991 mostra que a crise estrutural interna tornou as reformas urgentes, e a opção de Gorbatchov de não usar força militar tornou o desfecho pacífico.",
+                "paragraphs": [
+                  "A abertura de arquivos pós-1991 mostra que a crise estrutural interna tornou as reformas urgentes, e a opção de Gorbatchov de não usar força militar tornou o desfecho pacífico."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-dissolucao-da-uniao-sovietica",
+                  "src-wiki-topic-desestalinizacao"
+                ],
+                "entityIds": [
+                  "wiki-topic-dissolucao-da-uniao-sovietica",
+                  "wiki-topic-desestalinizacao"
+                ],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-gf-limites",
+                "title": "Falta de dados econômicos seriais da URSS no acervo",
+                "kicker": "Limitação editorial",
+                "summary": "Este rascunho ainda não inclui séries estatísticas do PIB e do gasto militar soviético ou norte-americano.",
+                "paragraphs": [
+                  "Este rascunho ainda não inclui séries estatísticas do PIB e do gasto militar soviético ou norte-americano."
+                ],
+                "sourceIds": ["src-wiki-topic-dissolucao-da-uniao-sovietica"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 2,
+      "narrative": [
+        "No acervo, a Guerra Fria conecta diretamente a Segunda Guerra Mundial, o Stalinismo, o Golpe de 1964, a Ditadura militar brasileira, a Descolonização e os itinerários Guerra Fria e ordem internacional e América Latina: revoluções e ditaduras."
+      ],
+      "question": "Como a Guerra Fria se conecta a outras leituras e itinerários do acervo?",
+      "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-organizacao-das-nacoes-unidas"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 2,
+      "narrative": [
+        "O roteiro reúne sínteses globais de referência sobre a Guerra Fria e análises centradas no impacto do conflito bipolar sobre a América Latina e o Brasil."
+      ],
+      "question": "Quais obras fundamentam o estudo global e latino-americano da Guerra Fria?",
+      "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
+      "sourceIds": [
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "A Guerra Fria: uma história mundial",
+              "author": "Odd Arne Westad",
+              "year": "2017",
+              "edition": "Rio de Janeiro, Todavia",
+              "level": "introdutório",
+              "theme": "História global",
+              "why": "Integra a disputa EUA-URSS aos processos de descolonização e transformação social na Ásia, África e América Latina.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "A Era dos Extremos: o breve século XX (1914–1991)",
+              "author": "Eric Hobsbawm",
+              "year": "1994",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "introdutório",
+              "theme": "Visão panorâmica do século XX",
+              "why": "Situa a Guerra Fria como eixo da segunda metade do século XX até o colapso soviético.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "História da Guerra Fria",
+              "author": "John Lewis Gaddis",
+              "year": "2005",
+              "edition": "Rio de Janeiro, Nova Fronteira",
+              "level": "intermediário",
+              "theme": "Diplomacia e estratégia",
+              "why": "Síntese acessível baseada em arquivos diplomáticos sobre crises nucleares, lideranças e negociações.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial da Onda 4B apoiado nas entidades já publicadas no grafo canônico sobre superpotências, ONU e conflitos regionais. Revisão humana não registrada."
+      ],
+      "question": "Quais fontes sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-crise-dos-misseis-de-cuba",
+        "src-wiki-topic-cuba",
+        "src-wiki-topic-guerra-da-coreia",
+        "src-wiki-topic-guerra-do-vietna",
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-stalinismo",
+        "src-wiki-topic-carta-das-nacoes-unidas",
+        "src-wiki-topic-conselho-de-seguranca-das-nacoes-unidas",
+        "src-wiki-topic-coreia-do-norte",
+        "src-wiki-topic-coreia-do-sul",
+        "src-wiki-topic-desestalinizacao",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica",
+        "src-wiki-topic-estados-unidos"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-crise-dos-misseis-de-cuba",
+            "src-wiki-topic-cuba",
+            "src-wiki-topic-guerra-da-coreia",
+            "src-wiki-topic-guerra-do-vietna",
+            "src-wiki-topic-organizacao-das-nacoes-unidas",
+            "src-wiki-topic-stalinismo",
+            "src-wiki-topic-carta-das-nacoes-unidas",
+            "src-wiki-topic-conselho-de-seguranca-das-nacoes-unidas",
+            "src-wiki-topic-coreia-do-norte",
+            "src-wiki-topic-coreia-do-sul",
+            "src-wiki-topic-desestalinizacao",
+            "src-wiki-topic-dissolucao-da-uniao-sovietica",
+            "src-wiki-topic-estados-unidos"
+          ]
+        }
+      ]
+    }
+  ]
+}

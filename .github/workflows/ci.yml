@@ -11,13 +11,8 @@ concurrency:
   group: ci-${{ github.workflow }}-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 jobs:
-  verify:
+  quality:
     runs-on: ubuntu-latest
-    env:
-      ATLAS_SITE_URL: ${{ vars.ATLAS_SITE_URL }}
-      ATLAS_RAW_BASE_URL: ${{ vars.ATLAS_RAW_BASE_URL }}
-      GOATCOUNTER_SITE: ${{ vars.GOATCOUNTER_SITE }}
-      CLOUDFLARE_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_ANALYTICS_TOKEN }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -39,19 +34,37 @@ jobs:
       - run: npm run test:ingestion
       - run: npm run test:content
       - run: npm run itinerary:check
+
+  ingestion:
+    runs-on: ubuntu-latest
+    env:
+      ATLAS_RAW_BASE_URL: ${{ vars.ATLAS_RAW_BASE_URL }}
+    steps:
+      - uses: actions/checkout@v7
       - name: Verificar mudanças na ingestão
         id: ingestion-changed
         run: |
-          if [ "${{ github.event_name }}" != "pull_request" ]; then
+          if [ "${{ github.event_name }}" = "pull_request" ]; then
+            BASE_SHA="${{ github.event.pull_request.base.sha }}"
+          elif [ "${{ github.event_name }}" = "push" ] && [ "${{ github.event.before }}" != "0000000000000000000000000000000000000000" ]; then
+            BASE_SHA="${{ github.event.before }}"
+          else
             echo "changed=true" >> "$GITHUB_OUTPUT"
             exit 0
           fi
-          git fetch --no-tags --depth=1 origin "${{ github.event.pull_request.base.sha }}"
-          if git diff --quiet "${{ github.event.pull_request.base.sha }}" HEAD -- scripts/ingestion/ scripts/verify-ingestion.mjs .github/workflows/ci.yml; then
+          git fetch --no-tags --depth=1 origin "$BASE_SHA" || { echo "changed=true" >> "$GITHUB_OUTPUT"; exit 0; }
+          if git diff --quiet "$BASE_SHA" HEAD -- scripts/ingestion/ scripts/verify-ingestion.mjs .github/workflows/ci.yml; then
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
+      - uses: actions/setup-node@v7
+        if: steps.ingestion-changed.outputs.changed == 'true'
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+        if: steps.ingestion-changed.outputs.changed == 'true'
       - name: Cache das capturas verificadas
         id: raw-cache
         if: steps.ingestion-changed.outputs.changed == 'true'
@@ -79,6 +92,25 @@ jobs:
           key: ${{ steps.raw-cache.outputs.cache-primary-key }}${{ steps.fetch-raw.outcome == 'success' && '' || format('-partial-{0}-{1}', github.run_id, github.run_attempt) }}
       - run: npm run ingest:verify
         if: steps.ingestion-changed.outputs.changed == 'true'
+
+  build:
+    runs-on: ubuntu-latest
+    env:
+      ATLAS_SITE_URL: ${{ vars.ATLAS_SITE_URL }}
+      GOATCOUNTER_SITE: ${{ vars.GOATCOUNTER_SITE }}
+      CLOUDFLARE_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_ANALYTICS_TOKEN }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - name: Cache do conteúdo publicado (R2)
+        uses: actions/cache@v6
+        with:
+          path: generated/content-cache
+          key: content-cache-${{ hashFiles('content/content-pointer.json') }}
+      - run: npm ci
       - run: npm run build
       - run: npm run check:links
       - uses: actions/upload-artifact@v7
@@ -86,8 +118,52 @@ jobs:
           name: site
           path: dist/atlas/browser
           retention-days: 7
+      - uses: actions/upload-artifact@v7
+        with:
+          name: content-fixture
+          path: generated/testing/content-fixture.json
+          retention-days: 7
+
+  e2e:
+    needs: [build]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: ['1/3', '2/3', '3/3']
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - name: Cache do conteúdo publicado (R2)
+        uses: actions/cache@v6
+        with:
+          path: generated/content-cache
+          key: content-cache-${{ hashFiles('content/content-pointer.json') }}
+      - run: npm ci
+      - uses: actions/download-artifact@v8
+        with:
+          name: site
+          path: dist/atlas/browser
+      - uses: actions/download-artifact@v8
+        with:
+          name: content-fixture
+          path: generated/testing
+      - name: Garantir cache local de conteúdo para o preview
+        run: node -e "const fs = require('fs'); if (!fs.existsSync('generated/content-cache/pointer.json')) process.exit(1);" || npm run content:fetch
+      - name: Cache do navegador Playwright
+        id: pw-cache
+        uses: actions/cache@v6
+        with:
+          path: ~/.cache/ms-playwright
+          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
       - run: npx playwright install --with-deps chromium
-      - run: npm run test:e2e -- --workers=1
+        if: steps.pw-cache.outputs.cache-hit != 'true'
+      - run: npx playwright install-deps chromium
+        if: steps.pw-cache.outputs.cache-hit == 'true'
+      - run: npm run test:e2e -- --shard=${{ matrix.shard }} --workers=2
 
   # Varredura de segredos em todo o histórico: o repositório é público.
   secrets:
@@ -100,11 +176,27 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+  # Gate agregador exigido pela branch protection de master (`verify`).
+  verify:
+    needs: [quality, ingestion, build, e2e]
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - name: Conferir resultado dos jobs de verificação
+        run: |
+          if [ "${{ needs.quality.result }}" != "success" ] || \
+             [ "${{ needs.ingestion.result }}" != "success" ] || \
+             [ "${{ needs.build.result }}" != "success" ] || \
+             [ "${{ needs.e2e.result }}" != "success" ]; then
+            echo "Falha em verificação: quality=${{ needs.quality.result }}, ingestion=${{ needs.ingestion.result }}, build=${{ needs.build.result }}, e2e=${{ needs.e2e.result }}"
+            exit 1
+          fi
+
   # Publicação no Cloudflare Pages a partir do build já verificado. O projeto usa Direct Upload:
   # os headers de segurança, a CSP com hashes e os redirecionamentos vêm de `_headers` e
   # `_redirects`, gerados no build. Credenciais só como segredos do GitHub.
   deploy-pages:
-    needs: [verify, secrets]
+    needs: [quality, ingestion, build, e2e, secrets]
     if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/master' }}
     runs-on: ubuntu-latest
     concurrency:

@@ -1,0 +1,38 @@
+{
+  "slug": "tecnologia-e-poder",
+  "subjectType": "conceito",
+  "kind": "conceito",
+  "rootQid": "Q11016",
+  "titles": {
+    "pt": "Tecnologia e poder",
+    "en": "Technology and power"
+  },
+  "palette": "atlas",
+  "icon": "concept",
+  "scope": {
+    "classificationNote": "Relações entre inovação técnica, organização do trabalho, expertise tecnocrática, plataformas digitais, vigilância, inteligência artificial, soberania digital e regulação democrática.",
+    "period": "Séculos XVIII–XXI",
+    "geography": "Global e Brasil",
+    "includes": [
+      "Revolução Industrial, mecanização e organização política do trabalho",
+      "Tecnocracia, governo de especialistas e aceleracionismo",
+      "Plataformas digitais, algoritmos, inteligência artificial, regulação e soberania digital no Brasil"
+    ],
+    "excludes": ["História técnica da computação ou engenharia sem relação política e social"]
+  },
+  "belonging": {
+    "qids": ["Q11016", "Q190029", "Q7275", "Q155"],
+    "note": "Registro inicial da Onda 5 para a leitura de Tecnologia e poder."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Tecnocracia"
+    },
+    {
+      "url": "https://pt.wikipedia.org/wiki/Aceleracionismo"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Technology in society"
+  }
+}

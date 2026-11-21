@@ -102,7 +102,10 @@ test('the place catalogues separate countries, states, cities and sites', async 
   }
   await page.goto('/verbete/alemanha/');
   const flag = page.locator('.hero-media img');
-  await expect(flag).toHaveAttribute('src', /Flag_of_Germany/);
+  await expect(flag).toHaveAttribute(
+    'src',
+    /(Flag_of_Germany|\/m\/[a-f0-9]{64}\.(png|jpe?g|webp|svg))/,
+  );
   await expect(page.locator('.hero')).toHaveClass(/hero--flag/);
 });
 

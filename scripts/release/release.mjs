@@ -117,7 +117,11 @@ async function preparePhase(branch, version) {
   if (!apply) {
     if (decision === 'publish')
       log('[dry-run] rodaria `npm run content:publish` e commitaria o ponteiro.');
-    if (!alreadyBumped) log(`[dry-run] subiria a versão para ${next} e commitaria.`);
+    if (!alreadyBumped) {
+      log(
+        `[dry-run] subiria a versão para ${next}, rodaria \`npm run changelog:sync\` e commitaria.`,
+      );
+    }
     log('[dry-run] nenhuma alteração foi feita.');
   } else {
     if (decision === 'publish') {
@@ -127,7 +131,8 @@ async function preparePhase(branch, version) {
     }
     if (!alreadyBumped) {
       if (!runNpm('version', ['version', next, '--no-git-tag-version'])) return;
-      git('add', 'package.json', 'package-lock.json');
+      runNpm('changelog:sync', ['run', 'changelog:sync']);
+      git('add', 'package.json', 'package-lock.json', 'src/app/pages/changelog/changelog-data.ts');
       git('commit', '-m', 'chore(release): sobe a versao do app');
     }
     log(`\nrelease ${next} preparado em ${branch}.`);

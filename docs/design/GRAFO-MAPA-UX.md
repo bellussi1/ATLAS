@@ -1,5 +1,5 @@
 Status: atual
-Última verificação: 20/11/2026
+Última verificação: 21/11/2026
 
 # Grafo e mapa: avaliação de UI/UX
 
@@ -72,11 +72,11 @@ Fica para depois: unificar os dois nós "Brasil" no grafo e nas leituras (conte�
 
 ## Melhorar (próximas etapas)
 
-- **Cores das famílias:** Influência (vermelho, a família mais numerosa) e Atuação/Filiação (verdes) dominam a rede vista de perto, formando o par vermelho+verde que a direção pede para evitar. Trocar Influência por jenipapo ou terra exige refazer o par de contraste ≥3:1 em `ui-contrast.spec.ts` e muda grafo e mapa juntos; fica como decisão de design.
-- **Dados do mapa:** existem dois "Brasil" (o país `country-brazil` e o verbete `wiki-topic-brasil`, classificado como "Cidade ou local", vigência "1500–"). Algumas conexões da mesa leem mal ("Suíça — August Bebel influenciou Liderança"; "← Brasil" dentro do próprio Brasil) porque o rótulo é o da relação entre registros ancorados, não entre territórios. Pede revisão de conteúdo, não de interface.
-- **Globo em canvas:** cores fixas em `globe-canvas.ts`; alinhar aos tokens (etapa 9 do design system).
-- **Legenda do grafo:** "Tipos de nó" aberto por padrão ocupa a maior parte do painel; avaliar recolher quando há caminho ativo.
-- **Cabeçalho no celular:** três linhas (marca, busca, ferramentas) consomem ~25% da altura; a busca poderia dividir a linha com a marca.
+- **Dados do mapa:** algumas conexões da mesa leem mal ("Suíça — August Bebel influenciou Liderança"; "← Brasil" dentro do próprio Brasil) porque o rótulo é o da relação entre registros ancorados, não entre territórios, e no grafo os dois nós "Brasil" seguem separados. Pede revisão de conteúdo, não de interface.
+- **Legenda do grafo:** avaliar recolher "Tipos de nó" por padrão quando não há caminho ativo, para dar mais espaço às famílias de relação.
+- **Cabeçalho no celular:** a busca poderia dividir a primeira linha com a marca em telas estreitas para reduzir a altura do topo.
+
+*(Concluído na 4ª rodada e na Wave 3: paleta dominante vermelho/verde substituída, união do Brasil no mapa, cabeçalho móvel em duas linhas e `globe-canvas.ts` alinhado aos tokens semânticos via `GlobePalette`.)*
 
 ## Remover
 

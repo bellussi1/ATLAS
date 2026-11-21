@@ -37,19 +37,20 @@ def call_ollama_json(
     timeout: float = 180.0,
     temperature: float = 0.2,
     num_ctx: int = 8192,
+    think: bool | None = False,
 ) -> dict[str, Any]:
     """Chama `/api/generate` com `format=json` e devolve o objeto analisado."""
+    payload: dict[str, Any] = {
+        "model": model,
+        "prompt": prompt,
+        "stream": False,
+        "format": "json",
+        "options": {"temperature": temperature, "num_ctx": num_ctx},
+    }
+    if think is not None:
+        payload["think"] = think
     with httpx.Client(timeout=timeout) as client:
-        response = client.post(
-            f"{base_url}/api/generate",
-            json={
-                "model": model,
-                "prompt": prompt,
-                "stream": False,
-                "format": "json",
-                "options": {"temperature": temperature, "num_ctx": num_ctx},
-            },
-        )
+        response = client.post(f"{base_url}/api/generate", json=payload)
         response.raise_for_status()
         raw = response.json().get("response", "")
     return json.loads(strip_think_and_fences(raw))

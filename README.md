@@ -46,15 +46,15 @@ Known gaps are declared at chapter level instead of being filled with generic te
 
 ## The content, in numbers
 
-From the published content release (graph of 2026-11-18):
+From the published `v0.4.0` release (graph of 2026-11-18):
 
 | | |
 | --- | --- |
-| **1,320** entities | people, works, concepts, events, institutions, parties, places, ideologies |
+| **1,318** entities | people, works, concepts, events, institutions, parties, places, ideologies (`1,316` visible nodes in the graph) |
 | **12,146** claims | every one with a citation |
 | **1,482** sources | |
-| **3,025** typed relations | |
-| **9** long-form readings, **20** itineraries | |
+| **3,003** typed relations | `2,508` visible links in `/grafos` |
+| **8** listed readings, **20** itineraries | 9 readings in the release (12 chapters each) |
 
 ## Four views of the same graph
 
@@ -145,4 +145,4 @@ To cite the project, use [CITATION.cff](CITATION.cff).
 
 ## Credits
 
-Images from [Wikimedia Commons](https://commons.wikimedia.org), with author and license recorded on each. Text and discovery data from Wikipedia (CC BY-SA 4.0) and Wikidata (CC0), read from reproducible versioned snapshots. IBM Plex and Source Serif 4 under the SIL Open Font License.
+Images from [Wikimedia Commons](https://commons.wikimedia.org), with author and license recorded on each. Text and discovery data from Wikipedia (CC BY-SA 4.0) and Wikidata (CC0), read from reproducible versioned snapshots. Zilla Slab, Archivo, Source Serif 4 and IBM Plex Mono under the SIL Open Font License.

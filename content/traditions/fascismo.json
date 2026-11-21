@@ -1,0 +1,35 @@
+{
+  "slug": "fascismo",
+  "subjectType": "ideologia",
+  "kind": "ideologia",
+  "rootQid": "Q6223",
+  "titles": {
+    "pt": "Fascismo",
+    "en": "Fascism"
+  },
+  "palette": "fascismo",
+  "icon": "ideology",
+  "scope": {
+    "classificationNote": "Ideologia e movimento político ultranacionalista e autoritário surgido na Europa do entreguerras: Itália fascista e Mussolini, distinção comparada frente ao nazismo e aos autoritarismos conservadores, Integralismo Brasileiro e debates sobre neofascismo.",
+    "period": "1919–1945 (e desdobramentos contemporâneos)",
+    "geography": "Itália, Europa e América Latina (Brasil)",
+    "includes": [
+      "Itália fascista de Benito Mussolini, corporativismo, violência paramilitar e culto ao líder",
+      "Comparação rigorosa entre fascismo italiano, nazismo alemão, austrofascismo e autoritarismos conservadores",
+      "Integralismo Brasileiro (AIB), antifascismo e debates conceituais sobre neofascismo"
+    ],
+    "excludes": ["História detalhada do Holocausto e do regime alemão já tratados em Nazismo"]
+  },
+  "belonging": {
+    "qids": ["Q6223", "Q7310", "Q6229", "Q38"],
+    "note": "Registro inicial da Onda 4B para a leitura comparada de Fascismo."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Fascismo"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Fascism"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "slug": "nacionalismo",
+  "subjectType": "conceito",
+  "kind": "conceito",
+  "rootQid": "Q6235",
+  "titles": {
+    "pt": "Nacionalismo",
+    "en": "Nationalism"
+  },
+  "palette": "nacionalismo",
+  "icon": "concept",
+  "scope": {
+    "classificationNote": "Conceito e princípio político moderno do nacionalismo: distinção entre nação, Estado-nação, soberania e etnia; nacionalismo cívico e étnico; autodeterminação anticolonial e nacionalismos no Brasil.",
+    "period": "Século XVIII–XXI",
+    "geography": "Global (Europa, Américas, Ásia, África e Brasil)",
+    "includes": [
+      "Distinção conceitual entre nação, Estado-nação, soberania popular e identidade étnica",
+      "Nacionalismo cívico versus nacionalismo étnico, unificações europeias e queda dos impérios",
+      "Autodeterminação dos povos, nacionalismos anticoloniais e debates sobre o nacionalismo brasileiro"
+    ],
+    "excludes": [
+      "Fascismos específicos já tratados em leituras próprias fora de comparações conceituais"
+    ]
+  },
+  "belonging": {
+    "qids": ["Q6235", "Q6266", "Q7275", "Q48349"],
+    "note": "Registro inicial da Onda 4A para a leitura de Nacionalismo."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Nacionalismo"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Nationalism"
+  }
+}

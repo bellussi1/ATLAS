@@ -1,6 +1,6 @@
 {
   "name": "atlas",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "license": "MIT",
   "type": "module",
   "scripts": {
@@ -74,6 +74,7 @@
     "infra:pages": "node scripts/infra/pages-deploy.mjs",
     "infra:pages:check": "node scripts/infra/pages-deploy.mjs --dry-run",
     "release": "node scripts/release/release.mjs",
+    "changelog:sync": "node scripts/release/sync-changelog.mjs",
     "infra:doctor": "node scripts/infra/doctor.mjs",
     "infra:backup-drafts": "node scripts/infra/backup-drafts.mjs",
     "infra:mirror-media": "node scripts/infra/mirror-media.mjs",

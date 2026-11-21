@@ -1,7 +1,8 @@
 import { DOCUMENT } from '@angular/common';
-import { DestroyRef, inject, Injectable } from '@angular/core';
+import { DestroyRef, effect, inject, Injectable } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router } from '@angular/router';
+import { CookieConsentService } from '@core/privacy/cookie-consent.service';
 import { filter } from 'rxjs';
 
 import { clickPath, trackedPath } from './analytics-paths';
@@ -30,7 +31,9 @@ export class AnalyticsService {
   private readonly router = inject(Router);
   private readonly document = inject(DOCUMENT);
   private readonly destroyRef = inject(DestroyRef);
+  private readonly consent = inject(CookieConsentService);
   private started = false;
+  private tracking = false;
   private goatReady = false;
   private lastTracked = '';
   private pending: string | null = null;
@@ -40,6 +43,21 @@ export class AnalyticsService {
     this.started = true;
     const config = window.__ATLAS_ANALYTICS__;
     if (!config) return;
+    effect(() => {
+      if (!this.tracking && this.consent.analyticsAllowed()) {
+        this.enableTracking(config);
+      }
+    });
+  }
+
+  /** Explicit event for a named interaction, if a component ever needs one. */
+  event(name: string): void {
+    if (!this.goatReady || !name) return;
+    window.goatcounter?.count({ path: `event:${name}`, event: true });
+  }
+
+  private enableTracking(config: AtlasAnalyticsConfig): void {
+    this.tracking = true;
     if (config.cloudflare) this.loadCloudflare(config.cloudflare);
     if (!config.goatcounter) return;
     this.loadGoatCounter(config.goatcounter);
@@ -52,12 +70,6 @@ export class AnalyticsService {
     this.document.addEventListener('click', this.onClick, true);
     this.destroyRef.onDestroy(() => this.document.removeEventListener('click', this.onClick, true));
     this.trackPageview();
-  }
-
-  /** Explicit event for a named interaction, if a component ever needs one. */
-  event(name: string): void {
-    if (!this.goatReady || !name) return;
-    window.goatcounter?.count({ path: `event:${name}`, event: true });
   }
 
   private trackPageview(): void {

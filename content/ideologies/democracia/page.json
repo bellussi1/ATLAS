@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-democracia",
+  "slug": "democracia",
+  "kind": "ideologia",
+  "classificationNote": "Rascunho inicial da Onda 4B. Leitura própria sobre democracia, suas instituições, variações e debates contemporâneos, sem revisão humana registrada.",
+  "title": "Democracia",
+  "kicker": "Conceito e regime político",
+  "summary": "Da democracia direta antiga à democracia representativa moderna: sufrágio universal, Estado de direito, parlamentarismo e presidencialismo, redemocratização brasileira de 1988 e debates sobre qualidade e erosão democrática.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "liberal",
+    "signature": "Rascunho inicial · Onda 4B",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 3,
+      "narrative": [
+        "Democracia — literalmente 'governo do povo' (demos + kratos) — designa regimes políticos em que a legitimidade das decisões coletivas deriva da participação e do consentimento dos cidadãos em condições de igualdade política formal.",
+        "Na ciência política contemporânea, a democracia moderna não se reduz à realização periódica de eleições: exige um conjunto articulado de garantias institucionais e direitos fundamentais, incluindo competição eleitoral livre e justa, sufrágio universal, liberdade de imprensa e associação, Estado de direito, separação de poderes e proteção de minorias contra maiorias ocasionais.",
+        "Por reunir debates normativos sobre igualdade e participação, arranjos institucionais variados (como parlamentarismo e presidencialismo) e trajetórias históricas marcadas por avanços e retrocessos — como no Brasil da Constituição de 1988 —, a democracia constitui um eixo central para compreender a política moderna.",
+        "Estudá-la em perspectiva comparada e histórica evita dois equívocos recorrentes: de um lado, reduzir a democracia ao simples ato de votar sem verificar garantias de imprensa, oposição e Estado de direito; de outro, ignorar que o aprofundamento democrático depende também da redução de desigualdades sociais e do acesso efetivo à esfera pública."
+      ],
+      "question": "O que define um regime democrático além da realização de eleições?",
+      "bridge": "Definido o conceito, o capítulo seguinte compara a origem antiga e a reinvenção moderna da democracia.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-representativa",
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-estado-de-direito",
+        "src-wiki-topic-cidadania"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 3,
+      "narrative": [
+        "A primeira experiência histórica documentada de democracia consolidou-se em Atenas nos séculos V e IV a.C., baseada na democracia direta: os cidadãos reuniam-se pessoalmente na assembleia (Eclésia) para deliberar leis e ocupavam cargos públicos frequentemente por sorteio. Contudo, a cidadania ateniense era restrita a homens livres nascidos de pai e mãe atenienses, excluindo mulheres, estrangeiros residentes (metecos) e pessoas escravizadas.",
+        "Durante quase dois milênios, o termo 'democracia' foi visto com desconfiança por filósofos e governantes como sinônimo de instabilidade ou governo da multidão, sendo associado apenas a pequenas cidades-Estado. A reinvenção moderna nos séculos XVIII e XIX transformou-a em democracia representativa aplicada a grandes Estados territoriais, combinando eleições periódicas com instituições do constitucionalismo liberal e do republicanismo.",
+        "Ao longo dos séculos XIX e XX, movimentos operários, abolicionistas, sufragistas e anticoloniais ampliaram gradualmente o direito de voto — antes restrito por critérios de renda, sexo e raça — até consolidar o sufrágio universal como padrão internacional após 1945.",
+        "Cada ampliação do eleitorado resultou de conflitos sociais concretos e transformou a natureza dos parlamentos, dando origem aos partidos de massas e às políticas públicas de proteção social."
+      ],
+      "question": "Como a democracia passou da assembleia direta antiga ao sistema representativo de massas?",
+      "bridge": "Compreendida a gênese histórica, o próximo capítulo examina os princípios e regras institucionais da democracia.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-direta",
+        "src-wiki-topic-democracia-representativa",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-eleicao"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "origem-direta-representativa",
+              "title": "Da democracia direta à representação eleitoral",
+              "kicker": "Transformação histórica",
+              "summary": "A passagem da participação presencial em pequenas pólis para mandatos eletivos em grandes Estados exigiu partidos políticos, imprensa livre e regras eleitorais.",
+              "paragraphs": [
+                "Enquanto os antigos associavam a eleição a um mecanismo aristocrático e o sorteio à democracia, os modernos converteram a eleição competitiva no instrumento central da representação."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-democracia-direta",
+                "src-wiki-topic-democracia-representativa"
+              ],
+              "entityIds": ["wiki-topic-democracia-direta", "wiki-topic-democracia-representativa"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Princípios e instituições",
+      "kicker": "Princípios e instituições",
+      "minutes": 3,
+      "narrative": [
+        "A arquitetura da democracia constitucional apoia-se em dois pilares complementares: o princípio majoritário (governos formados pela vontade expressa nas urnas, com alternância pacífica no poder) e o princípio constitucional (limitação do poder governamental por uma Constituição escrita, tribunais independentes e direitos fundamentais invioláveis).",
+        "Para que a competição eleitoral seja efetiva, o sistema exige transparência na apuração, pluralismo partidário, liberdade de crítica à autoridade pública e respeito às regras de transição mesmo por quem perde a eleição.",
+        "No desenho dos poderes, as democracias organizam-se sobretudo como regimes parlamentaristas (nos quais o chefe de governo depende da confiança da maioria do parlamento) ou presidencialistas (nos quais Executivo e Legislativo são eleitos separadamente para mandatos fixos), além de formatos semipresidencialistas."
+      ],
+      "question": "Como a democracia equilibra regra da maioria, direitos fundamentais e desenho de poderes?",
+      "bridge": "Examinados os princípios institucionais, o capítulo seguinte organiza os conceitos centrais.",
+      "sourceIds": [
+        "src-wiki-topic-constituicao",
+        "src-wiki-topic-estado-de-direito",
+        "src-wiki-topic-parlamentarismo",
+        "src-wiki-topic-parlamento"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "principio-estado-de-direito",
+              "title": "Democracia constitucional e direitos de minorias",
+              "kicker": "Limites ao poder",
+              "summary": "Uma maioria eleita não pode suprimir direitos civis básicos nem abolir as condições de alternância política da oposição.",
+              "paragraphs": [
+                "Quando governantes utilizam maiorias circunstanciais para capturar tribunais, intimidar a imprensa e alterar regras eleitorais em benefício próprio, configura-se um processo de erosão democrática."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-estado-de-direito",
+                "src-wiki-topic-democracia-liberal"
+              ],
+              "entityIds": ["wiki-topic-estado-de-direito", "wiki-topic-democracia-liberal"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Entre as categorias centrais estão democracia direta, democracia representativa, democracia liberal, poliarquia (conceito de Robert Dahl para designar regimes de alta contestação pública e ampla inclusão), sufrágio universal, Estado de direito, parlamentarismo, referendo e plebiscito.",
+        "Também é fundamental distinguir democracia eleitoral (presença de eleições competitivas regulares) de democracia substantiva ou social, que avalia a redução das desigualdades materiais e a capacidade real de os cidadãos exercerem seus direitos."
+      ],
+      "question": "Que categorias ajudam a avaliar as instituições e a qualidade de uma democracia?",
+      "bridge": "Definido o vocabulário, o próximo capítulo situa as grandes ondas de democratização.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-representativa",
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-cidadania"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Poliarquia e Sufrágio universal aguardam criação no grafo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-democracia-representativa",
+            "wiki-topic-democracia-direta",
+            "wiki-topic-democracia-liberal",
+            "wiki-topic-estado-de-direito",
+            "wiki-topic-republicanismo",
+            "wiki-topic-parlamento"
+          ],
+          "mode": "concepts",
+          "notes": {
+            "wiki-topic-democracia-liberal": "Modelo que combina eleições livres e sufrágio amplo com liberdades individuais, imprensa autônoma e freios constitucionais."
+          }
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "Marcos e ondas históricas",
+      "kicker": "Marcos e ondas históricas",
+      "minutes": 3,
+      "narrative": [
+        "A ciência política costuma descrever a expansão moderna em três grandes 'ondas de democratização' (Samuel Huntington), intercaladas por refluxos autoritários: a primeira onda longa (1828–1926), seguida pelo avanço do fascismo e de ditaduras europeias; a segunda onda pós-Segunda Guerra Mundial (1945–1962), seguida por golpes na América Latina, África e Ásia; e a terceira onda (iniciada em Portugal em 1974), que alcançou a América Latina nos anos 1980 e o Leste Europeu após 1989.",
+        "No Brasil, o marco institucional contemporâneo é a Constituição Federal de 1988, que encerrou a ditadura militar, restabeleceu eleições diretas em todos os níveis, estendeu o voto facultativo aos analfabetos e aos jovens de 16–17 anos e consagrou direitos civis, políticos e sociais."
+      ],
+      "question": "Quais ondas históricas marcaram a expansão e os refluxos da democracia no mundo e no Brasil?",
+      "bridge": "Situados os marcos históricos, o capítulo seguinte aponta teóricos e tradições que pensaram a democracia.",
+      "sourceIds": [
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-eleicao",
+        "src-wiki-topic-constituicao"
+      ],
+      "review": null,
+      "gap": "Cronologia provisória apoiada nas entidades disponíveis no grafo.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "chronology",
+          "entityIds": [
+            "wiki-topic-democracia-direta",
+            "wiki-topic-democracia-representativa",
+            "wiki-topic-constituicao-brasileira-de-1988"
+          ],
+          "epochs": [
+            {
+              "itemId": "marco-democracia-1",
+              "start": 1789,
+              "end": 1988
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
+        },
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-democracia-1",
+              "title": "Das revoluções constitucionais à Constituição de 1988",
+              "kicker": "Expansão do sufrágio",
+              "summary": "Trajetória marcada pela conquista gradual do voto universal, pelo surgimento dos partidos de massas e pelas transições pós-autoritárias do século XX.",
+              "paragraphs": [
+                "No Brasil, a Constituição de 1988 consolidou pela primeira vez o sufrágio verdadeiramente universal com inclusão dos analfabetos."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-constituicao-brasileira-de-1988",
+                "src-wiki-topic-cidadania"
+              ],
+              "entityIds": ["wiki-topic-constituicao-brasileira-de-1988", "wiki-topic-cidadania"],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "wiki-topic-democracia-direta",
+            "wiki-topic-democracia-representativa",
+            "wiki-topic-democracia-liberal",
+            "wiki-topic-social-democracia",
+            "wiki-topic-constituicao-brasileira-de-1988"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Teóricos e tradições",
+      "kicker": "Teóricos e tradições",
+      "minutes": 2,
+      "narrative": [
+        "Entre os autores que moldaram o pensamento democrático estão Alexis de Tocqueville (que analisou as tensões entre igualdade de condições e risco de tirania da maioria em A Democracia na América), John Stuart Mill (defensor da representação proporcional e do sufrágio feminino) e Hans Kelsen.",
+        "No século XX, Joseph Schumpeter propôs uma definição minimalista focada na competição eleitoral entre elites; Robert Dahl elaborou o critério procedimental da poliarquia; Norberto Bobbio defendeu as regras formais do jogo democrático; e Carole Pateman e Jürgen Habermas destacaram a dimensão participativa e deliberativa."
+      ],
+      "question": "Quais pensadores formularam as teorias concorrentes sobre a democracia?",
+      "bridge": "Dos teóricos às formas institucionais, o capítulo seguinte compara as vertentes democráticas.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-representativa",
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-social-democracia"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Robert Dahl, Norberto Bobbio e Alexis de Tocqueville pendentes de ingestão.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-democracia-representativa",
+            "wiki-topic-social-democracia",
+            "wiki-topic-democracia-crista"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Vertentes e modelos",
+      "kicker": "Vertentes e modelos",
+      "minutes": 2,
+      "narrative": [
+        "Diferentes tradições combinam o método democrático a prioridades distintas: a democracia liberal enfatiza direitos civis individuais, propriedade e limites estatais; a social-democracia vincula o voto e o parlamento à construção do Estado de bem-estar e à redução de desigualdades econômicas; a democracia cristã articula pluralismo político, economia social de mercado e princípios de solidariedade.",
+        "Há também propostas de democracia participativa e deliberativa — como orçamentos participativos, conselhos gestores de políticas públicas e conferências nacionais — que buscam complementar a representação eleitoral."
+      ],
+      "question": "Quais modelos de democracia disputam o sentido e o alcance da participação política?",
+      "bridge": "Das vertentes às experiências concretas, segue o capítulo sobre o Brasil e os desafios contemporâneos.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-social-democracia",
+        "src-wiki-topic-democracia-crista"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-democracia-liberal",
+              "title": "Democracia liberal e constitucional",
+              "kicker": "Direitos e freios",
+              "summary": "Prioriza liberdades civis, pluralismo partidário, independência judicial e limites constitucionais ao Estado.",
+              "paragraphs": [
+                "Forma a matriz institucional predominante nas democracias representativas do Ocidente após 1945."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-democracia-liberal",
+                "src-wiki-topic-estado-de-direito"
+              ],
+              "entityIds": ["wiki-topic-democracia-liberal", "wiki-topic-estado-de-direito"],
+              "classification": "interpretação"
+            },
+            {
+              "id": "vertente-social-democracia",
+              "title": "Democracia social e participativa",
+              "kicker": "Cidadania material",
+              "summary": "Sustenta que a igualdade política formal é insuficiente sem direitos sociais universais e mecanismos contínuos de participação cidadã.",
+              "paragraphs": [
+                "Inspirou sistemas públicos de saúde, previdência e experiências municipais de participação direta."
+              ],
+              "sourceIds": ["src-wiki-topic-social-democracia", "src-wiki-topic-cidadania"],
+              "entityIds": ["wiki-topic-social-democracia", "wiki-topic-cidadania"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiência brasileira e desafios atuais",
+      "kicker": "Experiência brasileira e desafios atuais",
+      "minutes": 2,
+      "narrative": [
+        "No Brasil, a democracia eleitoral teve trajetória intermitente no século XX: restrita pelo voto aberto e pelo analfabetismo na Primeira República, interrompida pelo Estado Novo (1937–1945) e pelo Golpe de 1964, e reconstruída sob a Constituição de 1988, com o mais longo ciclo democrático da história do país.",
+        "No século XXI, tanto no Brasil quanto em outras democracias consolidadas, ganhou destaque o debate sobre a 'erosão democrática' gradual — quando governos eleitos enfraquecem instituições de controle, desacreditam o sistema eleitoral e polarizam o espaço público sem recorrer necessariamente a golpes militares clássicos."
+      ],
+      "question": "Como a democracia brasileira se consolidou após 1988 e quais desafios enfrenta hoje?",
+      "bridge": "Examinadas as experiências, o capítulo seguinte aborda o debate central da teoria democrática.",
+      "sourceIds": [
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-eleicao"
+      ],
+      "review": null,
+      "gap": "Aguarda vinculação direta dos dispositivos de participação popular da Constituição de 1988.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-constituicao-brasileira-de-1988",
+            "work-constituicao-federal-1988",
+            "wiki-topic-cidadania",
+            "wiki-topic-eleicao"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Um dos debates mais duradouros da ciência política opõe concepções minimalistas ou procedimentais — que definem a democracia pelo método competitivo de escolha de governantes e pela garantia de liberdades políticas básicas — a concepções substantivas ou participativas, que consideram a democracia incompleta enquanto persistirem desigualdades sociais extremas e baixa participação fora das eleições.",
+        "Outro debate contemporâneo envolve a relação entre presidencialismo de coalizão, fragmentação partidária e governabilidade, bem como o impacto das plataformas digitais e da desinformação sobre a esfera pública."
+      ],
+      "question": "A democracia deve ser definida apenas pelo método eleitoral ou também por resultados sociais?",
+      "bridge": "Dos debates teóricos, o capítulo seguinte mapeia as conexões no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-representativa",
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-social-democracia"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-democracia-minimalista-substantiva",
+              "title": "Definição procedimental versus democracia substantiva",
+              "question": "Basta garantir eleições livres, alternância e liberdades civis para classificar um regime como democracia, ou o conceito exige igualdade social e participação direta?",
+              "scope": "Debate normativo e analítico na teoria democrática contemporânea.",
+              "defence": {
+                "id": "debate-dem-defesa",
+                "title": "Valor analítico do critério procedimental",
+                "kicker": "Dahl e Bobbio",
+                "summary": "Critérios procedimentais claros permitem comparar países objetivamente, distinguir democracias de ditaduras e proteger regras estáveis contra arbitrariedades.",
+                "paragraphs": [
+                  "Critérios procedimentais claros permitem comparar países objetivamente, distinguir democracias de ditaduras e proteger regras estáveis contra arbitrariedades."
+                ],
+                "sourceIds": ["src-wiki-topic-democracia-representativa", "src-wiki-topic-eleicao"],
+                "entityIds": ["wiki-topic-democracia-representativa", "wiki-topic-eleicao"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-dem-critica",
+                "title": "Insuficiência da igualdade meramente formal",
+                "kicker": "Crítica participativa e social",
+                "summary": "Concentração extrema de renda, captura midiática e financiamento desigual distorcem a representação política e esvaziam a soberania popular.",
+                "paragraphs": [
+                  "Concentração extrema de renda, captura midiática e financiamento desigual distorcem a representação política e esvaziam a soberania popular."
+                ],
+                "sourceIds": ["src-wiki-topic-social-democracia", "src-wiki-topic-cidadania"],
+                "entityIds": ["wiki-topic-social-democracia", "wiki-topic-cidadania"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-dem-resposta",
+                "title": "Procedimento mínimo como condição da disputa social",
+                "kicker": "Síntese contemporânea",
+                "summary": "As garantias procedimentais são condição necessária — embora não suficiente — para que movimentos sociais e cidadãos disputem a ampliação de direitos.",
+                "paragraphs": [
+                  "As garantias procedimentais são condição necessária — embora não suficiente — para que movimentos sociais e cidadãos disputem a ampliação de direitos."
+                ],
+                "sourceIds": ["src-wiki-topic-estado-de-direito", "src-wiki-topic-cidadania"],
+                "entityIds": ["wiki-topic-estado-de-direito", "wiki-topic-cidadania"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-dem-limites",
+                "title": "Ausência de séries comparadas de índices eleitorais no acervo",
+                "kicker": "Limitação editorial",
+                "summary": "Este rascunho ainda não integra indicadores comparados de participação eleitoral ou qualidade institucional.",
+                "paragraphs": [
+                  "Este rascunho ainda não integra indicadores comparados de participação eleitoral ou qualidade institucional."
+                ],
+                "sourceIds": ["src-wiki-topic-eleicao"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura conecta Estado, Liberalismo, Social-Democracia, Republicanismo, Primeira República e Ditadura militar brasileira, além dos itinerários Estado, democracia e representação e Constituições e república no Brasil.",
+        "Permite acompanhar como disputas sobre sufrágio, direitos civis e limites do poder executivo atravessam diferentes períodos e tradições políticas do acervo."
+      ],
+      "question": "Como a democracia se relaciona com outras tradições e itinerários no acervo?",
+      "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-representativa",
+        "src-wiki-topic-estado-de-direito",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-democracia-representativa"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 2,
+      "narrative": [
+        "O roteiro abaixo reúne obras fundamentais da teoria democrática clássica e contemporânea para compreender instituições representativas, participação cidadã e riscos de regressão autoritária."
+      ],
+      "question": "Quais livros introduzem a teoria e a prática da democracia moderna?",
+      "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-representativa",
+        "src-wiki-topic-democracia-liberal"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Sobre a Democracia",
+              "author": "Robert A. Dahl",
+              "year": "1998",
+              "edition": "Brasília, Editora UnB",
+              "level": "introdutório",
+              "theme": "Instituições da poliarquia",
+              "why": "Apresenta de forma clara os critérios procedimentais e as condições históricas que sustentam regimes democráticos.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "O Futuro da Democracia",
+              "author": "Norberto Bobbio",
+              "year": "1984",
+              "edition": "São Paulo, Paz e Terra",
+              "level": "introdutório",
+              "theme": "Regras do jogo e promessas não cumpridas",
+              "why": "Examina o contraste entre os ideais democráticos e a prática real dos Estados contemporâneos.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "Como as Democracias Morrem",
+              "author": "Steven Levitsky e Daniel Ziblatt",
+              "year": "2018",
+              "edition": "Rio de Janeiro, Zahar",
+              "level": "intermediário",
+              "theme": "Erosão institucional",
+              "why": "Analisa como lideranças eleitas podem corroer normas não escritas e instituições democráticas por dentro.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial da Onda 4B para a leitura autônoma de Democracia, apoiado nas entidades já publicadas no grafo canônico sobre representação política, constituição escrita e cidadania. Revisão humana não registrada."
+      ],
+      "question": "Quais fontes sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-democracia-representativa",
+        "src-wiki-topic-social-democracia",
+        "src-wiki-topic-democracia-crista",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-constituicao",
+        "src-wiki-topic-democracia-direta",
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-eleicao",
+        "src-wiki-topic-estado-de-direito",
+        "src-wiki-topic-parlamentarismo",
+        "src-wiki-topic-parlamento"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-democracia-representativa",
+            "src-wiki-topic-social-democracia",
+            "src-wiki-topic-democracia-crista",
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-cidadania",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-constituicao",
+            "src-wiki-topic-democracia-direta",
+            "src-wiki-topic-democracia-liberal",
+            "src-wiki-topic-eleicao",
+            "src-wiki-topic-estado-de-direito",
+            "src-wiki-topic-parlamentarismo",
+            "src-wiki-topic-parlamento"
+          ]
+        }
+      ]
+    }
+  ]
+}

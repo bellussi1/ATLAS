@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-meio-ambiente-e-justica-climatica",
+  "slug": "meio-ambiente-e-justica-climatica",
+  "kind": "ideologia",
+  "classificationNote": "Rascunho inicial da Onda 5. Recorte histórico, científico e político sobre ambientalismo, crise climática e justiça climática, sem revisão humana registrada.",
+  "title": "Meio ambiente e justiça climática",
+  "kicker": "Conceito e disputa contemporânea",
+  "summary": "Do surgimento do ambientalismo moderno à ciência do clima e ao conceito de justiça climática: responsabilidades desiguais entre Norte e Sul Global, transição energética, Amazônia e o debate sobre desenvolvimento sustentável e limites ecológicos.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "ecologismo",
+    "signature": "Rascunho inicial · Onda 5",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 3,
+      "narrative": [
+        "Meio ambiente e justiça climática articulam a compreensão ecológica e científica da crise ambiental contemporânea à análise política e social de quem causou as transformações do sistema terrestre, quem sofre seus piores impactos e quem decide os custos da transição energética.",
+        "Desde a Revolução Industrial, a queima em larga escala de carvão, petróleo e gás natural, somada ao desmatamento e à mudança de uso da terra, elevou rapidamente a concentração atmosférica de gases de efeito estufa e alterou o equilíbrio climático planetário. O aquecimento global deixou de ser apenas um tema das ciências naturais para tornar-se uma das questões centrais da economia política e das relações internacionais.",
+        "O conceito de justiça climática nasce justamente da constatação de uma assimetria dupla: os países e grupos sociais que historicamente menos emitiram gases de efeito estufa — no Sul Global, em periferias urbanas, comunidades tradicionais e povos indígenas — são frequentemente os mais vulneráveis a secas, enchentes, elevação do nível do mar e perda de meios de subsistência."
+      ],
+      "question": "Por que a crise ambiental e climática é também uma questão de justiça social e desigualdade global?",
+      "bridge": "Definido o recorte, o capítulo seguinte acompanha a formação do ambientalismo moderno desde a era industrial.",
+      "sourceIds": [
+        "src-wiki-topic-ambientalismo",
+        "src-wiki-topic-mudanca-do-clima",
+        "src-wiki-topic-desenvolvimento-sustentavel",
+        "src-wiki-topic-revolucao-industrial"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 3,
+      "narrative": [
+        "As preocupações modernas com a natureza remontam ao século XIX, divididas entre o preservacionismo (voltado à proteção de áreas selvagens sem presença humana, como os parques nacionais norte-americanos) e o conservacionismo (focado no manejo racional de florestas e águas como recursos produtivos). A industrialização acelerada do século XX, contudo, multiplicou a escala da poluição química, nuclear e atmosférica.",
+        "Na década de 1960 e início da de 1970, o movimento ambientalista contemporâneo ganhou força pública a partir de obras como Primavera Silenciosa (1962), de Rachel Carson, dos alertas sobre limites do crescimento e dos movimentos antinucleares. Em 1972, a Conferência de Estocolmo da ONU inaugurou a diplomacia ambiental multilateral.",
+        "Nos anos 1980 e 1990, o Relatório Brundtland (1987) popularizou a noção de desenvolvimento sustentável e a Rio-92 (Conferência das Nações Unidas sobre Meio Ambiente e Desenvolvimento, no Rio de Janeiro) instituiu a Convenção-Quadro sobre Mudança do Clima e a Convenção da Diversidade Biológica."
+      ],
+      "question": "Como o ambientalismo passou da preservação de parques à diplomacia climática global?",
+      "bridge": "Compreendida a trajetória histórica, o próximo capítulo examina os princípios da ciência climática e da justiça ambiental.",
+      "sourceIds": [
+        "src-wiki-topic-ambientalismo",
+        "src-wiki-topic-desenvolvimento-sustentavel",
+        "src-wiki-topic-industrializacao",
+        "src-wiki-topic-energia-nuclear"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "origem-estocolmo-rio92",
+              "title": "De Estocolmo (1972) à Rio-92",
+              "kicker": "Diplomacia ambiental",
+              "summary": "Reconhecimento internacional de que a degradação ambiental ultrapassa fronteiras nacionais e exige cooperação entre países ricos e em desenvolvimento.",
+              "paragraphs": [
+                "Na Rio-92 consagrou-se o princípio das responsabilidades comuns, porém diferenciadas: todos os Estados devem proteger o clima, mas os países industrializados têm maior responsabilidade histórica."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-desenvolvimento-sustentavel",
+                "src-wiki-topic-pais-em-desenvolvimento"
+              ],
+              "entityIds": [
+                "wiki-topic-desenvolvimento-sustentavel",
+                "wiki-topic-pais-em-desenvolvimento"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Ciência, equidade e transição",
+      "kicker": "Ciência, equidade e transição",
+      "minutes": 3,
+      "narrative": [
+        "A ciência climática sistematizada pelo Painel Intergovernamental sobre Mudanças Climáticas (IPCC), criado em 1988, estabeleceu com altíssimo grau de consenso que o aquecimento observado desde meados do século XX é causado inequivocamente por atividades humanas. Para limitar riscos extremos, o Acordo de Paris (2015) fixou a meta de conter o aumento da temperatura média global bem abaixo de 2 °C, buscando limitá-lo a 1,5 °C.",
+        "Do ponto de vista da justiça climática, o debate organiza-se em torno de três dimensões: justiça distributiva (repartição justa do orçamento de carbono remanescente e do financiamento para adaptação), justiça procedimental (participação efetiva de comunidades afetadas, povos indígenas e países em desenvolvimento nas decisões) e justiça restaurativa (compensação por perdas e danos).",
+        "Isso implica que a descarbonização da matriz energética e produtiva precisa ser uma 'transição justa', garantindo emprego, acesso à energia e proteção social aos trabalhadores e regiões dependentes de combustíveis fósseis."
+      ],
+      "question": "O que propõe o princípio da justiça climática frente às metas científicas do clima?",
+      "bridge": "Examinados os princípios, o capítulo seguinte organiza os conceitos centrais do debate ecológico.",
+      "sourceIds": [
+        "src-wiki-topic-mudanca-do-clima",
+        "src-wiki-topic-desenvolvimento-sustentavel",
+        "src-wiki-topic-agencia-internacional-de-energia"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "principio-responsabilidades-diferenciadas",
+              "title": "Responsabilidades comuns, porém diferenciadas",
+              "kicker": "Equidade Norte-Sul",
+              "summary": "Critério segundo o qual países que acumularam riqueza com emissões históricas devem liderar cortes rápidos e financiar adaptação no Sul Global.",
+              "paragraphs": [
+                "A recusa recorrente de grandes economias em cumprir metas de financiamento climático tornou-se um dos principais impasses das conferências anuais da ONU (COPs)."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-mudanca-do-clima",
+                "src-wiki-topic-pais-em-desenvolvimento"
+              ],
+              "entityIds": ["wiki-topic-mudanca-do-clima", "wiki-topic-pais-em-desenvolvimento"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Entre os conceitos essenciais estão ambientalismo, ecologismo, ecologia profunda, desenvolvimento sustentável, mudança do clima, racismo ambiental, mitigação, adaptação, transição justa e Antropoceno.",
+        "O conceito de racismo ambiental, formulado nos Estados Unidos na década de 1980 e amplamente adotado no Brasil, evidencia como depósitos de rejeitos tóxicos, áreas de risco climático e falta de saneamento recaem desproporcionalmente sobre populações negras, indígenas e periféricas."
+      ],
+      "question": "Que categorias distinguem ambientalismo, sustentabilidade, ecologia profunda e racismo ambiental?",
+      "bridge": "Com o vocabulário definido, o próximo capítulo situa os marcos históricos e diplomáticos.",
+      "sourceIds": [
+        "src-wiki-topic-ambientalismo",
+        "src-wiki-topic-ecologia-profunda",
+        "src-wiki-topic-desenvolvimento-sustentavel"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de IPCC, Acordo de Paris e Racismo ambiental aguardam criação no grafo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-ecologismo",
+            "wiki-topic-ambientalismo",
+            "wiki-topic-ecologia-profunda",
+            "wiki-topic-desenvolvimento-sustentavel"
+          ],
+          "mode": "concepts",
+          "notes": {
+            "wiki-topic-ecologia-profunda": "Corrente filosófica proposta por Arne Naess que atribui valor intrínseco a todos os seres vivos, criticando o antropocentrismo."
+          }
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "Marcos e épocas",
+      "kicker": "Marcos e épocas",
+      "minutes": 3,
+      "narrative": [
+        "Os marcos da questão ambiental contemporânea acompanham a aceleração da economia fóssil após 1945 (a 'Grande Aceleração'): Conferência de Estocolmo (1972), Relatório Brundtland (1987), criação do IPCC (1988), Rio-92 (1992), Protocolo de Quioto (1997), Acordo de Paris (2015) e os debates recentes sobre financiamento de perdas e danos e transição energética.",
+        "Nas últimas décadas, a emergência de movimentos juvenis pelo clima e a litigância climática nos tribunais transformaram as metas ambientais em disputas jurídicas diretas contra Estados e corporações."
+      ],
+      "question": "Quais conferências e marcos moldaram a governança climática global desde 1972?",
+      "bridge": "Situados os marcos históricos, o capítulo seguinte apresenta referências e correntes intelectuais.",
+      "sourceIds": [
+        "src-wiki-topic-mudanca-do-clima",
+        "src-wiki-topic-desenvolvimento-sustentavel",
+        "src-wiki-topic-revolucao-industrial"
+      ],
+      "review": null,
+      "gap": "Cronologia provisória apoiada nas entidades disponíveis no grafo.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "chronology",
+          "entityIds": [
+            "wiki-topic-revolucao-industrial",
+            "wiki-topic-ambientalismo",
+            "wiki-topic-mudanca-do-clima"
+          ],
+          "epochs": [
+            {
+              "itemId": "marco-clima-1",
+              "start": 1972,
+              "end": 2015
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
+        },
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-clima-1",
+              "title": "De Estocolmo ao Acordo de Paris (1972–2015)",
+              "kicker": "Governança multilateral",
+              "summary": "Quatro décadas de negociações que consolidaram o consenso científico climático mas enfrentaram lentidão na redução efetiva de emissões.",
+              "paragraphs": [
+                "Apesar da expansão de energias renováveis como solar e eólica, o consumo global de combustíveis fósseis continuou crescendo até a década de 2020."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-mudanca-do-clima",
+                "src-wiki-topic-agencia-internacional-de-energia"
+              ],
+              "entityIds": [
+                "wiki-topic-mudanca-do-clima",
+                "wiki-topic-agencia-internacional-de-energia"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "wiki-topic-revolucao-industrial",
+            "wiki-topic-energia-nuclear",
+            "wiki-topic-ambientalismo",
+            "wiki-topic-desenvolvimento-sustentavel",
+            "wiki-topic-mudanca-do-clima"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Correntes e formuladores",
+      "kicker": "Correntes e formuladores",
+      "minutes": 2,
+      "narrative": [
+        "O pensamento ecológico reúne autores de tradições distintas: Rachel Carson na denúncia dos agrotóxicos; Arne Naess na ecologia profunda; Herman Daly e Nicholas Georgescu-Roegen na economia ecológica crítica ao crescimento ilimitado; e pensadores como Vandana Shiva, Joan Martínez Alier e Robert Bullard na articulação entre ecologia, Sul Global e justiça ambiental.",
+        "No Brasil, lideranças e intelectuais como Chico Mendes — articulador da aliança dos povos da floresta e das reservas extrativistas —, José Lutzenberger, Marina Silva e Ailton Krenak inseriram a proteção da Amazônia e os saberes indígenas no centro do debate político."
+      ],
+      "question": "Quem formulou a ecologia política, a economia ecológica e o ecologismo dos pobres?",
+      "bridge": "Dos formuladores às correntes, o capítulo seguinte compara as principais vertentes verdes.",
+      "sourceIds": [
+        "src-wiki-topic-ambientalismo",
+        "src-wiki-topic-ecologia-profunda",
+        "src-wiki-topic-capitalismo"
+      ],
+      "review": null,
+      "gap": "Verbetes de Chico Mendes, Rachel Carson e Ailton Krenak pendentes de ingestão.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-ecologismo",
+            "wiki-topic-ambientalismo",
+            "wiki-topic-ecologia-profunda"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Vertentes ecológicas e econômicas",
+      "kicker": "Vertentes ecológicas e econômicas",
+      "minutes": 2,
+      "narrative": [
+        "As respostas políticas à crise ecológica dividem-se principalmente entre o ambientalismo de mercado ou modernização ecológica (que aposta em precificação de carbono, inovação tecnológica e crescimento verde dentro do capitalismo), o ecossocialismo (que vincula a crise ecológica à lógica de acumulação infinita do capital) e o decrescimento (que propõe reduzir deliberadamente o consumo material e energético nas economias ricas).",
+        "Há ainda o 'ecologismo dos pobres', formulado por Joan Martínez Alier para descrever lutas de comunidades camponesas, indígenas e pesqueiras na defesa direta de seus territórios contra mineração, monoculturas e grandes barragens."
+      ],
+      "question": "Como diferem o capitalismo verde, o ecossocialismo e a ecologia profunda?",
+      "bridge": "Comparadas as vertentes, segue o capítulo sobre o Brasil, a Amazônia e os conflitos socioambientais.",
+      "sourceIds": [
+        "src-wiki-topic-capitalismo",
+        "src-wiki-topic-desenvolvimento-economico",
+        "src-wiki-topic-ecologia-profunda"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-crescimento-verde",
+              "title": "Modernização ecológica e transição de mercado",
+              "kicker": "Reforma tecnológica",
+              "summary": "Propõe desacoplar o crescimento econômico das emissões por meio de energias renováveis, mercados de carbono e regulação estatal.",
+              "paragraphs": [
+                "Inspira acordos internacionais e pacotes de investimento verde na União Europeia, nos Estados Unidos e em economias emergentes."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-desenvolvimento-sustentavel",
+                "src-wiki-topic-desenvolvimento-economico"
+              ],
+              "entityIds": [
+                "wiki-topic-desenvolvimento-sustentavel",
+                "wiki-topic-desenvolvimento-economico"
+              ],
+              "classification": "interpretação"
+            },
+            {
+              "id": "vertente-ecossocialismo-decrescimento",
+              "title": "Ecologia política, ecossocialismo e decrescimento",
+              "kicker": "Crítica sistêmica",
+              "summary": "Argumenta que um planeta finito não comporta crescimento infinito da extração material, exigindo redistribuição radical e mudança de padrão produtivo.",
+              "paragraphs": [
+                "Enfatiza que a redução de consumo nos países ricos deve abrir espaço ecológico para o atendimento de necessidades básicas no Sul Global."
+              ],
+              "sourceIds": ["src-wiki-topic-capitalismo", "src-wiki-topic-ecologia-profunda"],
+              "entityIds": ["wiki-topic-capitalismo", "wiki-topic-ecologia-profunda"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Brasil, Amazônia e conflitos territoriais",
+      "kicker": "Brasil, Amazônia e conflitos territoriais",
+      "minutes": 2,
+      "narrative": [
+        "O Brasil ocupa posição singular na geopolítica climática: possui matriz elétrica majoritariamente renovável (hidrelétrica, eólica e solar) e abriga a maior floresta tropical do planeta, mas suas emissões concentram-se historicamente no desmatamento da Amazônia e do Cerrado e na agropecuária extensiva.",
+        "Por isso, a política ambiental brasileira envolve disputas intensas em torno da demarcação de terras indígenas e quilombolas, da fiscalização do desmatamento, do licenciamento de infraestrutura e da transição para uma bioeconomia que gere renda local sem destruir a floresta em pé."
+      ],
+      "question": "Qual o papel do Brasil e da Amazônia na geopolítica e nas disputas da justiça climática?",
+      "bridge": "Examinado o caso brasileiro, o capítulo seguinte aborda o debate econômico central da transição.",
+      "sourceIds": [
+        "src-wiki-topic-desenvolvimento-sustentavel",
+        "src-wiki-topic-pais-em-desenvolvimento",
+        "src-wiki-topic-mudanca-do-clima"
+      ],
+      "review": null,
+      "gap": "Aguarda verbetes dedicados da Amazônia, Constituição de 1988 (art. 225) e Chico Mendes.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-mudanca-do-clima",
+            "wiki-topic-desenvolvimento-sustentavel",
+            "wiki-topic-pais-em-desenvolvimento",
+            "wiki-topic-agencia-internacional-de-energia"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Um dos debates mais agudos da economia política contemporânea opõe defensores do crescimento verde — que confiam na substituição tecnológica e na eficiência energética para compatibilizar expansão do PIB e metas climáticas — e defensores do decrescimento ou pós-crescimento, para quem os limites biofísicos do planeta inviabilizam o crescimento contínuo do consumo material.",
+        "Discute-se também o papel da energia nuclear na transição de baixo carbono, os riscos de neocolonialismo verde na corrida por minerais críticos (lítio, cobre, terras raras) no Sul Global e a eficácia dos créditos de carbono."
+      ],
+      "question": "É possível conciliar crescimento econômico contínuo com estabilidade climática?",
+      "bridge": "Dos debates econômicos, o capítulo seguinte mapeia as conexões no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-desenvolvimento-sustentavel",
+        "src-wiki-topic-capitalismo",
+        "src-wiki-topic-energia-nuclear"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-crescimento-verde-decrescimento",
+              "title": "Crescimento verde versus decrescimento",
+              "question": "A transição energética e a inovação tecnológica bastam para descarbonizar a economia mantendo o crescimento do PIB, ou é necessário reduzir a escala produtiva nos países ricos?",
+              "scope": "Debate econômico e ecológico sobre os caminhos da transição climática no século XXI.",
+              "defence": {
+                "id": "debate-amb-defesa",
+                "title": "Viabilidade do desacoplamento e da inovação",
+                "kicker": "Crescimento verde",
+                "summary": "A queda acelerada no custo da energia solar, eólica e de baterias mostra que é possível expandir serviços de baixo carbono e elevar o bem-estar reduzindo emissões.",
+                "paragraphs": [
+                  "A queda acelerada no custo da energia solar, eólica e de baterias mostra que é possível expandir serviços de baixo carbono e elevar o bem-estar reduzindo emissões."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-desenvolvimento-economico",
+                  "src-wiki-topic-agencia-internacional-de-energia"
+                ],
+                "entityIds": [
+                  "wiki-topic-desenvolvimento-economico",
+                  "wiki-topic-agencia-internacional-de-energia"
+                ],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-amb-critica",
+                "title": "Insuficiência do desacoplamento em escala global",
+                "kicker": "Economia ecológica e decrescimento",
+                "summary": "Ganhos de eficiência frequentemente geram aumento do consumo total (efeito rebote) e transferem custos extrativos de minerais para o Sul Global sem cumprir o ritmo exigido por 1,5 °C.",
+                "paragraphs": [
+                  "Ganhos de eficiência frequentemente geram aumento do consumo total (efeito rebote) e transferem custos extrativos de minerais para o Sul Global sem cumprir o ritmo exigido por 1,5 °C."
+                ],
+                "sourceIds": ["src-wiki-topic-capitalismo", "src-wiki-topic-mudanca-do-clima"],
+                "entityIds": ["wiki-topic-capitalismo", "wiki-topic-mudanca-do-clima"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-amb-resposta",
+                "title": "Transição diferenciada entre Norte e Sul Global",
+                "kicker": "Justiça climática",
+                "summary": "Reduzir desperdício e consumo excessivo nas economias de alta renda é compatível com investir em infraestrutura limpa, saúde e moradia nos países em desenvolvimento.",
+                "paragraphs": [
+                  "Reduzir desperdício e consumo excessivo nas economias de alta renda é compatível com investir em infraestrutura limpa, saúde e moradia nos países em desenvolvimento."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-pais-em-desenvolvimento",
+                  "src-wiki-topic-desenvolvimento-sustentavel"
+                ],
+                "entityIds": [
+                  "wiki-topic-pais-em-desenvolvimento",
+                  "wiki-topic-desenvolvimento-sustentavel"
+                ],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-amb-limites",
+                "title": "Ausência de séries de emissões e relatórios do IPCC no acervo",
+                "kicker": "Limitação editorial",
+                "summary": "Este rascunho ainda não integra dados quantitativos de emissões por país nem citações literais dos relatórios recentes do IPCC.",
+                "paragraphs": [
+                  "Este rascunho ainda não integra dados quantitativos de emissões por país nem citações literais dos relatórios recentes do IPCC."
+                ],
+                "sourceIds": ["src-wiki-topic-mudanca-do-clima"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura conecta Ambientalismo, Ecossocialismo, Ecologia profunda, Capitalismo, Desenvolvimento sustentável e Direitos humanos, situando a crise climática dentro das disputas contemporâneas sobre desigualdade global e soberania."
+      ],
+      "question": "Como a questão climática se liga a outras tradições econômicas e políticas do acervo?",
+      "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-ambientalismo",
+        "src-wiki-topic-mudanca-do-clima",
+        "src-wiki-topic-desenvolvimento-sustentavel"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-ambientalismo"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 2,
+      "narrative": [
+        "O roteiro reúne obras de referência sobre ecologia política, economia ecológica, história ambiental e pensamento indígena brasileiro."
+      ],
+      "question": "Quais livros oferecem base sólida sobre meio ambiente e justiça climática?",
+      "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
+      "sourceIds": ["src-wiki-topic-ambientalismo", "src-wiki-topic-mudanca-do-clima"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "O Ecologismo dos Pobres",
+              "author": "Joan Martínez Alier",
+              "year": "2002",
+              "edition": "São Paulo, Contexto",
+              "level": "introdutório",
+              "theme": "Conflitos ecológicos distributivos",
+              "why": "Mostra como comunidades locais defendem seus meios de vida contra o extrativismo, conectando ecologia e justiça social.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "Ideias para Adiar o Fim do Mundo",
+              "author": "Ailton Krenak",
+              "year": "2019",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "introdutório",
+              "theme": "Crítica indígena à mercantilização da natureza",
+              "why": "Ensaio breve que questiona a separação moderna entre humanidade e Terra a partir da perspectiva indígena brasileira.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "Prosperidade sem Crescimento",
+              "author": "Tim Jackson",
+              "year": "2009",
+              "edition": "São Paulo, Abril / Planeta Sustentável",
+              "level": "intermediário",
+              "theme": "Limites ecológicos e economia",
+              "why": "Examina empiricamente os dilemas do desacoplamento econômico e propõe caminhos de bem-estar dentro dos limites planetários.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial da Onda 5 para Meio ambiente e justiça climática, apoiado nas entidades já publicadas no grafo canônico sobre ambientalismo, clima, energia e desenvolvimento. Revisão humana não registrada."
+      ],
+      "question": "Quais fontes sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-ambientalismo",
+        "src-wiki-topic-ecologia-profunda",
+        "src-wiki-topic-mudanca-do-clima",
+        "src-wiki-topic-desenvolvimento-sustentavel",
+        "src-wiki-topic-revolucao-industrial",
+        "src-wiki-topic-capitalismo",
+        "src-wiki-topic-desenvolvimento-economico",
+        "src-wiki-topic-pais-em-desenvolvimento",
+        "src-wiki-topic-agencia-internacional-de-energia",
+        "src-wiki-topic-energia-nuclear",
+        "src-wiki-topic-industrializacao"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-ambientalismo",
+            "src-wiki-topic-ecologia-profunda",
+            "src-wiki-topic-mudanca-do-clima",
+            "src-wiki-topic-desenvolvimento-sustentavel",
+            "src-wiki-topic-revolucao-industrial",
+            "src-wiki-topic-capitalismo",
+            "src-wiki-topic-desenvolvimento-economico",
+            "src-wiki-topic-pais-em-desenvolvimento",
+            "src-wiki-topic-agencia-internacional-de-energia",
+            "src-wiki-topic-energia-nuclear",
+            "src-wiki-topic-industrializacao"
+          ]
+        }
+      ]
+    }
+  ]
+}

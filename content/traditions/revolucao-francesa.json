@@ -1,0 +1,37 @@
+{
+  "slug": "revolucao-francesa",
+  "subjectType": "periodo",
+  "kind": "periodo",
+  "rootQid": "Q6534",
+  "titles": {
+    "pt": "Revolução Francesa",
+    "en": "French Revolution"
+  },
+  "palette": "liberal",
+  "icon": "event",
+  "scope": {
+    "classificationNote": "Processo revolucionário francês (1789–1799), do colapso do Antigo Regime e da Declaração dos Direitos do Homem e do Cidadão à Convenção jacobina, à abolição colonial de 1794 e à ascensão de Napoleão Bonaparte.",
+    "period": "1789–1799",
+    "geography": "França, Caribe (Saint-Domingue/Haiti) e Europa",
+    "includes": [
+      "Crise do Antigo Regime, Estados Gerais, Queda da Bastilha e Declaração de 1789",
+      "Monarquia constitucional, Convenção Nacional, jacobinismo, Terror e reação termidoriana",
+      "Revolução Haitiana, abolição da escravidão nas colônias (1794), Era Napoleônica e recepção atlântica"
+    ],
+    "excludes": [
+      "Guerras napoleônicas posteriores a 1804 fora do desdobramento direto da revolução"
+    ]
+  },
+  "belonging": {
+    "qids": ["Q6534", "Q142", "Q7275", "Q12539"],
+    "note": "Registro inicial da Onda 4A para a leitura de Revolução Francesa."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Francesa"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:French Revolution"
+  }
+}

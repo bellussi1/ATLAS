@@ -85,23 +85,36 @@
           </li>
         </ul>
       </nav>
-      <form class="search" role="search" aria-label="Busca no acervo" (submit)="search($event)">
-        <label for="header-search" class="visually-hidden">Buscar no acervo</label>
-        <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true">
-          <circle cx="10.5" cy="10.5" r="6.5" />
-          <path d="M15.5 15.5L21 21" />
-        </svg>
-        <input
-          id="header-search"
-          class="search__input"
-          type="search"
-          autocomplete="off"
-          placeholder="Buscar no acervo…"
-          [value]="query()"
-          (input)="query.set($any($event.target).value)"
-        />
-        <button class="search__submit" type="submit">Buscar</button>
-      </form>
+      <div class="header-tools">
+        <form class="search" role="search" aria-label="Busca no acervo" (submit)="search($event)">
+          <label for="header-search" class="visually-hidden">Buscar no acervo</label>
+          <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <path d="M15.5 15.5L21 21" />
+          </svg>
+          <input
+            id="header-search"
+            class="search__input"
+            type="search"
+            autocomplete="off"
+            placeholder="Buscar no acervo…"
+            [value]="query()"
+            (input)="query.set($any($event.target).value)"
+          />
+          <button class="search__submit" type="submit">Buscar</button>
+        </form>
+        <a
+          class="changelog-link"
+          routerLink="/changelog"
+          [class.is-active]="section() === 'changelog'"
+          [attr.aria-current]="section() === 'changelog' ? 'page' : null"
+          aria-label="Novidades e histórico de versões"
+          title="Novidades"
+          (click)="close()"
+        >
+          <app-icon name="history" />
+        </a>
+      </div>
     </div>
   </div>
 </header>
