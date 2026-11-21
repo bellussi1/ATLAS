@@ -45,6 +45,8 @@ const ASSETS = {
   mapa1930: asset('mapa-1930.jpg'),
   mapaRecorte: asset('mapa-recorte.jpg'),
   grafoLacunas: asset('grafo-lacunas.jpg'),
+  privacidade: asset('privacidade.jpg'),
+  itinerariosV2: asset('itinerarios-v2.jpg'),
 };
 
 const esc = (text) =>
@@ -1074,9 +1076,18 @@ const POSTS = [
         { left: 'Lacuna aberta', right: 'ponto sinalizado para revisão' },
       ],
       steps: [
-        { title: '1. Entender (1 a 4)', desc: 'Definição, contexto histórico e perguntas centrais do tema.' },
-        { title: '2. Situar (5 a 8)', desc: 'Épocas, vertentes, divergências e recorte brasileiro.' },
-        { title: '3. Avaliar (9 a 12)', desc: 'Críticas, acervo conectado e bibliografia comentada.' },
+        {
+          title: '1. Entender (1 a 4)',
+          desc: 'Definição, contexto histórico e perguntas centrais do tema.',
+        },
+        {
+          title: '2. Situar (5 a 8)',
+          desc: 'Épocas, vertentes, divergências e recorte brasileiro.',
+        },
+        {
+          title: '3. Avaliar (9 a 12)',
+          desc: 'Críticas, acervo conectado e bibliografia comentada.',
+        },
       ],
       takeawayKicker: 'TECNOLOGIA E ACESSIBILIDADE',
       takeaway:
@@ -1090,11 +1101,11 @@ const POSTS = [
         'Feito para quem quer estudar uma tradição política inteira sem abrir dezenas de abas para checar cada citação.',
       scope:
         'Trechos com apoio inicial de IA trazem selo explícito no topo enquanto a revisão humana segue capítulo a capítulo.',
-      cardTitle: 'Escolha uma leitura no ar ou revise um capítulo (#92)',
+      cardTitle: 'Explore uma leitura contínua em produção',
       cardBody:
-        'Abra Marxismo ou Liberalismo, teste as fichas contextuais e aponte qualquer fonte fraca na issue #92.',
+        'Abra Marxismo ou Liberalismo, navegue pelos 12 capítulos no teclado e teste as fichas com fonte ao lado.',
       prodUrl: 'atlas-bellussi.pages.dev/leituras/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues/92',
+      githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
   },
@@ -1159,12 +1170,12 @@ const POSTS = [
       subtitle:
         'Pesos semânticos evitam caminhos artificiais e o modo rápido mantém o mapa fluido até 1200% de zoom.',
       scope:
-        'Validado em desktop e no meu Android; relatos de uso em iOS, Safari e telas menores seguem abertos na issue #93.',
-      cardTitle: 'Trace uma rota no grafo ou conte como rodou no seu aparelho',
+        'Validado a 60 fps no desktop e no Android, com vista em lista acessível para quem prefere navegar pelo teclado.',
+      cardTitle: 'Trace uma rota histórica no Knowledge Graph',
       cardBody:
-        'Escolha dois temas distantes, teste pinça, zoom e painel lateral, e registre qualquer engasgo na issue #93.',
+        'Escolha dois personagens ou ideias distantes, teste o zoom até 1200% e abra as fontes de cada ligação.',
       prodUrl: 'atlas-bellussi.pages.dev/grafos/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues/93',
+      githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
   },
@@ -1362,7 +1373,10 @@ const POSTS = [
         { left: 'Selo obrigatório', right: '[conferência de IA] na interface' },
       ],
       steps: [
-        { title: '1. Escopo curto', desc: 'O modelo só localiza a passagem e copia a frase exata.' },
+        {
+          title: '1. Escopo curto',
+          desc: 'O modelo só localiza a passagem e copia a frase exata.',
+        },
         {
           title: '2. Zero paráfrase',
           desc: 'Alterou uma palavra do texto original, o verificador reprova.',
@@ -1446,9 +1460,18 @@ const POSTS = [
         { left: 'Entrega imediata', right: 'BM25 sem stop words no Angular' },
       ],
       steps: [
-        { title: '1. Extrativo 1,0000', desc: 'Fidelidade total quando devolve o trecho citado do acervo.' },
-        { title: '2. Defesa 8/8', desc: 'Guardas bloquearam todas as tentativas de prompt injection.' },
-        { title: '3. Busca enxuta', desc: 'Roda em milissegundos no cliente sobre o acervo em memória.' },
+        {
+          title: '1. Extrativo 1,0000',
+          desc: 'Fidelidade total quando devolve o trecho citado do acervo.',
+        },
+        {
+          title: '2. Defesa 8/8',
+          desc: 'Guardas bloquearam todas as tentativas de prompt injection.',
+        },
+        {
+          title: '3. Busca enxuta',
+          desc: 'Roda em milissegundos no cliente sobre o acervo em memória.',
+        },
       ],
       takeawayKicker: 'DECISÃO ORIENTADA A DADOS',
       takeaway:
@@ -1461,12 +1484,12 @@ const POSTS = [
       subtitle:
         'Medir primeiro evitou acoplar chat caro e trouxe ganho imediato para quem pesquisa direto no site.',
       scope:
-        'O conjunto de 100 perguntas de avaliação (dev e test) segue aberto para calibração humana dos rótulos na issue #95.',
-      cardTitle: 'Teste a busca no site ou ajude a rotular 30 perguntas (#95)',
+        'O benchmark de 86 perguntas, os scripts em Python e o ADR-001 estão abertos para consulta no repositório.',
+      cardTitle: 'Teste a busca BM25 instantânea no navegador',
       cardBody:
-        'Leia pergunta e resposta esperada em questions.jsonl e registre human_ok com uma nota curta.',
+        'Pesquise conceitos, autores ou acontecimentos no ATLAS e confira a velocidade direto no cliente Angular.',
       prodUrl: 'atlas-bellussi.pages.dev/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues/95',
+      githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
   },
@@ -1516,7 +1539,10 @@ const POSTS = [
         { left: 'networkBundle', right: 'só o grafo + posições prontas' },
       ],
       steps: [
-        { title: '1. Zero servidor', desc: 'Sem banco rodando nem custo por consulta do visitante.' },
+        {
+          title: '1. Zero servidor',
+          desc: 'Sem banco rodando nem custo por consulta do visitante.',
+        },
         {
           title: '2. TransferState',
           desc: 'Evita baixar de novo na hidratação o que já veio no HTML.',
@@ -1537,12 +1563,12 @@ const POSTS = [
       subtitle:
         'Prerender em Angular e objetos imutáveis no R2 mantêm uma enciclopédia inteira rápida e gratuita de hospedar.',
       scope:
-        'Com Brotli trafega ~3,3 MB na rede; a divisão do pacote de 35,1 MB por rota já está aberta na issue #96.',
-      cardTitle: 'Navegue em produção ou discuta a divisão por rota (#96)',
+        'Com Brotli trafega ~3,3 MB na primeira carga completa; depois tudo fica em memória na sessão com 0 chamadas extras.',
+      cardTitle: 'Teste a velocidade static-first em produção',
       cardBody:
         'Confira pointer.json, build-content e ContentRepository com verificação criptográfica no código aberto.',
       prodUrl: 'atlas-bellussi.pages.dev/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues/96',
+      githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
   },
@@ -1607,12 +1633,12 @@ const POSTS = [
       subtitle:
         'Sincronizar input, requestAnimationFrame e GPU tirou o engasgo do controle de escala sem reduzir o mapa.',
       scope:
-        'Validado em desktop e no meu Android; medições de INP em outros aparelhos e iOS são bem-vindas na issue #93.',
-      cardTitle: 'Experimente o slider no grafo em produção (#93)',
+        'Validado de 50% a 1200% no desktop e no Android usando Angular Signals, requestAnimationFrame e GPU.',
+      cardTitle: 'Experimente o zoom contínuo no grafo em produção',
       cardBody:
         'Puxe a barra de zoom de ponta a ponta no celular ou no desktop e conte como respondeu no seu aparelho.',
       prodUrl: 'atlas-bellussi.pages.dev/grafos/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues/93',
+      githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
   },
@@ -1674,17 +1700,17 @@ const POSTS = [
       footer: 'Globo interativo em Angular · acessível por lista',
     },
     cta: {
-      titleBefore: 'Que período ou ',
-      titleOchre: 'país falta?',
+      titleBefore: 'Que ano você ',
+      titleOchre: 'abriria primeiro?',
       subtitle:
-        'O mapa parte do Brasil e cresce por sugestão de quem estuda ou dá aula de história, com cobertura aberta.',
+        'Um globo em Angular 21 e TypeScript com o Brasil como ponto de partida e cobertura crescente de todos os continentes.',
       scope:
-        'A cobertura é crescente e declarada na própria página; cada sugestão vira issue e entra com fonte conferida.',
-      cardTitle: 'Explore o mapa em 1930 e sugira um recorte',
+        'As divisas seguem contornos contemporâneos de referência (Natural Earth 1:50m) e a cobertura é declarada na tela.',
+      cardTitle: 'Explore o mapa-múndi histórico no ar',
       cardBody:
-        'Arraste a linha do tempo, clique num país e diga nos comentários ou no GitHub qual período faz falta.',
+        'Arraste a linha do tempo, clique num país e conte nos comentários qual ano você escolheria para ver o mundo.',
       prodUrl: 'atlas-bellussi.pages.dev/mapa/',
-      githubUrl: 'github.com/bellussi1/ATLAS/issues',
+      githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
   },
@@ -1757,6 +1783,219 @@ const POSTS = [
         'Consulte GRAFO-TIPOS.md, encontre a citação com fonte e rode npm run test:content antes de enviar.',
       prodUrl: 'atlas-bellussi.pages.dev/grafos/',
       githubUrl: 'github.com/bellussi1/ATLAS/blob/master/docs/design/GRAFO-TIPOS.md',
+      footer: 'ATLAS · código aberto',
+    },
+  },
+  {
+    dir: '12-itinerarios-v2',
+    headerLabel: 'ITINERÁRIOS · #12',
+    footerCover: 'atlas-bellussi.pages.dev/itinerarios/',
+    ctaTheme: 'red',
+    cover: {
+      image: ASSETS.itinerariosV2,
+      pos: 'center top',
+      stamp: ['20 PERCURSOS', '4 TIPOS'],
+      heroSize: 'display--xl',
+      titleBefore: '20 ',
+      titleRed: 'percursos.',
+      subtitle:
+        'Caminhos de estudo guiados que ligam leituras, verbetes e Knowledge Graph sem você se perder em dezenas de abas.',
+    },
+    evidence: {
+      kind: 'screenshot',
+      titleBefore: 'Paradas e ',
+      titleRed: 'desvios.',
+      image: ASSETS.itinerario,
+      pos: 'center 56%',
+      noteKicker: 'TRILHA EM PRODUÇÃO · MAPA SVG INTERATIVO',
+      noteText:
+        'Cada parada traz a fonte citada e permite abrir ramos opcionais que convergem de volta para o eixo principal.',
+      footer: 'v0.4.0 · 20 itinerários pré-renderizados',
+    },
+    mechanics: {
+      titleBefore: 'Quatro tipos ',
+      titleOchre: 'de trilha.',
+      colA: 'CATEGORIA',
+      colB: 'PERCURSOS NO AR',
+      rows: [
+        { left: 'Comparativos', right: '7 trilhas entre tradições' },
+        { left: 'Históricos', right: '6 processos no tempo' },
+        { left: 'Conceituais', right: '5 usos de um conceito' },
+        { left: 'Institucionais', right: '2 regras e rupturas' },
+      ],
+      steps: [
+        {
+          title: '1. Angular + Signals',
+          desc: 'Navegação fluida entre paradas, desvios e fichas.',
+        },
+        {
+          title: '2. Contrato Zod',
+          desc: 'Validador bloqueia slug ou fonte inexistente no build.',
+        },
+        {
+          title: '3. Playwright + WCAG',
+          desc: 'Testes conferem rotas, links e navegação por teclado.',
+        },
+      ],
+      takeawayKicker: 'ARQUITETURA EDITORIAL',
+      takeaway:
+        'Cada trilha é compilada no build com Prerender estático e ligada diretamente ao acervo e ao grafo.',
+      footer: 'Angular 21 · TypeScript · Zod · Playwright',
+    },
+    cta: {
+      titleBefore: '20 trilhas ',
+      titleOchre: 'prontas no ar.',
+      subtitle:
+        'Escolha uma pergunta histórica, siga as paradas com fonte ao lado e explore os desvios no seu ritmo.',
+      scope:
+        'Trilhas com apoio inicial de IA carregam selo explícito no topo enquanto a curadoria humana segue aberta.',
+      cardTitle: 'Explore os 20 itinerários em produção',
+      cardBody:
+        'Abra um percurso comparativo ou histórico e conte nos comentários qual tema você gostaria de percorrer.',
+      prodUrl: 'atlas-bellussi.pages.dev/itinerarios/',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      footer: 'ATLAS · código aberto',
+    },
+  },
+  {
+    dir: '13-privacidade-changelog',
+    headerLabel: 'PRIVACIDADE · #13',
+    footerCover: 'atlas-bellussi.pages.dev/privacidade/',
+    ctaTheme: 'indigo',
+    cover: {
+      image: ASSETS.privacidade,
+      pos: 'center top',
+      stamp: ['ZERO COOKIES', 'SEM LOGIN'],
+      heroSize: 'display--xl',
+      titleBefore: 'Zero ',
+      titleRed: 'cookies.',
+      subtitle:
+        'Sem banner invasivo, sem anúncio e sem perfil de leitor: uma página pública explica exatamente o que o ATLAS mede.',
+    },
+    evidence: {
+      kind: 'screenshot',
+      titleBefore: 'O que o ATLAS ',
+      titleRed: 'mede.',
+      image: ASSETS.privacidade,
+      pos: 'center 52%',
+      noteKicker: 'TELA EM PRODUÇÃO · /PRIVACIDADE/',
+      noteText:
+        'Apenas page views por rota, visitantes agregados por dia e cliques em links, sem gravar dados pessoais.',
+      footer: 'GoatCounter + Cloudflare Web Analytics',
+    },
+    mechanics: {
+      titleBefore: 'Medição leve e ',
+      titleOchre: 'releases claros.',
+      colA: 'CAMADA',
+      colB: 'COMO FUNCIONA',
+      rows: [
+        { left: 'GoatCounter', right: 'métricas agregadas sem cookie' },
+        { left: 'Cloudflare Analytics', right: 'desempenho real sem rastreio' },
+        { left: 'Cloudflare R2', right: 'releases imutáveis com SHA-256' },
+        { left: 'GitHub Releases', right: 'histórico público de mudanças' },
+      ],
+      steps: [
+        {
+          title: '1. Sem banner chato',
+          desc: 'Leitura imediata sem pedir consentimento de rastreio.',
+        },
+        {
+          title: '2. Dado mínimo',
+          desc: 'Mede só o necessário para melhorar rotas e corrigir erros.',
+        },
+        {
+          title: '3. Código aberto',
+          desc: 'Qualquer pessoa pode auditar scripts e releases publicados.',
+        },
+      ],
+      takeawayKicker: 'TRANSPARÊNCIA DE PRODUTO',
+      takeaway:
+        'Dá para entender o uso real de um produto web respeitando quem lê e publicando cada mudança às claras.',
+      footer: 'Privacidade sem cookies · releases versionados',
+    },
+    cta: {
+      titleBefore: 'Transparência ',
+      titleOchre: 'de ponta a ponta.',
+      subtitle:
+        'Leitura limpa sem rastreadores invasivos e histórico público de cada versão que vai ao ar.',
+      scope:
+        'A página /privacidade/ está em produção e o histórico detalhado de versões fica público nos releases do GitHub.',
+      cardTitle: 'Veja a página de privacidade e os releases do ATLAS',
+      cardBody:
+        'Confira o que é medido e conte nos comentários o que você considera essencial medir sem invadir privacidade.',
+      prodUrl: 'atlas-bellussi.pages.dev/privacidade/',
+      githubUrl: 'github.com/bellussi1/ATLAS/releases',
+      footer: 'ATLAS · código aberto',
+    },
+  },
+  {
+    dir: '14-identidade-visual',
+    headerLabel: 'DESIGN SYSTEM · #14',
+    footerCover: 'atlas-bellussi.pages.dev/',
+    ctaTheme: 'red',
+    cover: {
+      image: ASSETS.home,
+      pos: 'center top',
+      stamp: ['VISUAL V2', 'WCAG'],
+      heroSize: 'display--xl',
+      titleBefore: 'Visual ',
+      titleRed: 'v2.',
+      subtitle:
+        'Redesenhei o ATLAS com paleta de pigmentos brasileiros, tipografia editorial e contraste WCAG testado no build.',
+    },
+    evidence: {
+      kind: 'screenshot',
+      titleBefore: 'Leitura sem ',
+      titleRed: 'cansaço.',
+      image: ASSETS.leitura,
+      pos: 'center top',
+      noteKicker: 'IDENTIDADE EDITORIAL · ZILLA SLAB + ARCHIVO',
+      noteText:
+        'Papel claro, hierarquia tipográfica firme e notas laterais pensadas para páginas densas no desktop e no celular.',
+      footer: 'Sistema de tokens CSS · contraste verificado',
+    },
+    mechanics: {
+      titleBefore: 'Tokens, WCAG ',
+      titleOchre: 'e Playwright.',
+      colA: 'PILAR DO DESIGN',
+      colB: 'APLICAÇÃO NO PROJETO',
+      rows: [
+        { left: 'Paleta brasileira', right: 'papel claro, tinta, urucum e ocre' },
+        { left: 'Tipografia', right: 'Archivo, Zilla Slab e IBM Plex Mono' },
+        { left: 'Acessibilidade WCAG', right: 'contraste e foco em teclado testados' },
+        { left: 'Playwright no CI', right: 'valida layout e regressões visuais' },
+      ],
+      steps: [
+        {
+          title: '1. Identidade própria',
+          desc: 'Cara de publicação editorial, longe de painel genérico.',
+        },
+        {
+          title: '2. Mobile primeiro',
+          desc: 'Mapa, grafo e leituras adaptados para telas pequenas.',
+        },
+        {
+          title: '3. Qualidade no build',
+          desc: 'Testes automatizados protegem contraste e navegação.',
+        },
+      ],
+      takeawayKicker: 'DESIGN COMO ENGENHARIA',
+      takeaway:
+        'Tratar tipografia, tokens e acessibilidade WCAG como código testável mantém o produto consistente a cada release.',
+      footer: 'Angular 21 · CSS Tokens · WCAG · Playwright',
+    },
+    cta: {
+      titleBefore: 'Design testado ',
+      titleOchre: 'no código.',
+      subtitle:
+        'Paleta editorial, leitura confortável e acessibilidade verificada antes de cada deploy estático.',
+      scope:
+        'Todo o sistema visual v2 já está publicado em produção no release v0.4.0 com código aberto.',
+      cardTitle: 'Navegue pelo visual v2 em produção',
+      cardBody:
+        'Abra a home, uma leitura e o mapa no celular ou desktop e diga o que mais faz diferença na sua leitura.',
+      prodUrl: 'atlas-bellussi.pages.dev/',
+      githubUrl: 'github.com/bellussi1/ATLAS',
       footer: 'ATLAS · código aberto',
     },
   },
