@@ -3,17 +3,30 @@
   "id": "itinerary-revolucoes-e-contrarrevolucoes",
   "slug": "revolucoes-e-contrarrevolucoes",
   "kind": "comparativo",
-  "title": "Revoluções e Contrarrevoluções: Um Comparativo",
-  "question": "Como as revoluções de 1789, 1917, 1949 e 1959 moldaram o mundo e quais foram as respostas conservadoras a elas?",
-  "deck": "Este itinerário explora as revoluções de 1789, 1917, 1949 e 1959, comparando seus contextos, causas e consequências. Também analisa as respostas conservadoras a essas transformações.",
-  "summary": "Este itinerário analisa quatro revoluções importantes do século XX e suas respostas conservadoras, oferecendo uma visão comparativa de seus impactos globais.",
+  "title": "Revoluções e contrarrevoluções: ciclos modernos em perspectiva comparada",
+  "question": "Como as revoluções de 1789, 1917, 1949 e 1959 reconfiguraram o Estado e quais foram as respostas conservadoras a elas?",
+  "deck": "Da teoria das revoluções aos marcos de 1789, 1917, 1949 e 1959, seis paradas comparam causas, rupturas institucionais e reações conservadoras.",
+  "summary": "O percurso analisa quatro grandes ciclos revolucionários modernos — da França do século XVIII à Rússia, China e Cuba no século XX — e as reações contrarrevolucionárias que moldaram a política contemporânea.",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Gerado automaticamente com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Enriquecido com ligação à leitura publicada Revolução, corrigido ramo divergente e padronizado para seis paradas; aguarda revisão humana para promoção a verified."
   },
   "stops": [
+    {
+      "id": "leitura-revolucao",
+      "title": "O conceito histórico de revolução",
+      "reason": "Apresenta o arcabouço conceitual e historiográfico das revoluções modernas, distinguindo rupturas sociais profundas de golpes de Estado e reformas graduais.",
+      "question": "O que define uma revolução política e social e por que o conceito muda a partir do século XVIII?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao",
+        "anchor": "introducao"
+      },
+      "justification": "Estabelece as categorias analíticas antes de percorrer os casos históricos de 1789 a 1959.",
+      "sourceIds": ["src-acervo"]
+    },
     {
       "id": "revolucao-francesa",
       "title": "A Revolução Francesa (1789)",
@@ -89,20 +102,35 @@
       "convergesAt": "contra-revol"
     },
     {
-      "id": "conservadorismo",
+      "id": "estado-pos-ruptura",
       "fromStop": "china-1949",
-      "title": "O Conservadorismo em Face da Guerra Fria",
-      "reason": "A ascensão da China comunista intensificou a Guerra Fria e o conservadorismo se tornou uma força política importante em resposta ao comunismo.",
-      "question": "Como o conservadorismo se adaptou à Guerra Fria e quais foram suas principais características?",
+      "title": "Soberania e recomposição do Estado",
+      "reason": "Examina como rupturas revolucionárias e reações conservadoras disputam o monopólio da coerção, a burocracia e a legitimidade estatal.",
+      "question": "Como o aparelho de Estado se recompõe após uma revolução ou uma reação autoritária?",
       "destination": {
-        "type": "verbete",
-        "slug": "esquerda-politica"
+        "type": "leitura",
+        "slug": "estado",
+        "anchor": "introducao"
       },
-      "justification": "Este ramo explora o conservadorismo como uma resposta à ascensão do comunismo na Guerra Fria.",
-      "exit": "true"
+      "justification": "Conecta os ciclos revolucionários à teoria do Estado e às formas de soberania.",
+      "exit": "Saída para a leitura contínua sobre o Estado."
     }
   ],
   "connections": [
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao"
+      },
+      "reason": "Aprofunda teorias, ciclos históricos e impasses das revoluções modernas."
+    },
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "karl-marx"
+      },
+      "reason": "Examina a formulação marxiana sobre lutas de classes e transição revolucionária."
+    },
     {
       "destination": {
         "type": "catalogo",
@@ -117,6 +145,6 @@
       "title": "ATLAS — Registros e verbetes compilados no acervo"
     }
   ],
-  "updatedAt": "2026-11-19",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-21",
+  "version": "1.1.0"
 }

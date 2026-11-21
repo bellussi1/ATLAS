@@ -111,16 +111,16 @@
   ],
   "connections": [
     {
+      "destination": { "type": "leitura", "slug": "ditadura-militar-brasileira" },
+      "reason": "Aprofunda em leitura contínua os Atos Institucionais, censura, repressão, economia e transição de 1964–1985."
+    },
+    {
+      "destination": { "type": "leitura", "slug": "golpe-de-1964" },
+      "reason": "Detalha a crise política, os atores civis e militares e as justificativas da ruptura de abril de 1964."
+    },
+    {
       "destination": { "type": "leitura", "slug": "trabalhismo" },
       "reason": "Contextualiza o projeto político deposto em abril de 1964 e o rearranjo das siglas trabalhistas após a anistia de 1979."
-    },
-    {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
-      "reason": "Reúne marcos cronológicos de 1964 a 1988 lado a lado com outros conflitos e transições históricas."
-    },
-    {
-      "destination": { "type": "catalogo", "path": "pessoas" },
-      "reason": "Permite consultar biografias de presidentes militares, líderes cassados, juristas constituintes e militantes da transição."
     }
   ],
   "sources": [

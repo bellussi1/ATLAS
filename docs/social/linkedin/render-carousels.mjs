@@ -1534,7 +1534,7 @@ const POSTS = [
       colB: 'PAPEL NO CARREGAMENTO',
       rows: [
         { left: 'HTML estático', right: '1.260+ rotas pré-renderizadas' },
-        { left: 'pointer.json', right: 'aponta release v0.4.0 e hashes' },
+        { left: 'pointer.json', right: 'aponta release v0.5.0 e hashes' },
         { left: 'bundle', right: 'acervo, busca, leituras e layouts' },
         { left: 'networkBundle', right: 'só o grafo + posições prontas' },
       ],
@@ -1794,9 +1794,9 @@ const POSTS = [
     cover: {
       image: ASSETS.itinerariosV2,
       pos: 'center top',
-      stamp: ['20 PERCURSOS', '4 TIPOS'],
+      stamp: ['21 PERCURSOS', '4 TIPOS'],
       heroSize: 'display--xl',
-      titleBefore: '20 ',
+      titleBefore: '21 ',
       titleRed: 'percursos.',
       subtitle:
         'Caminhos de estudo guiados que ligam leituras, verbetes e Knowledge Graph sem você se perder em dezenas de abas.',
@@ -1810,7 +1810,7 @@ const POSTS = [
       noteKicker: 'TRILHA EM PRODUÇÃO · MAPA SVG INTERATIVO',
       noteText:
         'Cada parada traz a fonte citada e permite abrir ramos opcionais que convergem de volta para o eixo principal.',
-      footer: 'v0.4.0 · 20 itinerários pré-renderizados',
+      footer: 'v0.5.0 · 21 itinerários pré-renderizados',
     },
     mechanics: {
       titleBefore: 'Quatro tipos ',
@@ -1819,7 +1819,7 @@ const POSTS = [
       colB: 'PERCURSOS NO AR',
       rows: [
         { left: 'Comparativos', right: '7 trilhas entre tradições' },
-        { left: 'Históricos', right: '6 processos no tempo' },
+        { left: 'Históricos', right: '7 processos no tempo' },
         { left: 'Conceituais', right: '5 usos de um conceito' },
         { left: 'Institucionais', right: '2 regras e rupturas' },
       ],
@@ -1843,13 +1843,13 @@ const POSTS = [
       footer: 'Angular 21 · TypeScript · Zod · Playwright',
     },
     cta: {
-      titleBefore: '20 trilhas ',
+      titleBefore: '21 trilhas ',
       titleOchre: 'prontas no ar.',
       subtitle:
         'Escolha uma pergunta histórica, siga as paradas com fonte ao lado e explore os desvios no seu ritmo.',
       scope:
         'Trilhas com apoio inicial de IA carregam selo explícito no topo enquanto a curadoria humana segue aberta.',
-      cardTitle: 'Explore os 20 itinerários em produção',
+      cardTitle: 'Explore os 21 itinerários em produção',
       cardBody:
         'Abra um percurso comparativo ou histórico e conte nos comentários qual tema você gostaria de percorrer.',
       prodUrl: 'atlas-bellussi.pages.dev/itinerarios/',
@@ -1892,7 +1892,7 @@ const POSTS = [
         { left: 'GoatCounter', right: 'métricas agregadas sem cookie' },
         { left: 'Cloudflare Analytics', right: 'desempenho real sem rastreio' },
         { left: 'Cloudflare R2', right: 'releases imutáveis com SHA-256' },
-        { left: 'GitHub Releases', right: 'histórico público de mudanças' },
+        { left: 'Rota /changelog/', right: 'histórico público no site e GitHub' },
       ],
       steps: [
         {
@@ -1911,7 +1911,7 @@ const POSTS = [
       takeawayKicker: 'TRANSPARÊNCIA DE PRODUTO',
       takeaway:
         'Dá para entender o uso real de um produto web respeitando quem lê e publicando cada mudança às claras.',
-      footer: 'Privacidade sem cookies · releases versionados',
+      footer: 'Privacidade sem cookies · /changelog/ no v0.5.0',
     },
     cta: {
       titleBefore: 'Transparência ',
@@ -1919,7 +1919,7 @@ const POSTS = [
       subtitle:
         'Leitura limpa sem rastreadores invasivos e histórico público de cada versão que vai ao ar.',
       scope:
-        'A página /privacidade/ está em produção e o histórico detalhado de versões fica público nos releases do GitHub.',
+        'A página /privacidade/ e o /changelog/ do v0.5.0 tornam métricas e mudanças públicos direto no site e no GitHub.',
       cardTitle: 'Veja a página de privacidade e os releases do ATLAS',
       cardBody:
         'Confira o que é medido e conte nos comentários o que você considera essencial medir sem invadir privacidade.',
@@ -1990,7 +1990,7 @@ const POSTS = [
       subtitle:
         'Paleta editorial, leitura confortável e acessibilidade verificada antes de cada deploy estático.',
       scope:
-        'Todo o sistema visual v2 já está publicado em produção no release v0.4.0 com código aberto.',
+        'Todo o sistema visual v2 já está publicado em produção no release v0.5.0 com código aberto.',
       cardTitle: 'Navegue pelo visual v2 em produção',
       cardBody:
         'Abra a home, uma leitura e o mapa no celular ou desktop e diga o que mais faz diferença na sua leitura.',
