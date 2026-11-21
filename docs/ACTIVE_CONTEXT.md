@@ -7,10 +7,10 @@ Atualizado em 21/11/2026. Handoff curto entre sessões (regra em [`README.md`](R
 
 ## Estado atual
 
-- **Branch / deploy:** `develop`, origem canônica migrada para `https://atlas.bellussi.dev` (projeto `atlas-bellussi` no Cloudflare Pages, Direct Upload em push para `master`; pendente vincular custom domain no painel Cloudflare e push/PR para `master`).
-- **Versão / conteúdo publicado:** `v0.4.0` (PR #110 mesclado em `768b7b4`, tag `v0.4.0`, confirmado por `npm run infra:doctor`); release **`4c091248905e1125177a1ca0551061d4bc8eddb57df063485f9f44ab992be641`** no R2 (24 coleções). Ponteiro em [`content/content-pointer.json`](../content/content-pointer.json). R2 medido em **5,70 GB / 10 GB gratuitos** (`atlas-public` 5,69 GB / 32.590 objetos; `atlas-drafts` 13,98 MB / 1.099 objetos). Toda publicação em produção sobe a versão e cria a tag `vX.Y.Z` ([`operations/PRODUCAO.md`](operations/PRODUCAO.md)).
-- **Verificação final (19/11):** `lint`, `typecheck`, `npm test` (`417/417`), `test:content` (`220/220`), `test:ingestion` (`71/71`), `build` (`1.357` URLs no sitemap), `check:links` (`1.387` páginas) e Playwright E2E (`209/209`). Responsividade: 15 rotas sem estouro em 375/768/1366 px.
-- **Verificação desta rodada (19/11, local):** `typecheck`, `npm test` (`418/418`), `test:content` (`220/220`), `content:build`, `build:local` (`1.395` rotas), `check:links` (`1.397` páginas) e `publish:check` em dry-run. `lint` sem erros, com 9 avisos preexistentes. `content:prune` liberou 4.677 MB e `clean --deep` liberou 30.882 MB.
+- **Branch / deploy:** `develop`, origem canônica `https://atlas.bellussi.dev` (projeto `atlas-bellussi` no Cloudflare Pages, Direct Upload em push para `master`; banner OG/Twitter `1200 × 630` em `public/brand/og-atlas.png` e analytics 100% em Cloudflare Web Analytics após remoção do GoatCounter).
+- **Versão / conteúdo publicado:** `v0.6.0` (PRs #111, #112 e #113 mesclados em `master`, tag `v0.6.0` + 5 GitHub Releases `v0.1.0`/`v0.3.0`/`v0.4.0`/`v0.5.0`/`v0.6.0`, confirmado 5/5 `ok` por `npm run infra:doctor`); release **`e98732d72e3c5dabd092140d5c35c40707f57d06f085bd09f1951c318ad82a08`** no R2 (24 coleções + espelho de `1.078` imagens Wikimedia + descrições padronizadas de `marxismo`, `liberalismo`, `social-democracia` e `anarquismo`). Ponteiro em [`content/content-pointer.json`](../content/content-pointer.json). Toda publicação em produção sobe a versão e cria a tag `vX.Y.Z` ([`operations/PRODUCAO.md`](operations/PRODUCAO.md)).
+- **Verificação recente (21/11):** `lint`, `typecheck`, `npm test` (82 suítes), `test:content` (`245/245`), `test:ingestion`, `build` (`1.413` rotas estáticas prerenderizadas, `1.385` URLs no sitemap), `check:links`, Playwright E2E em 3 shards no CI (com `retries: 2` e `ATLAS_SITE_URL`) e `npm run infra:doctor` (5/5 `ok`).
+- **Limpeza Git (21/11):** removidas 6 worktrees obsoletas (`.claude/worktrees/*` e registro de `ATLAS-release`), suas 6 branches e 3 stashes superados, com backup em `.patch` fora do repositório.
 
 ## Direção artística v2 (19/11, só documentação)
 
@@ -107,18 +107,18 @@ Atualizado em 21/11/2026. Handoff curto entre sessões (regra em [`README.md`](R
 
 ## Pendências abertas
 
-1. **RAG & revisão humana (15/11):** marcar `human_ok` em `experiments/rag/eval/questions.jsonl` (`0/100`), calibrar juiz LLM com 30 rótulos e triar `experiments/rag/eval/queues/`.
-2. **Revisão humana de fontes e conteúdo:** auditoria humana das fontes dos dossiês (#9), itinerário `trabalhismo-e-estado-social` (#92), 20 imagens do acervo (#94) e 30 perguntas do benchmark (#95).
-3. **Performance / Infra / Produto:** carregamento sob demanda sem bundle completo de `35 MB` nas leituras (#88), auditoria de cache/pacotes (#96), proveniência raw do piloto no repo/worker (#83), teste real em Android (#93) e configuração de `AMAZON_ASSOCIATE_TAG` quando aprovado o programa.
+1. **RAG & revisão humana:** marcar `human_ok` em `experiments/rag/eval/questions.jsonl` (30 rótulos para calibrar o juiz, #95) e triar os 9 rascunhos em `experiments/rag/eval/queues/` (`generated/firecrawl-review/review.md`).
+2. **Revisão humana de fontes e conteúdo:** auditoria humana das fontes dos dossiês (#9), itinerário `trabalhismo-e-estado-social` (#92) e 20 imagens do acervo (#94).
+3. **Publicação editorial:** ingerir verbetes/fontes pendentes das Ondas 2 a 5 (via `tradicao` / Firecrawl) para promover as 18 leituras em rascunho e o itinerário `escravidao-abolicionismo-e-cidadania`.
+4. **Performance / Infra / Produto:** carregamento sob demanda sem bundle completo nas leituras (#88), auditoria de cache/pacotes e Brotli no R2 (#96), proveniência raw do piloto (#83), paleta das famílias no grafo/mapa e teste real em Android/iOS (#93).
 
 ## Próxima ação
 
-1. Abrir PR de `develop` → `master` quando desejar publicar o pacote pós-v0.4.0 (tag Amazon, CI paralelo em 6 jobs, Cookies + Tour por rota, `/changelog`, `/privacidade` unificada, Ondas 2 a 5 em rascunho editorial e espelho Wikimedia no R2).
-2. Ingerir os verbetes/fontes pendentes das Ondas 2 a 5 (via pipeline `tradicao` / Firecrawl) para zerar as lacunas de grafo e promover as leituras para `com-fontes`.
-3. Publicar os posts `09-slider`, `10-mapa` e `11-lacunas` (notas unificadas em `docs/social/linkedin/devlog/`); falta token e revisão do PDF.
-4. Conferência humana: fontes dos dossiês (#9), 30 perguntas do benchmark (#95), teste em Android/iOS (#93) e backup seguro de `~/.atlas/r2.env`.
+1. Ingerir verbetes/fontes pendentes das Ondas 2 a 5 e triar os 9 rascunhos de enriquecimento (`npm run enrich:apply` com Ollama local).
+2. Rebase/merge dos PRs do Dependabot (`#107` e `#108`).
+3. Pendências humanas: token/PDF do LinkedIn para publicar `09-slider`, `10-mapa` e `11-lacunas`, revisão de fontes (#9), 30 perguntas do benchmark (#95), Android/iOS (#93) e backup seguro de `~/.atlas/r2.env`.
 
-## 2026-11-21 — Pós-v0.4.0 (em `develop`)
+## 2026-11-21 — v0.5.0 e v0.6.0 (em `master` e `develop`)
 
 - **Tag Amazon:** `AMAZON_ASSOCIATE_TAG = 'atlasbellus0e-20'` configurada em `src/app/core/content/queries/amazon-books.ts` (5/5 testes).
 - **CI paralelo (`.github/workflows/ci.yml`):** `verify` dividido em `quality`, `ingestion` (condicional por diff), `build`, `e2e` em 3 shards × 2 workers com cache do Playwright, `secrets` e `deploy-pages`.
