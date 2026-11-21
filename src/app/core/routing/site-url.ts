@@ -3,7 +3,7 @@
  * `scripts/seo.mjs` and the Pages deploy. A constant is needed because the app also runs in
  * previews, where `location.origin` is not the canonical address.
  */
-export const PUBLIC_SITE_URL = 'https://atlas-bellussi.pages.dev';
+export const PUBLIC_SITE_URL = 'https://atlas.bellussi.dev';
 
 /** Absolute canonical URL for a route; directory routes keep the trailing slash used by Pages. */
 export function absoluteSiteUrl(path: string): string {

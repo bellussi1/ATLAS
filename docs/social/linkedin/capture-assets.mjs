@@ -13,7 +13,7 @@ import { chromium } from 'playwright';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const assetsDir = join(here, 'assets');
-const BASE = 'https://atlas-bellussi.pages.dev';
+const BASE = 'https://atlas.bellussi.dev';
 
 const SIMPLE_SHOTS = [
   { file: 'home.jpg', url: `${BASE}/`, wait: 1800, scrollY: 0 },

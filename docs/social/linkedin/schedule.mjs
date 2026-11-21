@@ -96,8 +96,8 @@ export function hasTrailingSlashBeforeUtm(url) {
   } catch {
     return false;
   }
-  // Compare the origin, not a prefix: "https://atlas-bellussi.pages.dev.evil" must not pass.
-  if (parsed.origin !== 'https://atlas-bellussi.pages.dev') return false;
+  // Compare the origin, not a prefix: "https://atlas.bellussi.dev.evil" must not pass.
+  if (parsed.origin !== 'https://atlas.bellussi.dev') return false;
   return parsed.pathname.endsWith('/');
 }
 

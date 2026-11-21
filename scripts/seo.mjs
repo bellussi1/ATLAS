@@ -14,7 +14,7 @@ const { readingRootNodeId } = await import('../src/app/core/content/queries/cros
 // sitemap.xml, linha Sitemap no robots.txt e links absolutos no llms.txt.
 // O endereço público é o mesmo de `src/app/core/routing/site-url.ts`;
 // ATLAS_SITE_URL só é necessária para publicar em outro domínio.
-const DEFAULT_SITE_URL = 'https://atlas-bellussi.pages.dev';
+const DEFAULT_SITE_URL = 'https://atlas.bellussi.dev';
 
 async function collect(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
