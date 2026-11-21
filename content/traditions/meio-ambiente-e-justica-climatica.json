@@ -1,0 +1,40 @@
+{
+  "slug": "meio-ambiente-e-justica-climatica",
+  "subjectType": "conceito",
+  "kind": "conceito",
+  "rootQid": "Q125928",
+  "titles": {
+    "pt": "Meio ambiente e justiça climática",
+    "en": "Environment and climate justice"
+  },
+  "palette": "ecologismo",
+  "icon": "concept",
+  "scope": {
+    "classificationNote": "História do ambientalismo, ciência das mudanças climáticas e disputas de justiça climática entre Norte e Sul Global, incluindo Amazônia, transição energética e debates entre crescimento verde e decrescimento.",
+    "period": "Século XIX–XXI",
+    "geography": "Global e Brasil (Amazônia e Sul Global)",
+    "includes": [
+      "História do conservacionismo, do ambientalismo moderno e da ecologia política",
+      "Mudança do clima, IPCC, Acordo de Paris e transição energética",
+      "Justiça climática, desigualdade histórica de emissões, Amazônia e debate crescimento verde vs. decrescimento"
+    ],
+    "excludes": [
+      "Ciências atmosféricas técnicas fora de implicações políticas, econômicas e sociais"
+    ]
+  },
+  "belonging": {
+    "qids": ["Q125928", "Q185957", "Q7942", "Q155"],
+    "note": "Registro inicial da Onda 5 para a leitura de Meio ambiente e justiça climática."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Justi%C3%A7a_clim%C3%A1tica"
+    },
+    {
+      "url": "https://pt.wikipedia.org/wiki/Mudan%C3%A7a_do_clima"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Climate justice"
+  }
+}
