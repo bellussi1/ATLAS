@@ -68,7 +68,7 @@ test('reviewed English text preserves identity, original evidence, review method
   await expect(page.getByRole('button', { name: 'Copiar link', exact: true })).toBeVisible();
   await expect(page.locator('link[rel=canonical]')).toHaveAttribute(
     'href',
-    'https://atlas-bellussi.pages.dev/verbete/brasil/',
+    'https://atlas.bellussi.dev/verbete/brasil/',
   );
   await expect(page.getByRole('region', { name: 'Perfil específico do registro' })).toHaveAttribute(
     'lang',

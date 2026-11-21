@@ -135,7 +135,7 @@ test('universal search starts at home, handles aliases and keeps filters through
   await expect(page.getByRole('button', { name: 'Copiar link', exact: true })).toBeVisible();
   await expect(page.locator('link[rel=canonical]')).toHaveAttribute(
     'href',
-    'https://atlas-bellussi.pages.dev/verbete/ulysses-guimaraes/',
+    'https://atlas.bellussi.dev/verbete/ulysses-guimaraes/',
   );
   await page.getByRole('link', { name: 'Voltar aos resultados' }).click();
   await expect(page.getByLabel('Procurar no acervo', { exact: true })).toHaveValue(
@@ -244,10 +244,7 @@ test('all search destinations have prerendered HTML with matching title, canonic
   const pointer = JSON.parse(await readFile(`${cache}/pointer.json`, 'utf8'));
   const manifest = await asset(pointer.manifest.sha256);
   // Same public origin as `scripts/seo.mjs` and `src/app/core/routing/site-url.ts`.
-  const site = (process.env['ATLAS_SITE_URL'] || 'https://atlas-bellussi.pages.dev').replace(
-    /\/+$/,
-    '',
-  );
+  const site = (process.env['ATLAS_SITE_URL'] || 'https://atlas.bellussi.dev').replace(/\/+$/, '');
   const index = (await asset(manifest.search.sha256)) as {
     path: string;
     title: string;

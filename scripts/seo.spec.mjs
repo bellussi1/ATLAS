@@ -37,10 +37,10 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
 
     const result = await applySeo({ rootDir: dir });
     assert.deepEqual(result.pages, [
-      'https://atlas-bellussi.pages.dev/',
-      'https://atlas-bellussi.pages.dev/leitura/marxismo/',
-      'https://atlas-bellussi.pages.dev/mapa/',
-      'https://atlas-bellussi.pages.dev/verbete/karl-marx/',
+      'https://atlas.bellussi.dev/',
+      'https://atlas.bellussi.dev/leitura/marxismo/',
+      'https://atlas.bellussi.dev/mapa/',
+      'https://atlas.bellussi.dev/verbete/karl-marx/',
     ]);
 
     const sitemap = await readFile(join(dir, 'sitemap.xml'), 'utf8');
@@ -86,13 +86,13 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
     assert.match(home, /<meta property="og:type" content="website">/);
     assert.match(
       home,
-      /<meta property="og:image" content="https:\/\/atlas-bellussi\.pages\.dev\/brand\/atlas-logo\.png">/,
+      /<meta property="og:image" content="https:\/\/atlas\.bellussi\.dev\/brand\/atlas-logo\.png">/,
     );
     assert.match(home, /<meta name="twitter:card" content="summary_large_image">/);
 
     const map = await readFile(join(dir, 'mapa/index.html'), 'utf8');
     assert.match(map, /<meta property="og:type" content="website">/);
-    assert.match(map, /<link rel="canonical" href="https:\/\/atlas-bellussi\.pages\.dev\/mapa\/">/);
+    assert.match(map, /<link rel="canonical" href="https:\/\/atlas\.bellussi\.dev\/mapa\/">/);
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

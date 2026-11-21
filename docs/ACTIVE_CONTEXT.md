@@ -7,7 +7,7 @@ Atualizado em 21/11/2026. Handoff curto entre sessões (regra em [`README.md`](R
 
 ## Estado atual
 
-- **Branch / deploy:** `develop`, origem única `https://atlas-bellussi.pages.dev` (Cloudflare Pages, Direct Upload em push para `master`).
+- **Branch / deploy:** `develop`, origem canônica migrada para `https://atlas.bellussi.dev` (projeto `atlas-bellussi` no Cloudflare Pages, Direct Upload em push para `master`; pendente vincular custom domain no painel Cloudflare e push/PR para `master`).
 - **Versão / conteúdo publicado:** `v0.4.0` (PR #110 mesclado em `768b7b4`, tag `v0.4.0`, confirmado por `npm run infra:doctor`); release **`4c091248905e1125177a1ca0551061d4bc8eddb57df063485f9f44ab992be641`** no R2 (24 coleções). Ponteiro em [`content/content-pointer.json`](../content/content-pointer.json). R2 medido em **5,70 GB / 10 GB gratuitos** (`atlas-public` 5,69 GB / 32.590 objetos; `atlas-drafts` 13,98 MB / 1.099 objetos). Toda publicação em produção sobe a versão e cria a tag `vX.Y.Z` ([`operations/PRODUCAO.md`](operations/PRODUCAO.md)).
 - **Verificação final (19/11):** `lint`, `typecheck`, `npm test` (`417/417`), `test:content` (`220/220`), `test:ingestion` (`71/71`), `build` (`1.357` URLs no sitemap), `check:links` (`1.387` páginas) e Playwright E2E (`209/209`). Responsividade: 15 rotas sem estouro em 375/768/1366 px.
 - **Verificação desta rodada (19/11, local):** `typecheck`, `npm test` (`418/418`), `test:content` (`220/220`), `content:build`, `build:local` (`1.395` rotas), `check:links` (`1.397` páginas) e `publish:check` em dry-run. `lint` sem erros, com 9 avisos preexistentes. `content:prune` liberou 4.677 MB e `clean --deep` liberou 30.882 MB.

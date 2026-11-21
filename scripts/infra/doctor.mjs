@@ -20,10 +20,7 @@ const get = async (url) => {
 
 const pointer = await readJson('content/content-pointer.json');
 const { version } = await readJson('package.json');
-const siteUrl = (process.env.ATLAS_SITE_URL ?? 'https://atlas-bellussi.pages.dev').replace(
-  /\/$/,
-  '',
-);
+const siteUrl = (process.env.ATLAS_SITE_URL ?? 'https://atlas.bellussi.dev').replace(/\/$/, '');
 
 const results = [];
 const envPath = defaultEnvFile();
