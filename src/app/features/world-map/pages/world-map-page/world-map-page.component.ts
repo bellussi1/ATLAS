@@ -44,7 +44,9 @@ import { AtlasSectionSwitcherComponent } from '@shared/ui/section-switcher/secti
 import { TourService } from '@shared/ui/tour/tour.service';
 import { MapStudyDeskComponent } from '@world-map/components/map-study-desk/map-study-desk.component';
 import {
+  DEFAULT_GLOBE_PALETTE,
   type GlobeHitConnection,
+  type GlobePalette,
   hitTestConnectionArc,
   prepareGlobeAtlas,
   type RawGlobeCountry,
@@ -249,6 +251,7 @@ export class WorldMapPageComponent {
 
   readonly familyColorMap =
     signal<Readonly<Record<RelationFamilyId, string>>>(FAMILY_COLOR_FALLBACKS);
+  private globePalette: GlobePalette = DEFAULT_GLOBE_PALETTE;
 
   readonly yearFrom = signal<number | null>(null);
   readonly yearTo = signal<number | null>(null);
@@ -1351,6 +1354,17 @@ export class WorldMapPageComponent {
         relationFamilies.map((family) => [family.id, resolve(family.color, '#777268')]),
       ) as Record<RelationFamilyId, string>,
     );
+    this.globePalette = {
+      ink: resolve('--color-ink', DEFAULT_GLOBE_PALETTE.ink),
+      canvas: resolve('--color-canvas', DEFAULT_GLOBE_PALETTE.canvas),
+      mapLand: resolve('--color-map-land', DEFAULT_GLOBE_PALETTE.mapLand),
+      borderStrong: resolve('--color-border-strong', DEFAULT_GLOBE_PALETTE.borderStrong),
+      signal: resolve('--color-signal', DEFAULT_GLOBE_PALETTE.signal),
+      ochre: resolve('--color-ochre-paper', DEFAULT_GLOBE_PALETTE.ochre),
+      info: resolve('--color-info', DEFAULT_GLOBE_PALETTE.info),
+      infoSurface: resolve('--color-info-surface', DEFAULT_GLOBE_PALETTE.infoSurface),
+      dangerSurface: resolve('--color-danger-surface', DEFAULT_GLOBE_PALETTE.dangerSurface),
+    };
   }
 
   private scheduleLayoutMeasure(): void {
@@ -1515,6 +1529,7 @@ export class WorldMapPageComponent {
       hoveredFamilyId: this.hoveredFamilyId(),
       familyColors: this.familyColorMap(),
       familyDash: this.familyDashMap,
+      palette: this.globePalette,
     });
 
     ctx.restore();

@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-direitos-humanos",
+  "slug": "direitos-humanos",
+  "kind": "ideologia",
+  "classificationNote": "Rascunho inicial da Onda 5. Recorte histórico, jurídico e político sobre direitos humanos, declarações internacionais, Constituição de 1988 e efetividade, sem revisão humana registrada.",
+  "title": "Direitos humanos",
+  "kicker": "Conceito e proteção internacional",
+  "summary": "Das declarações modernas de 1789 e à Declaração Universal de 1948: dimensões civis, políticas e sociais, sistemas da ONU e interamericano, Constituição brasileira de 1988 e os debates sobre universalismo e efetividade.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "social-democracia",
+    "signature": "Rascunho inicial · Onda 5",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 3,
+      "narrative": [
+        "Direitos humanos designam o conjunto de liberdades, garantias e condições de dignidade reconhecidas a toda pessoa pelo simples fato de ser humana, independentemente de nacionalidade, classe, gênero, raça, religião ou opinião política.",
+        "Historicamente, a ideia consolidou-se na modernidade como limite moral e jurídico contra o arbítrio estatal — proibindo tortura, prisão sem processo e censura — e ampliou-se no século XX para abranger também direitos políticos, econômicos, sociais, culturais e coletivos, como saúde, educação, trabalho digno e meio ambiente equilibrado.",
+        "Estudar os direitos humanos exige evitar tanto a idealização abstrata quanto o cinismo: trata-se de conquistas normativas resultantes de lutas concretas contra a escravidão, o autoritarismo e a desigualdade, cuja efetividade depende continuamente de instituições independentes, políticas públicas e vigilância cidadã.",
+        "Ao contrário da ideia de que seriam privilégios concedidos pelo Estado ou obstáculos à segurança pública, os direitos humanos funcionam como salvaguardas básicas que protegem qualquer pessoa — inclusive acusados, minorias e dissidentes — contra abusos de autoridade e omissões sociais graves."
+      ],
+      "question": "O que define os direitos humanos e por que sua efetividade depende de lutas e instituições?",
+      "bridge": "Definido o conceito, o capítulo seguinte acompanha sua formação histórica entre o século XVIII e 1948.",
+      "sourceIds": [
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-constituicao"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 3,
+      "narrative": [
+        "Antecedentes como a Carta Magna inglesa (1215) e o Bill of Rights (1689) limitaram o poder real em favor de estamentos ou parlamentares, mas foi no século XVIII que a linguagem dos 'direitos naturais e inalienáveis' ganhou alcance universalizante na Declaração de Independência dos Estados Unidos (1776) e na Declaração dos Direitos do Homem e do Cidadão da França (1789).",
+        "Ao longo do século XIX e início do XX, movimentos abolicionistas contra a escravidão, lutas operárias pela jornada de oito horas e campanhas feministas pelo sufrágio denunciaram o hiato entre a retórica universal e a exclusão de mulheres, trabalhadores e povos colonizados.",
+        "A virada institucional decisiva ocorreu após as catástrofes da Segunda Guerra Mundial e do Holocausto: em 1945, a Carta das Nações Unidas inscreveu a proteção aos direitos humanos entre os propósitos da comunidade internacional e, em 10 de dezembro de 1948, a Assembleia Geral da ONU proclamou a Declaração Universal dos Direitos Humanos (DUDH)."
+      ],
+      "question": "Como a linguagem dos direitos naturais do século XVIII levou ao sistema internacional da ONU em 1948?",
+      "bridge": "Vistas as origens, o próximo capítulo examina os princípios e dimensões que estruturam os direitos humanos.",
+      "sourceIds": [
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-carta-das-nacoes-unidas",
+        "src-wiki-topic-assembleia-geral-das-nacoes-unidas",
+        "src-wiki-topic-escravatura"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "origem-dudh-1948",
+              "title": "Declaração Universal de 1948",
+              "kicker": "Marco internacional",
+              "summary": "Adotada pela Assembleia Geral da ONU em Paris, articulou liberdades civis e políticas com direitos econômicos e sociais como padrão comum da humanidade.",
+              "paragraphs": [
+                "Elaborada por comissão presidida por Eleanor Roosevelt com participação de juristas de diversas regiões e tradições culturais, a DUDH serviu de matriz para pactos vinculantes de 1966 e dezenas de constituições nacionais."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-direitos-humanos",
+                "src-wiki-topic-assembleia-geral-das-nacoes-unidas"
+              ],
+              "entityIds": [
+                "wiki-topic-direitos-humanos",
+                "wiki-topic-assembleia-geral-das-nacoes-unidas"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Princípios e dimensões",
+      "kicker": "Princípios e dimensões",
+      "minutes": 3,
+      "narrative": [
+        "A doutrina internacional reconhece quatro princípios basilares dos direitos humanos: universalidade (valem para todas as pessoas), indivisibilidade (direitos civis e sociais não podem ser dissociados), interdependência (o exercício de um direito reforça os demais) e inalienabilidade (não podem ser renunciados ou vendidos).",
+        "Didaticamente, distinguem-se dimensões históricas: os direitos civis e políticos (liberdade de expressão, liberdade de imprensa, liberdade religiosa, devido processo legal e voto), os direitos econômicos, sociais e culturais (educação, saúde, previdência, moradia, trabalho) e os direitos coletivos ou difusos (autodeterminação, paz e meio ambiente sadio).",
+        "No plano jurídico interno e internacional, esses princípios impõem aos Estados não apenas o dever negativo de não violar liberdades, mas também deveres positivos de proteger contra abusos de terceiros e prover condições materiais básicas."
+      ],
+      "question": "O que significam universalidade, indivisibilidade e dimensões dos direitos humanos?",
+      "bridge": "Examinados os princípios, o capítulo seguinte organiza os conceitos centrais do tema.",
+      "sourceIds": [
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-liberdade-de-expressao",
+        "src-wiki-topic-liberdade-de-imprensa",
+        "src-wiki-topic-liberdade-religiosa"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "principio-indivisibilidade",
+              "title": "Indivisibilidade entre liberdades civis e direitos sociais",
+              "kicker": "Consenso de Viena (1993)",
+              "summary": "O voto e a liberdade de expressão perdem alcance efetivo na miséria extrema, assim como políticas sociais sem liberdades civis não garantem autonomia.",
+              "paragraphs": [
+                "A Conferência Mundial de Direitos Humanos de Viena (1993) reafirmou que todos os direitos humanos são universais, indivisíveis, interdependentes e inter-relacionados."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-direitos-humanos",
+                "src-wiki-topic-desigualdade-social"
+              ],
+              "entityIds": ["wiki-topic-direitos-humanos", "wiki-topic-desigualdade-social"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "O vocabulário essencial inclui direitos fundamentais (quando positivados na constituição de um país), direitos humanos (no plano do direito internacional), cidadania, devido processo legal, liberdade de expressão, liberdade religiosa e justiça de transição.",
+        "A distinção entre direitos humanos e cidadania nacional é crucial: enquanto direitos políticos de votar costumam vincular-se à nacionalidade, os direitos humanos protegem inclusive migrantes, refugiados e apátridas."
+      ],
+      "question": "Qual a diferença entre direitos humanos, direitos fundamentais e cidadania?",
+      "bridge": "Com o vocabulário definido, o próximo capítulo situa os marcos históricos de internacionalização.",
+      "sourceIds": [
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-constituicao"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Justiça de transição e Pactos de 1966 aguardam criação no grafo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-direitos-humanos",
+            "wiki-topic-cidadania",
+            "wiki-topic-liberdade-de-expressao",
+            "wiki-topic-liberdade-religiosa"
+          ],
+          "mode": "concepts",
+          "notes": {
+            "wiki-topic-direitos-humanos": "Garantias universais de dignidade e liberdade reconhecidas por tratados internacionais e constituições democráticas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "Marcos e épocas",
+      "kicker": "Marcos e épocas",
+      "minutes": 3,
+      "narrative": [
+        "A internacionalização dos direitos humanos desenvolveu-se em etapas sucessivas: as declarações revolucionárias de 1776 e 1789; os tratados abolicionistas e humanitários do século XIX (como a criação da Cruz Vermelha e as Convenções de Genebra); a Carta da ONU (1945) e a Declaração Universal (1948); os dois Pactos Internacionais de 1966 (Direitos Civis e Políticos; Direitos Econômicos, Sociais e Culturais); e a criação de cortes regionais, como a Corte Interamericana de Direitos Humanos.",
+        "No Brasil, o marco contemporâneo é a Constituição Federal de 1988, que incorporou um amplo catálogo de direitos individuais, coletivos e sociais e abriu o ordenamento jurídico aos tratados internacionais de direitos humanos."
+      ],
+      "question": "Quais etapas marcaram a internacionalização e a constitucionalização dos direitos humanos?",
+      "bridge": "Situados os marcos temporais, o capítulo seguinte reúne formuladores e defensores históricos.",
+      "sourceIds": [
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-carta-das-nacoes-unidas",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "review": null,
+      "gap": "Cronologia provisória apoiada nas entidades disponíveis no grafo.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "chronology",
+          "entityIds": [
+            "wiki-topic-organizacao-das-nacoes-unidas",
+            "wiki-topic-direitos-humanos",
+            "wiki-topic-constituicao-brasileira-de-1988"
+          ],
+          "epochs": [
+            {
+              "itemId": "marco-dh-1",
+              "start": 1945,
+              "end": 1988
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
+        },
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-dh-1",
+              "title": "Da Carta da ONU à Constituição de 1988 (1945–1988)",
+              "kicker": "Constitucionalismo pós-guerra",
+              "summary": "Período de criação do sistema global e interamericano de proteção e de sua recepção nas transições democráticas latino-americanas.",
+              "paragraphs": [
+                "A Constituição de 1988 marcou a ruptura jurídica com o regime autoritário de 1964–1985 ao consagrar a dignidade da pessoa humana como fundamento da República."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-carta-das-nacoes-unidas",
+                "src-wiki-topic-constituicao-brasileira-de-1988"
+              ],
+              "entityIds": [
+                "wiki-topic-carta-das-nacoes-unidas",
+                "wiki-topic-constituicao-brasileira-de-1988"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "wiki-topic-escravatura",
+            "wiki-topic-organizacao-das-nacoes-unidas",
+            "wiki-topic-carta-das-nacoes-unidas",
+            "wiki-topic-direitos-humanos",
+            "wiki-topic-constituicao-brasileira-de-1988"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Formuladores e tradições",
+      "kicker": "Formuladores e tradições",
+      "minutes": 2,
+      "narrative": [
+        "Na filosofia política e jurídica, a reflexão sobre direitos humanos dialoga com o contratualismo de John Locke, o universalismo moral de Immanuel Kant, a crítica de Hannah Arendt ao 'direito a ter direitos' diante dos apátridas e refugiados do século XX, além das contribuições de Norberto Bobbio, Amartya Sen e Flávia Piovesan.",
+        "Para Hannah Arendt, a experiência dos refugiados entre guerras revelou que declarações abstratas perdem eficácia quando indivíduos ficam sem comunidade política capaz de garantir seus direitos."
+      ],
+      "question": "Quais pensadores fundamentaram e problematizaram a ideia de direitos humanos?",
+      "bridge": "Dos formuladores às arquiteturas práticas, o capítulo seguinte distingue sistemas de proteção.",
+      "sourceIds": ["src-wiki-topic-direitos-humanos", "src-wiki-topic-cidadania"],
+      "review": null,
+      "gap": "Verbetes de Hannah Arendt, Eleanor Roosevelt e Flávia Piovesan pendentes de ingestão.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-direitos-humanos",
+            "wiki-topic-organizacao-das-nacoes-unidas",
+            "wiki-topic-cidadania"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Sistemas de proteção e abordagens",
+      "kicker": "Sistemas de proteção e abordagens",
+      "minutes": 2,
+      "narrative": [
+        "A arquitetura contemporânea opera em múltiplos níveis complementares: o sistema global da Organização das Nações Unidas (com tratados temáticos contra a tortura, discriminação racial, discriminação contra a mulher e direitos da criança) e os sistemas regionais (Europeu, Interamericano e Africano), dotados de comissões e cortes capazes de responsabilizar Estados.",
+        "No plano teórico, convivem fundamentações jusnaturalistas (baseadas na dignidade inerente), positivistas-constitucionais (baseadas no consenso jurídico dos tratados e cartas) e históricas (que veem os direitos como conquistas sociais em aberto)."
+      ],
+      "question": "Como se articulam os sistemas global, regionais e nacionais de proteção?",
+      "bridge": "Vistos os sistemas institucionais, segue o capítulo sobre o Brasil e os desafios de efetividade.",
+      "sourceIds": [
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-constituicao"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-sistema-onu",
+              "title": "Sistema Global da ONU e tratados temáticos",
+              "kicker": "Alcance universal",
+              "summary": "Monitoramento por comitês independentes e Revisão Periódica Universal sobre obrigações assumidas pelos Estados signatários.",
+              "paragraphs": [
+                "Embora careça de força coercitiva direta equivalente à de tribunais nacionais, gera padrões internacionais de prestação de contas e pressão diplomática."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-organizacao-das-nacoes-unidas",
+                "src-wiki-topic-direitos-humanos"
+              ],
+              "entityIds": [
+                "wiki-topic-organizacao-das-nacoes-unidas",
+                "wiki-topic-direitos-humanos"
+              ],
+              "classification": "alegação empírica"
+            },
+            {
+              "id": "vertente-constitucionalismo",
+              "title": "Constitucionalismo garantista e controle judicial",
+              "kicker": "Efetividade interna",
+              "summary": "Incorporação de tratados e direitos fundamentais nas constituições nacionais, permitindo sua exigência perante tribunais domésticos.",
+              "paragraphs": [
+                "A força concreta dos direitos humanos depende em primeiro lugar da independência judicial, da Defensoria Pública e de políticas sociais nos próprios países."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-constituicao-brasileira-de-1988",
+                "src-wiki-topic-constituicao"
+              ],
+              "entityIds": [
+                "wiki-topic-constituicao-brasileira-de-1988",
+                "wiki-topic-constituicao"
+              ],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Brasil, 1988 e desafios de efetividade",
+      "kicker": "Brasil, 1988 e desafios de efetividade",
+      "minutes": 2,
+      "narrative": [
+        "No Brasil, a história dos direitos humanos é marcada pela herança profunda da escravidão abolida tardiamente em 1888, pelas violações cometidas durante a ditadura militar (1964–1985) e pelo avanço institucional da Constituição de 1988 — apelidada de 'Constituição Cidadã' por Ulysses Guimarães.",
+        "Apesar das garantias textuais de igualdade, saúde universal (SUS), educação e proteção à imprensa, persiste forte distância entre a norma constitucional e a realidade cotidiana: violência policial, superlotação carcerária, desigualdade social e racial e ataques a defensores de direitos humanos e povos indígenas."
+      ],
+      "question": "Por que há tamanha distância entre a Constituição de 1988 e a efetividade cotidiana no Brasil?",
+      "bridge": "Examinada a experiência brasileira, o capítulo seguinte aborda os debates teóricos sobre universalismo.",
+      "sourceIds": [
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-desigualdade-social",
+        "src-wiki-topic-escravatura"
+      ],
+      "review": null,
+      "gap": "Aguarda verbetes da Corte Interamericana e da Comissão Nacional da Verdade no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-constituicao-brasileira-de-1988",
+            "work-constituicao-federal-1988",
+            "wiki-topic-desigualdade-social",
+            "wiki-topic-escravatura"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Dois debates atravessam a teoria e a prática dos direitos humanos: o primeiro opõe universalismo e relativismo cultural — discutindo se os tratados internacionais expressam valores mínimos comuns a toda humanidade ou se impõem padrões ocidentais sobre outras tradições culturais e religiosas.",
+        "O segundo debate critica o uso seletivo ou geopolítico dos direitos humanos por grandes potências (que denunciam violações em países rivais enquanto toleram ou apoiam abusos em aliados estratégicos), sem que isso invalide a importância dos direitos como ferramenta de proteção das vítimas."
+      ],
+      "question": "Como responder às críticas de eurocentrismo e de aplicação seletiva dos direitos humanos?",
+      "bridge": "Dos debates normativos, o capítulo seguinte mapeia as conexões no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-liberdade-religiosa",
+        "src-wiki-topic-organizacao-das-nacoes-unidas"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-dh-universalismo-relativismo",
+              "title": "Universalismo ético versus pluralismo cultural",
+              "question": "Os direitos humanos internacionais são universais ou refletem uma tradição jurídica ocidental imposta a outras culturas?",
+              "scope": "Debate filosófico e diplomático sobre legitimidade e alcance dos direitos humanos.",
+              "defence": {
+                "id": "debate-dh-defesa",
+                "title": "Universalismo mínimo contra opressões locais",
+                "kicker": "Proteção à pessoa",
+                "summary": "Nenhum Estado ou tradição cultural pode invocar relativismo para justificar tortura, escravidão ou silenciamento de dissidentes e minorias dentro de suas fronteiras.",
+                "paragraphs": [
+                  "Nenhum Estado ou tradição cultural pode invocar relativismo para justificar tortura, escravidão ou silenciamento de dissidentes e minorias dentro de suas fronteiras."
+                ],
+                "sourceIds": ["src-wiki-topic-direitos-humanos", "src-wiki-topic-escravatura"],
+                "entityIds": ["wiki-topic-direitos-humanos", "wiki-topic-escravatura"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-dh-critica",
+                "title": "Crítica à seletividade geopolítica e ao formalismo",
+                "kicker": "Crítica pós-colonial",
+                "summary": "Potências ocidentais invocaram direitos humanos seletivamente para legitimar sanções ou intervenções militares, negligenciando direitos sociais e violações de aliados.",
+                "paragraphs": [
+                  "Potências ocidentais invocaram direitos humanos seletivamente para legitimar sanções ou intervenções militares, negligenciando direitos sociais e violações de aliados."
+                ],
+                "sourceIds": ["src-wiki-topic-organizacao-das-nacoes-unidas"],
+                "entityIds": ["wiki-topic-organizacao-das-nacoes-unidas"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-dh-resposta",
+                "title": "Universalismo construído por diálogo intercultural",
+                "kicker": "Síntese de Boaventura / Sen",
+                "summary": "A defesa coerente dos direitos humanos exige combater padrões duplos na política internacional e reconhecer formulações de dignidade vindas do Sul Global.",
+                "paragraphs": [
+                  "A defesa coerente dos direitos humanos exige combater padrões duplos na política internacional e reconhecer formulações de dignidade vindas do Sul Global."
+                ],
+                "sourceIds": ["src-wiki-topic-direitos-humanos", "src-wiki-topic-cidadania"],
+                "entityIds": ["wiki-topic-direitos-humanos", "wiki-topic-cidadania"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-dh-limites",
+                "title": "Falta do texto integral da DUDH de 1948 no corpus local",
+                "kicker": "Limitação editorial",
+                "summary": "Este rascunho ainda aguarda vinculação direta dos 30 artigos da Declaração Universal de 1948.",
+                "paragraphs": [
+                  "Este rascunho ainda aguarda vinculação direta dos 30 artigos da Declaração Universal de 1948."
+                ],
+                "sourceIds": ["src-wiki-topic-direitos-humanos"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura conecta Democracia, Escravidão e abolição, Ditadura militar brasileira, Organização das Nações Unidas e o itinerário Direitos humanos e efetividade.",
+        "Permite acompanhar como a ampliação jurídica dos direitos civis, políticos e sociais depende da consolidação democrática e da redução das desigualdades estruturais."
+      ],
+      "question": "Como os direitos humanos se ligam a outras leituras e itinerários no acervo?",
+      "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-direitos-humanos"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 2,
+      "narrative": [
+        "O roteiro reúne referências clássicas da filosofia jurídica, do direito constitucional internacional e da história política sobre a construção, a universalidade e a efetividade institucional dos direitos humanos."
+      ],
+      "question": "Quais obras fundamentam o estudo histórico e jurídico dos direitos humanos?",
+      "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
+      "sourceIds": [
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "A Era dos Direitos",
+              "author": "Norberto Bobbio",
+              "year": "1990",
+              "edition": "Rio de Janeiro, Campus / Elsevier",
+              "level": "introdutório",
+              "theme": "Historicidade e efetivação",
+              "why": "Defende que o problema central dos direitos humanos hoje não é mais justificá-los, mas protegê-los efetivamente.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "Direitos Humanos e o Direito Constitucional Internacional",
+              "author": "Flávia Piovesan",
+              "year": "1996",
+              "edition": "São Paulo, Saraiva",
+              "level": "intermediário",
+              "theme": "Constituição de 1988 e tratados",
+              "why": "Examina como o sistema internacional e o sistema interamericano se articulam com a Constituição brasileira de 1988.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "A Invenção dos Direitos Humanos: uma história",
+              "author": "Lynn Hunt",
+              "year": "2007",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "introdutório",
+              "theme": "História cultural do século XVIII",
+              "why": "Reconstrói a emergência da noção de direitos humanos no século XVIII e os debates sobre seus limites.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial da Onda 5 para Direitos humanos, apoiado nas entidades já publicadas no grafo canônico sobre Organização das Nações Unidas, liberdades públicas fundamentais, cidadania democrática, igualdade social, abolição da escravidão e Constituição Federal de 1988. Revisão humana não registrada."
+      ],
+      "question": "Quais fontes sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-assembleia-geral-das-nacoes-unidas",
+        "src-wiki-topic-carta-das-nacoes-unidas",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-constituicao",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-liberdade-de-expressao",
+        "src-wiki-topic-liberdade-de-imprensa",
+        "src-wiki-topic-liberdade-religiosa",
+        "src-wiki-topic-desigualdade-social"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-direitos-humanos",
+            "src-wiki-topic-organizacao-das-nacoes-unidas",
+            "src-wiki-topic-assembleia-geral-das-nacoes-unidas",
+            "src-wiki-topic-carta-das-nacoes-unidas",
+            "src-wiki-topic-cidadania",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-constituicao",
+            "src-wiki-topic-escravatura",
+            "src-wiki-topic-liberdade-de-expressao",
+            "src-wiki-topic-liberdade-de-imprensa",
+            "src-wiki-topic-liberdade-religiosa",
+            "src-wiki-topic-desigualdade-social"
+          ]
+        }
+      ]
+    }
+  ]
+}

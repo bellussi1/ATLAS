@@ -27,4 +27,11 @@ describe('amazonBookLink', () => {
     expect(link!.affiliate).toBe(true);
     expect(new URL(link!.url).searchParams.get('tag')).toBe('atlas-20');
   });
+
+  it('uses the configured default associate tag', () => {
+    const link = amazonBookLink('o-capital', 'O Capital');
+    expect(link).not.toBeNull();
+    expect(link!.affiliate).toBe(true);
+    expect(new URL(link!.url).searchParams.get('tag')).toBe('atlasbellus0e-20');
+  });
 });

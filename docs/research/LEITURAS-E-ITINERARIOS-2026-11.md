@@ -20,46 +20,52 @@ Não é uma lista de desejos: cada item declara o que falta e a verificação qu
 
 As duas leituras já tinham 12 capítulos, mais de 2.000 palavras de prosa, 7 tipos de bloco e 70+ fontes. A publicação não declara revisão humana: o selo é `com-fontes`, com revisão por IA registrada no conteúdo.
 
-## Wave 2: fechar o que está a uma ou duas lacunas
+## Wave 2: fechar o que está a uma ou duas lacunas (fechada em rascunho)
 
-| Leitura | Tipo | Lacunas atuais | Próxima ação |
+| Leitura | Tipo | Lacunas atuais | Estado |
 |---|---|---|---|
-| Estado | conceito | 4 tipos de bloco (piso 7) e 2.008 palavras | adicionar `timeline`, `atlas` e um bloco de debate com fonte; revisar capítulos parciais |
-| Revolução | conceito | 4 tipos de bloco e 1.877 palavras | adicionar `timeline` e `atlas`; completar 123 palavras com fonte |
-| Karl Marx | pessoa | 4 tipos de bloco e 1.205 palavras | ampliar "Situar" e "Avaliar" com fonte acadêmica; 795 palavras |
-| Adam Smith | pessoa | 4 tipos de bloco e 1.181 palavras | idem; 819 palavras e 3 tipos |
-| Segunda Guerra Mundial | acontecimento | 3 tipos de bloco e 1.152 palavras | cronologia, debate e leitura guiada com fonte; 848 palavras |
-| Ditadura militar brasileira | período | 3 tipos de bloco, 946 palavras e 3 capítulos pendentes | completar capítulos pendentes e ampliar para 2.000 palavras |
+| Estado | conceito | 0 lacunas no piso | `page.json` no piso (rascunho) |
+| Revolução | conceito | 0 lacunas no piso | `page.json` no piso (rascunho) |
+| Karl Marx | pessoa | 0 lacunas no piso | `page.json` no piso (rascunho) |
+| Adam Smith | pessoa | 0 lacunas no piso | `page.json` no piso (rascunho) |
+| Segunda Guerra Mundial | acontecimento | 0 lacunas no piso | `page.json` no piso (rascunho) |
+| Ditadura militar brasileira | período | 0 lacunas no piso | `page.json` no piso (rascunho) |
 
-## Wave 3: Brasil e formação nacional
+## Wave 3: Brasil e formação nacional (fechada em rascunho editorial)
 
-| Leitura | Tipo | Base existente | O que falta |
+Decisão editorial registrada (21/11): **República e cidadania** foi integrada como eixo estrutural dentro de `primeira-republica` (evitando duplicação com `republicanismo` e com o itinerário `primeira-republica-e-cidadania`). As três leituras da Wave 3 atingiram o piso editorial de prosa (`>= 2.000` palavras), tipos de bloco (`8` tipos) e capítulos completos (`7/12`), permanecendo como `rascunho` (`published: false`) até a ingestão dedicada de verbetes específicos no grafo para fechar as lacunas de entidades/relações/fontes do acervo.
+
+| Leitura | Tipo | Base existente | Estado |
 |---|---|---|---|
-| Primeira República | período | grafo, `republicanismo`, `constituicoes-e-republica-no-brasil` | criar rascunho com 12 capítulos e fontes sobre coronelismo, federalismo e exclusão |
-| Escravidão e abolição | período | grafo, Lei Áurea, Lei do Ventre Livre, Lei Eusébio de Queirós no corpus | leitura própria, com tráfico, resistência, abolicionismo e pós-abolição |
-| República e cidadania | conceito | `republicanismo`, `constituicoes-e-republica-no-brasil` | decidir se é leitura própria ou capítulo de Primeira República |
-| Getúlio Vargas | pessoa | `era-vargas`, `trabalhismo`, `karl-marx` como contraste | separar trajetória, decisões e legado da leitura de período |
+| Primeira República | período | grafo, `republicanismo`, `constituicoes-e-republica-no-brasil` | `page.json` criado (`2.010` palavras, `8` tipos, rascunho; integra *República e cidadania*) |
+| Escravidão e abolição | período | grafo, Lei Áurea, Lei do Ventre Livre, Lei Eusébio de Queirós no corpus | `page.json` expandido (`2.344` palavras, `8` tipos, rascunho) + itinerário criado |
+| República e cidadania | conceito | `republicanismo`, `constituicoes-e-republica-no-brasil` | integrada em `primeira-republica` (decisão editorial) |
+| Getúlio Vargas | pessoa | `era-vargas`, `trabalhismo`, `karl-marx` como contraste | `page.json` criado (`2.008` palavras, `8` tipos, rascunho biográfico distinto de `era-vargas`) |
 
-## Wave 4: conceitos e processos globais
+## Wave 4: conceitos e processos globais (fechada em rascunho editorial)
 
-| Leitura | Tipo | Base existente | O que falta |
+Decisão editorial registrada (21/11): **Democracia** foi criada como leitura própria (não incorporada a `estado`), pela centralidade nos currículos e pela base disponível no grafo.
+
+| Leitura | Tipo | Base existente | Estado |
 |---|---|---|---|
-| Revolução Francesa | acontecimento | `revolucao`, `liberalismo`, `revolucoes-e-contrarrevolucoes` | rascunho com cronologia, atores, Jacobinismo, Haiti e recepção |
-| Iluminismo | conceito | `liberalismo`, `adam-smith`, `karl-marx`, SEP no corpus | leitura com esfera pública, religião, colonialismo e críticas |
-| Nacionalismo | conceito | tradição `nacionalismo`, `nacao-nacionalismo-e-imperio` | criar rascunho medido; distinguir nação, Estado e etnia |
-| Colonialismo e imperialismo | processo | grafo, corpus de documentos e Wikipédia | leitura com partilha da África, Índia, América Latina e descolonização |
-| Guerra Fria | período | `guerra-fria-e-ordem-internacional`, ONU, OTAN, URSS | leitura com blocos, conflitos periféricos e fim da URSS |
-| Democracia | conceito | `estado`, `liberalismo`, `social-democracia` | decidir entre leitura própria e capítulo de Estado |
-| Fascismo | ideologia | `nazismo`, `stalinismo`, `corporativismo`, `integralismo-brasileiro` | leitura comparada, sem confundir com nazismo |
+| Revolução Francesa | acontecimento | `revolucao`, `liberalismo`, `revolucoes-e-contrarrevolucoes` | `page.json` criado (`2.044` palavras, `8` tipos, rascunho; 4A) |
+| Iluminismo | conceito | `liberalismo`, `adam-smith`, `karl-marx`, SEP no corpus | `page.json` criado (`2.002` palavras, `8` tipos, rascunho; 4A) |
+| Nacionalismo | conceito | tradição `nacionalismo`, `nacao-nacionalismo-e-imperio` | `page.json` criado (`2.003` palavras, `8` tipos, rascunho; 4A) |
+| Colonialismo e imperialismo | processo | grafo, corpus de documentos e Wikipédia | `page.json` criado (`2.006` palavras, `8` tipos, rascunho; 4A) |
+| Guerra Fria | período | `guerra-fria-e-ordem-internacional`, ONU, OTAN, URSS | `page.json` criado (`2.078` palavras, `8` tipos, rascunho; 4B) |
+| Democracia | conceito | `estado`, `liberalismo`, `social-democracia` | `page.json` criado (`2.001` palavras, `8` tipos, rascunho autônomo; 4B) |
+| Fascismo | ideologia | `nazismo`, `stalinismo`, `corporativismo`, `integralismo-brasileiro` | `page.json` criado (`2.000` palavras, `8` tipos, rascunho comparado; 4B) |
 
-## Wave 5: temas contemporâneos
+## Wave 5: temas contemporâneos (fechada em rascunho editorial)
 
-| Leitura | Tipo | Base existente | O que falta |
+Decisão editorial registrada (21/11): **Populismos** foi criada como leitura comparada unificada (cobrindo populismo clássico latino-americano, populismo de direita, populismo de esquerda e populismo digital, em diálogo com `populismo-de-direita` e `populismo-de-esquerda` já existentes no grafo). Com o fechamento da Wave 5, todas as leituras planejadas das Waves 2, 3, 4 e 5 atingiram o piso editorial de prosa (`>= 2.000` palavras), tipos de bloco (`8` tipos) e capítulos completos (`7/12`) em `rascunho` (`published: false`), restando a ingestão dedicada de verbetes/fontes e revisão antes da publicação.
+
+| Leitura | Tipo | Base existente | Estado |
 |---|---|---|---|
-| Populismos | conceito | `populismo-de-direita`, `populismo-de-esquerda`, `peronismo`, `trabalhismo` | unificar ou separar as duas leituras; decidir o recorte |
-| Meio ambiente e justiça climática | conceito | `ambientalismo`, `ecossocialismo`, `ecologia-profunda` | leitura com história do movimento, ciência e disputas de justiça |
-| Direitos humanos | conceito | ONU, constituições, abolição | leitura com declarações, críticas e efetividade |
-| Tecnologia e poder | conceito | `tecnocracia`, `aceleracionismo` | recorte sobre expertise, algoritmos e regulação |
+| Populismos | conceito | `populismo-de-direita`, `populismo-de-esquerda`, `peronismo`, `trabalhismo` | `page.json` criado (`2.000` palavras, `8` tipos, rascunho comparado unificado) |
+| Meio ambiente e justiça climática | conceito | `ambientalismo`, `ecossocialismo`, `ecologia-profunda` | `page.json` criado (`2.037` palavras, `8` tipos, rascunho) |
+| Direitos humanos | conceito | ONU, constituições, abolição | `page.json` criado (`2.000` palavras, `8` tipos, rascunho) |
+| Tecnologia e poder | conceito | `tecnocracia`, `aceleracionismo` | `page.json` criado (`2.001` palavras, `8` tipos, rascunho) |
 
 ## Itinerários (roadmaps)
 

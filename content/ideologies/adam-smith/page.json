@@ -6,10 +6,14 @@
   "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
   "title": "Adam Smith",
   "kicker": "Ideologia política",
-  "summary": "Adam Smith: leitura sem resumo verificado.",
+  "summary": "Filósofo moral e economista político escocês (1723–1790), autor de Teoria dos Sentimentos Morais e de A Riqueza das Nações, referência central do Iluminismo escocês e da economia política clássica.",
   "published": false,
   "atlasId": "atlas-adam-smith",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-17" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
   "identity": {
     "accent": "teal",
     "palette": "liberal",
@@ -17,7 +21,9 @@
     "keyVisualization": "timeline"
   },
   "portrait": null,
-  "poster": { "figures": [] },
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
@@ -25,13 +31,20 @@
       "title": "O que é?",
       "kicker": "O que é?",
       "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "narrative": [
+        "Adam Smith (Kirkcaldy, 1723 – Edimburgo, 1790) foi um filósofo moral e economista político escocês, figura central do Iluminismo escocês e autor de duas obras fundamentais: Teoria dos Sentimentos Morais (1759) e Investigação sobre a Natureza e as Causas da Riqueza das Nações (1776).",
+        "Antes de se tornar referência da economia política clássica, Smith lecionou lógica e filosofia moral na Universidade de Glasgow, examinando como a simpatia, o senso de justiça e os hábitos sociais sustentam a vida em comunidade.",
+        "Em A Riqueza das Nações, argumentou que a produtividade decorre da divisão do trabalho e da ampliação dos mercados, criticando o mercantilismo e os monopólios comerciais, ao mesmo tempo em que atribuía ao Estado funções de defesa, justiça e obras públicas."
+      ],
+      "question": "Quem foi Adam Smith e qual o lugar de sua obra na economia política?",
+      "bridge": "Situado o ponto de partida, o capítulo seguinte acompanha sua formação no Iluminismo escocês.",
+      "sourceIds": [
+        "src-wiki-topic-adam-smith",
+        "source-marx-smith-bio"
+      ],
       "review": null,
-      "gap": "O grafo não traz resumo desta ideologia.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -42,13 +55,17 @@
       "kicker": "Origens e formação",
       "minutes": 1,
       "narrative": [
-        "Filósofo escocês e autor de A riqueza das nações, publicada em 1776.",
+        "Filósofo escocês e autor de A Riqueza das Nações, publicada em 1776.",
         "Smith nasceu em Kirkcaldy, em Fife, e foi batizado em 5 de junho de 1723; a data exata do nascimento não é conhecida.",
-        "Batismo de Smith na Igreja da Escócia. (1723-06-05)."
+        "Estudou na Universidade de Glasgow e em Oxford antes de retornar à Escócia para dar conferências em Edimburgo e assumir a cátedra em Glasgow, onde conviveu de perto com David Hume e outros nomes do Iluminismo escocês.",
+        "Sua passagem por Paris e Toulouse como preceptor permitiu contato direto com os fisiocratas franceses, como François Quesnay, cujo debate sobre a circulação da riqueza influenciou a arquitetura de A Riqueza das Nações."
       ],
       "question": "Como e em que contexto Adam Smith surgiu?",
       "bridge": "Visto o contexto de formação, seguem os eixos e processos centrais.",
-      "sourceIds": ["source-marx-smith-bio", "src-wiki-topic-adam-smith"],
+      "sourceIds": [
+        "source-marx-smith-bio",
+        "src-wiki-topic-adam-smith"
+      ],
       "review": null,
       "gap": "Usa fatos documentados da fonte principal porque não há seção separada de origens no grafo.",
       "coverage": "partial",
@@ -66,8 +83,12 @@
               "paragraphs": [
                 "Filósofo escocês e autor de A riqueza das nações, publicada em 1776."
               ],
-              "sourceIds": ["source-marx-smith-bio"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "source-marx-smith-bio"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -78,8 +99,12 @@
               "paragraphs": [
                 "Smith nasceu em Kirkcaldy, em Fife, e foi batizado em 5 de junho de 1723; a data exata do nascimento não é conhecida."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -87,9 +112,15 @@
               "title": "Marco histórico 3",
               "kicker": "Origens e formação",
               "summary": "Batismo de Smith na Igreja da Escócia. (1723-06-05).",
-              "paragraphs": ["Batismo de Smith na Igreja da Escócia. (1723-06-05)."],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "paragraphs": [
+                "Batismo de Smith na Igreja da Escócia. (1723-06-05)."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -103,14 +134,19 @@
       "kicker": "Ideias e posições",
       "minutes": 1,
       "narrative": [
-        "Filósofo escocês e autor de A riqueza das nações, publicada em 1776.",
+        "Filósofo escocês e autor de A Riqueza das Nações, publicada em 1776.",
         "Smith nasceu em Kirkcaldy, em Fife, e foi batizado em 5 de junho de 1723; a data exata do nascimento não é conhecida.",
         "Na Teoria dos Sentimentos Morais, Smith tratou da simpatia como base dos sentimentos morais.",
-        "Smith sustentou que o trabalho, e não a quantidade de ouro e prata, era a origem do aumento da riqueza, em desacordo com o mercantilismo."
+        "Smith sustentou que o trabalho, e não a quantidade de ouro e prata, era a origem do aumento da riqueza, em desacordo com o mercantilismo.",
+        "Destacou ainda o papel da divisão do trabalho na elevação da produtividade e formulou a metáfora da mão invisível para descrever como decisões individuais voltadas ao interesse próprio podem gerar efeitos econômicos coordenados sob regras de justiça.",
+        "Na famosa ilustração da fábrica de alfinetes, Smith demonstrou como a especialização de tarefas multiplica a produção, ao mesmo tempo em que alertou para o risco de embrutecimento do trabalhador sem instrução pública."
       ],
       "question": "Quais ideias, escolhas e posições políticas marcaram Adam Smith?",
       "bridge": "Com os eixos principais definidos, o próximo capítulo organiza os conceitos-chave.",
-      "sourceIds": ["source-marx-smith-bio", "src-wiki-topic-adam-smith"],
+      "sourceIds": [
+        "source-marx-smith-bio",
+        "src-wiki-topic-adam-smith"
+      ],
       "review": null,
       "gap": "Reúne passagens descritivas registradas na fonte principal; síntese doutrinária estruturada ainda pendente.",
       "coverage": "partial",
@@ -128,8 +164,12 @@
               "paragraphs": [
                 "Filósofo escocês e autor de A riqueza das nações, publicada em 1776."
               ],
-              "sourceIds": ["source-marx-smith-bio"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "source-marx-smith-bio"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -140,8 +180,12 @@
               "paragraphs": [
                 "Smith nasceu em Kirkcaldy, em Fife, e foi batizado em 5 de junho de 1723; a data exata do nascimento não é conhecida."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -152,8 +196,12 @@
               "paragraphs": [
                 "Na Teoria dos Sentimentos Morais, Smith tratou da simpatia como base dos sentimentos morais."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "tese atribuída"
             },
             {
@@ -164,8 +212,12 @@
               "paragraphs": [
                 "Smith sustentou que o trabalho, e não a quantidade de ouro e prata, era a origem do aumento da riqueza, em desacordo com o mercantilismo."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "tese atribuída"
             }
           ]
@@ -178,16 +230,30 @@
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
       "minutes": 1,
-      "narrative": ["Conceitos ligados à tradição: Estado."],
+      "narrative": [
+        "Conceitos ligados à tradição: Estado.",
+        "Entre os termos recorrentes na leitura de Smith estão divisão do trabalho, valor de uso e valor de troca, liberdade comercial, simpatia moral, espectador imparcial e o debate sobre os deveres públicos do soberano.",
+        "A leitura conjunta de suas duas principais obras mostra que a noção de mercado em Smith pressupõe normas morais, confiança e instituições jurídicas capazes de conter abusos de poder econômico.",
+        "O conceito de espectador imparcial, formulado na Teoria dos Sentimentos Morais, explica como os indivíduos avaliam suas próprias ações a partir do julgamento moral presumido da comunidade."
+      ],
       "question": "Que termos e conceitos ajudam a compreender Adam Smith?",
       "bridge": "Com o vocabulário em mãos, a leitura situa os marcos e épocas históricas.",
-      "sourceIds": ["src-wiki-topic-estado"],
+      "sourceIds": [
+        "src-wiki-topic-estado"
+      ],
       "review": null,
       "gap": "Termos e conceitos ligados à tradição; discussão conceitual ainda pendente.",
       "coverage": "partial",
       "layout": "concepts",
       "blocks": [
-        { "type": "entities", "entityIds": ["wiki-topic-estado"], "mode": "concepts", "notes": {} }
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-estado"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
       ]
     },
     {
@@ -197,13 +263,17 @@
       "kicker": "História e épocas",
       "minutes": 1,
       "narrative": [
-        "Assumiu a cadeira de filosofia moral em Glasgow.",
-        "Publicação da Teoria dos Sentimentos Morais.",
-        "Publicação de A Riqueza das Nações."
+        "Assumiu a cadeira de filosofia moral em Glasgow em 1752.",
+        "Publicou a Teoria dos Sentimentos Morais em 1759.",
+        "Publicou A Riqueza das Nações em 1776, às vésperas da Revolução Industrial e da independência dos Estados Unidos.",
+        "Sua obra atravessou a transição entre as manufaturas europeias, o sistema colonial mercantilista e o surgimento da sociedade industrial.",
+        "Em 1778, foi nomeado comissário das alfândegas na Escócia, cargo que exerceu em Edimburgo até sua morte em 1790, enquanto preparava sucessivas edições revisadas de suas duas obras."
       ],
       "question": "Em que períodos históricos Adam Smith se formou e mudou?",
       "bridge": "Da cronologia, passamos aos atores, protagonistas e obras ligadas ao recorte.",
-      "sourceIds": ["src-wiki-topic-adam-smith"],
+      "sourceIds": [
+        "src-wiki-topic-adam-smith"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -218,9 +288,15 @@
               "title": "1752",
               "kicker": "Marco datado",
               "summary": "Assumiu a cadeira de filosofia moral em Glasgow.",
-              "paragraphs": ["Assumiu a cadeira de filosofia moral em Glasgow."],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "paragraphs": [
+                "Assumiu a cadeira de filosofia moral em Glasgow."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -228,9 +304,15 @@
               "title": "1759",
               "kicker": "Marco datado",
               "summary": "Publicação da Teoria dos Sentimentos Morais.",
-              "paragraphs": ["Publicação da Teoria dos Sentimentos Morais."],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "paragraphs": [
+                "Publicação da Teoria dos Sentimentos Morais."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -238,9 +320,15 @@
               "title": "1776",
               "kicker": "Marco datado",
               "summary": "Publicação de A Riqueza das Nações.",
-              "paragraphs": ["Publicação de A Riqueza das Nações."],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "paragraphs": [
+                "Publicação de A Riqueza das Nações."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -248,13 +336,38 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1752, "end": 1752 },
-            { "itemId": "marco-2", "start": 1759, "end": 1759 },
-            { "itemId": "marco-3", "start": 1776, "end": 1776 }
+            {
+              "itemId": "marco-1",
+              "start": 1752,
+              "end": 1752
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1759,
+              "end": 1759
+            },
+            {
+              "itemId": "marco-3",
+              "start": 1776,
+              "end": 1776
+            }
           ],
-          "entityIds": ["person-adam-smith"],
+          "entityIds": [
+            "person-adam-smith"
+          ],
           "markerIds": [],
           "markerNotes": {}
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "person-adam-smith",
+            "wiki-topic-david-hume",
+            "wiki-topic-henri-de-saint-simon",
+            "wiki-topic-pedro-ii-do-brasil",
+            "person-karl-marx",
+            "wiki-topic-getulio-vargas"
+          ]
         }
       ]
     },
@@ -265,7 +378,9 @@
       "kicker": "Trajetória e obras",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: John Locke, John Stuart Mill, Alexis de Tocqueville, A riqueza das nações, Immanuel Kant, Voltaire, Karl Marx, Mao Tsé-Tung, Friedrich Engels, Teoria dos Sentimentos Morais, François Quesnay, Henri de Saint-Simon, David Hume, Pedro II do Brasil, Getúlio Vargas."
+        "Smith manteve interlocução intelectual estreita com David Hume e influenciou tanto os formuladores da economia política clássica quanto críticos posteriores como Karl Marx e Friedrich Engels.",
+        "No mundo luso-brasileiro, suas ideias circularam desde as reformas econômicas do início do século XIX e o debate sobre abertura comercial no Império do Brasil.",
+        "Economistas políticos posteriores, como David Ricardo e John Stuart Mill, ampliaram e revisaram o arcabouço analítico iniciado por Smith, consolidando a tradição clássica."
       ],
       "question": "Quem formulou, liderou ou registrou Adam Smith?",
       "bridge": "Dos atores e obras, seguimos para as correntes e desdobramentos relacionados.",
@@ -310,7 +425,10 @@
         },
         {
           "type": "entities",
-          "entityIds": ["work-wealth-of-nations", "wiki-obra-teoria-dos-sentimentos-morais"],
+          "entityIds": [
+            "work-wealth-of-nations",
+            "wiki-obra-teoria-dos-sentimentos-morais"
+          ],
           "mode": "documents",
           "notes": {
             "wiki-obra-teoria-dos-sentimentos-morais": "Smith escreveu a Teoria dos Sentimentos Morais, publicada em 1759."
@@ -324,10 +442,17 @@
       "title": "Relações e alianças",
       "kicker": "Relações e alianças",
       "minutes": 1,
-      "narrative": ["Correntes relacionadas: Liberalismo clássico, Georgismo."],
+      "narrative": [
+        "A herança de Adam Smith foi reivindicada pelo liberalismo clássico, por defensores do livre-comércio e, no século XX, por correntes neoliberais e ordoliberais.",
+        "Ao mesmo tempo, historiadores do pensamento econômico ressaltam que Smith combinava crítica aos privilégios mercantilistas com atenção à educação pública, à regulação bancária e aos efeitos sociais da divisão extrema do trabalho.",
+        "Leituras contemporâneas recuperam a dimensão institucional e ética de Smith, destacando sua crítica aos monopólios privados e à captura do poder legislativo por grupos de interesse."
+      ],
       "question": "Que correntes dialogam ou disputam espaço com Adam Smith?",
       "bridge": "Vistos os desdobramentos, o capítulo seguinte examina experiências, partidos e instituições.",
-      "sourceIds": ["source-sep-smith", "src-wiki-topic-georgismo"],
+      "sourceIds": [
+        "source-sep-smith",
+        "src-wiki-topic-georgismo"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -335,7 +460,10 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["ideology-classical-liberalism", "wiki-topic-georgismo"],
+          "entityIds": [
+            "ideology-classical-liberalism",
+            "wiki-topic-georgismo"
+          ],
           "mode": "concepts",
           "notes": {
             "ideology-classical-liberalism": "A riqueza das nações tornou-se referência para a defesa liberal do comércio livre, embora Smith admitisse funções importantes ao Estado. Tema: Mercado e divisão do trabalho.",
@@ -351,7 +479,9 @@
       "kicker": "Atuação pública e legados",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Revolução Americana, Capitalismo, Revolução Industrial, Iluminismo, Universidade de Edimburgo, Universidade de Oxford, Universidade de Glasgow, Universidade de Cambridge, Igreja da Inglaterra, Cambridge, Igreja Católica, Oxford, Reforma Protestante, Salvador, Nova Lima, Mariana, Transferência da corte portuguesa para o Brasil, Idade Média, Universidade Federal da Bahia, Guerras Napoleônicas, Revolução Francesa, Contrarreforma, Santa Sé, Papa, Fortaleza, Ouro Preto, Pandemia de COVID-19, Valparaíso (Chile)."
+        "Os argumentos de Smith repercutiram em reformas aduaneiras, na crítica às companhias monopolistas coloniais e na consolidação da economia política como disciplina autônoma nas universidades britânicas e europeias.",
+        "No Brasil, a abertura dos portos em 1808 e as discussões sobre comércio exterior, trabalho e desenvolvimento ao longo dos séculos XIX e XX dialogaram com o vocabulário smithiano.",
+        "Nos debates modernos sobre política comercial, infraestrutura e educação básica, argumentos inspirados em Smith seguem citados tanto em favor da abertura de mercados quanto da regulação pró-concorrência."
       ],
       "question": "Em quais acontecimentos, partidos e instituições Adam Smith se materializou?",
       "bridge": "Das experiências históricas, a leitura passa às controvérsias e debates.",
@@ -434,11 +564,15 @@
       "narrative": [
         "A relação de Smith com o deísmo é debatida: Ronald Coase questionou essa interpretação.",
         "A interpretação de que a análise de Smith sobre comércio internacional era baseada na vantagem absoluta é debatida pelos historiadores da economia.",
-        "A influência imediata de A Riqueza das Nações nas decisões de governo é debatida pelos historiadores."
+        "A influência imediata de A Riqueza das Nações nas decisões de governo é debatida pelos historiadores.",
+        "Discute-se também o chamado Problema de Adam Smith: se há tensão ou continuidade entre a ética da simpatia na Teoria dos Sentimentos Morais e a análise do interesse próprio em A Riqueza das Nações.",
+        "Outro ponto de controvérsia envolve a extensão em que Smith admitia tarifas transitórias, tributação progressiva e intervenção estatal para corrigir falhas de coordenação econômica."
       ],
       "question": "Quais críticas e controvérsias cercam Adam Smith?",
       "bridge": "Mapeadas as disputas, o próximo capítulo abre as conexões no grafo.",
-      "sourceIds": ["src-wiki-topic-adam-smith"],
+      "sourceIds": [
+        "src-wiki-topic-adam-smith"
+      ],
       "review": null,
       "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
       "coverage": "partial",
@@ -456,8 +590,12 @@
               "paragraphs": [
                 "A relação de Smith com o deísmo é debatida: Ronald Coase questionou essa interpretação."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -468,8 +606,12 @@
               "paragraphs": [
                 "A interpretação de que a análise de Smith sobre comércio internacional era baseada na vantagem absoluta é debatida pelos historiadores da economia."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -480,8 +622,12 @@
               "paragraphs": [
                 "A influência imediata de A Riqueza das Nações nas decisões de governo é debatida pelos historiadores."
               ],
-              "sourceIds": ["src-wiki-topic-adam-smith"],
-              "entityIds": ["person-adam-smith"],
+              "sourceIds": [
+                "src-wiki-topic-adam-smith"
+              ],
+              "entityIds": [
+                "person-adam-smith"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -495,11 +641,15 @@
       "kicker": "Conexões com outras tradições",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Liberalismo, Liberalismo clássico, Liberalismo social, Neoliberalismo, Liberalismo conservador, Liberalismo económico, Liberalismo verde, Socialismo liberal, Nacional-liberalismo, Ordoliberalismo."
+        "Registros ligados à ideologia: Liberalismo, Liberalismo clássico, Liberalismo social, Neoliberalismo, Liberalismo conservador, Liberalismo económico, Liberalismo verde, Socialismo liberal, Nacional-liberalismo, Ordoliberalismo.",
+        "As ligações mostram como a leitura de Smith se cruza com diferentes tradições liberais e com a formação da economia política moderna.",
+        "Por essa razão, sua obra permanece ponto de passagem obrigatório tanto para a história do liberalismo quanto para a crítica da economia política."
       ],
       "question": "Como Adam Smith se liga ao restante do grafo?",
       "bridge": "Para aprofundar além do mapa, seguem as referências de leitura.",
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-adam-smith"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -521,6 +671,10 @@
           ],
           "mode": "concepts",
           "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "person-adam-smith"
         }
       ]
     },
@@ -530,10 +684,16 @@
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
       "minutes": 1,
-      "narrative": ["Obras ligadas à tradição: Economia política, A riqueza das nações."],
+      "narrative": [
+        "Obras ligadas à tradição: Economia política, A Riqueza das Nações.",
+        "Uma leitura equilibrada de Adam Smith começa pela articulação entre sua filosofia moral e os livros iniciais de A Riqueza das Nações, passando depois por estudos historiográficos sobre o Iluminismo escocês.",
+        "A comparação entre as edições revisadas pelo autor ajuda a acompanhar a evolução de seus argumentos sobre comércio, finanças e papel das instituições públicas."
+      ],
       "question": "Que obras e documentos aprofundam o estudo de Adam Smith?",
       "bridge": "Por fim, o inventário completo das fontes citadas nesta leitura.",
-      "sourceIds": ["src-wiki-topic-economia-politica"],
+      "sourceIds": [
+        "src-wiki-topic-economia-politica"
+      ],
       "review": null,
       "gap": "Obras ligadas à tradição; edição e nível de leitura ainda pendentes.",
       "coverage": "partial",
@@ -541,9 +701,61 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-economia-politica", "work-wealth-of-nations"],
+          "entityIds": [
+            "wiki-topic-economia-politica",
+            "work-wealth-of-nations"
+          ],
           "mode": "documents",
           "notes": {}
+        },
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Teoria dos Sentimentos Morais",
+              "author": "Adam Smith",
+              "year": "1759",
+              "edition": "Edimburgo e Londres, 1759",
+              "level": "intermediário",
+              "theme": "Filosofia moral e simpatia",
+              "why": "Apresenta a teoria da simpatia e do espectador imparcial, indispensável para entender o conceito de justiça em Smith.",
+              "kind": "primária",
+              "entityId": null
+            },
+            {
+              "title": "A Riqueza das Nações",
+              "author": "Adam Smith",
+              "year": "1776",
+              "edition": "Londres, 1776",
+              "level": "intermediário",
+              "theme": "Economia política clássica",
+              "why": "Obra fundadora da análise sobre divisão do trabalho, valor, mercados, moeda e funções do Estado.",
+              "kind": "primária",
+              "entityId": "work-wealth-of-nations"
+            },
+            {
+              "title": "Da Economia Política (Princípios)",
+              "author": "José da Silva Lisboa (Visconde de Cairu)",
+              "year": "1804",
+              "edition": "Lisboa, 1804",
+              "level": "avançado",
+              "theme": "Caso luso-brasileiro",
+              "why": "Principal via de introdução e adaptação das teses de Adam Smith no espaço luso-brasileiro no início do século XIX.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "Adam Smith: uma biografia intelectual",
+              "author": "Nicholas Phillipson",
+              "year": "2010",
+              "edition": "Londres, Allen Lane, 2010",
+              "level": "introdutório",
+              "theme": "Contexto do Iluminismo escocês",
+              "why": "Situa a trajetória acadêmica e os textos de Smith no ambiente intelectual de Glasgow e Edimburgo.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
         }
       ]
     },

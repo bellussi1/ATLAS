@@ -1,0 +1,583 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-iluminismo",
+  "slug": "iluminismo",
+  "kind": "ideologia",
+  "classificationNote": "Rascunho inicial da Onda 4A. Recorte histórico-conceitual do Iluminismo no século XVIII e sua recepção atlântica, sem revisão humana registrada.",
+  "title": "Iluminismo",
+  "kicker": "Movimento intelectual e político",
+  "summary": "O Iluminismo no século XVIII: autonomia da razão, esfera pública, contratualismo e separação de poderes, crítica à intolerância religiosa, economia política e as tensões entre universalismo e colonialismo.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "liberal",
+    "signature": "Rascunho inicial · Onda 4A",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 3,
+      "narrative": [
+        "O Iluminismo — também designado como Século das Luzes ou Ilustração — foi um amplo movimento intelectual, filosófico, científico e político que atravessou a Europa e as Américas ao longo do século XVIII, defendendo o uso autônomo da razão humana para examinar a natureza, a religião, a economia e a legitimidade do poder político.",
+        "Longe de constituir um sistema doutrinário único, as Luzes reuniram correntes diversas: pensadores liberais moderados, reformadores ilustrados ligados a monarquias administrativas, críticos radicais do clero e da desigualdade social e formuladores da economia política clássica. Em comum, compartilhavam a rejeição à autoridade dogmática e a aposta no debate público, na educação e no progresso técnico e institucional.",
+        "Suas formulações sobre direitos naturais, separação de poderes, tolerância religiosa e soberania popular alimentaram tanto o constitucionalismo liberal e as revoluções atlânticas quanto os debates sobre reforma e emancipação no mundo luso-brasileiro.",
+        "Ao mesmo tempo, o estudo histórico do Iluminismo exige atenção às suas fronteiras sociais e geográficas. A promessa de igualdade racional conviveu frequentemente com a exclusão das mulheres da cidadania ativa, com reservas elitistas ao voto popular e com a justificativa ou o silêncio diante da expansão colonial europeia e da escravidão nas Américas. É justamente a tensão entre o alcance universal de seus princípios e as limitações práticas de sua realização que explica por que o Iluminismo permanece um ponto de partida decisivo — e permanentemente disputado — para a teoria democrática, os direitos humanos e a crítica social contemporânea."
+      ],
+      "question": "O que definiu o Iluminismo como movimento intelectual e político no século XVIII?",
+      "bridge": "Definido o conceito, o capítulo seguinte acompanha suas raízes filosóficas e sociais.",
+      "sourceIds": [
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-racionalismo",
+        "src-wiki-topic-secularismo",
+        "src-wiki-topic-estado-de-direito"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 3,
+      "narrative": [
+        "As bases do Iluminismo formaram-se no século XVII a partir de dois processos convergentes: a Revolução Científica (de Galileu a Isaac Newton), que demonstrou ser possível explicar fenômenos naturais por leis matemáticas observáveis, e as guerras religiosas europeias, que motivaram a busca por critérios seculares de convivência civil e tolerância.",
+        "Na Inglaterra pós-1688, John Locke articulou o empirismo epistemológico com a defesa do governo limitado por contrato e consentimento, influenciando diretamente os autores franceses do século XVIII. Na França, a expansão da imprensa, dos cafés, das lojas maçônicas, das academias provinciais e dos salões literários criou uma esfera pública relativamente autônoma frente à corte absolutista.",
+        "O projeto coletivo da Enciclopédia (1751–1772), dirigido por Denis Diderot e Jean le Rond d'Alembert com dezenas de colaboradores, simbolizou a ambição ilustrada de reunir e difundir o conhecimento técnico, científico e crítico fora do monopólio eclesiástico.",
+        "Além de Paris, Londres e Edimburgo, centros como Filadélfia, Berlim, Nápoles e Coimbra integraram uma rede de correspondência, traduções e periódicos que transformou a circulação de ideias em fenômeno transatlântico antes mesmo das revoluções de independência."
+      ],
+      "question": "Quais transformações científicas e sociais deram origem às Luzes?",
+      "bridge": "Compreendida a gênese, o próximo capítulo examina os princípios políticos e filosóficos do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-racionalismo",
+        "src-wiki-topic-franca"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "origem-esfera-publica",
+              "title": "Esfera pública e imprensa",
+              "kicker": "Circulação de ideias",
+              "summary": "Cafés, salões, periódicos e a Enciclopédia criaram um espaço de crítica racional acessível a leitores fora da corte e do clero.",
+              "paragraphs": [
+                "O público leitor passou a julgar políticas fiscais, decisões judiciais e dogmas religiosos por critérios de utilidade pública e argumentação."
+              ],
+              "sourceIds": ["src-wiki-topic-iluminismo", "src-wiki-topic-franca"],
+              "entityIds": ["wiki-topic-iluminismo", "wiki-topic-franca"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Ideias e posições",
+      "kicker": "Ideias e posições",
+      "minutes": 3,
+      "narrative": [
+        "No plano político, o Iluminismo rejeitou a teoria do direito divino dos reis em favor do contratualismo: o Estado só é legítimo quando protege direitos naturais ou expressa o pacto dos cidadãos. Montesquieu formulou a divisão entre poderes Legislativo, Executivo e Judiciário como freio ao despotismo; Rousseau radicalizou a tradição contratualista ao situar a soberania inalienável na vontade geral do povo.",
+        "No plano religioso e jurídico, Voltaire e Cesare Beccaria combateram o fanatismo, a censura e a tortura judicial, defendendo a liberdade de consciência e a proporcionalidade das penas. Immanuel Kant sintetizou o espírito da época na fórmula 'Sapere aude' ('ouse saber'): a saída da humanidade de sua menoridade intelectual pela coragem de usar o próprio entendimento sem tutela.",
+        "Na economia política, fisiocratas e Adam Smith criticaram o mercantilismo e os monopólios estatais, propondo que a riqueza das nações decorre do trabalho produtivo e da divisão social do trabalho."
+      ],
+      "question": "Quais princípios estruturaram a filosofia política e moral iluminista?",
+      "bridge": "Com os princípios apresentados, o capítulo seguinte organiza os conceitos centrais do Iluminismo.",
+      "sourceIds": [
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-jean-jacques-rousseau",
+        "src-wiki-topic-secularismo",
+        "src-wiki-topic-estado-de-direito"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "principio-separacao-poderes",
+              "title": "Contratualismo e separação de poderes",
+              "kicker": "Constitucionalismo",
+              "summary": "Limitação jurídica da autoridade estatal por meio de leis escritas, equilíbrio entre poderes e direitos individuais.",
+              "paragraphs": [
+                "Locke e Montesquieu forneceram a arquitetura institucional adotada pelas constituições dos Estados Unidos (1787) e da França (1791)."
+              ],
+              "sourceIds": ["src-wiki-topic-estado-de-direito", "src-wiki-topic-constituicao"],
+              "entityIds": ["person-john-locke", "person-montesquieu", "wiki-topic-constituicao"],
+              "classification": "tese atribuída"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Entre os conceitos fundamentais do período estão razão crítica, empirismo, contrato social, separação de poderes, secularismo, tolerância, esfera pública, despotismo esclarecido e economia política.",
+        "A noção de Estado de direito consolidou-se justamente a partir da exigência de que governantes também estejam submetidos a leis impessoais."
+      ],
+      "question": "Que categorias filosóficas e políticas definem o vocabulário das Luzes?",
+      "bridge": "Com os conceitos organizados, o próximo capítulo situa os marcos temporais do século XVIII.",
+      "sourceIds": [
+        "src-wiki-topic-racionalismo",
+        "src-wiki-topic-secularismo",
+        "src-wiki-topic-estado-de-direito"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Contrato social e Esfera pública aguardam criação no grafo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-iluminismo",
+            "wiki-topic-racionalismo",
+            "wiki-topic-secularismo",
+            "wiki-topic-estado-de-direito"
+          ],
+          "mode": "concepts",
+          "notes": {
+            "wiki-topic-secularismo": "Separação entre a legitimação do poder civil e a autoridade confessional das igrejas."
+          }
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "Marcos e épocas",
+      "kicker": "Marcos e épocas",
+      "minutes": 3,
+      "narrative": [
+        "Costuma-se situar o arco iluminista entre a Revolução Gloriosa de 1688 e os tratados de Locke, passando pelo Iluminismo francês de meados do século XVIII (O Espírito das Leis em 1748, a Enciclopédia em 1751, O Contrato Social em 1762) e pelo Iluminismo escocês (A Riqueza das Nações de Adam Smith em 1776), até a síntese crítica de Kant na década de 1780.",
+        "No plano político, suas ideias converteram-se em programas constitucionais na Independência dos Estados Unidos (1776) e na Revolução Francesa (1789), enquanto monarcas como Frederico II da Prússia, Catarina II da Rússia e o Marquês de Pombal em Portugal praticaram reformas administrativas pelo alto associadas ao chamado despotismo esclarecido."
+      ],
+      "question": "Quais momentos marcaram o desenvolvimento e a difusão do Iluminismo?",
+      "bridge": "Situados os marcos históricos, o capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": [
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-jean-jacques-rousseau",
+        "src-wiki-topic-constituicao"
+      ],
+      "review": null,
+      "gap": "Cronologia provisória apoiada nas entidades disponíveis no grafo.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "chronology",
+          "entityIds": [
+            "person-john-locke",
+            "person-montesquieu",
+            "wiki-topic-jean-jacques-rousseau",
+            "person-immanuel-kant"
+          ],
+          "epochs": [
+            {
+              "itemId": "marco-iluminismo-1",
+              "start": 1688,
+              "end": 1789
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
+        },
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-iluminismo-1",
+              "title": "Do empirismo inglês às revoluções atlânticas (1688–1789)",
+              "kicker": "Século das Luzes",
+              "summary": "Período de maturação filosófica, circulação transnacional de obras e tradução das ideias ilustradas em constituições escritas.",
+              "paragraphs": [
+                "Ao longo de um século, o debate filosófico saiu dos tratados acadêmicos e passou a orientar reformas estatais, declarações de direitos e projetos de independência colonial."
+              ],
+              "sourceIds": ["src-wiki-topic-iluminismo", "src-wiki-topic-constituicao"],
+              "entityIds": ["wiki-topic-iluminismo", "wiki-topic-constituicao"],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "person-john-locke",
+            "person-montesquieu",
+            "person-voltaire",
+            "wiki-topic-jean-jacques-rousseau",
+            "person-adam-smith",
+            "person-immanuel-kant"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e autores",
+      "kicker": "Pensadores e autores",
+      "minutes": 2,
+      "narrative": [
+        "Entre os principais nomes da constelação iluminista figuram John Locke, Montesquieu, Voltaire, Jean-Jacques Rousseau, Adam Smith e Immanuel Kant, além de Denis Diderot, Mary Wollstonecraft (que estendeu a crítica racionalista à subordinação das mulheres em 1792) e o Marquês de Condorcet.",
+        "Cada um representou ênfases distintas: o liberalismo constitucional em Locke e Montesquieu, o anticlericalismo satírico em Voltaire, a crítica à desigualdade em Rousseau, o livre mercado em Smith e a filosofia crítica em Kant."
+      ],
+      "question": "Quem foram os principais autores do Iluminismo e o que os diferenciou?",
+      "bridge": "Dos autores às correntes, o capítulo seguinte compara as vertentes internas das Luzes.",
+      "sourceIds": ["src-wiki-topic-iluminismo", "src-wiki-topic-jean-jacques-rousseau"],
+      "review": null,
+      "gap": "Verbetes de Diderot e Mary Wollstonecraft pendentes de ingestão.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "person-john-locke",
+            "person-montesquieu",
+            "person-voltaire",
+            "wiki-topic-jean-jacques-rousseau",
+            "person-adam-smith",
+            "person-immanuel-kant"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Vertentes e desdobramentos",
+      "kicker": "Vertentes e desdobramentos",
+      "minutes": 2,
+      "narrative": [
+        "Historiadores distinguem um Iluminismo moderado — compatível com monarquias constitucionais ou reformistas, propriedade privada e religião natural deísta — de um Iluminismo radical (associado a Spinoza, Diderot e d'Holbach), materialista, igualitário e hostil tanto ao altar quanto ao trono.",
+        "Havia também diferenças nacionais marcantes: o Iluminismo escocês privilegiou a sociabilidade comercial e a economia política; o francês destacou o conflito com a Igreja e o absolutismo; e o ibero-americano combinou pragmatismo reformista com preservação inicial da fé católica."
+      ],
+      "question": "Quais correntes coexistiram sob o rótulo de Iluminismo?",
+      "bridge": "Das vertentes às experiências históricas, segue o capítulo sobre colonialismo e mundo luso-brasileiro.",
+      "sourceIds": [
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-racionalismo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-iluminismo-moderado",
+              "title": "Iluminismo moderado e constitucional",
+              "kicker": "Reforma gradual",
+              "summary": "Defendia tolerância, equilíbrio entre poderes e progresso gradual sem ruptura social igualitária.",
+              "paragraphs": [
+                "Representado por Montesquieu, Voltaire e autores escoceses, tornou-se matriz direta do liberalismo clássico."
+              ],
+              "sourceIds": ["src-wiki-topic-democracia-liberal", "src-wiki-topic-iluminismo"],
+              "entityIds": ["person-montesquieu", "ideology-liberalism"],
+              "classification": "interpretação"
+            },
+            {
+              "id": "vertente-iluminismo-radical",
+              "title": "Iluminismo radical e democrático",
+              "kicker": "Crítica igualitária",
+              "summary": "Questionou a legitimidade da nobreza, da censura religiosa e, em alguns autores, da própria escravidão colonial.",
+              "paragraphs": [
+                "Inspirou setores republicanos democráticos durante as revoluções do final do século XVIII."
+              ],
+              "sourceIds": ["src-wiki-topic-jean-jacques-rousseau", "src-wiki-topic-secularismo"],
+              "entityIds": ["wiki-topic-jean-jacques-rousseau", "wiki-topic-secularismo"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Colonialismo e recepção no Brasil",
+      "kicker": "Colonialismo e recepção no Brasil",
+      "minutes": 2,
+      "narrative": [
+        "O universalismo iluminista conviveu com profundas contradições frente ao império colonial e à escravidão. Enquanto autores como Diderot e o abade Raynal denunciavam a violência colonial europeia, outros pensadores justificaram hierarquias civilizacionais ou mantiveram investimentos ligados ao comércio atlântico.",
+        "No mundo luso-brasileiro, a reforma da Universidade de Coimbra em 1772 sob o Marquês de Pombal e a circulação clandestina de livros franceses formaram uma geração de letrados — como os envolvidos na Inconfidência Mineira (1789) e na Conjuração Baiana (1798) — que leu as Luzes para pensar tanto reformas técnicas quanto a ruptura colonial."
+      ],
+      "question": "Como o Iluminismo lidou com o colonialismo e circulou no Brasil colonial?",
+      "bridge": "Examinadas as contradições e recepções, o capítulo seguinte aborda os debates críticos.",
+      "sourceIds": [
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-estado"
+      ],
+      "review": null,
+      "gap": "Aguarda verbetes da Inconfidência Mineira e da Reforma Pombalina no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-iluminismo", "ideology-liberalism", "wiki-topic-cidadania"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Desde o século XIX, românticos e conservadores acusaram o Iluminismo de racionalismo abstrato alheio às tradições históricas concretas. No século XX, Theodor Adorno e Max Horkheimer, na Dialética do Esclarecimento (1944), argumentaram que a razão instrumental moderna podia converter-se em dominação técnica e totalitarismo.",
+        "Em sentido oposto, defensores contemporâneos do legado iluminista — como Jürgen Habermas — sustentam que os princípios de autonomia crítica, direitos humanos e esfera pública continuam sendo recursos indispensáveis para corrigir as patologias da própria modernidade."
+      ],
+      "question": "O legado do Iluminismo é emancipador ou carrega o germe da razão instrumental?",
+      "bridge": "Dos debates filosóficos, o capítulo seguinte mapeia as conexões no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-racionalismo",
+        "src-wiki-topic-estado-de-direito"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-iluminismo-modernidade",
+              "title": "Projeto inacabado de emancipação ou razão instrumental?",
+              "question": "A herança iluminista deve ser defendida como base crítica da democracia ou responsabilizada pelas formas modernas de dominação técnica e colonial?",
+              "scope": "Debate filosófico do século XX e contemporâneo sobre o significado das Luzes.",
+              "defence": {
+                "id": "debate-iluminismo-defesa",
+                "title": "Defesa da autonomia crítica e dos direitos",
+                "kicker": "Emancipação normativa",
+                "summary": "Os critérios iluministas de publicidade, igualdade jurídica e crítica racional oferecem as próprias ferramentas para denunciar exclusões coloniais e autoritarismos.",
+                "paragraphs": [
+                  "Os critérios iluministas de publicidade, igualdade jurídica e crítica racional oferecem as próprias ferramentas para denunciar exclusões coloniais e autoritarismos."
+                ],
+                "sourceIds": ["src-wiki-topic-iluminismo", "src-wiki-topic-estado-de-direito"],
+                "entityIds": ["wiki-topic-iluminismo", "wiki-topic-estado-de-direito"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-iluminismo-critica",
+                "title": "Crítica à razão instrumental e ao eurocentrismo",
+                "kicker": "Escola de Frankfurt e crítica pós-colonial",
+                "summary": "A redução da razão ao cálculo técnico e a pretensão de universalidade eurocêntrica serviram historicamente para justificar hierarquias raciais e domínio imperial.",
+                "paragraphs": [
+                  "A redução da razão ao cálculo técnico e a pretensão de universalidade eurocêntrica serviram historicamente para justificar hierarquias raciais e domínio imperial."
+                ],
+                "sourceIds": ["src-wiki-topic-racionalismo", "src-wiki-topic-secularismo"],
+                "entityIds": ["wiki-topic-racionalismo", "wiki-topic-secularismo"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-iluminismo-resposta",
+                "title": "Pluralidade histórica das Luzes",
+                "kicker": "Historiografia intelectual",
+                "summary": "Não houve um Iluminismo monolítico: suas correntes abrigaram tanto apologias do império quanto críticas anticoloniais e abolicionistas.",
+                "paragraphs": [
+                  "Não houve um Iluminismo monolítico: suas correntes abrigaram tanto apologias do império quanto críticas anticoloniais e abolicionistas."
+                ],
+                "sourceIds": ["src-wiki-topic-iluminismo", "src-wiki-topic-cidadania"],
+                "entityIds": ["wiki-topic-iluminismo", "wiki-topic-cidadania"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-iluminismo-limites",
+                "title": "Ausência de trechos primários de Kant e Diderot no grafo",
+                "kicker": "Limitação editorial",
+                "summary": "O acervo ainda aguarda a vinculação de passagens primárias da Enciclopédia e de O que é o Esclarecimento.",
+                "paragraphs": [
+                  "O acervo ainda aguarda a vinculação de passagens primárias da Enciclopédia e de O que é o Esclarecimento."
+                ],
+                "sourceIds": ["src-wiki-topic-iluminismo"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 2,
+      "narrative": [
+        "O Iluminismo constitui o antecedente intelectual direto do Liberalismo, da Revolução Francesa, de Adam Smith e das discussões sobre Constituição, secularismo e Estado de direito no acervo.",
+        "Permite também compreender como a crítica ilustrada à autoridade tradicional foi apropriada, disputada e reinterpretada por tradições republicanas, social-democratas e anticoloniais nos séculos XIX e XX."
+      ],
+      "question": "Como o Iluminismo se liga a outras tradições e leituras no acervo?",
+      "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-estado-de-direito",
+        "src-wiki-topic-republicanismo"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-iluminismo"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 2,
+      "narrative": [
+        "O roteiro abaixo combina textos primários curtos do século XVIII com estudos historiográficos sobre a circulação de livros, a formação da opinião pública e a filosofia das Luzes."
+      ],
+      "question": "Quais textos primários e estudos introduzem o Iluminismo com rigor?",
+      "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
+      "sourceIds": ["src-wiki-topic-iluminismo", "src-wiki-topic-racionalismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Resposta à pergunta: que é o Esclarecimento?",
+              "author": "Immanuel Kant",
+              "year": "1784",
+              "edition": "Textos Seletos, Petrópolis, Vozes",
+              "level": "introdutório",
+              "theme": "Autonomia da razão",
+              "why": "Ensaio breve que define a maioridade intelectual e o uso público da razão.",
+              "kind": "primária",
+              "entityId": "person-immanuel-kant"
+            },
+            {
+              "title": "O Espírito das Leis",
+              "author": "Montesquieu",
+              "year": "1748",
+              "edition": "São Paulo, Martins Fontes",
+              "level": "intermediário",
+              "theme": "Separação de poderes",
+              "why": "Obra fundadora da teoria moderna do equilíbrio constitucional entre poderes.",
+              "kind": "primária",
+              "entityId": "person-montesquieu"
+            },
+            {
+              "title": "Boêmia Literária e Revolução",
+              "author": "Robert Darnton",
+              "year": "1982",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "intermediário",
+              "theme": "História cultural dos livros",
+              "why": "Mostra como panfletos proibidos e editores clandestinos difundiram a crítica iluminista.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial da Onda 4A apoiado nas entidades já publicadas no grafo canônico. Revisão humana não registrada."
+      ],
+      "question": "Quais fontes sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-jean-jacques-rousseau",
+        "src-wiki-topic-racionalismo",
+        "src-wiki-topic-secularismo",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-constituicao",
+        "src-wiki-topic-franca",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-democracia-liberal",
+        "src-wiki-topic-estado-de-direito"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-iluminismo",
+            "src-wiki-topic-jean-jacques-rousseau",
+            "src-wiki-topic-racionalismo",
+            "src-wiki-topic-secularismo",
+            "src-wiki-topic-estado",
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-constituicao",
+            "src-wiki-topic-franca",
+            "src-wiki-topic-cidadania",
+            "src-wiki-topic-democracia-liberal",
+            "src-wiki-topic-estado-de-direito"
+          ]
+        }
+      ]
+    }
+  ]
+}

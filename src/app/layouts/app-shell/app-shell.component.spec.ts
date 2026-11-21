@@ -39,6 +39,7 @@ describe('ATLAS navigation', () => {
       '/mapa',
       '/privacidade',
       '/cookies',
+      '/changelog',
       ...explorerCatalogues.map((catalogue) => catalogueUrl(catalogue.path)),
     ];
     for (const a of root.querySelectorAll<HTMLAnchorElement>('a[href]'))

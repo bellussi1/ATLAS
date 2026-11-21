@@ -1,5 +1,5 @@
 Status: atual
-Última verificação: 08/11/2026
+Última verificação: 21/11/2026
 
 # Produção: roteiro de infraestrutura
 
@@ -9,9 +9,9 @@ Site: `https://atlas-bellussi.pages.dev` (Cloudflare Pages, Direct Upload). O CI
 
 ## Como o deploy funciona
 
-1. O CI valida (lint, tipos, testes, build, links, E2E) e gera o site em `dist/atlas/browser`.
+1. O CI (`.github/workflows/ci.yml`) roda em jobs paralelos: `quality` (lint, tipos, testes unitários, `test:ingestion`, `test:content`, `itinerary:check`), `ingestion` (condicional às mudanças em `scripts/ingestion/` ou `verify-ingestion.mjs`), `build` (compila e gera o site em `dist/atlas/browser` + `check:links`), `e2e` (em 3 shards paralelos com cache do Playwright) e `secrets` (gitleaks).
 2. O build produz `_headers` (com a CSP e os hashes dos scripts inline), `_redirects` e `404.html`, que são o contrato nativo do Pages.
-3. O job `deploy-pages` baixa o artefato verificado e roda `wrangler pages deploy` somente em push para a `master`. Pull requests não publicam.
+3. O job `deploy-pages` baixa o artefato verificado (`site`) e roda `wrangler pages deploy` somente em push para a `master` após todos os jobs passarem. Pull requests não publicam.
 
 `public/404.html` é servido pelo Pages com status 404 para endereços desconhecidos; `/verbete/*` continua na SPA para slugs não prerenderizados. O `uptime.yml` exige 404 no caminho inexistente.
 
@@ -25,7 +25,7 @@ npm run release                      # no develop: lint, typecheck, testes, test
 npm run release -- --apply          # no develop: content:publish (só se o hash mudou), sobe a versão e commita
 ```
 
-1. No `develop` o comando confere a árvore, roda as verificações e compara o hash que `content:build` calcula com `content/content-pointer.json`. Só chama `content:publish` se mudou (com `--apply`), sugere `minor` (há `feat`, `perf` ou mudança incompatível) ou `patch` (`--bump` força) e cria dois commits: `chore(content): publica release <hash>` e `chore(release): sobe a versao do app`.
+1. No `develop` o comando confere a árvore, roda as verificações e compara o hash que `content:build` calcula com `content/content-pointer.json`. Só chama `content:publish` se mudou (com `--apply`), sugere `minor` (há `feat`, `perf` ou mudança incompatível) ou `patch` (`--bump` força), roda `npm run changelog:sync` no bump de versão e cria dois commits: `chore(content): publica release <hash>` e `chore(release): sobe a versao do app`.
 2. Depois, à mão: `git push origin develop`, PR para a `master` (`gh pr create --base master --head develop`) e merge. O CI valida e o job `deploy-pages` publica o Pages.
 3. Na `master`, após o merge: `git pull` e `npm run release -- --apply` cria a tag anotada `vX.Y.Z` no commit de merge; `git push origin vX.Y.Z` a envia.
 4. `npm run infra:doctor` confirma que o rodapé do site mostra a versão nova (falha enquanto o deploy não termina).

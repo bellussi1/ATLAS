@@ -1,9 +1,8 @@
 /**
  * Amazon Associates tag for the Brazilian marketplace. The tag is public because it travels in
- * every URL; keep it empty until the account is approved so no purchase is credited to someone
- * else. Set the approved tag here to start earning on qualifying purchases.
+ * every URL; configured with the approved tag for qualifying book purchases.
  */
-export const AMAZON_ASSOCIATE_TAG = '';
+export const AMAZON_ASSOCIATE_TAG = 'atlasbellus0e-20';
 
 /**
  * Works that are books with a known author. The catalogue also holds topics, periodicals and a

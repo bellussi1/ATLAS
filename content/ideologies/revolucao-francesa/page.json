@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-revolucao-francesa",
+  "slug": "revolucao-francesa",
+  "kind": "ideologia",
+  "classificationNote": "Rascunho inicial da Onda 4A. Recorte histórico da Revolução Francesa (1789–1799) e suas reverberações atlânticas, sem revisão humana registrada.",
+  "title": "Revolução Francesa",
+  "kicker": "Acontecimento e processo histórico",
+  "summary": "A ruptura com o Antigo Regime na França (1789–1799): soberania popular, Declaração dos Direitos do Homem e do Cidadão, jacobinismo, Revolução do Haiti, ascensão napoleônica e impacto nas Américas e no Brasil.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-21"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "liberal",
+    "signature": "Rascunho inicial · Onda 4A",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 3,
+      "narrative": [
+        "A Revolução Francesa (1789–1799) foi o processo político e social que derrubou a monarquia absolutista dos Bourbon na França, aboliu os privilégios feudais da nobreza e do clero e inaugurou o vocabulário moderno da soberania nacional, dos direitos universais, da constituição escrita e da cidadania.",
+        "Mais do que um episódio estritamente europeu, a revolução desencadeou uma onda de transformações no espaço atlântico: inspirou a Revolução Haitiana (1791–1804), que levou à primeira abolição da escravidão no império francês e à primeira república negra independente das Américas, e repercutiu em movimentos coloniais e anticoloniais no Brasil e na América espanhola.",
+        "Seu percurso — da convocação dos Estados Gerais à radicalização jacobina na Convenção Nacional, ao Terror e ao golpe de 18 de Brumário liderado por Napoleão Bonaparte — tornou-se referência permanente para todo o espectro político moderno, da esquerda revolucionária ao conservadorismo."
+      ],
+      "question": "Por que a Revolução Francesa é considerada um marco inaugural da política moderna?",
+      "bridge": "Definido o alcance do processo, o capítulo seguinte examina a crise do Antigo Regime que o tornou possível.",
+      "sourceIds": [
+        "src-wiki-topic-franca",
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-cidadania"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 3,
+      "narrative": [
+        "Na segunda metade do século XVIII, o Estado absolutista herdado de Luís XIV enfrentava profunda crise fiscal agravada pelos custos das guerras contra a Grã-Bretanha, inclusive o apoio à independência dos Estados Unidos. A sociedade do Antigo Regime dividia-se em três ordens jurídicas desiguais: clero (Primeiro Estado), nobreza (Segundo Estado) e Terceiro Estado, que reunia desde camponeses e trabalhadores urbanos até a burguesia letrada e mercantil, arcando com quase todo o peso tributário.",
+        "Ao mesmo tempo, a difusão das ideias do Iluminismo — em salões, jornais, panfletos e sociedades literárias — minava a legitimidade do direito divino dos reis e da censura. Diante da falência do Tesouro e de sucessivas colheitas ruins que elevaram o preço do pão em 1788–1789, o rei Luís XVI foi forçado a convocar os Estados Gerais após 175 anos de interrupção.",
+        "Quando o Terceiro Estado rompeu com o sistema de voto por ordem e proclamou-se Assembleia Nacional Constituinte em junho de 1789, a mobilização popular em Paris culminou na tomada da Bastilha em 14 de julho e no Grande Medo no campo, forçando a abolição dos direitos feudais em agosto."
+      ],
+      "question": "Como a crise fiscal e social do Antigo Regime desencadeou a ruptura de 1789?",
+      "bridge": "Compreendidas as causas, o próximo capítulo analisa os princípios da Declaração de 1789 e da soberania.",
+      "sourceIds": [
+        "src-wiki-topic-luis-xiv-de-franca",
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-franca",
+        "src-wiki-topic-estado"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "origem-terceiro-estado",
+              "title": "Crise das três ordens e soberania nacional",
+              "kicker": "Ruptura constituinte",
+              "summary": "A recusa do Terceiro Estado em aceitar o voto por ordem deslocou a fonte da legitimidade política do monarca para a nação.",
+              "paragraphs": [
+                "Ao se constituir em Assembleia Nacional, os representantes do Terceiro Estado afirmaram que a soberania pertencia à nação reunida e não aos privilégios estamentais."
+              ],
+              "sourceIds": ["src-wiki-topic-franca", "src-wiki-topic-constituicao"],
+              "entityIds": ["wiki-topic-franca", "wiki-topic-constituicao"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Ideias e posições",
+      "kicker": "Ideias e posições",
+      "minutes": 3,
+      "narrative": [
+        "A Declaração dos Direitos do Homem e do Cidadão, aprovada em agosto de 1789, proclamou que todos os homens nascem livres e iguais em direitos, enumerando a liberdade, a propriedade, a segurança e a resistência à opressão como direitos naturais imprescritíveis, além da igualdade perante a lei e da liberdade de expressão.",
+        "Inspirada em correntes contratualistas e em autores como Jean-Jacques Rousseau, a Declaração vinculou a lei à expressão da vontade geral e afirmou a separação de poderes como condição de qualquer constituição legítima. Contudo, suas promessas universalistas conviveram com exclusões práticas: a Constituição de 1791 distinguiu cidadãos ativos (proprietários com direito a voto) e passivos, e as demandas por direitos políticos das mulheres — formuladas por Olympe de Gouges em 1791 — foram rejeitadas.",
+        "A tensão entre liberdade individual, igualdade social e segurança da república atravessou todas as fases da revolução, opondo defensores da monarquia constitucional, girondinos moderados e jacobinos favoráveis à intervenção econômica e ao sufrágio masculino universal."
+      ],
+      "question": "Quais princípios fundaram a Declaração de 1789 e quais foram seus limites iniciais?",
+      "bridge": "Com as posições políticas delimitadas, o capítulo seguinte organiza os conceitos-chave do processo.",
+      "sourceIds": [
+        "src-wiki-topic-jean-jacques-rousseau",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-constituicao"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "principio-direitos-universais",
+              "title": "Universalismo e exclusões na cidadania",
+              "kicker": "Direitos do Homem e do Cidadão",
+              "summary": "Embora formulada em linguagem universal, a cidadania de 1789–1791 excluiu mulheres e pobres do voto e manteve inicialmente a escravidão colonial.",
+              "paragraphs": [
+                "Foram justamente essas contradições que alimentaram reivindicações por sufrágio universal, igualdade civil feminina e abolição nas colônias."
+              ],
+              "sourceIds": ["src-wiki-topic-cidadania", "src-wiki-topic-constituicao"],
+              "entityIds": ["wiki-topic-cidadania", "wiki-topic-constituicao"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "A Revolução Francesa legou à ciência política a própria oposição espacial entre esquerda e direita (originada na disposição dos deputados na Assembleia em relação ao veto real), além dos conceitos de Antigo Regime, soberania popular, cidadania, jacobinismo, girondinos, sans-culottes e Terror.",
+        "Também consolidou a noção moderna de constituição como pacto fundador escrito acima do governante e o modelo de Estado laico republicano."
+      ],
+      "question": "Que categorias políticas nasceram ou foram ressignificadas pela Revolução Francesa?",
+      "bridge": "Com o vocabulário definido, o capítulo seguinte situa as grandes etapas entre 1789 e 1799.",
+      "sourceIds": [
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-estado"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Declaração de 1789 e Sans-culottes aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-republicanismo",
+            "wiki-topic-cidadania",
+            "wiki-topic-constituicao",
+            "wiki-topic-estado"
+          ],
+          "mode": "concepts",
+          "notes": {
+            "wiki-topic-republicanismo": "A proclamação da Primeira República Francesa em 1792 tornou o republicanismo uma alternativa concreta às monarquias europeias."
+          }
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "Marcos e épocas",
+      "kicker": "Marcos e épocas",
+      "minutes": 3,
+      "narrative": [
+        "A cronologia revolucionária costuma ser dividida em três grandes fases: a fase liberal-monárquica da Assembleia Constituinte e Legislativa (1789–1792); a República radical sob a Convenção Nacional e o Comitê de Salvação Pública (1792–1794), marcada pela execução de Luís XVI, pela guerra contra coligações europeias e pelo Terror sob liderança de Maximilien de Robespierre; e a reação termidoriana e o Diretório (1794–1799).",
+        "Em 9 de novembro de 1799 (18 de Brumário), o general Napoleão Bonaparte derrubou o Diretório e instaurou o Consulado, encerrando a dinâmica revolucionária interna enquanto difundia o Código Civil e o abalo das monarquias tradicionais por toda a Europa."
+      ],
+      "question": "Quais fases marcaram a dinâmica da revolução entre 1789 e o 18 de Brumário?",
+      "bridge": "Situados os marcos temporais, o capítulo seguinte reúne os principais atores e pensadores.",
+      "sourceIds": [
+        "src-wiki-organizacao-convencao-revolucao-francesa",
+        "src-wiki-topic-maximilien-de-robespierre",
+        "src-wiki-topic-napoleao-bonaparte"
+      ],
+      "review": null,
+      "gap": "Cronologia provisória apoiada nas entidades disponíveis no grafo.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "chronology",
+          "entityIds": [
+            "wiki-topic-luis-xiv-de-franca",
+            "wiki-organizacao-convencao-revolucao-francesa",
+            "wiki-topic-maximilien-de-robespierre",
+            "wiki-topic-napoleao-bonaparte"
+          ],
+          "epochs": [
+            {
+              "itemId": "marco-rev-francesa-1",
+              "start": 1789,
+              "end": 1799
+            }
+          ],
+          "markerIds": [],
+          "markerNotes": {}
+        },
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-rev-francesa-1",
+              "title": "Da Queda da Bastilha ao 18 de Brumário (1789–1799)",
+              "kicker": "Década revolucionária",
+              "summary": "Sequência acelerada da monarquia constitucional à república jacobina, ao Diretório e ao Consulado napoleônico.",
+              "paragraphs": [
+                "Em dez anos, a França experimentou três constituições, aboliu a monarquia, enfrentou guerras civis e externas e estabeleceu um novo regime jurídico."
+              ],
+              "sourceIds": [
+                "src-wiki-organizacao-convencao-revolucao-francesa",
+                "src-wiki-topic-napoleao-bonaparte"
+              ],
+              "entityIds": [
+                "wiki-organizacao-convencao-revolucao-francesa",
+                "wiki-topic-napoleao-bonaparte"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
+          "type": "timeline",
+          "entityIds": [
+            "wiki-topic-luis-xiv-de-franca",
+            "wiki-topic-jean-jacques-rousseau",
+            "wiki-topic-maximilien-de-robespierre",
+            "wiki-organizacao-convencao-revolucao-francesa",
+            "wiki-topic-napoleao-bonaparte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Atores e autores",
+      "kicker": "Atores e autores",
+      "minutes": 2,
+      "narrative": [
+        "No plano intelectual, Jean-Jacques Rousseau forneceu referência central à noção de vontade geral invocada pelos jacobinos. Na condução política destacaram-se o abade Sieyès, Mirabeau, Danton e Maximilien de Robespierre, líder do Clube dos Jacobinos e figura central da Convenção Nacional até sua execução em julho de 1794.",
+        "Na fase final, Napoleão Bonaparte consolidou a reorganização administrativa, fiscal e jurídica da França pós-revolucionária, projetando os efeitos da revolução além das fronteiras francesas."
+      ],
+      "question": "Quem formulou as ideias e liderou os rumos da Revolução Francesa?",
+      "bridge": "Dos atores às correntes, o capítulo seguinte distingue os grupos políticos em disputa.",
+      "sourceIds": [
+        "src-wiki-topic-jean-jacques-rousseau",
+        "src-wiki-topic-maximilien-de-robespierre",
+        "src-wiki-topic-napoleao-bonaparte"
+      ],
+      "review": null,
+      "gap": "Verbetes de Olympe de Gouges, Toussaint Louverture e Danton pendentes de ingestão.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-jean-jacques-rousseau",
+            "wiki-topic-maximilien-de-robespierre",
+            "wiki-topic-napoleao-bonaparte"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Vertentes e grupos políticos",
+      "kicker": "Vertentes e grupos políticos",
+      "minutes": 2,
+      "narrative": [
+        "Na Assembleia Legislativa e na Convenção Nacional, os girondinos defendiam a república moderada, o respeito estrito à propriedade e o controle das pressões populares parisienses; já os jacobinos (Montanha), apoiados pelos sans-culottes urbanos, impuseram o controle de preços de alimentos, o alistamento em massa e medidas excepcionais de defesa revolucionária.",
+        "Essa polarização entre constitucionalismo liberal moderado e radicalismo democrático-igualitário moldou as tradições políticas europeias e latino-americanas ao longo de todo o século XIX."
+      ],
+      "question": "Como se diferenciaram girondinos, jacobinos e sans-culottes na Convenção?",
+      "bridge": "Das vertentes políticas às experiências atlânticas, segue o capítulo sobre o Haiti e o Brasil.",
+      "sourceIds": [
+        "src-wiki-organizacao-convencao-revolucao-francesa",
+        "src-wiki-topic-maximilien-de-robespierre",
+        "src-wiki-topic-franca"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-jacobinismo",
+              "title": "Jacobinismo e democracia de emergência",
+              "kicker": "Convenção Nacional",
+              "summary": "Corrente republicana radical que articulou centralização estatal, mobilização popular e igualdade política masculina.",
+              "paragraphs": [
+                "Sob pressão da guerra externa e da insurreição interna, o governo jacobino instituiu o máximo dos preços, aprovou a Constituição democrática de 1793 (nunca aplicada) e recorreu ao Terror."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-maximilien-de-robespierre",
+                "src-wiki-organizacao-convencao-revolucao-francesa"
+              ],
+              "entityIds": [
+                "wiki-topic-maximilien-de-robespierre",
+                "wiki-organizacao-convencao-revolucao-francesa"
+              ],
+              "classification": "interpretação"
+            },
+            {
+              "id": "vertente-girondinos",
+              "title": "Girondinos e republicanismo moderado",
+              "kicker": "Constitucionalismo liberal",
+              "summary": "Setor republicano ligado aos departamentos provinciais e ao comércio, favorável à descentralização e à proteção da propriedade.",
+              "paragraphs": [
+                "Afastados do poder pela insurreição de maio-junho de 1793, seus sobreviventes participaram da recomposição moderada após o Termidor."
+              ],
+              "sourceIds": ["src-wiki-organizacao-convencao-revolucao-francesa"],
+              "entityIds": ["wiki-organizacao-convencao-revolucao-francesa"],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Haiti, colônias e Brasil",
+      "kicker": "Haiti, colônias e Brasil",
+      "minutes": 2,
+      "narrative": [
+        "Em 1791, pessoas escravizadas na colônia francesa de Saint-Domingue iniciaram uma insurreição massiva invocando os princípios da Declaração de 1789. A pressão armada no Caribe forçou a Convenção Nacional em Paris a decretar a abolição da escravidão em todas as colônias francesas em fevereiro de 1794; quando Napoleão tentou restaurar o cativeiro, a resistência culminou na independência do Haiti em 1804.",
+        "No mundo luso-brasileiro, ideias associadas aos 'princípios franceses' circularam na Conjuração Baiana (1798) — que reuniu alfaiates, soldados e homens livres e escravizados em torno de reivindicações republicanas e abolicionistas — e, de modo indireto, a invasão napoleônica de Portugal em 1807 provocou a transferência da corte portuguesa para o Rio de Janeiro em 1808."
+      ],
+      "question": "Como a Revolução Francesa repercutiu no Haiti e na América portuguesa?",
+      "bridge": "Examinadas as experiências atlânticas, o capítulo seguinte aborda os debates historiográficos.",
+      "sourceIds": [
+        "src-wiki-topic-napoleao-bonaparte",
+        "src-wiki-topic-franca",
+        "src-wiki-topic-cidadania"
+      ],
+      "review": null,
+      "gap": "Aguarda verbetes da Revolução Haitiana e da Conjuração Baiana no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-franca",
+            "wiki-topic-napoleao-bonaparte",
+            "wiki-topic-cidadania"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Desde o século XIX, a historiografia divide-se quanto à natureza da Revolução Francesa e à relação entre 1789 (fase liberal de direitos) e 1793–1794 (fase jacobina e Terror). A tradição marxista clássica (Georges Lefebvre, Albert Soboul) interpretou-a como revolução burguesa que destruiu o feudalismo com apoio decisivo dos sans-culottes e camponeses.",
+        "A chamada corrente revisionista (François Furet, Denis Richet) criticou o determinismo socioeconômico e enfatizou a dinâmica ideológica e política interna que teria conduzido ao Terror. Pesquisas atlânticas contemporâneas deslocam o foco para o Caribe, mostrando que a abolição haitiana foi parte constitutiva — e não apêndice — da modernidade revolucionária."
+      ],
+      "question": "O que divide os historiadores sobre 1789, o Terror e o alcance social da revolução?",
+      "bridge": "Dos debates historiográficos, o capítulo seguinte mapeia as conexões no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-franca",
+        "src-wiki-topic-maximilien-de-robespierre",
+        "src-wiki-topic-iluminismo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-rev-francesa-terror",
+              "title": "O Terror foi contingência de guerra ou consequência ideológica de 1789?",
+              "question": "A radicalização jacobina de 1793–1794 resultou das ameaças externas e da guerra civil ou já estava inscrita no projeto de soberania una de 1789?",
+              "scope": "Debate historiográfico clássico e revisionista sobre a dinâmica da Revolução Francesa.",
+              "defence": {
+                "id": "debate-rev-francesa-defesa",
+                "title": "Tese das circunstâncias e defesa da República",
+                "kicker": "Historiografia social",
+                "summary": "A guerra contra as monarquias europeias, a rebelião da Vendeia e a crise de abastecimento impuseram medidas excepcionais para salvar a república e a igualdade civil.",
+                "paragraphs": [
+                  "A guerra contra as monarquias europeias, a rebelião da Vendeia e a crise de abastecimento impuseram medidas excepcionais para salvar a república e a igualdade civil."
+                ],
+                "sourceIds": [
+                  "src-wiki-organizacao-convencao-revolucao-francesa",
+                  "src-wiki-topic-maximilien-de-robespierre"
+                ],
+                "entityIds": [
+                  "wiki-organizacao-convencao-revolucao-francesa",
+                  "wiki-topic-maximilien-de-robespierre"
+                ],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-rev-francesa-critica",
+                "title": "Tese da derrapagem ideológica",
+                "kicker": "Leitura política revisionista",
+                "summary": "A concepção rousseauniana de vontade geral indivisível teria dificultado a aceitação do pluralismo e transformado adversários políticos em traidores.",
+                "paragraphs": [
+                  "A concepção rousseauniana de vontade geral indivisível teria dificultado a aceitação do pluralismo e transformado adversários políticos em traidores."
+                ],
+                "sourceIds": ["src-wiki-topic-jean-jacques-rousseau", "src-wiki-topic-franca"],
+                "entityIds": ["wiki-topic-jean-jacques-rousseau", "wiki-topic-franca"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-rev-francesa-resposta",
+                "title": "Interação entre crise concreta e cultura política",
+                "kicker": "Síntese contemporânea",
+                "summary": "A historiografia atual combina ambos os fatores: a pressão militar real interagiu com uma cultura política ainda sem regras estáveis de oposição leal.",
+                "paragraphs": [
+                  "A historiografia atual combina ambos os fatores: a pressão militar real interagiu com uma cultura política ainda sem regras estáveis de oposição leal."
+                ],
+                "sourceIds": ["src-wiki-topic-franca", "src-wiki-topic-republicanismo"],
+                "entityIds": ["wiki-topic-franca", "wiki-topic-republicanismo"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-rev-francesa-limites",
+                "title": "Falta do texto da Declaração de 1789 no corpus local",
+                "kicker": "Limitação editorial",
+                "summary": "Este rascunho aguarda a vinculação direta da Declaração dos Direitos do Homem e do Cidadão e de fontes da Revolução Haitiana.",
+                "paragraphs": [
+                  "Este rascunho aguarda a vinculação direta da Declaração dos Direitos do Homem e do Cidadão e de fontes da Revolução Haitiana."
+                ],
+                "sourceIds": ["src-wiki-topic-cidadania"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 2,
+      "narrative": [
+        "No acervo, a Revolução Francesa conecta diretamente o Iluminismo, o conceito de Revolução, o Liberalismo, o Republicanismo e as independências e debates constitucionais do século XIX nas Américas."
+      ],
+      "question": "Como a Revolução Francesa se conecta a outras leituras e entidades do acervo?",
+      "bridge": "Mapeadas as conexões, seguem as indicações de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-franca",
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-republicanismo"
+      ],
+      "review": null,
+      "gap": "Rede local baseada nas entidades publicadas; aguarda verbete próprio da Revolução Francesa.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-franca"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 2,
+      "narrative": [
+        "A seleção reúne obras clássicas e sínteses atlânticas sobre a Revolução Francesa, o papel das massas populares e o impacto no Caribe e na América."
+      ],
+      "question": "Quais livros aprofundam o estudo da Revolução Francesa?",
+      "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
+      "sourceIds": ["src-wiki-topic-franca", "src-wiki-topic-iluminismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "A Era das Revoluções (1789–1848)",
+              "author": "Eric Hobsbawm",
+              "year": "1962",
+              "edition": "Rio de Janeiro, Paz e Terra",
+              "level": "introdutório",
+              "theme": "Dupla revolução",
+              "why": "Situa a Revolução Francesa ao lado da Revolução Industrial como matriz política e ideológica do século XIX.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "1789: o surgimento da Revolução Francesa",
+              "author": "Georges Lefebvre",
+              "year": "1939",
+              "edition": "São Paulo, Paz e Terra",
+              "level": "intermediário",
+              "theme": "Origens sociais",
+              "why": "Analisa a convergência das revoluções aristocrática, burguesa, urbana e camponesa em 1789.",
+              "kind": "estudo",
+              "entityId": null
+            },
+            {
+              "title": "Os Jacobinos Negros: Toussaint L'Ouverture e a revolução de São Domingos",
+              "author": "C. L. R. James",
+              "year": "1938",
+              "edition": "São Paulo, Boitempo",
+              "level": "intermediário",
+              "theme": "Revolução atlântica e abolição",
+              "why": "Demonstra a articulação indissociável entre a revolução em Paris e a insurreição escrava no Haiti.",
+              "kind": "estudo",
+              "entityId": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial da Onda 4A apoiado nas entidades já publicadas no grafo canônico. Revisão humana não registrada."
+      ],
+      "question": "Quais fontes sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-iluminismo",
+        "src-wiki-topic-maximilien-de-robespierre",
+        "src-wiki-topic-franca",
+        "src-wiki-topic-jean-jacques-rousseau",
+        "src-wiki-topic-napoleao-bonaparte",
+        "src-wiki-organizacao-convencao-revolucao-francesa",
+        "src-wiki-topic-luis-xiv-de-franca",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-constituicao"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-iluminismo",
+            "src-wiki-topic-maximilien-de-robespierre",
+            "src-wiki-topic-franca",
+            "src-wiki-topic-jean-jacques-rousseau",
+            "src-wiki-topic-napoleao-bonaparte",
+            "src-wiki-organizacao-convencao-revolucao-francesa",
+            "src-wiki-topic-luis-xiv-de-franca",
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-estado",
+            "src-wiki-topic-cidadania",
+            "src-wiki-topic-constituicao"
+          ]
+        }
+      ]
+    }
+  ]
+}

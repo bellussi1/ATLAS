@@ -1,0 +1,38 @@
+{
+  "slug": "escravidao-e-abolicao",
+  "subjectType": "periodo",
+  "kind": "periodo",
+  "rootQid": "Q1747625",
+  "titles": {
+    "pt": "Escravidão e abolição",
+    "en": "Slavery and abolition in Brazil"
+  },
+  "palette": "nacionalismo",
+  "icon": "event",
+  "scope": {
+    "classificationNote": "Sistema escravista atlântico e processo histórico de abolição no Brasil (séculos XVI–XIX), abrangendo tráfico transatlântico, resistência quilombola, legislação emancipacionista gradual, movimento abolicionista e pós-abolição.",
+    "period": "1530–1888 (e desdobramentos imediatos no pós-abolição)",
+    "geography": "Brasil, Atlântico Sul, África Ocidental e Centro-Ocidental",
+    "includes": [
+      "tráfico transatlântico, economia açucareira, mineradora e cafeeira baseada em trabalho escravizado",
+      "resistência escrava, quilombos, fugas e alforrias",
+      "leis emancipacionistas (1850, 1871, 1885, 1888), movimento abolicionista e cidadania no pós-abolição"
+    ],
+    "excludes": ["servidão medieval europeia fora de comparações conceituais pontuais"]
+  },
+  "belonging": {
+    "qids": ["Q155", "Q191721", "Q7275", "Q9592"],
+    "note": "Registro inicial da Onda 3 para sustentar a leitura e o itinerário escravidao-abolicionismo-e-cidadania."
+  },
+  "seeds": [
+    {
+      "url": "https://pt.wikipedia.org/wiki/Aboli%C3%A7%C3%A3o_da_escravatura_no_Brasil"
+    },
+    {
+      "url": "https://pt.wikipedia.org/wiki/Escravid%C3%A3o_no_Brasil"
+    }
+  ],
+  "discovery": {
+    "commonsCategory": "Category:Slavery in Brazil"
+  }
+}

@@ -50,6 +50,30 @@ export interface GlobeHitConnection {
   readonly segments: readonly (readonly GlobeScreenPoint[])[];
 }
 
+export interface GlobePalette {
+  readonly ink: string;
+  readonly canvas: string;
+  readonly mapLand: string;
+  readonly borderStrong: string;
+  readonly signal: string;
+  readonly ochre: string;
+  readonly info: string;
+  readonly infoSurface: string;
+  readonly dangerSurface: string;
+}
+
+export const DEFAULT_GLOBE_PALETTE: GlobePalette = {
+  ink: '#141211',
+  canvas: '#FBF8F1',
+  mapLand: '#EFE9DA',
+  borderStrong: '#777268',
+  signal: '#B81D16',
+  ochre: '#EDBB5C',
+  info: '#164F60',
+  infoSurface: '#E1EDF0',
+  dangerSurface: '#F5E4E1',
+};
+
 export interface GlobeRenderState {
   readonly camera: GlobeCamera;
   readonly width: number;
@@ -76,6 +100,7 @@ export interface GlobeRenderState {
   readonly hoveredFamilyId: RelationFamilyId | null;
   readonly familyColors: Readonly<Record<RelationFamilyId, string>>;
   readonly familyDash: Readonly<Record<RelationFamilyId, readonly number[]>>;
+  readonly palette?: GlobePalette;
 }
 
 const DEG_TO_RAD = Math.PI / 180;
@@ -270,6 +295,7 @@ export function renderGlobeFrame(
   state: GlobeRenderState,
 ): readonly GlobeHitConnection[] {
   const { camera, width, height, zoomFactor } = state;
+  const palette = state.palette ?? DEFAULT_GLOBE_PALETTE;
   const { cx, cy, radius } = camera;
 
   ctx.clearRect(0, 0, width, height);
@@ -363,27 +389,27 @@ export function renderGlobeFrame(
     let alpha = 1;
 
     if (isSelected) {
-      fill = '#F3CFCB';
-      stroke = '#B81D16';
+      fill = palette.dangerSurface;
+      stroke = palette.signal;
       strokeW = 2.1;
     } else if (isHovered) {
       fill = '#EAC66A';
-      stroke = '#141211';
+      stroke = palette.ink;
       strokeW = 1.6;
     } else if (hasHighlight && isHighlightedIso) {
       fill = '#E9CE84';
-      stroke = '#141211';
+      stroke = palette.ink;
       strokeW = 1.25;
     } else if (isNeighbor) {
       fill = '#F1DFAC';
-      stroke = '#141211';
+      stroke = palette.ink;
       strokeW = 1.2;
     } else if (isActive) {
       fill = activity >= 12 ? '#E9CE84' : '#EFE0B7';
-      stroke = '#756C5A';
+      stroke = palette.borderStrong;
       strokeW = 0.95;
     } else if (isInteractable) {
-      fill = '#F5EEDB';
+      fill = palette.mapLand;
       stroke = '#9E9581';
       strokeW = 0.8;
     }
@@ -436,7 +462,7 @@ export function renderGlobeFrame(
   // 7. Crisp ink limb border around the sphere.
   ctx.beginPath();
   ctx.arc(cx, cy, radius, 0, Math.PI * 2);
-  ctx.strokeStyle = '#141211';
+  ctx.strokeStyle = palette.ink;
   ctx.lineWidth = 1.6;
   ctx.stroke();
 
@@ -459,7 +485,7 @@ export function renderGlobeFrame(
     if (proj.elevatedSegments.length === 0) continue;
 
     const style = resolveConnectionStyle(conn, state, denseAmbient, focusTerritoryId);
-    const color = state.familyColors[conn.family] ?? '#777268';
+    const color = state.familyColors[conn.family] ?? palette.borderStrong;
     const dash = state.familyDash[conn.family] ?? [];
 
     // Ground trace shadow on visible hemisphere when arc is active/focused
@@ -523,16 +549,16 @@ export function renderGlobeFrame(
     ctx.globalAlpha = dimmed;
     ctx.beginPath();
     ctx.arc(pt.x, pt.y, selected ? 4.4 : 2.9, 0, Math.PI * 2);
-    ctx.fillStyle = selected ? '#B81D16' : '#141211';
+    ctx.fillStyle = selected ? palette.signal : palette.ink;
     ctx.fill();
-    ctx.strokeStyle = '#FBF8F1';
+    ctx.strokeStyle = palette.canvas;
     ctx.lineWidth = 1.2;
     ctx.stroke();
 
     if (selected) {
       ctx.beginPath();
       ctx.arc(pt.x, pt.y, 8.5, 0, Math.PI * 2);
-      ctx.strokeStyle = '#B81D16';
+      ctx.strokeStyle = palette.signal;
       ctx.lineWidth = 1.4;
       ctx.stroke();
     }
@@ -564,30 +590,29 @@ export function renderGlobeFrame(
       ctx.lineTo(0, r);
       ctx.lineTo(-r, 0);
       ctx.closePath();
-      ctx.fillStyle = selected ? '#B81D16' : '#F4DAD7';
+      ctx.fillStyle = selected ? palette.signal : palette.dangerSurface;
       ctx.fill();
-      ctx.strokeStyle = selected ? '#141211' : '#B81D16';
+      ctx.strokeStyle = selected ? palette.ink : palette.signal;
       ctx.lineWidth = selected ? 2 : 1.4;
       ctx.stroke();
     } else if (item.territory.layer === 'locality') {
       const r = selected || hovered ? 4.5 : 3.6;
       ctx.beginPath();
       ctx.arc(0, 0, r, 0, Math.PI * 2);
-      ctx.fillStyle = '#E1EDF0';
+      ctx.fillStyle = palette.infoSurface;
       ctx.fill();
-      ctx.strokeStyle = selected ? '#141211' : '#164F60';
+      ctx.strokeStyle = selected ? palette.ink : palette.info;
       ctx.lineWidth = selected ? 2 : 1.4;
       ctx.stroke();
 
       ctx.beginPath();
       ctx.arc(0, 0, 1.5, 0, Math.PI * 2);
-      ctx.fillStyle = '#164F60';
+      ctx.fillStyle = palette.info;
       ctx.fill();
     } else {
       const s = selected || hovered ? 4.2 : 3.4;
-      // Ochre pigment (--pig-ocre-500); canvas cannot read custom properties directly.
-      ctx.fillStyle = '#EDBB5C';
-      ctx.strokeStyle = '#141211';
+      ctx.fillStyle = palette.ochre;
+      ctx.strokeStyle = palette.ink;
       ctx.lineWidth = selected ? 2 : 1.2;
       ctx.fillRect(-s, -s, s * 2, s * 2);
       ctx.strokeRect(-s, -s, s * 2, s * 2);
@@ -596,7 +621,7 @@ export function renderGlobeFrame(
     if (selected) {
       ctx.beginPath();
       ctx.arc(0, 0, 10.5, 0, Math.PI * 2);
-      ctx.strokeStyle = '#B81D16';
+      ctx.strokeStyle = palette.signal;
       ctx.lineWidth = 1.4;
       ctx.stroke();
     }

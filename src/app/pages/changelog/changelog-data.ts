@@ -1,0 +1,177 @@
+// Generated/updated by scripts/release/sync-changelog.mjs (curated entries preserved).
+export interface ChangelogItem {
+  readonly scope: string | null;
+  readonly text: string;
+  readonly route?: string;
+}
+
+export interface ChangelogSection {
+  readonly title: string;
+  readonly items: readonly ChangelogItem[];
+}
+
+export interface ChangelogRelease {
+  readonly version: string;
+  readonly date: string;
+  readonly isoDate: string;
+  readonly title: string;
+  readonly summary: string;
+  readonly curated?: boolean;
+  readonly sections: readonly ChangelogSection[];
+}
+
+export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
+  {
+    version: 'v0.4.0',
+    date: '21/11/2026',
+    isoDate: '2026-11-21',
+    title: 'Nova identidade visual, leitura móvel e pacote enxuto',
+    summary:
+      'Nova identidade editorial com pigmentos brasileiros, índice de capítulos redesenhado no celular, tour guiado por página e carregamento mais leve nas leituras e no mapa.',
+    curated: true,
+    sections: [
+      {
+        title: 'Novidades',
+        items: [
+          {
+            scope: 'Design',
+            text: 'Identidade visual renovada com paleta de pigmentos brasileiros, selos perfurados, carimbos editoriais e ícones unificados.',
+          },
+          {
+            scope: 'Início',
+            text: 'Seção "Por onde começar" reorganizada com exemplos reais e caminhos diretos para leituras, grafo, mapa, itinerários e acervo.',
+            route: '/',
+          },
+          {
+            scope: 'Leituras',
+            text: 'Índice de capítulos redesenhado no celular em barra compacta com progresso, setas de navegação e folha acessível.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Tour',
+            text: 'Tour guiado automático na primeira visita a cada rota, com retorno suave ao topo ao iniciar e ao concluir.',
+          },
+          {
+            scope: 'Privacidade',
+            text: 'Nova página de Cookies e armazenamento explicando o que fica salvo no navegador e permitindo rever os tours.',
+            route: '/cookies',
+          },
+        ],
+      },
+      {
+        title: 'Conteúdo e exploração',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Leituras de Estado e Revolução ampliadas com linha do tempo, rede de relações e novas fontes documentadas.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Grafo e Mapa',
+            text: 'Semântica e paleta das famílias de conexão ajustadas para melhorar a distinção visual e unificar registros do Brasil e de Portugal.',
+            route: '/mapa',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Carregamento',
+            text: 'Leituras e verbetes passam a usar um pacote enxuto, e os contornos do globo carregam apenas ao abrir o mapa.',
+          },
+          {
+            scope: 'Navegação',
+            text: 'Eliminado o salto do cabeçalho nas rotas de tela cheia (grafo e mapa) e corrigido o carregamento de estilos em prévias locais.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    version: 'v0.3.0',
+    date: '20/11/2026',
+    isoDate: '2026-11-20',
+    title: 'Mapa-múndi histórico, itinerários lineares e novas leituras',
+    summary:
+      'Estreia do mapa-múndi interativo no tempo, leitura passo a passo nos itinerários e ampliação do acervo com cinco leituras completas.',
+    curated: true,
+    sections: [
+      {
+        title: 'Novidades',
+        items: [
+          {
+            scope: 'Mapa',
+            text: 'Mapa-múndi histórico e geopolítico com globo 3D, linha do tempo por décadas, marcos, mesa de estudo e versão acessível em tabela.',
+            route: '/mapa',
+          },
+          {
+            scope: 'Itinerários',
+            text: 'Percursos guiados por perguntas com leitura linear de parada em parada, desvios opcionais e sugestões para ir além.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Grafo',
+            text: 'Links compartilháveis de caminho entre dois verbetes, cartão inicial "Por onde começar" e sugestão dos próximos vizinhos.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Acervo',
+            text: 'Busca centralizada, paginação por URL nos catálogos e botão "Surpreenda-me" em leituras, itinerários, acervo, grafo e mapa.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Publicação das leituras Era Vargas, Golpe de 1964, Nazismo, Stalinismo e Trabalhismo, somando 20 itinerários no catálogo.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Relações',
+            text: 'Mais de 260 novas relações históricas com fonte documentada ligando acontecimentos, instituições, pessoas e obras.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    version: 'v0.1.0',
+    date: '06/11/2026',
+    isoDate: '2026-11-06',
+    title: 'Primeira publicação pública do ATLAS',
+    summary:
+      'Lançamento inicial do acervo educacional com leituras contínuas, catálogo de verbetes, grafo de relações e transparência de fontes.',
+    curated: true,
+    sections: [
+      {
+        title: 'Novidades',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Primeiras leituras contínuas em 12 capítulos (Marxismo, Liberalismo, Social-democracia e Anarquismo) com termos clicáveis e fontes por capítulo.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Acervo',
+            text: 'Catálogos navegáveis por tipo de registro: pessoas, obras, fontes, países, regimes, partidos, instituições, acontecimentos, conceitos e lugares.',
+            route: '/acervo',
+          },
+          {
+            scope: 'Grafo',
+            text: 'Visualização interativa da rede de relações com filtros por família, busca rápida e navegação completa por teclado.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Transparência',
+            text: 'Página de Privacidade detalhando a medição agregada sem rastreamento individual e atribuição pública de licenças.',
+            route: '/privacidade',
+          },
+        ],
+      },
+    ],
+  },
+];

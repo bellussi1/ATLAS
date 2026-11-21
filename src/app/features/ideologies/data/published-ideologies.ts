@@ -27,4 +27,10 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   trabalhismo: readingSource('trabalhismo'),
   'era-vargas': readingSource('era-vargas'),
   'golpe-de-1964': readingSource('golpe-de-1964'),
+  estado: readingSource('estado'),
+  revolucao: readingSource('revolucao'),
+  'karl-marx': readingSource('karl-marx'),
+  'adam-smith': readingSource('adam-smith'),
+  'segunda-guerra-mundial': readingSource('segunda-guerra-mundial'),
+  'ditadura-militar-brasileira': readingSource('ditadura-militar-brasileira'),
 };
