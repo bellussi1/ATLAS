@@ -1,14 +1,14 @@
 Status: atual
-Última verificação: 19/11/2026
+Última verificação: 21/11/2026
 
 # Contexto vivo do ATLAS
 
-Atualizado em 19/11/2026. Handoff curto entre sessões (regra em [`README.md`](README.md): manter enxuto). Histórico anterior completo em [`archive/2026-11/active-context-history.md`](archive/2026-11/active-context-history.md).
+Atualizado em 21/11/2026. Handoff curto entre sessões (regra em [`README.md`](README.md): manter enxuto). Histórico anterior completo em [`archive/2026-11/active-context-history.md`](archive/2026-11/active-context-history.md).
 
 ## Estado atual
 
 - **Branch / deploy:** `develop`, origem única `https://atlas-bellussi.pages.dev` (Cloudflare Pages, Direct Upload em push para `master`).
-- **Versão / conteúdo publicado:** `v0.2.0`; release **`5974a46abb8c7fb8e755e03d55466ba8d03e35e742602e8ed593542078bf86da`** no R2 (24 coleções). Ponteiro em [`content/content-pointer.json`](../content/content-pointer.json). Toda publicação em produção sobe a versão e cria a tag `vX.Y.Z` ([`operations/PRODUCAO.md`](operations/PRODUCAO.md)).
+- **Versão / conteúdo publicado:** `v0.4.0` (PR #110 mesclado em `768b7b4`, tag `v0.4.0`, confirmado por `npm run infra:doctor`); release **`4c091248905e1125177a1ca0551061d4bc8eddb57df063485f9f44ab992be641`** no R2 (24 coleções). Ponteiro em [`content/content-pointer.json`](../content/content-pointer.json). R2 medido em **5,70 GB / 10 GB gratuitos** (`atlas-public` 5,69 GB / 32.590 objetos; `atlas-drafts` 13,98 MB / 1.099 objetos). Toda publicação em produção sobe a versão e cria a tag `vX.Y.Z` ([`operations/PRODUCAO.md`](operations/PRODUCAO.md)).
 - **Verificação final (19/11):** `lint`, `typecheck`, `npm test` (`417/417`), `test:content` (`220/220`), `test:ingestion` (`71/71`), `build` (`1.357` URLs no sitemap), `check:links` (`1.387` páginas) e Playwright E2E (`209/209`). Responsividade: 15 rotas sem estouro em 375/768/1366 px.
 - **Verificação desta rodada (19/11, local):** `typecheck`, `npm test` (`418/418`), `test:content` (`220/220`), `content:build`, `build:local` (`1.395` rotas), `check:links` (`1.397` páginas) e `publish:check` em dry-run. `lint` sem erros, com 9 avisos preexistentes. `content:prune` liberou 4.677 MB e `clean --deep` liberou 30.882 MB.
 
@@ -113,12 +113,20 @@ Atualizado em 19/11/2026. Handoff curto entre sessões (regra em [`README.md`](R
 
 ## Próxima ação
 
-0. **Release v0.4.0 (21/11):** conteúdo `4c091248` no R2 (Brasil e Portugal unidos no grafo, pacote enxuto de leituras, Estado e Revolução no piso) e front com o design system Feira Afro, ícones Lucide, índice da leitura em barra e folha, tour com volta ao topo, "Por onde começar" na home e bundle fatiado por rota. Espelho de imagens da Wikimedia (`infra:mirror-media`) **não** foi rodado: depende de aval. Revisar em produção e promover selos `com-fontes` para `revisado` só com revisor identificado.
-1. Fechar a Onda 2: Karl Marx, Adam Smith, Segunda Guerra e Ditadura militar precisam de prosa com fonte.
-2. Criar a leitura `Escravidão e abolição` (Wave 3) para sustentar o itinerário `escravidao-abolicionismo-e-cidadania`, que não fecha sem verbetes.
-3. Publicar os posts `09-slider` (18/12), `10-mapa` (21/11) e `11-lacunas` (24/11): dry-runs já passaram; falta token e revisão do PDF.
-4. Fatiar o bundle de 35 MB por rota (#96) e a proveniência raw do piloto (#83).
-5. Conferência humana: fontes dos dossiês (#9), 30 perguntas do benchmark (#95), teste em Android/iOS (#93) e `AMAZON_ASSOCIATE_TAG` quando aprovado.
+1. Revisar e decidir push de `develop` (contém tag Amazon, CI paralelo em 6 jobs, Cookies + Tour por rota, `/changelog`, devlog ignorado e globo alinhado aos tokens).
+2. Fechar a Onda 2: Karl Marx, Adam Smith, Segunda Guerra e Ditadura militar precisam de prosa com fonte; iniciar **Onda 3** e a leitura *Escravidão e abolição* para fechar o itinerário `escravidao-abolicionismo-e-cidadania`.
+3. Decidir execução de `npm run infra:mirror-media` + `content:publish` (~1.083 imagens, ~108 MB — cabe no limite de 10 GB do R2).
+4. Publicar os posts `09-slider`, `10-mapa` e `11-lacunas` (notas unificadas em `docs/social/linkedin/devlog/`); falta token e revisão do PDF.
+5. Conferência humana: fontes dos dossiês (#9), 30 perguntas do benchmark (#95), teste em Android/iOS (#93) e backup seguro de `~/.atlas/r2.env`.
+
+## 2026-11-21 — Pós-v0.4.0 (local em `develop`, sem push)
+
+- **Tag Amazon:** `AMAZON_ASSOCIATE_TAG = 'atlasbellus0e-20'` configurada em `src/app/core/content/queries/amazon-books.ts` (5/5 testes).
+- **CI paralelo (`.github/workflows/ci.yml`):** `verify` dividido em `quality`, `ingestion` (condicional por diff), `build`, `e2e` em 3 shards × 2 workers com cache do Playwright, `secrets` e `deploy-pages`.
+- **Cookies + Tour por rota:** `CookieConsentService` (`atlas_consent`, `atlas_seen_routes`), `CookieBannerComponent`, `AnalyticsService` condicionado ao consentimento, `TourService` integrado e controles em `/cookies` e `/privacidade` (20/20 testes).
+- **Changelog (`/changelog`):** `npm run changelog:sync` (`scripts/release/sync-changelog.mjs`), página em 2 colunas, link no rodapé e ícone discreto no canto superior direito do header (34/34 testes; `build:local` 1.400 rotas prerenderizadas).
+- **Globo em canvas:** `GlobePalette` em `globe-canvas.ts` resolvida pelos tokens semânticos em `world-map-page.component.ts` (13/13 testes do mapa, `typecheck` e `lint` verdes).
+- **Limpeza de disco e Git:** `27.320` blobs JSON locais (`24,25 GB`) removidos após confirmação 100% no R2 (`missing: 0`; `1.512` blobs HTML / `884,1 MB` mantidos; `test:ingestion` 85/85). Removidas `5` worktrees limpas já mescladas e `65` branches locais mescladas (backup em `docs/social/linkedin/backup-branches-2026-11-21.txt`). `docs/devlog/` adicionado ao `.gitignore` e notas copiadas para `docs/social/linkedin/devlog/`.
 
 ## Mapa rápido
 
