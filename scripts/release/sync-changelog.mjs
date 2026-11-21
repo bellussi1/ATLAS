@@ -167,6 +167,7 @@ export interface ChangelogRelease {
   readonly title: string;
   readonly summary: string;
   readonly curated?: boolean;
+  readonly githubUrl?: string;
   readonly sections: readonly ChangelogSection[];
 }
 

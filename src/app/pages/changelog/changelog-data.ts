@@ -17,10 +17,57 @@ export interface ChangelogRelease {
   readonly title: string;
   readonly summary: string;
   readonly curated?: boolean;
+  readonly githubUrl?: string;
   readonly sections: readonly ChangelogSection[];
 }
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
+  {
+    version: 'v0.5.0',
+    date: '21/11/2026',
+    isoDate: '2026-11-21',
+    title: 'Novas leituras contínuas, itinerário da abolição e espelho próprio de mídia',
+    summary:
+      'Dezoito novas leituras contínuas nas tradições, conceitos, processos e personagens históricos, novo itinerário sobre escravidão e abolição, espelho próprio de imagens no R2 e melhorias de navegação, privacidade e changelog.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.5.0',
+    sections: [
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Dezoito novas leituras contínuas publicadas — incluindo Estado, Revolução, Karl Marx, Adam Smith, Iluminismo, Revolução Francesa, Nacionalismo, Colonialismo e Imperialismo, Democracia, Fascismo, Guerra Fria, Primeira República, Getúlio Vargas, Ditadura Militar, Escravidão e Abolição, Populismos, Meio Ambiente e Justiça Climática, Direitos Humanos e Tecnologia e Poder.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Itinerários',
+            text: 'Novo itinerário temático Escravidão, abolicionismo e cidadania conectando leituras, fontes e registros históricos.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Mídia',
+            text: 'Imagens da Wikimedia espelhadas no armazenamento próprio do projeto para carregamento mais estável e independente.',
+          },
+        ],
+      },
+      {
+        title: 'Melhorias e correções',
+        items: [
+          {
+            scope: 'Privacidade',
+            text: 'Páginas de Cookies e Privacidade padronizadas no mesmo registro editorial e largura de leitura do Changelog.',
+            route: '/cookies',
+          },
+          {
+            scope: 'Legal',
+            text: 'Política de privacidade atualizada com explicação clara de uso local, armazenamento e ausência de rastreamento comercial.',
+            route: '/privacidade',
+          },
+        ],
+      },
+    ],
+  },
   {
     version: 'v0.4.0',
     date: '21/11/2026',
