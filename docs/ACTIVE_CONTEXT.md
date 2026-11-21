@@ -126,6 +126,7 @@ Atualizado em 21/11/2026. Handoff curto entre sessões (regra em [`README.md`](R
 - **Cookies + Tour por rota:** `CookieConsentService` (`atlas_consent`, `atlas_seen_routes`), `CookieBannerComponent`, `AnalyticsService` condicionado ao consentimento, `TourService` integrado e controles em `/cookies` e `/privacidade` (20/20 testes).
 - **Changelog (`/changelog`):** `npm run changelog:sync` (`scripts/release/sync-changelog.mjs`), página em 2 colunas, link no rodapé e ícone discreto no canto superior direito do header (34/34 testes; `build:local` 1.400 rotas prerenderizadas).
 - **Globo em canvas:** `GlobePalette` em `globe-canvas.ts` resolvida pelos tokens semânticos em `world-map-page.component.ts` (13/13 testes do mapa, `typecheck` e `lint` verdes).
+- **Onda 2 (21/11):** `karl-marx` (2.016 palavras, 7 tipos de bloco) e `adam-smith` (2.015 palavras, 7 tipos de bloco) atingiram o piso em `tradicao:coverage` (`published: false`, `rascunho`), com `test:content` 245/245 verde.
 - **Limpeza de disco e Git:** `27.320` blobs JSON locais (`24,25 GB`) removidos após confirmação 100% no R2 (`missing: 0`; `1.512` blobs HTML / `884,1 MB` mantidos; `test:ingestion` 85/85). Removidas `5` worktrees limpas já mescladas e `65` branches locais mescladas (backup em `docs/social/linkedin/backup-branches-2026-11-21.txt`). `docs/devlog/` adicionado ao `.gitignore` e notas copiadas para `docs/social/linkedin/devlog/`.
 
 ## Mapa rápido
