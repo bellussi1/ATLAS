@@ -56,14 +56,16 @@ Decisão editorial registrada (21/11): **Democracia** foi criada como leitura pr
 | Democracia | conceito | `estado`, `liberalismo`, `social-democracia` | `page.json` criado (`2.001` palavras, `8` tipos, rascunho autônomo; 4B) |
 | Fascismo | ideologia | `nazismo`, `stalinismo`, `corporativismo`, `integralismo-brasileiro` | `page.json` criado (`2.000` palavras, `8` tipos, rascunho comparado; 4B) |
 
-## Wave 5: temas contemporâneos
+## Wave 5: temas contemporâneos (fechada em rascunho editorial)
 
-| Leitura | Tipo | Base existente | O que falta |
+Decisão editorial registrada (21/11): **Populismos** foi criada como leitura comparada unificada (cobrindo populismo clássico latino-americano, populismo de direita, populismo de esquerda e populismo digital, em diálogo com `populismo-de-direita` e `populismo-de-esquerda` já existentes no grafo). Com o fechamento da Wave 5, todas as leituras planejadas das Waves 2, 3, 4 e 5 atingiram o piso editorial de prosa (`>= 2.000` palavras), tipos de bloco (`8` tipos) e capítulos completos (`7/12`) em `rascunho` (`published: false`), restando a ingestão dedicada de verbetes/fontes e revisão antes da publicação.
+
+| Leitura | Tipo | Base existente | Estado |
 |---|---|---|---|
-| Populismos | conceito | `populismo-de-direita`, `populismo-de-esquerda`, `peronismo`, `trabalhismo` | unificar ou separar as duas leituras; decidir o recorte |
-| Meio ambiente e justiça climática | conceito | `ambientalismo`, `ecossocialismo`, `ecologia-profunda` | leitura com história do movimento, ciência e disputas de justiça |
-| Direitos humanos | conceito | ONU, constituições, abolição | leitura com declarações, críticas e efetividade |
-| Tecnologia e poder | conceito | `tecnocracia`, `aceleracionismo` | recorte sobre expertise, algoritmos e regulação |
+| Populismos | conceito | `populismo-de-direita`, `populismo-de-esquerda`, `peronismo`, `trabalhismo` | `page.json` criado (`2.000` palavras, `8` tipos, rascunho comparado unificado) |
+| Meio ambiente e justiça climática | conceito | `ambientalismo`, `ecossocialismo`, `ecologia-profunda` | `page.json` criado (`2.037` palavras, `8` tipos, rascunho) |
+| Direitos humanos | conceito | ONU, constituições, abolição | `page.json` criado (`2.000` palavras, `8` tipos, rascunho) |
+| Tecnologia e poder | conceito | `tecnocracia`, `aceleracionismo` | `page.json` criado (`2.001` palavras, `8` tipos, rascunho) |
 
 ## Itinerários (roadmaps)
 
