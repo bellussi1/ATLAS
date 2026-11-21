@@ -113,20 +113,21 @@ Atualizado em 21/11/2026. Handoff curto entre sessões (regra em [`README.md`](R
 
 ## Próxima ação
 
-1. Revisar e decidir push de `develop` (contém tag Amazon, CI paralelo em 6 jobs, Cookies + Tour por rota, `/changelog`, devlog ignorado e globo alinhado aos tokens).
-2. Fechar a Onda 2: Karl Marx, Adam Smith, Segunda Guerra e Ditadura militar precisam de prosa com fonte; iniciar **Onda 3** e a leitura *Escravidão e abolição* para fechar o itinerário `escravidao-abolicionismo-e-cidadania`.
-3. Decidir execução de `npm run infra:mirror-media` + `content:publish` (~1.083 imagens, ~108 MB — cabe no limite de 10 GB do R2).
-4. Publicar os posts `09-slider`, `10-mapa` e `11-lacunas` (notas unificadas em `docs/social/linkedin/devlog/`); falta token e revisão do PDF.
-5. Conferência humana: fontes dos dossiês (#9), 30 perguntas do benchmark (#95), teste em Android/iOS (#93) e backup seguro de `~/.atlas/r2.env`.
+1. Abrir PR de `develop` → `master` quando desejar publicar o pacote pós-v0.4.0 (tag Amazon, CI paralelo em 6 jobs, Cookies + Tour por rota, `/changelog`, `/privacidade` unificada, Onda 2 fechada e espelho Wikimedia no R2).
+2. Expandir a Onda 3: `escravidao-e-abolicao` iniciada em rascunho (`published: false`, `rascunho`); ingerir verbetes e fontes de escravidão/abolição para destravar o itinerário `escravidao-abolicionismo-e-cidadania`.
+3. Publicar os posts `09-slider`, `10-mapa` e `11-lacunas` (notas unificadas em `docs/social/linkedin/devlog/`); falta token e revisão do PDF.
+4. Conferência humana: fontes dos dossiês (#9), 30 perguntas do benchmark (#95), teste em Android/iOS (#93) e backup seguro de `~/.atlas/r2.env`.
 
-## 2026-11-21 — Pós-v0.4.0 (local em `develop`, sem push)
+## 2026-11-21 — Pós-v0.4.0 (em `develop`)
 
 - **Tag Amazon:** `AMAZON_ASSOCIATE_TAG = 'atlasbellus0e-20'` configurada em `src/app/core/content/queries/amazon-books.ts` (5/5 testes).
 - **CI paralelo (`.github/workflows/ci.yml`):** `verify` dividido em `quality`, `ingestion` (condicional por diff), `build`, `e2e` em 3 shards × 2 workers com cache do Playwright, `secrets` e `deploy-pages`.
 - **Cookies + Tour por rota:** `CookieConsentService` (`atlas_consent`, `atlas_seen_routes`), `CookieBannerComponent`, `AnalyticsService` condicionado ao consentimento, `TourService` integrado e controles em `/cookies` e `/privacidade` (20/20 testes).
 - **Changelog (`/changelog`):** `npm run changelog:sync` (`scripts/release/sync-changelog.mjs`), página em 2 colunas, link no rodapé e ícone discreto no canto superior direito do header (34/34 testes; `build:local` 1.400 rotas prerenderizadas).
 - **Globo em canvas:** `GlobePalette` em `globe-canvas.ts` resolvida pelos tokens semânticos em `world-map-page.component.ts` (13/13 testes do mapa, `typecheck` e `lint` verdes).
-- **Onda 2 (21/11):** `karl-marx` (2.016 palavras, 7 tipos de bloco) e `adam-smith` (2.015 palavras, 7 tipos de bloco) atingiram o piso em `tradicao:coverage` (`published: false`, `rascunho`), com `test:content` 245/245 verde.
+- **Onda 2 fechada (21/11):** todas as 6 leituras da Onda 2 (`estado`, `revolucao`, `karl-marx`, `adam-smith`, `segunda-guerra-mundial` e `ditadura-militar-brasileira`) atingiram o piso de cobertura em `tradicao:coverage` (`published: false`, `rascunho`), com `chronology.epochs` corrigidos.
+- **Onda 3 iniciada (21/11):** rascunho inicial de `escravidao-e-abolicao` criado (`published: false`, `rascunho`, validado em `ideology-pages.spec.mjs`).
+- **Espelho Wikimedia no R2 (21/11):** `npm run infra:mirror-media` espelhou `1.078` de `1.083` imagens (`5` falhas HTTP 404 na origem Wikimedia) em `content/media-mirror.json`; `npm run content:publish` verificou os `1.078` objetos e atualizou `content/content-pointer.json` (release `4c091248905e1125177a1ca0551061d4bc8eddb57df063485f9f44ab992be641`).
 - **Limpeza de disco e Git:** `27.320` blobs JSON locais (`24,25 GB`) removidos após confirmação 100% no R2 (`missing: 0`; `1.512` blobs HTML / `884,1 MB` mantidos; `test:ingestion` 85/85). Removidas `5` worktrees limpas já mescladas e `65` branches locais mescladas (backup em `docs/social/linkedin/backup-branches-2026-11-21.txt`). `docs/devlog/` adicionado ao `.gitignore` e notas copiadas para `docs/social/linkedin/devlog/`.
 
 ## Mapa rápido
