@@ -44,10 +44,15 @@
             <p class="folio">{{ chapter.kicker }}</p>
             <h2 [id]="'title-' + chapter.id">{{ chapter.title }}</h2>
             <p class="chapter-measure">
-              Capítulo {{ index + 1 }} de {{ page.chapters.length }} · depois dele, ~{{
-                remaining()[index]
+              {{
+                'ideologyPage.chapterProgress'
+                  | t
+                    : {
+                        current: index + 1,
+                        total: page.chapters.length,
+                        minutes: remaining()[index],
+                      }
               }}
-              min
             </p>
           </header>
           @if (chapter.question) {
@@ -65,10 +70,10 @@
             <p class="editorial-gap" [attr.data-coverage]="chapter.coverage">
               <strong>{{
                 chapter.coverage === 'pending'
-                  ? 'Cobertura pendente.'
+                  ? ('ideologyPage.coverage.pending' | t)
                   : chapter.coverage === 'partial'
-                    ? 'Cobertura parcial.'
-                    : 'Limite deste recorte.'
+                    ? ('ideologyPage.coverage.partial' | t)
+                    : ('ideologyPage.coverage.limit' | t)
               }}</strong>
               {{ chapter.gap }}
             </p>
@@ -76,7 +81,7 @@
           @for (block of chapter.blocks; track $index; let blockIndex = $index) {
             @if (block.type === 'argument') {
               <details class="chapter-aside">
-                <summary>Aprofundar: argumentos e respostas</summary>
+                <summary>{{ 'ideologyPage.asideSummary' | t }}</summary>
                 <app-ideology-block
                   [block]="block"
                   [dossier]="state().dossier!"
@@ -97,14 +102,16 @@
             <p class="chronology-empty" role="status">
               @if (chapter.gap) {
                 <strong>{{
-                  chapter.coverage === 'pending' ? 'Cobertura pendente.' : 'Cobertura parcial.'
+                  chapter.coverage === 'pending'
+                    ? ('ideologyPage.coverage.pending' | t)
+                    : ('ideologyPage.coverage.partial' | t)
                 }}</strong>
                 {{ chapter.gap }}
               } @else {
-                <strong>Sem datas estruturadas.</strong>
-                Esta leitura ainda não tem datas para uma cronologia.
+                <strong>{{ 'ideologyPage.chronology.noDates' | t }}</strong>
+                {{ 'ideologyPage.chronology.noDatesBody' | t }}
               }
-              A periodização acima segue a narrativa do capítulo.
+              {{ 'ideologyPage.chronology.note' | t }}
             </p>
           }
           @if (reviews()[index]; as review) {
@@ -113,12 +120,12 @@
           @if (chapter.sourceIds.length && !bibliographyCovers(chapter)) {
             <details class="chapter-sources">
               <summary>
-                Conferir fontes deste capítulo ({{ sourceCount(chapter.sourceIds) }})
+                {{ 'ideologyPage.chapterSources' | t: { count: sourceCount(chapter.sourceIds) } }}
               </summary>
               <app-editorial-sources
                 [references]="sources(chapter.sourceIds)"
                 [limit]="5"
-                emptyText="Nenhuma referência registrada para este capítulo."
+                [emptyText]="'ideologyPage.chapterSourcesEmpty' | t"
               />
             </details>
           }
@@ -138,19 +145,19 @@
   <section class="page-state">
     @switch (state().status) {
       @case ('loading') {
-        <h1>Carregando a leitura…</h1>
-        <p>Buscando o conteúdo e suas referências.</p>
+        <h1>{{ 'ideologyPage.loading.title' | t }}</h1>
+        <p>{{ 'ideologyPage.loading.body' | t }}</p>
       }
       @case ('error') {
-        <h1>Não foi possível carregar esta leitura</h1>
-        <p>O arquivo pode estar indisponível ou conter referências inválidas.</p>
-        <button type="button" (click)="reload()">Tentar novamente</button>
+        <h1>{{ 'ideologyPage.error.title' | t }}</h1>
+        <p>{{ 'ideologyPage.error.body' | t }}</p>
+        <button type="button" (click)="reload()">{{ 'ideologyPage.error.retry' | t }}</button>
       }
       @default {
-        <h1>Esta leitura ainda não está disponível</h1>
-        <p>Consulte as páginas publicadas no índice.</p>
+        <h1>{{ 'ideologyPage.unavailable.title' | t }}</h1>
+        <p>{{ 'ideologyPage.unavailable.body' | t }}</p>
       }
     }
-    <a routerLink="/">Voltar ao índice</a>
+    <a routerLink="/">{{ 'ideologyPage.backToIndex' | t }}</a>
   </section>
 }

@@ -1,15 +1,15 @@
 <section class="world-map-page" aria-labelledby="world-map-title">
   <div class="floating" [class.has-detail]="panelShown()" [class.has-legend]="legendShown()">
     <header #topBar class="bar card">
-      <a class="bar__home" routerLink="/" aria-label="ATLAS, voltar ao início">
+      <a class="bar__home" routerLink="/" [attr.aria-label]="'map.homeAria' | t">
         <img src="/brand/atlas-logo.svg" alt="" width="105" height="30" />
       </a>
-      <h1 id="world-map-title" class="bar__title">Mapa-múndi</h1>
+      <h1 id="world-map-title" class="bar__title">{{ 'map.title' | t }}</h1>
       <app-section-switcher current="/mapa" />
 
       <form class="search" role="search" (submit)="$event.preventDefault()">
         <label for="map-search" class="visually-hidden">
-          Buscar país, entidade histórica, evento ou pessoa
+          {{ 'map.search.label' | t }}
         </label>
         <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="10.5" cy="10.5" r="6.5" />
@@ -21,7 +21,7 @@
           class="search__input"
           type="search"
           autocomplete="off"
-          placeholder="Buscar país, império, evento…"
+          [placeholder]="'map.search.placeholder' | t"
           [value]="searchQuery()"
           (input)="onSearchInput($any($event.target).value)"
           (focus)="searchOpen.set(searchQuery().trim().length >= 2)"
@@ -29,7 +29,11 @@
         />
         <kbd class="search__key" aria-hidden="true">/</kbd>
         @if (searchOpen() && searchHits().length > 0) {
-          <ul class="search__results card" role="listbox" aria-label="Resultados no mapa">
+          <ul
+            class="search__results card"
+            role="listbox"
+            [attr.aria-label]="'map.search.resultsAria' | t"
+          >
             @for (hit of searchHits(); track hit.key) {
               <li>
                 <button
@@ -49,7 +53,7 @@
 
       <div class="bar__actions">
         <button type="button" class="chip" (click)="tour.start('mapa')">
-          <app-icon name="help" />Tour guiado
+          <app-icon name="help" />{{ 'map.actions.tour' | t }}
         </button>
         <button
           type="button"
@@ -58,37 +62,37 @@
           aria-controls="map-legend"
           (click)="toggleLegend()"
         >
-          Legenda e camadas
+          {{ 'map.actions.legend' | t }}
         </button>
         <button
           type="button"
           class="chip chip--surprise"
-          aria-label="Surpreenda-me: abrir um território e recorte histórico ao acaso"
+          [attr.aria-label]="'map.actions.surpriseAria' | t"
           (click)="pickSurprise()"
         >
-          Surpreenda-me
+          {{ 'map.actions.surprise' | t }}
         </button>
         <button
           type="button"
           class="chip"
           [attr.aria-expanded]="tableOpen()"
           aria-controls="lista-acessivel"
-          title="Os territórios e conexões do recorte atual, em lista"
+          [title]="'map.actions.listTitle' | t"
           (click)="tableOpen() ? tableOpen.set(false) : openAccessibleTable()"
         >
-          Ver como lista
+          {{ 'map.actions.list' | t }}
         </button>
         <button
           type="button"
           class="chip chip--icon"
           [attr.aria-expanded]="shortcutsOpen()"
           aria-controls="map-shortcuts"
-          aria-label="Atalhos de teclado e mouse"
+          [attr.aria-label]="'map.actions.shortcutsAria' | t"
           (click)="shortcutsOpen.set(!shortcutsOpen())"
         >
           ?
         </button>
-        <a class="chip bar__list" routerLink="/grafos">Grafo</a>
+        <a class="chip bar__list" routerLink="/grafos">{{ 'map.actions.graph' | t }}</a>
       </div>
     </header>
 
@@ -97,11 +101,11 @@
       id="map-legend"
       class="controls card"
       [class.is-shown]="legendShown()"
-      aria-label="Legenda cartográfica e camadas"
+      [attr.aria-label]="'map.legend.aria' | t"
     >
       <details class="panel" open>
         <summary>
-          <h2>Conexões</h2>
+          <h2>{{ 'map.legend.connections' | t }}</h2>
           <span
             class="panel__badge"
             [class.panel__badge--accent]="familiesOn().size < families.length"
@@ -112,7 +116,7 @@
         @if (familiesOn().size < families.length) {
           <div class="panel__bar">
             <button type="button" class="panel__reset" (click)="showAllFamilies()">
-              Mostrar todas
+              {{ 'map.legend.showAll' | t }}
             </button>
           </div>
         }
@@ -160,14 +164,13 @@
           }
         </ul>
         <p class="legend__how">
-          A ponta da seta aponta para quem recebeu a ação. O traço (cheio, tracejado, pontilhado) e
-          a cor identificam a família. Passe o mouse ou toque em um arco para ler a relação.
+          {{ 'map.legend.how' | t }}
         </p>
       </details>
 
       <details class="panel" open>
         <summary>
-          <h2>Camadas</h2>
+          <h2>{{ 'map.legend.layers' | t }}</h2>
           <span class="panel__badge" [class.panel__badge--accent]="layersOn().size < layers.length">
             {{ layersOn().size }}/{{ layers.length }}
           </span>
@@ -220,7 +223,7 @@
                     </svg>
                   }
                 </span>
-                <span class="legend__name">{{ layer.label }}</span>
+                <span class="legend__name">{{ layer.labelKey | t }}</span>
                 <span class="legend__count">{{ filtered().layerCounts[layer.id] }}</span>
               </button>
             </li>
@@ -230,7 +233,7 @@
 
       <details class="panel" open>
         <summary>
-          <h2>Destaques no recorte</h2>
+          <h2>{{ 'map.legend.highlights' | t }}</h2>
           <span class="panel__badge">{{ topActiveTerritories().length }}</span>
         </summary>
         @if (topActiveTerritories().length > 0) {
@@ -255,7 +258,7 @@
             }
           </ul>
         } @else {
-          <p class="highlight-empty">Nenhum território ativo com o filtro atual.</p>
+          <p class="highlight-empty">{{ 'map.legend.highlightsEmpty' | t }}</p>
         }
       </details>
     </aside>
@@ -265,7 +268,7 @@
       class="stage"
       tabindex="0"
       role="region"
-      aria-label="Globo 3D histórico interativo. Arraste para girar, use as setas para navegar e mais, menos ou zero para ampliar."
+      [attr.aria-label]="'map.stage.aria' | t"
       [class.is-dragging]="dragging()"
       [class.is-instant]="reducedMotion()"
       (pointerdown)="onStagePointerDown($event)"
@@ -282,7 +285,7 @@
       <svg
         class="map-svg"
         [attr.viewBox]="'0 0 ' + stageLayout().width + ' ' + stageLayout().height"
-        aria-label="Marcadores e rótulos do mapa"
+        [attr.aria-label]="'map.svg.aria' | t"
       >
         @if (!canvasReady()) {
           <g class="ssr-globe-fallback" aria-hidden="true">
@@ -381,11 +384,11 @@
       @if (shortcutsOpen()) {
         <section id="map-shortcuts" class="shortcuts card" aria-labelledby="map-shortcuts-title">
           <header>
-            <h2 id="map-shortcuts-title">Atalhos</h2>
+            <h2 id="map-shortcuts-title">{{ 'map.shortcuts.title' | t }}</h2>
             <button
               type="button"
               class="detail__close"
-              aria-label="Fechar atalhos"
+              [attr.aria-label]="'map.shortcuts.closeAria' | t"
               (click)="shortcutsOpen.set(false)"
             >
               <app-icon name="close" />
@@ -396,9 +399,9 @@
               <h3>Teclado</h3>
               <dl>
                 <dt><kbd>/</kbd></dt>
-                <dd>Buscar país, império ou evento</dd>
+                <dd>{{ 'map.shortcuts.search' | t }}</dd>
                 <dt><kbd>Setas</kbd></dt>
-                <dd>Girar o globo 3D quando o mapa está em foco</dd>
+                <dd>{{ 'map.shortcuts.rotate' | t }}</dd>
                 <dt><kbd>+</kbd><kbd>-</kbd><kbd>0</kbd></dt>
                 <dd>Aproximar, afastar, reenquadrar</dd>
                 <dt><kbd>L</kbd></dt>
@@ -406,9 +409,9 @@
                 <dt><kbd>[</kbd><kbd>]</kbd></dt>
                 <dd>Marco anterior ou seguinte na linha do tempo</dd>
                 <dt><kbd>P</kbd></dt>
-                <dd>Reproduzir ou pausar o avanço cronológico</dd>
+                <dd>{{ 'map.shortcuts.play' | t }}</dd>
                 <dt><kbd>Esc</kbd></dt>
-                <dd>Fechar painel ou limpar seleção</dd>
+                <dd>{{ 'map.shortcuts.escape' | t }}</dd>
               </dl>
             </div>
             <div>
@@ -418,12 +421,12 @@
                 <dd>Girar livremente o planeta</dd>
                 <dt>Roda do mouse</dt>
                 <dd>Aproximar ou afastar</dd>
-                <dt>Clique em país ou arco</dt>
+                <dt>{{ 'map.shortcuts.clickKey' | t }}</dt>
                 <dd>Abrir ficha na mesa de estudo</dd>
                 <dt>Hotpoints</dt>
-                <dd>Pular para evento e região do marco</dd>
+                <dd>{{ 'map.shortcuts.jump' | t }}</dd>
                 <dt>Barra vermelha do tempo</dt>
-                <dd>Arrastar janela entre séculos</dd>
+                <dd>{{ 'map.shortcuts.drag' | t }}</dd>
               </dl>
             </div>
           </div>
@@ -456,25 +459,25 @@
           </div>
         }
 
-        <div class="zoom card" role="group" aria-label="Controle de ampliação do globo">
-          <button type="button" aria-label="Aproximar globo" (click)="zoomStep(1.25)">
+        <div class="zoom card" role="group" [attr.aria-label]="'map.zoom.aria' | t">
+          <button type="button" [attr.aria-label]="'map.zoom.inAria' | t" (click)="zoomStep(1.25)">
             <app-icon name="plus" />
           </button>
-          <button type="button" aria-label="Afastar globo" (click)="zoomStep(1 / 1.25)">
+          <button
+            type="button"
+            [attr.aria-label]="'map.zoom.outAria' | t"
+            (click)="zoomStep(1 / 1.25)"
+          >
             <app-icon name="minus" />
           </button>
-          <button type="button" aria-label="Reenquadrar globo completo" (click)="resetZoom()">
+          <button type="button" [attr.aria-label]="'map.zoom.resetAria' | t" (click)="resetZoom()">
             <app-icon name="expand" />
           </button>
           <span class="zoom__level" aria-hidden="true">{{ zoomPercent() }}%</span>
         </div>
       </div>
 
-      <section
-        #timelineDock
-        class="timeline-dock card"
-        aria-label="Linha do tempo histórica com hotpoints"
-      >
+      <section #timelineDock class="timeline-dock card" [attr.aria-label]="'map.timeline.aria' | t">
         <div class="timeline-top">
           <div class="timeline-top__state">
             <button
@@ -482,7 +485,7 @@
               class="timeline-play-btn"
               [attr.aria-pressed]="timelinePlaying()"
               [attr.aria-label]="
-                timelinePlaying() ? 'Pausar avanço cronológico' : 'Reproduzir avanço cronológico'
+                timelinePlaying() ? ('map.timeline.pause' | t) : ('map.timeline.play' | t)
               "
               (click)="toggleTimelinePlay()"
             >
@@ -503,7 +506,11 @@
             }
           </div>
 
-          <div class="timeline-presets" role="group" aria-label="Recortes históricos">
+          <div
+            class="timeline-presets"
+            role="group"
+            [attr.aria-label]="'map.timeline.presetsAria' | t"
+          >
             @for (preset of eraPresets; track preset.id) {
               <button
                 type="button"
@@ -520,14 +527,16 @@
         </div>
 
         <div class="timeline-ruler">
-          <div class="timeline-bars" role="group" aria-label="Densidade documental por década">
+          <div class="timeline-bars" role="group" [attr.aria-label]="'map.timeline.barsAria' | t">
             @for (bin of model.decadeBins; track bin.start) {
               <button
                 type="button"
                 class="timeline-bar"
                 [class.is-selected]="decadeIsSelected(bin.start, bin.end)"
                 [attr.aria-pressed]="decadeIsSelected(bin.start, bin.end)"
-                [attr.aria-label]="bin.start + ' a ' + bin.end + ': ' + bin.count + ' marcos'"
+                [attr.aria-label]="
+                  'map.timeline.binAria' | t: { start: bin.start, end: bin.end, count: bin.count }
+                "
                 [title]="bin.start + '–' + bin.end + ' (' + bin.count + ')'"
                 (click)="selectDecade(bin.start, bin.end)"
               >
@@ -582,7 +591,7 @@
             <div
               class="timeline-hotpoints"
               role="group"
-              aria-label="Marcos históricos da linha do tempo"
+              [attr.aria-label]="'map.timeline.hotpointsAria' | t"
             >
               @for (hp of model.hotpoints; track hp.id) {
                 @let pct = yearPercent(hp.year);
@@ -617,7 +626,7 @@
           <button
             type="button"
             class="timeline-marker__step"
-            aria-label="Marco anterior"
+            [attr.aria-label]="'map.timeline.prevHotpoint' | t"
             aria-keyshortcuts="["
             (click)="stepHotpoint(-1)"
           >
@@ -631,13 +640,13 @@
             </p>
           } @else {
             <p class="timeline-marker__text timeline-marker__text--idle">
-              {{ model.hotpoints.length }} marcos na régua. Escolha um ou percorra com as setas.
+              {{ 'map.timeline.hotpointsHint' | t: { count: model.hotpoints.length } }}
             </p>
           }
           <button
             type="button"
             class="timeline-marker__step"
-            aria-label="Próximo marco"
+            [attr.aria-label]="'map.timeline.nextHotpoint' | t"
             aria-keyshortcuts="]"
             (click)="stepHotpoint(1)"
           >
@@ -649,8 +658,7 @@
           @if (hasTemporalFilter()) {
             <div class="timeline-disclosures">
               <p class="map-border-notice" role="note">
-                Divisas seguem contornos contemporâneos de referência (Natural Earth); entidades
-                históricas respondem às coordenadas e vigência documental.
+                {{ 'map.timeline.bordersNote' | t }}
               </p>
               <div class="timeline-undated">
                 <label class="timeline-undated__toggle">
@@ -659,7 +667,7 @@
                     [checked]="includeUndated()"
                     (change)="toggleIncludeUndated()"
                   />
-                  <span>Incluir registros sem datação estrita</span>
+                  <span>{{ 'map.timeline.includeUndated' | t }}</span>
                 </label>
                 @if (!includeUndated()) {
                   <span class="timeline-undated__count">
@@ -673,11 +681,11 @@
           }
 
           <footer class="map-attribution">
-            Base cartográfica:
+            {{ 'map.attribution.prefix' | t }}
             <a [href]="baseMap.attribution.url" target="_blank" rel="noopener noreferrer">
               {{ baseMap.attribution.source }}
               <span class="visually-hidden"> (abre em nova aba)</span> </a
-            >, {{ baseMap.attribution.license }}, e dados geográficos do Wikidata (CC0).
+            >, {{ baseMap.attribution.license }}{{ 'map.attribution.suffix' | t }}
           </footer>
         </div>
       </section>
@@ -690,7 +698,7 @@
       [class.detail--empty]="!hasSelection() && !startShown()"
       [class.is-expanded]="deskExpanded()"
       [class.detail--collapsed]="detailsCollapsed()"
-      [attr.aria-label]="hasSelection() ? 'Mesa de estudo cartográfica' : 'Como ler o mapa'"
+      [attr.aria-label]="hasSelection() ? ('map.panel.deskAria' | t) : ('map.panel.startAria' | t)"
       aria-live="polite"
     >
       @if (hasSelection()) {
@@ -746,24 +754,30 @@
       >
         <header class="table-drawer__head">
           <h2 id="lista-acessivel-title">
-            Territórios e conexões ({{ filtered().activeTerritories.length }} territórios,
-            {{ filtered().activeConnections.length }} conexões)
+            {{
+              'map.table.heading'
+                | t
+                  : {
+                      territories: filtered().activeTerritories.length,
+                      connections: filtered().activeConnections.length,
+                    }
+            }}
           </h2>
           <button
             type="button"
             class="detail__close"
-            aria-label="Fechar lista"
+            [attr.aria-label]="'map.table.closeAria' | t"
             (click)="tableOpen.set(false)"
           >
             <app-icon name="close" />
           </button>
         </header>
         <p class="table-drawer__lead">
-          Mesmo recorte do globo: período, conexões e camadas filtram a lista.
+          {{ 'map.table.note' | t }}
         </p>
 
         <div class="list-tools">
-          <div class="list-tabs" role="tablist" aria-label="Tipo de lista">
+          <div class="list-tabs" role="tablist" [attr.aria-label]="'map.table.tabsAria' | t">
             <button
               type="button"
               role="tab"
@@ -791,7 +805,7 @@
             <span class="visually-hidden">Filtrar a lista</span>
             <input
               type="search"
-              placeholder="Filtrar por nome"
+              [placeholder]="'map.table.filterPlaceholder' | t"
               [value]="tableQuery()"
               (input)="tableQuery.set($any($event.target).value)"
             />
@@ -834,7 +848,9 @@
                       Conexões
                     </button>
                   </th>
-                  <th scope="col"><span class="visually-hidden">Ação</span></th>
+                  <th scope="col">
+                    <span class="visually-hidden">{{ 'map.table.col.action' | t }}</span>
+                  </th>
                 </tr>
               </thead>
               <tbody>
@@ -866,7 +882,7 @@
                 } @empty {
                   <tr>
                     <td colspan="6" class="list-empty">
-                      Nenhum território com esse nome no recorte.
+                      {{ 'map.table.emptyTerritories' | t }}
                     </td>
                   </tr>
                 }
@@ -880,10 +896,12 @@
               <thead>
                 <tr>
                   <th scope="col">Origem</th>
-                  <th scope="col">Relação</th>
+                  <th scope="col">{{ 'map.table.col.relation' | t }}</th>
                   <th scope="col">Destino</th>
-                  <th scope="col">Período</th>
-                  <th scope="col"><span class="visually-hidden">Ação</span></th>
+                  <th scope="col">{{ 'map.table.col.period' | t }}</th>
+                  <th scope="col">
+                    <span class="visually-hidden">{{ 'map.table.col.action' | t }}</span>
+                  </th>
                 </tr>
               </thead>
               <tbody>
@@ -915,7 +933,7 @@
                 } @empty {
                   <tr>
                     <td colspan="5" class="list-empty">
-                      Nenhuma conexão com esse nome no recorte.
+                      {{ 'map.table.emptyConnections' | t }}
                     </td>
                   </tr>
                 }

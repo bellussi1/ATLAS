@@ -13,6 +13,7 @@ import {
   signal,
   viewChild,
 } from '@angular/core';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import type { IdeologyReadingSection } from '@ideologies/models/ideology-reading-section';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 
@@ -20,7 +21,7 @@ const sheetStateKey = 'atlasReadingSheet';
 
 @Component({
   selector: 'app-ideology-reading-index',
-  imports: [AtlasIconComponent, NgTemplateOutlet],
+  imports: [AtlasIconComponent, NgTemplateOutlet, TranslatePipe],
   templateUrl: './reading-index.component.html',
   styleUrl: './reading-index.component.scss',
 })

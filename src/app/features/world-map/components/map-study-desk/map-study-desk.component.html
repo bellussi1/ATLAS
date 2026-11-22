@@ -10,7 +10,7 @@
       </p>
       <h2>
         {{ conn.fromTitle }} <app-icon name="arrow-right" /><span class="visually-hidden">
-          para </span
+          {{ 'mapDesk.to' | t }} </span
         >{{ conn.toTitle }}
       </h2>
     </div>
@@ -18,7 +18,7 @@
       <button
         type="button"
         class="detail__collapse"
-        aria-label="Recolher detalhes"
+        [attr.aria-label]="'mapDesk.collapseAria' | t"
         (click)="collapseDesk.emit()"
       >
         <app-icon name="minus" />
@@ -26,7 +26,7 @@
       <button
         type="button"
         class="detail__close"
-        aria-label="Voltar à ficha do território"
+        [attr.aria-label]="'mapDesk.backTerritoryAria' | t"
         (click)="closeConnection.emit()"
       >
         <app-icon name="close" />
@@ -36,17 +36,19 @@
 
   <p class="desk-period-pill">{{ formatExtent(conn.temporalExtent) }}</p>
   <p class="desk-prose">{{ familyNote(conn.family) }}</p>
-  <p class="desk-note"><strong>Registro que sustenta:</strong> {{ conn.label }}</p>
+  <p class="desk-note">
+    <strong>{{ 'mapDesk.supportingRecord' | t }}</strong> {{ conn.label }}
+  </p>
 
   @if (readableText(conn.context); as ctx) {
     <p class="desk-note">{{ ctx }}</p>
   }
 
   @if (conn.viaEntity; as via) {
-    <section class="desk-block" aria-label="Mediação histórica">
-      <h3>Mediação histórica</h3>
+    <section class="desk-block" [attr.aria-label]="'mapDesk.historicalMediation' | t">
+      <h3>{{ 'mapDesk.historicalMediation' | t }}</h3>
       <a class="desk-link-btn" [routerLink]="['/verbete', via.slug]">
-        Abrir {{ via.title }} <app-icon name="arrow-right" />
+        {{ 'mapDesk.openEntity' | t: { title: via.title } }} <app-icon name="arrow-right" />
       </a>
     </section>
   }
@@ -57,13 +59,13 @@
       [routerLink]="['/grafos']"
       [queryParams]="{ de: conn.fromTerritoryId, para: conn.toTerritoryId }"
     >
-      Ver o caminho no grafo <app-icon name="arrow-right" />
+      {{ 'mapDesk.viewPathInGraph' | t }} <app-icon name="arrow-right" />
     </a>
     <button type="button" class="desk-btn" (click)="selectTerritory.emit(conn.fromTerritoryId)">
-      Focar {{ conn.fromTitle }}
+      {{ 'mapDesk.focusTerritory' | t: { title: conn.fromTitle } }}
     </button>
     <button type="button" class="desk-btn" (click)="selectTerritory.emit(conn.toTerritoryId)">
-      Focar {{ conn.toTitle }}
+      {{ 'mapDesk.focusTerritory' | t: { title: conn.toTitle } }}
     </button>
   </div>
 } @else if (territoryEntry(); as entry) {
@@ -86,7 +88,7 @@
       <button
         type="button"
         class="detail__collapse"
-        aria-label="Recolher detalhes"
+        [attr.aria-label]="'mapDesk.collapseAria' | t"
         (click)="collapseDesk.emit()"
       >
         <app-icon name="minus" />
@@ -94,7 +96,7 @@
       <button
         type="button"
         class="detail__close"
-        aria-label="Limpar seleção do mapa"
+        [attr.aria-label]="'mapDesk.clearSelectionAria' | t"
         (click)="closeDesk.emit()"
       >
         <app-icon name="close" />
@@ -106,7 +108,7 @@
     <section class="desk-marco" aria-labelledby="desk-marco-title">
       <p class="desk-marco__when">
         <span class="desk-marco__year">{{ hp.label }}</span>
-        <span>Marco na linha do tempo</span>
+        <span>{{ 'mapDesk.hotpointLabel' | t }}</span>
       </p>
       <div class="desk-marco__head">
         <button
@@ -123,7 +125,7 @@
         <button
           type="button"
           class="desk-marco__step"
-          aria-label="Próximo marco"
+          [attr.aria-label]="'map.timeline.nextHotpoint' | t"
           (click)="stepMarco.emit(1)"
         >
           <app-icon name="chevron-right" />
@@ -182,7 +184,12 @@
         @if (entry.connectionCount) {
           <span
             >{{ entry.connectionCount }}
-            {{ entry.connectionCount === 1 ? 'conexão' : 'conexões' }}</span
+            {{
+              (entry.connectionCount === 1
+                ? 'mapDesk.connectionSingular'
+                : 'mapDesk.connectionPlural'
+              ) | t
+            }}</span
           >
         }
         @if (entry.activeRecords.length) {
@@ -212,7 +219,13 @@
       Em {{ activePeriodLabel() }}: {{ entry.activeRegimes.length }}
       {{ entry.activeRegimes.length === 1 ? 'regime vigente' : 'regimes vigentes' }},
       {{ territoryConnections().length }}
-      {{ territoryConnections().length === 1 ? 'conexão' : 'conexões' }} e
+      {{
+        (territoryConnections().length === 1
+          ? 'mapDesk.connectionSingular'
+          : 'mapDesk.connectionPlural'
+        ) | t
+      }}
+      e
       {{ entry.activeRecords.length }}
       {{ entry.activeRecords.length === 1 ? 'registro' : 'registros' }}.
     </p>
@@ -229,7 +242,7 @@
 
   @if (readings().length > 0 || itineraries().length > 0) {
     <section class="desk-block" aria-labelledby="desk-reads-title">
-      <h3 id="desk-reads-title">Leituras e itinerários</h3>
+      <h3 id="desk-reads-title">{{ 'mapDesk.readsTitle' | t }}</h3>
       <ul class="desk-path-list">
         @for (reading of readings(); track reading.slug) {
           <li>
@@ -319,7 +332,7 @@
 
   @if (groupedRecords().length > 0) {
     <section class="desk-block" aria-label="Registros ancorados neste território">
-      <h3>Registros ancorados ({{ entry.activeRecords.length }})</h3>
+      <h3>{{ 'mapDesk.anchoredRecords' | t: { count: entry.activeRecords.length } }}</h3>
       @for (group of groupedRecords(); track group.id) {
         <div class="desk-rec-group">
           <h4 class="desk-rec-group__title">{{ group.label }}</h4>
@@ -342,8 +355,8 @@
         <button type="button" class="desk-more-btn" (click)="showAllRecords.set(!showAllRecords())">
           {{
             showAllRecords()
-              ? 'Mostrar menos'
-              : 'Ver todos os ' + entry.activeRecords.length + ' registros'
+              ? ('mapDesk.showLess' | t)
+              : ('mapDesk.showAllRecords' | t: { count: entry.activeRecords.length })
           }}
         </button>
       }
@@ -353,15 +366,19 @@
   @if (hasGeoReference()) {
     <details class="desk-ref">
       <summary>
-        <span>Referência geográfica</span>
+        <span>{{ 'mapDesk.geoRef' | t }}</span>
         <app-icon class="desk-more__icon" name="plus" />
       </summary>
       <div class="desk-ref__body">
         @if (t.territorialScope) {
-          <p><strong>Escopo territorial:</strong> {{ t.territorialScope }}</p>
+          <p>
+            <strong>{{ 'mapDesk.territorialScope' | t }}</strong> {{ t.territorialScope }}
+          </p>
         }
         @if (t.identityNote) {
-          <p><strong>Nota de identidade:</strong> {{ t.identityNote }}</p>
+          <p>
+            <strong>{{ 'mapDesk.identityNote' | t }}</strong> {{ t.identityNote }}
+          </p>
         }
         @if (t.isoAlpha2 || t.coordinates) {
           <p class="desk-ref__tech">
