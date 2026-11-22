@@ -135,7 +135,13 @@ export const contentManifestSchema = z.object({
    * The bundle without the weight only the explorer reads (full-text index and backlinks), for
    * readings and records. Optional so older releases fall back to `bundle`.
    */
+  /**
+   * The bundle without the explorer-only index weight, for readings and records. Optional so older
+   * releases fall back to `bundle`.
+   */
   readingBundle: resourceSchema.nullable().default(null),
+  /** Per-reading self-contained packages, keyed by reading slug. */
+  readingPackages: z.record(networkSlug, resourceSchema).optional(),
   /** Optional so releases published before itineraries keep working. */
   itineraries: z.array(resourceSchema.extend({ id: z.string(), slug: networkSlug })).optional(),
 });

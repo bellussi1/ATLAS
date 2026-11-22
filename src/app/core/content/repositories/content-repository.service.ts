@@ -42,8 +42,8 @@ import { CONTENT_ASSET_READER, CONTENT_INITIAL_PACKAGE, CONTENT_PREFETCH } from 
 const TRANSFER_LIMIT_CHARS = 16_000;
 
 /** How much of the release the loaded state carries; a deeper state satisfies a shallower one. */
-type ContentDepth = 'network' | 'reading' | 'full';
-const DEPTH_RANK: Record<ContentDepth, number> = { network: 0, reading: 1, full: 2 };
+type ContentDepth = 'dossier' | 'network' | 'reading' | 'full';
+const DEPTH_RANK: Record<ContentDepth, number> = { dossier: 0, network: 1, reading: 2, full: 3 };
 
 /** Large immutable artifacts stay on R2 instead of repeating in every prerendered HTML. */
 export const isTransferable = (value: string): boolean => value.length <= TRANSFER_LIMIT_CHARS;
@@ -72,9 +72,11 @@ export class ContentRepository {
   private mirrorPending?: Promise<void>;
   private manifest?: Promise<ContentManifest>;
   private readonly loads = new Map<'reading' | 'full', Promise<KnowledgeGraph>>();
+  private readonly dossierLoads = new Map<string, Promise<KnowledgeGraph>>();
   private networkPending?: Promise<KnowledgeGraph>;
-  /** What the current state holds: the projection for /grafos, the lean bundle or everything. */
+  /** What the current state holds: a single dossier, the projection for /grafos, lean or full. */
   private depth: ContentDepth = 'full';
+  private dossierSlug: string | null = null;
   private readonly readings = new Map<string, Promise<IdeologyBundle | null>>();
 
   get knowledgeGraph(): KnowledgeGraph {
@@ -120,8 +122,7 @@ export class ContentRepository {
     let reading = this.readings.get(id);
     if (!reading) {
       reading = (async () => {
-        // The bundle already carries every reading, so opening one costs no extra request.
-        await this.prepare('reading');
+        await this.prepareDossier(id);
         const bundled = this.state?.ideologies?.[id];
         if (bundled) return bundled;
         const manifest = await this.getManifest();
@@ -142,6 +143,10 @@ export class ContentRepository {
   /** Readings and records skip the explorer-only index weight when the release has the lean bundle. */
   loadReadingGraph(): Observable<KnowledgeGraph> {
     return defer(() => from(this.prepare('reading')));
+  }
+  /** A single reading route downloads only its own dossier package when the release provides it. */
+  loadDossierGraph(slug: string): Observable<KnowledgeGraph> {
+    return defer(() => from(this.prepareDossier(slug)));
   }
   /** The full-screen graph only needs the collections and the compiled positions. */
   loadNetworkGraph(): Observable<KnowledgeGraph> {
@@ -315,7 +320,11 @@ export class ContentRepository {
     return want === 'reading' ? (pointer.readingBundle ?? pointer.bundle) : pointer.bundle;
   }
   private satisfies(want: 'reading' | 'full'): boolean {
-    return !!this.state && DEPTH_RANK[this.depth] >= DEPTH_RANK[want];
+    return (
+      !!this.state &&
+      (this.depth === 'reading' || this.depth === 'full') &&
+      DEPTH_RANK[this.depth] >= DEPTH_RANK[want]
+    );
   }
   private async prepare(want: 'reading' | 'full'): Promise<KnowledgeGraph> {
     if (this.satisfies(want)) return this.requireState().graph;
@@ -324,8 +333,8 @@ export class ContentRepository {
     // The full package already holds everything the lean one does; do not download both.
     const full = this.loads.get('full');
     if (want === 'reading' && full) return full;
-    // A network-only package is upgraded in place when a route needs search or adjacency.
-    if (this.state && this.depth === 'network') this.state = null;
+    // A network-only or single-dossier package is upgraded in place when a route needs more.
+    if (this.state && (this.depth === 'network' || this.depth === 'dossier')) this.state = null;
     let load = this.loads.get(want);
     if (!load) {
       load = this.load(want).catch((error: unknown) => {
@@ -339,64 +348,100 @@ export class ContentRepository {
     }
     return load;
   }
+  private async prepareDossier(slug: string): Promise<KnowledgeGraph> {
+    if (this.satisfies('reading')) return this.requireState().graph;
+    if (this.state && this.depth === 'dossier' && this.dossierSlug === slug) {
+      return this.state.graph;
+    }
+    const loading = this.loads.get('full') ?? this.loads.get('reading');
+    if (loading) return loading;
+    let load = this.dossierLoads.get(slug);
+    if (!load) {
+      load = (async () => {
+        const pointer = await this.getPointer();
+        const target = pointer.readingPackages?.[slug];
+        if (!target) return this.prepare('reading');
+        const mirror = this.loadMirror(pointer);
+        const state = await this.loadPackageState(target.sha256, () =>
+          this.buildBundleState(target, `reading-package-${slug}.json`),
+        );
+        if (!this.state || this.depth === 'dossier' || this.depth === 'network') {
+          this.state = state;
+          this.depth = 'dossier';
+          this.dossierSlug = slug;
+        }
+        await mirror;
+        return this.requireState().graph;
+      })().catch((error: unknown) => {
+        this.dossierLoads.delete(slug);
+        this.manifest = undefined;
+        this.pointer = undefined;
+        this.requests.delete('pointer.json');
+        throw error;
+      });
+      this.dossierLoads.set(slug, load);
+    }
+    return load;
+  }
   private async load(want: 'reading' | 'full'): Promise<KnowledgeGraph> {
     const pointer = await this.getPointer();
     const mirror = this.loadMirror(pointer);
     const target = this.bundleFor(pointer, want);
     // Without a bundle the manifest path loads every collection, which is the full package.
     const depth: ContentDepth = want === 'reading' && pointer.readingBundle ? 'reading' : 'full';
-    let state: ContentPackage;
-    if (this.browser) {
-      state = target
-        ? await this.buildBundleState(target)
-        : await this.buildState(await this.getManifest());
-    } else {
-      let snapshots = ContentRepository.serverSnapshots.get(this.read);
-      if (!snapshots) {
-        snapshots = new Map();
-        ContentRepository.serverSnapshots.set(this.read, snapshots);
-      }
-      const hash = target?.sha256 ?? pointer.manifest.sha256;
-      let snapshot = snapshots.get(hash);
-      if (!snapshot) {
-        // Prerendering alternates between the lean and the full package; keep both parsed.
-        if (snapshots.size >= 2) snapshots.clear();
-        snapshot = (async () => {
-          const built = target
-            ? await this.buildBundleState(target)
-            : await this.buildState(await this.getManifest());
-          const assets = await Promise.all(
-            [...this.requests]
-              .filter(([key]) => key !== 'pointer.json')
-              .map(async ([key, request]) => [key, await request] as const),
-          );
-          return {
-            state: built,
-            assets: new Map(assets.filter(([, text]) => isTransferable(text))),
-          };
-        })();
-        snapshots.set(hash, snapshot);
-        snapshot.catch(() => {
-          if (snapshots.get(hash) === snapshot) snapshots.delete(hash);
-        });
-      }
-      const cached = await snapshot;
-      state = cached.state;
-      for (const [key, text] of cached.assets) {
-        this.requests.set(key, Promise.resolve(text));
-        this.transfer.set(makeStateKey<string>(`content:${key}`), text);
-      }
-    }
+    const hash = target?.sha256 ?? pointer.manifest.sha256;
+    const state = await this.loadPackageState(hash, async () =>
+      target ? this.buildBundleState(target) : this.buildState(await this.getManifest()),
+    );
     // A slower lean load must not replace a full package that finished first.
     if (!this.state || DEPTH_RANK[depth] >= DEPTH_RANK[this.depth]) {
       this.state = state;
       this.depth = depth;
+      this.dossierSlug = null;
     }
     await mirror;
     return this.requireState().graph;
   }
+  private async loadPackageState(
+    hash: string,
+    build: () => Promise<ContentPackage>,
+  ): Promise<ContentPackage> {
+    if (this.browser) return build();
+    let snapshots = ContentRepository.serverSnapshots.get(this.read);
+    if (!snapshots) {
+      snapshots = new Map();
+      ContentRepository.serverSnapshots.set(this.read, snapshots);
+    }
+    let snapshot = snapshots.get(hash);
+    if (!snapshot) {
+      // Prerendering alternates between reading packages and the full package; keep recent ones.
+      if (snapshots.size >= 8) snapshots.clear();
+      snapshot = (async () => {
+        const built = await build();
+        const assets = await Promise.all(
+          [...this.requests]
+            .filter(([key]) => key !== 'pointer.json')
+            .map(async ([key, request]) => [key, await request] as const),
+        );
+        return {
+          state: built,
+          assets: new Map(assets.filter(([, text]) => isTransferable(text))),
+        };
+      })();
+      snapshots.set(hash, snapshot);
+      snapshot.catch(() => {
+        if (snapshots.get(hash) === snapshot) snapshots.delete(hash);
+      });
+    }
+    const cached = await snapshot;
+    for (const [key, text] of cached.assets) {
+      this.requests.set(key, Promise.resolve(text));
+      this.transfer.set(makeStateKey<string>(`content:${key}`), text);
+    }
+    return cached.state;
+  }
   private async prepareNetwork(): Promise<KnowledgeGraph> {
-    if (this.state) return this.state.graph;
+    if (this.state && this.depth !== 'dossier') return this.state.graph;
     const loading = this.loads.get('full') ?? this.loads.get('reading');
     if (loading) return loading;
     this.networkPending ??= (async () => {
@@ -406,6 +451,7 @@ export class ContentRepository {
         ? await this.buildNetworkBundleState(pointer.networkBundle)
         : await this.buildNetworkState(await this.getManifest());
       this.depth = 'network';
+      this.dossierSlug = null;
       await mirror;
       return this.state.graph;
     })().catch((error: unknown) => {
@@ -429,11 +475,14 @@ export class ContentRepository {
     return typeof memory !== 'number' || memory >= 4;
   }
 
-  private async buildBundleState(resource: {
-    sha256: string;
-    bytes: number;
-  }): Promise<ContentPackage> {
-    const value = await this.resource(resource, 'bundle.json');
+  private async buildBundleState(
+    resource: {
+      sha256: string;
+      bytes: number;
+    },
+    label = 'bundle.json',
+  ): Promise<ContentPackage> {
+    const value = await this.resource(resource, label);
     this.requests.delete(artifactKey(resource.sha256));
     // `content:build` validates this shape before publishing and the digest pins the bytes. The
     // browser trusts both instead of validating the whole release a second time.

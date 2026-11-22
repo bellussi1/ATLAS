@@ -1047,7 +1047,7 @@ const POSTS = [
     cover: {
       image: ASSETS.leiturasAtual,
       pos: 'center top',
-      stamp: ['8 LEITURAS', '96 CAPÍTULOS'],
+      stamp: ['14 LEITURAS', '168 CAPÍTULOS'],
       titleBefore: '12 ',
       titleRed: 'capítulos.',
       subtitle:
@@ -1062,7 +1062,7 @@ const POSTS = [
       noteKicker: 'LEITURA EM PRODUÇÃO · /LEITURA/MARXISMO/',
       noteText:
         'Cada termo sublinhado abre uma ficha no próprio contexto, mantendo o fio da leitura e ligando direto ao grafo.',
-      footer: '8 leituras listadas · 96 capítulos pré-renderizados',
+      footer: '14 leituras listadas · 168 capítulos pré-renderizados',
     },
     mechanics: {
       titleBefore: 'Quatro marcas ',
@@ -1092,10 +1092,10 @@ const POSTS = [
       takeawayKicker: 'TECNOLOGIA E ACESSIBILIDADE',
       takeaway:
         'Engine única em Angular com prerender estático, navegação por âncoras, foco em teclado e integração ao grafo.',
-      footer: 'Release v0.4.0 · 9 leituras no pacote, 8 no catálogo',
+      footer: 'Release v0.7.0 · 14 leituras publicadas em produção',
     },
     cta: {
-      titleBefore: '96 capítulos com ',
+      titleBefore: '168 capítulos com ',
       titleOchre: 'fonte ao lado.',
       subtitle:
         'Feito para quem quer estudar uma tradição política inteira sem abrir dezenas de abas para checar cada citação.',
@@ -1534,7 +1534,7 @@ const POSTS = [
       colB: 'PAPEL NO CARREGAMENTO',
       rows: [
         { left: 'HTML estático', right: '1.260+ rotas pré-renderizadas' },
-        { left: 'pointer.json', right: 'aponta release v0.5.0 e hashes' },
+        { left: 'pointer.json', right: 'aponta release v0.7.0 e hashes' },
         { left: 'bundle', right: 'acervo, busca, leituras e layouts' },
         { left: 'networkBundle', right: 'só o grafo + posições prontas' },
       ],
@@ -1990,7 +1990,7 @@ const POSTS = [
       subtitle:
         'Paleta editorial, leitura confortável e acessibilidade verificada antes de cada deploy estático.',
       scope:
-        'Todo o sistema visual v2 já está publicado em produção no release v0.5.0 com código aberto.',
+        'Todo o sistema visual v2 já está publicado em produção no release v0.7.0 com código aberto.',
       cardTitle: 'Navegue pelo visual v2 em produção',
       cardBody:
         'Abra a home, uma leitura e o mapa no celular ou desktop e diga o que mais faz diferença na sua leitura.',

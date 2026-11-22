@@ -1922,7 +1922,8 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73063073, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "other"
+      "placeCategory": "other",
+      "coordinates": { "lat": 18.25, "lon": -66.5 }
     },
     {
       "id": "wiki-topic-racismo",
@@ -21780,6 +21781,24 @@
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Piotr_Kropotkin",
         "retrievedAt": "2026-11-04"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-getulio-vargas-country-brazil",
+      "fromEntityId": "wiki-topic-getulio-vargas",
+      "toEntityId": "country-brazil",
+      "type": "participated_in",
+      "label": "governou",
+      "reverseLabel": "foi governado",
+      "context": "[conferência de IA] Vargas foi presidente do Brasil em dois períodos, de 1930 a 1945 e de 1951 até 1954.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-getulio-vargas-010"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Get%C3%BAlio_Vargas",
+        "retrievedAt": "2026-11-17"
       }
     }
   ],

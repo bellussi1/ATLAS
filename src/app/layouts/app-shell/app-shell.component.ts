@@ -12,6 +12,8 @@ import {
   RouterOutlet,
 } from '@angular/router';
 import { AnalyticsService } from '@core/analytics/analytics.service';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { absoluteSiteUrl } from '@core/routing/site-url';
 import { SiteFooterComponent } from '@layouts/site-footer/site-footer.component';
 import { SiteHeaderComponent } from '@layouts/site-header/site-header.component';
@@ -35,6 +37,7 @@ const fullscreenPath = /^\/(grafos|grafo|rede|mapa|mapa-mundi)(?:\/|$)/;
     CookieBannerComponent,
     RouterLink,
     RouterOutlet,
+    TranslatePipe,
   ],
   templateUrl: './app-shell.component.html',
   styleUrl: './app-shell.component.scss',
@@ -49,6 +52,7 @@ export class AppComponent {
   private readonly meta = inject(Meta);
   private readonly router = inject(Router);
   private readonly destroyRef = inject(DestroyRef);
+  private readonly i18n = inject(I18nService);
   private currentPath: string | null = null;
   private loadingTimer: ReturnType<typeof setTimeout> | undefined;
   readonly failedNavigation = signal<string | null>(null);
@@ -57,14 +61,14 @@ export class AppComponent {
   readonly retrying = signal(false);
   readonly navigating = signal(false);
   readonly showLoadingScreen = signal(false);
-  readonly loadingLabel = signal('Carregando…');
+  readonly loadingLabel = signal(this.i18n.t('shell.loading.default'));
   /** Routes with `data.fullscreen` own the whole window: no header, breadcrumbs or footer. */
   readonly fullscreen = signal(
     // `router.url` is still '/' while the shell is built, so the prerendered and first client
     // renders showed the header and then dropped it (a layout shift). The location is already right.
     fullscreenPath.test(inject(PlatformLocation).pathname),
   );
-  readonly pageTitle = signal('ATLAS — Enciclopédia de história, política, economia e sociedade');
+  readonly pageTitle = signal(this.i18n.t('shell.meta.defaultTitle'));
 
   constructor() {
     inject(AnalyticsService).start();
@@ -165,11 +169,11 @@ export class AppComponent {
   }
 
   private loadingLabelFor(path: string): string {
-    if (/^\/(grafos|grafo|rede)(?:\/|$)/.test(path)) return 'Preparando a rede de ligações…';
-    if (/^\/(mapa|mapa-mundi)(?:\/|$)/.test(path)) return 'Preparando o mapa-múndi histórico…';
-    if (path.startsWith('/leitura')) return 'Abrindo a leitura contínua…';
-    if (path.startsWith('/verbete')) return 'Carregando a ficha do verbete…';
-    return 'Carregando o acervo…';
+    if (/^\/(grafos|grafo|rede)(?:\/|$)/.test(path)) return this.i18n.t('shell.loading.graph');
+    if (/^\/(mapa|mapa-mundi)(?:\/|$)/.test(path)) return this.i18n.t('shell.loading.map');
+    if (path.startsWith('/leitura')) return this.i18n.t('shell.loading.reading');
+    if (path.startsWith('/verbete')) return this.i18n.t('shell.loading.entry');
+    return this.i18n.t('shell.loading.archive');
   }
 
   private failureKindFor(error: unknown): NavigationFailureKind {
@@ -202,13 +206,12 @@ export class AppComponent {
   }
 
   private previousPageLabel(): string {
-    if (this.currentPath === '/') return 'Início';
+    const home = this.i18n.t('shell.previous.home');
+    if (this.currentPath === '/') return home;
     const title = this.pageTitle()
       .replace(/\s+—\s+ATLAS$/, '')
       .trim();
-    return title && title !== 'ATLAS — Enciclopédia de história, política, economia e sociedade'
-      ? title
-      : 'Início';
+    return title && title !== this.i18n.t('shell.meta.defaultTitle') ? title : home;
   }
 
   private updatePageMetadata(): void {
@@ -216,17 +219,17 @@ export class AppComponent {
     while (route.firstChild) route = route.firstChild;
     // NavigationEnd precedes the Router's title update; use the resolved snapshot.
     const pageTitle =
-      route.title ||
-      this.title.getTitle() ||
-      'ATLAS — Enciclopédia de história, política, economia e sociedade';
+      route.title || this.title.getTitle() || this.i18n.t('shell.meta.defaultTitle');
     const description =
-      this.activeRouteDescription() ||
-      'Enciclopédia gratuita de história, política, economia e sociedade: leituras, verbetes, grafo de conexões e mapa-múndi histórico com fontes verificáveis.';
+      this.activeRouteDescription() || this.i18n.t('shell.meta.defaultDescription');
     const canonicalUrl = absoluteSiteUrl(this.currentPath || '/');
     this.pageTitle.set(pageTitle);
     this.fullscreen.set(route.data['fullscreen'] === true);
     this.meta.updateTag({ name: 'description', content: description });
-    this.meta.updateTag({ property: 'og:locale', content: 'pt_BR' });
+    this.meta.updateTag({
+      property: 'og:locale',
+      content: this.i18n.locale() === 'en' ? 'en_US' : 'pt_BR',
+    });
     this.meta.updateTag({ property: 'og:url', content: canonicalUrl });
     this.meta.updateTag({ property: 'og:title', content: pageTitle });
     this.meta.updateTag({ property: 'og:description', content: description });

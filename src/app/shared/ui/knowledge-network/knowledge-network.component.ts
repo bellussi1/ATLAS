@@ -492,10 +492,10 @@ export class KnowledgeNetworkComponent {
       }));
   });
   readonly pathActive = computed(() => this.pathMode() || !!this.pathFrom() || !!this.pathTo());
-  /** The node-type list folds while a route is being read, so the route stays in view. */
+  /** Collapsed by default so relation families stay in view; also folds when a path starts. */
   readonly kindsOpen = linkedSignal({
     source: () => this.pathActive(),
-    computation: (active) => !active,
+    computation: () => false,
   });
   readonly pathFromTitle = computed(() => {
     const id = this.pathFrom();

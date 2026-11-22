@@ -5,6 +5,7 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { isUnlistedReading } from '@core/content/editorial/public-readings';
 import type { Source } from '@core/content/models/content-schema';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { readingPath } from '@core/routing/reading-routes';
 import { ChapterReviewComponent } from '@ideologies/components/chapter-review/chapter-review.component';
 import { EditorialSourcesComponent } from '@ideologies/components/editorial-sources/editorial-sources.component';
@@ -31,6 +32,7 @@ interface PageState {
 @Component({
   selector: 'app-ideology-page',
   imports: [
+    TranslatePipe,
     RouterLink,
     IdeologyBlockComponent,
     ChapterReviewComponent,

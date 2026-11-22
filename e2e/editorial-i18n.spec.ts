@@ -59,13 +59,13 @@ test('reviewed English text preserves identity, original evidence, review method
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Brazil');
   await expect(page.getByRole('heading', { level: 1 })).toHaveAttribute('lang', 'en');
   await expect(page).toHaveTitle('Brazil — ATLAS');
-  await expect(page.locator('.record')).toContainText('assistida por IA');
+  await expect(page.locator('.record')).toContainText('AI-assisted');
   await expect(page.locator('.record')).toContainText('Sem revisão humana registrada');
   // The merged Brasil record lists several claims; each one carries the pending-review marker.
   await expect(page.locator('app-claim-references').first()).toContainText(
-    'Revisão editorial pendente',
+    'Editorial review pending',
   );
-  await expect(page.getByRole('button', { name: 'Copiar link', exact: true })).toBeVisible();
+  await expect(page.getByRole('button', { name: 'Copy link', exact: true })).toBeVisible();
   await expect(page.locator('link[rel=canonical]')).toHaveAttribute(
     'href',
     'https://atlas.bellussi.dev/verbete/brasil/',
@@ -87,13 +87,15 @@ test('English search finds translated narrative and keeps locale when returning 
   page,
 }) => {
   await page.goto('/acervo/paises?idioma=en&q=Federative');
-  await expect(page.locator('.notice')).toContainText('Nenhum nome corresponde');
-  const results = page.getByRole('region', { name: 'Resultados da busca' });
+  await expect(page.locator('.notice')).toContainText('No name matches');
+  const results = page.getByRole('region', { name: 'Search results' });
   await results.getByRole('link', { name: /^País Brazil/ }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Brazil');
-  await page.getByRole('link', { name: 'Voltar aos resultados' }).click();
+  await page.getByRole('link', { name: 'Back to results' }).click();
   await expect(page).toHaveURL(/idioma=en/);
-  await expect(page.getByLabel('Procurar no acervo', { exact: true })).toHaveValue('Federative');
+  await expect(
+    page.getByRole('main').getByRole('searchbox', { name: 'Search the archive' }),
+  ).toHaveValue('Federative');
 });
 
 test('missing or unsupported translations fall back explicitly and source drafts are not public assets', async ({
@@ -101,7 +103,7 @@ test('missing or unsupported translations fall back explicitly and source drafts
   request,
 }) => {
   await page.goto('/verbete/karl-marx?idioma=en');
-  await expect(page.locator('.language-notice')).toContainText('Tradução revisada indisponível');
+  await expect(page.locator('.language-notice')).toContainText('Reviewed translation unavailable');
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Karl Marx');
   await expect(page.getByRole('heading', { level: 1 })).toHaveAttribute('lang', 'und');
   await page.goto('/verbete/brasil?idioma=es');
@@ -138,4 +140,34 @@ test('expanded catalogues and translated records stay accessible and usable at 3
     path: 'output/playwright/editorial-countries-en-desktop.png',
     fullPage: true,
   });
+});
+
+test('header PT/EN switcher translates UI and content while preserving the current route and query params', async ({
+  page,
+}) => {
+  await page.goto('/acervo/paises?q=Brasil');
+  const banner = page.getByRole('banner');
+  const nav = banner.getByRole('navigation');
+  await expect(nav.getByRole('link', { name: 'Leituras', exact: true })).toBeVisible();
+
+  const switcher = page.getByRole('group', { name: /Idioma da interface|Interface language/ });
+  const enBtn = switcher.getByRole('button', { name: /English|Inglês/ });
+  const ptBtn = switcher.getByRole('button', {
+    name: /Portuguese \(Brazil\)|Português \(Brasil\)/,
+  });
+
+  await enBtn.click();
+  await expect(page).toHaveURL(/\/acervo\/paises\?.*q=Brasil/);
+  await expect(page).toHaveURL(/idioma=en/);
+  await expect(enBtn).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await expect(nav.getByRole('link', { name: 'Readings', exact: true })).toBeVisible();
+  await expect(banner.getByRole('button', { name: 'Search', exact: true })).toBeVisible();
+
+  await ptBtn.click();
+  await expect(page).toHaveURL(/\/acervo\/paises\?q=Brasil/);
+  await expect(page).not.toHaveURL(/idioma=en/);
+  await expect(ptBtn).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('html')).toHaveAttribute('lang', 'pt-BR');
+  await expect(nav.getByRole('link', { name: 'Leituras', exact: true })).toBeVisible();
 });

@@ -7,7 +7,7 @@
         <app-stamp class="graph-entry__stamp" tone="cal" shadow="sm">
           <span class="graph-entry__face">
             <span class="graph-entry__glyph" aria-hidden="true"></span>
-            Ver o acervo como rede, em tela cheia
+            {{ 'explorer.graphEntry' | t }}
             <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
           </span>
         </app-stamp>
@@ -17,7 +17,7 @@
           <app-stamp class="graph-entry__stamp" tone="mata" shadow="sm">
             <span class="graph-entry__face">
               <span class="graph-entry__glyph" aria-hidden="true"></span>
-              Explorar territórios e regimes no mapa-múndi
+              {{ 'explorer.mapEntry' | t }}
               <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
             </span>
           </app-stamp>
@@ -33,8 +33,8 @@
   </header>
 
   @if (catalogue.path === 'ideologias') {
-    <aside class="readings" aria-label="Leituras de ideologias">
-      <span>Leituras contínuas</span>
+    <aside class="readings" [attr.aria-label]="'explorer.ideologies.aria' | t">
+      <span>{{ 'explorer.ideologies.label' | t }}</span>
       <a [routerLink]="readingPath('marxismo')">Marxismo</a>
       <a [routerLink]="readingPath('liberalismo')">Liberalismo</a>
       <a [routerLink]="readingPath('social-democracia')">Social-democracia</a>
@@ -46,28 +46,28 @@
     <aside
       class="filters"
       [class.filters--open]="filtersOpen()"
-      aria-label="Navegação e filtros do acervo"
+      [attr.aria-label]="'explorer.filters.aria' | t"
     >
       <div class="filters__head">
-        <h2>Navegar</h2>
+        <h2>{{ 'explorer.filters.heading' | t }}</h2>
         <button
           type="button"
           class="filters__close"
           (click)="filtersOpen.set(false)"
-          aria-label="Fechar filtros"
+          [attr.aria-label]="'explorer.filters.closeAria' | t"
         >
           <app-icon name="close" />
         </button>
       </div>
 
-      <nav class="catalogue-nav" aria-label="Catálogos do acervo">
+      <nav class="catalogue-nav" [attr.aria-label]="'explorer.nav.aria' | t">
         <ul class="catalogue-nav__list">
           <li>
             <a
               [routerLink]="catalogueUrl('acervo')"
               [queryParams]="navQuery({ camada: 'tudo' })"
               [attr.aria-current]="isUniversal() ? 'page' : null"
-              >Tudo</a
+              >{{ 'explorer.nav.all' | t }}</a
             >
           </li>
           <li class="catalogue-nav__group">
@@ -76,14 +76,18 @@
                 [routerLink]="catalogueUrl('acervo')"
                 [queryParams]="navQuery({ camada: 'registros' })"
                 [attr.aria-current]="isRegistros() ? 'page' : null"
-                >Registros</a
+                >{{ 'explorer.nav.records' | t }}</a
               >
               <button
                 type="button"
                 class="catalogue-nav__toggle"
                 [attr.aria-expanded]="registrosOpen()"
                 aria-controls="registros-list"
-                [attr.aria-label]="registrosOpen() ? 'Recolher registros' : 'Expandir registros'"
+                [attr.aria-label]="
+                  registrosOpen()
+                    ? ('explorer.nav.collapseRecords' | t)
+                    : ('explorer.nav.expandRecords' | t)
+                "
                 (click)="registrosOpen.set(!registrosOpen())"
               >
                 <span aria-hidden="true">{{ registrosOpen() ? '−' : '+' }}</span>
@@ -109,7 +113,7 @@
               [routerLink]="catalogueUrl('acervo')"
               [queryParams]="navQuery({ camada: 'editorial' })"
               [attr.aria-current]="isLeituras() ? 'page' : null"
-              >Leituras</a
+              >{{ 'explorer.nav.readings' | t }}</a
             >
           </li>
           <li>
@@ -117,7 +121,7 @@
               [routerLink]="catalogueUrl('fontes')"
               [queryParams]="navQuery()"
               [attr.aria-current]="isFontes() ? 'page' : null"
-              >Fontes</a
+              >{{ 'explorer.nav.sources' | t }}</a
             >
           </li>
         </ul>
@@ -125,7 +129,7 @@
 
       @if (scopeFilterShown()) {
         <nav class="facet" aria-labelledby="scope-title">
-          <h3 id="scope-title">Escopo</h3>
+          <h3 id="scope-title">{{ 'explorer.scope.heading' | t }}</h3>
           <ul class="facet-list">
             <li>
               <a
@@ -134,7 +138,7 @@
                 queryParamsHandling="merge"
                 [attr.aria-current]="!scope() ? 'true' : null"
               >
-                <span>Todos</span>
+                <span>{{ 'explorer.scope.all' | t }}</span>
                 <span class="facet-count">{{ scopeTotal() }}</span>
               </a>
             </li>
@@ -156,7 +160,7 @@
       }
 
       <nav class="facet" aria-labelledby="states-title">
-        <h3 id="states-title">Estado</h3>
+        <h3 id="states-title">{{ 'explorer.states.heading' | t }}</h3>
         <ul class="facet-list">
           <li>
             <a
@@ -165,7 +169,7 @@
               queryParamsHandling="merge"
               [attr.aria-current]="!params().get('estado') ? 'true' : null"
             >
-              <span>Todas as situações</span>
+              <span>{{ 'explorer.states.all' | t }}</span>
             </a>
           </li>
           @for (state of facets().states; track state.value) {
@@ -184,17 +188,19 @@
         </ul>
       </nav>
 
-      <a class="filters__clear" [routerLink]="catalogueUrl(catalogue.path)">Limpar filtros</a>
+      <a class="filters__clear" [routerLink]="catalogueUrl(catalogue.path)">{{
+        'explorer.filters.clear' | t
+      }}</a>
     </aside>
 
     <div class="archive-main">
       <form
         class="search-band atlas-grain"
         role="search"
-        aria-label="Busca no acervo"
+        [attr.aria-label]="'explorer.search.aria' | t"
         (submit)="submitSearch($event)"
       >
-        <label for="explorer-query">Procurar no acervo</label>
+        <label for="explorer-query">{{ 'explorer.search.label' | t }}</label>
         <div class="search-field">
           <app-icon class="search-field__icon" name="search" />
           <input
@@ -203,7 +209,7 @@
             name="q"
             [value]="queryDraft()"
             (input)="onQueryInput($event)"
-            placeholder="Nome ou conceito"
+            [placeholder]="'explorer.search.placeholder' | t"
             autocomplete="off"
           />
           @if (queryDraft()) {
@@ -211,89 +217,93 @@
               type="button"
               class="search-field__clear"
               (click)="clearQuery()"
-              aria-label="Limpar busca"
+              [attr.aria-label]="'explorer.search.clearAria' | t"
             >
               <app-icon name="close" />
             </button>
           }
-          <button type="submit" class="search-field__submit">Pesquisar</button>
+          <button type="submit" class="search-field__submit">
+            {{ 'explorer.search.submit' | t }}
+          </button>
         </div>
         @if (!isFontes()) {
-          <p class="search-hint">Um registro cadastrado não equivale a conteúdo verificado.</p>
+          <p class="search-hint">{{ 'explorer.search.hint' | t }}</p>
         }
         <div class="search-band__actions">
-          <a class="search-clear-all" [routerLink]="catalogueUrl(catalogue.path)"
-            >Limpar busca e filtros</a
-          >
+          <a class="search-clear-all" [routerLink]="catalogueUrl(catalogue.path)">{{
+            'explorer.search.clearAll' | t
+          }}</a>
           <button
             type="button"
             class="search-surprise atlas-press"
             [disabled]="results().length === 0"
             (click)="openRandomEntry()"
           >
-            Surpreenda-me
+            {{ 'explorer.search.surprise' | t }}
           </button>
         </div>
       </form>
 
       @if (activeFilters().length) {
-        <div class="active-filters" aria-label="Filtros ativos">
+        <div class="active-filters" [attr.aria-label]="'explorer.activeFilters.aria' | t">
           @for (filter of activeFilters(); track filter.key) {
             <a
               class="active-filter"
               [routerLink]="[]"
               [queryParams]="filter.remove"
               queryParamsHandling="merge"
-              [attr.aria-label]="'Remover ' + filter.label"
+              [attr.aria-label]="'explorer.activeFilters.removeAria' | t: { label: filter.label }"
               >{{ filter.label }} <app-icon name="close"
             /></a>
           }
-          <a class="active-filter active-filter--clear" [routerLink]="catalogueUrl(catalogue.path)"
-            >Limpar tudo</a
+          <a
+            class="active-filter active-filter--clear"
+            [routerLink]="catalogueUrl(catalogue.path)"
+            >{{ 'explorer.activeFilters.clearAll' | t }}</a
           >
         </div>
       }
 
       @if (unknownLayer()) {
         <p class="notice">
-          Camada indisponível neste acervo. Escolha “Tudo”, “Registros” ou “Leituras”.
+          {{ 'explorer.notice.unknownLayer' | t }}
         </p>
       }
       @if (unknownKind()) {
         <p class="notice">
-          Categoria indisponível neste catálogo. Escolha outra categoria ou volte a todos os
-          registros.
+          {{ 'explorer.notice.unknownKind' | t }}<!--
+-->
         </p>
       }
       @if (unknownState()) {
-        <p class="notice">Situação de revisão indisponível. Escolha outra situação.</p>
+        <p class="notice">{{ 'explorer.notice.unknownState' | t }}</p>
       }
 
       <div class="results-toolbar">
         <p class="result-count" role="status" aria-live="polite">{{ countLabel() }}</p>
         <div class="results-tools">
           <label class="sort-field">
-            Ordenar
+            {{ 'explorer.sort.label' | t }}
             <select [value]="sort()" (change)="applySort($event)">
-              <option value="relevance">Relevância</option>
-              <option value="title">Título</option>
+              <option value="relevance">{{ 'explorer.sort.relevance' | t }}</option>
+              <option value="title">{{ 'explorer.sort.title' | t }}</option>
             </select>
           </label>
           @if (viewToggleShown()) {
-            <div class="view-toggle" role="group" aria-label="Visualização dos resultados">
+            <div class="view-toggle" role="group" [attr.aria-label]="'explorer.view.aria' | t">
               <button
                 type="button"
                 [attr.aria-pressed]="view() === 'grade'"
                 (click)="applyView('grade')"
               >
-                Grade
+                {{ 'explorer.view.grid' | t }}
               </button>
               <button
                 type="button"
                 [attr.aria-pressed]="view() === 'list'"
                 (click)="applyView('list')"
               >
-                Lista
+                {{ 'explorer.view.list' | t }}
               </button>
             </div>
           }
@@ -303,7 +313,7 @@
             [attr.aria-expanded]="filtersOpen()"
             (click)="toggleFilters()"
           >
-            Filtros
+            {{ 'explorer.filters.toggle' | t }}
             @if (activeFilterCount()) {
               <span class="filters-toggle__count">{{ activeFilterCount() }}</span>
             }
@@ -313,14 +323,13 @@
 
       @if (matchKind() === 'text') {
         <p class="notice">
-          Nenhum nome corresponde a “{{ params().get('q') }}”. Os resultados abaixo apenas citam o
-          termo no texto.
+          {{ 'explorer.notice.textMatch' | t: { query: params().get('q') ?? '' } }}
         </p>
       }
 
       <section
         id="explorer-results"
-        aria-label="Resultados da busca"
+        [attr.aria-label]="'explorer.results.aria' | t"
         class="results"
         [class.results--cards]="recordGrid()"
         [class.is-busy]="navigating()"
@@ -341,7 +350,7 @@
                   <h2 [attr.lang]="shown(entry).locale">{{ shown(entry).title }}</h2>
                 </div>
                 @if (sourceUrl(entry.id); as url) {
-                  <a class="source-row__link" [href]="url">Fonte original</a>
+                  <a class="source-row__link" [href]="url">{{ 'explorer.source.original' | t }}</a>
                 }
               </div>
               <p class="source-row__summary" [attr.lang]="shown(entry).locale">
@@ -351,11 +360,11 @@
                 <summary>
                   {{
                     entry.backlinks.length
-                      ? entry.backlinks.length +
-                        (entry.backlinks.length === 1
-                          ? ' citação no acervo'
-                          : ' citações no acervo')
-                      : 'Sem citações no acervo'
+                      ? ((entry.backlinks.length === 1
+                          ? 'explorer.source.citationSingular'
+                          : 'explorer.source.citationPlural'
+                        ) | t: { count: entry.backlinks.length })
+                      : ('explorer.source.noCitations' | t)
                   }}
                 </summary>
                 @for (backlink of entry.backlinks; track backlink.id) {
@@ -364,7 +373,7 @@
                     {{ backlink.context }}
                   </p>
                 } @empty {
-                  <p>Sem citação em afirmação registrada neste recorte.</p>
+                  <p>{{ 'explorer.source.emptyBacklinks' | t }}</p>
                 }
               </details>
             </article>
@@ -392,8 +401,10 @@
                 [period]="entry.stateLabel"
                 [note]="
                   entry.backlinks.length
-                    ? entry.backlinks.length +
-                      (entry.backlinks.length === 1 ? ' citação' : ' citações')
+                    ? ((entry.backlinks.length === 1
+                        ? 'explorer.citation.singular'
+                        : 'explorer.citation.plural'
+                      ) | t: { count: entry.backlinks.length })
                     : ''
                 "
                 [entityId]="entry.id"
@@ -419,8 +430,13 @@
                   <span class="record-meta">
                     {{ entry.kindLabel }} · {{ entry.stateLabel }}
                     @if (entry.backlinks.length) {
-                      · {{ entry.backlinks.length }}
-                      {{ entry.backlinks.length === 1 ? 'citação' : 'citações' }}
+                      ·
+                      {{
+                        (entry.backlinks.length === 1
+                          ? 'explorer.citation.singular'
+                          : 'explorer.citation.plural'
+                        ) | t: { count: entry.backlinks.length }
+                      }}
                     }
                   </span>
                   <strong [attr.lang]="shown(entry).locale">{{ shown(entry).title }}</strong>
@@ -436,25 +452,27 @@
           <div class="empty">
             <h2>{{ emptyTitle() }}</h2>
             @if (queryDraft()) {
-              <p>Nada corresponde a “{{ queryDraft() }}” com os filtros atuais.</p>
+              <p>{{ 'explorer.empty.queryMessage' | t: { query: queryDraft() } }}</p>
             } @else {
-              <p>Não há registros com os filtros atuais.</p>
+              <p>{{ 'explorer.empty.filterMessage' | t }}</p>
             }
             <div class="empty__actions">
-              <a [routerLink]="catalogueUrl(catalogue.path)">Limpar busca e filtros</a>
+              <a [routerLink]="catalogueUrl(catalogue.path)">{{
+                'explorer.search.clearAll' | t
+              }}</a>
               @if (showLayers) {
-                <a [routerLink]="catalogueUrl('acervo')" [queryParams]="{ camada: 'registros' }"
-                  >Ver só registros</a
-                >
+                <a [routerLink]="catalogueUrl('acervo')" [queryParams]="{ camada: 'registros' }">{{
+                  'explorer.empty.onlyRecords' | t
+                }}</a>
               }
-              <a [routerLink]="catalogueUrl('fontes')">Procurar nas fontes</a>
+              <a [routerLink]="catalogueUrl('fontes')">{{ 'explorer.empty.searchSources' | t }}</a>
             </div>
           </div>
         }
       </section>
 
       <app-pagination
-        label="Páginas de resultados"
+        [label]="'explorer.pagination.aria' | t"
         [page]="paged().page"
         [pageCount]="paged().pageCount"
         (pageChange)="goToPage($event)"

@@ -2,6 +2,7 @@ import {
   ChangeDetectionStrategy,
   Component,
   computed,
+  inject,
   input,
   linkedSignal,
   output,
@@ -19,6 +20,9 @@ import type {
   WorldMapLayerId,
   WorldMapRecord,
 } from '@core/content/queries/world-map';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
+import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 import { AtlasGeometricIllustrationComponent } from '@shared/ui/geometric-illustration/geometric-illustration.component';
 import { illustrationPalette } from '@shared/ui/geometric-illustration/illustration';
@@ -36,24 +40,27 @@ interface RecordGroup {
   readonly items: readonly WorldMapRecord[];
 }
 
-const LAYER_LABELS: Readonly<Record<WorldMapLayerId, string>> = {
-  country: 'País atual',
-  polity: 'Entidade histórica',
-  locality: 'Cidade ou local',
+const LAYER_LABEL_KEYS: Readonly<Record<WorldMapLayerId, UiTranslationKey>> = {
+  country: 'map.layer.country',
+  polity: 'map.layer.polity',
+  locality: 'map.layer.locality',
 };
 
 const FAMILY_MAP = new Map(relationFamilies.map((f) => [f.id, f]));
 
-function recordGroupBucket(kind: string): { id: string; label: string; order: number } {
-  if (kind === 'event') return { id: 'events', label: 'Acontecimentos', order: 0 };
+function recordGroupBucket(
+  kind: string,
+  i18n: I18nService,
+): { id: string; label: string; order: number } {
+  if (kind === 'event') return { id: 'events', label: i18n.t('mapDesk.group.events'), order: 0 };
   if (kind === 'person' || kind === 'activist' || kind === 'politician') {
-    return { id: 'people', label: 'Pessoas', order: 1 };
+    return { id: 'people', label: i18n.t('mapDesk.group.people'), order: 1 };
   }
-  if (kind === 'work') return { id: 'works', label: 'Obras', order: 2 };
+  if (kind === 'work') return { id: 'works', label: i18n.t('mapDesk.group.works'), order: 2 };
   if (kind === 'party' || kind === 'institution' || kind === 'ideology') {
-    return { id: 'organizations', label: 'Instituições e ideias', order: 3 };
+    return { id: 'organizations', label: i18n.t('mapDesk.group.organizations'), order: 3 };
   }
-  return { id: 'concepts', label: 'Conceitos e registros', order: 4 };
+  return { id: 'concepts', label: i18n.t('mapDesk.group.concepts'), order: 4 };
 }
 
 function splitLeadSummary(fullText: string): { lead: string; truncated: boolean } {
@@ -76,6 +83,7 @@ function splitLeadSummary(fullText: string): { lead: string; truncated: boolean 
     AtlasGeometricIllustrationComponent,
     AtlasKindIconComponent,
     AtlasStampComponent,
+    TranslatePipe,
     AtlasIconComponent,
     ContentMediaPipe,
   ],
@@ -84,6 +92,7 @@ function splitLeadSummary(fullText: string): { lead: string; truncated: boolean 
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class MapStudyDeskComponent {
+  private readonly i18n = inject(I18nService);
   readonly territoryEntry = input<WorldMapFilteredTerritory | null>(null);
   readonly connection = input<WorldMapConnection | null>(null);
   readonly territoryConnections = input<readonly WorldMapConnection[]>([]);
@@ -138,7 +147,7 @@ export class MapStudyDeskComponent {
     const records = this.visibleRecords();
     const map = new Map<string, { label: string; order: number; items: WorldMapRecord[] }>();
     for (const rec of records) {
-      const bucket = recordGroupBucket(rec.kind);
+      const bucket = recordGroupBucket(rec.kind, this.i18n);
       const existing = map.get(bucket.id);
       if (existing) existing.items.push(rec);
       else map.set(bucket.id, { label: bucket.label, order: bucket.order, items: [rec] });
@@ -170,7 +179,7 @@ export class MapStudyDeskComponent {
   });
 
   layerLabel(layer: WorldMapLayerId): string {
-    return LAYER_LABELS[layer];
+    return this.i18n.t(LAYER_LABEL_KEYS[layer]);
   }
 
   territoryIcon(layer: WorldMapLayerId): IconKind {
@@ -182,7 +191,7 @@ export class MapStudyDeskComponent {
   }
 
   familyLabel(familyId: RelationFamilyId): string {
-    return FAMILY_MAP.get(familyId)?.label ?? 'Conexão';
+    return FAMILY_MAP.get(familyId)?.label ?? this.i18n.t('mapDesk.connectionFallback');
   }
 
   familyNote(familyId: RelationFamilyId): string {
@@ -198,7 +207,7 @@ export class MapStudyDeskComponent {
   }
 
   formatExtent(extent: TemporalExtent | null): string {
-    if (!extent) return 'Sem datação estrita';
+    if (!extent) return this.i18n.t('mapDesk.undated');
     if (extent.label) return extent.label;
     if (extent.startYear !== null && extent.endYear !== null) {
       return extent.startYear === extent.endYear
@@ -206,7 +215,7 @@ export class MapStudyDeskComponent {
         : `${extent.startYear}–${extent.endYear}`;
     }
     if (extent.startYear !== null) return `Desde ${extent.startYear}`;
-    if (extent.endYear !== null) return `Até ${extent.endYear}`;
-    return 'Sem datação estrita';
+    if (extent.endYear !== null) return this.i18n.t('mapDesk.untilYear', { year: extent.endYear });
+    return this.i18n.t('mapDesk.undated');
   }
 }

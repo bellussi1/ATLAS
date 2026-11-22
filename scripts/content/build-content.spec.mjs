@@ -101,6 +101,15 @@ test('build is deterministic offline and emits search, directed adjacency and st
   );
   assert.ok(readingBundle.search.every((entry, index) => entry.path === bundle.search[index].path));
   assert.ok(manifest.readingBundle.bytes < manifest.bundle.bytes * 0.8);
+  assert.ok(manifest.readingPackages);
+  for (const ideology of manifest.ideologies) {
+    const pkgResource = manifest.readingPackages[ideology.id];
+    assert.ok(pkgResource, `missing readingPackage for ${ideology.id}`);
+    assert.ok(pkgResource.bytes < manifest.readingBundle.bytes * 0.25);
+    const pkg = await read(pkgResource);
+    assert.ok(pkg.ideologies[ideology.id]);
+    assert.equal(Object.keys(pkg.ideologies).length, 1);
+  }
 });
 
 test('invalid references fail the build instead of emitting an inconsistent manifest', async () => {

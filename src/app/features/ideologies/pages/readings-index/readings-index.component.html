@@ -1,26 +1,33 @@
 <section class="readings-index" aria-labelledby="readings-index-title">
   <header class="readings-index__head">
     <div>
-      <h1 appHeading="page" id="readings-index-title">Leituras contínuas</h1>
+      <h1 appHeading="page" id="readings-index-title">{{ 'readingsIndex.title' | t }}</h1>
       <p class="readings-index__deck">
-        Cada leitura organiza um tema em 12 capítulos de conceitos, pessoas, obras, cronologia,
-        divergências e fontes, com conexões diretas para o acervo e o grafo.
-        <a routerLink="/itinerarios">Explorar itinerários temáticos</a>.
+        {{ 'readingsIndex.deck' | t }}
+        <a routerLink="/itinerarios">{{ 'readingsIndex.exploreItineraries' | t }}</a>.
       </p>
     </div>
     <app-geometric-mosaic class="readings-index__mosaic" [columns]="6" [rows]="2" [seed]="42" />
   </header>
 
-  <div class="readings-index__controls" role="region" aria-label="Filtrar leituras">
+  <div
+    class="readings-index__controls"
+    role="region"
+    [attr.aria-label]="'readingsIndex.filterAria' | t"
+  >
     <app-text-field
       controlId="readings-filter"
-      label="Filtrar leituras"
+      [label]="'readingsIndex.filterLabel' | t"
       type="search"
-      placeholder="Buscar por tema, conceito ou resumo…"
+      [placeholder]="'readingsIndex.filterPlaceholder' | t"
       [value]="query()"
       (valueChange)="query.set($event)"
     />
-    <div class="readings-index__chips" role="group" aria-label="Estado editorial">
+    <div
+      class="readings-index__chips"
+      role="group"
+      [attr.aria-label]="'readingsIndex.statusAria' | t"
+    >
       <button
         type="button"
         class="filter-chip"
@@ -28,7 +35,7 @@
         [attr.aria-pressed]="statusFilter() === 'all'"
         (click)="setFilter('all')"
       >
-        Todas ({{ readings.length }})
+        {{ 'readingsIndex.filter.all' | t: { count: readings.length } }}
       </button>
       <button
         type="button"
@@ -37,7 +44,7 @@
         [attr.aria-pressed]="statusFilter() === 'reviewed'"
         (click)="setFilter('reviewed')"
       >
-        Com fontes ({{ reviewedCount() }})
+        {{ 'readingsIndex.filter.reviewed' | t: { count: reviewedCount() } }}
       </button>
       <button
         type="button"
@@ -46,7 +53,7 @@
         [attr.aria-pressed]="statusFilter() === 'draft'"
         (click)="setFilter('draft')"
       >
-        Versão preliminar ({{ draftCount() }})
+        {{ 'readingsIndex.filter.draft' | t: { count: draftCount() } }}
       </button>
       <button
         type="button"
@@ -54,16 +61,20 @@
         [disabled]="filtered().length === 0"
         (click)="openRandomReading()"
       >
-        Surpreenda-me
+        {{ 'readingsIndex.filter.surprise' | t }}
       </button>
     </div>
   </div>
 
   <p class="readings-index__count" id="readings-results" role="status" aria-live="polite">
     {{ filtered().length }}
-    {{ filtered().length === 1 ? 'leitura encontrada' : 'leituras encontradas' }}
+    {{
+      (filtered().length === 1 ? 'readingsIndex.count.singular' : 'readingsIndex.count.plural') | t
+    }}
     @if (paged().pageCount > 1) {
-      <span>, página {{ paged().page }} de {{ paged().pageCount }}</span>
+      <span>{{
+        'readingsIndex.count.pageOf' | t: { page: paged().page, pageCount: paged().pageCount }
+      }}</span>
     }
     .
   </p>
@@ -101,7 +112,7 @@
               <p class="reading-card__tagline">{{ item.tagline }}</p>
               <p class="reading-card__summary">{{ item.summary }}</p>
               <span class="reading-card__cta" aria-hidden="true">
-                Abrir leitura <app-chevron />
+                {{ 'readingsIndex.card.open' | t }} <app-chevron />
               </span>
             </div>
           </app-stamp>
@@ -109,16 +120,16 @@
       }
     </ol>
     <app-pagination
-      label="Páginas de leituras"
+      [label]="'readingsIndex.pagination.aria' | t"
       [page]="paged().page"
       [pageCount]="paged().pageCount"
       (pageChange)="goToPage($event)"
     />
   } @else {
     <div class="readings-index__empty" role="status">
-      <p>Não há leituras neste recorte.</p>
+      <p>{{ 'readingsIndex.empty' | t }}</p>
       <button type="button" class="filter-chip is-active" (click)="clearFilters()">
-        Limpar filtros
+        {{ 'readingsIndex.clearFilters' | t }}
       </button>
     </div>
   }

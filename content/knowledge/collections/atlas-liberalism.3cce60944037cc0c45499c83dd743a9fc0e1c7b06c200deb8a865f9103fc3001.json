@@ -12433,6 +12433,24 @@
         "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Americana",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-alemanha-ideology-ordoliberalism",
+      "fromEntityId": "wiki-topic-alemanha",
+      "toEntityId": "ideology-ordoliberalism",
+      "type": "documented-association",
+      "label": "foi palco",
+      "reverseLabel": "implementou",
+      "context": "[conferência de IA] O modelo ordoliberal implementado na Alemanha começou no governo de Konrad Adenauer.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-ordoliberalism-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ordoliberalismo",
+        "retrievedAt": "2026-11-06"
+      }
     }
   ],
   "learningPaths": []

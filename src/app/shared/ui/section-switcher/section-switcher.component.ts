@@ -1,20 +1,22 @@
 import { Component, computed, input } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
+import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 
 interface SectionLink {
   readonly path: string;
-  readonly label: string;
+  readonly labelKey: UiTranslationKey;
   readonly glyph: 'square' | 'half' | 'circle' | 'diamond' | 'ring' | 'page';
 }
 
 /** Main destinations, in the same order as the site header. */
 const SECTIONS: readonly SectionLink[] = [
-  { path: '/', label: 'Início', glyph: 'page' },
-  { path: '/leituras', label: 'Leituras', glyph: 'square' },
-  { path: '/itinerarios', label: 'Itinerários', glyph: 'half' },
-  { path: '/acervo', label: 'Acervo', glyph: 'square' },
-  { path: '/grafos', label: 'Grafo', glyph: 'circle' },
-  { path: '/mapa', label: 'Mapa', glyph: 'diamond' },
+  { path: '/', labelKey: 'sectionSwitcher.home', glyph: 'page' },
+  { path: '/leituras', labelKey: 'header.nav.readings', glyph: 'square' },
+  { path: '/itinerarios', labelKey: 'header.nav.itineraries', glyph: 'half' },
+  { path: '/acervo', labelKey: 'header.nav.archive', glyph: 'square' },
+  { path: '/grafos', labelKey: 'header.nav.graph', glyph: 'circle' },
+  { path: '/mapa', labelKey: 'header.nav.map', glyph: 'diamond' },
 ];
 
 /**
@@ -23,7 +25,7 @@ const SECTIONS: readonly SectionLink[] = [
  */
 @Component({
   selector: 'app-section-switcher',
-  imports: [RouterLink],
+  imports: [RouterLink, TranslatePipe],
   templateUrl: './section-switcher.component.html',
   styleUrl: './section-switcher.component.scss',
 })

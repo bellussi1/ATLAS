@@ -1,5 +1,5 @@
 @if (breadcrumbs().length > 1) {
-  <nav class="breadcrumbs" aria-label="Breadcrumb">
+  <nav class="breadcrumbs" [attr.aria-label]="'breadcrumbs.aria' | t">
     <ol>
       @for (item of breadcrumbs(); track item.url + item.label) {
         <li>

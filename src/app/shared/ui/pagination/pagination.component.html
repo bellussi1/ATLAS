@@ -1,5 +1,5 @@
 @if (pageCount() > 1) {
-  <nav class="pager" [attr.aria-label]="label()">
+  <nav class="pager" [attr.aria-label]="effectiveLabel()">
     <button
       type="button"
       class="pager__step atlas-press"
@@ -7,7 +7,7 @@
       (click)="go(page() - 1)"
     >
       <span class="atlas-arrow atlas-arrow--left" aria-hidden="true"><app-chevron /></span>
-      Anterior
+      {{ 'pagination.previous' | t }}
     </button>
     <ol class="pager__pages">
       @for (item of pages(); track $index) {
@@ -20,7 +20,7 @@
               class="pager__page atlas-press"
               [class.is-current]="item === page()"
               [attr.aria-current]="item === page() ? 'page' : null"
-              [attr.aria-label]="'Página ' + item + ' de ' + pageCount()"
+              [attr.aria-label]="'pagination.pageOf' | t: { page: item, pageCount: pageCount() }"
               (click)="go(item)"
             >
               {{ item }}
@@ -35,7 +35,7 @@
       [disabled]="page() === pageCount()"
       (click)="go(page() + 1)"
     >
-      Próxima
+      {{ 'pagination.next' | t }}
       <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
     </button>
   </nav>

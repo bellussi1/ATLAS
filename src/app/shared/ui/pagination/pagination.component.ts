@@ -1,4 +1,6 @@
-import { ChangeDetectionStrategy, Component, computed, input, output } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input, output } from '@angular/core';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 
 /** Page numbers to show: always the first and last, the current one and its neighbours. */
@@ -23,18 +25,20 @@ export function pageWindow(page: number, pageCount: number): (number | null)[] {
  */
 @Component({
   selector: 'app-pagination',
-  imports: [AtlasChevronComponent],
+  imports: [AtlasChevronComponent, TranslatePipe],
   templateUrl: './pagination.component.html',
   styleUrl: './pagination.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class AtlasPaginationComponent {
+  private readonly i18n = inject(I18nService);
   readonly page = input.required<number>();
   readonly pageCount = input.required<number>();
   /** Accessible name of the navigation landmark, e.g. "Páginas de leituras". */
-  readonly label = input('Paginação');
+  readonly label = input<string | null>(null);
   readonly pageChange = output<number>();
 
+  readonly effectiveLabel = computed(() => this.label() ?? this.i18n.t('pagination.label'));
   readonly pages = computed(() => pageWindow(this.page(), this.pageCount()));
 
   go(target: number): void {

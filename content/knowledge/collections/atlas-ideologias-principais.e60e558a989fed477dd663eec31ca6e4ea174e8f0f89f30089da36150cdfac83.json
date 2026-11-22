@@ -16059,6 +16059,204 @@
         "url": "https://pt.wikipedia.org/wiki/Carlismo",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-exp-country-brazil-wiki-topic-anarcossindicalismo",
+      "fromEntityId": "country-brazil",
+      "toEntityId": "wiki-topic-anarcossindicalismo",
+      "type": "documented-association",
+      "label": "é distinguido de",
+      "reverseLabel": "se diferencia de",
+      "context": "[conferência de IA] No Brasil, a corrente não deve ser confundida com o sindicalismo revolucionário.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-anarcossindicalismo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Anarcossindicalismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-getulio-vargas-wiki-topic-corporativismo",
+      "fromEntityId": "wiki-topic-getulio-vargas",
+      "toEntityId": "wiki-topic-corporativismo",
+      "type": "documented-association",
+      "label": "foi palco",
+      "reverseLabel": "implantou",
+      "context": "[conferência de IA] Implantou-se no Brasil um modelo corporativo de Estado sob Getúlio Vargas. (1930).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-corporativismo-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Corporativismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-country-brazil-wiki-topic-corporativismo",
+      "fromEntityId": "country-brazil",
+      "toEntityId": "wiki-topic-corporativismo",
+      "type": "documented-association",
+      "label": "foi palco",
+      "reverseLabel": "implantou",
+      "context": "[conferência de IA] Implantou-se no Brasil um modelo corporativo de Estado sob Getúlio Vargas. (1930).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-corporativismo-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Corporativismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-quilombismo-country-brazil",
+      "fromEntityId": "wiki-topic-quilombismo",
+      "toEntityId": "country-brazil",
+      "type": "documented-association",
+      "label": "ocorreu em",
+      "reverseLabel": "foi o local de",
+      "context": "[conferência de IA] O termo vem de quilombo, nome das comunidades formadas por pessoas que fugiam da escravidão no Brasil.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-quilombismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Quilombismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-integralismo-brasileiro-wiki-topic-democracia",
+      "fromEntityId": "wiki-topic-integralismo-brasileiro",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendida por",
+      "context": "[conferência de IA] O movimento defendia nacionalismo, patriotismo, espiritualismo, democracia orgânica corporativista e Estado confessional católico.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-integralismo-brasileiro-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Integralismo_brasileiro",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-austrofascismo-wiki-topic-alemanha-nazista",
+      "fromEntityId": "wiki-topic-austrofascismo",
+      "toEntityId": "wiki-topic-alemanha-nazista",
+      "type": "reacted_against",
+      "label": "encerrou",
+      "reverseLabel": "foi encerrado por",
+      "context": "[conferência de IA] A anexação do Estado Federal da Áustria à Alemanha Nazista encerra o regime. (1938).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-austrofascismo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Austrofascismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-russia-wiki-topic-corporativismo",
+      "fromEntityId": "wiki-topic-russia",
+      "toEntityId": "wiki-topic-corporativismo",
+      "type": "documented-association",
+      "label": "classificou",
+      "reverseLabel": "foi classificado como",
+      "context": "[conferência de IA] Andrei Illarionov afirmou que a Rússia havia se tornado um estado corporativista. (2005-12).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-corporativismo-010"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Corporativismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-eurasianismo-wiki-topic-bolchevique",
+      "fromEntityId": "wiki-topic-eurasianismo",
+      "toEntityId": "wiki-topic-bolchevique",
+      "type": "documented-association",
+      "label": "apoiou",
+      "reverseLabel": "foi apoiado por",
+      "context": "[conferência de IA] Movimento desenvolvido na década de 1920 na comunidade de emigrantes russos, que apoiou em parte a revolução bolchevique.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eurasianismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Eurasianismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-stalinismo-wiki-topic-partido-comunista",
+      "fromEntityId": "wiki-topic-stalinismo",
+      "toEntityId": "wiki-topic-partido-comunista",
+      "type": "documented-association",
+      "label": "ocupou",
+      "reverseLabel": "foi ocupado por",
+      "context": "[conferência de IA] Stalin passou a ocupar o cargo de secretário-geral do Comitê Central do Partido Comunista da União Soviética. (1922-04-03).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-stalinismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Stalinismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-nacional-bolchevismo-ideology-communism",
+      "fromEntityId": "wiki-topic-nacional-bolchevismo",
+      "toEntityId": "ideology-communism",
+      "type": "documented-association",
+      "label": "relaciona",
+      "reverseLabel": "é relacionado",
+      "context": "[conferência de IA] O termo significa uma reaproximação entre o nacionalismo alemão e o comunismo russo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Nacional-bolchevismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-titoismo-wiki-topic-social-democracia",
+      "fromEntityId": "wiki-topic-titoismo",
+      "toEntityId": "wiki-topic-social-democracia",
+      "type": "reacted_against",
+      "label": "acusou",
+      "reverseLabel": "foi acusada",
+      "context": "[conferência de IA] A União Soviética e seus estados satélites acusaram a Iugoslávia de trotskismo e social-democracia.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-titoismo-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Tito%C3%ADsmo",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []

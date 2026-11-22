@@ -53,10 +53,14 @@ export interface GlobeHitConnection {
 export interface GlobePalette {
   readonly ink: string;
   readonly canvas: string;
+  readonly landBase: string;
   readonly mapLand: string;
+  readonly border: string;
   readonly borderStrong: string;
   readonly signal: string;
   readonly ochre: string;
+  readonly ochreSoft: string;
+  readonly warningSurface: string;
   readonly info: string;
   readonly infoSurface: string;
   readonly dangerSurface: string;
@@ -65,10 +69,14 @@ export interface GlobePalette {
 export const DEFAULT_GLOBE_PALETTE: GlobePalette = {
   ink: '#141211',
   canvas: '#FBF8F1',
+  landBase: '#F3ECDF',
   mapLand: '#EFE9DA',
+  border: '#D9D4CA',
   borderStrong: '#777268',
   signal: '#B81D16',
   ochre: '#EDBB5C',
+  ochreSoft: '#F2D48A',
+  warningSurface: '#F2E8C8',
   info: '#164F60',
   infoSurface: '#E1EDF0',
   dangerSurface: '#F5E4E1',
@@ -383,8 +391,8 @@ export function renderGlobeFrame(
     const isInteractable = iso !== '000' && state.interactableIsos.has(iso);
     const activity = iso !== '000' ? (state.activityByIso.get(iso) ?? 0) : 0;
 
-    let fill = '#F7F2E4';
-    let stroke = '#B3AA96';
+    let fill = palette.landBase;
+    let stroke = palette.border;
     let strokeW = 0.75;
     let alpha = 1;
 
@@ -393,24 +401,24 @@ export function renderGlobeFrame(
       stroke = palette.signal;
       strokeW = 2.1;
     } else if (isHovered) {
-      fill = '#EAC66A';
+      fill = palette.ochre;
       stroke = palette.ink;
       strokeW = 1.6;
     } else if (hasHighlight && isHighlightedIso) {
-      fill = '#E9CE84';
+      fill = palette.ochreSoft;
       stroke = palette.ink;
       strokeW = 1.25;
     } else if (isNeighbor) {
-      fill = '#F1DFAC';
+      fill = palette.warningSurface;
       stroke = palette.ink;
       strokeW = 1.2;
     } else if (isActive) {
-      fill = activity >= 12 ? '#E9CE84' : '#EFE0B7';
+      fill = activity >= 12 ? palette.ochreSoft : palette.warningSurface;
       stroke = palette.borderStrong;
       strokeW = 0.95;
     } else if (isInteractable) {
       fill = palette.mapLand;
-      stroke = '#9E9581';
+      stroke = palette.borderStrong;
       strokeW = 0.8;
     }
 

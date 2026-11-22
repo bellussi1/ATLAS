@@ -39,6 +39,9 @@ import {
   type WorldMapTerritory,
 } from '@core/content/queries/world-map';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
+import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 import { AtlasSectionSwitcherComponent } from '@shared/ui/section-switcher/section-switcher.component';
 import { TourService } from '@shared/ui/tour/tour.service';
@@ -115,11 +118,11 @@ const LAYER_LABELS: Readonly<Record<WorldMapLayerId, string>> = {
 
 const ALL_LAYERS: readonly {
   readonly id: WorldMapLayerId;
-  readonly label: string;
+  readonly labelKey: 'map.layers.country' | 'map.layers.polity' | 'map.layers.locality';
 }[] = [
-  { id: 'country', label: 'Países atuais' },
-  { id: 'polity', label: 'Entidades históricas' },
-  { id: 'locality', label: 'Cidades e lugares' },
+  { id: 'country', labelKey: 'map.layers.country' as const },
+  { id: 'polity', labelKey: 'map.layers.polity' as const },
+  { id: 'locality', labelKey: 'map.layers.locality' as const },
 ];
 
 /** Colours before the page reads the tokens: the same token of each family as the legend. */
@@ -163,6 +166,7 @@ const START_TERRITORIES = [
     RouterLink,
     MapStartComponent,
     MapStudyDeskComponent,
+    TranslatePipe,
   ],
   templateUrl: './world-map-page.component.html',
   styleUrl: './world-map-page.component.scss',
@@ -179,6 +183,7 @@ export class WorldMapPageComponent {
   private readonly document = inject(DOCUMENT);
   private readonly hostRef = inject<ElementRef<HTMLElement>>(ElementRef);
   private readonly destroyRef = inject(DestroyRef);
+  private readonly i18n = inject(I18nService);
   private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
 
   private readonly stageRef = viewChild<ElementRef<HTMLElement>>('stage');
@@ -1086,7 +1091,7 @@ export class WorldMapPageComponent {
   }
 
   layerLabel(layer: WorldMapLayerId): string {
-    return LAYER_LABELS[layer];
+    return this.i18n.t(`map.layer.${layer}` as UiTranslationKey);
   }
 
   readableText(text: string | null | undefined): string {
@@ -1357,10 +1362,14 @@ export class WorldMapPageComponent {
     this.globePalette = {
       ink: resolve('--color-ink', DEFAULT_GLOBE_PALETTE.ink),
       canvas: resolve('--color-canvas', DEFAULT_GLOBE_PALETTE.canvas),
+      landBase: resolve('--color-desk-card', DEFAULT_GLOBE_PALETTE.landBase),
       mapLand: resolve('--color-map-land', DEFAULT_GLOBE_PALETTE.mapLand),
+      border: resolve('--color-border', DEFAULT_GLOBE_PALETTE.border),
       borderStrong: resolve('--color-border-strong', DEFAULT_GLOBE_PALETTE.borderStrong),
       signal: resolve('--color-signal', DEFAULT_GLOBE_PALETTE.signal),
       ochre: resolve('--color-ochre-paper', DEFAULT_GLOBE_PALETTE.ochre),
+      ochreSoft: DEFAULT_GLOBE_PALETTE.ochreSoft,
+      warningSurface: resolve('--color-warning-surface', DEFAULT_GLOBE_PALETTE.warningSurface),
       info: resolve('--color-info', DEFAULT_GLOBE_PALETTE.info),
       infoSurface: resolve('--color-info-surface', DEFAULT_GLOBE_PALETTE.infoSurface),
       dangerSurface: resolve('--color-danger-surface', DEFAULT_GLOBE_PALETTE.dangerSurface),

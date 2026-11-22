@@ -1,6 +1,12 @@
 <header class="site-header">
   <div class="site-header__inner">
-    <a class="brand" href="/" aria-label="ATLAS, página inicial" appHomeLink (click)="close()">
+    <a
+      class="brand"
+      href="/"
+      [attr.aria-label]="'header.brand.aria' | t"
+      appHomeLink
+      (click)="close()"
+    >
       <img class="brand__logo" src="/brand/atlas-logo.svg" alt="" width="140" height="40" />
     </a>
     <button
@@ -12,33 +18,33 @@
       (click)="toggle()"
     >
       <span class="menu-toggle__icon" aria-hidden="true"></span>
-      <span>Menu</span>
+      <span>{{ 'header.menu.toggle' | t }}</span>
     </button>
     <div id="navegacao-principal" class="panel" [class.is-open]="menuOpen()">
-      <nav class="nav" aria-label="Navegação principal">
+      <nav class="nav" [attr.aria-label]="'header.nav.aria' | t">
         <ul>
           <li>
             <a
               class="nav__link"
               routerLink="/leituras"
-              title="Leituras contínuas por tema"
+              [title]="'header.nav.readings.title' | t"
               [class.is-active]="section() === 'leituras'"
               [attr.aria-current]="section() === 'leituras' ? 'page' : null"
-              (pointerenter)="warmReadings()"
-              (focus)="warmReadings()"
               (click)="close()"
-              ><span class="nav__glyph nav__glyph--quarter" aria-hidden="true"></span>Leituras</a
+              ><span class="nav__glyph nav__glyph--quarter" aria-hidden="true"></span
+              >{{ 'header.nav.readings' | t }}</a
             >
           </li>
           <li>
             <a
               class="nav__link"
               routerLink="/itinerarios"
-              title="Percursos guiados por perguntas"
+              [title]="'header.nav.itineraries.title' | t"
               [class.is-active]="section() === 'itinerarios'"
               [attr.aria-current]="section() === 'itinerarios' ? 'page' : null"
               (click)="close()"
-              ><span class="nav__glyph nav__glyph--half" aria-hidden="true"></span>Itinerários</a
+              ><span class="nav__glyph nav__glyph--half" aria-hidden="true"></span
+              >{{ 'header.nav.itineraries' | t }}</a
             >
           </li>
           <li>
@@ -51,7 +57,8 @@
               (pointerenter)="warmArchive()"
               (focus)="warmArchive()"
               (click)="close()"
-              ><span class="nav__glyph nav__glyph--square" aria-hidden="true"></span>Acervo</a
+              ><span class="nav__glyph nav__glyph--square" aria-hidden="true"></span
+              >{{ 'header.nav.archive' | t }}</a
             >
           </li>
           <li>
@@ -63,7 +70,8 @@
               (pointerenter)="warmGraph()"
               (focus)="warmGraph()"
               (click)="close()"
-              ><span class="nav__glyph nav__glyph--circle" aria-hidden="true"></span>Grafo</a
+              ><span class="nav__glyph nav__glyph--circle" aria-hidden="true"></span
+              >{{ 'header.nav.graph' | t }}</a
             >
           </li>
           <li>
@@ -75,19 +83,26 @@
               (pointerenter)="warmGraph()"
               (focus)="warmGraph()"
               (click)="close()"
-              ><span class="nav__glyph nav__glyph--diamond" aria-hidden="true"></span>Mapa</a
+              ><span class="nav__glyph nav__glyph--diamond" aria-hidden="true"></span
+              >{{ 'header.nav.map' | t }}</a
             >
           </li>
           <li>
             <a class="nav__link" routerLink="/" fragment="como-usar" (click)="close()"
-              ><span class="nav__glyph nav__glyph--half" aria-hidden="true"></span>Como usar</a
+              ><span class="nav__glyph nav__glyph--half" aria-hidden="true"></span
+              >{{ 'header.nav.howto' | t }}</a
             >
           </li>
         </ul>
       </nav>
       <div class="header-tools">
-        <form class="search" role="search" aria-label="Busca no acervo" (submit)="search($event)">
-          <label for="header-search" class="visually-hidden">Buscar no acervo</label>
+        <form
+          class="search"
+          role="search"
+          [attr.aria-label]="'header.search.aria' | t"
+          (submit)="search($event)"
+        >
+          <label for="header-search" class="visually-hidden">{{ 'header.search.label' | t }}</label>
           <svg class="search__icon" viewBox="0 0 24 24" aria-hidden="true">
             <circle cx="10.5" cy="10.5" r="6.5" />
             <path d="M15.5 15.5L21 21" />
@@ -97,19 +112,41 @@
             class="search__input"
             type="search"
             autocomplete="off"
-            placeholder="Buscar no acervo…"
+            [placeholder]="'header.search.placeholder' | t"
             [value]="query()"
             (input)="query.set($any($event.target).value)"
           />
-          <button class="search__submit" type="submit">Buscar</button>
+          <button class="search__submit" type="submit">{{ 'header.search.submit' | t }}</button>
         </form>
+        <div class="locale-switch" role="group" [attr.aria-label]="'header.locale.label' | t">
+          <button
+            type="button"
+            class="locale-switch__option"
+            [class.is-active]="i18n.locale() === 'pt-BR'"
+            [attr.aria-pressed]="i18n.locale() === 'pt-BR'"
+            [attr.aria-label]="'header.locale.pt' | t"
+            (click)="i18n.setLocale('pt-BR')"
+          >
+            PT
+          </button>
+          <button
+            type="button"
+            class="locale-switch__option"
+            [class.is-active]="i18n.locale() === 'en'"
+            [attr.aria-pressed]="i18n.locale() === 'en'"
+            [attr.aria-label]="'header.locale.en' | t"
+            (click)="i18n.setLocale('en')"
+          >
+            EN
+          </button>
+        </div>
         <a
           class="changelog-link"
           routerLink="/changelog"
           [class.is-active]="section() === 'changelog'"
           [attr.aria-current]="section() === 'changelog' ? 'page' : null"
-          aria-label="Novidades e histórico de versões"
-          title="Novidades"
+          [attr.aria-label]="'header.changelog.aria' | t"
+          [title]="'header.changelog.title' | t"
           (click)="close()"
         >
           <app-icon name="history" />

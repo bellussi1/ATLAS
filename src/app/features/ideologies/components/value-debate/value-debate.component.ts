@@ -4,6 +4,7 @@ import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { reproducibleAsset } from '@core/content/media/asset-license';
 import { ContentMediaPipe } from '@core/content/media/content-media.pipe';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { readingPath } from '@core/routing/reading-routes';
 import { study } from '@ideologies/data/value-study';
 import { AtlasDiscoveryPreviewDirective } from '@shared/directives/discovery-preview/discovery-preview.directive';
@@ -14,6 +15,7 @@ import { AtlasStudyExerciseComponent } from '@shared/ui/study-exercise/study-exe
 @Component({
   selector: 'app-marx-atlas-page',
   imports: [
+    TranslatePipe,
     AtlasIconComponent,
     RouterLink,
     AtlasStudyExerciseComponent,

@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-home.webp" alt="Página inicial do ATLAS: a chamada &quot;Tudo se liga&quot; ao lado de uma composição geométrica." width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-banner.webp?v=1" alt="ATLAS — Tudo se liga: História, política, economia e sociedade como rede navegável, com fontes em cada afirmação." width="100%" /></a>
 </p>
 
 ---
@@ -52,9 +52,15 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 | **Contexto por demanda** | Termos e nós abrem fichas com fontes por hover, foco, toque ou clique. |
 | **Tipo de afirmação à vista** | Fato documentado, interpretação, controvérsia ou lacuna, sempre marcados. |
 
+<p align="center">
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.7.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
+  <br />
+  <sub>Navegação em produção: Início → Mapa-múndi → Grafo → Leitura.</sub>
+</p>
+
 ## O conteúdo, em números
 
-Do release publicado `v0.5.0` ([changelog](https://atlas.bellussi.dev/changelog), grafo de 18/11/2026):
+Do release publicado `v0.7.0` ([changelog](https://atlas.bellussi.dev/changelog)):
 
 | | |
 | --- | --- |
@@ -62,7 +68,7 @@ Do release publicado `v0.5.0` ([changelog](https://atlas.bellussi.dev/changelog)
 | **12.146** afirmações | todas com citação |
 | **1.482** fontes | |
 | **3.003** relações tipadas | `2.508` ligações visíveis em `/grafos` |
-| **8** leituras listadas, **21** itinerários | 9 leituras no release (12 capítulos cada) |
+| **14** leituras listadas, **21** itinerários | 168 capítulos (12 por leitura) |
 
 ## Rotas
 
@@ -210,9 +216,12 @@ A pipeline não publica sozinha: publicar é decisão humana. Conteúdo extraíd
 
 ## Contribuir
 
-Encontrou um erro, uma fonte melhor ou uma conexão que falta? [Abra uma issue](https://github.com/bellussi1/ATLAS/issues) ou leia o [guia de contribuição](CONTRIBUTING.md). Pull requests devem passar `lint`, `typecheck`, `test`, `test:e2e` e `build`.
+Há duas portas de entrada, e uma delas não exige código:
 
-Este projeto segue um [código de conduta](CODE_OF_CONDUCT.md). Vulnerabilidades: veja a [política de segurança](SECURITY.md).
+- **Conteúdo e fontes (sem código):** encontrou uma afirmação errada ou uma fonte melhor? Abra uma [issue de conteúdo](https://github.com/bellussi1/ATLAS/issues/new/choose) ou veja as issues com as labels `conteúdo`, `imagens` e `novo atlas`.
+- **Código, design e acessibilidade:** escolha uma [`good first issue`](https://github.com/bellussi1/ATLAS/labels/good%20first%20issue) ou [`help wanted`](https://github.com/bellussi1/ATLAS/labels/help%20wanted) e comente antes de começar. Pull requests devem passar `lint`, `typecheck`, `test`, `test:e2e` e `build`.
+
+Guia completo em [CONTRIBUTING.md](CONTRIBUTING.md). Este projeto segue um [código de conduta](CODE_OF_CONDUCT.md). Vulnerabilidades: veja a [política de segurança](SECURITY.md).
 
 ## Licença
 

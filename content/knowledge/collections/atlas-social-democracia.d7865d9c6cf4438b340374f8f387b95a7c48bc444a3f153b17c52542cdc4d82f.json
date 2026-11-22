@@ -23844,6 +23844,114 @@
         "url": "https://pt.wikipedia.org/wiki/Crise_de_Suez",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-bruno-kreisky-wiki-topic-austria",
+      "fromEntityId": "wiki-topic-bruno-kreisky",
+      "toEntityId": "wiki-topic-austria",
+      "type": "participated_in",
+      "label": "governou",
+      "reverseLabel": "foi governada por",
+      "context": "[conferência de IA] Seu mandato de chanceler foi o mais longo de qualquer chanceler da Áustria republicana.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bruno-kreisky-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Bruno_Kreisky",
+        "retrievedAt": "2026-11-04"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ferdinand-lassalle-wiki-topic-alemanha",
+      "fromEntityId": "wiki-topic-ferdinand-lassalle",
+      "toEntityId": "wiki-topic-alemanha",
+      "type": "documented-association",
+      "label": "pertenceu",
+      "reverseLabel": "abrigou",
+      "context": "[conferência de IA] A ADAV fundiu-se com o Partido Operário Social-Democrata Marxista da Alemanha. (1875).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-011"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ferdinand_Lassalle",
+        "retrievedAt": "2026-11-04"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-olof-palme-wiki-topic-suecia",
+      "fromEntityId": "wiki-topic-olof-palme",
+      "toEntityId": "wiki-topic-suecia",
+      "type": "participated_in",
+      "label": "governou",
+      "reverseLabel": "foi governado por",
+      "context": "[conferência de IA] Palme tornou-se primeiro-ministro da Suécia. (1969-10-14).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-olof-palme-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Olof_Palme",
+        "retrievedAt": "2026-11-04"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-olof-palme-wiki-topic-europa-ocidental",
+      "fromEntityId": "wiki-topic-olof-palme",
+      "toEntityId": "wiki-topic-europa-ocidental",
+      "type": "participated_in",
+      "label": "visitou",
+      "reverseLabel": "foi visitado por",
+      "context": "[conferência de IA] Palme foi o primeiro chefe de governo da Europa Ocidental a realizar uma visita oficial a Cuba após a Revolução Cubana.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-olof-palme-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Olof_Palme",
+        "retrievedAt": "2026-11-04"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-olof-palme-wiki-topic-europa",
+      "fromEntityId": "wiki-topic-olof-palme",
+      "toEntityId": "wiki-topic-europa",
+      "type": "participated_in",
+      "label": "visitou",
+      "reverseLabel": "foi visitado por",
+      "context": "[conferência de IA] Palme foi o primeiro chefe de governo da Europa Ocidental a realizar uma visita oficial a Cuba após a Revolução Cubana.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-olof-palme-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Olof_Palme",
+        "retrievedAt": "2026-11-04"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-social-democrata-da-alemanha-wiki-topic-alemanha",
+      "fromEntityId": "wiki-topic-partido-social-democrata-da-alemanha",
+      "toEntityId": "wiki-topic-alemanha",
+      "type": "documented-association",
+      "label": "denominou",
+      "reverseLabel": "foi nomeado",
+      "context": "[conferência de IA] O partido passou a se chamar Partido Social Democrata da Alemanha (SPD). (1890).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-social-democrata-da-alemanha-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Social-Democrata_da_Alemanha",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []
