@@ -182,66 +182,10 @@ const kindByEntityKind: Partial<Record<EntityKind, NetworkKindId>> = {
 };
 
 /**
- * The source graph still carries some countries, cities, books and concepts under a broader
- * Wikidata default (`institution` or `concept`). Until the extraction is reclassified, these
- * reviewed ids correct the graph family without changing the record itself.
+ * Optional per-entity overrides when a source record needs a different graph family than its
+ * catalogue kind. All 47 legacy Wikidata misclassifications were reclassified in the source graph.
  */
-export const networkKindOverrides: Readonly<Record<string, NetworkKindId>> = {
-  // Territories whose source record is still an institution or a broader place.
-  'wiki-topic-canada': 'country',
-  'wiki-topic-escocia': 'country',
-  'wiki-topic-porto-rico': 'place',
-  // Historical polities
-  'wiki-topic-alemanha-nazista': 'polity',
-  // Books and documents
-  'wiki-topic-carta-das-nacoes-unidas': 'work',
-  'wiki-topic-discurso-sobre-a-origem-e-os-fundamentos-da-desigualdade-entre-os-homens': 'work',
-  'wiki-topic-paula-livro': 'work',
-  'wiki-topic-a-arte-da-guerra-maquiavel': 'work',
-  'wiki-topic-constituicao-brasileira-de-1988': 'work',
-  // Events
-  'wiki-topic-diretas-ja': 'event',
-  'wiki-topic-conspiracao-dos-iguais': 'event',
-  // Organizations
-  'wiki-topic-congresso-dos-estados-unidos': 'organization',
-  'wiki-topic-congresso-nacional-do-brasil': 'organization',
-  // Concepts that arrived as institutions
-  'wiki-topic-cooperativismo': 'concept',
-  'wiki-topic-iluminismo': 'concept',
-  'wiki-topic-renascimento': 'concept',
-  'wiki-topic-ateismo': 'concept',
-  'wiki-topic-autocracia': 'concept',
-  'wiki-topic-vanguarda': 'concept',
-  'wiki-topic-governo': 'concept',
-  'wiki-topic-sindicato': 'concept',
-  'wiki-topic-associacao': 'concept',
-  'wiki-topic-confederacao': 'concept',
-  'wiki-topic-empresa-estatal': 'concept',
-  'wiki-topic-capitalismo': 'concept',
-  'wiki-topic-democracia-liberal': 'concept',
-  'wiki-topic-burocracia': 'concept',
-  'wiki-topic-estado-socialista': 'concept',
-  'wiki-topic-bolsa-escola': 'concept',
-  'wiki-topic-tribo': 'concept',
-  'wiki-topic-britanicos': 'concept',
-  'wiki-topic-despotismo': 'concept',
-  'wiki-topic-ditadura-militar': 'concept',
-  'wiki-topic-evangelicalismo': 'concept',
-  'wiki-topic-manufatura': 'concept',
-  'wiki-topic-monarquia': 'concept',
-  'wiki-topic-narodnik': 'concept',
-  'wiki-topic-nova-direita': 'concept',
-  'wiki-topic-nova-esquerda': 'concept',
-  'wiki-topic-oligarquia': 'concept',
-  'wiki-topic-presidencialismo': 'concept',
-  'wiki-topic-realismo': 'concept',
-  'wiki-topic-reformismo': 'concept',
-  'wiki-topic-romantismo': 'concept',
-  'wiki-topic-unipartidarismo': 'concept',
-  // Political families
-  'wiki-topic-bolchevique': 'party',
-  'wiki-topic-menchevique': 'party',
-};
+export const networkKindOverrides: Readonly<Record<string, NetworkKindId>> = {};
 
 export function networkKindOf(kind: EntityKind): NetworkKindId {
   return kindByEntityKind[kind] ?? 'concept';
