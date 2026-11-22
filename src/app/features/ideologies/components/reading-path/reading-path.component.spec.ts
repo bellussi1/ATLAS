@@ -2,7 +2,13 @@ import { TestBed } from '@angular/core/testing';
 
 import { ReadingPathComponent } from './reading-path.component';
 
-const work = (title: string, level: string, theme: string, kind: string | null = 'primária') => ({
+const work = (
+  title: string,
+  level: string,
+  theme: string,
+  kind: string | null = 'primária',
+  entityId: string | null = null,
+) => ({
   title,
   author: 'Autor',
   year: '1900',
@@ -11,7 +17,7 @@ const work = (title: string, level: string, theme: string, kind: string | null =
   theme,
   why: `Por que ler ${title}`,
   kind,
-  entityId: null,
+  entityId,
 });
 
 const defaultWorks = [
@@ -139,5 +145,20 @@ describe('ReadingPathComponent', () => {
       'O filtro de tema não remove obras',
     );
     expect(root.querySelectorAll('.work-toggle')).toHaveLength(3);
+  });
+
+  it('marks works without entityId as unregistered in the archive', () => {
+    const { fixture, root } = setup([
+      work('Sem registro', 'introdutório', 'Panorama', 'introdução'),
+      work('Com registro', 'intermediário', 'Economia', 'primária', 'work-capital-volume-i'),
+    ]);
+    root.querySelectorAll<HTMLButtonElement>('.work-toggle')[0].click();
+    root.querySelectorAll<HTMLButtonElement>('.work-toggle')[1].click();
+    fixture.detectChanges();
+    expect(text(root.querySelectorAll('.work-detail')[0].querySelector('.work-unregistered'))).toBe(
+      'Sem registro próprio no acervo.',
+    );
+    expect(root.querySelectorAll('.work-detail')[1].querySelector('.work-unregistered')).toBeNull();
+    expect(root.querySelectorAll('.work-detail')[1].querySelector('button')).not.toBeNull();
   });
 });
