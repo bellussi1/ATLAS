@@ -13,6 +13,8 @@ import { pendingUntilEvent, takeUntilDestroyed } from '@angular/core/rxjs-intero
 import { Router, RouterLink } from '@angular/router';
 import { rankByPopularity } from '@core/analytics/popularity';
 import { explorerPage } from '@core/content/queries/knowledge-explorer';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import {
   type Itinerary,
   type ItineraryDestination,
@@ -50,6 +52,7 @@ const KIND_PALETTES: Record<ItineraryKind, MosaicPalette> = {
     AtlasPaginationComponent,
     AtlasSealComponent,
     AtlasStampComponent,
+    TranslatePipe,
   ],
   templateUrl: './itineraries-index.component.html',
   styleUrl: './itineraries-index.component.scss',
@@ -60,6 +63,7 @@ export class ItinerariesIndexComponent {
   private readonly router = inject(Router);
   private readonly injector = inject(Injector);
   private readonly document = inject(DOCUMENT);
+  private readonly i18n = inject(I18nService);
   readonly kindLabels = itineraryKindLabels;
   readonly kinds = itineraryKinds;
   readonly loading = signal(true);
@@ -111,7 +115,9 @@ export class ItinerariesIndexComponent {
   }
 
   statusLabel(status: Itinerary['status']): string {
-    return status === 'verified' ? 'Verificado' : 'Conferido por IA';
+    return this.i18n.t(
+      status === 'verified' ? 'itineraries.status.verified' : 'itineraries.status.aiReviewed',
+    );
   }
 
   destinationLabel(destination: ItineraryDestination): string {

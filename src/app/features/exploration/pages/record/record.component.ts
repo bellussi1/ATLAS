@@ -17,6 +17,7 @@ import { contentLanguageLabels, localizedEntity } from '@core/content/queries/lo
 import { mapQueryParamsForEntity } from '@core/content/queries/world-map';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
 import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { EntityProfileComponent } from '@exploration/components/entity-profile/entity-profile.component';
 import { AtlasClaimReferencesComponent } from '@shared/ui/claim-references/claim-references.component';
 import { AtlasGeometricIllustrationComponent } from '@shared/ui/geometric-illustration/geometric-illustration.component';
@@ -41,6 +42,7 @@ import { AtlasSealComponent } from '@shared/ui/seal/seal.component';
     EntityProfileComponent,
     NotFoundMessageComponent,
     RelationEntryComponent,
+    TranslatePipe,
   ],
   templateUrl: './record.component.html',
   styleUrl: './record.component.scss',
@@ -53,12 +55,12 @@ export class RecordComponent {
   private readonly i18n = inject(I18nService);
   readonly repository = inject(ContentRepository);
   readonly copyStatus = signal('');
-  readonly precisionLabel: Record<string, string> = {
-    year: 'ano',
-    approximate: 'data aproximada',
-    range: 'intervalo',
-    unknown: 'data desconhecida',
-  };
+  readonly precisionLabel = computed<Record<string, string>>(() => ({
+    year: this.i18n.t('record.precision.year'),
+    approximate: this.i18n.t('record.precision.approximate'),
+    range: this.i18n.t('record.precision.range'),
+    unknown: this.i18n.t('record.precision.unknown'),
+  }));
   readonly params = toSignal(this.route.paramMap, { initialValue: this.route.snapshot.paramMap });
   readonly query = toSignal(this.route.queryParamMap, {
     initialValue: this.route.snapshot.queryParamMap,
@@ -220,17 +222,33 @@ export class RecordComponent {
       ...(period
         ? [
             {
-              label: 'Período',
-              value: period.label ?? this.precisionLabel[period.precision],
+              label: this.i18n.t('record.facts.period'),
+              value: period.label ?? this.precisionLabel()[period.precision],
               target: undefined,
             },
           ]
         : []),
-      { label: 'Leitura', value: `~${this.readingMinutes()} min`, target: undefined },
-      { label: 'Seções', value: String(this.readableSections().length), target: undefined },
-      count('Afirmações', this.claims().length, 'claims-title'),
-      count('Conexões', this.context()?.connections.length ?? 0, 'connections-title'),
-      count('Fontes', this.context()?.sources.length ?? 0, 'sources-title'),
+      {
+        label: this.i18n.t('record.facts.reading'),
+        value: this.i18n.t('record.facts.readingMinutes', { minutes: this.readingMinutes() }),
+        target: undefined,
+      },
+      {
+        label: this.i18n.t('record.facts.sections'),
+        value: String(this.readableSections().length),
+        target: undefined,
+      },
+      count(this.i18n.t('record.facts.claims'), this.claims().length, 'claims-title'),
+      count(
+        this.i18n.t('record.facts.connections'),
+        this.context()?.connections.length ?? 0,
+        'connections-title',
+      ),
+      count(
+        this.i18n.t('record.facts.sources'),
+        this.context()?.sources.length ?? 0,
+        'sources-title',
+      ),
     ];
   });
   readonly toc = computed(() => {
@@ -241,9 +259,9 @@ export class RecordComponent {
         id: 'section-' + index,
         label: section.heading,
       })),
-      { id: 'claims-title', label: 'Afirmações e evidências' },
-      { id: 'connections-title', label: 'Como se liga às demais' },
-      { id: 'sources-title', label: 'Fontes e licença' },
+      { id: 'claims-title', label: this.i18n.t('record.claims.heading') },
+      { id: 'connections-title', label: this.i18n.t('record.connections.heading') },
+      { id: 'sources-title', label: this.i18n.t('record.sources.heading') },
     ];
   });
   readonly consulted = readerDate;
@@ -257,14 +275,14 @@ export class RecordComponent {
     const url = new URL(this.entry()?.path ?? this.doc.location.pathname, this.doc.location.origin);
     const clipboard = this.doc.defaultView?.navigator.clipboard;
     if (!clipboard) {
-      this.copyStatus.set('Copie o endereço da barra do navegador.');
+      this.copyStatus.set(this.i18n.t('record.actions.copyFallback'));
       return;
     }
     try {
       await clipboard.writeText(url.href);
-      this.copyStatus.set('Link copiado.');
+      this.copyStatus.set(this.i18n.t('record.actions.copied'));
     } catch {
-      this.copyStatus.set('Copie o endereço da barra do navegador.');
+      this.copyStatus.set(this.i18n.t('record.actions.copyFallback'));
     }
   }
 }

@@ -1,27 +1,38 @@
 <article class="record" id="top">
-  <nav aria-label="Caminhos do registro" class="record-nav">
+  <nav [attr.aria-label]="'record.nav.aria' | t" class="record-nav">
     @if (returnTree(); as back) {
       <a class="record-back" [routerLink]="back"
-        ><app-icon name="arrow-left" /> Voltar aos resultados</a
+        ><app-icon name="arrow-left" /> {{ 'record.nav.back' | t }}</a
       >
     }
-    <a routerLink="/acervo">Buscar no acervo</a>
+    <a routerLink="/acervo">{{ 'record.nav.search' | t }}</a>
     @if (catalogue(); as list) {
-      <a [routerLink]="list.path">Todos em {{ list.title }}</a>
+      <a [routerLink]="list.path">{{ 'record.nav.allIn' | t: { title: list.title } }}</a>
     }
   </nav>
   @if (entity(); as entity) {
     @if (presentation()?.fallback) {
       <p class="language-notice" role="status">
-        Tradução revisada indisponível para o idioma solicitado. Exibindo o texto original ({{
-          languages[presentation()?.locale ?? 'und']
-        }}).
+        {{
+          'record.language.fallback'
+            | t: { language: languages[presentation()?.locale ?? 'und'] ?? '' }
+        }}
       </p>
     }
     @if (presentation()?.translation?.review; as review) {
       @if (review.status === 'approved') {
         <p class="language-notice">
-          Revisão da tradução ({{ review.method === 'assistant' ? 'assistida por IA' : 'humana' }}):
+          {{
+            'record.language.reviewPrefix'
+              | t
+                : {
+                    method:
+                      (review.method === 'assistant'
+                        ? 'record.language.reviewMethod.assistant'
+                        : 'record.language.reviewMethod.human'
+                      ) | t,
+                  }
+          }}
           {{ review.reviewer }} · {{ review.reviewedAt }} · {{ review.reference }}.
           {{ review.note }}
         </p>
@@ -44,25 +55,29 @@
           <p class="descriptor">{{ descriptor }}</p>
         }
         @if (entity.aliases.length) {
-          <p class="aliases">Também chamado de {{ entity.aliases.join('; ') }}</p>
+          <p class="aliases">{{ 'record.aliases' | t: { aliases: entity.aliases.join('; ') } }}</p>
         }
         <p class="lead" [attr.lang]="presentation()?.locale">{{ entity.summary }}</p>
         @if (heroContext(); as prose) {
           <p class="context" [attr.lang]="presentation()?.locale">{{ prose }}</p>
         }
         <p class="record-actions">
-          <button type="button" class="copy-link" (click)="copyLink()">Copiar link</button>
+          <button type="button" class="copy-link" (click)="copyLink()">
+            {{ 'record.actions.copyLink' | t }}
+          </button>
           <span role="status" class="copy-status">{{ copyStatus() }}</span>
           @if (dossier(); as reading) {
-            <a class="dossier-link" [routerLink]="reading.path"
-              >Abrir leitura contínua de {{ reading.title }}</a
-            >
+            <a class="dossier-link" [routerLink]="reading.path">{{
+              'record.actions.openReading' | t: { title: reading.title }
+            }}</a>
           }
-          <a class="graph-link" [routerLink]="['/grafos']" [queryParams]="{ no: entity.id }"
-            >Ver no grafo</a
-          >
+          <a class="graph-link" [routerLink]="['/grafos']" [queryParams]="{ no: entity.id }">{{
+            'record.actions.viewGraph' | t
+          }}</a>
           @if (mapParams(); as mp) {
-            <a class="graph-link" [routerLink]="['/mapa']" [queryParams]="mp">Ver no mapa</a>
+            <a class="graph-link" [routerLink]="['/mapa']" [queryParams]="mp">{{
+              'record.actions.viewMap' | t
+            }}</a>
           }
           @if (amazon(); as buy) {
             <a
@@ -70,16 +85,14 @@
               [href]="buy.url"
               target="_blank"
               [attr.rel]="buy.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer'"
-              >Comprar na Amazon <app-icon name="external"
+              >{{ 'record.actions.buyAmazon' | t }} <app-icon name="external"
             /></a>
           }
         </p>
         @if (amazon(); as buy) {
           @if (buy.affiliate) {
             <p class="affiliate-note">
-              Participamos do Programa de Associados da Amazon. Compras qualificadas por este link
-              podem gerar comissão para o ATLAS, sem custo extra para você. A escolha das obras é
-              editorial e não depende de comissão.
+              {{ 'record.amazon.affiliate' | t }}
             </p>
           }
         }
@@ -92,14 +105,14 @@
               <app-halftone-figure
                 [atlas]="atlas"
                 [assetPath]="media.assetPath"
-                [alt]="'Imagem associada a ' + entity.title"
+                [alt]="'record.media.alt' | t: { title: entity.title }"
                 tone="rosa"
               />
             } @else {
               <app-licensed-asset
                 [atlas]="atlas"
                 [assetPath]="media.assetPath"
-                [alt]="'Imagem associada a ' + entity.title"
+                [alt]="'record.media.alt' | t: { title: entity.title }"
               />
             }
           }
@@ -116,7 +129,7 @@
       }
     </header>
 
-    <dl class="facts" aria-label="Resumo do registro">
+    <dl class="facts" [attr.aria-label]="'record.facts.aria' | t">
       @for (fact of facts(); track fact.label) {
         <div>
           <dt>{{ fact.label }}</dt>
@@ -134,8 +147,8 @@
     </dl>
 
     <div class="record-body">
-      <nav class="toc" aria-label="Neste verbete">
-        <h2>Neste verbete</h2>
+      <nav class="toc" [attr.aria-label]="'record.toc.aria' | t">
+        <h2>{{ 'record.toc.heading' | t }}</h2>
         <ol>
           @for (item of toc(); track item.id) {
             <li>
@@ -185,23 +198,22 @@
           </section>
         }
         <section aria-labelledby="claims-title" [attr.lang]="originalEntity()?.textLocale ?? 'und'">
-          <h2 id="claims-title">Afirmações e evidências</h2>
+          <h2 id="claims-title">{{ 'record.claims.heading' | t }}</h2>
           @for (item of claims(); track item.claim.id) {
             <app-claim-references [claim]="item.claim" [atlas]="item.atlas" />
           } @empty {
             <p>
-              Não há afirmação com fonte específica registrada neste recorte. O registro não
-              equivale a revisão humana.
+              {{ 'record.claims.empty' | t }}
             </p>
           }
           @if (claims().length) {
-            <a class="source-library-link" routerLink="/acervo/fontes"
-              >Abrir biblioteca de fontes</a
-            >
+            <a class="source-library-link" routerLink="/acervo/fontes">{{
+              'record.claims.openLibrary' | t
+            }}</a>
           }
         </section>
         <section aria-labelledby="connections-title">
-          <h2 id="connections-title">Como se liga às demais</h2>
+          <h2 id="connections-title">{{ 'record.connections.heading' | t }}</h2>
           @for (group of connectionGroups(); track group.tier) {
             <details class="connection-group" [open]="!group.collapsed">
               <summary class="group-label">
@@ -236,12 +248,17 @@
               </div>
             </details>
           } @empty {
-            <p class="reading-empty">Não há conexões registradas neste recorte.</p>
+            <p class="reading-empty">{{ 'record.connections.empty' | t }}</p>
           }
         </section>
         @if (related().length) {
           <section aria-labelledby="related-title">
-            <h2 id="related-title">Outros em {{ catalogue()?.title ?? entry()?.kindLabel }}</h2>
+            <h2 id="related-title">
+              {{
+                'record.related.heading'
+                  | t: { kind: catalogue()?.title ?? entry()?.kindLabel ?? '' }
+              }}
+            </h2>
             <ul class="related">
               @for (item of related(); track item.id) {
                 <li>
@@ -255,12 +272,12 @@
           </section>
         }
         <p class="reading-top">
-          <a [routerLink]="[]" fragment="top">Voltar ao topo</a>
+          <a [routerLink]="[]" fragment="top">{{ 'record.backToTop' | t }}</a>
         </p>
       </div>
 
-      <aside aria-label="Fontes e licença" class="record-file">
-        <h2 id="sources-title">Fontes e licença</h2>
+      <aside [attr.aria-label]="'record.sources.aria' | t" class="record-file">
+        <h2 id="sources-title">{{ 'record.sources.heading' | t }}</h2>
         @for (source of context()?.sources; track source.id) {
           <p>
             @if (source.url; as url) {
@@ -272,12 +289,12 @@
           </p>
         }
         @if (entity.discoveryMetadata; as metadata) {
-          <p>Consulta em {{ consulted(metadata.fetchedAt) }}.</p>
+          <p>{{ 'record.sources.consulted' | t: { date: consulted(metadata.fetchedAt) } }}</p>
           <p>
             <a [href]="metadata.contentLicenseUrl">{{ metadata.contentLicense }}</a>
           </p>
           @if (metadata.categories.length) {
-            <h3>Categorias de origem</h3>
+            <h3>{{ 'record.sources.categories' | t }}</h3>
             <ul class="chips">
               @for (category of metadata.categories.slice(0, 8); track category) {
                 <li>{{ category }}</li>
@@ -286,7 +303,7 @@
           }
         }
         @if (entity.externalIds; as ids) {
-          <h3>Identificadores externos</h3>
+          <h3>{{ 'record.sources.externalIds' | t }}</h3>
           <p>
             <a [href]="'https://www.wikidata.org/wiki/' + ids.wikidata"
               >Wikidata {{ ids.wikidata }}</a
@@ -294,11 +311,11 @@
           </p>
         }
         <details class="record-data">
-          <summary>Dados do registro</summary>
+          <summary>{{ 'record.data.summary' | t }}</summary>
           <dl>
-            <dt>Identificador</dt>
+            <dt>{{ 'record.data.id' | t }}</dt>
             <dd>{{ entity.id }}</dd>
-            <dt>Revisão do registro</dt>
+            <dt>{{ 'record.data.revision' | t }}</dt>
             <dd>{{ entity.revision }}</dd>
           </dl>
         </details>
@@ -306,8 +323,8 @@
     </div>
   } @else {
     <app-not-found-message
-      heading="Registro não encontrado"
-      message="Este endereço não corresponde a um registro do acervo."
+      [heading]="'record.notFound.heading' | t"
+      [message]="'record.notFound.message' | t"
     />
   }
 </article>
