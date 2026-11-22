@@ -286,6 +286,104 @@ describe('ContentRepository generated assets', () => {
       expect(reads).not.toContain(`c/${pointer.readingBundle.sha256}.json`);
     });
   });
+
+  describe('per-reading packages', () => {
+    const digest = (text: string) => createHash('sha256').update(text).digest('hex');
+    const reads: string[] = [];
+    const baseBundle = (ideologies: Record<string, { page: unknown; supplement: unknown }>) =>
+      JSON.stringify({
+        graph: methodologyKnowledgeGraph,
+        search: [],
+        adjacency: {},
+        layouts: { network: { nodes: {}, edges: {} } },
+        ideologies,
+      });
+    const dossierA = baseBundle({ alpha: { page: { slug: 'alpha' }, supplement: {} } });
+    const dossierB = baseBundle({ beta: { page: { slug: 'beta' }, supplement: {} } });
+    const lean = baseBundle({
+      alpha: { page: { slug: 'alpha' }, supplement: {} },
+      beta: { page: { slug: 'beta' }, supplement: {} },
+    });
+    const full = baseBundle({
+      alpha: { page: { slug: 'alpha' }, supplement: {} },
+      beta: { page: { slug: 'beta' }, supplement: {} },
+    });
+    const net = JSON.stringify({
+      graph: {
+        id: 'test-net',
+        version: '1.0.0',
+        updatedAt: '2026-11-22',
+        atlases: [
+          { id: 'a1', title: 'A1', entities: [], claims: [], assetLicenses: [], relations: [] },
+        ],
+      },
+      layouts: { network: { nodes: {}, edges: {} } },
+    });
+    const pointer = {
+      ...JSON.parse(contentAssetFixture['pointer.json']),
+      bundle: { sha256: digest(full), bytes: new TextEncoder().encode(full).byteLength },
+      readingBundle: { sha256: digest(lean), bytes: new TextEncoder().encode(lean).byteLength },
+      networkBundle: { sha256: digest(net), bytes: new TextEncoder().encode(net).byteLength },
+      readingPackages: {
+        alpha: { sha256: digest(dossierA), bytes: new TextEncoder().encode(dossierA).byteLength },
+        beta: { sha256: digest(dossierB), bytes: new TextEncoder().encode(dossierB).byteLength },
+      },
+    };
+    const assets: Record<string, string> = {
+      ...contentAssetFixture,
+      'pointer.json': JSON.stringify(pointer),
+      [`c/${pointer.bundle.sha256}.json`]: full,
+      [`c/${pointer.readingBundle.sha256}.json`]: lean,
+      [`c/${pointer.networkBundle.sha256}.json`]: net,
+      [`c/${pointer.readingPackages.alpha.sha256}.json`]: dossierA,
+      [`c/${pointer.readingPackages.beta.sha256}.json`]: dossierB,
+    };
+
+    beforeEach(() => {
+      reads.length = 0;
+      TestBed.resetTestingModule();
+      TestBed.configureTestingModule({
+        providers: [
+          { provide: PLATFORM_ID, useValue: 'browser' },
+          { provide: CONTENT_PREFETCH, useValue: false },
+          {
+            provide: CONTENT_ASSET_READER,
+            useValue: async (path: string) => {
+              reads.push(path);
+              return assets[path];
+            },
+          },
+        ],
+      });
+    });
+
+    it('loads only the per-reading package for a reading route and skips readingBundle', async () => {
+      const repository = TestBed.inject(ContentRepository);
+      await firstValueFrom(repository.loadDossierGraph('alpha'));
+      expect(reads).toEqual(['pointer.json', `c/${pointer.readingPackages.alpha.sha256}.json`]);
+      expect(await repository.loadIdeology('alpha')).toEqual({
+        page: { slug: 'alpha' },
+        supplement: {},
+      });
+      expect(reads).toHaveLength(2);
+    });
+
+    it('loads another reading package on navigation, and upgrades for network or full explorer', async () => {
+      const repository = TestBed.inject(ContentRepository);
+      await firstValueFrom(repository.loadDossierGraph('alpha'));
+      await firstValueFrom(repository.loadDossierGraph('beta'));
+      expect(reads).toContain(`c/${pointer.readingPackages.beta.sha256}.json`);
+
+      await firstValueFrom(repository.loadNetworkGraph());
+      expect(reads).toContain(`c/${pointer.networkBundle.sha256}.json`);
+
+      await firstValueFrom(repository.loadKnowledgeGraph());
+      expect(reads).toContain(`c/${pointer.bundle.sha256}.json`);
+      const total = reads.length;
+      await firstValueFrom(repository.loadDossierGraph('alpha'));
+      expect(reads).toHaveLength(total);
+    });
+  });
 });
 
 describe('ContentRepository mirrored media', () => {

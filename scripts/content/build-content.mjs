@@ -8,6 +8,7 @@ import { formatJson, readSourceGraph, sha256, validateSourceGraph } from './sour
 import { buildExplorationLayout } from './exploration-layout.mjs';
 import { compileTranslations } from './translations.mjs';
 import { artifactKey, buildPointer } from './r2-content.mjs';
+import { buildReadingPackage } from './reading-package.mjs';
 import { auditReviewSeals } from './review-seals.mjs';
 
 const { buildDiscoveryIndex } =
@@ -378,10 +379,26 @@ export async function buildContent({
   const networkBundle = networkBundleSchema.parse({ graph: networkGraph, layouts: runtimeLayouts });
   // Readings and records never run the explorer's full-text search or read backlinks; those two
   // fields are most of the index (about 10 of 12 MB), so the lean bundle blanks them.
+  const leanSearch = search.map((entry) => ({ ...entry, searchText: '', backlinks: [] }));
   const readingBundle = readingBundleSchema.parse({
     ...bundle,
-    search: search.map((entry) => ({ ...entry, searchText: '', backlinks: [] })),
+    search: leanSearch,
   });
+  const readingPackages = {};
+  for (const { slug, page, supplement } of readings) {
+    const pkg = readingBundleSchema.parse(
+      buildReadingPackage({
+        slug,
+        page,
+        supplement,
+        graph: bundle.graph,
+        leanSearch,
+        adjacency,
+        layouts: runtimeLayouts,
+      }),
+    );
+    readingPackages[slug] = await asset(`reading-package-${slug}`, pkg);
+  }
   const resources = {
     schemaVersion: 1,
     graph: graphDocument,
@@ -392,6 +409,7 @@ export async function buildContent({
     networkBundle: await asset('network-bundle', networkBundle),
     bundle: await asset('bundle', bundle),
     readingBundle: await asset('reading-bundle', readingBundle),
+    ...(Object.keys(readingPackages).length ? { readingPackages } : {}),
     search: await asset('search', search),
     adjacency: await asset('adjacency', adjacency),
     layouts: await asset('layouts', layouts),
@@ -411,7 +429,8 @@ export async function buildContent({
       ({ file }) =>
         !file.startsWith('bundle.') &&
         !file.startsWith('network-bundle.') &&
-        !file.startsWith('reading-bundle.'),
+        !file.startsWith('reading-bundle.') &&
+        !file.startsWith('reading-package-'),
     );
     const manifestBody = `${JSON.stringify(manifest)}\n`;
     const pointer = buildPointer({

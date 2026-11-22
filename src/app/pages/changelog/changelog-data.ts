@@ -188,6 +188,7 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
     summary:
       'Nova identidade editorial com pigmentos brasileiros, índice de capítulos redesenhado no celular, tour guiado por página e carregamento mais leve nas leituras e no mapa.',
     curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.4.0',
     sections: [
       {
         title: 'Novidades',
@@ -255,6 +256,7 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
     summary:
       'Estreia do mapa-múndi interativo no tempo, leitura passo a passo nos itinerários e ampliação do acervo com cinco leituras completas.',
     curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.3.0',
     sections: [
       {
         title: 'Novidades',
@@ -305,6 +307,7 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
     summary:
       'Lançamento inicial do acervo educacional com leituras contínuas, catálogo de verbetes, grafo de relações e transparência de fontes.',
     curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.1.0',
     sections: [
       {
         title: 'Novidades',
