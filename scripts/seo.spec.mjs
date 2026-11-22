@@ -146,18 +146,22 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
     assert.match(map, /<meta property="og:type" content="website">/);
     assert.match(map, /<link rel="canonical" href="https:\/\/atlas\.bellussi\.dev\/mapa\/">/);
 
+    const extractUrls = (text) => new Set(text.match(/https:\/\/[^\s)]+/g) ?? []);
+
     const llms = await readFile(join(dir, 'llms.txt'), 'utf8');
+    const llmsUrls = extractUrls(llms);
     assert.ok(!llms.includes('/conhecimento'));
     assert.ok(!llms.includes('/pessoas)'));
     assert.ok(!llms.includes('/leitura/stalinismo/'));
-    assert.ok(llms.includes('https://atlas.bellussi.dev/acervo/pessoas/'));
-    assert.ok(llms.includes('https://atlas.bellussi.dev/leitura/marxismo/'));
-    assert.ok(llms.includes('https://atlas.bellussi.dev/llms-full.txt'));
+    assert.ok(llmsUrls.has('https://atlas.bellussi.dev/acervo/pessoas/'));
+    assert.ok(llmsUrls.has('https://atlas.bellussi.dev/leitura/marxismo/'));
+    assert.ok(llmsUrls.has('https://atlas.bellussi.dev/llms-full.txt'));
 
     const llmsFull = await readFile(join(dir, 'llms-full.txt'), 'utf8');
+    const llmsFullUrls = extractUrls(llmsFull);
     assert.ok(llmsFull.includes('### Marxismo'));
     assert.ok(!llmsFull.includes('### Stalinismo'));
-    assert.ok(llmsFull.includes('https://atlas.bellussi.dev/verbete/karl-marx/'));
+    assert.ok(llmsFullUrls.has('https://atlas.bellussi.dev/verbete/karl-marx/'));
   } finally {
     await rm(dir, { recursive: true, force: true });
   }
