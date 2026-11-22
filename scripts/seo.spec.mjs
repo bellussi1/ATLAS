@@ -32,12 +32,14 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
     );
     await writePage('verbete/karl-marx/index.html');
     await writePage('mapa/index.html');
+    await writePage('itinerario/america-latina-revolucoes-e-ditaduras/index.html');
     await writeFile(join(dir, 'robots.txt'), 'User-agent: *\nAllow: /\n');
     await writeFile(join(dir, 'llms.txt'), '- [Mapa](/mapa/)\n');
 
     const result = await applySeo({ rootDir: dir });
     assert.deepEqual(result.pages, [
       'https://atlas.bellussi.dev/',
+      'https://atlas.bellussi.dev/itinerario/america-latina-revolucoes-e-ditaduras/',
       'https://atlas.bellussi.dev/leitura/marxismo/',
       'https://atlas.bellussi.dev/mapa/',
       'https://atlas.bellussi.dev/verbete/karl-marx/',
@@ -46,6 +48,10 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
     const sitemap = await readFile(join(dir, 'sitemap.xml'), 'utf8');
     const sitemapLocs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => match[1]);
     assert.deepEqual(sitemapLocs, result.pages);
+    assert.match(
+      sitemap,
+      /<url><loc>https:\/\/atlas\.bellussi\.dev\/leitura\/marxismo\/<\/loc><lastmod>\d{4}-\d{2}-\d{2}<\/lastmod><\/url>/,
+    );
     const sitemapPaths = new Set(sitemapLocs.map((loc) => new URL(loc).pathname));
     for (const excluded of [
       '/index.csr',
@@ -66,14 +72,33 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
     assert.ok(!preview.includes('rel="canonical"'));
     assert.match(preview, /<meta property="og:type" content="article">/);
 
+    const extractJsonLd = (content) => {
+      const match = content.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/);
+      assert.ok(match, 'Deve emitir bloco JSON-LD');
+      return JSON.parse(match[1]);
+    };
+
     const marxEntry = await readFile(join(dir, 'verbete/karl-marx/index.html'), 'utf8');
     assert.match(marxEntry, /<meta property="og:type" content="article">/);
+    assert.match(marxEntry, /<meta property="og:locale" content="pt_BR">/);
     assert.match(marxEntry, /<meta name="twitter:card" content="summary_large_image">/);
+    assert.match(marxEntry, /<meta name="twitter:title" content="[^"]+">/);
     assert.match(
       marxEntry,
       /<meta property="og:image" content="https:\/\/[^"]+\.(jpg|png|webp)(\?[^"]*)?"/,
     );
     assert.ok(!marxEntry.includes('atlas-mark.svg'));
+    const marxEntryLd = extractJsonLd(marxEntry);
+    const marxArticle = marxEntryLd['@graph'].find((node) => node['@type'] === 'Article');
+    assert.equal(marxArticle?.mainEntity?.['@type'], 'Person');
+    assert.ok(
+      marxArticle?.mainEntity?.sameAs?.some((u) => u.includes('wikidata.org/wiki/')),
+      'Verbete deve incluir sameAs Wikidata quando disponível',
+    );
+    assert.ok(
+      marxEntryLd['@graph'].some((node) => node['@type'] === 'BreadcrumbList'),
+      'Verbete deve incluir BreadcrumbList',
+    );
 
     const marxReading = await readFile(join(dir, 'leitura/marxismo/index.html'), 'utf8');
     assert.match(marxReading, /<meta property="og:type" content="article">/);
@@ -81,9 +106,27 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
       marxReading,
       /<meta name="twitter:image" content="https:\/\/[^"]+\.(jpg|png|webp)(\?[^"]*)?"/,
     );
+    const marxReadingLd = extractJsonLd(marxReading);
+    assert.ok(marxReadingLd['@graph'].some((node) => node['@type'] === 'Article'));
+    assert.ok(marxReadingLd['@graph'].some((node) => node['@type'] === 'BreadcrumbList'));
+    assert.ok(marxReadingLd['@graph'].some((node) => node['@type'] === 'FAQPage'));
+
+    const itinerary = await readFile(
+      join(dir, 'itinerario/america-latina-revolucoes-e-ditaduras/index.html'),
+      'utf8',
+    );
+    const itineraryLd = extractJsonLd(itinerary);
+    assert.ok(itineraryLd['@graph'].some((node) => node['@type'] === 'LearningResource'));
+    assert.ok(itineraryLd['@graph'].some((node) => node['@type'] === 'ItemList'));
+    assert.ok(itineraryLd['@graph'].some((node) => node['@type'] === 'BreadcrumbList'));
 
     const home = await readFile(join(dir, 'index.html'), 'utf8');
     assert.match(home, /<meta property="og:type" content="website">/);
+    assert.match(home, /<meta property="og:locale" content="pt_BR">/);
+    assert.match(
+      home,
+      /<link rel="alternate" type="text\/plain" title="LLMs\.txt" href="https:\/\/atlas\.bellussi\.dev\/llms\.txt">/,
+    );
     assert.match(
       home,
       /<meta property="og:image" content="https:\/\/atlas\.bellussi\.dev\/brand\/og-atlas\.png">/,
@@ -91,10 +134,30 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
     assert.match(home, /<meta property="og:image:width" content="1200">/);
     assert.match(home, /<meta property="og:image:height" content="630">/);
     assert.match(home, /<meta name="twitter:card" content="summary_large_image">/);
+    const homeLd = extractJsonLd(home);
+    const websiteNode = homeLd['@graph'].find((node) => node['@type'] === 'WebSite');
+    assert.equal(websiteNode?.potentialAction?.['@type'], 'SearchAction');
+    assert.equal(
+      websiteNode?.potentialAction?.target?.urlTemplate,
+      'https://atlas.bellussi.dev/acervo/?q={search_term_string}',
+    );
 
     const map = await readFile(join(dir, 'mapa/index.html'), 'utf8');
     assert.match(map, /<meta property="og:type" content="website">/);
     assert.match(map, /<link rel="canonical" href="https:\/\/atlas\.bellussi\.dev\/mapa\/">/);
+
+    const llms = await readFile(join(dir, 'llms.txt'), 'utf8');
+    assert.ok(!llms.includes('/conhecimento'));
+    assert.ok(!llms.includes('/pessoas)'));
+    assert.ok(!llms.includes('/leitura/stalinismo/'));
+    assert.ok(llms.includes('https://atlas.bellussi.dev/acervo/pessoas/'));
+    assert.ok(llms.includes('https://atlas.bellussi.dev/leitura/marxismo/'));
+    assert.ok(llms.includes('https://atlas.bellussi.dev/llms-full.txt'));
+
+    const llmsFull = await readFile(join(dir, 'llms-full.txt'), 'utf8');
+    assert.ok(llmsFull.includes('### Marxismo'));
+    assert.ok(!llmsFull.includes('### Stalinismo'));
+    assert.ok(llmsFull.includes('https://atlas.bellussi.dev/verbete/karl-marx/'));
   } finally {
     await rm(dir, { recursive: true, force: true });
   }

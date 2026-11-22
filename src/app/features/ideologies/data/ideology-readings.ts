@@ -49,7 +49,8 @@ export const ideologyReadings: readonly IdeologyReading[] = [
   {
     slug: 'marxismo',
     label: 'Marxismo',
-    metaDescription: 'Conceitos, pensadores, cronologia, divergências e fontes do marxismo.',
+    metaDescription:
+      'O que é marxismo: materialismo histórico, mais-valia, luta de classes, pensadores, cronologia, vertentes, críticas e fontes.',
     palette: 'marx',
     connections: [
       {
@@ -82,7 +83,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     slug: 'liberalismo',
     label: 'Liberalismo',
     metaDescription:
-      'Conceitos, pensadores, épocas, lugares, vertentes, críticas e fontes do liberalismo.',
+      'O que é liberalismo: direitos individuais, Estado de direito, livre mercado, pensadores, vertentes históricas, críticas e fontes.',
     palette: 'liberal',
     connections: [
       {
@@ -115,7 +116,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     slug: 'social-democracia',
     label: 'Social-democracia',
     metaDescription:
-      'Reformas, Estado de bem-estar e disputas da social-democracia com o socialismo e o liberalismo.',
+      'O que é social-democracia: reformas graduais, Estado de bem-estar social, democracia parlamentar e disputas com socialismo e liberalismo.',
     palette: 'social-democracia',
     connections: [
       {
@@ -146,7 +147,8 @@ export const ideologyReadings: readonly IdeologyReading[] = [
   {
     slug: 'anarquismo',
     label: 'Anarquismo',
-    metaDescription: 'Origens, correntes, experiências históricas e debates do anarquismo.',
+    metaDescription:
+      'O que é anarquismo: recusa ao Estado, autogestão, federalismo, correntes históricas, experiências e debates com o marxismo.',
     palette: 'anarquismo',
     connections: [
       {
@@ -179,7 +181,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     slug: 'nazismo',
     label: 'Nazismo',
     metaDescription:
-      'Ideologia e regime nacional-socialista: origens, ideias, pessoas, experiências e críticas.',
+      'O que foi o nazismo: ideologia e regime nacional-socialista na Alemanha, origens, antissemitismo, Estado totalitário, atores e fontes.',
     palette: 'fascismo',
     connections: [
       {
@@ -235,7 +237,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     slug: 'trabalhismo',
     label: 'Trabalhismo',
     metaDescription:
-      'Tradição política brasileira: Vargas, PTB, legislação trabalhista, sindicatos e legado.',
+      'O que é trabalhismo no Brasil: Getúlio Vargas, PTB, CLT, sindicalismo, Estado social, reformas de base e legado histórico.',
     palette: 'social-democracia',
     connections: [
       {
@@ -263,7 +265,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     slug: 'era-vargas',
     label: 'Era Vargas',
     metaDescription:
-      'Do Estado oligárquico ao Estado social: revolução de 1930, Estado Novo, CLT, trabalhismo e legado.',
+      'O que foi a Era Vargas (1930–1945): Revolução de 1930, Constituição de 1934, Estado Novo, CLT, industrialização, trabalhismo e fontes.',
     palette: 'nacionalismo',
     connections: [
       {
@@ -298,7 +300,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     slug: 'golpe-de-1964',
     label: 'Golpe de 1964',
     metaDescription:
-      'A ruptura democrática de 1964: crise política, atores, justificativas, apoio civil-militar e consequências.',
+      'O que foi o Golpe de 1964 no Brasil: crise política no governo João Goulart, atores civis e militares, justificativas e consequências.',
     palette: 'conservadorismo',
     connections: [
       {
