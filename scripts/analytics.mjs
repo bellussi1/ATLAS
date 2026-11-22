@@ -3,7 +3,6 @@ import { join, resolve } from 'node:path';
 
 const root = resolve('dist/atlas/browser');
 const config = {
-  goatcounter: process.env.GOATCOUNTER_SITE?.trim() || null,
   cloudflare: process.env.CLOUDFLARE_ANALYTICS_TOKEN?.trim() || null,
 };
 
@@ -37,11 +36,8 @@ for (const file of await collect(root)) {
   pages += 1;
 }
 
-const enabled = [config.goatcounter && 'GoatCounter', config.cloudflare && 'Cloudflare']
-  .filter(Boolean)
-  .join(' + ');
 console.log(
-  enabled
-    ? `Analytics: ${enabled} em ${pages} páginas.`
+  config.cloudflare
+    ? `Analytics: Cloudflare em ${pages} páginas.`
     : `Analytics: desligado (nenhuma credencial); config em ${pages} páginas.`,
 );

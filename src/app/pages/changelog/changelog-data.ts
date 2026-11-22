@@ -23,6 +23,82 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.6.1',
+    date: '21/11/2026',
+    isoDate: '2026-11-21',
+    title: 'Domínio próprio atlas.bellussi.dev, banner social e medição simplificada',
+    summary:
+      'Migração da origem canônica para atlas.bellussi.dev com HTTPS estrito, DNSSEC e security.txt, novo banner Open Graph 1200×630 e medição concentrada 100% no Cloudflare Web Analytics.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.6.1',
+    sections: [
+      {
+        title: 'Infraestrutura e compartilhamento',
+        items: [
+          {
+            scope: 'Domínio',
+            text: 'Origem canônica, sitemap, tags Open Graph e testes atualizados para https://atlas.bellussi.dev, com SSL Full Strict, TLS 1.2+, HSTS preload, DNSSEC e /.well-known/security.txt.',
+          },
+          {
+            scope: 'Social',
+            text: 'Novo banner 1200 × 630 (og-atlas.png) no registro Cartaz para pré-visualização de links no LinkedIn, X e mensageiros.',
+          },
+        ],
+      },
+      {
+        title: 'Privacidade',
+        items: [
+          {
+            scope: 'Métricas',
+            text: 'Remoção do GoatCounter; a medição agregada e sem cookies passa a rodar exclusivamente via Cloudflare Web Analytics.',
+            route: '/privacidade',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    version: 'v0.6.0',
+    date: '21/11/2026',
+    isoDate: '2026-11-21',
+    title: 'Changelog dinâmico, itinerários enriquecidos e descrições padronizadas',
+    summary:
+      'Cinco itinerários enriquecidos e ligados às leituras recentes, padronização das descrições das tradições principais, correção de identificadores Wikidata e página de changelog dinâmica.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.6.0',
+    sections: [
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Itinerários',
+            text: 'Cinco percursos enriquecidos e conectados às leituras contínuas da Onda 2.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Leituras',
+            text: 'Descrições padronizadas em Marxismo, Liberalismo, Social-democracia e Anarquismo, ajuste de busca e correção dos identificadores Wikidata das tradições da Onda 3.',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Interface e confiabilidade',
+        items: [
+          {
+            scope: 'Changelog',
+            text: 'Página de novidades passa a carregar releases diretamente do GitHub com fallback estático.',
+            route: '/changelog',
+          },
+          {
+            scope: 'Qualidade',
+            text: 'Estabilização da medição de scroll nos testes contextuais e retentativas nos testes E2E do CI.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.5.0',
     date: '21/11/2026',
     isoDate: '2026-11-21',
