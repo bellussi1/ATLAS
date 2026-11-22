@@ -357369,6 +357369,150 @@
         "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Espanhola",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-exp-wiki-ideologia-taoismo-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-ideologia-taoismo",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "documented-association",
+      "label": "sediou",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] A Sociedade Taoista do Brasil foi instituída no Rio de Janeiro. (1991-01-15).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideologia-taoismo-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Taoismo",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-foro-de-sao-paulo-wiki-topic-brasilia",
+      "fromEntityId": "wiki-topic-foro-de-sao-paulo",
+      "toEntityId": "wiki-topic-brasilia",
+      "type": "documented-association",
+      "label": "ocorreu em",
+      "reverseLabel": "foi palco de",
+      "context": "[conferência de IA] Encontro realizado em Brasília, que marcou o retorno dos encontros presenciais. (2023).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-foro-de-sao-paulo-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Foro_de_S%C3%A3o_Paulo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-frente-ampla-brasil-wiki-topic-getulio-vargas",
+      "fromEntityId": "wiki-topic-frente-ampla-brasil",
+      "toEntityId": "wiki-topic-getulio-vargas",
+      "type": "reacted_against",
+      "label": "opôs-se a",
+      "reverseLabel": "foi oposto por",
+      "context": "[conferência de IA] O acordo entre Lacerda e Goulart teve oposição da família de Getúlio Vargas, segundo o artigo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frente-ampla-brasil-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Frente_Ampla_(Brasil)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-brasileiro-wiki-topic-luta-de-classes",
+      "fromEntityId": "wiki-topic-partido-comunista-brasileiro",
+      "toEntityId": "wiki-topic-luta-de-classes",
+      "type": "documented-association",
+      "label": "se define como",
+      "reverseLabel": "é a base para",
+      "context": "[conferência de IA] O partido se define como partido de militantes e quadros revolucionários formados na luta de classes.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-brasileiro-016"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_Brasileiro",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-benito-mussolini-wiki-topic-italia",
+      "fromEntityId": "wiki-topic-benito-mussolini",
+      "toEntityId": "wiki-topic-italia",
+      "type": "participated_in",
+      "label": "governou",
+      "reverseLabel": "foi governada por",
+      "context": "[conferência de IA] Tornou-se primeiro-ministro da Itália. (1922).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-benito-mussolini-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Benito_Mussolini",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-bolchevique-wiki-topic-partido-comunista",
+      "fromEntityId": "wiki-topic-bolchevique",
+      "toEntityId": "wiki-topic-partido-comunista",
+      "type": "developed_into",
+      "label": "se tornou",
+      "reverseLabel": "foi antecedido por",
+      "context": "[conferência de IA] Após a Revolução de Outubro, os bolcheviques passaram a se chamar Partido Comunista de Toda a Rússia (Bolcheviques) em 1918.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bolchevique-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Bolchevique",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-guerra-fria-wiki-topic-dissolucao-da-uniao-sovietica",
+      "fromEntityId": "wiki-topic-guerra-fria",
+      "toEntityId": "wiki-topic-dissolucao-da-uniao-sovietica",
+      "type": "influenced",
+      "label": "marcou",
+      "reverseLabel": "foi marcada por",
+      "context": "[conferência de IA] O texto indica que o período geralmente abrange a Doutrina Truman de 1947 até a dissolução da União Soviética em 1991.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerra-fria-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Guerra_Fria",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-liga-espartaquista-wiki-topic-partido-comunista",
+      "fromEntityId": "wiki-topic-liga-espartaquista",
+      "toEntityId": "wiki-topic-partido-comunista",
+      "type": "participated_in",
+      "label": "participou",
+      "reverseLabel": "foi participado por",
+      "context": "[conferência de IA] Participou do congresso que criou o Partido Comunista da Alemanha, entre 30 de dezembro de 1918 e 1º de janeiro de 1919.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liga-espartaquista-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Liga_Espartaquista",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []

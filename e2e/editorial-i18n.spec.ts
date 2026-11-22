@@ -150,24 +150,22 @@ test('header PT/EN switcher translates UI and content while preserving the curre
   const nav = banner.getByRole('navigation');
   await expect(nav.getByRole('link', { name: 'Leituras', exact: true })).toBeVisible();
 
-  const switcher = page.getByRole('group', { name: /Idioma da interface|Interface language/ });
-  const enBtn = switcher.getByRole('button', { name: /English|Inglês/ });
-  const ptBtn = switcher.getByRole('button', {
-    name: /Portuguese \(Brazil\)|Português \(Brasil\)/,
-  });
+  const toggle = banner.locator('button.locale-toggle');
+  await expect(toggle).toBeVisible();
+  await expect(toggle).toHaveAttribute('aria-label', /Português \(Brasil\)/);
 
-  await enBtn.click();
+  await toggle.click();
   await expect(page).toHaveURL(/\/acervo\/paises\?.*q=Brasil/);
   await expect(page).toHaveURL(/idioma=en/);
-  await expect(enBtn).toHaveAttribute('aria-pressed', 'true');
+  await expect(toggle).toHaveAttribute('aria-label', /English/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(nav.getByRole('link', { name: 'Readings', exact: true })).toBeVisible();
   await expect(banner.getByRole('button', { name: 'Search', exact: true })).toBeVisible();
 
-  await ptBtn.click();
+  await toggle.click();
   await expect(page).toHaveURL(/\/acervo\/paises\?q=Brasil/);
   await expect(page).not.toHaveURL(/idioma=en/);
-  await expect(ptBtn).toHaveAttribute('aria-pressed', 'true');
+  await expect(toggle).toHaveAttribute('aria-label', /Português \(Brasil\)/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'pt-BR');
   await expect(nav.getByRole('link', { name: 'Leituras', exact: true })).toBeVisible();
 });

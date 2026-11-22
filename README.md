@@ -46,20 +46,20 @@ Known gaps are declared at chapter level instead of being filled with generic te
 
 ## The content, in numbers
 
-From the published `v0.7.0` release ([changelog](https://atlas.bellussi.dev/changelog)):
+From the published `v0.8.0` release ([changelog](https://atlas.bellussi.dev/changelog)):
 
 | | |
 | --- | --- |
 | **1,318** entities | people, works, concepts, events, institutions, parties, places, ideologies (`1,316` visible nodes in the graph) |
 | **12,146** claims | every one with a citation |
 | **1,482** sources | |
-| **3,003** typed relations | `2,508` visible links in `/grafos` |
+| **3,125** typed relations | `2,955` documented, `2,630` visible links in `/grafos` |
 | **14** listed readings, **21** itineraries | 168 chapters (12 per reading) |
 
 ## Four views of the same graph
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Animated walkthrough of ATLAS v0.7.0: Home, World Map, Knowledge Graph, and Reading view" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Animated walkthrough of ATLAS v0.8.0: Home, World Map, Knowledge Graph, and Reading view" width="100%" /></a>
   <br />
   <sub>Walkthrough in production: Home → World Map → Knowledge Graph → Reading view.</sub>
 </p>
@@ -77,7 +77,7 @@ ATLAS is under construction and not everything has been reviewed.
 
 - No claim has completed human review yet. Part of the content carries **AI review**, and the site says so.
 - Gaps and pending items are marked as such.
-- Coverage is uneven across traditions, and the interface is mostly in Portuguese.
+- Coverage is uneven across traditions. The interface is bilingual (PT-BR / EN, via the header language switcher), while editorial content is in Portuguese.
 
 Mistakes, missing sources and suggestions are welcome (see [Contributing](#contributing)).
 
@@ -117,7 +117,7 @@ flowchart LR
   A -->|prerender| H[Static site]
 ```
 
-- **Static-first and content-addressed.** Compiled content is published to R2 as immutable objects (`c/<sha256>.json`, `m/<sha256>.<ext>`). Only `pointer.json` is mutable. The build fetches the pinned release, checking size and SHA-256, and prerenders every published route. There is no API at reading time.
+- **Static-first and content-addressed.** Compiled content is published to R2 as immutable objects (`c/<sha256>.json`, `m/<sha256>.<ext>`), including self-contained per-reading packages (`readingPackages`) and `1,078` mirrored Wikimedia images. Only `pointer.json` is mutable. The build fetches the pinned release, checking size and SHA-256, and prerenders `1,413` published routes. There is no API at reading time.
 - **Validated before it compiles.** Zod schemas check IDs, slugs, references and asset licenses.
 - **Angular 21.** Signals, standalone components, and TransferState so hydration does not download content twice.
 - **Enforced boundaries.** A custom ESLint rule (`architecture/boundaries`) keeps `core`, `shared` and features apart and blocks import cycles.

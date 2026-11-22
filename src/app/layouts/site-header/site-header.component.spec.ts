@@ -122,18 +122,16 @@ describe('SiteHeaderComponent', () => {
     fixture.detectChanges();
 
     const root = fixture.nativeElement as HTMLElement;
-    const enBtn = root.querySelector<HTMLButtonElement>('.locale-switch__option:nth-child(2)')!;
-    const ptBtn = root.querySelector<HTMLButtonElement>('.locale-switch__option:nth-child(1)')!;
+    const toggleBtn = root.querySelector<HTMLButtonElement>('.locale-toggle')!;
 
-    expect(ptBtn.getAttribute('aria-pressed')).toBe('true');
-    expect(enBtn.getAttribute('aria-pressed')).toBe('false');
+    expect(toggleBtn.getAttribute('aria-label')).toContain('Português (Brasil)');
+    expect(toggleBtn.querySelector('svg.locale-toggle__flag')).not.toBeNull();
 
-    enBtn.click();
+    toggleBtn.click();
     await fixture.whenStable();
     fixture.detectChanges();
 
-    expect(enBtn.getAttribute('aria-pressed')).toBe('true');
-    expect(ptBtn.getAttribute('aria-pressed')).toBe('false');
+    expect(toggleBtn.getAttribute('aria-label')).toContain('English');
     expect(links(root)).toEqual([
       'Readings',
       'Itineraries',
@@ -144,7 +142,7 @@ describe('SiteHeaderComponent', () => {
     ]);
     expect(router.url).toBe('/acervo?q=marx&idioma=en');
 
-    ptBtn.click();
+    toggleBtn.click();
     await fixture.whenStable();
     fixture.detectChanges();
 

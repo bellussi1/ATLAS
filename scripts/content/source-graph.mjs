@@ -1,5 +1,5 @@
 import { createHash, randomUUID } from 'node:crypto';
-import { mkdir, readFile, rename, unlink, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, rename, unlink, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import prettier from 'prettier';
@@ -98,5 +98,16 @@ export async function writeSourceGraph(input, { directory = sourceDirectory } = 
       if (error.code !== 'ENOENT') throw error;
     });
   }
+  const activeFiles = new Set(resources.map((r) => `${r.id}.${r.sha256}.json`));
+  const existing = await readdir(join(directory, 'collections')).catch(() => []);
+  await Promise.all(
+    existing
+      .filter((name) => name.endsWith('.json') && !activeFiles.has(name))
+      .map((name) =>
+        unlink(join(directory, 'collections', name)).catch((error) => {
+          if (error.code !== 'ENOENT') throw error;
+        }),
+      ),
+  );
   return manifest;
 }
