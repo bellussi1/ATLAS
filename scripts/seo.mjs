@@ -3,7 +3,10 @@ import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join, relative, resolve, sep } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
+import { normalizeBundleAssetUrls } from './bundle-assets.mjs';
 import { readSourceGraph } from './content/source-graph.mjs';
+
+export { normalizeBundleAssetUrls };
 
 const { isUnlistedReading, readingRegistry } =
   await import('../src/app/core/content/editorial/public-readings.ts');
@@ -585,12 +588,15 @@ export async function applySeo({
   for (const file of await collect(root)) {
     const route = routeOf(file);
     const cleanRoute = route.replace(/\/$/, '') || '/';
+    const rawHtml = await readFile(file, 'utf8');
+    let html = normalizeBundleAssetUrls(rawHtml);
     if (
       route === '/404' ||
       route === '/index.csr' ||
       route.endsWith('/index.csr') ||
       redirects.has(cleanRoute)
     ) {
+      if (html !== rawHtml) await writeFile(file, html);
       continue;
     }
 
@@ -602,7 +608,6 @@ export async function applySeo({
         ? (readingImageBySlug.get(cleanRoute.slice('/leitura/'.length)) ?? fallbackImage)
         : fallbackImage;
 
-    let html = await readFile(file, 'utf8');
     const pageTitle = extractTitle(html);
     const pageDescription = extractDescription(html);
 
