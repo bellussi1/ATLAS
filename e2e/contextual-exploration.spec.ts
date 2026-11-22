@@ -29,13 +29,11 @@ for (const width of [1440, 390, 320]) {
       await term.evaluate((element) =>
         element.scrollIntoView({ block: 'center', behavior: 'instant' }),
       );
+      if (!mobile) await term.focus();
       const before = await page.evaluate(() => scrollY);
       const trigger = await term.boundingBox();
       if (mobile) await term.tap();
-      else {
-        await term.focus();
-        await page.keyboard.press('Enter');
-      }
+      else await page.keyboard.press('Enter');
       const dialog = page.getByRole('dialog');
       await expect(dialog).toBeVisible();
       // The panel slides in, so measure once two consecutive readings agree.
@@ -110,8 +108,10 @@ for (const width of [1440, 390, 320]) {
       if (mobile) await dialog.getByRole('button', { name: 'Fechar contexto' }).tap();
       else await page.keyboard.press('Escape');
       await expect(term).toBeFocused();
-      expect(Math.abs((await page.evaluate(() => scrollY)) - before)).toBeLessThanOrEqual(2);
-      expect(Math.abs((await term.boundingBox())!.y - trigger!.y)).toBeLessThan(2);
+      await expect(async () => {
+        expect(Math.abs((await page.evaluate(() => scrollY)) - before)).toBeLessThanOrEqual(2);
+        expect(Math.abs((await term.boundingBox())!.y - trigger!.y)).toBeLessThan(2);
+      }).toPass();
       await expect(page).toHaveURL(new RegExp(`/${route}/?$`));
       expect(errors).toEqual([]);
       await context.close();

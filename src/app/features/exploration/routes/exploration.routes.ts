@@ -40,7 +40,7 @@ export const explorationRoutes: Routes = [
     data: {
       catalogue: catalogue.path,
       breadcrumb: catalogue.title,
-      metaDescription: catalogue.description,
+      metaDescription: catalogue.metaDescription ?? catalogue.description,
     },
     resolve: { knowledge: knowledgeContentResolver },
     loadComponent: () =>

@@ -8,23 +8,22 @@ import {
   inject,
   signal,
 } from '@angular/core';
-import { Router, RouterLink } from '@angular/router';
+import { RouterLink } from '@angular/router';
 import { featureWithEditorialSlot, rankByPopularity } from '@core/analytics/popularity';
 import { catalogueUrl, explorerCatalogues } from '@core/content/queries/explorer-catalogues';
 import { WORLD_MAP_ERA_PRESETS } from '@core/content/queries/world-map-eras';
 import { readingPath } from '@core/routing/reading-routes';
 import popularity from '@metrics/popularity.json';
-import { AtlasHeadingDirective } from '@shared/directives/heading/heading.directive';
 import { AtlasRevealDirective } from '@shared/directives/reveal/reveal.directive';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
 import { AtlasStampComponent, type StampTone } from '@shared/ui/stamp/stamp.component';
-import { AtlasTextFieldComponent } from '@shared/ui/text-field/text-field.component';
 
 import homeStats from '../../../../generated/home-stats.json';
+import { HomeHeroComponent } from './hero/home-hero.component';
 import { HomeHowtoComponent } from './howto/howto.component';
-import { PosterLoomComponent, type PosterLoomMode } from './poster-loom/poster-loom.component';
+import type { PosterLoomMode } from './poster-loom/poster-loom.component';
 
 interface HomeReading {
   slug: string;
@@ -112,14 +111,12 @@ const catalogueStamps: Record<string, StampTone> = {
 @Component({
   selector: 'app-home-page',
   imports: [
-    AtlasHeadingDirective,
-    AtlasTextFieldComponent,
     AtlasChevronComponent,
     AtlasGeometricMosaicComponent,
     AtlasRevealDirective,
     AtlasStampComponent,
+    HomeHeroComponent,
     HomeHowtoComponent,
-    PosterLoomComponent,
     RouterLink,
   ],
   templateUrl: './home-page.component.html',
@@ -130,7 +127,6 @@ const catalogueStamps: Record<string, StampTone> = {
   },
 })
 export class HomePage {
-  private readonly router = inject(Router);
   private readonly document = inject(DOCUMENT);
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
   private readonly destroyRef = inject(DestroyRef);
@@ -140,7 +136,6 @@ export class HomePage {
   readonly tint = computed(() =>
     this.tone() ? `var(--tint-${this.tone()})` : 'var(--color-canvas)',
   );
-  readonly query = signal('');
   readonly seed = signal(7);
   /** Door under the pointer or focus; the poster previews that destination. */
   readonly doorMode = signal<PosterLoomMode | null>(null);
@@ -167,7 +162,6 @@ export class HomePage {
   );
   /** Dated windows of the world map timeline, linked straight into `/mapa`. */
   readonly mapEras = WORLD_MAP_ERA_PRESETS.filter((era) => era.yearFrom !== null);
-  private readonly numberFormat = new Intl.NumberFormat('pt-BR');
 
   constructor() {
     // The prerendered page ships one composition; each visit then draws its own, before the
@@ -224,18 +218,8 @@ export class HomePage {
 
   readonly entryPath = (slug: string) => readingPath(slug);
 
-  format(value: number): string {
-    return this.numberFormat.format(value);
-  }
-
   recompose(): void {
     this.seed.update((seed) => (seed * 31 + 17) % 9973);
-  }
-  search(event: Event): void {
-    event.preventDefault();
-    void this.router.navigate(['/acervo'], {
-      queryParams: { q: this.query().trim() || null },
-    });
   }
 
   /** Stamp paper per catalogue, matching the record card families. */

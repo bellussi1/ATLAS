@@ -85,8 +85,8 @@ test('home search opens the universal catalogue and the reading list stays avail
   page,
 }) => {
   await page.goto('/');
-  await page.getByLabel('Procurar no acervo', { exact: true }).fill('liberalismo');
-  await page.getByRole('button', { name: 'Pesquisar', exact: true }).click();
+  await page.getByLabel('Buscar no acervo', { exact: true }).fill('liberalismo');
+  await page.getByRole('button', { name: 'Buscar', exact: true }).click();
   await expect(page).toHaveURL(/\/acervo\?q=liberalismo$/);
   const results = page.getByRole('region', { name: 'Resultados da busca' });
   await expect(results).toBeVisible();
