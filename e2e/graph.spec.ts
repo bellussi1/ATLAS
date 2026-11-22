@@ -313,20 +313,29 @@ test('zoomed out the links are plain lines; up close they carry their wording', 
   await expect(page.locator('.node.is-selected')).toHaveCount(1);
   await page.mouse.move(spot!.x, spot!.y);
   await page.mouse.wheel(0, -500);
+  await page.mouse.wheel(0, -500);
   await expect(page.locator('.zoom__level')).not.toHaveText('100%');
   await expect(page.locator('.stage')).not.toHaveClass(/stage--busy/, { timeout: 3000 });
   // Hover is suppressed while the wheel moves; it returns on the next pointer move.
-  const after = await page.locator(linkedNode).evaluateAll((nodes) => {
-    for (const el of nodes) {
-      const rect = el.getBoundingClientRect();
-      const x = rect.x + rect.width / 2;
-      const y = rect.y + rect.height / 2;
-      if (x > 400 && x < 850 && y > 250 && y < 580) return { x, y };
-    }
-    return null;
-  });
-  expect(after).not.toBeNull();
-  await page.mouse.move(after!.x, after!.y);
+  const selectedBox = await page.locator('.node.is-selected').boundingBox();
+  if (selectedBox) {
+    await page.mouse.move(
+      selectedBox.x + selectedBox.width / 2,
+      selectedBox.y + selectedBox.height / 2,
+    );
+  } else {
+    const after = await page.locator(linkedNode).evaluateAll((nodes) => {
+      for (const el of nodes) {
+        const rect = el.getBoundingClientRect();
+        const x = rect.x + rect.width / 2;
+        const y = rect.y + rect.height / 2;
+        if (x > 400 && x < 850 && y > 250 && y < 580) return { x, y };
+      }
+      return null;
+    });
+    expect(after).not.toBeNull();
+    await page.mouse.move(after!.x, after!.y);
+  }
   await expect(page.locator('.label--edge').first()).toBeVisible();
 });
 

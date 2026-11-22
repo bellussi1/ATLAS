@@ -42,11 +42,12 @@ test('home loads no graph; SPA navigation uses hashed assets once across both re
   const pointer = await loadPointer();
   const manifest = await loadManifest();
   if (manifest.bundle) {
-    // The reading route downloads one packaged object: the lean bundle when the release has it,
-    // which leaves out the explorer's full-text index and backlinks.
-    const reading = manifest.readingBundle ?? manifest.bundle;
+    // The reading route downloads one packaged object: the per-reading self-contained package
+    // when available, falling back to the shared lean reading bundle or full bundle.
+    const marxismo =
+      manifest.readingPackages?.['marxismo'] ?? manifest.readingBundle ?? manifest.bundle;
     const expected = [
-      `/c/${reading.sha256}.json`,
+      `/c/${marxismo.sha256}.json`,
       ...(pointer.mirror ? [`/c/${pointer.mirror.sha256}.json`] : []),
     ];
     expect(compiled).toHaveLength(expected.length);
@@ -59,7 +60,13 @@ test('home loads no graph; SPA navigation uses hashed assets once across both re
       .getByRole('link', { name: 'Liberalismo', exact: true })
       .click();
     await expect(page.locator('h1')).toHaveText('Liberalismo', { timeout: 20000 });
-    expect(resources.filter((path) => /^\/c\/[a-f0-9]{64}\.json$/.test(path))).toEqual(compiled);
+    const liberalismo = manifest.readingPackages?.['liberalismo'];
+    const expectedAfterSecond = liberalismo
+      ? [...compiled, `/c/${liberalismo.sha256}.json`]
+      : compiled;
+    expect(resources.filter((path) => /^\/c\/[a-f0-9]{64}\.json$/.test(path))).toEqual(
+      expectedAfterSecond,
+    );
     return;
   }
   expect(compiled).toHaveLength(manifest.collections.length + manifest.ideologies.length + 4);
@@ -176,7 +183,7 @@ test('a missing content object keeps the current page and retries after recovery
   page,
 }) => {
   const pointer = JSON.parse(await readFile('generated/content-cache/pointer.json', 'utf8'));
-  const bundle = `/c/${(pointer.readingBundle ?? pointer.bundle).sha256}.json`;
+  const bundle = `/c/${(pointer.readingPackages?.['liberalismo'] ?? pointer.readingBundle ?? pointer.bundle).sha256}.json`;
   await page.goto('/leituras');
   await page.route(`${base}${bundle}`, (route) =>
     route.fulfill({ status: 404, contentType: 'text/plain', body: 'missing object' }),
