@@ -122,8 +122,8 @@ test('universal search starts at home, handles aliases and keeps filters through
   page,
 }) => {
   await page.goto('/');
-  await page.getByLabel('Procurar no acervo', { exact: true }).fill('guimaraes silveira');
-  await page.getByRole('button', { name: 'Pesquisar', exact: true }).click();
+  await page.getByLabel('Buscar no acervo', { exact: true }).fill('guimaraes silveira');
+  await page.getByRole('button', { name: 'Buscar', exact: true }).click();
   await expect(page).toHaveURL(/acervo\?q=guimaraes/);
   const results = page.getByRole('region', { name: 'Resultados da busca' });
   await results
