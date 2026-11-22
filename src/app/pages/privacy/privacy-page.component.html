@@ -5,79 +5,69 @@
       <span class="privacy__swatch privacy__swatch--ochre"></span>
       <span class="privacy__swatch privacy__swatch--indigo"></span>
     </div>
-    <p class="privacy__kicker">Transparência</p>
-    <h1>O que o ATLAS mede.</h1>
-    <p class="privacy__deck">
-      O site não tem login, anúncio nem perfil de leitor. A medição existe para entender quais
-      leituras e itinerários são úteis e para corrigir o que quebra.
-    </p>
+    <p class="privacy__kicker">{{ 'privacy.kicker' | t }}</p>
+    <h1>{{ 'privacy.title' | t }}</h1>
+    <p class="privacy__deck">{{ 'privacy.deck' | t }}</p>
     <div class="privacy__seal">
-      <app-seal label="Sem login · sem perfil individual" tone="mata" />
+      <app-seal [label]="'privacy.seal' | t" tone="mata" />
     </div>
   </header>
 
   <div class="privacy__grid">
     <aside class="privacy__summary">
       <section class="privacy__panel">
-        <h2>Em resumo</h2>
+        <h2>{{ 'privacy.summary.title' | t }}</h2>
         <ul class="privacy__facts">
-          <li>Nenhuma conta, cadastro ou identificação pessoal.</li>
-          <li>Medição agregada carregada apenas após o seu consentimento.</li>
-          <li>Sem venda de dados, anúncios ou rastreamento entre sites.</li>
+          <li>{{ 'privacy.summary.fact1' | t }}</li>
+          <li>{{ 'privacy.summary.fact2' | t }}</li>
+          <li>{{ 'privacy.summary.fact3' | t }}</li>
         </ul>
         <a class="privacy__cta" routerLink="/cookies">
-          Gerenciar cookies <app-icon name="arrow-right" />
+          {{ 'privacy.summary.cta' | t }} <app-icon name="arrow-right" />
         </a>
       </section>
     </aside>
 
     <div class="privacy__details">
       <section class="privacy__section">
-        <h2>O que é medido</h2>
+        <h2>{{ 'privacy.measured.title' | t }}</h2>
+        <p>{{ 'privacy.measured.body' | t }}</p>
+      </section>
+
+      <section class="privacy__section">
+        <h2>{{ 'privacy.processor.title' | t }}</h2>
+        <p>{{ 'privacy.processor.body' | t }}</p>
+      </section>
+
+      <section class="privacy__section">
+        <h2>{{ 'privacy.retention.title' | t }}</h2>
+        <p>{{ 'privacy.retention.body' | t }}</p>
+      </section>
+
+      <section class="privacy__section">
+        <h2>{{ 'privacy.optout.title' | t }}</h2>
         <p>
-          Page views por rota e métricas agregadas de desempenho. Nada de texto de página, nome,
-          e-mail ou identificador de pessoa. Os números são agregados.
+          {{ 'privacy.optout.bodyPrefix' | t }}
+          <a routerLink="/cookies">{{ 'privacy.optout.link' | t }}</a>{{
+            'privacy.optout.bodySuffix' | t
+          }}
         </p>
       </section>
 
       <section class="privacy__section">
-        <h2>Quem processa</h2>
+        <h2>{{ 'privacy.cookies.title' | t }}</h2>
         <p>
-          Cloudflare Web Analytics. O serviço é cookieless e não faz perfil entre sites. O endereço
-          IP é processado pelo fornecedor para contar a visita; o ATLAS não guarda o IP.
-        </p>
-      </section>
-
-      <section class="privacy__section">
-        <h2>Por quanto tempo</h2>
-        <p>
-          Relatórios agregados ficam por até 12 meses. O histórico é usado para comparar períodos e
-          decidir a ordem de leituras e itinerários.
-        </p>
-      </section>
-
-      <section class="privacy__section">
-        <h2>Como desligar</h2>
-        <p>
-          Na página de <a routerLink="/cookies">Cookies e armazenamento</a>, escolha "Apenas
-          essenciais" para impedir o carregamento da medição. Bloqueadores de script também impedem
-          a medição sem afetar o conteúdo.
-        </p>
-      </section>
-
-      <section class="privacy__section">
-        <h2>Cookies</h2>
-        <p>
-          A medição e o histórico de rotas do tour só são ativados após o seu consentimento. O que o
-          site guarda no navegador, e como alterar a sua escolha, está em
-          <a routerLink="/cookies">Cookies e armazenamento</a>.
+          {{ 'privacy.cookies.bodyPrefix' | t }}
+          <a routerLink="/cookies">{{ 'privacy.optout.link' | t }}</a>.
         </p>
       </section>
     </div>
   </div>
 
   <p class="privacy__note">
-    Última atualização: 21/11/2026. Dúvidas ou pedido de remoção: abra uma issue no
-    <a href="https://github.com/bellussi1/ATLAS/issues" rel="noopener">repositório</a>.
+    {{ 'cookies.note.updated' | t }}
+    <a href="https://github.com/bellussi1/ATLAS/issues" rel="noopener">{{
+      'cookies.note.repo' | t
+    }}</a>.
   </p>
 </article>

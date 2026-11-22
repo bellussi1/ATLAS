@@ -16,6 +16,7 @@ import { catalogueForKind, safeExplorerReturn } from '@core/content/queries/know
 import { contentLanguageLabels, localizedEntity } from '@core/content/queries/localized-content';
 import { mapQueryParamsForEntity } from '@core/content/queries/world-map';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { I18nService } from '@core/i18n/i18n.service';
 import { EntityProfileComponent } from '@exploration/components/entity-profile/entity-profile.component';
 import { AtlasClaimReferencesComponent } from '@shared/ui/claim-references/claim-references.component';
 import { AtlasGeometricIllustrationComponent } from '@shared/ui/geometric-illustration/geometric-illustration.component';
@@ -49,6 +50,7 @@ export class RecordComponent {
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly doc = inject(DOCUMENT);
+  private readonly i18n = inject(I18nService);
   readonly repository = inject(ContentRepository);
   readonly copyStatus = signal('');
   readonly precisionLabel: Record<string, string> = {
@@ -73,7 +75,8 @@ export class RecordComponent {
     return entity
       ? localizedEntity(
           entity,
-          this.query().get('idioma'),
+          this.query().get('idioma') ??
+            (this.i18n.locale() === 'pt-BR' ? null : this.i18n.locale()),
           this.repository.discoveryIndex.find((e) => e.id === entity.id)?.translations,
         )
       : undefined;

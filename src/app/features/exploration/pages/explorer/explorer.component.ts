@@ -39,6 +39,7 @@ import {
 } from '@core/content/queries/knowledge-explorer';
 import { contentLanguageLabels } from '@core/content/queries/localized-content';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { I18nService } from '@core/i18n/i18n.service';
 import { readingPath } from '@core/routing/reading-routes';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
@@ -69,6 +70,7 @@ export class ExplorerComponent {
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly repository = inject(ContentRepository);
+  private readonly i18n = inject(I18nService);
   private readonly viewport = inject(ViewportScroller);
   private readonly document = inject(DOCUMENT);
   private readonly browser = isPlatformBrowser(inject(PLATFORM_ID));
@@ -374,7 +376,8 @@ export class ExplorerComponent {
   }
   /** The tree keeps the reading language when the reader switches catalogues. */
   navQuery(extra: Record<string, string> = {}): Record<string, string> {
-    const idioma = this.params().get('idioma');
+    const idioma =
+      this.params().get('idioma') ?? (this.i18n.locale() === 'pt-BR' ? null : this.i18n.locale());
     return { ...extra, ...(idioma ? { idioma } : {}) };
   }
   sourceUrl(id: string): string | null {
@@ -443,14 +446,20 @@ export class ExplorerComponent {
     const picked = list[Math.floor(Math.random() * list.length)];
     void this.router.navigateByUrl(
       this.router.createUrlTree([picked.path], {
-        queryParams: { origem: this.origin(), idioma: this.params().get('idioma') },
+        queryParams: {
+          origem: this.origin(),
+          idioma:
+            this.params().get('idioma') ??
+            (this.i18n.locale() === 'pt-BR' ? null : this.i18n.locale()),
+        },
         fragment: picked.fragment,
       }),
     );
   }
   /** Title and summary in the requested language when an approved translation exists. */
   shown(entry: DiscoveryIndexEntry): { title: string; summary: string; locale: string } {
-    const locale = this.params().get('idioma');
+    const locale =
+      this.params().get('idioma') ?? (this.i18n.locale() === 'pt-BR' ? null : this.i18n.locale());
     const text = entry.translations?.find((t) => t.locale === locale)?.text;
     return text
       ? { title: text.title, summary: text.summary, locale: locale! }

@@ -5,15 +5,12 @@
       <span class="changelog__swatch changelog__swatch--ochre"></span>
       <span class="changelog__swatch changelog__swatch--indigo"></span>
     </div>
-    <p class="changelog__kicker">Histórico de versões</p>
-    <h1>Novidades.</h1>
-    <p class="changelog__deck">
-      O que mudou em cada versão publicada do ATLAS — novas leituras, recursos de exploração,
-      melhorias de acesso e correções.
-    </p>
+    <p class="changelog__kicker">{{ 'changelog.kicker' | t }}</p>
+    <h1>{{ 'changelog.title' | t }}</h1>
+    <p class="changelog__deck">{{ 'changelog.deck' | t }}</p>
     <div class="changelog__seal">
       @if (latestVersion()) {
-        <app-seal [label]="'Versão atual · ' + latestVersion()" tone="accent" />
+        <app-seal [label]="('changelog.sealPrefix' | t) + ' ' + latestVersion()" tone="accent" />
       }
       <a
         class="changelog__github-link"
@@ -21,7 +18,7 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        Releases no GitHub <app-icon name="arrow-right" />
+        {{ 'changelog.githubReleases' | t }} <app-icon name="arrow-right" />
       </a>
     </div>
   </header>
@@ -43,7 +40,7 @@
               target="_blank"
               rel="noopener noreferrer"
             >
-              Ver no GitHub <app-icon name="arrow-right" />
+              {{ 'changelog.viewOnGithub' | t }} <app-icon name="arrow-right" />
             </a>
           }
         </div>
@@ -67,7 +64,7 @@
                       <span class="release__text">{{ item.text }}</span>
                       @if (item.route) {
                         <a class="release__link" [routerLink]="item.route">
-                          Abrir <app-icon name="arrow-right" />
+                          {{ 'changelog.openRoute' | t }} <app-icon name="arrow-right" />
                         </a>
                       }
                     </div>

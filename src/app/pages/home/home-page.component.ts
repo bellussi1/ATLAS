@@ -12,6 +12,8 @@ import { RouterLink } from '@angular/router';
 import { featureWithEditorialSlot, rankByPopularity } from '@core/analytics/popularity';
 import { catalogueUrl, explorerCatalogues } from '@core/content/queries/explorer-catalogues';
 import { WORLD_MAP_ERA_PRESETS } from '@core/content/queries/world-map-eras';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
+import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 import { readingPath } from '@core/routing/reading-routes';
 import popularity from '@metrics/popularity.json';
 import { AtlasRevealDirective } from '@shared/directives/reveal/reveal.directive';
@@ -55,10 +57,10 @@ interface HomeData {
 
 interface HomeItinerary {
   slug: string;
-  kindLabel: string;
-  title: string;
-  question: string;
-  stopsLabel: string;
+  kindKey: UiTranslationKey;
+  titleKey: UiTranslationKey;
+  questionKey: UiTranslationKey;
+  stopsKey: UiTranslationKey;
   palette: MosaicPalette;
   seed: number;
 }
@@ -66,31 +68,28 @@ interface HomeItinerary {
 const FEATURED_ITINERARIES: readonly HomeItinerary[] = [
   {
     slug: 'trabalhismo-e-estado-social',
-    kindLabel: 'Histórico',
-    title: 'Trabalhismo, Estado social e reformas no século XX',
-    question:
-      'Como projetos trabalhistas e social-democratas combinaram direitos do trabalho, industrialização e democracia?',
-    stopsLabel: '6 paradas · 2 ramos',
+    kindKey: 'home.itinerary.trabalhismo.kind',
+    titleKey: 'home.itinerary.trabalhismo.title',
+    questionKey: 'home.itinerary.trabalhismo.question',
+    stopsKey: 'home.itinerary.trabalhismo.stops',
     palette: 'tissi',
     seed: 17,
   },
   {
     slug: 'comparativo-liberdade',
-    kindLabel: 'Comparativo',
-    title: 'Liberalismo e socialismo: liberdade, propriedade e Estado',
-    question:
-      'Como tradições políticas distintas respondem ao conflito entre liberdade individual, propriedade e ação estatal?',
-    stopsLabel: '6 paradas · 2 ramos',
+    kindKey: 'home.itinerary.liberdade.kind',
+    titleKey: 'home.itinerary.liberdade.title',
+    questionKey: 'home.itinerary.liberdade.question',
+    stopsKey: 'home.itinerary.liberdade.stops',
     palette: 'atlas',
     seed: 23,
   },
   {
     slug: 'criticas-aos-autoritarismos',
-    kindLabel: 'Conceitual',
-    title: 'Totalitarismo, partido único e crítica pluralista',
-    question:
-      'Como conceitos de totalitarismo, liberalismo e socialismo antiautoritário analisam regimes de partido único?',
-    stopsLabel: '5 paradas · 2 ramos',
+    kindKey: 'home.itinerary.autoritarismos.kind',
+    titleKey: 'home.itinerary.autoritarismos.title',
+    questionKey: 'home.itinerary.autoritarismos.question',
+    stopsKey: 'home.itinerary.autoritarismos.stops',
     palette: 'liberal',
     seed: 31,
   },
@@ -118,6 +117,7 @@ const catalogueStamps: Record<string, StampTone> = {
     HomeHeroComponent,
     HomeHowtoComponent,
     RouterLink,
+    TranslatePipe,
   ],
   templateUrl: './home-page.component.html',
   styleUrl: './home-page.component.scss',
@@ -140,11 +140,17 @@ export class HomePage {
   /** Door under the pointer or focus; the poster previews that destination. */
   readonly doorMode = signal<PosterLoomMode | null>(null);
   /** Catalogues offered on the home page; the search page lists the rest. */
-  readonly catalogues = explorerCatalogues.filter((catalogue) =>
-    ['pessoas', 'obras', 'paises', 'acontecimentos', 'conceitos', 'fontes'].includes(
-      catalogue.path,
-    ),
-  );
+  readonly catalogues = explorerCatalogues
+    .filter((catalogue) =>
+      ['pessoas', 'obras', 'paises', 'acontecimentos', 'conceitos', 'fontes'].includes(
+        catalogue.path,
+      ),
+    )
+    .map((catalogue) => ({
+      ...catalogue,
+      titleKey: `catalogue.${catalogue.path}.title` as UiTranslationKey,
+      descriptionKey: `catalogue.${catalogue.path}.description` as UiTranslationKey,
+    }));
   readonly stats = compiledHome.counts;
   readonly catalogueUrl = catalogueUrl;
   /** Published readings compiled into the home, ranked by 30-day audiences with one editorial slot. */
