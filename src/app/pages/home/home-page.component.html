@@ -1,4 +1,4 @@
-<app-home-hero-variants
+<app-home-hero
   [stats]="stats"
   [seed]="seed()"
   [doorMode]="doorMode()"
@@ -121,6 +121,7 @@
             >
               <span class="era-stop__years">{{ era.label }}</span>
               <span class="era-stop__note">{{ era.note }}</span>
+              <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
             </a>
           </li>
         }
@@ -250,43 +251,3 @@
 </section>
 
 <app-home-howto />
-
-<section
-  class="method"
-  id="metodo"
-  aria-labelledby="method-title"
-  data-tone-section
-  style="
-    --band-bg: var(--color-ink);
-    --band-fg: var(--color-ochre-paper);
-    --band-em: var(--color-archive);
-  "
->
-  <header class="atlas-band-heading" appReveal data-reveal="wipe">
-    <p class="atlas-band-number atlas-band-number--leaf" aria-hidden="true">E</p>
-    <h2 id="method-title">Como ler <em>o acervo.</em></h2>
-    <p>Cada trecho carrega uma marca que diz que tipo de afirmação ele é.</p>
-  </header>
-  <ul class="method-list" appReveal>
-    <li class="method-card" data-stagger style="--stagger: 0">
-      <span class="method-shape method-shape--fact" aria-hidden="true"></span>
-      <strong>Fato documentado</strong>
-      <p>Afirmações acompanhadas de fonte identificável, perto do texto.</p>
-    </li>
-    <li class="method-card" data-stagger style="--stagger: 1">
-      <span class="method-shape method-shape--reading" aria-hidden="true"></span>
-      <strong>Interpretação</strong>
-      <p>Leituras atribuídas a autores e correntes, nunca apresentadas como fato.</p>
-    </li>
-    <li class="method-card" data-stagger style="--stagger: 2">
-      <span class="method-shape method-shape--debate" aria-hidden="true"></span>
-      <strong>Controvérsia</strong>
-      <p>Debates com defesa, crítica e limites explícitos, sem simetria inventada.</p>
-    </li>
-    <li class="method-card" data-stagger style="--stagger: 3">
-      <span class="method-shape method-shape--gap" aria-hidden="true"></span>
-      <strong>Lacuna</strong>
-      <p>O que ainda não foi revisado aparece marcado como pendente.</p>
-    </li>
-  </ul>
-</section>

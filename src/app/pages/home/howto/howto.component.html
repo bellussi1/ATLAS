@@ -68,8 +68,14 @@
     </ul>
   </div>
   <p class="howto-archive" appReveal>
-    Já sabe o que procura?
-    <a routerLink="/acervo">Buscar no acervo <app-icon name="arrow-right" /></a>
-    <span>{{ archive.verbetes }} verbetes e {{ archive.sources }} fontes.</span>
+    <span class="howto-archive__copy">
+      Já sabe o que procura?
+      <span class="howto-archive__stats"
+        >{{ archive.verbetes }} verbetes e {{ archive.sources }} fontes.</span
+      >
+    </span>
+    <a class="howto-archive__cta atlas-press" routerLink="/acervo"
+      >Buscar no acervo <app-icon name="arrow-right"
+    /></a>
   </p>
 </section>

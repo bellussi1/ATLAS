@@ -6,291 +6,7 @@
   transition: background-color var(--motion-slow) var(--ease-out);
 }
 
-.poster {
-  display: grid;
-  /* The hero fills the first screen, so the search band starts below the fold. */
-  min-height: calc(100svh - var(--header-offset, 0px));
-  grid-template-columns: minmax(0, 1.25fr) minmax(16rem, 0.9fr);
-  gap: clamp(1.5rem, 4vw, 4rem);
-  align-items: stretch;
-  padding: clamp(1.5rem, 4vw, 3.5rem) var(--home-inline) clamp(2rem, 4vw, 3rem);
-}
-h1 {
-  margin: 0;
-  font: 700 clamp(3.75rem, 12.5vw, 11.25rem) / 0.86 var(--font-sans);
-  letter-spacing: var(--tracking-display);
-  font-stretch: var(--stretch-display);
-}
-h1 em {
-  color: var(--color-accent);
-  font-family: var(--font-display-contrast);
-  font-size: 0.905em;
-  font-style: normal;
-  font-weight: 900;
-  font-stretch: 92%;
-  font-variation-settings:
-    'wght' 900,
-    'wdth' 92;
-  letter-spacing: -0.02em;
-}
-h1 .line {
-  display: block;
-}
-h1 .line + .line {
-  padding-left: 0.4em;
-}
-
-/* Hero entrance: title lines rise out of a mask, then the copy and doors follow once. */
-@media (prefers-reduced-motion: no-preference) {
-  h1 .line {
-    clip-path: inset(-0.2em -0.3em -0.45em -0.3em);
-    animation: poster-rise 720ms var(--ease-out) both;
-  }
-  h1 .line + .line {
-    animation-delay: 110ms;
-  }
-  h1 em {
-    display: inline-block;
-    margin-bottom: -0.22em;
-    padding-bottom: 0.22em;
-    background: linear-gradient(var(--color-accent), var(--color-accent)) left 100% / 0 0.06em
-      no-repeat;
-    animation: poster-underline 520ms var(--ease-out) 640ms forwards;
-  }
-  .poster-lead {
-    animation: poster-fade 560ms var(--ease-out) 260ms both;
-  }
-  .poster-door {
-    animation: poster-fade 480ms var(--ease-out) calc(380ms + var(--door, 0) * 70ms) both;
-  }
-  .poster-art {
-    animation: poster-stage 760ms var(--ease-out) 160ms both;
-  }
-  @supports (animation-timeline: view()) {
-    .poster-art {
-      animation:
-        poster-stage 760ms var(--ease-out) 160ms both,
-        poster-drift linear both;
-      animation-timeline: auto, view();
-      animation-range:
-        normal,
-        exit 0% exit 100%;
-    }
-    .poster-copy h1 {
-      animation: poster-title-drift linear both;
-      animation-timeline: view();
-      animation-range: exit 0% exit 100%;
-    }
-  }
-}
-@keyframes poster-rise {
-  from {
-    clip-path: inset(-0.2em -0.3em 100% -0.3em);
-    translate: 0 0.35em;
-  }
-}
-@keyframes poster-underline {
-  to {
-    background-size: 100% 0.06em;
-  }
-}
-@keyframes poster-fade {
-  from {
-    opacity: 0;
-    translate: 0 14px;
-  }
-}
-@keyframes poster-stage {
-  from {
-    opacity: 0;
-    translate: 24px 18px;
-    rotate: 2deg;
-  }
-}
-@keyframes poster-drift {
-  to {
-    translate: 0 -12%;
-    rotate: -3deg;
-  }
-}
-@keyframes poster-title-drift {
-  to {
-    translate: -4% 0;
-    opacity: 0.35;
-  }
-}
-.poster-lead {
-  max-width: 36ch;
-  margin: clamp(2rem, 3.5vw, 3rem) 0 0;
-  padding-left: 1rem;
-  border-left: 0.5rem solid var(--color-accent);
-  font: 400 clamp(1.15rem, 1.8vw, 1.45rem) / 1.5 var(--font-serif);
-}
-.poster-actions {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, max-content));
-  gap: 0.75rem 1rem;
-  margin-top: clamp(1.25rem, 2.5vw, 1.75rem);
-  > :nth-child(2) {
-    --door: 1;
-  }
-  > :nth-child(3) {
-    --door: 2;
-  }
-  > :nth-child(4) {
-    --door: 3;
-  }
-}
-/* Hero doors: a pigment swatch beside a light label, like the stamps of the colour board. */
-.poster-door {
-  --door-swatch: var(--surface-stamp-vermelho);
-  --door-swatch-ink: var(--text-on-stamp-vermelho);
-
-  display: flex;
-  align-items: stretch;
-  min-height: var(--control-min-size);
-  border: 2px solid var(--color-ink);
-  background: var(--color-surface-raised);
-  box-shadow: var(--shadow-offset-sm) var(--color-ink);
-  color: var(--color-ink);
-  text-decoration: none;
-  transition:
-    transform var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out);
-  &[data-tone='jenipapo'] {
-    --door-swatch: var(--surface-stamp-jenipapo);
-    --door-swatch-ink: var(--text-on-stamp-jenipapo);
-  }
-  &[data-tone='ocre'] {
-    --door-swatch: var(--surface-stamp-ocre);
-    --door-swatch-ink: var(--text-on-stamp);
-  }
-  &[data-tone='mata'] {
-    --door-swatch: var(--surface-stamp-mata);
-    --door-swatch-ink: var(--text-on-stamp);
-  }
-  > .atlas-arrow {
-    align-self: center;
-    margin-inline: 0.5rem 0.75rem;
-  }
-}
-.poster-door__swatch {
-  display: grid;
-  flex: none;
-  place-items: center;
-  inline-size: 2.75rem;
-  border-inline-end: 2px solid var(--color-ink);
-  background: var(--door-swatch);
-  color: var(--door-swatch-ink);
-}
-.poster-door__body {
-  display: grid;
-  flex: 1;
-  align-content: center;
-  gap: 0.1rem;
-  padding: 0.5rem 0.75rem;
-  strong {
-    font: 750 var(--text-body) / 1.2 var(--font-sans);
-  }
-  small {
-    color: var(--color-ink-muted);
-    font: 500 var(--text-caption) / 1.2 var(--font-numeric);
-    font-variant-numeric: tabular-nums;
-  }
-}
-@media (hover: hover) and (pointer: fine) {
-  .poster-door:hover {
-    transform: translate(-2px, -2px);
-    box-shadow: var(--shadow-offset-md) var(--color-ink);
-  }
-}
-.poster-door:focus-visible {
-  outline: var(--focus-width) solid var(--color-focus);
-  outline-offset: var(--focus-offset);
-}
-.poster-door__glyph {
-  flex: none;
-  width: 0.9rem;
-  height: 0.9rem;
-  &--square {
-    border: 2px solid currentcolor;
-  }
-  &--circle {
-    border-radius: var(--radius-circle);
-    background: currentcolor;
-  }
-  &--ring {
-    border: 3px solid currentcolor;
-    border-radius: var(--radius-circle);
-  }
-  &--half {
-    height: 0.45rem;
-    border-radius: 0.9rem 0.9rem 0 0;
-    background: currentcolor;
-  }
-}
-.console {
-  display: grid;
-  grid-template-columns: minmax(0, 48rem);
-  justify-content: center;
-  gap: 1rem clamp(1.5rem, 4vw, 4rem);
-  align-items: end;
-  padding: clamp(1.5rem, 3vw, 2.25rem) var(--home-inline);
-  background: var(--surface-poster);
-  color: var(--text-on-poster);
-}
-form {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  align-items: end;
-}
-.console ::ng-deep .atlas-field label {
-  color: var(--text-on-poster);
-  font: var(--text-small)/1.5 var(--font-mono);
-}
-.console ::ng-deep .atlas-field input {
-  min-height: 3.5rem;
-  border: 0;
-  border-radius: 0;
-  background: var(--color-canvas);
-  color: var(--color-ink);
-  font: 1.125rem var(--font-serif);
-}
-.search-button {
-  transition:
-    transform var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out),
-    background-color var(--motion-fast);
-  min-height: 3.5rem;
-  box-shadow: 4px 4px 0 var(--color-ochre-paper);
-  padding: 0 1.5rem;
-  border: 0;
-  background: var(--color-accent);
-  color: var(--color-on-strong-surface);
-  font-weight: 650;
-  cursor: pointer;
-}
-.search-button:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 6px 6px 0 var(--color-ochre-paper);
-  background: var(--color-accent-hover);
-}
-.search-button:active {
-  transform: translate(3px, 3px);
-  box-shadow: 1px 1px 0 var(--color-ochre-paper);
-}
-.console ::ng-deep .atlas-field input {
-  transition: box-shadow var(--motion-standard) var(--ease-out);
-}
-.console ::ng-deep .atlas-field input:focus {
-  box-shadow: 0 0.35rem 0 var(--color-ochre-paper);
-}
-.console :focus-visible {
-  outline-color: var(--color-ochre-paper);
-}
-
-.readings,
-.method {
+.readings {
   padding: clamp(3rem, 7vw, 6rem) var(--home-inline);
 }
 .atlas-band-number--square {
@@ -305,9 +21,6 @@ form {
 .atlas-band-number--quarter {
   border-radius: 0 60% 0 0;
 }
-.atlas-band-number--leaf {
-  border-radius: 0 50% 0 50%;
-}
 :global(.atlas-reveal) .atlas-band-heading.is-pending {
   .atlas-band-number--half {
     transform: translateY(14px) scale(0.8);
@@ -317,9 +30,6 @@ form {
   }
   .atlas-band-number--quarter {
     transform: scale(0.75) rotate(18deg);
-  }
-  .atlas-band-number--leaf {
-    transform: scale(0.75) rotate(-24deg);
   }
 }
 
@@ -334,6 +44,7 @@ form {
 .readings-anatomy {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-4) var(--space-6);
   margin: 0;
   padding: 0;
   list-style: none;
@@ -344,13 +55,14 @@ form {
       'mark title'
       'mark note';
     column-gap: 0.75rem;
-    row-gap: 0.15rem;
-    padding: 0.9rem 0.75rem 0.9rem 0;
-    border-bottom: 1px solid var(--color-border-strong);
+    row-gap: 0.2rem;
+    padding: var(--space-4) 0 var(--space-2);
+    border-top: 2px solid var(--color-ink);
+    background: transparent;
   }
   strong {
     grid-area: title;
-    font: 750 var(--text-body) / 1.2 var(--font-sans);
+    font: 800 var(--text-body) / 1.2 var(--font-display-contrast);
   }
   li > span:last-child {
     grid-area: note;
@@ -389,7 +101,7 @@ form {
   padding: 0;
   border: 2px solid var(--color-ink);
   background: var(--color-surface-raised);
-  box-shadow: 6px 6px 0 var(--color-ink);
+  box-shadow: var(--shadow-offset-lg) var(--color-ink);
   list-style: none;
   li + li {
     border-top: 1px solid var(--color-border-strong);
@@ -405,14 +117,18 @@ form {
   align-items: center;
   column-gap: 0.75rem;
   min-height: var(--control-min-size);
-  padding: 0.7rem 0.9rem 0.7rem 1rem;
+  padding: 0.75rem 0.9rem 0.75rem 1rem;
   border-left: 0.4rem solid var(--reading-color);
   color: var(--color-ink);
   text-decoration: none;
-  transition: background-color var(--motion-fast) var(--ease-out);
+  transition:
+    background-color var(--motion-fast) var(--ease-out),
+    border-left-width var(--motion-fast) var(--ease-out),
+    padding-left var(--motion-fast) var(--ease-out);
   strong {
     grid-area: title;
-    font: 750 var(--text-subhead) / 1.15 var(--font-sans);
+    font: 800 var(--text-subhead) / 1.15 var(--font-display-contrast);
+    transition: color var(--motion-fast) var(--ease-out);
   }
   .atlas-arrow {
     grid-area: go;
@@ -420,10 +136,14 @@ form {
   }
   &:hover,
   &:focus-visible {
-    background: var(--color-canvas);
+    background: var(--color-desk-card);
+    border-left-width: 0.75rem;
+    strong {
+      color: var(--reading-color);
+    }
   }
   &:hover .atlas-arrow {
-    translate: 4px 0;
+    translate: 5px 0;
   }
 }
 .reading-line[data-reading='liberalismo'] {
@@ -444,10 +164,26 @@ form {
   white-space: nowrap;
 }
 .reading-line--all {
-  --reading-color: var(--color-border-strong);
-  background: var(--color-canvas);
+  --reading-color: var(--color-accent);
+  background: var(--color-ink);
+  color: var(--color-canvas);
   strong {
     font-size: var(--text-body);
+  }
+  .reading-line__note {
+    color: color-mix(in srgb, var(--color-canvas) 78%, transparent);
+  }
+  &:hover,
+  &:focus-visible {
+    background: var(--surface-stamp-vermelho);
+    color: var(--text-on-stamp-vermelho);
+    border-left-color: var(--color-ochre-paper);
+    strong {
+      color: inherit;
+    }
+    .reading-line__note {
+      color: inherit;
+    }
   }
 }
 
@@ -466,17 +202,40 @@ form {
 .map-band__globe {
   display: grid;
   justify-items: center;
-  gap: 0.75rem;
+  gap: 0.9rem;
+  padding: clamp(1.25rem, 2.5vw, 1.75rem);
+  border: 2px solid var(--color-ink);
+  background: var(--color-desk-card);
+  box-shadow: var(--shadow-offset-md) var(--color-ink);
   color: var(--color-ink);
   text-decoration: none;
+  transition:
+    transform var(--motion-fast) var(--ease-out),
+    box-shadow var(--motion-fast) var(--ease-out);
   svg {
     inline-size: min(100%, 17rem);
     overflow: visible;
     transition: rotate 420ms var(--ease-out);
   }
-  &:hover svg,
-  &:focus-visible svg {
-    rotate: -8deg;
+  &:hover,
+  &:focus-visible {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--shadow-offset-lg) var(--color-ink);
+    svg {
+      rotate: -8deg;
+    }
+    .map-band__open {
+      background: var(--color-cartographic);
+      box-shadow: var(--shadow-offset-md) var(--color-ink);
+      .atlas-arrow {
+        translate: 4px 0;
+      }
+    }
+  }
+}
+@media (hover: hover) and (pointer: fine) {
+  .map-band__body:has(.era-stop:hover) .map-band__globe svg {
+    rotate: 6deg;
   }
 }
 .globe-sea {
@@ -520,17 +279,26 @@ form {
   border: 2px solid var(--color-ink);
   background: var(--color-ink);
   color: var(--color-canvas);
-  box-shadow: 4px 4px 0 var(--color-cartographic);
-  font: 700 var(--text-small) / 1.2 var(--font-sans);
+  box-shadow: var(--shadow-offset-sm) var(--color-cartographic);
+  font: 700 var(--text-small) / 1.2 var(--font-display-contrast);
+  transition:
+    background-color var(--motion-fast) var(--ease-out),
+    box-shadow var(--motion-fast) var(--ease-out);
+  .atlas-arrow {
+    transition: translate var(--motion-fast) var(--ease-out);
+  }
 }
 .map-band__kicker {
   margin: 0 0 0.75rem;
   color: var(--color-ink-muted);
-  font: var(--text-small) / 1.4 var(--font-serif);
+  font: 700 var(--text-caption) / 1.3 var(--font-display-contrast);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
 }
 .era-rail {
   position: relative;
   display: grid;
+  gap: var(--space-2);
   margin: 0;
   padding: 0 0 0 1.5rem;
   list-style: none;
@@ -546,37 +314,60 @@ form {
 .era-stop {
   position: relative;
   display: grid;
-  grid-template-columns: 7.5rem minmax(0, 1fr);
-  align-items: baseline;
+  grid-template-columns: 7.75rem minmax(0, 1fr) auto;
+  align-items: center;
   gap: 0.25rem 1rem;
-  padding: 0.75rem 0.75rem 0.75rem 0.5rem;
-  border-bottom: 1px solid var(--color-border-strong);
+  padding: 0.85rem 0.9rem;
+  border: 1.5px solid var(--color-border-strong);
+  background: var(--color-surface-raised);
   color: var(--color-ink);
   text-decoration: none;
-  transition: background-color var(--motion-fast) var(--ease-out);
+  transition:
+    transform var(--motion-fast) var(--ease-out),
+    box-shadow var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast) var(--ease-out),
+    background-color var(--motion-fast) var(--ease-out);
   &::before {
     content: '';
     position: absolute;
     inset-inline-start: -1.45rem;
-    inset-block-start: 1rem;
+    inset-block-start: 50%;
     inline-size: 0.85rem;
     block-size: 0.85rem;
     border: 2px solid var(--color-ink);
     background: var(--color-ochre-paper);
-    rotate: 45deg;
+    transform: translateY(-50%) rotate(45deg);
+    transition:
+      transform var(--motion-standard) var(--ease-out),
+      background-color var(--motion-fast) var(--ease-out);
+  }
+  .atlas-arrow {
+    align-self: center;
+    transition: translate var(--motion-fast) var(--ease-out);
   }
   &:hover,
   &:focus-visible {
-    background: var(--color-canvas);
+    border-color: var(--color-ink);
+    background: var(--color-desk-card);
+    box-shadow: var(--shadow-offset-sm) var(--color-ink);
+    transform: translateX(4px);
+    .era-stop__years {
+      color: var(--color-cartographic);
+    }
+    .atlas-arrow {
+      translate: 4px 0;
+    }
   }
   &:hover::before,
   &:focus-visible::before {
     background: var(--color-accent);
+    transform: translateY(-50%) rotate(135deg) scale(1.2);
   }
 }
 .era-stop__years {
-  font: 750 var(--text-subhead) / 1.1 var(--font-numeric);
+  font: 800 var(--text-subhead) / 1.1 var(--font-display-contrast);
   font-variant-numeric: tabular-nums;
+  transition: color var(--motion-fast) var(--ease-out);
 }
 .era-stop__note {
   color: var(--color-ink-muted);
@@ -584,7 +375,11 @@ form {
 }
 @media (max-width: 40rem) {
   .era-stop {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr) auto;
+    .atlas-arrow {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+    }
   }
 }
 
@@ -772,72 +567,6 @@ form {
   transform: translate(2px, 2px);
 }
 
-/* Como ler o acervo: four plaques that reuse the shapes of the markers. */
-.method {
-  border-top: 1px solid var(--color-border-strong);
-}
-.method-list {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: clamp(1rem, 2vw, 1.5rem);
-  margin: clamp(1.5rem, 3vw, 2.5rem) 0 0;
-  padding: 0;
-  list-style: none;
-}
-.method-card {
-  display: grid;
-  grid-template-columns: 4rem minmax(0, 1fr);
-  grid-template-areas:
-    'shape title'
-    'text text';
-  gap: 0.5rem 1rem;
-  align-items: center;
-  padding: 1.25rem;
-  border: 3px solid var(--color-ink);
-  background: var(--color-surface-raised);
-  box-shadow: var(--shadow-offset-md) var(--color-ink);
-  transition:
-    transform var(--motion-standard) var(--ease-out),
-    box-shadow var(--motion-standard) var(--ease-out),
-    background-color var(--motion-standard);
-  strong {
-    grid-area: title;
-    overflow-wrap: anywhere;
-    font: 800 1.375rem/1.1 var(--font-sans);
-    letter-spacing: var(--tracking-display);
-    font-stretch: var(--stretch-display);
-  }
-  p {
-    grid-area: text;
-    margin: 0.5rem 0 0;
-    color: var(--color-ink-muted);
-    font: var(--text-body)/1.55 var(--font-serif);
-  }
-}
-.method-shape {
-  grid-area: shape;
-  display: block;
-  inline-size: 4rem;
-  block-size: 4rem;
-  transition:
-    border-radius var(--motion-standard) var(--ease-out),
-    rotate var(--motion-standard) var(--ease-out);
-}
-.method-shape--fact {
-  background: var(--color-ink);
-}
-.method-shape--reading {
-  border-radius: var(--radius-circle);
-  background: var(--color-accent);
-}
-.method-shape--debate {
-  border-start-end-radius: 100%;
-  background: var(--color-indigo);
-}
-.method-shape--gap {
-  border: 3px dashed var(--color-ink);
-}
-
 @media (hover: hover) and (pointer: fine) {
   .door a:hover {
     transform: translate(-3px, -4px);
@@ -851,31 +580,8 @@ form {
   .door a:hover .door-glyph {
     rotate: 90deg;
   }
-  .method-card:hover {
-    transform: translate(-3px, -3px);
-    box-shadow: var(--shadow-offset-lg) var(--color-ink);
-    background: var(--color-canvas);
-  }
-  .method-card:hover .method-shape--fact {
-    rotate: 90deg;
-  }
-  .method-card:hover .method-shape--reading {
-    border-radius: 0.5rem;
-  }
-  .method-card:hover .method-shape--debate {
-    rotate: 90deg;
-  }
-  .method-card:hover .method-shape--gap {
-    border-radius: var(--radius-circle);
-  }
-}
-@media (max-width: 80rem) {
-  .method-list {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
 }
 @media (max-width: 60rem) {
-  .console,
   .readings-brief,
   .map-band__body {
     grid-template-columns: 1fr;
@@ -898,9 +604,6 @@ form {
   }
 }
 @media (max-width: 40rem) {
-  .method-list {
-    grid-template-columns: minmax(0, 1fr);
-  }
   .readings-anatomy {
     grid-template-columns: minmax(0, 1fr);
   }
@@ -936,19 +639,6 @@ form {
   }
   .door-note {
     font-size: var(--text-compact);
-  }
-}
-@media (max-width: 47.99rem) {
-  .poster {
-    grid-template-columns: 1fr;
-  }
-}
-@media (max-width: 30rem) {
-  .poster-actions {
-    grid-template-columns: minmax(0, 1fr);
-  }
-  .search-button {
-    min-height: var(--control-min-size);
   }
 }
 
@@ -1067,14 +757,15 @@ form {
   .reading-line,
   .reading-line .atlas-arrow,
   .era-stop,
+  .era-stop::before,
+  .era-stop .atlas-arrow,
+  .map-band__globe,
   .map-band__globe svg,
+  .map-band__open,
+  .map-band__open .atlas-arrow,
   .door a,
   .door-glyph,
-  .door-go,
-  .method-card,
-  .method-shape,
-  .search-button,
-  .console ::ng-deep .atlas-field input {
+  .door-go {
     transition: none;
   }
 }
@@ -1155,32 +846,16 @@ form {
   }
 }
 
-/* Phones: shorter stacks. Doors and catalogue types pair up, itineraries swipe sideways. */
+/* Phones: shorter stacks. Catalogue types pair up, itineraries swipe sideways. */
 @media (max-width: 40rem) {
-  .poster-actions {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 0.6rem;
-  }
-  .poster-door {
-    min-height: 3.5rem;
-  }
-  .poster-door__body {
-    padding-inline: 0.55rem;
-    small,
-    .atlas-arrow {
-      display: none;
-    }
-    strong {
-      font-size: var(--text-small);
-    }
-  }
   .readings-anatomy {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem 0.9rem;
     li {
       grid-template-columns: 2.25rem minmax(0, 1fr);
       grid-template-areas: 'mark title';
       align-items: center;
-      padding-block: 0.6rem;
+      padding: 0.65rem 0 0.25rem;
     }
     li > span:last-child {
       display: none;
