@@ -4341,6 +4341,24 @@
         "url": "https://pt.wikipedia.org/wiki/Lu%C3%ADs_XIV_de_Fran%C3%A7a",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-jesse-souza-wiki-topic-brasilia",
+      "fromEntityId": "wiki-topic-jesse-souza",
+      "toEntityId": "wiki-topic-brasilia",
+      "type": "participated_in",
+      "label": "estudou",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Conclusão da graduação em Direito na Universidade de Brasília. (1981).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Jess%C3%A9_Souza",
+        "retrievedAt": "2026-11-17"
+      }
     }
   ],
   "learningPaths": []

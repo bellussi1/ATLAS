@@ -21800,6 +21800,24 @@
         "url": "https://pt.wikipedia.org/wiki/Get%C3%BAlio_Vargas",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-errico-malatesta-wiki-topic-europa",
+      "fromEntityId": "wiki-topic-errico-malatesta",
+      "toEntityId": "wiki-topic-europa",
+      "type": "documented-association",
+      "label": "foi para",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Malatesta regressou à Europa e foi para a França. (1889).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-errico-malatesta-012"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Errico_Malatesta",
+        "retrievedAt": "2026-11-04"
+      }
     }
   ],
   "learningPaths": []
