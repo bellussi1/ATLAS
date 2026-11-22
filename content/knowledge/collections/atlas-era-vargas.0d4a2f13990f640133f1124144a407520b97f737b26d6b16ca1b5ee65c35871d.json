@@ -4839,6 +4839,42 @@
         "url": "https://pt.wikipedia.org/wiki/Sele%C3%A7%C3%A3o_Brasileira_de_Futebol",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-deodoro-da-fonseca-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-topic-deodoro-da-fonseca",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "documented-association",
+      "label": "morreu",
+      "reverseLabel": "foi o local da morte",
+      "context": "[conferência de IA] Morte de Deodoro da Fonseca no Rio de Janeiro. (1892-08-23).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-deodoro-da-fonseca-012"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Deodoro_da_Fonseca",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-sociedade-esportiva-palmeiras-wiki-topic-getulio-vargas",
+      "fromEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
+      "toEntityId": "wiki-topic-getulio-vargas",
+      "type": "influenced",
+      "label": "renomeou",
+      "reverseLabel": "foi alvo de renomeação por",
+      "context": "[conferência de IA] Em 1942, durante a Segunda Guerra Mundial, o clube passou a se chamar Sociedade Esportiva Palmeiras, em meio à pressão do governo de Getúlio Vargas.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sociedade-esportiva-palmeiras-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras",
+        "retrievedAt": "2026-11-17"
+      }
     }
   ],
   "learningPaths": []

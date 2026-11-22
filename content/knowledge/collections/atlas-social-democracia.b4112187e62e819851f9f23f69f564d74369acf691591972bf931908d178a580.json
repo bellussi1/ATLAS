@@ -23952,6 +23952,42 @@
         "url": "https://pt.wikipedia.org/wiki/Partido_Social-Democrata_da_Alemanha",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-europa-wiki-topic-socialismo-democratico",
+      "fromEntityId": "wiki-topic-europa",
+      "toEntityId": "wiki-topic-socialismo-democratico",
+      "type": "documented-association",
+      "label": "abrigou",
+      "reverseLabel": "pertence",
+      "context": "[conferência de IA] A história do socialismo democrático remonta aos pensadores socialistas do século XIX em toda a Europa e ao movimento cartista na Grã-Bretanha, que compartilhavam a demanda por tomada de decisão democrática e propriedade pública dos meios de produção.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-socialismo-democratico-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Socialismo_democr%C3%A1tico",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-willy-brandt-wiki-topic-alemanha",
+      "fromEntityId": "wiki-topic-willy-brandt",
+      "toEntityId": "wiki-topic-alemanha",
+      "type": "participated_in",
+      "label": "governou",
+      "reverseLabel": "foi governada por",
+      "context": "[conferência de IA] Início do mandato como chanceler da República Federal da Alemanha. (1969).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-willy-brandt-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Willy_Brandt",
+        "retrievedAt": "2026-11-04"
+      }
     }
   ],
   "learningPaths": []
