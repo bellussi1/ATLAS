@@ -48,12 +48,28 @@ function serializeJsonLd(data) {
   return JSON.stringify(data).replace(/</g, '\\u003c');
 }
 
+const HTML_ENTITIES = {
+  quot: '"',
+  amp: '&',
+  lt: '<',
+  gt: '>',
+};
+
 function decodeAttr(value) {
-  return String(value)
-    .replace(/&quot;/g, '"')
-    .replace(/&amp;/g, '&')
-    .replace(/&lt;/g, '<')
-    .replace(/&gt;/g, '>');
+  return String(value).replace(/&(quot|amp|lt|gt);/g, (_, entity) => HTML_ENTITIES[entity]);
+}
+
+function stripJsonLdScripts(html) {
+  let next = html;
+  let prev;
+  do {
+    prev = next;
+    next = next.replace(
+      /<script\s+type="application\/ld\+json">[\s\S]*?<\/script\b[^>]*>\s*/gi,
+      '',
+    );
+  } while (next !== prev);
+  return next;
 }
 
 function extractTitle(html) {
@@ -601,8 +617,8 @@ export async function applySeo({
         '',
       )
       .replace(/<meta\s+name="twitter:image(?::alt)?"[^>]*>\s*/gi, '')
-      .replace(/<meta\s+name="twitter:card"[^>]*>\s*/gi, '')
-      .replace(/<script\s+type="application\/ld\+json">[\s\S]*?<\/script>\s*/gi, '');
+      .replace(/<meta\s+name="twitter:card"[^>]*>\s*/gi, '');
+    html = stripJsonLdScripts(html);
 
     const hasTwitterTitle = /<meta\s+name="twitter:title"\s/i.test(html);
     const hasTwitterDescription = /<meta\s+name="twitter:description"\s/i.test(html);
