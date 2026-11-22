@@ -148,6 +148,10 @@ export class SiteHeaderComponent {
     );
   }
 
+  toggleLocale(): void {
+    this.i18n.setLocale(this.i18n.locale() === 'pt-BR' ? 'en' : 'pt-BR');
+  }
+
   search(event: Event): void {
     event.preventDefault();
     void this.router.navigate(['/acervo'], {
