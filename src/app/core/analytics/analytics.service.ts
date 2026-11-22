@@ -26,6 +26,8 @@ export class AnalyticsService {
   start(): void {
     if (this.started || typeof window === 'undefined') return;
     this.started = true;
+    const host = window.location.hostname;
+    if (host === 'localhost' || host === '127.0.0.1' || host === '[::1]') return;
     const config = window.__ATLAS_ANALYTICS__;
     if (!config?.cloudflare) return;
     effect(() => {
