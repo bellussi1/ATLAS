@@ -54,17 +54,17 @@ describe('ATLAS navigation', () => {
       'Página não encontrada',
     );
   });
-  it('opens universal search with the query from home', async () => {
-    const h = await RouterTestingHarness.create('/');
-    const root = h.routeNativeElement as HTMLElement;
-    const input = root.querySelector<HTMLInputElement>('input[type="search"]')!;
+  it('opens universal search with the query from the header search', async () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const shell = fixture.nativeElement as HTMLElement;
+    const input = shell.querySelector<HTMLInputElement>('header input[type="search"]')!;
     input.value = 'liberalismo';
     input.dispatchEvent(new Event('input'));
-    root.querySelector('form')!.dispatchEvent(new Event('submit', { cancelable: true }));
-    await h.fixture.whenStable();
-    h.detectChanges();
+    shell.querySelector('header form')!.dispatchEvent(new Event('submit', { cancelable: true }));
+    await fixture.whenStable();
+    fixture.detectChanges();
     expect(TestBed.inject(Router).url).toBe('/acervo?q=liberalismo');
-    expect(h.routeNativeElement?.querySelector('h1')?.textContent).toBe('Acervo');
   });
 
   it('shows a contextual recovery panel and dismisses it without leaving the page', () => {

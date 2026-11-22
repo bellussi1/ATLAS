@@ -19,14 +19,6 @@
   box-shadow: var(--shadow-offset-lg) var(--color-ink);
 }
 
-.itineraries__kicker {
-  margin: 0 0 0.45rem;
-  color: var(--color-accent-hover);
-  font: 700 var(--text-caption) / 1.3 var(--font-mono);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
 .itineraries__head h1 {
   margin: 0;
   font-size: clamp(2.4rem, 5.5vw, 4.4rem);
@@ -39,29 +31,6 @@
   margin: 0.9rem 0 0;
   color: var(--color-ink-muted);
   font: var(--text-lead) / 1.55 var(--font-serif);
-}
-
-.itineraries__how {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 0.75rem;
-  margin: 1.35rem 0 0;
-  padding: 0;
-  list-style: none;
-}
-
-.itineraries__how li {
-  display: grid;
-  gap: 0.25rem;
-  padding: 0.7rem 0.85rem;
-  border: 1.5px solid var(--color-ink);
-  background: var(--color-surface-raised);
-  font: var(--text-small) / 1.35 var(--font-sans);
-}
-
-.how-num {
-  color: var(--color-accent-hover);
-  font: 700 var(--text-caption) / 1 var(--font-mono);
 }
 
 .itineraries__mosaic {
@@ -427,10 +396,6 @@
 }
 
 @media (max-width: 39.99rem) {
-  .itineraries__how {
-    grid-template-columns: minmax(0, 1fr);
-  }
-
   .itinerary-card {
     padding: 1rem;
     box-shadow: 4px 4px 0 var(--color-ink);

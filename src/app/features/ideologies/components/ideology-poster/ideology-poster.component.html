@@ -4,30 +4,6 @@
     <h1 id="ideology-title">{{ page().title }}</h1>
     <p class="poster-summary">{{ page().summary }}</p>
 
-    @if (figures().length) {
-      <ul class="poster-figures" [attr.data-count]="figures().length">
-        @for (figure of figures(); track figure.entity.id; let index = $index) {
-          <li [attr.data-frame]="figure.frame">
-            <a
-              class="figure-link"
-              [routerLink]="'/verbete/' + figure.entity.slug"
-              [attr.aria-description]="figure.note"
-            >
-              <span class="figure-motif" aria-hidden="true">
-                <app-geometric-mosaic
-                  [columns]="2"
-                  [rows]="2"
-                  [palette]="palette()"
-                  [seed]="figureSeed(figure.entity.slug, index)"
-                />
-              </span>
-              <span class="figure-name">{{ figure.label }}</span>
-            </a>
-          </li>
-        }
-      </ul>
-    }
-
     @if (trails().length) {
       <h2 class="poster-label">Comece por uma pergunta</h2>
       <ol class="poster-questions">
@@ -45,6 +21,19 @@
           </li>
         }
       </ol>
+    }
+  </div>
+
+  <div class="poster-art" aria-hidden="true">
+    @for (frame of decorativeFrames; track frame; let index = $index) {
+      <span class="poster-art__tile" [attr.data-frame]="frame">
+        <app-geometric-mosaic
+          [columns]="2"
+          [rows]="2"
+          [palette]="palette()"
+          [seed]="frameSeed(index)"
+        />
+      </span>
     }
   </div>
 </header>

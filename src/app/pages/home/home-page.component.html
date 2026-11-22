@@ -1,112 +1,10 @@
-<section class="poster" aria-labelledby="home-title" data-tone-section>
-  <div class="poster-copy">
-    <h1 appHeading="page" id="home-title">
-      <span class="line">Tudo</span>
-      <span class="line">se <em>liga.</em></span>
-    </h1>
-    <p class="poster-lead">
-      Ideias, pessoas, obras e acontecimentos formam uma rede. Escolha um ponto, abra o contexto e
-      siga a próxima conexão, sempre com a fonte por perto.
-    </p>
-    <div class="poster-actions" aria-label="Acesso rápido">
-      <a
-        class="poster-door atlas-press"
-        data-tone="vermelho"
-        routerLink="/leituras"
-        (pointerenter)="doorMode.set('acervo')"
-        (pointerleave)="doorMode.set(null)"
-        (focus)="doorMode.set('acervo')"
-        (blur)="doorMode.set(null)"
-      >
-        <span class="poster-door__swatch" aria-hidden="true"
-          ><span class="poster-door__glyph poster-door__glyph--square"></span
-        ></span>
-        <span class="poster-door__body">
-          <strong>Explorar leituras</strong>
-          <small
-            >{{ format(stats.readings) }} leituras contínuas em
-            {{ format(stats.chapters) }} capítulos</small
-          >
-        </span>
-        <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
-      </a>
-      <a
-        class="poster-door atlas-press"
-        data-tone="jenipapo"
-        routerLink="/grafos"
-        (pointerenter)="doorMode.set('grafo')"
-        (pointerleave)="doorMode.set(null)"
-        (focus)="doorMode.set('grafo')"
-        (blur)="doorMode.set(null)"
-      >
-        <span class="poster-door__swatch" aria-hidden="true"
-          ><span class="poster-door__glyph poster-door__glyph--circle"></span
-        ></span>
-        <span class="poster-door__body">
-          <strong>Abrir o grafo</strong>
-          <small>{{ format(stats.links) }} ligações em rede</small>
-        </span>
-        <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
-      </a>
-      <a
-        class="poster-door atlas-press"
-        data-tone="ocre"
-        routerLink="/mapa"
-        (pointerenter)="doorMode.set('mapa')"
-        (pointerleave)="doorMode.set(null)"
-        (focus)="doorMode.set('mapa')"
-        (blur)="doorMode.set(null)"
-      >
-        <span class="poster-door__swatch" aria-hidden="true"
-          ><span class="poster-door__glyph poster-door__glyph--ring"></span
-        ></span>
-        <span class="poster-door__body">
-          <strong>Ver o mapa-múndi</strong>
-          <small>Países e impérios no tempo</small>
-        </span>
-        <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
-      </a>
-      <a
-        class="poster-door atlas-press"
-        data-tone="mata"
-        routerLink="/itinerarios"
-        (pointerenter)="doorMode.set('itinerarios')"
-        (pointerleave)="doorMode.set(null)"
-        (focus)="doorMode.set('itinerarios')"
-        (blur)="doorMode.set(null)"
-      >
-        <span class="poster-door__swatch" aria-hidden="true"
-          ><span class="poster-door__glyph poster-door__glyph--half"></span
-        ></span>
-        <span class="poster-door__body">
-          <strong>Seguir itinerários</strong>
-          <small>Roteiros passo a passo por perguntas</small>
-        </span>
-        <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
-      </a>
-    </div>
-  </div>
-  <app-poster-loom
-    class="poster-art"
-    [seed]="seed()"
-    [mode]="doorMode()"
-    (recompose)="recompose()"
-  />
-</section>
-
-<section class="console atlas-grain" aria-label="Busca e ferramentas" data-tone-section>
-  <form role="search" aria-label="Busca no acervo" appReveal (submit)="search($event)">
-    <app-text-field
-      controlId="atlas-search"
-      label="Procurar no acervo"
-      type="search"
-      placeholder="Um assunto, uma pessoa, uma pergunta…"
-      [value]="query()"
-      (valueChange)="query.set($event)"
-    />
-    <button class="search-button atlas-press" type="submit">Pesquisar</button>
-  </form>
-</section>
+<app-home-hero
+  [stats]="stats"
+  [seed]="seed()"
+  [doorMode]="doorMode()"
+  (doorModeChange)="doorMode.set($event)"
+  (recompose)="recompose()"
+/>
 <section
   class="readings"
   id="leituras"
@@ -223,6 +121,7 @@
             >
               <span class="era-stop__years">{{ era.label }}</span>
               <span class="era-stop__note">{{ era.note }}</span>
+              <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
             </a>
           </li>
         }
@@ -352,43 +251,3 @@
 </section>
 
 <app-home-howto />
-
-<section
-  class="method"
-  id="metodo"
-  aria-labelledby="method-title"
-  data-tone-section
-  style="
-    --band-bg: var(--color-ink);
-    --band-fg: var(--color-ochre-paper);
-    --band-em: var(--color-archive);
-  "
->
-  <header class="atlas-band-heading" appReveal data-reveal="wipe">
-    <p class="atlas-band-number atlas-band-number--leaf" aria-hidden="true">E</p>
-    <h2 id="method-title">Como ler <em>o acervo.</em></h2>
-    <p>Cada trecho carrega uma marca que diz que tipo de afirmação ele é.</p>
-  </header>
-  <ul class="method-list" appReveal>
-    <li class="method-card" data-stagger style="--stagger: 0">
-      <span class="method-shape method-shape--fact" aria-hidden="true"></span>
-      <strong>Fato documentado</strong>
-      <p>Afirmações acompanhadas de fonte identificável, perto do texto.</p>
-    </li>
-    <li class="method-card" data-stagger style="--stagger: 1">
-      <span class="method-shape method-shape--reading" aria-hidden="true"></span>
-      <strong>Interpretação</strong>
-      <p>Leituras atribuídas a autores e correntes, nunca apresentadas como fato.</p>
-    </li>
-    <li class="method-card" data-stagger style="--stagger: 2">
-      <span class="method-shape method-shape--debate" aria-hidden="true"></span>
-      <strong>Controvérsia</strong>
-      <p>Debates com defesa, crítica e limites explícitos, sem simetria inventada.</p>
-    </li>
-    <li class="method-card" data-stagger style="--stagger: 3">
-      <span class="method-shape method-shape--gap" aria-hidden="true"></span>
-      <strong>Lacuna</strong>
-      <p>O que ainda não foi revisado aparece marcado como pendente.</p>
-    </li>
-  </ul>
-</section>

@@ -188,13 +188,13 @@ describe('knowledge network', () => {
     );
     expect(networkKindOfEntity({ id: 'p5', kind: 'place', placeCategory: 'state' })).toBe('polity');
     expect(networkKindOfEntity({ id: 'p6', kind: 'place', placeCategory: 'city' })).toBe('place');
-    expect(networkKindOfEntity({ id: 'wiki-topic-canada', kind: 'institution' })).toBe('country');
+    expect(
+      networkKindOfEntity({ id: 'wiki-topic-canada', kind: 'place', placeCategory: 'country' }),
+    ).toBe('country');
     expect(
       networkKindOfEntity({ id: 'wiki-topic-berlim', kind: 'place', placeCategory: 'city' }),
     ).toBe('place');
-    expect(networkKindOfEntity({ id: 'wiki-topic-iluminismo', kind: 'institution' })).toBe(
-      'concept',
-    );
+    expect(networkKindOfEntity({ id: 'wiki-topic-iluminismo', kind: 'concept' })).toBe('concept');
     expect(networkKinds).toHaveLength(10);
     expect(new Set(networkKinds.map((k) => k.shape)).size).toBe(10);
     expect(new Set(networkKinds.map((k) => k.color)).size).toBe(10);
