@@ -97,7 +97,6 @@ jobs:
     runs-on: ubuntu-latest
     env:
       ATLAS_SITE_URL: ${{ vars.ATLAS_SITE_URL }}
-      GOATCOUNTER_SITE: ${{ vars.GOATCOUNTER_SITE }}
       CLOUDFLARE_ANALYTICS_TOKEN: ${{ vars.CLOUDFLARE_ANALYTICS_TOKEN }}
     steps:
       - uses: actions/checkout@v7

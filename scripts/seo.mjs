@@ -48,7 +48,9 @@ export async function applySeo({
     throw new Error('ATLAS_SITE_URL deve ser uma origem https, sem caminho.');
 
   const root = resolve(rootDir);
-  const fallbackImage = `${site}/brand/atlas-logo.png`;
+  const fallbackImage = `${site}/brand/og-atlas.png`;
+  const fallbackImageAlt =
+    'ATLAS — rede navegável de história, política, economia e sociedade em atlas.bellussi.dev';
   const pointer = await readFile(resolve(pointerPath), 'utf8')
     .then((raw) => JSON.parse(raw))
     .catch(() => null);
@@ -137,9 +139,23 @@ export async function applySeo({
       .replace(/<link\s+rel="canonical"[^>]*>\s*/gi, '')
       .replace(/<meta\s+property="og:url"[^>]*>\s*/gi, '')
       .replace(/<meta\s+property="og:type"[^>]*>\s*/gi, '')
-      .replace(/<meta\s+property="og:image"[^>]*>\s*/gi, '')
-      .replace(/<meta\s+name="twitter:image"[^>]*>\s*/gi, '')
+      .replace(/<meta\s+property="og:image(?::(?:type|width|height|alt))?"[^>]*>\s*/gi, '')
+      .replace(/<meta\s+name="twitter:image(?::alt)?"[^>]*>\s*/gi, '')
       .replace(/<meta\s+name="twitter:card"[^>]*>\s*/gi, '');
+
+    const imageMeta =
+      imageUrl === fallbackImage
+        ? `<meta property="og:image" content="${escapeAttr(imageUrl)}">` +
+          `<meta property="og:image:type" content="image/png">` +
+          `<meta property="og:image:width" content="1200">` +
+          `<meta property="og:image:height" content="630">` +
+          `<meta property="og:image:alt" content="${escapeAttr(fallbackImageAlt)}">` +
+          `<meta name="twitter:card" content="summary_large_image">` +
+          `<meta name="twitter:image" content="${escapeAttr(imageUrl)}">` +
+          `<meta name="twitter:image:alt" content="${escapeAttr(fallbackImageAlt)}">`
+        : `<meta property="og:image" content="${escapeAttr(imageUrl)}">` +
+          `<meta name="twitter:card" content="summary_large_image">` +
+          `<meta name="twitter:image" content="${escapeAttr(imageUrl)}">`;
 
     if (previews.has(cleanRoute)) {
       html = html
@@ -148,9 +164,7 @@ export async function applySeo({
           '</head>',
           `<meta name="robots" content="noindex, follow">` +
             `<meta property="og:type" content="${ogType}">` +
-            `<meta property="og:image" content="${escapeAttr(imageUrl)}">` +
-            `<meta name="twitter:card" content="summary_large_image">` +
-            `<meta name="twitter:image" content="${escapeAttr(imageUrl)}"></head>`,
+            `${imageMeta}</head>`,
         );
       await writeFile(file, html);
       continue;
@@ -162,9 +176,7 @@ export async function applySeo({
       `<link rel="canonical" href="${escapeAttr(url)}">` +
         `<meta property="og:url" content="${escapeAttr(url)}">` +
         `<meta property="og:type" content="${ogType}">` +
-        `<meta property="og:image" content="${escapeAttr(imageUrl)}">` +
-        `<meta name="twitter:card" content="summary_large_image">` +
-        `<meta name="twitter:image" content="${escapeAttr(imageUrl)}"></head>`,
+        `${imageMeta}</head>`,
     );
     pages.push(url);
     await writeFile(file, html);

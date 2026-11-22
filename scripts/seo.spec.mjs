@@ -86,8 +86,10 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
     assert.match(home, /<meta property="og:type" content="website">/);
     assert.match(
       home,
-      /<meta property="og:image" content="https:\/\/atlas\.bellussi\.dev\/brand\/atlas-logo\.png">/,
+      /<meta property="og:image" content="https:\/\/atlas\.bellussi\.dev\/brand\/og-atlas\.png">/,
     );
+    assert.match(home, /<meta property="og:image:width" content="1200">/);
+    assert.match(home, /<meta property="og:image:height" content="630">/);
     assert.match(home, /<meta name="twitter:card" content="summary_large_image">/);
 
     const map = await readFile(join(dir, 'mapa/index.html'), 'utf8');
