@@ -58,6 +58,12 @@ From the published `v0.7.0` release ([changelog](https://atlas.bellussi.dev/chan
 
 ## Four views of the same graph
 
+<p align="center">
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=1" alt="Animated walkthrough of ATLAS v0.7.0: Home, World Map, Knowledge Graph, and Reading view" width="100%" /></a>
+  <br />
+  <sub>Walkthrough in production: Home → World Map → Knowledge Graph → Reading view.</sub>
+</p>
+
 | | |
 | --- | --- |
 | <img src="docs/readme/atlas-reading.webp?v=2" alt="Reading on Marxism with geometric stamp illustrations and starting questions." width="480" /> | **Readings.** Continuous text in chapters, with portraits, sources beside the claims and questions to start from. |
