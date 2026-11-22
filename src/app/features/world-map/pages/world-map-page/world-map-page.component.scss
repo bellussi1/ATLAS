@@ -981,25 +981,6 @@ summary::-webkit-details-marker {
 :is(.detail--empty, .detail--collapsed, .detail__grip) {
   display: none;
 }
-.detail__head {
-  display: flex;
-  justify-content: space-between;
-  align-items: flex-start;
-  gap: 8px;
-  padding-bottom: 8px;
-  border-bottom: 1px solid var(--color-border);
-  h2 {
-    margin: 2px 0 0;
-    font-size: 1.35rem;
-    line-height: 1.15;
-  }
-}
-.detail__head-btns {
-  display: flex;
-  gap: 4px;
-  flex-shrink: 0;
-}
-.detail__collapse,
 .detail__close {
   width: 36px;
   height: 36px;
@@ -1009,9 +990,6 @@ summary::-webkit-details-marker {
   color: var(--color-ink);
   font-size: 1.15rem;
   cursor: pointer;
-}
-.detail__collapse {
-  display: none;
 }
 .shortcuts {
   align-self: center;
@@ -1273,10 +1251,6 @@ th[aria-sort='descending'] .sort-btn::after {
 }
 
 @media (max-width: 62rem) {
-  .detail__collapse {
-    display: inline-grid;
-    place-items: center;
-  }
   .floating {
     grid-template-columns: minmax(0, 1fr);
   }
