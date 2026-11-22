@@ -1,14 +1,14 @@
 Status: atual
-Última verificação: 21/11/2026
+Última verificação: 22/11/2026
 
 # Contexto vivo do ATLAS
 
-Atualizado em 21/11/2026. Handoff curto entre sessões (regra em [`README.md`](README.md): manter enxuto). Histórico anterior completo em [`archive/2026-11/active-context-history.md`](archive/2026-11/active-context-history.md).
+Atualizado em 22/11/2026. Handoff curto entre sessões (regra em [`README.md`](README.md): manter enxuto). Histórico anterior completo em [`archive/2026-11/active-context-history.md`](archive/2026-11/active-context-history.md).
 
 ## Estado atual
 
 - **Branch / deploy:** `develop`, origem canônica `https://atlas.bellussi.dev` (projeto `atlas-bellussi` no Cloudflare Pages, Direct Upload em push para `master`; banner OG/Twitter `1200 × 630` em `public/brand/og-atlas.png` e analytics 100% em Cloudflare Web Analytics após remoção do GoatCounter).
-- **Versão / conteúdo publicado:** `v0.6.0` (PRs #111, #112 e #113 mesclados em `master`, tag `v0.6.0` + 5 GitHub Releases `v0.1.0`/`v0.3.0`/`v0.4.0`/`v0.5.0`/`v0.6.0`, confirmado 5/5 `ok` por `npm run infra:doctor`); release **`e98732d72e3c5dabd092140d5c35c40707f57d06f085bd09f1951c318ad82a08`** no R2 (24 coleções + espelho de `1.078` imagens Wikimedia + descrições padronizadas de `marxismo`, `liberalismo`, `social-democracia` e `anarquismo`). Ponteiro em [`content/content-pointer.json`](../content/content-pointer.json). Toda publicação em produção sobe a versão e cria a tag `vX.Y.Z` ([`operations/PRODUCAO.md`](operations/PRODUCAO.md)).
+- **Versão / conteúdo publicado:** `v0.7.0` (PR #114 + `v0.6.1` e `v0.7.0` em `master`, hero e seções da home renovados, `og-atlas.png` otimizado, JSON-LD e `llms.txt` por rota, composição geométrica das leituras; 7 GitHub Releases `v0.1.0`..`v0.7.0`); release **`e98732d72e3c5dabd092140d5c35c40707f57d06f085bd09f1951c318ad82a08`** no R2 (24 coleções + espelho de `1.078` imagens Wikimedia + descrições padronizadas de `marxismo`, `liberalismo`, `social-democracia` e `anarquismo`). Ponteiro em [`content/content-pointer.json`](../content/content-pointer.json). Toda publicação em produção sobe a versão e cria a tag `vX.Y.Z` ([`operations/PRODUCAO.md`](operations/PRODUCAO.md)).
 - **Verificação recente (21/11):** `lint`, `typecheck`, `npm test` (82 suítes), `test:content` (`245/245`), `test:ingestion`, `build` (`1.413` rotas estáticas prerenderizadas, `1.385` URLs no sitemap), `check:links`, Playwright E2E em 3 shards no CI (com `retries: 2` e `ATLAS_SITE_URL`) e `npm run infra:doctor` (5/5 `ok`).
 - **Limpeza Git (21/11):** removidas 6 worktrees obsoletas (`.claude/worktrees/*` e registro de `ATLAS-release`), suas 6 branches e 3 stashes superados, com backup em `.patch` fora do repositório.
 - **Triagem de issues e pacote 0.7.1 em `develop` (22/11):** fechadas 5 issues concluídas (`#15`, `#47`, `#4`, `#49`, `#34`):

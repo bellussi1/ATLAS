@@ -23,6 +23,42 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.7.0',
+    date: '22/11/2026',
+    isoDate: '2026-11-22',
+    title: 'Nova página inicial, dados estruturados (SEO/GEO) e composição das leituras',
+    summary:
+      'Renovação completa da página inicial no registro Cartaz, novo banner Open Graph otimizado, dados estruturados JSON-LD e arquivos llms.txt por rota, além de ajustes visuais nos pôsteres das leituras.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.7.0',
+    sections: [
+      {
+        title: 'Interface e identidade visual',
+        items: [
+          {
+            scope: 'Home',
+            text: 'Hero e seções iniciais renovados no registro Cartaz, com banner Open Graph (og-atlas.png) otimizado para compartilhamento.',
+            route: '/',
+          },
+          {
+            scope: 'Leituras',
+            text: 'Composição geométrica decorativa reposicionada à direita do pôster de abertura.',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'SEO, GEO e descoberta',
+        items: [
+          {
+            scope: 'Metadados',
+            text: 'Dados estruturados JSON-LD, metadados por rota, sitemap com lastmod e arquivos llms.txt e llms-full.txt atualizados.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.6.1',
     date: '21/11/2026',
     isoDate: '2026-11-21',
