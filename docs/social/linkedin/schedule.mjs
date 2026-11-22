@@ -23,6 +23,7 @@ const LINK_PATTERNS = {
   site: /https:\/\/atlas\.bellussi\.dev\/\S*/,
   github: /https:\/\/github\.com\/bellussi1\/ATLAS\S*/,
   portfolio: /https:\/\/bellussi\.dev\/?/,
+  tabnews: /https:\/\/www\.tabnews\.com\.br\/\S*/,
 };
 
 const IMAGE_NAMES = ['01-capa.jpg', '02-evidencia.jpg', '03-mecanica.jpg', '04-cta.jpg'];
@@ -107,6 +108,7 @@ export function validatePostText(text) {
   const site = LINK_PATTERNS.site.exec(text)?.[0] ?? '';
   const github = LINK_PATTERNS.github.exec(text)?.[0] ?? '';
   const portfolio = LINK_PATTERNS.portfolio.exec(text)?.[0] ?? '';
+  const tabnews = LINK_PATTERNS.tabnews.exec(text)?.[0] ?? '';
 
   if (!site) issues.push('falta o link de produção com UTM');
   else if (!hasTrailingSlashBeforeUtm(site))
@@ -124,7 +126,7 @@ export function validatePostText(text) {
     issues.push('texto acima de 3.000 caracteres (limite prático do LinkedIn)');
   if (text.length < 200) issues.push('texto curto demais para um post de engenharia');
 
-  return { issues, links: { site, github, portfolio } };
+  return { issues, links: { site, github, portfolio, ...(tabnews ? { tabnews } : {}) } };
 }
 
 export async function listPostFolders(dir = postsDir) {
