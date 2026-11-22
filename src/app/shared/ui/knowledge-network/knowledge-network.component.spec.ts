@@ -62,7 +62,7 @@ describe('KnowledgeNetworkComponent', () => {
     expect(fixture.componentInstance.loading()).toBe(false);
   });
 
-  it('orders the filter panels cleanly, omits removed panels, and collapses collections by default', async () => {
+  it('orders the filter panels cleanly, omits removed panels, and collapses node types and collections by default', async () => {
     const fixture = await render();
     const panels = [
       ...root(fixture).querySelectorAll<HTMLDetailsElement>('#graph-controls details.panel'),
@@ -71,7 +71,7 @@ describe('KnowledgeNetworkComponent', () => {
     expect(titles).toEqual(['Tipos de nó', 'Caminho', 'Tipos de ligação', 'Coleções']);
     for (const removed of ['Escopo', 'Vizinhança', 'Período'])
       expect(titles).not.toContain(removed);
-    expect(panels[0].open).toBe(true);
+    expect(panels[0].open).toBe(false);
     expect(panels[1].open).toBe(true);
     expect(panels[2].open).toBe(true);
     expect(panels[3].open).toBe(false);
@@ -795,15 +795,18 @@ describe('KnowledgeNetworkComponent', () => {
     expect(instance.selectedId()).toBe(steps[0].id);
   });
 
-  it('folds the node-type list while a path is traced and reopens it once cleared', async () => {
+  it('starts with the node-type list collapsed and folds it again when a path is traced', async () => {
     const fixture = await render();
     const instance = fixture.componentInstance;
+    expect(instance.kindsOpen()).toBe(false);
+    instance.kindsOpen.set(true);
+    fixture.detectChanges();
     expect(instance.kindsOpen()).toBe(true);
     instance.togglePathMode();
     fixture.detectChanges();
     expect(instance.kindsOpen()).toBe(false);
     instance.togglePathMode();
     fixture.detectChanges();
-    expect(instance.kindsOpen()).toBe(true);
+    expect(instance.kindsOpen()).toBe(false);
   });
 });
