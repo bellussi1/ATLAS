@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-home.webp" alt="Página inicial do ATLAS: a chamada &quot;Tudo se liga&quot; ao lado de uma composição geométrica." width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-banner.webp?v=1" alt="ATLAS — Tudo se liga: História, política, economia e sociedade como rede navegável, com fontes em cada afirmação." width="100%" /></a>
 </p>
 
 ---
@@ -54,7 +54,7 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 
 ## O conteúdo, em números
 
-Do release publicado `v0.5.0` ([changelog](https://atlas.bellussi.dev/changelog), grafo de 18/11/2026):
+Do release publicado `v0.7.0` ([changelog](https://atlas.bellussi.dev/changelog)):
 
 | | |
 | --- | --- |
@@ -62,7 +62,7 @@ Do release publicado `v0.5.0` ([changelog](https://atlas.bellussi.dev/changelog)
 | **12.146** afirmações | todas com citação |
 | **1.482** fontes | |
 | **3.003** relações tipadas | `2.508` ligações visíveis em `/grafos` |
-| **8** leituras listadas, **21** itinerários | 9 leituras no release (12 capítulos cada) |
+| **14** leituras listadas, **21** itinerários | 168 capítulos (12 por leitura) |
 
 ## Rotas
 

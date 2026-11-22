@@ -20,9 +20,9 @@ export const linkedinDir = here;
 const postsDir = join(here, 'posts');
 
 const LINK_PATTERNS = {
-  site: /https:\/\/atlas-bellussi\.pages\.dev\/\S*/,
+  site: /https:\/\/atlas\.bellussi\.dev\/\S*/,
   github: /https:\/\/github\.com\/bellussi1\/ATLAS\S*/,
-  portfolio: /https:\/\/bellussi\.vercel\.app\/?/,
+  portfolio: /https:\/\/bellussi\.dev\/?/,
 };
 
 const IMAGE_NAMES = ['01-capa.jpg', '02-evidencia.jpg', '03-mecanica.jpg', '04-cta.jpg'];
