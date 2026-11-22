@@ -483,26 +483,25 @@
 
 .about-band__title {
   margin: 0;
-  font-family: var(--font-display-contrast);
-  font-weight: 900;
-  font-variation-settings:
-    'wght' 900,
-    'wdth' 108;
+  font-family: var(--font-primary);
+  font-weight: 700;
   font-size: clamp(2.1rem, 4.4vw, 3.7rem);
   line-height: 0.98;
-  letter-spacing: -0.03em;
+  letter-spacing: var(--tracking-display);
 }
 
 .about-band__highlight {
-  font-family: var(--font-primary);
-  font-style: italic;
-  font-weight: 700;
   color: var(--text-accent-on-poster);
-  padding-bottom: 0.06em;
-  background-image: linear-gradient(var(--surface-stamp-vermelho), var(--surface-stamp-vermelho));
-  background-size: 100% 3px;
-  background-position: 0 100%;
-  background-repeat: no-repeat;
+  font-family: var(--font-display-contrast);
+  font-size: 0.905em;
+  font-style: normal;
+  font-weight: 900;
+  font-stretch: 92%;
+  font-variation-settings:
+    'wght' 900,
+    'wdth' 92;
+  letter-spacing: -0.02em;
+  word-spacing: 0.08em;
 }
 
 .about-band__aside {

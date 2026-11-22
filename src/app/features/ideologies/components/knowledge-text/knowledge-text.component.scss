@@ -105,8 +105,7 @@
     transform: rotate(90deg);
   }
 }
-.knowledge-term:active,
-.knowledge-term.is-expanded {
+.knowledge-term:active {
   background: var(--color-ochre-paper);
   color: var(--color-accent-hover);
 }
