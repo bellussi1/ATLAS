@@ -2,6 +2,11 @@
   display: block;
 }
 .poster {
+  display: grid;
+  grid-template-columns: minmax(0, 52rem) minmax(16rem, 26rem);
+  justify-content: space-between;
+  align-items: start;
+  gap: var(--space-8) clamp(2rem, 4vw, 4rem);
   padding-block: var(--space-8) var(--space-12);
   border-top: 3px solid var(--color-ink);
 }
@@ -16,6 +21,7 @@
 .poster-copy {
   container-type: inline-size;
   max-width: 52rem;
+  min-width: 0;
 }
 h1 {
   /* Sized to the column so the longest title (“Liberalismo”) never breaks mid-word. */
@@ -81,102 +87,48 @@ h1 {
     color: var(--color-ink-muted);
   }
 }
-/* Decorative geometric motifs cut in alternating frames; the whole frame opens the record. */
-.poster-figures {
-  list-style: none;
+h2.poster-label {
+  margin-top: var(--space-8);
+}
+.poster-art {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--space-3);
-  padding: 0;
-  margin: 0 0 var(--space-8);
-  &[data-count='1'] {
-    grid-template-columns: minmax(0, 15rem);
-  }
-  &[data-count='2'] {
-    grid-template-columns: repeat(2, minmax(0, 16rem));
-  }
-  &[data-count='3'] {
-    grid-template-columns: repeat(3, minmax(0, 15rem));
-  }
-  li:not(:first-child) {
-    animation: figure-in var(--motion-slow) var(--ease-out) both;
-    animation-delay: calc(var(--i, 0) * 70ms);
-  }
-  li:nth-child(2) {
-    --i: 1;
-  }
-  li:nth-child(3) {
-    --i: 2;
-  }
-  li:nth-child(4) {
-    --i: 3;
-  }
-  .figure-link {
-    display: block;
-    color: var(--color-ink);
-    text-decoration: none;
-    border-radius: var(--radius-tight, 2px);
-    outline: 3px solid transparent;
-    outline-offset: 3px;
-    transition: outline-color var(--motion-fast);
-  }
-  .figure-link:focus-visible {
-    outline-color: var(--color-accent);
-  }
-  .figure-motif {
-    display: block;
-    position: relative;
-    margin: 0;
-    aspect-ratio: 1;
-    overflow: hidden;
-    background: var(--color-ochre-paper);
-    transition:
-      border-radius var(--motion-slow) var(--ease-out),
-      box-shadow var(--motion-slow) var(--ease-out);
-  }
-  .figure-motif app-geometric-mosaic {
+  align-self: start;
+  padding-top: var(--space-6);
+}
+.poster-art__tile {
+  display: block;
+  aspect-ratio: 1;
+  overflow: hidden;
+  background: var(--color-ochre-paper);
+  transition:
+    border-radius var(--motion-slow) var(--ease-out),
+    box-shadow var(--motion-slow) var(--ease-out);
+
+  app-geometric-mosaic {
     display: block;
     width: 100%;
     height: 100%;
-    transition: transform var(--motion-slow) var(--ease-out);
   }
-  [data-frame='disc'] .figure-motif {
+
+  &[data-frame='square'] {
+    box-shadow: inset 0 0 0 3px var(--color-ink);
+  }
+
+  &[data-frame='disc'] {
     border-radius: var(--radius-circle);
   }
-  [data-frame='arch'] .figure-motif {
+
+  &[data-frame='arch'] {
     border-radius: 999px 999px 0 0;
     background: var(--color-teal-paper);
   }
-  [data-frame='quarter'] .figure-motif {
+
+  &[data-frame='quarter'] {
     border-radius: 0 100% 0 0;
     background: var(--color-rose-paper);
   }
-  [data-frame='square'] .figure-motif {
-    box-shadow: inset 0 0 0 3px var(--color-ink);
-  }
-  /* On hover the motif returns to its square, uncut frame with a subtle scale. */
-  .figure-link:hover .figure-motif,
-  .figure-link:focus-visible .figure-motif {
-    border-radius: 0;
-  }
-  .figure-link:hover app-geometric-mosaic,
-  .figure-link:focus-visible app-geometric-mosaic {
-    transform: scale(1.04);
-  }
-  .figure-name {
-    display: block;
-    margin-top: var(--space-1);
-    font: 600 var(--text-caption)/1.25 var(--font-sans);
-  }
-  .figure-link:hover .figure-name,
-  .figure-link:focus-visible .figure-name {
-    color: var(--color-accent);
-    text-decoration: underline;
-    text-underline-offset: 0.2em;
-  }
-}
-h2.poster-label {
-  margin-top: var(--space-8);
 }
 @keyframes poster-rise {
   from {
@@ -190,31 +142,20 @@ h2.poster-label {
     clip-path: inset(0 0 -10% 0);
   }
 }
-@keyframes figure-in {
-  from {
-    opacity: 0;
-    transform: scale(0.92);
+@media (max-width: 62rem) {
+  .poster {
+    grid-template-columns: 1fr;
   }
-}
-@media (max-width: 560px) {
-  .poster-figures {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    &[data-count='1'] {
-      grid-template-columns: minmax(0, 1fr);
-    }
-    &[data-count='2'],
-    &[data-count='3'] {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-    &[data-count='3'] li:last-child {
-      grid-column: span 2;
-    }
+
+  .poster-art {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    max-width: 34rem;
+    padding-top: 0;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .poster-figures *,
-  .poster-figures li,
   .poster-questions a::after,
+  .poster-art__tile,
   h1 {
     animation: none !important;
     transition: none !important;
