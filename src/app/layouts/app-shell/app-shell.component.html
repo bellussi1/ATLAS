@@ -5,7 +5,7 @@
   [fragment]="'conteudo'"
   (click)="focusMainContent()"
 >
-  Pular para o conteúdo
+  {{ 'shell.skipToContent' | t }}
 </a>
 
 @if (navigating()) {
@@ -21,7 +21,7 @@
 <main
   id="conteudo"
   tabindex="-1"
-  [attr.aria-label]="failedNavigation() ? 'Falha de navegação' : pageTitle()"
+  [attr.aria-label]="failedNavigation() ? ('shell.main.failureAria' | t) : pageTitle()"
   [attr.aria-busy]="navigating()"
 >
   @if (showLoadingScreen()) {
@@ -30,7 +30,7 @@
         <span class="nav-loading__mark" aria-hidden="true"></span>
         <div>
           <strong>{{ loadingLabel() }}</strong>
-          <p>Na primeira visita, o acervo é baixado uma única vez para navegação rápida depois.</p>
+          <p>{{ 'shell.loading.hint' | t }}</p>
         </div>
       </div>
     </div>

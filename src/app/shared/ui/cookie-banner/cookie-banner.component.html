@@ -2,13 +2,12 @@
   <aside
     class="cookie-banner"
     role="region"
-    aria-label="Preferências de cookies"
+    [attr.aria-label]="'cookie.aria' | t"
     aria-live="polite"
   >
     <p class="cookie-banner__text">
-      O ATLAS usa cookies opcionais para lembrar quais rotas você já conheceu no tour guiado e para
-      medição agregada de visitas.
-      <a class="cookie-banner__link" routerLink="/cookies">Configurar em Cookies</a>.
+      {{ 'cookie.text' | t }}
+      <a class="cookie-banner__link" routerLink="/cookies">{{ 'cookie.configure' | t }}</a>.
     </p>
     <div class="cookie-banner__actions">
       <button
@@ -16,10 +15,10 @@
         class="cookie-banner__btn cookie-banner__btn--primary"
         (click)="acceptAll()"
       >
-        Aceitar todos
+        {{ 'cookie.acceptAll' | t }}
       </button>
       <button type="button" class="cookie-banner__btn" (click)="acceptEssential()">
-        Apenas essenciais
+        {{ 'cookie.acceptEssential' | t }}
       </button>
     </div>
   </aside>

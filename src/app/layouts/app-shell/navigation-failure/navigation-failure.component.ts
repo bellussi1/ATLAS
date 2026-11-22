@@ -9,6 +9,8 @@ import {
   output,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 
 export type NavigationFailureKind = 'chunk' | 'route';
 
@@ -18,13 +20,14 @@ export type NavigationFailureKind = 'chunk' | 'route';
  */
 @Component({
   selector: 'app-navigation-failure',
-  imports: [RouterLink],
+  imports: [RouterLink, TranslatePipe],
   templateUrl: './navigation-failure.component.html',
   styleUrl: './navigation-failure.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class NavigationFailureComponent {
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
+  private readonly i18n = inject(I18nService);
 
   /** URL the router tried to open. */
   readonly path = input.required<string>();
@@ -39,17 +42,15 @@ export class NavigationFailureComponent {
 
   readonly title = computed(() => {
     const path = this.path();
-    if (/^\/leitura\//.test(path)) return 'A leitura não abriu';
-    if (/^\/verbete\//.test(path)) return 'O verbete não abriu';
-    if (/^\/grafos?\b/.test(path)) return 'O grafo não abriu';
-    if (/^\/acervo\b/.test(path)) return 'O acervo não abriu';
-    return 'A página não abriu';
+    if (/^\/leitura\//.test(path)) return this.i18n.t('failure.title.reading');
+    if (/^\/verbete\//.test(path)) return this.i18n.t('failure.title.entry');
+    if (/^\/grafos?\b/.test(path)) return this.i18n.t('failure.title.graph');
+    if (/^\/acervo\b/.test(path)) return this.i18n.t('failure.title.archive');
+    return this.i18n.t('failure.title.page');
   });
 
   readonly lead = computed(() =>
-    this.kind() === 'chunk'
-      ? 'Um recurso necessário não carregou. Verifique a conexão e tente novamente.'
-      : 'A navegação para este endereço não foi concluída. O conteúdo anterior continua disponível.',
+    this.kind() === 'chunk' ? this.i18n.t('failure.lead.chunk') : this.i18n.t('failure.lead.route'),
   );
 
   readonly pathLabel = computed(() => {
@@ -66,7 +67,9 @@ export class NavigationFailureComponent {
     /^\/leitura\//.test(this.path()) ? 'leituras' : undefined,
   );
   readonly recoveryLabel = computed(() =>
-    /^\/leitura\//.test(this.path()) ? 'Ver outras leituras' : 'Buscar no acervo',
+    /^\/leitura\//.test(this.path())
+      ? this.i18n.t('failure.recovery.readings')
+      : this.i18n.t('failure.recovery.archive'),
   );
 
   constructor() {

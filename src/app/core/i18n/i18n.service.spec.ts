@@ -57,10 +57,12 @@ describe('I18nService & ui-catalogue', () => {
     expect(resolved).toBe(ptBrCatalogue['header.nav.archive']);
   });
 
-  it('keeps enCatalogue keys in sync with ptBrCatalogue', () => {
-    const ptKeys = Object.keys(ptBrCatalogue) as UiTranslationKey[];
+  it('keeps enCatalogue keys in exact parity with ptBrCatalogue', () => {
+    const ptKeys = (Object.keys(ptBrCatalogue) as UiTranslationKey[]).sort();
+    const enKeys = Object.keys(enCatalogue).sort();
+    expect(enKeys).toEqual(ptKeys);
     for (const key of ptKeys) {
-      expect(enCatalogue[key], `Missing en translation for ${key}`).toBeTruthy();
+      expect(enCatalogue[key]?.trim(), `Empty en translation for ${key}`).toBeTruthy();
     }
   });
 
