@@ -23,6 +23,43 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.9.0',
+    date: '22/11/2026',
+    isoDate: '2026-11-22',
+    title: 'Internacionalização (i18n) completa com seletor de bandeira no cabeçalho',
+    summary:
+      'Entrega consolidada da experiência bilíngue PT-BR/EN no ATLAS, com botão único de bandeira arredondada no cabeçalho, documentação bilíngue atualizada e melhorias contínuas na qualidade do acervo.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.9.0',
+    sections: [
+      {
+        title: 'Internacionalização (i18n)',
+        items: [
+          {
+            scope: 'Cabeçalho',
+            text: 'Seletor de idioma simplificado para um único botão amigável com bandeira SVG arredondada (Brasil/EUA), preservando a rota atual, acessibilidade por teclado e contraste.',
+            route: '/',
+          },
+          {
+            scope: 'Interface e documentação',
+            text: 'Experiência bilíngue PT-BR/EN consolidada em todas as seções do aplicativo e README atualizado com métricas e cobertura bilíngue.',
+            route: '/',
+          },
+        ],
+      },
+      {
+        title: 'Acervo e manutenção',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Novas relações verificadas adicionadas ao acervo (Brasil e Europa) com conferência assistida por IA e poda automática de arquivos antigos ao regravar coleções.',
+            route: '/grafos',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.8.0',
     date: '22/11/2026',
     isoDate: '2026-11-22',
