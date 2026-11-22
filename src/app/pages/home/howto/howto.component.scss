@@ -6,64 +6,76 @@
   padding: clamp(2.5rem, 6vw, 5rem) var(--home-inline);
 }
 
-/* What the archive gives: one hairline strip, not three cards. */
+/* Non-clickable legend: flat hairline strip on the page paper, never card-like. */
 .howto-purpose {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   margin: clamp(1.25rem, 3vw, 2rem) 0 0;
   border-block: 2px solid var(--color-ink);
 }
+
 .howto-purpose__item {
   display: grid;
   align-content: start;
   gap: 0.3rem;
   padding: 0.9rem 1.25rem 1rem 0;
+
   & + & {
     padding-inline-start: 1.25rem;
     border-inline-start: 1px solid var(--color-border-strong);
   }
 }
+
 .howto-purpose dt {
   display: flex;
   align-items: center;
   gap: 0.5rem;
-  font: 700 var(--text-body) / 1.2 var(--font-sans);
+  font: 800 var(--text-body) / 1.2 var(--font-display-contrast);
 }
+
 .howto-purpose dd {
   margin: 0;
   color: var(--color-ink-muted);
   font: var(--text-compact) / 1.45 var(--font-serif);
 }
+
 .howto-purpose__mark {
   flex: none;
-  inline-size: 0.8rem;
-  block-size: 0.8rem;
-  background: var(--color-accent);
+  inline-size: 0.9rem;
+  block-size: 0.9rem;
+
   &[data-shape='quarter'] {
     border-start-end-radius: 100%;
+    background: var(--surface-stamp-vermelho);
   }
+
   &[data-shape='circle'] {
     border-radius: var(--radius-circle);
-    background: var(--color-indigo);
+    background: var(--surface-stamp-jenipapo);
   }
+
   &[data-shape='square'] {
-    background: transparent;
-    border: 2.5px solid var(--color-ink);
+    background: var(--surface-stamp-mata);
+    border: 1.5px solid var(--color-ink);
   }
 }
 
 .howto-subtitle {
-  margin: clamp(1.75rem, 4vw, 2.75rem) 0 0;
-  font: 700 var(--text-lead) / 1.2 var(--font-sans);
+  margin: clamp(1.75rem, 4vw, 2.5rem) 0 0;
+  font: 700 var(--text-caption) / 1.3 var(--font-display-contrast);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
 }
 
-/* One lead path, three lighter rows. */
+/* Clickable paths: tactile lead card and three bordered rows. */
 .howto-paths {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   margin-block-start: 1rem;
 }
+
 .howto-lead,
 .howto-row {
   --path-bg: var(--surface-stamp-vermelho);
@@ -73,48 +85,59 @@
   grid-template-columns: 2.75rem minmax(0, 1fr) auto;
   column-gap: 0.9rem;
   align-items: start;
+
   &[data-tone='vermelho'] {
     --path-bg: var(--surface-stamp-vermelho);
     --path-ink: var(--text-on-stamp-vermelho);
   }
+
   &[data-tone='jenipapo'] {
     --path-bg: var(--surface-stamp-jenipapo);
     --path-ink: var(--text-on-stamp-jenipapo);
   }
+
   &[data-tone='ocre'] {
     --path-bg: var(--surface-stamp-ocre);
   }
+
   &[data-tone='rosa'] {
     --path-bg: var(--surface-stamp-rosa);
   }
+
   h4 {
     grid-column: 2;
     margin: 0;
-    font: 750 var(--text-lead) / 1.2 var(--font-sans);
+    font: 800 var(--text-lead) / 1.18 var(--font-display-contrast);
   }
+
   h4 a {
     color: inherit;
     text-decoration: none;
+
     /* The whole block is the target; the heading carries the accessible name. */
     &::after {
       content: '';
       position: absolute;
       inset: 0;
     }
+
     &:focus-visible {
       outline: none;
     }
   }
+
   &:has(h4 a:focus-visible) {
     outline: var(--focus-width) solid var(--color-focus);
     outline-offset: var(--focus-offset);
   }
+
   p {
     grid-column: 2;
     margin: 0.3rem 0 0;
     font: var(--text-compact) / 1.5 var(--font-serif);
   }
 }
+
 .howto-mark {
   grid-column: 1;
   grid-row: 1 / span 3;
@@ -127,37 +150,50 @@
   background: var(--path-bg);
   color: var(--path-ink);
 }
+
 .howto-glyph {
   inline-size: 1rem;
   block-size: 1rem;
+  transition:
+    rotate var(--motion-standard) var(--ease-out),
+    scale var(--motion-fast) var(--ease-out);
+
   &[data-shape='square'] {
     border: 2.5px solid currentcolor;
   }
+
   &[data-shape='circle'] {
     border-radius: var(--radius-circle);
     background: currentcolor;
   }
+
   &[data-shape='ring'] {
     border: 3.5px solid currentcolor;
     border-radius: var(--radius-circle);
   }
+
   &[data-shape='half'] {
     block-size: 0.5rem;
     border-radius: 1rem 1rem 0 0;
     background: currentcolor;
   }
 }
+
 .howto-example {
+  padding-inline-start: var(--space-3);
+  border-inline-start: 2px solid var(--color-border-strong);
   color: var(--color-ink-muted);
   font-variant-numeric: tabular-nums;
+
   span {
     display: block;
     margin-block-end: 0.1rem;
-    font: 700 var(--text-caption) / 1.2 var(--font-sans);
+    font: 700 var(--text-caption) / 1.2 var(--font-display-contrast);
     letter-spacing: 0.08em;
     text-transform: uppercase;
   }
 }
+
 .howto-go {
   grid-column: 3;
   grid-row: 1;
@@ -173,69 +209,143 @@
   border-block-start: 0.75rem solid var(--path-bg);
   background: var(--color-surface-raised);
   color: var(--color-ink);
-  box-shadow: var(--shadow-offset-sm) var(--color-ink);
+  box-shadow: var(--shadow-offset-md) var(--color-ink);
   transition:
     transform var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out);
+    box-shadow var(--motion-fast) var(--ease-out),
+    background-color var(--motion-fast) var(--ease-out);
+
   h4 {
+    font-weight: 900;
     font-size: clamp(1.5rem, 3.4vw, 2.25rem);
-    letter-spacing: var(--tracking-display);
+    letter-spacing: -0.025em;
   }
+
   p {
     font-size: var(--text-body);
+  }
+
+  .howto-example {
+    border-inline-start-color: var(--path-bg);
   }
 }
 
 .howto-others {
   display: grid;
+  gap: var(--space-3);
   margin: 0;
   padding: 0;
   list-style: none;
-  border-block-start: 2px solid var(--color-ink);
 }
+
 .howto-row {
-  padding: 1rem 0;
-  border-block-end: 1px solid var(--color-border-strong);
+  padding: 1.05rem 1.1rem;
+  border: 2px solid var(--color-ink);
+  border-inline-start: 0.45rem solid var(--path-bg);
+  background: var(--color-surface-raised);
+  box-shadow: var(--shadow-offset-sm) var(--color-ink);
   color: var(--color-ink);
+  transition:
+    transform var(--motion-fast) var(--ease-out),
+    box-shadow var(--motion-fast) var(--ease-out),
+    background-color var(--motion-fast) var(--ease-out);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .howto-lead:hover {
     transform: translate(-2px, -2px);
-    box-shadow: var(--shadow-offset-md) var(--color-ink);
+    box-shadow: var(--shadow-offset-lg) var(--color-ink);
+    background: var(--color-desk-card);
   }
+
+  .howto-row:hover {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--shadow-offset-md) var(--color-ink);
+    background: var(--color-desk-card);
+  }
+
   .howto-lead:hover .howto-go,
   .howto-row:hover .howto-go {
-    translate: 0.25rem 0;
+    translate: 5px 0;
   }
-  .howto-row:hover h4 a {
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.2em;
+
+  .howto-lead:hover .howto-glyph[data-shape='square'],
+  .howto-row:hover .howto-glyph[data-shape='square'] {
+    rotate: 90deg;
+  }
+
+  .howto-lead:hover .howto-glyph[data-shape='circle'],
+  .howto-row:hover .howto-glyph[data-shape='circle'] {
+    scale: 1.18;
+  }
+
+  .howto-lead:hover .howto-glyph[data-shape='ring'],
+  .howto-row:hover .howto-glyph[data-shape='ring'] {
+    scale: 1.15;
+  }
+
+  .howto-lead:hover .howto-glyph[data-shape='half'],
+  .howto-row:hover .howto-glyph[data-shape='half'] {
+    rotate: 180deg;
   }
 }
 
 .howto-archive {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3) var(--space-4);
+  margin: var(--space-6) 0 0;
+  padding-top: var(--space-4);
+  border-top: 2px solid var(--color-ink);
+  font: 600 var(--text-body) / 1.4 var(--font-primary);
+}
+
+.howto-archive__copy {
+  display: inline-flex;
+  flex-wrap: wrap;
   align-items: baseline;
-  gap: 0.25rem 0.75rem;
-  margin: 1.25rem 0 0;
-  font: var(--text-body) / 1.4 var(--font-sans);
-  a {
-    display: inline-flex;
-    align-items: center;
-    gap: 0.35rem;
-    min-block-size: var(--control-min-size);
-    color: var(--color-ink);
-    font-weight: 700;
-    text-decoration: underline;
-    text-decoration-thickness: 2px;
-    text-underline-offset: 0.2em;
+  gap: 0.25rem 0.65rem;
+}
+
+.howto-archive__stats {
+  color: var(--color-ink-muted);
+  font: 500 var(--text-small) / 1.4 var(--font-numeric);
+  font-variant-numeric: tabular-nums;
+}
+
+.howto-archive__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-block-size: var(--control-min-size);
+  padding: 0.55rem 1.1rem;
+  border: 2px solid var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-canvas);
+  box-shadow: var(--shadow-offset-sm) var(--color-indigo);
+  font: 700 var(--text-small) / 1.2 var(--font-display-contrast);
+  text-decoration: none;
+  transition:
+    transform var(--motion-fast) var(--ease-out),
+    box-shadow var(--motion-fast) var(--ease-out),
+    background-color var(--motion-fast) var(--ease-out);
+
+  app-icon {
+    transition: translate var(--motion-fast) var(--ease-out);
   }
-  span {
-    color: var(--color-ink-muted);
-    font-variant-numeric: tabular-nums;
+
+  &:hover,
+  &:focus-visible {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--shadow-offset-md) var(--color-ink);
+    background: var(--surface-stamp-vermelho);
+    color: var(--text-on-stamp-vermelho);
+
+    app-icon {
+      translate: 4px 0;
+    }
   }
 }
 
@@ -245,15 +355,14 @@
     gap: clamp(1.5rem, 4vw, 3.5rem);
     align-items: stretch;
   }
+
   .howto-lead {
     align-content: start;
     padding: 1.75rem;
   }
+
   .howto-others {
     align-content: start;
-  }
-  .howto-row {
-    padding-block: 1.25rem;
   }
 }
 
@@ -264,42 +373,54 @@
     gap: 0 1.25rem;
     border-block-start: 0;
   }
+
   .howto-purpose__item {
     padding: 0.75rem 0;
+
     & + & {
       padding-inline-start: 0;
       border-inline-start: 0;
     }
   }
+
   .howto-purpose dd {
     display: none;
   }
+
   .howto-lead,
   .howto-row {
     grid-template-columns: 2.5rem minmax(0, 1fr) auto;
     column-gap: 0.75rem;
     align-items: center;
+
     h4 {
       grid-row: 1;
     }
+
     p {
       grid-column: 1 / -1;
     }
   }
+
   .howto-mark {
     grid-row: 1;
     inline-size: 2.5rem;
     block-size: 2.5rem;
     align-self: center;
   }
+
   .howto-row {
-    padding-block: 0.9rem;
+    padding: 0.9rem;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .howto-lead,
+  .howto-row,
+  .howto-glyph,
   .howto-go,
-  .howto-lead {
+  .howto-archive__cta,
+  .howto-archive__cta app-icon {
     transition: none;
   }
 }
