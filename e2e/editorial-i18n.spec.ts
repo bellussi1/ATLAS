@@ -146,12 +146,15 @@ test('header PT/EN switcher translates UI and content while preserving the curre
   page,
 }) => {
   await page.goto('/acervo/paises?q=Brasil');
-  const nav = page.getByRole('banner').getByRole('navigation');
+  const banner = page.getByRole('banner');
+  const nav = banner.getByRole('navigation');
   await expect(nav.getByRole('link', { name: 'Leituras', exact: true })).toBeVisible();
 
   const switcher = page.getByRole('group', { name: /Idioma da interface|Interface language/ });
-  const enBtn = switcher.getByRole('button', { name: 'English' });
-  const ptBtn = switcher.getByRole('button', { name: 'Portuguese (Brazil)' });
+  const enBtn = switcher.getByRole('button', { name: /English|Inglês/ });
+  const ptBtn = switcher.getByRole('button', {
+    name: /Portuguese \(Brazil\)|Português \(Brasil\)/,
+  });
 
   await enBtn.click();
   await expect(page).toHaveURL(/\/acervo\/paises\?.*q=Brasil/);
@@ -159,7 +162,7 @@ test('header PT/EN switcher translates UI and content while preserving the curre
   await expect(enBtn).toHaveAttribute('aria-pressed', 'true');
   await expect(page.locator('html')).toHaveAttribute('lang', 'en');
   await expect(nav.getByRole('link', { name: 'Readings', exact: true })).toBeVisible();
-  await expect(nav.getByRole('button', { name: 'Search', exact: true })).toBeVisible();
+  await expect(banner.getByRole('button', { name: 'Search', exact: true })).toBeVisible();
 
   await ptBtn.click();
   await expect(page).toHaveURL(/\/acervo\/paises\?q=Brasil/);
