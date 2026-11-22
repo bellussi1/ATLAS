@@ -1,5 +1,6 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter, Router } from '@angular/router';
+import { LOCALE_STORAGE_KEY } from '@core/i18n/i18n.service';
 
 import { SiteHeaderComponent } from './site-header.component';
 
@@ -108,5 +109,53 @@ describe('SiteHeaderComponent', () => {
     document.body.dispatchEvent(new Event('pointerdown', { bubbles: true }));
     fixture.detectChanges();
     expect(toggle.getAttribute('aria-expanded')).toBe('false');
+  });
+  afterEach(() => {
+    localStorage.removeItem(LOCALE_STORAGE_KEY);
+    document.documentElement.lang = 'pt-BR';
+  });
+
+  it('switches header language between PT and EN while preserving route and query params', async () => {
+    const fixture = TestBed.createComponent(SiteHeaderComponent);
+    const router = TestBed.inject(Router);
+    await router.navigateByUrl('/acervo?q=marx');
+    fixture.detectChanges();
+
+    const root = fixture.nativeElement as HTMLElement;
+    const enBtn = root.querySelector<HTMLButtonElement>('.locale-switch__option:nth-child(2)')!;
+    const ptBtn = root.querySelector<HTMLButtonElement>('.locale-switch__option:nth-child(1)')!;
+
+    expect(ptBtn.getAttribute('aria-pressed')).toBe('true');
+    expect(enBtn.getAttribute('aria-pressed')).toBe('false');
+
+    enBtn.click();
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    expect(enBtn.getAttribute('aria-pressed')).toBe('true');
+    expect(ptBtn.getAttribute('aria-pressed')).toBe('false');
+    expect(links(root)).toEqual([
+      'Readings',
+      'Itineraries',
+      'Archive',
+      'Graph',
+      'Map',
+      'How to use',
+    ]);
+    expect(router.url).toBe('/acervo?q=marx&idioma=en');
+
+    ptBtn.click();
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    expect(links(root)).toEqual([
+      'Leituras',
+      'Itinerários',
+      'Acervo',
+      'Grafo',
+      'Mapa',
+      'Como usar',
+    ]);
+    expect(router.url).toBe('/acervo?q=marx');
   });
 });
