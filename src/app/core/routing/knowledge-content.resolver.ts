@@ -20,6 +20,23 @@ export const readingContentResolver: ResolveFn<unknown> = () => {
   );
 };
 
+/**
+ * Single reading routes load only that reading's self-contained package when the release has it,
+ * falling back to `readingBundle` or `bundle`.
+ */
+export const dossierContentResolver: ResolveFn<unknown> = (route) => {
+  const injector = inject(Injector);
+  const slug = route.data['slug'] ?? route.paramMap.get('slug');
+  return import('@core/content/repositories/content-repository.service').then(
+    ({ ContentRepository }) =>
+      firstValueFrom(
+        typeof slug === 'string' && slug.length > 0
+          ? injector.get(ContentRepository).loadDossierGraph(slug)
+          : injector.get(ContentRepository).loadReadingGraph(),
+      ),
+  );
+};
+
 /** /grafos needs the collections and layouts; search and adjacency stay on the release. */
 export const networkContentResolver: ResolveFn<unknown> = () => {
   const injector = inject(Injector);

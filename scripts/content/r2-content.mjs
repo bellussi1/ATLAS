@@ -303,6 +303,7 @@ export function buildPointer({
   networkBundle = null,
   mirror = null,
   readingBundle = null,
+  readingPackages,
 }) {
   return contentPointerSchema.parse({
     schemaVersion: 1,
@@ -313,6 +314,7 @@ export function buildPointer({
     networkBundle,
     mirror,
     readingBundle,
+    ...(readingPackages && Object.keys(readingPackages).length ? { readingPackages } : {}),
     artifacts,
     media,
   });

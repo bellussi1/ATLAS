@@ -38,6 +38,9 @@ function collectPointerKeys(pointer) {
   if (pointer.bundle) keys.add(`c/${pointer.bundle.sha256}.json`);
   if (pointer.networkBundle) keys.add(`c/${pointer.networkBundle.sha256}.json`);
   if (pointer.readingBundle) keys.add(`c/${pointer.readingBundle.sha256}.json`);
+  for (const pkg of Object.values(pointer.readingPackages ?? {})) {
+    keys.add(`c/${pkg.sha256}.json`);
+  }
   for (const item of pointer.media ?? []) keys.add(item.key);
   return keys;
 }
@@ -60,6 +63,7 @@ async function collectManifestFiles() {
   add(manifest.bundle);
   add(manifest.networkBundle);
   add(manifest.readingBundle);
+  for (const pkg of Object.values(manifest.readingPackages ?? {})) add(pkg);
   return files;
 }
 
