@@ -1,10 +1,11 @@
 import { ChangeDetectionStrategy, Component, inject } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { CookieConsentService } from '@core/privacy/cookie-consent.service';
 
 @Component({
   selector: 'app-cookie-banner',
-  imports: [RouterLink],
+  imports: [RouterLink, TranslatePipe],
   templateUrl: './cookie-banner.component.html',
   styleUrl: './cookie-banner.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,
