@@ -15,6 +15,9 @@ jobs:
       - uses: actions/checkout@v7
         with:
           fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
       - name: Criar GitHub Release para a tag
         env:
           GH_TOKEN: ${{ github.token }}
@@ -24,4 +27,9 @@ jobs:
             echo "Release $TAG_NAME já existe."
             exit 0
           fi
-          gh release create "$TAG_NAME" --title "$TAG_NAME" --generate-notes
+          if TITLE=$(node scripts/release/export-release-notes.mjs --tag "$TAG_NAME" --field title 2>/dev/null); then
+            node scripts/release/export-release-notes.mjs --tag "$TAG_NAME" --field body > /tmp/release-notes.md
+            gh release create "$TAG_NAME" --title "$TITLE" --notes-file /tmp/release-notes.md
+          else
+            gh release create "$TAG_NAME" --title "$TAG_NAME" --generate-notes
+          fi
