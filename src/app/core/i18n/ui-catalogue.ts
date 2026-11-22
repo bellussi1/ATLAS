@@ -31,8 +31,8 @@ export const ptBrCatalogue = {
   'header.changelog.aria': 'Novidades e histórico de versões',
   'header.changelog.title': 'Novidades',
   'header.locale.label': 'Idioma da interface',
-  'header.locale.pt': 'Português (Brasil)',
-  'header.locale.en': 'English',
+  'header.locale.pt': 'PT — Português (Brasil)',
+  'header.locale.en': 'EN — English',
 
   // Featured readings (shared by header/footer/not-found)
   'reading.marxismo.title': 'Marxismo',
@@ -904,8 +904,8 @@ export const enCatalogue: Partial<Record<UiTranslationKey, string>> = {
   'header.changelog.aria': 'Changelog and version history',
   'header.changelog.title': 'Changelog',
   'header.locale.label': 'Interface language',
-  'header.locale.pt': 'Portuguese (Brazil)',
-  'header.locale.en': 'English',
+  'header.locale.pt': 'PT — Portuguese (Brazil)',
+  'header.locale.en': 'EN — English',
 
   // Featured readings
   'reading.marxismo.title': 'Marxism',

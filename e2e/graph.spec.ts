@@ -19,6 +19,7 @@ test('the graph page fills the window without page scroll and explains its legen
   expect(metrics.scrollHeight).toBeLessThanOrEqual(metrics.innerHeight);
   expect(metrics.scrollWidth).toBeLessThanOrEqual(metrics.innerWidth);
   const legend = page.getByRole('complementary', { name: 'Legenda e filtros' });
+  await legend.locator('summary', { hasText: 'Tipos de nó' }).click();
   for (const name of [
     'Ideologias',
     'Pessoas',
@@ -83,6 +84,7 @@ test('filters, searches and opens a node with a link to its entry', async ({ pag
   await page.goto('/grafos');
   const legend = page.getByRole('complementary', { name: 'Legenda e filtros' });
   await expect(page.locator('[data-node]').first()).toBeVisible();
+  await legend.locator('summary', { hasText: 'Tipos de nó' }).click();
   const people = legend.getByRole('button', { name: /Pessoas/ });
   const before = await page.locator('[data-node]').count();
   await people.click();
@@ -123,6 +125,10 @@ test('on a phone the legend opens as a drawer and the page still does not scroll
   const toggle = page.getByRole('button', { name: 'Legenda e filtros' });
   await toggle.click();
   await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+  await page
+    .getByRole('complementary', { name: 'Legenda e filtros' })
+    .locator('summary', { hasText: 'Tipos de nó' })
+    .click();
   await expect(page.getByRole('button', { name: /Ideologias/ })).toBeVisible();
 });
 
