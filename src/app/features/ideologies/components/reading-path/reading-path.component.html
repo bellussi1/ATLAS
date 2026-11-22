@@ -87,6 +87,8 @@
                   [title]="work.title"
                   [appKnowledgeContext]="{ entityId: work.entityId }"
                 ></button>
+              } @else {
+                <p class="work-unregistered">Sem registro próprio no acervo.</p>
               }
             </div>
           </li>
