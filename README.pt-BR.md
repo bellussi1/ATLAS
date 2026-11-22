@@ -53,7 +53,7 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 | **Tipo de afirmação à vista** | Fato documentado, interpretação, controvérsia ou lacuna, sempre marcados. |
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=1" alt="Demonstração animada do ATLAS v0.7.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.7.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
   <br />
   <sub>Navegação em produção: Início → Mapa-múndi → Grafo → Leitura.</sub>
 </p>
