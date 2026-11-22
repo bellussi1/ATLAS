@@ -23,6 +23,58 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.8.0',
+    date: '22/11/2026',
+    isoDate: '2026-11-22',
+    title: 'Seletor de idioma PT/EN, enriquecimento do acervo e carregamento por leitura',
+    summary:
+      'Suporte bilíngue na interface com seletor PT/EN no cabeçalho, enriquecimento de datas, coordenadas e relações verificadas no grafo e no mapa-múndi, além de carregamento mais leve nas leituras contínuas.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.8.0',
+    sections: [
+      {
+        title: 'Novidades',
+        items: [
+          {
+            scope: 'Idioma',
+            text: 'Seletor de idioma PT/EN no cabeçalho e catálogo de interface cobrindo navegação, página inicial, acervo, itinerários, mapa-múndi, leituras e páginas institucionais.',
+            route: '/',
+          },
+          {
+            scope: 'Mapa-múndi',
+            text: 'Coordenadas geográficas e códigos ISO atualizados via Wikidata, com cores do globo alinhadas à paleta de pigmentos da identidade visual.',
+            route: '/mapa',
+          },
+          {
+            scope: 'Grafo',
+            text: 'Legenda recolhe tipos de nó por padrão para abrir mais espaço de navegação e exibe novas relações verificadas com fonte.',
+            route: '/grafos',
+          },
+        ],
+      },
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Acervo',
+            text: 'Datas históricas, coordenadas e relações enriquecidas via Wikidata e conferência assistida por IA, 38 entidades reclassificadas na origem sem overrides manuais e obras vinculadas nos itinerários.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Pacotes autocontidos por leitura no carregamento inicial, reduzindo drasticamente o volume transferido em /leitura/:slug.',
+            route: '/leituras',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.7.0',
     date: '22/11/2026',
     isoDate: '2026-11-22',
