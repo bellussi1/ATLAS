@@ -29,17 +29,7 @@ Agora são 10 famílias, agrupadas na legenda:
 
 O lote de lugares de 09/11 reclassificou **151 registros** na origem (82 países, 19 estados, 20 cidades, 7 locais e 21 lugares) e deu a eles `placeCategory`. Com isso, os overrides de países e cidades que só repetiam a classificação nova foram removidos: Austrália, Grécia, Hungria, Lituânia, Polónia, Suécia, Turquia, Ucrânia, União Soviética, Barcelona, Berlim, Budapeste, Buenos Aires, Genebra, Havana, Londres, Nova Iorque, São Paulo, Porto Alegre e Santos.
 
-Ainda dependem de override, porque a captura os classifica como `institution` ou `concept`:
-
-- Canadá, Escócia e Porto Rico (territórios com `kind` de origem amplo);
-- Alemanha Nazista (formação política);
-- obras: Carta das Nações Unidas, Discurso sobre a Origem da Desigualdade, Paula, A Arte da Guerra, Constituição brasileira de 1988;
-- acontecimentos: Diretas Já, Conspiração dos Iguais;
-- organizações: Congresso dos Estados Unidos, Congresso Nacional do Brasil;
-- conceitos que chegaram como instituição: Cooperativismo, Iluminismo, Renascimento, Ateísmo, Autocracia, Vanguarda, Governo, Sindicato, Associação, Confederação, Empresa estatal, Capitalismo, Democracia liberal, Burocracia, Estado socialista, Bolsa-escola, Tribo, Britânicos, Despotismo, Ditadura militar, Evangelicalismo, Manufatura, Monarquia, Narodnik, Nova Direita, Nova Esquerda, Oligarquia, Presidencialismo, Realismo, Reformismo, Romantismo, Unipartidarismo;
-- partidos: Bolchevique, Menchevique.
-
-O override restante é uma dívida declarada: a classificação de origem deve ser corrigida na captura (issue #49). Até lá, ele mantém o grafo coerente sem alterar o registro.
+Em 22/11/2026 (issue #49), os **38 registros restantes** com tipo amplo (`institution`, `concept` ou `place` legado) também foram reclassificados diretamente nas coleções de origem (`atlas-verbetes-citados`, `atlas-anarquismo`, `atlas-social-democracia`), zerando `networkKindOverrides` em `src/app/core/content/queries/knowledge-network.ts`.
 
 ## Tipos de ligação
 
