@@ -1,5 +1,5 @@
-// Gerado por scripts/content/classify-relations.mjs, expand-relations.mjs e apply-enrichment-drafts.mjs. Não editar à mão.
-// Revisão: conferência de IA (modelos locais, 2026-11-19), sem revisão humana.
+// Gerado por scripts/content/classify-relations.mjs e expand-relations.mjs. Não editar à mão.
+// Revisão: conferência de IA (modelo local gemma2:9b-instruct-q4_K_M, 2026-11-22), sem revisão humana.
 
 /** Decisão por relação: família (`creation`, `participation`…, `:reverse` inverte a seta) ou `omit`. */
 export const relationCategoryDecisions: Readonly<Record<string, string>> = {
@@ -539,6 +539,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-blanquismo-ideology-communism': 'continuity',
   'rel-exp-wiki-topic-bolsa-de-valores-wiki-topic-belgica': 'location',
   'rel-exp-wiki-topic-bonapartismo-wiki-topic-guerra-franco-prussiana': 'rupture',
+  'rel-exp-wiki-topic-bruno-kreisky-wiki-topic-austria': 'participation',
   'rel-exp-wiki-topic-camara-dos-deputados-do-brasil-wiki-topic-poder-legislativo': 'continuity',
   'rel-exp-wiki-topic-capitalismo-de-estado-ideology-communism': 'rupture',
   'rel-exp-wiki-topic-casa-branca-wiki-topic-washington-d-c': 'location',
@@ -572,6 +573,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
     'participation',
   'rel-exp-wiki-topic-diretas-ja-wiki-topic-redemocratizacao-do-brasil': 'influenced',
   'rel-exp-wiki-topic-diretas-ja-wiki-topic-sao-paulo': 'location',
+  'rel-exp-wiki-topic-dissolucao-da-uniao-sovietica-wiki-topic-estonia': 'participation',
   'rel-exp-wiki-topic-ditadura-militar-brasileira-wiki-topic-joao-goulart': 'rupture',
   'rel-exp-wiki-topic-economia-mista-wiki-topic-revolucao-industrial': 'continuity',
   'rel-exp-wiki-topic-eleicao-presidencial-no-brasil-em-1994-wiki-topic-plano-real':
@@ -705,6 +707,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-piotr-kropotkin-wiki-topic-anarquismo': 'influenced',
   'rel-exp-wiki-topic-plinio-salgado-wiki-topic-fascismo': 'affiliation',
   'rel-exp-wiki-topic-presidente-dos-estados-unidos-wiki-topic-casa-branca': 'location',
+  'rel-exp-wiki-topic-primavera-de-praga-wiki-topic-leste-europeu': 'location',
   'rel-exp-wiki-topic-primeira-guerra-da-indochina-wiki-topic-vietna': 'participation',
   'rel-exp-wiki-topic-progressismo-wiki-topic-humano': 'influenced',
   'rel-exp-wiki-topic-progressistas-wiki-topic-ditadura-militar': 'continuity',
@@ -720,6 +723,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-revolucao-espanhola-wiki-topic-crescimento-economico': 'influenced',
   'rel-exp-wiki-topic-revolucao-social-wiki-topic-direitos-civis': 'continuity',
   'rel-exp-wiki-topic-ruptura-sino-sovietica-ideology-marxism-leninism': 'influenced',
+  'rel-exp-wiki-topic-salario-minimo-wiki-topic-constituicao-brasileira-de-1988': 'influenced',
   'rel-exp-wiki-topic-samuel-p-huntington-wiki-topic-nova-iorque': 'location',
   'rel-exp-wiki-topic-secularismo-wiki-topic-religiao': 'influenced',
   'rel-exp-wiki-topic-segunda-guerra-mundial-wiki-topic-organizacao-das-nacoes-unidas': 'creation',
