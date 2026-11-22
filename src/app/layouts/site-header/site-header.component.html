@@ -30,8 +30,6 @@
               [title]="'header.nav.readings.title' | t"
               [class.is-active]="section() === 'leituras'"
               [attr.aria-current]="section() === 'leituras' ? 'page' : null"
-              (pointerenter)="warmReadings()"
-              (focus)="warmReadings()"
               (click)="close()"
               ><span class="nav__glyph nav__glyph--quarter" aria-hidden="true"></span
               >{{ 'header.nav.readings' | t }}</a
