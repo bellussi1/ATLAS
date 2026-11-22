@@ -16257,6 +16257,24 @@
         "url": "https://pt.wikipedia.org/wiki/Tito%C3%ADsmo",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-russia-wiki-topic-nacional-bolchevismo",
+      "fromEntityId": "wiki-topic-russia",
+      "toEntityId": "wiki-topic-nacional-bolchevismo",
+      "type": "documented-association",
+      "label": "foi palco",
+      "reverseLabel": "reviver",
+      "context": "[conferência de IA] O movimento ressurgiu após o fim da Guerra Fria, principalmente na Rússia, com o objetivo de unir radicais de esquerda e direita contra o liberalismo ocidental.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Nacional-bolchevismo",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []
