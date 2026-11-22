@@ -5,7 +5,8 @@
         class="index-act"
         [href]="'#' + group.items[0].section.anchor"
         (click)="followChapter($event, group.items[0].section.anchor)"
-        >{{ group.label }}<small>{{ group.items.length }} capítulos</small></a
+        >{{ group.label
+        }}<small>{{ 'readingIndex.chaptersCount' | t: { count: group.items.length } }}</small></a
       >
     }
     @for (item of group.items; track item.section.anchor) {
@@ -28,21 +29,23 @@
   }
 </ng-template>
 
-<aside class="reading-index" aria-label="Orientação da leitura" [attr.data-tone]="tone()">
+<aside class="reading-index" [attr.aria-label]="'readingIndex.aria' | t" [attr.data-tone]="tone()">
   <div class="index-topline">
-    <p class="index-heading">Nesta leitura</p>
-    <label class="progress-label" for="reading-progress">Lido: {{ progress() }}%</label>
+    <p class="index-heading">{{ 'readingIndex.heading' | t }}</p>
+    <label class="progress-label" for="reading-progress">{{
+      'readingIndex.progress' | t: { percent: progress() }
+    }}</label>
   </div>
   <progress id="reading-progress" max="100" [value]="progress()"></progress>
 
-  <nav class="desktop-nav" aria-label="Capítulos" #desktopList>
+  <nav class="desktop-nav" [attr.aria-label]="'readingIndex.chaptersAria' | t" #desktopList>
     <ng-container *ngTemplateOutlet="chapterList" />
   </nav>
 
   <div class="index-controls">
     @if (hasPrevious()) {
       <button type="button" class="return-control" (click)="returnToPrevious()">
-        Voltar de onde veio
+        {{ 'readingIndex.returnPrevious' | t }}
       </button>
     }
     <button
@@ -51,7 +54,7 @@
       [attr.aria-pressed]="reducedMotion()"
       (click)="motionToggleRequested.emit()"
     >
-      {{ reducedMotion() ? 'Restaurar movimento' : 'Reduzir movimento' }}
+      {{ reducedMotion() ? ('readingIndex.restoreMotion' | t) : ('readingIndex.reduceMotion' | t) }}
     </button>
   </div>
 
@@ -59,7 +62,7 @@
     <button
       type="button"
       class="step-button"
-      aria-label="Capítulo anterior"
+      [attr.aria-label]="'readingIndex.prevChapterAria' | t"
       [disabled]="!position().previous"
       (click)="goTo(position().previous?.anchor)"
     >
@@ -73,17 +76,17 @@
       [attr.aria-expanded]="sheetOpen()"
       (click)="openSheet()"
     >
-      <span class="bar-meta"
-        >Capítulo {{ position().index + 1 }} de {{ position().total }} · {{ progress() }}%
-        lido</span
-      >
+      <span class="bar-meta">{{
+        'readingIndex.mobileMeta'
+          | t: { current: position().index + 1, total: position().total, percent: progress() }
+      }}</span>
       <span class="bar-title">{{ position().current?.title }}</span>
       <app-icon name="chevron-up" />
     </button>
     <button
       type="button"
       class="step-button"
-      aria-label="Próximo capítulo"
+      [attr.aria-label]="'readingIndex.nextChapterAria' | t"
       [disabled]="!position().next"
       (click)="goTo(position().next?.anchor)"
     >
@@ -100,26 +103,30 @@
     (close)="onSheetClosed()"
   >
     <div class="sheet-head">
-      <h2 id="reading-sheet-title">Capítulos</h2>
+      <h2 id="reading-sheet-title">{{ 'readingIndex.sheetTitle' | t }}</h2>
       <button type="button" class="sheet-close" (click)="closeSheet()">
         <app-icon name="close" />
-        <span>Fechar</span>
+        <span>{{ 'readingIndex.sheetClose' | t }}</span>
       </button>
     </div>
     @if (sheetOpen()) {
-      <nav class="sheet-list" aria-label="Capítulos">
+      <nav class="sheet-list" [attr.aria-label]="'readingIndex.chaptersAria' | t">
         <ng-container *ngTemplateOutlet="chapterList" />
       </nav>
       <div class="sheet-foot">
         @if (hasPrevious()) {
-          <button type="button" (click)="returnToPrevious()">Voltar de onde veio</button>
+          <button type="button" (click)="returnToPrevious()">
+            {{ 'readingIndex.returnPrevious' | t }}
+          </button>
         }
         <button
           type="button"
           [attr.aria-pressed]="reducedMotion()"
           (click)="motionToggleRequested.emit()"
         >
-          {{ reducedMotion() ? 'Restaurar movimento' : 'Reduzir movimento' }}
+          {{
+            reducedMotion() ? ('readingIndex.restoreMotion' | t) : ('readingIndex.reduceMotion' | t)
+          }}
         </button>
       </div>
     }

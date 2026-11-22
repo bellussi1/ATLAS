@@ -11,6 +11,7 @@ import {
 import { Router, RouterLink } from '@angular/router';
 import { rankByPopularity } from '@core/analytics/popularity';
 import { explorerPage } from '@core/content/queries/knowledge-explorer';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { readingPath } from '@core/routing/reading-routes';
 import popularity from '@metrics/popularity.json';
 import { AtlasHeadingDirective } from '@shared/directives/heading/heading.directive';
@@ -57,6 +58,7 @@ const compiledStats = homeStats as { readings: ReadingCard[] };
     AtlasPaginationComponent,
     AtlasSealComponent,
     AtlasStampComponent,
+    TranslatePipe,
   ],
   templateUrl: './readings-index.component.html',
   styleUrl: './readings-index.component.scss',
