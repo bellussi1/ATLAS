@@ -210,9 +210,12 @@ A pipeline não publica sozinha: publicar é decisão humana. Conteúdo extraíd
 
 ## Contribuir
 
-Encontrou um erro, uma fonte melhor ou uma conexão que falta? [Abra uma issue](https://github.com/bellussi1/ATLAS/issues) ou leia o [guia de contribuição](CONTRIBUTING.md). Pull requests devem passar `lint`, `typecheck`, `test`, `test:e2e` e `build`.
+Há duas portas de entrada, e uma delas não exige código:
 
-Este projeto segue um [código de conduta](CODE_OF_CONDUCT.md). Vulnerabilidades: veja a [política de segurança](SECURITY.md).
+- **Conteúdo e fontes (sem código):** encontrou uma afirmação errada ou uma fonte melhor? Abra uma [issue de conteúdo](https://github.com/bellussi1/ATLAS/issues/new/choose) ou veja as issues com as labels `conteúdo`, `imagens` e `novo atlas`.
+- **Código, design e acessibilidade:** escolha uma [`good first issue`](https://github.com/bellussi1/ATLAS/labels/good%20first%20issue) ou [`help wanted`](https://github.com/bellussi1/ATLAS/labels/help%20wanted) e comente antes de começar. Pull requests devem passar `lint`, `typecheck`, `test`, `test:e2e` e `build`.
+
+Guia completo em [CONTRIBUTING.md](CONTRIBUTING.md). Este projeto segue um [código de conduta](CODE_OF_CONDUCT.md). Vulnerabilidades: veja a [política de segurança](SECURITY.md).
 
 ## Licença
 
