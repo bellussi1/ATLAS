@@ -51,23 +51,24 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 | **Rede de conhecimento** | Entidades com IDs estáveis e relações tipadas, reaproveitadas em todas as telas. |
 | **Contexto por demanda** | Termos e nós abrem fichas com fontes por hover, foco, toque ou clique. |
 | **Tipo de afirmação à vista** | Fato documentado, interpretação, controvérsia ou lacuna, sempre marcados. |
+| **Interface bilíngue (PT-BR / EN)** | Seletor de idioma no cabeçalho preservando a rota; conteúdo editorial em português. |
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.7.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.8.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
   <br />
   <sub>Navegação em produção: Início → Mapa-múndi → Grafo → Leitura.</sub>
 </p>
 
 ## O conteúdo, em números
 
-Do release publicado `v0.7.0` ([changelog](https://atlas.bellussi.dev/changelog)):
+Do release publicado `v0.8.0` ([changelog](https://atlas.bellussi.dev/changelog)):
 
 | | |
 | --- | --- |
 | **1.318** entidades | pessoas, obras, conceitos, acontecimentos, instituições, partidos, lugares, ideologias (`1.316` nós visíveis no grafo) |
 | **12.146** afirmações | todas com citação |
 | **1.482** fontes | |
-| **3.003** relações tipadas | `2.508` ligações visíveis em `/grafos` |
+| **3.125** relações tipadas | `2.955` documentadas, `2.630` ligações visíveis em `/grafos` |
 | **14** leituras listadas, **21** itinerários | 168 capítulos (12 por leitura) |
 
 ## Rotas
@@ -141,7 +142,7 @@ flowchart LR
   A -->|prerender| H[Site estático]
 ```
 
-- O conteúdo compilado é publicado no R2 como objetos imutáveis (`c/<sha256>.json`, `m/<sha256>.<ext>`). Só `pointer.json` é mutável.
+- O conteúdo compilado é publicado no R2 como objetos imutáveis (`c/<sha256>.json`, `m/<sha256>.<ext>`), incluindo pacotes autocontidos por leitura (`readingPackages`) e `1.078` imagens Wikimedia espelhadas. Só `pointer.json` é mutável.
 - `content/content-pointer.json` fixa a versão publicada. O build (`content:fetch`) a baixa, verificando tamanho e SHA-256.
 - O app lê o ponteiro e os objetos por hash, com integridade preservada na hidratação. Não há API em tempo de leitura.
 - Publicar (`npm run content:publish`) exige credenciais do R2 fora do repositório. Quem só lê ou contribui com código não precisa delas.
