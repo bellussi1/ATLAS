@@ -596,7 +596,10 @@ export async function applySeo({
       .replace(/<meta\s+property="og:url"[^>]*>\s*/gi, '')
       .replace(/<meta\s+property="og:type"[^>]*>\s*/gi, '')
       .replace(/<meta\s+property="og:locale"[^>]*>\s*/gi, '')
-      .replace(/<meta\s+property="og:image(?::(?:type|width|height|alt))?"[^>]*>\s*/gi, '')
+      .replace(
+        /<meta\s+property="og:image(?::(?:secure_url|type|width|height|alt))?"[^>]*>\s*/gi,
+        '',
+      )
       .replace(/<meta\s+name="twitter:image(?::alt)?"[^>]*>\s*/gi, '')
       .replace(/<meta\s+name="twitter:card"[^>]*>\s*/gi, '')
       .replace(/<script\s+type="application\/ld\+json">[\s\S]*?<\/script>\s*/gi, '');
@@ -612,6 +615,7 @@ export async function applySeo({
     const imageMeta =
       imageUrl === fallbackImage
         ? `<meta property="og:image" content="${escapeAttr(imageUrl)}">` +
+          `<meta property="og:image:secure_url" content="${escapeAttr(imageUrl)}">` +
           `<meta property="og:image:type" content="image/png">` +
           `<meta property="og:image:width" content="1200">` +
           `<meta property="og:image:height" content="630">` +
@@ -620,6 +624,7 @@ export async function applySeo({
           `<meta name="twitter:image" content="${escapeAttr(imageUrl)}">` +
           `<meta name="twitter:image:alt" content="${escapeAttr(fallbackImageAlt)}">`
         : `<meta property="og:image" content="${escapeAttr(imageUrl)}">` +
+          `<meta property="og:image:secure_url" content="${escapeAttr(imageUrl)}">` +
           `<meta name="twitter:card" content="summary_large_image">` +
           `<meta name="twitter:image" content="${escapeAttr(imageUrl)}">`;
 
