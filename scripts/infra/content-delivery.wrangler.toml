@@ -6,3 +6,7 @@ workers_dev = true
 [[r2_buckets]]
 binding = "PUBLIC_CONTENT"
 bucket_name = "atlas-public"
+
+[observability]
+enabled = true
+head_sampling_rate = 0.25
