@@ -47,6 +47,8 @@ export const contentPointerSchema = z.object({
   mirror: artifact.nullable().default(null),
   /** The bundle without the explorer-only index weight, for readings and records. */
   readingBundle: artifact.nullable().default(null),
+  /** Per-reading self-contained packages so `/leitura/:slug` skips the 23 MB readingBundle. */
+  readingPackages: z.record(z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/), artifact).optional(),
   artifacts: z
     .array(artifact.extend({ file: z.string().regex(/^[a-z0-9-]+\.[a-f0-9]{64}\.json$/) }))
     .min(1),

@@ -28,12 +28,35 @@ jobs:
       - run: npm audit --omit=dev --audit-level=moderate
       - run: npm run lint
       - run: npm run typecheck
-      - run: npm test
-        env:
-          NODE_OPTIONS: --max-old-space-size=4096
       - run: npm run test:ingestion
       - run: npm run test:content
       - run: npm run itinerary:check
+
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+          cache: npm
+      - name: Cache do conteúdo publicado (R2)
+        uses: actions/cache@v6
+        with:
+          path: generated/content-cache
+          key: content-cache-${{ hashFiles('content/content-pointer.json') }}
+      - name: Cache do Angular
+        uses: actions/cache@v6
+        with:
+          path: .angular/cache
+          key: angular-test-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
+          restore-keys: |
+            angular-test-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-
+            angular-test-${{ runner.os }}-
+      - run: npm ci
+      - run: npm test
+        env:
+          NODE_OPTIONS: --max-old-space-size=4096
 
   ingestion:
     runs-on: ubuntu-latest
@@ -109,6 +132,14 @@ jobs:
         with:
           path: generated/content-cache
           key: content-cache-${{ hashFiles('content/content-pointer.json') }}
+      - name: Cache do Angular
+        uses: actions/cache@v6
+        with:
+          path: .angular/cache
+          key: angular-build-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-${{ github.sha }}
+          restore-keys: |
+            angular-build-${{ runner.os }}-${{ hashFiles('package-lock.json') }}-
+            angular-build-${{ runner.os }}-
       - run: npm ci
       - run: npm run build
       - run: npm run check:links
@@ -131,7 +162,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        shard: ['1/3', '2/3', '3/3']
+        shard: ['1/6', '2/6', '3/6', '4/6', '5/6', '6/6']
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-node@v7
@@ -154,17 +185,20 @@ jobs:
           path: generated/testing
       - name: Garantir cache local de conteúdo para o preview
         run: node -e "const fs = require('fs'); if (!fs.existsSync('generated/content-cache/pointer.json')) process.exit(1);" || npm run content:fetch
+      - name: Versão do Playwright
+        id: pw-ver
+        run: echo "version=$(node -p "require('./node_modules/@playwright/test/package.json').version")" >> "$GITHUB_OUTPUT"
       - name: Cache do navegador Playwright
         id: pw-cache
         uses: actions/cache@v6
         with:
           path: ~/.cache/ms-playwright
-          key: playwright-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+          key: playwright-${{ runner.os }}-${{ steps.pw-ver.outputs.version }}
       - run: npx playwright install --with-deps chromium
         if: steps.pw-cache.outputs.cache-hit != 'true'
       - run: npx playwright install-deps chromium
         if: steps.pw-cache.outputs.cache-hit == 'true'
-      - run: npm run test:e2e -- --shard=${{ matrix.shard }} --workers=2
+      - run: npm run test:e2e -- --shard=${{ matrix.shard }} --workers=3
 
   # Varredura de segredos em todo o histórico: o repositório é público.
   secrets:
@@ -179,25 +213,26 @@ jobs:
 
   # Gate agregador exigido pela branch protection de master (`verify`).
   verify:
-    needs: [quality, ingestion, build, e2e]
+    needs: [quality, unit-tests, ingestion, build, e2e]
     if: always()
     runs-on: ubuntu-latest
     steps:
       - name: Conferir resultado dos jobs de verificação
         run: |
           if [ "${{ needs.quality.result }}" != "success" ] || \
+             [ "${{ needs.unit-tests.result }}" != "success" ] || \
              [ "${{ needs.ingestion.result }}" != "success" ] || \
              [ "${{ needs.build.result }}" != "success" ] || \
              [ "${{ needs.e2e.result }}" != "success" ]; then
-            echo "Falha em verificação: quality=${{ needs.quality.result }}, ingestion=${{ needs.ingestion.result }}, build=${{ needs.build.result }}, e2e=${{ needs.e2e.result }}"
+            echo "Falha em verificação: quality=${{ needs.quality.result }}, unit-tests=${{ needs.unit-tests.result }}, ingestion=${{ needs.ingestion.result }}, build=${{ needs.build.result }}, e2e=${{ needs.e2e.result }}"
             exit 1
           fi
 
-  # Publicação no Cloudflare Pages a partir do build já verificado. O projeto usa Direct Upload:
-  # os headers de segurança, a CSP com hashes e os redirecionamentos vêm de `_headers` e
-  # `_redirects`, gerados no build. Credenciais só como segredos do GitHub.
+  # Publicação no Cloudflare Pages a partir do build já verificado. Como `master` exige PR com
+  # o gate `verify` verde antes do merge, o deploy em produção só aguarda `[build, secrets]`,
+  # enquanto `quality`, `unit-tests` e `e2e` continuam rodando em paralelo como auditoria pós-merge.
   deploy-pages:
-    needs: [quality, ingestion, build, e2e, secrets]
+    needs: [build, secrets]
     if: ${{ github.event_name == 'push' && github.ref == 'refs/heads/master' }}
     runs-on: ubuntu-latest
     concurrency:

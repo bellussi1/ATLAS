@@ -48,6 +48,7 @@ async function loadArtifacts() {
     ...(manifest.bundle ? [manifest.bundle] : []),
     ...(manifest.networkBundle ? [manifest.networkBundle] : []),
     ...(manifest.readingBundle ? [manifest.readingBundle] : []),
+    ...Object.values(manifest.readingPackages ?? {}),
   ];
   const artifacts = [];
   for (const resource of resources) {
@@ -221,6 +222,14 @@ async function main() {
     readingBundle: manifest.readingBundle
       ? { sha256: manifest.readingBundle.sha256, bytes: manifest.readingBundle.bytes }
       : null,
+    readingPackages: manifest.readingPackages
+      ? Object.fromEntries(
+          Object.entries(manifest.readingPackages).map(([slug, resource]) => [
+            slug,
+            { sha256: resource.sha256, bytes: resource.bytes },
+          ]),
+        )
+      : undefined,
     artifacts: artifacts.map(({ file, sha256, bytes }) => ({ file, sha256, bytes })),
     media: media.map(({ body, ...item }) => item),
   });

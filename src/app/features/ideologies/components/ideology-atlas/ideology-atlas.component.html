@@ -11,16 +11,21 @@
           {{ openingTitle() }}<br /><em>{{ openingSubtitle() }}</em>
         </h1>
         <p class="dek">
-          Pessoas, correntes, conceitos e acontecimentos em rede. As ligações vêm de verbetes de
-          consulta e de catálogos colaborativos; não equivalem, por si, a relações historiográficas
-          validadas.
+          {{ 'ideologyAtlas.dek' | t }}
         </p>
       </div>
-      <aside class="source-stamp" aria-label="Fontes dos dados">
+      <aside class="source-stamp" [attr.aria-label]="'ideologyAtlas.sourcesStampAria' | t">
         <span>Wikipedia</span><span>Wikidata</span><span>Commons</span>
         <p>
-          {{ entities().length }} entidades · {{ discoveryLinkCount() }} pistas de leitura ·
-          {{ structuredRelationCount() }} classificações de catálogo
+          {{
+            'ideologyAtlas.statsLine'
+              | t
+                : {
+                    entities: entities().length,
+                    links: discoveryLinkCount(),
+                    relations: structuredRelationCount(),
+                  }
+          }}
         </p>
       </aside>
     </header>
@@ -29,31 +34,28 @@
   <section
     id="atlas-section-rede"
     class="explorer atlas-reading-chapter"
-    aria-label="Rede e registros"
+    [attr.aria-label]="'ideologyAtlas.sectionAria' | t"
     [tabindex]="embedded() ? -1 : null"
   >
     <section class="graph-section" aria-labelledby="graph-title">
       <div class="section-heading">
         <div>
           @if (continuous()) {
-            <h2 id="graph-title">Relações entre registros</h2>
+            <h2 id="graph-title">{{ 'ideologyAtlas.continuousTitle' | t }}</h2>
             <p class="edge-legend">
-              Busque um nome na barra do grafo, arraste para mover, use Ctrl + roda ou os botões
-              para aproximar e selecione um nó para abrir a ficha de contexto. Para percorrer os
-              verbetes em lista, <a routerLink="/acervo">abra o acervo completo</a>.
+              {{ 'ideologyAtlas.continuousLegendPrefix' | t }}
+              <a routerLink="/acervo">{{ 'ideologyAtlas.continuousLegendLink' | t }}</a>.
             </p>
           } @else {
-            <h2 id="graph-title">Pistas de leitura</h2>
+            <h2 id="graph-title">{{ 'ideologyAtlas.trailsTitle' | t }}</h2>
             <p class="edge-legend">
-              Tracejado: pista de leitura entre verbetes. Linha contínua: classificação de catálogo
-              colaborativo; confira o rótulo, a fonte e o estado na ficha.
+              {{ 'ideologyAtlas.trailsLegend' | t }}
             </p>
           }
         </div>
         @if (!continuous()) {
           <p>
-            Linhas indicam ligações entre verbetes ou classificações de catálogo. Arraste, use os
-            controles de zoom e selecione um nome para abrir a ficha.
+            {{ 'ideologyAtlas.trailsHint' | t }}
           </p>
         }
       </div>
@@ -69,7 +71,7 @@
 
     <details class="text-network" [open]="narrow()">
       <summary>
-        Lista textual das conexões visíveis nesta seleção ({{ visibleRelations().length }})
+        {{ 'ideologyAtlas.textNetworkSummary' | t: { count: visibleRelations().length } }}
       </summary>
       <ul>
         @for (relation of shownRelations(); track relation.relationId) {
@@ -90,8 +92,8 @@
             }
             <div class="relation-evidence">
               <small>
-                {{ relationName(relation) }} · Incerteza {{ relationUncertaintyLabel(relation) }} ·
-                {{ relationSourceLabel(relation) }} ·
+                {{ relationName(relation) }} · {{ 'ideologyAtlas.uncertainty' | t }}
+                {{ relationUncertaintyLabel(relation) }} · {{ relationSourceLabel(relation) }} ·
                 {{ relationStatusLabel(relation) }}
               </small>
               @if (prose(relation.context); as context) {
@@ -101,13 +103,13 @@
                 [references]="relationSources(relation)"
                 variant="inline"
                 [newWindow]="true"
-                emptyText="Fonte específica não registrada para esta conexão."
+                [emptyText]="'ideologyAtlas.emptyRelationSource' | t"
               />
             </div>
           </li>
         } @empty {
           <li class="empty">
-            <span role="status">Nenhuma conexão deste tipo aparece para a ficha selecionada.</span>
+            <span role="status">{{ 'ideologyAtlas.emptySelection' | t }}</span>
           </li>
         }
       </ul>
@@ -126,17 +128,14 @@
     </details>
     @if (unconnectedEntityCount()) {
       <p class="graph-note">
-        {{ unconnectedEntityCount() }} fichas deste recorte ainda não têm conexões registradas. Elas
-        permanecem acessíveis pela busca do grafo e pelo acervo em lista; não presumimos vínculos
-        sem evidência.
+        {{ 'ideologyAtlas.unconnectedNote' | t: { count: unconnectedEntityCount() } }}
       </p>
     }
     <p class="selection-announcement" role="status">{{ selected().title }} selecionado.</p>
   </section>
   <footer class="editorial-note">
     <p>
-      Ligações entre verbetes e classificações de catálogo não são, por si, evidência de influência
-      ou causalidade. Estes registros e relações permanecem com revisão humana pendente.
+      {{ 'ideologyAtlas.editorialDisclaimer' | t }}
     </p>
   </footer>
 </section>

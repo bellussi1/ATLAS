@@ -9,6 +9,8 @@ import {
 import { ContentMediaPipe } from '@core/content/media/content-media.pipe';
 import { placeTypeOf } from '@core/content/models/content-schema';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { I18nService } from '@core/i18n/i18n.service';
+import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 import { AtlasGeometricIllustrationComponent } from '@shared/ui/geometric-illustration/geometric-illustration.component';
 import {
   atlasOf,
@@ -51,17 +53,17 @@ const stampByTone: Record<RecordTone, StampTone> = {
   reading: 'vermelho',
 };
 
-const kindNames: Record<string, string> = {
-  person: 'Pessoa',
-  work: 'Obra',
-  concept: 'Conceito',
-  event: 'Acontecimento',
-  ideology: 'Corrente',
-  institution: 'Instituição',
-  party: 'Partido',
-  place: 'Lugar',
-  government: 'Governo',
-  'historical-polity': 'Formação política',
+const kindKeys: Record<string, UiTranslationKey> = {
+  person: 'recordCard.kind.person',
+  work: 'recordCard.kind.work',
+  concept: 'recordCard.kind.concept',
+  event: 'recordCard.kind.event',
+  ideology: 'recordCard.kind.ideology',
+  institution: 'recordCard.kind.institution',
+  party: 'recordCard.kind.party',
+  place: 'recordCard.kind.place',
+  government: 'recordCard.kind.government',
+  'historical-polity': 'recordCard.kind.historical-polity',
 };
 
 /**
@@ -92,6 +94,7 @@ const kindNames: Record<string, string> = {
 })
 export class RecordCardComponent {
   private readonly repository = inject(ContentRepository);
+  private readonly i18n = inject(I18nService);
   readonly isButton = inject(ElementRef).nativeElement.tagName === 'BUTTON';
   readonly entityId = input<string | null>(null);
   readonly icon = input<IconKind | null>(null);
@@ -132,14 +135,17 @@ export class RecordCardComponent {
   readonly shownKind = computed(() => {
     if (this.kindLabel()) return this.kindLabel();
     const entity = this.entity();
-    if (!entity) return 'Registro';
+    if (!entity) return this.i18n.t('recordCard.kind.record');
     if (entity.kind === 'place')
-      return entity.placeType === 'country'
-        ? 'País'
-        : entity.placeType === 'regime'
-          ? 'Regime'
-          : 'Lugar';
-    return kindNames[entity.kind] ?? 'Registro';
+      return this.i18n.t(
+        entity.placeType === 'country'
+          ? 'recordCard.kind.country'
+          : entity.placeType === 'regime'
+            ? 'recordCard.kind.regime'
+            : 'recordCard.kind.place',
+      );
+    const key = kindKeys[entity.kind];
+    return key ? this.i18n.t(key) : this.i18n.t('recordCard.kind.record');
   });
   readonly shownTitle = computed(() => this.title() ?? this.entity()?.title ?? '');
   readonly shownPeriod = computed(() => {

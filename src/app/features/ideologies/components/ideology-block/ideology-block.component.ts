@@ -5,6 +5,8 @@ import { readerProse, type RelationEvidence } from '@core/content/editorial/read
 import type { Entity, Source } from '@core/content/models/content-schema';
 import { type KnowledgeContext } from '@core/content/models/knowledge-context';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { readingPath } from '@core/routing/reading-routes';
 import { EditorialSourcesComponent } from '@ideologies/components/editorial-sources/editorial-sources.component';
 import {
@@ -47,6 +49,7 @@ import { RelationEntryComponent } from '@shared/ui/relation-entry/relation-entry
     IdeologyAtlasComponent,
     ReadingPathComponent,
     PositionsEstimateComponent,
+    TranslatePipe,
   ],
   templateUrl: './ideology-block.component.html',
   styleUrls: [
@@ -62,19 +65,27 @@ export class IdeologyBlockComponent {
   readonly blockId = input.required<string>();
   readonly readingPath = readingPath;
   readonly repository = inject(ContentRepository);
+  private readonly i18n = inject(I18nService);
   readonly edgeFilter = signal('all');
   readonly showAllEntities = signal(false);
   readonly entityPreviewCount = 6;
   readonly entityNoun = computed(() => {
     const block = this.block();
-    return block.type === 'entities' && block.mode === 'thinkers' ? 'pensadores' : 'registros';
+    return this.i18n.t(
+      block.type === 'entities' && block.mode === 'thinkers'
+        ? 'ideologyBlock.noun.thinkers'
+        : 'ideologyBlock.noun.records',
+    );
   });
-  readonly phases = [
-    { key: 'defence', label: 'Defesa' },
-    { key: 'criticism', label: 'Crítica' },
-    { key: 'response', label: 'Resposta' },
-    { key: 'limits', label: 'Limites' },
-  ] as const;
+  readonly phases = computed(
+    () =>
+      [
+        { key: 'defence', label: this.i18n.t('ideologyBlock.phase.defence') },
+        { key: 'criticism', label: this.i18n.t('ideologyBlock.phase.criticism') },
+        { key: 'response', label: this.i18n.t('ideologyBlock.phase.response') },
+        { key: 'limits', label: this.i18n.t('ideologyBlock.phase.limits') },
+      ] as const,
+  );
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   readonly params = toSignal(this.route.queryParamMap, {

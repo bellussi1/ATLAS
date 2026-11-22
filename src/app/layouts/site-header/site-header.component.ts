@@ -10,6 +10,9 @@ import {
 } from '@angular/core';
 import { takeUntilDestroyed, toSignal } from '@angular/core/rxjs-interop';
 import { NavigationEnd, Router, RouterLink } from '@angular/router';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
+import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 import { readingPath } from '@core/routing/reading-routes';
 import { HomeLinkDirective } from '@layouts/home-link.directive';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
@@ -17,36 +20,44 @@ import { filter, map } from 'rxjs';
 
 type Section = 'leituras' | 'itinerarios' | 'acervo' | 'grafos' | 'mapa' | 'changelog' | null;
 
-export const headerReadings = [
+export interface HeaderReadingLink {
+  readonly path: string;
+  readonly titleKey: UiTranslationKey;
+  readonly noteKey: UiTranslationKey;
+  readonly shape: 'quarter' | 'circle' | 'half' | 'square';
+  readonly color: string;
+}
+
+export const headerReadings: readonly HeaderReadingLink[] = [
   {
     path: readingPath('marxismo'),
-    title: 'Marxismo',
-    note: 'Trabalho, valor e divergências',
+    titleKey: 'reading.marxismo.title',
+    noteKey: 'reading.marxismo.note',
     shape: 'quarter',
     color: 'var(--color-accent)',
   },
   {
     path: readingPath('liberalismo'),
-    title: 'Liberalismo',
-    note: 'Liberdade, propriedade e mercado',
+    titleKey: 'reading.liberalismo.title',
+    noteKey: 'reading.liberalismo.note',
     shape: 'circle',
     color: 'var(--color-indigo)',
   },
   {
     path: readingPath('social-democracia'),
-    title: 'Social-democracia',
-    note: 'Reforma, Estado e bem-estar',
+    titleKey: 'reading.social-democracia.title',
+    noteKey: 'reading.social-democracia.note',
     shape: 'half',
     color: 'var(--color-ochre-paper)',
   },
   {
     path: readingPath('anarquismo'),
-    title: 'Anarquismo',
-    note: 'Autoridade, autonomia e apoio mútuo',
+    titleKey: 'reading.anarquismo.title',
+    noteKey: 'reading.anarquismo.note',
     shape: 'square',
     color: 'var(--color-teal-paper)',
   },
-] as const;
+];
 
 // Every page outside the readings and the network belongs to the archive (catalogues, records, search).
 const sectionOf = (url: string): Section => {
@@ -62,7 +73,7 @@ const sectionOf = (url: string): Section => {
 
 @Component({
   selector: 'app-site-header',
-  imports: [HomeLinkDirective, RouterLink, AtlasIconComponent],
+  imports: [HomeLinkDirective, RouterLink, AtlasIconComponent, TranslatePipe],
   templateUrl: './site-header.component.html',
   styleUrl: './site-header.component.scss',
   host: {
@@ -76,6 +87,7 @@ export class SiteHeaderComponent {
   private readonly router = inject(Router);
   private readonly injector = inject(Injector);
   private readonly destroyRef = inject(DestroyRef);
+  readonly i18n = inject(I18nService);
   private destroyed = false;
   private readonly menuToggle = viewChild.required<ElementRef<HTMLButtonElement>>('menuToggle');
   readonly menuOpen = signal(false);
@@ -125,14 +137,6 @@ export class SiteHeaderComponent {
     void import('@core/content/repositories/content-repository.service').then(
       ({ ContentRepository }) => {
         if (!this.destroyed) this.injector.get(ContentRepository).warmBundle();
-      },
-    );
-  }
-  /** Readings open from the lean bundle; only the archive explorer needs the full one. */
-  warmReadings(): void {
-    void import('@core/content/repositories/content-repository.service').then(
-      ({ ContentRepository }) => {
-        if (!this.destroyed) this.injector.get(ContentRepository).warmReading();
       },
     );
   }

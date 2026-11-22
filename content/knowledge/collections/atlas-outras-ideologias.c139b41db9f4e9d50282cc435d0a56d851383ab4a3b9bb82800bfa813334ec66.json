@@ -1576,6 +1576,24 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-fascismo-001", "ev-wiki-topic-fascismo-002"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-wiki-topic-italia-wiki-topic-fascismo",
+      "fromEntityId": "wiki-topic-italia",
+      "toEntityId": "wiki-topic-fascismo",
+      "type": "documented-association",
+      "label": "hospedaram",
+      "reverseLabel": "surgiram",
+      "context": "[conferência de IA] Os primeiros movimentos fascistas surgiram na Itália durante a I Guerra Mundial e depois se expandiram para outros países europeus.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-fascismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Fascismo",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []

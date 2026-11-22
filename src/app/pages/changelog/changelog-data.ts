@@ -23,6 +23,94 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.8.0',
+    date: '22/11/2026',
+    isoDate: '2026-11-22',
+    title: 'Seletor de idioma PT/EN, enriquecimento do acervo e carregamento por leitura',
+    summary:
+      'Suporte bilíngue na interface com seletor PT/EN no cabeçalho, enriquecimento de datas, coordenadas e relações verificadas no grafo e no mapa-múndi, além de carregamento mais leve nas leituras contínuas.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.8.0',
+    sections: [
+      {
+        title: 'Novidades',
+        items: [
+          {
+            scope: 'Idioma',
+            text: 'Seletor de idioma PT/EN no cabeçalho e catálogo de interface cobrindo navegação, página inicial, acervo, itinerários, mapa-múndi, leituras e páginas institucionais.',
+            route: '/',
+          },
+          {
+            scope: 'Mapa-múndi',
+            text: 'Coordenadas geográficas e códigos ISO atualizados via Wikidata, com cores do globo alinhadas à paleta de pigmentos da identidade visual.',
+            route: '/mapa',
+          },
+          {
+            scope: 'Grafo',
+            text: 'Legenda recolhe tipos de nó por padrão para abrir mais espaço de navegação e exibe novas relações verificadas com fonte.',
+            route: '/grafos',
+          },
+        ],
+      },
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Acervo',
+            text: 'Datas históricas, coordenadas e relações enriquecidas via Wikidata e conferência assistida por IA, 38 entidades reclassificadas na origem sem overrides manuais e obras vinculadas nos itinerários.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Pacotes autocontidos por leitura no carregamento inicial, reduzindo drasticamente o volume transferido em /leitura/:slug.',
+            route: '/leituras',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    version: 'v0.7.0',
+    date: '22/11/2026',
+    isoDate: '2026-11-22',
+    title: 'Nova página inicial, dados estruturados (SEO/GEO) e composição das leituras',
+    summary:
+      'Renovação completa da página inicial no registro Cartaz, novo banner Open Graph otimizado, dados estruturados JSON-LD e arquivos llms.txt por rota, além de ajustes visuais nos pôsteres das leituras.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.7.0',
+    sections: [
+      {
+        title: 'Interface e identidade visual',
+        items: [
+          {
+            scope: 'Home',
+            text: 'Hero e seções iniciais renovados no registro Cartaz, com banner Open Graph (og-atlas.png) otimizado para compartilhamento.',
+            route: '/',
+          },
+          {
+            scope: 'Leituras',
+            text: 'Composição geométrica decorativa reposicionada à direita do pôster de abertura.',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'SEO, GEO e descoberta',
+        items: [
+          {
+            scope: 'Metadados',
+            text: 'Dados estruturados JSON-LD, metadados por rota, sitemap com lastmod e arquivos llms.txt e llms-full.txt atualizados.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.6.1',
     date: '21/11/2026',
     isoDate: '2026-11-21',
@@ -152,6 +240,7 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
     summary:
       'Nova identidade editorial com pigmentos brasileiros, índice de capítulos redesenhado no celular, tour guiado por página e carregamento mais leve nas leituras e no mapa.',
     curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.4.0',
     sections: [
       {
         title: 'Novidades',
@@ -219,6 +308,7 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
     summary:
       'Estreia do mapa-múndi interativo no tempo, leitura passo a passo nos itinerários e ampliação do acervo com cinco leituras completas.',
     curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.3.0',
     sections: [
       {
         title: 'Novidades',
@@ -269,6 +359,7 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
     summary:
       'Lançamento inicial do acervo educacional com leituras contínuas, catálogo de verbetes, grafo de relações e transparência de fontes.',
     curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.1.0',
     sections: [
       {
         title: 'Novidades',

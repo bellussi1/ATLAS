@@ -1,5 +1,7 @@
 import { Component, computed, inject, input, output } from '@angular/core';
 import { Router, RouterLink } from '@angular/router';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { AtlasRevealDirective } from '@shared/directives/reveal/reveal.directive';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
@@ -42,13 +44,14 @@ const SURPRISE_DESTINATIONS = [
     AtlasStampComponent,
     AtlasRevealDirective,
     PosterLoomComponent,
+    TranslatePipe,
   ],
   templateUrl: './home-hero.component.html',
   styleUrl: './home-hero.component.scss',
 })
 export class HomeHeroComponent {
   private readonly router = inject(Router);
-  private readonly formatNumber = new Intl.NumberFormat('pt-BR');
+  private readonly i18n = inject(I18nService);
 
   readonly stats = input.required<HeroStatsSummary>();
   readonly seed = input.required<number>();
@@ -60,20 +63,20 @@ export class HomeHeroComponent {
   protected readonly activeDoorLabel = computed(() => {
     switch (this.doorMode()) {
       case 'acervo':
-        return 'Leituras contínuas';
+        return this.i18n.t('home.hero.mode.acervo');
       case 'grafo':
-        return 'Rede de ligações';
+        return this.i18n.t('home.hero.mode.grafo');
       case 'mapa':
-        return 'Fronteiras no tempo';
+        return this.i18n.t('home.hero.mode.mapa');
       case 'itinerarios':
-        return 'Roteiros por perguntas';
+        return this.i18n.t('home.hero.mode.itinerarios');
       default:
         return null;
     }
   });
 
   protected format(value: number): string {
-    return this.formatNumber.format(value);
+    return new Intl.NumberFormat(this.i18n.locale()).format(value);
   }
 
   protected surprise(): void {

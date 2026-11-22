@@ -4,9 +4,9 @@
     <h1 id="not-found-title">
       {{ headingParts().lead }} <span class="not-found__accent">{{ headingParts().accent }}</span>
     </h1>
-    <p class="not-found__lead">{{ message() }}</p>
+    <p class="not-found__lead">{{ effectiveMessage() }}</p>
 
-    <nav aria-label="Caminhos sugeridos">
+    <nav [attr.aria-label]="'notFound.nav.aria' | t">
       <ul class="not-found__doors">
         @for (door of doors; track door.link) {
           <li>
@@ -15,8 +15,8 @@
               [class]="'door door--' + door.tone"
               [routerLink]="door.link"
             >
-              <span class="door__label">{{ door.label }}</span>
-              <span class="door__hint">{{ door.hint }}</span>
+              <span class="door__label">{{ door.labelKey | t }}</span>
+              <span class="door__hint">{{ door.hintKey | t }}</span>
               <span class="door__arrow atlas-arrow atlas-arrow--right" aria-hidden="true"
                 ><app-chevron
               /></span>
@@ -38,7 +38,7 @@
       aria-hidden="true"
     />
     <button type="button" class="not-found__shuffle atlas-press" (click)="recompose()">
-      Recompor o mosaico
+      {{ 'notFound.recompose' | t }}
     </button>
   </div>
 </section>

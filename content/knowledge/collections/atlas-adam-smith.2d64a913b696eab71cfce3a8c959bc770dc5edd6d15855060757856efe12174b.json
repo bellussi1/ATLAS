@@ -4172,6 +4172,24 @@
         "url": "https://pt.wikipedia.org/wiki/Universidade_de_Glasgow",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil-wiki-topic-america",
+      "fromEntityId": "wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+      "toEntityId": "wiki-topic-america",
+      "type": "documented-association",
+      "label": "foi formulada em",
+      "reverseLabel": "recebeu a formulação",
+      "context": "[conferência de IA] A ideia de transferir a sede da monarquia portuguesa para a América já existia antes de Napoleão, sendo formulada em diferentes momentos desde o período moderno.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Transfer%C3%AAncia_da_corte_portuguesa_para_o_Brasil",
+        "retrievedAt": "2026-11-17"
+      }
     }
   ],
   "learningPaths": []

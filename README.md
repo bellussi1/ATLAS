@@ -24,7 +24,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-home.webp" alt="ATLAS home page: the headline 'Tudo se liga' next to a geometric composition, with entry points to readings, graph, world map and itineraries." width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-banner.webp?v=1" alt="ATLAS — Tudo se liga: História, política, economia e sociedade como rede navegável, com fontes em cada afirmação." width="100%" /></a>
 </p>
 
 ---
@@ -46,7 +46,7 @@ Known gaps are declared at chapter level instead of being filled with generic te
 
 ## The content, in numbers
 
-From the published `v0.5.0` release ([changelog](https://atlas.bellussi.dev/changelog), graph of 2026-11-18):
+From the published `v0.7.0` release ([changelog](https://atlas.bellussi.dev/changelog)):
 
 | | |
 | --- | --- |
@@ -54,16 +54,22 @@ From the published `v0.5.0` release ([changelog](https://atlas.bellussi.dev/chan
 | **12,146** claims | every one with a citation |
 | **1,482** sources | |
 | **3,003** typed relations | `2,508` visible links in `/grafos` |
-| **8** listed readings, **21** itineraries | 9 readings in the release (12 chapters each) |
+| **14** listed readings, **21** itineraries | 168 chapters (12 per reading) |
 
 ## Four views of the same graph
 
+<p align="center">
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Animated walkthrough of ATLAS v0.7.0: Home, World Map, Knowledge Graph, and Reading view" width="100%" /></a>
+  <br />
+  <sub>Walkthrough in production: Home → World Map → Knowledge Graph → Reading view.</sub>
+</p>
+
 | | |
 | --- | --- |
-| <img src="docs/readme/atlas-reading.webp" alt="Reading on Marxism with portraits and starting questions." width="480" /> | **Readings.** Continuous text in chapters, with portraits, sources beside the claims and questions to start from. |
-| <img src="docs/readme/atlas-itineraries.webp" alt="Itineraries page with type filters and stamp-style cards." width="480" /> | **Itineraries.** Step-by-step routes that link readings, entries and graph nodes. |
-| <img src="docs/readme/atlas-graph.webp" alt="The collection graph with node-type filters." width="480" /> | **Graph.** The whole network, with node-type filters, search and paths between two entries. |
-| <img src="docs/readme/atlas-map.webp" alt="World globe with historical connections and a timeline." width="480" /> | **Map.** Countries, empires and cities on a globe, with a timeline from 1750 to 2026. |
+| <img src="docs/readme/atlas-reading.webp?v=2" alt="Reading on Marxism with geometric stamp illustrations and starting questions." width="480" /> | **Readings.** Continuous text in chapters, with portraits, sources beside the claims and questions to start from. |
+| <img src="docs/readme/atlas-itineraries.webp?v=2" alt="Itineraries page with type filters and stamp-style cards." width="480" /> | **Itineraries.** Step-by-step routes that link readings, entries and graph nodes. |
+| <img src="docs/readme/atlas-graph.webp?v=2" alt="The collection graph with node-type filters." width="480" /> | **Graph.** The whole network, with node-type filters, search and paths between two entries. |
+| <img src="docs/readme/atlas-map.webp?v=2" alt="World globe with historical connections and a timeline." width="480" /> | **Map.** Countries, empires and cities on a globe, with a timeline from 1750 to 2026. |
 
 ## Project status
 

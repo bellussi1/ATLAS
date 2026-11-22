@@ -2324,6 +2324,24 @@
         "url": "https://pt.wikipedia.org/wiki/Eurocomunismo",
         "retrievedAt": "2026-11-06"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-franca-wiki-topic-eurocomunismo",
+      "fromEntityId": "wiki-topic-franca",
+      "toEntityId": "wiki-topic-eurocomunismo",
+      "type": "documented-association",
+      "label": "foi berço",
+      "reverseLabel": "pertenceu",
+      "context": "[conferência de IA] Surgiu entre partidos comunistas da Europa Ocidental, na década de 1970, com destaque para Itália, França e Espanha.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eurocomunismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Eurocomunismo",
+        "retrievedAt": "2026-11-06"
+      }
     }
   ],
   "learningPaths": []

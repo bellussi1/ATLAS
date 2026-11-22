@@ -1,4 +1,5 @@
 import { Component, computed, input, output, signal } from '@angular/core';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 
 /** Destination previewed by the poster: each door draws its own figure over the mosaic. */
@@ -58,7 +59,7 @@ const ROUTE: readonly Point[] = [
  */
 @Component({
   selector: 'app-poster-loom',
-  imports: [AtlasGeometricMosaicComponent],
+  imports: [AtlasGeometricMosaicComponent, TranslatePipe],
   templateUrl: './poster-loom.component.html',
   styleUrl: './poster-loom.component.scss',
   host: { '[attr.data-mode]': 'mode() ?? null' },

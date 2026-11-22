@@ -16,6 +16,7 @@ import { readerPredicate, readerProse } from '@core/content/editorial/reader-voi
 import { type Entity, type Relation } from '@core/content/models/content-schema';
 import type { KnowledgeRelationResult } from '@core/content/queries/knowledge-graph';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { EditorialSourcesComponent } from '@ideologies/components/editorial-sources/editorial-sources.component';
 import type { EditorialReference } from '@ideologies/models/editorial-reference';
 import { ContextPanelService } from '@shared/ui/knowledge-context/context-panel.service';
@@ -23,7 +24,7 @@ import { KnowledgeNetworkComponent } from '@shared/ui/knowledge-network/knowledg
 
 @Component({
   selector: 'app-ideology-atlas',
-  imports: [EditorialSourcesComponent, RouterLink, KnowledgeNetworkComponent],
+  imports: [TranslatePipe, EditorialSourcesComponent, RouterLink, KnowledgeNetworkComponent],
   templateUrl: './ideology-atlas.component.html',
   styleUrls: [
     './ideology-atlas.component.scss',

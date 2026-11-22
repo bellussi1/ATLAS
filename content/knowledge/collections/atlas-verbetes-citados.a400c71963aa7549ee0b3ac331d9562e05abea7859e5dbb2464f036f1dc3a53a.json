@@ -4,7 +4,7 @@
   "title": "Verbetes citados: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-11-08",
   "entityIds": [
     "wiki-topic-1871",
     "wiki-topic-1945",
@@ -1021,7 +1021,7 @@
         "Niccolò Machiavelli"
       ],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1521, "endYear": null, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -7437,7 +7437,10 @@
         "attribution": "Texto da Wikipédia (pt), revisão 72598711, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "country"
+      "placeCategory": "country",
+      "coordinates": { "lat": 56, "lon": -109 },
+      "isoAlpha2": "CA",
+      "isoNumeric": "124"
     },
     {
       "id": "wiki-topic-cancer",
@@ -10263,7 +10266,7 @@
       "summary": "Legislativo do governo federal dos Estados Unidos, formado pelo Senado e pela Câmara dos Representantes, que se reúnem no Capitólio, em Washington, D.C. Criado pelo Artigo Primeiro da Constituição, começou a funcionar em 1789, em substituição ao Congresso da Confederação. Participa da aprovação das leis federais, do orçamento e da fiscalização do governo. O texto discute sua eficácia, a representação de grupos diversos e seu equilíbrio com o Executivo e o Judiciário, além das críticas à desigualdade de representação dos estados no Senado.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1789, "endYear": null, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -10317,7 +10320,7 @@
       "summary": "O Congresso Nacional é o órgão do Poder Legislativo federal do Brasil, formado pelo Senado Federal e pela Câmara dos Deputados, e exerce funções de elaborar e aprovar leis e de fiscalizar o Estado. Foi criado pela Constituição de 1824 com a denominação de Assembleia Geral Legislativa do Império do Brasil, instalada em 1826, e passou a Congresso Nacional com a República. Desde 1960 opera em Brasília, no Palácio do Congresso Nacional.",
       "aliases": ["Congresso Nacional"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1826, "endYear": null, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -10836,7 +10839,7 @@
       "summary": "A Constituição da República Federativa do Brasil de 1988 é a lei fundamental e suprema do Brasil, parâmetro de validade de todas as demais normas. Foi aprovada pela Assembleia Nacional Constituinte em 22 de setembro de 1988 e promulgada em 5 de outubro de 1988, no processo de redemocratização que seguiu a ditadura militar. Elaborada pela Constituinte instalada em 1987, tem 250 artigos e é apontada como marco de direitos fundamentais, mas também é objeto de críticas doutrinárias e de disputas sobre sua extensão, o funcionalismo público, o foro privilegiado e o voto obrigatório.",
       "aliases": ["Constituição Federal de 1988", "Constituição Cidadã", "Carta Magna de 1988"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1988, "endYear": null, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -13953,7 +13956,7 @@
       "summary": "Texto de Jean-Jacques Rousseau escrito em 1754 em resposta a um concurso da Academia de Dijon sobre a origem da desigualdade entre os homens e sua legitimidade pelo direito natural. Publicado em 1755, o trabalho distingue desigualdade natural e desigualdade moral e sustenta que a propriedade privada está na origem da desigualdade. Importa por seu contraste com o homem natural de Hobbes e por sua influência sobre o pensamento político posterior.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1755, "endYear": null, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -22480,7 +22483,7 @@
         "NSDAP"
       ],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente. Cobertura parcial da fonte.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1933, "endYear": 1945, "precision": "range", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -30672,7 +30675,7 @@
       "summary": "Mother Earth foi uma revista publicada nos Estados Unidos a partir de março de 1906, por Emma Goldman, com diagramação de Alexander Berkman e tiragem de três mil cópias. Tratava de acontecimentos recentes e circulou mensalmente até agosto de 1917. Em 1918, o governo federal apoderou-se de listas com mais de oito mil nomes de assinantes para interrogá-los. O artigo também traz uma lista parcial de colaboradores da publicação.",
       "aliases": ["Mother Earth"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1906, "endYear": 1917, "precision": "range", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -34695,7 +34698,9 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 52.3167, "lon": 5.55 }
+      "coordinates": { "lat": 52.3167, "lon": 5.55 },
+      "isoAlpha2": "NL",
+      "isoNumeric": "528"
     },
     {
       "id": "wiki-topic-pan-africanismo",
@@ -36795,7 +36800,7 @@
       "summary": "Paula é um livro de Isabel Allende, escrito em 1995. A obra foi escrita em homenagem à filha Paula, que em dezembro de 1991 foi internada em um hospital da Espanha devido a um ataque de porfiria e permaneceu meses em coma irreversível. Trata-se de uma autobiografia que reúne relatos sobre os antepassados da autora, sua infância e sua juventude.",
       "aliases": ["Paula"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1994, "endYear": null, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -125379,20 +125384,6 @@
       "note": "Wang Ming — foi filiado a — Partido Comunista da China"
     },
     {
-      "id": "ev-wd-wiki-topic-assembleia-nacional-constituinte-de-1987-p800-wiki-topic-constituicao-brasileira-de-1988",
-      "sourceId": "src-wikidata-verbetes",
-      "locator": "P800 = Q2386422",
-      "accessedAt": "2026-11-08",
-      "note": "Assembleia Nacional Constituinte de 1987 — escreveu — Constituição brasileira de 1988"
-    },
-    {
-      "id": "ev-wd-wiki-topic-walter-benjamin-p800-work-the-work-of-art-in-the-age-of-mechanical-reproduction",
-      "sourceId": "src-wikidata-verbetes",
-      "locator": "P800 = Q1169425",
-      "accessedAt": "2026-11-08",
-      "note": "Walter Benjamin — escreveu — A Obra de Arte na Era de Sua Reprodutibilidade Técnica"
-    },
-    {
       "id": "ev-wiki-topic-alemaes-007",
       "sourceId": "src-wiki-topic-alemaes",
       "locator": "Fora da Alemanha, a maioria das pessoas etnicamente alemãs vivem na América do Norte, principalmente nos Estados Unidos",
@@ -127043,6 +127034,146 @@
       "locator": "Um grande evento que muito influenciou o desenvolvimento do fascismo foi a Revolução de Outubro de 1917, em que bolcheviques comunistas liderados por Vladimir Lenin tomaram o poder na Rússia.",
       "accessedAt": "2026-11-19",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-wd-wiki-topic-adolf-hitler-p102-wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P102 = Q7320",
+      "accessedAt": "2026-11-08",
+      "note": "Adolf Hitler — foi filiado a — Partido Nacional-Socialista dos Trabalhadores Alemães"
+    },
+    {
+      "id": "ev-wd-wiki-topic-assembleia-nacional-constituinte-de-1987-p800-wiki-topic-constituicao-brasileira-de-1988",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P800 = Q2386422",
+      "accessedAt": "2026-11-08",
+      "note": "Assembleia Nacional Constituinte de 1987 — escreveu — Constituição brasileira de 1988"
+    },
+    {
+      "id": "ev-wd-wiki-topic-charles-de-gaulle-p607-wiki-topic-guerra-de-independencia-argelina",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P607 = Q200790",
+      "accessedAt": "2026-11-08",
+      "note": "Charles de Gaulle — participou de — Guerra de Independência Argelina"
+    },
+    {
+      "id": "ev-wd-wiki-topic-che-guevara-p607-wiki-topic-invasao-da-baia-dos-porcos",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P607 = Q191721",
+      "accessedAt": "2026-11-08",
+      "note": "Che Guevara — participou de — Invasão da Baía dos Porcos"
+    },
+    {
+      "id": "ev-wd-wiki-topic-deng-xiaoping-p607-wiki-topic-segunda-guerra-sino-japonesa",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P607 = Q170314",
+      "accessedAt": "2026-11-08",
+      "note": "Deng Xiaoping — participou de — Segunda Guerra Sino-Japonesa"
+    },
+    {
+      "id": "ev-wd-wiki-topic-dietrich-eckart-p102-wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P102 = Q7320",
+      "accessedAt": "2026-11-08",
+      "note": "Dietrich Eckart — foi filiado a — Partido Nacional-Socialista dos Trabalhadores Alemães"
+    },
+    {
+      "id": "ev-wd-wiki-topic-edmund-burke-p737-wiki-topic-cicero",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P737 = Q1541",
+      "accessedAt": "2026-11-08",
+      "note": "Edmund Burke — é classificado em associação com — Cícero"
+    },
+    {
+      "id": "ev-wd-wiki-topic-ernst-friedrich-schumacher-p737-person-adam-smith",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P737 = Q9381",
+      "accessedAt": "2026-11-08",
+      "note": "Ernst Friedrich Schumacher — é classificado em associação com — Adam Smith"
+    },
+    {
+      "id": "ev-wd-wiki-topic-ernst-friedrich-schumacher-p737-person-karl-marx",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P737 = Q9061",
+      "accessedAt": "2026-11-08",
+      "note": "Ernst Friedrich Schumacher — é classificado em associação com — Karl Marx"
+    },
+    {
+      "id": "ev-wd-wiki-topic-ernst-friedrich-schumacher-p737-wiki-topic-john-maynard-keynes",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P737 = Q9317",
+      "accessedAt": "2026-11-08",
+      "note": "Ernst Friedrich Schumacher — é classificado em associação com — John Maynard Keynes"
+    },
+    {
+      "id": "ev-wd-wiki-topic-francois-mitterrand-p607-wiki-topic-guerra-de-independencia-argelina",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P607 = Q200790",
+      "accessedAt": "2026-11-08",
+      "note": "François Mitterrand — participou de — Guerra de Independência Argelina"
+    },
+    {
+      "id": "ev-wd-wiki-topic-george-washington-p463-wiki-topic-maconaria",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P463 = Q41726",
+      "accessedAt": "2026-11-08",
+      "note": "George Washington — é membro de — Maçonaria"
+    },
+    {
+      "id": "ev-wd-wiki-topic-harry-s-truman-p463-wiki-topic-maconaria",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P463 = Q41726",
+      "accessedAt": "2026-11-08",
+      "note": "Harry S. Truman — é membro de — Maçonaria"
+    },
+    {
+      "id": "ev-wd-wiki-topic-idade-media-p155-wiki-topic-idade-antiga",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P155 = Q41493",
+      "accessedAt": "2026-11-08",
+      "note": "Idade Média — sucedeu — Idade Antiga"
+    },
+    {
+      "id": "ev-wd-wiki-topic-jacques-chirac-p607-wiki-topic-guerra-de-independencia-argelina",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P607 = Q200790",
+      "accessedAt": "2026-11-08",
+      "note": "Jacques Chirac — participou de — Guerra de Independência Argelina"
+    },
+    {
+      "id": "ev-wd-wiki-topic-joao-goulart-p102-wiki-topic-partido-trabalhista-brasileiro-1945",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P102 = Q15980784",
+      "accessedAt": "2026-11-08",
+      "note": "João Goulart — foi filiado a — Partido Trabalhista Brasileiro (1945)"
+    },
+    {
+      "id": "ev-wd-wiki-topic-louis-blanc-p463-wiki-topic-maconaria",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P463 = Q41726",
+      "accessedAt": "2026-11-08",
+      "note": "Louis Blanc — é membro de — Maçonaria"
+    },
+    {
+      "id": "ev-wd-wiki-topic-potencias-centrais-p710-wiki-topic-primeira-guerra-mundial",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P710 = Q152283",
+      "accessedAt": "2026-11-08",
+      "note": "Potências Centrais — participou de — Primeira Guerra Mundial"
+    },
+    {
+      "id": "ev-wd-wiki-topic-sun-yat-sen-p463-wiki-topic-maconaria",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P463 = Q41726",
+      "accessedAt": "2026-11-08",
+      "note": "Sun Yat-sen — é membro de — Maçonaria"
+    },
+    {
+      "id": "ev-wd-wiki-topic-walter-benjamin-p800-work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "sourceId": "src-wikidata-verbetes",
+      "locator": "P800 = Q1169425",
+      "accessedAt": "2026-11-08",
+      "note": "Walter Benjamin — escreveu — A Obra de Arte na Era de Sua Reprodutibilidade Técnica"
     }
   ],
   "citations": [
@@ -348592,46 +348723,6 @@
       }
     },
     {
-      "id": "rel-wd-wiki-topic-assembleia-nacional-constituinte-de-1987-p800-wiki-topic-constituicao-brasileira-de-1988",
-      "fromEntityId": "wiki-topic-assembleia-nacional-constituinte-de-1987",
-      "toEntityId": "wiki-topic-constituicao-brasileira-de-1988",
-      "type": "authored",
-      "label": "escreveu",
-      "reverseLabel": "foi escrito por",
-      "context": "Obra notável declarada no Wikidata.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": [
-        "ev-wd-wiki-topic-assembleia-nacional-constituinte-de-1987-p800-wiki-topic-constituicao-brasileira-de-1988"
-      ],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q4584404",
-        "retrievedAt": "2026-11-08"
-      }
-    },
-    {
-      "id": "rel-wd-wiki-topic-walter-benjamin-p800-work-the-work-of-art-in-the-age-of-mechanical-reproduction",
-      "fromEntityId": "wiki-topic-walter-benjamin",
-      "toEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
-      "type": "authored",
-      "label": "escreveu",
-      "reverseLabel": "foi escrito por",
-      "context": "Obra notável declarada no Wikidata.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": [
-        "ev-wd-wiki-topic-walter-benjamin-p800-work-the-work-of-art-in-the-age-of-mechanical-reproduction"
-      ],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q61078",
-        "retrievedAt": "2026-11-08"
-      }
-    },
-    {
       "id": "rel-wiki-topic-alemanha-nazista-002",
       "fromEntityId": "wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
       "toEntityId": "wiki-topic-alemanha-nazista",
@@ -355507,6 +355598,1776 @@
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Fascismo",
         "retrievedAt": "2026-11-19"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-salario-minimo-wiki-topic-constituicao-brasileira-de-1988",
+      "fromEntityId": "wiki-topic-salario-minimo",
+      "toEntityId": "wiki-topic-constituicao-brasileira-de-1988",
+      "type": "influenced",
+      "label": "estabeleceu",
+      "reverseLabel": "foi estabelecido por",
+      "context": "[conferência de IA] A Constituição brasileira de 1988 estabeleceu o direito de todo trabalhador a um salário-mínimo. (1988).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-salario-minimo-015"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Sal%C3%A1rio_m%C3%ADnimo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-dissolucao-da-uniao-sovietica-wiki-topic-estonia",
+      "fromEntityId": "wiki-topic-dissolucao-da-uniao-sovietica",
+      "toEntityId": "wiki-topic-estonia",
+      "type": "participated_in",
+      "label": "declarou",
+      "reverseLabel": "foi declarada",
+      "context": "[conferência de IA] O Conselho Supremo da RSS Estoniana aprovou a Declaração de Soberania da RSS da Estônia. (1988-11-16).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-dissolucao-da-uniao-sovietica-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Dissolu%C3%A7%C3%A3o_da_Uni%C3%A3o_Sovi%C3%A9tica",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-primavera-de-praga-wiki-topic-leste-europeu",
+      "fromEntityId": "wiki-topic-primavera-de-praga",
+      "toEntityId": "wiki-topic-leste-europeu",
+      "type": "documented-association",
+      "label": "encerrou",
+      "reverseLabel": "ocorreu em",
+      "context": "[conferência de IA] Primavera de Praga, encerrada por intervenção das tropas do Pacto de Varsóvia. (1968).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-leste-europeu-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Leste_Europeu",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-otto-von-bismarck-wiki-topic-seguridade-social",
+      "fromEntityId": "wiki-topic-otto-von-bismarck",
+      "toEntityId": "wiki-topic-seguridade-social",
+      "type": "documented-association",
+      "label": "foi introduzido por",
+      "reverseLabel": "introduziu",
+      "context": "[conferência de IA] O primeiro país a adotar um sistema amplo de Estado de bem-estar social foi o Império Alemão, introduzido por Otto von Bismarck em 1889.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-seguridade-social-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Seguridade_social",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-crise-financeira-de-2007-2008-wiki-topic-austria",
+      "fromEntityId": "wiki-topic-crise-financeira-de-2007-2008",
+      "toEntityId": "wiki-topic-austria",
+      "type": "participated_in",
+      "label": "ajudou",
+      "reverseLabel": "recebeu ajuda",
+      "context": "[conferência de IA] Alemanha, França, Áustria, Países Baixos e Itália anunciam pacotes de ajuda aos seus sistemas financeiros (2008-10).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-crise-financeira-de-2007-2008-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Crise_financeira_de_2007%E2%80%932008",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-adolf-hitler-p102-wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "fromEntityId": "wiki-topic-adolf-hitler",
+      "toEntityId": "wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "type": "documented-association",
+      "label": "foi filiado a",
+      "reverseLabel": "teve como filiado",
+      "context": "Filiação partidária declarada no Wikidata; datas e rupturas podem faltar.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-adolf-hitler-p102-wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q352",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-assembleia-nacional-constituinte-de-1987-p800-wiki-topic-constituicao-brasileira-de-1988",
+      "fromEntityId": "wiki-topic-assembleia-nacional-constituinte-de-1987",
+      "toEntityId": "wiki-topic-constituicao-brasileira-de-1988",
+      "type": "authored",
+      "label": "escreveu",
+      "reverseLabel": "foi escrito por",
+      "context": "Obra notável declarada no Wikidata.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-assembleia-nacional-constituinte-de-1987-p800-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q4584404",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-charles-de-gaulle-p607-wiki-topic-guerra-de-independencia-argelina",
+      "fromEntityId": "wiki-topic-charles-de-gaulle",
+      "toEntityId": "wiki-topic-guerra-de-independencia-argelina",
+      "type": "participated_in",
+      "label": "participou de",
+      "reverseLabel": "teve como participante",
+      "context": "Conflito declarado no Wikidata.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-charles-de-gaulle-p607-wiki-topic-guerra-de-independencia-argelina"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2042",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-che-guevara-p607-wiki-topic-invasao-da-baia-dos-porcos",
+      "fromEntityId": "wiki-topic-che-guevara",
+      "toEntityId": "wiki-topic-invasao-da-baia-dos-porcos",
+      "type": "participated_in",
+      "label": "participou de",
+      "reverseLabel": "teve como participante",
+      "context": "Conflito declarado no Wikidata.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wd-wiki-topic-che-guevara-p607-wiki-topic-invasao-da-baia-dos-porcos"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5809",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-deng-xiaoping-p607-wiki-topic-segunda-guerra-sino-japonesa",
+      "fromEntityId": "wiki-topic-deng-xiaoping",
+      "toEntityId": "wiki-topic-segunda-guerra-sino-japonesa",
+      "type": "participated_in",
+      "label": "participou de",
+      "reverseLabel": "teve como participante",
+      "context": "Conflito declarado no Wikidata.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-deng-xiaoping-p607-wiki-topic-segunda-guerra-sino-japonesa"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q16977",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-dietrich-eckart-p102-wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "fromEntityId": "wiki-topic-dietrich-eckart",
+      "toEntityId": "wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "type": "documented-association",
+      "label": "foi filiado a",
+      "reverseLabel": "teve como filiado",
+      "context": "Filiação partidária declarada no Wikidata; datas e rupturas podem faltar.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-dietrich-eckart-p102-wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q60259",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-edmund-burke-p737-wiki-topic-cicero",
+      "fromEntityId": "wiki-topic-edmund-burke",
+      "toEntityId": "wiki-topic-cicero",
+      "type": "associated_with",
+      "label": "é classificado em associação com",
+      "reverseLabel": "recebe classificação de associação de",
+      "context": "Classificação de catálogo colaborativo do Wikidata; não é influência documentada.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wd-wiki-topic-edmund-burke-p737-wiki-topic-cicero"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q165792",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-ernst-friedrich-schumacher-p737-person-adam-smith",
+      "fromEntityId": "wiki-topic-ernst-friedrich-schumacher",
+      "toEntityId": "person-adam-smith",
+      "type": "associated_with",
+      "label": "é classificado em associação com",
+      "reverseLabel": "recebe classificação de associação de",
+      "context": "Classificação de catálogo colaborativo do Wikidata; não é influência documentada.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wd-wiki-topic-ernst-friedrich-schumacher-p737-person-adam-smith"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q76526",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-ernst-friedrich-schumacher-p737-person-karl-marx",
+      "fromEntityId": "wiki-topic-ernst-friedrich-schumacher",
+      "toEntityId": "person-karl-marx",
+      "type": "associated_with",
+      "label": "é classificado em associação com",
+      "reverseLabel": "recebe classificação de associação de",
+      "context": "Classificação de catálogo colaborativo do Wikidata; não é influência documentada.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": ["ev-wd-wiki-topic-ernst-friedrich-schumacher-p737-person-karl-marx"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q76526",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-ernst-friedrich-schumacher-p737-wiki-topic-john-maynard-keynes",
+      "fromEntityId": "wiki-topic-ernst-friedrich-schumacher",
+      "toEntityId": "wiki-topic-john-maynard-keynes",
+      "type": "associated_with",
+      "label": "é classificado em associação com",
+      "reverseLabel": "recebe classificação de associação de",
+      "context": "Classificação de catálogo colaborativo do Wikidata; não é influência documentada.",
+      "temporalExtent": null,
+      "uncertainty": "unknown",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-ernst-friedrich-schumacher-p737-wiki-topic-john-maynard-keynes"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q76526",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-francois-mitterrand-p607-wiki-topic-guerra-de-independencia-argelina",
+      "fromEntityId": "wiki-topic-francois-mitterrand",
+      "toEntityId": "wiki-topic-guerra-de-independencia-argelina",
+      "type": "participated_in",
+      "label": "participou de",
+      "reverseLabel": "teve como participante",
+      "context": "Conflito declarado no Wikidata.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-francois-mitterrand-p607-wiki-topic-guerra-de-independencia-argelina"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2038",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-george-washington-p463-wiki-topic-maconaria",
+      "fromEntityId": "wiki-topic-george-washington",
+      "toEntityId": "wiki-topic-maconaria",
+      "type": "documented-association",
+      "label": "é membro de",
+      "reverseLabel": "tem como membro",
+      "context": "Membro declarado no Wikidata; pode incluir vínculo administrativo ou temporal.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wd-wiki-topic-george-washington-p463-wiki-topic-maconaria"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q23",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-harry-s-truman-p463-wiki-topic-maconaria",
+      "fromEntityId": "wiki-topic-harry-s-truman",
+      "toEntityId": "wiki-topic-maconaria",
+      "type": "documented-association",
+      "label": "é membro de",
+      "reverseLabel": "tem como membro",
+      "context": "Membro declarado no Wikidata; pode incluir vínculo administrativo ou temporal.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wd-wiki-topic-harry-s-truman-p463-wiki-topic-maconaria"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q11613",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-idade-media-p155-wiki-topic-idade-antiga",
+      "fromEntityId": "wiki-topic-idade-media",
+      "toEntityId": "wiki-topic-idade-antiga",
+      "type": "documented-association",
+      "label": "sucedeu",
+      "reverseLabel": "foi sucedido por",
+      "context": "Sucessão declarada no Wikidata.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wd-wiki-topic-idade-media-p155-wiki-topic-idade-antiga"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q12554",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-jacques-chirac-p607-wiki-topic-guerra-de-independencia-argelina",
+      "fromEntityId": "wiki-topic-jacques-chirac",
+      "toEntityId": "wiki-topic-guerra-de-independencia-argelina",
+      "type": "participated_in",
+      "label": "participou de",
+      "reverseLabel": "teve como participante",
+      "context": "Conflito declarado no Wikidata.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-jacques-chirac-p607-wiki-topic-guerra-de-independencia-argelina"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2105",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-joao-goulart-p102-wiki-topic-partido-trabalhista-brasileiro-1945",
+      "fromEntityId": "wiki-topic-joao-goulart",
+      "toEntityId": "wiki-topic-partido-trabalhista-brasileiro-1945",
+      "type": "documented-association",
+      "label": "foi filiado a",
+      "reverseLabel": "teve como filiado",
+      "context": "Filiação partidária declarada no Wikidata; datas e rupturas podem faltar.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-joao-goulart-p102-wiki-topic-partido-trabalhista-brasileiro-1945"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q34982",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-louis-blanc-p463-wiki-topic-maconaria",
+      "fromEntityId": "wiki-topic-louis-blanc",
+      "toEntityId": "wiki-topic-maconaria",
+      "type": "documented-association",
+      "label": "é membro de",
+      "reverseLabel": "tem como membro",
+      "context": "Membro declarado no Wikidata; pode incluir vínculo administrativo ou temporal.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wd-wiki-topic-louis-blanc-p463-wiki-topic-maconaria"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q355112",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-potencias-centrais-p710-wiki-topic-primeira-guerra-mundial",
+      "fromEntityId": "wiki-topic-potencias-centrais",
+      "toEntityId": "wiki-topic-primeira-guerra-mundial",
+      "type": "participated_in",
+      "label": "participou de",
+      "reverseLabel": "teve como participante",
+      "context": "Participante declarado no Wikidata.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-potencias-centrais-p710-wiki-topic-primeira-guerra-mundial"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q361",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-sun-yat-sen-p463-wiki-topic-maconaria",
+      "fromEntityId": "wiki-topic-sun-yat-sen",
+      "toEntityId": "wiki-topic-maconaria",
+      "type": "documented-association",
+      "label": "é membro de",
+      "reverseLabel": "tem como membro",
+      "context": "Membro declarado no Wikidata; pode incluir vínculo administrativo ou temporal.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wd-wiki-topic-sun-yat-sen-p463-wiki-topic-maconaria"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q8573",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-wd-wiki-topic-walter-benjamin-p800-work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "fromEntityId": "wiki-topic-walter-benjamin",
+      "toEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "type": "authored",
+      "label": "escreveu",
+      "reverseLabel": "foi escrito por",
+      "context": "Obra notável declarada no Wikidata.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-wd-wiki-topic-walter-benjamin-p800-work-the-work-of-art-in-the-age-of-mechanical-reproduction"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikidata",
+        "url": "https://www.wikidata.org/wiki/Q61078",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-ideologia-austromarxismo-wiki-topic-austria",
+      "fromEntityId": "wiki-ideologia-austromarxismo",
+      "toEntityId": "wiki-topic-austria",
+      "type": "documented-association",
+      "label": "ocorreu",
+      "reverseLabel": "foi o local",
+      "context": "[conferência de IA] A corrente desenvolveu-se na Áustria entre as décadas finais do Império Austro-Húngaro e os primeiros anos da Primeira República Austríaca.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideologia-austromarxismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Austromarxismo",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-cristovam-buarque-wiki-topic-brasilia",
+      "fromEntityId": "wiki-topic-cristovam-buarque",
+      "toEntityId": "wiki-topic-brasilia",
+      "type": "participated_in",
+      "label": "foi reitor de",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Início do mandato como reitor da Universidade de Brasília (1985).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-cristovam-buarque-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Cristovam_Buarque",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-golpe-de-estado-wiki-topic-ditadura-militar-brasileira",
+      "fromEntityId": "wiki-topic-golpe-de-estado",
+      "toEntityId": "wiki-topic-ditadura-militar-brasileira",
+      "type": "documented-association",
+      "label": "foi instaurado por",
+      "reverseLabel": "instaurou",
+      "context": "[conferência de IA] O regime foi instaurado pelo golpe de Estado de 1964, que depôs o governo João Goulart, eleito democraticamente.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ditadura-militar-brasileira-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-fernando-henrique-cardoso-wiki-topic-eleicao-presidencial-no-brasil-em-1994",
+      "fromEntityId": "wiki-topic-fernando-henrique-cardoso",
+      "toEntityId": "wiki-topic-eleicao-presidencial-no-brasil-em-1994",
+      "type": "participated_in",
+      "label": "foi vencido por",
+      "reverseLabel": "venceu",
+      "context": "[conferência de IA] Realização da eleição presidencial no Brasil, vencida no primeiro turno por Fernando Henrique Cardoso. (1994-10-03).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eleicao-presidencial-no-brasil-em-1994-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Elei%C3%A7%C3%A3o_presidencial_no_Brasil_em_1994",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-equador-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-topic-equador",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "documented-association",
+      "label": "sediou",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] O Protocolo do Rio de Janeiro é homologado, estabelecendo fronteiras provisórias com o Peru. (1942-01-29).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-equador-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Equador",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-equador-wiki-topic-brasilia",
+      "fromEntityId": "wiki-topic-equador",
+      "toEntityId": "wiki-topic-brasilia",
+      "type": "documented-association",
+      "label": "foi palco de",
+      "reverseLabel": "houve",
+      "context": "[conferência de IA] O estado de guerra com o Peru termina com a assinatura do acordo Ata Brasília. (1998-10-26).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-equador-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Equador",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ernesto-geisel-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-topic-ernesto-geisel",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "documented-association",
+      "label": "morreu",
+      "reverseLabel": "foi o local da morte",
+      "context": "[conferência de IA] Morte de Ernesto Geisel no Rio de Janeiro. (1996-09-12).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ernesto-geisel-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ernesto_Geisel",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-eurico-gaspar-dutra-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-topic-eurico-gaspar-dutra",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "documented-association",
+      "label": "falecou",
+      "reverseLabel": "foi local de falecimento",
+      "context": "[conferência de IA] Falecimento no Rio de Janeiro. (1974-06-11).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eurico-gaspar-dutra-011"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Eurico_Gaspar_Dutra",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-foro-de-sao-paulo-wiki-topic-sao-paulo",
+      "fromEntityId": "wiki-topic-foro-de-sao-paulo",
+      "toEntityId": "wiki-topic-sao-paulo",
+      "type": "documented-association",
+      "label": "ocorreu em",
+      "reverseLabel": "foi palco de",
+      "context": "[conferência de IA] Primeiro encontro do Foro, realizado em São Paulo. (1990-07-01).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-foro-de-sao-paulo-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Foro_de_S%C3%A3o_Paulo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-getulio-vargas-wiki-topic-fundacao-getulio-vargas",
+      "fromEntityId": "wiki-topic-getulio-vargas",
+      "toEntityId": "wiki-topic-fundacao-getulio-vargas",
+      "type": "documented-association",
+      "label": "foi fundado por",
+      "reverseLabel": "fundou",
+      "context": "[conferência de IA] A Fundação Getulio Vargas foi criada no Rio de Janeiro. (1944-12-20).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-fundacao-getulio-vargas-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Funda%C3%A7%C3%A3o_Getulio_Vargas",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-fundacao-perseu-abramo-wiki-topic-sao-paulo",
+      "fromEntityId": "wiki-topic-fundacao-perseu-abramo",
+      "toEntityId": "wiki-topic-sao-paulo",
+      "type": "documented-association",
+      "label": "sede",
+      "reverseLabel": "hospeda",
+      "context": "[conferência de IA] A fundação tem sede em São Paulo, com âmbito nacional.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-fundacao-perseu-abramo-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Funda%C3%A7%C3%A3o_Perseu_Abramo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-geraldo-alckmin-wiki-topic-sao-paulo",
+      "fromEntityId": "wiki-topic-geraldo-alckmin",
+      "toEntityId": "wiki-topic-sao-paulo",
+      "type": "participated_in",
+      "label": "concorreu",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] Alckmin foi derrotado no primeiro turno na eleição para a prefeitura de São Paulo em 2008.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-geraldo-alckmin-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Geraldo_Alckmin",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-invasao-da-ucrania-pela-russia-2022-presente-wiki-topic-carta-das-nacoes-unidas",
+      "fromEntityId": "wiki-topic-invasao-da-ucrania-pela-russia-2022-presente",
+      "toEntityId": "wiki-topic-carta-das-nacoes-unidas",
+      "type": "reacted_against",
+      "label": "violou",
+      "reverseLabel": "regula",
+      "context": "[conferência de IA] A invasão foi considerada uma violação da Carta das Nações Unidas e constituiu um crime de agressão segundo o direito penal internacional.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-invasao-da-ucrania-pela-russia-2022-presente-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Invas%C3%A3o_da_Ucr%C3%A2nia_pela_R%C3%BAssia_(2022%E2%80%93presente)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ivete-vargas-wiki-topic-getulio-vargas",
+      "fromEntityId": "wiki-topic-ivete-vargas",
+      "toEntityId": "wiki-topic-getulio-vargas",
+      "type": "documented-association",
+      "label": "foi irmão de",
+      "reverseLabel": "teve como sobrinha",
+      "context": "[conferência de IA] Seu avô materno foi Viriato Dornelles Vargas, irmão de Getúlio Vargas, que foi ministro do Tribunal de Contas do Rio Grande do Sul.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ivete-vargas-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ivete_Vargas",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-movimento-social-wiki-topic-brasilia",
+      "fromEntityId": "wiki-topic-movimento-social",
+      "toEntityId": "wiki-topic-brasilia",
+      "type": "documented-association",
+      "label": "terminou em",
+      "reverseLabel": "foi o destino de",
+      "context": "[conferência de IA] Marcha Nacional pela Reforma Agrária, de Goiânia a Brasília. (2005-05).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-social-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Movimento_social",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-stalinismo-wiki-topic-partido-comunista-do-brasil",
+      "fromEntityId": "wiki-topic-stalinismo",
+      "toEntityId": "wiki-topic-partido-comunista-do-brasil",
+      "type": "documented-association",
+      "label": "foi fundado por",
+      "reverseLabel": "fundou",
+      "context": "[conferência de IA] Criação do partido como dissidência alinhada ao stalinismo dentro do PCB, segundo o primeiro parágrafo do artigo (1958).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-do-brasil-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_do_Brasil",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-do-brasil-wiki-topic-partido-dos-trabalhadores",
+      "fromEntityId": "wiki-topic-partido-comunista-do-brasil",
+      "toEntityId": "wiki-topic-partido-dos-trabalhadores",
+      "type": "participated_in",
+      "label": "aliançou-se",
+      "reverseLabel": "aliançou-se",
+      "context": "[conferência de IA] Aliança com o Partido dos Trabalhadores (1989).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-do-brasil-010"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_do_Brasil",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-da-social-democracia-brasileira-wiki-topic-plano-real",
+      "fromEntityId": "wiki-topic-partido-da-social-democracia-brasileira",
+      "toEntityId": "wiki-topic-plano-real",
+      "type": "participated_in",
+      "label": "esteve associado",
+      "reverseLabel": "foi associado",
+      "context": "[conferência de IA] Durante o Governo Fernando Henrique Cardoso, o partido esteve associado ao Plano Real e a políticas de privatização.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-da-social-democracia-brasileira-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_da_Social_Democracia_Brasileira",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-joao-figueiredo-wiki-topic-partido-popular-brasil",
+      "fromEntityId": "wiki-topic-joao-figueiredo",
+      "toEntityId": "wiki-topic-partido-popular-brasil",
+      "type": "documented-association",
+      "label": "foi criado por",
+      "reverseLabel": "criou",
+      "context": "[conferência de IA] O partido foi criado em dezembro de 1979, depois da reforma partidária realizada no governo João Figueiredo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-popular-brasil-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Popular_(Brasil)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-raul-prebisch-wiki-topic-londres",
+      "fromEntityId": "wiki-topic-raul-prebisch",
+      "toEntityId": "wiki-topic-londres",
+      "type": "participated_in",
+      "label": "participou",
+      "reverseLabel": "sediou",
+      "context": "[conferência de IA] Segundo o texto, a Conferência Econômica Mundial de Londres foi um fracasso porque prevaleceu a atitude ortodoxa do secretário do Tesouro britânico.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-raul-prebisch-020"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ra%C3%BAl_Prebisch",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-revolucao-espanhola-wiki-topic-religiao",
+      "fromEntityId": "wiki-topic-revolucao-espanhola",
+      "toEntityId": "wiki-topic-religiao",
+      "type": "reacted_against",
+      "label": "opôs-se a",
+      "reverseLabel": "foi alvo de",
+      "context": "[conferência de IA] O artigo relata brutalidades de forças revolucionárias contra clérigos e religiosos, citando o historiador Hugh Thomas sobre o ódio à religião.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-espanhola-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Espanhola",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-a-etica-protestante-e-o-espirito-do-capitalismo-country-brazil",
+      "fromEntityId": "wiki-topic-a-etica-protestante-e-o-espirito-do-capitalismo",
+      "toEntityId": "country-brazil",
+      "type": "documented-association",
+      "label": "foi publicado em",
+      "reverseLabel": "publicou",
+      "context": "[conferência de IA] Foi publicada no Brasil uma segunda tradução, baseada diretamente no alemão. (2004).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-a-etica-protestante-e-o-espirito-do-capitalismo-010"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/A_%C3%89tica_Protestante_e_o_Esp%C3%ADrito_do_Capitalismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-fernando-collor-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-topic-fernando-collor",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "documented-association",
+      "label": "nasceu",
+      "reverseLabel": "foi local de nascimento",
+      "context": "[conferência de IA] Nascimento de Fernando Collor no Rio de Janeiro. (1949-08-12).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-fernando-collor-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Fernando_Collor",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-janio-quadros-wiki-topic-sao-paulo",
+      "fromEntityId": "wiki-topic-janio-quadros",
+      "toEntityId": "wiki-topic-sao-paulo",
+      "type": "participated_in",
+      "label": "foi eleito",
+      "reverseLabel": "elegeu",
+      "context": "[conferência de IA] Foi eleito vereador em São Paulo pelo Partido Democrata Cristão. (1947).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-janio-quadros-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/J%C3%A2nio_Quadros",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-joao-figueiredo-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-topic-joao-figueiredo",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "documented-association",
+      "label": "nasceu",
+      "reverseLabel": "foi o local de nascimento",
+      "context": "[conferência de IA] Nascimento de João Batista de Oliveira Figueiredo no Rio de Janeiro. (1918-01-15).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-joao-figueiredo-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Figueiredo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-movimento-social-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-topic-movimento-social",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "documented-association",
+      "label": "ocorreu",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] A Parada do Orgulho Gay cresce a cada ano desde seu início em 1995 no Rio de Janeiro, segundo o artigo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-social-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Movimento_social",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-organizacao-das-nacoes-unidas-para-alimentacao-e-agricultura-wiki-topic-brasilia",
+      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas-para-alimentacao-e-agricultura",
+      "toEntityId": "wiki-topic-brasilia",
+      "type": "documented-association",
+      "label": "sediou",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Escritório da organização sediado em Brasília (1973).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": [
+        "ev-wiki-topic-organizacao-das-nacoes-unidas-para-alimentacao-e-agricultura-007"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Organiza%C3%A7%C3%A3o_das_Na%C3%A7%C3%B5es_Unidas_para_Alimenta%C3%A7%C3%A3o_e_Agricultura",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-getulio-vargas-wiki-topic-partido-popular-brasil",
+      "fromEntityId": "wiki-topic-getulio-vargas",
+      "toEntityId": "wiki-topic-partido-popular-brasil",
+      "type": "documented-association",
+      "label": "foi fundado por",
+      "reverseLabel": "fundou",
+      "context": "[conferência de IA] Verbete da Fundação Getúlio Vargas sobre a criação do Partido Popular.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-popular-brasil-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Popular_(Brasil)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-popular-brasil-wiki-topic-brasilia",
+      "fromEntityId": "wiki-topic-partido-popular-brasil",
+      "toEntityId": "wiki-topic-brasilia",
+      "type": "documented-association",
+      "label": "foi realizado em",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Primeira reunião do partido, em Brasília. (1980-01-10).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-popular-brasil-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Popular_(Brasil)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-trabalhista-brasileiro-1979-wiki-topic-getulio-vargas",
+      "fromEntityId": "wiki-topic-partido-trabalhista-brasileiro-1979",
+      "toEntityId": "wiki-topic-getulio-vargas",
+      "type": "developed_into",
+      "label": "reivindicou",
+      "reverseLabel": "foi reivindicado por",
+      "context": "[conferência de IA] O partido foi fundado por Ivete Vargas, sobrinha-neta do presidente Getúlio Vargas, e reivindicou o legado do PTB histórico (1945-1965).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1979-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Trabalhista_Brasileiro_(1979)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ataques-de-11-de-setembro-de-2001-wiki-topic-afeganistao",
+      "fromEntityId": "wiki-topic-ataques-de-11-de-setembro-de-2001",
+      "toEntityId": "wiki-topic-afeganistao",
+      "type": "participated_in",
+      "label": "invadiu",
+      "reverseLabel": "foi invadido",
+      "context": "[conferência de IA] Os Estados Unidos responderam com a Guerra ao Terror e a invasão do Afeganistão para derrubar o Talibã, que abrigou os terroristas da Al-Qaeda.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ataques-de-11-de-setembro-de-2001-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ataques_de_11_de_setembro_de_2001",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-congresso-nacional-do-brasil-wiki-topic-ernesto-geisel",
+      "fromEntityId": "wiki-topic-congresso-nacional-do-brasil",
+      "toEntityId": "wiki-topic-ernesto-geisel",
+      "type": "influenced",
+      "label": "justificou",
+      "reverseLabel": "foi justificado por",
+      "context": "[conferência de IA] O general Ernesto Geisel alegou que o MDB havia estabelecido uma ditadura da minoria, justificativa registrada no artigo para o fechamento de 1977.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-congresso-nacional-do-brasil-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Congresso_Nacional_do_Brasil",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-john-roemer-wiki-topic-washington-d-c",
+      "fromEntityId": "wiki-topic-john-roemer",
+      "toEntityId": "wiki-topic-washington-d-c",
+      "type": "documented-association",
+      "label": "nasceu",
+      "reverseLabel": "é o local de nascimento",
+      "context": "[conferência de IA] Nasceu em Washington, D.C., em 1º de fevereiro de 1945.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-john-roemer-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/John_Roemer",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-brasileiro-ideology-marxism",
+      "fromEntityId": "wiki-topic-partido-comunista-brasileiro",
+      "toEntityId": "ideology-marxism",
+      "type": "documented-association",
+      "label": "baseia-se",
+      "reverseLabel": "é base para",
+      "context": "[conferência de IA] A base teórica para a ação prática é o marxismo-leninismo, pautado nos princípios desenvolvidos por Vladimir Lênin.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-brasileiro-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_Brasileiro",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-do-brasil-ideology-marxism-leninism",
+      "fromEntityId": "wiki-topic-partido-comunista-do-brasil",
+      "toEntityId": "ideology-marxism-leninism",
+      "type": "documented-association",
+      "label": "se declara baseado",
+      "reverseLabel": "é base para",
+      "context": "[conferência de IA] O partido se declara baseado ideologicamente no desenvolvimentismo e, oficialmente, nos princípios do marxismo-leninismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-do-brasil-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_do_Brasil",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-do-brasil-wiki-topic-desenvolvimentismo",
+      "fromEntityId": "wiki-topic-partido-comunista-do-brasil",
+      "toEntityId": "wiki-topic-desenvolvimentismo",
+      "type": "documented-association",
+      "label": "baseia-se",
+      "reverseLabel": "é base para",
+      "context": "[conferência de IA] O partido se declara baseado ideologicamente no desenvolvimentismo e, oficialmente, nos princípios do marxismo-leninismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-do-brasil-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_do_Brasil",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-democracia-wiki-topic-partido-da-social-democracia-brasileira",
+      "fromEntityId": "wiki-topic-democracia",
+      "toEntityId": "wiki-topic-partido-da-social-democracia-brasileira",
+      "type": "documented-association",
+      "label": "foi representado por",
+      "reverseLabel": "representou",
+      "context": "[conferência de IA] O partido foi criado com o objetivo de representar a social democracia no Brasil.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-da-social-democracia-brasileira-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_da_Social_Democracia_Brasileira",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-dilma-rousseff-wiki-topic-partido-socialista-brasileiro-1985",
+      "fromEntityId": "wiki-topic-dilma-rousseff",
+      "toEntityId": "wiki-topic-partido-socialista-brasileiro-1985",
+      "type": "participated_in",
+      "label": "foi apoiada",
+      "reverseLabel": "apoiou",
+      "context": "[conferência de IA] A estratégia de 2010 em apoio a Dilma Rousseff é descrita no artigo como vantajosa ao partido.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-socialista-brasileiro-1985-017"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Socialista_Brasileiro_(1985)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-golpe-de-estado-no-brasil-em-1964-wiki-topic-ditadura-militar",
+      "fromEntityId": "wiki-topic-golpe-de-estado-no-brasil-em-1964",
+      "toEntityId": "wiki-topic-ditadura-militar",
+      "type": "developed_into",
+      "label": "implantou",
+      "reverseLabel": "foi implantada",
+      "context": "[conferência de IA] O evento é interpretado tanto como implantação da ditadura militar quanto como última crise da República Populista.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-golpe-de-estado-no-brasil-em-1964-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Brasil_em_1964",
+        "retrievedAt": "2026-11-09"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-jose-serra-wiki-topic-sao-paulo",
+      "fromEntityId": "wiki-topic-jose-serra",
+      "toEntityId": "wiki-topic-sao-paulo",
+      "type": "documented-association",
+      "label": "nasceu em",
+      "reverseLabel": "é o local de nascimento de",
+      "context": "[conferência de IA] Nascimento de José Serra em São Paulo. (1942-03-19).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jose-serra-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Serra",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-brasileiro-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-topic-partido-comunista-brasileiro",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "documented-association",
+      "label": "houve",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] Realização do XIV Congresso no Rio de Janeiro, com delegações estrangeiras. (2009-10).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-brasileiro-013"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_Brasileiro",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-redemocratizacao-do-brasil-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-topic-redemocratizacao-do-brasil",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "documented-association",
+      "label": "ocorreu",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] Atentado do Riocentro, no Pavilhão do Riocentro, no Rio de Janeiro. (1981-04-30).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-redemocratizacao-do-brasil-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Redemocratiza%C3%A7%C3%A3o_do_Brasil",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-getulio-vargas-wiki-topic-sindicalismo",
+      "fromEntityId": "wiki-topic-getulio-vargas",
+      "toEntityId": "wiki-topic-sindicalismo",
+      "type": "documented-association",
+      "label": "foi controlado por",
+      "reverseLabel": "controlou",
+      "context": "[conferência de IA] Com a ascensão de Getúlio Vargas ao poder em 1930, o presidente passa a submeter os sindicatos ao controle do Estado.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sindicalismo-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Sindicalismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-tribunal-superior-eleitoral-wiki-topic-brasilia",
+      "fromEntityId": "wiki-topic-tribunal-superior-eleitoral",
+      "toEntityId": "wiki-topic-brasilia",
+      "type": "documented-association",
+      "label": "sediou",
+      "reverseLabel": "foi sede",
+      "context": "[conferência de IA] Instalação do tribunal em Brasília, após a mudança da capital (1960).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-tribunal-superior-eleitoral-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Tribunal_Superior_Eleitoral",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-getulio-vargas-wiki-topic-vale-s-a",
+      "fromEntityId": "wiki-topic-getulio-vargas",
+      "toEntityId": "wiki-topic-vale-s-a",
+      "type": "documented-association",
+      "label": "foi criado por",
+      "reverseLabel": "criou",
+      "context": "[conferência de IA] A companhia foi criada em 1942, durante o governo Getúlio Vargas, para a exploração das minas de ferro na região de Itabira, em Minas Gerais.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-vale-s-a-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Vale_S.A.",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-do-brasil-ideology-leninism",
+      "fromEntityId": "wiki-topic-partido-comunista-do-brasil",
+      "toEntityId": "ideology-leninism",
+      "type": "documented-association",
+      "label": "se declara baseado",
+      "reverseLabel": "é base para",
+      "context": "[conferência de IA] O partido se declara baseado ideologicamente no desenvolvimentismo e, oficialmente, nos princípios do marxismo-leninismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-do-brasil-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_do_Brasil",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-do-brasil-ideology-marxism",
+      "fromEntityId": "wiki-topic-partido-comunista-do-brasil",
+      "toEntityId": "ideology-marxism",
+      "type": "documented-association",
+      "label": "se declara baseado",
+      "reverseLabel": "é base para",
+      "context": "[conferência de IA] O partido se declara baseado ideologicamente no desenvolvimentismo e, oficialmente, nos princípios do marxismo-leninismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-do-brasil-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_do_Brasil",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-igreja-catolica-wiki-topic-absolutismo",
+      "fromEntityId": "wiki-topic-igreja-catolica",
+      "toEntityId": "wiki-topic-absolutismo",
+      "type": "documented-association",
+      "label": "foi limitada por",
+      "reverseLabel": "limitou",
+      "context": "[conferência de IA] Em Portugal, a monarquia era limitada por grupos como a nobreza da Corte e a Igreja Católica.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-absolutismo-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Absolutismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-alemanha-nazista-wiki-topic-paul-von-hindenburg",
+      "fromEntityId": "wiki-topic-alemanha-nazista",
+      "toEntityId": "wiki-topic-paul-von-hindenburg",
+      "type": "participated_in",
+      "label": "nomeou",
+      "reverseLabel": "foi nomeado por",
+      "context": "[conferência de IA] Hitler nomeado Chanceler da Alemanha por Paul von Hindenburg. (1933-01-30).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alemanha-nazista-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Alemanha_Nazista",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-segunda-guerra-mundial-wiki-topic-alemanha-ocidental",
+      "fromEntityId": "wiki-topic-segunda-guerra-mundial",
+      "toEntityId": "wiki-topic-alemanha-ocidental",
+      "type": "documented-association",
+      "label": "originou",
+      "reverseLabel": "foi criada",
+      "context": "[conferência de IA] A República Federal foi criada durante a ocupação aliada após a Segunda Guerra Mundial, a partir de onze estados formados nas três zonas ocidentais de ocupação.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alemanha-ocidental-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Alemanha_Ocidental",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-asja-lacis-wiki-topic-letonia",
+      "fromEntityId": "wiki-topic-asja-lacis",
+      "toEntityId": "wiki-topic-letonia",
+      "type": "participated_in",
+      "label": "atuou",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] O artigo a descreve como bolchevique que ganhou fama, nos anos vinte, com uma trupe de teatro proletário para crianças e com agitprop na Rússia Soviética e na Letônia.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-asja-lacis-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Asja_L%C4%81cis",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-bertolt-brecht-wiki-topic-alemanha-nazista",
+      "fromEntityId": "wiki-topic-bertolt-brecht",
+      "toEntityId": "wiki-topic-alemanha-nazista",
+      "type": "reacted_against",
+      "label": "fugiu de",
+      "reverseLabel": "foi fugido por",
+      "context": "[conferência de IA] Brecht fugiu da Alemanha nazista logo após Hitler tomar o poder. (1933-02).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bertolt-brecht-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Bertolt_Brecht",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-bolchevique-wiki-topic-revolucao-de-outubro",
+      "fromEntityId": "wiki-topic-bolchevique",
+      "toEntityId": "wiki-topic-revolucao-de-outubro",
+      "type": "developed_into",
+      "label": "se transformou em",
+      "reverseLabel": "originou",
+      "context": "[conferência de IA] Após a Revolução de Outubro, os bolcheviques passaram a se chamar Partido Comunista de Toda a Rússia (Bolcheviques) em 1918.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bolchevique-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Bolchevique",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-emma-goldman-wiki-topic-capitalismo-de-estado",
+      "fromEntityId": "wiki-topic-emma-goldman",
+      "toEntityId": "wiki-topic-capitalismo-de-estado",
+      "type": "documented-association",
+      "label": "foi criticada por",
+      "reverseLabel": "criticou",
+      "context": "[conferência de IA] Emma Goldman publicou o artigo Não há nenhum comunismo na Rússia. (1935).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-capitalismo-de-estado-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Capitalismo_de_Estado",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-person-karl-marx-wiki-topic-culto-de-personalidade",
+      "fromEntityId": "person-karl-marx",
+      "toEntityId": "wiki-topic-culto-de-personalidade",
+      "type": "documented-association",
+      "label": "foi usado por",
+      "reverseLabel": "usou",
+      "context": "[conferência de IA] Karl Marx usa a expressão em carta ao político alemão Wilhelm Blos, primeiro uso político conhecido. (1877-11-10).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-culto-de-personalidade-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Culto_de_personalidade",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-dissolucao-da-uniao-sovietica-wiki-topic-lituania",
+      "fromEntityId": "wiki-topic-dissolucao-da-uniao-sovietica",
+      "toEntityId": "wiki-topic-lituania",
+      "type": "participated_in",
+      "label": "proclamou",
+      "reverseLabel": "foi proclamada",
+      "context": "[conferência de IA] O Conselho Supremo da RSS Lituana proclamou a independência da Lituânia. (1990-03-11).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-dissolucao-da-uniao-sovietica-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Dissolu%C3%A7%C3%A3o_da_Uni%C3%A3o_Sovi%C3%A9tica",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-engelbert-dollfuss-wiki-topic-partido-comunista",
+      "fromEntityId": "wiki-topic-engelbert-dollfuss",
+      "toEntityId": "wiki-topic-partido-comunista",
+      "type": "reacted_against",
+      "label": "baniu",
+      "reverseLabel": "foi banido",
+      "context": "[conferência de IA] Banimento do Partido Comunista da Áustria (1933-05-26).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-engelbert-dollfuss-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Engelbert_Dollfuss",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-espanha-franquista-wiki-topic-democracia",
+      "fromEntityId": "wiki-topic-espanha-franquista",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "influenced",
+      "label": "marcou o fim de",
+      "reverseLabel": "foi antecedida por",
+      "context": "[conferência de IA] Morte de Franco e início da transição para a democracia. (1975).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-espanha-franquista-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Espanha_Franquista",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-estado-de-bem-estar-social-ideology-socialism",
+      "fromEntityId": "wiki-topic-estado-de-bem-estar-social",
+      "toEntityId": "ideology-socialism",
+      "type": "reacted_against",
+      "label": "surgiu como alternativa a",
+      "reverseLabel": "foi alternativa a",
+      "context": "[conferência de IA] O Estado de bem-estar social moderno surgiu na Alemanha, com Otto von Bismarck, como alternativa ao liberalismo econômico e ao socialismo. (1880).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-estado-de-bem-estar-social-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Estado_de_bem-estar_social",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-gabriela-mistral-wiki-topic-suecia",
+      "fromEntityId": "wiki-topic-gabriela-mistral",
+      "toEntityId": "wiki-topic-suecia",
+      "type": "participated_in",
+      "label": "recebeu",
+      "reverseLabel": "concedeu",
+      "context": "[conferência de IA] Recebeu o Prêmio Nobel de Literatura das mãos do Rei Gustavo V da Suécia. (1945-12-10).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-gabriela-mistral-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Gabriela_Mistral",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-grande-recessao-wiki-topic-polonia",
+      "fromEntityId": "wiki-topic-grande-recessao",
+      "toEntityId": "wiki-topic-polonia",
+      "type": "participated_in",
+      "label": "beneficiou",
+      "reverseLabel": "foi beneficiada por",
+      "context": "[conferência de IA] As economias de China, Índia e Polônia cresceram substancialmente durante o período da recessão.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-grande-recessao-010"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Grande_Recess%C3%A3o",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-guerra-civil-espanhola-wiki-topic-italia-fascista",
+      "fromEntityId": "wiki-topic-guerra-civil-espanhola",
+      "toEntityId": "wiki-topic-italia-fascista",
+      "type": "participated_in",
+      "label": "apoiou",
+      "reverseLabel": "recebeu apoio",
+      "context": "[conferência de IA] A rebelião militar teve apoio de ajuda aérea e militar da Alemanha Nazista e da Itália fascista, que transferiram tropas do Marrocos espanhol para a península.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerra-civil-espanhola-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Guerra_Civil_Espanhola",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-josip-broz-tito-wiki-topic-partido-comunista",
+      "fromEntityId": "wiki-topic-josip-broz-tito",
+      "toEntityId": "wiki-topic-partido-comunista",
+      "type": "participated_in",
+      "label": "foi eleito",
+      "reverseLabel": "elegeu",
+      "context": "[conferência de IA] Foi formalmente eleito secretário-geral do Partido Comunista da Iugoslávia. (1939).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-josip-broz-tito-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Josip_Broz_Tito",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-liga-espartaquista-wiki-topic-democracia",
+      "fromEntityId": "wiki-topic-liga-espartaquista",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "documented-association",
+      "label": "pertenceu",
+      "reverseLabel": "foi defendida por",
+      "context": "[conferência de IA] Surgiu no início da Primeira Guerra a partir da ala esquerda da social-democracia alemã, com nomes como Rosa Luxemburgo e Karl Liebknecht.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-liga-espartaquista-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Liga_Espartaquista",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-menchevique-wiki-topic-governo-provisorio-russo",
+      "fromEntityId": "wiki-topic-menchevique",
+      "toEntityId": "wiki-topic-governo-provisorio-russo",
+      "type": "participated_in",
+      "label": "foi composto por",
+      "reverseLabel": "compôs",
+      "context": "[conferência de IA] O Governo Provisório Russo foi, segundo o artigo, majoritariamente menchevique.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-menchevique-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Menchevique",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-da-uniao-sovietica-wiki-topic-menchevique",
+      "fromEntityId": "wiki-topic-partido-comunista-da-uniao-sovietica",
+      "toEntityId": "wiki-topic-menchevique",
+      "type": "reacted_against",
+      "label": "se dividiu",
+      "reverseLabel": "foi dividido",
+      "context": "[conferência de IA] O Partido Operário Social-Democrata Russo dividiu-se em facções menchevique e bolchevique. (1903).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-da-uniao-sovietica-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_da_Uni%C3%A3o_Sovi%C3%A9tica",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-oscar-niemeyer-wiki-topic-partido-comunista-frances",
+      "fromEntityId": "wiki-topic-oscar-niemeyer",
+      "toEntityId": "wiki-topic-partido-comunista-frances",
+      "type": "documented-association",
+      "label": "foi projetado por",
+      "reverseLabel": "projetou",
+      "context": "[conferência de IA] Projeto do edifício-sede do partido feito pelo arquiteto Oscar Niemeyer. (1966).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-frances-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_Franc%C3%AAs",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-operario-social-democrata-russo-wiki-topic-londres",
+      "fromEntityId": "wiki-topic-partido-operario-social-democrata-russo",
+      "toEntityId": "wiki-topic-londres",
+      "type": "documented-association",
+      "label": "reuniu",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] O Segundo Congresso se reúne em Bruxelas e Londres (1903).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-operario-social-democrata-russo-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Oper%C3%A1rio_Social-Democrata_Russo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-revolucao-de-outubro-wiki-topic-republica-socialista-federativa-sovietica-da-russia",
+      "fromEntityId": "wiki-topic-revolucao-de-outubro",
+      "toEntityId": "wiki-topic-republica-socialista-federativa-sovietica-da-russia",
+      "type": "documented-association",
+      "label": "originou",
+      "reverseLabel": "foi proclamada",
+      "context": "[conferência de IA] A república foi proclamada em 7 de novembro de 1917, durante a Revolução de Outubro, como o primeiro Estado soberano constitucionalmente socialista do mundo, segundo o artigo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-republica-socialista-federativa-sovietica-da-russia-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Rep%C3%BAblica_Socialista_Federativa_Sovi%C3%A9tica_da_R%C3%BAssia",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-revolucao-alema-de-1918-1919-wiki-topic-democracia",
+      "fromEntityId": "wiki-topic-revolucao-alema-de-1918-1919",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "documented-association",
+      "label": "buscou",
+      "reverseLabel": "foi buscada por",
+      "context": "[conferência de IA] Segundo o artigo, a direção do SPD e os partidos burgueses queriam conciliar as antigas elites imperiais com a democracia, em vez de expulsá-las.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-alema-de-1918-1919-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Alem%C3%A3_de_1918-1919",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-revolucao-espanhola-wiki-topic-golpe-militar",
+      "fromEntityId": "wiki-topic-revolucao-espanhola",
+      "toEntityId": "wiki-topic-golpe-militar",
+      "type": "documented-association",
+      "label": "começou",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] O golpe militar começou em 18 de julho de 1936, no Marrocos, em Córdoba e em Sevilha.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-espanhola-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Espanhola",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-revolucao-espanhola-wiki-topic-fascismo",
+      "fromEntityId": "wiki-topic-revolucao-espanhola",
+      "toEntityId": "wiki-topic-fascismo",
+      "type": "reacted_against",
+      "label": "opôs-se a",
+      "reverseLabel": "foi combatido por",
+      "context": "[conferência de IA] Congresso da CNT em Saragoça, cujas decisões recomendavam colaboração com outros partidos para derrotar o fascismo. (1936).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-espanhola-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Espanhola",
+        "retrievedAt": "2026-11-05"
       }
     }
   ],

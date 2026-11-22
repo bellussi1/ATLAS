@@ -22,7 +22,7 @@
       }
     </li>
   } @empty {
-    <li role="status">{{ emptyText() }}</li>
+    <li role="status">{{ effectiveEmptyText() }}</li>
   }
 </ul>
 @if (foldable()) {
@@ -33,6 +33,10 @@
     [attr.aria-controls]="uid"
     (click)="expanded.set(!expanded())"
   >
-    {{ expanded() ? 'Mostrar menos' : 'Ver todas (' + unique().length + ')' }}
+    {{
+      expanded()
+        ? ('editorialSources.showLess' | t)
+        : ('editorialSources.showAll' | t: { count: unique().length })
+    }}
   </button>
 }

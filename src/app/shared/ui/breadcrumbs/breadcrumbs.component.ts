@@ -1,6 +1,8 @@
 import { Component, inject } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { type ActivatedRouteSnapshot, NavigationEnd, Router, RouterLink } from '@angular/router';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { filter, map, startWith } from 'rxjs';
 
 interface Breadcrumb {
@@ -11,12 +13,13 @@ interface Breadcrumb {
 
 @Component({
   selector: 'app-breadcrumbs',
-  imports: [RouterLink],
+  imports: [RouterLink, TranslatePipe],
   templateUrl: './breadcrumbs.component.html',
   styleUrl: './breadcrumbs.component.scss',
 })
 export class BreadcrumbsComponent {
   private readonly router = inject(Router);
+  private readonly i18n = inject(I18nService);
   readonly breadcrumbs = toSignal(
     this.router.events.pipe(
       filter((event): event is NavigationEnd => event instanceof NavigationEnd),
@@ -27,7 +30,9 @@ export class BreadcrumbsComponent {
   );
 
   private collectBreadcrumbs(root: ActivatedRouteSnapshot): Breadcrumb[] {
-    const result: Breadcrumb[] = [{ label: 'Início', url: '/', current: this.router.url === '/' }];
+    const result: Breadcrumb[] = [
+      { label: this.i18n.t('breadcrumbs.home'), url: '/', current: this.router.url === '/' },
+    ];
     let route: ActivatedRouteSnapshot | undefined = root;
     let path = '';
 

@@ -11,18 +11,18 @@
 
     @if (previousTitle(); as previous) {
       <p class="failure-context">
-        Você continua em <strong>{{ previous }}</strong>.
+        {{ 'failure.contextPrefix' | t }} <strong>{{ previous }}</strong>.
       </p>
     }
 
     <p class="failure-path">
-      <span>Endereço</span>
+      <span>{{ 'failure.address' | t }}</span>
       <code>{{ pathLabel() }}</code>
     </p>
 
     <div class="failure-actions">
       <button type="button" class="atlas-button" [disabled]="retrying()" (click)="retry.emit()">
-        {{ retrying() ? 'Tentando novamente…' : 'Tentar novamente' }}
+        {{ retrying() ? ('failure.retrying' | t) : ('failure.retry' | t) }}
       </button>
       @if (previousTitle()) {
         <button
@@ -31,7 +31,7 @@
           [disabled]="retrying()"
           (click)="dismiss.emit()"
         >
-          Continuar na página anterior
+          {{ 'failure.dismiss' | t }}
         </button>
       }
       <a
@@ -42,8 +42,6 @@
       >
     </div>
 
-    <p class="failure-note">
-      Se o problema continuar, recarregue a página ou escolha outro caminho no acervo.
-    </p>
+    <p class="failure-note">{{ 'failure.note' | t }}</p>
   </div>
 </section>

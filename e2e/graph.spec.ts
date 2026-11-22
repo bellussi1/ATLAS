@@ -19,6 +19,7 @@ test('the graph page fills the window without page scroll and explains its legen
   expect(metrics.scrollHeight).toBeLessThanOrEqual(metrics.innerHeight);
   expect(metrics.scrollWidth).toBeLessThanOrEqual(metrics.innerWidth);
   const legend = page.getByRole('complementary', { name: 'Legenda e filtros' });
+  await legend.locator('summary', { hasText: 'Tipos de nó' }).click();
   for (const name of [
     'Ideologias',
     'Pessoas',
@@ -83,6 +84,7 @@ test('filters, searches and opens a node with a link to its entry', async ({ pag
   await page.goto('/grafos');
   const legend = page.getByRole('complementary', { name: 'Legenda e filtros' });
   await expect(page.locator('[data-node]').first()).toBeVisible();
+  await legend.locator('summary', { hasText: 'Tipos de nó' }).click();
   const people = legend.getByRole('button', { name: /Pessoas/ });
   const before = await page.locator('[data-node]').count();
   await people.click();
@@ -123,6 +125,10 @@ test('on a phone the legend opens as a drawer and the page still does not scroll
   const toggle = page.getByRole('button', { name: 'Legenda e filtros' });
   await toggle.click();
   await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+  await page
+    .getByRole('complementary', { name: 'Legenda e filtros' })
+    .locator('summary', { hasText: 'Tipos de nó' })
+    .click();
   await expect(page.getByRole('button', { name: /Ideologias/ })).toBeVisible();
 });
 
@@ -306,16 +312,18 @@ test('zoomed out the links are plain lines; up close they carry their wording', 
   await page.mouse.click(spot!.x, spot!.y);
   await expect(page.locator('.node.is-selected')).toHaveCount(1);
   await page.mouse.move(spot!.x, spot!.y);
-  await page.mouse.wheel(0, -500);
+  for (let step = 0; step < 4; step++) {
+    await page.getByRole('button', { name: 'Aproximar', exact: true }).click();
+  }
   await expect(page.locator('.zoom__level')).not.toHaveText('100%');
   await expect(page.locator('.stage')).not.toHaveClass(/stage--busy/, { timeout: 3000 });
-  // Hover is suppressed while the wheel moves; it returns on the next pointer move.
+  // Hover is suppressed while zooming; it returns on the next pointer move over a linked node.
   const after = await page.locator(linkedNode).evaluateAll((nodes) => {
     for (const el of nodes) {
       const rect = el.getBoundingClientRect();
       const x = rect.x + rect.width / 2;
       const y = rect.y + rect.height / 2;
-      if (x > 400 && x < 850 && y > 250 && y < 580) return { x, y };
+      if (x > 360 && x < 920 && y > 180 && y < 640) return { x, y };
     }
     return null;
   });

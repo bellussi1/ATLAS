@@ -12,30 +12,39 @@
         <div class="claim-reference__source">
           <p>{{ relationLabel(citation) }}: {{ reference.title }}</p>
           <p class="claim-reference__index">
-            <a [routerLink]="'/acervo/fontes'" [fragment]="'source-' + reference.id"
-              >Abrir esta fonte no índice</a
-            >
+            <a [routerLink]="'/acervo/fontes'" [fragment]="'source-' + reference.id">{{
+              'claim.openInIndex' | t
+            }}</a>
             @if (reference.url) {
-              <a [href]="reference.url" target="_blank" rel="noopener noreferrer"
-                >Consultar fonte original</a
-              >
+              <a [href]="reference.url" target="_blank" rel="noopener noreferrer">{{
+                'claim.consultOriginal' | t
+              }}</a>
             }
           </p>
           <details>
-            <summary>Trecho e edição</summary>
+            <summary>{{ 'claim.excerptAndEdition' | t }}</summary>
             <blockquote>{{ item.locator }}</blockquote>
-            <p>Edição: {{ reference.edition }}</p>
+            <p>{{ 'claim.edition' | t }} {{ reference.edition }}</p>
             @if (reference.publicationDate) {
-              <p>Publicação: {{ formatDate(reference.publicationDate) }}</p>
+              <p>{{ 'claim.publication' | t }} {{ formatDate(reference.publicationDate) }}</p>
             }
-            <p>Consulta: {{ formatDate(item.accessedAt) }}</p>
+            <p>{{ 'claim.accessed' | t }} {{ formatDate(item.accessedAt) }}</p>
             @if (item.note) {
               <p>{{ item.note }}</p>
             }
             @if (review()?.reviewer && review()?.reviewedAt) {
-              <p>Revisado por {{ review()?.reviewer }} em {{ formatDate(review()?.reviewedAt) }}</p>
+              <p>
+                {{
+                  'claim.reviewedBy'
+                    | t
+                      : {
+                          reviewer: review()?.reviewer ?? '',
+                          date: formatDate(review()?.reviewedAt),
+                        }
+                }}
+              </p>
             } @else {
-              <p>Sem revisão humana registrada.</p>
+              <p>{{ 'claim.noHumanReview' | t }}</p>
             }
           </details>
         </div>

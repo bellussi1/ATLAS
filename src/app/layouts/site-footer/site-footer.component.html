@@ -1,15 +1,21 @@
 <footer class="site-footer atlas-grain">
   <div class="site-footer__inner">
     <div class="footer-invitation" appReveal>
-      <h2>Consulte o <em>acervo completo.</em></h2>
-      <a class="footer-cta atlas-press" routerLink="/acervo" [queryParams]="{ camada: 'registros' }"
-        >Explorar o acervo</a
+      <h2>
+        {{ 'footer.invitation.headingPrefix' | t }}
+        <em>{{ 'footer.invitation.headingEmphasis' | t }}</em>
+      </h2>
+      <a
+        class="footer-cta atlas-press"
+        routerLink="/acervo"
+        [queryParams]="{ camada: 'registros' }"
+        >{{ 'footer.invitation.cta' | t }}</a
       >
     </div>
 
-    <nav class="footer-directory" aria-label="Mapa do acervo">
+    <nav class="footer-directory" [attr.aria-label]="'footer.directory.aria' | t">
       <section class="footer-readings">
-        <h2>Ler</h2>
+        <h2>{{ 'footer.section.read' | t }}</h2>
         <ul appReveal>
           @for (reading of readings; track reading.path) {
             <li data-stagger [style.--stagger]="$index">
@@ -19,80 +25,74 @@
                 [style.--swatch]="reading.color"
               >
                 <span class="shape" aria-hidden="true"></span>
-                <strong>{{ reading.title }}</strong>
-                <span class="note">{{ reading.note }}</span>
+                <strong>{{ reading.titleKey | t }}</strong>
+                <span class="note">{{ reading.noteKey | t }}</span>
               </a>
             </li>
           }
         </ul>
       </section>
       <section class="footer-explore">
-        <h2>Explorar</h2>
+        <h2>{{ 'footer.section.explore' | t }}</h2>
         <a class="footer-itinerary-door" routerLink="/itinerarios">
           <span class="shape" aria-hidden="true"></span>
-          <strong>Itinerários temáticos</strong>
-          <span class="note"
-            >Roteiros passo a passo por perguntas: leituras, verbetes e grafo.</span
-          >
+          <strong>{{ 'footer.itinerary.title' | t }}</strong>
+          <span class="note">{{ 'footer.itinerary.note' | t }}</span>
         </a>
         <ul class="footer-links" appReveal>
           <li>
-            <a routerLink="/leituras">Todas as leituras</a>
+            <a routerLink="/leituras">{{ 'footer.link.allReadings' | t }}</a>
           </li>
           <li>
-            <a routerLink="/grafos">Grafo do acervo</a>
+            <a routerLink="/grafos">{{ 'footer.link.graph' | t }}</a>
           </li>
           <li>
-            <a routerLink="/mapa">Mapa-múndi histórico</a>
+            <a routerLink="/mapa">{{ 'footer.link.map' | t }}</a>
           </li>
           <li>
-            <a routerLink="/acervo" [queryParams]="{ camada: 'registros' }">Buscar no acervo</a>
+            <a routerLink="/acervo" [queryParams]="{ camada: 'registros' }">{{
+              'footer.link.search' | t
+            }}</a>
           </li>
           @for (catalogue of catalogues; track catalogue.path) {
             <li>
-              <a [routerLink]="catalogueUrl(catalogue.path)">{{ catalogue.title }}</a>
+              <a [routerLink]="catalogueUrl(catalogue.path)">{{ catalogue.titleKey | t }}</a>
             </li>
           }
         </ul>
       </section>
       <section>
-        <h2>Projeto</h2>
+        <h2>{{ 'footer.section.project' | t }}</h2>
         <ul class="footer-links" appReveal>
           <li>
             <a href="https://github.com/bellussi1/ATLAS" rel="noopener"
-              >Código no GitHub <app-icon name="external"
+              >{{ 'footer.link.github' | t }} <app-icon name="external"
             /></a>
           </li>
           <li>
             <a href="https://github.com/bellussi1/ATLAS/issues" rel="noopener"
-              >Sugerir correção ou fonte <app-icon name="external"
+              >{{ 'footer.link.issues' | t }} <app-icon name="external"
             /></a>
           </li>
           <li>
-            <a routerLink="/privacidade">Privacidade</a>
+            <a routerLink="/privacidade">{{ 'footer.link.privacy' | t }}</a>
           </li>
           <li>
-            <a routerLink="/cookies">Cookies</a>
+            <a routerLink="/cookies">{{ 'footer.link.cookies' | t }}</a>
           </li>
           <li>
-            <a routerLink="/changelog">Novidades</a>
+            <a routerLink="/changelog">{{ 'footer.link.changelog' | t }}</a>
           </li>
         </ul>
       </section>
     </nav>
 
     <div class="footer-fine">
-      <p>
-        Imagens do Wikimedia Commons, com autoria e licença junto a cada uma. Textos de consulta da
-        Wikipédia (CC BY-SA 4.0) e dados do Wikidata (CC0), com fonte em cada registro.
-      </p>
-      <p>
-        Conteúdo em formação: textos com fontes e revisão humana pendente, sinalizada em cada
-        página. Tipografia Zilla Slab e Archivo (SIL OFL). Construído com Angular.
-      </p>
+      <p>{{ 'footer.fine.sources' | t }}</p>
+      <p>{{ 'footer.fine.editorial' | t }}</p>
     </div>
 
-    <a class="footer-signature" href="/" aria-label="ATLAS, voltar à página inicial" appHomeLink
+    <a class="footer-signature" href="/" [attr.aria-label]="'footer.signature.aria' | t" appHomeLink
       ><img src="/brand/atlas-logo-inverse.svg" alt="" width="280" height="80" loading="lazy"
     /></a>
     <p class="footer-version">

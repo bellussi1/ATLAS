@@ -14331,6 +14331,96 @@
         "url": "https://pt.wikipedia.org/wiki/Mao_Ts%C3%A9-Tung",
         "retrievedAt": "2026-11-06"
       }
+    },
+    {
+      "id": "rel-exp-person-karl-marx-wiki-topic-russia",
+      "fromEntityId": "person-karl-marx",
+      "toEntityId": "wiki-topic-russia",
+      "type": "participated_in",
+      "label": "foi publicado em",
+      "reverseLabel": "publicou",
+      "context": "[conferência de IA] Publicação da primeira tradução do Tomo I de O Capital, na Rússia. (1872).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Karl_Marx",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-exp-person-vladimir-lenin-wiki-topic-russia",
+      "fromEntityId": "person-vladimir-lenin",
+      "toEntityId": "wiki-topic-russia",
+      "type": "participated_in",
+      "label": "governou",
+      "reverseLabel": "foi governada por",
+      "context": "[conferência de IA] A Rússia tornou-se um Estado unipartidário durante o governo de Lenin.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-017"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Lenin",
+        "retrievedAt": "2026-11-09"
+      }
+    },
+    {
+      "id": "rel-exp-event-russian-revolution-wiki-topic-alemanha",
+      "fromEntityId": "event-russian-revolution",
+      "toEntityId": "wiki-topic-alemanha",
+      "type": "participated_in",
+      "label": "negociou",
+      "reverseLabel": "foi negociada por",
+      "context": "[conferência de IA] Os bolcheviques assinaram o Tratado de Brest-Litovski com a Alemanha. (1918-03).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-russa-de-1917-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Russa_de_1917",
+        "retrievedAt": "2026-11-09"
+      }
+    },
+    {
+      "id": "rel-exp-person-karl-marx-wiki-topic-socialismo-utopico",
+      "fromEntityId": "person-karl-marx",
+      "toEntityId": "wiki-topic-socialismo-utopico",
+      "type": "reacted_against",
+      "label": "criticou",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] Marx criticou o socialismo utópico, especialmente os socialistas franceses.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-012"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Karl_Marx",
+        "retrievedAt": "2026-11-09"
+      }
+    },
+    {
+      "id": "rel-exp-person-karl-marx-ideology-socialism",
+      "fromEntityId": "person-karl-marx",
+      "toEntityId": "ideology-socialism",
+      "type": "reacted_against",
+      "label": "criticou",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] Marx criticou o socialismo utópico, especialmente os socialistas franceses.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-012"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Karl_Marx",
+        "retrievedAt": "2026-11-09"
+      }
     }
   ],
   "learningPaths": []

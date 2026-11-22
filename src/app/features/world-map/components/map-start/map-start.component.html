@@ -1,30 +1,35 @@
 <section class="start" aria-labelledby="map-start-title">
   <header class="start__head">
-    <h2 id="map-start-title">Como ler o mapa</h2>
-    <button type="button" class="start__close" aria-label="Fechar o guia" (click)="dismiss.emit()">
+    <h2 id="map-start-title">{{ 'mapStart.title' | t }}</h2>
+    <button
+      type="button"
+      class="start__close"
+      [attr.aria-label]="'mapStart.closeAria' | t"
+      (click)="dismiss.emit()"
+    >
       <app-icon name="close" />
     </button>
   </header>
   <dl class="start__guide">
     <div>
-      <dt>Pontos e rótulos</dt>
-      <dd>Territórios com registros no acervo. Toque em um para abrir a ficha.</dd>
+      <dt>{{ 'mapStart.guide.points.term' | t }}</dt>
+      <dd>{{ 'mapStart.guide.points.desc' | t }}</dd>
     </div>
     <div>
-      <dt>Arcos</dt>
-      <dd>Relações documentadas entre territórios; cor e traço dizem a família, na Legenda.</dd>
+      <dt>{{ 'mapStart.guide.arcs.term' | t }}</dt>
+      <dd>{{ 'mapStart.guide.arcs.desc' | t }}</dd>
     </div>
     <div>
-      <dt>Linha do tempo</dt>
-      <dd>Um recorte ou um marco deixa no globo só o que vigorava naquele período.</dd>
+      <dt>{{ 'mapStart.guide.timeline.term' | t }}</dt>
+      <dd>{{ 'mapStart.guide.timeline.desc' | t }}</dd>
     </div>
     <div>
-      <dt>Ver como lista</dt>
-      <dd>Os mesmos territórios e conexões em tabela, para ler e ordenar.</dd>
+      <dt>{{ 'mapStart.guide.list.term' | t }}</dt>
+      <dd>{{ 'mapStart.guide.list.desc' | t }}</dd>
     </div>
   </dl>
   @if (territories().length) {
-    <h3 class="start__label">Comece por um território</h3>
+    <h3 class="start__label">{{ 'mapStart.territoriesHeading' | t }}</h3>
     <ul class="start__places">
       @for (place of territories(); track place.id) {
         <li>
@@ -37,7 +42,7 @@
     </ul>
   }
   @if (presets().length) {
-    <h3 class="start__label">Ou por um período</h3>
+    <h3 class="start__label">{{ 'mapStart.periodsHeading' | t }}</h3>
     <ul class="start__periods">
       @for (preset of presets(); track preset.id) {
         <li>

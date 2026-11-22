@@ -18,33 +18,35 @@
 >
   <header class="atlas-band-heading" appReveal data-reveal="wipe">
     <p class="atlas-band-number atlas-band-number--square" aria-hidden="true">A</p>
-    <h2 id="readings-title">Leituras <em>contínuas.</em></h2>
-    <p>Um assunto lido de ponta a ponta, do começo ao debate atual, com a fonte junto ao texto.</p>
+    <h2 id="readings-title">
+      {{ 'home.readings.titlePrefix' | t }} <em>{{ 'home.readings.titleEmphasis' | t }}</em>
+    </h2>
+    <p>{{ 'home.readings.lead' | t }}</p>
   </header>
   <div class="readings-brief" appReveal>
-    <ol class="readings-anatomy" aria-label="Como uma leitura se organiza">
+    <ol class="readings-anatomy" [attr.aria-label]="'home.readings.anatomyAria' | t">
       <li data-stagger style="--stagger: 0">
         <span class="anatomy-mark" aria-hidden="true">12</span>
-        <strong>Capítulos em ordem</strong>
-        <span>Perguntas, conceitos, pessoas, obras, cronologia e divergências.</span>
+        <strong>{{ 'home.readings.step1.title' | t }}</strong>
+        <span>{{ 'home.readings.step1.body' | t }}</span>
       </li>
       <li data-stagger style="--stagger: 1">
         <span class="anatomy-mark anatomy-mark--br" aria-hidden="true">BR</span>
-        <strong>O caso brasileiro</strong>
-        <span>Partidos, governos e intelectuais que levaram a ideia ao país.</span>
+        <strong>{{ 'home.readings.step2.title' | t }}</strong>
+        <span>{{ 'home.readings.step2.body' | t }}</span>
       </li>
       <li data-stagger style="--stagger: 2">
         <span class="anatomy-mark anatomy-mark--source" aria-hidden="true">§</span>
-        <strong>Fonte por perto</strong>
-        <span>Fato, interpretação e controvérsia marcados, com a referência ao lado.</span>
+        <strong>{{ 'home.readings.step3.title' | t }}</strong>
+        <span>{{ 'home.readings.step3.body' | t }}</span>
       </li>
       <li data-stagger style="--stagger: 3">
         <span class="anatomy-mark anatomy-mark--link" aria-hidden="true"></span>
-        <strong>Uma leva à outra</strong>
-        <span>Termos abrem fichas; o fim de cada leitura aponta a próxima.</span>
+        <strong>{{ 'home.readings.step4.title' | t }}</strong>
+        <span>{{ 'home.readings.step4.body' | t }}</span>
       </li>
     </ol>
-    <ul class="readings-list" aria-label="Leituras em destaque">
+    <ul class="readings-list" [attr.aria-label]="'home.readings.listAria' | t">
       @for (entry of readings; track entry.slug) {
         <li>
           <a
@@ -60,8 +62,10 @@
       }
       <li>
         <a class="reading-line reading-line--all atlas-press" routerLink="/leituras">
-          <strong>Todas as leituras</strong>
-          <span class="reading-line__note">{{ stats.readings }} publicadas</span>
+          <strong>{{ 'home.readings.allTitle' | t }}</strong>
+          <span class="reading-line__note">{{
+            'home.readings.publishedCount' | t: { count: stats.readings }
+          }}</span>
           <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
         </a>
       </li>
@@ -82,14 +86,17 @@
 >
   <header class="atlas-band-heading" appReveal data-reveal="wipe">
     <p class="atlas-band-number atlas-band-number--circle" aria-hidden="true">B</p>
-    <h2 id="home-map-title">O mundo <em>no tempo.</em></h2>
-    <p>
-      Países, impérios e cidades num globo, ligados por influências, rupturas e alianças. Arraste a
-      linha do tempo e veja o que acontecia em cada lugar.
-    </p>
+    <h2 id="home-map-title">
+      {{ 'home.map.titlePrefix' | t }} <em>{{ 'home.map.titleEmphasis' | t }}</em>
+    </h2>
+    <p>{{ 'home.map.lead' | t }}</p>
   </header>
   <div class="map-band__body" appReveal>
-    <a class="map-band__globe atlas-press" routerLink="/mapa" aria-label="Abrir o mapa-múndi">
+    <a
+      class="map-band__globe atlas-press"
+      routerLink="/mapa"
+      [attr.aria-label]="'home.map.openAria' | t"
+    >
       <svg viewBox="0 0 240 240" aria-hidden="true">
         <circle class="globe-sea" cx="120" cy="120" r="104" />
         <ellipse class="globe-line" cx="120" cy="120" rx="52" ry="104" />
@@ -105,12 +112,12 @@
         <circle class="globe-pin globe-pin--alt" cx="162" cy="128" r="5" />
       </svg>
       <span class="map-band__open">
-        Abrir o mapa-múndi
+        {{ 'home.map.openLabel' | t }}
         <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
       </span>
     </a>
     <div class="map-band__eras">
-      <p class="map-band__kicker">Abrir o mapa num período:</p>
+      <p class="map-band__kicker">{{ 'home.map.erasKicker' | t }}</p>
       <ol class="era-rail">
         @for (era of mapEras; track era.id; let i = $index) {
           <li data-stagger [style.--stagger]="i">
@@ -143,11 +150,11 @@
 >
   <header class="atlas-band-heading" appReveal data-reveal="wipe">
     <p class="atlas-band-number atlas-band-number--half" aria-hidden="true">C</p>
-    <h2 id="home-itineraries-title">Seguir <em>um itinerário.</em></h2>
-    <p>
-      Não sabe por onde começar? Cada itinerário organiza leituras, verbetes e o grafo em paradas
-      conectadas ao redor de uma pergunta.
-    </p>
+    <h2 id="home-itineraries-title">
+      {{ 'home.itineraries.titlePrefix' | t }}
+      <em>{{ 'home.itineraries.titleEmphasis' | t }}</em>
+    </h2>
+    <p>{{ 'home.itineraries.lead' | t }}</p>
   </header>
   <ul class="itineraries-band__grid" appReveal>
     @for (item of featuredItineraries; track item.slug; let i = $index) {
@@ -161,13 +168,13 @@
             [seed]="item.seed"
           />
           <span class="itineraries-band__meta">
-            <span class="itineraries-band__kind">{{ item.kindLabel }}</span>
-            <span>{{ item.stopsLabel }}</span>
+            <span class="itineraries-band__kind">{{ item.kindKey | t }}</span>
+            <span>{{ item.stopsKey | t }}</span>
           </span>
-          <strong>{{ item.title }}</strong>
-          <span class="itineraries-band__question">{{ item.question }}</span>
+          <strong>{{ item.titleKey | t }}</strong>
+          <span class="itineraries-band__question">{{ item.questionKey | t }}</span>
           <span class="itineraries-band__go">
-            Abrir mapa do percurso
+            {{ 'home.itineraries.openPath' | t }}
             <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
           </span>
         </a>
@@ -176,7 +183,7 @@
   </ul>
   <p class="itineraries-band__all">
     <a class="itineraries-band__cta atlas-press" routerLink="/itinerarios">
-      Explorar todos os itinerários
+      {{ 'home.itineraries.exploreAll' | t }}
       <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
     </a>
   </p>
@@ -194,11 +201,10 @@
 >
   <header class="atlas-band-heading" appReveal data-reveal="wipe">
     <p class="atlas-band-number atlas-band-number--quarter" aria-hidden="true">D</p>
-    <h2 id="catalogues-title">Explorar <em>por tipo.</em></h2>
-    <p>
-      Pessoas, obras, países, acontecimentos, conceitos e fontes: escolha um tipo de ficha e comece
-      por ele.
-    </p>
+    <h2 id="catalogues-title">
+      {{ 'home.catalogues.titlePrefix' | t }} <em>{{ 'home.catalogues.titleEmphasis' | t }}</em>
+    </h2>
+    <p>{{ 'home.catalogues.lead' | t }}</p>
   </header>
   <ul class="doors" appReveal>
     <li class="door door--wide door--search" data-stagger style="--stagger: 0">
@@ -206,10 +212,8 @@
         <app-stamp class="door-stamp" tone="vermelho">
           <span class="door-face">
             <span class="door-glyph" aria-hidden="true"></span>
-            <strong>Acervo completo</strong>
-            <span class="door-note"
-              >Busque em todas as fichas de uma vez, com filtros por tipo.</span
-            >
+            <strong>{{ 'home.catalogues.fullArchiveTitle' | t }}</strong>
+            <span class="door-note">{{ 'home.catalogues.fullArchiveNote' | t }}</span>
             <span class="door-go atlas-arrow atlas-arrow--right" aria-hidden="true"
               ><app-chevron
             /></span>
@@ -222,8 +226,8 @@
         <app-stamp class="door-stamp" tone="cal">
           <span class="door-face">
             <span class="door-glyph" aria-hidden="true"></span>
-            <strong>Rede de ligações</strong>
-            <span class="door-note">O acervo como mapa: siga quem se liga a quem.</span>
+            <strong>{{ 'home.catalogues.networkTitle' | t }}</strong>
+            <span class="door-note">{{ 'home.catalogues.networkNote' | t }}</span>
             <span class="door-go atlas-arrow atlas-arrow--right" aria-hidden="true"
               ><app-chevron
             /></span>
@@ -237,8 +241,8 @@
           <app-stamp class="door-stamp" [tone]="doorTone(catalogue.path)">
             <span class="door-face">
               <span class="door-glyph" aria-hidden="true"></span>
-              <strong>{{ catalogue.title }}</strong>
-              <span class="door-note">{{ catalogue.description }}</span>
+              <strong>{{ catalogue.titleKey | t }}</strong>
+              <span class="door-note">{{ catalogue.descriptionKey | t }}</span>
               <span class="door-go atlas-arrow atlas-arrow--right" aria-hidden="true"
                 ><app-chevron
               /></span>

@@ -5,12 +5,9 @@
       <span class="cookies__swatch cookies__swatch--ochre"></span>
       <span class="cookies__swatch cookies__swatch--indigo"></span>
     </div>
-    <p class="cookies__kicker">Armazenamento e preferências</p>
-    <h1>Cookies e armazenamento.</h1>
-    <p class="cookies__deck">
-      O ATLAS usa apenas cookies técnicos de preferência e histórico de rotas do tour guiado. Você
-      escolhe se aceita os opcionais ou mantém somente o funcionamento essencial.
-    </p>
+    <p class="cookies__kicker">{{ 'cookies.kicker' | t }}</p>
+    <h1>{{ 'cookies.title' | t }}</h1>
+    <p class="cookies__deck">{{ 'cookies.deck' | t }}</p>
     <div class="cookies__seal">
       <app-seal [label]="sealLabel()" [tone]="sealTone()" />
     </div>
@@ -19,7 +16,7 @@
   <div class="cookies__grid">
     <div class="cookies__controls">
       <section class="cookies__panel">
-        <h2>Preferência atual</h2>
+        <h2>{{ 'cookies.current.title' | t }}</h2>
         <p>{{ decisionLabel() }}</p>
         <div class="cookies__actions">
           <button
@@ -28,7 +25,7 @@
             [class.is-active]="consent.decision() === 'all'"
             (click)="acceptAll()"
           >
-            Aceitar todos
+            {{ 'cookie.acceptAll' | t }}
           </button>
           <button
             type="button"
@@ -36,27 +33,28 @@
             [class.is-active]="consent.decision() === 'essential'"
             (click)="acceptEssential()"
           >
-            Apenas essenciais
+            {{ 'cookie.acceptEssential' | t }}
           </button>
         </div>
       </section>
 
       <section class="cookies__panel">
-        <h2>Rever os tours</h2>
+        <h2>{{ 'cookies.tours.title' | t }}</h2>
         <p>
-          Cada rota oferece o tour guiado na primeira visita.
+          {{ 'cookies.tours.intro' | t }}
           @if (consent.seenRoutes().length) {
-            Rotas já vistas: <code>{{ consent.seenRoutes().join(', ') }}</code>.
+            {{ 'cookies.tours.seenPrefix' | t }}
+            <code>{{ consent.seenRoutes().join(', ') }}</code>.
           } @else {
-            Nenhuma rota marcada como vista no momento.
+            {{ 'cookies.tours.none' | t }}
           }
         </p>
         <button type="button" class="cookies__reset" (click)="resetTours()">
-          Mostrar os tours de novo
+          {{ 'cookies.tours.reset' | t }}
         </button>
         <p class="cookies__status" role="status">
           @if (cleared()) {
-            Pronto. Cada página volta a abrir o tour na próxima visita.
+            {{ 'cookies.tours.cleared' | t }}
           }
         </p>
       </section>
@@ -64,79 +62,69 @@
 
     <div class="cookies__details">
       <section>
-        <h2>O que fica guardado</h2>
+        <h2>{{ 'cookies.details.title' | t }}</h2>
         <div
           class="cookies__table"
           role="region"
-          aria-label="Itens guardados no navegador"
+          [attr.aria-label]="'cookies.table.aria' | t"
           tabindex="0"
         >
           <table>
             <thead>
               <tr>
-                <th scope="col">Item</th>
-                <th scope="col">Onde</th>
-                <th scope="col">Para quê</th>
-                <th scope="col">Até quando</th>
+                <th scope="col">{{ 'cookies.table.col.item' | t }}</th>
+                <th scope="col">{{ 'cookies.table.col.where' | t }}</th>
+                <th scope="col">{{ 'cookies.table.col.purpose' | t }}</th>
+                <th scope="col">{{ 'cookies.table.col.until' | t }}</th>
               </tr>
             </thead>
             <tbody>
               <tr>
                 <th scope="row"><code>atlas_consent</code></th>
-                <td>Cookie essencial</td>
-                <td>
-                  Guardar a sua escolha entre aceitar todos os cookies ou apenas os essenciais.
-                </td>
-                <td>1 ano</td>
+                <td>{{ 'cookies.table.consent.where' | t }}</td>
+                <td>{{ 'cookies.table.consent.purpose' | t }}</td>
+                <td>{{ 'cookies.table.consent.until' | t }}</td>
               </tr>
               <tr>
                 <th scope="row"><code>atlas_seen_routes</code></th>
-                <td>Cookie opcional</td>
-                <td>
-                  Lembrar quais rotas você já conheceu no tour guiado, para não abri-lo de novo na
-                  próxima visita.
-                </td>
-                <td>1 ano (apagado se escolher essenciais)</td>
+                <td>{{ 'cookies.table.seen.where' | t }}</td>
+                <td>{{ 'cookies.table.seen.purpose' | t }}</td>
+                <td>{{ 'cookies.table.seen.until' | t }}</td>
               </tr>
               <tr>
                 <th scope="row"><code>atlas:chunk-reload</code></th>
-                <td>Armazenamento da aba</td>
-                <td>
-                  Evitar que a página recarregue sem parar quando uma versão nova do site é
-                  publicada enquanto você a lê.
-                </td>
-                <td>Até fechar a aba</td>
+                <td>{{ 'cookies.table.reload.where' | t }}</td>
+                <td>{{ 'cookies.table.reload.purpose' | t }}</td>
+                <td>{{ 'cookies.table.reload.until' | t }}</td>
               </tr>
             </tbody>
           </table>
         </div>
         <p>
-          As preferências ficam no seu aparelho; sem o seu consentimento em
-          <code>atlas_consent</code>, o histórico de rotas não é salvo entre visitas e a medição de
-          visitas não é carregada.
+          {{ 'cookies.storage.notePrefix' | t }}
+          <code>atlas_consent</code>{{ 'cookies.storage.noteSuffix' | t }}
         </p>
       </section>
 
       <section>
-        <h2>Medição de visitas</h2>
+        <h2>{{ 'cookies.measurement.title' | t }}</h2>
         <p>
-          Quando autorizada, a medição é agregada e sem perfil individual. Veja como funciona e quem
-          processa em <a routerLink="/privacidade">Privacidade</a>.
+          {{ 'cookies.measurement.bodyPrefix' | t }}
+          <a routerLink="/privacidade">{{ 'footer.link.privacy' | t }}</a>.
         </p>
       </section>
 
       <section>
-        <h2>Como apagar tudo</h2>
-        <p>
-          Nas configurações do navegador, limpe os cookies e dados do site. Nada de importante se
-          perde: você só volta a escolher as preferências e a ver os tours.
-        </p>
+        <h2>{{ 'cookies.clear.title' | t }}</h2>
+        <p>{{ 'cookies.clear.body' | t }}</p>
       </section>
     </div>
   </div>
 
   <p class="cookies__note">
-    Última atualização: 21/11/2026. Dúvidas ou pedido de remoção: abra uma issue no
-    <a href="https://github.com/bellussi1/ATLAS/issues" rel="noopener">repositório</a>.
+    {{ 'cookies.note.updated' | t }}
+    <a href="https://github.com/bellussi1/ATLAS/issues" rel="noopener">{{
+      'cookies.note.repo' | t
+    }}</a>.
   </p>
 </article>

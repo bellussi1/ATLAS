@@ -10,27 +10,25 @@
   }
   <header>
     @if (inline()) {
-      <h2 id="debate-title">Valor e trabalho.</h2>
+      <h2 id="debate-title">{{ 'valueDebate.title' | t }}</h2>
     } @else {
-      <h1 id="atlas-title">Valor e trabalho.</h1>
+      <h1 id="atlas-title">{{ 'valueDebate.title' | t }}</h1>
     }
     <p class="lead">
-      Duas maneiras de perguntar pelo valor: Smith e Marx, entre leitura, comparação e crítica.
+      {{ 'valueDebate.lead' | t }}
     </p>
     <p>
-      Este recorte não representa todas as tradições marxistas. As afirmações e interpretações
-      aguardam revisão humana; fontes primárias e leitura crítica são identificadas abaixo.
+      {{ 'valueDebate.disclaimer' | t }}
     </p>
   </header>
   @if (atlas) {
     <section class="argument-map" aria-labelledby="map-title">
       <div>
-        <h2 id="map-title">Um mapa de argumentos</h2>
+        <h2 id="map-title">{{ 'valueDebate.mapTitle' | t }}</h2>
         <p>
-          O que uma mercadoria pode comprar? Quanto trabalho é necessário para produzi-la? Selecione
-          uma formulação para ler o argumento e sua fonte.
+          {{ 'valueDebate.mapLead' | t }}
         </p>
-        <div class="theses" role="group" aria-label="Selecionar tese">
+        <div class="theses" role="group" [attr.aria-label]="'valueDebate.thesesAria' | t">
           <button
             class="thesis smith"
             type="button"
@@ -51,11 +49,13 @@
             <span class="thesis-copy"
               ><span>1776 · Adam Smith · A riqueza das nações</span>Trabalho que uma mercadoria pode
               comandar<small>{{
-                selected() === 'smith' ? 'Tese selecionada' : 'Examinar esta tese'
+                selected() === 'smith'
+                  ? ('valueDebate.thesisSelected' | t)
+                  : ('valueDebate.thesisInspect' | t)
               }}</small></span
             >
           </button>
-          <div class="edge" aria-label="Vínculos entre as teses">
+          <div class="edge" [attr.aria-label]="'valueDebate.linksAria' | t">
             <p class="comparison">
               <svg viewBox="0 0 100 24" aria-hidden="true">
                 <path d="M5 12h90M15 3L5 12l10 9m70-18 10 9-10 9" /></svg
@@ -93,7 +93,9 @@
             <span class="thesis-copy"
               ><span>1867 · Karl Marx · O capital, volume I</span>Tempo de trabalho socialmente
               necessário<small>{{
-                selected() === 'marx' ? 'Tese selecionada' : 'Examinar esta tese'
+                selected() === 'marx'
+                  ? ('valueDebate.thesisSelected' | t)
+                  : ('valueDebate.thesisInspect' | t)
               }}</small></span
             >
           </button>
@@ -111,12 +113,12 @@
         aria-live="polite"
       >
         @if (claims(); as claim) {
-          <p class="eyebrow">Tese atribuída</p>
+          <p class="eyebrow">{{ 'valueDebate.eyebrow' | t }}</p>
           <h3 id="context-title">
             {{
               selected() === 'smith'
-                ? 'Smith: medida na troca'
-                : 'Marx: tempo socialmente necessário'
+                ? ('valueDebate.smithHeading' | t)
+                : ('valueDebate.marxHeading' | t)
             }}
           </h3>
           <p>{{ claim.text }}</p>
@@ -162,14 +164,14 @@
             }
           </div>
         } @else {
-          <h3 id="context-title">Tese indisponível</h3>
-          <p>O registro não foi encontrado. Consulte a busca ou a biblioteca de fontes.</p>
-          <a routerLink="/">Pesquisar o acervo</a>
+          <h3 id="context-title">{{ 'valueDebate.unavailableTitle' | t }}</h3>
+          <p>{{ 'valueDebate.unavailableBody' | t }}</p>
+          <a routerLink="/">{{ 'valueDebate.searchArchive' | t }}</a>
         }
       </section>
     </section>
     <section class="method">
-      <h2>Período, método e limites</h2>
+      <h2>{{ 'valueDebate.methodTitle' | t }}</h2>
       <p>
         O recorte compara textos de 1776 e 1867, e uma crítica escrita no período de 1861–1863. As
         posições são apresentadas como teses atribuídas; a comparação não resolve os debates
@@ -197,6 +199,9 @@
       <app-study-exercise [exercise]="exercise" [origin]="origin()" />
     </section>
   } @else {
-    <p role="alert">O atlas está indisponível. <a routerLink="/">Pesquise outros registros</a>.</p>
+    <p role="alert">
+      {{ 'valueDebate.atlasUnavailable' | t }}
+      <a routerLink="/">{{ 'valueDebate.searchOtherRecords' | t }}</a>.
+    </p>
   }
 </article>

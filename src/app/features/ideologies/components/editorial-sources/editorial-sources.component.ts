@@ -1,4 +1,6 @@
-import { Component, computed, input, signal } from '@angular/core';
+import { Component, computed, inject, input, signal } from '@angular/core';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import type { EditorialReference } from '@ideologies/models/editorial-reference';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 
@@ -11,7 +13,7 @@ let nextSourcesId = 0;
 
 @Component({
   selector: 'app-editorial-sources',
-  imports: [AtlasIconComponent],
+  imports: [AtlasIconComponent, TranslatePipe],
   templateUrl: './editorial-sources.component.html',
   styleUrl: './editorial-sources.component.scss',
 })
@@ -19,7 +21,11 @@ export class EditorialSourcesComponent {
   readonly references = input.required<readonly EditorialReference[]>();
   readonly variant = input<'chapter' | 'bibliography' | 'inline'>('chapter');
   readonly newWindow = input(false);
-  readonly emptyText = input('Nenhuma referência registrada.');
+  private readonly i18n = inject(I18nService);
+  readonly emptyText = input<string | null>(null);
+  readonly effectiveEmptyText = computed(
+    () => this.emptyText() ?? this.i18n.t('editorialSources.empty'),
+  );
   /** Folds long lists after this many entries (0 shows everything). */
   readonly limit = input(0);
   readonly expanded = signal(false);
