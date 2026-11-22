@@ -9,6 +9,7 @@ import {
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 import { AtlasSealComponent } from '@shared/ui/seal/seal.component';
 import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
@@ -18,7 +19,7 @@ import { ChangelogReleasesService } from './changelog-releases.service';
 
 @Component({
   selector: 'app-changelog-page',
-  imports: [RouterLink, AtlasIconComponent, AtlasSealComponent, AtlasStampComponent],
+  imports: [RouterLink, AtlasIconComponent, AtlasSealComponent, AtlasStampComponent, TranslatePipe],
   templateUrl: './changelog-page.component.html',
   styleUrl: './changelog-page.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush,

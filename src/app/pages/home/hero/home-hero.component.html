@@ -2,7 +2,7 @@
   <div class="hero__copy">
     <h1 id="home-title" class="hero__title">
       <span class="hero__line hero__line--top">
-        <span class="hero__word-heavy">TUDO</span>
+        <span class="hero__word-heavy">{{ 'home.hero.topWord' | t }}</span>
         <span class="hero__rule" aria-hidden="true"></span>
         <span class="hero__triad" aria-hidden="true">
           <span class="hero__triad-sq"></span>
@@ -11,26 +11,23 @@
         </span>
       </span>
       <span class="hero__line hero__line--stamp">
-        <span class="hero__word-italic">se</span>
+        <span class="hero__word-italic">{{ 'home.hero.stampItalic' | t }}</span>
         <button
           type="button"
           class="hero__stamp-trigger"
           (click)="recompose.emit()"
-          aria-label="LIGA. Clique para recompor o mosaico"
+          [attr.aria-label]="'home.hero.stampAria' | t"
         >
           <app-stamp class="hero__stamp" tone="vermelho" shadow="md">
-            <span class="hero__stamp-word">LIGA.</span>
+            <span class="hero__stamp-word">{{ 'home.hero.stampWord' | t }}</span>
           </app-stamp>
         </button>
       </span>
     </h1>
 
-    <p class="hero__lead">
-      Ideias, pessoas, obras e acontecimentos formam uma rede. Escolha um ponto, abra o contexto e
-      siga a próxima conexão, sempre com a fonte por perto.
-    </p>
+    <p class="hero__lead">{{ 'home.hero.lead' | t }}</p>
 
-    <div class="hero__doors" aria-label="Acesso rápido">
+    <div class="hero__doors" [attr.aria-label]="'home.hero.doorsAria' | t">
       <a
         class="poster-door atlas-press"
         data-tone="vermelho"
@@ -44,11 +41,11 @@
           <span class="poster-door__glyph poster-door__glyph--square"></span>
         </span>
         <span class="poster-door__body">
-          <strong>Explorar leituras</strong>
-          <small
-            >{{ format(stats().readings) }} leituras contínuas em
-            {{ format(stats().chapters) }} capítulos</small
-          >
+          <strong>{{ 'home.hero.door.readings.title' | t }}</strong>
+          <small>{{
+            'home.hero.door.readings.sub'
+              | t: { readings: format(stats().readings), chapters: format(stats().chapters) }
+          }}</small>
         </span>
         <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
       </a>
@@ -66,8 +63,8 @@
           <span class="poster-door__glyph poster-door__glyph--circle"></span>
         </span>
         <span class="poster-door__body">
-          <strong>Abrir o grafo</strong>
-          <small>{{ format(stats().links) }} ligações em rede</small>
+          <strong>{{ 'home.hero.door.graph.title' | t }}</strong>
+          <small>{{ 'home.hero.door.graph.sub' | t: { links: format(stats().links) } }}</small>
         </span>
         <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
       </a>
@@ -85,8 +82,8 @@
           <span class="poster-door__glyph poster-door__glyph--ring"></span>
         </span>
         <span class="poster-door__body">
-          <strong>Ver o mapa-múndi</strong>
-          <small>Países e impérios no tempo</small>
+          <strong>{{ 'home.hero.door.map.title' | t }}</strong>
+          <small>{{ 'home.hero.door.map.sub' | t }}</small>
         </span>
         <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
       </a>
@@ -104,8 +101,8 @@
           <span class="poster-door__glyph poster-door__glyph--half"></span>
         </span>
         <span class="poster-door__body">
-          <strong>Seguir itinerários</strong>
-          <small>Roteiros passo a passo por perguntas</small>
+          <strong>{{ 'home.hero.door.itineraries.title' | t }}</strong>
+          <small>{{ 'home.hero.door.itineraries.sub' | t }}</small>
         </span>
         <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
       </a>
@@ -117,10 +114,15 @@
       <div class="hero__plate-bar" aria-hidden="true">
         <span class="hero__plate-stats">
           <span class="hero__plate-pip"></span>
-          <span
-            >{{ format(stats().entities) }} registros · {{ format(stats().relations) }} relações ·
-            {{ format(stats().sources) }} fontes</span
-          >
+          <span>{{
+            'home.hero.plateStats'
+              | t
+                : {
+                    entities: format(stats().entities),
+                    relations: format(stats().relations),
+                    sources: format(stats().sources),
+                  }
+          }}</span>
         </span>
         @if (activeDoorLabel(); as label) {
           <span class="hero__plate-mode">{{ label }}</span>
@@ -137,9 +139,9 @@
     <div class="hero__surprise">
       <app-stamp tone="ocre" shadow="md">
         <div class="hero__surprise-inner">
-          <span>Não sabe por onde começar?</span>
+          <span>{{ 'home.hero.surprisePrompt' | t }}</span>
           <button type="button" class="hero__surprise-btn atlas-press" (click)="surprise()">
-            Surpreenda-me <app-chevron />
+            {{ 'home.hero.surpriseBtn' | t }} <app-chevron />
           </button>
         </div>
       </app-stamp>
@@ -151,7 +153,8 @@
   <div class="about-band__inner" appReveal>
     <header class="about-band__head">
       <h2 id="about-title-v1" class="about-band__title">
-        Um acervo público de <em class="about-band__highlight">relações históricas.</em>
+        {{ 'home.about.titlePrefix' | t }}
+        <em class="about-band__highlight">{{ 'home.about.titleEmphasis' | t }}</em>
       </h2>
       <div class="about-band__aside">
         <div class="about-band__emblem" aria-hidden="true">
@@ -161,37 +164,25 @@
           <span class="about-band__emblem-rule"></span>
           <span class="about-band__emblem-half"></span>
         </div>
-        <p class="about-band__thesis">
-          História, política, economia e sociedade em acesso aberto, com conexões verificáveis e
-          fontes ao lado do texto.
-        </p>
+        <p class="about-band__thesis">{{ 'home.about.thesis' | t }}</p>
       </div>
     </header>
 
     <ol class="pillars">
       <li>
         <span class="pillar__mark pillar__mark--circle" aria-hidden="true"></span>
-        <h3>Leitura com contexto</h3>
-        <p>
-          Cada termo citado abre a ficha da pessoa, obra, conceito ou acontecimento sem sair do
-          capítulo.
-        </p>
+        <h3>{{ 'home.about.pillar1.title' | t }}</h3>
+        <p>{{ 'home.about.pillar1.body' | t }}</p>
       </li>
       <li>
         <span class="pillar__mark pillar__mark--ring" aria-hidden="true"></span>
-        <h3>Relações no espaço e no tempo</h3>
-        <p>
-          O grafo e o mapa-múndi ligam influências, rupturas, tratados e fronteiras no mundo e no
-          Brasil.
-        </p>
+        <h3>{{ 'home.about.pillar2.title' | t }}</h3>
+        <p>{{ 'home.about.pillar2.body' | t }}</p>
       </li>
       <li>
         <span class="pillar__mark pillar__mark--square" aria-hidden="true"></span>
-        <h3>Evidência visível</h3>
-        <p>
-          Fato documentado, interpretação e controvérsia aparecem separados, com fonte e licença
-          pública.
-        </p>
+        <h3>{{ 'home.about.pillar3.title' | t }}</h3>
+        <p>{{ 'home.about.pillar3.body' | t }}</p>
       </li>
     </ol>
   </div>
