@@ -5,7 +5,11 @@ export const routes: Routes = [
     path: '',
     pathMatch: 'full',
     loadComponent: () => import('./pages/home/home-page.component').then((m) => m.HomePage),
-    title: 'ATLAS — compreender o mundo',
+    title: 'ATLAS — Enciclopédia de história, política, economia e sociedade',
+    data: {
+      metaDescription:
+        'Enciclopédia gratuita de história, política, economia e sociedade: leituras, verbetes, grafo de conexões e mapa-múndi histórico com fontes verificáveis.',
+    },
   },
   {
     path: '',
@@ -32,18 +36,30 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./pages/privacy/privacy-page.component').then((m) => m.PrivacyPageComponent),
     title: 'Privacidade — ATLAS',
+    data: {
+      metaDescription:
+        'Política de privacidade do ATLAS: coleta de dados, medição agregada e funcionamento sem rastreamento invasivo.',
+    },
   },
   {
     path: 'cookies',
     loadComponent: () =>
       import('./pages/cookies/cookies-page.component').then((m) => m.CookiesPageComponent),
     title: 'Cookies e armazenamento — ATLAS',
+    data: {
+      metaDescription:
+        'Preferências de cookies e armazenamento local no navegador ao consultar leituras, grafo e mapa do ATLAS.',
+    },
   },
   {
     path: 'changelog',
     loadComponent: () =>
       import('./pages/changelog/changelog-page.component').then((m) => m.ChangelogPageComponent),
     title: 'Novidades — ATLAS',
+    data: {
+      metaDescription:
+        'Histórico de atualizações, novas leituras, verbetes, itinerários e melhorias do ATLAS.',
+    },
   },
   {
     path: '**',

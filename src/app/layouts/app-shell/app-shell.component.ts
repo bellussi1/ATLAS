@@ -64,7 +64,7 @@ export class AppComponent {
     // renders showed the header and then dropped it (a layout shift). The location is already right.
     fullscreenPath.test(inject(PlatformLocation).pathname),
   );
-  readonly pageTitle = signal('ATLAS — compreender o mundo');
+  readonly pageTitle = signal('ATLAS — Enciclopédia de história, política, economia e sociedade');
 
   constructor() {
     inject(AnalyticsService).start();
@@ -206,21 +206,32 @@ export class AppComponent {
     const title = this.pageTitle()
       .replace(/\s+—\s+ATLAS$/, '')
       .trim();
-    return title && title !== 'ATLAS — compreender o mundo' ? title : 'Início';
+    return title && title !== 'ATLAS — Enciclopédia de história, política, economia e sociedade'
+      ? title
+      : 'Início';
   }
 
   private updatePageMetadata(): void {
     let route = this.router.routerState.snapshot.root;
     while (route.firstChild) route = route.firstChild;
     // NavigationEnd precedes the Router's title update; use the resolved snapshot.
-    const pageTitle = route.title || this.title.getTitle() || 'ATLAS — compreender o mundo';
+    const pageTitle =
+      route.title ||
+      this.title.getTitle() ||
+      'ATLAS — Enciclopédia de história, política, economia e sociedade';
     const description =
-      this.activeRouteDescription() || 'Explore o acervo, com contexto e fontes identificadas.';
+      this.activeRouteDescription() ||
+      'Enciclopédia gratuita de história, política, economia e sociedade: leituras, verbetes, grafo de conexões e mapa-múndi histórico com fontes verificáveis.';
+    const canonicalUrl = absoluteSiteUrl(this.currentPath || '/');
     this.pageTitle.set(pageTitle);
     this.fullscreen.set(route.data['fullscreen'] === true);
     this.meta.updateTag({ name: 'description', content: description });
+    this.meta.updateTag({ property: 'og:locale', content: 'pt_BR' });
+    this.meta.updateTag({ property: 'og:url', content: canonicalUrl });
     this.meta.updateTag({ property: 'og:title', content: pageTitle });
     this.meta.updateTag({ property: 'og:description', content: description });
+    this.meta.updateTag({ name: 'twitter:title', content: pageTitle });
+    this.meta.updateTag({ name: 'twitter:description', content: description });
     let canonical = this.document.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonical) {
       canonical = this.document.createElement('link');
@@ -228,7 +239,7 @@ export class AppComponent {
       this.document.head.appendChild(canonical);
     }
     // The canonical is absolute in the build and must stay absolute after client navigation.
-    canonical.href = absoluteSiteUrl(this.currentPath || '/');
+    canonical.href = canonicalUrl;
     this.title.setTitle(pageTitle);
   }
 

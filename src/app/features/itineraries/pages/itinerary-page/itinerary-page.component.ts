@@ -11,7 +11,7 @@ import {
   signal,
 } from '@angular/core';
 import { pendingUntilEvent, takeUntilDestroyed } from '@angular/core/rxjs-interop';
-import { Title } from '@angular/platform-browser';
+import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
 import { readerPredicate, readerProse } from '@core/content/editorial/reader-voice';
 import type { KnowledgeGraph } from '@core/content/models/content-schema';
@@ -108,6 +108,7 @@ export class ItineraryPageComponent {
   private readonly document = inject(DOCUMENT);
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
   private readonly title = inject(Title);
+  private readonly meta = inject(Meta);
   private readonly location = inject(Location);
   private readonly injector = inject(Injector);
 
@@ -363,7 +364,24 @@ export class ItineraryPageComponent {
             : (item?.stops[0]?.id ?? null);
         this.activeStopId.set(initialStop);
         this.loading.set(false);
-        this.title.setTitle(item ? `${item.title} — ATLAS` : 'Itinerário não encontrado — ATLAS');
+        const pageTitle = item ? `${item.title} — ATLAS` : 'Itinerário não encontrado — ATLAS';
+        const rawDescription = item
+          ? item.summary || item.deck || item.question
+          : 'Este endereço não corresponde a um itinerário do acervo.';
+        const description =
+          rawDescription.length <= 155
+            ? rawDescription
+            : `${rawDescription.slice(0, 152).replace(/\s+\S*$/, '')}…`;
+        this.title.setTitle(pageTitle);
+        this.meta.updateTag({ name: 'description', content: description });
+        this.meta.updateTag({ property: 'og:title', content: pageTitle });
+        this.meta.updateTag({ property: 'og:description', content: description });
+        this.meta.updateTag({ name: 'twitter:title', content: pageTitle });
+        this.meta.updateTag({ name: 'twitter:description', content: description });
+        this.meta.updateTag({
+          name: 'robots',
+          content: item ? 'index, follow, max-image-preview:large' : 'noindex, follow',
+        });
         afterNextRender(() => this.observeStops(), { injector: this.injector });
       });
 

@@ -27,7 +27,11 @@ export const ideologyRoutes: Routes = [
   {
     path: 'leituras',
     title: 'Leituras contínuas — ATLAS',
-    data: { breadcrumb: 'Leituras' },
+    data: {
+      breadcrumb: 'Leituras',
+      metaDescription:
+        'Leituras contínuas de história, política e economia com fontes: marxismo, liberalismo, social-democracia, anarquismo, trabalhismo, Era Vargas e Golpe de 1964.',
+    },
     loadComponent: () =>
       import('@ideologies/pages/readings-index/readings-index.component').then(
         (m) => m.ReadingsIndexComponent,
