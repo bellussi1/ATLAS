@@ -40,6 +40,7 @@ import {
 import { contentLanguageLabels } from '@core/content/queries/localized-content';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
 import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { readingPath } from '@core/routing/reading-routes';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
@@ -60,6 +61,7 @@ import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
     AtlasPaginationComponent,
     RecordCardComponent,
     AtlasStampComponent,
+    TranslatePipe,
   ],
   templateUrl: './explorer.component.html',
   styleUrl: './explorer.component.scss',
@@ -181,9 +183,17 @@ export class ExplorerComponent {
   readonly scopeOptions = computed(() => {
     const counts = new Map(this.facets().scopes.map((item) => [item.value, item.count]));
     return [
-      { value: 'nucleo', label: 'Núcleo', count: counts.get('nucleo') ?? 0 },
-      { value: 'contexto', label: 'Contexto', count: counts.get('contexto') ?? 0 },
-      { value: 'fora', label: 'Fora', count: counts.get('fora') ?? 0 },
+      {
+        value: 'nucleo',
+        label: this.i18n.t('explorer.scope.nucleo'),
+        count: counts.get('nucleo') ?? 0,
+      },
+      {
+        value: 'contexto',
+        label: this.i18n.t('explorer.scope.contexto'),
+        count: counts.get('contexto') ?? 0,
+      },
+      { value: 'fora', label: this.i18n.t('explorer.scope.fora'), count: counts.get('fora') ?? 0 },
     ];
   });
   readonly results = computed(() =>
@@ -217,9 +227,12 @@ export class ExplorerComponent {
   readonly visibleResults = computed(() => this.paged().items);
   readonly countLabel = computed(() => {
     const { total, start, end } = this.paged();
-    if (!total) return 'Nenhum resultado';
+    if (!total) return this.i18n.t('explorer.count.empty');
     const range = end - start + 1 === total ? `${total}` : `${start}–${end}`;
-    return `${range} de ${total} ${total === 1 ? 'resultado' : 'resultados'}`;
+    return this.i18n.t(total === 1 ? 'explorer.count.singular' : 'explorer.count.plural', {
+      range,
+      total,
+    });
   });
   readonly origin = computed(() => catalogueUrl(this.catalogue.path) + this.queryString());
   readonly unknownKind = computed(
@@ -243,9 +256,11 @@ export class ExplorerComponent {
   readonly editorialList = computed(() => this.layer() === 'editorial');
   /** Only a record catalogue promises records; the universal archive also holds sources and readings. */
   readonly emptyTitle = computed(() =>
-    this.sourceList() || this.editorialList() || (this.showLayers && !this.layer())
-      ? 'Nenhum resultado encontrado'
-      : 'Nenhum registro encontrado',
+    this.i18n.t(
+      this.sourceList() || this.editorialList() || (this.showLayers && !this.layer())
+        ? 'explorer.empty.resultsTitle'
+        : 'explorer.empty.recordsTitle',
+    ),
   );
   readonly scopeFilterShown = computed(() => !this.sourceList() && !this.editorialList());
   readonly activeFilters = computed(() => {
@@ -253,13 +268,17 @@ export class ExplorerComponent {
     const filters: { key: string; label: string; remove: Record<string, null> }[] = [];
     const query = params.get('q');
     if (query)
-      filters.push({ key: 'q', label: `Busca: ${query}`, remove: { q: null, pagina: null } });
+      filters.push({
+        key: 'q',
+        label: this.i18n.t('explorer.activeFilters.query', { value: query }),
+        remove: { q: null, pagina: null },
+      });
     const kind = params.get('tipo');
     if (kind) {
       const item = this.facets().kinds.find((entry) => entry.value === kind);
       filters.push({
         key: 'tipo',
-        label: `Tipo: ${item?.label ?? kind}`,
+        label: this.i18n.t('explorer.activeFilters.kind', { value: item?.label ?? kind }),
         remove: { tipo: null, pagina: null },
       });
     }
@@ -268,7 +287,7 @@ export class ExplorerComponent {
       const item = this.facets().states.find((entry) => entry.value === state);
       filters.push({
         key: 'estado',
-        label: `Estado: ${item?.label ?? state}`,
+        label: this.i18n.t('explorer.activeFilters.state', { value: item?.label ?? state }),
         remove: { estado: null, pagina: null },
       });
     }
@@ -277,7 +296,7 @@ export class ExplorerComponent {
       const item = this.scopeOptions().find((entry) => entry.value === scope);
       filters.push({
         key: 'escopo',
-        label: `Escopo: ${item?.label ?? scope}`,
+        label: this.i18n.t('explorer.activeFilters.scope', { value: item?.label ?? scope }),
         remove: { escopo: null, pagina: null },
       });
     }

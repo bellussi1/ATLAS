@@ -1,11 +1,9 @@
 <section class="itineraries" aria-labelledby="itineraries-title">
   <header class="itineraries__head">
     <div class="itineraries__intro">
-      <h1 id="itineraries-title">Itinerários</h1>
+      <h1 id="itineraries-title">{{ 'itineraries.title' | t }}</h1>
       <p class="itineraries__lead">
-        Caminhos de estudo estruturados em paradas sequenciais: cada etapa liga uma leitura
-        contínua, um verbete do acervo ou um nó do grafo, com desvios opcionais que retornam ao eixo
-        principal.
+        {{ 'itineraries.lead' | t }}
       </p>
     </div>
     <app-geometric-mosaic
@@ -18,16 +16,22 @@
   </header>
 
   @if (loading()) {
-    <p class="itineraries__status" role="status" aria-live="polite">Carregando itinerários…</p>
+    <p class="itineraries__status" role="status" aria-live="polite">
+      {{ 'itineraries.loading' | t }}
+    </p>
   } @else if (items().length > 0) {
-    <div class="itineraries__filters" role="group" aria-label="Filtrar itinerários por tipo">
+    <div
+      class="itineraries__filters"
+      role="group"
+      [attr.aria-label]="'itineraries.filters.aria' | t"
+    >
       <button
         type="button"
         class="filter-chip"
         [attr.aria-pressed]="selectedKind() === 'all'"
         (click)="selectedKind.set('all')"
       >
-        Todos ({{ items().length }})
+        {{ 'itineraries.filters.all' | t: { count: items().length } }}
       </button>
       @for (kind of kinds; track kind) {
         @if (countForKind(kind) > 0) {
@@ -48,15 +52,20 @@
         [disabled]="filteredItems().length === 0"
         (click)="openRandomItinerary()"
       >
-        Surpreenda-me
+        {{ 'itineraries.filters.surprise' | t }}
       </button>
     </div>
 
     <p class="itineraries__count" id="itineraries-results" role="status" aria-live="polite">
       {{ filteredItems().length }}
-      {{ filteredItems().length === 1 ? 'itinerário' : 'itinerários' }}
+      {{
+        (filteredItems().length === 1 ? 'itineraries.count.singular' : 'itineraries.count.plural')
+          | t
+      }}
       @if (paged().pageCount > 1) {
-        <span>, página {{ paged().page }} de {{ paged().pageCount }}</span>
+        <span>{{
+          'itineraries.count.pageOf' | t: { page: paged().page, pageCount: paged().pageCount }
+        }}</span>
       }
       .
     </p>
@@ -83,9 +92,11 @@
               <div class="itinerary-card__body">
                 <p class="itinerary-card__meta">
                   <span class="itinerary-card__kind">{{ kindLabels[item.kind] }}</span>
-                  <span>{{ item.stops.length }} paradas</span>
+                  <span>{{ 'itineraries.meta.stops' | t: { count: item.stops.length } }}</span>
                   @if (item.branches.length > 0) {
-                    <span>{{ item.branches.length }} ramos</span>
+                    <span>{{
+                      'itineraries.meta.branches' | t: { count: item.branches.length }
+                    }}</span>
                   }
                 </p>
                 <h2>
@@ -94,7 +105,7 @@
                 <p class="itinerary-card__question">{{ item.question }}</p>
                 <p class="itinerary-card__summary">{{ item.summary }}</p>
 
-                <ol class="itinerary-card__trail" aria-label="Prévia do percurso">
+                <ol class="itinerary-card__trail" [attr.aria-label]="'itineraries.trail.aria' | t">
                   @for (stop of item.stops; track stop.id; let i = $index) {
                     <li class="trail-step">
                       <span
@@ -119,7 +130,7 @@
 
                 <p class="itinerary-card__cta-row">
                   <span class="itinerary-card__cta" aria-hidden="true">
-                    Abrir mapa do percurso
+                    {{ 'itineraries.card.cta' | t }}
                     <app-icon class="itinerary-card__arrow" name="arrow-right" />
                   </span>
                 </p>
@@ -130,22 +141,23 @@
       }
     </ul>
     <app-pagination
-      label="Páginas de itinerários"
+      [label]="'itineraries.pagination.aria' | t"
       [page]="paged().page"
       [pageCount]="paged().pageCount"
       (pageChange)="goToPage($event)"
     />
   } @else {
     <div class="itineraries__empty" role="status">
-      <h2>Não há itinerários publicados neste recorte.</h2>
+      <h2>{{ 'itineraries.empty.title' | t }}</h2>
       <p>
-        Os itinerários publicados ligam leituras, verbetes e o grafo sem substituir a consulta
-        livre. Enquanto os percursos editoriais são verificados, explore o acervo diretamente:
+        {{ 'itineraries.empty.body' | t }}
       </p>
       <div class="itineraries__links">
-        <a routerLink="/leituras">Todas as leituras</a>
-        <a routerLink="/grafos">Grafo do acervo</a>
-        <a routerLink="/acervo" [queryParams]="{ camada: 'registros' }">Explorar o acervo</a>
+        <a routerLink="/leituras">{{ 'footer.link.allReadings' | t }}</a>
+        <a routerLink="/grafos">{{ 'footer.link.graph' | t }}</a>
+        <a routerLink="/acervo" [queryParams]="{ camada: 'registros' }">{{
+          'itineraries.empty.exploreArchive' | t
+        }}</a>
       </div>
     </div>
   }

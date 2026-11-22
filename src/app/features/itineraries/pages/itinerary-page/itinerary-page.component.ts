@@ -22,6 +22,8 @@ import {
   relationWeightOf,
 } from '@core/content/queries/knowledge-network';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { I18nService } from '@core/i18n/i18n.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { readingPath } from '@core/routing/reading-routes';
 import {
   destinationKey,
@@ -95,6 +97,7 @@ interface RelatedItinerary {
     AtlasIconComponent,
     AtlasSealComponent,
     AtlasStampComponent,
+    TranslatePipe,
   ],
   templateUrl: './itinerary-page.component.html',
   styleUrl: './itinerary-page.component.scss',
@@ -108,6 +111,7 @@ export class ItineraryPageComponent {
   private readonly document = inject(DOCUMENT);
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
   private readonly title = inject(Title);
+  private readonly i18n = inject(I18nService);
   private readonly meta = inject(Meta);
   private readonly location = inject(Location);
   private readonly injector = inject(Injector);
@@ -364,10 +368,12 @@ export class ItineraryPageComponent {
             : (item?.stops[0]?.id ?? null);
         this.activeStopId.set(initialStop);
         this.loading.set(false);
-        const pageTitle = item ? `${item.title} — ATLAS` : 'Itinerário não encontrado — ATLAS';
+        const pageTitle = item
+          ? `${item.title} — ATLAS`
+          : this.i18n.t('itinerary.notFound.metaTitle');
         const rawDescription = item
           ? item.summary || item.deck || item.question
-          : 'Este endereço não corresponde a um itinerário do acervo.';
+          : this.i18n.t('itinerary.notFound.metaDescription');
         const description =
           rawDescription.length <= 155
             ? rawDescription
