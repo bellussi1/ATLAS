@@ -50,9 +50,37 @@ async function readPost(folder) {
   return { postDir, post, validation, pdf };
 }
 
-function buildCommentary(post, includeHashtags = true) {
-  const hashtags = includeHashtags ? post.hashtags.trim() : '';
-  return [post.text.trim(), hashtags].filter(Boolean).join('\n\n');
+/**
+ * A API de Posts interpreta `commentary` como "little text format": caracteres
+ * reservados sem escape (como "(" ou "_") truncam o texto ali, e tudo depois some
+ * (links e hashtags inclusive). Por isso o texto vai escapado e as hashtags viram
+ * o template `{hashtag|\#|Nome}`.
+ */
+export function escapeLittleText(text) {
+  return text.replace(/[\\|{}@[\]()<>#*_~]/g, (char) => `\\${char}`);
+}
+
+function formatHashtags(hashtags) {
+  return hashtags
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((tag) => `{hashtag|\\#|${tag.replace(/^#/, '')}}`)
+    .join(' ');
+}
+
+export function buildCommentary(post, includeHashtags = true) {
+  const hashtags = includeHashtags ? formatHashtags(post.hashtags.trim()) : '';
+  return [escapeLittleText(post.text.trim()), hashtags].filter(Boolean).join('\n\n');
+}
+
+/** Corrige o texto de um post já publicado (PARTIAL_UPDATE do commentary). */
+export async function updateCommentary({ token, version, postUrn, commentary }) {
+  const response = await fetch(`${API}/posts/${encodeURIComponent(postUrn)}`, {
+    method: 'POST',
+    headers: { ...headers(token, version), 'x-restli-method': 'PARTIAL_UPDATE' },
+    body: JSON.stringify({ patch: { $set: { commentary } } }),
+  });
+  if (!response.ok) throw new Error(await linkedinError(response));
 }
 
 async function linkedinError(response) {
@@ -136,6 +164,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       'dry-run': { type: 'boolean', default: false },
       'text-only': { type: 'boolean', default: false },
       'no-hashtags': { type: 'boolean', default: false },
+      'fix-published': { type: 'boolean', default: false },
     },
   });
 
@@ -169,7 +198,18 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     console.log(`  author: ${author ?? '(LINKEDIN_AUTHOR_URN não definido)'}`);
     console.log(`  versão da API: ${version}`);
 
-    if (dryRun) {
+    if (values['fix-published']) {
+      if (!token) throw new Error('defina LINKEDIN_ACCESS_TOKEN para corrigir o post publicado');
+      const record = JSON.parse(await readFile(join(postDir, 'publicacao.json'), 'utf8'));
+      if (!record.postUrn) throw new Error('publicacao.json sem postUrn');
+      await updateCommentary({ token, version, postUrn: record.postUrn, commentary });
+      await writeFile(
+        join(postDir, 'publicacao.json'),
+        `${JSON.stringify({ ...record, textoCorrigidoEm: new Date().toISOString() }, null, 2)}\n`,
+        'utf8',
+      );
+      console.log(`\n[linkedin] texto corrigido em ${record.postUrn}`);
+    } else if (dryRun) {
       console.log('\n[dry-run] Nada foi enviado. Use --publish com as credenciais para publicar.');
       process.exitCode = 0;
     } else {
