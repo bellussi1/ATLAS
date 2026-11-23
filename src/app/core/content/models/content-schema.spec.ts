@@ -2,6 +2,7 @@ import {
   articleSchema,
   assetLicenseSchema,
   atlasSchema,
+  coordinatesSchema,
   entitySchema,
   eventSchema,
   governmentSchema,
@@ -413,5 +414,67 @@ describe('atlasSchema', () => {
         ],
       }).success,
     ).toBe(false);
+  });
+
+  it('requires verified source and retrieval date on place coordinates', () => {
+    expect(
+      coordinatesSchema.safeParse({
+        lat: -14.235,
+        lon: -51.9253,
+        source: 'Wikidata (P625)',
+        url: 'https://www.wikidata.org/wiki/Q155',
+        retrievedAt: '2026-11-23',
+      }).success,
+    ).toBe(true);
+    expect(
+      coordinatesSchema.safeParse({
+        lat: -14.235,
+        lon: -51.9253,
+        source: 'Wikidata (P625)',
+        retrievedAt: '2026-11-23',
+      }).success,
+    ).toBe(true);
+
+    for (const invalid of [
+      { lat: -14.235, lon: -51.9253, retrievedAt: '2026-11-23' },
+      { lat: -14.235, lon: -51.9253, source: '  ', retrievedAt: '2026-11-23' },
+      { lat: -14.235, lon: -51.9253, source: 'Wikidata (P625)' },
+      { lat: -14.235, lon: -51.9253, source: 'Wikidata (P625)', retrievedAt: '23/11/2026' },
+      { lat: 95, lon: -51.9253, source: 'Wikidata (P625)', retrievedAt: '2026-11-23' },
+      { lat: -14.235, lon: -190, source: 'Wikidata (P625)', retrievedAt: '2026-11-23' },
+    ]) {
+      expect(coordinatesSchema.safeParse(invalid).success).toBe(false);
+    }
+
+    const basePlace = {
+      id: 'place-example',
+      slug: 'lugar-exemplo',
+      kind: 'place' as const,
+      title: 'Lugar de exemplo',
+      summary: 'Descrição usada no modelo.',
+      aliases: [],
+      context: 'Contexto documental do registro.',
+      temporalExtent: null,
+      uncertainty: 'low' as const,
+      revision: 1,
+      sections: [{ heading: 'Contexto', paragraphs: ['Texto de contexto.'] }],
+    };
+    expect(
+      placeSchema.safeParse({
+        ...basePlace,
+        coordinates: { lat: -14.235, lon: -51.9253 },
+      }).success,
+    ).toBe(false);
+    expect(
+      placeSchema.safeParse({
+        ...basePlace,
+        coordinates: {
+          lat: -14.235,
+          lon: -51.9253,
+          source: 'Wikidata (P625)',
+          retrievedAt: '2026-11-23',
+        },
+      }).success,
+    ).toBe(true);
   });
 });

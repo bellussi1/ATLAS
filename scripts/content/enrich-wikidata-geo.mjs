@@ -14,13 +14,13 @@ import { getJson } from '../ingestion/wikimedia/client.mjs';
 import { yearOf } from './enrich-wikidata-dates.mjs';
 import { readSourceGraph, sourceDirectory, writeSourceGraph } from './source-graph.mjs';
 
-const TODAY = '2026-11-18';
+const TODAY = new Date().toISOString().slice(0, 10);
 const BATCH = 50;
 
 export const FALLBACK_PLACE_QIDS = {
   'country-brazil': 'Q155',
   'country-portugal': 'Q45',
-  'place-plenario-camara': 'Q2005479',
+  'place-plenario-camara': 'Q4155889',
 };
 
 function firstClaim(claims, property) {
@@ -63,7 +63,10 @@ function firstYearOf(claims, property) {
   return null;
 }
 
-export function applyGeo(graph, { claimsByQid, fallbackQids = FALLBACK_PLACE_QIDS } = {}) {
+export function applyGeo(
+  graph,
+  { claimsByQid, fallbackQids = FALLBACK_PLACE_QIDS, retrievedAt = TODAY } = {},
+) {
   const stats = {
     placesTotal: 0,
     withCoordinates: 0,
@@ -86,15 +89,28 @@ export function applyGeo(graph, { claimsByQid, fallbackQids = FALLBACK_PLACE_QID
 
       if (claims) {
         const coords = extractCoordinates(claims);
-        if (
-          coords &&
-          (!entity.coordinates ||
-            entity.coordinates.lat !== coords.lat ||
-            entity.coordinates.lon !== coords.lon)
-        ) {
-          entity.coordinates = coords;
-          stats.coordinatesUpdated += 1;
-          atlasChanged = true;
+        if (coords) {
+          const source = 'Wikidata (P625)';
+          const url = `https://www.wikidata.org/wiki/${qid}`;
+          const sameCoords =
+            entity.coordinates &&
+            entity.coordinates.lat === coords.lat &&
+            entity.coordinates.lon === coords.lon &&
+            entity.coordinates.source === source &&
+            entity.coordinates.url === url &&
+            typeof entity.coordinates.retrievedAt === 'string' &&
+            /^\d{4}-\d{2}-\d{2}$/.test(entity.coordinates.retrievedAt);
+          if (!sameCoords) {
+            entity.coordinates = {
+              lat: coords.lat,
+              lon: coords.lon,
+              source,
+              url,
+              retrievedAt,
+            };
+            stats.coordinatesUpdated += 1;
+            atlasChanged = true;
+          }
         }
 
         const startYear = firstYearOf(claims, 'P571');
@@ -143,12 +159,12 @@ export function applyGeo(graph, { claimsByQid, fallbackQids = FALLBACK_PLACE_QID
     }
 
     if (atlasChanged) {
-      atlas.updatedAt = TODAY;
+      atlas.updatedAt = retrievedAt;
       graphChanged = true;
     }
   }
 
-  if (graphChanged) graph.updatedAt = TODAY;
+  if (graphChanged) graph.updatedAt = retrievedAt;
   return { ...stats, changed: graphChanged };
 }
 

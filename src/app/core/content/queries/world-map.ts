@@ -32,6 +32,14 @@ export interface WorldMapPoint {
   readonly y: number;
 }
 
+export interface WorldMapCoordinates {
+  readonly lat: number;
+  readonly lon: number;
+  readonly source?: string;
+  readonly url?: string;
+  readonly retrievedAt?: string;
+}
+
 export interface WorldMapRegime {
   readonly id: string;
   readonly slug: string;
@@ -73,7 +81,7 @@ export interface WorldMapTerritory {
   readonly layer: WorldMapLayerId;
   readonly isoAlpha2: string | null;
   readonly isoNumeric: string | null;
-  readonly coordinates: { readonly lat: number; readonly lon: number } | null;
+  readonly coordinates: WorldMapCoordinates | null;
   readonly point: WorldMapPoint;
   readonly memberEntityIds: readonly string[];
   readonly memberSlugs: readonly string[];
@@ -282,11 +290,12 @@ function layerForPlace(entity: {
   placeType?: 'place' | 'country' | 'regime';
   placeCategory?: string;
   isoNumeric?: string;
-  coordinates?: { lat: number; lon: number };
+  coordinates?: WorldMapCoordinates;
   discoveryMetadata?: { description: string | null };
 }): WorldMapLayerId | null {
   if (entity.kind !== 'place' || entity.placeType === 'regime') return null;
   if (entity.placeCategory === 'continent') return null;
+  if (!entity.coordinates) return null;
   if (entity.isoNumeric) return 'country';
   const networkKind = networkKindOfEntity({
     id: entity.id,
@@ -297,9 +306,9 @@ function layerForPlace(entity: {
     description: entity.discoveryMetadata?.description ?? undefined,
   });
   if (networkKind === 'polity' || entity.placeCategory === 'country') {
-    return entity.coordinates ? 'polity' : null;
+    return 'polity';
   }
-  return entity.coordinates ? 'locality' : null;
+  return 'locality';
 }
 
 /**
@@ -357,7 +366,7 @@ export function buildWorldMapModel(
     layer: WorldMapLayerId;
     isoAlpha2: string | null;
     isoNumeric: string | null;
-    coordinates: { lat: number; lon: number } | null;
+    coordinates: WorldMapCoordinates | null;
     point: WorldMapPoint;
     memberEntityIds: string[];
     memberSlugs: string[];
@@ -382,15 +391,11 @@ export function buildWorldMapModel(
     const isoNumeric = entity.isoNumeric ?? null;
     const geo = isoNumeric ? geoByIso.get(isoNumeric) : undefined;
     const explicitCoords = entity.coordinates ?? null;
-    const geoCoords =
-      geo?.lat !== undefined && geo?.lon !== undefined ? { lat: geo.lat, lon: geo.lon } : null;
-    const coords = explicitCoords ?? geoCoords;
+    if (!explicitCoords) continue;
+    const coords = explicitCoords;
     const point = geo
       ? { x: round1(geo.cx), y: round1(geo.cy) }
-      : explicitCoords
-        ? projectNaturalEarth(explicitCoords.lat, explicitCoords.lon)
-        : null;
-    if (!point) continue;
+      : projectNaturalEarth(explicitCoords.lat, explicitCoords.lon);
 
     // O grafo mantém um só registro por país; só entidades com o mesmo ISO se unem.
     const key = isoNumeric ? `iso:${isoNumeric}` : `entity:${entity.id}`;
@@ -408,7 +413,9 @@ export function buildWorldMapModel(
       }
       if (entity.summary.length > existing.summary.length) existing.summary = entity.summary;
       if (entity.isoAlpha2 && !existing.isoAlpha2) existing.isoAlpha2 = entity.isoAlpha2;
-      if (explicitCoords || (coords && !existing.coordinates)) existing.coordinates = coords;
+      if (!existing.coordinates || (explicitCoords.source && !existing.coordinates.source)) {
+        existing.coordinates = explicitCoords;
+      }
       for (const regime of attachedRegimes) {
         if (!existing.regimes.some((item) => item.id === regime.id)) existing.regimes.push(regime);
       }
@@ -784,7 +791,7 @@ function buildTimelineHotpoints(input: {
 
     const anchoredWithCoords = [...candidateTerritoryIds]
       .map((tid) => territoryById.get(tid))
-      .filter((t): t is WorldMapTerritory & { coordinates: { lat: number; lon: number } } =>
+      .filter((t): t is WorldMapTerritory & { coordinates: WorldMapCoordinates } =>
         Boolean(t?.coordinates),
       );
     if (anchoredWithCoords.length === 0) continue;
@@ -1168,7 +1175,7 @@ export function mapQueryParamsForEntity(
     readonly placeType?: 'place' | 'country' | 'regime';
     readonly placeCategory?: string;
     readonly isoNumeric?: string;
-    readonly coordinates?: { readonly lat: number; readonly lon: number };
+    readonly coordinates?: WorldMapCoordinates;
     readonly temporalExtent: TemporalExtent | null;
     readonly regimeProfile?: { readonly countryIds: readonly string[] };
   },
@@ -1189,7 +1196,7 @@ export function mapQueryParamsForEntity(
           break;
         }
       }
-      if (country) {
+      if (country && country.kind === 'place' && country.coordinates) {
         const params: Record<string, string> = { pais: country.slug };
         if (
           entity.temporalExtent?.startYear !== null &&
@@ -1199,11 +1206,13 @@ export function mapQueryParamsForEntity(
         }
         return params;
       }
+      return null;
     }
+    if (!entity.coordinates) return null;
     if (entity.isoNumeric || entity.placeCategory === 'country' || entity.placeType === 'country') {
-      if (entity.isoNumeric || entity.coordinates) return { pais: entity.slug };
+      return { pais: entity.slug };
     }
-    if (entity.coordinates) return { entidade: entity.slug };
+    return { entidade: entity.slug };
   }
 
   const placeById = new Map<string, AnyEntity>();
@@ -1226,7 +1235,7 @@ export function mapQueryParamsForEntity(
             : null;
       if (!candidateId) continue;
       const target = placeById.get(candidateId);
-      if (target && target.kind === 'place' && (target.isoNumeric || target.coordinates)) {
+      if (target && target.kind === 'place' && target.coordinates) {
         const params: Record<string, string> = { entidade: entity.slug };
         if (
           entity.temporalExtent?.startYear !== null &&

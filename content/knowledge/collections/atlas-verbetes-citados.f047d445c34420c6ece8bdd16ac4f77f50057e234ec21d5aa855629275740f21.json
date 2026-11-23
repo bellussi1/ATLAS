@@ -4,7 +4,7 @@
   "title": "Verbetes citados: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-08",
+  "updatedAt": "2026-11-23",
   "entityIds": [
     "wiki-topic-1871",
     "wiki-topic-1945",
@@ -1851,7 +1851,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 33, "lon": 66 },
+      "coordinates": {
+        "lat": 33,
+        "lon": 66,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q889",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "AF",
       "isoNumeric": "004"
     },
@@ -1908,7 +1914,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": -29, "lon": 24 },
+      "coordinates": {
+        "lat": -29,
+        "lon": 24,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q258",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "ZA",
       "isoNumeric": "710"
     },
@@ -1971,7 +1983,13 @@
       },
       "kind": "place",
       "placeCategory": "continent",
-      "coordinates": { "lat": 21.0938, "lon": 7.1881 }
+      "coordinates": {
+        "lat": 21.0938,
+        "lon": 7.1881,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q15",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-agencia-central-de-inteligencia",
@@ -2473,7 +2491,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 50.7339, "lon": 7.0997 }
+      "coordinates": {
+        "lat": 50.7339,
+        "lon": 7.0997,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q713750",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-alemanha-oriental",
@@ -2530,7 +2554,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 52.052, "lon": 12.389 }
+      "coordinates": {
+        "lat": 52.052,
+        "lon": 12.389,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q16957",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-alemanha",
@@ -2596,7 +2626,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 51, "lon": 10 },
+      "coordinates": {
+        "lat": 51,
+        "lon": 10,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q183",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "DE",
       "isoNumeric": "276"
     },
@@ -2995,7 +3031,13 @@
       },
       "kind": "place",
       "placeCategory": "continent",
-      "coordinates": { "lat": 47, "lon": -105 }
+      "coordinates": {
+        "lat": 47,
+        "lon": -105,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q49",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-america-espanhola",
@@ -3050,7 +3092,13 @@
       },
       "kind": "place",
       "placeCategory": "region",
-      "coordinates": { "lat": 19, "lon": -99 }
+      "coordinates": {
+        "lat": 19,
+        "lon": -99,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q653884",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-america-latina",
@@ -3111,7 +3159,13 @@
       },
       "kind": "place",
       "placeCategory": "region",
-      "coordinates": { "lat": -1.1069, "lon": -68.0974 }
+      "coordinates": {
+        "lat": -1.1069,
+        "lon": -68.0974,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q12585",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-america",
@@ -3166,7 +3220,13 @@
       },
       "kind": "place",
       "placeCategory": "continent",
-      "coordinates": { "lat": 19, "lon": -96 }
+      "coordinates": {
+        "lat": 19,
+        "lon": -96,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q828",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-anarquismo-coletivista",
@@ -3547,7 +3607,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": -12.35, "lon": 17.35 },
+      "coordinates": {
+        "lat": -12.35,
+        "lon": 17.35,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q916",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "AO",
       "isoNumeric": "024"
     },
@@ -4155,7 +4221,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 23.7167, "lon": 44.1167 },
+      "coordinates": {
+        "lat": 23.7167,
+        "lon": 44.1167,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q851",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "SA",
       "isoNumeric": "682"
     },
@@ -4212,7 +4284,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 28, "lon": 1 },
+      "coordinates": {
+        "lat": 28,
+        "lon": 1,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q262",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "DZ",
       "isoNumeric": "012"
     },
@@ -4448,7 +4526,13 @@
       },
       "kind": "place",
       "placeCategory": "continent",
-      "coordinates": { "lat": 43.6811, "lon": 87.3311 }
+      "coordinates": {
+        "lat": 43.6811,
+        "lon": 87.3311,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q48",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-asja-lacis",
@@ -5217,7 +5301,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": -25, "lon": 133 },
+      "coordinates": {
+        "lat": -25,
+        "lon": 133,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q408",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "AU",
       "isoNumeric": "036"
     },
@@ -5268,7 +5358,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 48.2075, "lon": 16.365 }
+      "coordinates": {
+        "lat": 48.2075,
+        "lon": 16.365,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q28513",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-austria",
@@ -5317,7 +5413,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 48, "lon": 14 },
+      "coordinates": {
+        "lat": 48,
+        "lon": 14,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q40",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "AT",
       "isoNumeric": "040"
     },
@@ -5697,7 +5799,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 41.3825, "lon": 2.1769 }
+      "coordinates": {
+        "lat": 41.3825,
+        "lon": 2.1769,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q1492",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-baruch-espinoza",
@@ -5969,7 +6077,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 50.6411, "lon": 4.6681 },
+      "coordinates": {
+        "lat": 50.6411,
+        "lon": 4.6681,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q31",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "BE",
       "isoNumeric": "056"
     },
@@ -6219,7 +6333,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 52.5167, "lon": 13.3833 }
+      "coordinates": {
+        "lat": 52.5167,
+        "lon": 13.3833,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q64",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-bernie-sanders",
@@ -6788,7 +6908,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": -17.0569, "lon": -64.9912 },
+      "coordinates": {
+        "lat": -17.0569,
+        "lon": -64.9912,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q750",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "BO",
       "isoNumeric": "068"
     },
@@ -6990,7 +7116,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": -15.7939, "lon": -47.8828 }
+      "coordinates": {
+        "lat": -15.7939,
+        "lon": -47.8828,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q2844",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-britanicos",
@@ -7068,7 +7200,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 47.4983, "lon": 19.0408 }
+      "coordinates": {
+        "lat": 47.4983,
+        "lon": 19.0408,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q1781",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-budismo",
@@ -7173,7 +7311,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": -34.5997, "lon": -58.3819 }
+      "coordinates": {
+        "lat": -34.5997,
+        "lon": -58.3819,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q1486",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-burocracia",
@@ -7298,7 +7442,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 37, "lon": -120 }
+      "coordinates": {
+        "lat": 37,
+        "lon": -120,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q99",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-camara-dos-deputados-do-brasil",
@@ -7443,7 +7593,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 56, "lon": -109 },
+      "coordinates": {
+        "lat": 56,
+        "lon": -109,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q16",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "CA",
       "isoNumeric": "124"
     },
@@ -7636,7 +7792,13 @@
       },
       "kind": "place",
       "placeCategory": "region",
-      "coordinates": { "lat": 15, "lon": -73 }
+      "coordinates": {
+        "lat": 15,
+        "lon": -73,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q664609",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-carl-menger",
@@ -8099,7 +8261,13 @@
       },
       "kind": "place",
       "placeCategory": "site",
-      "coordinates": { "lat": 38.8978, "lon": -77.0367 }
+      "coordinates": {
+        "lat": 38.8978,
+        "lon": -77.0367,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q35525",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-casa-de-bourbon",
@@ -8727,7 +8895,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 50.0833, "lon": 14.4167 }
+      "coordinates": {
+        "lat": 50.0833,
+        "lon": 14.4167,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q33946",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-chefe-de-estado",
@@ -8929,7 +9103,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 50, "lon": 15 },
+      "coordinates": {
+        "lat": 50,
+        "lon": 15,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q213",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "CZ",
       "isoNumeric": "203"
     },
@@ -8986,7 +9166,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 35.8447, "lon": 103.4519 },
+      "coordinates": {
+        "lat": 35.8447,
+        "lon": 103.4519,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q148",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "CN",
       "isoNumeric": "156"
     },
@@ -9582,7 +9768,13 @@
       },
       "kind": "place",
       "placeCategory": "site",
-      "coordinates": { "lat": 41.9575, "lon": -70.6625 }
+      "coordinates": {
+        "lat": 41.9575,
+        "lon": -70.6625,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q126195",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-colonia",
@@ -11197,7 +11389,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 40, "lon": 127 },
+      "coordinates": {
+        "lat": 40,
+        "lon": 127,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q423",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "KP",
       "isoNumeric": "408"
     },
@@ -11248,7 +11446,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 36, "lon": 128 },
+      "coordinates": {
+        "lat": 36,
+        "lon": 128,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q884",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "KR",
       "isoNumeric": "410"
     },
@@ -11628,7 +11832,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 10, "lon": -84 },
+      "coordinates": {
+        "lat": 10,
+        "lon": -84,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q800",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "CR",
       "isoNumeric": "188"
     },
@@ -13362,7 +13572,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 56, "lon": 10 },
+      "coordinates": {
+        "lat": 56,
+        "lon": 10,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q35",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "DK",
       "isoNumeric": "208"
     },
@@ -15226,7 +15442,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 27, "lon": 29 },
+      "coordinates": {
+        "lat": 27,
+        "lon": 29,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q79",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "EG",
       "isoNumeric": "818"
     },
@@ -15289,7 +15511,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 13.6689, "lon": -88.8661 },
+      "coordinates": {
+        "lat": 13.6689,
+        "lon": -88.8661,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q792",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "SV",
       "isoNumeric": "222"
     },
@@ -16100,7 +16328,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": -1, "lon": -78 },
+      "coordinates": {
+        "lat": -1,
+        "lon": -78,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q736",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "EC",
       "isoNumeric": "218"
     },
@@ -16456,7 +16690,13 @@
       },
       "kind": "place",
       "placeCategory": "region",
-      "coordinates": { "lat": 64.7796, "lon": 14.7609 }
+      "coordinates": {
+        "lat": 64.7796,
+        "lon": 14.7609,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q21195",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-escocia",
@@ -16518,7 +16758,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 57, "lon": -5 }
+      "coordinates": {
+        "lat": 57,
+        "lon": -5,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q22",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-escola-austriaca",
@@ -16791,7 +17037,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 40.2, "lon": -3.5 },
+      "coordinates": {
+        "lat": 40.2,
+        "lon": -3.5,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q29",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "ES",
       "isoNumeric": "724"
     },
@@ -17253,7 +17505,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 39.8282, "lon": -98.5795 },
+      "coordinates": {
+        "lat": 39.8282,
+        "lon": -98.5795,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q30",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "US",
       "isoNumeric": "840"
     },
@@ -17292,7 +17550,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 59, "lon": 26 },
+      "coordinates": {
+        "lat": 59,
+        "lon": 26,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q191",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "EE",
       "isoNumeric": "233"
     },
@@ -17410,7 +17674,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 9, "lon": 40 },
+      "coordinates": {
+        "lat": 9,
+        "lon": 40,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q115",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "ET",
       "isoNumeric": "231"
     },
@@ -17520,7 +17790,13 @@
       },
       "kind": "place",
       "placeCategory": "region",
-      "coordinates": { "lat": 47.4093, "lon": 2.5369 }
+      "coordinates": {
+        "lat": 47.4093,
+        "lon": 2.5369,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q27496",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-europa",
@@ -17575,7 +17851,13 @@
       },
       "kind": "place",
       "placeCategory": "continent",
-      "coordinates": { "lat": 48.691, "lon": 9.1406 }
+      "coordinates": {
+        "lat": 48.691,
+        "lon": 9.1406,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q46",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-evan-williams",
@@ -18338,7 +18620,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 12, "lon": 123 },
+      "coordinates": {
+        "lat": 12,
+        "lon": 123,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q928",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "PH",
       "isoNumeric": "608"
     },
@@ -18424,7 +18712,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 65, "lon": 27 },
+      "coordinates": {
+        "lat": 65,
+        "lon": 27,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q33",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "FI",
       "isoNumeric": "246"
     },
@@ -18876,7 +19170,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 47, "lon": 2 },
+      "coordinates": {
+        "lat": 47,
+        "lon": 2,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q142",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "FR",
       "isoNumeric": "250"
     },
@@ -19896,7 +20196,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 46.2, "lon": 6.15 }
+      "coordinates": {
+        "lat": 46.2,
+        "lon": 6.15,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q71",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-genocidio",
@@ -20746,7 +21052,13 @@
       },
       "kind": "place",
       "placeCategory": "region",
-      "coordinates": { "lat": 53.8333, "lon": -2.4167 }
+      "coordinates": {
+        "lat": 53.8333,
+        "lon": -2.4167,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q23666",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-grande-recessao",
@@ -20867,7 +21179,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 38.5, "lon": 23 },
+      "coordinates": {
+        "lat": 38.5,
+        "lon": 23,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q41",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "GR",
       "isoNumeric": "300"
     },
@@ -21148,7 +21466,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 15.5, "lon": -90.25 },
+      "coordinates": {
+        "lat": 15.5,
+        "lon": -90.25,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q774",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "GT",
       "isoNumeric": "320"
     },
@@ -22049,7 +22373,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 19, "lon": -72.8 },
+      "coordinates": {
+        "lat": 19,
+        "lon": -72.8,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q790",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "HT",
       "isoNumeric": "332"
     },
@@ -22147,7 +22477,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 23.1367, "lon": -82.3589 }
+      "coordinates": {
+        "lat": 23.1367,
+        "lon": -82.3589,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q1563",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-heinrich-rickert",
@@ -22875,7 +23211,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 47, "lon": 19 },
+      "coordinates": {
+        "lat": 47,
+        "lon": 19,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q28",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "HU",
       "isoNumeric": "348"
     },
@@ -23272,7 +23614,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 52.5186, "lon": 13.3761 }
+      "coordinates": {
+        "lat": 52.5186,
+        "lon": 13.3761,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q43287",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-imperio-britanico",
@@ -23321,7 +23669,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 51.5072, "lon": -0.1275 }
+      "coordinates": {
+        "lat": 51.5072,
+        "lon": -0.1275,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q8680",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-imperio-do-brasil",
@@ -23370,7 +23724,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": -22.9054, "lon": -43.1771 }
+      "coordinates": {
+        "lat": -22.9054,
+        "lon": -43.1771,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q217230",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-imperio-do-japao",
@@ -23419,7 +23779,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 35.6825, "lon": 139.7528 }
+      "coordinates": {
+        "lat": 35.6825,
+        "lon": 139.7528,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q188712",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-imperio-espanhol",
@@ -23468,7 +23834,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 40.4167, "lon": -3.6833 }
+      "coordinates": {
+        "lat": 40.4167,
+        "lon": -3.6833,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q80702",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-imperio-otomano",
@@ -23564,7 +23936,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 41.9, "lon": 12.5 }
+      "coordinates": {
+        "lat": 41.9,
+        "lon": 12.5,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q2277",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-imperio-russo",
@@ -23607,7 +23985,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 58.65, "lon": 70.1167 }
+      "coordinates": {
+        "lat": 58.65,
+        "lon": 70.1167,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q34266",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-imprensa",
@@ -23783,7 +24167,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 22.8, "lon": 83 },
+      "coordinates": {
+        "lat": 22.8,
+        "lon": 83,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q668",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "IN",
       "isoNumeric": "356"
     },
@@ -23894,7 +24284,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": -2, "lon": 118 },
+      "coordinates": {
+        "lat": -2,
+        "lon": 118,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q252",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "ID",
       "isoNumeric": "360"
     },
@@ -24165,7 +24561,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 53, "lon": -1 }
+      "coordinates": {
+        "lat": 53,
+        "lon": -1,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q21",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-instagram",
@@ -24807,7 +25209,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 32, "lon": 53 },
+      "coordinates": {
+        "lat": 32,
+        "lon": 53,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q794",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "IR",
       "isoNumeric": "364"
     },
@@ -24864,7 +25272,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 33, "lon": 43 },
+      "coordinates": {
+        "lat": 33,
+        "lon": 43,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q796",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "IQ",
       "isoNumeric": "368"
     },
@@ -24922,7 +25336,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 53, "lon": -8 },
+      "coordinates": {
+        "lat": 53,
+        "lon": -8,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q27",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "IE",
       "isoNumeric": "372"
     },
@@ -25020,7 +25440,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 65, "lon": -19 },
+      "coordinates": {
+        "lat": 65,
+        "lon": -19,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q189",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "IS",
       "isoNumeric": "352"
     },
@@ -25071,7 +25497,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 31, "lon": 35 },
+      "coordinates": {
+        "lat": 31,
+        "lon": 35,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q801",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "IL",
       "isoNumeric": "376"
     },
@@ -25167,7 +25599,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 42.5, "lon": 12.5 },
+      "coordinates": {
+        "lat": 42.5,
+        "lon": 12.5,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q38",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "IT",
       "isoNumeric": "380"
     },
@@ -25560,7 +25998,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 35, "lon": 136 },
+      "coordinates": {
+        "lat": 35,
+        "lon": 136,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q17",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "JP",
       "isoNumeric": "392"
     },
@@ -26975,7 +27419,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 44.82, "lon": 20.4275 }
+      "coordinates": {
+        "lat": 44.82,
+        "lon": 20.4275,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q36704",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-jules-guesde",
@@ -27532,7 +27982,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 18.2, "lon": 104.1 },
+      "coordinates": {
+        "lat": 18.2,
+        "lon": 104.1,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q819",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "LA",
       "isoNumeric": "418"
     },
@@ -27822,7 +28278,13 @@
       },
       "kind": "place",
       "placeCategory": "region",
-      "coordinates": { "lat": 49, "lon": 31 }
+      "coordinates": {
+        "lat": 49,
+        "lon": 31,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q27468",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-letonia",
@@ -27877,7 +28339,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 57, "lon": 25 },
+      "coordinates": {
+        "lat": 57,
+        "lon": 25,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q211",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "LV",
       "isoNumeric": "428"
     },
@@ -28481,7 +28949,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 55.2, "lon": 24 },
+      "coordinates": {
+        "lat": 55.2,
+        "lon": 24,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q37",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "LT",
       "isoNumeric": "440"
     },
@@ -28655,7 +29129,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 51.5072, "lon": -0.1275 }
+      "coordinates": {
+        "lat": 51.5072,
+        "lon": -0.1275,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q84",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-louis-blanc",
@@ -29192,7 +29672,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 3.7805, "lon": 102.3144 },
+      "coordinates": {
+        "lat": 3.7805,
+        "lon": 102.3144,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q833",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "MY",
       "isoNumeric": "458"
     },
@@ -30303,7 +30789,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": -19, "lon": 35 },
+      "coordinates": {
+        "lat": -19,
+        "lon": 35,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q1029",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "MZ",
       "isoNumeric": "508"
     },
@@ -30701,7 +31193,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 55.7506, "lon": 37.6175 }
+      "coordinates": {
+        "lat": 55.7506,
+        "lon": 37.6175,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q649",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-mother-earth-revista",
@@ -31377,7 +31875,13 @@
       },
       "kind": "place",
       "placeCategory": "site",
-      "coordinates": { "lat": 52.5044, "lon": 13.4411 }
+      "coordinates": {
+        "lat": 52.5044,
+        "lon": 13.4411,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q5086",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-murray-bookchin",
@@ -31553,7 +32057,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 22, "lon": 96 },
+      "coordinates": {
+        "lat": 22,
+        "lon": 96,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q836",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "MM",
       "isoNumeric": "104"
     },
@@ -31998,7 +32508,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 13, "lon": -85 },
+      "coordinates": {
+        "lat": 13,
+        "lon": -85,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q811",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "NI",
       "isoNumeric": "558"
     },
@@ -32190,7 +32706,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 9, "lon": 8 },
+      "coordinates": {
+        "lat": 9,
+        "lon": 8,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q1033",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "NG",
       "isoNumeric": "566"
     },
@@ -32503,7 +33025,13 @@
       },
       "kind": "place",
       "placeCategory": "region",
-      "coordinates": { "lat": 30.4407, "lon": 9.6817 }
+      "coordinates": {
+        "lat": 30.4407,
+        "lon": 9.6817,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q27381",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-noruega",
@@ -32558,7 +33086,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 59.9333, "lon": 10.6833 },
+      "coordinates": {
+        "lat": 59.9333,
+        "lon": 10.6833,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q20",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "NO",
       "isoNumeric": "578"
     },
@@ -32727,7 +33261,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 40.7128, "lon": -74.0061 }
+      "coordinates": {
+        "lat": 40.7128,
+        "lon": -74.0061,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q60",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-nova-politica-economica",
@@ -32829,7 +33369,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": -41.2, "lon": 174 },
+      "coordinates": {
+        "lat": -41.2,
+        "lon": 174,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q664",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "NZ",
       "isoNumeric": "554"
     },
@@ -33151,7 +33697,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 40.5, "lon": -82.5 }
+      "coordinates": {
+        "lat": 40.5,
+        "lon": -82.5,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q1397",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-oligarquia",
@@ -34733,7 +35285,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 52.3167, "lon": 5.55 },
+      "coordinates": {
+        "lat": 52.3167,
+        "lon": 5.55,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q55",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "NL",
       "isoNumeric": "528"
     },
@@ -34843,7 +35401,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 8.6167, "lon": -80.3667 },
+      "coordinates": {
+        "lat": 8.6167,
+        "lon": -80.3667,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q804",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "PA",
       "isoNumeric": "591"
     },
@@ -35054,7 +35618,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 30, "lon": 71 },
+      "coordinates": {
+        "lat": 30,
+        "lon": 71,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q843",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "PK",
       "isoNumeric": "586"
     },
@@ -35105,7 +35675,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 48.8567, "lon": 2.3522 }
+      "coordinates": {
+        "lat": 48.8567,
+        "lon": 2.3522,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q90",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-parlamentarismo",
@@ -37065,7 +37641,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 39.904, "lon": 116.4075 }
+      "coordinates": {
+        "lat": 39.904,
+        "lon": 116.4075,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q956",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-peter-benenson",
@@ -37956,7 +38538,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 52, "lon": 19 },
+      "coordinates": {
+        "lat": 52,
+        "lon": 19,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q36",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "PL",
       "isoNumeric": "616"
     },
@@ -40634,7 +41222,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 54.6, "lon": -2 },
+      "coordinates": {
+        "lat": 54.6,
+        "lon": -2,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q145",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "GB",
       "isoNumeric": "826"
     },
@@ -40795,7 +41389,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 52.52, "lon": 13.375 }
+      "coordinates": {
+        "lat": 52.52,
+        "lon": 13.375,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q41304",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-republica-dominicana",
@@ -40838,7 +41438,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 18.8, "lon": -70.2 },
+      "coordinates": {
+        "lat": 18.8,
+        "lon": -70.2,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q786",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "DO",
       "isoNumeric": "214"
     },
@@ -40892,7 +41498,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 62, "lon": 100 }
+      "coordinates": {
+        "lat": 62,
+        "lon": 100,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q2184",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-revolucao-alema-de-1918-1919",
@@ -41580,7 +42192,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": -22.9111, "lon": -43.2056 }
+      "coordinates": {
+        "lat": -22.9111,
+        "lon": -43.2056,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q8678",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-riqueza",
@@ -41811,7 +42429,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 41.89, "lon": 12.48 }
+      "coordinates": {
+        "lat": 41.89,
+        "lon": 12.48,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q1747689",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-roma",
@@ -41861,7 +42485,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 41.8931, "lon": 12.4828 }
+      "coordinates": {
+        "lat": 41.8931,
+        "lon": 12.4828,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q220",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-romantismo",
@@ -41963,7 +42593,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 46, "lon": 25 },
+      "coordinates": {
+        "lat": 46,
+        "lon": 25,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q218",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "RO",
       "isoNumeric": "642"
     },
@@ -42240,7 +42876,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 66.4167, "lon": 94.25 },
+      "coordinates": {
+        "lat": 66.4167,
+        "lon": 94.25,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q159",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "RU",
       "isoNumeric": "643"
     },
@@ -42301,7 +42943,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 50, "lon": 10 }
+      "coordinates": {
+        "lat": 50,
+        "lon": 10,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q12548",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-salario-minimo",
@@ -42545,7 +43193,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": -23.5504, "lon": -46.6339 }
+      "coordinates": {
+        "lat": -23.5504,
+        "lon": -46.6339,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q174",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-sao-petersburgo",
@@ -42596,7 +43250,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 59.95, "lon": 30.3167 }
+      "coordinates": {
+        "lat": 59.95,
+        "lon": 30.3167,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q656",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-saude",
@@ -43148,7 +43808,13 @@
       },
       "kind": "place",
       "placeCategory": "region",
-      "coordinates": { "lat": 60, "lon": 105 }
+      "coordinates": {
+        "lat": 60,
+        "lon": 105,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q5428",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-silvio-berlusconi",
@@ -43315,7 +43981,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 1.3, "lon": 103.8 },
+      "coordinates": {
+        "lat": 1.3,
+        "lon": 103.8,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q334",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "SG",
       "isoNumeric": "702"
     },
@@ -43366,7 +44038,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 35.2167, "lon": 38.5833 },
+      "coordinates": {
+        "lat": 35.2167,
+        "lon": 38.5833,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q858",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "SY",
       "isoNumeric": "760"
     },
@@ -44071,7 +44749,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 61, "lon": 15 },
+      "coordinates": {
+        "lat": 61,
+        "lon": 15,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q34",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "SE",
       "isoNumeric": "752"
     },
@@ -44229,7 +44913,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 46.7986, "lon": 8.232 },
+      "coordinates": {
+        "lat": 46.7986,
+        "lon": 8.232,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q39",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "CH",
       "isoNumeric": "756"
     },
@@ -44492,7 +45182,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 14, "lon": 101 },
+      "coordinates": {
+        "lat": 14,
+        "lon": 101,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q869",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "TH",
       "isoNumeric": "764"
     },
@@ -44531,7 +45227,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 24, "lon": 121 },
+      "coordinates": {
+        "lat": 24,
+        "lon": 121,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q865",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "TW",
       "isoNumeric": "158"
     },
@@ -44940,7 +45642,13 @@
       },
       "kind": "place",
       "placeCategory": "state",
-      "coordinates": { "lat": 48.8703, "lon": 2.3164 }
+      "coordinates": {
+        "lat": 48.8703,
+        "lon": 2.3164,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q70802",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-terrorismo",
@@ -45867,7 +46575,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 39, "lon": 36 },
+      "coordinates": {
+        "lat": 39,
+        "lon": 36,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q43",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "TR",
       "isoNumeric": "792"
     },
@@ -46008,7 +46722,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 49, "lon": 32 },
+      "coordinates": {
+        "lat": 49,
+        "lon": 32,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q212",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "UA",
       "isoNumeric": "804"
     },
@@ -46271,7 +46991,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 65, "lon": 90 }
+      "coordinates": {
+        "lat": 65,
+        "lon": 90,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q15180",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-unipartidarismo",
@@ -46620,7 +47346,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 41.904, "lon": 12.453 },
+      "coordinates": {
+        "lat": 41.904,
+        "lon": 12.453,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q237",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "VA",
       "isoNumeric": "336"
     },
@@ -46734,7 +47466,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 48.2083, "lon": 16.3725 }
+      "coordinates": {
+        "lat": 48.2083,
+        "lon": 16.3725,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q1741",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-vietna",
@@ -46771,7 +47509,13 @@
       },
       "kind": "place",
       "placeCategory": "country",
-      "coordinates": { "lat": 16, "lon": 108 },
+      "coordinates": {
+        "lat": 16,
+        "lon": 108,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q881",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "VN",
       "isoNumeric": "704"
     },
@@ -46922,7 +47666,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 51.8671, "lon": 12.6484 }
+      "coordinates": {
+        "lat": 51.8671,
+        "lon": 12.6484,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q6837",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-voleibol",
@@ -47242,7 +47992,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 38.895, "lon": -77.0367 }
+      "coordinates": {
+        "lat": 38.895,
+        "lon": -77.0367,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q61",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-wayback-machine",
@@ -48267,7 +49023,13 @@
       },
       "kind": "place",
       "placeCategory": "site",
-      "coordinates": { "lat": 18.4392, "lon": -66.0019 }
+      "coordinates": {
+        "lat": 18.4392,
+        "lon": -66.0019,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q1360523",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-lugar-managua",
@@ -48316,7 +49078,13 @@
       },
       "kind": "place",
       "placeCategory": "city",
-      "coordinates": { "lat": 12.1547, "lon": -86.2737 }
+      "coordinates": {
+        "lat": 12.1547,
+        "lon": -86.2737,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q3274",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-lugar-westminster",
@@ -48377,7 +49145,13 @@
       },
       "kind": "place",
       "placeCategory": "site",
-      "coordinates": { "lat": 51.4995, "lon": -0.1333 }
+      "coordinates": {
+        "lat": 51.4995,
+        "lon": -0.1333,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q189960",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-obra-a-theory-of-justice",

@@ -4,7 +4,7 @@
   "title": "Países e recortes constitucionais",
   "description": "Registros de Brasil e Portugal com classificações normativas atribuídas e limites de comparação.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-11-23",
   "entityIds": [
     "country-brazil",
     "country-portugal",
@@ -52,7 +52,13 @@
       "kind": "place",
       "placeType": "country",
       "placeCategory": "country",
-      "coordinates": { "lat": -14, "lon": -53 },
+      "coordinates": {
+        "lat": -14,
+        "lon": -53,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q155",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "BR",
       "isoNumeric": "076",
       "countryProfile": {
@@ -98,7 +104,13 @@
       "kind": "place",
       "placeType": "country",
       "placeCategory": "country",
-      "coordinates": { "lat": 38.7, "lon": -9.1833 },
+      "coordinates": {
+        "lat": 38.7,
+        "lon": -9.1833,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q45",
+        "retrievedAt": "2026-11-23"
+      },
       "isoAlpha2": "PT",
       "isoNumeric": "620",
       "countryProfile": {

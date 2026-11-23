@@ -187,6 +187,11 @@ describe('RecordComponent', () => {
     expect(host.querySelector('#claims-title')).not.toBeNull();
     expect(host.querySelector('#connections-title')).not.toBeNull();
     expect(host.querySelector('aside.record-file #sources-title')).not.toBeNull();
+    const factsText = host.querySelector('.facts')?.textContent ?? '';
+    expect(factsText).toContain('Coordenadas');
+    expect(factsText).toContain('-14°, -53°');
+    expect(factsText).toContain('Wikidata (P625)');
+    expect(factsText).toContain('23 de novembro de 2026');
 
     paramMap$.next(convertToParamMap({ slug: 'trabalho-socialmente-necessario' }));
     fixture.detectChanges();

@@ -4,7 +4,6 @@ import { mirrorIndexSchema, mirrorSlot } from '@core/content/media/mirror-index'
 import {
   adjacencySchema,
   type ContentBundle,
-  contentBundleSchema,
   type ContentManifest,
   contentManifestSchema,
   type ContentPackage,
@@ -12,8 +11,9 @@ import {
   ideologyBundleSchema,
   layoutsSchema,
   type NetworkBundle,
-  networkBundleSchema,
-  networkGraphSchema,
+  publishedContentBundleSchema,
+  publishedNetworkBundleSchema,
+  publishedNetworkGraphSchema,
   searchIndexSchema,
 } from '@core/content/models/content-artifacts';
 import {
@@ -23,10 +23,10 @@ import {
 } from '@core/content/models/content-pointer';
 import {
   type Atlas,
-  atlasSchema,
   type Entity,
   type KnowledgeGraph,
-  knowledgeGraphSchema,
+  publishedAtlasSchema,
+  publishedKnowledgeGraphSchema,
 } from '@core/content/models/content-schema';
 import {
   filterKnowledgeRelations,
@@ -112,7 +112,9 @@ export class ContentRepository {
     const manifest = await this.getManifest();
     const entry = manifest.collections.find((collection) => collection.id === id);
     if (!entry) return undefined;
-    const atlas = atlasSchema.parse(await this.resource(entry, entry.file));
+    const atlas = publishedAtlasSchema.parse(
+      await this.resource(entry, entry.file),
+    ) as unknown as Atlas;
     if (atlas.id !== id) throw new Error('Identidade da coleção incompatível com o manifesto.');
     return atlas;
   }
@@ -486,7 +488,9 @@ export class ContentRepository {
     this.requests.delete(artifactKey(resource.sha256));
     // `content:build` validates this shape before publishing and the digest pins the bytes. The
     // browser trusts both instead of validating the whole release a second time.
-    const bundle = this.browser ? (value as ContentBundle) : contentBundleSchema.parse(value);
+    const bundle = (this.browser
+      ? value
+      : publishedContentBundleSchema.parse(value)) as unknown as ContentBundle;
     return {
       graph: bundle.graph,
       search: bundle.search,
@@ -504,7 +508,9 @@ export class ContentRepository {
     this.requests.delete(artifactKey(resource.sha256));
     // Same release/SHA-256 contract as `buildBundleState`: skip redundant Zod validation in the
     // browser so `/grafos` mounts immediately after digest verification.
-    const bundle = this.browser ? (value as NetworkBundle) : networkBundleSchema.parse(value);
+    const bundle = (this.browser
+      ? value
+      : publishedNetworkBundleSchema.parse(value)) as unknown as NetworkBundle;
     return {
       // The graph page only reads the projected fields; a later full load upgrades this state.
       graph: bundle.graph as unknown as KnowledgeGraph,
@@ -520,7 +526,10 @@ export class ContentRepository {
       this.resource(manifest.adjacency, manifest.adjacency.file),
       this.resource(manifest.layouts, manifest.layouts.file),
     ]);
-    const graph = knowledgeGraphSchema.parse({ ...manifest.graph, atlases });
+    const graph = publishedKnowledgeGraphSchema.parse({
+      ...manifest.graph,
+      atlases,
+    }) as unknown as KnowledgeGraph;
     if (graph.atlases.some((atlas, index) => atlas.id !== manifest.collections[index].id))
       throw new Error('Identidade da coleção incompatível com o manifesto.');
     return {
@@ -535,7 +544,7 @@ export class ContentRepository {
       await this.resource(manifest.layouts, manifest.layouts.file),
     );
     if (manifest.network) {
-      const graph = networkGraphSchema.parse(
+      const graph = publishedNetworkGraphSchema.parse(
         await this.resource(manifest.network, manifest.network.file),
       );
       // The graph page only reads the projected fields; a later full load upgrades this state.
@@ -549,7 +558,10 @@ export class ContentRepository {
     const atlases = await Promise.all(
       manifest.collections.map((entry) => this.resource(entry, entry.file)),
     );
-    const graph = knowledgeGraphSchema.parse({ ...manifest.graph, atlases });
+    const graph = publishedKnowledgeGraphSchema.parse({
+      ...manifest.graph,
+      atlases,
+    }) as unknown as KnowledgeGraph;
     if (graph.atlases.some((atlas, index) => atlas.id !== manifest.collections[index].id))
       throw new Error('Identidade da coleção incompatível com o manifesto.');
     return {
