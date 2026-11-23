@@ -3000,6 +3000,20 @@
       "url": "https://www.wikidata.org/wiki/Q8461",
       "edition": "Wikidata; dados estruturados sob CC0; rótulo de contribuidores",
       "publicationDate": null
+    },
+    {
+      "id": "src-primary-presidencia-getulio-vargas",
+      "title": "Getúlio Vargas — Ex-Presidentes",
+      "url": "https://www.biblioteca.presidencia.gov.br/presidencia/ex-presidentes/getulio-vargas",
+      "edition": "Biblioteca da Presidência da República (Brasil) — portal institucional público",
+      "publicationDate": null
+    },
+    {
+      "id": "src-academic-fgv-carta-testamento-1954",
+      "title": "Crise de Agosto: Carta-Testamento",
+      "url": "https://atlas.fgv.br/marcos/crise-de-agosto/fontes/carta-testamento",
+      "edition": "Fundação Getulio Vargas (FGV) — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
+      "publicationDate": "1954-08-24"
     }
   ],
   "evidences": [
@@ -6957,6 +6971,20 @@
       "locator": "O levantamento húngaro começou em 23 de Outubro de 1956, com uma manifestação pacífica de estudantes em Budapeste.",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-primary-presidencia-getulio-vargas",
+      "sourceId": "src-primary-presidencia-getulio-vargas",
+      "locator": "Biblioteca da Presidência da República — Ex-Presidentes: Getúlio Vargas",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Portal institucional público da Biblioteca da Presidência da República com síntese cronológica dos mandatos de Getúlio Vargas."
+    },
+    {
+      "id": "ev-academic-fgv-carta-testamento-1954",
+      "sourceId": "src-academic-fgv-carta-testamento-1954",
+      "locator": "Biblioteca da Presidência da República e FGV — Crise de Agosto",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência à Fundação Getulio Vargas (FGV), sem transcrição literal de trecho protegido."
     }
   ],
   "citations": [
@@ -9398,6 +9426,16 @@
     {
       "id": "cit-wiki-topic-revolucao-hungara-de-1956-008",
       "evidenceId": "ev-wiki-topic-revolucao-hungara-de-1956-008",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-presidencia-getulio-vargas",
+      "evidenceId": "ev-primary-presidencia-getulio-vargas",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-academic-fgv-carta-testamento-1954",
+      "evidenceId": "ev-academic-fgv-carta-testamento-1954",
       "relation": "supports"
     }
   ],
@@ -13305,6 +13343,17 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-revolucao-hungara-de-1956-008"]
+    },
+    {
+      "id": "claim-primary-getulio-vargas-001",
+      "entityId": "wiki-topic-getulio-vargas",
+      "text": "Getúlio Vargas (1882–1954) chefiou o Governo Provisório após a Revolução de 1930, o governo constitucional pós-1934 e o Estado Novo (1937–1945), retornando à Presidência pelo voto direto em 1951 até seu suicídio em 24 de agosto de 1954.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": [
+        "cit-ev-primary-presidencia-getulio-vargas",
+        "cit-ev-academic-fgv-carta-testamento-1954"
+      ]
     }
   ],
   "reviews": [
@@ -17211,6 +17260,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-claim-primary-getulio-vargas-001",
+      "claimId": "claim-primary-getulio-vargas-001",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese documental baseada na Biblioteca da Presidência da República e na Fundação Getulio Vargas (FGV); revisão humana não registrada."
     }
   ],
   "assetLicenses": [
@@ -21473,15 +21530,15 @@
       "id": "rel-ai-exp-wiki-topic-organizac-wiki-topic-carta-das-43b00e",
       "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
       "toEntityId": "wiki-topic-carta-das-nacoes-unidas",
-      "type": "authored",
-      "label": "foi autor de",
-      "reverseLabel": "teve autoria de",
-      "context": "[conferência de IA] [Organização das Nações Unidas] A organização foi estabelecida em 24 de outubro de 1945, após o término da Segunda Guerra Mundial, com a intenção de impedir outro conflito como aquele. | [Organização das Nações Unidas] Os Estados Unidos e a União Soviética frequentemente paralisaram a organização durante a Guerra Fria. | [Carta das Nações Unidas] Início da Conferência de São Francisco, na qual a Carta foi discutida. (1945-04-25). | [Carta das Nações Unidas] A Carta foi aberta para assinatura. (1945-06-26).",
+      "type": "documented-association",
+      "label": "foi instituída pela",
+      "reverseLabel": "instituiu",
+      "context": "[conferência de IA] A Organização das Nações Unidas foi estabelecida em 24 de outubro de 1945, após o término da Segunda Guerra Mundial, a partir da Carta das Nações Unidas assinada em São Francisco em 1945.",
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": [
         "ev-wiki-topic-organizacao-das-nacoes-unidas-001",
-        "ev-wiki-topic-organizacao-das-nacoes-unidas-002"
+        "ev-primary-carta-onu-preamble"
       ],
       "editorialStatus": "pending"
     },
