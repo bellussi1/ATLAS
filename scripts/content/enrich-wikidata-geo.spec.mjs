@@ -2,7 +2,7 @@ import './register-source-modules.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
 
-import { applyGeo, extractCoordinates } from './enrich-wikidata-geo.mjs';
+import { applyGeo, extractCoordinates, FALLBACK_PLACE_QIDS } from './enrich-wikidata-geo.mjs';
 
 function makePlace(overrides = {}) {
   return {
@@ -98,16 +98,24 @@ test('applyGeo preenche coordenadas e ISO em país moderno mantendo temporalExte
     },
   };
 
-  const first = applyGeo(graph, { claimsByQid });
+  const first = applyGeo(graph, { claimsByQid, retrievedAt: '2026-11-23' });
   assert.equal(first.withCoordinates, 1);
   assert.equal(first.countriesWithIso, 1);
-  assert.deepEqual(brazil.coordinates, { lat: -14.235, lon: -51.9253 });
+  assert.deepEqual(brazil.coordinates, {
+    lat: -14.235,
+    lon: -51.9253,
+    source: 'Wikidata (P625)',
+    url: 'https://www.wikidata.org/wiki/Q155',
+    retrievedAt: '2026-11-23',
+  });
   assert.equal(brazil.isoAlpha2, 'BR');
   assert.equal(brazil.isoNumeric, '076');
   assert.equal(brazil.temporalExtent, null);
 
-  const second = applyGeo(graph, { claimsByQid });
+  const second = applyGeo(graph, { claimsByQid, retrievedAt: '2026-12-01' });
   assert.equal(second.changed, false);
+  assert.equal(brazil.coordinates.retrievedAt, '2026-11-23');
+  assert.equal(FALLBACK_PLACE_QIDS['place-plenario-camara'], 'Q4155889');
 });
 
 test('applyGeo omite códigos ISO e preenche temporalExtent em formações históricas dissolvidas', () => {

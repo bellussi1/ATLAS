@@ -12,6 +12,8 @@ import {
   knowledgeGraphSchema,
   placeCategorySchema,
   placeTypeSchema,
+  publishedCoordinatesSchema,
+  publishedKnowledgeGraphSchema,
   relationSchema,
   scopeSchema,
   temporalExtentSchema,
@@ -52,51 +54,70 @@ export const networkClaimSchema = z.object({
   classification: claimClassificationSchema,
   editorialStatus: editorialStatusSchema,
 });
-export const networkEntitySchema = z.object({
-  id: networkIdentifier,
-  slug: networkSlug,
-  title: z.string().trim().min(1),
-  kind: networkKinds,
-  placeType: placeTypeSchema.optional(),
-  placeCategory: placeCategorySchema.optional(),
-  scope: scopeSchema.default('nucleo'),
-  summary: z.string().trim().min(1),
-  temporalExtent: temporalExtentSchema.nullable(),
-  editorialStatus: editorialStatusSchema.optional(),
-  discoveryMetadata: z.object({ description: z.string().trim().nullable() }).optional(),
-  coordinates: coordinatesSchema.optional(),
-  isoAlpha2: z
-    .string()
-    .regex(/^[A-Z]{2}$/)
-    .optional(),
-  isoNumeric: z
-    .string()
-    .regex(/^\d{3}$/)
-    .optional(),
-  countryProfile: z
-    .object({
-      officialName: z.string().trim().min(1),
-      territorialScope: z.string().trim().min(1),
-      identityNote: z.string().trim().min(1),
-    })
-    .optional(),
-  regimeProfile: z
-    .object({
-      countryIds: z.array(networkIdentifier).min(1),
-      periodNote: z.string().trim().min(1),
-      classifications: z
-        .array(
-          z.object({
-            label: z.string().trim().min(1),
-            attribution: z.string().trim().min(1),
-            edition: z.string().trim().min(1),
-            limits: z.string().trim().min(1),
-          }),
-        )
-        .min(1),
-    })
-    .optional(),
-});
+function createNetworkEntitySchema<T extends z.ZodTypeAny>(coordsSchema: T) {
+  return z.object({
+    id: networkIdentifier,
+    slug: networkSlug,
+    title: z.string().trim().min(1),
+    kind: networkKinds,
+    placeType: placeTypeSchema.optional(),
+    placeCategory: placeCategorySchema.optional(),
+    scope: scopeSchema.default('nucleo'),
+    summary: z.string().trim().min(1),
+    temporalExtent: temporalExtentSchema.nullable(),
+    editorialStatus: editorialStatusSchema.optional(),
+    discoveryMetadata: z.object({ description: z.string().trim().nullable() }).optional(),
+    coordinates: coordsSchema.optional(),
+    isoAlpha2: z
+      .string()
+      .regex(/^[A-Z]{2}$/)
+      .optional(),
+    isoNumeric: z
+      .string()
+      .regex(/^\d{3}$/)
+      .optional(),
+    countryProfile: z
+      .object({
+        officialName: z.string().trim().min(1),
+        territorialScope: z.string().trim().min(1),
+        identityNote: z.string().trim().min(1),
+      })
+      .optional(),
+    regimeProfile: z
+      .object({
+        countryIds: z.array(networkIdentifier).min(1),
+        periodNote: z.string().trim().min(1),
+        classifications: z
+          .array(
+            z.object({
+              label: z.string().trim().min(1),
+              attribution: z.string().trim().min(1),
+              edition: z.string().trim().min(1),
+              limits: z.string().trim().min(1),
+            }),
+          )
+          .min(1),
+      })
+      .optional(),
+  });
+}
+function createNetworkGraphSchema<T extends z.ZodTypeAny>(entitySchema: T) {
+  const atlas = z.object({
+    id: networkIdentifier,
+    title: z.string().trim().min(1),
+    entities: z.array(entitySchema),
+    claims: z.array(networkClaimSchema),
+    assetLicenses: z.array(assetLicenseSchema),
+    relations: z.array(relationSchema),
+  });
+  return z.object({
+    id: z.string(),
+    version: z.string().regex(/^\d+\.\d+\.\d+$/, 'Use versão semântica major.minor.patch.'),
+    updatedAt: z.iso.date(),
+    atlases: z.array(atlas).min(1),
+  });
+}
+export const networkEntitySchema = createNetworkEntitySchema(coordinatesSchema);
 export const networkAtlasSchema = z.object({
   id: networkIdentifier,
   title: z.string().trim().min(1),
@@ -111,6 +132,10 @@ export const networkGraphSchema = z.object({
   updatedAt: z.iso.date(),
   atlases: z.array(networkAtlasSchema).min(1),
 });
+/** Compatibilidade apenas para leitura de releases R2 publicados até `v0.9.0`. */
+export const publishedNetworkGraphSchema = createNetworkGraphSchema(
+  createNetworkEntitySchema(publishedCoordinatesSchema),
+);
 export type NetworkClaim = z.infer<typeof networkClaimSchema>;
 export type NetworkGraph = z.infer<typeof networkGraphSchema>;
 export const contentManifestSchema = z.object({
@@ -239,21 +264,32 @@ export const layoutsSchema = z.object({
 });
 /** The only layout the app reads at runtime; the other layouts stay in the standalone artifact. */
 export const runtimeLayoutsSchema = z.object({ network: layoutsSchema.shape.network });
+function createContentBundleSchema<T extends z.ZodTypeAny>(graph: T) {
+  return z.object({
+    graph,
+    search: searchIndexSchema,
+    adjacency: adjacencySchema,
+    layouts: runtimeLayoutsSchema,
+    /** Readings travel with the bundle so opening one does not cost another request. */
+    ideologies: z.record(z.string(), ideologyBundleSchema).default({}),
+    /** Verified itineraries travel with the bundle when present. */
+    itineraries: z.record(z.string(), z.unknown()).optional(),
+  });
+}
 /** The complete payload of a reading route, released as one immutable object. */
-export const contentBundleSchema = z.object({
-  graph: knowledgeGraphSchema,
-  search: searchIndexSchema,
-  adjacency: adjacencySchema,
-  layouts: runtimeLayoutsSchema,
-  /** Readings travel with the bundle so opening one does not cost another request. */
-  ideologies: z.record(z.string(), ideologyBundleSchema).default({}),
-  /** Verified itineraries travel with the bundle when present. */
-  itineraries: z.record(z.string(), z.unknown()).optional(),
-});
+export const contentBundleSchema = createContentBundleSchema(knowledgeGraphSchema);
 /** Same shape as the full bundle; `search` entries carry an empty `searchText` and `backlinks`. */
 export const readingBundleSchema = contentBundleSchema;
 export const networkBundleSchema = z.object({
   graph: networkGraphSchema,
+  layouts: runtimeLayoutsSchema,
+});
+/** Compatibilidade apenas para leitura de releases R2 publicados até `v0.9.0`. */
+export const publishedContentBundleSchema = createContentBundleSchema(
+  publishedKnowledgeGraphSchema,
+);
+export const publishedNetworkBundleSchema = z.object({
+  graph: publishedNetworkGraphSchema,
   layouts: runtimeLayoutsSchema,
 });
 export type ContentManifest = z.infer<typeof contentManifestSchema>;

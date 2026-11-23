@@ -35,6 +35,19 @@ import { NotFoundMessageComponent } from '@shared/ui/not-found-message/not-found
 import { RelationEntryComponent } from '@shared/ui/relation-entry/relation-entry.component';
 import { AtlasSealComponent } from '@shared/ui/seal/seal.component';
 
+function formatCoordinatesFact(coords: {
+  lat: number;
+  lon: number;
+  source?: string;
+  retrievedAt?: string;
+}): string {
+  const base = `${coords.lat}°, ${coords.lon}°`;
+  const meta = [coords.source, coords.retrievedAt ? readerDate(coords.retrievedAt) : '']
+    .filter(Boolean)
+    .join(', ');
+  return meta ? `${base} · ${meta}` : base;
+}
+
 @Component({
   selector: 'app-record',
   imports: [
@@ -230,6 +243,15 @@ export class RecordComponent {
             {
               label: this.i18n.t('record.facts.period'),
               value: formatTemporalExtent(period) ?? this.precisionLabel()[period.precision],
+              target: undefined,
+            },
+          ]
+        : []),
+      ...(entity.kind === 'place' && entity.coordinates
+        ? [
+            {
+              label: this.i18n.t('record.facts.coordinates'),
+              value: formatCoordinatesFact(entity.coordinates),
               target: undefined,
             },
           ]

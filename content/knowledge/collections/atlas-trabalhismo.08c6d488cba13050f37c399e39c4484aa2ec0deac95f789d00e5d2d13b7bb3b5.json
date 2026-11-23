@@ -4,7 +4,7 @@
   "title": "Trabalhismo: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-18",
+  "updatedAt": "2026-11-23",
   "entityIds": [
     "wiki-ideologia-trabalhismo-brasileiro",
     "wiki-topic-alberto-pasqualini",
@@ -940,7 +940,13 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73401195, CC BY-SA 4.0"
       },
       "kind": "place",
-      "coordinates": { "lat": -14, "lon": -53 }
+      "coordinates": {
+        "lat": -14,
+        "lon": -53,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q2414171",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-san-tiago-dantas",
