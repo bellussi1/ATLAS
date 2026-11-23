@@ -9,6 +9,7 @@ import { z } from 'zod';
 
 import { atomicFile } from '../../content/r2-content.mjs';
 import { digest, rawCacheDirectory } from '../wikimedia/archive.mjs';
+import { isRetired } from '../wikimedia/retired.mjs';
 
 export const wikiRawRoot = fileURLToPath(new URL('./raw/', import.meta.url));
 
@@ -95,6 +96,7 @@ export async function verifyCaptures(root = wikiRawRoot) {
     for (const capture of await readdir(join(root, tradition.name), { withFileTypes: true })) {
       if (!capture.isDirectory()) continue;
       const directory = join(root, tradition.name, capture.name);
+      if (await isRetired(directory)) continue;
       const manifest = captureSchema.parse(
         JSON.parse(await readFile(join(directory, 'manifest.json'), 'utf8')),
       );
