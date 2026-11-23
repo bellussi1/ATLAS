@@ -208,6 +208,33 @@ e sitemap nessa mesma forma para não duplicar a URL, usando
 domínio ao projeto no painel e defina `ATLAS_SITE_URL`; o `ATLAS_CDN_URL` continua apontando
 para o Worker de conteúdo.
 
+### Cache de HTML e bundles (#117)
+
+Medido em 23/11/2026 com `curl -sI` no edge de produção (somente leitura):
+
+- `/`, `/leitura/marxismo/`, `/mapa/` e `/grafos/` respondem `Cache-Control: public, max-age=0, must-revalidate`.
+- `/styles-*.css` e `/chunk-*.js` respondem `Cache-Control: public, max-age=31536000, immutable`.
+- `/leitura/marxismo` (sem barra) responde `308` para `/leitura/marxismo/`. É o comportamento do Pages para rotas de diretório; `_headers` não o altera.
+
+Limitação das regras estáticas: o Pages aplica **todas** as regras que casam com o caminho e
+une valores repetidos do mesmo header por vírgula. Um `/*` com `Cache-Control` de revalidação
+somaria `max-age=0, must-revalidate` ao `immutable` dos bundles hasheados. Além disso, o
+`_headers` aceita até 100 regras, um único `*` por caminho e não tem exclusão por padrão.
+
+Alternativa não aplicada: `/*` com revalidação e, em cada regra de asset, `! Cache-Control`
+(desanexa o header herdado) antes do próprio `Cache-Control`. Não foi aplicada porque o
+comportamento de `!` na mesma ordem de regras não está documentado e não é modelado por
+`scripts/preview.mjs`; validá-lo exige um deploy de preview. Se um dia for feita, a conferência
+mínima é `curl -sI` em um bundle hasheado (deve manter só `immutable`) e em `/` (deve manter
+`max-age=0`).
+
+Como o edge já revalida o HTML, a causa dos chunks 404 em HTML antigo não está, pelo que foi
+medido, no header de HTML do edge. Não há service worker no repositório. Próximo passo sugerido:
+identificar o cliente ou cache intermediário que serve o HTML antigo nos casos da issue (com a
+URL, a data e os headers da resposta) antes de mudar `_headers`. Caso seja necessário forçar
+revalidação, a opção mais simples é uma regra de Cache Rule ou Transform Rule no painel da
+Cloudflare que exclua assets por extensão, fora do repositório e com aprovação humana.
+
 ## Armazenamento dos deployments
 
 Os HTMLs estáticos incluíam cópias dos objetos do grafo via TransferState.
