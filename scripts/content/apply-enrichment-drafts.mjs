@@ -252,7 +252,7 @@ for (const entry of (await readDrafts('relacoes-por-embedding-drafts')).filter(p
     continue;
   }
   const doc = await documentFor(proposal.source_url);
-  if (!doc || doc.item.usagePolicy !== 'open-reuse') {
+  if (doc?.item.usagePolicy !== 'open-reuse') {
     reject(draft, 'fonte fora do corpus aberto');
     continue;
   }
@@ -327,7 +327,7 @@ for (const entry of (await readDrafts('enrichment-claims')).filter(pending)) {
     let reason = null;
     if (!text || quote.length < 30) reason = 'sem texto ou citação';
     else if (!CLASSIFICATIONS.has(proposal.classification)) reason = 'classificação inválida';
-    else if (!doc || doc.item.usagePolicy !== 'open-reuse') reason = 'fonte fora do corpus aberto';
+    else if (doc?.item.usagePolicy !== 'open-reuse') reason = 'fonte fora do corpus aberto';
     else if (!doc.text.includes(normalizedQuote)) reason = 'citação não está no documento';
     else if (known.includes(normalizeText(text))) reason = 'afirmação repetida';
     else {
