@@ -345,3 +345,45 @@ test('missing and unavailable entries provide recovery without external return l
   await page.getByRole('main').getByRole('link', { name: 'Limpar busca e filtros' }).click();
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Acervo');
 });
+
+test('entity records render declarative recipes cleanly at desktop and mobile viewports', async ({
+  page,
+}) => {
+  test.setTimeout(120_000);
+  const cases = [
+    {
+      path: '/verbete/karl-marx',
+      sections: ['#person-timeline', '#person-works', '#person-influences'],
+    },
+    {
+      path: '/verbete/o-capital-volume-i',
+      sections: ['#work-authorship', '#work-themes', '#work-reception'],
+    },
+    {
+      path: '/verbete/russian-revolution',
+      sections: ['#event-sequence', '#event-places', '#event-participants'],
+    },
+  ] as const;
+  const viewports = [
+    { width: 1440, height: 900 },
+    { width: 320, height: 740 },
+  ] as const;
+
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  for (const entry of cases) {
+    for (const viewport of viewports) {
+      await page.setViewportSize(viewport);
+      await page.goto(entry.path);
+      for (const selector of entry.sections) {
+        await expect(page.locator(selector)).toBeVisible();
+      }
+      expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(
+        true,
+      );
+      const violations = await auditPage(page);
+      expect(violations.filter((v) => v.impact === 'serious' || v.impact === 'critical')).toEqual(
+        [],
+      );
+    }
+  }
+});
