@@ -14,6 +14,12 @@ import { entityContext } from '@core/content/queries/entity-context';
 import { catalogueUrl, explorerCatalogues } from '@core/content/queries/explorer-catalogues';
 import { catalogueForKind, safeExplorerReturn } from '@core/content/queries/knowledge-explorer';
 import { contentLanguageLabels, localizedEntity } from '@core/content/queries/localized-content';
+import {
+  buildRecordRecipe,
+  formatTemporalExtent,
+  type PersonTimelineCategory,
+  recordTocDescriptors,
+} from '@core/content/queries/record-recipe';
 import { mapQueryParamsForEntity } from '@core/content/queries/world-map';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
 import { I18nService } from '@core/i18n/i18n.service';
@@ -223,7 +229,7 @@ export class RecordComponent {
         ? [
             {
               label: this.i18n.t('record.facts.period'),
-              value: period.label ?? this.precisionLabel()[period.precision],
+              value: formatTemporalExtent(period) ?? this.precisionLabel()[period.precision],
               target: undefined,
             },
           ]
@@ -251,20 +257,35 @@ export class RecordComponent {
       ),
     ];
   });
-  readonly toc = computed(() => {
+  readonly recipe = computed(() => {
     const entity = this.entity();
-    if (!entity) return [];
-    return [
-      ...this.readableSections().map(({ section, index }) => ({
-        id: 'section-' + index,
-        label: section.heading,
-      })),
-      { id: 'claims-title', label: this.i18n.t('record.claims.heading') },
-      { id: 'connections-title', label: this.i18n.t('record.connections.heading') },
-      { id: 'sources-title', label: this.i18n.t('record.sources.heading') },
-    ];
+    if (!entity) return null;
+    return buildRecordRecipe({
+      entity,
+      graph: this.repository.knowledgeGraph,
+      connections: this.context()?.connections ?? [],
+      hasMedia: Boolean(this.context()?.media),
+      hasIllustration: Boolean(this.illustration()),
+      narrativeSections: this.readableSections(),
+      hasRelated: this.related().length > 0,
+    });
   });
+  readonly toc = computed(() => {
+    const currentRecipe = this.recipe();
+    if (!currentRecipe) return [];
+    return recordTocDescriptors(currentRecipe).map((item) => ({
+      id: item.id,
+      label: item.labelKey ? this.i18n.t(item.labelKey) : (item.label ?? ''),
+    }));
+  });
+  readonly linkQueryParams = computed(() => ({
+    idioma: this.query().get('idioma'),
+    origem: this.query().get('origem'),
+  }));
   readonly consulted = readerDate;
+  timelineCategoryKey(category: PersonTimelineCategory) {
+    return `record.recipe.person.timeline.category.${category}` as const;
+  }
   pathFor(id: string): string {
     return (
       this.repository.discoveryIndex.find((e) => e.id === id)?.path ?? catalogueUrl('entidades')
