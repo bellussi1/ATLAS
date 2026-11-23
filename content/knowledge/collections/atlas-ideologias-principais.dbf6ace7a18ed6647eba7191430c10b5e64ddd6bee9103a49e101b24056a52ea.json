@@ -16275,6 +16275,24 @@
         "url": "https://pt.wikipedia.org/wiki/Nacional-bolchevismo",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-titoismo-wiki-topic-democracia",
+      "fromEntityId": "wiki-topic-titoismo",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "reacted_against",
+      "label": "acusou",
+      "reverseLabel": "foi acusada",
+      "context": "[conferência de IA] A União Soviética e seus estados satélites acusaram a Iugoslávia de trotskismo e social-democracia.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-titoismo-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Tito%C3%ADsmo",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []

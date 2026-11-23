@@ -23988,6 +23988,24 @@
         "url": "https://pt.wikipedia.org/wiki/Willy_Brandt",
         "retrievedAt": "2026-11-04"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-trabalhista-reino-unido-wiki-topic-democracia",
+      "fromEntityId": "wiki-topic-partido-trabalhista-reino-unido",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendida por",
+      "context": "[conferência de IA] Há divergência sobre a classificação ideológica atual do partido: alguns o descrevem como social-democrata ou da terceira via, e outros argumentam que a social-democracia já não pode descrevê-lo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-reino-unido-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Trabalhista_(Reino_Unido)",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []

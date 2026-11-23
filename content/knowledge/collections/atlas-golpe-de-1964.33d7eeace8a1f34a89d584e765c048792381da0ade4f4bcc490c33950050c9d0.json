@@ -14,7 +14,12 @@
       "summary": "Jornal diário publicado em Los Angeles, Califórnia, desde 1881, com sede atual em El Segundo. Na era Otis, sob Harrison Gray Otis, promoveu a cidade e se opôs aos sindicatos, com o atentado a bomba de 1910 contra sua sede. Depois, a família Chandler dirigiu o jornal, e a gestão de Otis Chandler, nos anos 1960 e 1970, ampliou a cobertura nacional. O artigo acompanha mudanças de proprietário, cortes de pessoal, queda de circulação, prêmios Pulitzer e controvérsias editoriais, que mostram o peso do jornal no debate público.",
       "aliases": ["O Times", "Times"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1881,
+        "endYear": null,
+        "precision": "year",
+        "label": "1881–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -72,7 +77,12 @@
       "summary": "Oscar Niemeyer (1907–2012) foi um arquiteto brasileiro nascido e falecido no Rio de Janeiro, considerado uma das figuras-chave no desenvolvimento da arquitetura moderna. Ficou conhecido pelos edifícios cívicos de Brasília, cidade inaugurada como capital em 1960, e pela colaboração no projeto da sede das Nações Unidas em Nova Iorque. Sua exploração do concreto armado é apontada como altamente influente, e sua obra recebeu tanto elogios quanto críticas, com o artigo registrando essas divergências.",
       "aliases": ["Oscar Ribeiro de Almeida Niemeyer Soares Filho"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente. Cobertura parcial da fonte.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1907,
+        "endYear": 2012,
+        "precision": "year",
+        "label": "1907–2012"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -662,6 +672,24 @@
       "temporalExtent": null,
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-oscar-niemeyer-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Oscar_Niemeyer",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-oscar-niemeyer-wiki-topic-brasilia",
+      "fromEntityId": "wiki-topic-oscar-niemeyer",
+      "toEntityId": "wiki-topic-brasilia",
+      "type": "participated_in",
+      "label": "projetou",
+      "reverseLabel": "foi projetada",
+      "context": "[conferência de IA] Brasília tornou-se a capital do Brasil. (1960).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-oscar-niemeyer-004"],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",

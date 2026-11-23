@@ -1,5 +1,5 @@
 // Gerado por scripts/content/classify-relations.mjs e expand-relations.mjs. Não editar à mão.
-// Revisão: conferência de IA (modelo local gemma2:9b-instruct-q4_K_M, 2026-11-22), sem revisão humana.
+// Revisão: conferência de IA (modelo local gemma2:9b-instruct-q4_K_M, 2026-11-23), sem revisão humana.
 
 /** Decisão por relação: família (`creation`, `participation`…, `:reverse` inverte a seta) ou `omit`. */
 export const relationCategoryDecisions: Readonly<Record<string, string>> = {
@@ -541,6 +541,9 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-anticomunismo-wiki-topic-revolucao-de-outubro': 'influenced',
   'rel-exp-wiki-topic-asja-lacis-wiki-topic-letonia': 'participation',
   'rel-exp-wiki-topic-assembleia-nacional-constituinte-de-1987-wiki-topic-brasilia': 'location',
+  'rel-exp-wiki-topic-associacao-geral-dos-trabalhadores-alemaes-ideology-socialism': 'affiliation',
+  'rel-exp-wiki-topic-associacao-geral-dos-trabalhadores-alemaes-wiki-topic-classe-trabalhadora':
+    'affiliation',
   'rel-exp-wiki-topic-associacao-geral-dos-trabalhadores-alemaes-wiki-topic-imperio-alemao':
     'location',
   'rel-exp-wiki-topic-ataques-de-11-de-setembro-de-2001-wiki-topic-afeganistao': 'participation',
@@ -563,6 +566,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-capitalismo-de-estado-ideology-communism': 'rupture',
   'rel-exp-wiki-topic-casa-branca-wiki-topic-washington-d-c': 'location',
   'rel-exp-wiki-topic-centralismo-democratico-wiki-topic-menchevique': 'creation',
+  'rel-exp-wiki-topic-ciclo-economico-wiki-topic-escola-austriaca': 'affiliation',
   'rel-exp-wiki-topic-colonia-de-plymouth-wiki-topic-inglaterra': 'location',
   'rel-exp-wiki-topic-colonizacao-espanhola-da-america-wiki-topic-america-do-sul': 'participation',
   'rel-exp-wiki-topic-comercio-internacional-wiki-topic-historia-da-humanidade': 'influenced',
@@ -592,6 +596,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-desenvolvimento-economico-person-adam-smith': 'influenced',
   'rel-exp-wiki-topic-desenvolvimento-economico-work-wealth-of-nations': 'influenced',
   'rel-exp-wiki-topic-desigualdade-social-wiki-topic-portugal': 'location',
+  'rel-exp-wiki-topic-die-neue-zeit-ideology-socialism': 'affiliation',
   'rel-exp-wiki-topic-dilma-rousseff-wiki-topic-partido-socialista-brasileiro-1985':
     'participation',
   'rel-exp-wiki-topic-diretas-ja-wiki-topic-redemocratizacao-do-brasil': 'influenced',
@@ -606,6 +611,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-emma-goldman-wiki-topic-capitalismo-de-estado': 'affiliation',
   'rel-exp-wiki-topic-empresa-estatal-wiki-topic-brasilia': 'location',
   'rel-exp-wiki-topic-engelbert-dollfuss-wiki-topic-austrofascismo': 'influenced',
+  'rel-exp-wiki-topic-engelbert-dollfuss-wiki-topic-fascismo': 'influenced',
   'rel-exp-wiki-topic-engelbert-dollfuss-wiki-topic-partido-comunista': 'rupture',
   'rel-exp-wiki-topic-equador-wiki-topic-brasilia': 'location',
   'rel-exp-wiki-topic-equador-wiki-topic-rio-de-janeiro': 'location',
@@ -615,6 +621,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-ernesto-geisel-wiki-topic-rio-de-janeiro': 'location',
   'rel-exp-wiki-topic-errico-malatesta-wiki-topic-europa': 'location',
   'rel-exp-wiki-topic-escola-austriaca-wiki-topic-viena': 'location',
+  'rel-exp-wiki-topic-espanha-franquista-wiki-topic-autoritarismo': 'affiliation',
   'rel-exp-wiki-topic-espanha-franquista-wiki-topic-democracia': 'influenced',
   'rel-exp-wiki-topic-espanha-wiki-topic-carlismo': 'affiliation',
   'rel-exp-wiki-topic-esperanca-de-vida-wiki-topic-portugal': 'location',
@@ -699,6 +706,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-invasao-da-ucrania-pela-russia-2022-presente-wiki-topic-carta-das-nacoes-unidas':
     'rupture',
   'rel-exp-wiki-topic-italia-fascista-wiki-topic-segunda-guerra-mundial': 'participation',
+  'rel-exp-wiki-topic-italia-fascista-wiki-topic-totalitarismo': 'affiliation',
   'rel-exp-wiki-topic-italia-wiki-topic-fascismo': 'affiliation',
   'rel-exp-wiki-topic-itamar-franco-wiki-topic-presidente-do-brasil': 'participation',
   'rel-exp-wiki-topic-ivete-vargas-wiki-topic-getulio-vargas': 'affiliation',
@@ -748,6 +756,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-operacao-gladio-wiki-topic-pacto-de-varsovia': 'rupture',
   'rel-exp-wiki-topic-organizacao-das-nacoes-unidas-para-alimentacao-e-agricultura-wiki-topic-brasilia':
     'location',
+  'rel-exp-wiki-topic-oscar-niemeyer-wiki-topic-brasilia': 'participation',
   'rel-exp-wiki-topic-oscar-niemeyer-wiki-topic-partido-comunista': 'affiliation',
   'rel-exp-wiki-topic-oscar-niemeyer-wiki-topic-partido-comunista-do-brasil': 'affiliation',
   'rel-exp-wiki-topic-oscar-niemeyer-wiki-topic-partido-comunista-frances': 'creation',
@@ -761,6 +770,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-partido-comunista-brasileiro-wiki-topic-rio-de-janeiro': 'location',
   'rel-exp-wiki-topic-partido-comunista-da-china-wiki-topic-partido-comunista-da-uniao-sovietica':
     'influenced',
+  'rel-exp-wiki-topic-partido-comunista-da-uniao-sovietica-wiki-topic-bolchevique': 'rupture',
   'rel-exp-wiki-topic-partido-comunista-da-uniao-sovietica-wiki-topic-de-facto': 'affiliation',
   'rel-exp-wiki-topic-partido-comunista-da-uniao-sovietica-wiki-topic-menchevique': 'rupture',
   'rel-exp-wiki-topic-partido-comunista-do-brasil-ideology-leninism': 'affiliation',
@@ -793,6 +803,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-partido-trabalhista-brasileiro-1979-wiki-topic-trabalhismo': 'rupture',
   'rel-exp-wiki-topic-partido-trabalhista-brasileiro-1979-wiki-topic-tribunal-superior-eleitoral':
     'participation',
+  'rel-exp-wiki-topic-partido-trabalhista-reino-unido-wiki-topic-democracia': 'affiliation',
   'rel-exp-wiki-topic-partido-whig-estados-unidos-wiki-topic-protecionismo': 'affiliation',
   'rel-exp-wiki-topic-partido-whig-reino-unido-wiki-topic-primeira-guerra-mundial': 'participation',
   'rel-exp-wiki-topic-paul-von-hindenburg-wiki-topic-alemanha-nazista': 'participation',
@@ -829,6 +840,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-russia-wiki-topic-nacional-bolchevismo': 'affiliation',
   'rel-exp-wiki-topic-salario-minimo-wiki-topic-constituicao-brasileira-de-1988': 'influenced',
   'rel-exp-wiki-topic-samuel-p-huntington-wiki-topic-nova-iorque': 'location',
+  'rel-exp-wiki-topic-santiago-carrillo-wiki-topic-partido-comunista': 'participation',
   'rel-exp-wiki-topic-secularismo-wiki-topic-religiao': 'influenced',
   'rel-exp-wiki-topic-segunda-guerra-mundial-wiki-topic-alemanha-ocidental': 'location',
   'rel-exp-wiki-topic-segunda-guerra-mundial-wiki-topic-organizacao-das-nacoes-unidas': 'creation',
@@ -845,8 +857,10 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-wiki-topic-sociedade-esportiva-palmeiras-wiki-topic-getulio-vargas': 'influenced',
   'rel-exp-wiki-topic-stalinismo-wiki-topic-partido-comunista': 'affiliation',
   'rel-exp-wiki-topic-stalinismo-wiki-topic-partido-comunista-do-brasil': 'creation',
+  'rel-exp-wiki-topic-tage-erlander-wiki-topic-suecia': 'participation',
   'rel-exp-wiki-topic-the-world-factbook-wiki-topic-governo-dos-estados-unidos': 'creation',
   'rel-exp-wiki-topic-titoismo-ideology-trotskyism': 'rupture',
+  'rel-exp-wiki-topic-titoismo-wiki-topic-democracia': 'rupture',
   'rel-exp-wiki-topic-titoismo-wiki-topic-social-democracia': 'rupture',
   'rel-exp-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil-wiki-topic-america':
     'affiliation',
