@@ -9,19 +9,19 @@ Skill para preparar, validar e publicar (mediante aprovação humana) a série d
 
 ## 1. Cadência e janela de publicação
 
-- **Cadência:** 1 post a cada **3 dias**.
-- **Janela recomendada (BRT):** **08:30–10:00** (preferência por terça, quarta ou quinta quando coincidir; segunda alternativa **11:30–12:30**).
+- **Cadência:** semanas alternadas em dias úteis — **Seg/Qua/Sex** e **Ter/Qui** (08:30 BRT).
+- **Janelas recomendadas (BRT):** **08:30–10:00** e **11:30–13:30** (monitoradas via Cloudflare Web Analytics).
 - **Regra de ouro:** a preparação (`prepare.mjs` e `schedule.mjs --write`) pode rodar automaticamente; a publicação (`--publish`) **nunca** roda sem aprovação humana explícita.
 
 ## 2. Fontes de verdade
 
 Ler antes de redigir ou atualizar qualquer post:
 
-1. `docs/social/linkedin/README.md` — regras de ambiente, GoatCounter, formato de Documento e API.
+1. `docs/social/linkedin/README.md` — regras de ambiente, formato de Documento e API.
 2. `docs/social/linkedin/calendario.md` — datas, campanhas UTM e ordem da pauta.
 3. `docs/social/linkedin/posts/00-lancamento-referencia.md` — referência de voz e estrutura.
-4. `docs/social/linkedin/devlog/` e `docs/ACTIVE_CONTEXT.md` — fatos técnicos recentes, números reais e entregas verificadas.
-5. `docs/social/linkedin/metricas.md` — leitura de cliques/visitas por campanha UTM no GoatCounter.
+4. Números enviados no brief do orquestrador ou `generated/release-summary.json` (não reler `docs/ACTIVE_CONTEXT.md` nem `content-pointer.json`).
+5. `docs/social/linkedin/metricas.md` — leitura de cliques/visitas por campanha UTM via Cloudflare Web Analytics.
 
 ## 3. Regras de tom e estrutura (`post.txt`)
 
