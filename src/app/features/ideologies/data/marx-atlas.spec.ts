@@ -35,8 +35,14 @@ describe('Marxism atlas content', () => {
     expect(discovery.every((relation) => relation.editorialStatus === 'pending')).toBe(true);
     expect(structured.length).toBeGreaterThan(0);
     expect(structured.every((relation) => relation.evidenceIds.length > 0)).toBe(true);
-    const authorship = structured.filter((relation) => relation.type === 'authored');
-    // Authorship from Wikidata P50 for the Marxist works now included in the reading.
+    const authorship = atlas.relations.filter(
+      (relation) =>
+        relation.type === 'wrote' &&
+        relation.evidenceIds.some(
+          (id) => id.startsWith('marxism-evidence-') && id.includes('-p50-'),
+        ),
+    );
+    // Authorship carrying Wikidata P50 evidence for the Marxist works consolidated into canonical `wrote` edges.
     expect(authorship).toHaveLength(6);
     expect(authorship.some((r) => r.toEntityId === 'work-communist-manifesto')).toBe(true);
     expect(
