@@ -215,7 +215,6 @@ export async function runExtraction({
 
   const okItems = results.filter((r) => r.status === 'ok');
   const totalWords = okItems.reduce((sum, item) => sum + (item.wordCount || 0), 0);
-  const totalBytes = okItems.reduce((sum, item) => sum + (item.bytes || 0), 0);
 
   const manifestPath = join(outputDir, 'manifest.json');
   // Um lote parcial (`--slug`, `--domain`, `--limit`) não pode apagar o manifesto

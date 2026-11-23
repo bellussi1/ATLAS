@@ -4,7 +4,6 @@
  *   node scripts/content/verify-release-client.mjs [baseUrl]
  */
 import './register-source-modules.mjs';
-import { readFile } from 'node:fs/promises';
 
 const base = process.argv[2] ?? 'https://atlas-content-delivery.atlas-bellussi.workers.dev';
 
@@ -50,7 +49,7 @@ for (const [slug, entry] of Object.entries(bundle.ideologies)) {
 
 for (const itinerary of manifest.itineraries ?? []) {
   const slug = itinerary.slug;
-  const value = (bundle.itineraries ?? {})[slug];
+  const value = bundle.itineraries?.[slug];
   if (!value) throw new Error(`itinerário ${slug} no manifesto mas ausente do bundle`);
   if (value.stops.length < 4)
     throw new Error(`itinerário ${slug} com ${value.stops.length} paradas`);

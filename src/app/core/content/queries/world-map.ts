@@ -785,7 +785,7 @@ function buildTimelineHotpoints(input: {
     const anchoredWithCoords = [...candidateTerritoryIds]
       .map((tid) => territoryById.get(tid))
       .filter((t): t is WorldMapTerritory & { coordinates: { lat: number; lon: number } } =>
-        Boolean(t && t.coordinates),
+        Boolean(t?.coordinates),
       );
     if (anchoredWithCoords.length === 0) continue;
 
