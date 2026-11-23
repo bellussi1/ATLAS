@@ -3,7 +3,7 @@
  * Preenche `temporalExtent` em entidades ainda sem data no grafo (`content/knowledge/`)
  * a partir de afirmações já citadas que contenham anos explícitos, com verificação via LLM local.
  */
-import { writeFile } from 'node:fs/promises';
+import { mkdir, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 
 import { readSourceGraph, writeSourceGraph } from './source-graph.mjs';
@@ -71,12 +71,29 @@ async function main() {
   for (const atlas of graph.atlases) {
     if (atlas.id === 'atlas-methodology') continue;
     for (const entity of atlas.entities) {
-      if (entity.temporalExtent) continue;
+      if (entity.temporalExtent || entity.kind === 'place') continue;
       const claims = (claimsByEntity.get(entity.id) ?? []).filter((c) => YEAR_RE.test(c.text));
       if (!claims.length) continue;
       candidates.push({ entity, claims });
     }
   }
+
+  const KIND_PRIORITY = {
+    person: 0,
+    event: 1,
+    work: 2,
+    party: 3,
+    institution: 4,
+    'historical-polity': 5,
+    government: 6,
+    ideology: 7,
+    concept: 8,
+  };
+  candidates.sort(
+    (a, b) =>
+      (KIND_PRIORITY[a.entity.kind] ?? 99) - (KIND_PRIORITY[b.entity.kind] ?? 99) ||
+      a.entity.title.localeCompare(b.entity.title, 'pt-BR'),
+  );
 
   const batch = candidates.slice(0, limit);
   let updated = 0;
@@ -125,6 +142,7 @@ async function main() {
     await writeSourceGraph(graph, resolve('content/knowledge'));
   }
 
+  await mkdir(resolve('experiments/rag/eval/runs'), { recursive: true });
   await writeFile(
     join(resolve('experiments/rag/eval/runs'), 'enrich_dates_llm.json'),
     `${JSON.stringify(
