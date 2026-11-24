@@ -21,7 +21,9 @@
     "keyVisualization": "timeline"
   },
   "portrait": null,
-  "poster": { "figures": [] },
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
@@ -56,7 +58,12 @@
       "gap": "Texto preliminar elaborado com apoio de fontes abertas [conferência de IA]; aguarda validação editorial humana e integração com obras do século XX sob copyright.",
       "coverage": "partial",
       "layout": "introduction",
-      "blocks": [{ "type": "atlas", "rootEntityId": "wiki-topic-conservadorismo" }]
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-conservadorismo"
+        }
+      ]
     },
     {
       "id": "origens",
@@ -288,10 +295,26 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "epoca-reacao-1789", "start": 1789, "end": 1830 },
-            { "itemId": "epoca-conservadorismo-xix", "start": 1830, "end": 1914 },
-            { "itemId": "epoca-guerra-fria", "start": 1945, "end": 1991 },
-            { "itemId": "epoca-contemporanea", "start": 1991, "end": 2024 }
+            {
+              "itemId": "epoca-reacao-1789",
+              "start": 1789,
+              "end": 1830
+            },
+            {
+              "itemId": "epoca-conservadorismo-xix",
+              "start": 1830,
+              "end": 1914
+            },
+            {
+              "itemId": "epoca-guerra-fria",
+              "start": 1945,
+              "end": 1991
+            },
+            {
+              "itemId": "epoca-contemporanea",
+              "start": 1991,
+              "end": 2024
+            }
           ],
           "entityIds": [
             "wiki-topic-edmund-burke",
@@ -787,7 +810,13 @@
               "theme": "Panorama filosófico",
               "why": "Mapeia conceitos centrais, história e distinções entre conservadorismo cético, racional e reacionário.",
               "kind": "introdução",
-              "entityId": "wiki-topic-conservadorismo"
+              "entityId": "wiki-topic-conservadorismo",
+              "brazilianEdition": {
+                "status": "unavailable",
+                "note": "Verbete enciclopédico em acesso aberto em inglês na Stanford Encyclopedia of Philosophy; sem edição brasileira impressa confirmada.",
+                "sourceUrl": "https://plato.stanford.edu/entries/conservatism/",
+                "review": "assistant"
+              }
             },
             {
               "title": "Reflections on the Revolution in France",
@@ -798,7 +827,17 @@
               "theme": "Origens",
               "why": "Obra fundadora da crítica à refundação revolucionária abstrata e da defesa da prescrição histórica.",
               "kind": "primária",
-              "entityId": "wiki-topic-edmund-burke"
+              "entityId": "wiki-topic-edmund-burke",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Reflexões sobre a Revolução na França",
+                "publisher": "Edipro",
+                "translator": "José Miguel Nanni Soares",
+                "year": "2014",
+                "sourceUrl": "https://www.edipro.com.br/produto/reflexoes-sobre-a-revolucao-na-franca/",
+                "sourceLabel": "Edipro",
+                "review": "assistant"
+              }
             },
             {
               "title": "Rights of Man",
@@ -809,7 +848,17 @@
               "theme": "Controvérsia fundadora",
               "why": "Principal resposta iluminista-republicana às teses de Burke em defesa da soberania de cada geração.",
               "kind": "crítica",
-              "entityId": "wiki-topic-rights-of-man"
+              "entityId": "wiki-topic-rights-of-man",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Direitos do Homem: um dos clássicos da democracia moderna",
+                "publisher": "Edipro",
+                "translator": "Edson Bini",
+                "year": "2005",
+                "sourceUrl": "https://www.edipro.com.br/produto/direitos-do-homem/",
+                "sourceLabel": "Edipro",
+                "review": "assistant"
+              }
             },
             {
               "title": "Considérations sur la France",
@@ -820,7 +869,17 @@
               "theme": "Vertente continental",
               "why": "Ilustra a reação contrarrevolucionária e teocrática distinta do constitucionalismo britânico.",
               "kind": "primária",
-              "entityId": "wiki-topic-joseph-de-maistre"
+              "entityId": "wiki-topic-joseph-de-maistre",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Considerações sobre a França",
+                "publisher": "Resistência Cultural Editora",
+                "translator": "José Miguel Nanni Soares",
+                "year": "2022",
+                "sourceUrl": "https://www.resistenciacultural.com.br",
+                "sourceLabel": "Resistência Cultural Editora",
+                "review": "assistant"
+              }
             },
             {
               "title": "A democracia na América",
@@ -852,7 +911,17 @@
               "theme": "Brasil Imperial",
               "why": "Analisa a guinada conservadora do Regresso (1838–1840) no debate parlamentar brasileiro.",
               "kind": "estudo",
-              "entityId": "wiki-topic-imperio-do-brasil"
+              "entityId": "wiki-topic-imperio-do-brasil",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Modulando o tempo histórico: Bernardo Pereira de Vasconcelos e o conceito de \"regresso\" no debate parlamentar brasileiro (1838-1840)",
+                "publisher": "Almanack (UNIFESP / SciELO Brasil)",
+                "translator": null,
+                "year": "2015",
+                "sourceUrl": "https://doi.org/10.1590/2236-463320151006",
+                "sourceLabel": "SciELO Brasil / DOI (acesso aberto)",
+                "review": "assistant"
+              }
             },
             {
               "title": "O debate entre centralizadores e federalistas no século XIX: a trama dos conceitos",
@@ -863,7 +932,17 @@
               "theme": "Estado saquarema",
               "why": "Contrasta os argumentos centralizadores conservadores e os projetos federalistas no Império.",
               "kind": "estudo",
-              "entityId": "work-constituicao-brasileira-de-1824"
+              "entityId": "work-constituicao-brasileira-de-1824",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O debate entre centralizadores e federalistas no século XIX: a trama dos conceitos",
+                "publisher": "Revista Brasileira de Ciências Sociais (ANPOCS / SciELO Brasil)",
+                "translator": null,
+                "year": "2011",
+                "sourceUrl": "https://doi.org/10.1590/S0102-69092011000200011",
+                "sourceLabel": "SciELO Brasil / DOI (acesso aberto)",
+                "review": "assistant"
+              }
             }
           ]
         }
