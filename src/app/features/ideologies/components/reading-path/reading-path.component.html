@@ -80,6 +80,48 @@
             <div class="work-detail" [id]="detailId(work)" [hidden]="open() !== work.title">
               <p class="work-why">{{ work.why }}</p>
               <p class="work-edition">{{ work.edition }}</p>
+              @if (work.brazilianEdition; as br) {
+                <p class="work-br-edition">
+                  @if (br.status === 'available') {
+                    <strong>Edição brasileira:</strong>
+                    @if (br.title) {
+                      {{ br.title }} —
+                    }
+                    {{ br.publisher }}, {{ br.year }}
+                    @if (br.translator) {
+                      (trad. {{ br.translator }})
+                    }
+                    ·
+                    <a
+                      class="work-br-source"
+                      [href]="br.sourceUrl"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {{ br.sourceLabel }}
+                    </a>
+                    @if (br.review === 'assistant') {
+                      <span class="work-br-review">[conferência de IA]</span>
+                    }
+                  } @else {
+                    <strong>Edição brasileira:</strong> {{ br.note }}
+                    @if (br.sourceUrl) {
+                      ·
+                      <a
+                        class="work-br-source"
+                        [href]="br.sourceUrl"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Referência
+                      </a>
+                    }
+                    @if (br.review === 'assistant') {
+                      <span class="work-br-review">[conferência de IA]</span>
+                    }
+                  }
+                </p>
+              }
               @if (work.entityId) {
                 <button
                   appRecordCard

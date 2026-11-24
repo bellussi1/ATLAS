@@ -215,10 +215,27 @@
   font: 700 1.25rem/1 var(--font-sans);
 }
 .work-meta,
-.work-edition {
+.work-edition,
+.work-br-edition {
   margin: 0;
   color: var(--color-ink-muted);
   font: var(--text-caption)/1.4 var(--font-mono);
+}
+.work-br-edition {
+  margin-top: 0.35rem;
+}
+.work-br-source {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.work-br-source:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+.work-br-review {
+  margin-left: 0.35rem;
+  color: var(--color-ink-muted);
 }
 .work-kind {
   margin-right: 0.35rem;
