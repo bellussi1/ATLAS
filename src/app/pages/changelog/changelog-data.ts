@@ -23,6 +23,38 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.12.0',
+    date: '24/11/2026',
+    isoDate: '2026-11-24',
+    title: 'Densificação do grafo com fontes primárias e traduções EN sob demanda',
+    summary:
+      'Conexão de 15 nós isolados via modelos locais, adição de 19 nós de documentos primários, obras clássicas e recepção latino-americana (CEPAL), além de traduções em inglês particionadas sob demanda com glossário.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.12.0',
+    sections: [
+      {
+        title: 'Novidades',
+        items: [
+          {
+            scope: 'Internacionalização (i18n)',
+            text: 'Traduções em inglês particionadas por pacotes sob demanda, com glossário e tratamento gracioso de revisões desatualizadas.',
+            route: '/',
+          },
+        ],
+      },
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Conexão de 15 nós isolados via Ollama local e inclusão de 19 nós de fontes primárias, clássicos políticos, CEPAL e recepção no Brasil e na América Latina (#119, #8).',
+            route: '/grafos',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.11.0',
     date: '24/11/2026',
     isoDate: '2026-11-24',
