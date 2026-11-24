@@ -23,6 +23,37 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.10.1',
+    date: '24/11/2026',
+    isoDate: '2026-11-24',
+    title: 'Saneamento de predicados do grafo e fontes primárias piloto',
+    summary:
+      'Padronização de predicados relacionais no grafo canônico e incorporação do lote piloto de documentos primários e atos normativos verificados.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.10.1',
+    sections: [
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Normalização de predicados relacionais e inclusão de fontes primárias piloto com evidências rastreáveis (#119).',
+            route: '/grafos',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Fluxo de desenvolvimento',
+            text: 'Verificação de formatação no gancho pré-commit restrita aos arquivos preparados em stage.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.10.0',
     date: '24/11/2026',
     isoDate: '2026-11-24',
