@@ -44,7 +44,11 @@ describe('ContentRepository generated assets', () => {
   it('loads only a requested collection and shares its cached request with full loading', async () => {
     const repository = TestBed.inject(ContentRepository);
     const atlas = await repository.loadCollection('atlas-liberalism');
-    expect(atlas?.entities).toHaveLength(27);
+    const expectedLiberalism = methodologyKnowledgeGraph.atlases.find(
+      (item) => item.id === 'atlas-liberalism',
+    )!;
+    expect(atlas?.entities).toHaveLength(expectedLiberalism.entities.length);
+    expect(atlas?.entities.length).toBeGreaterThanOrEqual(27);
     expect(reads).toHaveLength(3);
     expect(reads.some((path) => path.includes('atlas-marx-valor'))).toBe(false);
     const [first, second] = await Promise.all([
