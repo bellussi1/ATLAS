@@ -57712,6 +57712,13 @@
       "url": "https://www.britannica.com/topic/Time-American-magazine",
       "edition": "Encyclopædia Britannica",
       "publicationDate": null
+    },
+    {
+      "id": "src-fc-armed-struggle-against-the-brazilian-military-di-e3ae99ec",
+      "title": "Armed struggle against the Brazilian military dictatorship",
+      "url": "https://en.wikipedia.org/wiki/Armed_struggle_against_the_Brazilian_military_dictatorship",
+      "edition": "Wikipédia (en); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -129870,6 +129877,13 @@
       "locator": "Verbete Wikipedia sobre Verão",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Relação climática e ambiental."
+    },
+    {
+      "id": "ev-fc-6e2c15bd",
+      "sourceId": "src-fc-armed-struggle-against-the-brazilian-military-di-e3ae99ec",
+      "locator": "all of the left organizations of the period carried out urban armed action. Organizations that were involved in armed actions, such as ALN, COLINA and VPR, grew rapidly in number.",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -175056,7 +175070,8 @@
     },
     { "id": "cit-lote2-18", "evidenceId": "ev-lote2-18", "relation": "supports" },
     { "id": "cit-lote2-20", "evidenceId": "ev-lote2-20", "relation": "supports" },
-    { "id": "cit-lote2-21", "evidenceId": "ev-lote2-21", "relation": "supports" }
+    { "id": "cit-lote2-21", "evidenceId": "ev-lote2-21", "relation": "supports" },
+    { "id": "cit-ev-fc-6e2c15bd", "evidenceId": "ev-fc-6e2c15bd", "relation": "supports" }
   ],
   "claims": [
     {
@@ -247453,6 +247468,14 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-lote2-20"]
+    },
+    {
+      "id": "claim-fc-wiki-topic-comando-de-libertacao-nacional-cccff887",
+      "entityId": "wiki-topic-comando-de-libertacao-nacional",
+      "text": "A COLINA foi uma das organizações da esquerda que adotou ações armadas contra a ditadura militar brasileira.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-6e2c15bd"]
     }
   ],
   "reviews": [
@@ -319751,6 +319774,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-claim-fc-wiki-topic-comando-de-libertacao-nacional-cccff887",
+      "claimId": "claim-fc-wiki-topic-comando-de-libertacao-nacional-cccff887",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [
