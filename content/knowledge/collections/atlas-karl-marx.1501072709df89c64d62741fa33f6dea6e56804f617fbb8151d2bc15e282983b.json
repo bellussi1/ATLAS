@@ -4,7 +4,7 @@
   "title": "Karl Marx: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-antigo-testamento",
     "wiki-topic-cristianismo",
@@ -332,7 +332,12 @@
       "summary": "Instituição localizada em Londres, fundada em 7 de junho de 1753 e aberta ao público em 15 de janeiro de 1759. Reúne acervo de mais de sete milhões de objetos de todos os continentes, entre eles a Pedra de Roseta e os mármores de Elgin. O texto a apresenta como o primeiro grande museu público, gratuito, secular e nacional do mundo, e registra sua formação a partir de três grandes coleções. Também aparece a disputa com a Grécia pelas peças do Partenon.",
       "aliases": ["British Museum"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1753,
+        "endYear": null,
+        "precision": "year",
+        "label": "1753–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -492,7 +497,12 @@
       "summary": "A Universidade do Chile foi estabelecida pelo Estado chileno em 17 de setembro de 1842, substituindo a Universidade Colonial de Sán Felipe, e é a primeira universidade republicana do país. Sua casa central, em Santiago, é conhecida como Casa de Bello, em homenagem a Andrés Bello, seu primeiro reitor. Segundo o artigo, reúne estudantes de graduação e pós-graduação em 13 campi e é apontada como principal centro de investigação científica do Chile. Importa por ser uma das 16 universidades do Consórcio de Universidades Estatais do Chile e por seu papel na cultura nacional desde a criação.",
       "aliases": ["Casa de Bello"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1842,
+        "endYear": null,
+        "precision": "year",
+        "label": "1842–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -549,7 +559,12 @@
         "Universidade de Frederico-Guilherme"
       ],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1810,
+        "endYear": null,
+        "precision": "year",
+        "label": "1810–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
