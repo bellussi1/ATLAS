@@ -14457,6 +14457,19 @@
         "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Russa_de_1917",
         "retrievedAt": "2026-11-23"
       }
+    },
+    {
+      "id": "rel-exp-work-capital-volume-i-person-friedrich-engels",
+      "fromEntityId": "work-capital-volume-i",
+      "toEntityId": "person-friedrich-engels",
+      "type": "documented-association",
+      "label": "teve edição inglesa organizada por",
+      "reverseLabel": "organizou a edição inglesa de",
+      "context": "[conferência de IA] Publicado originalmente em alemão em 1867 por Karl Marx e traduzido ao inglês em 1887 por Samuel Moore e Edward Aveling sob edição de Friedrich Engels, O Capital (Volume I) inicia a análise do modo de produção capitalista pelo exame da mercadoria.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-primary-capital-vol1-ch1-commodities"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

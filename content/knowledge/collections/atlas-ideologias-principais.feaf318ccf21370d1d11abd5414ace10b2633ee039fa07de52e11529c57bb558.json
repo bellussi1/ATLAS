@@ -16293,6 +16293,132 @@
         "url": "https://pt.wikipedia.org/wiki/Tito%C3%ADsmo",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ecologia-profunda-wiki-topic-ambientalismo",
+      "fromEntityId": "wiki-topic-ecologia-profunda",
+      "toEntityId": "wiki-topic-ambientalismo",
+      "type": "documented-association",
+      "label": "pertence ao",
+      "reverseLabel": "inclui",
+      "context": "[conferência de IA] A ecologia profunda é apresentada como uma corrente do ambientalismo e da filosofia ambiental elaborada inicialmente por Arne Næss, que cunhou o termo em 1972.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ecologia-profunda-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ecologia_profunda",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ecologia-profunda-wiki-topic-murray-bookchin",
+      "fromEntityId": "wiki-topic-ecologia-profunda",
+      "toEntityId": "wiki-topic-murray-bookchin",
+      "type": "reacted_against",
+      "label": "foi atacada por",
+      "reverseLabel": "atacou",
+      "context": "[conferência de IA] Em 1987, Murray Bookchin fez um ataque à ecologia profunda em um congresso do movimento verde estadunidense em Amherst.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ecologia-profunda-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ecologia_profunda",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-republica-de-weimar-wiki-topic-nacional-bolchevismo",
+      "fromEntityId": "wiki-topic-republica-de-weimar",
+      "toEntityId": "wiki-topic-nacional-bolchevismo",
+      "type": "documented-association",
+      "label": "abrigou debates sobre",
+      "reverseLabel": "manifestou-se durante a",
+      "context": "[conferência de IA] Louis Dupeux publicou ensaio sobre os sentidos da expressão nacional-bolchevismo na República de Weimar. (1974).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Nacional-bolchevismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-eva-peron-wiki-topic-peronismo",
+      "fromEntityId": "wiki-topic-eva-peron",
+      "toEntityId": "wiki-topic-peronismo",
+      "type": "documented-association",
+      "label": "organizou",
+      "reverseLabel": "teve como organizadora",
+      "context": "[conferência de IA] Eva Perón foi organizadora central e símbolo do Partido Peronista Feminino.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-peronismo-011", "ev-onda1b-eva-peron-argentina-gob"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Peronismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-person-karl-marx-wiki-topic-aceleracionismo",
+      "fromEntityId": "person-karl-marx",
+      "toEntityId": "wiki-topic-aceleracionismo",
+      "type": "documented-association",
+      "label": "é citado como precursor pelo",
+      "reverseLabel": "cita como exemplo discurso de",
+      "context": "[conferência de IA] Karl Marx fez o discurso Sobre a questão do livre-câmbio, citado como exemplo de ideia aceleracionista. (1848).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-aceleracionismo-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Aceleracionismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-progressismo-wiki-topic-feminismo",
+      "fromEntityId": "wiki-topic-progressismo",
+      "toEntityId": "wiki-topic-feminismo",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] No contexto político, o progressismo refere-se sobretudo à concepção de que o progresso humano é viabilizado pela liberdade civil, pela defesa dos direitos de minorias e do feminismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-progressismo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Progressismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-aceleracionismo-ideology-marxism",
+      "fromEntityId": "ideology-marxism",
+      "toEntityId": "wiki-topic-aceleracionismo",
+      "type": "documented-association",
+      "label": "é associado por Mark Fisher ao",
+      "reverseLabel": "é atribuído como traço por Fisher ao",
+      "context": "[conferência de IA] Para Mark Fisher, o marxismo não é nada se não for aceleracionista.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-aceleracionismo-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Aceleracionismo",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []
