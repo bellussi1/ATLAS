@@ -1,23 +1,41 @@
 import { inject, Injector } from '@angular/core';
-import { type ResolveFn } from '@angular/router';
+import { type ActivatedRouteSnapshot, type ResolveFn } from '@angular/router';
+import { I18nService } from '@core/i18n/i18n.service';
 import { firstValueFrom } from 'rxjs';
 
-export const knowledgeContentResolver: ResolveFn<unknown> = () => {
+function requestedLocale(route: ActivatedRouteSnapshot, injector: Injector): string | null {
+  const param = route.queryParamMap.get('idioma');
+  if (param) return param;
+  const active = injector.get(I18nService).locale();
+  return active === 'pt-BR' ? null : active;
+}
+
+export const knowledgeContentResolver: ResolveFn<unknown> = async (route) => {
   const injector = inject(Injector);
-  return import('@core/content/repositories/content-repository.service').then(
-    ({ ContentRepository }) => firstValueFrom(injector.get(ContentRepository).loadKnowledgeGraph()),
-  );
+  const { ContentRepository } =
+    await import('@core/content/repositories/content-repository.service');
+  const repository = injector.get(ContentRepository);
+  const graph = await firstValueFrom(repository.loadKnowledgeGraph());
+  if (requestedLocale(route, injector) === 'en') {
+    await repository.loadLocaleEntities('en').catch(() => null);
+  }
+  return graph;
 };
 
 /**
  * Readings and records need the graph, relations and the id index, not the explorer's full-text
  * index; the release's lean bundle carries them without that weight.
  */
-export const readingContentResolver: ResolveFn<unknown> = () => {
+export const readingContentResolver: ResolveFn<unknown> = async (route) => {
   const injector = inject(Injector);
-  return import('@core/content/repositories/content-repository.service').then(
-    ({ ContentRepository }) => firstValueFrom(injector.get(ContentRepository).loadReadingGraph()),
-  );
+  const { ContentRepository } =
+    await import('@core/content/repositories/content-repository.service');
+  const repository = injector.get(ContentRepository);
+  const graph = await firstValueFrom(repository.loadReadingGraph());
+  if (requestedLocale(route, injector) === 'en') {
+    await repository.loadLocaleEntities('en').catch(() => null);
+  }
+  return graph;
 };
 
 /**

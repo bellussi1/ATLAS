@@ -4,7 +4,7 @@
   "title": "Atlas de Marxismo e Comunismo",
   "description": "Rede exploratória de autores e tradições; dados Wikimedia são camadas de descoberta e estrutura, com revisão editorial humana pendente.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-23",
   "entityIds": [
     "person-karl-marx",
     "person-adam-smith",
@@ -47,7 +47,8 @@
     "work-critique-of-the-gotha-program",
     "work-imperialism-the-highest-stage-of-capitalism",
     "work-materialism-and-empirio-criticism",
-    "work-the-work-of-art-in-the-age-of-mechanical-reproduction"
+    "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+    "person-astrogildo-pereira"
   ],
   "entities": [
     {
@@ -1975,6 +1976,40 @@
         "attribution": "Categorias e links consultados na página “A Obra de Arte na Era de Sua Reprodutibilidade Técnica”, Wikipedia (pt). Descrição estruturada do Wikidata (Q1169425), sob CC0."
       },
       "kind": "work"
+    },
+    {
+      "id": "person-astrogildo-pereira",
+      "slug": "astrogildo-pereira",
+      "title": "Astrogildo Pereira",
+      "summary": "Jornalista, escritor, crítico literário e militante político brasileiro (1890–1965). Oriundo do movimento anarquista, participou da fundação do Partido Comunista do Brasil em 1922 e destacou-se como ensaísta sobre literatura e história social brasileira.",
+      "aliases": ["Astrogildo Pereira Duarte Silva"],
+      "context": "Personagem-chave da recepção inicial do marxismo no Brasil; após afastar-se da direção partidária no início da década de 1930, dedicou-se ao ensaísmo histórico e à crítica literária, especialmente sobre Machado de Assis.",
+      "temporalExtent": {
+        "startYear": 1890,
+        "endYear": 1965,
+        "precision": "year",
+        "label": "1890–1965"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Da militância anarquista à fundação do PCB",
+          "paragraphs": [
+            "Nascido no estado do Rio de Janeiro em 1890, atuou na imprensa operária libertária nas décadas de 1910 e articulou em março de 1922 o congresso de fundação do Partido Comunista do Brasil, do qual foi secretário-geral."
+          ]
+        },
+        {
+          "heading": "Ensaísmo e cultura",
+          "paragraphs": [
+            "A partir dos anos 1930 concentrou-se na crítica literária e no debate cultural brasileiro, deixando ensaios sobre Machado de Assis, Lima Barreto e a formação social do país."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "person"
     }
   ],
   "sources": [
@@ -2774,6 +2809,20 @@
       "title": "Manifesto do Partido Comunista",
       "url": "https://www.marxists.org/portugues/marx/1848/ManifestoDoPartidoComunista/index.htm",
       "edition": "Marxists Internet Archive (Seção em Português) — obra clássica de Karl Marx e Friedrich Engels (fevereiro de 1848) em domínio público",
+      "publicationDate": null
+    },
+    {
+      "id": "src-lote2-19",
+      "title": "Lutas operárias que antecederam a fundação do PCB, por Astrogildo Pereira",
+      "url": "https://www.marxists.org/portugues/pereira/1952/04/lutas.htm",
+      "edition": "Marxists Internet Archive — Seção em Português (texto de abril de 1952; licença GNU Free Documentation License — GFDL)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-lote2-22",
+      "title": "PEREIRA, Astrojildo Duarte Silva — Dicionário Histórico-Biográfico Brasileiro (FGV CPDOC)",
+      "url": "https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/astrojildo-pereira-duarte-silva",
+      "edition": "FGV CPDOC — Dicionário Histórico-Biográfico Brasileiro (paráfrase atribuída)",
       "publicationDate": null
     }
   ],
@@ -5150,6 +5199,20 @@
       "locator": "Dualidade de poderes: *Dvoyevlastiye* — \"O grupo político que mais problemas causou a Kerensky, e que acabaria por derrubá-lo, foi o Partido Bolchevique, liderado por Lenin.\"",
       "accessedAt": "2026-11-23",
       "note": "[conferência de IA] Trecho literal da seção indicada na fonte enciclopédica sob licença CC BY-SA 4.0."
+    },
+    {
+      "id": "ev-lote2-19",
+      "sourceId": "src-lote2-19",
+      "locator": "Relato histórico de Astrogildo Pereira sobre o movimento operário e a fundação do PCB (1952)",
+      "accessedAt": "2026-11-23",
+      "note": "Texto de abril de 1952 (autor falecido em 1965) preservado no Marxists Internet Archive sob licença GNU Free Documentation License (GFDL)."
+    },
+    {
+      "id": "ev-lote2-22",
+      "sourceId": "src-lote2-22",
+      "locator": "Verbete biográfico 'Astrojildo Pereira Duarte Silva' — fundação do PCB, missão junto a Prestes (1927), crítica literária e articulações até 1965",
+      "accessedAt": "2026-11-23",
+      "note": "Verbete biográfico do Dicionário Histórico-Biográfico Brasileiro (FGV CPDOC; paráfrase atribuída)."
     }
   ],
   "citations": [
@@ -6412,7 +6475,9 @@
       "id": "cit-ev-primary-capital-vol1-ch1-commodities",
       "evidenceId": "ev-primary-capital-vol1-ch1-commodities",
       "relation": "supports"
-    }
+    },
+    { "id": "cit-lote2-19", "evidenceId": "ev-lote2-19", "relation": "supports" },
+    { "id": "cit-lote2-22", "evidenceId": "ev-lote2-22", "relation": "supports" }
   ],
   "claims": [
     {
@@ -8422,6 +8487,22 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-ev-primary-capital-vol1-ch1-commodities"]
+    },
+    {
+      "id": "clm-lote2-19a",
+      "entityId": "person-astrogildo-pereira",
+      "text": "Astrogildo Pereira participou da fundação do Partido Comunista do Brasil em março de 1922 após trajetória inicial na imprensa anarquista e operária.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-19", "cit-lote2-22"]
+    },
+    {
+      "id": "clm-lote2-19b",
+      "entityId": "person-astrogildo-pereira",
+      "text": "Em texto de 1952, Astrogildo Pereira registrou o papel das greves e organizações operárias da Primeira República nos antecedentes da fundação do partido.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-19", "cit-lote2-22"]
     }
   ],
   "reviews": [
@@ -10432,6 +10513,22 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Registro baseado na abertura do Capítulo 1 de O Capital (Volume I) em domínio público; revisão humana não registrada."
+    },
+    {
+      "id": "rev-lote2-19a",
+      "claimId": "clm-lote2-19a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-19b",
+      "claimId": "clm-lote2-19b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
     }
   ],
   "assetLicenses": [
@@ -14457,6 +14554,81 @@
         "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Russa_de_1917",
         "retrievedAt": "2026-11-23"
       }
+    },
+    {
+      "id": "rel-exp-work-capital-volume-i-person-friedrich-engels",
+      "fromEntityId": "work-capital-volume-i",
+      "toEntityId": "person-friedrich-engels",
+      "type": "documented-association",
+      "label": "teve edição inglesa organizada por",
+      "reverseLabel": "organizou a edição inglesa de",
+      "context": "[conferência de IA] Publicado originalmente em alemão em 1867 por Karl Marx e traduzido ao inglês em 1887 por Samuel Moore e Edward Aveling sob edição de Friedrich Engels, O Capital (Volume I) inicia a análise do modo de produção capitalista pelo exame da mercadoria.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-primary-capital-vol1-ch1-commodities"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-71",
+      "fromEntityId": "person-astrogildo-pereira",
+      "toEntityId": "wiki-topic-partido-comunista-brasileiro",
+      "type": "participated_in",
+      "label": "participou da fundação e da primeira direção do",
+      "reverseLabel": "teve entre seus fundadores",
+      "context": "[conferência de IA] Foi um dos nove delegados fundadores do partido em março de 1922 e seu primeiro secretário-geral.",
+      "temporalExtent": {
+        "startYear": 1922,
+        "endYear": 1931,
+        "precision": "range",
+        "label": "1922–1931"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-19", "ev-lote2-22"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-72",
+      "fromEntityId": "person-astrogildo-pereira",
+      "toEntityId": "person-luiz-carlos-prestes",
+      "type": "associated_with",
+      "label": "atuou no mesmo campo comunista brasileiro que",
+      "reverseLabel": "manteve interlocução política e partidária com",
+      "context": "[conferência de IA] Como dirigente do PCB na década de 1920, articulou contatos iniciais com Prestes em Buenos Aires.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-22"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-73",
+      "fromEntityId": "person-astrogildo-pereira",
+      "toEntityId": "person-caio-prado-junior",
+      "type": "associated_with",
+      "label": "compartilhou o debate intelectual marxista brasileiro com",
+      "reverseLabel": "compartilhou o campo intelectual marxista brasileiro com",
+      "context": "[conferência de IA] Ambos integraram a produção ensaística e editorial vinculada ao marxismo no Brasil no século XX.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-22"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-74",
+      "fromEntityId": "person-astrogildo-pereira",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "atuou no movimento operário e na crítica cultural do",
+      "reverseLabel": "teve no movimento operário e na crítica literária a atuação de",
+      "context": "[conferência de IA] Militante operário, jornalista e ensaísta literário no Brasil entre 1910 e 1965.",
+      "temporalExtent": {
+        "startYear": 1890,
+        "endYear": 1965,
+        "precision": "range",
+        "label": "1890–1965"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-22"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

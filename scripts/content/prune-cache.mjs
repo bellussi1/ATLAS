@@ -14,7 +14,7 @@
 import { readdir, readFile, stat, unlink } from 'node:fs/promises';
 import { join } from 'node:path';
 
-import { parsePointer, pointerPath, projectRoot } from './r2-content.mjs';
+import { collectLocaleResources, parsePointer, pointerPath, projectRoot } from './r2-content.mjs';
 
 const dryRun = process.argv.includes('--dry-run');
 const cache = join(projectRoot, 'generated/content-cache');
@@ -41,6 +41,9 @@ function collectPointerKeys(pointer) {
   for (const pkg of Object.values(pointer.readingPackages ?? {})) {
     keys.add(`c/${pkg.sha256}.json`);
   }
+  for (const resource of collectLocaleResources(pointer.locales)) {
+    keys.add(`c/${resource.sha256}.json`);
+  }
   for (const item of pointer.media ?? []) keys.add(item.key);
   return keys;
 }
@@ -64,6 +67,7 @@ async function collectManifestFiles() {
   add(manifest.networkBundle);
   add(manifest.readingBundle);
   for (const pkg of Object.values(manifest.readingPackages ?? {})) add(pkg);
+  for (const resource of collectLocaleResources(manifest.locales)) add(resource);
   return files;
 }
 

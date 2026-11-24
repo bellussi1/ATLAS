@@ -3,6 +3,7 @@ import { type ResolveFn } from '@angular/router';
 import { catalogueUrl, explorerCatalogues } from '@core/content/queries/explorer-catalogues';
 import { catalogueForKind } from '@core/content/queries/knowledge-explorer';
 import { localizedEntity } from '@core/content/queries/localized-content';
+import { I18nService } from '@core/i18n/i18n.service';
 import { firstValueFrom } from 'rxjs';
 
 async function loadedRepository() {
@@ -11,18 +12,18 @@ async function loadedRepository() {
     await import('@core/content/repositories/content-repository.service');
   const repository = injector.get(ContentRepository);
   await firstValueFrom(repository.loadReadingGraph());
-  return repository;
+  return { repository, i18n: injector.get(I18nService) };
 }
 
-async function knowledgeEntity(slug: string | null, locale: string | null) {
-  const repository = await loadedRepository();
+async function knowledgeEntity(slug: string | null, queryLocale: string | null) {
+  const { repository, i18n } = await loadedRepository();
+  const locale = queryLocale ?? (i18n.locale() === 'pt-BR' ? null : i18n.locale());
+  if (locale === 'en') {
+    await repository.loadLocaleEntities('en').catch(() => null);
+  }
   const entity = repository.findEntityBySlug(slug);
   return entity
-    ? localizedEntity(
-        entity,
-        locale,
-        repository.discoveryIndex.find((e) => e.id === entity.id)?.translations,
-      ).entity
+    ? localizedEntity(entity, locale, repository.entityTranslations(entity.id, locale)).entity
     : undefined;
 }
 
@@ -44,7 +45,7 @@ export const knowledgeEntryDescriptionResolver: ResolveFn<string> = async (route
 export const knowledgeEntryCatalogueResolver: ResolveFn<
   { label: string; url: string } | undefined
 > = async (route) => {
-  const repository = await loadedRepository();
+  const { repository } = await loadedRepository();
   const entity = repository.findEntityBySlug(route.paramMap.get('slug'));
   const kind = entity
     ? repository.discoveryIndex.find((item) => item.id === entity.id)?.kind

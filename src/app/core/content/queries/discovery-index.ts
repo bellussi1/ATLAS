@@ -8,7 +8,10 @@ import type {
   Scope,
   Source,
 } from '@core/content/models/content-schema';
-import type { ContentTranslation } from '@core/content/models/content-translation';
+import type {
+  ContentTranslation,
+  LocaleEntitiesPack,
+} from '@core/content/models/content-translation';
 import { readingPath } from '@core/routing/reading-routes';
 
 import { catalogueUrl } from './explorer-catalogues';
@@ -315,11 +318,12 @@ export function buildDiscoveryIndex(
 
   for (const { atlas, entity } of allEntities) {
     const state = entityState(atlas, entity.id, entity.editorialStatus);
+    const entityTranslations = translations.filter(
+      (t) => t.entityId === entity.id && t.review.status === 'approved',
+    );
     const entry: DiscoveryIndexEntry = {
       sourceLocale: entity.textLocale ?? 'und',
-      translations: translations.filter(
-        (t) => t.entityId === entity.id && t.review.status === 'approved',
-      ),
+      ...(entityTranslations.length ? { translations: entityTranslations } : {}),
       id: entity.id,
       title: entity.title,
       summary: entity.summary,
@@ -333,14 +337,12 @@ export function buildDiscoveryIndex(
       context: entity.context,
       backlinks: [],
       searchText: searchContent([
-        translations
-          .filter((t) => t.entityId === entity.id && t.review.status === 'approved')
-          .map((t) => [
-            t.text.title,
-            t.text.summary,
-            t.text.context,
-            t.text.sections.map((s) => [s.heading, s.paragraphs]),
-          ]),
+        entityTranslations.map((t) => [
+          t.text.title,
+          t.text.summary,
+          t.text.context,
+          t.text.sections.map((s) => [s.heading, s.paragraphs]),
+        ]),
         entity.title,
         entity.summary,
         entity.aliases,
@@ -432,6 +434,34 @@ export function buildDiscoveryIndex(
   if (errors.length)
     throw new Error(`Índice de descoberta contém destinos inválidos: ${errors.join('; ')}`);
   return entries;
+}
+
+/**
+ * Merges an on-demand locale entity pack into the default index without mutating PT-BR entries.
+ * Returns the original array untouched when no pack is active (zero extra cost in PT-BR).
+ */
+export function localizeDiscoveryIndex(
+  entries: readonly DiscoveryIndexEntry[],
+  pack: LocaleEntitiesPack | null | undefined,
+): DiscoveryIndexEntry[] {
+  if (!pack) return entries as DiscoveryIndexEntry[];
+  return entries.map((entry) => {
+    const translation = pack.entries[entry.id];
+    if (translation?.review.status !== 'approved') return entry;
+    const translatedSearch = entry.searchText
+      ? `${entry.searchText} ${searchContent([
+          translation.text.title,
+          translation.text.summary,
+          translation.text.context,
+          translation.text.sections.map((section) => [section.heading, section.paragraphs]),
+        ])}`
+      : '';
+    return {
+      ...entry,
+      translations: [translation],
+      searchText: translatedSearch,
+    };
+  });
 }
 
 function addSourceBacklinks(

@@ -1,5 +1,12 @@
 import { isPlatformBrowser } from '@angular/common';
-import { inject, Injectable, makeStateKey, PLATFORM_ID, TransferState } from '@angular/core';
+import {
+  inject,
+  Injectable,
+  makeStateKey,
+  PLATFORM_ID,
+  signal,
+  TransferState,
+} from '@angular/core';
 import { mirrorIndexSchema, mirrorSlot } from '@core/content/media/mirror-index';
 import {
   adjacencySchema,
@@ -28,6 +35,11 @@ import {
   publishedAtlasSchema,
   publishedKnowledgeGraphSchema,
 } from '@core/content/models/content-schema';
+import {
+  type ContentTranslation,
+  type LocaleEntitiesPack,
+  localeEntitiesPackSchema,
+} from '@core/content/models/content-translation';
 import {
   filterKnowledgeRelations,
   type KnowledgeEntityQuery,
@@ -78,6 +90,8 @@ export class ContentRepository {
   private depth: ContentDepth = 'full';
   private dossierSlug: string | null = null;
   private readonly readings = new Map<string, Promise<IdeologyBundle | null>>();
+  private readonly localeEntities = signal<Readonly<Partial<Record<'en', LocaleEntitiesPack>>>>({});
+  private readonly localeEntitiesLoads = new Map<'en', Promise<LocaleEntitiesPack | null>>();
 
   get knowledgeGraph(): KnowledgeGraph {
     if (!this.state) throw new Error('Carregue o conteúdo antes de criar a página.');
@@ -187,6 +201,54 @@ export class ContentRepository {
   }
   queryRelations(id: string, query: KnowledgeRelationQuery = {}) {
     return filterKnowledgeRelations(this.requireState().adjacency[id] ?? [], query);
+  }
+  /**
+   * Fetches the on-demand entity translation pack only when a non-default locale (`en`) is
+   * active; returns null in `pt-BR` or on older releases without `locales`, keeping zero extra bytes
+   * on the default Portuguese path.
+   */
+  loadLocaleEntities(locale: string | null | undefined): Promise<LocaleEntitiesPack | null> {
+    if (locale !== 'en') return Promise.resolve(null);
+    const loaded = this.localeEntities().en;
+    if (loaded) return Promise.resolve(loaded);
+    const bundled = this.state?.locales?.en?.entities;
+    if (bundled) {
+      this.localeEntities.update((current) => ({ ...current, en: bundled }));
+      return Promise.resolve(bundled);
+    }
+    let pending = this.localeEntitiesLoads.get('en');
+    if (!pending) {
+      pending = (async () => {
+        const pointer = await this.getPointer();
+        const resource =
+          pointer.locales?.en?.entities ?? (await this.getManifest()).locales?.en?.entities;
+        if (!resource) return null;
+        const pack = localeEntitiesPackSchema.parse(
+          await this.resource(resource, 'locale-en-entities.json'),
+        );
+        this.localeEntities.update((current) => ({ ...current, en: pack }));
+        return pack;
+      })().catch((error: unknown) => {
+        this.localeEntitiesLoads.delete('en');
+        throw error;
+      });
+      this.localeEntitiesLoads.set('en', pending);
+    }
+    return pending;
+  }
+  localeEntitiesPack(locale: string | null | undefined): LocaleEntitiesPack | null {
+    if (locale !== 'en') return null;
+    return this.localeEntities().en ?? this.state?.locales?.en?.entities ?? null;
+  }
+  entityTranslations(
+    entityId: string,
+    locale: string | null | undefined,
+  ): readonly ContentTranslation[] {
+    if (locale === 'en') {
+      const fromPack = this.localeEntitiesPack('en')?.entries[entityId];
+      if (fromPack) return [fromPack];
+    }
+    return this.state?.search.find((entry) => entry.id === entityId)?.translations ?? [];
   }
   /**
    * Starts fetching the full bundle into the in-flight request cache before the user navigates.

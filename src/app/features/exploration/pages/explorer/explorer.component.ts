@@ -22,7 +22,10 @@ import {
   Scroll,
 } from '@angular/router';
 import { entityMedia } from '@core/content/media/asset-license';
-import type { DiscoveryIndexEntry } from '@core/content/queries/discovery-index';
+import {
+  type DiscoveryIndexEntry,
+  localizeDiscoveryIndex,
+} from '@core/content/queries/discovery-index';
 import {
   catalogueUrl,
   explorerCatalogues,
@@ -164,21 +167,25 @@ export class ExplorerComponent {
       !this.editorialList() &&
       (!this.showLayers || this.layer() === 'registros'),
   );
+  readonly requestedLocale = computed(
+    () =>
+      this.params().get('idioma') ?? (this.i18n.locale() === 'pt-BR' ? null : this.i18n.locale()),
+  );
+  readonly localizedIndex = computed(() =>
+    localizeDiscoveryIndex(
+      this.repository.discoveryIndex,
+      this.repository.localeEntitiesPack(this.requestedLocale()),
+    ),
+  );
   readonly scopeTotal = computed(() =>
     this.facets().scopes.reduce((sum, item) => sum + item.count, 0),
   );
   readonly facets = computed(() =>
-    explorerFacets(
-      this.repository.discoveryIndex,
-      this.catalogue.path,
-      this.layer(),
-      this.scope(),
-      {
-        query: this.params().get('q') ?? '',
-        kind: this.params().get('tipo') ?? '',
-        state: this.params().get('estado') ?? '',
-      },
-    ),
+    explorerFacets(this.localizedIndex(), this.catalogue.path, this.layer(), this.scope(), {
+      query: this.params().get('q') ?? '',
+      kind: this.params().get('tipo') ?? '',
+      state: this.params().get('estado') ?? '',
+    }),
   );
   readonly scopeOptions = computed(() => {
     const counts = new Map(this.facets().scopes.map((item) => [item.value, item.count]));
@@ -197,7 +204,7 @@ export class ExplorerComponent {
     ];
   });
   readonly results = computed(() =>
-    explorerEntries(this.repository.discoveryIndex, {
+    explorerEntries(this.localizedIndex(), {
       catalogue: this.catalogue.path,
       query: this.params().get('q') ?? '',
       kind: this.params().get('tipo') ?? '',
@@ -209,7 +216,7 @@ export class ExplorerComponent {
   );
   /** Tells the reader when no name matched and the list only cites the term in the text. */
   readonly matchKind = computed(() =>
-    explorerMatchKind(this.repository.discoveryIndex, {
+    explorerMatchKind(this.localizedIndex(), {
       catalogue: this.catalogue.path,
       query: this.params().get('q') ?? '',
       kind: this.params().get('tipo') ?? '',
@@ -304,6 +311,11 @@ export class ExplorerComponent {
   });
   readonly activeFilterCount = computed(() => this.activeFilters().length);
   constructor() {
+    effect(() => {
+      if (this.requestedLocale() === 'en') {
+        void this.repository.loadLocaleEntities('en').catch(() => null);
+      }
+    });
     // Hydration can start the router without the initial query string; the real URL settles it.
     afterNextRender(() => {
       this.phone.set(
@@ -477,9 +489,12 @@ export class ExplorerComponent {
   }
   /** Title and summary in the requested language when an approved translation exists. */
   shown(entry: DiscoveryIndexEntry): { title: string; summary: string; locale: string } {
-    const locale =
-      this.params().get('idioma') ?? (this.i18n.locale() === 'pt-BR' ? null : this.i18n.locale());
-    const text = entry.translations?.find((t) => t.locale === locale)?.text;
+    const locale = this.requestedLocale();
+    const text =
+      (locale
+        ? this.repository.entityTranslations(entry.id, locale).find((t) => t.locale === locale)
+            ?.text
+        : undefined) ?? entry.translations?.find((t) => t.locale === locale)?.text;
     return text
       ? { title: text.title, summary: text.summary, locale: locale! }
       : { title: entry.title, summary: entry.summary, locale: entry.sourceLocale ?? 'und' };

@@ -17,6 +17,18 @@ export function keysForPointers(pointers, extraKeys = []) {
   for (const pointer of pointers) {
     keys.add(`c/${pointer.manifest.sha256}.json`);
     for (const artifact of pointer.artifacts) keys.add(`c/${artifact.sha256}.json`);
+    for (const pkg of Object.values(pointer.readingPackages ?? {})) {
+      keys.add(`c/${pkg.sha256}.json`);
+    }
+    for (const pack of Object.values(pointer.locales ?? {})) {
+      if (!pack) continue;
+      if (pack.entities) keys.add(`c/${pack.entities.sha256}.json`);
+      if (pack.readings) {
+        for (const res of Object.values(pack.readings)) keys.add(`c/${res.sha256}.json`);
+      }
+      if (pack.itineraries) keys.add(`c/${pack.itineraries.sha256}.json`);
+      if (pack.search) keys.add(`c/${pack.search.sha256}.json`);
+    }
     for (const media of pointer.media) keys.add(media.key);
   }
   return keys;
