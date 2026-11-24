@@ -9,7 +9,11 @@
   "summary": "O nazismo, oficialmente nacional-socialismo, é uma ideologia associada a Adolf Hitler e ao Partido Nazista (NSDAP), na Alemanha. O verbete a descreve como uma forma de fascismo que despreza a democracia liberal, incorpora racismo científico, antissemitismo, anticomunismo e eugenia. Seu partido foi fundado em 1919 e o programa de 25 pontos foi proclamado em 1920. O texto trata sua ascensão após a derrota alemã na Primeira Guerra Mundial, a perseguição aos judeus e o Holocausto, em que foram mortos entre 5 e 6 milhões de pessoas nos campos de concentração.",
   "published": false,
   "atlasId": "atlas-nazismo",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-16" },
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-16"
+  },
   "identity": {
     "accent": "teal",
     "palette": "fascismo",
@@ -17,7 +21,9 @@
     "keyVisualization": "timeline"
   },
   "portrait": null,
-  "poster": { "figures": [] },
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
@@ -295,11 +301,31 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "ep-naz-1920", "start": 1920, "end": 1920 },
-            { "itemId": "ep-naz-1923", "start": 1923, "end": 1925 },
-            { "itemId": "ep-naz-1933", "start": 1933, "end": 1933 },
-            { "itemId": "marco-1", "start": 1935, "end": 1935 },
-            { "itemId": "ep-naz-1939", "start": 1939, "end": 1945 }
+            {
+              "itemId": "ep-naz-1920",
+              "start": 1920,
+              "end": 1920
+            },
+            {
+              "itemId": "ep-naz-1923",
+              "start": 1923,
+              "end": 1925
+            },
+            {
+              "itemId": "ep-naz-1933",
+              "start": 1933,
+              "end": 1933
+            },
+            {
+              "itemId": "marco-1",
+              "start": 1935,
+              "end": 1935
+            },
+            {
+              "itemId": "ep-naz-1939",
+              "start": 1939,
+              "end": 1945
+            }
           ],
           "entityIds": ["wiki-topic-nazismo"],
           "markerIds": [],
@@ -620,7 +646,10 @@
       "coverage": "complete",
       "layout": "graph",
       "blocks": [
-        { "type": "atlas", "rootEntityId": "wiki-topic-nazismo" },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-nazismo"
+        },
         {
           "type": "entities",
           "entityIds": [
@@ -680,7 +709,17 @@
               "theme": "Antissemitismo moderno, imperialismo e movimentos totalitários do século XX",
               "why": "Obra clássica de teoria política indispensável para discutir os fundamentos e mecanismos do terror totalitário.",
               "kind": "estudo",
-              "entityId": "wiki-topic-totalitarismo"
+              "entityId": "wiki-topic-totalitarismo",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Origens do totalitarismo",
+                "publisher": "Companhia das Letras",
+                "translator": "Roberto Raposo",
+                "year": "2013",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788535922042/origens-do-totalitarismo",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
             },
             {
               "title": "A ditadura alemã",
@@ -691,7 +730,12 @@
               "theme": "Estrutura política, ascensão do NSDAP e colapso da República de Weimar",
               "why": "Analisa com rigor institucional como a paralisia constitucional alemã permitiu a captura legal e policial do Estado.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "unavailable",
+                "note": "Sem edição brasileira publicada confirmada; circula em português na edição publicada em Portugal (A ditadura alemã, Publicações Europa-América).",
+                "review": "assistant"
+              }
             },
             {
               "title": "A chegada do Terceiro Reich",
@@ -702,7 +746,17 @@
               "theme": "Cultura política alemã desde o Império até a consolidação ditatorial de 1933",
               "why": "Síntese abrangente e acessível sobre a transformação da sociedade e das instituições alemãs na tomada do poder.",
               "kind": "introdução",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A chegada do Terceiro Reich",
+                "publisher": "Editora Planeta",
+                "translator": "Lucia Brito",
+                "year": "2010",
+                "sourceUrl": "https://www.travessa.com.br/a-chegada-do-terceiro-reich/artigo/f3f036cc-da14-46bb-97cb-fcb2b8c939a6",
+                "sourceLabel": "Livraria da Travessa (Editora Planeta)",
+                "review": "assistant"
+              }
             },
             {
               "title": "Mein Kampf (edição histórico-crítica comentada)",
@@ -713,7 +767,13 @@
               "theme": "Fonte primária do programa ideológico e estratégico formulado em 1924–1925",
               "why": "Registro documental primário útil em pesquisa especializada sob mediação crítica que desmonte afirmações falsas da propaganda.",
               "kind": "primária",
-              "entityId": "wiki-topic-mein-kampf"
+              "entityId": "wiki-topic-mein-kampf",
+              "brazilianEdition": {
+                "status": "unavailable",
+                "note": "Sem edição brasileira da edição histórico-crítica comentada publicada pelo Institut für Zeitgeschichte (Munique, 2016).",
+                "sourceUrl": "https://www.ifz-muenchen.de/publikationen/themenreihen/hitler-mein-kampf-eine-kritische-edition",
+                "review": "assistant"
+              }
             }
           ]
         }
