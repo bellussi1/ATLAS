@@ -56755,6 +56755,69 @@
       "url": "https://pt.wikipedia.org/wiki/Fascismo",
       "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
       "publicationDate": null
+    },
+    {
+      "id": "src-primary-onu-charter-1945",
+      "title": "Charter of the United Nations — Preamble and Chapter I",
+      "url": "https://www.un.org/en/about-us/un-charter/preamble",
+      "edition": "Organização das Nações Unidas (ONU) — texto oficial de tratado internacional em domínio público",
+      "publicationDate": "1945-06-26"
+    },
+    {
+      "id": "src-primary-decreto-19841-1945",
+      "title": "Decreto nº 19.841, de 22 de outubro de 1945 (Promulga a Carta das Nações Unidas)",
+      "url": "https://www2.camara.gov.br/legin/fed/decret/1940-1949/decreto-19841-22-outubro-1945-470723-publicacaooriginal-1-pe.html",
+      "edition": "Câmara dos Deputados (Brasil) — ato oficial sem direitos autorais (Lei nº 9.610/1998, art. 8º, IV)",
+      "publicationDate": "1945-10-22"
+    },
+    {
+      "id": "src-primary-uk-parliament-charles-i",
+      "title": "The Civil War — Charles I",
+      "url": "https://www.parliament.uk/about/living-heritage/evolutionofparliament/parliamentarypower/civilwar/overview/charlesi/",
+      "edition": "UK Parliament (Living Heritage) — Open Parliament Licence",
+      "publicationDate": null
+    },
+    {
+      "id": "src-academic-sep-locke-political",
+      "title": "Locke's Political Philosophy",
+      "url": "https://plato.stanford.edu/entries/locke-political/",
+      "edition": "Stanford Encyclopedia of Philosophy (SEP) — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
+      "publicationDate": null
+    },
+    {
+      "id": "src-primary-planalto-cf88",
+      "title": "Constituição da República Federativa do Brasil de 1988",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm",
+      "edition": "Presidência da República — Portal da Legislação (Planalto), ato oficial sem direitos autorais (Lei nº 9.610/1998, art. 8º, IV)",
+      "publicationDate": "1988-10-05"
+    },
+    {
+      "id": "src-academic-fgv-anc-1987",
+      "title": "Assembleia Nacional Constituinte de 1987-88",
+      "url": "https://atlas.fgv.br/marcos/assembleia-nacional-constituinte-de-1987-88",
+      "edition": "Fundação Getulio Vargas (FGV) — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
+      "publicationDate": null
+    },
+    {
+      "id": "src-primary-bdsf-anc-instalacao-1987",
+      "title": "Assembléia Nacional Constituinte : instalação (Revista de Informação Legislativa, v. 24, n. 93)",
+      "url": "https://www2.senado.leg.br/bdsf/handle/id/224180",
+      "edition": "Senado Federal — Biblioteca Digital do Senado Federal (BDSF), acervo institucional público (1987)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-academic-fgv-joao-goulart",
+      "title": "Governo João Goulart (1961–1964)",
+      "url": "https://atlas.fgv.br/marcos/governo-joao-goulart-1961-1964",
+      "edition": "Fundação Getulio Vargas (FGV) — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
+      "publicationDate": null
+    },
+    {
+      "id": "src-educational-memorias-joao-goulart",
+      "title": "João Goulart — Biografias",
+      "url": "https://memoriasdaditadura.org.br/biografias/joao-goulart/",
+      "edition": "Memórias da Ditadura / Instituto Vladimir Herzog — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -128003,6 +128066,83 @@
       "locator": "P800 = Q1169425",
       "accessedAt": "2026-11-08",
       "note": "Walter Benjamin — escreveu — A Obra de Arte na Era de Sua Reprodutibilidade Técnica"
+    },
+    {
+      "id": "ev-primary-carta-onu-preamble",
+      "sourceId": "src-primary-onu-charter-1945",
+      "locator": "Preamble (Carta das Nações Unidas, 1945) — \"WE THE PEOPLES OF THE UNITED NATIONS DETERMINED to save succeeding generations from the scourge of war, which twice in our lifetime has brought untold sorrow to mankind\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Registro em fonte primária de tratado internacional em domínio público, com citação literal do preâmbulo."
+    },
+    {
+      "id": "ev-primary-decreto-19841-1945",
+      "sourceId": "src-primary-decreto-19841-1945",
+      "locator": "Decreto nº 19.841, de 22 de outubro de 1945 — promulgação da Carta das Nações Unidas no ordenamento brasileiro",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Ato oficial brasileiro em domínio público (Lei nº 9.610/1998, art. 8º, IV) conferido pela ementa e data de promulgação."
+    },
+    {
+      "id": "ev-primary-carta-onu-art1",
+      "sourceId": "src-primary-onu-charter-1945",
+      "locator": "Chapter I, Article 1",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Registro em fonte primária de tratado internacional em domínio público referente aos propósitos do Artigo 1º."
+    },
+    {
+      "id": "ev-primary-uk-parliament-charles-i",
+      "sourceId": "src-primary-uk-parliament-charles-i",
+      "locator": "UK Parliament Living Heritage — The Civil War: Charles I",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Síntese documental baseada em acervo institucional público sob Open Parliament Licence (Parlamento do Reino Unido)."
+    },
+    {
+      "id": "ev-academic-sep-locke-civil-war",
+      "sourceId": "src-academic-sep-locke-political",
+      "locator": "Stanford Encyclopedia of Philosophy — Locke's Political Philosophy, seção introdutória / contexto histórico",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência à Stanford Encyclopedia of Philosophy (SEP), sem transcrição literal de trecho protegido."
+    },
+    {
+      "id": "ev-primary-planalto-cf88-preambulo",
+      "sourceId": "src-primary-planalto-cf88",
+      "locator": "Preâmbulo — \"Nós, representantes do povo brasileiro, reunidos em Assembléia Nacional Constituinte para instituir um Estado Democrático, destinado a assegurar o exercício dos direitos sociais e individuais\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Ato oficial brasileiro em domínio público (Lei nº 9.610/1998, art. 8º, IV), com citação literal do Preâmbulo."
+    },
+    {
+      "id": "ev-primary-planalto-cf88-art1",
+      "sourceId": "src-primary-planalto-cf88",
+      "locator": "Título I, Art. 1º — \"Art. 1º A República Federativa do Brasil, formada pela união indissolúvel dos Estados e Municípios e do Distrito Federal, constitui-se em Estado Democrático de Direito\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Ato oficial brasileiro em domínio público (Lei nº 9.610/1998, art. 8º, IV), com citação literal do caput do Art. 1º."
+    },
+    {
+      "id": "ev-academic-fgv-anc-1987",
+      "sourceId": "src-academic-fgv-anc-1987",
+      "locator": "FGV — Marco histórico: Assembleia Nacional Constituinte de 1987-88, texto de apresentação",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência à Fundação Getulio Vargas (FGV), sem transcrição literal de trecho protegido."
+    },
+    {
+      "id": "ev-primary-bdsf-anc-instalacao-1987",
+      "sourceId": "src-primary-bdsf-anc-instalacao-1987",
+      "locator": "Revista de Informação Legislativa, v. 24, n. 93 (1987) — registro da instalação da Assembleia Nacional Constituinte",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Acervo institucional público do Senado Federal (BDSF) conferindo a instalação da Assembleia Nacional Constituinte em 1987."
+    },
+    {
+      "id": "ev-academic-fgv-joao-goulart",
+      "sourceId": "src-academic-fgv-joao-goulart",
+      "locator": "FGV — Marco histórico: Governo João Goulart (1961–1964), texto introdutório",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência à Fundação Getulio Vargas (FGV), sem transcrição literal de trecho protegido."
+    },
+    {
+      "id": "ev-educational-memorias-joao-goulart",
+      "sourceId": "src-educational-memorias-joao-goulart",
+      "locator": "Memórias da Ditadura — Biografias: João Goulart, texto biográfico",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência ao portal Memórias da Ditadura (Instituto Vladimir Herzog), sem transcrição literal de trecho protegido."
     }
   ],
   "citations": [
@@ -173081,7 +173221,62 @@
       "evidenceId": "ev-wiki-topic-juscelino-kubitschek-009",
       "relation": "supports"
     },
-    { "id": "cit-ev-fc-1dc53274", "evidenceId": "ev-fc-1dc53274", "relation": "supports" }
+    { "id": "cit-ev-fc-1dc53274", "evidenceId": "ev-fc-1dc53274", "relation": "supports" },
+    {
+      "id": "cit-ev-primary-carta-onu-preamble",
+      "evidenceId": "ev-primary-carta-onu-preamble",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-decreto-19841-1945",
+      "evidenceId": "ev-primary-decreto-19841-1945",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-carta-onu-art1",
+      "evidenceId": "ev-primary-carta-onu-art1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-uk-parliament-charles-i",
+      "evidenceId": "ev-primary-uk-parliament-charles-i",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-academic-sep-locke-civil-war",
+      "evidenceId": "ev-academic-sep-locke-civil-war",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-planalto-cf88-preambulo",
+      "evidenceId": "ev-primary-planalto-cf88-preambulo",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-planalto-cf88-art1",
+      "evidenceId": "ev-primary-planalto-cf88-art1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-academic-fgv-anc-1987",
+      "evidenceId": "ev-academic-fgv-anc-1987",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-bdsf-anc-instalacao-1987",
+      "evidenceId": "ev-primary-bdsf-anc-instalacao-1987",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-academic-fgv-joao-goulart",
+      "evidenceId": "ev-academic-fgv-joao-goulart",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-educational-memorias-joao-goulart",
+      "evidenceId": "ev-educational-memorias-joao-goulart",
+      "relation": "supports"
+    }
   ],
   "claims": [
     {
@@ -245299,6 +245494,73 @@
       "classification": "contested-claim",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-juscelino-kubitschek-009"]
+    },
+    {
+      "id": "claim-primary-carta-onu-001",
+      "entityId": "wiki-topic-carta-das-nacoes-unidas",
+      "text": "Assinada em São Francisco em 26 de junho de 1945, a Carta das Nações Unidas fundou a ONU com o propósito de preservar as gerações futuras do flagelo da guerra e foi promulgada no Brasil pelo Decreto nº 19.841, de 22 de outubro de 1945.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-primary-carta-onu-preamble", "cit-ev-primary-decreto-19841-1945"]
+    },
+    {
+      "id": "claim-primary-carta-onu-002",
+      "entityId": "wiki-topic-carta-das-nacoes-unidas",
+      "text": "O Artigo 1º da Carta das Nações Unidas define como propósitos da organização manter a paz e a segurança internacionais, desenvolver relações amistosas baseadas na igualdade de direitos e autodeterminação dos povos e promover a cooperação internacional e o respeito aos direitos humanos.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-primary-carta-onu-art1"]
+    },
+    {
+      "id": "claim-primary-guerra-civil-inglesa-001",
+      "entityId": "wiki-topic-guerra-civil-inglesa",
+      "text": "As Guerras Civis Inglesas (1642–1651) opuseram forças parlamentaristas e realistas leais a Carlos I em disputas sobre prerrogativas régias, tributação e religião, culminando no julgamento e execução do rei em janeiro de 1649 e na instauração da República (Commonwealth).",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-primary-uk-parliament-charles-i"]
+    },
+    {
+      "id": "claim-academic-guerra-civil-inglesa-002",
+      "entityId": "wiki-topic-guerra-civil-inglesa",
+      "text": "Segundo a Stanford Encyclopedia of Philosophy, a experiência das guerras civis inglesas e das disputas entre Coroa e Parlamento no século XVII condicionou a defesa de John Locke do governo por consentimento e do direito de resistência.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-academic-sep-locke-civil-war"]
+    },
+    {
+      "id": "claim-primary-cf88-001",
+      "entityId": "wiki-topic-constituicao-brasileira-de-1988",
+      "text": "Promulgada em 5 de outubro de 1988 pela Assembleia Nacional Constituinte, a Constituição brasileira instituiu um Estado Democrático voltado a assegurar direitos sociais e individuais, liberdade, igualdade e justiça.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-primary-planalto-cf88-preambulo"]
+    },
+    {
+      "id": "claim-primary-cf88-002",
+      "entityId": "wiki-topic-constituicao-brasileira-de-1988",
+      "text": "O Art. 1º estabelece a soberania, a cidadania, a dignidade da pessoa humana, os valores sociais do trabalho e da livre iniciativa e o pluralismo político como fundamentos da República, declarando que todo o poder emana do povo.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-primary-planalto-cf88-art1"]
+    },
+    {
+      "id": "claim-primary-anc-1987-001",
+      "entityId": "wiki-topic-assembleia-nacional-constituinte-de-1987",
+      "text": "Instalada em 1º de fevereiro de 1987 com 559 constituintes reunindo unicameralmente deputados federais e senadores, a Assembleia Nacional Constituinte elaborou e promulgou a Constituição de 5 de outubro de 1988.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-academic-fgv-anc-1987", "cit-ev-primary-bdsf-anc-instalacao-1987"]
+    },
+    {
+      "id": "claim-primary-joao-goulart-001",
+      "entityId": "wiki-topic-joao-goulart",
+      "text": "João Goulart exerceu a Presidência da República entre setembro de 1961 e abril de 1964, recuperando o presidencialismo pelo plebiscito de janeiro de 1963 e propondo as Reformas de Base até ser deposto pelo golpe civil-militar de 1964.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": [
+        "cit-ev-academic-fgv-joao-goulart",
+        "cit-ev-educational-memorias-joao-goulart"
+      ]
     }
   ],
   "reviews": [
@@ -317421,6 +317683,70 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-claim-primary-carta-onu-001",
+      "claimId": "claim-primary-carta-onu-001",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Registro baseado no preâmbulo da Carta das Nações Unidas e no Decreto nº 19.841/1945; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-primary-carta-onu-002",
+      "claimId": "claim-primary-carta-onu-002",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Registro baseado no Capítulo I, Artigo 1º da Carta das Nações Unidas; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-primary-guerra-civil-inglesa-001",
+      "claimId": "claim-primary-guerra-civil-inglesa-001",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese documental baseada no portal Living Heritage do Parlamento do Reino Unido; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-academic-guerra-civil-inglesa-002",
+      "claimId": "claim-academic-guerra-civil-inglesa-002",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Paráfrase atribuída à Stanford Encyclopedia of Philosophy (SEP); revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-primary-cf88-001",
+      "claimId": "claim-primary-cf88-001",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Registro baseado no Preâmbulo da Constituição da República Federativa do Brasil de 1988; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-primary-cf88-002",
+      "claimId": "claim-primary-cf88-002",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Registro baseado no Artigo 1º da Constituição da República Federativa do Brasil de 1988; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-primary-anc-1987-001",
+      "claimId": "claim-primary-anc-1987-001",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese documental baseada na Fundação Getulio Vargas (FGV) e na Biblioteca Digital do Senado Federal (BDSF); revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-primary-joao-goulart-001",
+      "claimId": "claim-primary-joao-goulart-001",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese documental baseada na Fundação Getulio Vargas (FGV) e no portal Memórias da Ditadura; revisão humana não registrada."
     }
   ],
   "assetLicenses": [
@@ -348731,10 +349057,10 @@
       "id": "rel-wd-wiki-topic-agencia-central-de-inteligencia-p50-wiki-topic-the-world-factbook",
       "fromEntityId": "wiki-topic-agencia-central-de-inteligencia",
       "toEntityId": "wiki-topic-the-world-factbook",
-      "type": "authored",
+      "type": "wrote",
       "label": "escreveu",
-      "reverseLabel": "foi escrito por",
-      "context": "Autoria declarada no Wikidata.",
+      "reverseLabel": "escrito por",
+      "context": "[conferência de IA] A Agência Central de Inteligência (CIA) é a entidade autora e publicadora de The World Factbook.",
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": [
@@ -351456,19 +351782,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-congresso-dos-estados-unidos-007"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-congresso-wiki-topic-constitui-eff05d",
-      "fromEntityId": "wiki-topic-congresso-nacional-do-brasil",
-      "toEntityId": "wiki-topic-constituicao",
-      "type": "authored",
-      "label": "foi autor de",
-      "reverseLabel": "teve autoria de",
-      "context": "[conferência de IA] Segundo o artigo, D. Pedro I criou um Conselho de Estado para redigir a Constituição, que ele outorgou em 1824.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-congresso-nacional-do-brasil-001"],
       "editorialStatus": "pending"
     },
     {
@@ -354743,11 +355056,15 @@
       "toEntityId": "wiki-topic-joao-goulart",
       "type": "reacted_against",
       "label": "depôs",
-      "reverseLabel": "foi depôs",
+      "reverseLabel": "foi deposto por",
       "context": "[conferência de IA] O regime foi instaurado pelo golpe de Estado de 1964, que depôs o governo João Goulart, eleito democraticamente.",
       "temporalExtent": null,
       "uncertainty": "moderate",
-      "evidenceIds": ["ev-wiki-topic-ditadura-militar-brasileira-001"],
+      "evidenceIds": [
+        "ev-wiki-topic-ditadura-militar-brasileira-001",
+        "ev-academic-fgv-joao-goulart",
+        "ev-educational-memorias-joao-goulart"
+      ],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -356543,14 +356860,15 @@
       "id": "rel-wd-wiki-topic-assembleia-nacional-constituinte-de-1987-p800-wiki-topic-constituicao-brasileira-de-1988",
       "fromEntityId": "wiki-topic-assembleia-nacional-constituinte-de-1987",
       "toEntityId": "wiki-topic-constituicao-brasileira-de-1988",
-      "type": "authored",
-      "label": "escreveu",
-      "reverseLabel": "foi escrito por",
-      "context": "Obra notável declarada no Wikidata.",
+      "type": "documented-association",
+      "label": "elaborou e promulgou",
+      "reverseLabel": "foi elaborada e promulgada por",
+      "context": "[conferência de IA] A Assembleia Nacional Constituinte de 1987–1988 elaborou e promulgou a Constituição brasileira de 1988, conforme registrado no Preâmbulo do texto constitucional.",
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": [
-        "ev-wd-wiki-topic-assembleia-nacional-constituinte-de-1987-p800-wiki-topic-constituicao-brasileira-de-1988"
+        "ev-wd-wiki-topic-assembleia-nacional-constituinte-de-1987-p800-wiki-topic-constituicao-brasileira-de-1988",
+        "ev-primary-planalto-cf88-preambulo"
       ],
       "editorialStatus": "pending",
       "provenance": {
@@ -356885,10 +357203,10 @@
       "id": "rel-wd-wiki-topic-walter-benjamin-p800-work-the-work-of-art-in-the-age-of-mechanical-reproduction",
       "fromEntityId": "wiki-topic-walter-benjamin",
       "toEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
-      "type": "authored",
+      "type": "wrote",
       "label": "escreveu",
-      "reverseLabel": "foi escrito por",
-      "context": "Obra notável declarada no Wikidata.",
+      "reverseLabel": "escrito por",
+      "context": "[conferência de IA] Walter Benjamin escreveu o ensaio \"A Obra de Arte na Era de Sua Reprodutibilidade Técnica\".",
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": [
@@ -358540,6 +358858,60 @@
         "url": "https://pt.wikipedia.org/wiki/Espanha_Franquista",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-primary-vargas-carta-onu-1945",
+      "fromEntityId": "wiki-topic-getulio-vargas",
+      "toEntityId": "wiki-topic-carta-das-nacoes-unidas",
+      "type": "documented-association",
+      "label": "promulgou no Brasil, pelo Decreto nº 19.841/1945, a",
+      "reverseLabel": "foi promulgada no Brasil por decreto assinado por",
+      "context": "[conferência de IA] Getúlio Vargas assinou em 22 de outubro de 1945 o Decreto nº 19.841, que promulgou a Carta das Nações Unidas no Brasil.",
+      "temporalExtent": {
+        "startYear": 1945,
+        "endYear": 1945,
+        "precision": "year",
+        "label": "22 de outubro de 1945"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-primary-decreto-19841-1945"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-academic-guerra-civil-inglesa-john-locke",
+      "fromEntityId": "wiki-topic-guerra-civil-inglesa",
+      "toEntityId": "person-john-locke",
+      "type": "influenced",
+      "label": "moldou o contexto político da obra de",
+      "reverseLabel": "teve sua filosofia política moldada pelo contexto da",
+      "context": "[conferência de IA] Segundo a Stanford Encyclopedia of Philosophy, as disputas constitucionais e religiosas das Guerras Civis Inglesas no século XVII condicionaram a reflexão política de John Locke sobre consentimento e resistência.",
+      "temporalExtent": {
+        "startYear": 1642,
+        "endYear": 1651,
+        "precision": "range",
+        "label": "1642–1651"
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-academic-sep-locke-civil-war"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-academic-guerra-civil-inglesa-liberalismo",
+      "fromEntityId": "wiki-topic-guerra-civil-inglesa",
+      "toEntityId": "ideology-liberalism",
+      "type": "event_influenced_ideology",
+      "label": "impulsionou debates constitucionais precursores do",
+      "reverseLabel": "tem raízes históricas nos conflitos contra o absolutismo da",
+      "context": "[conferência de IA] Conflitos entre Parlamento e Coroa nas Guerras Civis Inglesas alimentaram debates sobre limitação do poder régio, consentimento e liberdades políticas associados à tradição do liberalismo.",
+      "temporalExtent": {
+        "startYear": 1642,
+        "endYear": 1651,
+        "precision": "range",
+        "label": "1642–1651"
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-primary-uk-parliament-charles-i", "ev-academic-sep-locke-civil-war"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

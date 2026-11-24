@@ -347,6 +347,13 @@
       "url": "https://pt.wikipedia.org/wiki/Portugal",
       "edition": "revisão 73363074; licença CC BY-SA 4.0; extração assistida por IA (claude-haiku-5-5)",
       "publicationDate": null
+    },
+    {
+      "id": "src-primary-tc-constituicao-portugal-1976",
+      "title": "Constituição da República Portuguesa — Tribunal Constitucional",
+      "url": "https://www.tribunalconstitucional.pt/tc/constituicao.html",
+      "edition": "Tribunal Constitucional de Portugal — repositório oficial de textos constitucionais (versão originária de 1976)",
+      "publicationDate": "1976-04-10"
     }
   ],
   "evidences": [
@@ -580,6 +587,20 @@
       "locator": "É membro da Organização das Nações Unidas (ONU)",
       "accessedAt": "2026-11-05",
       "note": null
+    },
+    {
+      "id": "ev-primary-constituicao-pt-1976-decreto",
+      "sourceId": "source-foundation-portugal",
+      "locator": "Decreto de aprovação (02/04/1976) — \"A Assembleia Constituinte, reunida na sessão plenária de 2 de Abril de 1976, aprova e decreta a seguinte Constituição da República Portuguesa:\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Ato oficial público sem restrições de direitos autorais, com citação literal da fórmula de aprovação."
+    },
+    {
+      "id": "ev-primary-constituicao-pt-1976-art1",
+      "sourceId": "src-primary-tc-constituicao-portugal-1976",
+      "locator": "Princípios Fundamentais, Artigo 1.º (redação originária de 1976) — \"Portugal é uma República soberana, baseada na dignidade da pessoa humana e na vontade popular e empenhada na sua transformação numa sociedade sem classes.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Texto oficial da versão originária de 1976 em repositório institucional público, com citação literal do Artigo 1.º."
     }
   ],
   "citations": [
@@ -731,6 +752,16 @@
     {
       "id": "cit-wiki-topic-portugal-009",
       "evidenceId": "ev-wiki-topic-portugal-009",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-constituicao-pt-1976-decreto",
+      "evidenceId": "ev-primary-constituicao-pt-1976-decreto",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-constituicao-pt-1976-art1",
+      "evidenceId": "ev-primary-constituicao-pt-1976-art1",
       "relation": "supports"
     }
   ],
@@ -974,6 +1005,22 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-portugal-009"]
+    },
+    {
+      "id": "claim-primary-constituicao-pt-1976-001",
+      "entityId": "work-constitution-portugal-1976",
+      "text": "Aprovada pela Assembleia Constituinte em 2 de abril de 1976 e publicada no Diário da República em 10 de abril de 1976, a Constituição da República Portuguesa entrou em vigor em 25 de abril de 1976.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-primary-constituicao-pt-1976-decreto"]
+    },
+    {
+      "id": "claim-primary-constituicao-pt-1976-002",
+      "entityId": "work-constitution-portugal-1976",
+      "text": "Na redação originária de 1976, o Artigo 1.º definiu Portugal como República soberana baseada na dignidade da pessoa humana e na vontade popular, cláusula alterada pela Lei Constitucional n.º 1/89.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-primary-constituicao-pt-1976-art1"]
     }
   ],
   "reviews": [
@@ -1216,6 +1263,22 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-claim-primary-constituicao-pt-1976-001",
+      "claimId": "claim-primary-constituicao-pt-1976-001",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Registro baseado no decreto de aprovação oficial da Constituição da República Portuguesa de 1976; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-primary-constituicao-pt-1976-002",
+      "claimId": "claim-primary-constituicao-pt-1976-002",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Registro baseado no Artigo 1.º da redação originária de 1976 no repositório do Tribunal Constitucional de Portugal; revisão humana não registrada."
     }
   ],
   "assetLicenses": [
