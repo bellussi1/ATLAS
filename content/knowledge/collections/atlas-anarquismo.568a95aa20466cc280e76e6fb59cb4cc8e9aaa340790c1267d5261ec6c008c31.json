@@ -7073,6 +7073,20 @@
       "locator": "Verbete Wikipedia sobre América do Sul",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda14a-chile-salvador-allende",
+      "sourceId": "src-wiki-topic-chile",
+      "locator": "Verbete Wikipedia sobre Chile",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda14a-pierre-joseph-proudhon-direito-de-propriedade",
+      "sourceId": "src-wiki-topic-pierre-joseph-proudhon",
+      "locator": "Verbete Wikipedia sobre Pierre-Joseph Proudhon",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -22091,6 +22105,32 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda13a-america-do-sul-america-latina"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda14a-chile-salvador-allende",
+      "fromEntityId": "wiki-topic-chile",
+      "toEntityId": "wiki-topic-salvador-allende",
+      "type": "associated_with",
+      "label": "teve governo constitucional de unidade popular presidido por",
+      "reverseLabel": "foi presidente constitucional deposto em 1973 no",
+      "context": "[conferência de IA] Salvador Allende exerceu a presidência do Chile entre 1970 e o golpe militar de 1973.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda14a-chile-salvador-allende"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda14a-pierre-joseph-proudhon-direito-de-propriedade",
+      "fromEntityId": "wiki-topic-pierre-joseph-proudhon",
+      "toEntityId": "wiki-topic-direito-de-propriedade",
+      "type": "associated_with",
+      "label": "formulou crítica célebre à concentração jurídica do",
+      "reverseLabel": "foi questionado em \"O que é a propriedade?\" por",
+      "context": "[conferência de IA] Em 1840, Proudhon publicou crítica influente ao direito absoluto de propriedade privada.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda14a-pierre-joseph-proudhon-direito-de-propriedade"],
       "editorialStatus": "pending"
     }
   ],
