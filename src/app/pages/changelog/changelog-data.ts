@@ -23,6 +23,73 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.17.0',
+    date: '24/11/2026',
+    isoDate: '2026-11-24',
+    title:
+      'Tradução EN sob demanda, cobertura de edições brasileiras e expansão do grafo e dos itinerários',
+    summary:
+      'Importação sob demanda de traduções em inglês para itinerários, leituras e entidades (133 entidades em 14 shards via entityShards, 23 itinerários e 15 leituras — 171/171 aprovadas), ampliação de edições brasileiras verificadas e novos rascunhos de leitura, conexão dos últimos nós isolados e de novos pares históricos no grafo (3.481 relações), além de 4 novos itinerários, melhorias no mapa e no pipeline de extração.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.17.0',
+    sections: [
+      {
+        title: 'Conteúdo e tradução',
+        items: [
+          {
+            scope: 'i18n',
+            text: 'Carregamento sob demanda de traduções de itinerários, leituras e entidades por shard de coleção (entityShards), com overlay em inglês, selo de IA e zero bytes extras em pt-BR.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Conteúdo',
+            text: 'Importação das traduções em inglês da fase 1 para 23 itinerários e 15 leituras, mais os Lotes 2A/2B com +111 entidades (133 entidades em 14 shards) e revisão de glossário (171/171 traduções aprovadas).',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Grafo e mapa',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Conexão dos 26 últimos nós isolados (zerando nós com grau zero), ondas 6, 7 e 8 de enriquecimento (24, 27 e 20 nós) e novos pares históricos conectados nas ondas 13 e 14, chegando a 3.481 relações.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Mapa',
+            text: 'Melhorias de hover, timeline, menus laterais e botão de seções no mapa-múndi.',
+            route: '/mapa',
+          },
+        ],
+      },
+      {
+        title: 'Leituras e itinerários',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Cobertura ampliada de edições brasileiras verificadas (157/157 obras), enriquecimento de Constituição de 1988 e Feminismo e novos rascunhos de Redemocratização do Brasil e Revolução Russa.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Itinerários',
+            text: 'Enriquecimento de itinerários com fontes primárias e acadêmicas (incluindo Primeira República e Capitalismo) e criação de 4 novos itinerários, chegando a 27 percursos.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Infraestrutura de conteúdo',
+        items: [
+          {
+            scope: 'Firecrawl',
+            text: 'Adoção de escada de extração leve antes do navegador local, camada bronze, robots, limite por host e retry 429, mais expansão de seeds temáticas até a onda 12.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.16.0',
     date: '24/11/2026',
     isoDate: '2026-11-24',
