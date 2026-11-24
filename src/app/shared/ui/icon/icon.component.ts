@@ -11,12 +11,14 @@ import {
   LucideCircleQuestionMark,
   LucideDynamicIcon,
   LucideHistory,
+  LucideMapPin,
   LucideMaximize2,
   LucideMenu,
   LucideMinus,
   LucidePlus,
   LucideSearch,
   LucideShuffle,
+  LucideUsers,
   LucideX,
 } from '@lucide/angular';
 
@@ -36,11 +38,13 @@ const icons = {
   expand: LucideMaximize2.icon,
   help: LucideCircleQuestionMark.icon,
   history: LucideHistory.icon,
+  'map-pin': LucideMapPin.icon,
   menu: LucideMenu.icon,
   minus: LucideMinus.icon,
   plus: LucidePlus.icon,
   search: LucideSearch.icon,
   shuffle: LucideShuffle.icon,
+  users: LucideUsers.icon,
   close: LucideX.icon,
 } as const;
 
