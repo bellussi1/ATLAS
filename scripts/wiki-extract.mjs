@@ -414,7 +414,11 @@ async function publishDraftsCommand() {
     const body = await readFile(join(extractsDirectory, `${id}.json`));
     const sha256 = sha256Hex(body);
     const key = `${prefix}/${sha256}.json`;
-    await putImmutable(config, { key, body, contentType: 'application/json' }, { dryRun });
+    await putImmutable(
+      config,
+      { key, body, contentType: 'application/json', compress: true },
+      { dryRun },
+    );
     entries[id] = { key, sha256, bytes: body.byteLength };
   }
   if (dryRun) return console.log(`[dry-run] ${Object.keys(entries).length} rascunhos`);

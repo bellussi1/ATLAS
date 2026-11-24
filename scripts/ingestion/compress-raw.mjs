@@ -1,16 +1,36 @@
 #!/usr/bin/env node
-// Recompresses raw captures already published without Content-Encoding. The key remains the
-// SHA-256 of the decompressed JSON, so manifests, fetch-raw and the raw Worker are unchanged.
-//   node scripts/ingestion/compress-raw.mjs --apply
+// Recompresses R2 objects already published without Content-Encoding. Supports both buckets:
+//   node scripts/ingestion/compress-raw.mjs --active-only --apply
+//   node scripts/ingestion/compress-raw.mjs --bucket drafts --prefix wiki/ --apply
+//   node scripts/ingestion/compress-raw.mjs --bucket drafts --prefix backup/objects/ --apply
 import { gzipSync } from 'node:zlib';
 
-import { listR2Objects, loadR2Config, r2 } from '../content/r2-content.mjs';
+import { listR2Objects, loadR2Config, loadR2DraftsConfig, r2 } from '../content/r2-content.mjs';
+import { listJsonResponses, rawKey } from './wikimedia/raw-store.mjs';
 
-const apply = process.argv.includes('--apply');
-const limitIndex = process.argv.indexOf('--limit');
-const limit = limitIndex >= 0 ? Number(process.argv[limitIndex + 1]) : Infinity;
-const config = await loadR2Config();
-const objects = await listR2Objects(config, 'raw/');
+const args = process.argv.slice(2);
+const apply = args.includes('--apply');
+const activeOnly = args.includes('--active-only');
+const option = (name) => {
+  const index = args.indexOf(name);
+  return index >= 0 ? args[index + 1] : undefined;
+};
+const bucket = option('--bucket') ?? 'public';
+if (!['public', 'drafts'].includes(bucket)) {
+  throw new Error('--bucket deve ser public ou drafts.');
+}
+const prefix = option('--prefix') ?? (bucket === 'drafts' ? 'wiki/' : 'raw/');
+const limitArg = option('--limit');
+const limit = limitArg ? Number(limitArg) : Infinity;
+
+const config = bucket === 'drafts' ? await loadR2DraftsConfig() : await loadR2Config();
+let objects = await listR2Objects(config, prefix);
+if (activeOnly && prefix === 'raw/') {
+  const active = await listJsonResponses();
+  const activeKeys = new Set([...active.keys()].map((sha256) => rawKey(sha256)));
+  objects = objects.filter((item) => activeKeys.has(item.key));
+}
+
 let checked = 0;
 let changed = 0;
 let before = 0;
@@ -28,6 +48,11 @@ async function withRetry(label, run) {
       await wait(pause);
     }
   }
+}
+
+function contentTypeFor(key) {
+  if (prefix === 'raw/' || key.endsWith('.json')) return 'application/json; charset=utf-8';
+  return 'application/octet-stream';
 }
 
 async function compress(object) {
@@ -49,7 +74,7 @@ async function compress(object) {
     await withRetry(object.key, async () => {
       const put = await r2(config, 'PUT', object.key, {
         body: packed,
-        contentType: 'application/json; charset=utf-8',
+        contentType: contentTypeFor(object.key),
         contentEncoding: 'gzip',
         cacheControl: 'public, max-age=31536000, immutable',
       });
@@ -63,7 +88,7 @@ for (let offset = 0; offset < objects.length; offset += 32) {
   await Promise.all(objects.slice(offset, offset + 32).map(compress));
 }
 console.log(
-  `${checked} objetos verificados; ${changed} sem gzip; ` +
+  `[${config.bucket}/${prefix}] ${checked} objetos verificados; ${changed} sem gzip; ` +
     `${(before / 1024 / 1024).toFixed(1)} MB -> ${(after / 1024 / 1024).toFixed(1)} MB.`,
 );
 if (!apply) console.log('Plano apenas. Use --apply para regravar comprimido.');
