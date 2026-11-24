@@ -4,7 +4,7 @@
   "title": "Revolução: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-academia",
     "wiki-topic-amish",
@@ -1247,6 +1247,13 @@
       "url": "https://www.gob.pe/institucion/bnp/noticias/875083-biblioteca-nacional-del-peru-recuerda-gesta-historica-de-la-batalla-de-ayacucho",
       "edition": "Biblioteca Nacional del Perú — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
       "publicationDate": null
+    },
+    {
+      "id": "src-onda5b-commons-tovar",
+      "title": "Martín Tovar y Tovar — Acervo iconográfico histórico (1827–1902)",
+      "url": "https://commons.wikimedia.org/wiki/Category:Mart%C3%ADn_Tovar_y_Tovar",
+      "edition": "Wikimedia Commons (Domínio Público)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -2397,6 +2404,20 @@
       "locator": "Texto institucional sobre o comando de Sucre e o encargo de Bolívar",
       "accessedAt": "2026-11-23",
       "note": "[conferência de IA] Paráfrase atribuída com referência à nota institucional da Biblioteca Nacional del Perú, sem transcrição literal de trecho protegido."
+    },
+    {
+      "id": "ev-onda5b-tovar-venezuela",
+      "sourceId": "src-onda5b-commons-tovar",
+      "locator": "Categoria iconográfica de Martín Tovar y Tovar — obras históricas venezuelanas em domínio público",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Registro iconográfico em domínio público sobre a produção de pintura histórica de Martín Tovar y Tovar na Venezuela."
+    },
+    {
+      "id": "ev-onda5b-tovar-bolivar",
+      "sourceId": "src-onda5b-commons-tovar",
+      "locator": "Categoria iconográfica de Martín Tovar y Tovar — retratos e cenas das guerras de independência ligadas a Simón Bolívar",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Registro iconográfico em domínio público de retratos e cenas históricas associadas a Simón Bolívar pintados por Martín Tovar y Tovar."
     }
   ],
   "citations": [
@@ -6454,6 +6475,32 @@
       },
       "uncertainty": "moderate",
       "evidenceIds": ["ev-ayacucho-bnp"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda5b-tovar-venezuela",
+      "fromEntityId": "wiki-topic-martin-tovar-y-tovar",
+      "toEntityId": "wiki-topic-venezuela",
+      "type": "documented-association",
+      "label": "produziu pintura histórica na",
+      "reverseLabel": "abrigou a obra histórica de",
+      "context": "[conferência de IA] Martín Tovar y Tovar foi um pintor venezuelano que produziu retratos oficiais e telas sobre a independência da Venezuela.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda5b-tovar-venezuela"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda5b-tovar-bolivar",
+      "fromEntityId": "wiki-topic-martin-tovar-y-tovar",
+      "toEntityId": "wiki-topic-simon-bolivar",
+      "type": "associated_with",
+      "label": "retratou episódios ligados a",
+      "reverseLabel": "foi retratado em telas de",
+      "context": "[conferência de IA] Martín Tovar y Tovar retratou figuras e batalhas da independência sul-americana ligadas a Simón Bolívar.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda5b-tovar-bolivar"],
       "editorialStatus": "pending"
     }
   ],

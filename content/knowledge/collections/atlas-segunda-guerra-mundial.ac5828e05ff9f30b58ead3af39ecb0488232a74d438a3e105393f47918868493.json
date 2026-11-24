@@ -438,6 +438,13 @@
       "url": "https://pt.wikipedia.org/wiki/Sismo",
       "edition": "revisão 72983555; licença CC BY-SA 4.0; extração assistida por IA (claude-haiku-5-5)",
       "publicationDate": null
+    },
+    {
+      "id": "src-onda5b-fbn-garibaldi",
+      "title": "Fundação Biblioteca Nacional — Dois bilhetes de Giuseppe Garibaldi (2017)",
+      "url": "https://blogdabn.wordpress.com/2017/06/02/fbn-serie-de-documentos-literarios-dois-bilhetes-de-giuseppe-garibaldi/",
+      "edition": "Fundação Biblioteca Nacional (FBN) — publicação institucional pública",
+      "publicationDate": "2017-06-02"
     }
   ],
   "evidences": [
@@ -881,6 +888,20 @@
       "locator": "mas essa relação não foi estabelecida de forma conclusiva.",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-onda5b-garibaldi-italia",
+      "sourceId": "src-onda5b-fbn-garibaldi",
+      "locator": "Nota institucional da FBN sobre os bilhetes de Garibaldi e seu papel na unificação italiana",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Paráfrase atribuída à nota documental da Fundação Biblioteca Nacional sobre a atuação de Giuseppe Garibaldi na unificação da Itália."
+    },
+    {
+      "id": "ev-onda5b-garibaldi-brasil",
+      "sourceId": "src-onda5b-fbn-garibaldi",
+      "locator": "Nota institucional da FBN sobre os bilhetes de Garibaldi no Brasil durante a Revolução Farroupilha",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Paráfrase atribuída à nota documental da Fundação Biblioteca Nacional sobre a participação de Giuseppe Garibaldi na Revolução Farroupilha no sul do Brasil."
     }
   ],
   "citations": [
@@ -2296,6 +2317,32 @@
         "url": "https://pt.wikipedia.org/wiki/Sismo_do_Haiti_de_2010",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-onda5b-garibaldi-italia",
+      "fromEntityId": "wiki-topic-giuseppe-garibaldi",
+      "toEntityId": "wiki-topic-italia",
+      "type": "participated_in",
+      "label": "atuou na unificação da",
+      "reverseLabel": "contou com atuação militar de",
+      "context": "[conferência de IA] Giuseppe Garibaldi comandou campanhas militares decisivas, como a Expedição dos Mil, no processo de unificação da Itália.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda5b-garibaldi-italia"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda5b-garibaldi-brasil",
+      "fromEntityId": "wiki-topic-giuseppe-garibaldi",
+      "toEntityId": "country-brazil",
+      "type": "participated_in",
+      "label": "combateu na Revolução Farroupilha no",
+      "reverseLabel": "contou com atuação militar de",
+      "context": "[conferência de IA] Giuseppe Garibaldi participou como comandante marítimo da Revolução Farroupilha no sul do Brasil.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda5b-garibaldi-brasil"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []
