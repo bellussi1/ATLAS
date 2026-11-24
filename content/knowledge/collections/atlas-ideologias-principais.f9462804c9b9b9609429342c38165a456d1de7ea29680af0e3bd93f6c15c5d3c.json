@@ -5968,6 +5968,13 @@
       "locator": "Verbete Wikipedia sobre Objetivismo e recepção política contemporânea",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Ligação conceitual baseada na fonte já catalogada da entidade."
+    },
+    {
+      "id": "ev-onda13a-anarcocomunismo-comunismo",
+      "sourceId": "src-wiki-topic-anarcocomunismo",
+      "locator": "Verbete Wikipedia sobre Anarcocomunismo",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -16438,6 +16445,19 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda10b-objetivismo-libertarianismo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda13a-anarcocomunismo-comunismo",
+      "fromEntityId": "wiki-topic-anarcocomunismo",
+      "toEntityId": "ideology-communism",
+      "type": "related_to",
+      "label": "propõe a propriedade comum dos meios de produção sem Estado, dialogando com o",
+      "reverseLabel": "diverge quanto à abolição imediata do Estado em relação ao",
+      "context": "[conferência de IA] Formulado por pensadores como Piotr Kropotkin, o anarcocomunismo combina abolição do Estado e comunismo livre.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda13a-anarcocomunismo-comunismo"],
       "editorialStatus": "pending"
     }
   ],

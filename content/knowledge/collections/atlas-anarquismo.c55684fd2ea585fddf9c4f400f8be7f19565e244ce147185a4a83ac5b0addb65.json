@@ -7059,6 +7059,20 @@
       "locator": "Título I, Artigos 1º e 11; Título VII, Artigo 166",
       "accessedAt": "2026-11-23",
       "note": "[conferência de IA] Adota a denominação 'República de Cuba', define o Estado unitário e delimita o território insular em províncias e municípios."
+    },
+    {
+      "id": "ev-onda13a-argentina-juan-domingo-peron",
+      "sourceId": "src-wiki-topic-argentina",
+      "locator": "Verbete Wikipedia sobre Argentina",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda13a-america-do-sul-america-latina",
+      "sourceId": "src-wiki-topic-america-do-sul",
+      "locator": "Verbete Wikipedia sobre América do Sul",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -22052,6 +22066,32 @@
         "url": "https://pt.wikipedia.org/wiki/Errico_Malatesta",
         "retrievedAt": "2026-11-04"
       }
+    },
+    {
+      "id": "rel-onda13a-argentina-juan-domingo-peron",
+      "fromEntityId": "wiki-topic-argentina",
+      "toEntityId": "wiki-topic-juan-domingo-peron",
+      "type": "associated_with",
+      "label": "teve governos marcados pela matriz peronista sob liderança de",
+      "reverseLabel": "presidiu e redefiniu a política de massas na",
+      "context": "[conferência de IA] Juan Domingo Perón ocupou a presidência da Argentina (1946–1955 e 1973–1974), originando o movimento peronista.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda13a-argentina-juan-domingo-peron"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda13a-america-do-sul-america-latina",
+      "fromEntityId": "wiki-topic-america-do-sul",
+      "toEntityId": "wiki-topic-america-latina",
+      "type": "associated_with",
+      "label": "compõe a porção meridional do espaço histórico e político da",
+      "reverseLabel": "abrange em sua região continental meridional a",
+      "context": "[conferência de IA] A América do Sul integra a América Latina em processos históricos de colonização ibérica, independência e ciclos políticos.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda13a-america-do-sul-america-latina"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []
