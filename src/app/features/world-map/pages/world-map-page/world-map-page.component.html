@@ -103,6 +103,18 @@
       [class.is-shown]="legendShown()"
       [attr.aria-label]="'map.legend.aria' | t"
     >
+      <header class="controls__head">
+        <h2>Legenda e filtros</h2>
+        <button
+          type="button"
+          class="detail__close"
+          aria-label="Ocultar legenda"
+          (click)="toggleLegend()"
+        >
+          <app-icon name="close" />
+        </button>
+      </header>
+
       <details class="panel" open>
         <summary>
           <h2>{{ 'map.legend.connections' | t }}</h2>
@@ -113,6 +125,26 @@
             {{ familiesOn().size }}/{{ families.length }}
           </span>
         </summary>
+        <div class="conn-mode" role="group" aria-label="Exibição das conexões no globo">
+          <button
+            type="button"
+            class="conn-mode__btn"
+            [class.is-active]="connectionsMode() === 'focus'"
+            [attr.aria-pressed]="connectionsMode() === 'focus'"
+            (click)="connectionsMode.set('focus')"
+          >
+            Só do foco
+          </button>
+          <button
+            type="button"
+            class="conn-mode__btn"
+            [class.is-active]="connectionsMode() === 'all'"
+            [attr.aria-pressed]="connectionsMode() === 'all'"
+            (click)="connectionsMode.set('all')"
+          >
+            Todas
+          </button>
+        </div>
         @if (familiesOn().size < families.length) {
           <div class="panel__bar">
             <button type="button" class="panel__reset" (click)="showAllFamilies()">
@@ -231,7 +263,7 @@
         </ul>
       </details>
 
-      <details class="panel" open>
+      <details class="panel">
         <summary>
           <h2>{{ 'map.legend.highlights' | t }}</h2>
           <span class="panel__badge">{{ topActiveTerritories().length }}</span>
@@ -270,6 +302,7 @@
       role="region"
       [attr.aria-label]="'map.stage.aria' | t"
       [class.is-dragging]="dragging()"
+      [class.is-pointer]="pointerOverTarget() && !dragging()"
       [class.is-instant]="reducedMotion()"
       (pointerdown)="onStagePointerDown($event)"
       (pointermove)="onStagePointerMove($event)"
@@ -477,7 +510,12 @@
         </div>
       </div>
 
-      <section #timelineDock class="timeline-dock card" [attr.aria-label]="'map.timeline.aria' | t">
+      <section
+        #timelineDock
+        class="timeline-dock card"
+        [class.is-compact]="timelineCompact()"
+        [attr.aria-label]="'map.timeline.aria' | t"
+      >
         <div class="timeline-top">
           <div class="timeline-top__state">
             <button
@@ -504,6 +542,18 @@
                 Limpar
               </button>
             }
+            <button
+              type="button"
+              class="timeline-compact-btn"
+              [attr.aria-expanded]="!timelineCompact()"
+              aria-controls="timeline-ruler-body"
+              [attr.aria-label]="
+                timelineCompact() ? 'Expandir linha do tempo' : 'Recolher linha do tempo'
+              "
+              (click)="timelineCompact.set(!timelineCompact())"
+            >
+              <app-icon [name]="timelineCompact() ? 'chevron-up' : 'chevron-down'" />
+            </button>
           </div>
 
           <div
@@ -526,7 +576,7 @@
           </div>
         </div>
 
-        <div class="timeline-ruler">
+        <div id="timeline-ruler-body" class="timeline-ruler" [hidden]="timelineCompact()">
           <div class="timeline-bars" role="group" [attr.aria-label]="'map.timeline.barsAria' | t">
             @for (bin of model.decadeBins; track bin.start) {
               <button
@@ -548,44 +598,46 @@
             }
           </div>
 
-          <div #timelineTrack class="timeline-track-wrap">
-            <div class="timeline-rail" aria-hidden="true"></div>
-            <div
-              class="timeline-window"
-              [class.is-filtered]="hasTemporalFilter()"
-              [style.left.%]="windowLeftPercent()"
-              [style.width.%]="windowWidthPercent()"
-              (pointerdown)="onWindowPointerDown($event, timelineTrack)"
-              (pointermove)="onWindowPointerMove($event)"
-              (pointerup)="onWindowPointerUp($event)"
-              (pointercancel)="onWindowPointerUp($event)"
-            ></div>
+          <div class="timeline-track-wrap">
+            <div #timelineTrack class="timeline-slider-lane">
+              <div class="timeline-rail" aria-hidden="true"></div>
+              <div
+                class="timeline-window"
+                [class.is-filtered]="hasTemporalFilter()"
+                [style.left.%]="windowLeftPercent()"
+                [style.width.%]="windowWidthPercent()"
+                (pointerdown)="onWindowPointerDown($event, timelineTrack)"
+                (pointermove)="onWindowPointerMove($event)"
+                (pointerup)="onWindowPointerUp($event)"
+                (pointercancel)="onWindowPointerUp($event)"
+              ></div>
 
-            <div class="timeline-dual-range">
-              <label class="visually-hidden" for="timeline-from">Ano inicial</label>
-              <input
-                id="timeline-from"
-                type="range"
-                class="timeline-range timeline-range--from"
-                [min]="model.minYear"
-                [max]="model.maxYear"
-                step="1"
-                [value]="sliderFrom()"
-                (input)="onRangeFromInput($any($event.target).value)"
-                (change)="commitTimelineQuery()"
-              />
-              <label class="visually-hidden" for="timeline-to">Ano final</label>
-              <input
-                id="timeline-to"
-                type="range"
-                class="timeline-range timeline-range--to"
-                [min]="model.minYear"
-                [max]="model.maxYear"
-                step="1"
-                [value]="sliderTo()"
-                (input)="onRangeToInput($any($event.target).value)"
-                (change)="commitTimelineQuery()"
-              />
+              <div class="timeline-dual-range">
+                <label class="visually-hidden" for="timeline-from">Ano inicial</label>
+                <input
+                  id="timeline-from"
+                  type="range"
+                  class="timeline-range timeline-range--from"
+                  [min]="model.minYear"
+                  [max]="model.maxYear"
+                  step="1"
+                  [value]="sliderFrom()"
+                  (input)="onRangeFromInput($any($event.target).value)"
+                  (change)="commitTimelineQuery()"
+                />
+                <label class="visually-hidden" for="timeline-to">Ano final</label>
+                <input
+                  id="timeline-to"
+                  type="range"
+                  class="timeline-range timeline-range--to"
+                  [min]="model.minYear"
+                  [max]="model.maxYear"
+                  step="1"
+                  [value]="sliderTo()"
+                  (input)="onRangeToInput($any($event.target).value)"
+                  (change)="commitTimelineQuery()"
+                />
+              </div>
             </div>
 
             <div
@@ -593,13 +645,13 @@
               role="group"
               [attr.aria-label]="'map.timeline.hotpointsAria' | t"
             >
-              @for (hp of model.hotpoints; track hp.id) {
-                @let pct = yearPercent(hp.year);
+              @for (item of hotpointsWithLabelFlag(); track item.hp.id) {
+                @let hp = item.hp;
                 <button
                   type="button"
                   class="timeline-hotpoint"
                   [class.is-active]="activeHotpointId() === hp.id"
-                  [style.left.%]="pct"
+                  [style.left.%]="item.pct"
                   [attr.aria-pressed]="activeHotpointId() === hp.id"
                   [attr.aria-label]="hp.year + ': ' + hp.title + ' (' + hp.territoryTitle + ')'"
                   (pointerenter)="hoveredHotpointId.set(hp.id)"
@@ -609,7 +661,9 @@
                   (click)="activateHotpoint(hp)"
                 >
                   <span class="timeline-hotpoint__pin" aria-hidden="true"></span>
-                  <span class="timeline-hotpoint__year" aria-hidden="true">{{ hp.year }}</span>
+                  @if (item.showYear) {
+                    <span class="timeline-hotpoint__year" aria-hidden="true">{{ hp.year }}</span>
+                  }
                 </button>
               }
             </div>

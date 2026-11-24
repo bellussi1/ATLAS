@@ -222,3 +222,50 @@ test('supports deep link ?pais=brasil, cross-link from /verbete/brasil, and keyb
   await expect(modal).toHaveCount(0);
   await expect(desk.getByRole('link', { name: /Abrir verbete/i })).toBeVisible();
 });
+
+test('anchors section-switcher popover under toggle on /mapa and /grafos, toggles connection mode and timeline compact view', async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+
+  for (const route of ['/mapa', '/grafos'] as const) {
+    await page.goto(route);
+    const toggle = page.getByRole('button', { name: 'Seções' });
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+    await toggle.click();
+    await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+
+    const nav = page.getByRole('navigation', { name: 'Seções do acervo' });
+    await expect(nav).toBeVisible();
+    await expect(nav.locator(`a[href="${route}"][aria-current="page"]`)).toBeVisible();
+
+    const coords = await page.evaluate(() => {
+      const btn = document.querySelector('.switcher__toggle')!.getBoundingClientRect();
+      const menu = document.querySelector('.switcher__menu')!.getBoundingClientRect();
+      return { btnBottom: btn.bottom, menuTop: menu.top, btnLeft: btn.left, menuLeft: menu.left };
+    });
+    expect(coords.menuTop).toBeGreaterThanOrEqual(coords.btnBottom);
+    expect(coords.menuTop - coords.btnBottom).toBeLessThanOrEqual(16);
+    expect(Math.abs(coords.menuLeft - coords.btnLeft)).toBeLessThanOrEqual(4);
+
+    await page.keyboard.press('Escape');
+    await expect(toggle).toHaveAttribute('aria-expanded', 'false');
+  }
+
+  await page.goto('/mapa');
+  const focusBtn = page.getByRole('button', { name: 'Só do foco', exact: true });
+  const allBtn = page.getByRole('button', { name: 'Todas', exact: true });
+  await expect(focusBtn).toHaveAttribute('aria-pressed', 'true');
+  await allBtn.click();
+  await expect(allBtn).toHaveAttribute('aria-pressed', 'true');
+
+  const compactBtn = page.getByRole('button', { name: 'Recolher linha do tempo' });
+  await compactBtn.click();
+  await expect(page.locator('#timeline-ruler-body')).toBeHidden();
+  await page.getByRole('button', { name: 'Expandir linha do tempo' }).click();
+  await expect(page.locator('#timeline-ruler-body')).toBeVisible();
+
+  await page.getByRole('button', { name: 'Ocultar legenda' }).click();
+  await expect(page.locator('#map-legend')).toBeHidden();
+});

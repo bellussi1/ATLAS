@@ -129,4 +129,31 @@ describe('WorldMapPageComponent', () => {
     expect(component.tableOpen()).toBe(false);
     expect(component.selectedTerritoryId()).not.toBeNull();
   });
+
+  it('switches connection mode, toggles compact timeline, and closes legend from panel header', async () => {
+    const harness = await RouterTestingHarness.create();
+    const component = await harness.navigateByUrl('/mapa', WorldMapPageComponent);
+    const root = harness.routeNativeElement as HTMLElement;
+
+    expect(component.connectionsMode()).toBe('focus');
+    const modeButtons = root.querySelectorAll<HTMLButtonElement>('.conn-mode__btn');
+    expect(modeButtons.length).toBe(2);
+    modeButtons[1].click();
+    harness.detectChanges();
+    expect(component.connectionsMode()).toBe('all');
+
+    const compactBtn = root.querySelector<HTMLButtonElement>('.timeline-compact-btn');
+    expect(compactBtn).not.toBeNull();
+    expect(component.timelineCompact()).toBe(false);
+    compactBtn!.click();
+    harness.detectChanges();
+    expect(component.timelineCompact()).toBe(true);
+    expect(root.querySelector('#timeline-ruler-body')?.hasAttribute('hidden')).toBe(true);
+
+    const legendClose = root.querySelector<HTMLButtonElement>('#map-legend .controls__head button');
+    expect(legendClose).not.toBeNull();
+    legendClose!.click();
+    harness.detectChanges();
+    expect(component.legendShown()).toBe(false);
+  });
 });

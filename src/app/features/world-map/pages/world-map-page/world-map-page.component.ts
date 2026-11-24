@@ -341,6 +341,9 @@ export class WorldMapPageComponent {
   readonly reducedMotion = signal(false);
   readonly canvasReady = signal(false);
   readonly pointerAt = signal<{ x: number; y: number } | null>(null);
+  readonly pointerOverTarget = signal(false);
+  readonly connectionsMode = signal<'focus' | 'all'>('focus');
+  readonly timelineCompact = signal(false);
 
   readonly stageLayout = signal<StageLayout>({
     width: 1200,
@@ -421,6 +424,20 @@ export class WorldMapPageComponent {
   readonly maxDecadeCount = computed(() =>
     Math.max(1, ...this.model.decadeBins.map((bin) => bin.count)),
   );
+
+  readonly hotpointsWithLabelFlag = computed(() => {
+    const activeId = this.activeHotpointId();
+    const hoveredId = this.hoveredHotpointId();
+    let lastShownPct = -100;
+    return this.model.hotpoints.map((hp) => {
+      const pct = this.yearPercent(hp.year);
+      const forced = hp.id === activeId || hp.id === hoveredId;
+      const spaced = pct - lastShownPct >= 5.5;
+      const showYear = forced || spaced;
+      if (spaced) lastShownPct = pct;
+      return { hp, pct, showYear };
+    });
+  });
 
   readonly activePresetId = computed(() => {
     const from = this.yearFrom();
@@ -759,6 +776,8 @@ export class WorldMapPageComponent {
   private inertiaFrame = 0;
   private layoutFrame = 0;
   private playTimer: ReturnType<typeof setInterval> | undefined;
+  private hoverTimer: ReturnType<typeof setTimeout> | undefined;
+  private pendingHoverKey: string | null = null;
   private resizeObserver: ResizeObserver | undefined;
   private hoveredCountryIso: string | null = null;
 
@@ -798,6 +817,7 @@ export class WorldMapPageComponent {
       this.panelShown();
       this.deskExpanded();
       this.hasTemporalFilter();
+      this.timelineCompact();
       if (this.isBrowser) this.scheduleLayoutMeasure();
     });
 
@@ -809,6 +829,7 @@ export class WorldMapPageComponent {
       this.selectedConnectionId();
       this.hoveredConnectionId();
       this.hoveredFamilyId();
+      this.connectionsMode();
       this.activeHotpointId();
       this.familyColorMap();
       if (this.isBrowser) this.schedulePaint();
@@ -817,6 +838,7 @@ export class WorldMapPageComponent {
     this.destroyRef.onDestroy(() => {
       this.stopPlayback();
       this.cancelMotion();
+      this.clearPendingHover();
       if (this.paintFrame) cancelAnimationFrame(this.paintFrame);
       if (this.layoutFrame) cancelAnimationFrame(this.layoutFrame);
       this.resizeObserver?.disconnect();
@@ -1124,6 +1146,8 @@ export class WorldMapPageComponent {
   onStagePointerDown(event: PointerEvent): void {
     if (event.button !== 0) return;
     this.cancelMotion();
+    this.clearPendingHover();
+    this.pointerOverTarget.set(false);
     this.dragState = {
       pointerId: event.pointerId,
       startX: event.clientX,
@@ -1197,6 +1221,8 @@ export class WorldMapPageComponent {
   }
 
   onStagePointerLeave(): void {
+    this.clearPendingHover();
+    this.pointerOverTarget.set(false);
     this.pointerAt.set(null);
     this.hoveredTerritoryId.set(null);
     this.hoveredConnectionId.set(null);
@@ -1205,6 +1231,7 @@ export class WorldMapPageComponent {
 
   onStageClick(event: MouseEvent): void {
     if (this.justDragged) return;
+    this.clearPendingHover();
     const stage = this.stageRef()?.nativeElement;
     const rect = stage?.getBoundingClientRect();
     const sx = rect ? event.clientX - rect.left : event.offsetX;
@@ -1222,6 +1249,7 @@ export class WorldMapPageComponent {
 
   onStageWheel(event: WheelEvent): void {
     event.preventDefault();
+    this.clearPendingHover();
     const factor = event.deltaY < 0 ? 1.18 : 1 / 1.18;
     this.zoomStep(factor);
   }
@@ -1536,6 +1564,7 @@ export class WorldMapPageComponent {
       selectedConnectionId: this.selectedConnectionId(),
       hoveredConnectionId: this.hoveredConnectionId(),
       hoveredFamilyId: this.hoveredFamilyId(),
+      connectionsMode: this.connectionsMode(),
       familyColors: this.familyColorMap(),
       familyDash: this.familyDashMap,
       palette: this.globePalette,
@@ -1555,7 +1584,7 @@ export class WorldMapPageComponent {
   } | null {
     const cam = this.camera();
     let closestMarkerId: string | null = null;
-    let closestDistSq = 12 * 12;
+    let closestDistSq = 14 * 14;
 
     for (const item of this.visibleMarkers()) {
       const dx = item.x - sx;
@@ -1570,23 +1599,49 @@ export class WorldMapPageComponent {
       return { kind: 'territory', id: closestMarkerId };
     }
 
-    const hitConn = hitTestConnectionArc(sx, sy, this.hitConnections, 9);
-    if (hitConn) {
-      return { kind: 'connection', id: hitConn.id };
+    const hasActiveFocus = Boolean(
+      this.selectedTerritoryId() || this.selectedConnectionId() || this.hoveredFamilyId(),
+    );
+    if (hasActiveFocus) {
+      const focusedConn = hitTestConnectionArc(sx, sy, this.hitConnections, 8);
+      if (focusedConn) {
+        return { kind: 'connection', id: focusedConn.id };
+      }
     }
 
     const geo = unprojectScreen(sx, sy, cam);
-    if (!geo) return null;
-    const iso = hitTestCountry(geo.lon, geo.lat, this.globeAtlas.hitPolygons);
-    if (!iso || iso === '000') return null;
+    if (geo) {
+      const iso = hitTestCountry(geo.lon, geo.lat, this.globeAtlas.hitPolygons);
+      if (iso && iso !== '000') {
+        const territory = this.territoryByIso.get(iso);
+        if (territory && this.filtered().territoryMap.has(territory.id)) {
+          return { kind: 'territory', id: territory.id, iso };
+        }
+      }
+    }
 
-    const territory = this.territoryByIso.get(iso);
-    if (!territory || !this.filtered().territoryMap.has(territory.id)) return null;
-    return { kind: 'territory', id: territory.id, iso };
+    const hitConn = hitTestConnectionArc(sx, sy, this.hitConnections, 7);
+    if (hitConn) {
+      return { kind: 'connection', id: hitConn.id };
+    }
+    return null;
   }
 
-  private updateHoverFromPoint(sx: number, sy: number): void {
-    const hit = this.pickAtStagePoint(sx, sy);
+  private clearPendingHover(): void {
+    if (this.hoverTimer !== undefined) {
+      clearTimeout(this.hoverTimer);
+      this.hoverTimer = undefined;
+    }
+    this.pendingHoverKey = null;
+  }
+
+  private applyHoverHit(
+    hit: {
+      readonly kind: 'territory' | 'connection';
+      readonly id: string;
+      readonly iso?: string;
+    } | null,
+  ): void {
     if (hit?.kind === 'connection') {
       this.hoveredConnectionId.set(hit.id);
       this.hoveredTerritoryId.set(null);
@@ -1602,8 +1657,44 @@ export class WorldMapPageComponent {
     }
   }
 
+  private updateHoverFromPoint(sx: number, sy: number): void {
+    if (this.dragging() || this.flyFrame !== 0 || this.inertiaFrame !== 0) {
+      this.pointerOverTarget.set(false);
+      return;
+    }
+    const hit = this.pickAtStagePoint(sx, sy);
+    this.pointerOverTarget.set(hit !== null);
+    const nextKey = hit ? `${hit.kind}:${hit.id}` : null;
+    const currentKey = this.hoveredConnectionId()
+      ? `connection:${this.hoveredConnectionId()}`
+      : this.hoveredTerritoryId()
+        ? `territory:${this.hoveredTerritoryId()}`
+        : null;
+
+    if (nextKey === currentKey) {
+      this.clearPendingHover();
+      return;
+    }
+    if (!hit) {
+      this.clearPendingHover();
+      this.applyHoverHit(null);
+      return;
+    }
+    if (this.pendingHoverKey === nextKey && this.hoverTimer !== undefined) {
+      return;
+    }
+    this.clearPendingHover();
+    this.pendingHoverKey = nextKey;
+    this.hoverTimer = setTimeout(() => {
+      this.hoverTimer = undefined;
+      this.pendingHoverKey = null;
+      this.applyHoverHit(hit);
+    }, 55);
+  }
+
   private flyTo(targetLon: number, targetLat: number, targetZoom?: number): void {
     this.cancelMotion();
+    this.clearPendingHover();
     const clampedLat = clampLatitude(targetLat);
     const normLon = normalizeLongitude(targetLon);
     const nextZoom =

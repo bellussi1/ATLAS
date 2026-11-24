@@ -50,7 +50,7 @@
 
 @media (min-width: 62rem) {
   .floating {
-    grid-template-columns: minmax(0, 19rem) minmax(0, 1fr) auto;
+    grid-template-columns: minmax(0, 18rem) minmax(0, 1fr) auto;
   }
   /* A closed legend gives its column back to the timeline. */
   .floating:not(.has-legend) > .hud {
@@ -230,14 +230,56 @@ kbd {
   min-height: 0;
   overflow-y: auto;
   overscroll-behavior: contain;
+  scrollbar-width: thin;
 }
 .controls {
   grid-column: 1;
   display: none;
-  width: 19rem;
-  padding: 12px;
+  width: 18rem;
+  padding: 0 12px 12px;
   &.is-shown {
     display: grid;
+  }
+}
+.controls__head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin: 0 -12px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--color-border);
+  background: var(--color-surface-raised);
+  h2 {
+    margin: 0;
+    font: 700 var(--text-meta)/1.2 var(--font-primary);
+  }
+}
+.conn-mode {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  margin-bottom: 6px;
+}
+.conn-mode__btn {
+  min-height: 32px;
+  padding: 4px 8px;
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-tight);
+  background: var(--color-surface-raised);
+  color: var(--color-ink);
+  font: 600 var(--text-caption)/1 var(--font-primary);
+  cursor: pointer;
+  transition:
+    background-color 140ms var(--ease-out),
+    color 140ms var(--ease-out);
+  &.is-active {
+    border-color: var(--color-ink);
+    background: var(--color-ink);
+    color: var(--color-canvas);
   }
 }
 
@@ -429,6 +471,9 @@ summary::-webkit-details-marker {
     outline: var(--focus-width) solid var(--color-focus);
     outline-offset: -4px;
   }
+}
+.stage.is-pointer {
+  cursor: pointer;
 }
 .stage.is-dragging {
   cursor: grabbing;
@@ -655,14 +700,26 @@ summary::-webkit-details-marker {
   font: 600 var(--text-small)/1.2 var(--font-numeric);
   font-variant-numeric: tabular-nums;
 }
-.timeline-clear {
-  min-height: 28px;
+.timeline-clear,
+.timeline-compact-btn {
+  min-height: 30px;
   padding: 2px 8px;
-  border: 1px solid var(--color-border-strong);
+  border: 1.5px solid var(--color-border-strong);
+  border-radius: var(--radius-tight);
   background: var(--color-canvas);
   color: var(--color-ink);
   font-size: var(--text-caption);
   cursor: pointer;
+  &:is(:hover, :focus-visible) {
+    border-color: var(--color-ink);
+    background: var(--color-surface-subtle);
+  }
+}
+.timeline-compact-btn {
+  display: inline-grid;
+  place-items: center;
+  width: 30px;
+  padding: 0;
 }
 .timeline-presets {
   display: flex;
@@ -689,6 +746,9 @@ summary::-webkit-details-marker {
 .timeline-ruler {
   display: grid;
   gap: 4px;
+  &[hidden] {
+    display: none;
+  }
 }
 .timeline-bars {
   display: grid;
@@ -717,8 +777,12 @@ summary::-webkit-details-marker {
 }
 
 .timeline-track-wrap {
+  display: grid;
+  gap: 4px;
+}
+.timeline-slider-lane {
   position: relative;
-  height: 36px;
+  height: 24px;
   display: flex;
   align-items: center;
 }
@@ -726,14 +790,14 @@ summary::-webkit-details-marker {
   position: absolute;
   left: 0;
   right: 0;
-  top: 12px;
+  top: 10px;
   height: 4px;
   background: var(--color-border);
   border-radius: var(--radius-pill);
 }
 .timeline-window {
   position: absolute;
-  top: 10px;
+  top: 8px;
   height: 8px;
   background: color-mix(in srgb, var(--color-signal) 40%, transparent);
   border: 1.5px solid var(--color-signal);
@@ -747,7 +811,7 @@ summary::-webkit-details-marker {
   position: absolute;
   left: 0;
   right: 0;
-  top: 4px;
+  top: 2px;
   height: 20px;
   pointer-events: none;
   z-index: 2;
@@ -763,8 +827,8 @@ summary::-webkit-details-marker {
   &::-webkit-slider-thumb {
     appearance: none;
     pointer-events: auto;
-    width: 14px;
-    height: 14px;
+    width: 16px;
+    height: 16px;
     border-radius: var(--radius-pill);
     border: 2px solid var(--color-ink);
     background: var(--color-canvas);
@@ -772,33 +836,38 @@ summary::-webkit-details-marker {
   }
   &::-moz-range-thumb {
     pointer-events: auto;
-    width: 14px;
-    height: 14px;
+    width: 16px;
+    height: 16px;
     border-radius: var(--radius-pill);
     border: 2px solid var(--color-ink);
     background: var(--color-canvas);
     cursor: ew-resize;
   }
+  &:hover::-webkit-slider-thumb,
+  &:focus-visible::-webkit-slider-thumb {
+    border-color: var(--color-signal);
+    background: var(--color-ochre-paper);
+  }
 }
 
 .timeline-hotpoints {
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 0;
-  height: 22px;
+  position: relative;
+  height: 26px;
   z-index: 3;
   pointer-events: none;
 }
 .timeline-hotpoint {
   position: absolute;
-  bottom: 0;
+  top: 0;
   transform: translateX(-50%);
+  min-width: 22px;
+  min-height: 24px;
   padding: 2px 4px;
   border: 0;
   background: transparent;
   display: grid;
   justify-items: center;
+  align-content: start;
   gap: 2px;
   pointer-events: auto;
   cursor: pointer;
@@ -860,8 +929,10 @@ summary::-webkit-details-marker {
   border-top: 1px solid var(--color-border);
 }
 .timeline-marker__step {
-  width: 30px;
-  height: 30px;
+  display: inline-grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
   border: 1.5px solid var(--color-ink);
   border-radius: var(--radius-tight);
   background: var(--color-canvas);
@@ -925,8 +996,11 @@ summary::-webkit-details-marker {
 }
 
 .timeline-foot {
-  display: grid;
-  gap: 4px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px 12px;
   padding-top: 6px;
   border-top: 1px solid var(--color-border);
   font-size: var(--text-caption);
@@ -982,6 +1056,8 @@ summary::-webkit-details-marker {
   display: none;
 }
 .detail__close {
+  display: inline-grid;
+  place-items: center;
   width: 36px;
   height: 36px;
   border: 2px solid var(--color-ink);
@@ -990,6 +1066,9 @@ summary::-webkit-details-marker {
   color: var(--color-ink);
   font-size: 1.15rem;
   cursor: pointer;
+  &:is(:hover, :focus-visible) {
+    background: var(--color-surface-subtle);
+  }
 }
 .shortcuts {
   align-self: center;

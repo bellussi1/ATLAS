@@ -1436,6 +1436,13 @@ export class KnowledgeNetworkComponent {
     // Embedded in a reading page, the map listens only while the reader is inside it.
     if (this.embedded() && (!target || !this.host.nativeElement.contains(target))) return;
     if (target?.closest('input, textarea, select, [contenteditable]')) return;
+    if (event.key === 'Escape') {
+      try {
+        if (this.stage()?.nativeElement.ownerDocument.querySelector(':popover-open')) return;
+      } catch {
+        // Ignore unsupported pseudo-class in test environments.
+      }
+    }
     const actions: Record<string, () => void> = {
       '/': () => this.stage()?.nativeElement.ownerDocument.getElementById('graph-search')?.focus(),
       '?': () => this.shortcutsOpen.update((open) => !open),
