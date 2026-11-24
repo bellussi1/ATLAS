@@ -5961,6 +5961,13 @@
       "locator": "A ideologia kemalista, que encontrou sua expressão nas Reformas de Atatürk, procurava criar um Estado-nação moderno, democrático e secular",
       "accessedAt": "2026-11-19",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-onda10b-objetivismo-libertarianismo",
+      "sourceId": "src-wiki-topic-objetivismo",
+      "locator": "Verbete Wikipedia sobre Objetivismo e recepção política contemporânea",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Ligação conceitual baseada na fonte já catalogada da entidade."
     }
   ],
   "citations": [
@@ -16419,6 +16426,19 @@
         "url": "https://pt.wikipedia.org/wiki/Aceleracionismo",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-onda10b-objetivismo-libertarianismo",
+      "fromEntityId": "wiki-topic-objetivismo",
+      "toEntityId": "wiki-topic-libertarianismo",
+      "type": "related_to",
+      "label": "influenciou vertentes contemporâneas do",
+      "reverseLabel": "dialogou com correntes individualistas associadas ao",
+      "context": "[conferência de IA] O objetivismo de Ayn Rand manteve interlocução e divergências teóricas com correntes do libertarianismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda10b-objetivismo-libertarianismo"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

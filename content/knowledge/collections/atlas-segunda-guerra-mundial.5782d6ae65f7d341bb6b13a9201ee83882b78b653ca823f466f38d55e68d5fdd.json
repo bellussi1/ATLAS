@@ -930,6 +930,13 @@
       "locator": "Composição do G7 pelos sete países membros e participação da União Europeia como membro não enumerado",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Verbete da Encyclopædia Britannica confirmando a participação institucional da União Europeia nas cúpulas do G7."
+    },
+    {
+      "id": "ev-onda10b-sismo-haiti-2010",
+      "sourceId": "src-wiki-topic-sismo",
+      "locator": "Verbete Wikipedia sobre Sismo",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Associação fenomenológica entre categoria geral e evento já catalogado."
     }
   ],
   "citations": [
@@ -2401,6 +2408,19 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-g7-ue"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda10b-sismo-haiti-2010",
+      "fromEntityId": "wiki-topic-sismo",
+      "toEntityId": "wiki-topic-sismo-do-haiti-de-2010",
+      "type": "associated_with",
+      "label": "tem entre seus eventos contemporâneos de grande impacto o",
+      "reverseLabel": "constitui um episódio sísmico de grande magnitude classificado como",
+      "context": "[conferência de IA] Fenômeno geológico cujo evento de 2010 no Haiti é exemplar em análises de desastres socioambientais.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda10b-sismo-haiti-2010"],
       "editorialStatus": "pending"
     }
   ],

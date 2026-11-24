@@ -1397,6 +1397,13 @@
       "locator": "Seção biográfica: estudos de Marx em Berlim (1836–1841) e vínculo com os jovens hegelianos",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Verbete da Stanford Encyclopedia of Philosophy documentando a formação de Marx na Universidade de Berlim (atual Humboldt)."
+    },
+    {
+      "id": "ev-onda10b-poesia-literatura",
+      "sourceId": "src-wiki-topic-poesia",
+      "locator": "Verbete Wikipedia sobre Poesia como gênero literário",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Associação temática de gênero literário baseada na fonte da entidade."
     }
   ],
   "citations": [
@@ -3568,6 +3575,19 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-humboldt-marx"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda10b-poesia-literatura",
+      "fromEntityId": "wiki-topic-poesia",
+      "toEntityId": "wiki-topic-literatura",
+      "type": "associated_with",
+      "label": "integra como gênero histórico e expressivo a",
+      "reverseLabel": "compreende como uma de suas formas fundamentais a",
+      "context": "[conferência de IA] A poesia constitui um dos gêneros centrais da literatura e aparece nos interesses juvenis e estéticos de Marx.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda10b-poesia-literatura"],
       "editorialStatus": "pending"
     }
   ],
