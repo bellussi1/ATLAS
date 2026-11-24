@@ -8,6 +8,13 @@ export const DEFAULT_CONTENT_BASE_URL = 'https://atlas-content-delivery.atlas-be
 
 const digest = z.string().regex(/^[a-f0-9]{64}$/);
 const artifact = z.object({ sha256: digest, bytes: z.number().int().nonnegative() });
+const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const localePointerPackSchema = z.object({
+  entities: artifact.optional(),
+  readings: z.record(slug, artifact).optional(),
+  itineraries: artifact.optional(),
+  search: artifact.optional(),
+});
 
 /** Licence fields copied from the editorial record of a published media file. */
 export const mediaLicenseSchema = z.object({
@@ -48,7 +55,9 @@ export const contentPointerSchema = z.object({
   /** The bundle without the explorer-only index weight, for readings and records. */
   readingBundle: artifact.nullable().default(null),
   /** Per-reading self-contained packages so `/leitura/:slug` skips the 23 MB readingBundle. */
-  readingPackages: z.record(z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/), artifact).optional(),
+  readingPackages: z.record(slug, artifact).optional(),
+  /** Optional locale translation packs loaded strictly on demand (0 extra bytes in default locale). */
+  locales: z.partialRecord(z.enum(['en']), localePointerPackSchema).optional(),
   artifacts: z
     .array(artifact.extend({ file: z.string().regex(/^[a-z0-9-]+\.[a-f0-9]{64}\.json$/) }))
     .min(1),

@@ -17,11 +17,13 @@ import {
   artifactKey,
   buildPointer,
   cacheDirectory,
+  collectLocaleResources,
   mediaContentType,
   mediaKey,
   parsePointer,
   pointerPath,
   projectRoot,
+  serializeLocalePointers,
   sha256Hex,
   verifyBytes,
 } from './r2-content.mjs';
@@ -57,6 +59,7 @@ async function loadArtifacts() {
     ...(manifest.networkBundle ? [manifest.networkBundle] : []),
     ...(manifest.readingBundle ? [manifest.readingBundle] : []),
     ...Object.values(manifest.readingPackages ?? {}),
+    ...collectLocaleResources(manifest.locales),
   ];
   const artifacts = [];
   for (const resource of resources) {
@@ -140,6 +143,7 @@ async function main() {
           ]),
         )
       : undefined,
+    locales: serializeLocalePointers(manifest.locales),
     artifacts: artifacts.map(({ file, sha256, bytes }) => ({ file, sha256, bytes })),
     media: media.map(({ body, ...item }) => item),
   });

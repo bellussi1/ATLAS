@@ -1,0 +1,411 @@
+{
+  "schemaVersion": 1,
+  "sourceLocale": "pt-BR",
+  "targetLocale": "en",
+  "entries": [
+    {
+      "id": "estado-novo",
+      "pt": "Estado Novo",
+      "en": "Estado Novo",
+      "policy": "keep-original-with-gloss",
+      "aliasesPt": ["Estado Novo (1937-1945)"],
+      "forbiddenEn": ["New State"],
+      "notes": "Proper noun of the Vargas dictatorship period; keep original and gloss on first mention."
+    },
+    {
+      "id": "trabalhismo",
+      "pt": "trabalhismo",
+      "en": "trabalhismo (Brazilian laborism)",
+      "policy": "keep-original-with-gloss",
+      "aliasesPt": ["trabalhismo brasileiro"],
+      "forbiddenEn": ["laborism", "labourism"],
+      "notes": "Forbidden only if pt original is absent in translation."
+    },
+    {
+      "id": "coronelismo",
+      "pt": "coronelismo",
+      "en": "coronelismo",
+      "policy": "keep-original-with-gloss",
+      "forbiddenEn": ["colonelism"],
+      "notes": "Brazilian political phenomenon; keep original."
+    },
+    {
+      "id": "mais-valia",
+      "pt": "mais-valia",
+      "en": "surplus value",
+      "policy": "translate"
+    },
+    {
+      "id": "mais-valia-absoluta",
+      "pt": "mais-valia absoluta",
+      "en": "absolute surplus value",
+      "policy": "translate"
+    },
+    {
+      "id": "mais-valia-relativa",
+      "pt": "mais-valia relativa",
+      "en": "relative surplus value",
+      "policy": "translate"
+    },
+    {
+      "id": "forca-de-trabalho",
+      "pt": "força de trabalho",
+      "en": "labor power",
+      "policy": "translate"
+    },
+    {
+      "id": "tempo-trabalho-socialmente-necessario",
+      "pt": "tempo de trabalho socialmente necessário",
+      "en": "socially necessary labor time",
+      "policy": "translate"
+    },
+    {
+      "id": "meios-de-producao",
+      "pt": "meios de produção",
+      "en": "means of production",
+      "policy": "translate"
+    },
+    {
+      "id": "luta-de-classes",
+      "pt": "luta de classes",
+      "en": "class struggle",
+      "policy": "translate"
+    },
+    {
+      "id": "ditadura-civil-militar",
+      "pt": "ditadura civil-militar",
+      "en": "civil-military dictatorship",
+      "policy": "translate"
+    },
+    {
+      "id": "golpe-civil-militar",
+      "pt": "golpe civil-militar",
+      "en": "civil-military coup",
+      "policy": "translate"
+    },
+    {
+      "id": "golpe-1964",
+      "pt": "Golpe de 1964",
+      "en": "1964 coup",
+      "policy": "translate"
+    },
+    {
+      "id": "voto-cabresto",
+      "pt": "voto de cabresto",
+      "en": "voto de cabresto (controlled vote)",
+      "policy": "keep-original-with-gloss",
+      "forbiddenEn": ["bridle vote"],
+      "notes": "Brazilian electoral phenomenon; keep original."
+    },
+    {
+      "id": "anc",
+      "pt": "Assembleia Nacional Constituinte",
+      "en": "National Constituent Assembly",
+      "policy": "translate"
+    },
+    {
+      "id": "clt",
+      "pt": "Consolidação das Leis do Trabalho (CLT)",
+      "en": "Consolidation of Labor Laws (CLT)",
+      "policy": "translate",
+      "aliasesPt": ["CLT"]
+    },
+    {
+      "id": "ptb",
+      "pt": "Partido Trabalhista Brasileiro",
+      "en": "Brazilian Labor Party (PTB)",
+      "policy": "translate",
+      "aliasesPt": ["PTB"],
+      "forbiddenEn": ["Brazilian Workers' Party"],
+      "notes": "PTB (founded 1945) must not be confused with PT (Workers' Party, founded 1980)."
+    },
+    {
+      "id": "pt-partido",
+      "pt": "Partido dos Trabalhadores",
+      "en": "Workers' Party (PT)",
+      "policy": "translate"
+    },
+    {
+      "id": "milagre-economico",
+      "pt": "milagre econômico",
+      "en": "economic miracle",
+      "policy": "translate"
+    },
+    {
+      "id": "ai-5",
+      "pt": "AI-5",
+      "en": "AI-5",
+      "policy": "keep-original"
+    },
+    {
+      "id": "estado-bem-estar",
+      "pt": "Estado de bem-estar social",
+      "en": "welfare state",
+      "policy": "translate"
+    },
+    {
+      "id": "social-democracia",
+      "pt": "social-democracia",
+      "en": "social democracy",
+      "policy": "translate"
+    },
+    {
+      "id": "anarquismo",
+      "pt": "anarquismo",
+      "en": "anarchism",
+      "policy": "translate"
+    },
+    {
+      "id": "anarcossindicalismo",
+      "pt": "anarcossindicalismo",
+      "en": "anarcho-syndicalism",
+      "policy": "translate"
+    },
+    {
+      "id": "liberalismo-classico",
+      "pt": "liberalismo clássico",
+      "en": "classical liberalism",
+      "policy": "translate"
+    },
+    {
+      "id": "neoliberalismo",
+      "pt": "neoliberalismo",
+      "en": "neoliberalism",
+      "policy": "translate"
+    },
+    {
+      "id": "fascismo",
+      "pt": "fascismo",
+      "en": "fascism",
+      "policy": "translate"
+    },
+    {
+      "id": "nazismo",
+      "pt": "nazismo",
+      "en": "Nazism",
+      "policy": "translate"
+    },
+    {
+      "id": "stalinismo",
+      "pt": "stalinismo",
+      "en": "Stalinism",
+      "policy": "translate"
+    },
+    {
+      "id": "nacional-desenvolvimentismo",
+      "pt": "nacional-desenvolvimentismo",
+      "en": "national developmentalism",
+      "policy": "translate"
+    },
+    {
+      "id": "populismo",
+      "pt": "populismo",
+      "en": "populism",
+      "policy": "translate"
+    },
+    {
+      "id": "republica-velha",
+      "pt": "República Velha",
+      "en": "Old Republic",
+      "policy": "translate"
+    },
+    {
+      "id": "era-vargas",
+      "pt": "Era Vargas",
+      "en": "Vargas Era",
+      "policy": "translate"
+    },
+    {
+      "id": "ato-institucional",
+      "pt": "Ato Institucional",
+      "en": "Institutional Act",
+      "policy": "translate"
+    },
+    {
+      "id": "estado-de-direito",
+      "pt": "Estado de direito",
+      "en": "rule of law",
+      "policy": "translate"
+    },
+    {
+      "id": "estado-democratico-de-direito",
+      "pt": "estado democrático de direito",
+      "en": "democratic rule of law",
+      "policy": "translate"
+    },
+    {
+      "id": "burguesia",
+      "pt": "burguesia",
+      "en": "bourgeoisie",
+      "policy": "translate"
+    },
+    {
+      "id": "proletariado",
+      "pt": "proletariado",
+      "en": "proletariat",
+      "policy": "translate"
+    },
+    {
+      "id": "capitalismo",
+      "pt": "capitalismo",
+      "en": "capitalism",
+      "policy": "translate"
+    },
+    {
+      "id": "socialismo",
+      "pt": "socialismo",
+      "en": "socialism",
+      "policy": "translate"
+    },
+    {
+      "id": "comunismo",
+      "pt": "comunismo",
+      "en": "communism",
+      "policy": "translate"
+    },
+    {
+      "id": "imperialismo",
+      "pt": "imperialismo",
+      "en": "imperialism",
+      "policy": "translate"
+    },
+    {
+      "id": "colonialismo",
+      "pt": "colonialismo",
+      "en": "colonialism",
+      "policy": "translate"
+    },
+    {
+      "id": "escravidao",
+      "pt": "escravidão",
+      "en": "slavery",
+      "policy": "translate"
+    },
+    {
+      "id": "abolicao",
+      "pt": "abolição",
+      "en": "abolition",
+      "policy": "translate"
+    },
+    {
+      "id": "sindicato",
+      "pt": "sindicato",
+      "en": "trade union",
+      "policy": "translate"
+    },
+    {
+      "id": "greve",
+      "pt": "greve",
+      "en": "strike",
+      "policy": "translate"
+    },
+    {
+      "id": "jornada-trabalho",
+      "pt": "jornada de trabalho",
+      "en": "working day",
+      "policy": "translate"
+    },
+    {
+      "id": "valor-trabalho",
+      "pt": "valor-trabalho",
+      "en": "labor value",
+      "policy": "translate"
+    },
+    {
+      "id": "alienacao",
+      "pt": "alienação",
+      "en": "alienation",
+      "policy": "translate"
+    },
+    {
+      "id": "ideologia",
+      "pt": "ideologia",
+      "en": "ideology",
+      "policy": "translate"
+    },
+    {
+      "id": "hegemonia",
+      "pt": "hegemonia",
+      "en": "hegemony",
+      "policy": "translate"
+    },
+    {
+      "id": "ditadura",
+      "pt": "ditadura",
+      "en": "dictatorship",
+      "policy": "translate"
+    },
+    {
+      "id": "redemocratizacao",
+      "pt": "redemocratização",
+      "en": "redemocratization",
+      "policy": "translate"
+    },
+    {
+      "id": "constituicao",
+      "pt": "Constituição",
+      "en": "Constitution",
+      "policy": "translate"
+    },
+    {
+      "id": "parlamentarismo",
+      "pt": "parlamentarismo",
+      "en": "parliamentarism",
+      "policy": "translate"
+    },
+    {
+      "id": "presidencialismo",
+      "pt": "presidencialismo",
+      "en": "presidentialism",
+      "policy": "translate"
+    },
+    {
+      "id": "federalismo",
+      "pt": "federalismo",
+      "en": "federalism",
+      "policy": "translate"
+    },
+    {
+      "id": "desigualdade",
+      "pt": "desigualdade",
+      "en": "inequality",
+      "policy": "translate"
+    },
+    {
+      "id": "marxismo",
+      "pt": "marxismo",
+      "en": "Marxism",
+      "policy": "translate"
+    },
+    {
+      "id": "liberalismo",
+      "pt": "liberalismo",
+      "en": "liberalism",
+      "policy": "translate"
+    },
+    {
+      "id": "diretas-ja",
+      "pt": "Diretas Já",
+      "en": "Diretas Já",
+      "policy": "keep-original-with-gloss"
+    },
+    {
+      "id": "reformas-de-base",
+      "pt": "reformas de base",
+      "en": "reformas de base (structural reforms)",
+      "policy": "keep-original-with-gloss"
+    },
+    {
+      "id": "castilhismo",
+      "pt": "castilhismo",
+      "en": "castilhismo",
+      "policy": "keep-original-with-gloss"
+    },
+    {
+      "id": "tenentismo",
+      "pt": "tenentismo",
+      "en": "tenentismo",
+      "policy": "keep-original-with-gloss"
+    }
+  ]
+}

@@ -25,7 +25,8 @@
     "wiki-topic-primeira-republica-brasileira",
     "wiki-topic-san-tiago-dantas",
     "wiki-topic-solidarismo",
-    "wiki-topic-tenentismo"
+    "wiki-topic-tenentismo",
+    "work-consolidacao-das-leis-do-trabalho"
   ],
   "entities": [
     {
@@ -1110,6 +1111,40 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73256069, CC BY-SA 4.0"
       },
       "kind": "ideology"
+    },
+    {
+      "id": "work-consolidacao-das-leis-do-trabalho",
+      "slug": "consolidacao-das-leis-do-trabalho",
+      "title": "Consolidação das Leis do Trabalho",
+      "summary": "Decreto-Lei nº 5.452, assinado em 1º de maio de 1943 por Getúlio Vargas, que reuniu e sistematizou as normas trabalhistas e sindicais então dispersas na legislação brasileira.",
+      "aliases": ["CLT", "Decreto-Lei nº 5.452 de 1943", "Decreto-Lei nº 5.452/1943"],
+      "context": "Ato normativo editado durante o Estado Novo (1937–1945); permanece como diploma estruturante das relações individuais e coletivas de trabalho no Brasil, com sucessivas alterações posteriores.",
+      "temporalExtent": {
+        "startYear": 1943,
+        "endYear": 1943,
+        "precision": "year",
+        "label": "1943"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Sistematização normativa",
+          "paragraphs": [
+            "Editada em 1º de maio de 1943 e posta em vigor em novembro do mesmo ano, a CLT codificou regras sobre carteira profissional, jornada de trabalho, férias, salário mínimo, proteção ao trabalho da mulher e do menor e organização sindical."
+          ]
+        },
+        {
+          "heading": "Impacto político e trabalhista",
+          "paragraphs": [
+            "Ao unificar direitos individuais do trabalho urbano sob tutela estatal e sindicatos vinculados ao Ministério do Trabalho, tornou-se referência central do trabalhismo brasileiro e do debate sobre regulação laboral."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
     }
   ],
   "sources": [
@@ -1259,6 +1294,13 @@
       "url": "https://www.wikidata.org/wiki/Q15980784",
       "edition": "Wikidata; dados estruturados sob CC0; rótulo de contribuidores",
       "publicationDate": null
+    },
+    {
+      "id": "src-lote2-09",
+      "title": "Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del5452.htm",
+      "edition": "Portal da Legislação — Planalto, texto compilado oficial (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
+      "publicationDate": "1943-05-01"
     }
   ],
   "evidences": [
@@ -2584,6 +2626,13 @@
       "locator": "Q15980784, P1142 = Q179073",
       "accessedAt": "2026-11-09",
       "note": "Rótulo do Wikidata; não documenta influência."
+    },
+    {
+      "id": "ev-lote2-09",
+      "sourceId": "src-lote2-09",
+      "locator": "Ementa, Art. 1º e Título V (Organização Sindical) do Decreto-Lei nº 5.452/1943",
+      "accessedAt": "2026-11-23",
+      "note": "Texto compilado oficial publicado pelo Portal da Legislação da Presidência da República."
     }
   ],
   "citations": [
@@ -3466,7 +3515,8 @@
       "id": "cit-wiki-topic-tenentismo-009",
       "evidenceId": "ev-wiki-topic-tenentismo-009",
       "relation": "supports"
-    }
+    },
+    { "id": "cit-lote2-09", "evidenceId": "ev-lote2-09", "relation": "supports" }
   ],
   "claims": [
     {
@@ -4876,6 +4926,22 @@
       "classification": "contested-claim",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-tenentismo-009"]
+    },
+    {
+      "id": "clm-lote2-09a",
+      "entityId": "work-consolidacao-das-leis-do-trabalho",
+      "text": "O Decreto-Lei nº 5.452, de 1º de maio de 1943, aprovou a Consolidação das Leis do Trabalho.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-09"]
+    },
+    {
+      "id": "clm-lote2-09b",
+      "entityId": "work-consolidacao-das-leis-do-trabalho",
+      "text": "Segundo o artigo 1º do Decreto-Lei nº 5.452/1943, a CLT estatui as normas que regulam as relações individuais e coletivas de trabalho nela previstas.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-09"]
     }
   ],
   "reviews": [
@@ -6286,6 +6352,22 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-lote2-09a",
+      "claimId": "clm-lote2-09a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-09b",
+      "claimId": "clm-lote2-09b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
     }
   ],
   "assetLicenses": [
@@ -8609,6 +8691,73 @@
         "url": "https://pt.wikipedia.org/wiki/Era_Vargas",
         "retrievedAt": "2026-11-09"
       }
+    },
+    {
+      "id": "rel-lote2-30",
+      "fromEntityId": "work-consolidacao-das-leis-do-trabalho",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "sistematizou a legislação trabalhista do",
+      "reverseLabel": "regula relações de trabalho por meio da",
+      "context": "[conferência de IA] Reuniu e organizou a legislação protetiva e sindical vigente no país desde 1943.",
+      "temporalExtent": {
+        "startYear": 1943,
+        "endYear": null,
+        "precision": "year",
+        "label": "1943–"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-09"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-31",
+      "fromEntityId": "work-consolidacao-das-leis-do-trabalho",
+      "toEntityId": "wiki-topic-getulio-vargas",
+      "type": "associated_with",
+      "label": "foi decretada pelo governo de",
+      "reverseLabel": "promulgou por decreto-lei a",
+      "context": "[conferência de IA] Assinada por Getúlio Vargas em 1º de maio de 1943 durante o Estado Novo.",
+      "temporalExtent": {
+        "startYear": 1943,
+        "endYear": 1943,
+        "precision": "year",
+        "label": "1943"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-09"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-32",
+      "fromEntityId": "work-consolidacao-das-leis-do-trabalho",
+      "toEntityId": "wiki-topic-justica-do-trabalho",
+      "type": "related_to",
+      "label": "regulamentou a organização e o processo da",
+      "reverseLabel": "aplica e julga litígios sob a",
+      "context": "[conferência de IA] O Título VIII da CLT organiza a Justiça do Trabalho e seus dissídios.",
+      "temporalExtent": {
+        "startYear": 1943,
+        "endYear": null,
+        "precision": "year",
+        "label": "1943–"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-09"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-33",
+      "fromEntityId": "work-consolidacao-das-leis-do-trabalho",
+      "toEntityId": "wiki-ideologia-trabalhismo-brasileiro",
+      "type": "associated_with",
+      "label": "tornou-se peça legislativa emblemática do",
+      "reverseLabel": "tem como referência legislativa central a",
+      "context": "[conferência de IA] A proteção legal do trabalho assalariado urbano integrou o programa político do trabalhismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-09", "ev-wiki-ideologia-trabalhismo-brasileiro-007"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

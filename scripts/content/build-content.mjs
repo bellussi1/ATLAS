@@ -6,8 +6,8 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { formatJson, readSourceGraph, sha256, validateSourceGraph } from './source-graph.mjs';
 import { buildExplorationLayout } from './exploration-layout.mjs';
-import { compileTranslations } from './translations.mjs';
-import { artifactKey, buildPointer } from './r2-content.mjs';
+import { compileTranslationsDetailed, readTranslationCatalogue } from './translations.mjs';
+import { artifactKey, buildPointer, serializeLocalePointers } from './r2-content.mjs';
 import { buildReadingPackage } from './reading-package.mjs';
 import { auditReviewSeals } from './review-seals.mjs';
 
@@ -39,8 +39,11 @@ const {
   adjacencySchema,
   layoutsSchema,
 } = await import('../../src/app/core/content/models/content-artifacts.ts');
+const { localeEntitiesPackSchema } =
+  await import('../../src/app/core/content/models/content-translation.ts');
 const projectRoot = fileURLToPath(new URL('../../', import.meta.url));
 const homeStatsPath = join(projectRoot, 'generated/home-stats.json');
+const defaultStaleQueuePath = join(projectRoot, 'generated/translation-stale-queue.json');
 
 /** Short copy for the home reading selector; new readings fall back to the public summary. */
 const readingTaglines = {
@@ -152,13 +155,19 @@ export async function buildContent({
   outputDirectory = join(projectRoot, 'generated/content'),
   fixture = false,
   translationCatalogue,
+  staleQueuePath,
 } = {}) {
   const graph = validateSourceGraph(input ?? (await readSourceGraph()));
-  const translations = compileTranslations(
-    translationCatalogue ??
-      JSON.parse(await readFile(join(projectRoot, 'content/translations/catalogue.json'), 'utf8')),
+  const compiledTranslations = compileTranslationsDetailed(
+    translationCatalogue ?? (await readTranslationCatalogue()),
     graph,
   );
+  const translations = compiledTranslations.approved;
+  const resolvedStaleQueuePath =
+    staleQueuePath ??
+    (resolve(outputDirectory) === resolve(join(projectRoot, 'generated/content'))
+      ? defaultStaleQueuePath
+      : null);
   const entities = graph.atlases.flatMap((atlas) => atlas.entities);
   const readingTexts = {};
   const adjacency = adjacencySchema.parse(
@@ -307,7 +316,8 @@ export async function buildContent({
       `${JSON.stringify(homeStats(graph, network, readings), null, 2)}\n`,
     );
   }
-  const search = searchIndexSchema.parse(buildDiscoveryIndex(graph, readingTexts, translations));
+  // Readings and records keep 0 bytes of non-default translations; English packs travel separately on demand.
+  const search = searchIndexSchema.parse(buildDiscoveryIndex(graph, readingTexts, []));
   const assets = [];
   const asset = async (name, value) => {
     const bytes = `${JSON.stringify(value)}\n`;
@@ -397,6 +407,21 @@ export async function buildContent({
     );
     readingPackages[slug] = await asset(`reading-package-${slug}`, pkg);
   }
+  const locales = {};
+  const localePackValues = {};
+  const enEntries = translations
+    .filter((entry) => entry.locale === 'en')
+    .sort((a, b) => a.entityId.localeCompare(b.entityId));
+  if (enEntries.length) {
+    const enEntitiesPack = localeEntitiesPackSchema.parse({
+      schemaVersion: 1,
+      locale: 'en',
+      domain: 'entities',
+      entries: Object.fromEntries(enEntries.map((entry) => [entry.entityId, entry])),
+    });
+    locales.en = { entities: await asset('locale-en-entities', enEntitiesPack) };
+    localePackValues.en = { entities: enEntitiesPack };
+  }
   const resources = {
     schemaVersion: 1,
     graph: graphDocument,
@@ -408,6 +433,7 @@ export async function buildContent({
     bundle: await asset('bundle', bundle),
     readingBundle: await asset('reading-bundle', readingBundle),
     ...(Object.keys(readingPackages).length ? { readingPackages } : {}),
+    ...(Object.keys(locales).length ? { locales } : {}),
     search: await asset('search', search),
     adjacency: await asset('adjacency', adjacency),
     layouts: await asset('layouts', layouts),
@@ -420,6 +446,21 @@ export async function buildContent({
   for (const resource of assets)
     await atomicFile(join(outputDirectory, resource.file), resource.body);
   await atomicFile(join(outputDirectory, 'manifest.json'), await formatJson(manifest));
+  if (resolvedStaleQueuePath) {
+    await atomicFile(
+      resolvedStaleQueuePath,
+      `${JSON.stringify(
+        {
+          schemaVersion: 1,
+          totalPending: compiledTranslations.pending.length,
+          totalStale: compiledTranslations.stale.length,
+          items: compiledTranslations.stale,
+        },
+        null,
+        2,
+      )}\n`,
+    );
+  }
   if (fixture) {
     // The fixture keeps the pre-bundle path small for unit/e2e tests while including all compiled
     // collections, readings (even unlisted ones) and itineraries referenced in the manifest.
@@ -435,6 +476,7 @@ export async function buildContent({
       baseUrl: 'https://fixture.invalid',
       release: manifest.release,
       manifest: { sha256: sha256(manifestBody), bytes: Buffer.byteLength(manifestBody) },
+      locales: serializeLocalePointers(locales),
       artifacts: fixtureAssets.map(({ file, sha256: digest, bytes }) => ({
         file,
         sha256: digest,
@@ -453,6 +495,7 @@ export async function buildContent({
         search,
         adjacency,
         layouts,
+        ...(Object.keys(localePackValues).length ? { locales: localePackValues } : {}),
         manifest,
         assets: {
           'pointer.json': JSON.stringify(pointer),

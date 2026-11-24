@@ -1212,6 +1212,41 @@
       "url": "https://direito.usp.br/noticia/morre-dalmo-de-abreu-dallari-faculdade-de-direito-perde-parte-de-sua-historia",
       "edition": "Faculdade de Direito da Universidade de São Paulo (FDUSP) — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
       "publicationDate": "2022-04-08"
+    },
+    {
+      "id": "src-onda1b-zanotto-tfp-2010",
+      "title": "Normatizações, controle e disciplina: a TFP enquanto instituição total (1960-1995)",
+      "url": "https://doi.org/10.1590/S0101-90742010000200011",
+      "edition": "SciELO Brasil / UNESP — periódico acadêmico sob licença Creative Commons CC BY-NC 4.0 (História, v. 29, n. 2, 2010; paráfrase atribuída sem transcrição literal)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda1b-estatuto-provisional-peru-1821",
+      "title": "Estatuto Provisional de 1821 (8 de octubre de 1821)",
+      "url": "https://leyes.congreso.gob.pe/Documentos/Leyes/Constituciones/006166-EP1821.pdf",
+      "edition": "Congreso de la República del Perú — ato histórico oficial em domínio público",
+      "publicationDate": "1821-10-08"
+    },
+    {
+      "id": "src-onda1b-carta-san-martin-bolivar-1822",
+      "title": "Carta de San Martín a Bolívar (Lima, 29 de agosto de 1822)",
+      "url": "https://es.wikisource.org/wiki/Carta_de_San_Mart%C3%ADn_a_Bol%C3%ADvar_(1822)",
+      "edition": "Wikisource (ES) — correspondência histórica de 1822 em domínio público",
+      "publicationDate": "1822-08-29"
+    },
+    {
+      "id": "src-onda1b-capitulacion-ayacucho-1824",
+      "title": "Capitulación de Ayacucho (9 de diciembre de 1824)",
+      "url": "https://es.wikisource.org/wiki/Capitulaci%C3%B3n_de_Ayacucho",
+      "edition": "Wikisource (ES) — tratado militar histórico de 1824 em domínio público",
+      "publicationDate": "1824-12-09"
+    },
+    {
+      "id": "src-onda1b-bnp-ayacucho",
+      "title": "Biblioteca Nacional del Perú recuerda gesta histórica de la Batalla de Ayacucho",
+      "url": "https://www.gob.pe/institucion/bnp/noticias/875083-biblioteca-nacional-del-peru-recuerda-gesta-historica-de-la-batalla-de-ayacucho",
+      "edition": "Biblioteca Nacional del Perú — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -2327,6 +2362,41 @@
       "locator": "FDUSP — Nota institucional pública de 8 de abril de 2022",
       "accessedAt": "2026-11-23",
       "note": "[conferência de IA] Paráfrase atribuída com referência à nota institucional da Faculdade de Direito da USP (FDUSP), sem transcrição literal de trecho protegido."
+    },
+    {
+      "id": "ev-onda1b-plinio-zanotto-2010",
+      "sourceId": "src-onda1b-zanotto-tfp-2010",
+      "locator": "Resumo, Introdução e seção sobre o líder na TFP (História, v. 29, n. 2, 2010)",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência a estudo publicado em SciELO Brasil / UNESP sob licença CC BY-NC 4.0, sem transcrição literal."
+    },
+    {
+      "id": "ev-onda1b-san-martin-estatuto-1821",
+      "sourceId": "src-onda1b-estatuto-provisional-peru-1821",
+      "locator": "Preámbulo e fecho (Lima, 08/10/1821) — \"Al reasumir en mí el mando supremo bajo el título de Protector del Perú, mi pensamiento ha sido dejar puestas las bases sobre qué deben edificar los que sean llamados al sublime destino de hacer felices a los pueblos.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Ato histórico oficial peruano em domínio público com citação literal do Preâmbulo do Estatuto Provisional de 1821."
+    },
+    {
+      "id": "ev-onda1b-san-martin-carta-bolivar-1822",
+      "sourceId": "src-onda1b-carta-san-martin-bolivar-1822",
+      "locator": "Encabezado (Lima, 29/08/1822) — \"Lima, 29 de agosto de 1822. Excmo. señor Libertador de Colombia, Simón Bolívar.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Correspondência histórica de 1822 em domínio público com citação literal do cabeçalho da carta de Lima."
+    },
+    {
+      "id": "ev-onda1b-ayacucho-capitulacion-1824",
+      "sourceId": "src-onda1b-capitulacion-ayacucho-1824",
+      "locator": "Artículo 1° — \"El territorio que guarnecen las tropas españolas en el Perú, será entregado a las armas del ejército libertador hasta el Desaguadero, con los parques, maestranza y todos los almacenes militares existentes.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Tratado militar histórico de 1824 em domínio público com citação literal do Artigo 1º da Capitulação de Ayacucho."
+    },
+    {
+      "id": "ev-ayacucho-bnp",
+      "sourceId": "src-onda1b-bnp-ayacucho",
+      "locator": "Texto institucional sobre o comando de Sucre e o encargo de Bolívar",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência à nota institucional da Biblioteca Nacional del Perú, sem transcrição literal de trecho protegido."
     }
   ],
   "citations": [
@@ -3114,7 +3184,28 @@
       "id": "cit-ev-institutional-fdusp-dallari-2022",
       "evidenceId": "ev-institutional-fdusp-dallari-2022",
       "relation": "supports"
-    }
+    },
+    {
+      "id": "cit-onda1b-plinio-zanotto-2010",
+      "evidenceId": "ev-onda1b-plinio-zanotto-2010",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-onda1b-san-martin-estatuto-1821",
+      "evidenceId": "ev-onda1b-san-martin-estatuto-1821",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-onda1b-san-martin-carta-bolivar-1822",
+      "evidenceId": "ev-onda1b-san-martin-carta-bolivar-1822",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-onda1b-ayacucho-capitulacion-1824",
+      "evidenceId": "ev-onda1b-ayacucho-capitulacion-1824",
+      "relation": "supports"
+    },
+    { "id": "cit-onda1b-ayacucho-bnp", "evidenceId": "ev-ayacucho-bnp", "relation": "supports" }
   ],
   "claims": [
     {
@@ -4364,6 +4455,46 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-ev-primary-bdsf-dallari-1987", "cit-ev-institutional-fdusp-dallari-2022"]
+    },
+    {
+      "id": "claim-onda1b-plinio-zanotto-2010",
+      "entityId": "wiki-topic-plinio-correa-de-oliveira",
+      "text": "Segundo estudo de Gizele Zanotto (História, 2010), Plinio Corrêa de Oliveira fundou em 1960 a Sociedade Brasileira de Defesa da Tradição, Família e Propriedade (TFP), liderando-a até 1995 como expressão do tradicionalismo católico brasileiro.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-plinio-zanotto-2010"]
+    },
+    {
+      "id": "claim-onda1b-san-martin-estatuto-1821",
+      "entityId": "wiki-topic-jose-de-san-martin",
+      "text": "Pelo Estatuto Provisional de 8 de outubro de 1821, José de San Martín assumiu o mando supremo como Protetor do Peru.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-san-martin-estatuto-1821"]
+    },
+    {
+      "id": "claim-onda1b-san-martin-carta-bolivar-1822",
+      "entityId": "wiki-topic-jose-de-san-martin",
+      "text": "Em carta datada de 29 de agosto de 1822 em Lima após a entrevista de Guayaquil, José de San Martín comunicou a Simón Bolívar sua retirada do comando no Peru.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-san-martin-carta-bolivar-1822"]
+    },
+    {
+      "id": "claim-onda1b-ayacucho-capitulacion-1824",
+      "entityId": "wiki-topic-batalha-de-ayacucho",
+      "text": "Pela Capitulação de Ayacucho de 9 de dezembro de 1824, as forças espanholas estipularam a entrega do território guarnecido no Peru até o Desaguadero ao exército libertador.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-ayacucho-capitulacion-1824"]
+    },
+    {
+      "id": "claim-onda1b-ayacucho-bnp",
+      "entityId": "wiki-topic-batalha-de-ayacucho",
+      "text": "Segundo nota institucional da Biblioteca Nacional del Perú, a campanha vitoriosa de Ayacucho (9 de dezembro de 1824) foi comandada por Antonio José de Sucre por encargo de Simón Bolívar.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-ayacucho-bnp"]
     }
   ],
   "reviews": [
@@ -5614,6 +5745,46 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Síntese documental baseada na Biblioteca Digital do Senado Federal (BDSF) e na Faculdade de Direito da USP (FDUSP); revisão humana não registrada."
+    },
+    {
+      "id": "rev-onda1b-plinio-zanotto-2010",
+      "claimId": "claim-onda1b-plinio-zanotto-2010",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Paráfrase atribuída a pesquisa acadêmica (História, 2010); aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-onda1b-san-martin-estatuto-1821",
+      "claimId": "claim-onda1b-san-martin-estatuto-1821",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese vinculada ao Estatuto Provisional de 1821; aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-onda1b-san-martin-carta-bolivar-1822",
+      "claimId": "claim-onda1b-san-martin-carta-bolivar-1822",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese vinculada à carta de 29 de agosto de 1822; aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-onda1b-ayacucho-capitulacion-1824",
+      "claimId": "claim-onda1b-ayacucho-capitulacion-1824",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese vinculada à Capitulação de Ayacucho (1824); aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-onda1b-ayacucho-bnp",
+      "claimId": "claim-onda1b-ayacucho-bnp",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Paráfrase atribuída à nota institucional da Biblioteca Nacional del Perú; aguarda revisão editorial humana."
     }
   ],
   "assetLicenses": [
@@ -6049,6 +6220,240 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-institutional-fdusp-dallari-2022"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-wiki-topic-plinio-correa-de-oliveira-wiki-topic-sao-paulo",
+      "fromEntityId": "wiki-topic-plinio-correa-de-oliveira",
+      "toEntityId": "wiki-topic-sao-paulo",
+      "type": "documented-association",
+      "label": "fundou a TFP em",
+      "reverseLabel": "foi sede da fundação da TFP por",
+      "context": "[conferência de IA] Em 26 de julho de 1960 foi fundada em São Paulo a Sociedade Brasileira de Defesa da Tradição, Família e Propriedade (TFP), com Plinio Corrêa de Oliveira como presidente vitalício.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-plinio-correa-de-oliveira-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Plinio_Corr%C3%AAa_de_Oliveira",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-republica-islamica-wiki-topic-referendo",
+      "fromEntityId": "wiki-topic-republica-islamica",
+      "toEntityId": "wiki-topic-referendo",
+      "type": "documented-association",
+      "label": "resultou de",
+      "reverseLabel": "resultou na instauração da",
+      "context": "[conferência de IA] Realizou-se referendo para mudar o Irã de monarquia para república islâmica. (1979-03).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-republica-islamica-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Rep%C3%BAblica_isl%C3%A2mica",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-jose-de-san-martin-wiki-topic-peru",
+      "fromEntityId": "wiki-topic-jose-de-san-martin",
+      "toEntityId": "wiki-topic-peru",
+      "type": "participated_in",
+      "label": "governou",
+      "reverseLabel": "foi governado por",
+      "context": "[conferência de IA] Como Protetor do Peru, San Martín aboliu a Inquisição e os castigos corporais, e promulgou a liberdade de expressão.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jose-de-san-martin-001", "ev-onda1b-san-martin-estatuto-1821"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_de_San_Mart%C3%ADn",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-jose-de-san-martin-wiki-topic-buenos-aires",
+      "fromEntityId": "wiki-topic-jose-de-san-martin",
+      "toEntityId": "wiki-topic-buenos-aires",
+      "type": "participated_in",
+      "label": "serviu em",
+      "reverseLabel": "abrigou atuação militar de",
+      "context": "[conferência de IA] Chegada a Buenos Aires para servir sob o Primeiro Triunvirato. (1812-03-09).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jose-de-san-martin-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_de_San_Mart%C3%ADn",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-miguel-angel-asturias-wiki-topic-guatemala",
+      "fromEntityId": "wiki-topic-miguel-angel-asturias",
+      "toEntityId": "wiki-topic-guatemala",
+      "type": "documented-association",
+      "label": "nasceu na",
+      "reverseLabel": "foi país natal de",
+      "context": "[conferência de IA] Asturias nasceu e cresceu na Guatemala, mas viveu grande parte da vida adulta no exterior.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Miguel_%C3%81ngel_Asturias",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-miguel-angel-asturias-wiki-topic-paris",
+      "fromEntityId": "wiki-topic-miguel-angel-asturias",
+      "toEntityId": "wiki-topic-paris",
+      "type": "participated_in",
+      "label": "estudou em",
+      "reverseLabel": "sediou estudos de",
+      "context": "[conferência de IA] Viveu pela primeira vez em Paris na década de 1920, onde estudou etnologia.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-miguel-angel-asturias-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Miguel_%C3%81ngel_Asturias",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-onda1b-plinio-tradicionalismo",
+      "fromEntityId": "wiki-topic-plinio-correa-de-oliveira",
+      "toEntityId": "wiki-topic-tradicionalismo",
+      "type": "documented-association",
+      "label": "liderou a expressão católica brasileira do",
+      "reverseLabel": "teve como liderança brasileira destacada",
+      "context": "[conferência de IA] Conforme análise historiográfica de Gizele Zanotto (2010), Plinio Corrêa de Oliveira liderou a TFP entre 1960 e 1995 como expressão do tradicionalismo católico no Brasil.",
+      "temporalExtent": {
+        "startYear": 1960,
+        "endYear": 1995,
+        "precision": "range",
+        "label": "1960–1995"
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-plinio-zanotto-2010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-plinio-conservadorismo",
+      "fromEntityId": "wiki-topic-plinio-correa-de-oliveira",
+      "toEntityId": "wiki-topic-conservadorismo",
+      "type": "documented-association",
+      "label": "representou vertente católica ligada ao",
+      "reverseLabel": "incluiu no Brasil a atuação política de",
+      "context": "[conferência de IA] A fundação e liderança da Sociedade Brasileira de Defesa da Tradição, Família e Propriedade situam a atuação de Plinio Corrêa de Oliveira no campo conservador e tradicionalista brasileiro.",
+      "temporalExtent": {
+        "startYear": 1960,
+        "endYear": 1995,
+        "precision": "range",
+        "label": "1960–1995"
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-plinio-zanotto-2010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-plinio-brasil",
+      "fromEntityId": "wiki-topic-plinio-correa-de-oliveira",
+      "toEntityId": "country-brazil",
+      "type": "documented-association",
+      "label": "fundou e dirigiu a TFP entre 1960 e 1995 no",
+      "reverseLabel": "abrigou a atuação da TFP dirigida por",
+      "context": "[conferência de IA] Segundo estudo de Gizele Zanotto (2010), Plinio Corrêa de Oliveira fundou em 1960 no Brasil a TFP e exerceu sua liderança até 1995.",
+      "temporalExtent": {
+        "startYear": 1960,
+        "endYear": 1995,
+        "precision": "range",
+        "label": "1960–1995"
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-plinio-zanotto-2010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-san-martin-bolivar",
+      "fromEntityId": "wiki-topic-jose-de-san-martin",
+      "toEntityId": "wiki-topic-simon-bolivar",
+      "type": "documented-association",
+      "label": "comunicou a retirada do comando no Peru em carta a",
+      "reverseLabel": "recebeu de Lima carta de retirada do comando de",
+      "context": "[conferência de IA] Em carta assinada em Lima em 29 de agosto de 1822, após a entrevista de Guayaquil, José de San Martín dirigiu-se a Simón Bolívar comunicando sua decisão de retirar-se do Peru.",
+      "temporalExtent": {
+        "startYear": 1822,
+        "endYear": 1822,
+        "precision": "year",
+        "label": "1822"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda1b-san-martin-carta-bolivar-1822"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-ayacucho-peru",
+      "fromEntityId": "wiki-topic-batalha-de-ayacucho",
+      "toEntityId": "wiki-topic-peru",
+      "type": "documented-association",
+      "label": "assegurou a entrega do território até o Desaguadero no",
+      "reverseLabel": "teve a retirada militar realista selada na",
+      "context": "[conferência de IA] A Capitulação de Ayacucho de 9 de dezembro de 1824 determinou a entrega ao exército libertador do território até então guarnecido pelas tropas espanholas no Peru.",
+      "temporalExtent": {
+        "startYear": 1824,
+        "endYear": 1824,
+        "precision": "year",
+        "label": "1824"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda1b-ayacucho-capitulacion-1824", "ev-ayacucho-bnp"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-ayacucho-imperio-espanhol",
+      "fromEntityId": "wiki-topic-batalha-de-ayacucho",
+      "toEntityId": "wiki-topic-imperio-espanhol",
+      "type": "documented-association",
+      "label": "selou a capitulação militar das forças do",
+      "reverseLabel": "capitulou militarmente no Peru em decorrência da",
+      "context": "[conferência de IA] Pelo Artigo 1º da Capitulação de Ayacucho (9 de dezembro de 1824), as tropas espanholas no Peru acordaram a entrega das guarnições e armazéns militares.",
+      "temporalExtent": {
+        "startYear": 1824,
+        "endYear": 1824,
+        "precision": "year",
+        "label": "1824"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda1b-ayacucho-capitulacion-1824"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-bolivar-ayacucho",
+      "fromEntityId": "wiki-topic-simon-bolivar",
+      "toEntityId": "wiki-topic-batalha-de-ayacucho",
+      "type": "documented-association",
+      "label": "encarregou Antonio José de Sucre da campanha da",
+      "reverseLabel": "ocorreu na campanha comandada por Sucre sob encargo de",
+      "context": "[conferência de IA] Conforme registro institucional da Biblioteca Nacional del Perú, a campanha que culminou na vitória de 9 de dezembro de 1824 foi comandada por Antonio José de Sucre por encargo de Simón Bolívar.",
+      "temporalExtent": {
+        "startYear": 1824,
+        "endYear": 1824,
+        "precision": "year",
+        "label": "1824"
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-ayacucho-bnp"],
       "editorialStatus": "pending"
     }
   ],

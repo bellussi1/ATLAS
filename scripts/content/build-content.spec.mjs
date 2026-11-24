@@ -85,6 +85,11 @@ test('build is deterministic offline and emits search, directed adjacency and st
   const bundle = await read(manifest.bundle);
   assert.equal(bundle.graph.atlases.length, (await readSourceGraph()).atlases.length);
   assert.ok(bundle.search.some((entry) => entry.id === 'person-karl-marx'));
+  assert.ok(bundle.search.every((entry) => !entry.translations?.length));
+  assert.ok(manifest.locales?.en?.entities);
+  const enEntitiesPack = await read(manifest.locales.en.entities);
+  assert.equal(enEntitiesPack.locale, 'en');
+  assert.equal(enEntitiesPack.entries['country-brazil'].text.title, 'Brazil');
   assert.ok(bundle.adjacency['person-karl-marx'].length > 0);
   assert.deepEqual(bundle.layouts, { network: layouts.network });
   assert.ok(Object.keys(bundle.ideologies).length > 0);
@@ -196,6 +201,7 @@ test('content fixture ships an asset entry for every collection, reading and iti
     ...fixture.manifest.collections,
     ...fixture.manifest.ideologies,
     ...(fixture.manifest.itineraries ?? []),
+    ...(fixture.manifest.locales?.en?.entities ? [fixture.manifest.locales.en.entities] : []),
   ]) {
     assert.ok(
       typeof fixture.assets[`c/${item.sha256}.json`] === 'string' &&

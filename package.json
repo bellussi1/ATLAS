@@ -1,6 +1,6 @@
 {
   "name": "atlas",
-  "version": "0.11.0",
+  "version": "0.12.0",
   "license": "MIT",
   "type": "module",
   "scripts": {
@@ -11,6 +11,7 @@
     "content:local": "node scripts/content/build-local-release.mjs",
     "content:prune": "node scripts/content/prune-cache.mjs",
     "content:review-firecrawl": "node scripts/content/review-firecrawl-queue.mjs",
+    "translations:check": "node scripts/content/check-translations.mjs",
     "build:local": "npm run content:build && npm run content:local && npm run ng -- build && node scripts/security-headers.mjs",
     "preview:local": "npm run build:local && node scripts/content/preview-local.mjs",
     "itinerary:check": "node scripts/content/check-itineraries.mjs",

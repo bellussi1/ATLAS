@@ -1,3 +1,6 @@
+import { readFile } from 'node:fs/promises';
+import { join } from 'node:path';
+
 import AxeBuilder from '@axe-core/playwright';
 
 import { expect, test } from './content-fixture';
@@ -110,6 +113,8 @@ test('missing or unsupported translations fall back explicitly and source drafts
   await expect(page).toHaveURL(/idioma=es/);
   await expect(page.locator('.language-notice')).toBeVisible();
   expect((await request.get('/content/translations/catalogue.json')).status()).toBe(404);
+  expect((await request.get('/content/translations/manifest.json')).status()).toBe(404);
+  expect((await request.get('/content/translations/glossary.en.json')).status()).toBe(404);
 });
 
 test('expanded catalogues and translated records stay accessible and usable at 320px', async ({
@@ -172,4 +177,55 @@ test('header PT/EN switcher translates UI and content while preserving the curre
   await expect(toggle).toHaveAttribute('aria-label', /Português \(Brasil\)/);
   await expect(page.locator('html')).toHaveAttribute('lang', 'pt-BR');
   await expect(nav.getByRole('link', { name: 'Leituras', exact: true })).toBeVisible();
+});
+
+test('on-demand EN locale pack adds zero requests in PT-BR and hydrates when switching to English', async ({
+  page,
+}) => {
+  const fixture = JSON.parse(
+    await readFile(join('generated/testing', 'content-fixture.json'), 'utf8'),
+  ) as {
+    assets: Record<string, string>;
+    manifest: { locales?: { en?: { entities?: { sha256: string } } } };
+  };
+  const enSha = fixture.manifest.locales?.en?.entities?.sha256;
+  expect(enSha).toBeTruthy();
+  const enKey = `c/${enSha}.json`;
+  const requested: string[] = [];
+
+  await page.route('**/content/**', async (route) => {
+    const pathname = new URL(route.request().url()).pathname;
+    const key = pathname.replace(/^\/content\//, '');
+    requested.push(key);
+    const body = fixture.assets[key];
+    if (!body) {
+      await route.fallback();
+      return;
+    }
+    await route.fulfill({ contentType: 'application/json', body });
+  });
+
+  await page.goto('/');
+  await page.locator('.site-header').getByRole('link', { name: 'Acervo', exact: true }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Acervo');
+  expect(requested).not.toContain(enKey);
+
+  const toggle = page.getByRole('banner').locator('button.locale-toggle');
+  await toggle.click();
+  await page.getByRole('banner').getByRole('menuitemradio', { name: 'English' }).click();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  expect(requested.filter((key) => key === enKey)).toHaveLength(1);
+
+  await page.locator('main a[href^="/acervo/paises"]').first().click();
+  await page
+    .getByRole('main')
+    .getByRole('searchbox', { name: 'Search the archive' })
+    .fill('Federative');
+  await page
+    .getByRole('main')
+    .getByRole('searchbox', { name: 'Search the archive' })
+    .press('Enter');
+  const results = page.getByRole('region', { name: 'Search results' });
+  await expect(results.getByRole('link', { name: /^País Brazil/ })).toBeVisible();
+  expect(requested.filter((key) => key === enKey)).toHaveLength(1);
 });

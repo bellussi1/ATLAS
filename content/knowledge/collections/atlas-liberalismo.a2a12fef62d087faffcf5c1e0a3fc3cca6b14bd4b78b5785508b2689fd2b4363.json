@@ -546,6 +546,34 @@
       "url": "https://www.wikidata.org/wiki/Q37160",
       "edition": "Wikidata; dados estruturados sob CC0; rótulo de contribuidores",
       "publicationDate": null
+    },
+    {
+      "id": "src-onda1b-smith-wealth-of-nations",
+      "title": "An Inquiry into the Nature and Causes of the Wealth of Nations",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "edition": "Project Gutenberg (eBook #3300) — obra em domínio público (1776)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda1b-sep-markets",
+      "title": "Markets",
+      "url": "https://plato.stanford.edu/entries/markets/",
+      "edition": "Stanford Encyclopedia of Philosophy (SEP) — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda1b-sep-egalitarianism",
+      "title": "Egalitarianism",
+      "url": "https://plato.stanford.edu/entries/egalitarianism/",
+      "edition": "Stanford Encyclopedia of Philosophy (SEP) — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda1b-onu-udhr-1948",
+      "title": "Universal Declaration of Human Rights",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
+      "edition": "Organização das Nações Unidas (ONU) — ato oficial internacional em domínio público",
+      "publicationDate": "1948-12-10"
     }
   ],
   "evidences": [
@@ -1129,6 +1157,34 @@
       "locator": "Q37160, P737 = Q9353",
       "accessedAt": "2026-11-17",
       "note": "Rótulo do Wikidata; não documenta influência."
+    },
+    {
+      "id": "ev-onda1b-mercado-livre-smith",
+      "sourceId": "src-onda1b-smith-wealth-of-nations",
+      "locator": "Book IV, Chapter II — \"By pursuing his own interest, he frequently promotes that of the society more effectually than when he really intends to promote it.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Edição digital em domínio público (Project Gutenberg) com citação literal do Livro IV, Capítulo II, de A Riqueza das Nações."
+    },
+    {
+      "id": "ev-onda1b-mercado-livre-sep-markets",
+      "sourceId": "src-onda1b-sep-markets",
+      "locator": "Seções 1, 3 e 4.1",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência à Stanford Encyclopedia of Philosophy, sem transcrição literal de trecho protegido."
+    },
+    {
+      "id": "ev-onda1b-igualitarismo-sep",
+      "sourceId": "src-onda1b-sep-egalitarianism",
+      "locator": "Seções 1, 3 e 4",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência à Stanford Encyclopedia of Philosophy, sem transcrição literal de trecho protegido."
+    },
+    {
+      "id": "ev-onda1b-igualitarismo-udhr",
+      "sourceId": "src-onda1b-onu-udhr-1948",
+      "locator": "Article 1 — \"All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Ato oficial internacional em domínio público com citação literal do Artigo 1º da Declaração Universal dos Direitos Humanos (1948)."
     }
   ],
   "citations": [
@@ -1470,6 +1526,26 @@
     {
       "id": "cit-wiki-topic-robert-nozick-005",
       "evidenceId": "ev-wiki-topic-robert-nozick-005",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-onda1b-mercado-livre-smith",
+      "evidenceId": "ev-onda1b-mercado-livre-smith",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-onda1b-mercado-livre-sep-markets",
+      "evidenceId": "ev-onda1b-mercado-livre-sep-markets",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-onda1b-igualitarismo-sep",
+      "evidenceId": "ev-onda1b-igualitarismo-sep",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-onda1b-igualitarismo-udhr",
+      "evidenceId": "ev-onda1b-igualitarismo-udhr",
       "relation": "supports"
     }
   ],
@@ -2017,6 +2093,38 @@
       "classification": "interpretation",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-robert-nozick-005"]
+    },
+    {
+      "id": "claim-onda1b-mercado-livre-smith",
+      "entityId": "wiki-topic-mercado-livre",
+      "text": "Em A Riqueza das Nações (1776), Adam Smith argumenta que os indivíduos, ao orientarem seus recursos pelo interesse próprio na atividade econômica, promovem frequentemente o interesse social de modo mais eficaz.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-mercado-livre-smith"]
+    },
+    {
+      "id": "claim-onda1b-mercado-livre-sep-markets",
+      "entityId": "wiki-topic-mercado-livre",
+      "text": "Segundo a Stanford Encyclopedia of Philosophy, os mercados dependem de condições institucionais prévias — como direitos de propriedade e contratos — e são objeto de debates sobre eficiência, liberdade individual e desigualdade.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-mercado-livre-sep-markets"]
+    },
+    {
+      "id": "claim-onda1b-igualitarismo-sep",
+      "entityId": "wiki-topic-igualitarismo",
+      "text": "De acordo com a Stanford Encyclopedia of Philosophy, o igualitarismo fundamenta-se na igualdade moral básica entre as pessoas e desdobra-se em vertentes distributivas e relacionais.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-igualitarismo-sep"]
+    },
+    {
+      "id": "claim-onda1b-igualitarismo-udhr",
+      "entityId": "wiki-topic-igualitarismo",
+      "text": "No Artigo 1º da Declaração Universal dos Direitos Humanos (1948), proclama-se que todos os seres humanos nascem livres e iguais em dignidade e direitos.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-igualitarismo-udhr"]
     }
   ],
   "reviews": [
@@ -2563,6 +2671,38 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-onda1b-mercado-livre-smith",
+      "claimId": "claim-onda1b-mercado-livre-smith",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese vinculada a A Riqueza das Nações (1776); aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-onda1b-mercado-livre-sep-markets",
+      "claimId": "claim-onda1b-mercado-livre-sep-markets",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Paráfrase atribuída à Stanford Encyclopedia of Philosophy; aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-onda1b-igualitarismo-sep",
+      "claimId": "claim-onda1b-igualitarismo-sep",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Paráfrase atribuída à Stanford Encyclopedia of Philosophy; aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-onda1b-igualitarismo-udhr",
+      "claimId": "claim-onda1b-igualitarismo-udhr",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese vinculada ao Artigo 1º da Declaração Universal dos Direitos Humanos (1948); aguarda revisão editorial humana."
     }
   ],
   "assetLicenses": [
@@ -2948,6 +3088,117 @@
         "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Ortega_y_Gasset",
         "retrievedAt": "2026-11-06"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-adam-ferguson-wiki-topic-universidade-de-edimburgo",
+      "fromEntityId": "wiki-topic-adam-ferguson",
+      "toEntityId": "wiki-topic-universidade-de-edimburgo",
+      "type": "participated_in",
+      "label": "foi professor de",
+      "reverseLabel": "contratou",
+      "context": "[conferência de IA] Tornou-se professor de filosofia natural na Universidade de Edimburgo (1759).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-ferguson-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Adam_Ferguson",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-onda1b-smith-mercado-livre",
+      "fromEntityId": "person-adam-smith",
+      "toEntityId": "wiki-topic-mercado-livre",
+      "type": "influenced",
+      "label": "formulou a defesa clássica do",
+      "reverseLabel": "teve formulação teórica clássica em",
+      "context": "[conferência de IA] Em A Riqueza das Nações (1776), Adam Smith apresentou argumentos clássicos em favor da coordenação descentralizada das trocas no mercado livre.",
+      "temporalExtent": {
+        "startYear": 1776,
+        "endYear": 1776,
+        "precision": "year",
+        "label": "1776"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda1b-mercado-livre-smith"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-wealth-of-nations-mercado-livre",
+      "fromEntityId": "work-wealth-of-nations",
+      "toEntityId": "wiki-topic-mercado-livre",
+      "type": "documented-association",
+      "label": "analisa os mecanismos de troca do",
+      "reverseLabel": "é defendido na argumentação econômica de",
+      "context": "[conferência de IA] A Riqueza das Nações (Livro IV, Capítulo II) discute a alocação espontânea de capital e trabalho em mercados sem direção estatal centralizada.",
+      "temporalExtent": {
+        "startYear": 1776,
+        "endYear": 1776,
+        "precision": "year",
+        "label": "1776"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda1b-mercado-livre-smith"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-mercado-livre-economic-liberalism",
+      "fromEntityId": "wiki-topic-mercado-livre",
+      "toEntityId": "ideology-economic-liberalism",
+      "type": "documented-association",
+      "label": "constitui princípio ordenador do",
+      "reverseLabel": "sustenta a primazia institucional do",
+      "context": "[conferência de IA] A concepção de mercado livre baseada em direitos de propriedade e liberdade contratual ocupa posição central no liberalismo econômico.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-mercado-livre-smith", "ev-onda1b-mercado-livre-sep-markets"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-locke-igualitarismo",
+      "fromEntityId": "person-john-locke",
+      "toEntityId": "wiki-topic-igualitarismo",
+      "type": "influenced",
+      "label": "contribuiu com a noção de igualdade natural para o",
+      "reverseLabel": "recorreu à tradição contratualista de",
+      "context": "[conferência de IA] Segundo síntese da literatura filosófica na Stanford Encyclopedia of Philosophy, o igualitarismo moderno dialoga com argumentos de igualdade moral e política presentes em pensadores contratualistas como John Locke.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-igualitarismo-sep"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-igualitarismo-liberalism",
+      "fromEntityId": "wiki-topic-igualitarismo",
+      "toEntityId": "ideology-liberalism",
+      "type": "documented-association",
+      "label": "dialoga na definição de direitos iguais com o",
+      "reverseLabel": "incorpora debates normativos sobre",
+      "context": "[conferência de IA] A filosofia política contemporânea aborda o igualitarismo liberal como corrente voltada à igualdade moral e de oportunidades sob instituições liberais.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-igualitarismo-sep"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda1b-igualitarismo-sufragio-universal",
+      "fromEntityId": "wiki-topic-igualitarismo",
+      "toEntityId": "wiki-topic-sufragio-universal",
+      "type": "influenced",
+      "label": "fundamentou normativamente a defesa do",
+      "reverseLabel": "apoiou-se no princípio político do",
+      "context": "[conferência de IA] A proclamação de igualdade de dignidade e direitos entre os seres humanos sustenta reivindicações de igualdade política expressas no sufrágio universal.",
+      "temporalExtent": {
+        "startYear": 1948,
+        "endYear": 1948,
+        "precision": "year",
+        "label": "1948"
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-igualitarismo-udhr", "ev-onda1b-igualitarismo-sep"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []
