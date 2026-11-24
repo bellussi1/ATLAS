@@ -7,13 +7,13 @@
   "question": "Por que o movimento operário dividiu-se entre ruptura revolucionária, reforma parlamentar e autogestão sem Estado?",
   "deck": "Do socialismo revolucionário ao revisionismo parlamentar, ao anarcossindicalismo, ao socialismo libertário e aos conselhos operários, seis paradas reconstroem os debates sobre estratégia, Estado e democracia no campo socialista.",
   "summary": "O trajeto compara as soluções organizativas construídas pela esquerda desde a Primeira Internacional em torno da posse do poder político: tomar e transformar o aparelho estatal pela revolução, conquistar reformas graduais via sufrágio ou substituí-lo por autogestão federada.",
-  "updatedAt": "2026-11-18",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-24",
+  "version": "1.2.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Percurso padronizado e conferido com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Fontes substituídas por obras em domínio público (Luxemburgo, Bernstein, Lênin, Pannekoek, Rocker), ensaio em acesso aberto (Chomsky) e entrada acadêmica aberta (SEP); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
       "destination": { "type": "verbete", "slug": "socialismo-revolucionario" },
       "justification": "Define a hipótese da ruptura radical como primeiro polo da controvérsia estratégica operária.",
       "contextEntityId": "wiki-topic-socialismo-revolucionario",
-      "sourceIds": ["src-soc-rev"]
+      "sourceIds": ["src-luxemburg-reform-rev", "src-lenin-staterev"]
     },
     {
       "id": "wiki-topic-reformismo-marxismo",
@@ -34,7 +34,7 @@
       "destination": { "type": "verbete", "slug": "reformismo-marxismo" },
       "justification": "Contrapõe diretamente a aposta na reforma contínua à tese do colapso e da insurreição revolucionária.",
       "contextEntityId": "wiki-topic-reformismo-marxismo",
-      "sourceIds": ["src-reformismo"]
+      "sourceIds": ["src-bernstein-evsoc", "src-luxemburg-reform-rev"]
     },
     {
       "id": "wiki-topic-anarcossindicalismo",
@@ -44,7 +44,7 @@
       "destination": { "type": "verbete", "slug": "anarcossindicalismo" },
       "justification": "Introduz a alternativa libertária de transformação baseada na organização autônoma nos locais de trabalho.",
       "contextEntityId": "wiki-topic-anarcossindicalismo",
-      "sourceIds": ["src-anarcossind"]
+      "sourceIds": ["src-rocker-anarchosynd"]
     },
     {
       "id": "wiki-topic-socialismo-libertario",
@@ -54,17 +54,17 @@
       "destination": { "type": "verbete", "slug": "socialismo-libertario" },
       "justification": "Alarga o arco comparativo além do anarquismo clássico para abarcar críticas socialistas à estatização burocrática.",
       "contextEntityId": "wiki-topic-socialismo-libertario",
-      "sourceIds": ["src-soc-lib"]
+      "sourceIds": ["src-chomsky-anarchism", "src-sep-socialism"]
     },
     {
       "id": "wiki-topic-comunismo-de-conselhos",
       "title": "Comunismo de conselhos na rede de correntes operárias",
-      "reason": "Explora no grafo o comunismo conselhista de pensadores como Anton Pannekoek e Herman Gorter, que enxergava os conselhos operários da Alemanha e da Rússia (1917–1921) como forma superior ao parlamentarismo e ao partido leninista.",
+      "reason": "Explora no grafo o comunismo conselhista de pensadores como Anton Pannekoek, que enxergava os conselhos operários da Alemanha e da Rússia (1917–1921) como forma superior ao parlamentarismo e ao partido leninista.",
       "question": "Por que o conselhismo recusou simultaneamente os parlamentos burgueses e a liderança partidária de vanguarda?",
       "destination": { "type": "grafo", "nodeId": "wiki-topic-comunismo-de-conselhos" },
       "justification": "Posiciona no mapa relacional uma corrente histórica frequentemente oculta pela polaridade tradicional reforma-partido.",
       "contextEntityId": "wiki-topic-comunismo-de-conselhos",
-      "sourceIds": ["src-conselhos", "src-soc-lib"]
+      "sourceIds": ["src-pannekoek-councils", "src-chomsky-anarchism"]
     },
     {
       "id": "sintese-social-democracia",
@@ -74,7 +74,7 @@
       "destination": { "type": "leitura", "slug": "social-democracia", "anchor": "vertentes" },
       "justification": "Conecta o mapa comparativo das estratégias operárias à síntese histórica completa da vertente reformista.",
       "contextEntityId": "wiki-topic-social-democracia",
-      "sourceIds": ["src-social-dem"]
+      "sourceIds": ["src-sep-socialism", "src-bernstein-evsoc"]
     }
   ],
   "branches": [
@@ -115,34 +115,39 @@
   ],
   "sources": [
     {
-      "id": "src-soc-rev",
-      "title": "Registro histórico: Socialismo revolucionário",
-      "url": "https://pt.wikipedia.org/wiki/Socialismo_revolucion%C3%A1rio"
+      "id": "src-luxemburg-reform-rev",
+      "title": "Rosa Luxemburg — Reform or Revolution (1900)",
+      "url": "https://www.marxists.org/archive/luxemburg/1900/reform-revolution/index.htm"
     },
     {
-      "id": "src-reformismo",
-      "title": "Registro histórico: Reformismo marxista",
-      "url": "https://pt.wikipedia.org/wiki/Reformismo_(marxismo)"
+      "id": "src-bernstein-evsoc",
+      "title": "Eduard Bernstein — Evolutionary Socialism (1899)",
+      "url": "https://www.marxists.org/reference/archive/bernstein/works/1899/evsoc/"
     },
     {
-      "id": "src-anarcossind",
-      "title": "Registro histórico: Anarcossindicalismo",
-      "url": "https://pt.wikipedia.org/wiki/Anarcossindicalismo"
+      "id": "src-lenin-staterev",
+      "title": "V. I. Lenin — The State and Revolution, Chapter 6 (1917)",
+      "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/ch06.htm"
     },
     {
-      "id": "src-soc-lib",
-      "title": "Registro conceitual: Socialismo libertário",
-      "url": "https://pt.wikipedia.org/wiki/Socialismo_libert%C3%A1rio"
+      "id": "src-rocker-anarchosynd",
+      "title": "Rudolf Rocker — Anarcho-Syndicalism (1938)",
+      "url": "https://theanarchistlibrary.org/library/rudolf-rocker-anarchosyndicalism"
     },
     {
-      "id": "src-conselhos",
-      "title": "Registro histórico: Comunismo de conselhos",
-      "url": "https://pt.wikipedia.org/wiki/Comunismo_de_conselhos"
+      "id": "src-chomsky-anarchism",
+      "title": "Noam Chomsky — Notes on Anarchism (1970)",
+      "url": "https://theanarchistlibrary.org/library/noam-chomsky-notes-on-anarchism"
     },
     {
-      "id": "src-social-dem",
-      "title": "Registro histórico: Social-democracia",
-      "url": "https://pt.wikipedia.org/wiki/Social-democracia"
+      "id": "src-pannekoek-councils",
+      "title": "Anton Pannekoek — Workers' Councils (1947)",
+      "url": "https://www.marxists.org/archive/pannekoe/1947/workers-councils.htm"
+    },
+    {
+      "id": "src-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy, 2024)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
     }
   ]
 }

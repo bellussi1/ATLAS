@@ -7,13 +7,13 @@
   "question": "Como tradições políticas distintas respondem ao conflito entre liberdade individual, propriedade e ação estatal?",
   "deck": "Em seis paradas pelas leituras contínuas e pelo grafo relacional, o trajeto contrasta como liberalismo, marxismo, social-democracia e anarquismo definem autonomia, direitos materiais e limites do poder público.",
   "summary": "O percurso confronta quatro matrizes modernas em torno de uma questão comum: se a liberdade exige prioritariamente proteções individuais contra o Estado e garantia proprietária ou se depende também da transformação das relações de produção e da proteção social.",
-  "updatedAt": "2026-11-18",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-24",
+  "version": "1.2.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Percurso padronizado e conferido com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Fontes substituídas por obras primárias em domínio público (Manifesto de 1848), arquivo histórico documental (Programa de Bad Godesberg / GHDI) e literatura acadêmica aberta da Stanford Encyclopedia of Philosophy; aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
       "destination": { "type": "verbete", "slug": "liberalism" },
       "justification": "Estabelece a referência conceitual inicial sobre autonomia e constitucionalismo antes da comparação entre tradições.",
       "contextEntityId": "ideology-liberalism",
-      "sourceIds": ["src-verbete-liberalism"]
+      "sourceIds": ["src-sep-liberty-pos-neg", "src-sep-liberalism"]
     },
     {
       "id": "tradicao-liberal",
@@ -34,7 +34,7 @@
       "destination": { "type": "leitura", "slug": "liberalismo", "anchor": "principios" },
       "justification": "Expõe a defesa liberal em sua própria formulação doutrinária e histórica.",
       "contextEntityId": "ideology-liberalism",
-      "sourceIds": ["src-leitura-liberalismo", "src-verbete-liberalism"]
+      "sourceIds": ["src-sep-liberalism", "src-sep-smith"]
     },
     {
       "id": "critica-marxista",
@@ -44,7 +44,7 @@
       "destination": { "type": "leitura", "slug": "marxismo", "anchor": "principios" },
       "justification": "Confronta diretamente a concepção proprietária liberal com a crítica materialista da economia política.",
       "contextEntityId": "ideology-marxism",
-      "sourceIds": ["src-leitura-marxismo"]
+      "sourceIds": ["src-sep-karl-marx", "src-manifesto-1848-pt"]
     },
     {
       "id": "compromisso-social-democrata",
@@ -54,7 +54,7 @@
       "destination": { "type": "leitura", "slug": "social-democracia", "anchor": "principios" },
       "justification": "Apresenta a mediação institucional do pós-guerra entre liberalismo constitucional e metas socialistas.",
       "contextEntityId": "wiki-topic-social-democracia",
-      "sourceIds": ["src-leitura-social-democracia"]
+      "sourceIds": ["src-sep-socialism-cmp", "src-ghdi-bad-godesberg"]
     },
     {
       "id": "recusa-anarquista",
@@ -64,7 +64,7 @@
       "destination": { "type": "leitura", "slug": "anarquismo", "anchor": "principios" },
       "justification": "Explicita o polo antiautoritário frente tanto ao Estado regulador social-democrata quanto ao Estado transitório marxista.",
       "contextEntityId": "wiki-topic-anarquismo",
-      "sourceIds": ["src-leitura-anarquismo"]
+      "sourceIds": ["src-sep-anarchism"]
     },
     {
       "id": "convergencia-rede",
@@ -75,11 +75,11 @@
       "justification": "Sintetiza o contraste doutrinário na rede de relações entre entidades históricas.",
       "contextEntityId": "ideology-liberalism",
       "sourceIds": [
-        "src-verbete-liberalism",
-        "src-leitura-liberalismo",
-        "src-leitura-marxismo",
-        "src-leitura-social-democracia",
-        "src-leitura-anarquismo"
+        "src-sep-liberty-pos-neg",
+        "src-sep-liberalism",
+        "src-sep-karl-marx",
+        "src-sep-socialism-cmp",
+        "src-sep-anarchism"
       ]
     }
   ],
@@ -121,29 +121,44 @@
   ],
   "sources": [
     {
-      "id": "src-verbete-liberalism",
-      "title": "Registro enciclopédico: Liberalismo",
-      "url": "https://pt.wikipedia.org/wiki/Liberalismo"
+      "id": "src-sep-liberty-pos-neg",
+      "title": "Ian Carter — Positive and Negative Liberty (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/liberty-positive-negative/"
     },
     {
-      "id": "src-leitura-liberalismo",
-      "title": "Referência clássica: Adam Smith e economia política",
-      "url": "https://pt.wikipedia.org/wiki/Adam_Smith"
+      "id": "src-sep-liberalism",
+      "title": "Gerald Gaus, Shane D. Courtland e David Schmidtz — Liberalism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
     },
     {
-      "id": "src-leitura-marxismo",
-      "title": "Síntese histórica: Marxismo",
-      "url": "https://pt.wikipedia.org/wiki/Marxismo"
+      "id": "src-sep-smith",
+      "title": "Samuel Fleischacker — Adam Smith's Moral and Political Philosophy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/smith-moral-political/"
     },
     {
-      "id": "src-leitura-social-democracia",
-      "title": "Registro histórico: Social-democracia",
-      "url": "https://pt.wikipedia.org/wiki/Social-democracia"
+      "id": "src-sep-karl-marx",
+      "title": "Jonathan Wolff e David Leopold — Karl Marx (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/marx/"
     },
     {
-      "id": "src-leitura-anarquismo",
-      "title": "Registro histórico: Anarquismo",
-      "url": "https://pt.wikipedia.org/wiki/Anarquismo"
+      "id": "src-manifesto-1848-pt",
+      "title": "Karl Marx e Friedrich Engels — Manifesto do Partido Comunista (1848)",
+      "url": "https://www.marxists.org/portugues/marx/1848/ManifestoDoPartidoComunista/index.htm"
+    },
+    {
+      "id": "src-sep-socialism-cmp",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy, 2024)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    {
+      "id": "src-ghdi-bad-godesberg",
+      "title": "SPD — Godesberg Program (novembro de 1959 / GHDI)",
+      "url": "https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/ghdi:document-3049"
+    },
+    {
+      "id": "src-sep-anarchism",
+      "title": "Andrew Fiala — Anarchism (Stanford Encyclopedia of Philosophy, 2025)",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
     }
   ]
 }
