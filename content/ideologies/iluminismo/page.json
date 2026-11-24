@@ -504,7 +504,17 @@
               "theme": "Autonomia da razão",
               "why": "Ensaio breve que define a maioridade intelectual e o uso público da razão.",
               "kind": "primária",
-              "entityId": "person-immanuel-kant"
+              "entityId": "person-immanuel-kant",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Textos seletos (Resposta à pergunta: que é Esclarecimento?)",
+                "publisher": "Editora Vozes",
+                "translator": "Raimundo Vier e Floriano de Souza Fernandes",
+                "year": "1985",
+                "sourceUrl": "https://anpof.org/portal/index.php/en/comissoes-2/ensino-de-filosofia-na-educacao-basica/41-filosofar-e-ensinar-a-filosofar/file",
+                "sourceLabel": "ANPOF (referência Editora Vozes)",
+                "review": "assistant"
+              }
             },
             {
               "title": "O Espírito das Leis",
@@ -515,7 +525,17 @@
               "theme": "Separação de poderes",
               "why": "Obra fundadora da teoria moderna do equilíbrio constitucional entre poderes.",
               "kind": "primária",
-              "entityId": "person-montesquieu"
+              "entityId": "person-montesquieu",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O espírito das leis",
+                "publisher": "Martins Fontes",
+                "translator": "Cristina Murachco",
+                "year": "1993",
+                "sourceUrl": "https://livrosdigitais.martinsfontespaulista.com.br/library/publication/o-espiritos-das-leis-montesquieu",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
             },
             {
               "title": "Boêmia Literária e Revolução",
@@ -526,7 +546,17 @@
               "theme": "História cultural dos livros",
               "why": "Mostra como panfletos proibidos e editores clandestinos difundiram a crítica iluminista.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Boêmia literária e revolução: o submundo das letras no Antigo Regime",
+                "publisher": "Companhia das Letras",
+                "translator": "Luís Carlos Borges",
+                "year": "1987",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788535938340/boemia-literaria-e-revolucao-nova-edicao",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
             }
           ]
         }

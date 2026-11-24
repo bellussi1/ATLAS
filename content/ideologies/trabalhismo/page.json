@@ -9,7 +9,11 @@
   "summary": "O trabalhismo brasileiro é uma corrente política, ideologia e tradição política do Brasil que defende a integração da classe trabalhadora ao Estado nacional por meio da legislação social, do nacionalismo e do desenvolvimentismo. Suas origens remontam às primeiras décadas do século XX, e ele se consolidou durante a Era Vargas, com a fundação do Partido Trabalhista Brasileiro em 1945. Ao longo do século XX influenciou a política brasileira, sobretudo nos governos de Getúlio Vargas e João Goulart, e permanece objeto de múltiplas interpretações historiográficas sobre sua natureza ideológica.",
   "published": false,
   "atlasId": "atlas-trabalhismo",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-16" },
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-16"
+  },
   "identity": {
     "accent": "teal",
     "palette": "social-democracia",
@@ -17,7 +21,9 @@
     "keyVisualization": "timeline"
   },
   "portrait": null,
-  "poster": { "figures": [] },
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
@@ -295,11 +301,31 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1930, "end": 1930 },
-            { "itemId": "marco-2", "start": 1943, "end": 1943 },
-            { "itemId": "marco-3", "start": 1945, "end": 1945 },
-            { "itemId": "marco-4", "start": 1964, "end": 1964 },
-            { "itemId": "marco-5", "start": 1980, "end": 1980 }
+            {
+              "itemId": "marco-1",
+              "start": 1930,
+              "end": 1930
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1943,
+              "end": 1943
+            },
+            {
+              "itemId": "marco-3",
+              "start": 1945,
+              "end": 1945
+            },
+            {
+              "itemId": "marco-4",
+              "start": 1964,
+              "end": 1964
+            },
+            {
+              "itemId": "marco-5",
+              "start": 1980,
+              "end": 1980
+            }
           ],
           "entityIds": ["wiki-ideologia-trabalhismo-brasileiro"],
           "markerIds": [],
@@ -635,7 +661,10 @@
       "coverage": "complete",
       "layout": "graph",
       "blocks": [
-        { "type": "atlas", "rootEntityId": "wiki-ideologia-trabalhismo-brasileiro" },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-ideologia-trabalhismo-brasileiro"
+        },
         {
           "type": "entities",
           "entityIds": [
@@ -706,7 +735,17 @@
               "theme": "Formação do projeto trabalhista e relação entre Estado, trabalho e cidadania na Era Vargas",
               "why": "Referência historiográfica básica sobre como o trabalhismo construiu legitimidade política em torno dos direitos sociais.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A invenção do trabalhismo",
+                "publisher": "Editora FGV",
+                "translator": null,
+                "year": "2005",
+                "sourceUrl": "https://editora.fgv.br/produto/a-invencao-do-trabalhismo",
+                "sourceLabel": "Editora FGV",
+                "review": "assistant"
+              }
             },
             {
               "title": "Trabalhadores do Brasil: o imaginário popular",
@@ -717,7 +756,17 @@
               "theme": "Cartas de trabalhadores a Vargas e apropriação cotidiana dos direitos trabalhistas",
               "why": "Mostra a recepção ativa e crítica da legislação social pelos assalariados urbanos nos anos 1930–1945.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Trabalhadores do Brasil: o imaginário popular",
+                "publisher": "Editora FGV",
+                "translator": null,
+                "year": "1997",
+                "sourceUrl": "https://hdl.handle.net/10438/6814",
+                "sourceLabel": "Repositório Digital FGV",
+                "review": "assistant"
+              }
             },
             {
               "title": "O populismo e sua história: debate e crítica",
@@ -728,7 +777,17 @@
               "theme": "Balanço crítico do conceito de populismo na sociologia e história política brasileiras",
               "why": "Reúne diferentes interpretações para confrontar as teses de manipulação estatal e agência dos trabalhadores.",
               "kind": "crítica",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O populismo e sua história: debate e crítica",
+                "publisher": "Civilização Brasileira (Grupo Editorial Record)",
+                "translator": null,
+                "year": "2001",
+                "sourceUrl": "https://www.travessa.com.br/o-populismo-e-sua-historia-debate-e-critica/artigo/b43f92a1-ab79-49f8-9513-4dda5eaee501",
+                "sourceLabel": "Livraria da Travessa (Civilização Brasileira)",
+                "review": "assistant"
+              }
             },
             {
               "title": "1964: Do golpe à democracia",
@@ -739,7 +798,17 @@
               "theme": "Crise do governo João Goulart, reformas de base e rupturas institucionais",
               "why": "Examina a radicalização reformista do trabalhismo democrático até o golpe civil-militar de 1964.",
               "kind": "estudo",
-              "entityId": "wiki-topic-joao-goulart"
+              "entityId": "wiki-topic-joao-goulart",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "1964: o golpe que derrubou um presidente, pôs fim ao regime democrático e instituiu a ditadura no Brasil",
+                "publisher": "Civilização Brasileira (Grupo Editorial Record)",
+                "translator": null,
+                "year": "2014",
+                "sourceUrl": "https://www.record.com.br/produtos/1964-o-golpe-que-derrubou-um-presidente-pos-fim-ao-regime-democratico-e-instituiu-a-ditadura-no-brasil",
+                "sourceLabel": "Grupo Editorial Record / Civilização Brasileira",
+                "review": "assistant"
+              }
             }
           ]
         }
