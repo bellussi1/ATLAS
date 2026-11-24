@@ -1,0 +1,603 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-revolucao-russa",
+  "slug": "revolucao-russa",
+  "kind": "acontecimento",
+  "classificationNote": "Rascunho inicial criado na Onda 14 ([conferência de IA]). Revolução Russa de 1917: colapso da autocracia czarista, duplo poder, sovietes, Fevereiro e Outubro de 1917, Guerra Civil e formação da URSS; sem revisão humana.",
+  "title": "Revolução Russa",
+  "kicker": "Acontecimento histórico e ruptura revolucionária",
+  "summary": "Desencadeada pelo colapso militar e social do Império Russo na Primeira Guerra Mundial, a Revolução Russa de 1917 derrubou a monarquia czarista em fevereiro, instituiu conselhos operários e camponeses (sovietes) em tensão com o Governo Provisório e culminou na tomada do poder pelos bolcheviques em outubro, originando o Estado soviético.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-24"
+  },
+  "identity": {
+    "accent": "ochre",
+    "palette": "marx",
+    "signature": "Rascunho inicial · Onda 14 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 3,
+      "narrative": [
+        "A Revolução Russa de 1917 designa a sequência de levantes populares, colapso estatal e transformação social que pôs fim à autocracia dos czares Romanov na Rússia e deu origem ao primeiro Estado socialista de partido único no século XX, posteriormente organizado como União das Repúblicas Socialistas Soviéticas (URSS).",
+        "Historicamente, o processo articula dois momentos decisivos no calendário juliano então vigente no Império Russo: a Revolução de Fevereiro (março no calendário gregoriano), quando greves operárias e motins militares forçaram a abdicação de Nicolau II, e a Revolução de Outubro (novembro), na qual o Partido Bolchevique liderado por Lenin e pelo Comitê Militar Revolucionário do Soviete de Petrogrado derrubou o Governo Provisório."
+      ],
+      "question": "O que foi a Revolução Russa de 1917 e por que ela combinou duas rupturas políticas no mesmo ano?",
+      "bridge": "Delimitação feita, o capítulo seguinte recua à crise agrária, autocrática e militar do Império Russo.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-russa-de-1917",
+        "src-wiki-topic-revolucao-de-outubro",
+        "src-wiki-topic-imperio-russo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 3,
+      "narrative": [
+        "Às vésperas de 1917, o Império Russo combinava autocracia czarista sem parlamento soberano, estrutura agrária marcada pelo atraso e memórias recentes da servidão abolida tardiamente (1861) com polos industriais altamente concentrados em São Petersburgo (Petrogrado) e Moscou.",
+        "Após a derrota para o Japão e a Revolução de 1905 — quando surgiu pela primeira vez o Soviete de São Petersburgo —, as concessões constitucionais limitadas da Duma rapidamente recuaram. A entrada russa na Primeira Guerra Mundial (1914) agravou a escassez de alimentos, o colapso ferroviário e milhões de baixas no front, precipitando a sublevação de fevereiro de 1917."
+      ],
+      "question": "Quais contradições sociais, políticas e militares prepararam o colapso do czarismo?",
+      "bridge": "Examinadas as origens, o próximo capítulo sintetiza os princípios organizativos e palavras de ordem em disputa.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-russa-de-1905",
+        "src-wiki-topic-nicolau-ii-da-russia",
+        "src-wiki-topic-primeira-guerra-mundial"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "revrus-crise-1905-guerra",
+              "title": "Autocracia czarista, 1905 e desgaste da Primeira Guerra",
+              "kicker": "1905–1917",
+              "summary": "O ensaio revolucionário de 1905 e as derrotas militares de 1914–1917 minaram a lealdade do Exército e a legitimidade de Nicolau II.",
+              "paragraphs": [
+                "Em 8 de março (23 de fevereiro no calendário juliano) de 1917, manifestações de trabalhadoras têxteis por pão uniram-se a greves gerais e deserções da guarnição de Petrogrado."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-revolucao-russa-de-1905",
+                "src-wiki-topic-primeira-guerra-mundial"
+              ],
+              "entityIds": [
+                "wiki-topic-imperio-russo",
+                "wiki-topic-nicolau-ii-da-russia",
+                "wiki-topic-revolucao-russa-de-1905"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e palavras de ordem",
+      "kicker": "Pilares e palavras de ordem",
+      "minutes": 3,
+      "narrative": [
+        "Entre fevereiro e outubro de 1917 estruturou-se uma situação singular de \"duplo poder\": de um lado, o Governo Provisório liberal e posteriormente socialista moderado; de outro, os sovietes (conselhos eleitos de operários, soldados e camponeses), dotados de autoridade efetiva sobre tropas, fábricas e comunicações.",
+        "Nas Teses de Abril (1917) e em O Estado e a revolução, Lenin defendeu a recusa ao apoio ao Governo Provisório e sintetizou o programa bolchevique nas demandas imediatas de \"Paz, Pão e Terra\" e \"Todo poder aos sovietes\", propondo uma ruptura direta com o parlamentarismo republicano burguês."
+      ],
+      "question": "Como o duplo poder e as palavras de ordem de \"Paz, Pão e Terra\" orientaram a estratégia bolchevique?",
+      "bridge": "Definidos os eixos estratégicos, o capítulo seguinte apresenta os conceitos políticos centrais da revolução.",
+      "sourceIds": [
+        "src-wiki-topic-governo-provisorio-russo",
+        "src-wiki-topic-conselhos-operarios",
+        "source-v4-lenin"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "revrus-duplo-poder-sovietes",
+              "title": "Duplo poder e conselhos operários e de soldados",
+              "kicker": "Fevereiro a Outubro de 1917",
+              "summary": "O Soviete de Petrogrado dividia autoridade prática com o Governo Provisório, abrindo disputa sobre se a revolução pararia na fase democrático-burguesa ou avançaria para o poder soviético.",
+              "paragraphs": [
+                "Com a prolongação da guerra imperialista e o adiamento da reforma agrária, setores operários e soldados radicalizaram-se em favor dos sovietes."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-governo-provisorio-russo",
+                "src-wiki-topic-conselhos-operarios"
+              ],
+              "entityIds": [
+                "wiki-topic-governo-provisorio-russo",
+                "wiki-topic-conselhos-operarios"
+              ],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 3,
+      "narrative": [
+        "Compreender 1917 exige distinguir categorias organizativas e ideológicas que adquiriram significado mundial após a revolução: soviete (conselho de delegados revogáveis), partido de vanguarda (desenvolvido por Lenin em Que fazer?, 1902), ditadura do proletariado, centralismo democrático e comunismo de guerra.",
+        "Também são centrais as diferenças entre a fração bolchevique (que defendia partido disciplinado de revolucionários profissionais e ruptura imediata) e os mencheviques e socialistas-revolucionários no interior do socialismo russo."
+      ],
+      "question": "Quais conceitos institucionais e organizativos nasceram ou se redefiniram na Revolução Russa?",
+      "bridge": "Estabelecido o léxico político, o próximo capítulo traça a cronologia de 1905 até a fundação da URSS.",
+      "sourceIds": [
+        "src-wiki-topic-conselhos-operarios",
+        "src-wiki-topic-vanguardismo-leninismo",
+        "src-wiki-obra-que-fazer-lenin",
+        "src-wiki-topic-bolchevique"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "event-russian-revolution",
+            "wiki-topic-revolucao-de-outubro",
+            "wiki-topic-conselhos-operarios",
+            "wiki-topic-bolchevique",
+            "wiki-topic-menchevique"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 3,
+      "narrative": [
+        "O arco histórico da revolução desdobra-se em etapas sucessivas: o preâmbulo de 1905; o ano decisivo de 1917 (abdicação em março/fevereiro, crise de julho, tentativa golpista de Kornilov e insurreição de outubro/novembro); e a dissolução da Assembleia Constituinte em janeiro de 1918 seguida do Tratado de Brest-Litovsk com a Alemanha.",
+        "Entre 1918 e 1922, a Guerra Civil Russa opôs o Exército Vermelho aos exércitos brancos e intervenções estrangeiras sob o \"comunismo de guerra\". Com a economia devastada, o regime adotou a Nova Política Econômica (NEP) em 1921 e formalizou a União Soviética em dezembro de 1922."
+      ],
+      "question": "Como o processo evoluiu da queda do czar em 1917 à Guerra Civil e à criação da URSS em 1922?",
+      "bridge": "Delineada a cronologia, o capítulo seguinte destaca líderes, adversários e documentos centrais de 1917.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-russa-de-1917",
+        "src-wiki-topic-guerra-civil-russa",
+        "src-wiki-topic-uniao-sovietica"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "revrus-crise-1905-guerra",
+              "start": 1905,
+              "end": 1917
+            },
+            {
+              "itemId": "revrus-duplo-poder-sovietes",
+              "start": 1917,
+              "end": 1922
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-revolucao-russa-de-1905",
+            "event-russian-revolution",
+            "wiki-topic-revolucao-de-outubro",
+            "wiki-topic-guerra-civil-russa",
+            "wiki-topic-uniao-sovietica"
+          ],
+          "markerIds": ["wiki-topic-imperio-russo", "wiki-topic-uniao-sovietica"],
+          "markerNotes": {
+            "wiki-topic-imperio-russo": "Derrubado em março (fevereiro) de 1917 após greves operárias em Petrogrado e perda de controle sobre a tropa.",
+            "wiki-topic-uniao-sovietica": "Proclamada em 30 de dezembro de 1922 após a vitória bolchevique na Guerra Civil Russa."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Lideranças e documentos",
+      "kicker": "Lideranças e documentos",
+      "minutes": 3,
+      "narrative": [
+        "Vladimir Lenin (1870–1924) definiu a orientação estratégica do partido bolchevique em Que fazer? (1902), nas Teses de Abril e em O Estado e a revolução (1917). Leon Trótski presidiu o Soviete de Petrogrado tanto em 1905 quanto no outono de 1917 e organizou o Exército Vermelho durante a Guerra Civil.",
+        "Após a morte de Lenin em 1924, Josef Stalin concentrou o controle do Partido Comunista da União Soviética (PCUS), derrotando a Oposição de Esquerda e consolidando o projeto de \"socialismo em um só país\"."
+      ],
+      "question": "Quais dirigentes e textos programáticos marcaram o curso do processo revolucionário russo?",
+      "bridge": "Vistos os protagonistas, o capítulo seguinte contrasta as frações e correntes que disputaram os rumos de 1917.",
+      "sourceIds": [
+        "source-v4-lenin",
+        "src-wiki-topic-lenin",
+        "src-wiki-topic-leon-trotski",
+        "src-wiki-topic-josef-stalin",
+        "src-wiki-obra-que-fazer-lenin"
+      ],
+      "review": null,
+      "gap": "Aguarda inclusão de verbetes no grafo para figuras mencheviques e socialistas-revolucionárias como Martov e Kerenski, além de Alexandra Kollontai.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "person-vladimir-lenin",
+            "person-leon-trotsky",
+            "person-joseph-stalin",
+            "wiki-obra-que-fazer-lenin"
+          ],
+          "mode": "thinkers",
+          "notes": {
+            "person-vladimir-lenin": "Liderou o partido bolchevique na insurreição de Outubro de 1917 e presidiu o Conselho de Comissários do Povo até 1924.",
+            "person-leon-trotsky": "Dirigiu o Comitê Militar Revolucionário de Petrogrado em 1917 e fundou o Exército Vermelho na Guerra Civil.",
+            "person-joseph-stalin": "Secretário-geral do PCUS desde 1922, consolidou o poder autocrático estatal nos anos 1930."
+          }
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e cisões",
+      "kicker": "Correntes e cisões",
+      "minutes": 2,
+      "narrative": [
+        "O movimento operário russo emergiu fragmentado entre social-democratas divididos desde 1903 em bolcheviques e mencheviques, os Socialistas-Revolucionários (SR, enraizados no campesinato), correntes anarquistas — como os libertários ucranianos de Nestor Makhno — e liberais constitucionalistas (Kadetes).",
+        "Nos anos posteriores à vitória bolchevique, as lutas internas produziram tradições rivais com alcance mundial: o leninismo oficializado após 1924, o trotskismo crítico à burocratização estatal e o stalinismo como sistema de planejamento centralizado e repressão política."
+      ],
+      "question": "Quais frações revolucionárias e pós-revolucionárias disputaram o projeto socialista na Rússia?",
+      "bridge": "Mapeadas as cisões, o capítulo seguinte examina desdobramentos institucionais e impactos internacionais, incluindo o Brasil.",
+      "sourceIds": [
+        "src-wiki-topic-partido-operario-social-democrata-russo",
+        "src-wiki-topic-leninismo",
+        "src-wiki-topic-trotskismo",
+        "src-wiki-topic-stalinismo"
+      ],
+      "review": null,
+      "gap": "Aguarda detalhamento no grafo de correntes socialistas-revolucionárias e da Oposição Operária (1920–1921).",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências e impacto global",
+      "kicker": "Experiências e impacto global",
+      "minutes": 3,
+      "narrative": [
+        "Internamente, o governo soviético inicial decretou o fim da guerra imperialista e a redistribuição de terras aos camponeses, legalizou o divórcio civil e buscou industrializar rapidamente um país agrário. A criação da Internacional Comunista (Komintern) em 1919 cindiu partidos socialistas em todo o mundo.",
+        "No Brasil, notícias da Revolução Russa circularam amplamente na imprensa operária a partir de 1917 — ano também marcado pela grande greve geral operária em São Paulo — e levaram militantes anarquistas e socialistas à fundação do Partido Comunista do Brasil (PCB) em 1922."
+      ],
+      "question": "Como 1917 remodelou instituições soviéticas e inspirou reorganizações operárias no Brasil e no mundo?",
+      "bridge": "Examinados os desdobramentos práticos, o próximo capítulo contrasta interpretações historiográficas sobre Outubro.",
+      "sourceIds": [
+        "src-wiki-topic-internacional-comunista",
+        "src-wiki-topic-partido-comunista-da-uniao-sovietica",
+        "src-wiki-topic-revolucao-de-outubro"
+      ],
+      "review": null,
+      "gap": "Aguarda vínculo no grafo com fontes brasileiras diretas sobre a fundação do PCB em 1922 e a imprensa anarcossindicalista de 1917–1920.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-partido-comunista-da-uniao-sovietica",
+            "wiki-topic-internacional-comunista",
+            "wiki-topic-greve-geral-de-1917"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Debates e interpretações",
+      "kicker": "Debates e interpretações",
+      "minutes": 3,
+      "narrative": [
+        "Poucos eventos do século XX dividem tão profundamente a historiografia quanto Outubro de 1917. Historiadores de matriz liberal e conservadora interpretam a tomada do poder pelos bolcheviques como um golpe minoritário que destruiu a democracia nascente e conteve desde a origem os germes do autoritarismo stalinista.",
+        "Em sentido oposto, vertentes da história social e do marxismo — de testemunhas como John Reed a historiadores como Sheila Fitzpatrick e E. H. Carr — enfatizam o apoio real de operários, soldados e comitês fabris ao bolchevismo diante do colapso do Governo Provisório, distinguindo as dinâmicas democráticas dos sovietes em 1917 da guerra civil e da burocratização posterior."
+      ],
+      "question": "Outubro de 1917 foi um golpe partidário destinado ao totalitarismo ou uma insurreição social radical degenerada sob cerco e guerra civil?",
+      "bridge": "Apresentado o debate historiográfico, o capítulo seguinte conecta a revolução aos demais verbetes e tradições do acervo.",
+      "sourceIds": ["src-wiki-topic-revolucao-de-outubro", "src-wiki-topic-stalinismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-revrus-continuidade-ruptura",
+              "title": "Insurreição popular ou golpe autoritário: há continuidade direta entre Lenin e Stalin?",
+              "scope": "Controvérsia historiográfica clássica entre a tese da continuidade totalitária desde 1917 e a análise da história social sobre contingência, Guerra Civil e degeneração burocrática.",
+              "defence": {
+                "id": "debate-revrus-defesa",
+                "title": "Tese da ruptura revolucionária social de 1917",
+                "kicker": "História social e marxismo crítico",
+                "summary": "Estudos de arquivos e da imprensa operária mostram que, no outono de 1917, os bolcheviques conquistaram maiorias nos sovietes de Petrogrado e Moscou justamente por responderem ao colapso agrário e à recusa popular à guerra.",
+                "paragraphs": [
+                  "Para autores como Rosa Luxemburgo já em 1918 — e historiadores sociais posteriores —, a supressão de liberdades políticas agravou-se no isolamento internacional e na Guerra Civil, não sendo idêntica ao projeto soviético inicial."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-revolucao-de-outubro",
+                  "src-wiki-topic-conselhos-operarios"
+                ],
+                "entityIds": ["wiki-topic-revolucao-de-outubro", "wiki-topic-conselhos-operarios"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-revrus-critica",
+                "title": "Tese do golpe minoritário e matriz autoritária",
+                "kicker": "Historiografia liberal e antitotalitária",
+                "summary": "Intérpretes como Richard Pipes sustentam que o vanguardismo partidário, a criação da polícia política (Tcheka) em dezembro de 1917 e a dissolução da Assembleia Constituinte em janeiro de 1918 inscreveram a ditadura partidária no núcleo do regime desde o início.",
+                "paragraphs": [
+                  "Nessa leitura, o stalinismo desenvolveu mecanismos coercitivos e monopólio político já estruturados sob a direção de Lenin."
+                ],
+                "sourceIds": ["src-wiki-topic-stalinismo", "src-wiki-topic-vanguardismo-leninismo"],
+                "entityIds": ["wiki-topic-stalinismo", "wiki-topic-vanguardismo-leninismo"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-revrus-resposta",
+                "title": "Síntese pós-abertura dos arquivos soviéticos",
+                "kicker": "Historiografia contemporânea",
+                "summary": "Pesquisas após 1991, como as de Sheila Fitzpatrick e Moshe Lewin, articulam os dois polos: reconhecem tanto a mobilização social genuína de 1917 quanto a dinâmica precoce de concentração autoritária produzida pelo partido único em guerra.",
+                "paragraphs": [
+                  "A revolução passa a ser lida como processo de longa duração (1917–1938), irredutível tanto à apologia quanto ao determinismo teleológico."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-revolucao-russa-de-1917",
+                  "src-wiki-topic-guerra-civil-russa"
+                ],
+                "entityIds": ["event-russian-revolution", "wiki-topic-guerra-civil-russa"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-revrus-limites",
+                "title": "Necessidade de referências primárias da Assembleia Constituinte de 1918",
+                "kicker": "Limitação editorial",
+                "summary": "O acervo ainda não conta com transcrição própria das votações e atas da Assembleia Constituinte russa dissolvida em janeiro de 1918.",
+                "paragraphs": [
+                  "Ampliações futuras podem detalhar a geografia eleitoral entre bolcheviques e socialistas-revolucionários."
+                ],
+                "sourceIds": ["src-wiki-topic-revolucao-de-outubro"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "No ATLAS, a Revolução Russa articula diretamente os nós de Marxismo, Leninismo, Trotskismo, Stalinismo, Bolchevique, Menchevique e Primeira Guerra Mundial, ligando-se ainda à leitura sobre Revolução e ao itinerário dedicado ao processo revolucionário de 1917 e à formação do Estado soviético."
+      ],
+      "question": "Como a Revolução Russa se conecta às ideologias e conflitos modernos no grafo?",
+      "bridge": "Traçadas as ligações, o próximo capítulo sugere obras clássicas e contemporâneas publicadas no Brasil.",
+      "sourceIds": ["src-wiki-topic-revolucao-de-outubro", "src-wiki-topic-marxismo"],
+      "review": null,
+      "gap": "Grafo ancorado nas coleções de marxismo e verbetes citados.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-revolucao-de-outubro"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "A seleção reúne um relato testemunhal no calor dos acontecimentos (John Reed, 1919), a formulação teórica de Lênin às vésperas da tomada do poder (1917) e uma síntese narrativa contemporânea para leitores introdutórios e intermediários."
+      ],
+      "question": "Quais livros ajudam a acompanhar tanto o calor de 1917 quanto o debate histórico posterior?",
+      "bridge": "Apresentadas as leituras, o último capítulo registra as fontes do dossiê.",
+      "sourceIds": ["src-wiki-topic-revolucao-de-outubro", "source-v4-lenin"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Dez dias que abalaram o mundo",
+              "author": "John Reed",
+              "year": "1919",
+              "edition": "São Paulo, Companhia das Letras (Penguin-Companhia)",
+              "level": "introdutório",
+              "theme": "Reportagem e testemunho histórico",
+              "why": "Crônica jornalística presencial dos comícios, debates nos sovietes e dias decisivos da insurreição de Outubro em Petrogrado.",
+              "kind": "primária",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Dez dias que abalaram o mundo",
+                "publisher": "Companhia das Letras (Penguin-Companhia)",
+                "translator": "Bernardo Ajzenberg",
+                "year": "2010",
+                "sourceUrl": "https://www.companhiadasletras.com.br/9788563560087-dez-dias-que-abalaram-o-mundo-4869/p",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "O Estado e a revolução",
+              "author": "Vladimir Lenin",
+              "year": "1917",
+              "edition": "São Paulo, Boitempo",
+              "level": "intermediário",
+              "theme": "Teoria do Estado e transição revolucionária",
+              "why": "Redigido em agosto–setembro de 1917, sintetiza a leitura bolchevique de Marx e Engels sobre a destruição da máquina estatal e a democracia dos conselhos.",
+              "kind": "primária",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O Estado e a revolução",
+                "publisher": "Boitempo Editorial",
+                "translator": "Paula Vaz de Almeida",
+                "year": "2017",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/o-estado-e-a-revolucao-152757",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Outubro: História da Revolução Russa",
+              "author": "China Miéville",
+              "year": "2017",
+              "edition": "São Paulo, Boitempo",
+              "level": "introdutório",
+              "theme": "Narrativa histórica contemporânea",
+              "why": "Reconstrução mês a mês do ano de 1917, articulando alta política, greves, disputas partidárias e mobilização popular em Petrogrado e Moscou.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Outubro: História da Revolução Russa",
+                "publisher": "Boitempo",
+                "translator": "Heci Regina Candiani",
+                "year": "2017",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/outubro-152824",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 1,
+      "narrative": [
+        "Rascunho inicial criado na Onda 14 ([conferência de IA]) a partir das coleções de marxismo e verbetes citados do grafo. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes documentais e historiográficas sustentam este rascunho?",
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-revolucao-russa-de-1917",
+        "src-wiki-topic-revolucao-de-outubro",
+        "src-wiki-topic-imperio-russo",
+        "src-wiki-topic-revolucao-russa-de-1905",
+        "src-wiki-topic-nicolau-ii-da-russia",
+        "src-wiki-topic-primeira-guerra-mundial",
+        "src-wiki-topic-governo-provisorio-russo",
+        "src-wiki-topic-conselhos-operarios",
+        "source-v4-lenin",
+        "src-wiki-topic-vanguardismo-leninismo",
+        "src-wiki-obra-que-fazer-lenin",
+        "src-wiki-topic-bolchevique",
+        "src-wiki-topic-guerra-civil-russa",
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-lenin",
+        "src-wiki-topic-leon-trotski",
+        "src-wiki-topic-josef-stalin",
+        "src-wiki-topic-partido-operario-social-democrata-russo",
+        "src-wiki-topic-leninismo",
+        "src-wiki-topic-trotskismo",
+        "src-wiki-topic-stalinismo",
+        "src-wiki-topic-internacional-comunista",
+        "src-wiki-topic-partido-comunista-da-uniao-sovietica",
+        "src-wiki-topic-marxismo"
+      ],
+      "review": null,
+      "gap": "Texto em estágio de rascunho ([conferência de IA]); revisão humana pendente antes de publicação.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-revolucao-russa-de-1917",
+            "src-wiki-topic-revolucao-de-outubro",
+            "src-wiki-topic-imperio-russo",
+            "src-wiki-topic-revolucao-russa-de-1905",
+            "src-wiki-topic-nicolau-ii-da-russia",
+            "src-wiki-topic-primeira-guerra-mundial",
+            "src-wiki-topic-governo-provisorio-russo",
+            "src-wiki-topic-conselhos-operarios",
+            "source-v4-lenin",
+            "src-wiki-topic-vanguardismo-leninismo",
+            "src-wiki-obra-que-fazer-lenin",
+            "src-wiki-topic-bolchevique",
+            "src-wiki-topic-guerra-civil-russa",
+            "src-wiki-topic-uniao-sovietica",
+            "src-wiki-topic-lenin",
+            "src-wiki-topic-leon-trotski",
+            "src-wiki-topic-josef-stalin",
+            "src-wiki-topic-partido-operario-social-democrata-russo",
+            "src-wiki-topic-leninismo",
+            "src-wiki-topic-trotskismo",
+            "src-wiki-topic-stalinismo",
+            "src-wiki-topic-internacional-comunista",
+            "src-wiki-topic-partido-comunista-da-uniao-sovietica",
+            "src-wiki-topic-marxismo"
+          ]
+        }
+      ]
+    }
+  ]
+}
