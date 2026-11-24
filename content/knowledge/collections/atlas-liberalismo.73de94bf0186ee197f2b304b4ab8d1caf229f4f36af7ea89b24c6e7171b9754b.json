@@ -4,7 +4,7 @@
   "title": "Liberalismo (rascunhos da Wikipédia)",
   "description": "Rascunhos assistidos por IA extraídos da Wikipédia, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-adam-ferguson",
     "wiki-topic-adamantios-korais",
@@ -574,6 +574,13 @@
       "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights",
       "edition": "Organização das Nações Unidas (ONU) — ato oficial internacional em domínio público",
       "publicationDate": "1948-12-10"
+    },
+    {
+      "id": "src-onda5b-korais-britannica1911",
+      "title": "1911 Encyclopaedia Britannica — Coraes, Adamantios",
+      "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cora%C3%ABs,_Adamantios",
+      "edition": "Encyclopaedia Britannica (11th ed., 1911), Wikisource — texto histórico em domínio público",
+      "publicationDate": "1911-01-01"
     }
   ],
   "evidences": [
@@ -1185,6 +1192,20 @@
       "locator": "Article 1 — \"All human beings are born free and equal in dignity and rights. They are endowed with reason and conscience and should act towards one another in a spirit of brotherhood.\"",
       "accessedAt": "2026-11-23",
       "note": "[conferência de IA] Ato oficial internacional em domínio público com citação literal do Artigo 1º da Declaração Universal dos Direitos Humanos (1948)."
+    },
+    {
+      "id": "ev-onda5b-korais-grecia",
+      "sourceId": "src-onda5b-korais-britannica1911",
+      "locator": "Verbete \"Coraës, Adamantios\", 1911 Encyclopaedia Britannica",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Paráfrase de verbete histórico em domínio público sobre a reforma da língua grega por Adamántios Koraís em apoio à independência grega."
+    },
+    {
+      "id": "ev-onda5b-korais-iluminismo",
+      "sourceId": "src-onda5b-korais-britannica1911",
+      "locator": "Verbete \"Coraës, Adamantios\" — atuação intelectual em Paris",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Paráfrase de verbete histórico em domínio público sobre a atuação de Adamántios Koraís em Paris e o contato com ideias do Iluminismo."
     }
   ],
   "citations": [
@@ -3198,6 +3219,32 @@
       },
       "uncertainty": "moderate",
       "evidenceIds": ["ev-onda1b-igualitarismo-udhr", "ev-onda1b-igualitarismo-sep"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda5b-korais-grecia",
+      "fromEntityId": "wiki-topic-adamantios-korais",
+      "toEntityId": "wiki-topic-grecia",
+      "type": "influenced",
+      "label": "influenciou a formação intelectual da",
+      "reverseLabel": "teve a língua e cultura renovadas por",
+      "context": "[conferência de IA] Adamántios Koraís promoveu a reforma da língua grega moderna em apoio à causa da independência da Grécia.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda5b-korais-grecia"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda5b-korais-iluminismo",
+      "fromEntityId": "wiki-topic-adamantios-korais",
+      "toEntityId": "wiki-topic-iluminismo",
+      "type": "influenced_by",
+      "label": "foi influenciado pelo",
+      "reverseLabel": "influenciou",
+      "context": "[conferência de IA] Adamántios Koraís reformou a língua grega moderna sob influência do Iluminismo francês.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda5b-korais-iluminismo"],
       "editorialStatus": "pending"
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Estado: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-alejandro-jodorowsky",
     "wiki-topic-cicero",
@@ -924,6 +924,13 @@
       "url": "https://pt.wikipedia.org/wiki/Teocracia",
       "edition": "revisão 73228593; licença CC BY-SA 4.0; extração assistida por IA (claude-haiku-5-5)",
       "publicationDate": null
+    },
+    {
+      "id": "src-onda5b-wikisource-cortes",
+      "title": "Hernán Cortés — Cartas del famoso conquistador Hernán Cortés",
+      "url": "https://es.wikisource.org/wiki/Cartas_del_famoso_conquistador_Hern%C3%A1n_Cort%C3%A9s",
+      "edition": "Wikisource (Domínio Público)",
+      "publicationDate": "1519-01-01"
     }
   ],
   "evidences": [
@@ -1710,6 +1717,20 @@
       "locator": "Os poderes político e religioso andam lado a lado.",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-onda5b-cortes-espanha",
+      "sourceId": "src-onda5b-wikisource-cortes",
+      "locator": "Cartas de relación dirigidas ao imperador Carlos V (Coroa da Espanha)",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Fonte primária em domínio público que documenta a atuação de Hernán Cortés a serviço da Coroa da Espanha."
+    },
+    {
+      "id": "ev-onda5b-cortes-mexico",
+      "sourceId": "src-onda5b-wikisource-cortes",
+      "locator": "Segunda e Terceira Cartas de relación sobre a campanha contra Tenochtitlán",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Fonte primária em domínio público com relatos de Hernán Cortés sobre o comando da conquista espanhola do território correspondente ao México."
     }
   ],
   "citations": [
@@ -4415,6 +4436,37 @@
         "url": "https://pt.wikipedia.org/wiki/Alejandro_Jodorowsky",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-onda5b-cortes-espanha",
+      "fromEntityId": "wiki-topic-hernan-cortes",
+      "toEntityId": "wiki-topic-espanha",
+      "type": "associated_with",
+      "label": "atuou a serviço da Coroa da",
+      "reverseLabel": "teve expedições lideradas por",
+      "context": "[conferência de IA] Hernán Cortés atuou como conquistador e governador a serviço da Coroa da Espanha na América.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda5b-cortes-espanha"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda5b-cortes-mexico",
+      "fromEntityId": "wiki-topic-hernan-cortes",
+      "toEntityId": "wiki-topic-mexico",
+      "type": "documented-association",
+      "label": "comandou a conquista espanhola do",
+      "reverseLabel": "sofreu conquista espanhola liderada por",
+      "context": "[conferência de IA] Hernán Cortés comandou a expedição espanhola que derrubou a Tríplice Aliança Asteca e iniciou o domínio colonial sobre o México.",
+      "temporalExtent": {
+        "startYear": 1519,
+        "endYear": 1521,
+        "precision": "range",
+        "label": "1519–1521"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda5b-cortes-mexico"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []
