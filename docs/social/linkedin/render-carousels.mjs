@@ -964,7 +964,7 @@ function renderSlide4(post) {
         </div>
         <div class="close-link-row">
           <span class="close-pill close-pill--indigo">PORTFÓLIO</span>
-          <span>bellussi.vercel.app</span>
+          <span>bellussi.dev</span>
         </div>
       </div>
     </div>
@@ -1062,7 +1062,7 @@ const POSTS = [
       noteKicker: 'LEITURA EM PRODUÇÃO · /LEITURA/MARXISMO/',
       noteText:
         'Cada termo sublinhado abre uma ficha no próprio contexto, mantendo o fio da leitura e ligando direto ao grafo.',
-      footer: '14 leituras listadas · 168 capítulos pré-renderizados',
+      footer: '14 leituras · 168 capítulos pré-renderizados',
     },
     mechanics: {
       titleBefore: 'Quatro marcas ',
@@ -1070,29 +1070,19 @@ const POSTS = [
       colA: 'CLASSIFICAÇÃO',
       colB: 'USO PRÁTICO NA LEITURA',
       rows: [
-        { left: 'Fato documentado', right: 'evento, obra e data verificáveis' },
-        { left: 'Interpretação', right: 'leitura analítica com autoria' },
-        { left: 'Controvérsia', right: 'disputa aberta entre correntes' },
-        { left: 'Lacuna aberta', right: 'ponto sinalizado para revisão' },
+        { left: 'Fato documentado', right: 'dá para conferir na fonte' },
+        { left: 'Interpretação', right: 'leitura com autoria' },
+        { left: 'Controvérsia', right: 'correntes em disputa' },
+        { left: 'Lacuna', right: 'marcada para revisão' },
       ],
       steps: [
-        {
-          title: '1. Entender (1 a 4)',
-          desc: 'Definição, contexto histórico e perguntas centrais do tema.',
-        },
-        {
-          title: '2. Situar (5 a 8)',
-          desc: 'Épocas, vertentes, divergências e recorte brasileiro.',
-        },
-        {
-          title: '3. Avaliar (9 a 12)',
-          desc: 'Críticas, acervo conectado e bibliografia comentada.',
-        },
+        { title: '1. Entender (1 a 4)', desc: 'Definição e contexto.' },
+        { title: '2. Situar (5 a 8)', desc: 'Épocas e vertentes.' },
+        { title: '3. Avaliar (9 a 12)', desc: 'Críticas e fontes.' },
       ],
-      takeawayKicker: 'TECNOLOGIA E ACESSIBILIDADE',
-      takeaway:
-        'Engine única em Angular com prerender estático, navegação por âncoras, foco em teclado e integração ao grafo.',
-      footer: 'Release v0.7.0 · 14 leituras publicadas em produção',
+      takeawayKicker: 'ANGULAR 21 E ACESSIBILIDADE',
+      takeaway: 'Prerender estático, foco por teclado e ligação direta ao grafo.',
+      footer: 'Release v0.9.0 · 14 leituras e 168 capítulos',
     },
     cta: {
       titleBefore: '168 capítulos com ',
