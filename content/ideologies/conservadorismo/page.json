@@ -3,21 +3,21 @@
   "id": "ideology-page-conservadorismo",
   "slug": "conservadorismo",
   "kind": "tradicao",
-  "classificationNote": "Tradição política moderna surgida em reação à Revolução Francesa e ao racionalismo abstrato; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "[conferência de IA] Tradição política moderna articulada em reação à Revolução Francesa e ao racionalismo abstrato; compilação preliminar sem revisão humana.",
   "title": "Conservadorismo",
-  "kicker": "Versão preliminar",
-  "summary": "Conservadorismo: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Versão preliminar · Revisão pendente",
+  "summary": "Ceticismo diante da razão abstrata, defesa da continuidade institucional e disputas entre conservadorismo clássico, tradicionalismo, neoconservadorismo e paleoconservadorismo.",
   "published": false,
   "atlasId": "atlas-outras-ideologias",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-24"
   },
   "identity": {
     "accent": "teal",
-    "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "palette": "conservadorismo",
+    "signature": "Prudência, prescrição e ordem situada",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -28,115 +28,453 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "question": "O que distingue o conservadorismo como tradição filosófica de uma postura meramente avessa a mudanças?",
+      "bridge": "Essa distinção remonta à crise aberta pelas revoluções atlânticas do fim do século XVIII.",
+      "narrative": [
+        "[conferência de IA] Na filosofia política, o conservadorismo designa uma tradição surgida após o Iluminismo, em paralelo ao liberalismo e ao socialismo, caracterizada pela desconfiança diante de projetos racionais abstratos, utopias e transformações institucionais abruptas.",
+        "[conferência de IA] A literatura especializada distingue a simples cautela cotidiana — ou o uso coloquial de \"conservador\" como sinônimo genérico de direita — de uma doutrina articulada que valoriza saberes práticos acumulados, costumes e continuidade histórica (Stanford Encyclopedia of Philosophy, 2025).",
+        "[conferência de IA] Essa definição convive com leituras críticas que interpretam o conservadorismo não apenas como prudência metodológica, mas como defesa histórica de hierarquias sociais e privilégios ameaçados por demandas igualitárias."
+      ],
+      "sourceIds": [
+        "src-cons-sep-conservatism",
+        "src-cons-sep-burke",
+        "src-wiki-topic-conservadorismo"
+      ],
+      "review": {
+        "question": "Por que \"resistir a qualquer mudança\" não descreve adequadamente a tradição conservadora clássica?",
+        "answer": "Porque formuladores como Edmund Burke defendiam reformas graduais e localizadas justamente como meio de preservar a continuidade das instituições e evitar rupturas revolucionárias.",
+        "rationale": "Separe cautela reformista de imobilismo ou restauração reacionária.",
+        "sourceIds": ["src-cons-sep-conservatism", "src-cons-sep-burke"],
+        "revisit": [
+          {
+            "entityId": "wiki-topic-conservadorismo",
+            "why": "Observe como o conceito abarca variantes céticas, tradicionalistas e liberais-conservadoras."
+          }
+        ]
+      },
+      "gap": "Texto preliminar elaborado com apoio de fontes abertas [conferência de IA]; aguarda validação editorial humana e integração com obras do século XX sob copyright.",
+      "coverage": "partial",
       "layout": "introduction",
-      "blocks": []
+      "blocks": [{ "type": "atlas", "rootEntityId": "wiki-topic-conservadorismo" }]
     },
     {
       "id": "origens",
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "question": "Como a reação à Revolução Francesa deu forma explícita a ideias que antes operavam como costume?",
+      "bridge": "Da resposta histórica a 1789 emergiram pilares epistemológicos e morais próprios.",
+      "narrative": [
+        "[conferência de IA] Historiadores identificam precursores no século XVII inglês — entre defensores da monarquia constitucional e primeiros Tories que invocavam precedentes costumeiros contra rupturas puritanas —, mas o conservadorismo moderno cristalizou-se em 1790 como resposta direta à Revolução Francesa.",
+        "[conferência de IA] Em Reflections on the Revolution in France (1790), Edmund Burke contrapôs a evolução constitucional gradual da Inglaterra à tentativa revolucionária francesa de redesenhar Estado, Igreja e propriedade a partir de princípios abstratos. Em 1797, Joseph de Maistre deu à reação continental tom teológico-político em Considérations sur la France.",
+        "[conferência de IA] O vocábulo político consolidou-se na França pós-napoleônica em 1818, com o periódico Le Conservateur editado por François-René de Chateaubriand durante a Restauração Bourbon, estendendo-se depois ao parlamentarismo britânico dos anos 1830."
+      ],
+      "sourceIds": [
+        "src-cons-sep-conservatism",
+        "src-cons-sep-burke",
+        "src-cons-burke-reflections-ws",
+        "src-cons-maistre-considerations"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Documentação dos precursores historicistas alemães do século XIX apoiada apenas em síntese secundária da SEP.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "mode": "documents",
+          "entityIds": [
+            "wiki-topic-edmund-burke",
+            "wiki-topic-joseph-de-maistre",
+            "wiki-topic-tory"
+          ],
+          "notes": {
+            "wiki-topic-edmund-burke": "Parlamentar whig cuja crítica de 1790 à Revolução Francesa tornou-se referência fundadora do conservadorismo cético.",
+            "wiki-topic-joseph-de-maistre": "Representante da reação teológico-política continental, distinta do constitucionalismo burkeano.",
+            "wiki-topic-tory": "Agrupamento parlamentar britânico do qual emergiu o Partido Conservador no século XIX."
+          }
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "question": "Que pressupostos sobre razão, natureza humana e autoridade sustentam o argumento conservador?",
+      "bridge": "Esses pilares se condensam em conceitos técnicos cujo sentido diverge da linguagem cotidiana.",
+      "narrative": [
+        "[conferência de IA] A SEP (2025) organiza o núcleo conservador em três eixos: ceticismo diante da razão abstrata, visão falibilista da natureza humana e concepção da autoridade e da lei como salvaguardas da liberdade situada em comunidades históricas.",
+        "[conferência de IA] Em formulações tradicionalistas do século XX, como a síntese de Russell Kirk, somam-se a convicção em uma ordem moral duradoura, o apego ao costume, o princípio de prescrição e a recusa a projetos igualitários niveladores."
+      ],
+      "sourceIds": [
+        "src-cons-sep-conservatism",
+        "src-cons-sep-burke",
+        "src-cons-kirk-ten-principles"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Obra integral de Michael Oakeshott e Roger Scruton protegida por copyright; pilares resumidos via SEP e Russell Kirk Center.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "cons-pilar-epistemologia",
+              "title": "Razão limitada e saber prático",
+              "kicker": "Pilar epistemológico",
+              "summary": "Desconfiança de planos racionais desenhados do zero em favor da experiência acumulada.",
+              "paragraphs": [
+                "[conferência de IA] Na leitura da SEP sobre Burke e Oakeshott, a inteligência individual não consegue abarcar toda a complexidade de uma ordem social histórica; por isso, leis e costumes transmitidos incorporam conhecimento prático tácito."
+              ],
+              "sourceIds": ["src-cons-sep-conservatism", "src-cons-sep-burke"],
+              "entityIds": ["wiki-topic-conservadorismo", "wiki-topic-edmund-burke"],
+              "classification": "tese atribuída"
+            },
+            {
+              "id": "cons-pilar-imperfeicao",
+              "title": "Imperfeição humana e rejeição à utopia",
+              "kicker": "Antropologia política",
+              "summary": "Ceticismo quanto à perfectibilidade moral ou política por decreto estatal.",
+              "paragraphs": [
+                "[conferência de IA] Ao partir da falibilidade humana, a tradição conclui que projetos de reconstrução total da sociedade tendem a produzir concentração de poder e consequências imprevistas mais graves que os males corrigidos."
+              ],
+              "sourceIds": ["src-cons-sep-conservatism", "src-cons-kirk-ten-principles"],
+              "entityIds": ["wiki-topic-conservadorismo"],
+              "classification": "tese atribuída"
+            },
+            {
+              "id": "cons-pilar-ordem-prescricao",
+              "title": "Ordem, autoridade e prescrição",
+              "kicker": "Ordem jurídica",
+              "summary": "A liberdade concreta depende de regras herdadas, freios institucionais e lealdades locais.",
+              "paragraphs": [
+                "[conferência de IA] Contra a ideia de contrato social refeito a cada geração, Burke e os tradicionalistas invocaram a prescrição — a autoridade moral conferida pelo uso contínuo ao longo do tempo — como base estável da liberdade civil."
+              ],
+              "sourceIds": ["src-cons-burke-reflections-ws", "src-cons-kirk-ten-principles"],
+              "entityIds": ["wiki-topic-tradicionalismo"],
+              "classification": "tese atribuída"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "question": "Como termos como prescrição, preconceito, prudência e reacionarismo operam nesse vocabulário?",
+      "bridge": "Cada conceito assumiu papéis distintos ao longo dos dois últimos séculos de história política.",
+      "narrative": [
+        "[conferência de IA] No léxico conservador, palavras comuns recebem acepção técnica: \"preconceito\" (prejudice), em Burke, designa juízos pré-reflexivos consolidados pela tradição antes do cálculo individual; \"prudência\" equivale à atenção às circunstâncias históricas concretas na ação de governo.",
+        "[conferência de IA] A teoria política contemporânea também separa rigorosamente \"conservador\" (favorável à reforma gradual dentro de instituições vigentes) de \"reacionário\" (voltado a restaurar uma ordem anterior recusando instituições modernas)."
+      ],
+      "sourceIds": ["src-cons-sep-conservatism", "src-cons-sep-burke"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Verbetes autônomos para \"prescrição\" e \"prudência\" ainda não foram criados no grafo canônico.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "mode": "concepts",
+          "entityIds": [
+            "wiki-topic-conservadorismo",
+            "wiki-topic-tradicionalismo",
+            "wiki-topic-neoconservadorismo",
+            "wiki-topic-paleoconservadorismo",
+            "wiki-topic-reacionario",
+            "wiki-topic-contrarrevolucao"
+          ],
+          "notes": {
+            "wiki-topic-conservadorismo": "Tradição centrada em continuidade institucional, saber prático e mudança gradual.",
+            "wiki-topic-tradicionalismo": "Vertente orientada à autoridade religiosa, costumes ancestrais e ordem moral transcendente.",
+            "wiki-topic-neoconservadorismo": "Corrente norte-americana do pós-1960 favorável a mercado e política externa ativa de democratização.",
+            "wiki-topic-paleoconservadorismo": "Reação tradicionalista e nacionalista dos anos 1980 contra o intervencionismo externo e o Estado administrativo.",
+            "wiki-topic-reacionario": "Posição que busca restaurar uma ordem pré-moderna ou anterior, distinta do reformismo conservador.",
+            "wiki-topic-contrarrevolucao": "Conjunto de doutrinas e movimentos organizados em resposta direta a processos revolucionários."
+          }
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "question": "Como o conservadorismo se transformou do parlamentarismo oitocentista às disputas contemporâneas?",
+      "bridge": "Em cada época, pensadores responderam às pressões da democratização, da indústria e da Guerra Fria.",
+      "narrative": [
+        "[conferência de IA] Entre 1789 e a metade do século XIX, o conservadorismo passou da resistência contrarrevolucionária à aceitação de reformas constitucionais graduais — exemplificada por Robert Peel no Reino Unido e pelo grupo conservador saquarema no Império do Brasil após 1837.",
+        "[conferência de IA] No pós-1945 e na Guerra Fria, o foco deslocou-se para o combate ao planejamento socialista e à contracultura, originando tanto o conservadorismo cético de Michael Oakeshott quanto o neoconservadorismo e, nos anos 1980, a reação paleoconservadora norte-americana."
+      ],
+      "sourceIds": [
+        "src-cons-sep-conservatism",
+        "src-cons-britannica-neocon",
+        "src-cons-britannica-paleocon",
+        "src-cons-scielo-lynch-2015"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Datas exatas de recomposições partidárias latino-americanas no século XX permanecem parciais.",
+      "coverage": "partial",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "epoca-reacao-1789",
+              "title": "Reação à Revolução Francesa e Restauração",
+              "kicker": "1789–1830",
+              "summary": "Da polêmica de 1790 entre Burke e Paine à reação teológica continental de Maistre e ao termo 'conservador' na França pós-1818.",
+              "paragraphs": [
+                "[conferência de IA] O ciclo aberto em 1789 levou Edmund Burke (1790) e Joseph de Maistre (1797) a formularem respostas distintas contra a refundação racionalista da ordem política."
+              ],
+              "sourceIds": ["src-cons-sep-conservatism"],
+              "entityIds": ["wiki-topic-edmund-burke", "wiki-topic-joseph-de-maistre"],
+              "classification": "interpretação"
+            },
+            {
+              "id": "epoca-conservadorismo-xix",
+              "title": "Consolidação parlamentar e Império saquarema",
+              "kicker": "1830–1914",
+              "summary": "Aceitação gradual de reformas eleitorais no Reino Unido e centralização saquarema no Império do Brasil sob a Constituição de 1824.",
+              "paragraphs": [
+                "[conferência de IA] Entre Robert Peel e os conservadores brasileiros do Regresso (1837–1840), a tradição articulou ordem constitucional, estabilidade administrativa e reformas controladas."
+              ],
+              "sourceIds": ["src-cons-sep-conservatism", "src-cons-scielo-lynch-2015"],
+              "entityIds": ["wiki-topic-robert-peel", "wiki-topic-imperio-do-brasil"],
+              "classification": "interpretação"
+            },
+            {
+              "id": "epoca-guerra-fria",
+              "title": "Pós-guerra, ceticismo e realinhamento nos EUA",
+              "kicker": "1945–1991",
+              "summary": "Síntese cética de Oakeshott, tradicionalismo de Kirk, ascensão do neoconservadorismo e reação paleoconservadora nos anos 1980.",
+              "paragraphs": [
+                "[conferência de IA] Durante a Guerra Fria, o anticomunismo e a reação à contracultura aproximaram vertentes conservadoras e neoliberais em governos como os de Thatcher e Reagan, ao mesmo tempo em que acirravam a divisão entre neoconservadores e paleoconservadores."
+              ],
+              "sourceIds": [
+                "src-cons-sep-conservatism",
+                "src-cons-britannica-neocon",
+                "src-cons-britannica-paleocon"
+              ],
+              "entityIds": ["wiki-topic-margaret-thatcher", "wiki-topic-ronald-reagan"],
+              "classification": "interpretação"
+            },
+            {
+              "id": "epoca-contemporanea",
+              "title": "Disputas culturais e nova direita contemporânea",
+              "kicker": "1991–2024",
+              "summary": "Debates conceituais sobre populismo, guerras culturais, nacionalismo paleoconservador e reacionarismo no século XXI.",
+              "paragraphs": [
+                "[conferência de IA] Após a Guerra Fria, estudos comparados examinam a tensão entre conservadorismo institucional clássico e movimentos nacional-populistas ou reacionários contemporâneos."
+              ],
+              "sourceIds": ["src-cons-sep-conservatism"],
+              "entityIds": ["wiki-topic-conservadorismo"],
+              "classification": "interpretação"
+            }
+          ]
+        },
+        {
+          "type": "chronology",
+          "epochs": [
+            { "itemId": "epoca-reacao-1789", "start": 1789, "end": 1830 },
+            { "itemId": "epoca-conservadorismo-xix", "start": 1830, "end": 1914 },
+            { "itemId": "epoca-guerra-fria", "start": 1945, "end": 1991 },
+            { "itemId": "epoca-contemporanea", "start": 1991, "end": 2024 }
+          ],
+          "entityIds": [
+            "wiki-topic-edmund-burke",
+            "wiki-topic-joseph-de-maistre",
+            "wiki-topic-robert-peel",
+            "wiki-topic-imperio-do-brasil",
+            "wiki-topic-margaret-thatcher",
+            "wiki-topic-ronald-reagan"
+          ],
+          "markerIds": [
+            "wiki-topic-edmund-burke",
+            "work-constituicao-brasileira-de-1824",
+            "wiki-topic-ronald-reagan"
+          ],
+          "markerNotes": {
+            "wiki-topic-edmund-burke": "Reflections (1790) estabelece a crítica moderna ao racionalismo revolucionário.",
+            "work-constituicao-brasileira-de-1824": "Marco constitucional sob o qual os saquaremas consolidaram a centralização imperial a partir de 1837–1840.",
+            "wiki-topic-ronald-reagan": "Década de 1980 marca a convergência entre desregulamentação econômica, anticomunismo e disputa entre neoconservadores e paleoconservadores."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "question": "Quais autores formularam os argumentos centrais do conservadorismo em diferentes contextos nacionais?",
+      "bridge": "Dessas formulações individuais derivaram correntes internas com prioridades conflitantes.",
+      "narrative": [
+        "[conferência de IA] Do parlamento britânico de Edmund Burke à filosofia católica contrarrevolucionária de Joseph de Maistre e à análise da democracia igualitária por Alexis de Tocqueville, o cânone oitocentista já revelava fortes tensões internas.",
+        "[conferência de IA] No século XX, Michael Oakeshott e Roger Scruton formularam no mundo anglófono um conservadorismo secular e cético, enquanto Russell Kirk sistematizou o tradicionalismo norte-americano; no Brasil imperial, Bernardo Pereira de Vasconcelos e o Visconde do Uruguai teorizaram o Estado centralizado saquarema."
+      ],
+      "sourceIds": [
+        "src-cons-sep-conservatism",
+        "src-cons-sep-burke",
+        "src-cons-burke-reflections-ws",
+        "src-cons-maistre-considerations",
+        "src-cons-tocqueville-democracy-ws",
+        "src-cons-kirk-ten-principles",
+        "src-cons-scielo-lynch-2015",
+        "src-cons-scielo-coser-2011"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Oakeshott, Scruton e Kirk não têm obras em domínio público e carecem ainda de verbetes próprios no grafo canônico.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "mode": "thinkers",
+          "entityIds": [
+            "wiki-topic-edmund-burke",
+            "wiki-topic-joseph-de-maistre",
+            "person-alexis-de-tocqueville",
+            "wiki-topic-thomas-paine"
+          ],
+          "notes": {
+            "wiki-topic-edmund-burke": "Autor de Reflections on the Revolution in France (1790), referência da reforma prudencial.",
+            "wiki-topic-joseph-de-maistre": "Crítico contrarrevolucionário do Iluminismo em Considérations sur la France (1797).",
+            "person-alexis-de-tocqueville": "Analisou costumes, associações e o risco de \"tirania da maioria\" em Democracy in America (1835–1840).",
+            "wiki-topic-thomas-paine": "Principal interlocutor republicano-radical que rebateu Burke em Rights of Man (1791–1792)."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "minutes": 3,
+      "question": "Como o conservadorismo clássico se diferencia do tradicionalismo, do neoconservadorismo e do paleoconservadorismo?",
+      "bridge": "Essas divergências ganham nitidez quando observadas nas instituições e governos concretos.",
+      "narrative": [
+        "[conferência de IA] O conservadorismo não forma doutrina única: a tradição cética e gradualista de matriz burkeana distingue-se claramente do tradicionalismo moral-religioso, do neoconservadorismo intervencionista e do paleoconservadorismo nacionalista.",
+        "[conferência de IA] Nas classificações da SEP e da Britannica, explicitar esses contrastes evita confundir alianças eleitorais circunstanciais com identidade teórica."
+      ],
+      "sourceIds": [
+        "src-cons-sep-conservatism",
+        "src-cons-britannica-neocon",
+        "src-cons-britannica-paleocon",
+        "src-cons-kirk-ten-principles",
+        "src-cons-mdpi-bobrowicz-2021",
+        "src-cons-scielo-schargel-2022"
+      ],
+      "review": {
+        "question": "Qual é o ponto central de ruptura entre neoconservadorismo e paleoconservadorismo nos Estados Unidos?",
+        "answer": "Os neoconservadores defendem política externa ativa para projetar democracia e mercados no exterior e aceitam parte do Estado administrativo; os paleoconservadores opõem-se ao intervencionismo externo, defendem protecionismo, restrição imigratória e descentralização tradicionalista.",
+        "rationale": "Compare atitude diante do Estado nacional, imigração e política externa.",
+        "sourceIds": ["src-cons-britannica-neocon", "src-cons-britannica-paleocon"],
+        "revisit": [
+          {
+            "entityId": "wiki-topic-neoconservadorismo",
+            "why": "Observe a trajetória de ex-liberais norte-americanos nos anos 1960–1970."
+          },
+          {
+            "entityId": "wiki-topic-paleoconservadorismo",
+            "why": "Note a oposição direta ao intervencionismo neoconservador desde os anos 1980."
+          }
+        ]
+      },
+      "gap": "Diferenciações internas baseadas em enciclopédias acadêmicas e literatura secundária aberta; manifestos programáticos originais seguem protegidos por copyright.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
-          "type": "timeline",
-          "entityIds": ["wiki-topic-nacionalismo", "wiki-topic-fascismo"]
+          "type": "explorations",
+          "mode": "schools",
+          "items": [
+            {
+              "id": "vertente-classico-burkeano",
+              "title": "Conservadorismo clássico (cético ou burkeano)",
+              "kicker": "Prudência e continuidade",
+              "summary": "Privilegia o saber prático, instituições parlamentares herdadas e reformas graduais para evitar rupturas.",
+              "paragraphs": [
+                "[conferência de IA] De Burke a Oakeshott, a corrente cética rejeita planos racionais universalistas e vê o Estado constitucional como instrumento de preservação da ordem civil sem impor projeto moral único."
+              ],
+              "sourceIds": ["src-cons-sep-conservatism", "src-cons-sep-burke"],
+              "entityIds": ["wiki-topic-conservadorismo", "wiki-topic-edmund-burke"],
+              "classification": "tese atribuída"
+            },
+            {
+              "id": "vertente-tradicionalismo",
+              "title": "Tradicionalismo",
+              "kicker": "Ordem moral e costume",
+              "summary": "Ancora a política em autoridade moral transcendente, religião, família e costumes ancestrais.",
+              "paragraphs": [
+                "[conferência de IA] Enquanto o conservadorismo cético evita fundar-se em verdades metafísicas, o tradicionalismo — de raízes continentais em Maistre ou na síntese norte-americana de Russell Kirk — vincula a estabilidade institucional à defesa de uma ordem moral duradoura e comunitária."
+              ],
+              "sourceIds": [
+                "src-cons-sep-conservatism",
+                "src-cons-kirk-ten-principles",
+                "src-cons-maistre-considerations"
+              ],
+              "entityIds": ["wiki-topic-tradicionalismo", "wiki-topic-joseph-de-maistre"],
+              "classification": "tese atribuída"
+            },
+            {
+              "id": "vertente-neoconservadorismo",
+              "title": "Neoconservadorismo",
+              "kicker": "EUA · pós-1960",
+              "summary": "Reúne defesa de valores tradicionais e economia de mercado a uma política externa intervencionista ativa.",
+              "paragraphs": [
+                "[conferência de IA] Formado nos Estados Unidos entre os anos 1960 e 1970 por intelectuais críticos do radicalismo da Nova Esquerda e de programas sociais considerados ineficazes, o neoconservadorismo apoia mercados capitalistas e uso ativo do poder diplomático-militar na promoção de regimes democráticos."
+              ],
+              "sourceIds": ["src-cons-britannica-neocon", "src-cons-sep-conservatism"],
+              "entityIds": [
+                "wiki-topic-neoconservadorismo",
+                "wiki-topic-conservadorismo-nos-estados-unidos"
+              ],
+              "classification": "tese atribuída"
+            },
+            {
+              "id": "vertente-paleoconservadorismo",
+              "title": "Paleoconservadorismo",
+              "kicker": "EUA · anos 1980",
+              "summary": "Opõe-se ao neoconservadorismo e ao Estado centralizado com nacionalismo cultural, isolacionismo e restrição imigratória.",
+              "paragraphs": [
+                "[conferência de IA] Articulado nos anos 1980 como crítica tradicionalista à agenda neoconservadora, o paleoconservadorismo defende limites estritos ao governo federal, não intervencionismo militar no exterior, protecionismo comercial e proteção à identidade cultural ocidental e religiosa."
+              ],
+              "sourceIds": ["src-cons-britannica-paleocon", "src-cons-mdpi-bobrowicz-2021"],
+              "entityIds": ["wiki-topic-paleoconservadorismo"],
+              "classification": "tese atribuída"
+            }
+          ]
+        },
+        {
+          "type": "entities",
+          "mode": "concepts",
+          "entityIds": [
+            "wiki-topic-tradicionalismo",
+            "wiki-topic-neoconservadorismo",
+            "wiki-topic-paleoconservadorismo",
+            "ideology-conservative-liberalism"
+          ],
+          "notes": {
+            "wiki-topic-tradicionalismo": "Ênfase em ordem moral transcendente, família e prescrição cultural.",
+            "wiki-topic-neoconservadorismo": "Combina capitalismo de mercado com política externa intervencionista.",
+            "wiki-topic-paleoconservadorismo": "Nacionalismo cultural, protecionismo e não intervencionismo externo.",
+            "ideology-conservative-liberalism": "Convergência entre economia de mercado liberal e prudência institucional conservadora."
+          }
         }
       ]
     },
@@ -145,64 +483,391 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "question": "Como o conservadorismo governou no Reino Unido, nos Estados Unidos e no Brasil?",
+      "bridge": "A atuação prática em governos alimentou debates recorrentes com críticos e dentro do próprio campo.",
+      "narrative": [
+        "[conferência de IA] No Reino Unido, o Partido Conservador alternou-se no poder desde o século XIX combinando gradualismo institucional (\"One Nation\") e, a partir de 1979 com Margaret Thatcher, firme desregulamentação econômica.",
+        "[conferência de IA] No Brasil, o conservadorismo ganhou forma própria no Império com o movimento do Regresso (1837–1840) e o grupo saquarema sob a Constituição de 1824, centralizando o Estado para preservar unidade territorial e ordem senhorial, sendo posteriormente tensionado por movimentos republicanos, autoritários e pela nova direita do século XXI."
+      ],
+      "sourceIds": [
+        "src-lote2-04",
+        "src-cons-br-lei-105-1840",
+        "src-cons-br-lei-581-1850",
+        "src-cons-br-lei-601-1850",
+        "src-cons-br-lei-2040-1871",
+        "src-cons-scielo-lynch-2015",
+        "src-cons-scielo-coser-2011",
+        "src-cons-fgv-atlas",
+        "src-cons-scielo-schargel-2022",
+        "src-cons-sep-conservatism"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Pensadores autoritários e conservadores da Primeira República e Era Vargas (como Oliveira Vianna e Jackson de Figueiredo) e a recomposição partidária pós-1988 ainda aguardam fontes primárias abertas dedicadas.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "cons-exp-uk",
+              "title": "Reino Unido: do Toryism ao thatcherismo",
+              "kicker": "Parlamentarismo · séc. XIX–XX",
+              "summary": "Integrou reforma prudencial gradualista no século XIX e virada pró-mercado sob Margaret Thatcher após 1979.",
+              "paragraphs": [
+                "[conferência de IA] Sob figuras como Robert Peel e Benjamin Disraeli, o Partido Conservador britânico combinou estabilidade constitucional com adaptações eleitorais; já nos anos 1980, Margaret Thatcher tensionou o paternalismo tradicional com privatizações e crítica ao Estado de bem-estar."
+              ],
+              "sourceIds": ["src-cons-sep-conservatism"],
+              "entityIds": [
+                "wiki-topic-partido-conservador-reino-unido",
+                "wiki-topic-robert-peel",
+                "wiki-topic-margaret-thatcher"
+              ],
+              "classification": "interpretação"
+            },
+            {
+              "id": "cons-exp-br-imperio",
+              "title": "Brasil Imperial: Regresso e ordem saquarema",
+              "kicker": "Império · 1837–1889",
+              "summary": "Centralização administrativa sob a Constituição de 1824 combinou unidade estatal, controle fundiário e gradualismo na questão servil.",
+              "paragraphs": [
+                "[conferência de IA] A partir de 1837, Bernardo Pereira de Vasconcelos e os líderes saquaremas articularam o \"Regresso\" e aprovaram a Lei Interpretativa do Ato Adicional (Lei nº 105/1840), reforçando o Poder Moderador e o executivo centralizado.",
+                "[conferência de IA] Gabinetes conservadores aprovaram em 1850 a Lei Eusébio de Queirós (fim do tráfico atlântico) e a Lei de Terras (acesso à terra pública via compra) e, em 1871, a Lei do Ventre Livre, buscando reformas controladas que não abalassem a ordem social imperial."
+              ],
+              "sourceIds": [
+                "src-lote2-04",
+                "src-cons-br-lei-105-1840",
+                "src-cons-br-lei-581-1850",
+                "src-cons-br-lei-601-1850",
+                "src-cons-br-lei-2040-1871",
+                "src-cons-scielo-lynch-2015",
+                "src-cons-scielo-coser-2011"
+              ],
+              "entityIds": ["wiki-topic-imperio-do-brasil", "work-constituicao-brasileira-de-1824"],
+              "classification": "alegação empírica"
+            },
+            {
+              "id": "cons-exp-br-republica",
+              "title": "Brasil Republicano: AIB, UDN e debates do século XXI",
+              "kicker": "República · 1932–atual",
+              "summary": "Experiências do século XX e XXI exigem distinguir integralismo fascista, oposição conservadora udenista e nova direita contemporânea.",
+              "paragraphs": [
+                "[conferência de IA] O Atlas Histórico do Brasil (FGV CPDOC) distingue a Ação Integralista Brasileira (1932–1937), movimento de massas de matriz fascista, da União Democrática Nacional (UDN, 1945–1965), frente liberal-conservadora antigetulista.",
+                "[conferência de IA] Na literatura política brasileira recente, pesquisadores como Sergio Schargel discutem em que medida fenômenos pós-2013 configuram \"neoconservadorismo\" ou reativam padrões reacionários distintos do conservadorismo institucional."
+              ],
+              "sourceIds": ["src-cons-fgv-atlas", "src-cons-scielo-schargel-2022"],
+              "entityIds": [
+                "wiki-topic-acao-integralista-brasileira",
+                "wiki-topic-integralismo-brasileiro",
+                "wiki-topic-plinio-salgado"
+              ],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "question": "Quais são as principais objeções filosóficas e históricas dirigidas ao conservadorismo — e como ele responde?",
+      "bridge": "Os debates internos e externos ajudam a mapear suas fronteiras com o liberalismo, o nacionalismo e o reacionarismo.",
+      "narrative": [
+        "[conferência de IA] Desde 1791, o enfrentamento entre Edmund Burke e Thomas Paine sintetiza uma divergência central sobre legitimidade: direitos universais fundados na razão de cada geração ou autoridade histórica herdada como freio ao arbítrio.",
+        "[conferência de IA] No plano contemporâneo, somam-se dois debates recorrentes: se o conservadorismo privilegia o bem comum ou apenas protege hierarquias existentes, e até onde o elogio do livre mercado é compatível com a preservação de costumes tradicionais."
+      ],
+      "sourceIds": [
+        "src-cons-burke-reflections-ws",
+        "src-cons-paine-rights-ws",
+        "src-cons-sep-conservatism",
+        "src-cons-scielo-schargel-2022"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Polêmicas analíticas contemporâneas registradas em síntese secundária aberta até futura revisão humana.",
+      "coverage": "partial",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-burke-vs-paine",
+              "title": "Prescrição histórica versus direitos universais (1790–1792)",
+              "scope": "Fundamentos da legitimidade constitucional",
+              "defence": {
+                "id": "cons-def-burke",
+                "title": "Herança entre gerações",
+                "kicker": "Posição: Burke (1790)",
+                "summary": "A constituição é uma parceria entre mortos, vivos e ainda não nascidos; rompê-la destrói garantias reais.",
+                "paragraphs": [
+                  "[conferência de IA] Burke sustenta que direitos reais são conquistados e consolidados historicamente, não deduzidos em abstrato, e que derrubar de golpe instituições antigas abre espaço para despotismo."
+                ],
+                "sourceIds": ["src-cons-burke-reflections-ws", "src-cons-sep-burke"],
+                "entityIds": ["wiki-topic-edmund-burke"],
+                "classification": "tese atribuída"
+              },
+              "criticism": {
+                "id": "cons-crit-paine",
+                "title": "Soberania dos vivos",
+                "kicker": "Crítica: Paine (1791)",
+                "summary": "Nenhuma geração tem autoridade para governar desde o túmulo ou prender o futuro a privilégios hereditários.",
+                "paragraphs": [
+                  "[conferência de IA] Em Rights of Man, Paine retruca que cada geração deve ser livre para consentir e reformular seu governo segundo direitos naturais universais e igualdade civil."
+                ],
+                "sourceIds": ["src-cons-paine-rights-ws"],
+                "entityIds": ["wiki-topic-thomas-paine", "wiki-topic-rights-of-man"],
+                "classification": "tese atribuída"
+              },
+              "response": {
+                "id": "cons-resp-burke",
+                "title": "Prudência diante da tabula rasa",
+                "kicker": "Resposta conservadora",
+                "summary": "Rejeitar a tabula rasa não impede corrigir abusos, desde que preservado o tecido institucional que limita o poder.",
+                "paragraphs": [
+                  "[conferência de IA] Intérpretes na tradição burkeana (SEP) destacam que Burke defendeu reformas — como conciliação com as colônias americanas — opondo-se especificamente à refundação total e violenta do Estado."
+                ],
+                "sourceIds": ["src-cons-sep-burke", "src-cons-sep-conservatism"],
+                "entityIds": ["wiki-topic-edmund-burke"],
+                "classification": "tese atribuída"
+              },
+              "limits": {
+                "id": "cons-lim-burke-paine",
+                "title": "Limites históricos da controvérsia",
+                "kicker": "Limites do debate",
+                "summary": "O critério prescritivo tem dificuldade em arbitrar quando instituições herdadas são consideradas estruturalmente injustas, como na escravidão.",
+                "paragraphs": [
+                  "[conferência de IA] Como ilustra a experiência brasileira imperial, invocar gradualismo e ordem pode justificar o adiamento prolongado de emancipação e direitos civis."
+                ],
+                "sourceIds": ["src-cons-sep-conservatism", "src-cons-scielo-lynch-2015"],
+                "entityIds": ["wiki-topic-imperio-do-brasil"],
+                "classification": "interpretação"
+              }
+            },
+            {
+              "id": "debate-mercado-e-hierarquia",
+              "title": "Mercado livre, tradição e defesa de hierarquias",
+              "scope": "Tensão interna no século XX–XXI",
+              "defence": {
+                "id": "cons-def-oakeshott",
+                "title": "Ceticismo antiutópico",
+                "kicker": "Leitura filosófica",
+                "summary": "Conservadores céticos entendem sua postura como proteção da pluralidade social contra dirigismo estatal.",
+                "paragraphs": [
+                  "[conferência de IA] Conforme a SEP, defensores modernos veem o papel do governo como árbitro de regras gerais de conduta, preservando comunidades locais e associações intermediárias."
+                ],
+                "sourceIds": ["src-cons-sep-conservatism"],
+                "entityIds": ["wiki-topic-conservadorismo"],
+                "classification": "tese atribuída"
+              },
+              "criticism": {
+                "id": "cons-crit-hierarquia",
+                "title": "Defesa da desigualdade e atrito pró-mercado",
+                "kicker": "Críticas externas e internas",
+                "summary": "Críticos associam a tradição à proteção de hierarquias; tradicionalistas temem que o capitalismo desregulado corroa costumes.",
+                "paragraphs": [
+                  "[conferência de IA] A SEP observa tensão direta entre mercados livres sem freio — que dissolvem vínculos comunitários — e a proteção de costumes locais; paralelamente, estudos críticos no Brasil e no exterior examinam a relação entre discurso conservador, hierarquia e reacionarismo."
+                ],
+                "sourceIds": ["src-cons-sep-conservatism", "src-cons-scielo-schargel-2022"],
+                "entityIds": ["wiki-topic-conservadorismo", "wiki-topic-reacionario"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "cons-resp-scruton",
+                "title": "Mercados inseridos em costumes",
+                "kicker": "Síntese liberal-conservadora",
+                "summary": "Autores como Roger Scruton sustentam que a propriedade e o mercado exigem confiança moral e instituições herdadas para não se autodestruírem.",
+                "paragraphs": [
+                  "[conferência de IA] De acordo com a SEP (seção 2.6), essa vertente tenta conciliar liberdade econômica com responsabilidades familiares, civis e ecológicas locais."
+                ],
+                "sourceIds": ["src-cons-sep-conservatism"],
+                "entityIds": ["ideology-conservative-liberalism"],
+                "classification": "tese atribuída"
+              },
+              "limits": {
+                "id": "cons-lim-mercado",
+                "title": "Indeterminação prática",
+                "kicker": "Limite editorial",
+                "summary": "Não há consenso entre neoconservadores, paleoconservadores e liberais-conservadores sobre o grau legítimo de intervenção econômica ou aduaneira.",
+                "paragraphs": [
+                  "[conferência de IA] Essa clivagem opõe defensores de livre-comércio global a correntes protecionistas e comunitárias contemporâneas."
+                ],
+                "sourceIds": ["src-cons-britannica-neocon", "src-cons-britannica-paleocon"],
+                "entityIds": ["wiki-topic-neoconservadorismo", "wiki-topic-paleoconservadorismo"],
+                "classification": "interpretação"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "question": "Como o conservadorismo dialoga e diverge de liberalismo, reacionarismo e nacionalismo?",
+      "bridge": "Para aprofundar essas fronteiras, o roteiro a seguir reúne textos primários e introduções abertas.",
+      "narrative": [
+        "[conferência de IA] Com o liberalismo, o conservadorismo clássico compartilha a valorização do Estado de direito, da propriedade e da limitação do arbítrio governamental, mas diverge ao recusar o contratualismo abstrato e o universalismo a priori dos direitos naturais.",
+        "[conferência de IA] Frente ao reacionarismo e ao fascismo, a filosofia política destaca fronteiras analíticas claras: o primeiro pretende restaurar uma ordem pretérita rejeitando a modernidade, e o fascismo mobiliza o Estado total e massas revolucionárias, em contraste com o gradualismo institucional burkeano."
+      ],
+      "sourceIds": [
+        "src-cons-sep-conservatism",
+        "src-cons-fgv-atlas",
+        "src-cons-britannica-paleocon"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: conexões verificadas com neoconservadorismo, paleoconservadorismo, tradicionalismo e liberalismo ainda precisam ser curadas.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Conexões editoriais curadas para publicação pública ainda aguardam promoção humana de Conservadorismo.",
+      "coverage": "partial",
+      "layout": "graph",
+      "blocks": [
+        {
+          "type": "entities",
+          "mode": "concepts",
+          "entityIds": [
+            "ideology-conservative-liberalism",
+            "wiki-topic-reacionario",
+            "wiki-topic-integralismo-brasileiro",
+            "wiki-topic-neoconservadorismo",
+            "wiki-topic-paleoconservadorismo",
+            "wiki-topic-tradicionalismo"
+          ],
+          "notes": {
+            "ideology-conservative-liberalism": "Zona de aliança institucional e econômica entre liberalismo e prudência conservadora.",
+            "wiki-topic-reacionario": "Distinção analítica da SEP entre conservar/reformar e restaurar o antigo.",
+            "wiki-topic-integralismo-brasileiro": "Movimento de matriz fascista distinto do conservadorismo parlamentar brasileiro.",
+            "wiki-topic-neoconservadorismo": "Vertente norte-americana voltada a mercado e projeção democrática externa.",
+            "wiki-topic-paleoconservadorismo": "Nacionalismo tradicionalista crítico do intervencionismo externo.",
+            "wiki-topic-tradicionalismo": "Valorização da autoridade religiosa e comunitária ancestral."
+          }
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "question": "Por quais obras primárias e sínteses acadêmicas começar o estudo do conservadorismo?",
+      "bridge": "Todas as referências abaixo têm situação bibliográfica e licenciamento declarados no fechamento metodológico.",
+      "narrative": [
+        "[conferência de IA] O percurso graduado começa por introduções conceituais abertas, avança para o debate fundador entre Edmund Burke e Thomas Paine nos anos 1790 e examina tanto a vertente continental de Maistre quanto estudos acadêmicos sobre o caso brasileiro imperial."
+      ],
+      "sourceIds": [
+        "src-cons-sep-conservatism",
+        "src-cons-sep-burke",
+        "src-cons-burke-reflections-ws",
+        "src-cons-paine-rights-ws",
+        "src-cons-maistre-considerations",
+        "src-cons-tocqueville-democracy-ws",
+        "src-cons-scielo-lynch-2015",
+        "src-cons-scielo-coser-2011"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Edições comerciais brasileiras das obras primárias do século XX (Oakeshott, Scruton, Kirk) ainda não foram verificadas em catálogo.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Conservatism",
+              "author": "Andy Hamilton",
+              "year": "2025",
+              "edition": "Stanford Encyclopedia of Philosophy (acesso aberto)",
+              "level": "introdutório",
+              "theme": "Panorama filosófico",
+              "why": "Mapeia conceitos centrais, história e distinções entre conservadorismo cético, racional e reacionário.",
+              "kind": "introdução",
+              "entityId": "wiki-topic-conservadorismo"
+            },
+            {
+              "title": "Reflections on the Revolution in France",
+              "author": "Edmund Burke",
+              "year": "1790",
+              "edition": "Londres: J. Dodsley, 1790 (Wikisource em domínio público)",
+              "level": "introdutório",
+              "theme": "Origens",
+              "why": "Obra fundadora da crítica à refundação revolucionária abstrata e da defesa da prescrição histórica.",
+              "kind": "primária",
+              "entityId": "wiki-topic-edmund-burke"
+            },
+            {
+              "title": "Rights of Man",
+              "author": "Thomas Paine",
+              "year": "1791–1792",
+              "edition": "Londres, 1791–1792 (Wikisource em domínio público)",
+              "level": "introdutório",
+              "theme": "Controvérsia fundadora",
+              "why": "Principal resposta iluminista-republicana às teses de Burke em defesa da soberania de cada geração.",
+              "kind": "crítica",
+              "entityId": "wiki-topic-rights-of-man"
+            },
+            {
+              "title": "Considérations sur la France",
+              "author": "Joseph de Maistre",
+              "year": "1797",
+              "edition": "Basileia/Neuchâtel, 1797 (Wikisource FR em domínio público)",
+              "level": "intermediário",
+              "theme": "Vertente continental",
+              "why": "Ilustra a reação contrarrevolucionária e teocrática distinta do constitucionalismo britânico.",
+              "kind": "primária",
+              "entityId": "wiki-topic-joseph-de-maistre"
+            },
+            {
+              "title": "A democracia na América",
+              "author": "Alexis de Tocqueville",
+              "year": "1835–1840",
+              "edition": "Paris: Gosselin, 1835–1840",
+              "level": "intermediário",
+              "theme": "Democracia e costumes",
+              "why": "Examina costumes, religião, associações civis e os riscos da igualdade democrática sem contrapesos.",
+              "kind": "primária",
+              "entityId": "person-alexis-de-tocqueville",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A democracia na América",
+                "publisher": "Martins Fontes",
+                "translator": "Eduardo Brandão",
+                "year": "1998–2000",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/a-democracia-na-america-737557/p",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Modulando o tempo histórico: Bernardo Pereira de Vasconcelos e o conceito de \"regresso\"",
+              "author": "Christian Edward Cyril Lynch",
+              "year": "2015",
+              "edition": "Almanack, n. 10, SciELO Brasil (acesso aberto)",
+              "level": "avançado",
+              "theme": "Brasil Imperial",
+              "why": "Analisa a guinada conservadora do Regresso (1838–1840) no debate parlamentar brasileiro.",
+              "kind": "estudo",
+              "entityId": "wiki-topic-imperio-do-brasil"
+            },
+            {
+              "title": "O debate entre centralizadores e federalistas no século XIX: a trama dos conceitos",
+              "author": "Ivo Coser",
+              "year": "2011",
+              "edition": "Revista Brasileira de Ciências Sociais, v. 26, n. 76, SciELO Brasil",
+              "level": "avançado",
+              "theme": "Estado saquarema",
+              "why": "Contrasta os argumentos centralizadores conservadores e os projetos federalistas no Império.",
+              "kind": "estudo",
+              "entityId": "work-constituicao-brasileira-de-1824"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -210,18 +875,63 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "question": "Quais fontes sustentam esta síntese e o que ainda falta verificar?",
       "bridge": null,
-      "sourceIds": [],
+      "narrative": [
+        "[conferência de IA] Este percurso apoia-se em textos primários do século XVIII e XIX em domínio público, legislação oficial do Império do Brasil (Lei nº 9.610/1998, art. 8º, IV), periódicos acadêmicos em acesso aberto (SciELO Brasil e MDPI CC BY) e sínteses enciclopédicas da Stanford Encyclopedia of Philosophy e da Britannica em paráfrase atribuída.",
+        "[conferência de IA] Permanecem declarados como lacunas o acesso primário às obras sob direito autoral de Michael Oakeshott, Roger Scruton e Russell Kirk, manifestos originais do neoconservadorismo e do paleoconservadorismo e a documentação primária do pensamento conservador brasileiro republicano."
+      ],
+      "sourceIds": [
+        "src-cons-sep-conservatism",
+        "src-cons-sep-burke",
+        "src-cons-britannica-neocon",
+        "src-cons-britannica-paleocon",
+        "src-cons-burke-reflections-ws",
+        "src-cons-paine-rights-ws",
+        "src-cons-maistre-considerations",
+        "src-cons-tocqueville-democracy-ws",
+        "src-cons-kirk-ten-principles",
+        "src-cons-br-lei-105-1840",
+        "src-cons-br-lei-581-1850",
+        "src-cons-br-lei-601-1850",
+        "src-cons-br-lei-2040-1871",
+        "src-cons-scielo-lynch-2015",
+        "src-cons-scielo-coser-2011",
+        "src-cons-scielo-schargel-2022",
+        "src-cons-mdpi-bobrowicz-2021",
+        "src-cons-fgv-atlas",
+        "src-lote2-04",
+        "src-wiki-topic-conservadorismo"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Texto preliminar com [conferência de IA]; depende de revisão editorial humana antes de eventual publicação.",
       "coverage": "partial",
-      "layout": "documents",
+      "layout": "sources",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-conservadorismo"]
+          "sourceIds": [
+            "src-cons-sep-conservatism",
+            "src-cons-sep-burke",
+            "src-cons-britannica-neocon",
+            "src-cons-britannica-paleocon",
+            "src-cons-burke-reflections-ws",
+            "src-cons-paine-rights-ws",
+            "src-cons-maistre-considerations",
+            "src-cons-tocqueville-democracy-ws",
+            "src-cons-kirk-ten-principles",
+            "src-cons-br-lei-105-1840",
+            "src-cons-br-lei-581-1850",
+            "src-cons-br-lei-601-1850",
+            "src-cons-br-lei-2040-1871",
+            "src-cons-scielo-lynch-2015",
+            "src-cons-scielo-coser-2011",
+            "src-cons-scielo-schargel-2022",
+            "src-cons-mdpi-bobrowicz-2021",
+            "src-cons-fgv-atlas",
+            "src-lote2-04",
+            "src-wiki-topic-conservadorismo"
+          ]
         }
       ]
     }
