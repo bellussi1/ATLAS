@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "autoritarismo-totalitarismo-e-resistencia",
+  "itineraryId": "itinerary-autoritarismo-totalitarismo-e-resistencia",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "7409ba3485ec123c1173dbe416243e9223ef4a45f2bb4e36acea8f493c18deb5",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Authoritarianism, Totalitarianism, and Resistance in the 20th Century",
+    "question": "How did authoritarian and totalitarian regimes manifest in the 20th century, and what were the forms of resistance?",
+    "deck": "This module explores the rise and fall of authoritarian and totalitarian regimes in the 20th century, analyzing their characteristics, impacts, and the various forms of resistance that emerged against them.",
+    "summary": "This module analyzes the rise and fall of authoritarian and totalitarian regimes in the 20th century, examining their characteristics, impacts, and the diverse forms of resistance that arose against them.",
+    "stops": [
+      {
+        "id": "autoritarismo-totalitarismo",
+        "title": "Authoritarianism and Totalitarianism: Concepts and Differences",
+        "reason": "This stop defines the concepts of authoritarianism and totalitarianism, highlighting their characteristics and differences.",
+        "question": "What are the main characteristics that distinguish authoritarianism from totalitarianism?",
+        "justification": "This stop serves as an introduction to the topic, establishing the context for subsequent discussions."
+      },
+      {
+        "id": "nazismo-e-o-holocausto",
+        "title": "Nazism and the Holocaust: An Example of Totalitarianism",
+        "reason": "This stop analyzes Nazism as an extreme example of totalitarianism, exploring its ideologies, practices, and the genocide against Jews.",
+        "question": "How did Nazism manifest in practice, and what were the consequences of the Holocaust?",
+        "justification": "This stop deepens the understanding of totalitarianism through a landmark historical case."
+      },
+      {
+        "id": "fascismo-e-a-italia-fascista",
+        "title": "Fascism and Fascist Italy: A Model of Authoritarianism",
+        "reason": "This stop explores fascism as a model of authoritarianism, analyzing its characteristics, the historical context of Fascist Italy, and the role of Benito Mussolini.",
+        "question": "What were the characteristics of fascism, and how did it manifest in Fascist Italy?",
+        "justification": "This stop provides an analysis of another authoritarian regime, comparing it to Nazism."
+      },
+      {
+        "id": "ditaduras-militares-e-a-resistencia",
+        "title": "Military Dictatorships and Resistance: The Case of Brazil",
+        "reason": "This stop analyzes Brazil’s military dictatorship as an example of authoritarianism, examining its characteristics, social impacts, and the forms of resistance that emerged during the regime.",
+        "question": "How did resistance to Brazil’s military dictatorship manifest itself, and what were its impacts?",
+        "justification": "This stop contextualizes the topic within Brazilian history, illustrating how resistance took various forms."
+      },
+      {
+        "id": "ideologias-e-movimentos-de-resistencia",
+        "title": "Ideologies and Movements of Resistance: A Global Perspective",
+        "reason": "This stop explores the various ideologies and movements of resistance that opposed authoritarian and totalitarian regimes in the 20th century.",
+        "question": "What were the main ideologies and movements of resistance that challenged authoritarian and totalitarian regimes?",
+        "justification": "This stop expands the discussion to a global scale, highlighting the diversity of resistance movements."
+      }
+    ],
+    "branches": [
+      {
+        "id": "esquerda-antistalinista",
+        "title": "The Antistalinist Left: Critiques of Soviet Totalitarianism",
+        "reason": "This branch explores left-wing critiques of Stalinism, illustrating how the Soviet experience gave rise to resistance movements within the left itself.",
+        "question": "How did the Soviet experience lead to left-wing critiques, and what were the main characteristics of the antistalinist left?",
+        "justification": "This branch delves deeper into the discussion of totalitarianism, showing the complexity of relations within the left."
+      },
+      {
+        "id": "trabalhismo-e-a-resistencia",
+        "title": "Trabalhismo (Brazilian Laborism) and Resistance: The Case of Brazil",
+        "reason": "This branch examines the role of Brazilian trabalhismo in resisting the military dictatorship, showing how the labor movement organized against the regime.",
+        "question": "How did Brazilian trabalhismo function as a force of resistance against the military dictatorship?",
+        "justification": "This branch deepens the analysis of resistance in Brazil, highlighting the importance of the labor movement."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "To deepen understanding of authoritarian and totalitarian regimes, it is important to examine the historical events that preceded and followed them."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

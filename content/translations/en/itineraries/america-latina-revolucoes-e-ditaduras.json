@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "america-latina-revolucoes-e-ditaduras",
+  "itineraryId": "itinerary-america-latina-revolucoes-e-ditaduras",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "4274244c6fcb06003869e5a01cc210edcb2cb0b392604db502a10e70fb336b2b",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Revolutions, Reforms, and Dictatorships in Latin America in the 20th Century",
+    "question": "How did revolutions, reforms, and dictatorships shape Latin America in the 20th century?",
+    "deck": "This itinerary explores the complex political and social dynamics that characterized Latin America in the 20th century, ranging from revolutions to dictatorships.",
+    "summary": "This course analyzes the causes and consequences of revolutions, reforms, and dictatorships in Latin America, highlighting their impacts on the region.",
+    "stops": [
+      {
+        "id": "uruguai-1973",
+        "title": "The Dictatorship in Uruguay (1973-1985)",
+        "reason": "The military dictatorship in Uruguay (1973-1985) was a period of repression and human rights violations. This entry explores the historical context and the consequences of that regime.",
+        "question": "What were the causes and impacts of the military dictatorship in Uruguay?",
+        "justification": "It introduces the topic of dictatorships in Latin America."
+      },
+      {
+        "id": "chile-1973",
+        "title": "The Revolution and the Dictatorship in Chile (1973-1990)",
+        "reason": "The overthrow of Salvador Allende and the rise of Pinochet’s dictatorship in Chile (1973-1990) are emblematic examples of the political instability of that period.",
+        "question": "How did the Cuban Revolution influence Chilean politics?",
+        "justification": "It examines the influence of the Cuban Revolution and the ideological tensions of the time."
+      },
+      {
+        "id": "cuba-1959",
+        "title": "The Cuban Revolution and Socialism",
+        "reason": "The Cuban Revolution (1959) marked a turning point in Latin American history by establishing a socialist regime and influencing revolutionary movements in the region.",
+        "question": "What were the causes and consequences of the Cuban Revolution?",
+        "justification": "It addresses the Cuban Revolution as an important milestone in Latin American history."
+      },
+      {
+        "id": "venezuela-1999",
+        "title": "Hugo Chávez and Bolivarianism",
+        "reason": "Hugo Chávez’s ascent to the presidency of Venezuela in 1999 marked the beginning of a new era of left-wing populism in Latin America, characterized by a focus on income redistribution and regional integration.",
+        "question": "How did Bolivarianism influence Venezuelan politics and Latin America?",
+        "justification": "It illustrates the impact of Bolivarianism on Latin American politics."
+      },
+      {
+        "id": "ditadura-militar",
+        "title": "Military Dictatorships in Latin America",
+        "reason": "Various Latin American countries were governed by military dictatorships during the 20th century, with lasting impacts on society and politics.",
+        "question": "What were the common characteristics of military dictatorships in Latin America?",
+        "justification": "It addresses military dictatorships as a recurring phenomenon in the region."
+      }
+    ],
+    "branches": [
+      {
+        "id": "revolucoes-socialistas",
+        "title": "Socialist Revolutions in Latin America",
+        "reason": "To explore the influence of the Cuban Revolution on other socialist revolutionary movements in Latin America.",
+        "question": "What were the other socialist revolutionary movements inspired by the Cuban Revolution?",
+        "justification": "Expands the topic to include other socialist revolutionary movements in Latin America."
+      },
+      {
+        "id": "ditaduras-e-golpes",
+        "title": "Dictatorships and Coups of State in Latin America",
+        "reason": "To investigate the relationship between political instability and coups of state in Latin America during the 20th century.",
+        "question": "What factors contributed to political instability and coups of state in Latin America?",
+        "justification": "It explores the relationship between dictatorships and coups of state in Latin America.",
+        "exit": "true"
+      }
+    ],
+    "connections": [
+      {
+        "reason": "To deepen the study of the historical events mentioned."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

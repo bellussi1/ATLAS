@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "criticas-aos-autoritarismos",
+  "itineraryId": "itinerary-criticas-aos-autoritarismos",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.1.0",
+  "sourceDigest": "bcf15e573bf2667e129878a4d9c0c23c3ccb52b7c6dd94e8a1fe04575076d144",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback hf.co/IndexTeam/Index-Translate-9B-GGUF:Q4_K_M, qwen3:8b-q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Critiques of Authoritarianism: Totalitarianism, Freedom, and Dissent",
+    "question": "Under what criteria did competing political traditions diagnose Nazism, Stalinism, and the one-party regimes of the 20th century?",
+    "deck": "Building on the category of totalitarianism and the Nazi and Soviet experiences, six stations examine liberal, anti-Stalinist socialist, and libertarian critiques of the police apparatuses of one-party regimes.",
+    "summary": "The overview compares how distinct traditions explained modern totalitarian and authoritarian regimes: the liberal analysis of state concentration, the anarchist critique of any sovereign power, and the anti-Stalinist Marxist opposition to repressive bureaucracy.",
+    "stops": [
+      {
+        "id": "conceito-totalitarismo",
+        "title": "The concept of totalitarianism in political philosophy",
+        "reason": "It delimits the category formulated by thinkers such as Hannah Arendt and Carl Friedrich to distinguish traditional conservative dictatorships from mass regimes marked by a singular ideology, police terror, and the absorption of the private sphere.",
+        "question": "What institutional characteristics separate the concept of totalitarianism from autocracies or classical dictatorships?",
+        "justification": "It defines the foundational analytical tool before examining historical cases and ideological responses."
+      },
+      {
+        "id": "caso-nazismo",
+        "title": "Nazism: mass mobilization, the racial state, and exception",
+        "reason": "It examines how the Third Reich dismantled Weimar's constitutional guarantees in 1933, unified the party and police apparatus under the Führerprinzip, and transformed antisemitic racism into a systematic policy of industrial extermination.",
+        "question": "How did totalitarian propaganda, conservative alliances, and racial terror contribute to the destruction of German democracy?",
+        "justification": "It anchors conceptual reflection in the most extreme historical case of a police state and genocide in the 20th century."
+      },
+      {
+        "id": "sistema-gulag-sovietico",
+        "title": "Stalinism and the Gulag concentration system",
+        "reason": "It analyzes the expansion of forced labor camps, the political purges of the 1930s, and the bureaucratic subordination of Soviet society under autocratic rule, which serves as an empirical basis for debates on similarities and differences with Nazism.",
+        "question": "How did the political police and forced labor structure state power in Stalinist Soviet Union?",
+        "justification": "It introduces the second major historical reference of the 20th century to avoid analyses restricted to a single ideological pole."
+      },
+      {
+        "id": "critica-anarquista-estado",
+        "title": "Anarchist critique of all centralized state sovereignty",
+        "reason": "It reiterates the 19th-century libertarian warning that maintaining centralized armed forces, police bureaucracies, and legislative power—even under a popular guise—recreates domination over producers and dissidents.",
+        "question": "Why did anarchist authors point to centralized state power itself as the common root of new tyrannies?",
+        "justification": "It contrasts the libertarian structural diagnosis with explanations that focus solely on leadership deviations."
+      },
+      {
+        "id": "critica-liberal-direitos",
+        "title": "Liberal defense of rule of law and separation of powers",
+        "reason": "It examines the constitutionalist argument that institutional fragmentation of power, autonomous press, and non-negotiable civil liberties are essential safeguards against totalizing political projects.",
+        "question": "What constitutional guarantees and economic limits does liberalism consider decisive against state arbitrariness?",
+        "justification": "It opposes the tradition of institutional checks and balances to anti-authoritarian proposals that reject the state."
+      },
+      {
+        "id": "rede-regimes",
+        "title": "Relational synthesis: authoritarian regimes and critiques in the network",
+        "reason": "It brings together entries on totalitarianism, fascism, Nazism, Stalinism, and anti-Stalinist currents within the network, making visible points of convergence and debate regarding how to classify 20th-century dictatorships.",
+        "question": "Where do liberal, anarchist, and dissident socialist critiques converge or diverge regarding authoritarianism?",
+        "justification": "It concludes the comparative framework at the node of totalitarianism for a direct examination of historical scholarly relationships."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-esquerda-antistalinista",
+        "title": "Critiques from the anti-Stalinist left to the Soviet bureaucracy",
+        "reason": "Maps dissident Marxist analyses — from Trotskyism to council communism — that denounced Moscow's terror without adhering to the defense of capitalist markets.",
+        "question": "How did socialist opponents challenge the Stalinist model in the name of workers' democracy and unionism?",
+        "justification": "Prevents the debate on Soviet authoritarianism from reducing to a simple opposition between right and left."
+      },
+      {
+        "id": "ramo-catalogo-regimes",
+        "title": "Comparing regimes classified in the collection",
+        "reason": "Opens the regime forms catalog to examine methodological classification criteria, bibliographic attributions, and conceptual limits.",
+        "question": "How does political science distinguish representative democracy, autocracy, fascism, and totalitarianism?",
+        "justification": "Connects the comparative path to the political regime typological fichas.",
+        "exit": "Exit to the regime catalog and political typologies."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "It brings together the contrasting ideological records along with other documented political traditions."
+      },
+      {
+        "reason": "It details historical classifications of democratic and authoritarian regimes along with their attributes and limitations."
+      },
+      {
+        "reason": "It enables the chronological placement of crises such as the collapse of the Weimar Republic, the Moscow trials, and World War II."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

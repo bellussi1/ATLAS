@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "guerra-fria-e-ordem-internacional",
+  "itineraryId": "itinerary-guerra-fria-e-ordem-internacional",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.1.0",
+  "sourceDigest": "183c14f33bc430b7831857aadf197773806ebbef0b827eac054e9846161c8569",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M, hf.co/IndexTeam/Index-Translate-9B-GGUF:Q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "The Cold War and the Reconfiguration of the International Order",
+    "question": "How did the bipolar rivalry between the United States and the Soviet Union shape multilateral institutions, military alliances, and peripheral conflicts?",
+    "deck": "From the origins of bipolarity in the post-1945 era to the United Nations, military alliances, the Sino-Soviet split, and the Suez and Vietnam crises, six modules examine global geopolitics from 1945 to 1991.",
+    "summary": "This overview analyzes the international architecture established after World War II, contrasting institutions for multilateral cooperation and nuclear deterrence with internal divisions within the blocs, armed decolonization, and regional wars outside Europe.",
+    "stops": [
+      {
+        "id": "wiki-topic-guerra-fria",
+        "title": "Origins of bipolarity and nuclear deterrence",
+        "reason": "It examines the division of spheres of influence in Europe between 1945 and 1947, the Truman Doctrine, the Marshall Plan, and the atomic arms race that shaped the systemic rivalry between Washington and Moscow for four decades.",
+        "question": "Why did the collapse of the anti-fascist alliance in 1945 give way to opposing economic and military blocs?",
+        "justification": "It establishes the overall geopolitical framework before analyzing diplomatic forums and localized conflicts."
+      },
+      {
+        "id": "wiki-topic-organizacao-das-nacoes-unidas",
+        "title": "The UN and the limits of multilateralism in the post-war era",
+        "reason": "It evaluates the creation of the United Nations in 1945 and the Security Council, which granted veto power to the great powers, and analyzes how the organization sought to mediate humanitarian crises and decolonization despite constant bipolar blockades.",
+        "question": "To what extent did the veto power in the Security Council influence the UN’s diplomatic actions during the Cold War?",
+        "justification": "It highlights the primary institutional framework established to prevent a third world war."
+      },
+      {
+        "id": "wiki-topic-aliados-da-segunda-guerra-mundial",
+        "title": "From an allied coalition to permanent military blocs",
+        "reason": "It traces the transition from wartime alliances against the Axis to antagonistic strategic partnerships in Europe and the Pacific, showing how former strategic partnerships evolved into lasting ideological boundaries.",
+        "question": "How did agreements drawn up at allied conferences in 1945 develop into rival military treaties in the post-war period?",
+        "justification": "It clarifies the continuity and breaks between World War II and the bipolar security system."
+      },
+      {
+        "id": "wiki-topic-ruptura-sino-sovietica",
+        "title": "The Sino-Soviet split and the fragmentation of the socialist bloc",
+        "reason": "Analyzes the ideological and geopolitical differences between Beijing and Moscow from the late 1950s — from criticism of de-Stalinization to competition for leadership in the Third World —, refuting the image of a monolithic communist field.",
+        "question": "What impact did the rupture between China and the Soviet Union have on the strategic balance of the Cold War?",
+        "justification": "Highlights decisive internal fractures that altered both Asian diplomacy and communist parties around the world."
+      },
+      {
+        "id": "wiki-topic-crise-de-suez",
+        "title": "Suez Crisis, decolonization and peripheral nationalism",
+        "reason": "Examines the 1956 conflict around the nationalization of the Suez Canal by Egypt under Nasser, marking the decline of Franco-British as colonial powers and the rise of non-alignment and competition for influence in the Middle East.",
+        "question": "How did the Suez Crisis accelerate the crisis of European colonial empires in the face of emerging superpowers?",
+        "justification": "Illustrates the intersection between anti-colonial nationalist movements and strategic calculations by the United States and the USSR."
+      },
+      {
+        "id": "rede-guerra-fria-global",
+        "title": "The Cold War in the relational map of alliances and wars",
+        "reason": "Connects in the graph the regional conflicts in Asia and Africa, the 1964 coup crisis in Latin America and the debates between liberalism, Marxism and real socialism throughout the bipolar struggle of the 20th century.",
+        "question": "How do treaties, international institutions and regional wars form an interdependent network between 1945 and 1991?",
+        "justification": "Integrates in the graph all the diplomatic, military and ideological dimensions traversed."
+      }
+    ],
+    "branches": [
+      {
+        "id": "branch-guerra-da-coreia",
+        "title": "The Korean War and the Militarization of East Asia",
+        "reason": "Analyzes the first major indirect armed conflict of the Cold War (1950–1953) and its role in expanding military pacts and the U.S. defense budget.",
+        "question": "In what way did the division of Korea test the boundaries between localized containment and global military escalation?",
+        "justification": "Contextualizes the early entry of East Asia into the armed logic of bipolarity."
+      },
+      {
+        "id": "branch-guerra-do-vietna",
+        "title": "Vietnam War: Decolonization and Armed Intervention",
+        "reason": "Examines the longest conflict of the Asian Cold War, confronting nationalist guerrilla warfare, conventional air warfare, and internal crisis within U.S. society.",
+        "question": "Why did the Vietnam War become the most acute point between anti-colonial war and ideological containment?",
+        "justification": "Deepens the regional impact of the ideological conflict in Southeast Asia following the Sino-Soviet split."
+      },
+      {
+        "id": "branch-impacto-global",
+        "title": "Exploring Crises and Processes in the Events Catalog",
+        "reason": "Allows navigation through revolutions, coups d'état, and international treaties of the 20th century linked to geopolitical blocs.",
+        "question": "Which events in Africa, Asia, and Latin America illustrate the impact of bipolarity outside Europe?",
+        "justification": "Expands the geographical perspective of the Cold War through the chronological catalog of the archive.",
+        "exit": "Parallel exit for consulting episodes and international crises."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "It situates the ideological frameworks — liberalism, Marxism, and nationalist traditions — at odds during the bipolar era."
+      },
+      {
+        "reason": "It explores the post-war liberal debate on state containment, market economies, and Western democracies."
+      },
+      {
+        "reason": "It traces the internal splits within the socialist and communist camps throughout the 20th century in relation to the Soviet experience."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

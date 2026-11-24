@@ -1,0 +1,919 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "readings",
+  "slug": "marxismo",
+  "readingId": "page-marxismo",
+  "sourceLocale": "pt-BR",
+  "sourceUpdatedAt": "2026-11-06",
+  "sourceDigest": "fbae647ac779207e6cbf92829a6b07d3c386c4586c9bab911bc5c5a74b6d4ad8",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M]",
+  "preparedAt": "2026-11-24",
+  "text": {
+    "title": "Marxism",
+    "kicker": "Political-intellectual tradition · 19th century onward",
+    "summary": "Marxism is a philosophical, economic, and political tradition that originated from the works of Karl Marx and Friedrich Engels in the second half of the 19th century. Based on historical materialism and a critique of capitalist political economy, it analyzes value, surplus value, and class struggle as drivers of social transformation. Throughout the 19th and 20th centuries, it evolved into various schools of thought—from classical social democracy to Leninism, Western Marxism, and Latin American and Brazilian interpretations.",
+    "classificationNote": "A heterogeneous political-intellectual tradition, understood here as a family of interpretations of Marx rather than as a single doctrine. The technical category of \"Ideology\" in the graph does not replace this editorial classification.",
+    "identitySignature": "Argumentative lines, branches, and counterpoints",
+    "posterFigures": [
+      {
+        "assetId": "marxism-asset-person-karl-marx",
+        "note": "It developed the critique of political economy that forms the foundation of this tradition."
+      },
+      {
+        "assetId": "marxism-asset-person-friedrich-engels",
+        "note": "Coauthor of the Manifesto and editor of the volumes of Capital."
+      },
+      {
+        "assetId": "marxism-asset-work-communist-manifesto",
+        "label": "Communist Manifesto, 1848",
+        "note": "Foundational text that connects theory with the labor movement."
+      },
+      {
+        "assetId": "marxism-asset-event-paris-commune",
+        "label": "Paris Commune, 1871",
+        "note": "The first experiment in workers' government discussed by Marx and Engels."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "introducao",
+        "title": "A contested tradition",
+        "kicker": "What is it?",
+        "narrative": [
+          "Marxism comprises theoretical frameworks, political programs, and practices that claim to derive from the work of Karl Marx and his collaboration with Friedrich Engels. The unity of this name does not eliminate differences regarding history, economics, the state, and social transformation.",
+          "Three core questions structure this tradition: how capitalism generates wealth and inequality; why class relations shape politics; and what changes are possible. Responses vary between reform and revolution, as well as among parties, unions, and states.",
+          "The presentation covers the European development of Marxism in the 19th century along with some subsequent documents, authors, and debates. It is not a complete history of the movements and governments that claimed to be rooted in Marx’s ideas. The focus on Brazil and Latin America appears in accounts of thinkers and is still under review.",
+          "Marx’s works do not form a closed system. Manuscripts, articles, and books address distinct contexts, and the unity of Marxism was constructed by later generations through debates about what the texts authorized."
+        ],
+        "question": "Why does a 19th-century thought continue to shape debates today?",
+        "bridge": "To understand this tradition, one must turn to the industrial world in which Marx and Engels wrote.",
+        "review": {
+          "question": "What unites and what divides the currents known as Marxist?",
+          "answer": "They share a reference to the works of Marx and Engels and a critique of capitalism; they differ in their views on reform versus revolution, the role of the party, the state, and the analysis of capitalism.",
+          "rationale": "Distinguish between the common name used for these movements and their actual differences."
+        },
+        "blocks": []
+      },
+      {
+        "id": "origens",
+        "title": "Reading about the industrial world",
+        "kicker": "Origins and development",
+        "narrative": [
+          "Marx and Engels wrote in an Europe that was industrializing, urbanizing, and transforming labor into a commodity. Factories, rural exodus, and the emergence of the proletariat altered social experiences and political discourse.",
+          "Marxism developed through engagement with German philosophy, British political economy, and French socialism. Hegel contributed the concept of history and contradiction; Smith and Ricardo provided analyses of value and production; Owen, Fourier, and Saint-Simon raised questions about an alternative organized society.",
+          "The Communist Manifesto of 1848 outlined a program and an interpretation of history, while Capital of 1867 deepened the critique of political economy. These were distinct works, not a single, fully formed doctrine.",
+          "The revolutions of 1848 and the subsequent repression forced Marx into exile in London, where he studied political economy at the British Museum. The First International, established in 1864, gave structure to this tradition and created a new arena for conflict."
+        ],
+        "question": "What kind of society were Marx and Engels attempting to explain?",
+        "bridge": "Central concepts such as labor, value, and history arose from their analysis of this world.",
+        "review": {
+          "question": "Why does industrialization transform the political vocabulary of the 19th century?",
+          "answer": "Factories and rural migration give rise to the proletariat and new working conditions; Marx and Engels interpreted these changes as class relations and framed them as political issues.",
+          "rationale": "Connect the material context with the conceptual framework."
+        },
+        "blocks": []
+      },
+      {
+        "id": "principios",
+        "title": "Questions that shape the tradition",
+        "kicker": "Pillars and principles",
+        "narrative": [
+          "Historical materialism is based on a key thesis: political consciousness and institutions can be understood in relation to the material conditions of production and the classes involved in that production. This thesis is not simple determinism; politics, law, and ideas possess independent influence.",
+          "Economic theory critiques show that value is not an inherent property of things but a social relationship. Socially necessary labor time measures the value of goods; the difference between the value produced and the wage paid underpins the concept of surplus value.",
+          "State, revolution, and reform represent the main points of division within this tradition. This work does not resolve these disputes but rather presents various formulations and sources for readers to compare.",
+          "Alienation describes labor that becomes an external force to the worker; emancipation is not merely the distribution of wealth but a transformation of the relationships that cause separation."
+        ],
+        "question": "What problems does Marx attempt to explain?",
+        "bridge": "These questions rely on specific terminology: socially necessary labor time, value, and historical materialism.",
+        "review": {
+          "question": "Does historical materialism reduce politics and ideas to economics? Provide justification.",
+          "answer": "It is not simple determinism: material conditions influence politics, law, and ideas, but these also possess their own independent efficacy; the theory explains the relationship between them without reducing everything to economics.",
+          "rationale": "Identify an underlying assumption to avoid adopting a deterministic perspective."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "principle-history",
+                "title": "How can historical change be explained?",
+                "kicker": "History and society",
+                "summary": "Marx links political and legal forms to the material conditions of human life.",
+                "paragraphs": [
+                  "In the 1859 preface, Marx bases his analysis on social production and the relations it creates. This is a formulation attributed to him, not an empirically verified historical law.",
+                  "Problem: understanding social changes. Premise: material conditions are important. Mechanism under investigation: relations of production and their conflicts. The extent of explanatory power of this approach is a subject of debate."
+                ]
+              },
+              {
+                "id": "principle-value",
+                "title": "Whose labor is being counted?",
+                "kicker": "Political economy",
+                "summary": "In Capital, value refers to socially necessary labor time.",
+                "paragraphs": [
+                  "Chapter 1 distinguishes socially necessary labor time from an individual producer’s own labor expenditure. The focus in the analysis of commodities is on the social form of labor.",
+                  "This concept should not be treated as an automatic description of market prices. Examine the Smith–Marx comparison to investigate the textual framing and its limitations."
+                ]
+              },
+              {
+                "id": "principle-change",
+                "title": "What is the purpose of reform?",
+                "kicker": "Political strategy",
+                "summary": "Luxemburg links everyday reforms with socialist transformation.",
+                "paragraphs": [
+                  "In the introduction to Reform or Revolution, the author presents reforms as means and socialist transformation as the ultimate goal. This perspective is characteristic of Luxemburg’s views and does not represent all Marxist traditions.",
+                  "The contrast with Bernstein enables an examination of political mechanisms and differences in objectives, without constructing a unified doctrine."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conceitos",
+        "title": "Labor, value, and society",
+        "kicker": "Concepts and Key Terms",
+        "narrative": [
+          "A commodity possesses both use value and exchange value. Exchange value does not stem merely from utility or individual whim; rather, it is related to the socially necessary labor time required to produce it. Price and value are not synonymous; price fluctuates and can deviate from value.",
+          "Capital reproduces itself through the extraction of surplus value, that is, through unpaid labor that exceeds the value of labor power. Accumulation, crisis, and concentration of capital are outcomes of this relationship, not natural laws.",
+          "Alienation, ideology, and the fetishism of commodities describe how social relations appear as things. Comparison with Smith helps illustrate what Marx retained and what he criticized in classical political economy.",
+          "The fetishism of commodities illustrates how social relations appear as attributes of things; the critique is not moralistic but rather an analysis of the forms that labor assumes under capitalism."
+        ],
+        "question": "What determines the value of things?",
+        "bridge": "Before examining who developed these concepts, it is useful to place them within their historical context.",
+        "review": {
+          "question": "Why are price and value not synonyms in the critique of political economy?",
+          "answer": "Value is associated with socially necessary labor time; price, on the other hand, fluctuates and may deviate from value, though it represents the visible manifestation of that relationship.",
+          "rationale": "Explain one mechanism and distinguish between two related concepts."
+        },
+        "blocks": []
+      },
+      {
+        "id": "epocas",
+        "title": "Eras within a tradition",
+        "kicker": "History and eras",
+        "narrative": [
+          "Periodization is a didactic tool. Marxism evolves alongside the organizations and states that promote it: the League of Communists and the First International; German social democracy and the Second International; the Russian Revolution and the Third International; communist parties and Western forms of Marxism; and the crisis of 1989.",
+          "The boundaries between these periods are approximate. The sequence does not imply causality or progress; it merely places documents, organizations, and debates within a chronological framework.",
+          "In Brazil, periodization is marked by specific events: the founding of the PCB in 1922, the uprising of 1935, legalization in 1945, the 1964 coup, the armed struggle in the 1960s and 1970s, and the crisis of communist parties between 1989 and 1991. These events do not follow the European chronological order; the series History of Marxism in Brazil addresses them in separate volumes."
+        ],
+        "question": "How did a theory give rise to parties, states, and schools of thought?",
+        "bridge": "These periods have their own scholars, many of whom held conflicting views.",
+        "gap": "European periodization was supplemented by the Brazilian context; the history of Marxism in Asia and Africa requires its own specialized literature, which has not yet been integrated.",
+        "review": {
+          "question": "Why does the periodization of Marxism follow organizations and states rather than merely the history of ideas?",
+          "answer": "Because the tradition evolves alongside the organizations that drive it, such as leagues, international organizations, political parties, and states, and these intermediaries alter the issues and strategies involved.",
+          "rationale": "View periodization as a historical tool, not as an automatic sequence of events.",
+          "revisit": [
+            {
+              "entityId": "work-communist-manifesto",
+              "why": "Return to The Communist Manifesto to see how the 1848 text predates mass organizations and the subsequent conflicts."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "chronology",
+            "markerNotes": {
+              "work-wealth-of-nations": "He developed concepts such as the division of labor and criticism of mercantilism—terminology that Marxism later adopted to analyze political economy.",
+              "work-communist-manifesto": "He provided the communist program with a public language: class struggle, criticism of capitalism, and organized working-class action.",
+              "work-capital-volume-i": "He transformed criticism of capitalism into a systematic analysis of commodity, value, and exploitation.",
+              "event-paris-commune": "He placed a concrete workers' government at the center of debates regarding the state and revolution.",
+              "institution-second-international": "He organized socialist parties and highlighted the conflict between reform and revolution.",
+              "event-russian-revolution": "He separated communists from social democrats and provided Marxism with a concrete state to defend or criticize."
+            }
+          },
+          {
+            "index": 1,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "epoch-formation",
+                "title": "Formation, 1840–1848",
+                "kicker": "1840–1848 · Paris, Brussels, London",
+                "summary": "Marx and Engels developed the materialist conception of history in dialogue with German philosophy, British political economy, and French socialism.",
+                "paragraphs": [
+                  "In the 1840s, Marx and Engels met, collaborated on texts critical of Hegel’s philosophy and that of the Young Hegelians, and joined the Communist League.",
+                  "The Communist Manifesto, commissioned by the League and published in February 1848, presented in pamphlet form the thesis that the history of societies is characterized by class struggles."
+                ]
+              },
+              {
+                "id": "epoch-first-international",
+                "title": "First International and the Paris Commune, 1864–1876",
+                "kicker": "1864–1876 · London, Paris",
+                "summary": "The International Working Men’s Association brought together various political currents; the 1871 Paris Commune became a reference point and subject of debate.",
+                "paragraphs": [
+                  "Founded in London in 1864, the International Association of Workers brought together trade unionists, mutualists, anarchists, and followers of Marxism, who delivered its inaugural speech.",
+                  "In 'The Civil War in France,' written for the International, Marxism interpreted the Paris Commune as a form of government for the working class. Conflict with Bakunin and the anarchists contributed to the organization’s dissolution in 1876."
+                ]
+              },
+              {
+                "id": "epoch-second-international",
+                "title": "Mass parties and the Second International, 1889–1914",
+                "kicker": "1889–1914 · Berlin, Vienna, Paris",
+                "summary": "Marxism became the official doctrine of major social-democratic parties, sparking debate between reform and revolution.",
+                "paragraphs": [
+                  "The Second International, founded in 1889, had the German Social Democratic Party as its largest organization. Kautsky was regarded as the principal systematizer of Marxism during this period.",
+                  "Bernstein’s revisionist proposal and Luxemburg’s response in Reform or Revolution (1899) set in motion a debate that persisted throughout the movement’s history. The majority of parties’ support for wartime efforts in 1914 led to the dissolution of the International."
+                ]
+              },
+              {
+                "id": "epoch-1917",
+                "title": "The 1917 Revolution and the Communist International",
+                "kicker": "1917–1943 · Petrograd, Moscow",
+                "summary": "The Russian Revolution transformed a Marxist current into a state power and divided the working-class movement between communists and social democrats.",
+                "paragraphs": [
+                  "In State and Revolution, written in 1917, Lenin advocated for the destruction of the existing state apparatus and a dictatorship of the proletariat as a transitional phase. The Communist International, established in 1919, organized parties aligned with Moscow.",
+                  "The conflict between Stalin and Trotsky following Lenin’s death in 1924 pitted socialism in one country against permanent revolution, marking the subsequent division between Stalinism and Trotskyism."
+                ]
+              },
+              {
+                "id": "epoch-western",
+                "title": "Western Marxism, 1920–1970",
+                "kicker": "1920–1970 · Budapest, Turin, Frankfurt",
+                "summary": "Lukács, Gramsci, and the Frankfurt School shifted focus to culture, consciousness, and hegemony.",
+                "paragraphs": [
+                  "In History and Class Consciousness (1923), Lukács, and in The Prison Notebooks, Gramsci emphasized consciousness, culture, and consent as aspects of domination.",
+                  "The Frankfurt Institute for Social Research developed critical theory by integrating Marx, Weber, and Freud. These approaches diverged from both Soviet orthodoxy and social democratic reformism."
+                ]
+              },
+              {
+                "id": "epoch-global",
+                "title": "Decolonization, the Cold War, and 1989–1991",
+                "kicker": "1945–1991 · Beijing, Havana, Berlin",
+                "summary": "Revolutions in Asia and Latin America, ruptures between socialist states, and the end of the Soviet Union reshaped the role of Marxism.",
+                "paragraphs": [
+                  "The 1949 Chinese Revolution and the Sino-Soviet split demonstrated that states claiming to be Marxist could diverge significantly. National liberation movements adapted Marxist terminology to agrarian and colonial societies.",
+                  "The fall of the Berlin Wall in 1989 and the dissolution of the Soviet Union in 1991 marked the end of the primary state model associated with Marxism. Hobsbawm argued that academic interest in Marx persisted thereafter in different forms."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pensadores",
+        "title": "Distinct voices",
+        "kicker": "Thinkers and works",
+        "narrative": [
+          "Karl Marx and Engels developed a critique of political economy and a materialist conception of history. Rosa Luxemburg expanded this analysis to cover mass accumulation and strikes; Lenin focused on the party and the state; Antonio Gramsci examined hegemony and civil society; Eduard Bernstein advocated for a reformist revision; Karl Kautsky represented the orthodoxy of the Second International.",
+          "This selection represents a pathway for study, not an exhaustive list. Scholars differ regarding methods, organizational structures, and approaches to analyzing capitalism; the entries indicate the period and sources involved.",
+          "In Brazil, Caio Prado Jr. and Florestan Fernandes are the most frequently cited figures in Marxist interpretations of national formation. Caio Prado shifted the analysis toward colonization and the meaning of Brazilian history; Florestan Fernandes explored the bourgeois revolution and racial relations. Neither can be regarded as a mechanical application of Marx’s theories."
+        ],
+        "question": "Who inherited, revised, or rejected Marx’s ideas?",
+        "bridge": "Differences among these perspectives gave rise to various distinct schools of thought.",
+        "review": {
+          "question": "Compare the focuses of Lenin, Gramsci, and Bernstein: what aspects of Marx’s legacy does each of them emphasize?",
+          "answer": "Lenin focuses on the party and the state; Gramsci on hegemony and civil society; Bernstein on reformist revisionism and socialism through democratic means.",
+          "rationale": "Compare interpretations without reducing tradition to a single doctrine.",
+          "revisit": [
+            {
+              "entityId": "event-paris-commune",
+              "why": "Refer to the Paris Commune to contrast the experiences of 1871 with the strategies regarding party and state discussed by these thinkers."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "person-karl-marx": "He develops a critique of political economy and a materialist conception of history.",
+              "person-friedrich-engels": "Coauthor of The Communist Manifesto and editor of the posthumous volumes of Capital.",
+              "person-vladimir-lenin": "He transformed theory into a party strategy for seizing state power in 1917.",
+              "person-rosa-luxemburg": "He advocated for revolution over reformism and criticized Bolshevik authoritarianism.",
+              "person-eduard-bernstein": "His ideas laid the groundwork for the reformist social democracy of the post-war period.",
+              "person-karl-kautsky": "He was the primary systematizer of Marxism within the Second International.",
+              "person-antonio-gramsci": "He explained domination through hegemony as a combination of coercion and consent.",
+              "person-leon-trotsky": "He theorized permanent revolution and criticized Soviet bureaucracy.",
+              "person-joseph-stalin": "He promoted the establishment of socialism in a single country along with state-imposed orthodoxy.",
+              "person-mao-zedong": "It shifts the focus of the revolutionary movement to the peasants.",
+              "person-caio-prado-junior": "It reinterprets Brazil’s colonial formation using Marxist categories.",
+              "person-luiz-carlos-prestes": "A key communist leader in 20th-century Brazilian political history.",
+              "person-florestan-fernandes": "It examines the bourgeois revolution in Brazil and the issue of dependency.",
+              "person-jose-carlos-mariategui": "It connects the indigenous issue to the land problem in Peru."
+            }
+          }
+        ]
+      },
+      {
+        "id": "vertentes",
+        "title": "Agreeing with Marx does not conclude the debate",
+        "kicker": "Currents and Schools of Thought",
+        "narrative": [
+          "Reform and revolution do not exhaust all divisions. Debates exist regarding the role of the party, the nature of the Soviet state, the relationship between theory and practice, and the analysis of late capitalism.",
+          "Leninism, Trotskyism, Western Marxism, and revisionism are historical labels, not homogeneous groups. Documented controversies reveal identifiable positions; lines of criticism are not lines of descent.",
+          "In Brazil, the PCB experienced splits and reorganizations: PCdoB was founded in 1962, and armed organizations emerged after 1964. These divisions are not merely reflections of Moscow or Beijing; they also result from repression, clandestine operations, and interpretations of Brazil’s reality."
+        ],
+        "question": "Reform or revolution? Party, state, or culture?",
+        "bridge": "These schools of thought arose from specific practical experiences in various cities and countries.",
+        "gap": "A comprehensive genealogy of Leninisms, Western Marxismes, and other related currents still requires additional sources and further revision. The network displays only those controversies supported by the references in this scope; the Brazilian case was included as part of the chronological framework rather than as a complete organizational tree.",
+        "review": {
+          "question": "Why is ‘reform versus revolution’ insufficient for organizing the various strands of Marxism?",
+          "answer": "This is because there are disputes regarding the role of the party, the nature of the Soviet state, the relationship between theory and practice, and the analysis of late capitalism; these divisions go beyond that simple opposition.",
+          "rationale": "Recognize the dimensions that a binary opposition conceals.",
+          "revisit": [
+            {
+              "entityId": "person-eduard-bernstein",
+              "why": "Return to Bernstein’s perspective to view reformist revisionism as one of the various strands, rather than as an external deviation."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "school-reform",
+                "title": "Reformist socialism",
+                "kicker": "Excerpt: Bernstein",
+                "summary": "The expansion of political and economic rights as a task of social democracy.",
+                "paragraphs": [
+                  "In the preface to Evolutionary Socialism, Bernstein advocates for the expansion of workers' rights and emphasizes their importance to the movement. He outlines differences between his views and those of Marx and Engels.",
+                  "This excerpt represents one perspective within the revisionist debate; it does not define all subsequent forms of social democracy as a single unified trend nor does it imply an automatic lineage from any other tradition."
+                ]
+              },
+              {
+                "id": "school-revolution",
+                "title": "Revolutionary Marxism",
+                "kicker": "Excerpt: Luxemburg",
+                "summary": "Reforms and socialist objectives are connected, not treated as synonyms.",
+                "paragraphs": [
+                  "Luxemburg challenges the notion that reforms alone constitute a sufficient goal. The discussion of whether reform or revolution is appropriate highlights the debate and her interaction with Bernstein.",
+                  "The author’s position does not equate to rejecting all reforms. ‘Revolutionary Marxism’ refers to this specific argumentative approach, without aiming to cover all its variations."
+                ]
+              },
+              {
+                "id": "school-lenin",
+                "title": "Leninist interpretation of the state",
+                "kicker": "Focus: Lenin",
+                "summary": "The issue of breaking away from the state apparatus shapes the criticism directed at Kautsky.",
+                "paragraphs": [
+                  "Chapter VI of The State and Revolution discusses the treatment of the state and revolution by Kautsky. The source records Lenin's criticism, not a neutral assessment of his adversary.",
+                  "This is a textual excerpt; it does not represent all forms of Leninism or the regimes that have claimed to be based on it."
+                ]
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "school-trotskyism",
+                "title": "Trotskyism",
+                "kicker": "Clip: Trotsky",
+                "summary": "It advocates for permanent revolution and criticizes Soviet bureaucracy from the perspective of Marxism itself.",
+                "paragraphs": [
+                  "Against the thesis of socialism in a single country, Trotsky argued that the revolution in underdeveloped nations could only be completed if it were extended internationally.",
+                  "In exile, he criticized Stalin’s regime as a bureaucratic degeneration and founded the Fourth International in 1938."
+                ]
+              },
+              {
+                "id": "school-gramsci",
+                "title": "Hegemony and Western Marxism",
+                "kicker": "Overview: Gramsci, Lukács, Frankfurt School",
+                "summary": "It shifts the focus to culture, consent, and consciousness in addition to the economy and the state.",
+                "paragraphs": [
+                  "In The Notebooks from Prison, Gramsci uses hegemony to explain how domination combines coercion with consent organized by civil society.",
+                  "The critical theory of the Frankfurt School and Lukács’s work share an interest in culture and reification, though they differ significantly in their approaches."
+                ]
+              },
+              {
+                "id": "school-maoism",
+                "title": "Maoism",
+                "kicker": "Focus: Mao Zedong",
+                "summary": "It assigns a central revolutionary role to the peasants and outlines the concept of a prolonged people’s war.",
+                "paragraphs": [
+                  "The experiences of the Communist Party of China led Mao to assign to the peasants the role that European tradition had reserved for the urban proletariat.",
+                  "After breaking away from the Soviet Union, Maoism emerged as an international alternative to the Soviet model."
+                ]
+              },
+              {
+                "id": "school-latin-america",
+                "title": "Latin American Marxism",
+                "kicker": "Profile: Mariátegui, Caio Prado Júnior",
+                "summary": "He analyzed colonial development, agrarian and indigenous issues, as well as dependency using Marxist categories.",
+                "paragraphs": [
+                  "In Seven Essays on the Interpretation of Peruvian Reality (1928), Mariátegui linked indigenous issues to land problems and rejected the mechanical application of European models.",
+                  "In Brazil, Caio Prado Júnior and Florestan Fernandes interpreted the country’s colonial development and bourgeois revolution; their theories differed from the official interpretations of the PCB."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "experiencias",
+        "title": "Where Tradition Took Place",
+        "kicker": "Historical Experiences",
+        "narrative": [
+          "This tradition has circulated through cities, exile communities, libraries, factories, and prisons. Trier, Paris, Brussels, London, Petrograd, and Turin were not merely settings—each location influenced what could be written, organized, and debated.",
+          "This overview situates the tradition within specific spaces without implying a single origin or a complete map; Asian, African, and other Latin American traditions remain as acknowledged gaps.",
+          "Marxism arrived in Brazil before 1922, but it was the PCB, founded that year, which provided the tradition with its first enduring party-based organization. Intellectuals such as Caio Prado Jr. and Florestan Fernandes employed historical materialism to analyze colonial formation, dependency, and the bourgeois revolution. The six-volume series History of Marxism in Brazil traces this reception and demonstrates that the Brazilian interpretation was not a copy—it contested the country’s diagnosis alongside national developmentalism and academic sociology."
+        ],
+        "question": "In what places did this tradition take shape and diverge?",
+        "bridge": "In addition to internal disagreements, there were also criticisms coming from outside this tradition.",
+        "gap": "The history of Marxism in Asia and Africa requires its own bibliography, which has not yet been included in this overview. The Brazilian case is covered here, but comparison with other Latin American experiences remains incomplete.",
+        "review": {
+          "question": "How do sites of production and exile shape what each form of Marxism was able to think and organize?",
+          "answer": "Factories, libraries, prisons, and exiles define specific problems and audiences: mass-party Germany, revolutionary Russia, Gramsci’s Italy, and Latin American peripheries each yield distinct emphases.",
+          "rationale": "Connect geography and institutions to theoretical development.",
+          "revisit": [
+            {
+              "entityId": "event-paris-commune",
+              "why": "Reconsider the Paris Commune to contrast the experiences of 1871 with the Russian Revolution and Soviet organization."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "place-london",
+                "title": "London",
+                "kicker": "Exile · 1849 to 1883",
+                "summary": "The place where Marx lived in exile and conducted research for Capital.",
+                "paragraphs": [
+                  "Marx moved to London in 1849 and remained there until his death in 1883. His research for Capital drew upon British political economy and official reports on working conditions."
+                ]
+              },
+              {
+                "id": "place-paris",
+                "title": "Paris",
+                "kicker": "Commune · 1871",
+                "summary": "The city of the Commune, which Marx viewed as a form of workers’ government.",
+                "paragraphs": [
+                  "Between March and May 1871, the Commune governed Paris until it was suppressed by the government of Versailles. Marx analyzed it in The Civil War in France; anarchists and Marxists debated its legacy."
+                ]
+              },
+              {
+                "id": "place-petrograd",
+                "title": "Petrograd",
+                "kicker": "Revolution · 1917",
+                "summary": "The context of the February and October revolutions of 1917.",
+                "paragraphs": [
+                  "In the capital of the Russian Empire, the February Revolution overthrew the tsarist regime, while the October Revolution brought the Bolsheviks to power. Lenin wrote The State and Revolution in that year."
+                ]
+              },
+              {
+                "id": "place-turin",
+                "title": "Turin and imprisonment",
+                "kicker": "Factory councils · 1919–1920; imprisonment · 1926–1937",
+                "summary": "From factory occupations to the notebooks written in prison.",
+                "paragraphs": [
+                  "Gramsci followed the movement of factory councils in Turin. Arrested by the fascist regime in 1926, he wrote the notebooks in prison, which were published posthumously."
+                ]
+              },
+              {
+                "id": "place-lima",
+                "title": "Lima",
+                "kicker": "Amauta · 1926–1930",
+                "summary": "The place where Mariátegui edited the magazine Amauta and wrote The Seven Essays.",
+                "paragraphs": [
+                  "Mariátegui founded the magazine Amauta in 1926 and published The Seven Essays in 1928, in dialogue with Peruvian indigenism and European Marxism."
+                ]
+              },
+              {
+                "id": "place-brazil-marxism",
+                "title": "Brazil: parties, interpretations, and dependency",
+                "kicker": "PCB · from 1922 onward",
+                "summary": "Brazilian Marxism took the form of political parties along with various interpretations of the nation’s developmental path.",
+                "paragraphs": [
+                  "[IA conference] The Communist Party of Brazil was founded in March 1922 by nine delegates, including the former anarchist activist Astrogildo Pereira, who was elected its first general secretary. The party linked labor strikes from the First Republic to the international debates of the Third International.",
+                  "Caio Prado Jr., in Formação do Brasil Contemporâneo, and Florestan Fernandes, in A Revolução Burguesa no Brasil, analyzed Brazilian society using their own historical and sociological frameworks, differing from the party’s official theories regarding the colonial past and the country’s bourgeois autocratic model.",
+                  "[IA conference] In the 1960s and 1970s, the Marxist Theory of Dependency—developed by scholars such as Ruy Mauro Marini—engaged in critical dialogue with CEPAL’s structuralism and economists like Celso Furtado. It argued that unequal exchange and the overexploitation of labor power were not merely backward stages that could be overcome through national industrialization."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "debates",
+        "title": "A theory is also a question.",
+        "kicker": "Arguments, criticisms, and responses.",
+        "narrative": [
+          "Luxemburg challenges Bernstein’s reformist strategy: social reforms do not replace the transformation of production relations. Lenin criticizes Kautsky regarding the state and revolution, in a debate about what it means to seize power.",
+          "The debate over value involves Böhm-Bawerk, Mises, and the marginalist tradition; Popper questions historicism. These are controversies involving specific authors and targets, rather than a single verdict on the entire tradition.",
+          "In Brazil, the conflict between Marxism and trabalhismo was also a struggle over the meaning of social rights. The PCB and Vargas’s version of trabalhismo disagreed on unions, the state, and reform, but shared a language of social citizenship. Bibliography on trabalhismo helps to distinguish between convergence, co-optation, and conflict without merging the two traditions into one."
+        ],
+        "question": "What do critics, both internal and external, point out as a flaw?",
+        "bridge": "Beyond criticism, Marxism engages in dialogue with other traditions.",
+        "gap": "Historical self-criticism and controversies regarding specific regimes receive insufficient coverage in this overview; the Brazilian case is mentioned but still requires dedicated documentation.",
+        "review": {
+          "question": "What is the core of Luxemburg’s critique of Bernstein, and why cannot it be reduced to the label ‘reform or revolution’?",
+          "answer": "Luxemburg argues that social reforms do not replace the transformation of production relations; the debate also involves assessments of capitalism and the role of mass action.",
+          "rationale": "Examine an objection in its own terms.",
+          "revisit": [
+            {
+              "entityId": "person-eduard-bernstein",
+              "why": "Reconsider the reformist perspective to read Luxemburg’s critique as a direct response."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "debate",
+            "topics": [
+              {
+                "id": "debate-reform",
+                "title": "Reform and transformation",
+                "scope": "Internal debate within socialism: Bernstein and Luxemburg. The positions presented here are attributed to them, rather than representing a prescribed political persuasion strategy.",
+                "defence": {
+                  "id": "defence-reform",
+                  "title": "Bernstein: expanding rights",
+                  "kicker": "Attributed defense",
+                  "summary": "Political action should aim to expand the rights and organization of the working class.",
+                  "paragraphs": [
+                    "Reconstruction of the defense argument: Bernstein views the extension of political and economic rights as a core task of social democracy. Readers can examine what outcomes this strategy aims to achieve.",
+                    "How to evaluate: examine the author’s own argument, identify its purpose, and distinguish between normative commitments and expectations regarding outcomes."
+                  ]
+                },
+                "criticism": {
+                  "id": "criticism-reform",
+                  "title": "Luxemburg: means are not ends",
+                  "kicker": "Attributed criticism",
+                  "summary": "Making reforms the ultimate goal may lead to abandoning socialist transformation.",
+                  "paragraphs": [
+                    "The introduction discusses how reform or revolution challenges the position attributed to Bernstein, arguing that reforms and socialist transformation serve different functions.",
+                    "How to criticize rigorously: identify which premise is being challenged and present the opposing view without reducing it to a caricature."
+                  ]
+                },
+                "response": {
+                  "id": "response-reform",
+                  "title": "Reforms are also instruments",
+                  "kicker": "Documented clarification",
+                  "summary": "Luxemburg does not reject daily struggles for reforms.",
+                  "paragraphs": [
+                    "The author explains that the struggle for reforms is a means of action toward the socialist goal. This distinction addresses the false dilemma of accepting every reform or rejecting all reforms.",
+                    "There is no later response from Bernstein to this passage included here, as it was not part of the selected excerpt."
+                  ]
+                },
+                "limits": {
+                  "id": "limits-reform",
+                  "title": "The debate does not determine the outcomes",
+                  "kicker": "Boundaries and controversies",
+                  "summary": "Argumentative texts alone are insufficient to demonstrate the historical effects of a particular strategy.",
+                  "paragraphs": [
+                    "Such comparisons enable the analysis of various positions and underlying assumptions. An empirical assessment of reforms, political parties, and revolutionary processes requires specific sources for each individual case.",
+                    "One should not conclude the success, failure, or equivalence of different regimes based on these two frameworks."
+                  ]
+                }
+              },
+              {
+                "id": "debate-state",
+                "title": "State and revolution",
+                "scope": "Lenin’s reading of Kautsky: a documented political critique. This excerpt does not turn one author’s accusation into a historical judgment.",
+                "defence": {
+                  "id": "defence-state",
+                  "title": "Lenin: Addressing the Question of the State",
+                  "kicker": "Attributed defense",
+                  "summary": "Social transformation requires discussion of the state apparatus.",
+                  "paragraphs": [
+                    "In Chapter VI, Lenin argues that it is insufficient to speak of seizing power without addressing the issue of the state apparatus. This formulation stems from his interpretation of Marxism."
+                  ]
+                },
+                "criticism": {
+                  "id": "criticism-state",
+                  "title": "Kautsky’s interpretation is challenged",
+                  "kicker": "Objection in the text",
+                  "summary": "Lenin accuses Kautsky of avoiding the issue of state breakdown.",
+                  "paragraphs": [
+                    "The source allows one to examine Kautsky’s critiques and the passages selected by Lenin. Assessing the validity of this interpretation also requires independent reading of the work being critiqued."
+                  ]
+                },
+                "response": {
+                  "id": "response-state",
+                  "title": "Reply not yet included",
+                  "kicker": "Explicit absence",
+                  "summary": "No direct response from Kautsky is recorded in this excerpt.",
+                  "paragraphs": [
+                    "One should not fill this gap with an invented defense. While Lenin’s critique is available, reconstructing Kautsky’s response depends on consulting additional sources."
+                  ]
+                },
+                "limits": {
+                  "id": "limits-state",
+                  "title": "Controversy and history are distinct questions.",
+                  "kicker": "Boundaries",
+                  "summary": "A textual dispute alone does not explain subsequent political experiences.",
+                  "paragraphs": [
+                    "Distinguishing between what the author advocates, what critics attribute to them, and what historical sources reveal about actions and institutions. The relationship table documents the existence of criticism, not its validity."
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "index": 3,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "critic-bakunin",
+                "title": "Anarchism: the state as a problem",
+                "kicker": "Bakunin’s critique · 1870s",
+                "summary": "For Bakunin, a dictatorship of the proletariat would reproduce state domination.",
+                "paragraphs": [
+                  "Within the First International, Bakunin accused the proposal to seize political power of leading to the emergence of a new ruling elite. This dispute resulted in the expulsion of Bakuninists in 1872."
+                ]
+              },
+              {
+                "id": "critic-bohm-bawerk",
+                "title": "Marginalist economics: the problem of value",
+                "kicker": "Critique by Böhm-Bawerk · 1896",
+                "summary": "He argued that the third volume of Capital contradicted the labor value theory presented in the first volume.",
+                "paragraphs": [
+                  "Böhm-Bawerk maintained that the conversion of values into production prices was incompatible with the explanation of prices based on labor time. The so-called transformation problem remains a topic of debate among economists."
+                ]
+              },
+              {
+                "id": "critic-mises",
+                "title": "Economic calculation without a market",
+                "kicker": "Mises’s critique · 1920",
+                "summary": "Without market prices for the means of production, planning would be unable to calculate costs.",
+                "paragraphs": [
+                  "Mises argued that collective ownership of the means of production would eliminate the prices necessary for rational calculation. This argument sparked debate on socialist calculation, with responses from Oskar Lange and others."
+                ]
+              },
+              {
+                "id": "critic-popper",
+                "title": "Historicism and falsifiability",
+                "kicker": "Popper’s critique · 1945",
+                "summary": "It questions the claim of predicting the course of history and the scientific status of Marxism.",
+                "paragraphs": [
+                  "In The Open Society and Its Enemies and The Poverty of Historicism, Popper criticized the idea of laws of historical development and argued that Marxism had become unfalsifiable by reinterpreting unconfirmed predictions."
+                ]
+              },
+              {
+                "id": "critic-kolakowski",
+                "title": "Reflections of a former Marxist",
+                "kicker": "Kołakowski’s critique · 1976–1978",
+                "summary": "A three-volume work that concludes with a critical assessment of Marxist regimes and philosophy.",
+                "paragraphs": [
+                  "Kołakowski, a Polish philosopher expelled from the party in 1966, reconstructed the main currents of Marxism and concluded that elements of the doctrine facilitated authoritarian uses, a thesis disputed by other historians."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conexoes",
+        "title": "Collection: records and network",
+        "kicker": "Connections with other traditions",
+        "narrative": [
+          "Marxism shares common questions with liberalism, anarchism, and social democracy, but it offers distinct answers regarding property, the state, and social change. The most well-documented relationships are confrontational and critical in nature, rather than being fusionistic.",
+          "The links between traditions are largely avenues for exploration; systematic categorizations of such relationships have not yet been documented through available sources.",
+          "In Brazil, Marxism is connected to trabalhismo (Brazilian laborism) and social democracy through debates over social rights, labor unions, and the state. The PCB and Vargas-era trabalhismo were both allies and opponents at different times; interpreting their relationship as a single continuous lineage is inappropriate."
+        ],
+        "question": "Which individuals, works, and traditions is Marxism associated with?",
+        "bridge": "Before the sources, a guide to help readers continue on their own.",
+        "gap": "Relationships with other traditions (liberalism, anarchism, social democracy) have not yet been documented through sources; the materials below are intended for exploration. The Brazilian case is included as context, not as a distinct historical strand.",
+        "review": {
+          "question": "What does Marxism have in common with liberalism and anarchism, and where does comparison cease to be convergence?",
+          "answer": "It shares questions regarding property, the state, and social change, but the answers differ; the documented relationships are contentious and critical, not fusionistic.",
+          "rationale": "Compare traditions without erasing differences or inventing connections between them.",
+          "revisit": [
+            {
+              "entityId": "person-karl-marx",
+              "why": "Return to Marx to compare his critique of property with the liberal and anarchist responses."
+            }
+          ]
+        },
+        "blocks": []
+      },
+      {
+        "id": "leituras",
+        "title": "Reading guide",
+        "kicker": "Reading plan",
+        "narrative": [
+          "Translating terms between German, English, and Portuguese requires attention to authoritative editions. Concepts such as abstract labor, exchange value, alienation, and ideology take on distinct nuances in his early writings compared to his mature critiques of political economy.",
+          "Primary texts allow readers to examine Marx’s arguments directly in his introductory chapters and political debates; introductions and studies provide context for the reception of his work and the interpretive disputes among Marxist schools.",
+          "For Brazilian readers, connecting classical writings on capital and crisis with interpretations of peripheral social formations illustrates how European categories were tested and reworked within historically dependent contexts."
+        ],
+        "question": "Where should one begin reading Marx and his successors?",
+        "bridge": "To examine each argument, refer back to the sources cited in this work.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "reading-path",
+            "works": [
+              {
+                "title": "Manifesto of the Communist Party",
+                "author": "Karl Marx and Friedrich Engels",
+                "edition": "London, 1848",
+                "theme": "History and politics",
+                "why": "Concise and direct: it outlines class struggle and the political program of 1848."
+              },
+              {
+                "title": "Wage labor and capital",
+                "author": "Karl Marx",
+                "edition": "Neue Rheinische Zeitung, 1849",
+                "theme": "Economics",
+                "why": "An accessible introduction to the concepts of wage labor, capital, and exploitation."
+              },
+              {
+                "title": "From utopian socialism to scientific socialism",
+                "author": "Friedrich Engels",
+                "edition": "Paris, 1880 (French edition)",
+                "theme": "Theory",
+                "why": "A popular exposition of historical materialism along with criticism of earlier socialists."
+              },
+              {
+                "title": "Marx: A Very Short Introduction",
+                "author": "Peter Singer",
+                "edition": "Oxford University Press, 1980; reissued in 2000",
+                "theme": "Panorama",
+                "why": "A brief critical overview of Marx’s work, written by a non-Marxist philosopher."
+              },
+              {
+                "title": "Wage, Price, and Profit",
+                "author": "Karl Marx",
+                "edition": "A lecture given in 1865 and published in 1898",
+                "theme": "Economics",
+                "why": "A bridge between shorter texts and Capital: Value, Wage, and Profit in accessible language."
+              },
+              {
+                "title": "The 18 Brumaire of Louis Bonaparte",
+                "author": "Karl Marx",
+                "edition": "New York: Die Revolution, 1852",
+                "theme": "History and politics",
+                "why": "An analysis of the political situation regarding classes, the state, and the coup of 1851 in France."
+              },
+              {
+                "title": "Reform or revolution?",
+                "author": "Rosa Luxemburg",
+                "edition": "Leipzig, 1899",
+                "theme": "Debates",
+                "why": "The classical response to Bernstein regarding the path to socialism."
+              },
+              {
+                "title": "The State and the Revolution",
+                "author": "V. I. Lenin",
+                "edition": "Petrograd, 1917",
+                "theme": "state",
+                "why": "Lenin’s interpretation of the state is essential for understanding 1917 and his critiques of it."
+              },
+              {
+                "title": "How to Change the World",
+                "author": "Eric Hobsbawm",
+                "edition": "London: Little, Brown, 2011",
+                "theme": "The History of Tradition",
+                "why": "Essays by a historian on how Marx’s ideas spread and evolved."
+              },
+              {
+                "title": "Capital, Book I",
+                "author": "Karl Marx",
+                "edition": "Hamburg: Otto Meissner, 1867",
+                "theme": "Economics",
+                "why": "The central work: commodity, value, surplus value, and accumulation."
+              },
+              {
+                "title": "History and class consciousness",
+                "author": "György Lukács",
+                "edition": "Berlin: Malik, 1923",
+                "theme": "Philosophy",
+                "why": "The foundation of Western Marxism: reification and class consciousness."
+              },
+              {
+                "title": "Cadernos from Prison",
+                "author": "Antonio Gramsci",
+                "edition": "Critical edition by Valentino Gerratana, Turin: Einaudi, 1975",
+                "theme": "Culture and hegemony",
+                "why": "Hegemony, intellectuals, and civil society, as discussed in writings written while in prison."
+              },
+              {
+                "title": "Main Currents of Marxism",
+                "author": "Leszek Kołakowski",
+                "edition": "Oxford: Clarendon Press, 1978, 3 volumes",
+                "theme": "Criticism and History",
+                "why": "A monumental history of Marxist currents, including a critical assessment."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fontes",
+        "title": "Return to the main content",
+        "kicker": "Sources and methodology",
+        "narrative": [
+          "Each chapter specifies the documents and records used. Sections marked with reservations indicate areas that still require further documentation, particularly those outside of the European context.",
+          "A synthesis based on cited sources allows for the verification of dates, authors, and bibliographic discrepancies step by step, without replacing the need to read the full texts of the reference works.",
+          "By reviewing the final bibliography, one can distinguish between primary works by Marx and Engels, philosophical reference entries, and historical studies on socialist movements and Brazil’s development."
+        ],
+        "question": "How to verify the information presented here?",
+        "blocks": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "edge-luxemburg-bernstein",
+        "label": "criticizes the reform program of",
+        "context": "In the introduction to Reform or Revolution, Luxemburg challenges the replacement of socialist transformation with reforms. This section documents her critique; it does not indicate that her interpretation of Bernstein was universally accepted."
+      },
+      {
+        "id": "edge-lenin-kautsky",
+        "label": "criticizes the interpretation of the state as",
+        "context": "In Chapter VI of The State and Revolution, Lenin accuses Kautsky of avoiding the issue of breaking away from the state apparatus. This represents Lenin’s stance in the debate, not a neutral assessment of Kautsky."
+      },
+      {
+        "id": "edge-marx-smith",
+        "label": "critically analyzes the definitions of value of",
+        "context": "Theories of surplus value, Chapter 3: Marx distinguishes between embodied labor and command labor in Smith’s formulations. This is not a direct comparison between the two passages."
+      }
+    ],
+    "positions": [
+      {
+        "id": "claim-bernstein-revolucao-preface",
+        "statement": "In the 1899 preface, he states that for him the movement means everything while the so-called ultimate goal of socialism means nothing; he prioritizes the duties of the present."
+      },
+      {
+        "id": "claim-bernstein-revolucao-luxemburg",
+        "statement": "According to Luxemburg’s critique, Bernstein’s position treats social reforms as the ultimate goal itself, rather than as a means of class struggle. This is an interpretation attributed to Luxemburg, not Bernstein’s own words."
+      },
+      {
+        "id": "claim-luxemburg-revolucao-intro",
+        "statement": "In the 1900 introduction, he asserts that the struggle for reforms is the means and social revolution is the goal."
+      },
+      {
+        "id": "claim-marx-propriedade-manifesto",
+        "statement": "In the 1848 Manifesto, he summarizes communist theory as the abolition of private property, with a focus on capital ownership and the means of production."
+      },
+      {
+        "id": "claim-marx-propriedade-gotha",
+        "statement": "In The Critique of the Gotha Program, he describes a cooperative society based on common ownership of the means of production."
+      },
+      {
+        "id": "claim-marx-igualdade-gotha",
+        "statement": "In the same critique, he cites the formula “from each according to his ability, to each according to his needs” as a principle of the communist society."
+      },
+      {
+        "id": "claim-marx-igualdade-gotha-direito",
+        "statement": "In the same critique, he argues that \"equal rights\" remain unequal when labor is unequal; the critique emphasizes the priority of material equality."
+      },
+      {
+        "id": "claim-marx-igualdade-manifesto",
+        "statement": "In the Manifesto, it states that the abolition of bourgeois individuality, independence, and freedom is the goal of the communist program; the critique targets bourgeois freedom, not all forms of freedom."
+      },
+      {
+        "id": "claim-marx-poder-manifesto",
+        "statement": "In the Manifesto, it calls for centralizing all means of production in the hands of the state, that is, of the organized proletariat as the ruling class."
+      },
+      {
+        "id": "claim-marx-poder-comuna",
+        "statement": "In The Civil War in France, he describes the Commune as a non-parliamentary working body and proposes the destruction of centralized state power, a standing army, and state bureaucracy."
+      },
+      {
+        "id": "claim-engels-mercado-socialismo",
+        "statement": "In Socialism: Utopian and Scientific, he asserts that production under capitalism is anarchic and that society must regulate it according to a defined plan."
+      },
+      {
+        "id": "claim-engels-mercado-manifesto",
+        "statement": "As a co-author of the Manifesto, he envisioned centralizing the means of production in the state’s hands, thereby bringing economic coordination closer to central planning."
+      },
+      {
+        "id": "claim-engels-revolucao-manifesto",
+        "statement": "As a co-author of the Manifesto, he stated that communist goals could only be achieved through the violent overthrow of all existing social conditions."
+      },
+      {
+        "id": "claim-engels-revolucao-1895",
+        "statement": "In the 1895 introduction, he argued that the era of surprise actions and revolutions led by conscious minorities had passed, and he praised the use of universal suffrage by German workers."
+      },
+      {
+        "id": "claim-luxemburg-poder-russa",
+        "statement": "In The Russian Revolution, he asserted that democratic forms of political life are an indispensable foundation of socialist politics."
+      },
+      {
+        "id": "claim-bernstein-poder-democracia",
+        "statement": "In the 1899 preface, he claimed that democracy represents, at any given time, government by the workers to the extent that they are capable of exercising it, with the democratic path serving both as a limit and a means for action."
+      },
+      {
+        "id": "claim-lenin-revolucao-estado",
+        "statement": "In Chapter 3 of The State and Revolution, he stated that the immediate task of the revolutionary proletariat is to destroy the old bureaucratic apparatus of the state."
+      },
+      {
+        "id": "claim-lenin-poder-ditadura",
+        "statement": "In the same chapter, he described the organized proletariat as a ruling class representing a transitional stage prior to the disappearance of the state."
+      },
+      {
+        "id": "claim-mao-revolucao-poder",
+        "statement": "In Problems of War and Strategy, he asserts that political power arises from the barrel of a rifle."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-24",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1B",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

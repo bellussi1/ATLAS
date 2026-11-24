@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "escravidao-abolicionismo-e-cidadania",
+  "itineraryId": "itinerary-escravidao-abolicionismo-e-cidadania",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.1.0",
+  "sourceDigest": "7f51ee126c1f6fd116d566cbc2b1bf5d6f7c6c46fe03433e9078e3585091804b",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Slavery, Abolitionism, and Citizenship in Brazil",
+    "question": "How did the slave system shape the Empire, and why did the abolition of 1888 leave profound challenges in republican citizenship?",
+    "deck": "This itinerary explores the establishment of modern slavery, Black resistance in quilombos, the crisis of the Second Reign, and the limitations of political and social inclusion in the post-abolition era.",
+    "summary": "A thematic overview that connects Atlantic slavery in the Empire of Brazil, quilombola resistance, the legislative and popular processes surrounding abolition, and the restrictions on citizenship during the First Republic.",
+    "stops": [
+      {
+        "id": "escravatura-estrutura",
+        "title": "The slave system",
+        "reason": "Slavery of Africans and people of African descent constituted the foundation of colonial and imperial labor in Brazil for over three centuries.",
+        "question": "How did slavery shape Brazil’s economy and social hierarchies?",
+        "justification": "Defines the historical and legal concept of slavery based on legislation and historiography regarding forced labor."
+      },
+      {
+        "id": "imperio-e-escravismo",
+        "title": "The Brazilian Empire and Slavery",
+        "reason": "Even after Independence and the 1824 Constitution, the imperial state continued the slave trade until 1850 and maintained slavery until 1888.",
+        "question": "How did the constitutional monarchy coexist with the continuation of forced labor?",
+        "justification": "It illustrates the institutional contradiction between census-based liberalism and slavery."
+      },
+      {
+        "id": "resistencia-quilombismo",
+        "title": "Black Resistance and Quilombismo",
+        "reason": "Escapes, quilombos, brotherhoods, and urban uprisings continuously challenged the slave system long before parliamentary abolitionist campaigns.",
+        "question": "In what ways did the enslaved population resist and create alternatives to slavery?",
+        "justification": "It highlights Black leadership in resistance and in the development of quilombista political frameworks."
+      },
+      {
+        "id": "crise-segundo-reinado",
+        "title": "The Second Reign and the Gradual Laws",
+        "reason": "Between the Eusébio de Queirós Law (1850) and the Golden Law (1888), British pressure, judicial actions, and mass escapes eroded the alliance between the Crown and landowners.",
+        "question": "Why did parliamentary gradualism lose control over the pace of abolition in the 1880s?",
+        "justification": "It contextualizes the role of the Crown and imperial policy in the delayed transition."
+      },
+      {
+        "id": "cidadania-pos-abolicao",
+        "title": "Abolition Without Full Citizenship",
+        "reason": "The legal end of slavery in 1888 was not accompanied by agrarian reform, access to land, or electoral inclusion for illiterate individuals in the Republic.",
+        "question": "What barriers restricted the exercise of citizenship by those freed after 1888?",
+        "justification": "It connects the formal end of slavery to the limitations on civil and political rights in the post-abolition period."
+      },
+      {
+        "id": "rede-abolicao-republica",
+        "title": "Network of Relationships in the Post-Abolition Period",
+        "reason": "The relational graph enables tracking of connections between the Empire, the monarchy crisis, the First Republic, and debates regarding labor and rights.",
+        "question": "How is the transition of 1888–1889 linked to other political and legal processes?",
+        "justification": "It facilitates a visual exploration of historical connections between institutions and actors."
+      }
+    ],
+    "branches": [
+      {
+        "id": "transicao-republicana",
+        "title": "From Abolition to the First Republic",
+        "reason": "Passing the Golden Law without compensation accelerated the distance between agricultural sectors and the monarchy, paving the way for the proclamation of the Republic.",
+        "question": "How was the crisis of slavery linked to the fall of the Empire in 1889?",
+        "justification": "It provides deeper insight into the institutional transition from 1888 to 1889."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "It allows for the placement of abolition alongside other pivotal political turning points in Brazil and the Americas."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

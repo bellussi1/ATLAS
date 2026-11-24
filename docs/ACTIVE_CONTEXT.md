@@ -7,18 +7,15 @@ Handoff enxuto entre sessões (regra: manter ≤ 5 KB). Histórico completo de 1
 
 ## Estado atual
 
-- **Branch / deploy:** `develop` à frente de `origin/develop` (sem `git push`, `content:publish` ou `release --apply`) · origem canônica `https://atlas.bellussi.dev` (Cloudflare Pages `atlas-bellussi`; analytics em Cloudflare Web Analytics). _(Obs.: há WIP de outra frente paralela em `src/` e `e2e/` fora dos commits destas ondas; liberar antes de `release`.)_
+- **Branch / deploy:** `develop` à frente de `origin/develop` (`v0.10.0`..`v0.16.0` preparados localmente; sem `git push`, `content:publish` ou `release --apply`) · origem `https://atlas.bellussi.dev` (Pages `atlas-bellussi`).
 - **Versão publicada (`v0.9.0`):** PR #122 em `master` (`90bcbaf`), tag `v0.9.0`, `deploy-pages` verde.
-- **Acervo atual em `develop` (`content:build` + `test:content` `261/261`):** `24` coleções, `1.337` entidades (`928` verbetes), `3.345` relações, `1.587` fontes nas coleções (`97` nós `deg0` restantes, incluindo stubs fora de escopo), `153/153` lugares com coordenadas, `14` perfis de países, `12` de regimes históricos, `14` leituras (`168` capítulos) e `23` itinerários.
-- **Fila local em `develop` (pós-`v0.9.0`, aguardando revisão/aprovação humana):**
-  - **Infra/DX & Fase 0 EN:** `a5ad7ff`..`3a8427c`, `16fe952`, `dfcb457` (`#116`/`#117`, `infra:r2-budget`); `dfefc16` (Fase 0 EN em `content/translations/`).
-  - **Coordenadas & Saneamento (Onda 0, `#10`, `#119`):** `7a5ad18` (`#10` coords); `12fbafb`/`363a5f8` (Onda 0 predicados + fontes primárias); `ed460e1` (pre-commit).
-  - **UI/UX Verbetes, Idioma & `/grafos` (`#123`):** `8998c60` (dropdown `PT`/`EN`); `acc2888` (cards/fotos sem filtro em `/verbete/:slug`); `d79195a` (`#123` índice espacial, histerese, zoom/pan rAF).
-  - **Grafo & Mapa (Onda 1–2, `#119`, `#10`, `#8`):** `c9fd7b9` (15 nós isolados via Ollama); `a308367` (19 nós primários/clássicos, CEPAL e recepção BR/AL); `ac2414d`/`29f44db`/`f51966c` (`100%` coords, `+12` países, `+20` datas, `+10` regimes); `c609c0b` (`reading-package.mjs` para `regimeProfile`).
-  - **Leituras & Itinerários (Ondas 3–5, `#32`, `#8`, `#6`, `#92`, `#9`, `#119`):** `6bcea4b` (schema + UI `brazilianEdition`); `43d9579` (`24` obras de `marxismo`/`liberalismo` + recorte Brasil/AL); `e92b896` (rascunho `conservadorismo` com `[conferência de IA]`); `2a96e74` (`trabalhismo-e-estado-social.json` para `#92`); `ee9444b` (`+2` itinerários); `b7e4960` (`6` itinerários com fontes primárias/acadêmicas para `#9`/`#119`); `4dc9a3c` (`14` nós históricos/geográficos via Ollama local com `+27` relações/`+14` fontes); `69ed4bb` (`12` obras de `social-democracia`/`anarquismo` com `brazilianEdition` e `+10` fontes abertas).
-- **Controle SemVer sugerido em `develop` (prontos p/ changelog + PR + publish quando aprovados e com working tree limpo):**
-  - `v0.10.0` (`#10`: `7a5ad18`) · `v0.10.1` (`#119` Onda 0: `12fbafb`, `ed460e1`) · `v0.11.0` (UI: `8998c60`, `acc2888`) · `v0.12.0` (Onda 1: `c9fd7b9`, `a308367`) · `v0.13.0` (`#123`: `d79195a`) · `v0.14.0` (Onda 2: `ac2414d`..`f51966c`) · `v0.15.0` (Ondas 3–4: `6bcea4b`..`ee9444b`) · `v0.16.0` (Onda 5 `#9`/`#32`/`#119`: `b7e4960`, `4dc9a3c`, `69ed4bb`).
-- **Automação local:** `atlas-enrich-daily.ps1` (`09:30`); Ollama local ativo (`gemma2:9b-instruct-q4_K_M`, `qwen3:8b-q4_K_M`, BGE-M3).
+- **Acervo em `develop` (`content:build` + `test:content` `262/262`):** `24` coleções, `1.337` entidades (`928` verbetes), `3.345` relações, `1.587` fontes (`97` nós `deg0`), `153/153` coords, `14` países, `12` regimes, `14` leituras listadas + `conservadorismo` rascunho (`15` pacotes) e `23` itinerários.
+- **Fila em `develop`:**
+  - **Infra & Fase 0 EN:** `a5ad7ff`..`3a8427c`, `16fe952`, `dfcb457` (`#116`/`#117`, `infra:r2-budget`); `dfefc16` (Fase 0 EN).
+  - **Ondas 0–5 (`#6`, `#8`, `#9`, `#10`, `#32`, `#92`, `#119`, `#123`):** `7a5ad18` (`#10` coords); `12fbafb`/`363a5f8`/`ed460e1` (Onda 0); `8998c60`/`acc2888`/`d79195a` (UI PT/EN, verbetes, `#123` `/grafos`); `c9fd7b9`/`a308367` (Onda 1); `ac2414d`..`c609c0b` (Onda 2); `6bcea4b`..`ee9444b` (Ondas 3–4); `b7e4960`/`4dc9a3c`/`69ed4bb` (Onda 5).
+  - **SemVer locais:** `v0.10.0`..`v0.16.0` preparados até `42d6570`.
+  - **i18n EN Fase 1 (pós-`v0.16.0`):** contratos Zod, carregadores sob demanda no `ContentRepository`, auditoria e packs separados em `content:build` (`0` bytes EN em `pt-BR`), overlay EN com selo `[conferência de IA]` em `/itinerario/:slug`, `/itinerarios` e `/leitura/:slug`, e importação de `23` itinerários + `15` leituras (`42/42` traduções aprovadas, `0` `stale`, `10/10` E2E em `editorial-i18n.spec.ts`; `4` asserções prévias em `content-repository.service.spec.ts`, `marx-atlas.spec.ts` e `ideology-atlas.component.spec.ts` seguem defasadas desde Ondas 1–5).
+- **Automação:** `atlas-enrich-daily.ps1` (`09:30`); Ollama local (`gemma2`, `qwen3`, BGE-M3, Hy-MT2).
 
 ## Pendências abertas (`17` issues)
 

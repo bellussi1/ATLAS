@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "estado-democracia-e-representacao",
+  "itineraryId": "itinerary-estado-democracia-e-representacao",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.2.0",
+  "sourceDigest": "5cf8d1c832870689a8c1b5ed8182da2df041b5e606070587fc02ee8696c32beb",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Modern State: Sovereignty, Democracy, and Representation",
+    "question": "How did political theory articulate territorial sovereignty, electoral representation, republicanism, and constitutional checks and balances?",
+    "deck": "From the concept of the modern state to sovereignty, representative democracy, republicanism, the rule of law, and the separation of powers, six sections reconstruct the institutional grammar of constitutional governments.",
+    "summary": "This exploration examines the legal and political foundations of modern public authority, showing how centralized state power came to be legitimized through electoral consent and constrained by constitutional norms and mutual checks among branches of government.",
+    "stops": [
+      {
+        "id": "wiki-topic-estado",
+        "title": "Formation of the Modern State and Legitimate Monopoly",
+        "reason": "Defines the state as a territorialized legal-administrative order equipped with a permanent bureaucracy, centralized taxation, and a legitimate monopoly on physical coercion, distinguishing it from feudal pacts and property-based seigneuries.",
+        "question": "Which institutions and administrative functions characterize the emergence of the modern state in Europe and beyond?",
+        "justification": "It presents the elementary structure of political authority upon which sovereignty and governance regimes operate."
+      },
+      {
+        "id": "wiki-topic-soberania",
+        "title": "State Sovereignty, Legitimacy, and Borders",
+        "reason": "It examines the concept of supreme authority within a territory and legal independence from external powers, tracing the historical shift from sovereignty vested in the monarch to popular sovereignty.",
+        "question": "How did the notion of sovereignty evolve from absolute monarchy to the popular foundation of constitutions?",
+        "justification": "It identifies the principle of ultimate authority that underpins treaties, legal jurisdiction, and civic representation."
+      },
+      {
+        "id": "wiki-topic-democracia-representativa",
+        "title": "Representative democracy: suffrage and mandates",
+        "reason": "It analyzes the model in which citizens elect periodic representatives to legislate and oversee the government in populous societies, noting the ongoing tensions between electoral accountability, party pluralism, and the representation of minorities.",
+        "question": "What mechanisms ensure that representative mandates remain tied to public oversight and peaceful dissent?",
+        "justification": "It connects the principle of popular sovereignty to modern procedures such as voting, parliament, and party competition."
+      },
+      {
+        "id": "wiki-topic-republicanismo",
+        "title": "Republicanism: Public Goods and Civic Virtue",
+        "reason": "It explores the tradition that views politics as a common good that should not be appropriated by private families or factions, emphasizing non-domination, rotational office holding, and civic responsibility as contrasts to both monarchy and clientelism.",
+        "question": "What does the republican idea of liberty as non-domination add to the debate confined solely to elections?",
+        "justification": "It enriches representative theory with the ethical and civic dimension of managing public goods."
+      },
+      {
+        "id": "wiki-topic-estado-de-direito",
+        "title": "Rule of law: supremacy of law over rulers",
+        "reason": "It examines the principle according to which all public authority is constrained by pre-established general norms and equal procedural safeguards, preventing arbitrary arrests, arbitrary persecutions, or decisions outside judicial control.",
+        "question": "Why does the submission of rulers themselves to constitutional legality condition the effectiveness of democracy?",
+        "justification": "It establishes the legal bridge between electoral legitimacy and the normative restraint of executive arbitrariness."
+      },
+      {
+        "id": "wiki-topic-separacao-de-poderes",
+        "title": "Separation of Powers and Institutional Architecture in the Graph",
+        "reason": "Concludes the graphical visualization of the division among the legislative, executive, and judicial branches as formulated by Montesquieu and applied in modern constitutional agreements, revealing its connections to federalism, rights, and liberal traditions.",
+        "question": "How do checks and balances balance governmental efficiency with protection against tyranny?",
+        "justification": "Closes the conceptual framework by examining the historical ties of the functional division of power in the graph."
+      }
+    ],
+    "branches": [
+      {
+        "id": "branch-federalismo",
+        "title": "Federalism: territorial division of power",
+        "reason": "Examines how federal unions divide fiscal and legislative competencies between the central power and subnational units, contrasting models such as Brazil and the United States.",
+        "question": "How does the federal arrangement reconcile constitutional unity and political autonomy of states or provinces?",
+        "justification": "Shows the vertical dimension of state organization before returning to the discussion on sovereignty."
+      },
+      {
+        "id": "branch-democracias-no-mundo",
+        "title": "Explore States and Political Systems in the Country Catalog",
+        "reason": "It allows for comparing historical indicators, territorial formations, and government systems of countries listed in the archive.",
+        "question": "What institutional arrangements — presidentialism, parliamentarism, and federalism — distinguish the documented countries?",
+        "justification": "It connects the conceptual framework of democracy to specific state examples in the catalog.",
+        "exit": "Parallel exit to the comparative catalog of countries and institutions."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Deepens understanding of sovereignty, the monopoly on force, contractualism, and theoretical debates about the state."
+      },
+      {
+        "reason": "Examines in detail the Enlightenment and constitutionalist origins of limits on state power and political representation."
+      },
+      {
+        "reason": "Contrasts types of representative democracy with autocratic regimes and cataloged hybrid experiences."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

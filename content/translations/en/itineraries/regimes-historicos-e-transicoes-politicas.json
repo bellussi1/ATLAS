@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "regimes-historicos-e-transicoes-politicas",
+  "itineraryId": "itinerary-regimes-historicos-e-transicoes-politicas",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "f0fb610819309de677bc37460d6adf06fde2ba8f90da223a5fb881928f9fe583",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Historical Regimes, Constitutional Crises, and Transitions",
+    "question": "How did political formations in the same territory — from the Empire to the Republic in Brazil or from Weimar to the two Germanys — change in nature over time?",
+    "deck": "From theoretical frameworks on the state to Brazil’s regimes from 1822 to 1985, passing through the Weimar Republic, the German division during the Cold War, and the USSR, six sections distinguish between continuous states and historical regimes.",
+    "summary": "This overview compares temporal periods and institutional classifications in Brazil and Europe to illustrate how a single country has hosted successive or contemporaneous regimes that differ among parliamentarism, dictatorship, and a one-party state.",
+    "stops": [
+      {
+        "id": "conceito-de-estado",
+        "title": "State, Sovereignty, and Institutional Architecture",
+        "reason": "It presents the modern philosophical foundations of sovereignty and civil authority to distinguish state continuity from the constitutional or authoritarian regimes that administer it in various historical periods.",
+        "question": "Why does distinguishing between state, sovereignty, and political regime prevent historical anachronisms?",
+        "justification": "It provides the conceptual vocabulary prior to examining the historical regimes of Brazil and Europe."
+      },
+      {
+        "id": "imperio-e-primeira-republica",
+        "title": "The Brazilian Empire (1822–1889): Constitutional Monarchy and Slavery",
+        "reason": "It examines the hereditary constitutional monarchy established by the Charter of 1824 (which developed parliamentary practices during the Second Reign) and brought to an end by the coup of November 15, 1889, highlighting the subsequent transition to the federal Republic of 1891.",
+        "question": "How did the imperial constitutional framework, the Moderating Power, and slavery coexist until 1888–1889?",
+        "justification": "It documents Brazil’s first national regime within a defined temporal framework."
+      },
+      {
+        "id": "weimar-1918-1933",
+        "title": "Weimar Republic (1918–1933): Democracy Under Extreme Tension",
+        "reason": "It examines Germany’s interwar constitutional experiment under the 1919 Constitution — which combined universal suffrage, social rights, and emergency powers under Article 48 — until the Enabling Act of March 1933.",
+        "question": "Which mechanisms of the Weimar Constitution expanded democratic rights while simultaneously allowing governance through emergency decrees?",
+        "justification": "It illustrates the vulnerability of democratic republics in the face of economic crises and extreme polarization."
+      },
+      {
+        "id": "duas-alemanhas-1949",
+        "title": "West Germany (1949–1990) and Constitutional Reconstruction",
+        "reason": "It analyzes the Federal Republic of Germany, established under the Bonn Basic Law in May 1949 in the Western bloc, as opposed to the state created in the Soviet zone until reunification in 1990.",
+        "question": "How did the 1949 Basic Law seek to prevent the repetition of the Weimar constitutional collapse?",
+        "justification": "It illustrates the coexistence of two distinct regimes within the same national historical space during the Cold War."
+      },
+      {
+        "id": "brasil-1946-1964-ditadura",
+        "title": "Brazil: From the 1946 Period to the Military Dictatorship (1964–1985)",
+        "reason": "It compares the multi-party democracy under the 1946 Constitution with the progressive institutional closure that followed in 1964 and Institutional Act No. 5 of December 1968.",
+        "question": "Which guarantees of the 1946 Charter were suspended by the Institutional Acts, and how did the transition toward 1985 unfold?",
+        "justification": "It connects a continuous analysis of the military cycle with the previous constitutional framework."
+      },
+      {
+        "id": "rede-regimes-urss",
+        "title": "Network of Comparative Regimes: USSR and 20th Century European Formations",
+        "reason": "The graph examines the node of the Soviet Union (1922–1991) in relation to the constitutional frameworks of East Germany, the German Empire, the Third French Republic, and Fascist Italy, comparing parliamentary systems, fascist dictatorships, and one-party states.",
+        "question": "How does the Soviet constitutional architecture of 1936 and its historical connection to Russia differ from the German, French, and Italian regimes of this period?",
+        "justification": "It connects European regimes with the Soviet case from a comparative relational perspective."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-italia-fascista",
+        "title": "Fascist Italy (1922–1943): Statutory Emptiness and the One-Party System",
+        "reason": "It examines how Benito Mussolini’s regime formally retained the Statuto Albertino of 1848 while suppressing party opposition through emergency laws between 1925 and 1928.",
+        "question": "In what ways did Italian fascism differ from liberal parliamentarism as well as from an immediate formal abandonment of a new constitution?",
+        "justification": "It expands the comparison of interwar Europe beyond the German case.",
+        "exit": "Comparative exit point for examining the Fascist Italy regime (1922–1943)."
+      },
+      {
+        "id": "ramo-rda-1949",
+        "title": "East Germany (1949–1990): the dominant party and the Eastern Bloc",
+        "reason": "It contrasts the German Democratic Republic under the Constitution of October 1949 and the dominance of the Unified Socialist Party with the parliamentary system in Bonn.",
+        "question": "What institutional and economic model characterized East Germany until reunification in 1990?",
+        "justification": "It completes the comparative overview of the German division during the Cold War."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Lists the historical regimes classified on the map and in the comparative political profiles."
+      },
+      {
+        "reason": "Contrasts contemporary countries with the historical state formations that once occupied the same territories."
+      },
+      {
+        "reason": "Provides context for the clash between liberal democracies, fascism, Nazism, and the USSR, which redefined the political landscape after 1945."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

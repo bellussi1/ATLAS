@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "esquerda-direita-e-populismos",
+  "itineraryId": "itinerary-esquerda-direita-e-populismos",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "c901214ea0c4d896e1342930c873349fec6ebf4b3441d8a57c8a5eaa806df852",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Left, Right, and Populism: A Historical Overview",
+    "question": "How did the ideologies of left, right, and populism develop and manifest in Brazil?",
+    "deck": "This guide explores the history of left, right, and populism ideologies in Brazil, from their origins to their contemporary manifestations.",
+    "summary": "It analyzes the evolution of political ideologies in Brazil, highlighting its main currents, leaders, and movements, as well as their relationship with mass mobilization.",
+    "stops": [
+      {
+        "id": "stop-esquerda-direita-origens",
+        "title": "Origins of the Left-Right Spectrum",
+        "reason": "This stop introduces the concept of the left-right political spectrum, providing context for its historical and philosophical roots.",
+        "question": "What are the main characteristics and origins of the left-right political spectrum?",
+        "justification": "This stop serves as a starting point for understanding the political ideologies that will be explored later."
+      },
+      {
+        "id": "stop-trabalhismo-brasileiro",
+        "title": "Brazilian Trabalhismo",
+        "reason": "This stop examines Brazilian Trabalhismo as a political and social movement that developed within the context of Brazil’s history.",
+        "question": "How did Trabalhismo take shape in Brazil, and what were its main objectives?",
+        "justification": "Understanding Brazilian Trabalhismo is essential for grasping the history of the left in the country."
+      },
+      {
+        "id": "stop-populismo-brasileiro",
+        "title": "Populism in Brazil",
+        "reason": "This stop explores the manifestations of populism in Brazil, from the Vargas era to the present day.",
+        "question": "What are the characteristics of populism, and how has it manifested itself in Brazil?",
+        "justification": "Populism is a complex political phenomenon that has become increasingly significant in Brazil."
+      },
+      {
+        "id": "stop-partidos-e-movimentos",
+        "title": "Political Parties and Movements",
+        "reason": "This section examines the role of political parties and movements that represent various ideological currents in Brazil.",
+        "question": "How have political parties and movements organized and mobilized throughout Brazil’s history?",
+        "justification": "Understanding the role of political parties and movements is essential for grasping Brazil’s political dynamics."
+      },
+      {
+        "id": "stop-contexto-internacional",
+        "title": "International Context",
+        "reason": "This section places Brazilian political ideologies in relation to global movements and trends.",
+        "question": "How do Brazilian political ideologies relate to global movements and trends?",
+        "justification": "Understanding the international context is crucial for a more comprehensive analysis of Brazilian political ideologies."
+      }
+    ],
+    "branches": [
+      {
+        "id": "branch-direita-brasileira",
+        "title": "The Right in Brazil",
+        "reason": "This branch explores the various currents of political rightism in Brazil.",
+        "question": "What are the main currents of political rightism in Brazil?",
+        "justification": "Political rightism has played a significant role in Brazil's history and politics."
+      },
+      {
+        "id": "branch-populismo-comparativo",
+        "title": "Global Populism",
+        "reason": "This branch examines populism as a global phenomenon by comparing its manifestations in Brazil with those in other parts of the world.",
+        "question": "How does populism manifest in different countries?",
+        "justification": "Comparing populism across various contexts enables a deeper analysis of the phenomenon.",
+        "exit": "true"
+      }
+    ],
+    "connections": [
+      {
+        "reason": "To gain a deeper understanding of the ideologies discussed."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

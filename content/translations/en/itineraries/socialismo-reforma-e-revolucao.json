@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "socialismo-reforma-e-revolucao",
+  "itineraryId": "itinerary-socialismo-reforma-e-revolucao",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.2.0",
+  "sourceDigest": "f4d5ee7a31225b84f444093b4b0c996684d74e31dee7d2653de6221c1eee61c9",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Revolutionary Socialism, Reformism, and Self-Governance",
+    "question": "Why did the labor movement split between revolutionary rupture, parliamentary reform, and stateless self-governance?",
+    "deck": "From revolutionary socialism to parliamentary revisionism, anarcho-syndicalism, libertarian socialism, and workers' councils, six sections reconstruct debates on strategy, the state, and democracy within the socialist tradition.",
+    "summary": "The overview compares the organizational approaches developed by the left since the First International regarding the acquisition of political power: seizing and transforming the state apparatus through revolution, achieving gradual reforms via suffrage, or replacing it with federated self-governance.",
+    "stops": [
+      {
+        "id": "wiki-topic-socialismo-revolucionario",
+        "title": "Revolutionary socialism and rupture with the bourgeois state",
+        "reason": "It presents the schools of thought that argue electoral concessions are insufficient to overcome capitalism, asserting that insurrectionary strikes or armed revolutions must dismantle the existing state apparatus and socialize the means of production.",
+        "question": "Why do revolutionary theorists argue that the capitalist state cannot be transformed merely through elections?",
+        "justification": "It defines the hypothesis of radical rupture as the primary aspect of the strategic debate among workers."
+      },
+      {
+        "id": "wiki-topic-reformismo-marxismo",
+        "title": "Revisionism and gradual reformist strategy",
+        "reason": "It analyzes Eduard Bernstein’s and certain factions of European social democracy’s view that expanding universal suffrage, labor union strength, and social legislation enable the gradual transformation of capitalism through democratic means.",
+        "question": "What economic and electoral arguments underpinned the belief in a gradual and parliamentary transition?",
+        "justification": "It directly contrasts the belief in continuous reform with the thesis of revolutionary collapse and insurrection."
+      },
+      {
+        "id": "wiki-topic-anarcossindicalismo",
+        "title": "Anarcho-syndicalism: direct action and revolutionary trade union",
+        "reason": "It examines the movement that regards federated trade unions and expropriatory general strikes as the immediate agents of social transformation, rejecting both electoral party mediation and the establishment of authoritarian socialist governments.",
+        "question": "How does the trade union function within the anarcho-syndicalist framework as a precursor to post-capitalist economic management?",
+        "justification": "It introduces a libertarian alternative to transformation based on autonomous organization in the workplace."
+      },
+      {
+        "id": "wiki-topic-socialismo-libertario",
+        "title": "Libertarian socialism and the rejection of bureaucratic centralism",
+        "reason": "It outlines the convergences between anti-authoritarian factions of Marxism and anarchist traditions in their defense of press freedom, direct worker control, the revocability of delegates, and skepticism toward single-party systems.",
+        "question": "What political principles bring libertarian currents together in their opposition to party and state centralization?",
+        "justification": "It expands the comparative scope beyond classical anarchism to include socialist critiques of bureaucratic statism."
+      },
+      {
+        "id": "wiki-topic-comunismo-de-conselhos",
+        "title": "Council communism in the network of working-class currents",
+        "reason": "It explores in the graph the council communist ideology of thinkers such as Anton Pannekoek, who viewed the workers' councils in Germany and Russia (1917–1921) as a superior form to parliamentarism and Leninist parties.",
+        "question": "Why did council communism reject both bourgeois parliaments and vanguard party leadership at the same time?",
+        "justification": "It places on the relational map a historical current that is often obscured by the traditional reform-party polarity."
+      },
+      {
+        "id": "sintese-social-democracia",
+        "title": "The Institutional Consolidation of Social Democracy",
+        "reason": "This section concludes the continuous exploration of social democracy by examining how the conflicts of the late 19th century led to the development of reformist parties, mixed economies, and welfare states in the 20th century.",
+        "question": "How did divisions between reformists and revolutionaries shape the contemporary profile of social democratic parties?",
+        "justification": "It connects the comparative analysis of workers’ strategies with a comprehensive historical synthesis of the reformist approach."
+      }
+    ],
+    "branches": [
+      {
+        "id": "branch-reformismo-social-democracia",
+        "title": "Democratic Socialism and Political Pluralism",
+        "reason": "It analyzes the evolution of democratic socialism as a doctrine that rejects the Soviet party monopoly and advocates for a regulated economy within the framework of full civil rights.",
+        "question": "What distinguishes democratic socialism from both unregulated capitalism and Marxism-Leninism?",
+        "justification": "It details the programmatic developments resulting from the break with Soviet orthodoxy in the 20th century."
+      },
+      {
+        "id": "branch-socialismo-revolucionario-exemplos",
+        "title": "The 1917 Russian Revolution as a Point of Division",
+        "reason": "It examines the historical event that redefined the global workers’ movement, dividing socialists along lines related to the soviets, Bolshevism, and the Third International.",
+        "question": "Why did the events of 1917 transform a theoretical dispute into a permanent organizational split within the left?",
+        "justification": "It roots strategic differences in the greatest revolutionary laboratory of the 20th century.",
+        "exit": "Exit for detailed information on the 1917 Russian Revolution."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Deepens the theoretical texts of Marx, Engels, Luxemburg, and Lenin that formed the basis for labor strategy debates."
+      },
+      {
+        "reason": "Reconstructs the anti-authoritarian tradition from Proudhon and Bakunin to historical union experiences and collectivizations."
+      },
+      {
+        "reason": "Allows for the placement of events such as the Paris Commune, the Russian Revolution, and the 1917 strike within the political chronology of this collection."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

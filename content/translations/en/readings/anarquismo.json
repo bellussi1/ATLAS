@@ -1,0 +1,595 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "readings",
+  "slug": "anarquismo",
+  "readingId": "ideology-page-anarquismo",
+  "sourceLocale": "pt-BR",
+  "sourceUpdatedAt": "2026-11-06",
+  "sourceDigest": "be1afab8df4a219f49ac8d8ff34b6546a10212160f1410880c6ce419a46b9880",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-24",
+  "text": {
+    "title": "Anarchism",
+    "kicker": "Political philosophy and movement · from the mid-19th century onward",
+    "summary": "Anarchism is a political philosophy and social movement that rejects the state and all forms of coercive authority, advocating for voluntary association, mutual support, and self-governance. It took shape in the 19th century through thinkers such as Pierre-Joseph Proudhon, Mikhail Bakunin, and Piotr Kropotkin, influenced the First International, and gave rise to branches such as mutualism, anarcho-communism, and anarcho-syndicalism. In the early 20th century, it played a significant role in the labor movements of Europe, Latin America, and Brazil.",
+    "classificationNote": "Political philosophy and social movement without a single doctrine: various social, individualistic, and insurrectionary currents. The focus is on European history and experiences from the 20th century.",
+    "identitySignature": "Network of currents, figures, and ruptures",
+    "posterFigures": [
+      {
+        "assetId": "asset-wiki-topic-pierre-joseph-proudhon",
+        "note": "Property as ownership and the mutualist alternative."
+      },
+      {
+        "assetId": "asset-wiki-topic-mikhail-bakunin",
+        "note": "A break with Marx within the First International and collective action against the state."
+      },
+      {
+        "assetId": "asset-wiki-topic-piotr-kropotkin",
+        "note": "Mutual support and anarchistic communism."
+      },
+      {
+        "assetId": "asset-wiki-topic-emma-goldman",
+        "note": "Anarchism, feminism, and freedom in public discourse."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "introducao",
+        "title": "Against all forms of domination",
+        "kicker": "What is it?",
+        "narrative": [
+          "Anarchism is a socialist tradition that rejects the state and imposed hierarchies, advocating for voluntary association, self-governance, and equality. It is not synonymous with disorder: the critique of authority is accompanied by forms of organization.",
+          "This movement encompasses various currents: libertarian communism, revolutionary syndicalism, individualism, and social ecology. All share a rejection of the state, but differ in their views on violence, organization, and property.",
+          "Its origins trace back to European developments in the 19th century and experiences in the 20th century, though it does not encompass the entire global history.",
+          "This tradition differs from liberalism in its refusal to accept private property as the foundation of freedom, and it differs from Marxism in its rejection of party and state mediation. Its critique applies equally to both the market and bureaucracy."
+        ],
+        "question": "Is anarchism merely a defense of disorder?",
+        "bridge": "To understand the diversity within this tradition, one must turn to the First International, where it took shape.",
+        "gap": "Definition based on encyclopedic sources; academic literature and primary texts are lacking.",
+        "review": {
+          "question": "Why is anarchism not defined merely by the rejection of the state?",
+          "answer": "Because its critique extends to all imposed authority, including capital and institutions that maintain hierarchy, and it is accompanied by forms of voluntary association, self-governance, and equality.",
+          "rationale": "Distinguish between the critique of authority and the organizational forms it proposes."
+        },
+        "blocks": []
+      },
+      {
+        "id": "origens",
+        "title": "From the First International to the split",
+        "kicker": "Origins and development",
+        "narrative": [
+          "Anarchism emerged in the 19th century from the convergence of socialism, federalism, and the critique of authority. Proudhon formulated critiques of property and the state in 1840; Bakunin took this debate to the First International and opposed Marx regarding the role of the party and the state.",
+          "Kropotkin developed libertarian communism and the concept of mutual aid; Malatesta and Goldman focused on organizing efforts, conducting propaganda, and engaging in direct action. This tradition spread through unions, newspapers, schools, and exile communities.",
+          "The break from Marxism was not merely theoretical—it involved differences in organizational strategies, the role of the working class, and perspectives on the Paris Commune.",
+          "The First International brought together socialists, trade unionists, and federalists; the split of 1872, following Bakunin’s expulsion, separated the anarchist movement from the Marxist one. The Paris Commune of 1871 became a controversial yet enduring reference point."
+        ],
+        "question": "How does a tradition that emerges within a workers’ organization eventually break away from it?",
+        "bridge": "It is from this separation that the principles underlying anarchist critique arise.",
+        "gap": "The focus is on the International and encyclopedic sources. Origins in Latin America and among immigrant networks have not yet been addressed.",
+        "review": {
+          "question": "What is the divergence among Proudhon, Bakunin, and Marx within the First International?",
+          "answer": "Proudhon criticizes property and the state; Bakunin takes the dispute to the International and rejects parties and the state as instruments for emancipation; Marx advocates for worker organization and the seizure of political power.",
+          "rationale": "Compare their approaches to organization and power."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "wiki-topic-pierre-joseph-proudhon": "The first modern political philosopher to use the term \"anarchist\" in a positive sense in his work What Is Property? (1840).",
+              "wiki-topic-mikhail-bakunin": "Theorist of collectivist anarchism and a key figure in the conflict with Karl Marx within the International Workingmen’s Association.",
+              "wiki-topic-piotr-kropotkin": "Proponent of anarchistic communism and the concept of evolutionary mutual aid in works such as The Conquest of Bread.",
+              "wiki-topic-errico-malatesta": "Italian militant and writer who systematized the relationship between voluntary organization, general strike, and individual freedom."
+            }
+          }
+        ]
+      },
+      {
+        "id": "principios",
+        "title": "Freedom, equality, and domination",
+        "kicker": "Pillars and principles",
+        "narrative": [
+          "Refusing the state means not only rejecting a government but also rejecting all imposed authority, including that of capital and institutions that perpetuate hierarchy. Individual freedom is conceived alongside social equality.",
+          "Voluntary association, federalism, mandatory mandates, and revocability are mechanisms to prevent the concentration of power. Direct action, strike, and propaganda serve as organizational tools.",
+          "Different factions disagree regarding violence, reforms, and the level of organization required. This analysis presents those differences without treating any particular tactic as an essential principle.",
+          "Federalism proposes that communities and associations organize through agreements with revocable mandates, without a permanent central authority. Such organization is not viewed as an inevitable evil but as a form of liberty."
+        ],
+        "question": "What unites factions that disagree on almost everything?",
+        "bridge": "Before examining these factions, it is necessary to define the terms that divide the tradition.",
+        "gap": "These pillars are derived from secondary sources; they lack comparison with the programmatic texts of the various factions.",
+        "review": {
+          "question": "How do liberty and equality interact in anarchist critiques of domination?",
+          "answer": "Individual liberty is considered alongside social equality; the rejection of imposed authority includes capital and institutions that perpetuate hierarchy, not just governments.",
+          "rationale": "Explain how two values sustain each other."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "principio-antiautoritarismo",
+                "title": "Opposition to authority",
+                "kicker": "Core of the tradition",
+                "summary": "Abolish institutions that perpetuate authority, coercion, or hierarchy.",
+                "paragraphs": [
+                  "Anarchism seeks to abolish institutions that perpetuate authority, coercion, or hierarchy, particularly the state and capitalism. Its critique extends beyond government to include property, religion, and everyday forms of domination."
+                ]
+              },
+              {
+                "id": "principio-liberdade-igualdade",
+                "title": "Freedom and equality",
+                "kicker": "Internal tension",
+                "summary": "Freedom and equality are realized together through coexistence and voluntary association.",
+                "paragraphs": [
+                  "Individual freedom is considered in conjunction with social equality: one cannot exist without the other. Coexistence and voluntary association serve as the means to reconcile the two, without the need for a central authority to impose them."
+                ]
+              },
+              {
+                "id": "principio-dominacoes",
+                "title": "Multiple forms of domination",
+                "kicker": "Scope of the critique",
+                "summary": "The critique encompasses class, imperialist, gender, and racial domination.",
+                "paragraphs": [
+                  "The critique addresses class, imperialist, gender, and racial domination, as well as economic, political-bureaucratic, and cultural forms. Different schools emphasize some of these aspects over others, but they all share a rejection of imposed hierarchies."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conceitos",
+        "title": "Terms that divide the tradition",
+        "kicker": "Concepts and key terms",
+        "narrative": [
+          "Mutual support describes cooperation as a factor for survival and social organization, rather than an exception. Federalism advocates for the coordination of communities and associations through agreements, without a central authority.",
+          "Direct action refers to intervention by workers themselves, without mediation by parties or the state. Propaganda by example, general strikes, and revolutionary syndicalism are historical manifestations of this strategy.",
+          "Libertarian communism, mutualism, and individualism differ in their views on property and exchange. These concepts are historical and evolve with different experiences.",
+          "Mutual support is presented as a natural and social phenomenon: cooperation does not depend on a state imposing it. General strikes and direct action shift politics to the workplace and everyday life."
+        ],
+        "question": "Why does the same term encompass movements with such differing strategies?",
+        "bridge": "The significance of these terms changes depending on the era and historical experience.",
+        "gap": "The glossary currently lacks its own entries, such as anarcho-syndicalism and anarcho-communism.",
+        "review": {
+          "question": "What is mutual support, and why is it a theory about cooperation rather than a moral praise?",
+          "answer": "Mutual support describes cooperation as a factor for survival and social organization, not as an altruistic exception; it serves as a foundation for libertarian communism.",
+          "rationale": "Distinguish between a description of cooperation and a moral norm."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "wiki-topic-antiautoritarismo": "A principle that rejects coercive hierarchies in the state, economy, and political associations.",
+              "wiki-topic-anarcossindicalismo": "A movement that views the revolutionary trade union and direct strike action as tools for social transformation.",
+              "wiki-topic-anarcocomunismo": "A perspective advocated by Kropotkin, proposing common ownership of the means of production and the abolition of wage labor.",
+              "wiki-topic-sindicato": "An organization of workers that, according to libertarian theory, should function without party mediation or state oversight."
+            }
+          }
+        ]
+      },
+      {
+        "id": "epocas",
+        "title": "From The Hague to the 21st century",
+        "kicker": "History and Periods",
+        "narrative": [
+          "The periodization is of a didactic nature: the formation of the First International; expansion from 1880 to 1914; the Russian Revolution and Makhno’s Ukraine; the Spanish Civil War; and movements that emerged after 1968.",
+          "The boundaries are approximate. The history of anarchism outside Europe requires specialized literature.",
+          "In Brazil, anarchism took shape during the First Republic (1889–1930), through newspapers, unions, and community experiments. The general strike of 1917 and the Cecília Colony (1890) are commonly cited milestones, but repression and dispersion result in a less linear periodization compared to Europe."
+        ],
+        "question": "At what times did anarchism gain strength, and where did it weaken?",
+        "bridge": "These periods were shaped and debated by specific thinkers.",
+        "gap": "The European and Mexican timelines were supplemented by the Brazilian case; experiences from Asia and a comparative periodization are lacking.",
+        "review": {
+          "question": "Why does the periodization include Makhno’s Ukraine and Spain in 1936?",
+          "answer": "Because these specific experiences demonstrate how tradition shapes federations, councils, and militias in contexts of war and revolution, rather than merely as an abstract idea.",
+          "rationale": "Connect the theoretical idea with concrete historical examples."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "ep-anarco-1840",
+                "title": "1840 · Development of mutualism",
+                "kicker": "France",
+                "summary": "Proudhon positively adopts the term \"anarchist\" in his critique of property.",
+                "paragraphs": [
+                  "By publishing *What Is Property?* in 1840, Pierre-Joseph Proudhon introduced the systematic use of anarchism as a political program opposed to state control and capitalist monopoly."
+                ]
+              },
+              {
+                "id": "ep-anarco-1871",
+                "title": "1871–1872 · The Commune and the First International",
+                "kicker": "Europe",
+                "summary": "The Paris Commune inspired libertarian federalism prior to the split with Marx.",
+                "paragraphs": [
+                  "The 1871 Paris Commune experience preceded the Hague Congress (1872), which led to the expulsion of Mikhail Bakunin from the International Workingmen’s Association and separated state socialism from libertarian socialism."
+                ]
+              },
+              {
+                "id": "ep-anarco-1917",
+                "title": "1917 · General Strike in São Paulo",
+                "kicker": "Brazilian case study",
+                "summary": "Anarcho-syndicalist activists led factory shutdowns and workers' newspapers.",
+                "paragraphs": [
+                  "During the First Republic in Brazil, liberal associations and publications such as A Plebe played a key role in the 1917 general strike, advocating for an eight-hour workday and workers' rights."
+                ]
+              },
+              {
+                "id": "ep-anarco-1918",
+                "title": "1918–1921 · Revolutionary Ukraine",
+                "kicker": "Free Territory",
+                "summary": "Peasant communes and free councils operated until they were suppressed by the Bolsheviks.",
+                "paragraphs": [
+                  "During the Russian Civil War, the Makhnovist movement established federated councils and advocated for peasant autonomy before being suppressed by the Red Army in 1921."
+                ]
+              },
+              {
+                "id": "ep-anarco-1936",
+                "title": "1936–1939 · Collectivization in Spain",
+                "kicker": "Spanish Revolution",
+                "summary": "CNT unions managed factories and lands in Catalonia and Aragon on their own.",
+                "paragraphs": [
+                  "During the Spanish Civil War, millions of workers participated in industrial and agricultural collectivizations on a regional scale, an experience often regarded as the most extensive historical test of libertarian self-management."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pensadores",
+        "title": "Who shaped this tradition",
+        "kicker": "Thinkers and works",
+        "narrative": [
+          "Proudhon criticized property and the state; Bakunin developed concepts of revolt and federal organization; Kropotkin advanced ideas of mutual aid and libertarian communism; Malatesta and Goldman focused on organization, propaganda, and direct action.",
+          "This selection serves as a study guide rather than a comprehensive list of all related works. The various authors held differing views on violence, organization, and reform.",
+          "In Brazil, this tradition had its own activists and newspapers, but historical scholarship tends to focus on reconstructing local networks and trajectories rather than creating a national pantheon of figures. Edilene Toledo, based in São Paulo, documents activists and workers to illustrate how revolutionary syndicalism was organized."
+        ],
+        "question": "Who defined the various currents of anarchism, and over what issues did they debate?",
+        "bridge": "The ideas of these thinkers give rise to movements that emerge across various intellectual currents.",
+        "gap": "The works of these thinkers were not consulted directly, and this selection may omit thinkers who were significant to Latin America.",
+        "review": {
+          "question": "Compare Proudhon, Bakunin, and Kropotkin: what do each of them contribute to the critique of property and the state?",
+          "answer": "Proudhon criticizes property and proposes mutualism; Bakunin advocates rebellion and federation; Kropotkin develops concepts of mutual aid and libertarian communism.",
+          "rationale": "Compare their contributions without reducing the entire tradition to a single founder.",
+          "revisit": [
+            {
+              "entityId": "wiki-topic-mikhail-bakunin",
+              "why": "Reexamine Bakunin’s role to better understand the break with Marx in light of the intellectual currents he helped shape."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "wiki-topic-pierre-joseph-proudhon": "The first to declare himself an anarchist in 1840; a foundational figure of mutualism.",
+              "wiki-topic-mikhail-bakunin": "A collectivist who participated in the Alliance of Socialist Democracy.",
+              "wiki-topic-errico-malatesta": "Adhered to anarchism in 1871; spent much of his life in exile.",
+              "wiki-topic-piotr-kropotkin": "Founder of the anarcho-communist school of thought.",
+              "wiki-topic-emma-goldman": "Conferences, writings, and the magazine Mother Earth."
+            }
+          }
+        ]
+      },
+      {
+        "id": "vertentes",
+        "title": "Various currents and strategies",
+        "kicker": "Currents and Schools",
+        "narrative": [
+          "The various currents of anarchism differ primarily regarding the issue of property and organizational methods. Social anarchism—encompassing communist, collectivist, and syndicalist forms—views economic freedom and equality as inseparable.",
+          "Individualist anarchism emphasizes personal sovereignty and is skeptical of forced collectivization; mutualism proposes associations of producers and mutual credit based on functional ownership.",
+          "In terms of tactics, there is a blend of mass syndical organization, rationalist cultural and educational outreach, as well as minority positions advocating for direct insurrectionary action or anti-authoritarian pacifism.",
+          "Regarding contemporary denominations associated with market libertarianism, most anarchism historiography distinguishes this current from the classical anti-capitalist tradition by its acceptance of concentrated private property and wage labor relations."
+        ],
+        "question": "If anarchism does not have a single path, what are its main strategies?",
+        "bridge": "These strategies were put to the test in revolutions, wars, and strikes, which are documented in various historical accounts.",
+        "gap": "Currents from Latin America and Asia were not detailed; the Brazilian case was included as part of historical debates rather than as a distinct school of thought. Libertarian communism and individualism appear in the narrative but do not receive dedicated sections.",
+        "review": {
+          "question": "What are the differences between social anarchism, insurrectionary anarchism, and anarcho-syndicalism?",
+          "answer": "Social or mass anarchism relies on large-scale organizations; insurrectionary anarchism emphasizes direct action and uprisings; anarcho-syndicalism organizes workers through unions and general strikes.",
+          "rationale": "Compare the various schools of thought identified and their corresponding strategies."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "vertente-social-de-massas",
+                "title": "Social or mass anarchism",
+                "kicker": "Mass movements",
+                "summary": "It relies on organizing popular movements.",
+                "paragraphs": [
+                  "Social or mass anarchism relies on organizing popular movements, unions, and associations to transform society. Change comes from collective action, rather than from a party governing on behalf of the people."
+                ]
+              },
+              {
+                "id": "vertente-insurrecional",
+                "title": "Insurrectionary anarchism",
+                "kicker": "Propaganda by action",
+                "summary": "An emphasis on direct action as a form of propaganda.",
+                "paragraphs": [
+                  "Insurrectionary anarchism emphasizes direct action and propaganda by deed over mass organization. This tactic is considered minority-oriented and controversial within the tradition."
+                ]
+              },
+              {
+                "id": "vertente-anarcossindicalismo",
+                "title": "Anarcho-syndicalism",
+                "kicker": "Spanish CNT",
+                "summary": "Anarchist grassroots trade union organization; the Spanish CNT is its most prominent example.",
+                "paragraphs": [
+                  "Anarcho-syndicalism organizes workers into grassroots unions and employs general strikes as a means of societal transformation. The Spanish CNT is its most significant historical example."
+                ]
+              },
+              {
+                "id": "vertente-anarcocapitalismo",
+                "title": "Anarcocapitalism",
+                "kicker": "Controversy",
+                "summary": "Many scholars do not consider it a form of anarchism.",
+                "paragraphs": [
+                  "Many scholars do not regard anarcho-capitalism as a form of anarchism, as it advocates for private property and a stateless market. This classification is a matter of controversy rather than a universally agreed-upon fact."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "experiencias",
+        "title": "Revolutions, strikes, and uprisings",
+        "kicker": "Historical experiences",
+        "narrative": [
+          "This tradition is evident in specific historical events such as the Paris Commune, Makhno’s Ukraine, Spain in 1936, and movements that followed 1968.",
+          "The excerpt situates this tradition within a specific geographical area, though it provides no complete map or verified coordinates.",
+          "Brazilian anarchism grew alongside Italian immigration and the labor movements in São Paulo and Rio. The general strike of 1917 and the Cecília Colony in Paraná are frequently cited in historical writings, but they do not encompass the entirety of this tradition. Edilene Toledo demonstrates that the revolutionary syndicalism in São Paulo developed its own dynamics, rather than being a simple copy of European anarchism; it organized workers amid early industrialization and repression."
+        ],
+        "question": "Where did anarchism gain power or influence, and what were the outcomes?",
+        "bridge": "The limitations of these experiences have given rise to debates concerning violence and utopian ideals.",
+        "gap": "The Brazilian case has been included in discussions, but experiences from Asia and a systematic comparison with revolutionary syndicalism in other countries are still lacking.",
+        "review": {
+          "question": "What do the Paris Commune, Makhno’s Ukraine, and Spain in 1936 reveal about the limits and potential of anarchist organization?",
+          "answer": "They illustrate specific forms of federation, councils, and militias, as well as pressures arising from war, repression, and conflicts with states and political parties; however, this experience does not confirm the existence of a ready-made utopia.",
+          "rationale": "Evaluate specific historical examples without treating them as a preformed utopia."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "experiencia-comuna-paris",
+                "title": "Paris Commune",
+                "kicker": "1871",
+                "summary": "An workers' government in 1871 that included federalists and anarchists.",
+                "paragraphs": [
+                  "The Paris Commune, proclaimed on March 18, 1871, was a workers' government with the participation of federalists and anarchists. The subsequent repression resulted in thousands of deaths and left a lasting impact on the memory of this historical tradition."
+                ]
+              },
+              {
+                "id": "experiencia-espanha-1936",
+                "title": "Spanish Civil War",
+                "kicker": "1936",
+                "summary": "CNT and FAI involvement in the civil war, including the capture of Barcelona.",
+                "paragraphs": [
+                  "During the Spanish Civil War, workers seized Barcelona and large rural areas following the coup attempt in 1936. CNT and FAI allied with other left-wing groups to implement experiments in self-management and militancy."
+                ]
+              },
+              {
+                "id": "experiencia-makhnovshchina",
+                "title": "Makhnovshchina",
+                "kicker": "Ukraine, Russian Civil War",
+                "summary": "Anarchist army that seized land for peasants.",
+                "paragraphs": [
+                  "In Ukraine, Nestor Makhno’s army took land away from landlords for peasants and fought against the White Army. This movement combined local councils with guerrilla warfare."
+                ]
+              },
+              {
+                "id": "experiencia-zapatistas",
+                "title": "Zapatismo and the EZLN",
+                "kicker": "Mexico, 1994",
+                "summary": "An uprising in Mexico in 1994 influenced by anarchism.",
+                "paragraphs": [
+                  "The Zapatista National Liberation Army launched an uprising in Chiapas in 1994 under the influence of anarchism. Its connection to Emiliano Zapata and historical Zapatismo is a political reference rather than an organizational continuation."
+                ]
+              },
+              {
+                "id": "experiencia-brasil-anarquismo",
+                "title": "Brazil: immigration, strike, and colony",
+                "kicker": "São Paulo and Paraná · 1890–1917",
+                "summary": "Anarchism, revolutionary syndicalism, and communal experiments.",
+                "paragraphs": [
+                  "The Cecília Colony, established in 1890 in Paraná, was an attempt at an anarchist communal lifestyle. This experiment lasted only a few years and is viewed by historians as a unique case rather than a general model.",
+                  "The general strike of 1917 in São Paulo mobilized workers as well as anarchist and syndicalist organizations. Historical studies examine the influence of anarchism, revolutionary syndicalism, and living conditions on the emergence of this movement."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "debates",
+        "title": "Violence, utopia, and critiques",
+        "kicker": "Arguments, Criticisms, and Responses",
+        "narrative": [
+          "The classical debate with Marxism originated in the First International: for Bakunin, seizing state power created a new dominant bureaucracy; for Marx, rejecting centralized political organization left capital intact.",
+          "Liberal critics argue that societies without state police or courts would descend into insecurity or the privatization of force; proponents counter that historical states have accumulated greater violence under the guise of law.",
+          "On a tactical level, pacifist and organizational currents criticized individual acts of terrorism in the late 19th century for isolating activists from workers and justifying repressive legislation.",
+          "Among historians of the labor movement in Brazil, there is also discussion regarding the impact of labor laws from the 1930s, combined with the rise of the PCB and police repression during the First Republic, on the decline of libertarian syndicalist hegemony."
+        ],
+        "question": "What are the strongest criticisms of anarchism, and what do anarchists reply?",
+        "bridge": "These disputes also shape the relationships with Marxism, liberalism, and syndicalism.",
+        "gap": "There is a lack of responses from anarchists to Marxist and liberal criticisms, along with independent sources. The Brazilian case was framed as a debate over the organization and leadership of the labor movement.",
+        "review": {
+          "question": "How do Marxist criticism of anarchism and anarchist criticism of Marxism target different aspects?",
+          "answer": "Marxist criticism highlights the absence of strategy and organization, while anarchist criticism points to the risk that parties and the state may perpetuate domination. Each approach addresses a distinct issue.",
+          "rationale": "Examine the cross-cutting objections and their underlying assumptions.",
+          "revisit": [
+            {
+              "entityId": "wiki-topic-pierre-joseph-proudhon",
+              "why": "Reconsider Proudhon to compare critiques of property with debates over violence and organization."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "debate-violencia",
+                "title": "Violence as a controversial issue",
+                "kicker": "Goldman and Bonanno",
+                "summary": "Anarchists disagree regarding the use of violence.",
+                "paragraphs": [
+                  "Anarchist positions on violence are controversial, ranging from limited use as a response to repression to outright rejection of violence and a focus on mass action. There is no single unified doctrine."
+                ]
+              },
+              {
+                "id": "debate-utopia",
+                "title": "Critique of utopia",
+                "kicker": "Marxist critique",
+                "summary": "Critics view anarchism as a utopian project.",
+                "paragraphs": [
+                  "Marxist critics consider anarchism utopian because it assumes that everyone will adopt its values and that the abolition of the state alone is sufficient for emancipation. This objection is a position attributed to them, not an official verdict."
+                ]
+              },
+              {
+                "id": "debate-pequeno-burgues",
+                "title": "Movement of the petty bourgeoisie",
+                "kicker": "Marx’s criticism",
+                "summary": "Marx criticized anarchism as a movement of the petty bourgeoisie.",
+                "paragraphs": [
+                  "Marx criticized anarchism as a movement of the petty bourgeoisie, distant from worker organization. This classification is part of Marx’s criticism, not a historical consensus."
+                ]
+              },
+              {
+                "id": "debate-limites-leitura",
+                "title": "Limits of this analysis",
+                "kicker": "Editorial disclaimer",
+                "summary": "The discussions are drawn from secondary sources, without direct examination of all relevant works.",
+                "paragraphs": [
+                  "The views presented here originate from secondary sources; there is no comprehensive response from proponents, nor is there direct access to all cited works. This section organizes the debate without covering it in exhaustive detail."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conexoes",
+        "title": "Controversies with Marxism and other traditions",
+        "kicker": "Connections to other traditions",
+        "narrative": [
+          "Anarchism is defined in contrast to Marxism, liberalism, and syndicalism. It shares with Marxism a critique of capitalism but rejects parties and the state; it shares with liberalism a defense of individual freedom but criticizes property and the market.",
+          "The connections between these traditions are largely avenues for exploration; well-documented relationships have not yet been established through primary sources.",
+          "In Brazil, anarchism is linked to Marxism due to disputes over the organization and leadership of the labor movement, and to liberalism due to its critique of coercion. The founding of the PCB in 1922 marked an important split."
+        ],
+        "question": "Which traditions does anarchism compete with, and with which does it engage in dialogue?",
+        "bridge": "To continue reading on your own, follow the guide.",
+        "gap": "Well-documented patterns of influence have not yet been recorded; the Brazilian case was included as context rather than as a fully established historical relationship.",
+        "review": {
+          "question": "What do anarchism and liberalism as well as Marxism have in common, and where do they diverge?",
+          "answer": "With liberalism, it shares the defense of individual freedom; with Marxism, it shares the critique of capitalism. It diverges from liberalism by criticizing property and the market, and from Marxism by rejecting parties and the state.",
+          "rationale": "Compare these traditions based on their approaches to freedom, property, and power.",
+          "revisit": [
+            {
+              "entityId": "wiki-topic-piotr-kropotkin",
+              "why": "Refer to Kropotkin to illustrate the mutual support between anarchism and the responses offered by liberalism and Marxism."
+            }
+          ]
+        },
+        "blocks": []
+      },
+      {
+        "id": "leituras",
+        "title": "Reading guide",
+        "kicker": "Reading guide",
+        "narrative": [
+          "Understanding classical libertarian works becomes more precise when one distinguishes various stages in this tradition: the initial critiques of property ownership in the 1840s, the communist systematization of the late 19th century, and subsequent reflections on unions and self-management.",
+          "Connecting original pamphlets and treatises with historical research helps prevent conflating anarchism with mere lack of organization, thereby highlighting the central role of federations, modern schools, and workers’ newspapers.",
+          "The titles listed below include foundational works by Proudhon, Bakunin, Kropotkin, and Emma Goldman, as well as contemporary summaries focused on union experiences in Brazil."
+        ],
+        "question": "What should be read after this introduction?",
+        "bridge": "To examine each argument in detail, refer back to the sources presented in this reading.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "reading-path",
+            "works": [
+              {
+                "title": "What is property?",
+                "author": "Pierre-Joseph Proudhon",
+                "edition": "Paris, 1840",
+                "theme": "Property and Authority",
+                "why": "A text that assigns a positive meaning to the term anarchist and outlines a critique of property."
+              },
+              {
+                "title": "The Conquest of Bread",
+                "author": "Piotr Kropotkin",
+                "edition": "Paris, 1892",
+                "theme": "Libertarian communism",
+                "why": "An exposition on libertarian communism, mutual aid, and the organization of production."
+              },
+              {
+                "title": "God and the State",
+                "author": "Mikhail Bakunin",
+                "edition": "Geneva, 1882",
+                "theme": "Critique of authority",
+                "why": "Critique of religion and the state, along with advocacy for rebellion and federation."
+              },
+              {
+                "title": "Anarchy",
+                "author": "Errico Malatesta",
+                "edition": "London, 1891",
+                "theme": "Organization",
+                "why": "A pamphlet providing information on the organization, direct action, and goals of anarchism."
+              },
+              {
+                "title": "Anarchism and Other Essays",
+                "author": "Emma Goldman",
+                "edition": "New York, 1910",
+                "theme": "Action and Freedom",
+                "why": "Essays on freedom, syndicalism, gender, and political action."
+              },
+              {
+                "title": "Demanding the Impossible: A History of Anarchism",
+                "author": "Peter Marshall",
+                "edition": "London, 1992",
+                "theme": "History of the tradition",
+                "why": "General history of anarchist currents and experiences."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fontes",
+        "title": "Sources and evidence",
+        "kicker": "Sources and Methodology",
+        "narrative": [
+          "The chapters of this work are based on historical reference entries and studies of the European and Brazilian libertarian labor movement.",
+          "Where the archival materials cover only specific periods, gap notes indicate the areas that require further expansion in terms of bibliographic and cartographic resources.",
+          "The bibliography listed below includes all cited sources, enabling readers to trace the attribution of each thesis, date, and experience presented throughout the twelve chapters."
+        ],
+        "question": "How do I know what is presented here is accurate?",
+        "gap": "The work compiles classic primary sources in the public domain (Proudhon, Bakunin, Kropotkin, Malatesta, Goldman), openly accessible academic materials (SEP), and studies on the libertarian movement in Brazil (Unicamp, FGV CPDOC, Edilene Toledo); a complete human review is still pending.",
+        "blocks": []
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-24",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1B",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "constituicoes-e-republica-no-brasil",
+  "itineraryId": "itinerary-constituicoes-e-republica-no-brasil",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.1.0",
+  "sourceDigest": "d84f18556529050dafbeb92a8302062346b25b86b28db17b60d75f1e97c38687",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Constitutions, Citizenship, and Republican Breakups in Brazil",
+    "question": "How has Brazilian constitutionalism fluctuated between social expansion, institutional crises, and authoritarian ruptures since 1891?",
+    "deck": "From the oligarchic Republic of 1891 to labor laws, the 1946 pact, the 1964 coup, and the 1988 Charter, six key milestones reconstruct Brazil’s struggles over voting rights, social rights, and rule of law.",
+    "summary": "This overview traces the alternation between constitutional legality and exceptional interventions in Brazil’s republican history, highlighting how labor courts, competitive elections, military coups, and constitutional conventions reshaped citizenship.",
+    "stops": [
+      {
+        "id": "primeira-republica",
+        "title": "First Republic: Oligarchic Federalism and Restricted Voting",
+        "reason": "Examines the constitutional framework of 1891 during the Old Republic, characterized by state fiscal autonomy, governor-led policies, electoral coronelismo, and a repressive approach to urban social issues.",
+        "question": "Why did the liberal constitutionalization of 1891 coexist with low voter participation and oligarchic control?",
+        "justification": "It establishes the republican foundation prior to the legal recognition of urban workers in 1930."
+      },
+      {
+        "id": "justica-trabalho-estado",
+        "title": "Vargas Era, Social Legislation, and Labor Justice",
+        "reason": "Tracks the establishment of the Ministry of Labor, Labor Justice, and the Consolidation of Labor Laws (CLT) between 1930 and 1943, analyzing the historical tension between unprecedented gains in material rights for urban wage earners and the corporatist protection afforded to unions.",
+        "question": "How did the state begin to resolve labor conflicts through specialized courts even under the regime of the Estado Novo?",
+        "justification": "It illustrates the development of the labor legal apparatus that survived the end of the Estado Novo dictatorship."
+      },
+      {
+        "id": "republica-1946",
+        "title": "The Democracy of 1946 and the Crisis of Reformas de Base (structural reforms)",
+        "reason": "Depicts the multi-party experience from 1946 to 1964, marked by expanded voting rights, the emergence of major national parties such as PSD, UDN, and PTB, and intensifying disputes over agrarian, tax, and educational reforms.",
+        "question": "What institutional and distributive tensions strained Brazil’s party system between 1946 and 1964?",
+        "justification": "It places this period within the context of the first mass democratic experience prior to the institutional rupture of 1964."
+      },
+      {
+        "id": "golpe-ditadura-1964",
+        "title": "1964 Constitutional rupture and institutional acts",
+        "reason": "Analyzes the removal of President João Goulart by the civilian-military coalition in April 1964 and the progressive substitution of constitutional guarantees by institutional acts, parliamentary dismissals, and military control of the Executive.",
+        "question": "In what way did exceptional acts empty the 1946 Constitution and reconfigure the federal pact and party system?",
+        "justification": "Demonstrates how military ruptures profoundly altered the relationship between the Executive, Legislative, and Judicial branches."
+      },
+      {
+        "id": "constituicao-1988",
+        "title": "1988 Constitution: fundamental rights and social security",
+        "reason": "Examines the democratic pact promulgated after the authoritarian cycle, enshrining universal direct elections, voting rights for illiterates and 16-year-old youths, partial union autonomy, universal SUS, and judicial protection of individual guarantees.",
+        "question": "To what extent did the 1988 Charter combine the restoration of civil liberties with an unprecedented expansion of social rights?",
+        "justification": "Consolidates the normative synthesis of democracy resulting from the social pressures of the 1970s and 1980s."
+      },
+      {
+        "id": "rede-institucional-br",
+        "title": "Republican and institutional connections in the graph",
+        "reason": "Maps in the relational visualization the links between Constitutions, Constituent Assemblies, military coups, parties, and doctrinal traditions in Brazil, allowing the exploration of actors and periods of the republican life together.",
+        "question": "Which institutions and crises link the Vargas Era, the 1946 Republic, and the 1988 redemocratization?",
+        "justification": "Revisits the 1988 Constitution in the graph to integrate the continuities and ruptures traversed."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-tenentismo",
+        "title": "Tenentismo and the Oligarchic Crisis in the 1920s",
+        "reason": "Examines the military uprisings led by young officers who protested electoral fraud and the regional monopoly held by coffee growers prior to 1930.",
+        "question": "How did the tenentismo’s demands for secret voting and national centralization precede the 1930 Revolution?",
+        "justification": "Explains the armed and political transition that ended the First Republic and paved the way for the Vargas Era."
+      },
+      {
+        "id": "ramo-constituinte-1987",
+        "title": "The 1987–1988 Constitutional Assembly",
+        "reason": "Details the operation without a dedicated assembly, the thematic subcommittees, and the role of popular amendments in drafting the new democratic charter.",
+        "question": "How did social movements, trade unions, and party factions influence the drafting of the rights chapters in 1987–1988?",
+        "justification": "Illustrates the concrete negotiation process that led to the promulgation of the constitution in October 1988."
+      },
+      {
+        "id": "ramo-trabalhismo-br",
+        "title": "Ongoing exploration of Brazilian trabalhismo",
+        "reason": "Introduces the comprehensive overview of the origins, internal currents, and historical controversies surrounding the trabalhismo movement from 1930 to the Constitutional Assembly.",
+        "question": "In what ways did the PTB’s platform shape debates over structural reforms and labor rights until 1964?",
+        "justification": "Provides in-depth analysis of the current most closely associated with the CLT and the period before 1964.",
+        "exit": "Thematic exit point for reading about Brazilian trabalhismo."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "It examines in depth the origins, doctrinal approaches, and debates regarding regulated citizenship associated with the Vargas Era and the Brazilian Labor Party (PTB)."
+      },
+      {
+        "reason": "It covers historical parties from the 1946 Republic, the military bipartisanship era, and Brazil’s democratic transition."
+      },
+      {
+        "reason": "It allows for comparison of Brazil’s institutional succession with political typologies of representative democracy and dictatorship."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

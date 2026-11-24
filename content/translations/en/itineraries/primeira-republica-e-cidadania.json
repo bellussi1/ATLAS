@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "primeira-republica-e-cidadania",
+  "itineraryId": "itinerary-primeira-republica-e-cidadania",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.1.0",
+  "sourceDigest": "d2c81a72ae97a1567ec35b529463b565a8ddca0a16ce8a1b48090f6f87bbc806",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "The First Republic and Limited Citizenship",
+    "question": "How did the Constitution of 1891 shape citizenship in Brazil during the First Republic?",
+    "deck": "This itinerary explores the Constitution of 1891 and its impacts on the development of citizenship in Brazil during the First Republic, highlighting the limitations imposed by restricted voting rights and coronelismo.",
+    "summary": "This guide analyzes the Constitution of 1891 and its constraints on the establishment of Brazilian citizenship during the First Republic, emphasizing the oligarchic federalist structure, coronelismo, and social movements of that period.",
+    "stops": [
+      {
+        "id": "constituicao-1891",
+        "title": "The Constitution of 1891",
+        "reason": "The Constitution of 1891 was Brazil’s first republican charter, establishing federal presidentialism, the separation of church and state, and a bicameral legislature.",
+        "question": "What are the main institutional pillars of the Constitution of 1891?",
+        "justification": "It serves as the legal foundation for understanding the institutional framework of the First Republic."
+      },
+      {
+        "id": "cidadania-limitada",
+        "title": "Limited Citizenship",
+        "reason": "Article 70 of the 1891 Constitution restricted voter registration to literate citizens over the age of 21, excluding illiterate individuals and maintaining barriers to voting for women and rural workers.",
+        "question": "What electoral and social restrictions limited citizenship under the 1891 Constitution?",
+        "justification": "It explores the contrast between republican formalities and actual electoral exclusion."
+      },
+      {
+        "id": "coronelismo",
+        "title": "Coronelismo and Oligarchic Federalism",
+        "reason": "Coronelismo coordinated the private power of local leaders, open electoral control, and fiscal and administrative exchanges among municipalities, governors, and the federal government.",
+        "question": "How did coronelismo function within the federal structure of the First Republic?",
+        "justification": "It examines the political dynamics between state-level federalism and local patronage systems."
+      },
+      {
+        "id": "influencia-internacional",
+        "title": "International Influences",
+        "reason": "The spread of liberal, socialist, and anarchist ideas—also brought about by immigrants and urban labor associations—put strain on the oligarchic order in industrial cities.",
+        "question": "Which international political currents influenced the debates and movements of the First Republic?",
+        "justification": "It connects Brazil’s political context to the ideological traditions at play during that period."
+      },
+      {
+        "id": "repercussoes-sociais",
+        "title": "Social Repercussions",
+        "reason": "Rural and urban uprisings — such as those in Canudos, Contestado, the Vaccine Revolt, Tenentismo, and the General Strike of 1917 — exposed the social conflicts within the regime.",
+        "question": "Which conflicts and movements challenged the oligarchic order of the First Republic?",
+        "justification": "It allows users to view, within a network of entities, the actors, strikes, and revolts that characterized this period."
+      }
+    ],
+    "branches": [
+      {
+        "id": "coronelismo-e-a-constituicao",
+        "title": "Coronelismo and the Constitution",
+        "reason": "To examine how the autonomy of states under the 1891 Charter and the Policy of Governors reinforced state and municipal electoral machines.",
+        "question": "In what way did the federal compact of 1891 facilitate the consolidation of state oligarchies?",
+        "justification": "It explores the connection between constitutional provisions and regional political practices."
+      },
+      {
+        "id": "movimentos-sociais",
+        "title": "Social Movements",
+        "reason": "To examine the labor movements and urban and rural uprisings that arose in response to electoral exclusion and working conditions during the First Republic.",
+        "question": "Which social movements challenged the political restrictions and inequalities of the First Republic?",
+        "justification": "It illustrates the organized responses of society to the institutional constraints of that period.",
+        "exit": "Exit to explore the social conflicts and political protests of the First Republic."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "The Constitution of 1891, labor strikes, and military crises are all part of the chronological sequence of historical events in Republican Brazil."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

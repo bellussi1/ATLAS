@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "religiao-politica-e-secularizacao",
+  "itineraryId": "itinerary-religiao-politica-e-secularizacao",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "b29352d83a4b7a51813a46154cb074888a1176871e4190769d5cca451f4d5b75",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Religion, Politics, and Secularization",
+    "question": "How do religious institutions and traditions compete for influence in politics and secularism?",
+    "deck": "The Church, social doctrine, Christian democracy, and political Islam from a comparative perspective.",
+    "summary": "An overview of religious authority, confessional parties, and the development of secularism, without reducing religion to a mere epiphenomenon.",
+    "stops": [
+      {
+        "id": "igreja-catolica",
+        "title": "Catholic Church and secular power",
+        "reason": "Over the centuries, the Church established authority over marriage, education, and political legitimacy.",
+        "question": "How did the Church exercise power outside religious spheres?",
+        "justification": "It distinguishes between spiritual authority and secular power."
+      },
+      {
+        "id": "doutrina-social-da-igreja",
+        "title": "Church Social Doctrine",
+        "reason": "Catholic responses to industrialization, labor, and socialism.",
+        "question": "How did the Church address social issues?",
+        "justification": "It demonstrates that religion also develops economic and social programs."
+      },
+      {
+        "id": "democracia-crista",
+        "title": "Christian democracy",
+        "reason": "Parties and governments that translated religious commitment into democratic programs.",
+        "question": "What does Christian democracy add to the debate between liberalism and social democracy?",
+        "justification": "It connects doctrine, political parties, and mass politics."
+      },
+      {
+        "id": "islamismo",
+        "title": "Islamism and politics",
+        "reason": "Currents and debates regarding law, the state, and society in Muslim-majority countries.",
+        "question": "How do different Islamic traditions conceptualize political authority?",
+        "justification": "Avoids treating Islamism as a monolithic bloc."
+      },
+      {
+        "id": "grafo-secularizacao",
+        "title": "Secularism and laicité",
+        "reason": "The graph connects institutions, concepts, and trajectories that underpin the discussion.",
+        "question": "What changes when the state claims religious neutrality?",
+        "justification": "Closes the pathway within the body of work, rather than through a single thesis."
+      }
+    ],
+    "branches": [
+      {
+        "id": "igreja-e-estado-no-mundo",
+        "title": "Church and State Relationship in Other Countries",
+        "reason": "Comparing the relationship between Church and State in Brazil with other countries can provide a broader perspective on the topic.",
+        "question": "How is the relationship between Church and State configured in other countries?",
+        "justification": "This branch expands the analysis to a global context, allowing comparisons and reflections on different models."
+      },
+      {
+        "id": "teocracia-e-democracia",
+        "title": "Theocracy and Democracy: Contrasts and Convergences",
+        "reason": "Comparing theocracy with democracy can help better understand the importance of secularism and the challenges to secularization.",
+        "question": "What are the differences and similarities between theocracy and democracy?",
+        "justification": "This branch deepens the analysis on government models and the relationship between religion and politics.",
+        "exit": "true"
+      }
+    ],
+    "connections": [
+      {
+        "reason": "The history of the relationship between religion and politics in Brazil is marked by significant events."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

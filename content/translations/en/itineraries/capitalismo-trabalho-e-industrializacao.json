@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "capitalismo-trabalho-e-industrializacao",
+  "itineraryId": "itinerary-capitalismo-trabalho-e-industrializacao",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.1.0",
+  "sourceDigest": "5546d231f7ee08d8787c844fc16e5788ee69d04e328eb19a52ba357584bdfa27",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M, hf.co/IndexTeam/Index-Translate-9B-GGUF:Q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Capitalism, Industrialization, and Labor Conflict",
+    "question": "How did industrialization transform wage labor and give rise to union, state, and revolutionary responses?",
+    "deck": "From the emergence of factory capitalism to the general strike of 1917 and social welfare agreements, this overview covers six historical phases related to labor, industrial discipline, and collective organization.",
+    "summary": "It connects the mercantile and factory origins of capitalism with productive mechanization, Marxist critiques of wage exploitation, labor strikes in Brazil during the First Republic, and the regulatory responses of the welfare state in the 20th century.",
+    "stops": [
+      {
+        "id": "sistema-capitalista",
+        "title": "Genesis of capitalism and modern wage labor",
+        "reason": "Defines private ownership of the means of production, expanded monetary circulation, and the historical separation between workers and production instruments as the institutional basis that reorganized European material life from the Modern Age.",
+        "question": "What legal and agrarian transformations converted human labor into hired labor paid by wages?",
+        "justification": "Delimits the economic framework before examining the technological transition from manufactories to factories."
+      },
+      {
+        "id": "processo-industrializacao",
+        "title": "Industrialization, mechanical energy and factory discipline",
+        "reason": "Examines the shift from dispersed craftsmanship to large-scale factories powered by steam and electricity, showing how the technical division of tasks increased productivity while imposing extended work hours and urban risks.",
+        "question": "In what way did mechanization alter control over work time and the demographic structure of cities?",
+        "justification": "Connects capitalist accumulation to the technological and spatial base in which modern labor emerged."
+      },
+      {
+        "id": "leitura-marxismo-trabalho",
+        "title": "Critique of political economy and surplus value in Marxism",
+        "reason": "Presents the argument according to which the legal equivalence of the wage contract coexists with the appropriation of surplus labor in production, explaining the cyclical crises of accumulation and the political organization of the working class.",
+        "question": "Why does the formal equality of exchange in the labor market not eliminate the material asymmetry within the factory?",
+        "justification": "Deepens the core critical concept directly through continuous reading before following episodes of confrontation."
+      },
+      {
+        "id": "greve-geral-1917-br",
+        "title": "The 1917 general strike in Brazilian industrialization",
+        "reason": "Shifts the analysis to São Paulo and the southeast axis during the First Republic, following the workers' stoppage led by trade union committees and libertarian militants in response to wartime inflation and the poor conditions in factories.",
+        "question": "How did wage earners and immigrants organize demands for working hours and factory protection before the 1930 legislation?",
+        "justification": "Roots the capital-labor conflict in a Brazilian experience documented outside the north-Atlantic axis."
+      },
+      {
+        "id": "estado-social-regulacao",
+        "title": "State mediation, social security and social welfare",
+        "reason": "Analyzes the institutional response built after the great interwar crises through collective bargaining, unemployment insurance and public welfare, tensioned between conflict containment and citizenship expansion.",
+        "question": "To what extent did fiscal and labor policies alter the distributive balance without abolishing private property?",
+        "justification": "Contrasts the reformist path of social capitalism regulation with revolutionary rupture alternatives."
+      },
+      {
+        "id": "rede-trabalho-capital",
+        "title": "Relational synthesis: factories, doctrines and movements",
+        "reason": "Brings together in the graph the links between capitalist accumulation, peripheral industrialization, workers' socialism and 20th-century social reforms, allowing to associate works, characters and events related to the debate on labor.",
+        "question": "What links connect liberal, Marxist and reformist interpretations of the industrial conflict?",
+        "justification": "Returns to the central node of capitalism in the relational visualization to synthesize the connections traversed."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-max-weber",
+        "title": "Max Weber and Bureaucratic Rationalization",
+        "reason": "Counters the reading centered exclusively on class conflict with the sociological interpretation of economic ethics, rational accounting, and state bureaucratization.",
+        "question": "What cultural and institutional factors explain Western capitalism according to Max Weber?",
+        "justification": "Expands the explanatory repertoire for the origins of capitalism before moving on to the modern factory."
+      },
+      {
+        "id": "ramo-anarquismo-sindical",
+        "title": "Direct Action and Libertarian Syndicalism",
+        "reason": "Examines the organizational matrix of activists who led strikes in 1917 without party affiliation or state mediation.",
+        "question": "Why did anarcho-syndicalism prioritize the general strike and autonomous unions over parliament?",
+        "justification": "Explores in detail the libertarian tradition associated with factory strikes during the First Republic.",
+        "exit": "Thematic exit to the reading on anarchism after examining the 1917 strike."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "It deepens the discussion on wage reforms, union bargaining, and democratic regulation of industrial capitalism in the 20th century."
+      },
+      {
+        "reason": "It brings together industrial revolutions, economic crises, and labor milestones arranged chronologically within the content."
+      },
+      {
+        "reason": "It allows for comparison of concepts such as surplus value, Fordism, social citizenship, and the division of labor as separate entries."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

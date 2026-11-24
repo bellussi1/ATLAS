@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "trabalhismo-e-estado-social",
+  "itineraryId": "itinerary-trabalhismo-e-estado-social",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.2.0",
+  "sourceDigest": "3c6049f09fd654ab7bf6d8a154d56c4a1dc6b8847e5b481bb68225ffe1cb2aa9",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Brazilian Trabalhismo and the Welfare State in a Comparative Perspective",
+    "question": "How did trabalhismo combine social legislation with developmental nationalism in Brazil, and how does it differ from European social democracy?",
+    "deck": "From an overview of Brazilian trabalhismo to key moments of the Vargas Era, to the reformas de base under João Goulart, to the Brizola movement, and to its contrast with European social welfare systems, six sections examine the state and labor rights.",
+    "summary": "This narrative connects Brazil’s tradition that emerged between 1930 and 1964 with international comparisons, analyzing how the Consolidation of Labor Laws (CLT), official unionization, the Brazilian Labor Party (PTB), and the reformas de base interacted with and diverged from European social democratic experiences.",
+    "stops": [
+      {
+        "id": "leitura-trabalhismo",
+        "title": "Trabalhismo (Brazilian laborism) as a Brazilian political tradition",
+        "reason": "It presents the conceptual and historiographical framework of trabalhismo, examining its advocacy for state mediation between capital and labor, its urban wage-based foundation, and the debates between corporate protectionism and the pursuit of citizenship.",
+        "question": "What is the core doctrine that distinguishes Brazilian trabalhismo from both orthodox liberalism and communism?",
+        "justification": "It begins with a continuous foundational reading to establish categories and interpretations prior to the historical entries."
+      },
+      {
+        "id": "marco-era-vargas",
+        "title": "The Vargas Era: Industrialization and Regulated Citizenship",
+        "reason": "It analyzes the period from 1930 to 1945, during which the Ministry of Labor, occupational-based welfare systems, a minimum wage, and the Consolidation of Labor Laws (CLT) reorganized the urban labor market while suppressing elections and independent unions under the Estado Novo.",
+        "question": "Why did the Vargas Era combine an unprecedented expansion of labor protections with authoritarian state centralization?",
+        "justification": "It establishes the foundational institutional context in which laws, public agencies, and a distinct labor identity emerged."
+      },
+      {
+        "id": "lideranca-vargas",
+        "title": "Getúlio Vargas between Developmental Pact and Democracy",
+        "reason": "It examines Vargas’s trajectory from the Estado Novo dictatorship to the founding of the Brazilian Labor Party (PTB) and his second elected government (1951–1954), a period marked by the creation of Petrobras and a severe political crisis that culminated in August 1954.",
+        "question": "How did Vargas’s leadership coordinate alliances with urban workers, energy sovereignty, and conflicts with the liberal opposition?",
+        "justification": "It explores the role of a central political leadership in the institutional transition toward a multi-party system."
+      },
+      {
+        "id": "reformas-goulart",
+        "title": "João Goulart, PTB, and the agenda of reformas de base (structural reforms)",
+        "reason": "It covers the reformist program of João Goulart’s government from 1961 to 1964, focusing on agrarian, urban, banking, and university reforms, and analyzes the domestic and international polarization that led to the military coup of March–April 1964.",
+        "question": "Why did reformas de base become the source of the greatest political tension during the democratic experience of 1946?",
+        "justification": "It documents the democratic programmatic radicalization of trabalhismo (Brazilian laborism) prior to the authoritarian period."
+      },
+      {
+        "id": "contraste-social-democracia",
+        "title": "International Contrast: European Social Democracy",
+        "reason": "It compares the Brazilian case with the trajectory of European social democratic parties that emerged from autonomous unions and mature industrial economies, highlighting similarities in state regulation and differences in their agricultural and corporate bases.",
+        "question": "What brings the Brazilian labor-oriented social welfare model close to European social welfare, and in what aspects do their union foundations differ?",
+        "justification": "It avoids isolating Brazilian politics by contrasting peripheral social protection with social democratic commitments."
+      },
+      {
+        "id": "rede-trabalhismo",
+        "title": "Network of laborist figures, parties, and institutions",
+        "reason": "It maps the connections within the graph between Getúlio Vargas, João Goulart, Alberto Pasqualini, Leonel Brizola, the Brazilian Labor Party (PTB), the Labor Court, and the developmentalist and Keynesian currents of the 20th century.",
+        "question": "What party, union, and intellectual ties link the original Getúlio Vargas regime to its laborist successors after 1979?",
+        "justification": "It illustrates in the historical network the persistence and divergences of Brazil’s laborist tradition."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-keynes",
+        "title": "Dialogue with Keynesian Macroeconomics",
+        "reason": "It examines the international convergence among policies aimed at full employment, counter-cyclical state investment, and protection of the domestic consumer market.",
+        "question": "In what ways did the laborist developmentalism align with John Maynard Keynes’s economic arguments?",
+        "justification": "It places laborist economic policy within the context of the theoretical shifts brought about by the 1929 crisis."
+      },
+      {
+        "id": "ramo-brizola",
+        "title": "Leonel Brizola, legality, and the founding of the PDT",
+        "reason": "It covers the role of the Campaign for Legality in 1961, nationalist activities prior to 1964, and the reorganization of the party within the framework of trabalhismo democracy after the 1979 amnesty.",
+        "question": "How did Brizolism reinterpret the legacies of Vargas and Goulart during the democratic transition of the 1980s?",
+        "justification": "It extends the historical trajectory of trabalhismo beyond the 1964 coup d'état until the redemocratization."
+      },
+      {
+        "id": "ramo-alberto-pasqualini",
+        "title": "Alberto Pasqualini and the Working-Class Solidarism",
+        "reason": "It examines the Gaucho doctrinal framework that provided the theoretical basis for gradual social reform, the social function of property, and public education within the democratic Brazilian Labor Party (PTB).",
+        "question": "In what ways did Alberto Pasqualini distinguish trabalhismo from both liberal laissez-faire and complete state control?",
+        "justification": "It delves into the solidarist theoretical axis that supported the working-class parliamentary figures after 1945.",
+        "exit": "Thematic exit for consulting Alberto Pasqualini’s doctrinal biography."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "It covers milestones such as the 1930 Revolution, the enactment of the CLT, the 1964 coup, and the 1988 Constitutional Assembly."
+      },
+      {
+        "reason": "It allows for a comparison between the historical PTB of 1945 and the Brizola-led PDT, as well as other political parties documented in the source material."
+      },
+      {
+        "reason": "It links together political leaders, labor jurists, developmental economists, and related doctrinal scholars."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}
