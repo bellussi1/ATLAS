@@ -4,7 +4,7 @@
   "title": "Stalinismo: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-democracia",
     "wiki-topic-grande-expurgo",
@@ -145,7 +145,12 @@
       "summary": "O Gulag foi um sistema de campos de trabalho forçado da União Soviética. O nome originalmente designava o departamento da polícia secreta soviética que administrava esses campos, criado em 1930, e depois passou a designar o sistema como um todo. O órgão foi oficialmente estabelecido em 25 de abril de 1930 pela ordem 130/63 do OGPU, e o sistema foi oficialmente abolido em 25 de janeiro de 1960. Abrigava criminosos comuns e presos políticos, e sua população chegou a 1,5 milhão em 1941.",
       "aliases": ["sistema de campos de trabalho"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente. Cobertura parcial da fonte.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1930,
+        "endYear": 1960,
+        "precision": "year",
+        "label": "1930–1960"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [

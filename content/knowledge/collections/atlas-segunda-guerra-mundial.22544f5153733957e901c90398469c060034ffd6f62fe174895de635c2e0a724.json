@@ -4,7 +4,7 @@
   "title": "Segunda Guerra Mundial: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-commonwealth",
     "wiki-topic-g7",
@@ -87,7 +87,12 @@
       "summary": "O G7 é um fórum político e econômico intergovernamental formado por Canadá, França, Alemanha, Itália, Japão, Reino Unido e Estados Unidos, com a União Europeia como membro não enumerado. Originou-se de uma reunião de ministros das Finanças em 1973 e se consolidou como foro para coordenar respostas a problemas globais, como comércio, segurança, economia e mudanças climáticas. Não se baseia em tratado e não tem secretariado permanente; a presidência rotativa define prioridades e sedia a cúpula anual.",
       "aliases": ["Grupo dos Sete", "Group of Seven"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1973,
+        "endYear": null,
+        "precision": "year",
+        "label": "1973–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [

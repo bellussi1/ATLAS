@@ -4,7 +4,7 @@
   "title": "Verbetes citados: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-1871",
     "wiki-topic-1945",
@@ -2626,6 +2626,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73348320, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 51,
@@ -2635,7 +2636,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "DE",
-      "isoNumeric": "276"
+      "isoNumeric": "276",
+      "countryProfile": {
+        "officialName": "República Federal da Alemanha",
+        "territorialScope": "Recorte estatal da República Federal da Alemanha na Lei Fundamental consolidada, organizada como federação de 16 estados (Länder) enumerados no Preâmbulo, sem mapa de fronteiras históricas.",
+        "identityNote": "A República Federal da Alemanha contemporânea não se confunde com governos em exercício nem com formações históricas anteriores, como o Império Alemão, a República de Weimar ou a divisão estatal até 1990.",
+        "evidenceIds": ["ev-mapa2-07"]
+      }
     },
     {
       "id": "wiki-topic-alfabetizacao",
@@ -9166,6 +9173,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73348414, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 35.8447,
@@ -9175,7 +9183,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "CN",
-      "isoNumeric": "156"
+      "isoNumeric": "156",
+      "countryProfile": {
+        "officialName": "República Popular da China",
+        "territorialScope": "Recorte estatal da República Popular da China na Constituição vigente, estruturada administrativamente em províncias, regiões autônomas, municípios diretamente subordinados ao Governo Central e regiões administrativas especiais, sem mapa de disputas territoriais.",
+        "identityNote": "A República Popular da China, proclamada em 1949, não se confunde com governos ou administrações em exercício nem com formações políticas anteriores, como as dinastias imperiais e a República da China de 1912–1949.",
+        "evidenceIds": ["ev-mapa2-11"]
+      }
     },
     {
       "id": "wiki-topic-ciclo-economico",
@@ -9720,7 +9734,14 @@
         "attribution": "Texto da Wikipédia (pt), revisão 69350711, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "site"
+      "placeCategory": "site",
+      "coordinates": {
+        "lat": -25.4289,
+        "lon": -50.0058,
+        "source": "Wikidata (P625 — Palmeira, PR)",
+        "url": "https://www.wikidata.org/wiki/Q2039438",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-colonia-de-plymouth",
@@ -17510,6 +17531,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73348141, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 39.8282,
@@ -17519,7 +17541,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "US",
-      "isoNumeric": "840"
+      "isoNumeric": "840",
+      "countryProfile": {
+        "officialName": "Estados Unidos da América",
+        "territorialScope": "Recorte estatal da união federal regida pela Constituição dos Estados Unidos da América de 1787 e suas emendas, abrangendo os estados federados, o distrito federal e demais jurisdições constitucionalmente previstas, sem mapa de fronteiras.",
+        "identityNote": "Os Estados Unidos da América não se confundem com governos em exercício nem com as colônias originais ou com a estrutura confederada anterior à Constituição de 1787.",
+        "evidenceIds": ["ev-mapa2-10"]
+      }
     },
     {
       "id": "wiki-topic-estonia",
@@ -19175,6 +19203,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73310228, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 47,
@@ -19184,7 +19213,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "FR",
-      "isoNumeric": "250"
+      "isoNumeric": "250",
+      "countryProfile": {
+        "officialName": "República Francesa",
+        "territorialScope": "Recorte estatal da república unitária e descentralizada segundo a Constituição de 1958 vigente, abrangendo comunas, departamentos, regiões, coletividades de estatuto particular e coletividades ultramarinas, sem representar disputas territoriais.",
+        "identityNote": "A França como país não se confunde com suas distintas constituições republicanas, regimes históricos ou administrações governamentais.",
+        "evidenceIds": ["ev-mapa2-05"]
+      }
     },
     {
       "id": "wiki-topic-francisco-franco",
@@ -19432,7 +19467,12 @@
       "summary": "Freikorps eram grupos paramilitares reacionários que surgiram em toda a Alemanha em dezembro de 1918, logo após a derrota na Primeira Guerra Mundial. Seus membros eram veteranos, muitos inconformados com a vida civil, e chegaram a cerca de 250 mil homens. A República de Weimar legitimou os grupos para combater levantes socialistas, como a Liga Espartaquista e a República Soviética da Baviera. Muitos deles desprezavam a República, estiveram envolvidos em assassinatos de apoiadores dela e ajudaram os nazistas em sua ascensão ao poder.",
       "aliases": ["Corpos Livres", "Corpo de Voluntários"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1918,
+        "endYear": null,
+        "precision": "year",
+        "label": "1918–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -19793,7 +19833,12 @@
       "summary": "A Fundação Fernando Henrique Cardoso é uma organização brasileira, antes chamada Instituto Fernando Henrique Cardoso, que preserva documentos do governo de Fernando Henrique Cardoso e produz conhecimento sobre desenvolvimento e democracia. Foi lançada em 2002 e inaugurada em 2004, na sede do antigo Automóvel Clube de São Paulo. Tornou-se fundação em 2010. Importa por seus programas educativos e pela presença em rankings de think tanks.",
       "aliases": ["Fundação FHC", "Instituto Fernando Henrique Cardoso"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 2002,
+        "endYear": null,
+        "precision": "year",
+        "label": "2002–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -24086,7 +24131,12 @@
       "summary": "A Independência do Brasil foi o processo de separação política entre o Reino do Brasil e o Reino de Portugal e Algarves, ocorrido entre 1821 e 1825, no contexto das revoluções liberais e das guerras napoleônicas. O processo envolveu disputas políticas, militares e diplomáticas e culminou na formação do Império do Brasil. Convencionalmente é associada ao Grito do Ipiranga, em 7 de setembro de 1822, mas o artigo ressalta que a separação foi gradual, com confrontos armados em diversas províncias e negociações até o reconhecimento formal em 1825.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1822,
+        "endYear": null,
+        "precision": "year",
+        "label": "1822"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -24172,6 +24222,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73205343, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 22.8,
@@ -24181,7 +24232,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "IN",
-      "isoNumeric": "356"
+      "isoNumeric": "356",
+      "countryProfile": {
+        "officialName": "República da Índia",
+        "territorialScope": "Recorte estatal da República da Índia como União de Estados prevista no artigo 1º da Constituição, compreendendo os Estados e os Territórios da União listados no First Schedule, sem mapa de fronteiras ou disputas.",
+        "identityNote": "A República da Índia contemporânea, constituída sob a Carta de 1950, não se confunde com governos em exercício nem com formações históricas anteriores, como o domínio colonial britânico ou os Estados pré-independência.",
+        "evidenceIds": ["ev-mapa2-12"]
+      }
     },
     {
       "id": "wiki-topic-indice-de-desenvolvimento-humano",
@@ -25552,7 +25609,14 @@
         "attribution": "Texto da Wikipédia (pt), revisão 71517564, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "state"
+      "placeCategory": "state",
+      "coordinates": {
+        "lat": 41.8931,
+        "lon": 12.4828,
+        "source": "Wikidata (P36/P625 — Roma)",
+        "url": "https://www.wikidata.org/wiki/Q220",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-italia",
@@ -25604,6 +25668,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73348175, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 42.5,
@@ -25613,7 +25678,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "IT",
-      "isoNumeric": "380"
+      "isoNumeric": "380",
+      "countryProfile": {
+        "officialName": "República Italiana",
+        "territorialScope": "Recorte estatal da República Italiana na Constituição vigente, organizada como república una e indivisível constituída por municípios, províncias, cidades metropolitanas, 20 regiões e o Estado, sem mapa de fronteiras históricas.",
+        "identityNote": "A República Italiana contemporânea não se confunde com governos em exercício nem com formações políticas anteriores na península, como o Reino da Itália ou os Estados pré-unitários.",
+        "evidenceIds": ["ev-mapa2-08"]
+      }
     },
     {
       "id": "wiki-topic-itamar-franco",
@@ -34539,7 +34610,12 @@
       "summary": "A Organização Latino-Americana de Solidariedade (OLAS) foi criada em agosto de 1967, em Cuba, por iniciativa de Salvador Allende. Reunia movimentos revolucionários e anti-imperialistas da América Latina que, em maior ou menor medida, compartilhavam as propostas estratégicas da Revolução Cubana. Após a Conferência Tricontinental de 1966, defendeu a luta armada e a guerra de guerrilhas como caminho para estender a revolução.",
       "aliases": ["OLAS"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1967,
+        "endYear": null,
+        "precision": "year",
+        "label": "1967–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -37955,7 +38031,12 @@
       "summary": "O Plano Real foi um programa de estabilização e reformas econômicas iniciado em 27 de fevereiro de 1994, com a Medida Provisória nº 434, durante o governo Itamar Franco. Ele instituiu a Unidade Real de Valor (URV), iniciou a desindexação da economia e previu a nova moeda, o real, lançada em 1º de julho de 1994. Sua idealização e execução reuniram economistas sob a coordenação do ministro da Fazenda Fernando Henrique Cardoso.",
       "aliases": ["Programa Real", "Real Plan"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1994,
+        "endYear": null,
+        "precision": "year",
+        "label": "1994–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -39915,7 +39996,14 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73081538, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "state"
+      "placeCategory": "state",
+      "coordinates": {
+        "lat": 52.5167,
+        "lon": 13.3833,
+        "source": "Wikidata (P36/P625 — Berlim)",
+        "url": "https://www.wikidata.org/wiki/Q64",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-pseudociencia",
@@ -41227,6 +41315,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73348335, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 54.6,
@@ -41236,7 +41325,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "GB",
-      "isoNumeric": "826"
+      "isoNumeric": "826",
+      "countryProfile": {
+        "officialName": "Reino Unido da Grã-Bretanha e Irlanda do Norte",
+        "territorialScope": "Recorte estatal contemporâneo do Estado soberano europeu formado por Inglaterra, Escócia, País de Gales e Irlanda do Norte, com ordenamento constitucional não codificado e devolução assimétrica de poderes, sem representar disputas territoriais.",
+        "identityNote": "A identidade estatal do Reino Unido distingue-se dos gabinetes governamentais, das composições parlamentares e das configurações territoriais anteriores à legislação de 1927.",
+        "evidenceIds": ["ev-mapa2-06", "ev-mapa2-13"]
+      }
     },
     {
       "id": "wiki-topic-religiao",
@@ -42881,6 +42976,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73273679, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 66.4167,
@@ -42890,7 +42986,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "RU",
-      "isoNumeric": "643"
+      "isoNumeric": "643",
+      "countryProfile": {
+        "officialName": "Federação da Rússia",
+        "territorialScope": "Recorte estatal da Federação da Rússia na Constituição de 1993, organizada como Estado federal composto por repúblicas, territórios, regiões, cidades de importância federal, região autônoma e distritos autônomos, sem mapa de disputas territoriais.",
+        "identityNote": "A Federação da Rússia contemporânea não se confunde com governos em exercício nem com formações históricas anteriores, como o Império Russo e a União das Repúblicas Socialistas Soviéticas.",
+        "evidenceIds": ["ev-mapa2-09"]
+      }
     },
     {
       "id": "wiki-topic-sacro-imperio-romano-germanico",
@@ -49503,7 +49605,12 @@
       "summary": "Foi a designação do órgão diretivo de um movimento patriota francês constituído no início de 1788, que conspirou contra Jacques Necker, ministro das finanças de Luís XVI. Entre seus integrantes estavam Sieyès, Mirabeau, La Fayette e Condorcet, e as reuniões eram feitas em casa de Duport. O artigo associa o grupo à produção de panfletos que inflamaram os espíritos contra o Antigo Regime nas vésperas da Revolução Francesa, e o descreve como tendo papel importante no desenrolar dela.",
       "aliases": ["Club des Trente"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1788,
+        "endYear": null,
+        "precision": "year",
+        "label": "1788–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -49603,7 +49710,12 @@
       "summary": "Programa de transferências condicionais criado em 2007 pela Municipalidade de Nova York, apontado como pioneiro nos Estados Unidos e inspirado no Bolsa Família brasileiro. Foi uma das principais iniciativas do prefeito Michael R. Bloomberg e contou com parceiros como fundações e a AIG. Foi encerrado em agosto de 2010, em vista de poucos resultados na saúde e na educação das famílias atendidas.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 2007,
+        "endYear": null,
+        "precision": "year",
+        "label": "2007–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -56948,6 +57060,69 @@
       "title": "Celso Furtado — Biografia (Academia Brasileira de Letras)",
       "url": "https://www.academia.org.br/academicos/celso-furtado/biografia",
       "edition": "Academia Brasileira de Letras — perfil biográfico institucional (paráfrase atribuída)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-05",
+      "title": "Constitution du 4 octobre 1958 — texte consolidé",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+      "edition": "Légifrance (República Francesa); texto promulgado em 4 de outubro de 1958 em redação consolidada vigente",
+      "publicationDate": "1958-10-04"
+    },
+    {
+      "id": "src-mapa2-06",
+      "title": "Royal and Parliamentary Titles Act 1927 (1927 Chapter 4)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/17-18/4",
+      "edition": "The National Archives (legislation.gov.uk); Royal Assent em 12 de abril de 1927",
+      "publicationDate": "1927-04-12"
+    },
+    {
+      "id": "src-mapa2-13",
+      "title": "Devolution of powers to Scotland, Wales and Northern Ireland",
+      "url": "https://www.gov.uk/guidance/devolution-of-powers-to-scotland-wales-and-northern-ireland",
+      "edition": "GOV.UK (Governo do Reino Unido), guia institucional oficial",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-07",
+      "title": "Grundgesetz für die Bundesrepublik Deutschland — texto consolidado",
+      "url": "https://www.gesetze-im-internet.de/gg/",
+      "edition": "Ministério Federal da Justiça da Alemanha / Gesetze im Internet; texto consolidado da Lei Fundamental de 23 de maio de 1949",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-08",
+      "title": "Costituzione della Repubblica Italiana — texto consolidado",
+      "url": "https://www.senato.it/istituzione/la-costituzione",
+      "edition": "Senato della Repubblica; texto constitucional consolidado (em vigor desde 1º de janeiro de 1948)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-09",
+      "title": "Constitution of the Russian Federation — edição oficial em inglês",
+      "url": "http://www.constitution.ru/en/",
+      "edition": "Portal constitution.ru; tradução oficial em inglês da Constituição adotada em 12 de dezembro de 1993",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-10",
+      "title": "The Constitution of the United States: A Transcription",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "edition": "National Archives and Records Administration (U.S.); transcrição oficial do texto de 17 de setembro de 1787",
+      "publicationDate": "1787-09-17"
+    },
+    {
+      "id": "src-mapa2-11",
+      "title": "Constitution of the People's Republic of China — tradução oficial em inglês",
+      "url": "https://english.www.gov.cn/archive/lawsregulations/201911/20/content_5454127.htm",
+      "edition": "Portal oficial do Governo da República Popular da China (english.www.gov.cn); texto consolidado da Constituição de 1982 com emendas até 2018",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-12",
+      "title": "Constitution of India — repositório oficial",
+      "url": "https://legislative.gov.in/constitution-of-india/",
+      "edition": "Legislative Department, Ministry of Law and Justice, Government of India; texto constitucional consolidado",
       "publicationDate": null
     }
   ],
@@ -128365,6 +128540,69 @@
       "locator": "Biografia institucional de Celso Furtado na Academia Brasileira de Letras",
       "accessedAt": "2026-11-23",
       "note": "Registra a eleição para a Cadeira 11 em 1997, a criação da SUDENE e a atuação como ministro do Planejamento e ministro da Cultura."
+    },
+    {
+      "id": "ev-mapa2-05",
+      "sourceId": "src-mapa2-05",
+      "locator": "Artigo 1º e Título XII, Artigo 72",
+      "accessedAt": "2026-11-23",
+      "note": "Define a República Francesa e enumera as coletividades territoriais metropolitanas e ultramarinas."
+    },
+    {
+      "id": "ev-mapa2-06",
+      "sourceId": "src-mapa2-06",
+      "locator": "Section 2(1) e Section 2(2)",
+      "accessedAt": "2026-11-23",
+      "note": "Estabelece a denominação 'United Kingdom of Great Britain and Northern Ireland' na legislação parlamentar britânica."
+    },
+    {
+      "id": "ev-mapa2-13",
+      "sourceId": "src-mapa2-13",
+      "locator": "Estrutura de devolução para Escócia, País de Gales e Irlanda do Norte",
+      "accessedAt": "2026-11-23",
+      "note": "Descreve a distribuição assimétrica de competências legislativas e executivas entre o Parlamento britânico e os órgãos devolvidos."
+    },
+    {
+      "id": "ev-mapa2-07",
+      "sourceId": "src-mapa2-07",
+      "locator": "Preâmbulo e Artigo 20",
+      "accessedAt": "2026-11-23",
+      "note": "Enumera os dezesseis Länder da federação no Preâmbulo e define a República Federal da Alemanha como Estado federal democrático e social no Artigo 20."
+    },
+    {
+      "id": "ev-mapa2-08",
+      "sourceId": "src-mapa2-08",
+      "locator": "Artigos 1º, 5º, 114 e 131",
+      "accessedAt": "2026-11-23",
+      "note": "Define a República Italiana como una e indivisível e enumera municípios, províncias, cidades metropolitanas, vinte regiões e o Estado."
+    },
+    {
+      "id": "ev-mapa2-09",
+      "sourceId": "src-mapa2-09",
+      "locator": "Capítulo 1, Artigos 1º e 5º; Capítulo 3, Artigo 65",
+      "accessedAt": "2026-11-23",
+      "note": "Define a Federação da Rússia como Estado federal democrático com forma republicana de governo e enumera as categorias de sujeitos federativos."
+    },
+    {
+      "id": "ev-mapa2-10",
+      "sourceId": "src-mapa2-10",
+      "locator": "Preâmbulo, Artigo I, Seção 8, e Artigo IV, Seção 3",
+      "accessedAt": "2026-11-23",
+      "note": "Estabelece a denominação 'United States of America', prevê a sede do governo federal e regula a admissão de novos Estados e a administração de territórios."
+    },
+    {
+      "id": "ev-mapa2-11",
+      "sourceId": "src-mapa2-11",
+      "locator": "Artigos 1º, 30 e 31",
+      "accessedAt": "2026-11-23",
+      "note": "Define a República Popular da China, estabelece a divisão administrativa em províncias, regiões autônomas e municípios e prevê regiões administrativas especiais."
+    },
+    {
+      "id": "ev-mapa2-12",
+      "sourceId": "src-mapa2-12",
+      "locator": "Parte I, Artigo 1º e First Schedule",
+      "accessedAt": "2026-11-23",
+      "note": "Define a Índia como União de Estados composta pelos Estados e Territórios da União especificados no First Schedule."
     }
   ],
   "citations": [

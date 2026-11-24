@@ -4,7 +4,7 @@
   "title": "Anarquismo: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-america-do-sul",
     "wiki-topic-anarquismo",
@@ -212,6 +212,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73337322, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": -34,
@@ -221,7 +222,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "AR",
-      "isoNumeric": "032"
+      "isoNumeric": "032",
+      "countryProfile": {
+        "officialName": "República Argentina",
+        "territorialScope": "Recorte estatal da federação sul-americana segundo o texto constitucional vigente ordenado pela Lei nº 24.430, abrangendo as províncias e a Cidade Autônoma de Buenos Aires, sem mapa de disputas territoriais.",
+        "identityNote": "A identidade estatal da Argentina não se confunde com governos específicos, reformas constitucionais ou regimes transitórios.",
+        "evidenceIds": ["ev-mapa2-01"]
+      }
     },
     {
       "id": "wiki-topic-autoritarismo",
@@ -352,6 +359,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73371396, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": -33,
@@ -361,7 +369,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "CL",
-      "isoNumeric": "152"
+      "isoNumeric": "152",
+      "countryProfile": {
+        "officialName": "República do Chile",
+        "territorialScope": "Recorte do Estado unitário sul-americano e de sua organização regional segundo o texto constitucional refundido pelo Decreto 100 de 2005, sem representar disputas territoriais.",
+        "identityNote": "A continuidade estatal do Chile distingue-se das administrações políticas, reformas constitucionais ou regimes de exceção.",
+        "evidenceIds": ["ev-mapa2-02"]
+      }
     },
     {
       "id": "wiki-topic-ciencia-politica",
@@ -531,6 +545,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 72884836, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 22,
@@ -540,7 +555,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "CU",
-      "isoNumeric": "192"
+      "isoNumeric": "192",
+      "countryProfile": {
+        "officialName": "República de Cuba",
+        "territorialScope": "Recorte estatal da república unitária insular segundo a Constituição proclamada em 2019, compreendendo a Ilha de Cuba, a Ilha da Juventude e demais ilhas adjacentes divididas em províncias e municípios, sem mapa de disputas.",
+        "identityNote": "A identidade do país distingue-se dos governos em exercício, das ordens constitucionais sucessivas e das classificações de regime político.",
+        "evidenceIds": ["ev-mapa2-04"]
+      }
     },
     {
       "id": "wiki-topic-daniel-ortega",
@@ -1523,6 +1544,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73264087, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 23,
@@ -1532,7 +1554,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "MX",
-      "isoNumeric": "484"
+      "isoNumeric": "484",
+      "countryProfile": {
+        "officialName": "Estados Unidos Mexicanos",
+        "territorialScope": "Recorte estatal da federação norte-americana conforme o texto constitucional vigente, integrada pelos Estados da federação e pela Cidade do México, sem mapa de fronteiras ou disputas.",
+        "identityNote": "O país não se confunde com um governo em exercício, um partido dominante ou um período constitucional específico.",
+        "evidenceIds": ["ev-mapa2-03"]
+      }
     },
     {
       "id": "wiki-topic-mikhail-bakunin",
@@ -1593,7 +1621,12 @@
       "summary": "Organização intergovernamental criada para promover a cooperação internacional. Foi estabelecida em 24 de outubro de 1945, após a Segunda Guerra Mundial, com a intenção de impedir outro conflito como aquele, e substituiu a Liga das Nações. Tinha 51 Estados-membros na fundação e 193 desde 2011. Sua sede fica em Manhattan, Nova Iorque, e seus órgãos principais incluem a Assembleia Geral, o Conselho de Segurança e o Tribunal Internacional de Justiça. Importa por sua atuação em paz, direitos humanos e desenvolvimento, cuja eficácia o artigo registra como avaliada de forma mista.",
       "aliases": ["Nações Unidas", "ONU"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1945,
+        "endYear": null,
+        "precision": "year",
+        "label": "1945–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -3014,6 +3047,34 @@
       "url": "https://atlas.fgv.br/marcos/crise-de-agosto/fontes/carta-testamento",
       "edition": "Fundação Getulio Vargas (FGV) — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
       "publicationDate": "1954-08-24"
+    },
+    {
+      "id": "src-mapa2-01",
+      "title": "Constitución de la Nación Argentina — texto ordenado por Ley Nº 24.430",
+      "url": "https://servicios.infoleg.gob.ar/infolegInternet/anexos/0-4999/804/norma.htm",
+      "edition": "InfoLEG (República Argentina); texto sancionado em 1853 com reformas até 1994, publicado no Boletín Oficial em 10/01/1995",
+      "publicationDate": "1995-01-10"
+    },
+    {
+      "id": "src-mapa2-02",
+      "title": "Constitución Política de la República de Chile — Decreto 100",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302",
+      "edition": "Biblioteca del Congreso Nacional de Chile (Ley Chile); texto refundido promulgado em 17/09/2005 e publicado em 22/09/2005",
+      "publicationDate": "2005-09-22"
+    },
+    {
+      "id": "src-mapa2-03",
+      "title": "Constitución Política de los Estados Unidos Mexicanos — texto vigente",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/cpeum.htm",
+      "edition": "Cámara de Diputados del H. Congreso de la Unión (México); texto originalmente promulgado em 5 de fevereiro de 1917 em edição oficial",
+      "publicationDate": "1917-02-05"
+    },
+    {
+      "id": "src-mapa2-04",
+      "title": "Constitución de la República de Cuba",
+      "url": "https://www.gacetaoficial.gob.cu/es/constitucion-de-la-republica-de-cuba",
+      "edition": "Gaceta Oficial de la República de Cuba (No. 5 Extraordinaria); texto proclamado em 10 de abril de 2019",
+      "publicationDate": "2019-04-10"
     }
   ],
   "evidences": [
@@ -6985,6 +7046,34 @@
       "locator": "Biblioteca da Presidência da República e FGV — Crise de Agosto",
       "accessedAt": "2026-11-23",
       "note": "[conferência de IA] Paráfrase atribuída com referência à Fundação Getulio Vargas (FGV), sem transcrição literal de trecho protegido."
+    },
+    {
+      "id": "ev-mapa2-01",
+      "sourceId": "src-mapa2-01",
+      "locator": "Artigos 1º, 35 e 129",
+      "accessedAt": "2026-11-23",
+      "note": "Define 'República Argentina' e 'Nación Argentina' como denominações oficiais, adota o regime federal e reconhece a autonomia da Cidade de Buenos Aires."
+    },
+    {
+      "id": "ev-mapa2-02",
+      "sourceId": "src-mapa2-02",
+      "locator": "Capítulo I, Artigo 3º",
+      "accessedAt": "2026-11-23",
+      "note": "Estabelece a denominação oficial e define o Estado chileno como unitário, com administração descentralizada ou desconcentrada."
+    },
+    {
+      "id": "ev-mapa2-03",
+      "sourceId": "src-mapa2-03",
+      "locator": "Título Segundo, Capítulos I e II, Artigos 40 e 43",
+      "accessedAt": "2026-11-23",
+      "note": "Define os Estados Unidos Mexicanos como república representativa, democrática, laica e federal integrada pelos Estados e pela Cidade do México."
+    },
+    {
+      "id": "ev-mapa2-04",
+      "sourceId": "src-mapa2-04",
+      "locator": "Título I, Artigos 1º e 11; Título VII, Artigo 166",
+      "accessedAt": "2026-11-23",
+      "note": "Adota a denominação 'República de Cuba', define o Estado unitário e delimita o território insular em províncias e municípios."
     }
   ],
   "citations": [
