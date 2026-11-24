@@ -153,8 +153,11 @@ test('header PT/EN switcher translates UI and content while preserving the curre
   const toggle = banner.locator('button.locale-toggle');
   await expect(toggle).toBeVisible();
   await expect(toggle).toHaveAttribute('aria-label', /Português \(Brasil\)/);
+  await expect(toggle).toHaveAttribute('aria-expanded', 'false');
 
   await toggle.click();
+  await expect(toggle).toHaveAttribute('aria-expanded', 'true');
+  await banner.getByRole('menuitemradio', { name: 'English' }).click();
   await expect(page).toHaveURL(/\/acervo\/paises\?.*q=Brasil/);
   await expect(page).toHaveURL(/idioma=en/);
   await expect(toggle).toHaveAttribute('aria-label', /English/);
@@ -163,6 +166,7 @@ test('header PT/EN switcher translates UI and content while preserving the curre
   await expect(banner.getByRole('button', { name: 'Search', exact: true })).toBeVisible();
 
   await toggle.click();
+  await banner.getByRole('menuitemradio', { name: /Português \(Brasil\)/ }).click();
   await expect(page).toHaveURL(/\/acervo\/paises\?q=Brasil/);
   await expect(page).not.toHaveURL(/idioma=en/);
   await expect(toggle).toHaveAttribute('aria-label', /Português \(Brasil\)/);

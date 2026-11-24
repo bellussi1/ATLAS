@@ -118,18 +118,73 @@
           />
           <button class="search__submit" type="submit">{{ 'header.search.submit' | t }}</button>
         </form>
-        <button
-          type="button"
-          class="locale-toggle"
-          [attr.aria-label]="
-            i18n.locale() === 'pt-BR' ? ('header.locale.pt' | t) : ('header.locale.en' | t)
-          "
-          [title]="i18n.locale() === 'pt-BR' ? ('header.locale.pt' | t) : ('header.locale.en' | t)"
-          (click)="toggleLocale()"
-        >
-          @if (i18n.locale() === 'pt-BR') {
+        <div #localePicker class="locale-picker">
+          <button
+            #localeToggle
+            type="button"
+            class="locale-toggle"
+            aria-haspopup="menu"
+            [attr.aria-expanded]="localeMenuOpen()"
+            aria-controls="header-locale-menu"
+            [attr.aria-label]="
+              (i18n.locale() === 'pt-BR' ? 'PT — ' : 'EN — ') +
+              ('header.locale.label' | t) +
+              ': ' +
+              (i18n.locale() === 'pt-BR' ? 'Português (Brasil)' : 'English')
+            "
+            [title]="
+              ('header.locale.label' | t) +
+              ': ' +
+              (i18n.locale() === 'pt-BR' ? 'Português (Brasil)' : 'English')
+            "
+            (click)="toggleLocaleMenu()"
+          >
+            <ng-container
+              [ngTemplateOutlet]="i18n.locale() === 'pt-BR' ? flagPt : flagEn"
+            ></ng-container>
+            <span class="locale-toggle__code">{{ i18n.locale() === 'pt-BR' ? 'PT' : 'EN' }}</span>
+            <app-icon class="locale-toggle__chevron" name="chevron-down" />
+          </button>
+          @if (localeMenuOpen()) {
+            <div
+              id="header-locale-menu"
+              class="locale-menu"
+              role="menu"
+              [attr.aria-label]="'header.locale.label' | t"
+            >
+              <button
+                type="button"
+                class="locale-menu__item"
+                [class.is-active]="i18n.locale() === 'pt-BR'"
+                role="menuitemradio"
+                [attr.aria-checked]="i18n.locale() === 'pt-BR'"
+                (click)="selectLocale('pt-BR')"
+              >
+                <ng-container [ngTemplateOutlet]="flagPt"></ng-container>
+                <span class="locale-menu__name">Português (Brasil)</span>
+                @if (i18n.locale() === 'pt-BR') {
+                  <app-icon class="locale-menu__check" name="check" />
+                }
+              </button>
+              <button
+                type="button"
+                class="locale-menu__item"
+                [class.is-active]="i18n.locale() === 'en'"
+                role="menuitemradio"
+                [attr.aria-checked]="i18n.locale() === 'en'"
+                (click)="selectLocale('en')"
+              >
+                <ng-container [ngTemplateOutlet]="flagEn"></ng-container>
+                <span class="locale-menu__name">English</span>
+                @if (i18n.locale() === 'en') {
+                  <app-icon class="locale-menu__check" name="check" />
+                }
+              </button>
+            </div>
+          }
+          <ng-template #flagPt>
             <svg class="locale-toggle__flag" viewBox="0 0 24 16" aria-hidden="true">
-              <rect width="24" height="16" rx="3" fill="#339A65" />
+              <rect width="24" height="16" fill="#339A65" />
               <polygon points="12,2.2 21.2,8 12,13.8 2.8,8" fill="#EDBB5C" />
               <circle cx="12" cy="8" r="3.4" fill="#2C3E6B" />
               <path
@@ -140,30 +195,26 @@
                 stroke-linecap="round"
               />
             </svg>
-          } @else {
+          </ng-template>
+          <ng-template #flagEn>
             <svg class="locale-toggle__flag" viewBox="0 0 24 16" aria-hidden="true">
-              <clipPath id="atlas-flag-en">
-                <rect width="24" height="16" rx="3" />
-              </clipPath>
-              <g clip-path="url(#atlas-flag-en)">
-                <rect width="24" height="16" fill="#FBF8F1" />
-                <rect y="0" width="24" height="2.3" fill="#B81D16" />
-                <rect y="4.6" width="24" height="2.3" fill="#B81D16" />
-                <rect y="9.2" width="24" height="2.3" fill="#B81D16" />
-                <rect y="13.7" width="24" height="2.3" fill="#B81D16" />
-                <rect width="10.5" height="9.2" fill="#2C3E6B" />
-                <circle cx="2.7" cy="2.5" r="0.75" fill="#FBF8F1" />
-                <circle cx="5.3" cy="2.5" r="0.75" fill="#FBF8F1" />
-                <circle cx="7.9" cy="2.5" r="0.75" fill="#FBF8F1" />
-                <circle cx="4" cy="4.7" r="0.75" fill="#FBF8F1" />
-                <circle cx="6.6" cy="4.7" r="0.75" fill="#FBF8F1" />
-                <circle cx="2.7" cy="6.9" r="0.75" fill="#FBF8F1" />
-                <circle cx="5.3" cy="6.9" r="0.75" fill="#FBF8F1" />
-                <circle cx="7.9" cy="6.9" r="0.75" fill="#FBF8F1" />
-              </g>
+              <rect width="24" height="16" fill="#FBF8F1" />
+              <rect y="0" width="24" height="2.3" fill="#B81D16" />
+              <rect y="4.6" width="24" height="2.3" fill="#B81D16" />
+              <rect y="9.2" width="24" height="2.3" fill="#B81D16" />
+              <rect y="13.7" width="24" height="2.3" fill="#B81D16" />
+              <rect width="10.5" height="9.2" fill="#2C3E6B" />
+              <circle cx="2.7" cy="2.5" r="0.75" fill="#FBF8F1" />
+              <circle cx="5.3" cy="2.5" r="0.75" fill="#FBF8F1" />
+              <circle cx="7.9" cy="2.5" r="0.75" fill="#FBF8F1" />
+              <circle cx="4" cy="4.7" r="0.75" fill="#FBF8F1" />
+              <circle cx="6.6" cy="4.7" r="0.75" fill="#FBF8F1" />
+              <circle cx="2.7" cy="6.9" r="0.75" fill="#FBF8F1" />
+              <circle cx="5.3" cy="6.9" r="0.75" fill="#FBF8F1" />
+              <circle cx="7.9" cy="6.9" r="0.75" fill="#FBF8F1" />
             </svg>
-          }
-        </button>
+          </ng-template>
+        </div>
         <a
           class="changelog-link"
           routerLink="/changelog"

@@ -50,7 +50,7 @@ describe('record-recipe', () => {
     ).toBeNull();
   });
 
-  it('builds the person recipe for Karl Marx with halftone portrait, timeline, works and influences', () => {
+  it('builds the person recipe for Karl Marx with unfiltered photo, timeline, works and influences', () => {
     const entity = findEntity('person-karl-marx');
     const context = entityContext(repository, entity.id);
     const recipe = buildRecordRecipe({
@@ -64,7 +64,7 @@ describe('record-recipe', () => {
     });
 
     expect(recipe.variant).toBe('person');
-    expect(recipe.heroMedia).toBe('halftone-portrait');
+    expect(recipe.heroMedia).toBe('licensed-asset');
 
     const timeline = recipe.blocks.find((block) => block.kind === 'person-timeline');
     expect(timeline?.kind).toBe('person-timeline');

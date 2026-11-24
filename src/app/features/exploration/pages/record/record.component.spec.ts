@@ -101,12 +101,13 @@ describe('RecordComponent', () => {
     document.documentElement.lang = 'pt-BR';
   });
 
-  it('renders the person recipe with halftone portrait, timeline, works, influences and dynamic toc', () => {
+  it('renders the person recipe with unfiltered photo, timeline, works, influences and dynamic toc', () => {
     const { fixture } = setupRecordTest('karl-marx');
     const host = fixture.nativeElement as HTMLElement;
 
     expect(host.querySelector('h1')?.textContent).toContain('Karl Marx');
-    expect(host.querySelector('app-halftone-figure')).not.toBeNull();
+    expect(host.querySelector('app-licensed-asset')).not.toBeNull();
+    expect(host.querySelector('app-halftone-figure')).toBeNull();
     expect(host.querySelector('.continuous-reading')).not.toBeNull();
     expect(host.querySelector('#person-timeline')?.textContent).toContain(
       'Vida e marcos na escala do tempo',
@@ -165,15 +166,18 @@ describe('RecordComponent', () => {
     expect(sequence?.textContent).toContain('1917');
     expect(sequence?.textContent).toContain('Revolução Russa de 1905');
     expect(sequence?.textContent).toContain('Descolonização');
-    expect(host.querySelector('[aria-labelledby="event-participants"]')?.textContent).toContain(
-      'Lenin',
-    );
+    expect(sequence?.querySelectorAll('.recipe-card').length).toBeGreaterThanOrEqual(2);
+    const participants = host.querySelector('[aria-labelledby="event-participants"]');
+    expect(participants?.textContent).toContain('Lenin');
+    expect(
+      participants?.querySelectorAll('.recipe-card--participant').length,
+    ).toBeGreaterThanOrEqual(1);
 
     paramMap$.next(convertToParamMap({ slug: 'promulgacao-constituicao-1988' }));
     fixture.detectChanges();
-    expect(host.querySelector('[aria-labelledby="event-places"]')?.textContent).toContain(
-      'Plenário da Câmara dos Deputados',
-    );
+    const places = host.querySelector('[aria-labelledby="event-places"]');
+    expect(places?.textContent).toContain('Plenário da Câmara dos Deputados');
+    expect(places?.querySelectorAll('.recipe-card--place').length).toBeGreaterThanOrEqual(1);
   });
 
   it('preserves the default fallback structure for place profiles and other kinds', () => {

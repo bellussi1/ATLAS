@@ -8,12 +8,26 @@
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { draftsBucket, listR2Objects, loadR2DraftsConfig, r2 } from '../content/r2-content.mjs';
-import { backupPrefix, backupSet, defaultSets, restoreSet } from './drafts-backup.mjs';
+import {
+  deleteR2Objects,
+  draftsBucket,
+  listR2Objects,
+  loadR2DraftsConfig,
+  r2,
+} from '../content/r2-content.mjs';
+import {
+  backupPrefix,
+  backupSet,
+  defaultSets,
+  pruneBackupObjects,
+  restoreSet,
+} from './drafts-backup.mjs';
 
 const root = fileURLToPath(new URL('../../', import.meta.url));
 const args = process.argv.slice(2);
 const dryRun = args.includes('--dry-run');
+const prune = args.includes('--prune');
+const apply = args.includes('--apply');
 const option = (name) => {
   const index = args.indexOf(name);
   return index >= 0 ? args[index + 1] : undefined;
@@ -24,8 +38,16 @@ function r2Storage(config) {
     async existing() {
       return new Set((await listR2Objects(config, `${backupPrefix}/objects/`)).map((o) => o.key));
     },
-    async put(key, body, contentType, cacheControl) {
-      const response = await r2(config, 'PUT', key, { body, contentType, cacheControl });
+    async listObjects() {
+      return listR2Objects(config, `${backupPrefix}/objects/`);
+    },
+    async put(key, body, contentType, cacheControl, options = {}) {
+      const response = await r2(config, 'PUT', key, {
+        body,
+        contentType,
+        cacheControl,
+        ...options,
+      });
       if (!response.ok) throw new Error(`Falha ao enviar ${key}: HTTP ${response.status}`);
     },
     async get(key) {
@@ -34,17 +56,29 @@ function r2Storage(config) {
       if (!response.ok) throw new Error(`Falha ao baixar ${key}: HTTP ${response.status}`);
       return Buffer.from(await response.arrayBuffer());
     },
+    async remove(keys) {
+      return deleteR2Objects(config, keys);
+    },
   };
 }
 
 async function main() {
   const config = await loadR2DraftsConfig().catch((error) => {
-    if (!dryRun) throw error;
+    if (!dryRun && !(prune && !apply)) throw error;
     console.log(`[dry-run] sem credenciais (${error.message}); bucket tratado como vazio.`);
     return null;
   });
   if (config && config.bucket !== draftsBucket) throw new Error('Bucket de rascunhos inesperado.');
-  const storage = config ? r2Storage(config) : { existing: async () => new Set() };
+  const storage = config
+    ? r2Storage(config)
+    : { existing: async () => new Set(), listObjects: async () => [], get: async () => null };
+
+  if (prune) {
+    const sets = Object.keys(defaultSets);
+    await pruneBackupObjects({ sets, storage, dryRun: !apply, log: console.log });
+    if (!apply) console.log('Plano apenas. Use --prune --apply para apagar órfãos.');
+    return;
+  }
 
   const restoreName = option('--restore');
   if (restoreName) {

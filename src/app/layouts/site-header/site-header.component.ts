@@ -1,3 +1,4 @@
+import { NgTemplateOutlet } from '@angular/common';
 import {
   afterNextRender,
   Component,
@@ -73,7 +74,7 @@ const sectionOf = (url: string): Section => {
 
 @Component({
   selector: 'app-site-header',
-  imports: [HomeLinkDirective, RouterLink, AtlasIconComponent, TranslatePipe],
+  imports: [HomeLinkDirective, NgTemplateOutlet, RouterLink, AtlasIconComponent, TranslatePipe],
   templateUrl: './site-header.component.html',
   styleUrl: './site-header.component.scss',
   host: {
@@ -90,7 +91,10 @@ export class SiteHeaderComponent {
   readonly i18n = inject(I18nService);
   private destroyed = false;
   private readonly menuToggle = viewChild.required<ElementRef<HTMLButtonElement>>('menuToggle');
+  private readonly localeToggle = viewChild<ElementRef<HTMLButtonElement>>('localeToggle');
+  private readonly localePicker = viewChild<ElementRef<HTMLElement>>('localePicker');
   readonly menuOpen = signal(false);
+  readonly localeMenuOpen = signal(false);
   readonly query = signal('');
   readonly section = toSignal(
     this.router.events.pipe(
@@ -126,6 +130,7 @@ export class SiteHeaderComponent {
       )
       .subscribe(() => {
         this.menuOpen.set(false);
+        this.localeMenuOpen.set(false);
       });
   }
 
@@ -148,8 +153,19 @@ export class SiteHeaderComponent {
     );
   }
 
-  toggleLocale(): void {
-    this.i18n.setLocale(this.i18n.locale() === 'pt-BR' ? 'en' : 'pt-BR');
+  toggleLocaleMenu(): void {
+    this.localeMenuOpen.update((open) => !open);
+  }
+
+  selectLocale(locale: 'pt-BR' | 'en'): void {
+    this.i18n.setLocale(locale);
+    this.closeLocaleMenu(true);
+  }
+
+  closeLocaleMenu(returnFocus = false): void {
+    if (!this.localeMenuOpen()) return;
+    this.localeMenuOpen.set(false);
+    if (returnFocus) this.localeToggle()?.nativeElement.focus();
   }
 
   search(event: Event): void {
@@ -160,19 +176,31 @@ export class SiteHeaderComponent {
   }
 
   close(returnFocus = false): void {
+    if (this.localeMenuOpen()) {
+      this.closeLocaleMenu(returnFocus);
+      return;
+    }
     if (!this.menuOpen()) return;
     this.menuOpen.set(false);
     if (returnFocus) this.menuToggle().nativeElement.focus();
   }
 
   closeOnOutsidePointer(event: PointerEvent): void {
-    if (!this.element.nativeElement.contains(event.target as Node)) this.close();
+    const target = event.target as Node;
+    if (this.localeMenuOpen() && !this.localePicker()?.nativeElement.contains(target)) {
+      this.closeLocaleMenu();
+    }
+    if (!this.element.nativeElement.contains(target)) this.close();
   }
 
   // Tabbing out of an open panel closes it, so focus never moves behind a hidden menu.
   closeWhenFocusLeaves(event: FocusEvent): void {
     const next = event.relatedTarget as Node | null;
-    if (!next || !this.menuOpen()) return;
+    if (!next) return;
+    if (this.localeMenuOpen() && !this.localePicker()?.nativeElement.contains(next)) {
+      this.closeLocaleMenu();
+    }
+    if (!this.menuOpen()) return;
     if (!this.element.nativeElement.contains(next)) this.close();
   }
 }

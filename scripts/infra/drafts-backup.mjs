@@ -4,6 +4,7 @@
 // built from loadR2DraftsConfig, which is hard-wired to atlas-drafts.
 import { mkdir, readdir, readFile, stat, writeFile } from 'node:fs/promises';
 import { dirname, join, relative, resolve, sep } from 'node:path';
+import { gunzipSync, gzipSync } from 'node:zlib';
 
 import { sha256Hex } from '../content/r2-content.mjs';
 
@@ -82,8 +83,16 @@ export async function backupSet({ set, directory, storage, dryRun = false, log =
       (dryRun ? ' [dry-run]' : ''),
   );
   if (!dryRun) {
-    for (const entry of uploads)
-      await storage.put(objectKey(entry.sha256), entry.body, 'application/octet-stream');
+    for (const entry of uploads) {
+      const packed = gzipSync(entry.body, { level: 9 });
+      if (packed.byteLength < entry.body.byteLength) {
+        await storage.put(objectKey(entry.sha256), packed, 'application/octet-stream', undefined, {
+          contentEncoding: 'gzip',
+        });
+      } else {
+        await storage.put(objectKey(entry.sha256), entry.body, 'application/octet-stream');
+      }
+    }
     await storage.put(
       indexKey(set),
       Buffer.from(`${JSON.stringify(buildIndex(set, entries), null, 2)}\n`),
@@ -105,7 +114,11 @@ export async function restoreSet({ set, destination, storage, log = () => {} }) 
     const target = resolve(base, path);
     if (target !== base && !target.startsWith(base + sep))
       throw new Error(`Caminho fora do destino: ${path}`);
-    const body = await storage.get(objectKey(entry.sha256));
+    const rawBody = await storage.get(objectKey(entry.sha256));
+    const body =
+      rawBody && rawBody.length >= 2 && rawBody[0] === 0x1f && rawBody[1] === 0x8b
+        ? gunzipSync(rawBody)
+        : rawBody;
     if (!body || sha256Hex(body) !== entry.sha256 || body.byteLength !== entry.bytes)
       throw new Error(`Falha de integridade: ${path}`);
     await mkdir(dirname(target), { recursive: true });
@@ -114,4 +127,35 @@ export async function restoreSet({ set, destination, storage, log = () => {} }) 
   }
   log(`${set}: ${restored} arquivos restaurados em ${destination}`);
   return { restored };
+}
+
+/** Removes backup/objects/<sha256> entries not referenced by any backup/<set>/index.json. */
+export async function pruneBackupObjects({ sets, storage, dryRun = true, log = () => {} }) {
+  const referenced = new Set();
+  for (const set of sets) {
+    const raw = await storage.get(indexKey(set));
+    if (!raw) continue;
+    const index = JSON.parse(raw.toString('utf8'));
+    for (const entry of Object.values(index.entries ?? {})) {
+      if (entry?.sha256) referenced.add(objectKey(entry.sha256));
+    }
+  }
+  const objects = await storage.listObjects();
+  const removable = objects.filter((item) => !referenced.has(item.key));
+  const bytes = removable.reduce((sum, item) => sum + Number(item.size ?? 0), 0);
+  log(
+    `backup/objects/: ${objects.length} objetos, ${referenced.size} referenciados, ` +
+      `${removable.length} órfãos (${(bytes / 1024).toFixed(1)} KiB)` +
+      (dryRun ? ' [dry-run]' : ''),
+  );
+  if (!dryRun && removable.length > 0) {
+    await storage.remove(removable.map((item) => item.key));
+  }
+  return {
+    checked: objects.length,
+    referenced: referenced.size,
+    removable: removable.length,
+    removed: dryRun ? 0 : removable.length,
+    bytes,
+  };
 }
