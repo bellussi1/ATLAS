@@ -2,7 +2,6 @@ staged_prettier=$(git diff --cached --name-only --diff-filter=ACMR | grep -E '^(
 if [ -n "$staged_prettier" ]; then
   printf '%s\n' "$staged_prettier" | xargs npx prettier --check
 fi
-npm run lint:biome
 npm run lint:architecture
 # Repositório público: bloqueia segredos no que está para ser commitado (se o gitleaks estiver instalado).
 if command -v gitleaks >/dev/null 2>&1; then gitleaks protect --staged --no-banner --redact; fi

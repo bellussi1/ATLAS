@@ -19,9 +19,8 @@ Este documento é o mapa das instruções que orientam agentes no repositório. 
 | Fluxo de população | `docs/architecture/FLUXO-DE-POPULACAO.md` | Pipeline de tradição |
 | Fluxo Firecrawl + RAG | `docs/architecture/FLUXO-FIRECRAWL.md` | Corpus local, indexação incremental e rascunhos |
 | Histórico | `docs/archive/2026-11/README.md` | Só quando precisar de decisão ou evidência antiga |
-| Skills | `.claude/skills/`, `.agents/skills/` | Sob demanda, pelo `skill` |
-| Comandos | `.opencode/commands/` | Quando o usuário invoca `/...` |
-| Agentes | OpenCode embutidos + papéis do Codex | Conforme a tarefa |
+| Skills | `.agents/skills/` | Sob demanda, pelo `skill` |
+| Agentes | Claude / OpenBot (globais / isolados) | Conforme a tarefa |
 
 ## Regras de carregamento
 
@@ -44,20 +43,8 @@ Este documento é o mapa das instruções que orientam agentes no repositório. 
 | `atlas-editorial-geometrico` | Identidade visual, composição e interação do ATLAS |
 | `unslop-ui` | Revisar e enxugar copy de interface, chrome decorativo e rótulos de gráficos/mapas sem violar `atlas-editorial-geometrico` nem `GUIA-DE-VOZ.md` |
 
-## Comandos
-
-| Comando | Efeito |
-| --- | --- |
-| `/contexto` | Carrega o estado vivo e resume |
-| `/pendencias` | Lista pendências com evidência |
-| `/verificar` | Roda a menor verificação pertinente ao diff |
-| `/handoff` | Atualiza `ACTIVE_CONTEXT.md` |
-| `/tradicao <slug>` | Mostra estágio e cobertura sem publicar |
-
 ## Agentes
 
-- **OpenCode**: `build` executa; `plan` mapeia e decide sem editar; `explore` busca; `general` pesquisa. Use `plan` antes de mudanças grandes.
-- **Codex**: papéis `frontend`, `editorial`, `qa` e `architecture` em `.codex/agents/`; concorrência 1.
 - **Claude**: agentes globais `reviewer` e `test-engineer`; skills globais em `~/.claude/skills`.
 - **OpenBot**: perfis isolados (`atlas-rag-triage`, `atlas-devlog`, `atlas-qa`) documentados em [`OPENBOT.md`](OPENBOT.md).
 
@@ -72,4 +59,3 @@ Este documento é o mapa das instruções que orientam agentes no repositório. 
 
 - Este mapa muda quando muda a localização de uma skill, comando ou agente.
 - `AGENTS.md` continua sendo a fonte única das regras; este documento só roteia.
-- `opencode.jsonc` carrega este arquivo em `instructions`; não o transforme em dump de contexto.

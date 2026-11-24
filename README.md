@@ -10,8 +10,8 @@
 
 <p align="center">
   <a href="https://atlas.bellussi.dev"><b>atlas.bellussi.dev</b></a> ·
-  <a href="README.pt-BR.md">Português</a> ·
-  <a href="CONTRIBUTING.md">Contribute</a>
+  <a href="docs/README.pt-BR.md">Português</a> ·
+  <a href=".github/CONTRIBUTING.md">Contribute</a>
 </p>
 
 <p align="center">
@@ -25,6 +25,12 @@
 
 <p align="center">
   <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-banner.webp?v=1" alt="ATLAS — Tudo se liga: História, política, economia e sociedade como rede navegável, com fontes em cada afirmação." width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo-mobile.webp" alt="ATLAS animated walkthrough: Home, World Map, Knowledge Graph and Reading view" width="100%" /></a>
+  <br />
+  <sub>Walkthrough in production: Home → World Map → Knowledge Graph → Reading view.</sub>
 </p>
 
 ---
@@ -140,7 +146,7 @@ There are two ways in, and one needs no code.
 - Pull requests should pass `lint`, `typecheck`, `test`, `test:e2e` and `build`.
 - Say in the PR what was generated or assisted by AI. AI review is never presented as human review.
 
-Full guide in [CONTRIBUTING.md](CONTRIBUTING.md). This project follows a [code of conduct](CODE_OF_CONDUCT.md); report vulnerabilities through the [security policy](SECURITY.md).
+Full guide in [CONTRIBUTING.md](.github/CONTRIBUTING.md). This project follows a [code of conduct](.github/CODE_OF_CONDUCT.md); report vulnerabilities through the [security policy](.github/SECURITY.md).
 
 ## License
 

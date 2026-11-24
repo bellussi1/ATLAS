@@ -29,7 +29,7 @@ Also read `docs/architecture/ARCHITECTURE.md` before creating or moving code, an
 | `npm run test:e2e` | Playwright (`e2e/`), add `-- e2e/pages.spec.ts` for one file |
 | `npm run test:content` | `node --test` specs for the content build scripts |
 | `npm run test:ingestion` | `node --test` specs for the Wikimedia ingestion |
-| `npm run lint` | `ng lint` (including the `architecture/boundaries` rule), boundary-rule tests, Biome, and Prettier check |
+| `npm run lint` | `ng lint` (including the `architecture/boundaries` rule), boundary-rule tests, and Prettier check |
 | `npm run format` | Prettier write |
 | `npm run typecheck` | `ngc` app check plus `tsc` for specs |
 | `npm run check:links` / `npm run preview` | Link check / serve the built output |

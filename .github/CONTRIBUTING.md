@@ -42,9 +42,9 @@ npm run test:e2e
 
 ## Como o conteúdo funciona
 
-Dossiês ficam em `content/ideologies/<slug>/page.json`, com fontes e relações em `content/graph/<slug>.json`. O conteúdo compilado é publicado no R2 e o app lê só de lá (veja o [README](README.md#como-funciona)).
+Dossiês ficam em `content/ideologies/<slug>/page.json`, com fontes e relações em `content/graph/<slug>.json`. O conteúdo compilado é publicado no R2 e o app lê só de lá (veja o [README](../docs/README.pt-BR.md#como-funciona)).
 
-Uma tradição nova **não** é uma cópia de outra: ela passa pela pipeline, com portas de verificação por estágio. Comece por `npm run tradicao:coverage -- <slug>` e `npm run tradicao -- <slug> --stage N --dry-run`, e leia `.claude/skills/atlas-pipeline-tradicao/SKILL.md`. A pipeline não publica no R2: a publicação é feita por quem mantém o projeto.
+Uma tradição nova **não** é uma cópia de outra: ela passa pela pipeline, com portas de verificação por estágio. Comece por `npm run tradicao:coverage -- <slug>` e `npm run tradicao -- <slug> --stage N --dry-run`, e leia `.agents/skills/atlas-pipeline-tradicao/SKILL.md`. A pipeline não publica no R2: a publicação é feita por quem mantém o projeto.
 
 Extrair rascunhos da Wikipedia (`npm run wiki:extract`) exige uma chave da API da Anthropic, que fica no seu ambiente, nunca no repositório. Quem só revisa texto ou contribui com código não precisa dela.
 
@@ -64,8 +64,8 @@ Extrair rascunhos da Wikipedia (`npm run wiki:extract`) exige uma chave da API d
 
 Ao contribuir, você concorda que:
 
-- **Código** é licenciado sob a [MIT](LICENSE).
-- **Texto, relações e traduções** são licenciados sob [CC BY-SA 4.0](LICENSE-CONTEUDO.md).
+- **Código** é licenciado sob a [MIT](../LICENSE).
+- **Texto, relações e traduções** são licenciados sob [CC BY-SA 4.0](../LICENSE-CONTEUDO.md).
 - Você tem o direito de oferecer o que está enviando, e não está copiando material sem licença compatível.
 
 Você mantém a autoria da sua contribuição.

@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="public/brand/atlas-logo.svg" alt="ATLAS" width="360" />
+  <img src="../public/brand/atlas-logo.svg" alt="ATLAS" width="360" />
 </p>
 
 <h3 align="center">Uma enciclopédia visual para explorar ideias e compreender suas conexões.</h3>
@@ -21,11 +21,17 @@
 
 <p align="center">
   <a href="https://atlas.bellussi.dev">atlas.bellussi.dev</a> ·
-  <a href="README.md">English</a>
+  <a href="../README.md">English</a>
 </p>
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-banner.webp?v=1" alt="ATLAS — Tudo se liga: História, política, economia e sociedade como rede navegável, com fontes em cada afirmação." width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-banner.webp?v=1" alt="ATLAS — Tudo se liga: História, política, economia e sociedade como rede navegável, com fontes em cada afirmação." width="100%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-demo-mobile.webp" alt="Demonstração animada do ATLAS: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
+  <br />
+  <sub>Navegação em produção: Início → Mapa-múndi → Grafo → Leitura.</sub>
 </p>
 
 ---
@@ -54,7 +60,7 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 | **Interface bilíngue (PT-BR / EN)** | Seletor de idioma no cabeçalho preservando a rota; conteúdo editorial em português.                                          |
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.9.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.9.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
   <br />
   <sub>Navegação em produção: Início → Mapa-múndi → Grafo → Leitura.</sub>
 </p>
@@ -116,7 +122,7 @@ Abra `http://localhost:4200`. Para apenas inspecionar o ambiente sem alterar arq
 | `npm run test:e2e`                          | Jornadas no navegador, acessibilidade (axe) e estabilidade de layout (Playwright)                                                                  |
 | `npm run test:content`                      | Testes dos scripts de conteúdo e setup                                                                                                             |
 | `npm run test:ingestion`                    | Testes da ingestão Wikimedia                                                                                                                       |
-| `npm run lint`                              | ESLint, limites arquiteturais, Biome e Prettier                                                                                                    |
+| `npm run lint`                              | ESLint, limites arquiteturais e Prettier                                                                                                           |
 | `npm run typecheck`                         | TypeScript da aplicação e dos testes                                                                                                               |
 | `npm run check:links`                       | Verifica links da saída estática                                                                                                                   |
 | `npm run verify`                            | Pipeline completo: auditoria, lint, testes, ingestão, build, links e E2E                                                                           |
@@ -178,8 +184,9 @@ docs/                 arquitetura, design, editorial, pesquisa e qualidade
 | ------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------- |
 | `src/`, `content/`, `public/`, `scripts/`, `e2e/`                                                 | Código, conteúdo-fonte, marca e pipeline                         | sim                                                               |
 | `docs/`                                                                                           | Arquitetura, design, operação, pesquisas e histórico             | sim                                                               |
-| `AGENTS.md`, `README.md`, `LICENSE*`, `SECURITY.md`, `CITATION.cff`                               | Contrato, apresentação, licenças e citação                       | sim                                                               |
-| `angular.json`, `package*.json`, `tsconfig*.json`, `eslint.config.js`, `biome.json`, `*.config.*` | Configuração de build, tipos e qualidade                         | sim                                                               |
+| `AGENTS.md`, `README.md`, `LICENSE*`, `CITATION.cff`                                                | Contrato, apresentação, licenças e citação                       | sim                                                               |
+| `.github/`                                                                                        | Governança (`CONTRIBUTING`, `CODE_OF_CONDUCT`, `SECURITY`), CI   | sim                                                               |
+| `angular.json`, `package*.json`, `tsconfig*.json`, `eslint.config.js`, `*.config.*`               | Configuração de build, tipos e qualidade                         | sim                                                               |
 | `generated/`                                                                                      | Cache de conteúdo, respostas pagas, avaliações e capturas locais | não; recriável                                                    |
 | `dist/`, `.angular/`, `node_modules/`                                                             | Saída de build, cache do Angular e dependências                  | não; recriável                                                    |
 | `tmp/`, `output/`                                                                                 | Rascunhos de sessão e mídia de lançamento                        | não; local                                                        |
@@ -190,7 +197,7 @@ Limpeza segura de build e testes: `npm run clean` mostra o que sairia; `npm run 
 
 Regras de dependência: `core` não importa apresentação; `shared` não importa features; features não acessam a implementação interna umas das outras. Imports entre responsabilidades usam os aliases de `tsconfig.json`. A regra `architecture/boundaries` do ESLint verifica os limites e a ausência de ciclos.
 
-Leia antes de contribuir: [arquitetura](docs/architecture/ARCHITECTURE.md), [padrão de páginas](docs/design/PAGE_STANDARD.md) e [índice da documentação](docs/README.md).
+Leia antes de contribuir: [arquitetura](architecture/ARCHITECTURE.md), [padrão de páginas](design/PAGE_STANDARD.md) e [índice da documentação](README.md).
 
 ## Princípios editoriais
 
@@ -213,7 +220,7 @@ Novas tradições e verbetes entram por uma pipeline com portas de verificação
 | `npm run publish:check` e `npm run content:publish`  | Simula (`--dry-run`) ou compila e publica o conteúdo no R2 em 1 comando (exige credenciais em `~/.atlas/r2.env`)                                      |
 | `npm run rag:ingest` e `npm run rag:mine`            | Extração e mineração local de fontes públicas com modelos Ollama e `bge-m3` na GPU (sem gastar API paga; itens entram com revisão de IA e `ok: null`) |
 
-A pipeline não publica sozinha: publicar é decisão humana. Conteúdo extraído com IA é marcado como revisão de IA até que uma pessoa o revise. Os estágios estão em `.claude/skills/atlas-pipeline-tradicao/SKILL.md`.
+A pipeline não publica sozinha: publicar é decisão humana. Conteúdo extraído com IA é marcado como revisão de IA até que uma pessoa o revise. Os estágios estão em `.agents/skills/atlas-pipeline-tradicao/SKILL.md`.
 
 ## Contribuir
 
@@ -222,16 +229,16 @@ Há duas portas de entrada, e uma delas não exige código:
 - **Conteúdo e fontes (sem código):** encontrou uma afirmação errada ou uma fonte melhor? Abra uma [issue de conteúdo](https://github.com/bellussi1/ATLAS/issues/new/choose) ou veja as issues com as labels `conteúdo`, `imagens` e `novo atlas`.
 - **Código, design e acessibilidade:** escolha uma [`good first issue`](https://github.com/bellussi1/ATLAS/labels/good%20first%20issue) ou [`help wanted`](https://github.com/bellussi1/ATLAS/labels/help%20wanted) e comente antes de começar. Pull requests devem passar `lint`, `typecheck`, `test`, `test:e2e` e `build`.
 
-Guia completo em [CONTRIBUTING.md](CONTRIBUTING.md). Este projeto segue um [código de conduta](CODE_OF_CONDUCT.md). Vulnerabilidades: veja a [política de segurança](SECURITY.md).
+Guia completo em [CONTRIBUTING.md](../.github/CONTRIBUTING.md). Este projeto segue um [código de conduta](../.github/CODE_OF_CONDUCT.md). Vulnerabilidades: veja a [política de segurança](../.github/SECURITY.md).
 
 ## Licença
 
-- **Código:** [MIT](LICENSE).
-- **Conteúdo editorial, grafo e relações:** [CC BY-SA 4.0](LICENSE-CONTEUDO.md). Textos derivados da Wikipedia mantêm a licença de origem.
+- **Código:** [MIT](../LICENSE).
+- **Conteúdo editorial, grafo e relações:** [CC BY-SA 4.0](../LICENSE-CONTEUDO.md). Textos derivados da Wikipedia mantêm a licença de origem.
 - **Imagens:** licença de cada arquivo do Wikimedia Commons, registrada junto a ela. Não são cobertas por este repositório.
 - **Tipografia:** SIL Open Font License 1.1.
 
-Detalhes, regras de reutilização e o aviso sobre conteúdo assistido por IA em [LICENSE-CONTEUDO.md](LICENSE-CONTEUDO.md). Para citar o projeto, use [CITATION.cff](CITATION.cff).
+Detalhes, regras de reutilização e o aviso sobre conteúdo assistido por IA em [LICENSE-CONTEUDO.md](../LICENSE-CONTEUDO.md). Para citar o projeto, use [CITATION.cff](../CITATION.cff).
 
 ## Créditos
 

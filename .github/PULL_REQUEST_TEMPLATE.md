@@ -23,4 +23,4 @@
 - [ ] Não copiei dados, textos ou imagens de projetos sem licença compatível
 - [ ] Não incluí segredos, chaves ou dados pessoais
 - [ ] Conteúdo gerado ou assistido por IA está identificado como tal, sem alegar revisão humana
-- [ ] Concordo em licenciar minha contribuição como descrito em [CONTRIBUTING.md](../CONTRIBUTING.md#licença-das-contribuições)
+- [ ] Concordo em licenciar minha contribuição como descrito em [CONTRIBUTING.md](CONTRIBUTING.md#licença-das-contribuições)

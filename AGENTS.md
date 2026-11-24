@@ -37,7 +37,7 @@ Use Node.js 24 e npm 11; rode as checagens pertinentes após mudanças e reporte
 ## Padrão V4, skills e arquitetura
 
 - Consultar [`docs/design/PAGE_STANDARD.md`](docs/design/PAGE_STANDARD.md) e [`docs/architecture/ARCHITECTURE.md`](docs/architecture/ARCHITECTURE.md) antes de criar/mover código; reutilizar `IdeologyPageComponent` / `IdeologyBlockComponent` / `IdeologyAtlasComponent`.
-- **Skills sob demanda** (carregar só o pertinente): `atlas-editorial-geometrico`, `angular-developer`, `atlas-pipeline-tradicao` (`.agents/skills/` / `.claude/skills/`), `atlas-create-ideology`, `atlas-create-reading`, `frontend-design`, `interaction-design`, `find-animation-opportunities`, `animate`, `improve-animations`, `impeccable`.
+- **Skills sob demanda** (carregar só o pertinente): `atlas-editorial-geometrico`, `angular-developer`, `atlas-pipeline-tradicao` (`.agents/skills/`), `atlas-create-ideology`, `atlas-create-reading`, `frontend-design`, `interaction-design`, `find-animation-opportunities`, `animate`, `improve-animations`, `impeccable`.
 - **Limites arquiteturais (`architecture/boundaries`):** `core` não depende de `shared`/features/pages/layouts; `shared` não depende de features/pages/layouts; features não importam entre si; sem ciclos ou barrels indiscriminados; componente com diretório próprio (`*.component.{ts,html,scss}`), testes `*.spec.ts` ao lado e sem arquivos vazios.
 
 ## Commits, releases e travas

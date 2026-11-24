@@ -52,9 +52,9 @@ A skill própria `atlas-editorial-geometrico`, versionada em `.agents/skills/atl
 
 Consultar `docs/design/PAGE_STANDARD.md` para páginas de ideologias e tradições. A implementação contínua está em `/leitura/marxismo`; o hub foi removido no escopo temporário de três páginas. O contrato Zod fica em `src/app/features/ideologies/models/ideology-page.schema.ts` e os snapshots em `content/ideologies` e `content/graph`. Exemplos não publicados não devem entrar no prerender.
 
-Novas ideologias seguem a skill `atlas-create-ideology` (`.claude/skills/atlas-create-ideology/SKILL.md`): pesquisa e dados tipados sobre o contrato de 12 capítulos, rascunho via `ideologyDraft()`, sem nova página Angular, sem copiar componentes por ideologia e sem publicar antes de aprovação.
+Novas ideologias seguem a skill `atlas-create-ideology` (`.agents/skills/atlas-create-ideology/SKILL.md`): pesquisa e dados tipados sobre o contrato de 12 capítulos, rascunho via `ideologyDraft()`, sem nova página Angular, sem copiar componentes por ideologia e sem publicar antes de aprovação.
 
-Leituras contínuas de pessoa, acontecimento, instituição, período ou conceito — como Governo Vargas, Golpe de 1964 ou Ditadura militar — seguem `atlas-create-reading` (`.claude/skills/atlas-create-reading/SKILL.md`): decidir entre leitura e verbete, adaptar os 12 capítulos ao tipo, exigir fontes acadêmicas e caso brasileiro, e declarar até cinco conexões curadas em `ideologyReadings[].connections`. O verbete continua sendo a unidade para o que não sustenta contexto próprio.
+Leituras contínuas de pessoa, acontecimento, instituição, período ou conceito — como Governo Vargas, Golpe de 1964 ou Ditadura militar — seguem `atlas-create-reading` (`.agents/skills/atlas-create-reading/SKILL.md`): decidir entre leitura e verbete, adaptar os 12 capítulos ao tipo, exigir fontes acadêmicas e caso brasileiro, e declarar até cinco conexões curadas em `ideologyReadings[].connections`. O verbete continua sendo a unidade para o que não sustenta contexto próprio.
 
 Consultar `docs/architecture/ARCHITECTURE.md` antes de criar ou mover código:
 - Organização feature-first: `features/ideologies` e `features/exploration` possuem seus componentes, contratos, dados e utilitários. Só criar outros domínios/pastas quando houver responsabilidade real.

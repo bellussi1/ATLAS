@@ -5,8 +5,8 @@ import { fileURLToPath } from 'node:url';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, '../..');
-const POPULARITY = resolve(root, 'metrics/popularity.json');
-const HISTORY_DIR = resolve(root, 'metrics/history');
+const POPULARITY = resolve(root, 'content/metrics/popularity.json');
+const HISTORY_DIR = resolve(root, 'content/metrics/history');
 const ROUTE = /^\/(leitura|itinerario|verbete|acervo)\/[^/]+$/;
 
 export function normalizeRoute(path) {

@@ -3,7 +3,7 @@
 Status: ativo em produção
 Última verificação: 18/11/2026
 
-O site mede audiência sem backend e sem cookies. A ordem de leituras e itinerários vem de um snapshot de 30 dias versionado em `metrics/popularity.json`.
+O site mede audiência sem backend e sem cookies. A ordem de leituras e itinerários vem de um snapshot de 30 dias versionado em `content/metrics/popularity.json`.
 
 ## Peças
 
@@ -25,7 +25,7 @@ Não há pendências manuais de credenciais. No build do CI (`ci.yml`), `CLOUDFL
 ## Como funciona
 
 1. A navegação é medida via Cloudflare Web Analytics (cookieless).
-2. `scripts/metrics/sync.mjs` consulta a API GraphQL da Cloudflare (aceitando `~/.atlas/r2.env` localmente) e grava `metrics/popularity.json` e `metrics/history/AAAA-MM.json`.
+2. `scripts/metrics/sync.mjs` consulta a API GraphQL da Cloudflare (aceitando `~/.atlas/r2.env` localmente) e grava `content/metrics/popularity.json` e `content/metrics/history/AAAA-MM.json`.
 3. O workflow diário (`.github/workflows/metrics.yml`) salva um artefato. Toda segunda-feira (`0 6 * * 1`), abre um PR com o snapshot para `develop`.
 4. O build lê o JSON e ordena antes do prerender. Sem dados, mantém a ordem editorial.
 5. O ranking usa 30 dias, mínimo de 20 visitantes, prior editorial e uma vaga de curadoria na home.
