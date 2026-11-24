@@ -107,6 +107,26 @@ export const pageBlockSchema = z.discriminatedUnion('type', [
           /** Primary text of the tradition, introduction, scholarly study or external critique. */
           kind: z.enum(['primária', 'introdução', 'estudo', 'crítica']).nullable().default(null),
           entityId: id.nullable().default(null),
+          brazilianEdition: z
+            .discriminatedUnion('status', [
+              z.object({
+                status: z.literal('available'),
+                title: z.string().min(1).optional(),
+                publisher: z.string().min(1),
+                translator: z.string().min(1).nullable().default(null),
+                year: z.string().regex(/^\d{4}(?:[–-]\d{4})?$/),
+                sourceUrl: z.url({ protocol: /^https?$/ }),
+                sourceLabel: z.string().min(1),
+                review: z.enum(['assistant', 'human']).default('assistant'),
+              }),
+              z.object({
+                status: z.literal('unavailable'),
+                note: z.string().min(1),
+                sourceUrl: z.url({ protocol: /^https?$/ }).optional(),
+                review: z.enum(['assistant', 'human']).default('assistant'),
+              }),
+            ])
+            .optional(),
         }),
       )
       .min(3),
