@@ -25,7 +25,7 @@
       },
       "justification": "Esta parada serve como ponto de partida para a compreensão das ideologias políticas que serão exploradas posteriormente.",
       "contextEntityId": "wiki-topic-esquerda-politica",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-britannica-left", "src-acervo"]
     },
     {
       "id": "stop-trabalhismo-brasileiro",
@@ -38,7 +38,7 @@
       },
       "justification": "Compreender o trabalhismo brasileiro é crucial para entender a história da esquerda no país.",
       "contextEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-fgv-ptb", "src-planalto-clt"]
     },
     {
       "id": "stop-populismo-brasileiro",
@@ -51,7 +51,7 @@
       },
       "justification": "O populismo é um fenômeno político complexo que tem se tornado cada vez mais relevante no Brasil.",
       "contextEntityId": "wiki-topic-era-vargas",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-britannica-populism", "src-planalto-cf46"]
     },
     {
       "id": "stop-partidos-e-movimentos",
@@ -63,7 +63,7 @@
         "path": "partidos"
       },
       "justification": "A compreensão da atuação de partidos e movimentos políticos é fundamental para entender a dinâmica política brasileira.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-planalto-cf88", "src-fgv-ptb"]
     },
     {
       "id": "stop-contexto-internacional",
@@ -74,7 +74,7 @@
         "type": "grafo"
       },
       "justification": "A compreensão do contexto internacional é crucial para uma análise mais completa das ideologias políticas brasileiras.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-britannica-left", "src-britannica-populism"]
     }
   ],
   "branches": [
@@ -118,8 +118,38 @@
     {
       "id": "src-acervo",
       "title": "ATLAS — Registros e verbetes compilados no acervo"
+    },
+    {
+      "id": "src-britannica-left",
+      "title": "Encyclopædia Britannica — Left (Political Spectrum)",
+      "url": "https://www.britannica.com/topic/left"
+    },
+    {
+      "id": "src-fgv-ptb",
+      "title": "FGV CPDOC — Partido Trabalhista Brasileiro (PTB)",
+      "url": "https://atlas.fgv.br/verbetes/pt-partido-trabalhista-brasileiro"
+    },
+    {
+      "id": "src-planalto-clt",
+      "title": "Brasil — Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"
+    },
+    {
+      "id": "src-planalto-cf46",
+      "title": "Brasil — Constituição dos Estados Unidos do Brasil de 1946 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm"
+    },
+    {
+      "id": "src-britannica-populism",
+      "title": "Encyclopædia Britannica — Populism",
+      "url": "https://www.britannica.com/topic/populism"
+    },
+    {
+      "id": "src-planalto-cf88",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
     }
   ],
-  "updatedAt": "2026-11-19",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-24",
+  "version": "1.1.0"
 }

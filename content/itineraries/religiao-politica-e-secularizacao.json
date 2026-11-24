@@ -24,7 +24,7 @@
         "type": "verbete",
         "slug": "igreja-catolica"
       },
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-planalto-d119a", "src-sep-religion-politics"]
     },
     {
       "id": "doutrina-social-da-igreja",
@@ -36,7 +36,7 @@
         "type": "verbete",
         "slug": "doutrina-social-da-igreja"
       },
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-vatican-rerum-novarum"]
     },
     {
       "id": "democracia-crista",
@@ -48,7 +48,7 @@
         "type": "verbete",
         "slug": "democracia-crista"
       },
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-britannica-christian-democracy", "src-vatican-rerum-novarum"]
     },
     {
       "id": "islamismo",
@@ -60,7 +60,7 @@
         "type": "verbete",
         "slug": "islamismo"
       },
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-britannica-islamism", "src-acervo"]
     },
     {
       "id": "grafo-secularizacao",
@@ -71,7 +71,7 @@
       "destination": {
         "type": "grafo"
       },
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-legifrance-loi-1905", "src-planalto-d119a", "src-sep-religion-politics"]
     }
   ],
   "branches": [
@@ -115,8 +115,38 @@
     {
       "id": "src-acervo",
       "title": "ATLAS — Registros e verbetes compilados no acervo"
+    },
+    {
+      "id": "src-planalto-d119a",
+      "title": "Brasil — Decreto nº 119-A, de 7 de janeiro de 1890 (Separação entre Igreja e Estado)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/1851-1899/d119-a.htm"
+    },
+    {
+      "id": "src-vatican-rerum-novarum",
+      "title": "Papa Leão XIII — Carta Encíclica Rerum Novarum (1891, Santa Sé)",
+      "url": "https://www.vatican.va/content/leo-xiii/en/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html"
+    },
+    {
+      "id": "src-britannica-christian-democracy",
+      "title": "Encyclopædia Britannica — Christian Democracy",
+      "url": "https://www.britannica.com/topic/Christian-democracy"
+    },
+    {
+      "id": "src-britannica-islamism",
+      "title": "Encyclopædia Britannica — Islamism",
+      "url": "https://www.britannica.com/topic/Islamism"
+    },
+    {
+      "id": "src-legifrance-loi-1905",
+      "title": "França — Loi du 9 décembre 1905 concernant la séparation des Églises et de l'État (Légifrance)",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000508778"
+    },
+    {
+      "id": "src-sep-religion-politics",
+      "title": "Paul Weithman — Religion and Political Theory (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/religion-politics/"
     }
   ],
-  "updatedAt": "2026-11-19",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-24",
+  "version": "1.1.0"
 }

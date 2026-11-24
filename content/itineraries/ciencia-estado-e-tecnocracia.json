@@ -25,7 +25,7 @@
       },
       "justification": "Ponto de partida para compreender a relação entre ciência e Estado.",
       "contextEntityId": "wiki-topic-tecnocracia",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-britannica-technocracy", "src-acervo"]
     },
     {
       "id": "wiki-topic-forma-de-governo",
@@ -38,7 +38,7 @@
       },
       "justification": "Explica a diversidade de contextos em que a tecnocracia se manifesta.",
       "contextEntityId": "wiki-topic-forma-de-governo",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-britannica-bureaucracy", "src-acervo"]
     },
     {
       "id": "wiki-topic-governo",
@@ -51,7 +51,7 @@
       },
       "justification": "Aprofunda a relação entre Estado e tecnocracia na prática.",
       "contextEntityId": "wiki-topic-governo",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-britannica-bureaucracy", "src-planalto-cf88"]
     },
     {
       "id": "wiki-topic-partido-republicano-estados-unidos",
@@ -64,7 +64,7 @@
       },
       "justification": "Apresenta um exemplo concreto da influência da tecnocracia em um contexto político.",
       "contextEntityId": "wiki-topic-partido-republicano-estados-unidos",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-britannica-republican-party", "src-acervo"]
     },
     {
       "id": "wiki-topic-trabalhismo-brasileiro",
@@ -77,7 +77,7 @@
       },
       "justification": "Aborda a tecnocracia em um contexto específico da história política brasileira.",
       "contextEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-planalto-clt", "src-acervo"]
     },
     {
       "id": "grafo-ciencia-estado-tecnocracia",
@@ -88,7 +88,7 @@
         "type": "grafo"
       },
       "justification": "Síntese visual do conhecimento adquirido ao longo do percurso.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-britannica-technocracy", "src-planalto-cf88"]
     }
   ],
   "branches": [
@@ -132,8 +132,33 @@
     {
       "id": "src-acervo",
       "title": "ATLAS — Registros e verbetes compilados no acervo"
+    },
+    {
+      "id": "src-britannica-technocracy",
+      "title": "Encyclopædia Britannica — Technocracy",
+      "url": "https://www.britannica.com/topic/technocracy"
+    },
+    {
+      "id": "src-britannica-bureaucracy",
+      "title": "Encyclopædia Britannica — Bureaucracy",
+      "url": "https://www.britannica.com/topic/bureaucracy"
+    },
+    {
+      "id": "src-britannica-republican-party",
+      "title": "Encyclopædia Britannica — Republican Party",
+      "url": "https://www.britannica.com/topic/Republican-Party"
+    },
+    {
+      "id": "src-planalto-clt",
+      "title": "Brasil — Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"
+    },
+    {
+      "id": "src-planalto-cf88",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
     }
   ],
-  "updatedAt": "2026-11-19",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-24",
+  "version": "1.1.0"
 }
