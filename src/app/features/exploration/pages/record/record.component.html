@@ -99,25 +99,10 @@
       </div>
       @if (recipe()?.heroMedia; as heroMedia) {
         @switch (heroMedia) {
-          @case ('halftone-portrait') {
-            @if (context()?.media; as media) {
-              @if (atlas(); as atlas) {
-                <div class="hero-media">
-                  <!-- People get the poster portrait; flags and documents stay untouched. -->
-                  <app-halftone-figure
-                    [atlas]="atlas"
-                    [assetPath]="media.assetPath"
-                    [alt]="'record.media.alt' | t: { title: entity.title }"
-                    tone="rosa"
-                  />
-                </div>
-              }
-            }
-          }
           @case ('licensed-asset') {
             @if (context()?.media; as media) {
               @if (atlas(); as atlas) {
-                <div class="hero-media">
+                <div class="hero-media hero-media--photo">
                   <app-licensed-asset
                     [atlas]="atlas"
                     [assetPath]="media.assetPath"
@@ -405,65 +390,93 @@
                 <section class="recipe-section" [attr.aria-labelledby]="block.id">
                   <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
                   @if (block.data.periodLabel; as periodLabel) {
-                    <p class="recipe-period">
-                      {{ 'record.recipe.event.sequence.periodLabel' | t }}:
-                      <strong class="atlas-num">{{ periodLabel }}</strong>
+                    <p class="recipe-period-banner">
+                      <span class="recipe-period-banner__label">{{
+                        'record.recipe.event.sequence.periodLabel' | t
+                      }}</span>
+                      <strong class="recipe-period-banner__value atlas-num">{{
+                        periodLabel
+                      }}</strong>
                     </p>
                   }
                   @if (!block.data.before.length && !block.data.after.length) {
                     <p class="reading-empty">{{ block.emptyKey | t }}</p>
                   } @else {
                     <div class="recipe-sequence">
-                      <div class="recipe-sequence__column">
-                        <h3>{{ 'record.recipe.event.sequence.beforeHeading' | t }}</h3>
+                      <div class="recipe-sequence__column recipe-sequence__column--before">
+                        <div class="recipe-sequence__header">
+                          <h3>{{ 'record.recipe.event.sequence.beforeHeading' | t }}</h3>
+                          <span class="recipe-sequence__count atlas-num">{{
+                            block.data.before.length
+                          }}</span>
+                        </div>
                         @if (block.data.before.length) {
-                          <ul class="recipe-list">
+                          <ol class="recipe-card-stack">
                             @for (item of block.data.before; track item.id) {
                               <li>
                                 <a
-                                  class="recipe-list__link"
+                                  class="recipe-card"
                                   [routerLink]="item.path"
                                   [queryParams]="linkQueryParams()"
                                   queryParamsHandling="merge"
-                                  >{{ item.title }}</a
                                 >
-                                <span class="recipe-list__meta">
-                                  @if (item.yearLabel; as year) {
-                                    <span class="atlas-num">{{ year }}</span> ·
+                                  <span class="recipe-card__eyebrow">
+                                    @if (item.yearLabel; as year) {
+                                      <span class="recipe-card__year atlas-num">{{ year }}</span>
+                                    }
+                                    <span class="recipe-card__predicate">{{ item.predicate }}</span>
+                                  </span>
+                                  <strong class="recipe-card__title">
+                                    <span>{{ item.title }}</span>
+                                    <app-icon class="recipe-card__arrow" name="arrow-right" />
+                                  </strong>
+                                  @if (item.summary; as summary) {
+                                    <span class="recipe-card__summary">{{ summary }}</span>
                                   }
-                                  {{ item.predicate }}
-                                </span>
+                                </a>
                               </li>
                             }
-                          </ul>
+                          </ol>
                         } @else {
                           <p class="reading-empty">
                             {{ 'record.recipe.event.sequence.beforeEmpty' | t }}
                           </p>
                         }
                       </div>
-                      <div class="recipe-sequence__column">
-                        <h3>{{ 'record.recipe.event.sequence.afterHeading' | t }}</h3>
+                      <div class="recipe-sequence__column recipe-sequence__column--after">
+                        <div class="recipe-sequence__header">
+                          <h3>{{ 'record.recipe.event.sequence.afterHeading' | t }}</h3>
+                          <span class="recipe-sequence__count atlas-num">{{
+                            block.data.after.length
+                          }}</span>
+                        </div>
                         @if (block.data.after.length) {
-                          <ul class="recipe-list">
+                          <ol class="recipe-card-stack">
                             @for (item of block.data.after; track item.id) {
                               <li>
                                 <a
-                                  class="recipe-list__link"
+                                  class="recipe-card"
                                   [routerLink]="item.path"
                                   [queryParams]="linkQueryParams()"
                                   queryParamsHandling="merge"
-                                  >{{ item.title }}</a
                                 >
-                                <span class="recipe-list__meta">
-                                  @if (item.yearLabel; as year) {
-                                    <span class="atlas-num">{{ year }}</span> ·
+                                  <span class="recipe-card__eyebrow">
+                                    @if (item.yearLabel; as year) {
+                                      <span class="recipe-card__year atlas-num">{{ year }}</span>
+                                    }
+                                    <span class="recipe-card__predicate">{{ item.predicate }}</span>
+                                  </span>
+                                  <strong class="recipe-card__title">
+                                    <span>{{ item.title }}</span>
+                                    <app-icon class="recipe-card__arrow" name="arrow-right" />
+                                  </strong>
+                                  @if (item.summary; as summary) {
+                                    <span class="recipe-card__summary">{{ summary }}</span>
                                   }
-                                  {{ item.predicate }}
-                                </span>
+                                </a>
                               </li>
                             }
-                          </ul>
+                          </ol>
                         } @else {
                           <p class="reading-empty">
                             {{ 'record.recipe.event.sequence.afterEmpty' | t }}
@@ -478,17 +491,27 @@
                 <section class="recipe-section" [attr.aria-labelledby]="block.id">
                   <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
                   @if (block.items.length) {
-                    <ul class="recipe-list">
+                    <ul class="recipe-cards-grid">
                       @for (item of block.items; track item.id) {
                         <li>
                           <a
-                            class="recipe-list__link"
+                            class="recipe-card recipe-card--place"
                             [routerLink]="item.path"
                             [queryParams]="linkQueryParams()"
                             queryParamsHandling="merge"
-                            >{{ item.title }}</a
                           >
-                          <span class="recipe-list__meta">{{ item.predicate }}</span>
+                            <span class="recipe-card__eyebrow">
+                              <app-icon class="recipe-card__icon" name="map-pin" />
+                              <span class="recipe-card__predicate">{{ item.predicate }}</span>
+                            </span>
+                            <strong class="recipe-card__title">
+                              <span>{{ item.title }}</span>
+                              <app-icon class="recipe-card__arrow" name="arrow-right" />
+                            </strong>
+                            @if (item.summary; as summary) {
+                              <span class="recipe-card__summary">{{ summary }}</span>
+                            }
+                          </a>
                         </li>
                       }
                     </ul>
@@ -501,17 +524,33 @@
                 <section class="recipe-section" [attr.aria-labelledby]="block.id">
                   <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
                   @if (block.items.length) {
-                    <ul class="recipe-list">
+                    <ul class="recipe-cards-grid">
                       @for (item of block.items; track item.id) {
                         <li>
                           <a
-                            class="recipe-list__link"
+                            class="recipe-card recipe-card--participant"
                             [routerLink]="item.path"
                             [queryParams]="linkQueryParams()"
                             queryParamsHandling="merge"
-                            >{{ item.title }}</a
                           >
-                          <span class="recipe-list__meta">{{ item.predicate }}</span>
+                            <span class="recipe-card__eyebrow">
+                              <app-icon class="recipe-card__icon" name="users" />
+                              <span class="recipe-card__kind">{{
+                                linkedKindKey(item.kind) | t
+                              }}</span>
+                              @if (item.yearLabel; as year) {
+                                <span class="recipe-card__year atlas-num">{{ year }}</span>
+                              }
+                            </span>
+                            <strong class="recipe-card__title">
+                              <span>{{ item.title }}</span>
+                              <app-icon class="recipe-card__arrow" name="arrow-right" />
+                            </strong>
+                            <span class="recipe-card__role">{{ item.predicate }}</span>
+                            @if (item.summary; as summary) {
+                              <span class="recipe-card__summary">{{ summary }}</span>
+                            }
+                          </a>
                         </li>
                       }
                     </ul>
