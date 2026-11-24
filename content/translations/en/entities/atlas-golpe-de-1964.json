@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "entities",
+  "shard": "atlas-golpe-de-1964",
+  "entries": [
+    {
+      "entityId": "wiki-topic-los-angeles-times",
+      "locale": "en",
+      "sourceLocale": "pt-BR",
+      "sourceRevision": 1,
+      "sourceDigest": "ec3987f0f9b0913d2710d15b1992d57c2ce51a8458ae2788b19cb3eae3e560e3",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "Los Angeles Times",
+        "summary": "Daily newspaper published in Los Angeles, California, since 1881, with its current headquarters in El Segundo. During the Otis era, under Harrison Gray Otis, it promoted the city and opposed labor unions, including the 1910 bomb attack on its headquarters. Later, the Chandler family took control of the newspaper, and Otis Chandler’s management in the 1960s and 1970s expanded its national coverage. The article covers changes in ownership, staff cuts, declining circulation, Pulitzer Prizes, and editorial controversies, highlighting the newspaper’s influence in public discourse.",
+        "context": "Encyclopedic source synthesis with pending editorial review.",
+        "sections": [
+          {
+            "heading": "Summary",
+            "paragraphs": [
+              "Daily newspaper published in Los Angeles, California, since 1881, with its current headquarters in El Segundo. During the Otis era, under Harrison Gray Otis, it promoted the city and opposed labor unions, including the 1910 bomb attack on its headquarters. Later, the Chandler family took control of the newspaper, and Otis Chandler’s management in the 1960s and 1970s expanded its national coverage. The article covers changes in ownership, staff cuts, declining circulation, Pulitzer Prizes, and editorial controversies, highlighting the newspaper’s influence in public discourse."
+            ]
+          },
+          {
+            "heading": "Origin",
+            "paragraphs": [
+              "The newspaper was launched in 1881 as Los Angeles Daily Times, with its title simplified in 1886."
+            ]
+          },
+          {
+            "heading": "Key ideas",
+            "paragraphs": [
+              "Otis’s editorial line supported civic development in Los Angeles and the encouragement of its growth."
+            ]
+          },
+          {
+            "heading": "Controversies",
+            "paragraphs": [
+              "An analysis by The Intercept in 2024 stated that the newspaper showed bias against Palestinians in its coverage of the Gaza War."
+            ]
+          },
+          {
+            "heading": "Bibliography",
+            "paragraphs": [
+              "The newspaper’s initial trajectory was covered in the 1977 book Thinking Big without the newspaper’s permission."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2B",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    },
+    {
+      "entityId": "wiki-topic-oscar-niemeyer",
+      "locale": "en",
+      "sourceLocale": "pt-BR",
+      "sourceRevision": 1,
+      "sourceDigest": "655d7eb1cbbae6e9b92c1f454ff086f5f58f43a72787efeaa14969a4eb79114f",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "Oscar Niemeyer",
+        "summary": "Oscar Niemeyer (1907–2012) was a Brazilian architect born and died in Rio de Janeiro, considered one of the key figures in the development of modern architecture. He became famous for the civic buildings in Brasília, which was inaugurated as the capital in 1960, and for his contribution to the design of the United Nations headquarters in New York. His use of reinforced concrete is regarded as highly influential, and his work has received both praise and criticism, as documented in this article.",
+        "context": "Summary from an encyclopedia source with pending editorial review. Partial coverage of the source.",
+        "sections": [
+          {
+            "heading": "Summary",
+            "paragraphs": [
+              "Oscar Niemeyer (1907–2012) was a Brazilian architect born and died in Rio de Janeiro, considered one of the key figures in the development of modern architecture. He became famous for the civic buildings in Brasília, which was inaugurated as the capital in 1960, and for his contribution to the design of the United Nations headquarters in New York. His use of reinforced concrete is regarded as highly influential, and his work has received both praise and criticism, with this article documenting these differing opinions."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2B",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    }
+  ]
+}

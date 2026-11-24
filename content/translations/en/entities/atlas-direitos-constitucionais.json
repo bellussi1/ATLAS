@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "entities",
+  "shard": "atlas-direitos-constitucionais",
+  "entries": [
+    {
+      "entityId": "concept-igualdade-perante-lei",
+      "locale": "en",
+      "sourceLocale": "und",
+      "sourceRevision": 1,
+      "sourceDigest": "b3dc7323d18187717c2d58ff74996eafafa71f39baae9a0a74edc4f5ea1d8325",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "Equality before the law",
+        "summary": "Principle stated in the opening clause of Article 5 of the Federal Constitution.",
+        "context": "The statement below describes the constitutional text; it does not present an interpretation of its legal effects.",
+        "sections": [
+          {
+            "heading": "Constitutional text",
+            "paragraphs": [
+              "The preamble to Article 5 states that all persons are equal before the law."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2A",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    },
+    {
+      "entityId": "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
+      "locale": "en",
+      "sourceLocale": "pt-BR",
+      "sourceRevision": 1,
+      "sourceDigest": "49f5ae8eba597df98b2b6ab3e688720278db8291a5695689d368b48b29990110",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "Declaration of the Rights of Man and of the Citizen",
+        "summary": "A document approved by France’s National Constituent Assembly on August 26, 1789, during the early stages of the French Revolution. It outlines legal equality, national sovereignty, the presumption of innocence, and the separation of powers in seventeen articles.",
+        "context": "A revolutionary constitutional act of 1789; it was later incorporated into the preambles of the French constitutions of 1946 and 1958 as part of the constitutional validity clause.",
+        "sections": [
+          {
+            "heading": "Revolutionary Context",
+            "paragraphs": [
+              "Adopted in August 1789 by the National Constituent Assembly, the Declaration summarized demands against hierarchical privileges and monarchical absolutism, drawing upon the political terminology of the Enlightenment and contractualism."
+            ]
+          },
+          {
+            "heading": "Stated Principles",
+            "paragraphs": [
+              "In seventeen articles, it states that men are born free and equal in rights, defines the law as the expression of the general will, and establishes that any society without a guarantee of rights or a separation of powers lacks a Constitution."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2A",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M + complemento de seções por IA) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    },
+    {
+      "entityId": "work-declaracao-universal-dos-direitos-humanos",
+      "locale": "en",
+      "sourceLocale": "pt-BR",
+      "sourceRevision": 1,
+      "sourceDigest": "3eabd944d3751b4fffbc16cc1c6c8568a01af18fbf4d75f48dc16d8cdf1fe16e",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "Universal Declaration of Human Rights",
+        "summary": "A document proclaimed by the United Nations General Assembly on December 10, 1948, in Paris, through Resolution 217 A (III). It establishes a common standard of civil, political, economic, social, and cultural rights for all peoples and nations. Although it initially lacked the force of a binding treaty, it became the foundation of the contemporary international system for human rights protection.",
+        "context": "A declaration adopted by the United Nations General Assembly in 1948; its subsequent legal application was established through treaties, international conventions, and national constitutional incorporations.",
+        "sections": [
+          {
+            "heading": "Context and scope",
+            "paragraphs": [
+              "Adopted in Paris on December 10, 1948, following the conflicts of World War II, the Declaration emerged from the work of the United Nations Commission on Human Rights.",
+              "Although formulated as a non-binding resolution, it served as a direct basis for international treaties and national constitutions."
+            ]
+          },
+          {
+            "heading": "Structure and legacy",
+            "paragraphs": [
+              "Consisting of a preamble and 30 articles, it includes civil and political guarantees—such as equality before the law, freedom of expression, and due process—alongside economic, social, and cultural rights, forming the foundation of the contemporary human rights framework."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2A",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    },
+    {
+      "entityId": "work-lei-aurea",
+      "locale": "en",
+      "sourceLocale": "pt-BR",
+      "sourceRevision": 1,
+      "sourceDigest": "a78e7d4fad29ae219947d85e461a6da5d8b32b4060a4736d0227bfea4e8e1aab",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "Golden Law (Lei Áurea)",
+        "summary": "A legal decree issued on May 13, 1888, by Regent Princess Isabel, which abolished slavery in Brazil through two articles.",
+        "context": "An imperial legislative act that formally ended the legal existence of the slave system in Brazil following decades of abolitionist pressure, Black resistance, and prior gradual laws.",
+        "sections": [
+          {
+            "heading": "Legal Text",
+            "paragraphs": [
+              "Approved by the General Assembly and signed into law on May 13, 1888, Law No. 3,353 established in Article 1: “Slavery in Brazil is declared abolished as of the date of this law” [assisted translation], revoking contrary provisions in Article 2."
+            ]
+          },
+          {
+            "heading": "Context and Consequences",
+            "paragraphs": [
+              "The measure formally ended more than three centuries of legal slavery in the country without providing compensation for owners or establishing public policies for economic, educational, or land integration of the freed population."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2A",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M + complemento de seções por IA) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    },
+    {
+      "entityId": "work-magna-carta",
+      "locale": "en",
+      "sourceLocale": "pt-BR",
+      "sourceRevision": 1,
+      "sourceDigest": "774e779751245a45aa4beb586fa6294794eeed3f8846fee5b3d35a1ca4095150",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "Magna Carta",
+        "summary": "A royal charter issued by King John of England at Runnymede on June 15, 1215, under pressure from English barons. It placed limits on royal power through legal constraints and established safeguards against arbitrary imprisonment and taxation.",
+        "context": "An English feudal document from the 13th century; its interpretation as a foundation for constitutional liberties and due process evolved through subsequent legal reinterpretations.",
+        "sections": [
+          {
+            "heading": "Medieval Context",
+            "paragraphs": [
+              "Issued in 1215 amid conflict between the English Crown and the barons, the Magna Carta regulated feudal privileges, Church rights, urban freedoms, and fiscal limits of the monarchy."
+            ]
+          },
+          {
+            "heading": "Constitutional Legacy",
+            "paragraphs": [
+              "Clause 39 determined that no free man could be imprisoned, dispossessed, or exiled except by the lawful judgment of his peers or by the law of the land, serving as a lasting reference for due process of law and constitutionalism."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2A",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M + complemento de seções por IA) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    }
+  ]
+}
