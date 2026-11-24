@@ -2270,6 +2270,28 @@
       "retrievedAt": "2026-11-17"
     }
   ],
-  "relations": [],
+  "relations": [
+    {
+      "id": "rel-exp-wiki-topic-sismo-do-haiti-de-2010-wiki-topic-haiti",
+      "fromEntityId": "wiki-topic-sismo-do-haiti-de-2010",
+      "toEntityId": "wiki-topic-haiti",
+      "type": "documented-association",
+      "label": "ocorreu no",
+      "reverseLabel": "foi atingido pelo",
+      "context": "[conferência de IA] Em 12 de janeiro de 2010, um sismo no Haiti causou o desabamento da sede da MINUSTAH em Porto Príncipe e levou o ministro do Interior do Haiti a estimar de 100 000 a 200 000 mortes.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": [
+        "ev-wiki-topic-sismo-do-haiti-de-2010-007",
+        "ev-wiki-topic-sismo-do-haiti-de-2010-008"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Sismo_do_Haiti_de_2010",
+        "retrievedAt": "2026-11-17"
+      }
+    }
+  ],
   "learningPaths": []
 }

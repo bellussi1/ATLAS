@@ -4379,6 +4379,42 @@
         "url": "https://pt.wikipedia.org/wiki/Jess%C3%A9_Souza",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-alejandro-jodorowsky-wiki-topic-paris",
+      "fromEntityId": "wiki-topic-alejandro-jodorowsky",
+      "toEntityId": "wiki-topic-paris",
+      "type": "participated_in",
+      "label": "estudou em",
+      "reverseLabel": "sediou estudos de",
+      "context": "[conferência de IA] Em 1953 mudou-se para Paris, onde estudou mímica com Marcel Marceau.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alejandro-jodorowsky-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Alejandro_Jodorowsky",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-alejandro-jodorowsky-wiki-topic-chile",
+      "fromEntityId": "wiki-topic-alejandro-jodorowsky",
+      "toEntityId": "wiki-topic-chile",
+      "type": "documented-association",
+      "label": "nasceu no",
+      "reverseLabel": "foi país natal de",
+      "context": "[conferência de IA] Nasceu em Tocopilla, Chile. (1929-02-17).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alejandro-jodorowsky-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Alejandro_Jodorowsky",
+        "retrievedAt": "2026-11-17"
+      }
     }
   ],
   "learningPaths": []

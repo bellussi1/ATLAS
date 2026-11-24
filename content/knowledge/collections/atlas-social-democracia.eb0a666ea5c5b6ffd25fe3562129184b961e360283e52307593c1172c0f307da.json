@@ -24006,6 +24006,24 @@
         "url": "https://pt.wikipedia.org/wiki/Partido_Trabalhista_(Reino_Unido)",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-bernardo-arevalo-wiki-topic-guatemala",
+      "fromEntityId": "wiki-topic-bernardo-arevalo",
+      "toEntityId": "wiki-topic-guatemala",
+      "type": "participated_in",
+      "label": "foi deputado na",
+      "reverseLabel": "teve como deputado",
+      "context": "[conferência de IA] Arévalo tomou posse como deputado no Congresso da Guatemala. (2020-01-14).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bernardo-arevalo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Bernardo_Ar%C3%A9valo",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []

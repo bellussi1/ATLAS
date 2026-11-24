@@ -773,6 +773,20 @@
       "url": "https://pt.wikipedia.org/wiki/Universidade_de_Havana",
       "edition": "revisão 73327024; licença CC BY-SA 4.0; extração assistida por IA (claude-haiku-5-5)",
       "publicationDate": null
+    },
+    {
+      "id": "src-onda1b-ley-13010-argentina-1947",
+      "title": "Ley Nº 13.010 — Derechos políticos de la mujer (9 de septiembre de 1947)",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/ley-13010-313264",
+      "edition": "Portal oficial Argentina.gob.ar / InfoLEG — ato normativo oficial da República Argentina",
+      "publicationDate": "1947-09-09"
+    },
+    {
+      "id": "src-onda1b-argentina-gob-evita",
+      "title": "Evita, referente de las mujeres de la política",
+      "url": "https://www.argentina.gob.ar/noticias/evita-referente-de-las-mujeres-de-la-politica",
+      "edition": "Portal institucional Argentina.gob.ar — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1594,6 +1608,20 @@
       "locator": "Os esquerdistas em França chamavam o conflito de \"guerra suja\" (la sale guerre)",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-onda1b-eva-peron-ley-13010",
+      "sourceId": "src-onda1b-ley-13010-argentina-1947",
+      "locator": "Artículo 1º — \"Las mujeres argentinas tendrán los mismos derechos políticos y estarán sujetas a las mismas obligaciones que les acuerdan o imponen las leyes a los varones argentinos.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Ato normativo oficial argentino (InfoLEG) com citação literal do Artigo 1º da Lei nº 13.010 de 1947."
+    },
+    {
+      "id": "ev-onda1b-eva-peron-argentina-gob",
+      "sourceId": "src-onda1b-argentina-gob-evita",
+      "locator": "Seções sobre a Ley Nº 13.010 e o Partido Peronista Femenino",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência ao portal institucional Argentina.gob.ar, sem transcrição literal de trecho protegido."
     }
   ],
   "citations": [
@@ -2170,6 +2198,16 @@
     {
       "id": "cit-wiki-topic-primeira-guerra-da-indochina-011",
       "evidenceId": "ev-wiki-topic-primeira-guerra-da-indochina-011",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-onda1b-eva-peron-ley-13010",
+      "evidenceId": "ev-onda1b-eva-peron-ley-13010",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-onda1b-eva-peron-argentina-gob",
+      "evidenceId": "ev-onda1b-eva-peron-argentina-gob",
       "relation": "supports"
     }
   ],
@@ -3093,6 +3131,22 @@
       "classification": "contested-claim",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-primeira-guerra-da-indochina-011"]
+    },
+    {
+      "id": "claim-onda1b-eva-peron-ley-13010",
+      "entityId": "wiki-topic-eva-peron",
+      "text": "A Lei nº 13.010 de 9 de setembro de 1947 estabeleceu na Argentina a igualdade de direitos e obrigações políticas entre mulheres e homens.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-eva-peron-ley-13010"]
+    },
+    {
+      "id": "claim-onda1b-eva-peron-argentina-gob",
+      "entityId": "wiki-topic-eva-peron",
+      "text": "Conforme registro institucional do governo argentino, Eva Perón impulsionou a aprovação da Lei nº 13.010 em 1947 e fundou o Partido Peronista Femenino em 29 de julho de 1949.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-onda1b-eva-peron-argentina-gob"]
     }
   ],
   "reviews": [
@@ -4015,6 +4069,22 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-onda1b-eva-peron-ley-13010",
+      "claimId": "claim-onda1b-eva-peron-ley-13010",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese vinculada à Lei nº 13.010 de 1947 (InfoLEG); aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-onda1b-eva-peron-argentina-gob",
+      "claimId": "claim-onda1b-eva-peron-argentina-gob",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Paráfrase atribuída a registro institucional público; aguarda revisão editorial humana."
     }
   ],
   "assetLicenses": [
@@ -4277,6 +4347,64 @@
         "url": "https://pt.wikipedia.org/wiki/Gabriel_Garc%C3%ADa_M%C3%A1rquez",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-eva-peron-wiki-topic-buenos-aires",
+      "fromEntityId": "wiki-topic-eva-peron",
+      "toEntityId": "wiki-topic-buenos-aires",
+      "type": "documented-association",
+      "label": "foi para",
+      "reverseLabel": "recebeu",
+      "context": "[conferência de IA] Em 1935, aos quinze anos, partiu para Buenos Aires para seguir carreira artística.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eva-peron-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Eva_Per%C3%B3n",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-eva-peron-wiki-topic-argentina",
+      "fromEntityId": "wiki-topic-eva-peron",
+      "toEntityId": "wiki-topic-argentina",
+      "type": "participated_in",
+      "label": "foi primeira-dama de",
+      "reverseLabel": "teve como primeira-dama",
+      "context": "[conferência de IA] Eva Perón foi primeira-dama da Argentina de junho de 1946 até sua morte.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": [
+        "ev-wiki-topic-eva-peron-006",
+        "ev-onda1b-eva-peron-ley-13010",
+        "ev-onda1b-eva-peron-argentina-gob"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Eva_Per%C3%B3n",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-onda1b-eva-peron-sufragio",
+      "fromEntityId": "wiki-topic-eva-peron",
+      "toEntityId": "wiki-topic-sufragio",
+      "type": "influenced",
+      "label": "impulsionou a conquista feminina do",
+      "reverseLabel": "teve extensão às mulheres argentinas impulsionada por",
+      "context": "[conferência de IA] Eva Perón atuou pela aprovação da Lei nº 13.010 de 9 de setembro de 1947, que instituiu a igualdade de direitos políticos e o voto feminino na Argentina.",
+      "temporalExtent": {
+        "startYear": 1947,
+        "endYear": 1947,
+        "precision": "year",
+        "label": "1947"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda1b-eva-peron-ley-13010", "ev-onda1b-eva-peron-argentina-gob"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

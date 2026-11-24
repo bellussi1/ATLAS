@@ -12412,6 +12412,24 @@
         "url": "https://pt.wikipedia.org/wiki/Ordoliberalismo",
         "retrievedAt": "2026-11-06"
       }
+    },
+    {
+      "id": "rel-exp-person-isaiah-berlin-wiki-topic-universidade-de-oxford",
+      "fromEntityId": "person-isaiah-berlin",
+      "toEntityId": "wiki-topic-universidade-de-oxford",
+      "type": "participated_in",
+      "label": "foi professor na",
+      "reverseLabel": "teve como professor",
+      "context": "[conferência de IA] De 1957 a 1967 foi Professor de Teoria Social e Política na Universidade de Oxford (1957).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-isaiah-berlin-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Isaiah_Berlin",
+        "retrievedAt": "2026-11-06"
+      }
     }
   ],
   "learningPaths": []

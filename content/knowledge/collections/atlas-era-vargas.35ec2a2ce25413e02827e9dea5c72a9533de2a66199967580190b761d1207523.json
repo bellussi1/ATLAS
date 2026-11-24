@@ -4915,6 +4915,24 @@
         "url": "https://pt.wikipedia.org/wiki/Sociedade_Esportiva_Palmeiras",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-bolsa-de-valores-de-nova-iorque-wiki-topic-nova-iorque",
+      "fromEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
+      "toEntityId": "wiki-topic-nova-iorque",
+      "type": "documented-association",
+      "label": "tem sede em",
+      "reverseLabel": "sediou",
+      "context": "[conferência de IA] A organização de negociação de valores mobiliários entre corretores de Nova Iorque remonta ao Acordo de Buttonwood, assinado por vinte e quatro corretores em 17 de maio de 1792.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bolsa-de-valores-de-nova-iorque-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Bolsa_de_Valores_de_Nova_Iorque",
+        "retrievedAt": "2026-11-17"
+      }
     }
   ],
   "learningPaths": []
