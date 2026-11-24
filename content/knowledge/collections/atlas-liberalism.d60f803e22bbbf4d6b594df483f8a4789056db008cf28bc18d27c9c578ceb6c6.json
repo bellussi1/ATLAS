@@ -4,7 +4,7 @@
   "title": "Atlas do Liberalismo",
   "description": "Rede exploratória de pessoas, correntes e acontecimentos ligados ao liberalismo; dados enciclopédicos importados aguardam revisão editorial humana.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-23",
   "entityIds": [
     "ideology-liberalism",
     "person-john-locke",
@@ -32,7 +32,14 @@
     "person-ion-i-c-bratianu",
     "person-john-rawls",
     "person-lorenz-von-stein",
-    "person-voltaire"
+    "person-voltaire",
+    "work-leviata",
+    "work-segundo-tratado-sobre-o-governo",
+    "work-do-contrato-social",
+    "work-o-espirito-das-leis",
+    "work-sobre-a-liberdade",
+    "person-rui-barbosa",
+    "person-joaquim-nabuco"
   ],
   "entities": [
     {
@@ -1273,6 +1280,251 @@
         "attribution": "Categorias e links consultados na página “Voltaire”, Wikipedia (pt). Descrição estruturada do Wikidata (Q9068), sob CC0."
       },
       "kind": "person"
+    },
+    {
+      "id": "work-leviata",
+      "slug": "leviata",
+      "title": "Leviatã",
+      "summary": "Tratado de filosofia política publicado por Thomas Hobbes em 1651. Formula uma teoria contratualista segundo a qual os indivíduos transferem seus direitos a um poder soberano indivisível para escapar da insegurança do estado de natureza.",
+      "aliases": [
+        "Leviathan",
+        "Leviatã ou Matéria, Forma e Poder de um Estado Eclesiástico e Civil"
+      ],
+      "context": "Obra clássica do pensamento político moderno publicada após a Guerra Civil Inglesa; serve de interlocutor crítico central para autores liberais e republicanos posteriores.",
+      "temporalExtent": {
+        "startYear": 1651,
+        "endYear": 1651,
+        "precision": "year",
+        "label": "1651"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Estado de natureza e pacto",
+          "paragraphs": [
+            "Na primeira e na segunda partes da obra, Hobbes descreve a condição natural da humanidade como conflito permanente pela preservação e propõe um pacto social pelo qual os súditos instituem um soberano comum para garantir a paz civil."
+          ]
+        },
+        {
+          "heading": "Soberania e legado",
+          "paragraphs": [
+            "Embora defenda a concentração absoluta da autoridade soberana, a obra funda o poder político no consentimento racional dos indivíduos, abrindo debate direto com John Locke e Jean-Jacques Rousseau sobre limites do governo e soberania."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-segundo-tratado-sobre-o-governo",
+      "slug": "segundo-tratado-sobre-o-governo",
+      "title": "Segundo Tratado sobre o Governo",
+      "summary": "Obra de filosofia política publicada por John Locke em 1689 (datada de 1690 na folha de rosto) como segunda parte dos Dois Tratados sobre o Governo. Fundamenta o poder político no consentimento dos governados e na proteção dos direitos naturais à vida, à liberdade e à propriedade.",
+      "aliases": ["Second Treatise of Government", "Segundo Tratado sobre o Governo Civil"],
+      "context": "Texto matriz do contratualismo liberal e do constitucionalismo moderno; justifica a separação entre Legislativo e Executivo e o direito de resistência contra governos tirânicos.",
+      "temporalExtent": {
+        "startYear": 1689,
+        "endYear": 1689,
+        "precision": "year",
+        "label": "1689"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Direitos naturais e consentimento",
+          "paragraphs": [
+            "Para Locke, o estado de natureza é regido pela lei natural da razão, e a sociedade política nasce do consentimento para proteger com imparcialidade a vida, a liberdade e os bens dos cidadãos."
+          ]
+        },
+        {
+          "heading": "Limites do poder e resistência",
+          "paragraphs": [
+            "O tratado estabelece que o poder legislativo é supremo enquanto fiduciário do povo, distingue as funções legislativa e executiva e legitima a dissolução de governos que violem o pacto de confiança."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-do-contrato-social",
+      "slug": "do-contrato-social",
+      "title": "Do Contrato Social",
+      "summary": "Tratado de filosofia política publicado por Jean-Jacques Rousseau em 1762. Propõe que a legitimidade política repousa na soberania popular inalienável e na submissão das leis à vontade geral dos cidadãos.",
+      "aliases": [
+        "Du contrat social",
+        "O Contrato Social",
+        "Du contrat social; ou, Principes du droit politique"
+      ],
+      "context": "Obra central do republicanismo moderno e do Iluminismo europeu; suas teses sobre soberania popular exerceram papel decisivo no debate revolucionário francês.",
+      "temporalExtent": {
+        "startYear": 1762,
+        "endYear": 1762,
+        "precision": "year",
+        "label": "1762"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Vontade geral e soberania",
+          "paragraphs": [
+            "Ao abrir o Livro I constatando que o homem nasce livre e por toda parte se encontra a ferros, Rousseau busca uma forma de associação em que cada cidadão, unindo-se a todos, obedeça apenas a si mesmo."
+          ]
+        },
+        {
+          "heading": "Lei e república",
+          "paragraphs": [
+            "A soberania reside no povo reunido como corpo político e é inalienável e indivisível, distinguindo-se do governo enquanto órgão encarregado apenas de executar as leis emanadas da vontade geral."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-o-espirito-das-leis",
+      "slug": "o-espirito-das-leis",
+      "title": "O Espírito das Leis",
+      "summary": "Tratado de teoria política e direito comparado publicado por Montesquieu em 1748. Analisa a relação das leis com os regimes políticos, os costumes e o clima, formulando a doutrina moderna da separação entre poderes.",
+      "aliases": ["De l'esprit des lois", "The Spirit of Laws", "Do Espírito das Leis"],
+      "context": "Obra fundadora do constitucionalismo moderno; o Livro XI sobre a constituição da Inglaterra tornou-se referência direta para os redatores das constituições norte-americana e francesa.",
+      "temporalExtent": {
+        "startYear": 1748,
+        "endYear": 1748,
+        "precision": "year",
+        "label": "1748"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Tipologia dos governos",
+          "paragraphs": [
+            "Montesquieu distingue três espécies de governo — republicano, monárquico e despótico —, associando a cada um um princípio motor específico: virtude, honra e temor."
+          ]
+        },
+        {
+          "heading": "Separação dos poderes",
+          "paragraphs": [
+            "No Livro XI, sustenta que a liberdade política só é preservada quando os poderes legislativo, executivo e judicial não se concentram em uma mesma pessoa ou corpo, de modo que um poder contenha o outro."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-sobre-a-liberdade",
+      "slug": "sobre-a-liberdade",
+      "title": "Sobre a Liberdade",
+      "summary": "Ensaio filosófico publicado por John Stuart Mill em 1859. Defende os limites da intervenção do Estado e da pressão social sobre o indivíduo, formulando o princípio do dano e a defesa irrestrita da liberdade de expressão.",
+      "aliases": ["On Liberty", "Da Liberdade"],
+      "context": "Texto clássico do liberalismo moderno no século XIX; articula a proteção contra a tirania da maioria com a valorização do desenvolvimento individual.",
+      "temporalExtent": {
+        "startYear": 1859,
+        "endYear": 1859,
+        "precision": "year",
+        "label": "1859"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Princípio do dano",
+          "paragraphs": [
+            "Mill argumenta que a única finalidade legítima pela qual o poder pode ser exercido sobre um membro de uma comunidade civilizada, contra sua vontade, é impedir o dano a terceiros."
+          ]
+        },
+        {
+          "heading": "Liberdade de pensamento e expressão",
+          "paragraphs": [
+            "O segundo capítulo sustenta que silenciar uma opinião priva a sociedade de corrigir erros ou de manter vivas as razões de uma verdade consolidada, marcando tanto o liberalismo clássico quanto o liberalismo social."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "person-rui-barbosa",
+      "slug": "rui-barbosa",
+      "title": "Rui Barbosa",
+      "summary": "Jurista, político, diplomata e escritor brasileiro (1849–1923). Foi ministro da Fazenda do Governo Provisório, principal redator do anteprojeto da Constituição de 1891, presidente da Academia Brasileira de Letras e defensor do federalismo liberal e do habeas corpus.",
+      "aliases": ["Ruy Barbosa", "Rui Barbosa de Oliveira"],
+      "context": "Figura central do liberalismo jurídico brasileiro na transição do Império para a Primeira República; sua atuação abrangeu o abolicionismo, o constitucionalismo republicano e a diplomacia.",
+      "temporalExtent": {
+        "startYear": 1849,
+        "endYear": 1923,
+        "precision": "year",
+        "label": "1849–1923"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Atuação jurídica e republicana",
+          "paragraphs": [
+            "Nascido em Salvador em 1849, participou da campanha abolicionista e do movimento republicano, integrando o Governo Provisório após novembro de 1889 e conduzindo a revisão do projeto constitucional promulgado em 1891."
+          ]
+        },
+        {
+          "heading": "Vida parlamentar e intelectual",
+          "paragraphs": [
+            "Senador pela Bahia, presidiu a Academia Brasileira de Letras após a morte de Machado de Assis e chefiou a delegação brasileira na Segunda Conferência da Paz em Haia (1907)."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "person"
+    },
+    {
+      "id": "person-joaquim-nabuco",
+      "slug": "joaquim-nabuco",
+      "title": "Joaquim Nabuco",
+      "summary": "Político, diplomata, historiador e escritor brasileiro (1849–1910). Autor de O Abolicionismo (1883), liderou a campanha parlamentar e pública pelo fim da escravidão e fundou a Academia Brasileira de Letras ao lado de Machado de Assis.",
+      "aliases": ["Joaquim Aurélio Barreto Nabuco de Araújo"],
+      "context": "Expoente do reformismo liberal monárquico no final do Império; após um período de afastamento na Proclamação da República, atuou como embaixador do Brasil em Washington.",
+      "temporalExtent": {
+        "startYear": 1849,
+        "endYear": 1910,
+        "precision": "year",
+        "label": "1849–1910"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Abolicionismo e reforma liberal",
+          "paragraphs": [
+            "Deputado por Pernambuco e fundador da Sociedade Brasileira contra a Escravidão, defendeu em O Abolicionismo (1883) que a escravidão bloqueava a modernização institucional e social do país."
+          ]
+        },
+        {
+          "heading": "Academia e diplomacia",
+          "paragraphs": [
+            "Em 1897 participou da fundação da Academia Brasileira de Letras e, na Primeira República, exerceu missões diplomáticas em Londres e como primeiro embaixador brasileiro nos Estados Unidos."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "person"
     }
   ],
   "sources": [
@@ -1897,6 +2149,69 @@
       "title": "Revolução Americana (Wikipédia pt)",
       "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Americana",
       "edition": "revisão 73400080; licença CC BY-SA 4.0; extração assistida por IA (claude-haiku-5-5)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-lote2-11",
+      "title": "Leviathan, by Thomas Hobbes",
+      "url": "https://www.gutenberg.org/ebooks/3207",
+      "edition": "Project Gutenberg (#3207), edição digital em inglês de domínio público baseada no texto de 1651",
+      "publicationDate": "2002-05-01"
+    },
+    {
+      "id": "src-lote2-12",
+      "title": "Second Treatise of Government, by John Locke",
+      "url": "https://www.gutenberg.org/ebooks/7370",
+      "edition": "Project Gutenberg (#7370), edição digital em inglês em domínio público",
+      "publicationDate": null
+    },
+    {
+      "id": "src-lote2-13",
+      "title": "The Social Contract & Discourses, by Jean-Jacques Rousseau",
+      "url": "https://www.gutenberg.org/ebooks/46333",
+      "edition": "Project Gutenberg (#46333), tradução inglesa de G. D. H. Cole (original francês de 1762; domínio público)",
+      "publicationDate": "2014-07-19"
+    },
+    {
+      "id": "src-lote2-14",
+      "title": "The Spirit of Laws (1758), by Montesquieu",
+      "url": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)",
+      "edition": "Wikisource, tradução inglesa de Thomas Nugent (1758) em domínio público",
+      "publicationDate": null
+    },
+    {
+      "id": "src-lote2-15",
+      "title": "On Liberty, by John Stuart Mill",
+      "url": "https://www.gutenberg.org/ebooks/34901",
+      "edition": "Project Gutenberg (#34901), edição digital em inglês em domínio público",
+      "publicationDate": "2011-01-10"
+    },
+    {
+      "id": "src-lote2-16",
+      "title": "Verbete biográfico: Rui Barbosa",
+      "url": "https://cpdoc.fgv.br/producao/dicionarios/verbete-biografico/barbosa-rui",
+      "edition": "FGV CPDOC — Dicionário Histórico-Biográfico Brasileiro (acervo acadêmico público)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-lote2-17",
+      "title": "O Abolicionismo, de Joaquim Nabuco",
+      "url": "https://pt.wikisource.org/wiki/O_Abolicionismo",
+      "edition": "Wikisource em português, edição digital integral baseada na edição de 1883 (domínio público)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-lote2-24",
+      "title": "Hobbes's Moral and Political Philosophy — Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/",
+      "edition": "Stanford Encyclopedia of Philosophy (paráfrase atribuída)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-lote2-25",
+      "title": "Jean Jacques Rousseau — Stanford Encyclopedia of Philosophy",
+      "url": "https://plato.stanford.edu/entries/rousseau/",
+      "edition": "Stanford Encyclopedia of Philosophy (paráfrase atribuída)",
       "publicationDate": null
     }
   ],
@@ -3860,6 +4175,69 @@
       "locator": "Começou como uma rebelião e transformou-se em uma revolução",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-lote2-11",
+      "sourceId": "src-lote2-11",
+      "locator": "Partes I e II, capítulos XIII, XVII e XVIII (edição digital Project Gutenberg #3207)",
+      "accessedAt": "2026-11-23",
+      "note": "Texto integral em domínio público mantido pelo Project Gutenberg (edição digital de 2002 do original de 1651)."
+    },
+    {
+      "id": "ev-lote2-12",
+      "sourceId": "src-lote2-12",
+      "locator": "Capítulos II, V, IX e XIX (edição digital Project Gutenberg #7370)",
+      "accessedAt": "2026-11-23",
+      "note": "Texto integral em domínio público mantido pelo Project Gutenberg."
+    },
+    {
+      "id": "ev-lote2-13",
+      "sourceId": "src-lote2-13",
+      "locator": "The Social Contract, Book I, Chapter VI ('The Social Compact')",
+      "accessedAt": "2026-11-23",
+      "note": "Tradução inglesa em domínio público de G. D. H. Cole baseada no texto original de 1762."
+    },
+    {
+      "id": "ev-lote2-14",
+      "sourceId": "src-lote2-14",
+      "locator": "Livros II, III e XI, capítulo VI (edição Wikisource de 1758)",
+      "accessedAt": "2026-11-23",
+      "note": "Tradução integral em domínio público disponibilizada na Wikisource."
+    },
+    {
+      "id": "ev-lote2-15",
+      "sourceId": "src-lote2-15",
+      "locator": "Capítulos I e II (edição digital Project Gutenberg #34901)",
+      "accessedAt": "2026-11-23",
+      "note": "Texto integral em domínio público mantido pelo Project Gutenberg."
+    },
+    {
+      "id": "ev-lote2-16",
+      "sourceId": "src-lote2-16",
+      "locator": "Verbete biográfico completo: atuação na Constituinte de 1891, Primeira República e ABL",
+      "accessedAt": "2026-11-23",
+      "note": "Verbete biográfico mantido pelo Centro de Pesquisa e Documentação de História Contemporânea do Brasil (FGV CPDOC)."
+    },
+    {
+      "id": "ev-lote2-17",
+      "sourceId": "src-lote2-17",
+      "locator": "Prefácio e Capítulos I e II de O Abolicionismo (1883)",
+      "accessedAt": "2026-11-23",
+      "note": "Obra original de 1883 em domínio público disponibilizada na Wikisource em português."
+    },
+    {
+      "id": "ev-lote2-24",
+      "sourceId": "src-lote2-24",
+      "locator": "Seções sobre soberania, contrato social e recepção crítica na filosofia política moderna",
+      "accessedAt": "2026-11-23",
+      "note": "Verbete acadêmico da Stanford Encyclopedia of Philosophy (paráfrase atribuída)."
+    },
+    {
+      "id": "ev-lote2-25",
+      "sourceId": "src-lote2-25",
+      "locator": "Seções sobre o Contrato Social, vontade geral, soberania e recepção política",
+      "accessedAt": "2026-11-23",
+      "note": "Verbete acadêmico da Stanford Encyclopedia of Philosophy (paráfrase atribuída)."
     }
   ],
   "citations": [
@@ -5007,7 +5385,14 @@
       "id": "cit-wiki-topic-revolucao-americana-008",
       "evidenceId": "ev-wiki-topic-revolucao-americana-008",
       "relation": "supports"
-    }
+    },
+    { "id": "cit-lote2-11", "evidenceId": "ev-lote2-11", "relation": "supports" },
+    { "id": "cit-lote2-12", "evidenceId": "ev-lote2-12", "relation": "supports" },
+    { "id": "cit-lote2-13", "evidenceId": "ev-lote2-13", "relation": "supports" },
+    { "id": "cit-lote2-14", "evidenceId": "ev-lote2-14", "relation": "supports" },
+    { "id": "cit-lote2-15", "evidenceId": "ev-lote2-15", "relation": "supports" },
+    { "id": "cit-lote2-16", "evidenceId": "ev-lote2-16", "relation": "supports" },
+    { "id": "cit-lote2-17", "evidenceId": "ev-lote2-17", "relation": "supports" }
   ],
   "claims": [
     {
@@ -6841,6 +7226,118 @@
       "classification": "interpretation",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-revolucao-americana-008"]
+    },
+    {
+      "id": "clm-lote2-11a",
+      "entityId": "work-leviata",
+      "text": "Thomas Hobbes publicou Leviathan em 1651, estruturando a obra em quatro partes sobre o homem, o Estado, o Estado cristão e o reino das trevas.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-11"]
+    },
+    {
+      "id": "clm-lote2-11b",
+      "entityId": "work-leviata",
+      "text": "Em Leviatã, Hobbes sustenta que a preservação da paz exige um pacto que transfira a força comum a um soberano com autoridade indivisível.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-11"]
+    },
+    {
+      "id": "clm-lote2-12a",
+      "entityId": "work-segundo-tratado-sobre-o-governo",
+      "text": "No Segundo Tratado sobre o Governo, John Locke sustenta que a sociedade política tem por fim principal a preservação da propriedade, entendida como vida, liberdade e bens.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-12"]
+    },
+    {
+      "id": "clm-lote2-12b",
+      "entityId": "work-segundo-tratado-sobre-o-governo",
+      "text": "Locke afirma que os cidadãos conservam o direito de retirar a confiança de um governo que aja contra os fins do pacto social.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-12"]
+    },
+    {
+      "id": "clm-lote2-13a",
+      "entityId": "work-do-contrato-social",
+      "text": "Jean-Jacques Rousseau publicou Do Contrato Social (Du contrat social) em 1762.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-13"]
+    },
+    {
+      "id": "clm-lote2-13b",
+      "entityId": "work-do-contrato-social",
+      "text": "Em Do Contrato Social, Rousseau sustenta que a soberania pertence ao povo e constitui expressão da vontade geral, sendo inalienável e indivisível.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-13"]
+    },
+    {
+      "id": "clm-lote2-14a",
+      "entityId": "work-o-espirito-das-leis",
+      "text": "Montesquieu publicou O Espírito das Leis em 1748, originalmente em Genebra.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-14"]
+    },
+    {
+      "id": "clm-lote2-14b",
+      "entityId": "work-o-espirito-das-leis",
+      "text": "No Livro XI de O Espírito das Leis, Montesquieu argumenta que a liberdade política exige que os poderes legislativo, executivo e judicial se limitem mutuamente.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-14"]
+    },
+    {
+      "id": "clm-lote2-15a",
+      "entityId": "work-sobre-a-liberdade",
+      "text": "John Stuart Mill publicou o ensaio Sobre a Liberdade (On Liberty) em 1859.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-15"]
+    },
+    {
+      "id": "clm-lote2-15b",
+      "entityId": "work-sobre-a-liberdade",
+      "text": "Em Sobre a Liberdade, Mill sustenta que a única justificativa para a coerção social ou estatal sobre o indivíduo é evitar dano a terceiros.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-15"]
+    },
+    {
+      "id": "clm-lote2-16a",
+      "entityId": "person-rui-barbosa",
+      "text": "Rui Barbosa participou da elaboração do projeto constitucional convertido na Constituição da República de 1891 e exerceu o cargo de ministro da Fazenda no Governo Provisório.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-16"]
+    },
+    {
+      "id": "clm-lote2-16b",
+      "entityId": "person-rui-barbosa",
+      "text": "Rui Barbosa foi membro fundador e presidente da Academia Brasileira de Letras.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-16"]
+    },
+    {
+      "id": "clm-lote2-17a",
+      "entityId": "person-joaquim-nabuco",
+      "text": "Joaquim Nabuco publicou O Abolicionismo em 1883 como manifesto político e diagnóstico histórico contra o regime escravista no Brasil.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-17"]
+    },
+    {
+      "id": "clm-lote2-17b",
+      "entityId": "person-joaquim-nabuco",
+      "text": "Em O Abolicionismo, Nabuco sustenta que a abolição exigia reformas sociais e políticas complementares para superar os efeitos da escravidão.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-17"]
     }
   ],
   "reviews": [
@@ -8675,6 +9172,118 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-lote2-11a",
+      "claimId": "clm-lote2-11a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-11b",
+      "claimId": "clm-lote2-11b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-12a",
+      "claimId": "clm-lote2-12a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-12b",
+      "claimId": "clm-lote2-12b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-13a",
+      "claimId": "clm-lote2-13a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-13b",
+      "claimId": "clm-lote2-13b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-14a",
+      "claimId": "clm-lote2-14a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-14b",
+      "claimId": "clm-lote2-14b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-15a",
+      "claimId": "clm-lote2-15a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-15b",
+      "claimId": "clm-lote2-15b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-16a",
+      "claimId": "clm-lote2-16a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-16b",
+      "claimId": "clm-lote2-16b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-17a",
+      "claimId": "clm-lote2-17a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-17b",
+      "claimId": "clm-lote2-17b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
     }
   ],
   "assetLicenses": [
@@ -12430,6 +13039,472 @@
         "url": "https://pt.wikipedia.org/wiki/Isaiah_Berlin",
         "retrievedAt": "2026-11-06"
       }
+    },
+    {
+      "id": "rel-lote2-39",
+      "fromEntityId": "wiki-topic-thomas-hobbes",
+      "toEntityId": "work-leviata",
+      "type": "wrote",
+      "label": "escreveu",
+      "reverseLabel": "foi escrito por",
+      "context": "[conferência de IA] Obra principal de filosofia política de Thomas Hobbes, publicada em 1651.",
+      "temporalExtent": {
+        "startYear": 1651,
+        "endYear": 1651,
+        "precision": "year",
+        "label": "1651"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-11"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-40",
+      "fromEntityId": "person-john-locke",
+      "toEntityId": "work-leviata",
+      "type": "reacted_against",
+      "label": "rejeitou o modelo de soberania absoluta associado a",
+      "reverseLabel": "teve a soberania absoluta rejeitada na teoria política de",
+      "context": "[conferência de IA] Locke opôs ao poder indivisível e irrestrito do soberano a limitação fiduciária do governo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-11", "ev-lote2-24", "ev-reading-lib-edge-locke-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-41",
+      "fromEntityId": "wiki-topic-jean-jacques-rousseau",
+      "toEntityId": "work-leviata",
+      "type": "reacted_against",
+      "label": "contestou a alienação da liberdade ao soberano defendida em",
+      "reverseLabel": "teve a concepção de soberania contestada por",
+      "context": "[conferência de IA] Rousseau criticou a transferência da vontade dos cidadãos a um governante separado do corpo político.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-11", "ev-lote2-24", "ev-lote2-25"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-42",
+      "fromEntityId": "work-leviata",
+      "toEntityId": "ideology-liberalism",
+      "type": "related_to",
+      "label": "forneceu o contraponto absolutista para o debate contratualista do",
+      "reverseLabel": "debateu os limites do pacto e da soberania em diálogo crítico com",
+      "context": "[conferência de IA] Embora absolutista na forma de governo, o contratualismo hobbesiano partiu do indivíduo e do consentimento.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-11", "ev-lote2-24"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-43",
+      "fromEntityId": "person-john-locke",
+      "toEntityId": "work-segundo-tratado-sobre-o-governo",
+      "type": "wrote",
+      "label": "escreveu",
+      "reverseLabel": "foi escrito por",
+      "context": "[conferência de IA] Segunda parte dos Two Treatises of Government publicados em 1689.",
+      "temporalExtent": {
+        "startYear": 1689,
+        "endYear": 1689,
+        "precision": "year",
+        "label": "1689"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-12"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-44",
+      "fromEntityId": "work-segundo-tratado-sobre-o-governo",
+      "toEntityId": "ideology-classical-liberalism",
+      "type": "influenced",
+      "label": "formulou os fundamentos contratualistas do",
+      "reverseLabel": "tem como obra fundadora o",
+      "context": "[conferência de IA] Estruturou a defesa dos direitos naturais, da propriedade e do governo limitado por consentimento.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-12", "ev-reading-lib-edge-locke-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-45",
+      "fromEntityId": "event-glorious-revolution",
+      "toEntityId": "work-segundo-tratado-sobre-o-governo",
+      "type": "associated_with",
+      "label": "encontrou justificação teórica contemporânea na publicação do",
+      "reverseLabel": "foi publicado no contexto político da",
+      "context": "[conferência de IA] Publicado logo após a Revolução Gloriosa de 1688, defendendo a legitimidade do governo constitucional inglês.",
+      "temporalExtent": {
+        "startYear": 1688,
+        "endYear": 1689,
+        "precision": "range",
+        "label": "1688–1689"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-12", "ev-reading-lib-edge-locke-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-46",
+      "fromEntityId": "work-segundo-tratado-sobre-o-governo",
+      "toEntityId": "event-american-revolution",
+      "type": "influenced",
+      "label": "forneceu argumentos sobre consentimento e resistência à",
+      "reverseLabel": "recorreu aos princípios políticos do",
+      "context": "[conferência de IA] A argumentação lockeana sobre consentimento dos governados e direito de resistência foi amplamente mobilizada pelos colonos norte-americanos.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-12", "ev-reading-lib-edge-locke-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-47",
+      "fromEntityId": "wiki-topic-jean-jacques-rousseau",
+      "toEntityId": "work-do-contrato-social",
+      "type": "wrote",
+      "label": "escreveu",
+      "reverseLabel": "foi escrito por",
+      "context": "[conferência de IA] Tratado político publicado por Jean-Jacques Rousseau em 1762.",
+      "temporalExtent": {
+        "startYear": 1762,
+        "endYear": 1762,
+        "precision": "year",
+        "label": "1762"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-13"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-48",
+      "fromEntityId": "work-do-contrato-social",
+      "toEntityId": "event-french-revolution",
+      "type": "influenced",
+      "label": "inspirou a concepção de soberania popular na",
+      "reverseLabel": "mobilizou o ideário político de",
+      "context": "[conferência de IA] O vocabulário da vontade geral e da soberania popular marcou o debate revolucionário francês.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-13", "ev-lote2-25"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-49",
+      "fromEntityId": "work-do-contrato-social",
+      "toEntityId": "wiki-topic-iluminismo",
+      "type": "associated_with",
+      "label": "integrou os debates políticos centrais do",
+      "reverseLabel": "teve entre suas obras mais debatidas o",
+      "context": "[conferência de IA] Obra fundamental da filosofia política iluminista do século XVIII.",
+      "temporalExtent": {
+        "startYear": 1762,
+        "endYear": 1762,
+        "precision": "year",
+        "label": "1762"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-13", "ev-lote2-25"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-50",
+      "fromEntityId": "work-do-contrato-social",
+      "toEntityId": "ideology-liberalism",
+      "type": "related_to",
+      "label": "tensionou a relação entre soberania popular e liberdades individuais no",
+      "reverseLabel": "dialogou criticamente com a soberania popular formulada em",
+      "context": "[conferência de IA] A ênfase na vontade geral gerou debates persistentes no liberalismo sobre os limites da maioria.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-13", "ev-lote2-25", "ev-reading-lib-edge-social-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-51",
+      "fromEntityId": "person-montesquieu",
+      "toEntityId": "work-o-espirito-das-leis",
+      "type": "wrote",
+      "label": "escreveu",
+      "reverseLabel": "foi escrito por",
+      "context": "[conferência de IA] Tratado comparativo sobre leis e regimes políticos publicado por Montesquieu em 1748.",
+      "temporalExtent": {
+        "startYear": 1748,
+        "endYear": 1748,
+        "precision": "year",
+        "label": "1748"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-14"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-52",
+      "fromEntityId": "work-o-espirito-das-leis",
+      "toEntityId": "event-american-revolution",
+      "type": "influenced",
+      "label": "orientou o desenho de freios e contrapesos decorrente da",
+      "reverseLabel": "incorporou a separação de poderes teorizada em",
+      "context": "[conferência de IA] A teoria dos três poderes de Montesquieu foi referência direta nos debates constitucionais da independência americana.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-14", "ev-reading-lib-edge-montesquieu-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-53",
+      "fromEntityId": "work-o-espirito-das-leis",
+      "toEntityId": "event-french-revolution",
+      "type": "influenced",
+      "label": "influenciou o debate constitucional da",
+      "reverseLabel": "recepcionou a doutrina constitucional de",
+      "context": "[conferência de IA] A exigência de separação de poderes ecoou no artigo 16 da Declaração de 1789.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-14", "ev-reading-lib-edge-montesquieu-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-54",
+      "fromEntityId": "work-o-espirito-das-leis",
+      "toEntityId": "wiki-topic-iluminismo",
+      "type": "associated_with",
+      "label": "constituiu uma das obras principais do",
+      "reverseLabel": "teve como marco jurídico-político a obra",
+      "context": "[conferência de IA] Exemplo central da análise empírica e comparada das instituições no Iluminismo.",
+      "temporalExtent": {
+        "startYear": 1748,
+        "endYear": 1748,
+        "precision": "year",
+        "label": "1748"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-14", "ev-reading-lib-edge-montesquieu-classical"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-55",
+      "fromEntityId": "person-john-stuart-mill",
+      "toEntityId": "work-sobre-a-liberdade",
+      "type": "wrote",
+      "label": "escreveu",
+      "reverseLabel": "foi escrito por",
+      "context": "[conferência de IA] Ensaio publicado por John Stuart Mill em 1859.",
+      "temporalExtent": {
+        "startYear": 1859,
+        "endYear": 1859,
+        "precision": "year",
+        "label": "1859"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-15"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-56",
+      "fromEntityId": "work-sobre-a-liberdade",
+      "toEntityId": "ideology-liberalism",
+      "type": "influenced",
+      "label": "formulou a defesa clássica das liberdades civis no",
+      "reverseLabel": "tem como referência central das liberdades individuais a obra",
+      "context": "[conferência de IA] Tornou-se referência canônica da proteção contra a tirania da maioria no pensamento liberal.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-15", "ev-reading-lib-edge-mill-social"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-57",
+      "fromEntityId": "work-sobre-a-liberdade",
+      "toEntityId": "ideology-social-liberalism",
+      "type": "influenced",
+      "label": "influenciou a transição ética e cívica para o",
+      "reverseLabel": "incorporou a defesa do desenvolvimento individual de",
+      "context": "[conferência de IA] A concepção milliana de florescimento individual alimentou as formulações do novo liberalismo e do liberalismo social.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-15", "ev-reading-lib-edge-mill-social"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-58",
+      "fromEntityId": "work-sobre-a-liberdade",
+      "toEntityId": "ideology-classical-liberalism",
+      "type": "related_to",
+      "label": "aprofundou a crítica à coerção estatal em diálogo com o",
+      "reverseLabel": "convergiu na proteção às liberdades individuais com",
+      "context": "[conferência de IA] Articula a restrição à interferência estatal sobre a esfera privada com a crítica ao conformismo social.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-lote2-15",
+        "ev-reading-lib-edge-mill-social",
+        "ev-reading-lib-edge-social-classical"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-19",
+      "fromEntityId": "person-rui-barbosa",
+      "toEntityId": "work-constituicao-brasileira-de-1891",
+      "type": "participated_in",
+      "label": "participou da elaboração do projeto constitucional da",
+      "reverseLabel": "teve participação decisiva em seu projeto por",
+      "context": "[conferência de IA] Rui Barbosa revisou o anteprojeto governamental que orientou os trabalhos constituintes de 1890–1891.",
+      "temporalExtent": {
+        "startYear": 1890,
+        "endYear": 1891,
+        "precision": "range",
+        "label": "1890–1891"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-05", "ev-lote2-16"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-59",
+      "fromEntityId": "person-rui-barbosa",
+      "toEntityId": "ideology-liberalism",
+      "type": "associated_with",
+      "label": "representou a vertente jurídica e constitucional do",
+      "reverseLabel": "teve entre seus principais intérpretes brasileiros",
+      "context": "[conferência de IA] Defendeu o constitucionalismo, o controle judicial de atos públicos e as garantias civis no Brasil.",
+      "temporalExtent": {
+        "startYear": 1870,
+        "endYear": 1923,
+        "precision": "range",
+        "label": "1870–1923"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-16"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-60",
+      "fromEntityId": "person-rui-barbosa",
+      "toEntityId": "wiki-topic-primeira-republica-brasileira",
+      "type": "participated_in",
+      "label": "teve atuação política e parlamentar de destaque na",
+      "reverseLabel": "contou com a atuação ministerial e senatorial de",
+      "context": "[conferência de IA] Foi ministro da Fazenda do Governo Provisório, senador pela Bahia e candidato à presidência durante a Primeira República.",
+      "temporalExtent": {
+        "startYear": 1889,
+        "endYear": 1923,
+        "precision": "range",
+        "label": "1889–1923"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-16"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-61",
+      "fromEntityId": "person-rui-barbosa",
+      "toEntityId": "wiki-topic-academia-brasileira-de-letras",
+      "type": "participated_in",
+      "label": "foi membro fundador e presidente da",
+      "reverseLabel": "teve como membro fundador e presidente",
+      "context": "[conferência de IA] Ocupou a cadeira 10 e assumiu a presidência da instituição em 1908.",
+      "temporalExtent": {
+        "startYear": 1897,
+        "endYear": 1923,
+        "precision": "range",
+        "label": "1897–1923"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-16"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-62",
+      "fromEntityId": "person-rui-barbosa",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "atuou como jurista, ministro e senador do",
+      "reverseLabel": "teve em sua história jurídica e parlamentar",
+      "context": "[conferência de IA] Trajetória política e jurídica vinculada às instituições do Império e da República no Brasil.",
+      "temporalExtent": {
+        "startYear": 1849,
+        "endYear": 1923,
+        "precision": "range",
+        "label": "1849–1923"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-16"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-63",
+      "fromEntityId": "person-joaquim-nabuco",
+      "toEntityId": "ideology-liberalism",
+      "type": "associated_with",
+      "label": "articulou o reformismo abolicionista no campo do",
+      "reverseLabel": "teve expressão abolicionista e institucional em",
+      "context": "[conferência de IA] Defendeu reformas graduais, parlamentarismo e abolição dentro da tradição liberal brasileira do século XIX.",
+      "temporalExtent": {
+        "startYear": 1879,
+        "endYear": 1910,
+        "precision": "range",
+        "label": "1879–1910"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-17"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-64",
+      "fromEntityId": "person-joaquim-nabuco",
+      "toEntityId": "wiki-topic-academia-brasileira-de-letras",
+      "type": "participated_in",
+      "label": "foi membro fundador e primeiro secretário-geral da",
+      "reverseLabel": "teve entre seus fundadores",
+      "context": "[conferência de IA] Participou da fundação da Academia Brasileira de Letras em 1897, ocupando a cadeira 27.",
+      "temporalExtent": {
+        "startYear": 1897,
+        "endYear": 1910,
+        "precision": "range",
+        "label": "1897–1910"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-17"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-65",
+      "fromEntityId": "person-joaquim-nabuco",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "atuou como parlamentar, escritor e diplomata do",
+      "reverseLabel": "teve na vida pública e diplomática",
+      "context": "[conferência de IA] Atuou no Parlamento do Império e na diplomacia brasileira em Londres e Washington.",
+      "temporalExtent": {
+        "startYear": 1849,
+        "endYear": 1910,
+        "precision": "range",
+        "label": "1849–1910"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-17"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-66",
+      "fromEntityId": "person-joaquim-nabuco",
+      "toEntityId": "wiki-topic-primeira-republica-brasileira",
+      "type": "related_to",
+      "label": "serviu como diplomata e embaixador durante a",
+      "reverseLabel": "recebeu serviços diplomáticos de",
+      "context": "[conferência de IA] Embora monarquista por convicção, aceitou missões diplomáticas na Primeira República a partir de 1899.",
+      "temporalExtent": {
+        "startYear": 1899,
+        "endYear": 1910,
+        "precision": "range",
+        "label": "1899–1910"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-17"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []
