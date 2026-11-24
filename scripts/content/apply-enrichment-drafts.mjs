@@ -382,6 +382,8 @@ if (dryRun) process.exit(0);
 
 if (tally.relations || tally.claims) {
   await writeSourceGraph(graph);
+}
+if (tally.relations > 0) {
   const sorted = Object.entries(decisions).sort(([a], [b]) => a.localeCompare(b));
   await writeFile(
     decisionsPath,
