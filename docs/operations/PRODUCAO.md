@@ -1,5 +1,5 @@
 Status: atual
-Última verificação: 21/11/2026
+Última verificação: 23/11/2026
 
 # Produção: roteiro de infraestrutura
 
@@ -92,15 +92,17 @@ O `content:publish` publica o índice compacto como artefato `media-mirror.<sha>
 
 ## Backup dos rascunhos
 
-`experiments/rag/eval/queues/` e `runs/` (saída de modelos ainda não aprovada, fora do git) são espelhados no bucket **privado** `atlas-drafts`, por hash, em `backup/objects/<sha256>` com um índice `backup/<conjunto>/index.json`. Nunca toca o `atlas-public`.
+`experiments/rag/eval/queues/` e `runs/` (saída de modelos ainda não aprovada, fora do git) são espelhados no bucket **privado** `atlas-drafts`, por hash, em `backup/objects/<sha256>` (comprimidos em gzip quando menor) com um índice `backup/<conjunto>/index.json`. Nunca toca o `atlas-public`.
 
 ```powershell
 npm run infra:backup-drafts -- --dry-run
 npm run infra:backup-drafts
+npm run infra:backup-drafts -- --prune           # simula remoção de backup/objects/ órfãos
+npm run infra:backup-drafts -- --prune --apply   # remove órfãos em atlas-drafts
 npm run infra:backup-drafts -- --restore queues --to experiments/rag/eval/queues
 ```
 
-A restauração baixa o índice do conjunto, confere o SHA-256 de cada arquivo e recusa caminhos fora do destino. Em outra máquina, restaure para um diretório vazio e depois mova; ela sobrescreve arquivos de mesmo nome.
+A restauração baixa o índice do conjunto, descomprime se necessário, confere o SHA-256 de cada arquivo e recusa caminhos fora do destino. Em outra máquina, restaure para um diretório vazio e depois mova; ela sobrescreve arquivos de mesmo nome. `wiki-extract.mjs publish-drafts` também envia objetos de `wiki/` com `Content-Encoding: gzip`. Objetos antigos sem gzip podem ser recompactados com `node scripts/ingestion/compress-raw.mjs --bucket drafts --prefix wiki/ --apply` e `--prefix backup/objects/ --apply`.
 
 ## Diagnóstico
 
@@ -159,7 +161,18 @@ curl -sI https://atlas-content-delivery.atlas-bellussi.workers.dev/c/<sha256>.js
 O primeiro deve responder `Cache-Control: public, max-age=0, must-revalidate`; o segundo,
 `public, max-age=31536000, immutable`. Ambos precisam de `Access-Control-Allow-Origin: *`.
 
-## Retenção de releases no R2
+## Retenção e orçamento no R2 (≤ 10 GB gratuitos)
+
+Para auditar o uso de armazenamento nos dois buckets contra a cota gratuita de **10 GB** (aviso em `7,5 GB`, trava padrão em `9,0 GB`):
+
+```powershell
+npm run infra:r2-budget
+node scripts/infra/r2-budget.mjs --strict --max-gb 9
+```
+
+Tanto `npm run ingest:publish-raw` quanto `npm run content:publish` listam o `atlas-public` uma única vez antes de enviar, aplicam a trava de cota (`--max-gb N` / `ATLAS_R2_MAX_GB`, contornável com `--force`), evitam `HEAD` redundante em objetos novos (`skipHead` em `publish-raw` e mapa de `m/` em `publish-r2`) e sinalizam órfãos em `raw/`.
+
+Em 23/11/2026, a limpeza e compactação (`raw-prune --orphans --apply`: `25.604` objetos / `4.434,9 MiB`; `prune-releases --keep 4 --apply`: `353` objetos / `252,5 MiB`; recompressão gzip em `atlas-drafts`: `13,3 MiB -> 3,04 MiB`) reduziu o uso total de R2 para **1,077 GB (10,8% dos 10 GB)** (`atlas-public`: `1,074 GB` em `7.804` objetos; `atlas-drafts`: `3,04 MiB` em `1.099` objetos).
 
 Cada `content:publish` grava objetos imutáveis novos e pode deixar releases antigos no bucket.
 `npm run infra:prune-releases` mantém o ponteiro atual e os três releases anteriores distintos,
@@ -174,7 +187,7 @@ O `--apply` apaga somente objetos de `c/` e `m/` que nenhum dos ponteiros retido
 `pointer.json`, `raw/` e `atlas-drafts` não entram. Reduzir para menos de quatro releases remove
 a possibilidade de rollback para um release mais antigo, então a decisão é editorial. Em
 06/11/2026 a primeira execução removeu **92 objetos / 19,9 MB** e deixou **30 objetos em `c/` e 3
-em `m/`**.
+em `m/`**; em 23/11/2026 removeu **353 objetos / 252,5 MB** e deixou **147 objetos em `c/` (60,1 MiB)**.
 
 ## Cloudflare Pages (host estático)
 
