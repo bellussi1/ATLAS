@@ -2,56 +2,28 @@ import AxeBuilder from '@axe-core/playwright';
 
 import { expect, test } from './content-fixture';
 
-test('positions carousel answers arrows, progress bar, keyboard and drag', async ({ page }) => {
+test('positions spectrum switches axes, reveals evidence and stays accessible', async ({
+  page,
+}) => {
   await page.setViewportSize({ width: 1280, height: 900 });
   await page.goto('/leitura/marxismo/');
-  const region = page.getByRole('region', { name: 'Posições por registro' });
+  const region = page.locator('#debates app-positions-estimate .spectrum');
   await region.scrollIntoViewIfNeeded();
   await expect(region).toBeVisible();
-  const carousel = page.locator('app-card-carousel', { has: region });
-  const count = carousel.locator('.carousel-count');
-  await expect(count).toHaveText(/1–\d+ de \d+/);
 
-  await carousel.getByRole('button', { name: /^Próximo: Posições por registro$/ }).click();
-  await expect(count).not.toHaveText(/^\s*1–/);
+  const rows = region.locator('.spectrum-row');
+  expect(await rows.count()).toBeGreaterThan(0);
 
-  await carousel.getByRole('button', { name: /^Anterior: Posições por registro$/ }).click();
-  await expect(count).toHaveText(/^\s*1–/);
+  const poderTab = page
+    .locator('#debates app-positions-estimate .axis-tab')
+    .filter({ hasText: 'Limites do Estado' });
+  await poderTab.click();
+  await expect(poderTab).toHaveAttribute('aria-pressed', 'true');
+  await expect(region.locator('.spectrum-title')).toHaveText('Limites ao poder do Estado');
 
-  const dots = carousel.locator('.carousel-dot');
-  await expect(dots).toHaveCount(6);
-  await dots.nth(2).click();
-  await expect(count).toHaveText(/^\s*3/);
-  await expect(carousel.getByRole('status')).toContainText('Registro 3 de 6');
-
-  const firstCard = carousel.locator('article.entity').first();
-  const poder = firstCard.locator('.axis-chip').filter({ hasText: 'Limites do Estado' });
-  await poder.click();
-  await expect(poder).toHaveAttribute('aria-pressed', 'true');
-  await expect(firstCard.locator('.axis-panel h5')).toHaveText('Limites ao poder do Estado');
-
-  const bar = carousel.locator('.carousel-bar');
-  const box = await bar.boundingBox();
-  if (!box) throw new Error('progress bar not rendered');
-  await page.mouse.click(box.x + box.width * 0.9, box.y + box.height / 2);
-  await expect.poll(() => region.evaluate((el) => el.scrollLeft)).toBeGreaterThan(0);
-
-  await region.focus();
-  await region.evaluate((el) => el.scrollTo({ left: 0 }));
-  await page.keyboard.press('ArrowRight');
-  await expect.poll(() => region.evaluate((el) => el.scrollLeft)).toBeGreaterThan(0);
-
-  await region.evaluate((el) => el.scrollTo({ left: 0 }));
-  const cards = region.locator('.carousel-item');
-  const first = await cards.nth(0).boundingBox();
-  if (!first) throw new Error('first card not rendered');
-  const gapX = first.x + first.width + 8;
-  const gapY = first.y + first.height / 2;
-  await page.mouse.move(gapX, gapY);
-  await page.mouse.down();
-  await page.mouse.move(gapX - 240, gapY, { steps: 8 });
-  await page.mouse.up();
-  await expect.poll(() => region.evaluate((el) => el.scrollLeft)).toBeGreaterThan(120);
+  const firstRow = rows.first();
+  await firstRow.locator('.claims summary').click();
+  await expect(firstRow.locator('.claims')).toHaveJSProperty('open', true);
 
   const violations = (await new AxeBuilder({ page }).analyze()).violations;
   expect(
@@ -59,23 +31,22 @@ test('positions carousel answers arrows, progress bar, keyboard and drag', async
   ).toEqual([]);
 });
 
-test('positions carousel keeps dots, chips and evidence usable on a phone', async ({ page }) => {
+test('positions spectrum keeps axis tabs and evidence usable on a phone', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/leitura/marxismo/');
-  const region = page.getByRole('region', { name: 'Posições por registro' });
-  await region.scrollIntoViewIfNeeded();
-  const dots = page.locator('.carousel-dot');
-  await expect(dots).toHaveCount(6);
-  const small = await dots.evaluateAll(
+  const positions = page.locator('#debates app-positions-estimate');
+  await positions.scrollIntoViewIfNeeded();
+
+  const tabs = positions.locator('.axis-tab');
+  expect(await tabs.count()).toBeGreaterThan(0);
+  const small = await tabs.evaluateAll(
     (buttons) => buttons.filter((button) => button.getBoundingClientRect().height < 43).length,
   );
   expect(small).toBe(0);
 
-  const first = page.locator('#debates article.entity').first();
+  const first = positions.locator('.spectrum-row').first();
   await first.scrollIntoViewIfNeeded();
-  await expect(first.locator('.entity-head h4')).toBeVisible();
-  await first.locator('.axis-chip').first().click();
-  await expect(first.locator('.axis-panel')).toBeVisible();
+  await expect(first.locator('.entity-name')).toBeVisible();
   await first.locator('.claims summary').click();
   await expect(first.locator('.claims')).toHaveJSProperty('open', true);
   await expect(first.locator('.claim-sources a').first()).toBeVisible();

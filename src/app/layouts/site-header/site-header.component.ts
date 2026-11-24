@@ -1,4 +1,4 @@
-import { NgTemplateOutlet } from '@angular/common';
+import { NgTemplateOutlet, ViewportScroller } from '@angular/common';
 import {
   afterNextRender,
   Component,
@@ -88,6 +88,7 @@ export class SiteHeaderComponent {
   private readonly router = inject(Router);
   private readonly injector = inject(Injector);
   private readonly destroyRef = inject(DestroyRef);
+  private readonly viewportScroller = inject(ViewportScroller);
   readonly i18n = inject(I18nService);
   private destroyed = false;
   private readonly menuToggle = viewChild.required<ElementRef<HTMLButtonElement>>('menuToggle');
@@ -112,15 +113,24 @@ export class SiteHeaderComponent {
     afterNextRender(() => {
       const host = this.element.nativeElement;
       const root = host.ownerDocument.documentElement;
-      const publish = () =>
+      const publish = () => {
         root.style.setProperty('--header-offset', `${host.offsetHeight + 12}px`);
+        this.viewportScroller.setOffset(() => [0, host.offsetHeight + 24]);
+      };
       publish();
-      if (typeof ResizeObserver === 'undefined') return;
+      if (typeof ResizeObserver === 'undefined') {
+        this.destroyRef.onDestroy(() => {
+          root.style.removeProperty('--header-offset');
+          this.viewportScroller.setOffset([0, 0]);
+        });
+        return;
+      }
       const observer = new ResizeObserver(publish);
       observer.observe(host);
       this.destroyRef.onDestroy(() => {
         observer.disconnect();
         root.style.removeProperty('--header-offset');
+        this.viewportScroller.setOffset([0, 0]);
       });
     });
     this.router.events

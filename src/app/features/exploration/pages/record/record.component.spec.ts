@@ -1,3 +1,4 @@
+import { Location } from '@angular/common';
 import { provideHttpClient } from '@angular/common/http';
 import { TestBed } from '@angular/core/testing';
 import { ActivatedRoute, convertToParamMap, provideRouter } from '@angular/router';
@@ -6,6 +7,7 @@ import { CONTENT_INITIAL_PACKAGE } from '@core/content/repositories/content-asse
 import { I18nService, LOCALE_STORAGE_KEY } from '@core/i18n/i18n.service';
 import { contentFixture, provideContentFixture } from '@testing/content-fixture';
 import { BehaviorSubject } from 'rxjs';
+import { vi } from 'vitest';
 
 import { RecordComponent } from './record.component';
 
@@ -99,6 +101,9 @@ describe('RecordComponent', () => {
   afterEach(() => {
     localStorage.removeItem(LOCALE_STORAGE_KEY);
     document.documentElement.lang = 'pt-BR';
+    document.documentElement.classList.remove('atlas-reduced-motion');
+    document.documentElement.style.removeProperty('--header-offset');
+    vi.restoreAllMocks();
   });
 
   it('renders the person recipe with unfiltered photo, timeline, works, influences and dynamic toc', () => {
@@ -271,5 +276,91 @@ describe('RecordComponent', () => {
     expect(host.querySelector('.reading')?.textContent).toContain(
       'No antecedents or aftermath recorded in this slice.',
     );
+  });
+
+  it('preserves query params in lateral toc hrefs and scrolls smoothly centered below header', () => {
+    const { fixture } = setupRecordTest('karl-marx', { origem: '/acervo?camada=registros' });
+    const host = fixture.nativeElement as HTMLElement;
+    const link = host.querySelector<HTMLAnchorElement>('.toc a[href*="#"]')!;
+    const href = link.getAttribute('href')!;
+    const id = decodeURIComponent(href.split('#')[1]);
+
+    expect(href).toContain('origem=%2Facervo%3Fcamada%3Dregistros');
+    expect(id.length).toBeGreaterThan(0);
+
+    const target = document.getElementById(id)!;
+    const focusEl = target.matches('h1, h2, h3, h4, h5, h6')
+      ? target
+      : (target.querySelector<HTMLElement>('h2, h3') ?? target);
+
+    document.documentElement.style.setProperty('--header-offset', '80px');
+    vi.spyOn(window, 'innerHeight', 'get').mockReturnValue(800);
+    vi.spyOn(window, 'scrollY', 'get').mockReturnValue(0);
+    const scrollToSpy = vi.spyOn(window, 'scrollTo').mockImplementation(() => undefined);
+    const locationGoSpy = vi
+      .spyOn(TestBed.inject(Location), 'go')
+      .mockImplementation(() => undefined);
+    vi.spyOn(focusEl, 'getBoundingClientRect').mockReturnValue({
+      top: 1000,
+      height: 40,
+      left: 0,
+      right: 100,
+      bottom: 1040,
+      width: 100,
+      x: 0,
+      y: 1000,
+      toJSON: () => ({}),
+    });
+
+    const clickEvent = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 });
+    link.dispatchEvent(clickEvent);
+
+    expect(clickEvent.defaultPrevented).toBe(true);
+    expect(locationGoSpy).toHaveBeenCalledWith(href);
+    expect(scrollToSpy).toHaveBeenCalledWith({ top: 638, behavior: 'smooth' });
+  });
+
+  it('uses auto scroll when reduced motion is active and ignores modified clicks', () => {
+    const { fixture } = setupRecordTest('karl-marx');
+    const host = fixture.nativeElement as HTMLElement;
+    const link = host.querySelector<HTMLAnchorElement>('.toc a[href*="#"]')!;
+    const id = decodeURIComponent(link.getAttribute('href')!.split('#')[1]);
+    const target = document.getElementById(id)!;
+    const focusEl = target.matches('h1, h2, h3, h4, h5, h6')
+      ? target
+      : (target.querySelector<HTMLElement>('h2, h3') ?? target);
+
+    document.documentElement.classList.add('atlas-reduced-motion');
+    document.documentElement.style.setProperty('--header-offset', '80px');
+    vi.spyOn(window, 'innerHeight', 'get').mockReturnValue(800);
+    vi.spyOn(window, 'scrollY', 'get').mockReturnValue(0);
+    const scrollToSpy = vi.spyOn(window, 'scrollTo').mockImplementation(() => undefined);
+    vi.spyOn(TestBed.inject(Location), 'go').mockImplementation(() => undefined);
+    vi.spyOn(focusEl, 'getBoundingClientRect').mockReturnValue({
+      top: 1000,
+      height: 40,
+      left: 0,
+      right: 100,
+      bottom: 1040,
+      width: 100,
+      x: 0,
+      y: 1000,
+      toJSON: () => ({}),
+    });
+
+    const clickEvent = new MouseEvent('click', { bubbles: true, cancelable: true, button: 0 });
+    link.dispatchEvent(clickEvent);
+    expect(scrollToSpy).toHaveBeenCalledWith({ top: 638, behavior: 'auto' });
+
+    scrollToSpy.mockClear();
+    const ctrlClick = new MouseEvent('click', {
+      bubbles: true,
+      cancelable: true,
+      button: 0,
+      ctrlKey: true,
+    });
+    link.dispatchEvent(ctrlClick);
+    expect(ctrlClick.defaultPrevented).toBe(false);
+    expect(scrollToSpy).not.toHaveBeenCalled();
   });
 });

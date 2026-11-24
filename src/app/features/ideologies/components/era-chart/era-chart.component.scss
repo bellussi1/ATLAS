@@ -1,478 +1,226 @@
 :host {
   display: block;
-  margin-block: 2rem;
+  margin-block: 1.75rem;
 }
 .era-chart {
   margin: 0;
   max-inline-size: 100%;
   overflow-wrap: anywhere;
-  border: 3px solid var(--color-ink);
-  background: var(--color-surface-raised);
+  border-block: 2px solid var(--color-ink);
+  padding-block: 0.9rem;
 }
 .era-header {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 0.5rem 1.5rem;
+  display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
-  padding: 1rem 1.25rem;
-  border-bottom: 3px solid var(--color-ink);
-}
-@media (max-width: 40rem) {
-  .era-header {
-    grid-template-columns: minmax(0, 1fr);
-  }
+  justify-content: space-between;
+  gap: 0.35rem 1.25rem;
+  margin-bottom: 0.9rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 1px solid var(--color-border-strong);
 }
 .era-header h3 {
   margin: 0;
-  font: 700 clamp(1.4rem, 2.6vw, 2rem) / 1 var(--font-sans);
-  letter-spacing: -0.04em;
+  font: 700 clamp(1.25rem, 2.2vw, 1.65rem) / 1.1 var(--font-sans);
+  letter-spacing: -0.025em;
 }
 .era-header p {
   margin: 0;
   color: var(--color-ink-muted);
   font: var(--text-small)/1.5 var(--font-serif);
 }
-[data-tone='0'] {
-  --tone: var(--color-accent);
+.era-empty {
+  margin: 0;
+  padding: 0.75rem 0;
+  font: var(--text-body)/1.5 var(--font-serif);
 }
-[data-tone='1'] {
-  --tone: var(--color-ink);
-}
-[data-tone='2'] {
-  --tone: var(--color-ochre-paper);
-}
-[data-tone='3'] {
-  --tone: var(--color-indigo);
-}
-[data-tone='4'] {
-  --tone: var(--color-teal-paper);
-}
-[data-tone='5'] {
-  --tone: var(--color-rose-paper);
-}
-.era-epochs {
+.era-timeline {
+  position: relative;
   margin: 0;
   padding: 0;
   list-style: none;
-}
-/* Filters say what the chronology is hiding before the reader opens a period. */
-.era-filters {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.4rem 0.5rem;
-  padding: 0.85rem 1.25rem;
-  border-bottom: 1px solid var(--color-border-strong);
-  background: color-mix(in srgb, var(--color-ochre-paper) 10%, var(--color-surface-raised));
-}
-.era-filter-label {
-  margin-right: 0.2rem;
-  color: var(--color-ink-muted);
-  font: 700 0.7rem/1 var(--font-mono);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-.era-filter {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  min-block-size: var(--control-min-size);
-  padding: 0.35rem 0.65rem;
-  border: 2px solid var(--color-ink);
-  background: var(--color-canvas);
-  color: var(--color-ink);
-  font: 650 var(--text-caption)/1.2 var(--font-sans);
-  cursor: pointer;
-}
-.era-filter span {
-  padding: 0.08rem 0.35rem;
-  background: var(--color-ochre-paper);
-  color: var(--color-ink);
-  font: 700 0.7rem/1.3 var(--font-mono);
-}
-.era-filter[aria-pressed='true'] {
-  background: var(--color-ink);
-  color: var(--color-canvas);
-}
-.era-filter[aria-pressed='true'] span {
-  background: var(--color-accent);
-  color: var(--color-accent-contrast);
-}
-.era-filter:focus-visible {
-  outline: 3px solid var(--color-focus);
-  outline-offset: 2px;
-}
-.era-empty {
-  margin: 0;
-  padding: 1rem 1.25rem;
-  font: var(--text-body)/1.5 var(--font-serif);
+  display: grid;
+  gap: 0.9rem;
 }
 .era-epoch {
-  position: relative;
-  --tone: var(--color-accent);
-}
-.era-epoch + .era-epoch {
-  border-top: 1px solid var(--color-border-strong);
-}
-/* The vertical rail and the dot that marks each period. */
-.era-epoch::before {
-  content: '';
-  position: absolute;
-  inset-block: 0;
-  inset-inline-start: 1.2rem;
-  inline-size: 2px;
-  background: var(--color-border-strong);
-}
-.era-epoch::after {
-  content: '';
-  position: absolute;
-  inset-block-start: 1.55rem;
-  inset-inline-start: 0.86rem;
-  inline-size: 0.7rem;
-  block-size: 0.7rem;
-  border: 2px solid var(--color-ink);
-  border-radius: var(--radius-circle);
-  background: var(--color-surface-raised);
-}
-.era-epoch.is-selected::after {
-  background: var(--tone);
-  box-shadow: 0 0 0 4px var(--color-canvas);
-  scale: 1.15;
-}
-.era-epoch::after {
-  transition:
-    background-color var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out),
-    scale var(--motion-fast) var(--ease-out);
-}
-.epoch-row {
   display: grid;
-  grid-template-columns: minmax(0, 8.5rem) minmax(0, 1fr) minmax(0, 10rem) auto;
-  gap: 0.35rem 1rem;
-  align-items: center;
-  inline-size: 100%;
-  padding: 1rem 1.25rem 1rem 2.75rem;
-  border: 0;
-  background: none;
-  color: var(--color-ink);
-  text-align: start;
-  cursor: pointer;
-  transition:
-    background-color var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out);
+  grid-template-columns: minmax(6.5rem, 8rem) minmax(0, 1fr);
+  gap: 0.45rem 1.15rem;
+  align-items: start;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid var(--color-border);
 }
-.era-epoch.is-selected .epoch-row {
-  background: color-mix(in srgb, var(--tone) 7%, transparent);
-  box-shadow: inset 4px 0 0 var(--tone);
-}
-.epoch-row:focus-visible {
-  outline: 3px solid var(--color-focus);
-  outline-offset: -3px;
+.era-epoch:last-child {
+  padding-bottom: 0;
+  border-bottom: 0;
 }
 .epoch-years {
   justify-self: start;
-  padding: 0.12rem 0.4rem;
-  color: var(--color-ink-muted);
-  font: var(--text-caption)/1.4 var(--font-mono);
-  transition:
-    background-color var(--motion-fast) var(--ease-out),
-    color var(--motion-fast) var(--ease-out);
+  padding: 0.2rem 0.5rem;
+  border-left: 4px solid var(--color-accent);
+  background: var(--color-surface-raised);
+  color: var(--color-ink);
+  font: 700 var(--text-small)/1.3 var(--font-numeric);
+  white-space: nowrap;
 }
-.era-epoch.is-selected .epoch-years {
-  background: var(--color-ink);
-  color: var(--color-canvas);
-}
-.epoch-copy {
+.epoch-content {
   display: grid;
-  gap: 0.15rem;
+  gap: 0.35rem;
   min-inline-size: 0;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--color-border-strong);
 }
 .epoch-title {
-  font: 700 1.05rem/1.25 var(--font-sans);
-  letter-spacing: -0.01em;
-}
-.epoch-kicker {
-  color: var(--color-ink-muted);
-  font: var(--text-meta)/1.4 var(--font-sans);
-  transition: color var(--motion-fast) var(--ease-out);
-}
-.era-epoch.is-selected .epoch-kicker {
+  margin: 0;
+  font: 700 1.15rem/1.25 var(--font-sans);
+  letter-spacing: -0.015em;
   color: var(--color-ink);
 }
-.epoch-counts {
+.epoch-kicker {
+  margin: -0.2rem 0 0;
   color: var(--color-ink-muted);
-  font: 0.7rem/1.4 var(--font-mono);
-  letter-spacing: 0.02em;
-}
-/* Duration of the epoch on the common range; each row has its own bar, so overlaps are visible. */
-.epoch-band {
-  position: relative;
-  display: block;
-  block-size: 0.45rem;
-  border: 1px solid var(--color-border-strong);
-  background: color-mix(in srgb, var(--color-ink) 8%, transparent);
-}
-.epoch-band > span {
-  position: absolute;
-  inset-block: -1px;
-  background: var(--tone);
-  box-shadow: inset 0 0 0 1px var(--color-ink);
-}
-.era-epoch.is-selected .epoch-band {
-  border-color: var(--color-ink);
-}
-/* A square plus/minus: form, not just colour, tells whether the period is open. */
-.epoch-indicator {
-  position: relative;
-  inline-size: 1.5rem;
-  block-size: 1.5rem;
-  border: 2px solid var(--color-ink);
-  background: var(--color-canvas);
-  transition:
-    background-color var(--motion-fast) var(--ease-out),
-    scale var(--motion-fast) var(--ease-out);
-}
-.epoch-indicator::before,
-.epoch-indicator::after {
-  content: '';
-  position: absolute;
-  inset-inline-start: 50%;
-  inset-block-start: 50%;
-  background: var(--color-ink);
-  translate: -50% -50%;
-  transition:
-    transform var(--motion-fast) var(--ease-out),
-    opacity var(--motion-fast) var(--ease-out);
-}
-.epoch-indicator::before {
-  inline-size: 0.7rem;
-  block-size: 2px;
-}
-.epoch-indicator::after {
-  inline-size: 2px;
-  block-size: 0.7rem;
-}
-.era-epoch.is-selected .epoch-indicator {
-  background: var(--tone);
-  scale: 1.04;
-}
-.era-epoch.is-selected .epoch-indicator::after {
-  opacity: 0;
-  transform: rotate(90deg);
-}
-.epoch-body {
-  display: grid;
-  grid-template-rows: 1fr;
-  overflow: hidden;
-  opacity: 1;
-  transition:
-    grid-template-rows var(--motion-standard) var(--ease-out) 40ms,
-    opacity var(--motion-standard) var(--ease-out) 40ms;
-}
-.era-chart.is-interactive .epoch-body {
-  @starting-style {
-    grid-template-rows: 0fr;
-    opacity: 0;
-  }
-}
-.epoch-body__inner {
-  min-block-size: 0;
-  padding: 0 1.25rem 1.5rem 2.75rem;
-}
-/* The leaving period keeps its content until the collapse finishes. */
-.epoch-body.is-leaving {
-  grid-template-rows: 0fr;
-  opacity: 0;
-  transition-delay: 0ms;
-  pointer-events: none;
-}
-@media (prefers-reduced-motion: reduce) {
-  .epoch-body {
-    transition-delay: 0ms;
-  }
+  font: 600 var(--text-caption)/1.4 var(--font-mono);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
 }
 .epoch-summary {
-  margin: 0 0 0.75rem;
-  max-inline-size: 70ch;
+  margin: 0;
+  max-width: 72ch;
   font: var(--text-body)/1.6 var(--font-serif);
+  color: var(--color-ink);
 }
-.detail-open {
-  min-block-size: var(--control-min-size);
-  margin: 0 0 1.25rem;
-  padding: 0.6rem 1rem;
+.epoch-highlights {
+  margin: 0.2rem 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 0.25rem;
+}
+.epoch-highlights li {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.1rem 0.65rem;
+  align-items: baseline;
+  padding: 0.3rem 0;
   border: 0;
-  background: var(--color-accent);
-  color: var(--color-on-strong-surface);
-  font-weight: 650;
+  border-bottom: 1px solid var(--color-border);
+  background: transparent;
+}
+.epoch-highlights li.is-approx {
+  border-bottom-style: dashed;
+  border-color: var(--color-border-strong);
+}
+.milestone-year {
+  color: var(--color-ink-muted);
+  font: 700 var(--text-caption)/1.3 var(--font-numeric);
+  white-space: nowrap;
+}
+.milestone-link {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--control-min-size);
+  padding: 0.2rem 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-accent);
+  font: 650 var(--text-small)/1.35 var(--font-sans);
+  text-align: start;
   text-decoration: underline;
   text-underline-offset: 0.2em;
   cursor: pointer;
 }
+.milestone-link:focus-visible,
 .detail-open:focus-visible,
-.list-toggle:focus-visible {
+.epoch-more summary:focus-visible {
   outline: 3px solid var(--color-focus);
-  outline-offset: 3px;
+  outline-offset: 2px;
 }
-/* Transformative records get their own band and an explicit editorial reason. */
-.epoch-markers {
-  margin: 0 0 1.5rem;
-  padding: 1rem 1rem 0.9rem;
-  border: 2px solid var(--color-ink);
-  border-inline-start-width: 6px;
-  background: color-mix(in srgb, var(--color-ochre-paper) 18%, var(--color-surface-raised));
-}
-.epoch-markers h4 {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  margin: 0 0 0.7rem;
-  padding-block-end: 0.35rem;
-  border-block-end: 1px solid var(--color-border-strong);
-  font: 700 0.8rem/1.4 var(--font-mono);
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-}
-.marker-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
-  gap: 0.85rem;
-  margin: 0;
-  padding: 0;
-  list-style: none;
-}
-.era-marker {
-  display: grid;
-  align-content: start;
-  gap: 0.35rem;
-  min-inline-size: 0;
-}
-.era-marker.is-approx .record-card {
-  outline: 1px dashed var(--color-ink-muted);
-  outline-offset: -1px;
-}
-.marker-note {
-  margin: 0;
-  padding-inline-start: 0.6rem;
-  border-inline-start: 3px solid var(--color-accent);
+.milestone-note {
+  grid-column: 2;
   color: var(--color-ink-muted);
   font: var(--text-small)/1.5 var(--font-serif);
 }
-.marker-note strong {
+.epoch-more {
+  margin-top: 0.25rem;
+  font: var(--text-small)/1.5 var(--font-sans);
+}
+.epoch-more summary {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: var(--control-min-size);
   color: var(--color-ink);
+  font-weight: 600;
+  cursor: pointer;
 }
-/* A life is a bar inside the epoch; the card already carries the exact years. */
-.era-life {
-  position: relative;
-  display: block;
-  block-size: 0.3rem;
-  margin: 0.1rem 0 0;
-  background: color-mix(in srgb, var(--color-ink) 10%, transparent);
-}
-.era-life > span {
-  position: absolute;
-  inset-block: 0;
-  background: var(--color-ink);
-}
-.era-temporal-note {
-  margin: 0;
-  padding-inline-start: 0.45rem;
-  border-inline-start: 2px solid var(--color-border-strong);
-  color: var(--color-ink-muted);
-  font: 0.7rem/1.45 var(--font-mono);
-}
-.era-temporal-note--participation {
-  border-inline-start-color: var(--color-accent);
-  color: var(--color-ink);
-}
-.epoch-lists {
+.epoch-more__body {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
-  gap: 1.25rem;
+  gap: 0.65rem;
+  margin-top: 0.25rem;
+  padding: 0.45rem 0 0;
+  border: 0;
+  background: transparent;
 }
-/* When one side has nothing, the other uses the whole width instead of leaving a hole. */
-.epoch-lists.is-single {
-  grid-template-columns: 1fr;
-}
-.epoch-list h4 {
-  display: flex;
-  justify-content: space-between;
-  gap: 1rem;
-  margin: 0 0 0.5rem;
-  padding-block-end: 0.25rem;
-  border-block-end: 1px solid var(--color-border-strong);
-  font: 500 var(--text-caption)/1.4 var(--font-mono);
-  letter-spacing: 0.08em;
+.epoch-more__group h5 {
+  margin: 0 0 0.45rem;
+  color: var(--color-ink-muted);
+  font: 700 var(--text-caption)/1.3 var(--font-mono);
+  letter-spacing: 0.05em;
   text-transform: uppercase;
 }
-.alive-list {
-  display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(100%, 11rem), 1fr));
-  gap: 0.35rem;
+.epoch-more__list {
   margin: 0;
   padding: 0;
   list-style: none;
+  display: grid;
+  gap: 0.35rem;
 }
-.dated-list li.is-approx {
-  outline: 1px dashed var(--color-ink-muted);
-  outline-offset: -1px;
+.epoch-more__list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.65rem;
 }
-.list-toggle {
-  margin-block-start: 0.5rem;
+.milestone-kind,
+.era-temporal-note {
+  color: var(--color-ink-muted);
+  font: var(--text-caption)/1.4 var(--font-serif);
+}
+.detail-open {
+  justify-self: start;
   min-block-size: var(--control-min-size);
-  padding: 0.4rem 0.9rem;
-  border: 2px solid var(--color-ink);
+  padding: 0.3rem 0.7rem;
+  border: 1px solid var(--color-ink);
   background: var(--color-canvas);
   color: var(--color-ink);
-  font: 650 var(--text-small)/1.2 var(--font-sans);
+  font: 600 var(--text-caption)/1.3 var(--font-sans);
   cursor: pointer;
 }
+@media (hover: hover) and (pointer: fine) {
+  .detail-open:hover {
+    background: var(--color-ink);
+    color: var(--color-canvas);
+  }
+}
 .era-note {
-  margin: 0;
-  padding: 0.75rem 1.25rem;
+  margin: 1.25rem 0 0;
+  padding-top: 0.75rem;
   border-top: 1px solid var(--color-border-strong);
   color: var(--color-ink-muted);
-  font: var(--text-caption)/1.5 var(--font-mono);
+  font: var(--text-caption)/1.5 var(--font-serif);
 }
-@media (hover: hover) and (pointer: fine) {
-  .epoch-row:hover .epoch-title {
-    text-decoration: underline;
-    text-underline-offset: 0.18em;
+@media (max-width: 40rem) {
+  .era-epoch {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.5rem;
   }
-}
-@media (max-width: 760px) {
-  .era-header {
-    grid-template-columns: 1fr;
+  .epoch-content {
+    padding-left: 0.75rem;
   }
-  .epoch-row {
-    grid-template-columns: 1fr auto;
+  .epoch-highlights li {
+    grid-template-columns: minmax(0, 1fr);
   }
-  .epoch-years {
-    grid-column: 1 / -1;
-  }
-  .epoch-band {
-    grid-column: 1 / -1;
-    margin-block-start: 0.15rem;
-  }
-  .epoch-indicator {
-    grid-column: 2;
-    grid-row: 1;
-  }
-  .era-filters {
-    padding-inline: 1rem;
-  }
-  .epoch-body__inner {
-    padding-inline: 1rem;
-  }
-  .epoch-row {
-    padding-inline: 2.5rem 1rem;
-  }
-  .era-epoch::before {
-    inset-inline-start: 1rem;
-  }
-  .era-epoch::after {
-    inset-inline-start: 0.66rem;
-  }
-  .epoch-markers {
-    padding-inline: 0.85rem;
+  .milestone-note {
+    grid-column: 1;
   }
 }

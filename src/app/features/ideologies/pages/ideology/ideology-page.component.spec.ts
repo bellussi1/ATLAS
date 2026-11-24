@@ -15,6 +15,10 @@ import socialDemocraciaPage from '../../../../../../content/ideologies/social-de
 import { IdeologyPageComponent } from './ideology-page.component';
 
 describe('Ideology reading states', () => {
+  afterEach(() => {
+    localStorage.removeItem('atlas.study.v1.social-democracia');
+  });
+
   it('shows a loading state, recoverable error and retries without leaving the route', async () => {
     const response = new Subject<IdeologyDossier | null>();
     let requests = 0;
@@ -81,5 +85,69 @@ describe('Ideology reading states', () => {
       'Sem datas estruturadas.',
     );
     expect(root.querySelector('#epocas .era-chart')).toBeNull();
+  });
+
+  it('merges consecutive entity and exploration blocks in a chapter into a single entity-gallery without duplicates', () => {
+    const parsed = validateIdeologyDossier(
+      socialDemocraciaPage,
+      socialDemocraciaGraph,
+      methodologyKnowledgeGraph,
+    );
+    const page = structuredClone(parsed.page);
+    const intro = page.chapters[0];
+    if (!intro) throw new Error('first chapter missing from social-democracia page');
+    const sourceId = parsed.supplement.sources[0]?.id ?? 'source-1';
+    intro.blocks = [
+      {
+        type: 'entities',
+        mode: 'thinkers',
+        entityIds: ['person-eduard-bernstein', 'person-karl-kautsky'],
+        notes: { 'person-eduard-bernstein': 'Nota 1' },
+      },
+      {
+        type: 'entities',
+        mode: 'concepts',
+        entityIds: ['person-karl-kautsky', 'wiki-topic-ferdinand-lassalle'],
+        notes: { 'wiki-topic-ferdinand-lassalle': 'Nota 2' },
+      },
+      {
+        type: 'explorations',
+        mode: 'schools',
+        items: [
+          {
+            id: 'exp-critica-teste',
+            title: 'Crítica de teste',
+            kicker: 'Crítica de teste · 1899',
+            summary: 'Resumo curto da crítica.',
+            paragraphs: ['Parágrafo explicativo.'],
+            sourceIds: [sourceId],
+            entityIds: ['person-eduard-bernstein'],
+            classification: 'tese atribuída',
+          },
+        ],
+      },
+    ];
+    const dossier = validateIdeologyDossier(page, parsed.supplement, methodologyKnowledgeGraph);
+
+    TestBed.configureTestingModule({
+      providers: [
+        ...provideContentFixture(),
+        provideRouter(routes),
+        { provide: PLATFORM_ID, useValue: 'server' },
+        {
+          provide: IdeologyRepository,
+          useValue: { loadIdeology: () => of(dossier) },
+        },
+      ],
+    });
+    const fixture = TestBed.createComponent(IdeologyPageComponent);
+    fixture.detectChanges();
+    const root = fixture.nativeElement as HTMLElement;
+    const chapterEl = root.querySelector(`#${intro.anchor}`)!;
+    const galleries = chapterEl.querySelectorAll('.entity-gallery');
+    expect(galleries).toHaveLength(1);
+    const cards = galleries[0].querySelectorAll('button[appRecordCard]');
+    expect(cards).toHaveLength(4);
+    expect(galleries[0].querySelectorAll('button.exploration-card')).toHaveLength(1);
   });
 });

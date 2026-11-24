@@ -33,6 +33,27 @@
           </p>
         }
       </div>
+      <div class="review-self-check" role="group" aria-label="Autoavaliação do capítulo">
+        <span class="review-self-check__label">Como foi sua lembrança?</span>
+        <div class="review-self-check__actions">
+          <button
+            type="button"
+            class="self-check-btn self-check-btn--mastered"
+            [attr.aria-pressed]="status() === 'mastered'"
+            (click)="mark('mastered')"
+          >
+            <app-icon name="check" /> Fixei
+          </button>
+          <button
+            type="button"
+            class="self-check-btn self-check-btn--review"
+            [attr.aria-pressed]="status() === 'review'"
+            (click)="mark('review')"
+          >
+            <app-icon name="history" /> Revisar depois
+          </button>
+        </div>
+      </div>
     }
   </section>
 

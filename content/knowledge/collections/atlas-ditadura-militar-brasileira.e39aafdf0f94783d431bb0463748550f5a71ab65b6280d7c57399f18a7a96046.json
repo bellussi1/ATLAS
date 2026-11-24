@@ -4,7 +4,7 @@
   "title": "Ditadura militar brasileira: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-bloqueio-de-berlim",
     "wiki-topic-eva-peron",
@@ -649,7 +649,12 @@
         "Real y Pontificia Universidad de San Gerónimo de la Habana"
       ],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1728,
+        "endYear": null,
+        "precision": "year",
+        "label": "1728–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [

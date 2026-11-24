@@ -1,21 +1,19 @@
-import { Component, computed, input, signal, viewChild } from '@angular/core';
+import { Component, computed, input, signal } from '@angular/core';
 import type { PositionClaim } from '@ideologies/models/ideology-page.schema';
-import { positionAxes, positionAxis, type PositionAxisId } from '@ideologies/models/position-axes';
+import { positionAxes, type PositionAxisId } from '@ideologies/models/position-axes';
 import {
   axisDescription,
   type AxisEstimate,
   axisInterpretation,
   axisShortInterpretation,
   confidenceSummary,
-  estimateEntity,
-  largestPairDifference,
+  estimateAxis,
   statusLabel,
 } from '@ideologies/utils/positions';
 import { KnowledgeContextDirective } from '@shared/directives/knowledge-context/knowledge-context.directive';
-import { CardCarouselComponent } from '@shared/ui/card-carousel/card-carousel.component';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 
-/** A source as the position card needs it: title to read, link and edition to verify. */
+/** A source as the position row needs it: title to read, link and edition to verify. */
 export interface PositionSource {
   id: string;
   title: string;
@@ -32,36 +30,45 @@ interface ClaimView {
   sources: PositionSource[];
 }
 
-interface AxisView {
+export interface SpectrumEntry {
+  id: string;
+  title: string;
   axis: AxisEstimate;
-  label: string;
-  shortLabel: string;
-  poleLow: string;
-  poleHigh: string;
   statusLabel: string;
-  interpretation: string;
   shortInterpretation: string;
+  interpretation: string;
   confidence: string;
   description: string;
   claims: ClaimView[];
 }
 
-interface EntityView {
-  id: string;
-  title: string;
-  evidence: AxisView[];
-  hidden: string[];
-  selected: AxisView | null;
+export interface AxisComparison {
+  id: PositionAxisId;
+  label: string;
+  short: string;
+  low: string;
+  high: string;
+  entries: SpectrumEntry[];
+  missing: string[];
+  spread: number;
+}
+
+function positionScore(axis: AxisEstimate): number {
+  return axis.value ?? ((axis.low ?? 0) + (axis.high ?? 0)) / 2;
+}
+
+function format(value: number): string {
+  return value.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
 }
 
 /**
- * Estimated positions on analytic axes. Each card leads with the record and one selected
- * axis; other axes are one chip away, the claims stay behind a disclosure, and axes with
- * no sourced claim are listed without a value.
+ * Axis-first comparative spectrum of estimated positions: lets the reader compare thinkers
+ * and currents side-by-side on one analytic scale at a time, with sources behind a hairline
+ * disclosure and unsourced axes reported explicitly without neutral placeholders.
  */
 @Component({
   selector: 'app-positions-estimate',
-  imports: [AtlasIconComponent, KnowledgeContextDirective, CardCarouselComponent],
+  imports: [AtlasIconComponent, KnowledgeContextDirective],
   templateUrl: './positions-estimate.component.html',
   styleUrl: './positions-estimate.component.scss',
 })
@@ -71,127 +78,98 @@ export class PositionsEstimateComponent {
   /** Source records used by the claims, shown as links next to each statement. */
   readonly sources = input<readonly PositionSource[]>([]);
 
-  private readonly carousel = viewChild(CardCarouselComponent);
-  /** Axis chosen on each card; null means the strongest axis for that record. */
-  private readonly selectedAxes = signal<Record<string, PositionAxisId>>({});
+  readonly selectedAxisId = signal<PositionAxisId | null>(null);
 
-  readonly rows = computed<EntityView[]>(() => {
+  readonly axes = computed<AxisComparison[]>(() => {
     const sourceById = new Map(this.sources().map((source) => [source.id, source]));
-    const selected = this.selectedAxes();
-    return this.entities().map((entity) => {
-      const axes = estimateEntity(this.claims(), entity.id);
-      const evidence = axes
-        .filter((axis) => axis.status !== 'insuficiente')
-        .map((axis) => this.axisView(entity, axis, sourceById));
-      const selectedId = selected[entity.id];
-      const selectedAxis =
-        evidence.find((item) => item.axis.axisId === selectedId) ?? this.primaryAxis(evidence);
-      return {
-        id: entity.id,
-        title: entity.title,
-        evidence,
-        hidden: axes
-          .filter((axis) => axis.status === 'insuficiente')
-          .map((axis) => positionAxis(axis.axisId).label),
-        selected: selectedAxis,
-      };
-    });
+    const allClaims = this.claims();
+    const entities = this.entities();
+    const out: AxisComparison[] = [];
+
+    for (const config of positionAxes) {
+      const entries: SpectrumEntry[] = [];
+      const missing: string[] = [];
+
+      for (const entity of entities) {
+        const axis = estimateAxis(allClaims, entity.id, config.id);
+        if (axis.status === 'insuficiente') {
+          missing.push(entity.title);
+          continue;
+        }
+        const own = allClaims.filter(
+          (claim) => claim.entityId === entity.id && claim.axisId === config.id,
+        );
+        entries.push({
+          id: entity.id,
+          title: entity.title,
+          axis,
+          statusLabel: statusLabel(axis),
+          shortInterpretation: axisShortInterpretation(axis),
+          interpretation: axisInterpretation(axis),
+          confidence: confidenceSummary(own),
+          description: axisDescription(entity.title, axis),
+          claims: own.map((claim) => ({
+            id: claim.id,
+            statement: claim.statement,
+            classification: claim.classification,
+            confidence: claim.confidence,
+            value: format(claim.value),
+            sources: claim.sourceIds.map(
+              (id) => sourceById.get(id) ?? { id, title: id, url: null, edition: null },
+            ),
+          })),
+        });
+      }
+
+      if (!entries.length) continue;
+
+      entries.sort((a, b) => positionScore(a.axis) - positionScore(b.axis));
+      const spread =
+        entries.length > 1
+          ? positionScore(entries[entries.length - 1].axis) - positionScore(entries[0].axis)
+          : 0;
+
+      out.push({
+        id: config.id,
+        label: config.label,
+        short: config.short,
+        low: config.low,
+        high: config.high,
+        entries,
+        missing,
+        spread,
+      });
+    }
+
+    return out;
   });
 
-  /** The two records that differ most on a shared axis, compared without a new selector. */
-  readonly comparison = computed(() => {
-    const rows = this.rows();
-    const pair = largestPairDifference(
-      rows.map((row) => ({ id: row.id, axes: row.evidence.map((item) => item.axis) })),
+  readonly activeAxis = computed<AxisComparison | null>(() => {
+    const available = this.axes();
+    if (!available.length) return null;
+    const chosen = this.selectedAxisId();
+    if (chosen) {
+      const match = available.find((axis) => axis.id === chosen);
+      if (match) return match;
+    }
+    const claimCount = (axis: AxisComparison) =>
+      axis.entries.reduce((sum, entry) => sum + entry.claims.length, 0);
+    return (
+      [...available].sort(
+        (a, b) =>
+          b.entries.length - a.entries.length ||
+          b.spread - a.spread ||
+          claimCount(b) - claimCount(a),
+      )[0] ?? available[0]
     );
-    if (!pair) return null;
-    const firstRow = rows.find((row) => row.id === pair.first);
-    const secondRow = rows.find((row) => row.id === pair.second);
-    const first = firstRow?.evidence.find((item) => item.axis.axisId === pair.axisId);
-    const second = secondRow?.evidence.find((item) => item.axis.axisId === pair.axisId);
-    if (!firstRow || !secondRow || !first || !second) return null;
-    return {
-      axis: positionAxis(pair.axisId),
-      first: { row: firstRow, item: first },
-      second: { row: secondRow, item: second },
-    };
   });
 
-  selectAxis(entityId: string, axisId: PositionAxisId): void {
-    this.selectedAxes.update((current) => ({ ...current, [entityId]: axisId }));
-  }
-
-  /** Brings a record to the start of the carousel without leaving the page. */
-  showCard(entityId: string): void {
-    const index = this.rows().findIndex((row) => row.id === entityId);
-    if (index >= 0) this.carousel()?.goTo(index);
+  selectAxis(axisId: PositionAxisId): void {
+    this.selectedAxisId.set(axisId);
   }
 
   /** Percentage along the track, from the first pole (left) to the second (right). */
   pct(value: number | null): number {
     return value === null ? 0 : ((value + 1) / 2) * 100;
   }
-
-  private axisView(
-    entity: { id: string; title: string },
-    axis: AxisEstimate,
-    sourceById: ReadonlyMap<string, PositionSource>,
-  ): AxisView {
-    const config = positionAxis(axis.axisId);
-    const own = this.claims().filter(
-      (claim) => claim.entityId === entity.id && claim.axisId === axis.axisId,
-    );
-    return {
-      axis,
-      label: config.label,
-      shortLabel: config.short,
-      poleLow: config.low,
-      poleHigh: config.high,
-      statusLabel: statusLabel(axis),
-      interpretation: axisInterpretation(axis),
-      shortInterpretation: axisShortInterpretation(axis),
-      confidence: confidenceSummary(own),
-      description: axisDescription(entity.title, axis),
-      claims: own.map((claim) => this.claimView(claim, sourceById)),
-    };
-  }
-
-  private claimView(
-    claim: PositionClaim,
-    sourceById: ReadonlyMap<string, PositionSource>,
-  ): ClaimView {
-    return {
-      id: claim.id,
-      statement: claim.statement,
-      classification: claim.classification,
-      confidence: claim.confidence,
-      value: format(claim.value),
-      sources: claim.sourceIds.map(
-        (id) => sourceById.get(id) ?? { id, title: id, url: null, edition: null },
-      ),
-    };
-  }
-
-  /** The axis that carries the most information: widest interval, then most sources. */
-  private primaryAxis(evidence: AxisView[]): AxisView | null {
-    const order = (item: AxisView) =>
-      positionAxes.findIndex((axis) => axis.id === item.axis.axisId);
-    return (
-      [...evidence].sort(
-        (a, b) =>
-          rangeOf(b.axis) - rangeOf(a.axis) ||
-          b.axis.sources - a.axis.sources ||
-          b.axis.claims - a.axis.claims ||
-          order(a) - order(b),
-      )[0] ?? null
-    );
-  }
-}
-
-function rangeOf(axis: AxisEstimate): number {
-  return (axis.high ?? 0) - (axis.low ?? 0);
-}
-
-function format(value: number): string {
-  return value.toLocaleString('pt-BR', { maximumFractionDigits: 2 });
 }

@@ -4,7 +4,7 @@
   "title": "Adam Smith: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-cambridge",
     "wiki-topic-contrarreforma",
@@ -490,7 +490,12 @@
         "Oxbridge"
       ],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1209,
+        "endYear": null,
+        "precision": "year",
+        "label": "1209–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -536,7 +541,12 @@
       "summary": "A Universidade de Edimburgo é um centro de ensino e pesquisa na cidade de Edimburgo, Reino Unido, fundado em 1583 segundo o artigo. Tem cerca de 24.000 estudantes e está entre as mais antigas universidades da Escócia. O artigo atribui sua fundação ao bispo Robert Reide e registra uma carta real de Jaime VI em 1582. É membro do Grupo Russell, do Grupo Coimbra, da LERU e da Universitas 21. Importa por sua história e pela posição em classificações internacionais citadas no texto.",
       "aliases": ["University of Edinburgh"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1582,
+        "endYear": null,
+        "precision": "year",
+        "label": "1582–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -593,7 +603,12 @@
       "summary": "Instituição pública de pesquisa sediada em Glasgow, na Escócia, fundada por bula papal em 1451. Integrou o Iluminismo Escocês no século XVIII, junto com Edimburgo, Aberdeen e St Andrews. Desde 1870 tem campus principal em Gilmorehill, e sua biblioteca está entre as maiores e mais antigas da Europa. Faz parte da Universitas 21 e do Grupo Russell, e seus ex-alunos incluem Adam Smith e James Watt.",
       "aliases": ["University of Glasgow"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1451,
+        "endYear": null,
+        "precision": "year",
+        "label": "1451–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [

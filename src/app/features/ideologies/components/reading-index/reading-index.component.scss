@@ -5,14 +5,14 @@
   display: block;
   min-width: 0;
   align-self: start;
-  padding: 0 0.5rem 0.5rem 0;
+  padding: 0;
 }
-/* The index fills the visible height on desktop and never scrolls itself: the chapter list does. */
+/* The index hugs its content up to the viewport height; only the chapter list scrolls if taller. */
 @media (min-width: 901px) {
   :host {
     display: flex;
     flex-direction: column;
-    height: calc(100dvh - var(--header-offset, 0px) - 1rem - 1rem);
+    max-height: calc(100dvh - var(--header-offset, 0px) - 2rem);
     overflow: hidden;
   }
 }
@@ -21,7 +21,7 @@
   --swatch: var(--color-accent);
   display: flex;
   flex-direction: column;
-  height: 100%;
+  max-height: 100%;
   min-height: 0;
   border: 2px solid var(--color-ink);
   background: var(--color-canvas);
@@ -92,7 +92,7 @@ progress::-moz-progress-bar {
   overscroll-behavior: contain;
 }
 .desktop-nav {
-  flex: 1 1 auto;
+  flex: 0 1 auto;
   min-height: 0;
   /* The list gives way to the controls below it: it scrolls instead of pushing them out. */
   overflow-y: auto;
@@ -116,8 +116,11 @@ progress::-moz-progress-bar {
   border-top: 0;
 }
 :is(.desktop-nav, .sheet-list) a.index-act {
+  align-items: center;
   justify-content: space-between;
+  gap: 0.5rem;
   min-height: 2rem;
+  padding: 0.45rem 0.75rem;
   border-top: 2px solid var(--color-ink);
   background: var(--color-surface-subtle);
   font: 600 var(--text-caption)/1.2 var(--font-mono);
@@ -125,6 +128,9 @@ progress::-moz-progress-bar {
   text-transform: uppercase;
 }
 :is(.desktop-nav, .sheet-list) a.index-act small {
+  flex: none;
+  white-space: nowrap;
+  text-align: end;
   font-weight: 400;
   letter-spacing: 0;
   text-transform: none;
@@ -174,6 +180,7 @@ a[aria-current='location'] .chapter-number[data-shape='2'] {
 }
 
 .chapter-title {
+  flex: 1 1 auto;
   min-width: 0;
   overflow-wrap: anywhere;
 }
@@ -182,6 +189,46 @@ a[aria-current='location'] .chapter-number[data-shape='2'] {
   margin-top: 0.1rem;
   color: var(--color-ink-muted);
   font: var(--text-caption)/1.4 var(--font-mono);
+}
+.study-badge {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.9rem;
+}
+.study-badge--mastered {
+  color: var(--color-cartographic);
+}
+.study-badge--review {
+  color: var(--color-ochre-strong);
+}
+.study-summary {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.35rem 0.5rem;
+  padding: 0.45rem 0.75rem;
+  border-bottom: 1px solid var(--color-border-strong);
+  background: var(--color-surface-raised);
+  font: var(--text-caption)/1.3 var(--font-mono);
+}
+.study-summary__count {
+  color: var(--color-ink-muted);
+}
+.review-jump {
+  min-block-size: var(--control-min-size);
+  padding: 0.25rem 0.55rem;
+  border: 1px solid var(--color-ochre-strong);
+  background: var(--color-canvas);
+  color: var(--color-ochre-strong);
+  font: 650 var(--text-caption)/1.2 var(--font-sans);
+  cursor: pointer;
+}
+.review-jump:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
 }
 
 .index-controls {

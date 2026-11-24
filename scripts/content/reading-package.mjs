@@ -128,6 +128,40 @@ export function buildReadingPackage({
 
   const allEntityIds = new Set([...referencedEntityIds, ...hoverEntityIds]);
 
+  for (const atlas of graph.atlases) {
+    const includeAtlas = requiredAtlasIds.has(atlas.id);
+    for (const entity of atlas.entities) {
+      if (!includeAtlas && !allEntityIds.has(entity.id)) continue;
+      for (const countryId of entity.regimeProfile?.countryIds ?? []) {
+        allEntityIds.add(countryId);
+      }
+    }
+  }
+
+  const allProfileEvidenceIds = new Set();
+  for (const atlas of graph.atlases) {
+    const includeAtlas = requiredAtlasIds.has(atlas.id);
+    for (const entity of atlas.entities) {
+      if (!includeAtlas && !allEntityIds.has(entity.id)) continue;
+      for (const evidenceId of entity.countryProfile?.evidenceIds ?? []) {
+        allProfileEvidenceIds.add(evidenceId);
+      }
+      for (const classification of entity.regimeProfile?.classifications ?? []) {
+        for (const evidenceId of classification.evidenceIds ?? []) {
+          allProfileEvidenceIds.add(evidenceId);
+        }
+      }
+    }
+  }
+
+  for (const atlas of graph.atlases) {
+    for (const evidence of atlas.evidences ?? []) {
+      if (allProfileEvidenceIds.has(evidence.id) || referencedEvidenceIds.has(evidence.id)) {
+        referencedSourceIds.add(evidence.sourceId);
+      }
+    }
+  }
+
   const atlases = [];
   for (const atlas of graph.atlases) {
     if (requiredAtlasIds.has(atlas.id)) {
@@ -152,7 +186,9 @@ export function buildReadingPackage({
     const profileEvidenceIds = new Set(
       entities.flatMap((entity) => [
         ...(entity.countryProfile?.evidenceIds ?? []),
-        ...(entity.regimeProfile?.evidenceIds ?? []),
+        ...(entity.regimeProfile?.classifications ?? []).flatMap(
+          (classification) => classification.evidenceIds ?? [],
+        ),
       ]),
     );
     const claims = atlas.claims.filter(
@@ -164,6 +200,7 @@ export function buildReadingPackage({
     const evidenceIds = new Set([
       ...claims.flatMap((claim) => claim.evidenceIds ?? []),
       ...profileEvidenceIds,
+      ...allProfileEvidenceIds,
       ...referencedEvidenceIds,
     ]);
     const evidences = (atlas.evidences ?? []).filter((evidence) => evidenceIds.has(evidence.id));
@@ -183,7 +220,7 @@ export function buildReadingPackage({
         referencedAssetIds.has(asset.id) ||
         (asset.entityId ? referencedEntityIds.has(asset.entityId) : false),
     );
-    if (entities.length || sources.length || assetLicenses.length) {
+    if (entities.length || evidences.length || sources.length || assetLicenses.length) {
       atlases.push({
         ...atlas,
         entities,

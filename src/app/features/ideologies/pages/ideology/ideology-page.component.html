@@ -56,7 +56,10 @@
             </p>
           </header>
           @if (chapter.question) {
-            <p class="chapter-question">{{ chapter.question }}</p>
+            <aside class="study-cue" aria-label="Pergunta-guia do capítulo">
+              <span class="study-cue__label">Pergunta-guia</span>
+              <p class="chapter-question">{{ chapter.question }}</p>
+            </aside>
           }
           <div class="chapter-narrative" data-reading-column>
             @for (paragraph of chapter.narrative; track $index) {
@@ -78,22 +81,30 @@
               {{ chapter.gap }}
             </p>
           }
-          @for (block of chapter.blocks; track $index; let blockIndex = $index) {
-            @if (block.type === 'argument') {
+          @for (group of blockGroups(chapter); track $index) {
+            @if (group.kind === 'gallery') {
+              <app-ideology-block
+                [block]="group.items[0].block"
+                [extraGalleryBlocks]="group.items.slice(1)"
+                [dossier]="state().dossier!"
+                [blockId]="group.items[0].blockId"
+                [mediaPlan]="mediaPlan()"
+              />
+            } @else if (group.block.type === 'argument') {
               <details class="chapter-aside">
                 <summary>{{ 'ideologyPage.asideSummary' | t }}</summary>
                 <app-ideology-block
-                  [block]="block"
+                  [block]="group.block"
                   [dossier]="state().dossier!"
-                  [blockId]="chapter.id + '-' + blockIndex"
+                  [blockId]="group.blockId"
                   [mediaPlan]="mediaPlan()"
                 />
               </details>
             } @else {
               <app-ideology-block
-                [block]="block"
+                [block]="group.block"
                 [dossier]="state().dossier!"
-                [blockId]="chapter.id + '-' + blockIndex"
+                [blockId]="group.blockId"
                 [mediaPlan]="mediaPlan()"
               />
             }
@@ -115,7 +126,12 @@
             </p>
           }
           @if (reviews()[index]; as review) {
-            <app-chapter-review [review]="review" [chapterTitle]="chapter.title" />
+            <app-chapter-review
+              [review]="review"
+              [chapterTitle]="chapter.title"
+              [status]="chapterStudyStatus(chapter.anchor)"
+              (statusChanged)="setChapterStudyStatus(chapter.anchor, $event)"
+            />
           }
           @if (chapter.sourceIds.length && !bibliographyCovers(chapter)) {
             <details class="chapter-sources">

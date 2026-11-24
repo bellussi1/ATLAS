@@ -4,7 +4,7 @@
   "title": "Verbetes citados: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-1871",
     "wiki-topic-1945",
@@ -2443,17 +2443,22 @@
       "id": "wiki-topic-alemanha-ocidental",
       "slug": "alemanha-ocidental",
       "title": "Alemanha Ocidental",
-      "summary": "A Alemanha Ocidental foi o país que ocupava a parte ocidental da Alemanha entre 23 de maio de 1949 e a reunificação em 3 de outubro de 1990, período da Guerra Fria em que integrou o bloco ocidental. Foi formada a partir de onze estados das zonas de ocupação americana, britânica e francesa, e Bonn foi sua capital provisória. O verbete é relevante por tratar da sua recuperação econômica nos anos 1950, da sua adesão a organizações ocidentais e do processo que levou à reunificação com a Alemanha Oriental.",
+      "summary": "A Alemanha Ocidental foi o país que ocupava a parte ocidental da Alemanha entre 23 de maio de 1949 e a reunificação em 3 de outubro de 1990, período da Guerra Fria em que integrou o bloco ocidental. Foi formada a partir de onze estados das zonas de ocupação americana, britânica e francesa, e Bonn foi sua capital provisória. Sua trajetória envolve a recuperação econômica nos anos 1950, a adesão a organizações ocidentais e o processo que levou à reunificação com a Alemanha Oriental.",
       "aliases": ["República de Bonn", "República de Bona"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": { "startYear": 1949, "endYear": 1990, "precision": "range", "label": null },
+      "temporalExtent": {
+        "startYear": 1949,
+        "endYear": 1990,
+        "precision": "range",
+        "label": "1949–1990"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
         {
           "heading": "Resumo",
           "paragraphs": [
-            "A Alemanha Ocidental foi o país que ocupava a parte ocidental da Alemanha entre 23 de maio de 1949 e a reunificação em 3 de outubro de 1990, período da Guerra Fria em que integrou o bloco ocidental. Foi formada a partir de onze estados das zonas de ocupação americana, britânica e francesa, e Bonn foi sua capital provisória. O verbete é relevante por tratar da sua recuperação econômica nos anos 1950, da sua adesão a organizações ocidentais e do processo que levou à reunificação com a Alemanha Oriental."
+            "A Alemanha Ocidental foi o país que ocupava a parte ocidental da Alemanha entre 23 de maio de 1949 e a reunificação em 3 de outubro de 1990, período da Guerra Fria em que integrou o bloco ocidental. Foi formada a partir de onze estados das zonas de ocupação americana, britânica e francesa, e Bonn foi sua capital provisória. Sua trajetória envolve a recuperação econômica nos anos 1950, a adesão a organizações ocidentais e o processo que levou à reunificação com a Alemanha Oriental."
           ]
         },
         {
@@ -2491,20 +2496,34 @@
         "attribution": "Texto da Wikipédia (pt), revisão 71771501, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "country",
+      "placeType": "regime",
+      "placeCategory": "state",
       "coordinates": {
         "lat": 50.7339,
         "lon": 7.0997,
         "source": "Wikidata (P625)",
         "url": "https://www.wikidata.org/wiki/Q713750",
         "retrievedAt": "2026-11-23"
+      },
+      "regimeProfile": {
+        "countryIds": ["wiki-topic-alemanha"],
+        "periodNote": "O recorte de 1949–1990 designa a República Federal da Alemanha durante a divisão da Guerra Fria, entre a Lei Fundamental de 23 de maio de 1949 e a reunificação em 3 de outubro de 1990. Trata-se de fase histórica da mesma ordem constitucional vigente.",
+        "classifications": [
+          {
+            "label": "Estado federal democrático e social de direito",
+            "attribution": "Lei Fundamental da República Federal da Alemanha (Grundgesetz), 23 de maio de 1949, arts. 20 e 28",
+            "edition": "GHDI (German Historical Institute Washington) — texto originário de 1949",
+            "limits": "Autodescrição constitucional aplicada aos estados ocidentais (e estatuto especial de Berlim Ocidental) entre 1949 e 1990; entre 1949 e 1955 vigorou o Estatuto de Ocupação aliado.",
+            "evidenceIds": ["ev-regime2-08"]
+          }
+        ]
       }
     },
     {
       "id": "wiki-topic-alemanha-oriental",
       "slug": "alemanha-oriental",
       "title": "Alemanha Oriental",
-      "summary": "A República Democrática Alemã (RDA), chamada comumente de Alemanha Oriental, existiu entre 1949 e 1990 na zona de ocupação soviética, integrando o Bloco Oriental durante a Guerra Fria. Era governada pelo Partido Socialista Unificado e tinha economia planificada centralmente. Construiu o Muro de Berlim em 1961 e se dissolveu com a reunificação alemã em 3 de outubro de 1990. O artigo a apresenta como caso central para entender a divisão da Alemanha, o regime comunista e o processo de reunificação.",
+      "summary": "A República Democrática Alemã (RDA), chamada comumente de Alemanha Oriental, existiu entre 1949 e 1990 na zona de ocupação soviética, integrando o Bloco Oriental durante a Guerra Fria. Era governada pelo Partido Socialista Unificado e tinha economia planificada centralmente. Construiu o Muro de Berlim em 1961 e se dissolveu com a reunificação alemã em 3 de outubro de 1990. Esse percurso tornou-se caso central para compreender a divisão da Alemanha, o regime comunista e o processo de reunificação.",
       "aliases": [
         "República Democrática Alemã",
         "German Democratic Republic",
@@ -2515,14 +2534,19 @@
         "PSU"
       ],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": { "startYear": 1949, "endYear": 1990, "precision": "range", "label": null },
+      "temporalExtent": {
+        "startYear": 1949,
+        "endYear": 1990,
+        "precision": "range",
+        "label": "1949–1990"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
         {
           "heading": "Resumo",
           "paragraphs": [
-            "A República Democrática Alemã (RDA), chamada comumente de Alemanha Oriental, existiu entre 1949 e 1990 na zona de ocupação soviética, integrando o Bloco Oriental durante a Guerra Fria. Era governada pelo Partido Socialista Unificado e tinha economia planificada centralmente. Construiu o Muro de Berlim em 1961 e se dissolveu com a reunificação alemã em 3 de outubro de 1990. O artigo a apresenta como caso central para entender a divisão da Alemanha, o regime comunista e o processo de reunificação."
+            "A República Democrática Alemã (RDA), chamada comumente de Alemanha Oriental, existiu entre 1949 e 1990 na zona de ocupação soviética, integrando o Bloco Oriental durante a Guerra Fria. Era governada pelo Partido Socialista Unificado e tinha economia planificada centralmente. Construiu o Muro de Berlim em 1961 e se dissolveu com a reunificação alemã em 3 de outubro de 1990. Esse percurso tornou-se caso central para compreender a divisão da Alemanha, o regime comunista e o processo de reunificação."
           ]
         },
         {
@@ -2554,13 +2578,27 @@
         "attribution": "Texto da Wikipédia (pt), revisão 72627392, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "country",
+      "placeType": "regime",
+      "placeCategory": "state",
       "coordinates": {
         "lat": 52.052,
         "lon": 12.389,
         "source": "Wikidata (P625)",
         "url": "https://www.wikidata.org/wiki/Q16957",
         "retrievedAt": "2026-11-23"
+      },
+      "regimeProfile": {
+        "countryIds": ["wiki-topic-alemanha"],
+        "periodNote": "O recorte de 1949–1990 abrange a República Democrática Alemã da fundação em 7 de outubro de 1949 até sua dissolução e incorporação à República Federal em 3 de outubro de 1990.",
+        "classifications": [
+          {
+            "label": "República declarada (1949) / Estado socialista sob liderança constitucional do SED (1968)",
+            "attribution": "Constituição da República Democrática Alemã de 7 de outubro de 1949 (art. 1º) e revisão constitucional de 1968",
+            "edition": "GHDI (German Historical Institute Washington), Vol. 8",
+            "limits": "Autodescrição constitucional inicial em vocabulário unitário parlamentar; na prática política e na Carta de 1968 consolidou-se o domínio hegemônico do Partido Socialista Unificado (SED).",
+            "evidenceIds": ["ev-regime2-09"]
+          }
+        ]
       }
     },
     {
@@ -2626,6 +2664,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73348320, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 51,
@@ -2635,7 +2674,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "DE",
-      "isoNumeric": "276"
+      "isoNumeric": "276",
+      "countryProfile": {
+        "officialName": "República Federal da Alemanha",
+        "territorialScope": "Recorte estatal da República Federal da Alemanha na Lei Fundamental consolidada, organizada como federação de 16 estados (Länder) enumerados no Preâmbulo, sem mapa de fronteiras históricas.",
+        "identityNote": "A República Federal da Alemanha contemporânea não se confunde com governos em exercício nem com formações históricas anteriores, como o Império Alemão, a República de Weimar ou a divisão estatal até 1990.",
+        "evidenceIds": ["ev-mapa2-07"]
+      }
     },
     {
       "id": "wiki-topic-alfabetizacao",
@@ -9166,6 +9211,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73348414, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 35.8447,
@@ -9175,7 +9221,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "CN",
-      "isoNumeric": "156"
+      "isoNumeric": "156",
+      "countryProfile": {
+        "officialName": "República Popular da China",
+        "territorialScope": "Recorte estatal da República Popular da China na Constituição vigente, estruturada administrativamente em províncias, regiões autônomas, municípios diretamente subordinados ao Governo Central e regiões administrativas especiais, sem mapa de disputas territoriais.",
+        "identityNote": "A República Popular da China, proclamada em 1949, não se confunde com governos ou administrações em exercício nem com formações políticas anteriores, como as dinastias imperiais e a República da China de 1912–1949.",
+        "evidenceIds": ["ev-mapa2-11"]
+      }
     },
     {
       "id": "wiki-topic-ciclo-economico",
@@ -9720,7 +9772,14 @@
         "attribution": "Texto da Wikipédia (pt), revisão 69350711, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "site"
+      "placeCategory": "site",
+      "coordinates": {
+        "lat": -25.4289,
+        "lon": -50.0058,
+        "source": "Wikidata (P625 — Palmeira, PR)",
+        "url": "https://www.wikidata.org/wiki/Q2039438",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-colonia-de-plymouth",
@@ -17476,7 +17535,7 @@
       "summary": "Os Estados Unidos da América são uma república constitucional federal formada por 50 estados e pelo Distrito de Colúmbia, situada na região central da América do Norte, com territórios no Caribe e no Pacífico. O artigo descreve sua fundação pelas treze colônias britânicas, cuja Declaração de Independência foi emitida em 4 de julho de 1776, e a adoção da Constituição em 1787. Trata também da expansão territorial, da Guerra de Secessão, da ascensão como potência mundial e da Guerra Fria. Importa por ser a maior economia nacional do mundo e por ter papel central na política internacional.",
       "aliases": ["Estados Unidos da América", "United States of America", "EUA", "USA"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente. Cobertura parcial da fonte.",
-      "temporalExtent": { "startYear": 1776, "endYear": null, "precision": "year", "label": null },
+      "temporalExtent": null,
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -17510,6 +17569,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73348141, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 39.8282,
@@ -17519,7 +17579,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "US",
-      "isoNumeric": "840"
+      "isoNumeric": "840",
+      "countryProfile": {
+        "officialName": "Estados Unidos da América",
+        "territorialScope": "Recorte estatal da união federal regida pela Constituição dos Estados Unidos da América de 1787 e suas emendas, abrangendo os estados federados, o distrito federal e demais jurisdições constitucionalmente previstas, sem mapa de fronteiras.",
+        "identityNote": "Os Estados Unidos da América não se confundem com governos em exercício nem com as colônias originais ou com a estrutura confederada anterior à Constituição de 1787.",
+        "evidenceIds": ["ev-mapa2-10"]
+      }
     },
     {
       "id": "wiki-topic-estonia",
@@ -19148,7 +19214,7 @@
       "summary": "A França é um Estado unitário da Europa Ocidental, com ilhas e territórios ultramarinos em outros continentes. Sua história se estende de vestígios pré-históricos até a República atual, passando pelo reino franco, pela monarquia, pela Revolução de 1789 e pelas Repúblicas do século XIX e XX. O artigo a apresenta como membro fundador da União Europeia e da ONU, e como membro permanente do Conselho de Segurança. Também descreve seu peso econômico, militar e cultural, sua organização administrativa e sua política.",
       "aliases": ["República Francesa", "France", "French Republic"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente. Cobertura parcial da fonte.",
-      "temporalExtent": { "startYear": 843, "endYear": null, "precision": "year", "label": null },
+      "temporalExtent": null,
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -19175,6 +19241,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73310228, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 47,
@@ -19184,7 +19251,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "FR",
-      "isoNumeric": "250"
+      "isoNumeric": "250",
+      "countryProfile": {
+        "officialName": "República Francesa",
+        "territorialScope": "Recorte estatal da república unitária e descentralizada segundo a Constituição de 1958 vigente, abrangendo comunas, departamentos, regiões, coletividades de estatuto particular e coletividades ultramarinas, sem representar disputas territoriais.",
+        "identityNote": "A França como país não se confunde com suas distintas constituições republicanas, regimes históricos ou administrações governamentais.",
+        "evidenceIds": ["ev-mapa2-05"]
+      }
     },
     {
       "id": "wiki-topic-francisco-franco",
@@ -19793,7 +19866,12 @@
       "summary": "A Fundação Fernando Henrique Cardoso é uma organização brasileira, antes chamada Instituto Fernando Henrique Cardoso, que preserva documentos do governo de Fernando Henrique Cardoso e produz conhecimento sobre desenvolvimento e democracia. Foi lançada em 2002 e inaugurada em 2004, na sede do antigo Automóvel Clube de São Paulo. Tornou-se fundação em 2010. Importa por seus programas educativos e pela presença em rankings de think tanks.",
       "aliases": ["Fundação FHC", "Instituto Fernando Henrique Cardoso"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 2002,
+        "endYear": null,
+        "precision": "year",
+        "label": "2002–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -23574,7 +23652,12 @@
         "Zweites Reich"
       ],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente. Cobertura parcial da fonte.",
-      "temporalExtent": { "startYear": 1871, "endYear": 1918, "precision": "range", "label": null },
+      "temporalExtent": {
+        "startYear": 1871,
+        "endYear": 1918,
+        "precision": "range",
+        "label": "1871–1918"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -23599,7 +23682,7 @@
         {
           "heading": "Bibliografia",
           "paragraphs": [
-            "O artigo lista, entre suas fontes, o Ravenstein's Atlas of the German Empire."
+            "Entre as obras cartográficas e de referência associadas ao período figura o Ravenstein's Atlas of the German Empire."
           ]
         }
       ],
@@ -23619,6 +23702,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73056391, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "regime",
       "placeCategory": "state",
       "coordinates": {
         "lat": 52.5186,
@@ -23626,6 +23710,19 @@
         "source": "Wikidata (P625)",
         "url": "https://www.wikidata.org/wiki/Q43287",
         "retrievedAt": "2026-11-23"
+      },
+      "regimeProfile": {
+        "countryIds": ["wiki-topic-alemanha"],
+        "periodNote": "O recorte de 1871–1918 delimita o Império Alemão desde a Constituição de 16 de abril de 1871 até a abdicação imperial em novembro de 1918. Distingue-se da República de Weimar e da República Federal contemporânea.",
+        "classifications": [
+          {
+            "label": "Monarquia constitucional federativa com executivo não parlamentar",
+            "attribution": "Constituição do Império Alemão (Verfassung des Deutschen Reiches), 16 de abril de 1871, arts. 1º, 11, 15 e 20",
+            "edition": "GHDI (German Historical Institute Washington), Vol. 4",
+            "limits": "Autodescrição jurídico-constitucional da arquitetura federativa; não havia responsabilidade ministerial perante o Reichstag até as reformas de outubro de 1918.",
+            "evidenceIds": ["ev-regime2-06"]
+          }
+        ]
       }
     },
     {
@@ -23687,17 +23784,22 @@
       "id": "wiki-topic-imperio-do-brasil",
       "slug": "imperio-do-brasil",
       "title": "Império do Brasil",
-      "summary": "O Império do Brasil foi um Estado monárquico constitucional parlamentar que existiu no século XIX, com sede no Rio de Janeiro, e teve dois imperadores, Pedro I e Pedro II. Surgiu após a proclamação da independência em 7 de setembro de 1822, reconhecida por Portugal em 1825, e terminou com o golpe de 15 de novembro de 1889, que instituiu a Primeira República. O artigo trata de sua política, da Regência, da Guerra do Paraguai, da escravidão, da demografia, da imigração e da nobreza, e mostra o papel central da monarquia e do parlamento na história nacional do período.",
+      "summary": "O Império do Brasil foi um Estado monárquico constitucional parlamentar que existiu no século XIX, com sede no Rio de Janeiro, e teve dois imperadores, Pedro I e Pedro II. Surgiu após a proclamação da independência em 7 de setembro de 1822, reconhecida por Portugal em 1825, e terminou com o golpe de 15 de novembro de 1889, que instituiu a Primeira República. A trajetória desse Estado abrange a política imperial, a Regência, a Guerra do Paraguai, a escravidão, a demografia, a imigração e a nobreza, evidenciando o papel central da monarquia e do parlamento na história nacional do período.",
       "aliases": ["Brasil Império", "Brasil Imperial", "Brasil Monárquico"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente. Cobertura parcial da fonte.",
-      "temporalExtent": { "startYear": 1822, "endYear": 1889, "precision": "range", "label": null },
+      "temporalExtent": {
+        "startYear": 1822,
+        "endYear": 1889,
+        "precision": "range",
+        "label": "1822–1889"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
         {
           "heading": "Resumo",
           "paragraphs": [
-            "O Império do Brasil foi um Estado monárquico constitucional parlamentar que existiu no século XIX, com sede no Rio de Janeiro, e teve dois imperadores, Pedro I e Pedro II. Surgiu após a proclamação da independência em 7 de setembro de 1822, reconhecida por Portugal em 1825, e terminou com o golpe de 15 de novembro de 1889, que instituiu a Primeira República. O artigo trata de sua política, da Regência, da Guerra do Paraguai, da escravidão, da demografia, da imigração e da nobreza, e mostra o papel central da monarquia e do parlamento na história nacional do período."
+            "O Império do Brasil foi um Estado monárquico constitucional parlamentar que existiu no século XIX, com sede no Rio de Janeiro, e teve dois imperadores, Pedro I e Pedro II. Surgiu após a proclamação da independência em 7 de setembro de 1822, reconhecida por Portugal em 1825, e terminou com o golpe de 15 de novembro de 1889, que instituiu a Primeira República. A trajetória desse Estado abrange a política imperial, a Regência, a Guerra do Paraguai, a escravidão, a demografia, a imigração e a nobreza, evidenciando o papel central da monarquia e do parlamento na história nacional do período."
           ]
         },
         {
@@ -23709,7 +23811,7 @@
         {
           "heading": "Controvérsias",
           "paragraphs": [
-            "Historiadores atribuem ao próprio imperador a principal responsabilidade pela dissolução da monarquia, segundo o artigo."
+            "Na historiografia sobre o fim do período imperial, há interpretações que atribuem ao próprio imperador parcela central de responsabilidade pela dissolução da monarquia."
           ]
         }
       ],
@@ -23729,6 +23831,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73213607, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "regime",
       "placeCategory": "state",
       "coordinates": {
         "lat": -22.9054,
@@ -23736,6 +23839,19 @@
         "source": "Wikidata (P625)",
         "url": "https://www.wikidata.org/wiki/Q217230",
         "retrievedAt": "2026-11-23"
+      },
+      "regimeProfile": {
+        "countryIds": ["country-brazil"],
+        "periodNote": "O recorte de 1822–1889 compreende o Estado monárquico brasileiro entre a proclamação da Independência e a proclamação da República. Não se confunde com a República brasileira subsequente nem com as mudanças internas entre Primeiro Reinado, Período Regencial e Segundo Reinado.",
+        "classifications": [
+          {
+            "label": "Monarquia constitucional hereditária e unitária (com Poder Moderador)",
+            "attribution": "Constituição Política do Império do Brazil, de 25 de março de 1824, artigos 1º, 3º, 4º, 10 e 98",
+            "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial normativo)",
+            "limits": "Autodescrição normativa do texto constitucional de 1824; a existência do Poder Moderador privativo do imperador e o voto censitário restringiam o alcance representativo, além da coexistência institucional com a escravidão até 1888.",
+            "evidenceIds": ["ev-regime2-01"]
+          }
+        ]
       }
     },
     {
@@ -24086,7 +24202,12 @@
       "summary": "A Independência do Brasil foi o processo de separação política entre o Reino do Brasil e o Reino de Portugal e Algarves, ocorrido entre 1821 e 1825, no contexto das revoluções liberais e das guerras napoleônicas. O processo envolveu disputas políticas, militares e diplomáticas e culminou na formação do Império do Brasil. Convencionalmente é associada ao Grito do Ipiranga, em 7 de setembro de 1822, mas o artigo ressalta que a separação foi gradual, com confrontos armados em diversas províncias e negociações até o reconhecimento formal em 1825.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1822,
+        "endYear": null,
+        "precision": "year",
+        "label": "1822"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -24172,6 +24293,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73205343, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 22.8,
@@ -24181,7 +24303,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "IN",
-      "isoNumeric": "356"
+      "isoNumeric": "356",
+      "countryProfile": {
+        "officialName": "República da Índia",
+        "territorialScope": "Recorte estatal da República da Índia como União de Estados prevista no artigo 1º da Constituição, compreendendo os Estados e os Territórios da União listados no First Schedule, sem mapa de fronteiras ou disputas.",
+        "identityNote": "A República da Índia contemporânea, constituída sob a Carta de 1950, não se confunde com governos em exercício nem com formações históricas anteriores, como o domínio colonial britânico ou os Estados pré-independência.",
+        "evidenceIds": ["ev-mapa2-12"]
+      }
     },
     {
       "id": "wiki-topic-indice-de-desenvolvimento-humano",
@@ -25517,7 +25645,7 @@
       "id": "wiki-topic-italia-fascista",
       "slug": "italia-fascista",
       "title": "Itália Fascista",
-      "summary": "Itália Fascista é o período da história da Itália em que o governo de Benito Mussolini, líder do Duce, e o movimento fascista dominaram o país. O regime surgiu após a Primeira Guerra Mundial, com a Marcha sobre Roma em outubro de 1922, e evoluiu para uma ditadura com partido único, censura, polícia secreta e corporativismo. O artigo a apresenta como o principal exemplo do fascismo italiano, que influenciou outros movimentos no século XX. Sua trajetória termina com a intervenção na Segunda Guerra Mundial, a derrota militar e a execução de Mussolini em 1945.",
+      "summary": "Itália Fascista é o período da história da Itália em que o governo de Benito Mussolini, o Duce, e o movimento fascista dominaram o país. O regime surgiu após a Primeira Guerra Mundial, com a Marcha sobre Roma em outubro de 1922, e evoluiu para uma ditadura com partido único, censura, polícia secreta e corporativismo. Consolidou-se como o principal exemplo do fascismo italiano, influenciando outros movimentos no século XX. Sua trajetória termina com a intervenção na Segunda Guerra Mundial, a derrota militar e a execução de Mussolini em 1945.",
       "aliases": [
         "regime de Mussolini",
         "ditadura fascista",
@@ -25525,14 +25653,19 @@
         "ditadura de Benito Mussolini"
       ],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": { "startYear": 1922, "endYear": 1943, "precision": "range", "label": null },
+      "temporalExtent": {
+        "startYear": 1922,
+        "endYear": 1943,
+        "precision": "range",
+        "label": "1922–1943"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
         {
           "heading": "Resumo",
           "paragraphs": [
-            "Itália Fascista é o período da história da Itália em que o governo de Benito Mussolini, líder do Duce, e o movimento fascista dominaram o país. O regime surgiu após a Primeira Guerra Mundial, com a Marcha sobre Roma em outubro de 1922, e evoluiu para uma ditadura com partido único, censura, polícia secreta e corporativismo. O artigo a apresenta como o principal exemplo do fascismo italiano, que influenciou outros movimentos no século XX. Sua trajetória termina com a intervenção na Segunda Guerra Mundial, a derrota militar e a execução de Mussolini em 1945."
+            "Itália Fascista é o período da história da Itália em que o governo de Benito Mussolini, o Duce, e o movimento fascista dominaram o país. O regime surgiu após a Primeira Guerra Mundial, com a Marcha sobre Roma em outubro de 1922, e evoluiu para uma ditadura com partido único, censura, polícia secreta e corporativismo. Consolidou-se como o principal exemplo do fascismo italiano, influenciando outros movimentos no século XX. Sua trajetória termina com a intervenção na Segunda Guerra Mundial, a derrota militar e a execução de Mussolini em 1945."
           ]
         }
       ],
@@ -25552,7 +25685,28 @@
         "attribution": "Texto da Wikipédia (pt), revisão 71517564, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "state"
+      "placeType": "regime",
+      "placeCategory": "state",
+      "coordinates": {
+        "lat": 41.8931,
+        "lon": 12.4828,
+        "source": "Wikidata (P36/P625 — Roma)",
+        "url": "https://www.wikidata.org/wiki/Q220",
+        "retrievedAt": "2026-11-23"
+      },
+      "regimeProfile": {
+        "countryIds": ["wiki-topic-italia"],
+        "periodNote": "O recorte de 1922–1943 designa o período do regime fascista no Reino da Itália desde outubro de 1922 até a destituição de Benito Mussolini em 25 de julho de 1943. Não compreende a República Social Italiana (1943–1945) nem a República Italiana contemporânea.",
+        "classifications": [
+          {
+            "label": "Ditadura de partido único sob manutenção formal do Statuto Albertino",
+            "attribution": "Istituto della Enciclopedia Italiana (Treccani), Dizionario di Storia (2010), verbete 'Fascismo'",
+            "edition": "Enciclopedia Treccani — Dizionario di Storia (acesso aberto; paráfrase atribuída)",
+            "limits": "Classificação historiográfica atribuída; juridicamente o regime não revogou formalmente o Statuto Albertino de 1848, esvaziando-o por leis excepcionais de 1925–1928 e pela supressão da oposição partidária.",
+            "evidenceIds": ["ev-regime2-05"]
+          }
+        ]
+      }
     },
     {
       "id": "wiki-topic-italia",
@@ -25561,7 +25715,7 @@
       "summary": "A Itália é uma república parlamentar unitária no centro-sul da Europa, com capital em Roma. O artigo a apresenta como Estado unitário formado em 1861, quando a maioria dos estados da península foi unida sob o rei da Sardenha Vítor Emanuel II. Após a Segunda Guerra Mundial, tornou-se república em 1946, por referendo. O país aparece como membro fundador da Comunidade Econômica Europeia, em 1957, e como integrante da OTAN desde 1949 e das Nações Unidas desde 1955. O texto também a descreve como uma das principais potências médias do mundo e como membro do G7 e do G20.",
       "aliases": ["República Italiana", "Italy"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente. Cobertura parcial da fonte.",
-      "temporalExtent": { "startYear": 1946, "endYear": null, "precision": "year", "label": null },
+      "temporalExtent": null,
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -25604,6 +25758,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73348175, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 42.5,
@@ -25613,7 +25768,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "IT",
-      "isoNumeric": "380"
+      "isoNumeric": "380",
+      "countryProfile": {
+        "officialName": "República Italiana",
+        "territorialScope": "Recorte estatal da República Italiana na Constituição vigente, organizada como república una e indivisível constituída por municípios, províncias, cidades metropolitanas, 20 regiões e o Estado, sem mapa de fronteiras históricas.",
+        "identityNote": "A República Italiana contemporânea não se confunde com governos em exercício nem com formações políticas anteriores na península, como o Reino da Itália ou os Estados pré-unitários.",
+        "evidenceIds": ["ev-mapa2-08"]
+      }
     },
     {
       "id": "wiki-topic-itamar-franco",
@@ -34539,7 +34700,12 @@
       "summary": "A Organização Latino-Americana de Solidariedade (OLAS) foi criada em agosto de 1967, em Cuba, por iniciativa de Salvador Allende. Reunia movimentos revolucionários e anti-imperialistas da América Latina que, em maior ou menor medida, compartilhavam as propostas estratégicas da Revolução Cubana. Após a Conferência Tricontinental de 1966, defendeu a luta armada e a guerra de guerrilhas como caminho para estender a revolução.",
       "aliases": ["OLAS"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1967,
+        "endYear": 1967,
+        "precision": "year",
+        "label": "1967"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -37955,7 +38121,12 @@
       "summary": "O Plano Real foi um programa de estabilização e reformas econômicas iniciado em 27 de fevereiro de 1994, com a Medida Provisória nº 434, durante o governo Itamar Franco. Ele instituiu a Unidade Real de Valor (URV), iniciou a desindexação da economia e previu a nova moeda, o real, lançada em 1º de julho de 1994. Sua idealização e execução reuniram economistas sob a coordenação do ministro da Fazenda Fernando Henrique Cardoso.",
       "aliases": ["Programa Real", "Real Plan"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1994,
+        "endYear": null,
+        "precision": "year",
+        "label": "1994–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -39915,7 +40086,14 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73081538, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "state"
+      "placeCategory": "state",
+      "coordinates": {
+        "lat": 52.5167,
+        "lon": 13.3833,
+        "source": "Wikidata (P36/P625 — Berlim)",
+        "url": "https://www.wikidata.org/wiki/Q64",
+        "retrievedAt": "2026-11-23"
+      }
     },
     {
       "id": "wiki-topic-pseudociencia",
@@ -41227,6 +41405,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73348335, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 54.6,
@@ -41236,7 +41415,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "GB",
-      "isoNumeric": "826"
+      "isoNumeric": "826",
+      "countryProfile": {
+        "officialName": "Reino Unido da Grã-Bretanha e Irlanda do Norte",
+        "territorialScope": "Recorte estatal contemporâneo do Estado soberano europeu formado por Inglaterra, Escócia, País de Gales e Irlanda do Norte, com ordenamento constitucional não codificado e devolução assimétrica de poderes, sem representar disputas territoriais.",
+        "identityNote": "A identidade estatal do Reino Unido distingue-se dos gabinetes governamentais, das composições parlamentares e das configurações territoriais anteriores à legislação de 1927.",
+        "evidenceIds": ["ev-mapa2-06", "ev-mapa2-13"]
+      }
     },
     {
       "id": "wiki-topic-religiao",
@@ -41355,7 +41540,12 @@
       "summary": "A República de Weimar foi o período da história alemã entre 9 de novembro de 1918 e 23 de março de 1933, quando foi uma república federal constitucional. Seu nome informal deriva da cidade de Weimar, onde a assembleia constituinte se reuniu e estabeleceu o governo. Surgiu após a derrota na Primeira Guerra Mundial e a Revolução de Novembro, enfrentou hiperinflação, extremismo político e a Grande Depressão, e terminou com a ascensão de Adolf Hitler ao poder e a criação de uma ditadura de partido único.",
       "aliases": ["Reich Alemão", "Weimar Republic"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente. Cobertura parcial da fonte.",
-      "temporalExtent": { "startYear": 1918, "endYear": 1933, "precision": "range", "label": null },
+      "temporalExtent": {
+        "startYear": 1918,
+        "endYear": 1933,
+        "precision": "range",
+        "label": "1918–1933"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -41394,6 +41584,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73112343, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "regime",
       "placeCategory": "state",
       "coordinates": {
         "lat": 52.52,
@@ -41401,6 +41592,19 @@
         "source": "Wikidata (P625)",
         "url": "https://www.wikidata.org/wiki/Q41304",
         "retrievedAt": "2026-11-23"
+      },
+      "regimeProfile": {
+        "countryIds": ["wiki-topic-alemanha"],
+        "periodNote": "O recorte de 1918–1933 compreende o regime republicano alemão entre novembro de 1918 e o início de 1933 (nomeação de Hitler e Lei de Plenos Poderes). Não se confunde com o Império anterior nem com o regime nazista.",
+        "classifications": [
+          {
+            "label": "República democrática federal parlamentar com presidência plebiscitária",
+            "attribution": "Constituição do Reich Alemão (Weimarer Reichsverfassung), 11 de agosto de 1919, arts. 1º, 41, 48 e 54",
+            "edition": "The Avalon Project (Yale Law School) — tradução oficial histórica em domínio público",
+            "limits": "Autodescrição normativa do texto de 1919; a partir de 1930 os gabinetes passaram a governar recorrendo amplamente a decretos de emergência do Artigo 48.",
+            "evidenceIds": ["ev-regime2-07"]
+          }
+        ]
       }
     },
     {
@@ -42881,6 +43085,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73273679, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "country",
       "placeCategory": "country",
       "coordinates": {
         "lat": 66.4167,
@@ -42890,7 +43095,13 @@
         "retrievedAt": "2026-11-23"
       },
       "isoAlpha2": "RU",
-      "isoNumeric": "643"
+      "isoNumeric": "643",
+      "countryProfile": {
+        "officialName": "Federação da Rússia",
+        "territorialScope": "Recorte estatal da Federação da Rússia na Constituição de 1993, organizada como Estado federal composto por repúblicas, territórios, regiões, cidades de importância federal, região autônoma e distritos autônomos, sem mapa de disputas territoriais.",
+        "identityNote": "A Federação da Rússia contemporânea não se confunde com governos em exercício nem com formações históricas anteriores, como o Império Russo e a União das Repúblicas Socialistas Soviéticas.",
+        "evidenceIds": ["ev-mapa2-09"]
+      }
     },
     {
       "id": "wiki-topic-sacro-imperio-romano-germanico",
@@ -45608,7 +45819,12 @@
       "summary": "A Terceira República Francesa foi o regime republicano que vigorou na França entre 1870 e 1940. Surgiu após a derrota na Guerra Franco-Prussiana e regeu-se pela Constituição de 1875. Enfrentou disputas sobre a restauração monárquica, a separação entre Igreja e Estado e forte polarização política. Terminou com o armistício de 1940 assinado após a invasão alemã, e foi o governo francês de maior duração desde 1789.",
       "aliases": ["Terceira República", "Troisième République"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": { "startYear": 1870, "endYear": 1940, "precision": "range", "label": null },
+      "temporalExtent": {
+        "startYear": 1870,
+        "endYear": 1940,
+        "precision": "range",
+        "label": "1870–1940"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -45647,6 +45863,7 @@
         "attribution": "Texto da Wikipédia (pt), revisão 72790910, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "regime",
       "placeCategory": "state",
       "coordinates": {
         "lat": 48.8703,
@@ -45654,6 +45871,19 @@
         "source": "Wikidata (P625)",
         "url": "https://www.wikidata.org/wiki/Q70802",
         "retrievedAt": "2026-11-23"
+      },
+      "regimeProfile": {
+        "countryIds": ["wiki-topic-franca"],
+        "periodNote": "O recorte de 1870–1940 estende-se da proclamação da República em 4 de setembro de 1870 até a concessão de plenos poderes em 10 de julho de 1940. Trata-se de regime histórico distinto da Quinta República vigente desde 1958.",
+        "classifications": [
+          {
+            "label": "República parlamentar bicameral regida pelas Leis Constitucionais de 1875",
+            "attribution": "Leis Constitucionais francesas de 24–25 de fevereiro e 16 de julho de 1875",
+            "edition": "Digithèque MJP (Université de Perpignan) — textos constitucionais históricos",
+            "limits": "Autodescrição fundada em três leis orgânicas sem declaração própria de direitos; na prática institucional pós-1877 consolidou-se forte predomínio da Câmara dos Deputados, mantendo exclusão eleitoral feminina até 1944 e domínio colonial.",
+            "evidenceIds": ["ev-regime2-04"]
+          }
+        ]
       }
     },
     {
@@ -46948,7 +47178,7 @@
       "id": "wiki-topic-uniao-sovietica",
       "slug": "uniao-sovietica",
       "title": "União Soviética",
-      "summary": "A União Soviética, oficialmente União das Repúblicas Socialistas Soviéticas (URSS), foi um Estado socialista localizado no norte da Eurásia, com capital em Moscou. Formada em 30 de dezembro de 1922 a partir de repúblicas soviéticas da Rússia, Ucrânia, Bielorrússia e Transcaucásia, foi governada em regime unipartidário pelo Partido Comunista da União Soviética e dissolvida em 1991. O artigo a apresenta como resultado da Revolução Russa de 1917 e como potência central da Guerra Fria, com destaque para as lideranças de Lenin, Stalin, Khrushchov, Brejnev e Gorbachev.",
+      "summary": "A União Soviética, oficialmente União das Repúblicas Socialistas Soviéticas (URSS), foi um Estado socialista localizado no norte da Eurásia, com capital em Moscou. Formada em 30 de dezembro de 1922 a partir de repúblicas soviéticas da Rússia, Ucrânia, Bielorrússia e Transcaucásia, foi governada em regime unipartidário pelo Partido Comunista da União Soviética e dissolvida em 1991. Emergiu como resultado da Revolução Russa de 1917 e tornou-se potência central da Guerra Fria, sob as lideranças de Lenin, Stalin, Khrushchov, Brejnev e Gorbachev.",
       "aliases": [
         "URSS",
         "União das Repúblicas Socialistas Soviéticas",
@@ -46957,14 +47187,19 @@
         "CCCP"
       ],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente. Cobertura parcial da fonte.",
-      "temporalExtent": { "startYear": 1922, "endYear": 1991, "precision": "range", "label": null },
+      "temporalExtent": {
+        "startYear": 1922,
+        "endYear": 1991,
+        "precision": "range",
+        "label": "1922–1991"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
         {
           "heading": "Resumo",
           "paragraphs": [
-            "A União Soviética, oficialmente União das Repúblicas Socialistas Soviéticas (URSS), foi um Estado socialista localizado no norte da Eurásia, com capital em Moscou. Formada em 30 de dezembro de 1922 a partir de repúblicas soviéticas da Rússia, Ucrânia, Bielorrússia e Transcaucásia, foi governada em regime unipartidário pelo Partido Comunista da União Soviética e dissolvida em 1991. O artigo a apresenta como resultado da Revolução Russa de 1917 e como potência central da Guerra Fria, com destaque para as lideranças de Lenin, Stalin, Khrushchov, Brejnev e Gorbachev."
+            "A União Soviética, oficialmente União das Repúblicas Socialistas Soviéticas (URSS), foi um Estado socialista localizado no norte da Eurásia, com capital em Moscou. Formada em 30 de dezembro de 1922 a partir de repúblicas soviéticas da Rússia, Ucrânia, Bielorrússia e Transcaucásia, foi governada em regime unipartidário pelo Partido Comunista da União Soviética e dissolvida em 1991. Emergiu como resultado da Revolução Russa de 1917 e tornou-se potência central da Guerra Fria, sob as lideranças de Lenin, Stalin, Khrushchov, Brejnev e Gorbachev."
           ]
         },
         {
@@ -46996,13 +47231,27 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73328692, CC BY-SA 4.0"
       },
       "kind": "place",
-      "placeCategory": "country",
+      "placeType": "regime",
+      "placeCategory": "state",
       "coordinates": {
         "lat": 65,
         "lon": 90,
         "source": "Wikidata (P625)",
         "url": "https://www.wikidata.org/wiki/Q15180",
         "retrievedAt": "2026-11-23"
+      },
+      "regimeProfile": {
+        "countryIds": ["wiki-topic-russia"],
+        "periodNote": "O recorte de 1922–1991 delimita a União das Repúblicas Socialistas Soviéticas do Tratado de Criação (dezembro de 1922) até sua dissolução formal em dezembro de 1991. Distingue-se da Federação da Rússia pós-1991 e do Império Russo anterior a 1917.",
+        "classifications": [
+          {
+            "label": "União federal de repúblicas socialistas soviéticas sob direção do Partido Comunista",
+            "attribution": "Constituição da URSS de 5 de dezembro de 1936, arts. 1º, 13 e 126",
+            "edition": "Marxists Internet Archive — tradução histórica em acesso aberto",
+            "limits": "Autodescrição normativa do ordenamento de 1936; ao longo de 1922–1991 o regime atravessou fases distintas (NEP, estalinismo, pós-1953 e perestroika) sob sistema de partido único.",
+            "evidenceIds": ["ev-regime2-10"]
+          }
+        ]
       }
     },
     {
@@ -49503,7 +49752,12 @@
       "summary": "Foi a designação do órgão diretivo de um movimento patriota francês constituído no início de 1788, que conspirou contra Jacques Necker, ministro das finanças de Luís XVI. Entre seus integrantes estavam Sieyès, Mirabeau, La Fayette e Condorcet, e as reuniões eram feitas em casa de Duport. O artigo associa o grupo à produção de panfletos que inflamaram os espíritos contra o Antigo Regime nas vésperas da Revolução Francesa, e o descreve como tendo papel importante no desenrolar dela.",
       "aliases": ["Club des Trente"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1788,
+        "endYear": 1789,
+        "precision": "range",
+        "label": "1788–1789"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -49603,7 +49857,12 @@
       "summary": "Programa de transferências condicionais criado em 2007 pela Municipalidade de Nova York, apontado como pioneiro nos Estados Unidos e inspirado no Bolsa Família brasileiro. Foi uma das principais iniciativas do prefeito Michael R. Bloomberg e contou com parceiros como fundações e a AIG. Foi encerrado em agosto de 2010, em vista de poucos resultados na saúde e na educação das famílias atendidas.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 2007,
+        "endYear": 2010,
+        "precision": "range",
+        "label": "2007–2010"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -56949,6 +57208,111 @@
       "url": "https://www.academia.org.br/academicos/celso-furtado/biografia",
       "edition": "Academia Brasileira de Letras — perfil biográfico institucional (paráfrase atribuída)",
       "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-05",
+      "title": "Constitution du 4 octobre 1958 — texte consolidé",
+      "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000571356",
+      "edition": "Légifrance (República Francesa); texto promulgado em 4 de outubro de 1958 em redação consolidada vigente (ato oficial normativo)",
+      "publicationDate": "1958-10-04"
+    },
+    {
+      "id": "src-mapa2-06",
+      "title": "Royal and Parliamentary Titles Act 1927 (1927 Chapter 4)",
+      "url": "https://www.legislation.gov.uk/ukpga/Geo5/17-18/4",
+      "edition": "The National Archives (legislation.gov.uk); Royal Assent em 12 de abril de 1927 (ato oficial normativo)",
+      "publicationDate": "1927-04-12"
+    },
+    {
+      "id": "src-mapa2-13",
+      "title": "Devolution of powers to Scotland, Wales and Northern Ireland",
+      "url": "https://www.gov.uk/guidance/devolution-of-powers-to-scotland-wales-and-northern-ireland",
+      "edition": "GOV.UK (Governo do Reino Unido), guia institucional oficial (documentação institucional pública)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-07",
+      "title": "Grundgesetz für die Bundesrepublik Deutschland — texto consolidado",
+      "url": "https://www.gesetze-im-internet.de/gg/",
+      "edition": "Ministério Federal da Justiça da Alemanha / Gesetze im Internet; texto consolidado da Lei Fundamental de 23 de maio de 1949 (ato oficial normativo)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-08",
+      "title": "Costituzione della Repubblica Italiana — texto consolidado",
+      "url": "https://www.senato.it/istituzione/la-costituzione",
+      "edition": "Senato della Repubblica; texto constitucional consolidado (em vigor desde 1º de janeiro de 1948) (ato oficial normativo)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-09",
+      "title": "Constitution of the Russian Federation — edição oficial em inglês",
+      "url": "https://eng.constitution.kremlin.ru/",
+      "edition": "Portal oficial da Presidência da Federação da Rússia (eng.constitution.kremlin.ru); tradução oficial em inglês da Constituição (ato oficial normativo)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-10",
+      "title": "The Constitution of the United States: A Transcription",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript",
+      "edition": "National Archives and Records Administration (U.S.); transcrição oficial do texto de 17 de setembro de 1787 (ato oficial normativo)",
+      "publicationDate": "1787-09-17"
+    },
+    {
+      "id": "src-mapa2-11",
+      "title": "Constitution of the People's Republic of China — tradução oficial em inglês",
+      "url": "https://english.www.gov.cn/archive/lawsregulations/201911/20/content_5454127.htm",
+      "edition": "Portal oficial do Governo da República Popular da China (english.www.gov.cn); texto consolidado da Constituição de 1982 com emendas até 2018 (ato oficial normativo)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-mapa2-12",
+      "title": "Constitution of India — repositório oficial",
+      "url": "https://legislative.gov.in/constitution-of-india/",
+      "edition": "Legislative Department, Ministry of Law and Justice, Government of India; texto constitucional consolidado (ato oficial normativo)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-regime2-04",
+      "title": "Lois constitutionnelles de 1875 (IIIe République)",
+      "url": "https://mjp.univ-perp.fr/france/co1875.htm",
+      "edition": "Digithèque MJP (Université de Perpignan) — textos constitucionais franceses de 1875 em domínio público normativo",
+      "publicationDate": "1875-02-25"
+    },
+    {
+      "id": "src-regime2-05",
+      "title": "Fascismo — Dizionario di Storia (Treccani)",
+      "url": "https://www.treccani.it/enciclopedia/fascismo_(Dizionario-di-Storia)/",
+      "edition": "Istituto della Enciclopedia Italiana — Dizionario di Storia (2010), verbete em acesso público (paráfrase atribuída)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-regime2-06",
+      "title": "Constitution of the German Empire (April 16, 1871)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/ghdi:document-1826",
+      "edition": "German History in Documents and Images (GHDI), Vol. 4 — German Historical Institute Washington (acesso aberto; ato oficial histórico)",
+      "publicationDate": "1871-04-16"
+    },
+    {
+      "id": "src-regime2-08",
+      "title": "Basic Law for the Federal Republic of Germany (May 23, 1949)",
+      "url": "https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/the-basic-law-for-the-federal-republic-of-germany-may-23-1949",
+      "edition": "GHDI (German Historical Institute Washington), Vol. 8 — texto originário de 23 de maio de 1949 (ato oficial histórico)",
+      "publicationDate": "1949-05-23"
+    },
+    {
+      "id": "src-regime2-09",
+      "title": "Constitution of the German Democratic Republic (October 7, 1949)",
+      "url": "https://germanhistorydocs.org/en/occupation-and-the-emergence-of-two-states-1945-1961/ghdi:document-2859",
+      "edition": "GHDI (German Historical Institute Washington), Vol. 8 — texto constitucional histórico de 7 de outubro de 1949 em acesso aberto",
+      "publicationDate": "1949-10-07"
+    },
+    {
+      "id": "src-regime2-10",
+      "title": "1936 Constitution of the USSR — Marxists Internet Archive",
+      "url": "https://www.marxists.org/reference/archive/stalin/works/1936/12/05.htm",
+      "edition": "Marxists Internet Archive — tradução histórica em acesso aberto da Constituição soviética de 5 de dezembro de 1936",
+      "publicationDate": "1936-12-05"
     }
   ],
   "evidences": [
@@ -128365,6 +128729,125 @@
       "locator": "Biografia institucional de Celso Furtado na Academia Brasileira de Letras",
       "accessedAt": "2026-11-23",
       "note": "Registra a eleição para a Cadeira 11 em 1997, a criação da SUDENE e a atuação como ministro do Planejamento e ministro da Cultura."
+    },
+    {
+      "id": "ev-mapa2-05",
+      "sourceId": "src-mapa2-05",
+      "locator": "Artigo 1º e Título XII, Artigo 72",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Define a República Francesa e enumera as coletividades territoriais metropolitanas e ultramarinas."
+    },
+    {
+      "id": "ev-mapa2-06",
+      "sourceId": "src-mapa2-06",
+      "locator": "Section 2(1) e Section 2(2)",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Estabelece a denominação 'United Kingdom of Great Britain and Northern Ireland' na legislação parlamentar britânica."
+    },
+    {
+      "id": "ev-mapa2-13",
+      "sourceId": "src-mapa2-13",
+      "locator": "Estrutura de devolução para Escócia, País de Gales e Irlanda do Norte",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Descreve a distribuição assimétrica de competências legislativas e executivas entre o Parlamento britânico e os órgãos devolvidos."
+    },
+    {
+      "id": "ev-mapa2-07",
+      "sourceId": "src-mapa2-07",
+      "locator": "Preâmbulo e Artigo 20",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Enumera os dezesseis Länder da federação no Preâmbulo e define a República Federal da Alemanha como Estado federal democrático e social no Artigo 20."
+    },
+    {
+      "id": "ev-mapa2-08",
+      "sourceId": "src-mapa2-08",
+      "locator": "Artigos 1º, 5º, 114 e 131",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Define a República Italiana como una e indivisível e enumera municípios, províncias, cidades metropolitanas, vinte regiões e o Estado."
+    },
+    {
+      "id": "ev-mapa2-09",
+      "sourceId": "src-mapa2-09",
+      "locator": "Capítulo 1, Artigos 1º e 5º; Capítulo 3, Artigo 65",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Define a Federação da Rússia como Estado federal democrático com forma republicana de governo e enumera as categorias de sujeitos federativos."
+    },
+    {
+      "id": "ev-mapa2-10",
+      "sourceId": "src-mapa2-10",
+      "locator": "Preâmbulo, Artigo I, Seção 8, e Artigo IV, Seção 3",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Estabelece a denominação 'United States of America', prevê a sede do governo federal e regula a admissão de novos Estados e a administração de territórios."
+    },
+    {
+      "id": "ev-mapa2-11",
+      "sourceId": "src-mapa2-11",
+      "locator": "Artigos 1º, 30 e 31",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Define a República Popular da China, estabelece a divisão administrativa em províncias, regiões autônomas e municípios e prevê regiões administrativas especiais."
+    },
+    {
+      "id": "ev-mapa2-12",
+      "sourceId": "src-mapa2-12",
+      "locator": "Parte I, Artigo 1º e First Schedule",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Define a Índia como União de Estados composta pelos Estados e Territórios da União especificados no First Schedule."
+    },
+    {
+      "id": "ev-regime2-01",
+      "sourceId": "src-onda1b-constituicao-imperio-1824",
+      "locator": "Artigos 1º, 3º, 4º, 10 e 98 da Constituição Política do Império do Brazil de 25 de março de 1824",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Fundamenta a forma monárquica constitucional hereditária e o Poder Moderador no Império do Brasil."
+    },
+    {
+      "id": "ev-regime2-04",
+      "sourceId": "src-regime2-04",
+      "locator": "Loi du 25 février 1875 (arts. 1er–6) e Loi du 16 juillet 1875",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Institui o Legislativo bicameral e a responsabilidade solidária dos ministros perante as câmaras na Terceira República Francesa."
+    },
+    {
+      "id": "ev-regime2-05",
+      "sourceId": "src-regime2-05",
+      "locator": "Verbete 'Fascismo' (seções sobre ascesa al potere e regime dittatoriale, 1922–1943)",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Paráfrase atribuída documentando a consolidação da ditadura de partido único sob fachada monárquica do Statuto Albertino."
+    },
+    {
+      "id": "ev-regime2-06",
+      "sourceId": "src-regime2-06",
+      "locator": "Preâmbulo e Artigos 1º, 5º, 11, 15 e 20",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Define a federação sob presidência prussiana, com Imperador Alemão e Reichstag eleito sem controle parlamentar sobre o chanceler."
+    },
+    {
+      "id": "ev-regime2-07",
+      "sourceId": "src-onda1b-weimar-constitution-1919",
+      "locator": "Artigos 1º, 22, 41, 48 e 54 da Constituição de Weimar de 11 de agosto de 1919",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Fundamenta a arquitetura parlamentar e presidencial plebiscitária da Constituição de Weimar de 1919."
+    },
+    {
+      "id": "ev-regime2-08",
+      "sourceId": "src-regime2-08",
+      "locator": "Preâmbulo, Artigo 20, Artigo 23 e Artigo 146 (1949)",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Define a República Federal da Alemanha como Estado federal democrático e social até a reunificação de 1990."
+    },
+    {
+      "id": "ev-regime2-09",
+      "sourceId": "src-regime2-09",
+      "locator": "Parte A, Artigo 1º da Constituição da RDA de 1949",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Registra a forma constitucional declarada em 1949, posteriormente redefinida em 1968 sob papel dirigente do SED."
+    },
+    {
+      "id": "ev-regime2-10",
+      "sourceId": "src-regime2-10",
+      "locator": "Capítulos I–II (Artigos 1º, 13 e 14) e Artigo 126",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Define a URSS como Estado socialista federado de operários e camponeses e consagra o papel dirigente do Partido Comunista."
     }
   ],
   "citations": [
@@ -360059,6 +360542,150 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-20"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-01",
+      "fromEntityId": "wiki-topic-imperio-do-brasil",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "foi o regime monárquico imperial do",
+      "reverseLabel": "teve como regime monárquico o",
+      "context": "[conferência de IA] O Império do Brasil designa o Estado monárquico constitucional brasileiro vigente entre 1822 e 1889.",
+      "temporalExtent": {
+        "startYear": 1822,
+        "endYear": 1889,
+        "precision": "range",
+        "label": "1822–1889"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-02",
+      "fromEntityId": "work-constituicao-brasileira-de-1824",
+      "toEntityId": "wiki-topic-imperio-do-brasil",
+      "type": "associated_with",
+      "label": "foi a carta constitucional que regeu o",
+      "reverseLabel": "teve como lei fundamental a",
+      "context": "[conferência de IA] Outorgada em 25 de março de 1824, a Constituição Política do Império do Brazil estruturou os poderes do Estado imperial até 1889.",
+      "temporalExtent": {
+        "startYear": 1824,
+        "endYear": 1889,
+        "precision": "range",
+        "label": "1824–1889"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-06",
+      "fromEntityId": "wiki-topic-terceira-republica-francesa",
+      "toEntityId": "wiki-topic-franca",
+      "type": "associated_with",
+      "label": "constituiu regime republicano histórico da",
+      "reverseLabel": "teve como regime entre 1870 e 1940 a",
+      "context": "[conferência de IA] A Terceira República vigorou na França de 1870 a 1940, estruturada pelas Leis Constitucionais de 1875.",
+      "temporalExtent": {
+        "startYear": 1870,
+        "endYear": 1940,
+        "precision": "range",
+        "label": "1870–1940"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-04"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-07",
+      "fromEntityId": "wiki-topic-italia-fascista",
+      "toEntityId": "wiki-topic-italia",
+      "type": "associated_with",
+      "label": "corresponde ao período ditatorial fascista na",
+      "reverseLabel": "vivenciou entre 1922 e 1943 a",
+      "context": "[conferência de IA] Designa o regime fascista no Reino da Itália entre outubro de 1922 e julho de 1943.",
+      "temporalExtent": {
+        "startYear": 1922,
+        "endYear": 1943,
+        "precision": "range",
+        "label": "1922–1943"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-05"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-08",
+      "fromEntityId": "wiki-topic-imperio-alemao",
+      "toEntityId": "wiki-topic-alemanha",
+      "type": "associated_with",
+      "label": "foi o Estado imperial unificado da",
+      "reverseLabel": "teve como Estado imperial (1871–1918) o",
+      "context": "[conferência de IA] O Império Alemão vigorou como Estado nacional federativo unificado de 1871 até a Revolução de Novembro de 1918.",
+      "temporalExtent": {
+        "startYear": 1871,
+        "endYear": 1918,
+        "precision": "range",
+        "label": "1871–1918"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-06"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-09",
+      "fromEntityId": "wiki-topic-alemanha-ocidental",
+      "toEntityId": "wiki-topic-alemanha",
+      "type": "associated_with",
+      "label": "constituiu a República Federal no oeste da",
+      "reverseLabel": "compreendeu entre 1949 e 1990 a",
+      "context": "[conferência de IA] A República Federal da Alemanha (Alemanha Ocidental) vigorou sob a Lei Fundamental de 1949 nos estados ocidentais até a reunificação em 1990.",
+      "temporalExtent": {
+        "startYear": 1949,
+        "endYear": 1990,
+        "precision": "range",
+        "label": "1949–1990"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-08"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-10",
+      "fromEntityId": "wiki-topic-alemanha-oriental",
+      "toEntityId": "wiki-topic-alemanha",
+      "type": "associated_with",
+      "label": "constituiu a República Democrática no leste da",
+      "reverseLabel": "compreendeu entre 1949 e 1990 a",
+      "context": "[conferência de IA] A República Democrática Alemã (Alemanha Oriental) existiu entre 1949 e 1990 no leste alemão até sua incorporação à República Federal.",
+      "temporalExtent": {
+        "startYear": 1949,
+        "endYear": 1990,
+        "precision": "range",
+        "label": "1949–1990"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-09"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-11",
+      "fromEntityId": "wiki-topic-uniao-sovietica",
+      "toEntityId": "wiki-topic-russia",
+      "type": "associated_with",
+      "label": "integrou em sua república federada central a",
+      "reverseLabel": "integrou como república central a",
+      "context": "[conferência de IA] A União Soviética (1922–1991) reuniu repúblicas federadas em torno da República Socialista Federativa Soviética da Rússia até a dissolução em 1991.",
+      "temporalExtent": {
+        "startYear": 1922,
+        "endYear": 1991,
+        "precision": "range",
+        "label": "1922–1991"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-10"],
       "editorialStatus": "pending"
     }
   ],

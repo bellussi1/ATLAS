@@ -1,4 +1,4 @@
-import { Component, computed, inject, Injector, signal } from '@angular/core';
+import { Component, computed, effect, inject, Injector, signal } from '@angular/core';
 import { pendingUntilEvent, takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
@@ -17,13 +17,76 @@ import { IdeologyReadingEndComponent } from '@ideologies/components/reading-end/
 import { companionOf, connectionsOf, paletteOf } from '@ideologies/data/ideology-readings';
 import { publishedIdeologies } from '@ideologies/data/published-ideologies';
 import { chapterGroup } from '@ideologies/models/ideology-chapters';
-import type { IdeologyDossier } from '@ideologies/models/ideology-page.schema';
+import type { IdeologyDossier, PageBlock } from '@ideologies/models/ideology-page.schema';
+import type {
+  IdeologyReadingSection,
+  StudyStatus,
+} from '@ideologies/models/ideology-reading-section';
 import { IdeologyRepository } from '@ideologies/services/ideology-repository.service';
 import { chapterReviews } from '@ideologies/utils/chapter-review';
 import { planPageMedia } from '@ideologies/utils/page-media-plan';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import { AtlasSealComponent, type SealTone } from '@shared/ui/seal/seal.component';
 import { BehaviorSubject, catchError, combineLatest, map, of, startWith, switchMap } from 'rxjs';
+
+const STUDY_STORAGE_PREFIX = 'atlas.study.v1.';
+
+function loadStudyMap(slug: string): Record<string, 'mastered' | 'review'> {
+  if (!slug || typeof localStorage === 'undefined') return {};
+  try {
+    const raw = localStorage.getItem(`${STUDY_STORAGE_PREFIX}${slug}`);
+    if (!raw) return {};
+    const parsed = JSON.parse(raw) as unknown;
+    if (!parsed || typeof parsed !== 'object') return {};
+    const out: Record<string, 'mastered' | 'review'> = {};
+    for (const [k, v] of Object.entries(parsed)) {
+      if (v === 'mastered' || v === 'review') out[k] = v;
+    }
+    return out;
+  } catch {
+    return {};
+  }
+}
+
+type GalleryBlock = Extract<PageBlock, { type: 'entities' | 'explorations' }>;
+
+export type ChapterBlockGroup =
+  | {
+      kind: 'gallery';
+      items: readonly { block: GalleryBlock; blockId: string }[];
+    }
+  | {
+      kind: 'single';
+      block: PageBlock;
+      blockId: string;
+    };
+
+function isGalleryBlock(block: PageBlock): block is GalleryBlock {
+  return block.type === 'entities' || block.type === 'explorations';
+}
+
+function groupChapterBlocks(
+  chapter: IdeologyDossier['page']['chapters'][number],
+): ChapterBlockGroup[] {
+  const groups: ChapterBlockGroup[] = [];
+  chapter.blocks.forEach((block, blockIndex) => {
+    const blockId = `${chapter.id}-${blockIndex}`;
+    if (isGalleryBlock(block)) {
+      const prev = groups.at(-1);
+      if (prev?.kind === 'gallery') {
+        groups[groups.length - 1] = {
+          kind: 'gallery',
+          items: [...prev.items, { block, blockId }],
+        };
+        return;
+      }
+      groups.push({ kind: 'gallery', items: [{ block, blockId }] });
+      return;
+    }
+    groups.push({ kind: 'single', block, blockId });
+  });
+  return groups;
+}
 
 interface PageState {
   status: 'loading' | 'error' | 'missing' | 'ready';
@@ -96,14 +159,16 @@ export class IdeologyPageComponent {
         return 'Esta leitura ainda não está disponível.';
     }
   });
-  readonly sections = computed(() =>
+  readonly sections = computed<IdeologyReadingSection[]>(() =>
     (this.page()?.chapters ?? []).map((c) => ({
       anchor: c.anchor,
       title: c.title,
       minutes: c.minutes,
       group: chapterGroup(c.id),
+      studyStatus: this.chapterStudyStatus(c.anchor),
     })),
   );
+  private readonly studyMap = signal<Record<string, 'mastered' | 'review'>>({});
   /** Chapters that already carry an editorial chronology block. */
   readonly chaptersWithChronology = computed(
     () =>
@@ -140,6 +205,10 @@ export class IdeologyPageComponent {
   readonly connections = computed(() => connectionsOf(this.page()?.slug ?? ''));
 
   constructor() {
+    effect(() => {
+      const slug = this.page()?.slug ?? '';
+      this.studyMap.set(loadStudyMap(slug));
+    });
     combineLatest([this.route.paramMap, this.retry])
       .pipe(
         switchMap(([params]) =>
@@ -177,6 +246,32 @@ export class IdeologyPageComponent {
           });
         }
       });
+  }
+  blockGroups(chapter: IdeologyDossier['page']['chapters'][number]): ChapterBlockGroup[] {
+    return groupChapterBlocks(chapter);
+  }
+  chapterStudyStatus(anchor: string): StudyStatus {
+    return this.studyMap()[anchor] ?? 'unmarked';
+  }
+  setChapterStudyStatus(anchor: string, status: StudyStatus): void {
+    const slug = this.page()?.slug;
+    this.studyMap.update((current) => {
+      const next = { ...current };
+      if (status === 'unmarked') delete next[anchor];
+      else next[anchor] = status;
+      if (slug && typeof localStorage !== 'undefined') {
+        try {
+          if (Object.keys(next).length) {
+            localStorage.setItem(`${STUDY_STORAGE_PREFIX}${slug}`, JSON.stringify(next));
+          } else {
+            localStorage.removeItem(`${STUDY_STORAGE_PREFIX}${slug}`);
+          }
+        } catch {
+          // Storage may be unavailable in private browsing or when quota is full.
+        }
+      }
+      return next;
+    });
   }
   reload(): void {
     this.retry.next(this.retry.value + 1);

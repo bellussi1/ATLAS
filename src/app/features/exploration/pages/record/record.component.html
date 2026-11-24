@@ -134,7 +134,7 @@
           <dt>{{ fact.label }}</dt>
           <dd>
             @if (fact.target; as target) {
-              <a [routerLink]="[]" [fragment]="target" queryParamsHandling="preserve">{{
+              <a [attr.href]="anchorHref(target)" (click)="scrollToSection($event, target)">{{
                 fact.value
               }}</a>
             } @else {
@@ -151,7 +151,7 @@
         <ol>
           @for (item of toc(); track item.id) {
             <li>
-              <a [routerLink]="[]" [fragment]="item.id" queryParamsHandling="preserve">{{
+              <a [attr.href]="anchorHref(item.id)" (click)="scrollToSection($event, item.id)">{{
                 item.label
               }}</a>
             </li>

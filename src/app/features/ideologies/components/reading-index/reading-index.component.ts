@@ -59,6 +59,12 @@ export class IdeologyReadingIndexComponent {
       next: index < sections.length - 1 ? sections[index + 1] : undefined,
     };
   });
+  readonly masteredCount = computed(
+    () => this.sections().filter((section) => section.studyStatus === 'mastered').length,
+  );
+  readonly reviewSections = computed(() =>
+    this.sections().filter((section) => section.studyStatus === 'review'),
+  );
 
   readonly chapterSelected = output<string>();
   readonly previousRequested = output<void>();
@@ -175,6 +181,17 @@ export class IdeologyReadingIndexComponent {
   goTo(anchor: string | undefined): void {
     if (!anchor) return;
     this.leaveSheet(() => this.chapterSelected.emit(anchor));
+  }
+
+  jumpToNextReview(): void {
+    const queue = this.reviewSections();
+    if (!queue.length) return;
+    const sections = this.sections();
+    const currentIndex = sections.findIndex((section) => section.anchor === this.active());
+    const afterCurrent = queue.find(
+      (item) => sections.findIndex((s) => s.anchor === item.anchor) > currentIndex,
+    );
+    this.goTo((afterCurrent ?? queue[0]).anchor);
   }
 
   returnToPrevious(): void {

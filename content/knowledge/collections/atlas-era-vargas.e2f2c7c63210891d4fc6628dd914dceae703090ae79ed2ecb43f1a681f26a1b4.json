@@ -4,7 +4,7 @@
   "title": "Era Vargas: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-bolsa-de-valores-de-nova-iorque",
     "wiki-topic-bolsa-de-valores",
@@ -28,7 +28,12 @@
       "summary": "A Bolsa de Valores de Nova Iorque (NYSE) é uma bolsa de valores americana sediada no Distrito Financeiro de Lower Manhattan, em Nova Iorque. O artigo a descreve como a maior bolsa do mundo por capitalização de mercado. Sua origem remonta ao Acordo de Buttonwood, assinado em 17 de maio de 1792 por vinte e quatro corretores. Ao longo dos séculos XIX e XX, a organização se reorganizou, fundiu-se com concorrentes, passou por crises como a Quinta-Feira Negra de 1929 e a Segunda-Feira Negra de 1987, e se tornou empresa com fins lucrativos em 2006.",
       "aliases": ["New York Stock Exchange", "NYSE", "Big Board"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1792,
+        "endYear": null,
+        "precision": "year",
+        "label": "1792–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -571,7 +576,12 @@
       "summary": "A Seleção Brasileira de Futebol representa o Brasil no futebol internacional masculino e é administrada pela Confederação Brasileira de Futebol. Foi formada pela primeira vez em 1914 e disputa competições como a Copa do Mundo da FIFA, na qual o artigo registra cinco títulos. Sua história inclui conquistas, eliminações polêmicas, rivalidades com outras seleções e frequentes trocas de comando técnico, tratadas no artigo em ordem cronológica.",
       "aliases": ["Seleção Brasileira", "Seleção Canarinho"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1914,
+        "endYear": null,
+        "precision": "year",
+        "label": "1914–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -617,7 +627,12 @@
       "summary": "Clube poliesportivo da cidade de São Paulo, fundado em 26 de agosto de 1914 por imigrantes italianos com o nome de Palestra Italia e renomeado Sociedade Esportiva Palmeiras em 1942, durante a Segunda Guerra Mundial. Tem o futebol como modalidade principal e figura entre os clubes mais vencedores do continente, com títulos como as Copas Libertadores de 1999, 2020 e 2021. Sua história, suas cores e sua torcida o tornam um dos principais clubes do futebol brasileiro, e o artigo registra também debates sobre o status de títulos internacionais como a Copa Rio de 1951.",
       "aliases": ["Palmeiras", "Palestra Italia", "alviverde", "Verdão"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1914,
+        "endYear": null,
+        "precision": "year",
+        "label": "1914–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [

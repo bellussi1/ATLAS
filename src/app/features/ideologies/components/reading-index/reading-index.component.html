@@ -24,6 +24,15 @@
             <small>{{ item.section.minutes }} min</small>
           }
         </span>
+        @if (item.section.studyStatus === 'mastered') {
+          <span class="study-badge study-badge--mastered" title="Fixado">
+            <app-icon name="check" label="Fixado" />
+          </span>
+        } @else if (item.section.studyStatus === 'review') {
+          <span class="study-badge study-badge--review" title="Revisar depois">
+            <app-icon name="history" label="Revisar depois" />
+          </span>
+        }
       </a>
     }
   }
@@ -37,6 +46,19 @@
     }}</label>
   </div>
   <progress id="reading-progress" max="100" [value]="progress()"></progress>
+
+  @if (masteredCount() > 0 || reviewSections().length > 0) {
+    <div class="study-summary">
+      <span class="study-summary__count"
+        >{{ masteredCount() }}/{{ sections().length }} fixados</span
+      >
+      @if (reviewSections().length > 0) {
+        <button type="button" class="review-jump" (click)="jumpToNextReview()">
+          Revisar ({{ reviewSections().length }})
+        </button>
+      }
+    </div>
+  }
 
   <nav class="desktop-nav" [attr.aria-label]="'readingIndex.chaptersAria' | t" #desktopList>
     <ng-container *ngTemplateOutlet="chapterList" />
