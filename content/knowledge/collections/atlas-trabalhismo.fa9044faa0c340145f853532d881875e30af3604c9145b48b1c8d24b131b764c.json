@@ -778,7 +778,7 @@
       "id": "wiki-topic-periodo-populista",
       "slug": "periodo-populista",
       "title": "Período Populista",
-      "summary": "O Período Populista é o intervalo da história do Brasil entre o fim do governo provisório de José Linhares, em 31 de janeiro de 1946, e o golpe militar de 31 de março de 1964. Nele se sucederam os governos Dutra, Vargas, Kubitschek, Jânio Quadros e Goulart, e ocorreram a Constituição de 1946 e a transferência da capital para Brasília. O termo recebeu usos pejorativos e positivos, o que o artigo trata como ponto disputado.",
+      "summary": "O Período Populista é o intervalo da história do Brasil entre o fim do governo provisório de José Linhares, em 31 de janeiro de 1946, e o golpe militar de 31 de março de 1964. Nele se sucederam os governos Dutra, Vargas, Kubitschek, Jânio Quadros e Goulart, e ocorreram a Constituição de 1946 e a transferência da capital para Brasília. O termo recebeu usos pejorativos e positivos, ponto objeto de controvérsia historiográfica.",
       "aliases": [
         "República Populista",
         "Período Democrático",
@@ -799,13 +799,13 @@
         {
           "heading": "Resumo",
           "paragraphs": [
-            "O Período Populista é o intervalo da história do Brasil entre o fim do governo provisório de José Linhares, em 31 de janeiro de 1946, e o golpe militar de 31 de março de 1964. Nele se sucederam os governos Dutra, Vargas, Kubitschek, Jânio Quadros e Goulart, e ocorreram a Constituição de 1946 e a transferência da capital para Brasília. O termo recebeu usos pejorativos e positivos, o que o artigo trata como ponto disputado."
+            "O Período Populista é o intervalo da história do Brasil entre o fim do governo provisório de José Linhares, em 31 de janeiro de 1946, e o golpe militar de 31 de março de 1964. Nele se sucederam os governos Dutra, Vargas, Kubitschek, Jânio Quadros e Goulart, e ocorreram a Constituição de 1946 e a transferência da capital para Brasília. O termo recebeu usos pejorativos e positivos, ponto objeto de controvérsia historiográfica."
           ]
         },
         {
           "heading": "Origem",
           "paragraphs": [
-            "O artigo indica que o período recebe outros nomes, como República Populista, Quarta República Brasileira e República de 46, e que se refere à história do Brasil a partir de 1946."
+            "O período também recebe as denominações República Populista, Quarta República Brasileira e República de 46, referindo-se à história política do Brasil a partir de 1946."
           ]
         },
         {
@@ -829,7 +829,7 @@
         {
           "heading": "Bibliografia",
           "paragraphs": [
-            "A bibliografia do artigo lista uma obra sobre educação no Período Populista Brasileiro, de 1945 a 1964."
+            "Entre as referências bibliográficas associadas ao período figura uma obra dedicada à educação no Período Populista Brasileiro, de 1945 a 1964."
           ]
         }
       ],
@@ -1351,14 +1351,14 @@
       "id": "src-regime2-02",
       "title": "Constituição da República dos Estados Unidos do Brasil (de 24 de fevereiro de 1891)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm",
-      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
+      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial normativo; Lei nº 9.610/1998, art. 8º, IV)",
       "publicationDate": "1891-02-24"
     },
     {
       "id": "src-regime2-03",
       "title": "Constituição dos Estados Unidos do Brasil (de 18 de setembro de 1946)",
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm",
-      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
+      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial normativo; Lei nº 9.610/1998, art. 8º, IV)",
       "publicationDate": "1946-09-18"
     }
   ],
@@ -8320,7 +8320,7 @@
       "type": "associated_with",
       "label": "associado a",
       "reverseLabel": "associado a",
-      "context": "[conferência de IA] O artigo indica que o período recebe outros nomes, como República Populista, Quarta República Brasileira e República de 46, e que se refere à história do Brasil a partir de 1946.",
+      "context": "[conferência de IA] O período também recebe as denominações República Populista, Quarta República Brasileira e República de 46, referindo-se à história política do Brasil a partir de 1946.",
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-periodo-populista-001"],
@@ -8848,6 +8848,42 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-regime2-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-04",
+      "fromEntityId": "work-constituicao-brasileira-de-1891",
+      "toEntityId": "wiki-topic-primeira-republica-brasileira",
+      "type": "associated_with",
+      "label": "estruturou a ordem jurídica da",
+      "reverseLabel": "foi regida constitucionalmente pela",
+      "context": "[conferência de IA] Promulgada em 24 de fevereiro de 1891, a primeira Constituição republicana instituiu o federalismo presidencialista na Primeira República.",
+      "temporalExtent": {
+        "startYear": 1891,
+        "endYear": 1930,
+        "precision": "range",
+        "label": "1891–1930"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-05",
+      "fromEntityId": "work-constituicao-brasileira-de-1946",
+      "toEntityId": "wiki-topic-periodo-populista",
+      "type": "associated_with",
+      "label": "regeu a ordem constitucional democrática do",
+      "reverseLabel": "teve como base constitucional a",
+      "context": "[conferência de IA] A Constituição de 18 de setembro de 1946 regeu o período democrático brasileiro de 1946 a 1964, restabelecendo eleições diretas e pluripartidarismo.",
+      "temporalExtent": {
+        "startYear": 1946,
+        "endYear": 1964,
+        "precision": "range",
+        "label": "1946–1964"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-03"],
       "editorialStatus": "pending"
     }
   ],
