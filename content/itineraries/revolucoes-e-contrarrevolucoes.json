@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Enriquecido com ligação à leitura publicada Revolução, corrigido ramo divergente e padronizado para seis paradas; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Onda 6: incorporados documentos primários abertos para cada ciclo revolucionário (Declaração de 1789/Avalon e Conseil constitutionnel, Teses de Abril e O Estado e a Revolução/Lênin, Sobre a Ditadura Democrática Popular/Mao 1949, A História me Absolverá/Castro 1953 e SEP/Edmund Burke); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -25,7 +25,7 @@
         "anchor": "introducao"
       },
       "justification": "Estabelece as categorias analíticas antes de percorrer os casos históricos de 1789 a 1959.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-avalon-1789", "src-sep-burke"]
     },
     {
       "id": "revolucao-francesa",
@@ -37,7 +37,7 @@
         "slug": "french-revolution"
       },
       "justification": "Começamos com a Revolução Francesa como ponto de partida para entender as dinâmicas de revoluções e suas consequências.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-avalon-1789", "src-conseil-1789"]
     },
     {
       "id": "revolucao-russa",
@@ -49,7 +49,7 @@
         "slug": "russian-revolution"
       },
       "justification": "A Revolução Russa, como uma revolução socialista, é analisada em contraste com a Revolução Francesa, explorando suas diferenças e impactos.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-lenin-april-1917", "src-lenin-state-rev"]
     },
     {
       "id": "china-1949",
@@ -61,7 +61,7 @@
         "slug": "revolucao-comunista-chinesa"
       },
       "justification": "A Revolução Chinesa é analisada como um caso de sucesso do comunismo em um contexto diferente da União Soviética.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-mao-1949"]
     },
     {
       "id": "cuba-1959",
@@ -73,7 +73,7 @@
         "slug": "revolucao-cubana"
       },
       "justification": "A Revolução Cubana é analisada como um caso de revolução comunista em um contexto geopolítico específico.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-castro-1953"]
     },
     {
       "id": "contra-revol",
@@ -84,7 +84,7 @@
         "type": "grafo"
       },
       "justification": "Este ponto sintetiza as respostas conservadoras às revoluções, mostrando a complexidade das reações à mudança social.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-sep-burke", "src-lenin-state-rev"]
     }
   ],
   "branches": [
@@ -141,10 +141,41 @@
   ],
   "sources": [
     {
-      "id": "src-acervo",
-      "title": "ATLAS — Registros e verbetes compilados no acervo"
+      "id": "src-avalon-1789",
+      "title": "The Avalon Project (Yale Law School) — Declaration of the Rights of Man (1789)",
+      "url": "https://avalon.law.yale.edu/18th_century/rightsof.asp"
+    },
+    {
+      "id": "src-conseil-1789",
+      "title": "Conseil constitutionnel — Déclaration des Droits de l'Homme et du Citoyen de 1789",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789"
+    },
+    {
+      "id": "src-lenin-april-1917",
+      "title": "V. I. Lenin — The Tasks of the Proletariat in the Present Revolution (April Theses, 1917, MIA)",
+      "url": "https://www.marxists.org/archive/lenin/works/1917/apr/04.htm"
+    },
+    {
+      "id": "src-lenin-state-rev",
+      "title": "Vladimir Lênin — O Estado e a Revolução (1917, Marxists Internet Archive PT)",
+      "url": "https://www.marxists.org/portugues/lenin/1917/08/estado-revolucao/index.htm"
+    },
+    {
+      "id": "src-mao-1949",
+      "title": "Mao Zedong — On the People's Democratic Dictatorship (30 de junho de 1949, MIA)",
+      "url": "https://www.marxists.org/reference/archive/mao/selected-works/volume-4/mswv4_65.htm"
+    },
+    {
+      "id": "src-castro-1953",
+      "title": "Fidel Castro — History Will Absolve Me / A História me Absolverá (1953, MIA)",
+      "url": "https://www.marxists.org/history/cuba/archive/castro/1953/10/16.htm"
+    },
+    {
+      "id": "src-sep-burke",
+      "title": "Stanford Encyclopedia of Philosophy — Edmund Burke",
+      "url": "https://plato.stanford.edu/entries/burke/"
     }
   ],
-  "updatedAt": "2026-11-21",
-  "version": "1.1.0"
+  "updatedAt": "2026-11-24",
+  "version": "1.2.0"
 }

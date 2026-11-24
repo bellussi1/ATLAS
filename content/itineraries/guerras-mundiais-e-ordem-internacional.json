@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Gerado automaticamente com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Onda 6: incorporados tratados e documentos diplomáticos primários abertos (Pacto da Liga das Nações, Carta do Atlântico 1941, Estatuto do Tribunal de Nuremberg 1945 e Carta da ONU 1945 no Avalon Project/UN, além da coleção Wilson Center sobre a cisão sino-soviética); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
         "slug": "sociedade-das-nacoes"
       },
       "justification": "Introduz o tema da busca por paz e segurança internacional após a Primeira Guerra Mundial.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-avalon-league"]
     },
     {
       "id": "wiki-topic-segunda-guerra-mundial",
@@ -36,7 +36,7 @@
         "slug": "segunda-guerra-mundial"
       },
       "justification": "Apresenta o contexto histórico que levou à criação da ONU.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-avalon-atlantic", "src-avalon-imt"]
     },
     {
       "id": "leitura-segunda-guerra",
@@ -49,7 +49,7 @@
         "anchor": "introducao"
       },
       "justification": "Aprofunda em leitura contínua o evento central que conecta o colapso de Versalhes à fundação da ONU.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-avalon-atlantic", "src-avalon-imt", "src-avalon-un45"]
     },
     {
       "id": "wiki-topic-organizacao-das-nacoes-unidas",
@@ -61,7 +61,7 @@
         "slug": "organizacao-das-nacoes-unidas"
       },
       "justification": "Explora a criação e o papel da ONU na manutenção da paz.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-un-charter", "src-avalon-un45"]
     },
     {
       "id": "wiki-topic-conselho-de-seguranca-das-nacoes-unidas",
@@ -73,7 +73,7 @@
         "slug": "conselho-de-seguranca-das-nacoes-unidas"
       },
       "justification": "Aborda a complexidade da manutenção da paz e a influência dos grandes poderes.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-un-charter", "src-avalon-un45"]
     },
     {
       "id": "wiki-topic-guerra-fria",
@@ -84,7 +84,7 @@
         "type": "grafo"
       },
       "justification": "Conclui o percurso analisando o legado da Guerra Fria e o surgimento de novos desafios para a ordem internacional.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-un-charter", "src-wilson-sino-soviet"]
     }
   ],
   "branches": [
@@ -140,10 +140,36 @@
   ],
   "sources": [
     {
-      "id": "src-acervo",
-      "title": "ATLAS — Registros e verbetes compilados no acervo"
+      "id": "src-avalon-league",
+      "title": "The Avalon Project (Yale Law School) — The Covenant of the League of Nations (1919)",
+      "url": "https://avalon.law.yale.edu/20th_century/leagcov.asp"
+    },
+    {
+      "id": "src-avalon-atlantic",
+      "title": "The Avalon Project (Yale Law School) — The Atlantic Charter (14 de agosto de 1941)",
+      "url": "https://avalon.law.yale.edu/wwii/atlantic.asp"
+    },
+    {
+      "id": "src-avalon-imt",
+      "title": "The Avalon Project (Yale Law School) — Charter of the International Military Tribunal (Nuremberg, 1945)",
+      "url": "https://avalon.law.yale.edu/imt/imtconst.asp"
+    },
+    {
+      "id": "src-avalon-un45",
+      "title": "The Avalon Project (Yale Law School) — Charter of the United Nations (26 de junho de 1945)",
+      "url": "https://avalon.law.yale.edu/20th_century/un45.asp"
+    },
+    {
+      "id": "src-un-charter",
+      "title": "Organização das Nações Unidas — Charter of the United Nations (1945)",
+      "url": "https://www.un.org/en/about-us/un-charter"
+    },
+    {
+      "id": "src-wilson-sino-soviet",
+      "title": "Wilson Center Digital Archive — Sino-Soviet Split",
+      "url": "https://digitalarchive.wilsoncenter.org/collection/73/sino-soviet-split"
     }
   ],
-  "updatedAt": "2026-11-21",
-  "version": "1.1.0"
+  "updatedAt": "2026-11-24",
+  "version": "1.2.0"
 }

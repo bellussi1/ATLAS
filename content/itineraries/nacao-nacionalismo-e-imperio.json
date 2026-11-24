@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Gerado automaticamente com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Onda 6: incorporadas fontes conceituais e primárias abertas (SEP Sovereignty, Nationalism e Colonialism; GHDI Constituição do Império Alemão 1871; Carta da ONU 1945 e Constituição da Rússia); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
         "slug": "estado-nacao"
       },
       "justification": "Esta parada introduz o conceito fundamental que permeia o tema.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-sep-sovereignty", "src-sep-nationalism"]
     },
     {
       "id": "wiki-topic-imperialismo",
@@ -36,7 +36,7 @@
         "slug": "imperialismo"
       },
       "justification": "Esta parada conecta o conceito de Estado-nação com o fenômeno do imperialismo.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-sep-colonialism", "src-ghdi-1871"]
     },
     {
       "id": "wiki-topic-colonialismo",
@@ -48,7 +48,7 @@
         "slug": "colonialismo"
       },
       "justification": "Esta parada explora as consequências do imperialismo na formação de nações.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-sep-colonialism"]
     },
     {
       "id": "wiki-topic-dissolucao-da-uniao-sovietica",
@@ -60,7 +60,7 @@
         "slug": "dissolucao-da-uniao-sovietica"
       },
       "justification": "Esta parada conecta o tema com eventos contemporâneos e a complexidade da formação de nações no mundo pós-colonial.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-ru-const", "src-sep-sovereignty"]
     },
     {
       "id": "descolonizacao",
@@ -72,7 +72,7 @@
         "slug": "descolonizacao"
       },
       "justification": "Liga império, nacionalismo e autodeterminação sem tratar a Guerra Fria como causa única.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-un-charter", "src-sep-colonialism"]
     },
     {
       "id": "grafo-nacao",
@@ -83,7 +83,7 @@
       "destination": {
         "type": "grafo"
       },
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-sep-nationalism", "src-sep-sovereignty", "src-un-charter"]
     }
   ],
   "branches": [
@@ -125,10 +125,36 @@
   ],
   "sources": [
     {
-      "id": "src-acervo",
-      "title": "ATLAS — Registros e verbetes compilados no acervo"
+      "id": "src-sep-sovereignty",
+      "title": "Daniel Philpott — Sovereignty (Stanford Encyclopedia of Philosophy, 2024)",
+      "url": "https://plato.stanford.edu/entries/sovereignty/"
+    },
+    {
+      "id": "src-sep-nationalism",
+      "title": "Stanford Encyclopedia of Philosophy — Nationalism",
+      "url": "https://plato.stanford.edu/entries/nationalism/"
+    },
+    {
+      "id": "src-sep-colonialism",
+      "title": "Stanford Encyclopedia of Philosophy — Colonialism",
+      "url": "https://plato.stanford.edu/entries/colonialism/"
+    },
+    {
+      "id": "src-ghdi-1871",
+      "title": "GHDI — Constitution of the German Empire (16 de abril de 1871)",
+      "url": "https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/ghdi:document-1826"
+    },
+    {
+      "id": "src-un-charter",
+      "title": "Organização das Nações Unidas — Charter of the United Nations (1945)",
+      "url": "https://www.un.org/en/about-us/un-charter"
+    },
+    {
+      "id": "src-ru-const",
+      "title": "Presidência da Federação Russa — Constitution of the Russian Federation (edição oficial em inglês)",
+      "url": "https://eng.constitution.kremlin.ru/"
     }
   ],
-  "updatedAt": "2026-11-19",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-24",
+  "version": "1.1.0"
 }

@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Gerado automaticamente com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Onda 6: incorporadas obras primárias e marcos legislativos/internacionais abertos (Adam Smith/Gutenberg, Karl Marx/SEP e Manifesto 1848/MIA, CLT 1943 e Constituição de 1988/Planalto, PIDESC/OHCHR e SEP Socialism); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
         "slug": "revolucao-industrial"
       },
       "justification": "Ponto de partida para entender as transformações sociais e econômicas que levaram à necessidade de regulamentação do trabalho.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-gutenberg-wealth"]
     },
     {
       "id": "proletariado-e-capitalismo",
@@ -36,7 +36,7 @@
         "slug": "capitalismo"
       },
       "justification": "Esta parada contextualiza o surgimento dos movimentos trabalhistas e a busca por regulamentação do trabalho.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-gutenberg-wealth", "src-manifesto-1848-pt"]
     },
     {
       "id": "leitura-karl-marx",
@@ -49,7 +49,7 @@
         "anchor": "introducao"
       },
       "justification": "Conecta a emergência do proletariado industrial à principal tradição crítica do século XIX.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-sep-karl-marx", "src-manifesto-1848-pt"]
     },
     {
       "id": "sindicatos-e-luta-por-direitos",
@@ -61,7 +61,7 @@
         "slug": "sindicato"
       },
       "justification": "Esta parada explora a importância dos sindicatos na construção de um modelo de Estado social.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-planalto-clt", "src-ohchr-icescr"]
     },
     {
       "id": "estado-social-e-bem-estar",
@@ -73,7 +73,7 @@
         "slug": "estado-de-bem-estar-social"
       },
       "justification": "Esta parada analisa a evolução dos modelos de Estado social e sua influência na distribuição de renda e na proteção social.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-ohchr-icescr", "src-planalto-cf88", "src-sep-socialism"]
     },
     {
       "id": "desigualdade-e-capitalismo-atual",
@@ -84,7 +84,7 @@
         "type": "grafo"
       },
       "justification": "Esta parada convida à reflexão sobre os desafios contemporâneos e as perspectivas para o futuro da relação entre capital e trabalho.",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-sep-karl-marx", "src-sep-socialism", "src-ohchr-icescr"]
     }
   ],
   "branches": [
@@ -140,10 +140,41 @@
   ],
   "sources": [
     {
-      "id": "src-acervo",
-      "title": "ATLAS — Registros e verbetes compilados no acervo"
+      "id": "src-gutenberg-wealth",
+      "title": "Adam Smith — A riqueza das nações / The Wealth of Nations (1776, Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/3300"
+    },
+    {
+      "id": "src-sep-karl-marx",
+      "title": "Jonathan Wolff e David Leopold — Karl Marx (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/marx/"
+    },
+    {
+      "id": "src-manifesto-1848-pt",
+      "title": "Karl Marx e Friedrich Engels — Manifesto do Partido Comunista (1848, Marxists Internet Archive)",
+      "url": "https://www.marxists.org/portugues/marx/1848/ManifestoDoPartidoComunista/index.htm"
+    },
+    {
+      "id": "src-planalto-clt",
+      "title": "Brasil — Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del5452.htm"
+    },
+    {
+      "id": "src-ohchr-icescr",
+      "title": "ONU / OHCHR — International Covenant on Economic, Social and Cultural Rights (1966)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-economic-social-and-cultural-rights"
+    },
+    {
+      "id": "src-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy, 2024)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    {
+      "id": "src-planalto-cf88",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
   ],
-  "updatedAt": "2026-11-21",
-  "version": "1.1.0"
+  "updatedAt": "2026-11-24",
+  "version": "1.2.0"
 }

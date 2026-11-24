@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Gerado automaticamente com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Onda 6: fontes primárias institucionais e documentais abertas incorporadas às paradas (Constituição do Chile/BCN, Constituição de Cuba, Discurso de Fidel Castro 1953/MIA, AI-5/Planalto, Memórias da Ditadura e DUDH/OHCHR); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -25,7 +25,7 @@
       },
       "justification": "Introduz o tema das ditaduras na América Latina.",
       "contextEntityId": "wiki-topic-uruguai",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-ohchr-dudh", "src-memorias-ditadura"]
     },
     {
       "id": "chile-1973",
@@ -38,7 +38,7 @@
       },
       "justification": "Expõe a influência da Revolução Cubana e as tensões ideológicas da época.",
       "contextEntityId": "wiki-topic-chile",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-bcn-chile-const", "src-memorias-ditadura"]
     },
     {
       "id": "cuba-1959",
@@ -51,7 +51,7 @@
       },
       "justification": "Aborda a Revolução Cubana como um marco importante na história da América Latina.",
       "contextEntityId": "wiki-topic-revolucao-cubana",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-castro-1953", "src-gaceta-cuba-const"]
     },
     {
       "id": "venezuela-1999",
@@ -64,7 +64,7 @@
       },
       "justification": "Expõe a influência do Bolivarianismo na política latino-americana.",
       "contextEntityId": "wiki-topic-hugo-chavez",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-acervo", "src-ohchr-dudh"]
     },
     {
       "id": "ditadura-militar",
@@ -76,7 +76,7 @@
       },
       "justification": "Aborda o tema das ditaduras militares como um fenômeno recorrente na região.",
       "contextEntityId": "wiki-topic-ditadura-militar",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-planalto-ai5", "src-memorias-ditadura", "src-ohchr-dudh"]
     }
   ],
   "branches": [
@@ -120,8 +120,38 @@
     {
       "id": "src-acervo",
       "title": "ATLAS — Registros e verbetes compilados no acervo"
+    },
+    {
+      "id": "src-bcn-chile-const",
+      "title": "Biblioteca del Congreso Nacional de Chile — Constitución Política de la República de Chile (Decreto 100)",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=242302"
+    },
+    {
+      "id": "src-gaceta-cuba-const",
+      "title": "Gaceta Oficial — Constitución de la República de Cuba",
+      "url": "https://www.gacetaoficial.gob.cu/es/constitucion-de-la-republica-de-cuba"
+    },
+    {
+      "id": "src-castro-1953",
+      "title": "Fidel Castro — History Will Absolve Me / A História me Absolverá (1953, Marxists Internet Archive)",
+      "url": "https://www.marxists.org/history/cuba/archive/castro/1953/10/16.htm"
+    },
+    {
+      "id": "src-planalto-ai5",
+      "title": "Brasil — Ato Institucional nº 5, de 13 de dezembro de 1968 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm"
+    },
+    {
+      "id": "src-memorias-ditadura",
+      "title": "Memórias da Ditadura — Acervo sobre repressão, resistência e Operação Condor",
+      "url": "https://memoriasdaditadura.org.br"
+    },
+    {
+      "id": "src-ohchr-dudh",
+      "title": "ONU / OHCHR — Declaração Universal dos Direitos Humanos (Resolução 217 A (III), 1948)",
+      "url": "https://www.ohchr.org/en/human-rights/universal-declaration/translations/portuguese?LangID=por"
     }
   ],
-  "updatedAt": "2026-11-19",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-24",
+  "version": "1.1.0"
 }
