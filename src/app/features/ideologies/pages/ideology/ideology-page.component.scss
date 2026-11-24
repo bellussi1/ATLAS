@@ -132,7 +132,7 @@ h2 {
 }
 .chapter-narrative p {
   margin: 0 0 1rem;
-  max-width: min(86ch, 100%);
+  max-width: var(--measure-reading);
 }
 [data-layout='introduction'] .chapter-narrative p:first-child {
   font-size: 1.5rem;
