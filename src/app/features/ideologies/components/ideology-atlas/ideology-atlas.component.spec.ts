@@ -90,14 +90,15 @@ describe('Liberalism atlas snapshot', () => {
     expect(atlas?.relations.length).toBeGreaterThan(0);
     // Every relation waits for review; only discovery links also carry a provenance label.
     expect(atlas?.relations.every((relation) => relation.editorialStatus === 'pending')).toBe(true);
-    const discovery = (atlas?.relations ?? []).filter((relation) =>
-      ['encyclopedic-link', 'editorial-link', 'related_to'].includes(relation.type),
-    );
+    const isDiscovery = (relation: NonNullable<typeof atlas>['relations'][number]) =>
+      relation.type === 'encyclopedic-link' ||
+      relation.type === 'editorial-link' ||
+      (relation.type === 'related_to' && relation.evidenceIds.length === 0);
+    const discovery = (atlas?.relations ?? []).filter(isDiscovery);
     expect(discovery.length).toBeGreaterThan(0);
     expect(discovery.every((relation) => Boolean(relation.provenance))).toBe(true);
-    const historical = (atlas?.relations ?? []).filter(
-      (relation) => !['encyclopedic-link', 'editorial-link', 'related_to'].includes(relation.type),
-    );
+    const historical = (atlas?.relations ?? []).filter((relation) => !isDiscovery(relation));
+    expect(historical.length).toBeGreaterThan(0);
     expect(historical.every((relation) => relation.evidenceIds.length > 0)).toBe(true);
     expect(atlas?.relations.some((relation) => relation.type === 'encyclopedic-link')).toBe(true);
     expect(
