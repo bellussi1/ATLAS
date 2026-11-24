@@ -7,13 +7,13 @@
   "question": "Como o trabalhismo combinou legislação social e nacionalismo desenvolvimentista no Brasil e em que se distingue da social-democracia europeia?",
   "deck": "Da leitura sobre o trabalhismo brasileiro aos marcos da Era Vargas, às reformas de base de João Goulart, ao debate brizolista e ao contraste com o bem-estar social europeu, seis paradas investigam Estado e direitos do trabalho.",
   "summary": "O trajeto articula a tradição brasileira nascida entre 1930 e 1964 com a comparação internacional: analisa como a CLT, a sindicalização oficial, o PTB e as reformas de base dialogaram e divergiram das experiências social-democratas europeias.",
-  "updatedAt": "2026-11-18",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-24",
+  "version": "1.2.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Percurso padronizado e conferido com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Fontes de todas as 6 paradas revisadas contra o grafo canônico e os dossiês de trabalhismo e social-democracia (#92): referências genéricas de Wikipédia substituídas por atos normativos oficiais (Constituições de 1934 e 1946, CLT/1943) e estudos/verbetes acadêmicos abertos verificados (Angela de Castro Gomes, FGV CPDOC, Atlas FGV, Memórias da Ditadura, Anos 90/UFRGS, História em Curso/PUC Minas e SEP); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
       "destination": { "type": "leitura", "slug": "trabalhismo", "anchor": "introducao" },
       "justification": "Inicia pela leitura contínua de base para fixar categorias e interpretações antes dos verbetes históricos.",
       "contextEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "sourceIds": ["src-leitura-trabalhismo"]
+      "sourceIds": ["source-sd-gomes-trabalhismo", "src-clt-1943"]
     },
     {
       "id": "marco-era-vargas",
@@ -34,7 +34,7 @@
       "destination": { "type": "verbete", "slug": "era-vargas" },
       "justification": "Situa o contexto institucional fundador onde surgiram leis, agências públicas e identidade trabalhista.",
       "contextEntityId": "wiki-topic-era-vargas",
-      "sourceIds": ["src-era-vargas"]
+      "sourceIds": ["source-sd-cpdoc-vargas", "src-constituicao-1934", "src-clt-1943"]
     },
     {
       "id": "lideranca-vargas",
@@ -44,17 +44,21 @@
       "destination": { "type": "verbete", "slug": "getulio-vargas" },
       "justification": "Observa o papel de uma liderança política central na transição institucional para o período pluripartidário.",
       "contextEntityId": "wiki-topic-getulio-vargas",
-      "sourceIds": ["src-vargas", "src-era-vargas"]
+      "sourceIds": [
+        "source-sd-cpdoc-vargas",
+        "src-constituicao-1946",
+        "source-sd-gomes-trabalhismo"
+      ]
     },
     {
       "id": "reformas-goulart",
       "title": "João Goulart, PTB e a agenda das reformas de base",
-      "reason": "Acompanha o programa reformista do governo João Goulart entre 1961 e 1964, voltado às reformas agrária, urbana, bancária e universitária, e analisa a polarização distributiva e internacional que levou à ruptura militar de abril de 1964.",
+      "reason": "Acompanha o programa reformista do governo João Goulart entre 1961 e 1964, voltado às reformas agrária, urbana, bancária e universitária, e analisa a polarização distributiva e internacional que levou ao golpe militar de março-abril de 1964.",
       "question": "Por que as reformas de base se tornaram o ponto de maior tensão política da experiência democrática de 1946?",
       "destination": { "type": "verbete", "slug": "joao-goulart" },
       "justification": "Documenta a radicalização programática democrática do trabalhismo brasileiro antes do ciclo autoritário.",
       "contextEntityId": "wiki-topic-joao-goulart",
-      "sourceIds": ["src-goulart"]
+      "sourceIds": ["src-academic-fgv-joao-goulart", "src-educational-memorias-joao-goulart"]
     },
     {
       "id": "contraste-social-democracia",
@@ -64,7 +68,11 @@
       "destination": { "type": "leitura", "slug": "social-democracia", "anchor": "vertentes" },
       "justification": "Evita isolar a política brasileira ao confrontar proteção social periférica e compromisso social-democrata.",
       "contextEntityId": "wiki-topic-social-democracia",
-      "sourceIds": ["src-leitura-social-democracia"]
+      "sourceIds": [
+        "source-sep-socialism",
+        "source-sd-gomes-trabalhismo",
+        "source-sd-brizola-trabalhismo"
+      ]
     },
     {
       "id": "rede-trabalhismo",
@@ -74,7 +82,12 @@
       "destination": { "type": "grafo", "nodeId": "wiki-topic-getulio-vargas" },
       "justification": "Visualiza na rede histórica a persistência e as bifurcações da linhagem trabalhista brasileira.",
       "contextEntityId": "wiki-topic-getulio-vargas",
-      "sourceIds": ["src-vargas", "src-goulart", "src-leitura-trabalhismo"]
+      "sourceIds": [
+        "source-sd-cpdoc-vargas",
+        "src-academic-fgv-joao-goulart",
+        "source-sd-brizola-trabalhismo",
+        "source-sd-pdt"
+      ]
     }
   ],
   "branches": [
@@ -125,29 +138,54 @@
   ],
   "sources": [
     {
-      "id": "src-leitura-trabalhismo",
-      "title": "Registro ideológico: Trabalhismo brasileiro",
-      "url": "https://pt.wikipedia.org/wiki/Trabalhismo_brasileiro"
+      "id": "source-sd-gomes-trabalhismo",
+      "title": "Angela de Castro Gomes — A invenção do trabalhismo (Vértice, 1988; 3. ed. FGV, 2005)",
+      "url": "https://books.google.com.br/books?id=uhOHCgAAQBAJ"
     },
     {
-      "id": "src-era-vargas",
-      "title": "Registro histórico: Era Vargas",
-      "url": "https://pt.wikipedia.org/wiki/Era_Vargas"
+      "id": "source-sd-cpdoc-vargas",
+      "title": "FGV CPDOC — Exposição Virtual: Governo Vargas",
+      "url": "https://expo-virtual-cpdoc.fgv.br/governo-vargas"
     },
     {
-      "id": "src-vargas",
-      "title": "Registro biográfico: Getúlio Vargas",
-      "url": "https://pt.wikipedia.org/wiki/Get%C3%BAlio_Vargas"
+      "id": "src-constituicao-1934",
+      "title": "República dos Estados Unidos do Brasil — Constituição de 16 de julho de 1934 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao34.htm"
     },
     {
-      "id": "src-goulart",
-      "title": "Registro biográfico: João Goulart",
-      "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Goulart"
+      "id": "src-clt-1943",
+      "title": "Brasil — Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del5452.htm"
     },
     {
-      "id": "src-leitura-social-democracia",
-      "title": "Registro histórico: Social-democracia",
-      "url": "https://pt.wikipedia.org/wiki/Social-democracia"
+      "id": "src-constituicao-1946",
+      "title": "Estados Unidos do Brasil — Constituição de 18 de setembro de 1946 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm"
+    },
+    {
+      "id": "src-academic-fgv-joao-goulart",
+      "title": "FGV CPDOC / Atlas Histórico do Brasil — Governo João Goulart (1961–1964)",
+      "url": "https://atlas.fgv.br/marcos/governo-joao-goulart-1961-1964"
+    },
+    {
+      "id": "src-educational-memorias-joao-goulart",
+      "title": "Memórias da Ditadura (Instituto Vladimir Herzog) — Biografia: João Goulart",
+      "url": "https://memoriasdaditadura.org.br/personagens/joao-goulart/"
+    },
+    {
+      "id": "source-sd-brizola-trabalhismo",
+      "title": "Angela de Castro Gomes — Brizola e o trabalhismo (Revista Anos 90 / UFRGS, 2004)",
+      "url": "https://seer.ufrgs.br/index.php/anos90/article/view/6349/3800"
+    },
+    {
+      "id": "source-sd-pdt",
+      "title": "História em Curso (PUC Minas) — O Partido Democrático Trabalhista (PDT), 2024",
+      "url": "https://periodicos.pucminas.br/historiaemcurso/article/download/34948/23011/133987"
+    },
+    {
+      "id": "source-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
     }
   ]
 }
