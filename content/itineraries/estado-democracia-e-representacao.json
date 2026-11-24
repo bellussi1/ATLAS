@@ -7,13 +7,13 @@
   "question": "Como a teoria política articulou soberania territorial, representação eleitoral, republicanismo e freios constitucionais?",
   "deck": "Do conceito de Estado moderno à soberania, à democracia representativa, ao republicanismo, ao Estado de direito e à divisão de poderes, seis estações reconstroem a gramática institucional dos governos constitucionais.",
   "summary": "O trajeto investiga os fundamentos jurídicos e políticos da autoridade pública moderna, mostrando como o poder estatal centralizado passou a ser legitimado pelo consentimento eleitoral e limitado por normas constitucionais e controle mútuo entre poderes.",
-  "updatedAt": "2026-11-18",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-24",
+  "version": "1.2.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Percurso padronizado e conferido com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Fontes substituídas por obras filosóficas clássicas em domínio público (Hobbes, Montesquieu) e entradas acadêmicas abertas da Stanford Encyclopedia of Philosophy; aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
       "destination": { "type": "verbete", "slug": "estado" },
       "justification": "Apresenta a estrutura elementar da autoridade política sobre a qual atuam soberania e regimes de governo.",
       "contextEntityId": "wiki-topic-estado",
-      "sourceIds": ["src-estado"]
+      "sourceIds": ["src-hobbes-leviathan", "src-sep-hobbes"]
     },
     {
       "id": "wiki-topic-soberania",
@@ -34,7 +34,7 @@
       "destination": { "type": "verbete", "slug": "soberania" },
       "justification": "Identifica o princípio de autoridade última que sustenta tratados, jurisdição legal e representação cidadã.",
       "contextEntityId": "wiki-topic-soberania",
-      "sourceIds": ["src-soberania", "src-estado"]
+      "sourceIds": ["src-sep-sovereignty", "src-hobbes-leviathan"]
     },
     {
       "id": "wiki-topic-democracia-representativa",
@@ -44,7 +44,7 @@
       "destination": { "type": "verbete", "slug": "democracia-representativa" },
       "justification": "Articula o princípio da soberania popular aos procedimentos modernos de voto, parlamento e competição partidária.",
       "contextEntityId": "wiki-topic-democracia-representativa",
-      "sourceIds": ["src-democracia-repr"]
+      "sourceIds": ["src-sep-democracy"]
     },
     {
       "id": "wiki-topic-republicanismo",
@@ -54,7 +54,7 @@
       "destination": { "type": "verbete", "slug": "republicanismo" },
       "justification": "Enriquece a teoria representativa com a dimensão ética e cívica da gestão da coisa pública.",
       "contextEntityId": "wiki-topic-republicanismo",
-      "sourceIds": ["src-republicanismo"]
+      "sourceIds": ["src-sep-republicanism"]
     },
     {
       "id": "wiki-topic-estado-de-direito",
@@ -64,7 +64,7 @@
       "destination": { "type": "verbete", "slug": "estado-de-direito" },
       "justification": "Estabelece a ponte jurídica entre legitimidade eleitoral e contenção normativa do arbítrio executivo.",
       "contextEntityId": "wiki-topic-estado-de-direito",
-      "sourceIds": ["src-estado-direito"]
+      "sourceIds": ["src-sep-rule-of-law"]
     },
     {
       "id": "wiki-topic-separacao-de-poderes",
@@ -74,7 +74,7 @@
       "destination": { "type": "grafo", "nodeId": "wiki-topic-separacao-de-poderes" },
       "justification": "Fecha o itinerário conceitual examinando no grafo os vínculos históricos da divisão funcional do poder.",
       "contextEntityId": "wiki-topic-separacao-de-poderes",
-      "sourceIds": ["src-sep-poderes", "src-estado-direito"]
+      "sourceIds": ["src-montesquieu-laws", "src-sep-montesquieu", "src-sep-rule-of-law"]
     }
   ],
   "branches": [
@@ -115,34 +115,44 @@
   ],
   "sources": [
     {
-      "id": "src-estado",
-      "title": "Registro conceitual: Estado",
-      "url": "https://pt.wikipedia.org/wiki/Estado"
+      "id": "src-hobbes-leviathan",
+      "title": "Thomas Hobbes — Leviathan (1651)",
+      "url": "https://en.wikisource.org/wiki/Leviathan"
     },
     {
-      "id": "src-soberania",
-      "title": "Registro conceitual: Soberania",
-      "url": "https://pt.wikipedia.org/wiki/Soberania"
+      "id": "src-sep-hobbes",
+      "title": "Sharon A. Lloyd e Susanne Sreedhar — Hobbes's Moral and Political Philosophy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/hobbes-moral/"
     },
     {
-      "id": "src-democracia-repr",
-      "title": "Registro conceitual: Democracia representativa",
-      "url": "https://pt.wikipedia.org/wiki/Democracia_representativa"
+      "id": "src-sep-sovereignty",
+      "title": "Daniel Philpott — Sovereignty (Stanford Encyclopedia of Philosophy, 2024)",
+      "url": "https://plato.stanford.edu/entries/sovereignty/"
     },
     {
-      "id": "src-republicanismo",
-      "title": "Registro conceitual: Republicanismo",
-      "url": "https://pt.wikipedia.org/wiki/Republicanismo"
+      "id": "src-sep-democracy",
+      "title": "Thomas Christiano — Democracy (Stanford Encyclopedia of Philosophy, 2024)",
+      "url": "https://plato.stanford.edu/entries/democracy/"
     },
     {
-      "id": "src-estado-direito",
-      "title": "Registro jurídico-político: Estado de direito",
-      "url": "https://pt.wikipedia.org/wiki/Estado_de_direito"
+      "id": "src-sep-republicanism",
+      "title": "Frank Lovett — Republicanism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/republicanism/"
     },
     {
-      "id": "src-sep-poderes",
-      "title": "Registro institucional: Separação de poderes",
-      "url": "https://pt.wikipedia.org/wiki/Separa%C3%A7%C3%A3o_de_poderes"
+      "id": "src-sep-rule-of-law",
+      "title": "Jeremy Waldron — The Rule of Law (Stanford Encyclopedia of Philosophy, 2026)",
+      "url": "https://plato.stanford.edu/entries/rule-of-law/"
+    },
+    {
+      "id": "src-montesquieu-laws",
+      "title": "Montesquieu — The Spirit of Laws (ed. inglesa de 1758)",
+      "url": "https://en.wikisource.org/wiki/The_Spirit_of_Laws_(1758)"
+    },
+    {
+      "id": "src-sep-montesquieu",
+      "title": "Hilary Bok — Baron de Montesquieu, Charles-Louis de Secondat (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/montesquieu/"
     }
   ]
 }
