@@ -47,12 +47,14 @@ npm run firecrawl:extract -- --strategy firecrawl              # força Degrau 3
 Para evitar abrir navegador completo quando o dado já está disponível em formato leve, `extract.mjs` segue uma escada de três degraus (`ladder.mjs`) e só sobe de degrau quando o anterior falha ou devolve casca vazia:
 
 1. **Degrau 1 — API pública / texto direto (`api`):** Wikipedia e Wikisource consultam a Action API oficial (`/w/api.php?action=query&prop=extracts&explaintext=1`); URLs terminadas em `.md`/`.txt` são baixadas diretamente.
-2. **Degrau 2 — JSON embutido / HTML SSR (`html-json` / `html-ssr`):** lê o HTML com `fetch` e busca primeiro `application/ld+json` com corpo integral (`articleBody`/`text`); caso ausente, extrai `<article>`/`<main>` removendo `<nav>`, `<header>`, `<footer>` e `<script>`.
+2. **Degrau 2 — JSON embutido / HTML SSR (`html-json` / `html-ssr`):** lê o HTML com `fetch` e busca primeiro `application/ld+json` ou `__NEXT_DATA__` com corpo integral (`articleBody`/`text`); caso ausente, extrai `<article>`/`<main>` removendo `<nav>`, `<header>`, `<footer>` e `<script>`.
 3. **Degrau 3 — Firecrawl Local (`firecrawl-http` / `firecrawl-cli`):** o servidor `firecrawl-local serve` (`FIRECRAWL_CLOUD=off`) só é iniciado sob demanda quando nenhum degrau leve entrega conteúdo suficiente (`>= 60` palavras).
 
-O validador `detectSoftErrorOrGate` inspeciona status e corpo (`200` também mente): respostas com `HTTP 401/403/451`, `404` ou barreira anti-bot/CAPTCHA param imediatamente sem tentar contorno pelo navegador.
+Antes de qualquer requisição, `createRobotsGuard` consulta `robots.txt` por domínio, `createHostScheduler` limita a concorrência por host com intervalo mínimo (`--max-per-host`, padrão `1`), `runExtraction` executa um aquecimento de 1 requisição antes de abrir trabalhadores paralelos e `fetchWithRetry` respeita `Retry-After` com backoff exponencial e *jitter* apenas para `429`/`502`/`503`/`504`.
 
-Cada item grava Markdown, `status`, `extractionTier`, `scrapedAt`, `bytes`, `wordCount`, `sha256`, título e cabeçalhos; `manifest.json` agrega `summary.byTier`. Lotes parciais mesclam o manifesto com o que já existia.
+O validador `detectSoftErrorOrGate` inspeciona status, idioma esperado (`detectLanguageMismatch`) e corpo (`200` também mente): respostas com `HTTP 401/403/451`, `404`, bloqueio por `robots.txt` ou barreira anti-bot/CAPTCHA param imediatamente sem tentar contorno pelo navegador.
+
+O payload bruto original é persistido primeiro na camada Bronze (`generated/firecrawl-corpus/bronze/<domínio>/<slug>.raw.<ext>`) com `fetchedAt` e `sha256`; em seguida a camada limpa grava Markdown, `status`, `extractionTier`, `scrapedAt`, `bytes`, `wordCount`, `sha256`, título e cabeçalhos; `manifest.json` agrega `summary.byTier`. Lotes parciais mesclam o manifesto com o que já existia.
 
 ## 3. Indexação incremental
 

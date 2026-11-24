@@ -9,6 +9,7 @@ import {
   candidateSchema,
   candidateToSeed,
   dedupeCandidates,
+  discoverCategoryMembers,
   discoverFromGraphGaps,
   discoverFromMarxists,
   isDisqualifiedTitle,
@@ -23,11 +24,18 @@ import {
   detectHttpOrSoftError,
   extractHeadings,
   loadSeeds,
+  runExtraction,
   sha256Text,
 } from './extract.mjs';
 import {
+  createHostScheduler,
+  createRobotsGuard,
+  detectLanguageMismatch,
   detectSoftErrorOrGate,
   extractWithLadder,
+  fetchWithRetry,
+  parseRetryAfterMs,
+  parseRobotsTxt,
   tryHtmlExtraction,
   tryPublicApi,
 } from './ladder.mjs';
@@ -534,5 +542,331 @@ describe('extraction ladder', () => {
       /bloqueado/i,
     );
     assert.equal(firecrawlCalls, 0);
+  });
+
+  it('Degrau 2C: extrai texto embutido de __NEXT_DATA__ e devolve payload bruto', async () => {
+    const nextPayload = {
+      props: {
+        pageProps: {
+          article: {
+            headline: 'Constituinte de 1987',
+            articleBody:
+              'Registro histórico detalhado sobre os debates constitucionais brasileiros e suas comissões. '.repeat(
+                14,
+              ),
+          },
+        },
+      },
+    };
+    const html = `<!doctype html><html><body><script id="__NEXT_DATA__" type="application/json">${JSON.stringify(
+      nextPayload,
+    )}</script></body></html>`;
+
+    const hit = await tryHtmlExtraction('https://example.org/next-doc', {
+      fetchImpl: async () => ({
+        ok: true,
+        status: 200,
+        headers: new Headers({ 'content-type': 'text/html; charset=utf-8' }),
+        text: async () => html,
+      }),
+    });
+
+    assert.equal(hit.tier, 'html-json');
+    assert.equal(hit.metadata.sourceKind, 'next-data');
+    assert.ok(hit.markdown.startsWith('# Constituinte de 1987'));
+    assert.equal(hit.raw.extension, 'html');
+    assert.equal(hit.raw.body, html);
+  });
+
+  it('repete HTTP 429 respeitando Retry-After e backoff com jitter, mas nunca 403', async () => {
+    const now = Date.parse('2026-11-24T15:00:00.000Z');
+    assert.equal(parseRetryAfterMs('4', now), 4000);
+    assert.equal(parseRetryAfterMs('Tue, 24 Nov 2026 15:00:06 GMT', now), 6000);
+    assert.equal(parseRetryAfterMs('invalid', now), null);
+
+    const sleeps = [];
+    let calls429 = 0;
+    const res429 = await fetchWithRetry(
+      'https://example.org/rate-limited',
+      {},
+      {
+        maxAttempts: 3,
+        baseDelayMs: 500,
+        sleepImpl: async (ms) => sleeps.push(ms),
+        randomImpl: () => 0.5,
+        fetchImpl: async () => {
+          calls429++;
+          if (calls429 < 3) {
+            return {
+              ok: false,
+              status: 429,
+              headers: new Headers(calls429 === 1 ? { 'retry-after': '2' } : {}),
+            };
+          }
+          return { ok: true, status: 200, headers: new Headers() };
+        },
+      },
+    );
+    assert.equal(res429.status, 200);
+    assert.equal(calls429, 3);
+    assert.deepEqual(sleeps, [2000, 1000]);
+
+    let calls403 = 0;
+    const sleeps403 = [];
+    const res403 = await fetchWithRetry(
+      'https://example.org/forbidden',
+      {},
+      {
+        maxAttempts: 3,
+        sleepImpl: async (ms) => sleeps403.push(ms),
+        fetchImpl: async () => {
+          calls403++;
+          return { ok: false, status: 403, headers: new Headers() };
+        },
+      },
+    );
+    assert.equal(res403.status, 403);
+    assert.equal(calls403, 1);
+    assert.equal(sleeps403.length, 0);
+  });
+
+  it('detecta divergência de idioma (200 falso) e aceita texto no idioma esperado', () => {
+    const englishBody =
+      'The government and the state in modern political history have shaped society between the nineteenth and twentieth centuries with constitution and law. '.repeat(
+        4,
+      );
+    const portugueseBody =
+      'O governo e o estado na história política moderna moldaram a sociedade entre os séculos dezenove e vinte com constituição, legislação e participação social. '.repeat(
+        4,
+      );
+
+    const ptMismatch = detectLanguageMismatch(englishBody, 'pt-BR');
+    assert.equal(ptMismatch.mismatch, true);
+    assert.equal(ptMismatch.detected, 'en');
+
+    const enMismatch = detectLanguageMismatch(portugueseBody, 'en');
+    assert.equal(enMismatch.mismatch, true);
+    assert.equal(enMismatch.detected, 'pt-BR');
+
+    const gateErr = detectSoftErrorOrGate(englishBody, {
+      statusCode: 200,
+      expectedLanguage: 'pt-BR',
+    });
+    assert.ok(gateErr.error);
+    assert.equal(gateErr.languageMismatch, true);
+
+    assert.equal(
+      detectSoftErrorOrGate(portugueseBody, { statusCode: 200, expectedLanguage: 'pt-BR' }).error,
+      null,
+    );
+  });
+
+  it('respeita robots.txt (Allow por maior prefixo, Crawl-delay e bloqueio sem escalar)', async () => {
+    const robots = parseRobotsTxt(`
+User-agent: *
+Disallow: /privado/
+Allow: /privado/aberto
+Crawl-delay: 2
+`);
+    assert.equal(robots.isAllowed('/artigo'), true);
+    assert.equal(robots.isAllowed('/privado/secreto'), false);
+    assert.equal(robots.isAllowed('/privado/aberto'), true);
+    assert.equal(robots.crawlDelayMs, 2000);
+
+    const guard = createRobotsGuard({
+      fetchImpl: async () => ({
+        ok: true,
+        status: 200,
+        headers: new Headers({ 'content-type': 'text/plain' }),
+        text: async () => 'User-agent: *\nDisallow: /bloqueado\nCrawl-delay: 1\n',
+      }),
+    });
+
+    let firecrawlCalls = 0;
+    await assert.rejects(
+      () =>
+        extractWithLadder('https://docs.example.org/bloqueado/item', {
+          robotsGuard: guard,
+          fetchImpl: async () => ({
+            ok: true,
+            status: 200,
+            headers: new Headers({ 'content-type': 'text/html' }),
+            text: async () => '<html></html>',
+          }),
+          firecrawlScrape: async () => {
+            firecrawlCalls++;
+            return { markdown: 'never' };
+          },
+        }),
+      /robots\.txt/i,
+    );
+    assert.equal(firecrawlCalls, 0);
+  });
+
+  it('limita concorrência por host enquanto permite paralelismo entre domínios distintos', async () => {
+    let clock = 1000;
+    const sleeps = [];
+    const scheduler = createHostScheduler({
+      maxPerHost: 1,
+      minDelayMs: 400,
+      jitterMs: 100,
+      nowImpl: () => clock,
+      randomImpl: () => 0.5,
+      sleepImpl: async (ms) => {
+        sleeps.push(ms);
+        clock += ms;
+      },
+    });
+
+    let activeSameHost = 0;
+    let maxObservedSameHost = 0;
+    let activeOtherHost = 0;
+    let overlappedAcrossHosts = false;
+
+    const taskSame = (label) =>
+      scheduler.schedule(`https://host-a.example.org/${label}`, async () => {
+        activeSameHost++;
+        maxObservedSameHost = Math.max(maxObservedSameHost, activeSameHost);
+        await new Promise((r) => setTimeout(r, 15));
+        activeSameHost--;
+        return label;
+      });
+
+    const taskOther = scheduler.schedule('https://host-b.example.org/1', async () => {
+      activeOtherHost++;
+      await new Promise((r) => setTimeout(r, 10));
+      if (activeSameHost > 0 || activeOtherHost > 0) overlappedAcrossHosts = true;
+      activeOtherHost--;
+      return 'b1';
+    });
+
+    const out = await Promise.all([taskSame('a1'), taskSame('a2'), taskOther]);
+    assert.deepEqual(out, ['a1', 'a2', 'b1']);
+    assert.equal(maxObservedSameHost, 1);
+    assert.equal(overlappedAcrossHosts, true);
+    assert.deepEqual(sleeps, [450]);
+  });
+
+  it('executa aquecimento de 1 requisição, grava camada Bronze bruta e registra bloqueio de robots.txt', async () => {
+    const dir = await mkdtemp(join(tmpdir(), 'atlas-extract-bronze-'));
+    const seedsPath = join(dir, 'seeds.json');
+    const outputDir = join(dir, 'corpus');
+    const seeds = [
+      {
+        slug: 'wiki-pt-marxismo',
+        title: 'Marxismo',
+        domain: 'filosofia-politica',
+        language: 'pt-BR',
+        sourceName: 'Wikipédia (pt)',
+        url: 'https://pt.wikipedia.org/wiki/Marxismo',
+        license: 'CC BY-SA 4.0',
+        usagePolicy: 'open-reuse',
+        atlasGap: 'Marxismo',
+      },
+      {
+        slug: 'sep-blocked',
+        title: 'Blocked Entry',
+        domain: 'filosofia-politica',
+        language: 'en',
+        sourceName: 'SEP',
+        url: 'https://plato.stanford.edu/entries/blocked/',
+        license: 'SEP',
+        usagePolicy: 'reference-only',
+        atlasGap: 'Liberalismo',
+      },
+    ];
+    await writeFile(
+      seedsPath,
+      JSON.stringify({ schemaVersion: 1, description: 'teste', seeds }),
+      'utf8',
+    );
+
+    const apiBody = JSON.stringify({
+      query: {
+        pages: [
+          {
+            title: 'Marxismo',
+            extract:
+              'O marxismo constitui tradição teórica voltada para a análise histórica das relações sociais, econômicas e políticas na sociedade moderna e contemporânea. '.repeat(
+                6,
+              ),
+          },
+        ],
+      },
+    });
+    const callOrder = [];
+
+    const manifest = await runExtraction({
+      seedsPath,
+      outputDir,
+      concurrency: 4,
+      minHostDelayMs: 0,
+      sleepImpl: async () => {},
+      randomImpl: () => 0,
+      fetchImpl: async (url) => {
+        callOrder.push(url);
+        if (url === 'https://pt.wikipedia.org/robots.txt') {
+          return {
+            ok: true,
+            status: 200,
+            headers: new Headers({ 'content-type': 'text/plain' }),
+            text: async () => 'User-agent: *\nAllow: /\n',
+          };
+        }
+        if (url.startsWith('https://pt.wikipedia.org/w/api.php')) {
+          return {
+            ok: true,
+            status: 200,
+            headers: new Headers({ 'content-type': 'application/json; charset=utf-8' }),
+            text: async () => apiBody,
+          };
+        }
+        if (url === 'https://plato.stanford.edu/robots.txt') {
+          return {
+            ok: true,
+            status: 200,
+            headers: new Headers({ 'content-type': 'text/plain' }),
+            text: async () => 'User-agent: *\nDisallow: /entries/blocked/\n',
+          };
+        }
+        throw new Error(`Unexpected fetch URL: ${url}`);
+      },
+    });
+
+    assert.equal(callOrder[0], 'https://pt.wikipedia.org/robots.txt');
+    assert.ok(callOrder[1].startsWith('https://pt.wikipedia.org/w/api.php'));
+    assert.equal(manifest.summary.succeeded, 1);
+    assert.equal(manifest.summary.failed, 1);
+
+    const okItem = manifest.items.find((i) => i.slug === 'wiki-pt-marxismo');
+    assert.equal(okItem.bronze.localRawPath, 'bronze/filosofia-politica/wiki-pt-marxismo.raw.json');
+    assert.equal(okItem.bronze.sha256, sha256Text(apiBody));
+    const savedRaw = await readFile(join(outputDir, okItem.bronze.localRawPath), 'utf8');
+    assert.equal(savedRaw, apiBody);
+
+    const blockedItem = manifest.items.find((i) => i.slug === 'sep-blocked');
+    assert.equal(blockedItem.status, 'error');
+    assert.equal(blockedItem.blocked, true);
+  });
+
+  it('pagina categorias da Wikipédia por cursor opaco cmcontinue sem repetir cursor', async () => {
+    const cursorsSeen = [];
+    const titles = await discoverCategoryMembers('pt', 'Categoria:Teste', 10, {
+      queryImpl: async (_host, params) => {
+        cursorsSeen.push(params.cmcontinue ?? null);
+        if (!params.cmcontinue) {
+          return {
+            query: { categorymembers: [{ title: 'Artigo A' }, { title: 'Categoria:Ignorada' }] },
+            continue: { cmcontinue: 'cursor-2' },
+          };
+        }
+        return {
+          query: { categorymembers: [{ title: 'Artigo A' }, { title: 'Artigo B' }] },
+        };
+      },
+    });
+
+    assert.deepEqual(cursorsSeen, [null, 'cursor-2']);
+    assert.deepEqual(titles, ['Artigo A', 'Artigo B']);
   });
 });
