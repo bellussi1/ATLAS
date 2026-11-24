@@ -204,3 +204,29 @@ test('putImmutable gzips a compressed object and replaces an uncompressed copy o
   assert.equal(puts[0].headers['content-encoding'], 'gzip');
   assert.equal(gunzipSync(puts[0].body).toString(), '{"a":1}');
 });
+
+test('putImmutable with skipHead skips HEAD and uploads compressed payload directly', async (t) => {
+  const config = {
+    endpoint: 'https://r2.test',
+    bucket: 'atlas-public',
+    accessKeyId: 'id',
+    secretAccessKey: 'secret',
+  };
+  const payload = Buffer.from('{"skip":true}');
+  const methods = [];
+  let putInit = null;
+  t.mock.method(globalThis, 'fetch', async (_url, init) => {
+    methods.push(init.method);
+    if (init.method === 'PUT') putInit = init;
+    return new Response(null, { status: 200 });
+  });
+  t.mock.method(console, 'log', () => undefined);
+  await putImmutable(
+    config,
+    { key: 'raw/x.bin', body: payload, contentType: 'application/json', compress: true },
+    { skipHead: true, quiet: true },
+  );
+  assert.deepEqual(methods, ['PUT']);
+  assert.equal(putInit.headers['content-encoding'], 'gzip');
+  assert.equal(gunzipSync(putInit.body).toString(), '{"skip":true}');
+});
