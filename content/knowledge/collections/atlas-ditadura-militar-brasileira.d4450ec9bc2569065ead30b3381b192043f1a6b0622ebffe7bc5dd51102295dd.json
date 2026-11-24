@@ -4,7 +4,7 @@
   "title": "Ditadura militar brasileira: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-23",
   "entityIds": [
     "wiki-topic-bloqueio-de-berlim",
     "wiki-topic-eva-peron",
@@ -17,7 +17,8 @@
     "wiki-topic-primeira-guerra-da-indochina",
     "wiki-topic-salvador",
     "wiki-topic-segunda-guerra-sino-japonesa",
-    "wiki-topic-universidade-de-havana"
+    "wiki-topic-universidade-de-havana",
+    "work-ato-institucional-numero-cinco"
   ],
   "entities": [
     {
@@ -687,6 +688,40 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73327024, CC BY-SA 4.0"
       },
       "kind": "institution"
+    },
+    {
+      "id": "work-ato-institucional-numero-cinco",
+      "slug": "ato-institucional-numero-cinco",
+      "title": "Ato Institucional nº 5",
+      "summary": "Ato de exceção baixado em 13 de dezembro de 1968 durante o governo de Artur da Costa e Silva. Autorizou o fechamento do Congresso Nacional, a cassação de mandatos, a suspensão de direitos políticos e a suspensão da garantia de habeas corpus para crimes políticos.",
+      "aliases": ["AI-5", "Ato Institucional número 5", "AI-5 de 1968"],
+      "context": "Instrumento normativo do regime militar brasileiro; vigorou até 1º de janeiro de 1979 por força da Emenda Constitucional nº 11/1978, marcando a fase de maior endurecimento autoritário.",
+      "temporalExtent": {
+        "startYear": 1968,
+        "endYear": 1968,
+        "precision": "year",
+        "label": "1968"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Mecanismos de exceção",
+          "paragraphs": [
+            "O texto conferiu ao presidente da República poderes para decretar o recesso do Congresso Nacional, de assembleias legislativas e de câmaras municipais, intervir nos estados e municípios, suspender direitos políticos por dez anos e demitir ou aposentar servidores e magistrados sem controle judicial."
+          ]
+        },
+        {
+          "heading": "Suspensão de garantias",
+          "paragraphs": [
+            "O artigo 10 suspendeu o habeas corpus nos casos de crimes políticos, contra a segurança nacional, a ordem econômica e social e a economia popular, e o artigo 11 excluiu da apreciação judicial todos os atos praticados com fundamento no Ato Institucional."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
     }
   ],
   "sources": [
@@ -787,6 +822,13 @@
       "url": "https://www.argentina.gob.ar/noticias/evita-referente-de-las-mujeres-de-la-politica",
       "edition": "Portal institucional Argentina.gob.ar — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
       "publicationDate": null
+    },
+    {
+      "id": "src-lote2-10",
+      "title": "Ato Institucional nº 5, de 13 de dezembro de 1968",
+      "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm",
+      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
+      "publicationDate": "1968-12-13"
     }
   ],
   "evidences": [
@@ -1622,6 +1664,13 @@
       "locator": "Seções sobre a Ley Nº 13.010 e o Partido Peronista Femenino",
       "accessedAt": "2026-11-23",
       "note": "[conferência de IA] Paráfrase atribuída com referência ao portal institucional Argentina.gob.ar, sem transcrição literal de trecho protegido."
+    },
+    {
+      "id": "ev-lote2-10",
+      "sourceId": "src-lote2-10",
+      "locator": "Arts. 2º, 4º, 10 e 11 do Ato Institucional nº 5, de 13 de dezembro de 1968",
+      "accessedAt": "2026-11-23",
+      "note": "Texto oficial histórico publicado pelo Portal da Legislação da Presidência da República."
     }
   ],
   "citations": [
@@ -2209,7 +2258,8 @@
       "id": "cit-onda1b-eva-peron-argentina-gob",
       "evidenceId": "ev-onda1b-eva-peron-argentina-gob",
       "relation": "supports"
-    }
+    },
+    { "id": "cit-lote2-10", "evidenceId": "ev-lote2-10", "relation": "supports" }
   ],
   "claims": [
     {
@@ -3147,6 +3197,22 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-onda1b-eva-peron-argentina-gob"]
+    },
+    {
+      "id": "clm-lote2-10a",
+      "entityId": "work-ato-institucional-numero-cinco",
+      "text": "O Ato Institucional nº 5, baixado em 13 de dezembro de 1968, autorizou o presidente da República a decretar o recesso do Congresso Nacional e suspender direitos políticos.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-10"]
+    },
+    {
+      "id": "clm-lote2-10b",
+      "entityId": "work-ato-institucional-numero-cinco",
+      "text": "Os artigos 10 e 11 do Ato Institucional nº 5 suspenderam o habeas corpus para crimes políticos e vedaram a apreciação judicial dos atos praticados sob o decreto.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-10"]
     }
   ],
   "reviews": [
@@ -4085,6 +4151,22 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Paráfrase atribuída a registro institucional público; aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-lote2-10a",
+      "claimId": "clm-lote2-10a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-10b",
+      "claimId": "clm-lote2-10b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
     }
   ],
   "assetLicenses": [
@@ -4404,6 +4486,91 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-onda1b-eva-peron-ley-13010", "ev-onda1b-eva-peron-argentina-gob"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-34",
+      "fromEntityId": "work-ato-institucional-numero-cinco",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "instaurou regime de exceção jurídico-política no",
+      "reverseLabel": "sofreu endurecimento autoritário com a edição do",
+      "context": "[conferência de IA] Ato institucional de exceção baixado no Brasil em 13 de dezembro de 1968, conferindo ao Executivo federal poderes para decretar recesso parlamentar, intervir nos estados e municípios e suspender direitos políticos.",
+      "temporalExtent": {
+        "startYear": 1968,
+        "endYear": 1968,
+        "precision": "year",
+        "label": "1968"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-10"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-35",
+      "fromEntityId": "work-ato-institucional-numero-cinco",
+      "toEntityId": "wiki-topic-liberdade-de-expressao",
+      "type": "reacted_against",
+      "label": "suprimiu garantias institucionais e favoreceu a censura contra a",
+      "reverseLabel": "foi restringida por atos de exceção amparados no",
+      "context": "[conferência de IA] Ao suspender garantias constitucionais e o controle judicial, ampliou a censura e as punições políticas.",
+      "temporalExtent": {
+        "startYear": 1968,
+        "endYear": 1968,
+        "precision": "year",
+        "label": "1968"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-10"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-36",
+      "fromEntityId": "work-ato-institucional-numero-cinco",
+      "toEntityId": "wiki-topic-direitos-humanos",
+      "type": "reacted_against",
+      "label": "suspendeu garantias processuais e o habeas corpus em afronta aos",
+      "reverseLabel": "tiveram garantias suspensas pela aplicação do",
+      "context": "[conferência de IA] O artigo 10 suspendeu a garantia de habeas corpus nos crimes políticos e de segurança nacional.",
+      "temporalExtent": {
+        "startYear": 1968,
+        "endYear": 1968,
+        "precision": "year",
+        "label": "1968"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-10"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-37",
+      "fromEntityId": "work-ato-institucional-numero-cinco",
+      "toEntityId": "work-constituicao-federal-1988",
+      "type": "related_to",
+      "label": "representou o modelo autoritário superado pela",
+      "reverseLabel": "reafirmou garantias individuais em oposição ao legado do",
+      "context": "[conferência de IA] Contraste jurídico-institucional entre a suspensão de garantias e a exclusão de apreciação judicial previstas no AI-5 de 1968 e a ordem constitucional de 1988.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-10"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-38",
+      "fromEntityId": "work-ato-institucional-numero-cinco",
+      "toEntityId": "wiki-topic-ditadura-militar-brasileira",
+      "type": "associated_with",
+      "label": "marcou a fase de maior fechamento político da",
+      "reverseLabel": "editou como principal instrumento de exceção o",
+      "context": "[conferência de IA] Editado durante o governo Costa e Silva, concentrou poderes excepcionais no Executivo militar.",
+      "temporalExtent": {
+        "startYear": 1968,
+        "endYear": 1968,
+        "precision": "year",
+        "label": "1968"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-10"],
       "editorialStatus": "pending"
     }
   ],

@@ -932,7 +932,8 @@
     "wiki-pessoa-tacito",
     "wiki-pessoa-victor-cousin",
     "wiki-pessoa-walter-eucken",
-    "wiki-pessoa-wang-ming"
+    "wiki-pessoa-wang-ming",
+    "person-celso-furtado"
   ],
   "entities": [
     {
@@ -10094,17 +10095,22 @@
       "id": "wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe",
       "slug": "comissao-economica-para-a-america-latina-e-o-caribe",
       "title": "Comissão Econômica para a América Latina e o Caribe",
-      "summary": "A Comissão Econômica para a América Latina e o Caribe (CEPAL) foi criada em 1948 pelo Conselho Econômico e Social das Nações Unidas para incentivar a cooperação econômica entre seus membros. É uma das cinco comissões econômicas da ONU e tem sede em Santiago, no Chile. O artigo a associa ao estruturalismo, com Raúl Prebisch e Celso Furtado, e a temas como a deterioração dos termos de troca e a substituição de importações. Sua importância no texto está na formulação de teorias sobre o subdesenvolvimento da periferia e nas críticas que recebeu.",
+      "summary": "A Comissão Econômica para a América Latina e o Caribe (CEPAL) foi criada em 1948 pelo Conselho Econômico e Social das Nações Unidas para incentivar a cooperação econômica entre seus membros. É uma das cinco comissões econômicas da ONU e tem sede em Santiago, no Chile. A produção da instituição associa-se ao estruturalismo econômico, com Raúl Prebisch e Celso Furtado, e a temas como a deterioração dos termos de troca e a industrialização por substituição de importações, destacando-se pelas interpretações sobre o subdesenvolvimento da periferia e pelos debates críticos que suscitou.",
       "aliases": ["Comissão Económica para a América Latina e Caraíbas", "CEPAL"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": { "startYear": 1948, "endYear": null, "precision": "year", "label": null },
+      "temporalExtent": {
+        "startYear": 1948,
+        "endYear": null,
+        "precision": "year",
+        "label": "1948–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
         {
           "heading": "Resumo",
           "paragraphs": [
-            "A Comissão Econômica para a América Latina e o Caribe (CEPAL) foi criada em 1948 pelo Conselho Econômico e Social das Nações Unidas para incentivar a cooperação econômica entre seus membros. É uma das cinco comissões econômicas da ONU e tem sede em Santiago, no Chile. O artigo a associa ao estruturalismo, com Raúl Prebisch e Celso Furtado, e a temas como a deterioração dos termos de troca e a substituição de importações. Sua importância no texto está na formulação de teorias sobre o subdesenvolvimento da periferia e nas críticas que recebeu."
+            "A Comissão Econômica para a América Latina e o Caribe (CEPAL) foi criada em 1948 pelo Conselho Econômico e Social das Nações Unidas para incentivar a cooperação econômica entre seus membros. É uma das cinco comissões econômicas da ONU e tem sede em Santiago, no Chile. A produção da instituição associa-se ao estruturalismo econômico, com Raúl Prebisch e Celso Furtado, e a temas como a deterioração dos termos de troca e a industrialização por substituição de importações, destacando-se pelas interpretações sobre o subdesenvolvimento da periferia e pelos debates críticos que suscitou."
           ]
         },
         {
@@ -50131,6 +50137,40 @@
         "attribution": "Texto da Wikipédia (pt), revisão 65299842, CC BY-SA 4.0"
       },
       "kind": "person"
+    },
+    {
+      "id": "person-celso-furtado",
+      "slug": "celso-furtado",
+      "title": "Celso Furtado",
+      "summary": "Economista, intelectual e homem público brasileiro (1920–2004). Integrou a equipe da CEPAL no Chile, dirigiu a Sudene, foi ministro do Planejamento e da Cultura e publicou obras de referência sobre o desenvolvimento econômico brasileiro.",
+      "aliases": ["Celso Monteiro Furtado"],
+      "context": "Um dos principais formuladores do pensamento econômico estruturalista e desenvolvimentista na América Latina; cassado pelo regime militar em 1964, lecionou no exterior até a redemocratização.",
+      "temporalExtent": {
+        "startYear": 1920,
+        "endYear": 2004,
+        "precision": "year",
+        "label": "1920–2004"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "CEPAL e pensamento econômico",
+          "paragraphs": [
+            "Na década de 1950 trabalhou na CEPAL ao lado de Raúl Prebisch e publicou Formação Econômica do Brasil (1959), analisando o subdesenvolvimento como processo histórico ligado à inserção periférica na economia mundial."
+          ]
+        },
+        {
+          "heading": "Planejamento e atuação pública",
+          "paragraphs": [
+            "Idealizou e dirigiu a Superintendência do Desenvolvimento do Nordeste (Sudene), ocupou o Ministério do Planejamento no governo João Goulart, tornou-se ministro da Cultura na Nova República e ingressou na Academia Brasileira de Letras em 1997."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "person"
     }
   ],
   "sources": [
@@ -56888,6 +56928,27 @@
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao24.htm",
       "edition": "Presidência da República / Planalto (ato oficial brasileiro sem direitos autorais, Lei nº 9.610/1998, art. 8º, IV)",
       "publicationDate": "1824-03-25"
+    },
+    {
+      "id": "src-lote2-18",
+      "title": "Celso Furtado: fundação e prospectiva do desenvolvimento (Dados, SciELO)",
+      "url": "https://doi.org/10.1590/S0011-52582005000100002",
+      "edition": "Revista Dados (IUPERJ/SciELO), v. 48, n. 1, 2005 (acesso aberto CC BY)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-lote2-20",
+      "title": "Acerca de la CEPAL",
+      "url": "https://www.cepal.org/es/acerca-de-la-cepal",
+      "edition": "Comissão Econômica para a América Latina e o Caribe (CEPAL/ONU), página institucional oficial",
+      "publicationDate": null
+    },
+    {
+      "id": "src-lote2-21",
+      "title": "Celso Furtado — Biografia (Academia Brasileira de Letras)",
+      "url": "https://www.academia.org.br/academicos/celso-furtado/biografia",
+      "edition": "Academia Brasileira de Letras — perfil biográfico institucional (paráfrase atribuída)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -128283,6 +128344,27 @@
       "locator": "Título 1º, Art. 1º — \"Elles formam uma Nação livre, e independente, que não admitte com qualquer outra laço algum de união, ou federação, que se opponha á sua Independencia.\"",
       "accessedAt": "2026-11-23",
       "note": "[conferência de IA] Ato constitucional oficial brasileiro sem direitos autorais com citação literal do Art. 1º da Constituição de 1824."
+    },
+    {
+      "id": "ev-lote2-18",
+      "sourceId": "src-lote2-18",
+      "locator": "Artigo acadêmico sobre a trajetória intelectual e política de Celso Furtado (Dados, 2005)",
+      "accessedAt": "2026-11-23",
+      "note": "Publicação científica em acesso aberto indexada na SciELO (DOI 10.1590/S0011-52582005000100002)."
+    },
+    {
+      "id": "ev-lote2-20",
+      "sourceId": "src-lote2-20",
+      "locator": "Apresentação institucional oficial: mandato, criação em 1948 pelo ECOSOC e sede em Santiago",
+      "accessedAt": "2026-11-23",
+      "note": "Página institucional oficial da CEPAL/Nações Unidas."
+    },
+    {
+      "id": "ev-lote2-21",
+      "sourceId": "src-lote2-21",
+      "locator": "Biografia institucional de Celso Furtado na Academia Brasileira de Letras",
+      "accessedAt": "2026-11-23",
+      "note": "Registra a eleição para a Cadeira 11 em 1997, a criação da SUDENE e a atuação como ministro do Planejamento e ministro da Cultura."
     }
   ],
   "citations": [
@@ -173466,7 +173548,10 @@
       "id": "cit-onda1b-independencia-constituicao-1824",
       "evidenceId": "ev-onda1b-independencia-constituicao-1824",
       "relation": "supports"
-    }
+    },
+    { "id": "cit-lote2-18", "evidenceId": "ev-lote2-18", "relation": "supports" },
+    { "id": "cit-lote2-20", "evidenceId": "ev-lote2-20", "relation": "supports" },
+    { "id": "cit-lote2-21", "evidenceId": "ev-lote2-21", "relation": "supports" }
   ],
   "claims": [
     {
@@ -245831,6 +245916,38 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-onda1b-independencia-constituicao-1824"]
+    },
+    {
+      "id": "clm-lote2-18a",
+      "entityId": "person-celso-furtado",
+      "text": "Celso Furtado integrou a Comissão Econômica para a América Latina (CEPAL) na década de 1950 e dirigiu a Superintendência do Desenvolvimento do Nordeste (Sudene).",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-18"]
+    },
+    {
+      "id": "clm-lote2-18b",
+      "entityId": "person-celso-furtado",
+      "text": "Celso Furtado ocupou os ministérios do Planejamento e da Cultura no Brasil e foi eleito para a Academia Brasileira de Letras em 1997.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-18", "cit-lote2-21"]
+    },
+    {
+      "id": "clm-lote2-20a",
+      "entityId": "wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe",
+      "text": "A CEPAL foi estabelecida pela Resolução 106 (VI) do Conselho Econômico e Social das Nações Unidas em 25 de fevereiro de 1948, com sede em Santiago do Chile.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-20"]
+    },
+    {
+      "id": "clm-lote2-20b",
+      "entityId": "wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe",
+      "text": "A comissão tem como mandato institucional contribuir para o desenvolvimento econômico e social da América Latina e do Caribe e coordenar ações econômicas entre os países da região.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-20"]
     }
   ],
   "reviews": [
@@ -318097,6 +318214,38 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Síntese vinculada à Constituição Política do Império do Brazil (1824); aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-lote2-18a",
+      "claimId": "clm-lote2-18a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-18b",
+      "claimId": "clm-lote2-18b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-20a",
+      "claimId": "clm-lote2-20a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-20b",
+      "claimId": "clm-lote2-20b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
     }
   ],
   "assetLicenses": [
@@ -359776,6 +359925,140 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-onda1b-independencia-constituicao-1824"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-67",
+      "fromEntityId": "person-celso-furtado",
+      "toEntityId": "wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe",
+      "type": "participated_in",
+      "label": "integrou os quadros técnicos e intelectuais da",
+      "reverseLabel": "contou com a atuação intelectual de",
+      "context": "[conferência de IA] Trabalhou na CEPAL entre 1949 e 1957, dirigindo a Divisão de Desenvolvimento Econômico.",
+      "temporalExtent": {
+        "startYear": 1949,
+        "endYear": 1957,
+        "precision": "range",
+        "label": "1949–1957"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-18"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-68",
+      "fromEntityId": "person-celso-furtado",
+      "toEntityId": "wiki-topic-desenvolvimentismo",
+      "type": "associated_with",
+      "label": "foi um dos principais formuladores teóricos do",
+      "reverseLabel": "teve como formulador econômico central",
+      "context": "[conferência de IA] Associou planejamento estatal, industrialização e superação de desequilíbrios regionais ao debate desenvolvimentista.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-18", "ev-lote2-21"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-69",
+      "fromEntityId": "person-celso-furtado",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "exerceu cargos públicos e analisou a formação econômica do",
+      "reverseLabel": "teve sua economia histórica interpretada por",
+      "context": "[conferência de IA] Autor de Formação Econômica do Brasil e ministro de Estado no país.",
+      "temporalExtent": {
+        "startYear": 1920,
+        "endYear": 2004,
+        "precision": "range",
+        "label": "1920–2004"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-18", "ev-lote2-21"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-70",
+      "fromEntityId": "person-celso-furtado",
+      "toEntityId": "wiki-topic-academia-brasileira-de-letras",
+      "type": "participated_in",
+      "label": "foi eleito membro titular da",
+      "reverseLabel": "teve como membro eleito",
+      "context": "[conferência de IA] Eleito para a cadeira 11 da Academia Brasileira de Letras em 1997.",
+      "temporalExtent": {
+        "startYear": 1997,
+        "endYear": 2004,
+        "precision": "range",
+        "label": "1997–2004"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-18", "ev-lote2-21"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-75",
+      "fromEntityId": "wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe",
+      "toEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
+      "type": "associated_with",
+      "label": "atua como comissão econômica regional da",
+      "reverseLabel": "mantém como comissão regional para a América Latina e o Caribe a",
+      "context": "[conferência de IA] Criada em 1948 pelo Conselho Econômico e Social das Nações Unidas (ECOSOC).",
+      "temporalExtent": {
+        "startYear": 1948,
+        "endYear": null,
+        "precision": "year",
+        "label": "1948–"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-20"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-76",
+      "fromEntityId": "wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "tem entre seus Estados-membros e objetos de estudo o",
+      "reverseLabel": "integra e sediou debates econômicos ligados à",
+      "context": "[conferência de IA] O Brasil é Estado-membro da comissão e integrou estudos e escritórios técnicos cepalinos.",
+      "temporalExtent": {
+        "startYear": 1948,
+        "endYear": null,
+        "precision": "year",
+        "label": "1948–"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-20"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-77",
+      "fromEntityId": "wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe",
+      "toEntityId": "wiki-topic-desenvolvimentismo",
+      "type": "associated_with",
+      "label": "formulou o estruturalismo econômico associado ao",
+      "reverseLabel": "recebeu formulações estruturalistas produzidas pela",
+      "context": "[conferência de IA] A produção teórica da CEPAL sobre industrialização e periferia marcou o pensamento desenvolvimentista.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-20"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-78",
+      "fromEntityId": "wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe",
+      "toEntityId": "wiki-topic-america-latina",
+      "type": "associated_with",
+      "label": "dedica-se à cooperação econômica e social da",
+      "reverseLabel": "constitui o espaço regional de atuação da",
+      "context": "[conferência de IA] O mandato institucional da CEPAL abrange o desenvolvimento econômico e social da América Latina e do Caribe.",
+      "temporalExtent": {
+        "startYear": 1948,
+        "endYear": null,
+        "precision": "year",
+        "label": "1948–"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-20"],
       "editorialStatus": "pending"
     }
   ],
