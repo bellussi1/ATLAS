@@ -42,7 +42,7 @@
             [attr.aria-pressed]="selectedKind() === kind"
             (click)="selectedKind.set(kind)"
           >
-            {{ kindLabels[kind] }} ({{ countForKind(kind) }})
+            {{ kindUiKeys[kind] | t }} ({{ countForKind(kind) }})
           </button>
         }
       }
@@ -91,7 +91,7 @@
 
               <div class="itinerary-card__body">
                 <p class="itinerary-card__meta">
-                  <span class="itinerary-card__kind">{{ kindLabels[item.kind] }}</span>
+                  <span class="itinerary-card__kind">{{ kindUiKeys[item.kind] | t }}</span>
                   <span>{{ 'itineraries.meta.stops' | t: { count: item.stops.length } }}</span>
                   @if (item.branches.length > 0) {
                     <span>{{

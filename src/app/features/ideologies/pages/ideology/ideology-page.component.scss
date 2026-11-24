@@ -39,6 +39,14 @@ a {
     max-width: var(--measure-reading);
   }
 }
+.editorial-strip__ai-note {
+  margin: calc(var(--space-3) * -1) 0 var(--space-5);
+  padding: 0 0 0 0.85rem;
+  border-inline-start: 3px solid var(--color-border-strong);
+  font: var(--text-caption)/1.6 var(--font-mono);
+  color: var(--color-ink-muted);
+  max-width: var(--measure-reading);
+}
 /* Each chapter is laid out as an atlas spread: running head, a numeral in the margin, then text. */
 .ideology-chapter {
   display: grid;

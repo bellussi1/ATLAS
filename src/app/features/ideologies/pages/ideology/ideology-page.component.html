@@ -4,14 +4,25 @@
     class="ideology-page"
     [attr.data-accent]="page.identity.accent"
     [attr.data-palette]="palette()"
+    [attr.lang]="contentLang()"
     aria-labelledby="ideology-title"
   >
     <app-ideology-poster [page]="page" [basePath]="basePath()" />
     <details class="editorial-strip">
       <summary><app-seal [label]="reviewSummary()" [tone]="reviewTone()" /></summary>
       <p>{{ page.classificationNote }}</p>
-      <p>Atualizado em {{ page.review.updatedAt }}. {{ page.identity.signature }}.</p>
+      <p>
+        {{
+          'ideologyPage.review.updatedAt'
+            | t: { date: page.review.updatedAt, signature: page.identity.signature }
+        }}
+      </p>
     </details>
+    @if (showingAiTranslation()) {
+      <p class="editorial-strip__ai-note" role="note" data-testid="ai-translation-notice">
+        {{ 'ideologyPage.review.aiTranslationNotice' | t }}
+      </p>
+    }
 
     <app-ideology-reading [sections]="sections()">
       @for (chapter of page.chapters; track chapter.id; let index = $index) {
@@ -86,7 +97,7 @@
               <app-ideology-block
                 [block]="group.items[0].block"
                 [extraGalleryBlocks]="group.items.slice(1)"
-                [dossier]="state().dossier!"
+                [dossier]="dossier()!"
                 [blockId]="group.items[0].blockId"
                 [mediaPlan]="mediaPlan()"
               />
@@ -95,7 +106,7 @@
                 <summary>{{ 'ideologyPage.asideSummary' | t }}</summary>
                 <app-ideology-block
                   [block]="group.block"
-                  [dossier]="state().dossier!"
+                  [dossier]="dossier()!"
                   [blockId]="group.blockId"
                   [mediaPlan]="mediaPlan()"
                 />
@@ -103,7 +114,7 @@
             } @else {
               <app-ideology-block
                 [block]="group.block"
-                [dossier]="state().dossier!"
+                [dossier]="dossier()!"
                 [blockId]="group.blockId"
                 [mediaPlan]="mediaPlan()"
               />

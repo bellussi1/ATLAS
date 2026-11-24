@@ -3,7 +3,7 @@ import { join } from 'node:path';
 
 import AxeBuilder from '@axe-core/playwright';
 
-import { expect, test } from './content-fixture';
+import { expect, type Page, test } from './content-fixture';
 
 test('expanded catalogues expose grounded country/regime profiles and the other entity kinds', async ({
   page,
@@ -228,4 +228,115 @@ test('on-demand EN locale pack adds zero requests in PT-BR and hydrates when swi
   const results = page.getByRole('region', { name: 'Search results' });
   await expect(results.getByRole('link', { name: /^País Brazil/ })).toBeVisible();
   expect(requested.filter((key) => key === enKey)).toHaveLength(1);
+});
+
+async function setupTrackedFixtureRoutes(page: Page) {
+  const fixture = JSON.parse(
+    await readFile(join('generated/testing', 'content-fixture.json'), 'utf8'),
+  ) as {
+    assets: Record<string, string>;
+    manifest: {
+      locales?: {
+        en?: {
+          entities?: { sha256: string };
+          itineraries?: { sha256: string };
+          readings?: Record<string, { sha256: string }>;
+        };
+      };
+    };
+  };
+  const requested: string[] = [];
+
+  await page.route('**/content/**', async (route) => {
+    const pathname = new URL(route.request().url()).pathname;
+    const key = pathname.replace(/^\/content\//, '');
+    requested.push(key);
+    const body = fixture.assets[key];
+    if (!body) {
+      await route.fallback();
+      return;
+    }
+    await route.fulfill({ contentType: 'application/json', body });
+  });
+
+  return { fixture, requested };
+}
+
+test('on-demand EN itinerary translation adds zero requests in PT-BR and renders AI seal in EN', async ({
+  page,
+}) => {
+  const { fixture, requested } = await setupTrackedFixtureRoutes(page);
+  const enItSha = fixture.manifest.locales?.en?.itineraries?.sha256;
+  expect(enItSha).toBeTruthy();
+  const enItKey = `c/${enItSha}.json`;
+
+  await page.goto('/');
+  await page
+    .locator('.site-header')
+    .getByRole('link', { name: 'Itinerários', exact: true })
+    .click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Itinerários');
+
+  await expect(page.locator('a[href^="/itinerario/"]').first()).toBeVisible();
+
+  // Paginate until trabalismo itinerary card is visible
+  const targetLink = page.locator('a[href="/itinerario/trabalhismo-e-estado-social"]').first();
+  for (let i = 0; i < 8 && !(await targetLink.isVisible()); i++) {
+    const nextBtn = page.locator('nav.pager button.pager__step').last();
+    if ((await nextBtn.count()) > 0 && (await nextBtn.isEnabled())) {
+      const prevFirstHref = await page
+        .locator('a[href^="/itinerario/"]')
+        .first()
+        .getAttribute('href');
+      await nextBtn.click();
+      await expect(page.locator('a[href^="/itinerario/"]').first()).not.toHaveAttribute(
+        'href',
+        prevFirstHref ?? '',
+      );
+    } else {
+      break;
+    }
+  }
+  await targetLink.click();
+  await page.waitForURL(/\/itinerario\/trabalhismo-e-estado-social\/?$/);
+  await expect(page.locator('article.itinerary h1')).toBeVisible();
+  expect(requested).not.toContain(enItKey);
+  await expect(page.getByTestId('ai-translation-notice')).toHaveCount(0);
+
+  await page.getByRole('banner').locator('button.locale-toggle').click();
+  await page.getByRole('banner').getByRole('menuitemradio', { name: 'English' }).click();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await expect(page.locator('article.itinerary')).toHaveAttribute('lang', 'en');
+  await expect(page.getByTestId('ai-translation-notice')).toBeVisible();
+  expect(requested.filter((key) => key === enItKey)).toHaveLength(1);
+});
+
+test('on-demand EN reading translation adds zero requests in PT-BR and loads only the active slug in EN', async ({
+  page,
+}) => {
+  const { fixture, requested } = await setupTrackedFixtureRoutes(page);
+  const readingsMap = fixture.manifest.locales?.en?.readings ?? {};
+  const marxSha = readingsMap['marxismo']?.sha256;
+  expect(marxSha).toBeTruthy();
+  const marxKey = `c/${marxSha}.json`;
+  const otherReadingKeys = Object.entries(readingsMap)
+    .filter(([slug]) => slug !== 'marxismo')
+    .map(([, ref]) => `c/${ref.sha256}.json`);
+
+  await page.goto('/');
+  await page.locator('.reading-line[data-reading="marxismo"]').click();
+  await page.waitForURL(/\/leitura\/marxismo\/?$/);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Marxismo');
+  expect(requested).not.toContain(marxKey);
+  for (const key of otherReadingKeys) expect(requested).not.toContain(key);
+  await expect(page.getByTestId('ai-translation-notice')).toHaveCount(0);
+
+  await page.getByRole('banner').locator('button.locale-toggle').click();
+  await page.getByRole('banner').getByRole('menuitemradio', { name: 'English' }).click();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await expect(page.locator('article.ideology-page')).toHaveAttribute('lang', 'en');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Marxism');
+  await expect(page.getByTestId('ai-translation-notice')).toBeVisible();
+  expect(requested.filter((key) => key === marxKey)).toHaveLength(1);
+  for (const key of otherReadingKeys) expect(requested).not.toContain(key);
 });
