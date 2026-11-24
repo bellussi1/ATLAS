@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-constituicoes-e-direitos-fundamentais",
+  "slug": "constituicoes-e-direitos-fundamentais",
+  "kind": "institucional",
+  "title": "Constituições, pactos de poder e declarações de direitos",
+  "question": "Como a limitação jurídica do poder político evoluiu de privilégios estamentais medievais às declarações universais e constituições brasileiras?",
+  "deck": "Da Magna Carta (1215) ao contratualismo iluminista, à Declaração de 1789, às cartas brasileiras de 1824, 1891 e 1988 e à Declaração Universal de 1948, seis paradas rastreiam a escrita constitucional dos direitos.",
+  "summary": "O itinerário percorre documentos primários em domínio público e legislação oficial para comparar como diferentes pactos políticos definiram soberania, cidadania eleitoral, separação de poderes e direitos fundamentais.",
+  "updatedAt": "2026-11-24",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Percurso construído com documentos primários oficiais e em domínio público verificados no acervo; aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "carta-magna-1215",
+      "title": "Magna Carta (1215): limites estamentais à Coroa",
+      "reason": "Examina a carta inglesa de 1215 como compromisso feudal entre o rei João e os barões, que condicionou tributos extraordinários ao consentimento do conselho e consagrou garantias processuais a homens livres.",
+      "question": "Por que um acordo feudal de século XIII passou a ser invocado séculos depois como precedente do devido processo legal?",
+      "destination": { "type": "verbete", "slug": "magna-carta" },
+      "justification": "Estabelece o contraste entre privilégios estamentais medievais e constituições modernas fundadas em igualdade cívica.",
+      "contextEntityId": "work-magna-carta",
+      "sourceIds": ["src-lote2-03"]
+    },
+    {
+      "id": "origens-contratualismo",
+      "title": "Contratualismo e constitucionalismo moderno",
+      "reason": "Retoma as formulações modernas de consentimento, divisão de poderes e governo limitado na tradição liberal, avaliando como a ideia de contrato deslocou a legitimidade dinástica.",
+      "question": "De que modo a teoria do contrato social alterou o fundamento de validade das leis fundamentais?",
+      "destination": { "type": "leitura", "slug": "liberalismo", "anchor": "origens" },
+      "justification": "Conecta o arquivo normativo à tradição teórica que inspirou as declarações setecentistas.",
+      "contextEntityId": "work-do-contrato-social",
+      "sourceIds": ["src-lote2-13", "src-lote2-02"]
+    },
+    {
+      "id": "declaracao-1789",
+      "title": "Declaração dos Direitos do Homem e do Cidadão (1789)",
+      "reason": "Analisa os artigos da Assembleia Nacional francesa de agosto de 1789 que vincularam soberania à nação, liberdade jurídica à lei igual e separação de poderes à própria existência de uma constituição (Art. 16).",
+      "question": "Por que o artigo 16 afirma que toda sociedade sem garantia de direitos e separação de poderes não possui constituição?",
+      "destination": { "type": "verbete", "slug": "declaracao-dos-direitos-do-homem-e-do-cidadao" },
+      "justification": "Fixa o modelo conceitual das declarações liberais oitocentistas na Europa e nas Américas.",
+      "contextEntityId": "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
+      "sourceIds": ["src-lote2-02"]
+    },
+    {
+      "id": "constituicao-imperio-1824",
+      "title": "Constituição de 1824 e Poder Moderador no Brasil",
+      "reason": "Observa como a primeira carta constitucional brasileira combinou catálogo de direitos individuais (Art. 179) com voto censitário, religião oficial, escravidão e o Poder Moderador concentrado no imperador (Art. 98).",
+      "question": "Como a Constituição do Império articulou linguagem constitucional liberal e centralização monárquica?",
+      "destination": { "type": "verbete", "slug": "constituicao-brasileira-de-1824" },
+      "justification": "Demonstra as tensões entre texto constitucional, soberania e exclusão social na formação do Estado brasileiro.",
+      "contextEntityId": "work-constituicao-brasileira-de-1824",
+      "sourceIds": ["src-lote2-04"]
+    },
+    {
+      "id": "dudh-1948",
+      "title": "Declaração Universal dos Direitos Humanos (1948)",
+      "reason": "Estuda a Resolução 217 A (III) da Assembleia Geral da ONU no pós-guerra, que universalizou direitos civis, políticos, econômicos e sociais diante da catástrofe totalitária.",
+      "question": "Em que aspectos a Declaração de 1948 ampliou o escopo das cartas liberais do século XVIII?",
+      "destination": { "type": "verbete", "slug": "declaracao-universal-dos-direitos-humanos" },
+      "justification": "Insere os direitos econômicos, sociais e internacionais na agenda constitucional do século XX.",
+      "contextEntityId": "work-declaracao-universal-dos-direitos-humanos",
+      "sourceIds": ["src-lote2-01"]
+    },
+    {
+      "id": "rede-constituicao-1988",
+      "title": "Rede constitucional em torno da Carta de 1988",
+      "reason": "Visualiza no grafo as relações históricas entre a Constituição Federal de 1988, sua promulgação na Assembleia Nacional Constituinte, o precedente democrático da Carta de 1946, o contraste com o AI-5 (1968) e a Declaração Universal dos Direitos Humanos (1948).",
+      "question": "Quais rupturas e continuidades ligam a Carta de 1946, o AI-5 (1968) e a Declaração de 1948 ao texto promulgado em outubro de 1988?",
+      "destination": { "type": "grafo", "nodeId": "work-constituicao-federal-1988" },
+      "justification": "Encerra o percurso comparando os vínculos históricos da Carta de 1988 no acervo.",
+      "contextEntityId": "work-constituicao-federal-1988",
+      "sourceIds": ["src-primary-planalto-cf88", "src-lote2-07", "src-lote2-10", "src-lote2-01"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-contrato-social",
+      "fromStop": "carta-magna-1215",
+      "title": "Do pacto feudal à vontade geral em Rousseau",
+      "reason": "Contrasta a limitação aristocrática do poder monárquico com a formulação de soberania popular inalienável em Do Contrato Social (1762).",
+      "question": "Por que Rousseau concebeu o pacto político como transferência para a comunidade inteira e não para um governante?",
+      "destination": { "type": "verbete", "slug": "do-contrato-social" },
+      "justification": "Esclarece a virada teórica entre garantias estamentais e soberania democrática moderna.",
+      "convergesAt": "declaracao-1789"
+    },
+    {
+      "id": "ramo-carta-1891",
+      "fromStop": "constituicao-imperio-1824",
+      "title": "Constituição de 1891: federalismo e limites do voto",
+      "reason": "Acompanha a passagem à república federativa presidencialista, a separação entre Igreja e Estado e a exclusão eleitoral de analfabetos pelo Art. 70.",
+      "question": "Que mudanças e exclusões marcaram a transição constitucional da monarquia unitária para a Primeira República?",
+      "destination": { "type": "verbete", "slug": "constituicao-brasileira-de-1891" },
+      "justification": "Documenta a virada republicana antes da síntese de direitos individuais e sociais em 1988.",
+      "convergesAt": "rede-constituicao-1988"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "obras" },
+      "reason": "Reúne todas as constituições, declarações e tratados políticos catalogados no acervo."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Conecta assembleias constituintes, revoluções atlânticas e processos de redemocratização."
+    },
+    {
+      "destination": { "type": "leitura", "slug": "estado" },
+      "reason": "Aprofunda os conceitos teóricos de soberania, monopólio da força e legitimidade estatal."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-lote2-01",
+      "title": "ONU — Declaração Universal dos Direitos Humanos (Resolução 217 A (III), 1948)",
+      "url": "https://www.ohchr.org/en/human-rights/universal-declaration/translations/portuguese?LangID=por"
+    },
+    {
+      "id": "src-lote2-02",
+      "title": "Conseil Constitutionnel — Déclaration des Droits de l'Homme et du Citoyen de 1789",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789"
+    },
+    {
+      "id": "src-lote2-03",
+      "title": "The Avalon Project (Yale Law School) — Magna Carta (1215)",
+      "url": "https://avalon.law.yale.edu/medieval/magmacar.asp"
+    },
+    {
+      "id": "src-lote2-04",
+      "title": "Planalto — Constituição Política do Império do Brazil (25 de março de 1824)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao24.htm"
+    },
+    {
+      "id": "src-lote2-07",
+      "title": "Planalto — Constituição dos Estados Unidos do Brasil (18 de setembro de 1946)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm"
+    },
+    {
+      "id": "src-lote2-10",
+      "title": "Planalto — Ato Institucional nº 5, de 13 de dezembro de 1968",
+      "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm"
+    },
+    {
+      "id": "src-primary-planalto-cf88",
+      "title": "Planalto — Constituição da República Federativa do Brasil de 1988",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "id": "src-lote2-13",
+      "title": "Jean-Jacques Rousseau — The Social Contract & Discourses (Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/46333"
+    }
+  ]
+}

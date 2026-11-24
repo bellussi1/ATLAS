@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "baseUrl": "https://atlas-content-delivery.atlas-bellussi.workers.dev",
-  "release": "98587958a35259e76bdd54a47afb487b5bf7abaed326659b61031c5d67c01cc9",
+  "release": "c76ca76954402503b107efe0bb0fa3c7f43b6048aa0964435de78895a2400445",
   "manifest": {
-    "sha256": "aa3a7db27850823edc607d49bb331a96c41a8877577dcc5836dad135a7e78bc0",
-    "bytes": 23463
+    "sha256": "da50a796cd89d70478c26976dbe2eed543f6035988c463f6cfdfec6597fd6075",
+    "bytes": 24217
   },
   "bundle": {
-    "sha256": "3e9ff0b7c96e9eb2f41193bf579710121d89d592be9ec1372f3dd1f5f16ceac6",
-    "bytes": 34747010
+    "sha256": "a396f257c0f11fda0fdbc6de22264dc5016b59b9ff5e9cc6839eb591e4f4e53f",
+    "bytes": 34789877
   },
   "networkBundle": {
     "sha256": "4130e111ee0104a15735d2f1ce899ac944411a7035c1ea81e58ee26f1b574a66",
@@ -19,17 +19,17 @@
     "bytes": 91229
   },
   "readingBundle": {
-    "sha256": "904879cdb7b9aaf5cfb9a4339990928060442333c5c88d5e1c55ade1bab7558b",
-    "bytes": 23870184
+    "sha256": "7371370d28b38c5545108163467fa518ed05c697ccffbff1c006f8c487021cfc",
+    "bytes": 23904829
   },
   "readingPackages": {
     "marxismo": {
-      "sha256": "4c64c69991b2be46eb3933f501eabfd2fe4a95b9fba44c40fb04438a10bbff10",
-      "bytes": 1355075
+      "sha256": "a66435911c68f64b60fd28c46d01abcb2642c553b94478cb1ee2d73218130112",
+      "bytes": 1378399
     },
     "liberalismo": {
-      "sha256": "a482e667fc28094d50192cba84c15c569e081d22835469effa18627f208b5c9f",
-      "bytes": 1388044
+      "sha256": "6d5427d8e400be23d9be6e9ce9f5165a4db3144545d185a109b24c1bae284d2c",
+      "bytes": 1438030
     },
     "social-democracia": {
       "sha256": "03295c3dea995321d4f1b72d36d87d2499177690f798c7f5974f953f99ef27d5",
@@ -214,14 +214,14 @@
       "file": "atlas-golpe-de-1964.7e95d0a8592ca4dbe4d844d7b496c7249be259629ec773be0da2e473ef8c2b47.json"
     },
     {
-      "sha256": "c23e2f273b3c930a5b806ff03d3f64c711c5cc1ccef69599dadaf7740e83d021",
-      "bytes": 73526,
-      "file": "ideology-marxismo.c23e2f273b3c930a5b806ff03d3f64c711c5cc1ccef69599dadaf7740e83d021.json"
+      "sha256": "4b27452e9947464e63c289b22db62a1a360423152784ce4836e5217564814fc1",
+      "bytes": 79379,
+      "file": "ideology-marxismo.4b27452e9947464e63c289b22db62a1a360423152784ce4836e5217564814fc1.json"
     },
     {
-      "sha256": "61671f867830a3104acf3c54c4beffd5781b644633167139646f198ea89e4932",
-      "bytes": 55534,
-      "file": "ideology-liberalismo.61671f867830a3104acf3c54c4beffd5781b644633167139646f198ea89e4932.json"
+      "sha256": "9b79d31c75e2071abed4a515a90486eff11882af764f7b011f745e332268dd72",
+      "bytes": 63263,
+      "file": "ideology-liberalismo.9b79d31c75e2071abed4a515a90486eff11882af764f7b011f745e332268dd72.json"
     },
     {
       "sha256": "7fedb5be0ac581e6b5c69647efdc45be82dba6e43611024bb5c61c828dd6badd",
@@ -314,6 +314,11 @@
       "file": "itinerary-comparativo-liberdade.2b870e1c51649062a7f0bceac5a5c493dd6e1bede86252b4ac5592c60f9bb2df.json"
     },
     {
+      "sha256": "2874cfade55cbcc1c2c3b632390f5d08747c1e0cd73032c7d9f3453b77a0949e",
+      "bytes": 8776,
+      "file": "itinerary-constituicoes-e-direitos-fundamentais.2874cfade55cbcc1c2c3b632390f5d08747c1e0cd73032c7d9f3453b77a0949e.json"
+    },
+    {
       "sha256": "85c244c33ad37031ea7e58e83986fcaa2de86e64c732eefd972c76bdb1189a24",
       "bytes": 9367,
       "file": "itinerary-constituicoes-e-republica-no-brasil.85c244c33ad37031ea7e58e83986fcaa2de86e64c732eefd972c76bdb1189a24.json"
@@ -374,6 +379,11 @@
       "file": "itinerary-primeira-republica-e-cidadania.2c02e3b884ab08724dc7b3cd012652527206a9a42767a197be119b1c1a1ccbcd.json"
     },
     {
+      "sha256": "42ea6d4192f483b12f464c17eacc0c31fb7face8d38a467f12c3dc819de9ef7c",
+      "bytes": 10291,
+      "file": "itinerary-regimes-historicos-e-transicoes-politicas.42ea6d4192f483b12f464c17eacc0c31fb7face8d38a467f12c3dc819de9ef7c.json"
+    },
+    {
       "sha256": "e560bd01461ec6b0e06590b59f8ba4cdad9402ad9dd9c5d81fee2fc5c869d73b",
       "bytes": 4154,
       "file": "itinerary-religiao-politica-e-secularizacao.e560bd01461ec6b0e06590b59f8ba4cdad9402ad9dd9c5d81fee2fc5c869d73b.json"
@@ -389,14 +399,14 @@
       "file": "itinerary-socialismo-reforma-e-revolucao.8285e2cd88d0dc9a0aae16244ce824e806e4d796a95b920baf30146bc0143232.json"
     },
     {
-      "sha256": "b184dda19d75f7eb3845f15e94b7e9efda44d60555946ed407a82e343d221125",
-      "bytes": 8842,
-      "file": "itinerary-trabalhismo-e-estado-social.b184dda19d75f7eb3845f15e94b7e9efda44d60555946ed407a82e343d221125.json"
+      "sha256": "629763acac273246099d36cef0abfdc7430f67a71d92ea9b8e3b04008735a45b",
+      "bytes": 10754,
+      "file": "itinerary-trabalhismo-e-estado-social.629763acac273246099d36cef0abfdc7430f67a71d92ea9b8e3b04008735a45b.json"
     },
     {
-      "sha256": "314e7bb9915d28e1609cbcfc5428121b4dbafd0a969dd085502b90a80b6544ea",
-      "bytes": 12895140,
-      "file": "search.314e7bb9915d28e1609cbcfc5428121b4dbafd0a969dd085502b90a80b6544ea.json"
+      "sha256": "cf8d4e82c6dec34628b77f4113b3c7e2176032483b1e32c1252effaeb5493a71",
+      "bytes": 12903362,
+      "file": "search.cf8d4e82c6dec34628b77f4113b3c7e2176032483b1e32c1252effaeb5493a71.json"
     },
     {
       "sha256": "2c23e70c50d2f4c2673b251ee16faf2fd88a4f4d6328220abd93af1df3178152",
@@ -414,9 +424,9 @@
       "file": "network.e5341889776c6994befd8df93e00fe9d96d7b04765e6950c1e50cc33c51d0129.json"
     },
     {
-      "sha256": "3e9ff0b7c96e9eb2f41193bf579710121d89d592be9ec1372f3dd1f5f16ceac6",
-      "bytes": 34747010,
-      "file": "bundle.3e9ff0b7c96e9eb2f41193bf579710121d89d592be9ec1372f3dd1f5f16ceac6.json"
+      "sha256": "a396f257c0f11fda0fdbc6de22264dc5016b59b9ff5e9cc6839eb591e4f4e53f",
+      "bytes": 34789877,
+      "file": "bundle.a396f257c0f11fda0fdbc6de22264dc5016b59b9ff5e9cc6839eb591e4f4e53f.json"
     },
     {
       "sha256": "4130e111ee0104a15735d2f1ce899ac944411a7035c1ea81e58ee26f1b574a66",
@@ -424,19 +434,19 @@
       "file": "network-bundle.4130e111ee0104a15735d2f1ce899ac944411a7035c1ea81e58ee26f1b574a66.json"
     },
     {
-      "sha256": "904879cdb7b9aaf5cfb9a4339990928060442333c5c88d5e1c55ade1bab7558b",
-      "bytes": 23870184,
-      "file": "reading-bundle.904879cdb7b9aaf5cfb9a4339990928060442333c5c88d5e1c55ade1bab7558b.json"
+      "sha256": "7371370d28b38c5545108163467fa518ed05c697ccffbff1c006f8c487021cfc",
+      "bytes": 23904829,
+      "file": "reading-bundle.7371370d28b38c5545108163467fa518ed05c697ccffbff1c006f8c487021cfc.json"
     },
     {
-      "sha256": "4c64c69991b2be46eb3933f501eabfd2fe4a95b9fba44c40fb04438a10bbff10",
-      "bytes": 1355075,
-      "file": "reading-package-marxismo.4c64c69991b2be46eb3933f501eabfd2fe4a95b9fba44c40fb04438a10bbff10.json"
+      "sha256": "a66435911c68f64b60fd28c46d01abcb2642c553b94478cb1ee2d73218130112",
+      "bytes": 1378399,
+      "file": "reading-package-marxismo.a66435911c68f64b60fd28c46d01abcb2642c553b94478cb1ee2d73218130112.json"
     },
     {
-      "sha256": "a482e667fc28094d50192cba84c15c569e081d22835469effa18627f208b5c9f",
-      "bytes": 1388044,
-      "file": "reading-package-liberalismo.a482e667fc28094d50192cba84c15c569e081d22835469effa18627f208b5c9f.json"
+      "sha256": "6d5427d8e400be23d9be6e9ce9f5165a4db3144545d185a109b24c1bae284d2c",
+      "bytes": 1438030,
+      "file": "reading-package-liberalismo.6d5427d8e400be23d9be6e9ce9f5165a4db3144545d185a109b24c1bae284d2c.json"
     },
     {
       "sha256": "03295c3dea995321d4f1b72d36d87d2499177690f798c7f5974f953f99ef27d5",
