@@ -12,11 +12,18 @@
  *   LINKEDIN_AUTHOR_URN     urn:li:person:... ou urn:li:organization:...
  *   LINKEDIN_VERSION        opcional, padrão 202611 (formato AAAAMM)
  *
+ * Vídeo MP4 no lugar do PDF (a pasta do post só precisa do `post.txt`):
+ *
+ *   node docs/social/linkedin/publish.mjs --post 15-video-atlas-geral --video <arquivo.mp4> --dry-run
+ *   node docs/social/linkedin/publish.mjs --post 15-video-atlas-geral --video <arquivo.mp4> --publish
+ *
  * Sem `--publish`, nada sai da máquina: o padrão é `--dry-run`, que valida o texto,
  * o carrossel e monta o payload. O token nunca é gravado em disco nem impresso.
  */
-import { readFile, stat, writeFile } from 'node:fs/promises';
+import { execFile } from 'node:child_process';
+import { open, readFile, stat, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
+import { promisify } from 'node:util';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 
@@ -26,6 +33,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const API = 'https://api.linkedin.com/rest';
 const DEFAULT_VERSION = '202611';
 const MAX_COMMENTARY = 3000;
+const execFileAsync = promisify(execFile);
 
 const headers = (token, version) => ({
   authorization: `Bearer ${token}`,
@@ -129,6 +137,150 @@ export async function uploadDocument({ token, owner, version, pdfPath }) {
   throw new Error('Documento ainda em processamento após 30 s; publique manualmente ou repita');
 }
 
+const MAX_VIDEO_BYTES = 500 * 1024 * 1024;
+const MIN_VIDEO_SECONDS = 3;
+const MAX_VIDEO_SECONDS = 30 * 60;
+
+/**
+ * Confere o MP4 sem enviar nada: extensão, assinatura `ftyp`, tamanho e, se o
+ * `ffprobe` existir, dimensões e duração. Sem `ffprobe` a checagem fica como aviso.
+ */
+export async function inspectVideo(videoPath) {
+  const issues = [];
+  const warnings = [];
+  const path = resolve(videoPath);
+  if (!/\.mp4$/i.test(path)) issues.push('o vídeo precisa ter extensão .mp4');
+  let info;
+  try {
+    info = await stat(path);
+  } catch {
+    return { path, issues: [...issues, `vídeo não encontrado: ${path}`], warnings, bytes: 0 };
+  }
+  if (!info.isFile()) issues.push('o caminho do vídeo não é um arquivo');
+  if (info.size < 75 * 1024) issues.push('vídeo menor que 75 KB');
+  if (info.size > MAX_VIDEO_BYTES) issues.push('vídeo acima de 500 MB (limite adotado aqui)');
+
+  const handle = await open(path, 'r');
+  try {
+    const head = Buffer.alloc(12);
+    await handle.read(head, 0, 12, 0);
+    if (head.subarray(4, 8).toString('latin1') !== 'ftyp') {
+      issues.push('o arquivo não tem a assinatura de um MP4 (ftyp)');
+    }
+  } finally {
+    await handle.close();
+  }
+
+  let probe = null;
+  try {
+    const { stdout } = await execFileAsync(
+      'ffprobe',
+      [
+        '-v',
+        'error',
+        '-select_streams',
+        'v:0',
+        '-show_entries',
+        'stream=codec_name,width,height:format=duration',
+        '-of',
+        'json',
+        path,
+      ],
+      { timeout: 20_000 },
+    );
+    const parsed = JSON.parse(stdout);
+    const stream = parsed.streams?.[0];
+    const duration = Number(parsed.format?.duration);
+    if (stream && Number.isFinite(duration)) {
+      probe = {
+        codec: stream.codec_name,
+        width: stream.width,
+        height: stream.height,
+        seconds: Math.round(duration * 10) / 10,
+      };
+    }
+  } catch {
+    warnings.push('ffprobe indisponível: dimensões e duração não conferidas');
+  }
+  if (probe) {
+    if (probe.codec !== 'h264') warnings.push(`codec ${probe.codec} (esperado h264)`);
+    if (probe.seconds < MIN_VIDEO_SECONDS || probe.seconds > MAX_VIDEO_SECONDS) {
+      issues.push(`duração ${probe.seconds}s fora de ${MIN_VIDEO_SECONDS}s a 30 min`);
+    }
+    if (probe.width < 256 || probe.height < 144) issues.push('resolução abaixo de 256x144');
+  }
+  return { path, bytes: info.size, probe, issues, warnings };
+}
+
+/** Corpo do `initializeUpload` de vídeo (também mostrado no dry-run). */
+export function buildVideoInitBody({ owner, bytes }) {
+  return {
+    initializeUploadRequest: {
+      owner,
+      fileSizeBytes: bytes,
+      uploadCaptions: false,
+      uploadThumbnail: false,
+    },
+  };
+}
+
+/**
+ * Sobe o MP4 pela API de Vídeos: initializeUpload, PUT de cada parte (4 MB),
+ * finalizeUpload com os ETags e espera o status AVAILABLE.
+ */
+export async function uploadVideo({ token, owner, version, videoPath, bytes }) {
+  const init = await fetch(`${API}/videos?action=initializeUpload`, {
+    method: 'POST',
+    headers: headers(token, version),
+    body: JSON.stringify(buildVideoInitBody({ owner, bytes })),
+  });
+  if (!init.ok) throw new Error(await linkedinError(init));
+  const value = (await init.json()).value ?? {};
+  const { video: videoUrn, uploadToken = '', uploadInstructions } = value;
+  if (!videoUrn || !Array.isArray(uploadInstructions) || uploadInstructions.length === 0) {
+    throw new Error('LinkedIn não devolveu video/uploadInstructions');
+  }
+
+  const binary = await readFile(videoPath);
+  const partIds = [];
+  for (const part of uploadInstructions) {
+    const chunk = binary.subarray(part.firstByte, part.lastByte + 1);
+    const upload = await fetch(part.uploadUrl, {
+      method: 'PUT',
+      headers: { 'content-type': 'application/octet-stream' },
+      body: chunk,
+    });
+    if (!upload.ok) throw new Error(await linkedinError(upload));
+    const etag = upload.headers.get('etag');
+    if (!etag) throw new Error('LinkedIn não devolveu ETag para uma parte do vídeo');
+    partIds.push(etag.replace(/^"|"$/g, ''));
+  }
+
+  const finalize = await fetch(`${API}/videos?action=finalizeUpload`, {
+    method: 'POST',
+    headers: headers(token, version),
+    body: JSON.stringify({
+      finalizeUploadRequest: { video: videoUrn, uploadToken, uploadedPartIds: partIds },
+    }),
+  });
+  if (!finalize.ok) throw new Error(await linkedinError(finalize));
+
+  for (let attempt = 0; attempt < 60; attempt += 1) {
+    const check = await fetch(`${API}/videos/${encodeURIComponent(videoUrn)}`, {
+      headers: headers(token, version),
+    });
+    if (check.ok) {
+      const video = await check.json();
+      if (video.status === 'AVAILABLE') return { videoUrn, status: video.status };
+      if (video.status === 'PROCESSING_FAILED') {
+        throw new Error('LinkedIn recusou o vídeo (PROCESSING_FAILED)');
+      }
+    }
+    await new Promise((resolveWait) => setTimeout(resolveWait, 3000));
+  }
+  throw new Error('Vídeo ainda em processamento após 3 min; confira no LinkedIn e repita');
+}
+
 /** Cria o post; devolve o URN retornado em `x-restli-id`. */
 export async function createPost({ token, author, version, commentary, documentUrn, title }) {
   const payload = {
@@ -162,6 +314,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       post: { type: 'string' },
       publish: { type: 'boolean', default: false },
       'dry-run': { type: 'boolean', default: false },
+      video: { type: 'string' },
       'text-only': { type: 'boolean', default: false },
       'no-hashtags': { type: 'boolean', default: false },
       'fix-published': { type: 'boolean', default: false },
@@ -180,7 +333,16 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     if (commentary.length > MAX_COMMENTARY) {
       throw new Error(`texto com ${commentary.length} caracteres; limite ${MAX_COMMENTARY}`);
     }
-    if (!values['text-only'] && !pdf) {
+    if (values.video && values['text-only']) {
+      throw new Error('--video e --text-only não combinam');
+    }
+    let video = null;
+    if (values.video) {
+      video = await inspectVideo(values.video);
+      if (video.issues.length > 0) {
+        throw new Error(`vídeo reprovado na checagem: ${video.issues.join('; ')}`);
+      }
+    } else if (!values['text-only'] && !pdf) {
       throw new Error('carrossel.pdf ausente; rode render-carousels.mjs ou use --text-only');
     }
 
@@ -192,9 +354,19 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     console.log(`[linkedin] ${values.post} — ${post.title}`);
     console.log(`  texto: ${commentary.length}/${MAX_COMMENTARY} caracteres`);
     console.log(`  links: ${JSON.stringify(validation.links)}`);
-    console.log(
-      `  documento: ${values['text-only'] ? 'não' : pdf ? `${pdf.bytes} bytes` : 'ausente'}`,
-    );
+    if (video) {
+      const { probe } = video;
+      console.log(
+        `  vídeo: ${video.path} (${video.bytes} bytes${
+          probe ? `, ${probe.width}x${probe.height}, ${probe.seconds}s, ${probe.codec}` : ''
+        })`,
+      );
+      for (const warning of video.warnings) console.log(`  aviso: ${warning}`);
+    } else {
+      console.log(
+        `  documento: ${values['text-only'] ? 'não' : pdf ? `${pdf.bytes} bytes` : 'ausente'}`,
+      );
+    }
     console.log(`  author: ${author ?? '(LINKEDIN_AUTHOR_URN não definido)'}`);
     console.log(`  versão da API: ${version}`);
 
@@ -210,6 +382,27 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       );
       console.log(`\n[linkedin] texto corrigido em ${record.postUrn}`);
     } else if (dryRun) {
+      if (video) {
+        const owner = author ?? 'urn:li:person:<LINKEDIN_AUTHOR_URN>';
+        console.log('\n  payload initializeUpload (POST /rest/videos?action=initializeUpload):');
+        console.log(JSON.stringify(buildVideoInitBody({ owner, bytes: video.bytes })));
+        console.log(`  partes previstas (4 MB): ${Math.ceil(video.bytes / (4 * 1024 * 1024))}`);
+        console.log('  payload do post (POST /rest/posts), content.media.id vem do upload:');
+        console.log(
+          JSON.stringify({
+            author: owner,
+            commentary: `${commentary.slice(0, 80)}... (${commentary.length} caracteres)`,
+            visibility: 'PUBLIC',
+            lifecycleState: 'PUBLISHED',
+            content: {
+              media: {
+                title: (post.title || values.post).slice(0, 100),
+                id: 'urn:li:video:<upload>',
+              },
+            },
+          }),
+        );
+      }
       console.log('\n[dry-run] Nada foi enviado. Use --publish com as credenciais para publicar.');
       process.exitCode = 0;
     } else {
@@ -219,7 +412,19 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
         );
       }
       let documentUrn = null;
-      if (!values['text-only']) {
+      let videoUrn = null;
+      if (video) {
+        console.log('[linkedin] enviando vídeo...');
+        const uploaded = await uploadVideo({
+          token,
+          owner: author,
+          version,
+          videoPath: video.path,
+          bytes: video.bytes,
+        });
+        videoUrn = uploaded.videoUrn;
+        console.log(`[linkedin] vídeo pronto: ${videoUrn}`);
+      } else if (!values['text-only']) {
         console.log('[linkedin] enviando documento...');
         const uploaded = await uploadDocument({
           token,
@@ -235,7 +440,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
         author,
         version,
         commentary,
-        documentUrn,
+        documentUrn: videoUrn ?? documentUrn, // content.media.id serve para documento e vídeo
         title: post.title || values.post,
       });
       const record = {
@@ -243,6 +448,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
         title: post.title,
         postUrn: created.postUrn,
         documentUrn,
+        ...(videoUrn ? { videoUrn } : {}),
         author,
         version,
         publishedAt: new Date().toISOString(),
