@@ -436,9 +436,12 @@
       class="stage"
       #stage
       [class.stage--dragging]="dragging()"
+      [class.stage--interactive]="pointerOverNode() && !busy()"
+      [class.stage--picking]="pathMode() && !dragging()"
       [class.stage--animated]="!reducedMotion()"
       [class.stage--moving]="animating()"
       [class.stage--busy]="busy()"
+      (pointerenter)="stageEnter()"
       (pointermove)="stagePointer($event)"
       (pointerleave)="stageLeave()"
     >
