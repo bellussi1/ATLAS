@@ -37,7 +37,11 @@
       }
     ]
   },
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-06" },
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-06"
+  },
   "identity": {
     "accent": "ochre",
     "signature": "Rede de correntes, personagens e rupturas",
@@ -92,7 +96,9 @@
         "src-wiki-topic-pierre-joseph-proudhon",
         "src-wiki-topic-mikhail-bakunin",
         "src-wiki-topic-piotr-kropotkin",
-        "src-wiki-topic-errico-malatesta"
+        "src-wiki-topic-errico-malatesta",
+        "source-anarco-sep-anarchism",
+        "source-anarco-proudhon-property"
       ],
       "gap": "Recorte centrado na Internacional e em fontes enciclopédicas. Origens na América Latina e nas redes de imigrantes ainda não foram cobertas.",
       "coverage": "partial",
@@ -136,7 +142,12 @@
       ],
       "question": "O que une correntes que discordam sobre quase tudo?",
       "bridge": "Antes das correntes, é preciso fixar as palavras que dividem a tradição.",
-      "sourceIds": ["src-wiki-topic-anarquismo", "src-wiki-topic-anarchism"],
+      "sourceIds": [
+        "src-wiki-topic-anarquismo",
+        "src-wiki-topic-anarchism",
+        "source-anarco-sep-anarchism",
+        "source-anarco-malatesta-anarchy"
+      ],
       "gap": "Pilares formulados a partir de fontes secundárias; falta confrontar com textos programáticos das correntes.",
       "coverage": "partial",
       "layout": "concepts",
@@ -332,11 +343,31 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "ep-anarco-1840", "start": 1840, "end": 1840 },
-            { "itemId": "ep-anarco-1871", "start": 1871, "end": 1872 },
-            { "itemId": "ep-anarco-1917", "start": 1917, "end": 1917 },
-            { "itemId": "ep-anarco-1918", "start": 1918, "end": 1921 },
-            { "itemId": "ep-anarco-1936", "start": 1936, "end": 1939 }
+            {
+              "itemId": "ep-anarco-1840",
+              "start": 1840,
+              "end": 1840
+            },
+            {
+              "itemId": "ep-anarco-1871",
+              "start": 1871,
+              "end": 1872
+            },
+            {
+              "itemId": "ep-anarco-1917",
+              "start": 1917,
+              "end": 1917
+            },
+            {
+              "itemId": "ep-anarco-1918",
+              "start": 1918,
+              "end": 1921
+            },
+            {
+              "itemId": "ep-anarco-1936",
+              "start": 1936,
+              "end": 1939
+            }
           ],
           "entityIds": ["wiki-topic-anarquismo"],
           "markerIds": [],
@@ -369,7 +400,12 @@
         "src-wiki-topic-errico-malatesta",
         "src-wiki-topic-piotr-kropotkin",
         "src-wiki-topic-emma-goldman",
-        "source-anarco-toledo"
+        "source-anarco-toledo",
+        "source-anarco-proudhon-property",
+        "source-anarco-kropotkin-bread",
+        "source-anarco-bakunin-godstate",
+        "source-anarco-malatesta-anarchy",
+        "source-anarco-goldman-essays"
       ],
       "gap": "As obras dos pensadores não foram consultadas diretamente. O recorte pode deixar de fora pensadores relevantes para a América Latina.",
       "coverage": "partial",
@@ -425,7 +461,9 @@
         "src-wiki-topic-anarquismo",
         "src-wiki-topic-anarchism",
         "src-wiki-topic-piotr-kropotkin",
-        "source-anarco-toledo"
+        "source-anarco-toledo",
+        "source-anarco-sep-anarchism",
+        "source-anarco-kropotkin-bread"
       ],
       "gap": "Correntes da América Latina e da Ásia não foram detalhadas; o caso brasileiro foi incorporado como disputa historiográfica, não como vertente fechada. O comunismo libertário e o individualismo aparecem na narrativa, mas não recebem cartão próprio.",
       "coverage": "partial",
@@ -710,7 +748,12 @@
       "gap": "Arestas tipadas de influência documentada ainda não foram registradas; o caso brasileiro foi incorporado como contexto, não como relação histórica fechada.",
       "coverage": "partial",
       "layout": "graph",
-      "blocks": [{ "type": "atlas", "rootEntityId": "wiki-topic-anarquismo" }],
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-anarquismo"
+        }
+      ],
       "review": {
         "question": "O que o anarquismo compartilha com o liberalismo e com o marxismo, e onde rompe?",
         "answer": "Com o liberalismo, a defesa da liberdade individual; com o marxismo, a crítica ao capitalismo. Rompe com o primeiro por criticar propriedade e mercado, e com o segundo por rejeitar partido e Estado.",
@@ -738,8 +781,8 @@
       "question": "O que ler depois desta introdução?",
       "bridge": "Para conferir cada argumento, volte às fontes desta leitura.",
       "sourceIds": [],
-      "gap": "Roteiro baseado em obras clássicas e estudos; edições brasileiras e datas de tradução ainda não foram conferidas.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
@@ -754,7 +797,17 @@
               "theme": "Propriedade e autoridade",
               "why": "Texto que dá sentido positivo ao termo anarquista e formula a crítica à propriedade.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O que é a propriedade?",
+                "publisher": "Martins Fontes",
+                "translator": "Gilson César Cardoso de Souza",
+                "year": "1988",
+                "sourceUrl": "https://www.lexml.gov.br/urn/urn:lex:br:rede.virtual.bibliotecas:livro:1975;000136321",
+                "sourceLabel": "LexML Brasil / Rede Virtual de Bibliotecas (Martins Fontes)",
+                "review": "assistant"
+              }
             },
             {
               "title": "A conquista do pão",
@@ -765,7 +818,17 @@
               "theme": "Comunismo libertário",
               "why": "Exposição do comunismo libertário, do apoio mútuo e da organização da produção.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A conquista do pão",
+                "publisher": "Editora Achiamé",
+                "translator": "Cesar Falcão",
+                "year": "2011",
+                "sourceUrl": "https://www.traca.com.br/products/conquista-kropotkine-1545297",
+                "sourceLabel": "Livraria Traça (Editora Achiamé)",
+                "review": "assistant"
+              }
             },
             {
               "title": "Deus e o Estado",
@@ -776,7 +839,17 @@
               "theme": "Crítica da autoridade",
               "why": "Crítica da religião e do Estado e defesa da revolta e da federação.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Deus e o Estado",
+                "publisher": "Editora Hedra",
+                "translator": "Plínio Augusto Coêlho",
+                "year": "2011",
+                "sourceUrl": "https://www.hedra.com.br/products/deus-e-o-estado",
+                "sourceLabel": "Editora Hedra",
+                "review": "assistant"
+              }
             },
             {
               "title": "Anarquia",
@@ -787,7 +860,17 @@
               "theme": "Organização",
               "why": "Panfleto de divulgação sobre organização, ação direta e objetivos do anarquismo.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A Anarquia",
+                "publisher": "Editora Imaginário / Nu-Sol",
+                "translator": "Plínio Augusto Coêlho",
+                "year": "2001",
+                "sourceUrl": "https://ojs.ufgd.edu.br/historiaemreflexao/article/view/16476",
+                "sourceLabel": "UFGD / História em Reflexão (referência Imaginário / Nu-Sol)",
+                "review": "assistant"
+              }
             },
             {
               "title": "Anarquismo e outros ensaios",
@@ -798,7 +881,13 @@
               "theme": "Ação e liberdade",
               "why": "Ensaios sobre liberdade, sindicalismo, gênero e ação política.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "unavailable",
+                "note": "Sem edição brasileira integral sob o título Anarquismo e outros ensaios. A tradução integral em português foi publicada em Portugal (Letra Livre / A Batalha, 2020); no Brasil, a Editora Hedra publicou a coletânea correlata O indivíduo, a sociedade e o Estado e outros ensaios.",
+                "sourceUrl": "https://bibliografia.bnportugal.gov.pt/bnp/bnp.exe/registo?2073652",
+                "review": "assistant"
+              }
             },
             {
               "title": "Demanding the Impossible: A History of Anarchism",
@@ -809,7 +898,13 @@
               "theme": "História da tradição",
               "why": "História geral das correntes e experiências anarquistas.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "unavailable",
+                "note": "Sem edição traduzida publicada em português no Brasil; citada na literatura acadêmica pelo título original em inglês.",
+                "sourceUrl": "https://bibanpocs.emnuvens.com.br/revista/article/download/385/367/365",
+                "review": "assistant"
+              }
             }
           ]
         }
@@ -840,9 +935,15 @@
         "source-anarco-greve-1917",
         "source-anarco-colonia-cecilia",
         "src-wiki-topic-autoritarismo",
-        "src-wiki-topic-sindicato"
+        "src-wiki-topic-sindicato",
+        "source-anarco-sep-anarchism",
+        "source-anarco-proudhon-property",
+        "source-anarco-kropotkin-bread",
+        "source-anarco-bakunin-godstate",
+        "source-anarco-malatesta-anarchy",
+        "source-anarco-goldman-essays"
       ],
-      "gap": "Faltam fontes primárias e acadêmicas. A revisão humana ainda não foi registrada.",
+      "gap": "A leitura reúne obras primárias clássicas em domínio público (Proudhon, Bakunin, Kropotkin, Malatesta, Goldman), entrada acadêmica aberta (SEP) e estudos sobre o movimento libertário no Brasil (Unicamp, FGV CPDOC, Edilene Toledo); revisão humana completa pendente.",
       "coverage": "partial",
       "layout": "sources",
       "blocks": [
@@ -860,7 +961,13 @@
             "source-anarco-greve-1917",
             "source-anarco-colonia-cecilia",
             "src-wiki-topic-autoritarismo",
-            "src-wiki-topic-sindicato"
+            "src-wiki-topic-sindicato",
+            "source-anarco-sep-anarchism",
+            "source-anarco-proudhon-property",
+            "source-anarco-kropotkin-bread",
+            "source-anarco-bakunin-godstate",
+            "source-anarco-malatesta-anarchy",
+            "source-anarco-goldman-essays"
           ]
         }
       ]

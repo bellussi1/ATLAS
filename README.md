@@ -35,41 +35,41 @@ Encyclopedic text tends to blend documented fact, attributed thesis and interpre
 
 Every claim is a record with its own citation and one of these classes:
 
-| Class | Meaning |
-| --- | --- |
-| `documented-fact` | Supported directly by the cited source |
+| Class               | Meaning                                     |
+| ------------------- | ------------------------------------------- |
+| `documented-fact`   | Supported directly by the cited source      |
 | `attributed-thesis` | A position held by a named author or school |
-| `interpretation` | A reading of the evidence, marked as such |
-| `contested-claim` | Disputed between credible sources |
+| `interpretation`    | A reading of the evidence, marked as such   |
+| `contested-claim`   | Disputed between credible sources           |
 
 Known gaps are declared at chapter level instead of being filled with generic text.
 
 ## The content, in numbers
 
-From the published `v0.8.0` release ([changelog](https://atlas.bellussi.dev/changelog)):
+From the published `v0.9.0` release ([changelog](https://atlas.bellussi.dev/changelog)):
 
-| | |
-| --- | --- |
-| **1,318** entities | people, works, concepts, events, institutions, parties, places, ideologies (`1,316` visible nodes in the graph) |
-| **12,146** claims | every one with a citation |
-| **1,482** sources | |
-| **3,125** typed relations | `2,955` documented, `2,630` visible links in `/grafos` |
-| **14** listed readings, **21** itineraries | 168 chapters (12 per reading) |
+|                                            |                                                                                                                 |
+| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
+| **1,318** entities                         | people, works, concepts, events, institutions, parties, places, ideologies (`1,316` visible nodes in the graph) |
+| **12,146** claims                          | every one with a citation                                                                                       |
+| **1,482** sources                          |                                                                                                                 |
+| **3,138** typed relations                  | `2,955` documented, `2,630` visible links in `/grafos`                                                          |
+| **14** listed readings, **21** itineraries | 168 chapters (12 per reading)                                                                                   |
 
 ## Four views of the same graph
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Animated walkthrough of ATLAS v0.8.0: Home, World Map, Knowledge Graph, and Reading view" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Animated walkthrough of ATLAS v0.9.0: Home, World Map, Knowledge Graph, and Reading view" width="100%" /></a>
   <br />
   <sub>Walkthrough in production: Home → World Map → Knowledge Graph → Reading view.</sub>
 </p>
 
-| | |
-| --- | --- |
+|                                                                                                                                                  |                                                                                                                   |
+| ------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------------------------------------------------------------------------------------------------------- |
 | <img src="docs/readme/atlas-reading.webp?v=2" alt="Reading on Marxism with geometric stamp illustrations and starting questions." width="480" /> | **Readings.** Continuous text in chapters, with portraits, sources beside the claims and questions to start from. |
-| <img src="docs/readme/atlas-itineraries.webp?v=2" alt="Itineraries page with type filters and stamp-style cards." width="480" /> | **Itineraries.** Step-by-step routes that link readings, entries and graph nodes. |
-| <img src="docs/readme/atlas-graph.webp?v=2" alt="The collection graph with node-type filters." width="480" /> | **Graph.** The whole network, with node-type filters, search and paths between two entries. |
-| <img src="docs/readme/atlas-map.webp?v=2" alt="World globe with historical connections and a timeline." width="480" /> | **Map.** Countries, empires and cities on a globe, with a timeline from 1750 to 2026. |
+| <img src="docs/readme/atlas-itineraries.webp?v=2" alt="Itineraries page with type filters and stamp-style cards." width="480" />                 | **Itineraries.** Step-by-step routes that link readings, entries and graph nodes.                                 |
+| <img src="docs/readme/atlas-graph.webp?v=2" alt="The collection graph with node-type filters." width="480" />                                    | **Graph.** The whole network, with node-type filters, search and paths between two entries.                       |
+| <img src="docs/readme/atlas-map.webp?v=2" alt="World globe with historical connections and a timeline." width="480" />                           | **Map.** Countries, empires and cities on a globe, with a timeline from 1750 to 2026.                             |
 
 ## Project status
 
@@ -92,16 +92,16 @@ npm start
 
 Open `http://localhost:4200`. `npm run setup` prepares everything in one go (dependencies, content cache and build, optional local RAG environment); `npm run setup:check` only inspects the environment.
 
-| Command | Use |
-| --- | --- |
-| `npm start` | Compile content and serve locally |
-| `npm run build` | Production build, prerender and security headers |
-| `npm test` | Unit tests (Vitest) |
-| `npm run test:e2e` | User journeys, accessibility (axe) and layout stability (Playwright) |
-| `npm run test:content` / `test:ingestion` | `node --test` suites for content and ingestion scripts |
-| `npm run lint` | ESLint, architecture boundaries, Biome and Prettier |
-| `npm run typecheck` | TypeScript for the app and the specs |
-| `npm run verify` | Full pipeline: audit, lint, tests, ingestion, build, links and E2E |
+| Command                                   | Use                                                                  |
+| ----------------------------------------- | -------------------------------------------------------------------- |
+| `npm start`                               | Compile content and serve locally                                    |
+| `npm run build`                           | Production build, prerender and security headers                     |
+| `npm test`                                | Unit tests (Vitest)                                                  |
+| `npm run test:e2e`                        | User journeys, accessibility (axe) and layout stability (Playwright) |
+| `npm run test:content` / `test:ingestion` | `node --test` suites for content and ingestion scripts               |
+| `npm run lint`                            | ESLint, architecture boundaries, Biome and Prettier                  |
+| `npm run typecheck`                       | TypeScript for the app and the specs                                 |
+| `npm run verify`                          | Full pipeline: audit, lint, tests, ingestion, build, links and E2E   |
 
 ## How it works
 
@@ -130,10 +130,12 @@ Read [architecture](docs/architecture/ARCHITECTURE.md), the [page standard](docs
 There are two ways in, and one needs no code.
 
 **Content and sources (no code needed)**
+
 - Found a wrong statement or a better source? Open a [content issue](https://github.com/bellussi1/ATLAS/issues/new/choose) with the entry and the source.
 - Issues labelled `conteúdo`, `imagens` and `novo atlas` are the places to start.
 
 **Code, design and accessibility**
+
 - Pick an issue labelled [`good first issue`](https://github.com/bellussi1/ATLAS/labels/good%20first%20issue) or [`help wanted`](https://github.com/bellussi1/ATLAS/labels/help%20wanted), and comment before starting.
 - Pull requests should pass `lint`, `typecheck`, `test`, `test:e2e` and `build`.
 - Say in the PR what was generated or assisted by AI. AI review is never presented as human review.

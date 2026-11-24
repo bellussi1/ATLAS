@@ -5,76 +5,76 @@
   "kind": "institucional",
   "title": "Primeira República e a Cidadania Limitada",
   "question": "Como a Constituição de 1891 moldou a cidadania no Brasil durante a Primeira República?",
-  "deck": "Este itinerário explora a Constituição de 1891 e seus impactos na construção da cidadania no Brasil durante a Primeira República, destacando as limitações impostas por um sistema político marcado pelo coronelismo.",
-  "summary": "Este percurso analisa a Constituição de 1891 e seus limites na construção da cidadania brasileira durante a Primeira República, evidenciando a influência do coronelismo e as desigualdades sociais.",
+  "deck": "Este itinerário explora a Constituição de 1891 e seus impactos na construção da cidadania no Brasil durante a Primeira República, destacando as limitações impostas pelo voto restrito e pelo coronelismo.",
+  "summary": "Este percurso analisa a Constituição de 1891 e seus limites na construção da cidadania brasileira durante a Primeira República, evidenciando a arquitetura federalista oligárquica, o coronelismo e as mobilizações sociais do período.",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Gerado automaticamente com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Fontes substituídas por texto constitucional oficial (Planalto), dossiês FGV/CPDOC e bibliografia acadêmica verificada (FGV RAE); saída de ramificação padronizada; aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
       "id": "constituicao-1891",
       "title": "A Constituição de 1891",
-      "reason": "A Constituição de 1891 foi a primeira carta magna republicana do Brasil, estabelecendo os princípios básicos do Estado e definindo os direitos e deveres dos cidadãos.",
-      "question": "Quais os principais pilares da Constituição de 1891?",
+      "reason": "A Constituição de 1891 foi a primeira carta republicana do Brasil, instituindo o presidencialismo federativo, a separação entre Igreja e Estado e o modelo bicameral.",
+      "question": "Quais os principais pilares institucionais da Constituição de 1891?",
       "destination": {
         "type": "verbete",
         "slug": "primeira-republica-brasileira"
       },
-      "justification": "Ponto de partida para entender o contexto político e social da época.",
+      "justification": "Ponto de partida jurídico para entender o desenho institucional da Primeira República.",
       "contextEntityId": "wiki-topic-primeira-republica-brasileira",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-const-1891", "src-fgv-const-1891"]
     },
     {
       "id": "cidadania-limitada",
       "title": "Cidadania Limitada",
-      "reason": "A Constituição de 1891 restringiu o acesso à cidadania, excluindo grande parte da população, especialmente mulheres e negros, de direitos políticos e sociais.",
-      "question": "Quais as principais limitações à cidadania estabelecidas pela Constituição de 1891?",
+      "reason": "O artigo 70 da Carta de 1891 restringiu o alistamento eleitoral a cidadãos alfabetizados maiores de 21 anos, excluindo analfabetos e mantendo barreiras ao voto feminino e de trabalhadores rurais.",
+      "question": "Quais restrições eleitorais e sociais limitaram a cidadania sob a Constituição de 1891?",
       "destination": {
         "type": "verbete",
         "slug": "cidadania"
       },
-      "justification": "Explora as desigualdades sociais e raciais presentes na época.",
+      "justification": "Explora o contraste entre a formalidade republicana e a exclusão eleitoral efetiva.",
       "contextEntityId": "wiki-topic-primeira-republica-brasileira",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-const-1891", "src-fgv-primeira-rep"]
     },
     {
       "id": "coronelismo",
       "title": "O Coronelismo e o federalismo oligárquico",
-      "reason": "O coronelismo, sistema político baseado na influência de coronéis locais, exerceu grande poder durante a Primeira República, moldando a política e a vida social em muitos estados.",
-      "question": "Como o coronelismo influenciou a política e a vida social no Brasil durante a Primeira República?",
+      "reason": "O coronelismo articulou o poder privado de chefes locais, o controle eleitoral a descoberto e as trocas fiscais e administrativas entre municípios, governadores e governo federal.",
+      "question": "Como o coronelismo funcionou na prática federativa da Primeira República?",
       "destination": {
         "type": "verbete",
         "slug": "federalismo"
       },
-      "justification": "Aborda a influência do coronelismo na limitação da cidadania.",
+      "justification": "Aborda a engrenagem política entre federalismo estadual e mandonismo local.",
       "contextEntityId": "wiki-topic-primeira-republica-brasileira",
-      "sourceIds": ["src-acervo"]
+      "sourceIds": ["src-fgv-carone-coronelismo", "src-fgv-primeira-rep"]
     },
     {
       "id": "influencia-internacional",
       "title": "Influências Internacionais",
-      "reason": "A Primeira República brasileira foi influenciada por movimentos políticos e sociais internacionais, como o liberalismo, o socialismo e o anarquismo.",
-      "question": "Quais as principais influências internacionais que marcaram a Primeira República?",
+      "reason": "A circulação de ideias liberais, socialistas e anarquistas — levadas também por imigrantes e associações operárias urbanas — tensionou o arranjo oligárquico nas cidades industriais.",
+      "question": "Que correntes políticas internacionais repercutiram nos debates e mobilizações da Primeira República?",
       "destination": {
         "type": "catalogo",
         "path": "ideologias"
       },
-      "justification": "Conecta o contexto brasileiro com as tendências globais da época.",
-      "sourceIds": ["src-acervo"]
+      "justification": "Conecta o contexto político brasileiro às tradições ideológicas em disputa no período.",
+      "sourceIds": ["src-cpdoc-greve-1917", "src-fgv-primeira-rep"]
     },
     {
       "id": "repercussoes-sociais",
       "title": "Repercussões Sociais",
-      "reason": "A Constituição de 1891 e o coronelismo tiveram impactos profundos na vida social brasileira, gerando desigualdades, conflitos e movimentos sociais.",
-      "question": "Quais foram as principais repercussões sociais da Constituição de 1891 e do coronelismo?",
+      "reason": "Rebeliões rurais e urbanas — como Canudos, Contestado, a Revolta da Vacina, o Tenentismo e a Greve Geral de 1917 — expuseram os conflitos sociais do regime.",
+      "question": "Quais conflitos e movimentos contestaram a ordem oligárquica da Primeira República?",
       "destination": {
         "type": "grafo"
       },
-      "justification": "Analisa os impactos da política na sociedade brasileira.",
-      "sourceIds": ["src-acervo"]
+      "justification": "Permite visualizar na rede de entidades os atores, greves e revoltas que marcaram o período.",
+      "sourceIds": ["src-fgv-primeira-rep", "src-cpdoc-greve-1917"]
     }
   ],
   "branches": [
@@ -82,27 +82,27 @@
       "id": "coronelismo-e-a-constituicao",
       "fromStop": "coronelismo",
       "title": "Coronelismo e a Constituição",
-      "reason": "Explorar a relação entre o coronelismo e a Constituição de 1891, analisando como o poder dos coronéis se consolidou no contexto político da época.",
-      "question": "Como o coronelismo se relacionou com a Constituição de 1891?",
+      "reason": "Examinar como a autonomia dos estados na Carta de 1891 e a Política dos Governadores consolidaram as máquinas eleitorais estaduais e municipais.",
+      "question": "De que modo o pacto federativo de 1891 favoreceu a consolidação das oligarquias estaduais?",
       "destination": {
         "type": "verbete",
         "slug": "primeira-republica-brasileira"
       },
-      "justification": "Aprofunda a análise da influência do coronelismo na política brasileira.",
+      "justification": "Aprofunda a conexão entre regra constitucional e prática política regional.",
       "convergesAt": "influencia-internacional"
     },
     {
       "id": "movimentos-sociais",
       "fromStop": "repercussoes-sociais",
       "title": "Movimentos Sociais",
-      "reason": "Investigar os movimentos sociais que surgiram como resposta às desigualdades e limitações impostas pela Constituição de 1891 e pelo coronelismo.",
-      "question": "Quais movimentos sociais se desenvolveram em resposta à Constituição de 1891 e ao coronelismo?",
+      "reason": "Investigar os movimentos operários e as revoltas urbanas e rurais que responderam à exclusão eleitoral e às condições de trabalho durante a Primeira República.",
+      "question": "Quais movimentos sociais contestaram a restrição política e as desigualdades da Primeira República?",
       "destination": {
         "type": "verbete",
         "slug": "primeira-republica-brasileira"
       },
-      "justification": "Expõe a reação da sociedade às condições sociais da época.",
-      "exit": "true"
+      "justification": "Expõe as respostas organizadas da sociedade às limitações institucionais do período.",
+      "exit": "Saída para explorar os conflitos sociais e as contestações políticas da Primeira República."
     }
   ],
   "connections": [
@@ -111,15 +111,36 @@
         "type": "catalogo",
         "path": "acontecimentos"
       },
-      "reason": "A Constituição de 1891 e o coronelismo marcaram um período de grandes acontecimentos históricos no Brasil."
+      "reason": "A Constituição de 1891, as greves operárias e as crises militares integram a cronologia de acontecimentos históricos do Brasil republicano."
     }
   ],
   "sources": [
     {
-      "id": "src-acervo",
-      "title": "ATLAS — Registros e verbetes compilados no acervo"
+      "id": "src-const-1891",
+      "title": "Constituição da República dos Estados Unidos do Brasil (24 de fevereiro de 1891)",
+      "url": "https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao91.htm"
+    },
+    {
+      "id": "src-fgv-primeira-rep",
+      "title": "FGV CPDOC — Atlas Histórico do Brasil: Primeira República (1889–1930)",
+      "url": "https://atlas.fgv.br/capitulos/primeira-republica-1889-1930"
+    },
+    {
+      "id": "src-fgv-const-1891",
+      "title": "FGV CPDOC — Atlas Histórico do Brasil: Constituição de 1891",
+      "url": "https://atlas.fgv.br/verbetes/constituicao-de-1891"
+    },
+    {
+      "id": "src-fgv-carone-coronelismo",
+      "title": "Edgard Carone — Coronelismo: definição histórica e bibliografia (RAE / FGV, 1971)",
+      "url": "https://periodicos.fgv.br/rae/article/view/40377"
+    },
+    {
+      "id": "src-cpdoc-greve-1917",
+      "title": "FGV CPDOC — Greve Geral de 1917 em São Paulo",
+      "url": "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/GREVE%20GERAL%20DE%201917%20EM%20S%C3%83O%20PAULO.pdf"
     }
   ],
-  "updatedAt": "2026-11-19",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-24",
+  "version": "1.1.0"
 }

@@ -23,6 +23,39 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.16.0',
+    date: '24/11/2026',
+    isoDate: '2026-11-24',
+    title:
+      'Fontes primárias em itinerários, conexões no grafo e edições brasileiras em social-democracia e anarquismo',
+    summary:
+      'Substituição de referências genéricas por documentação primária e acadêmica em seis itinerários, conexão de 14 nós isolados históricos e geográficos no grafo e cobertura de edições brasileiras e fontes abertas em Social-democracia e Anarquismo.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.16.0',
+    sections: [
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Itinerários',
+            text: 'Substituição de fontes enciclopédicas genéricas por atos oficiais, clássicos em domínio público e artigos acadêmicos em seis itinerários temáticos (#9, #119).',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Grafo',
+            text: 'Conexão de 14 nós isolados históricos e geográficos com fontes verificadas e conferência assistida por IA, reduzindo o total de nós sem ligações (#119).',
+            route: '/grafos',
+          },
+          {
+            scope: 'Leituras',
+            text: 'Mapeamento de edições brasileiras em 12 obras e adição de 10 fontes primárias e acadêmicas abertas em Social-democracia e Anarquismo (#32, #119).',
+            route: '/leituras',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.15.0',
     date: '24/11/2026',
     isoDate: '2026-11-24',
