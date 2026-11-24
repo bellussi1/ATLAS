@@ -4,7 +4,7 @@
   "title": "Golpe de 1964: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-17",
+  "updatedAt": "2026-11-24",
   "entityIds": ["wiki-topic-los-angeles-times", "wiki-topic-oscar-niemeyer"],
   "entities": [
     {
@@ -123,6 +123,13 @@
       "title": "Oscar Niemeyer (Wikipédia pt)",
       "url": "https://pt.wikipedia.org/wiki/Oscar_Niemeyer",
       "edition": "revisão 73250445; licença CC BY-SA 4.0; extração assistida por IA (claude-haiku-5-5)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-latimes",
+      "title": "Encyclopædia Britannica — Los Angeles Times",
+      "url": "https://www.britannica.com/topic/Los-Angeles-Times",
+      "edition": "Encyclopædia Britannica",
       "publicationDate": null
     }
   ],
@@ -245,6 +252,13 @@
       "locator": "Elogiado e criticado por ser um \"escultor de monumentos\"",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-onda6b-latimes-eua",
+      "sourceId": "src-onda6b-britannica-latimes",
+      "locator": "Histórico do jornal fundado em 1881 em Los Angeles, Califórnia",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica documentando o Los Angeles Times na imprensa dos Estados Unidos."
     }
   ],
   "citations": [
@@ -696,6 +710,19 @@
         "url": "https://pt.wikipedia.org/wiki/Oscar_Niemeyer",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-onda6b-latimes-eua",
+      "fromEntityId": "wiki-topic-los-angeles-times",
+      "toEntityId": "wiki-topic-estados-unidos",
+      "type": "associated_with",
+      "label": "é um dos principais jornais diários sediados nos",
+      "reverseLabel": "tem na imprensa da costa oeste o",
+      "context": "[conferência de IA] Fundado em 1881 na Califórnia, o Los Angeles Times tornou-se um dos maiores jornais diários dos Estados Unidos.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-latimes-eua"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

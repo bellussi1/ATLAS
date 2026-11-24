@@ -931,6 +931,34 @@
       "url": "https://es.wikisource.org/wiki/Cartas_del_famoso_conquistador_Hern%C3%A1n_Cort%C3%A9s",
       "edition": "Wikisource (Domínio Público)",
       "publicationDate": "1519-01-01"
+    },
+    {
+      "id": "src-onda6b-britannica-city-state",
+      "title": "Encyclopædia Britannica — City-state",
+      "url": "https://www.britannica.com/topic/city-state",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-huguenot",
+      "title": "Encyclopædia Britannica — Huguenot",
+      "url": "https://www.britannica.com/topic/Huguenot",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-tenochtitlan",
+      "title": "Encyclopædia Britannica — Tenochtitlan",
+      "url": "https://www.britannica.com/topic/Tenochtitlan",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-theocracy",
+      "title": "Encyclopædia Britannica — Theocracy",
+      "url": "https://www.britannica.com/topic/theocracy",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1731,6 +1759,34 @@
       "locator": "Segunda e Terceira Cartas de relación sobre a campanha contra Tenochtitlán",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Fonte primária em domínio público com relatos de Hernán Cortés sobre o comando da conquista espanhola do território correspondente ao México."
+    },
+    {
+      "id": "ev-onda6b-cidade-estado-grecia",
+      "sourceId": "src-onda6b-britannica-city-state",
+      "locator": "Caracterização das pólis gregas antigas como modelo clássico de cidade-estado",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica associando o conceito de cidade-estado às pólis da Grécia Antiga."
+    },
+    {
+      "id": "ev-onda6b-huguenotes-franca",
+      "sourceId": "src-onda6b-britannica-huguenot",
+      "locator": "Protestantes calvinistas franceses nas Guerras Religiosas (séculos XVI–XVII)",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica sobre a trajetória dos huguenotes na França."
+    },
+    {
+      "id": "ev-onda6b-tenochtitlan-mexico",
+      "sourceId": "src-onda6b-britannica-tenochtitlan",
+      "locator": "Capital mexica no Lago de Texcoco, sítio da atual Cidade do México",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica localizando Tenochtitlán no Vale do México e no território do México atual."
+    },
+    {
+      "id": "ev-onda6b-teocracia-vaticano",
+      "sourceId": "src-onda6b-britannica-theocracy",
+      "locator": "Definição de teocracia e menção ao Estado da Cidade do Vaticano",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica sobre teocracia e casos institucionais modernos."
     }
   ],
   "citations": [
@@ -4466,6 +4522,58 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-onda5b-cortes-mexico"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-cidade-estado-grecia",
+      "fromEntityId": "wiki-topic-cidade-estado",
+      "toEntityId": "wiki-topic-grecia",
+      "type": "associated_with",
+      "label": "teve expressão paradigmática nas pólis da Antiga",
+      "reverseLabel": "abrigou na Antiguidade o modelo de",
+      "context": "[conferência de IA] As pólis gregas como Atenas e Esparta constituíram exemplos clássicos de cidade-estado soberana na Antiguidade.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-cidade-estado-grecia"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-huguenotes-franca",
+      "fromEntityId": "wiki-topic-huguenotes",
+      "toEntityId": "wiki-topic-franca",
+      "type": "associated_with",
+      "label": "formaram a minoria calvinista nas Guerras Religiosas da",
+      "reverseLabel": "enfrentou conflitos confessionais com os",
+      "context": "[conferência de IA] Os huguenotes foram protestantes reformados na França, amparados pelo Édito de Nantes (1598) e perseguidos após 1685.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-huguenotes-franca"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-tenochtitlan-mexico",
+      "fromEntityId": "wiki-topic-tenochtitlan",
+      "toEntityId": "wiki-topic-mexico",
+      "type": "associated_with",
+      "label": "foi capital asteca no território atual do",
+      "reverseLabel": "abriga o sítio histórico da antiga",
+      "context": "[conferência de IA] Capital mexica fundada no século XIV no Lago de Texcoco, Tenochtitlán situa-se sob o centro da atual Cidade do México.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-tenochtitlan-mexico"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-teocracia-vaticano",
+      "fromEntityId": "wiki-topic-teocracia",
+      "toEntityId": "wiki-topic-vaticano",
+      "type": "associated_with",
+      "label": "tem entre seus exemplos institucionais modernos o",
+      "reverseLabel": "é apontado como caso contemporâneo de",
+      "context": "[conferência de IA] Sistema em que a autoridade estatal deriva de ordem religiosa, exemplificado em análises políticas pelo Vaticano desde 1929.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-teocracia-vaticano"],
       "editorialStatus": "pending"
     }
   ],

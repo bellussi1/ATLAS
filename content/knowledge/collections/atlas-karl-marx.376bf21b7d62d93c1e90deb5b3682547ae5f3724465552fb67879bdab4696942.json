@@ -688,6 +688,34 @@
       "url": "https://www.wikidata.org/wiki/Q76422",
       "edition": "Wikidata; dados estruturados sob CC0; rótulo de contribuidores",
       "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-scholasticism",
+      "title": "Encyclopædia Britannica — Scholasticism",
+      "url": "https://www.britannica.com/topic/Scholasticism",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-british-museum",
+      "title": "Encyclopædia Britannica — British Museum",
+      "url": "https://www.britannica.com/topic/British-Museum",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-uchile-historia",
+      "title": "Universidad de Chile — Una mirada a la historia",
+      "url": "https://www.uchile.cl/portal/presentacion/resena-historica/7708/una-mirada-a-la-historia",
+      "edition": "Universidad de Chile",
+      "publicationDate": "1842-09-17"
+    },
+    {
+      "id": "src-onda6b-sep-marx-humboldt",
+      "title": "Stanford Encyclopedia of Philosophy — Karl Marx",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "edition": "Stanford University",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1341,6 +1369,34 @@
       "locator": "Q76422, P737 = Q35802",
       "accessedAt": "2026-11-17",
       "note": "Rótulo do Wikidata; não documenta influência."
+    },
+    {
+      "id": "ev-onda6b-escolastica-aristoteles",
+      "sourceId": "src-onda6b-britannica-scholasticism",
+      "locator": "Assimilação da filosofia e da lógica de Aristóteles nas universidades medievais",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica sobre a centralidade de Aristóteles no método escolástico."
+    },
+    {
+      "id": "ev-onda6b-museu-britanico-marx",
+      "sourceId": "src-onda6b-britannica-british-museum",
+      "locator": "Uso da Sala de Leitura do Museu Britânico por Karl Marx em Londres",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica registrando o trabalho de Karl Marx na Sala de Leitura do Museu Britânico."
+    },
+    {
+      "id": "ev-onda6b-uchile-chile",
+      "sourceId": "src-onda6b-uchile-historia",
+      "locator": "Lei orgânica de criação da Universidade do Chile em 1842, sob reitoria de Andrés Bello",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Resumo histórico oficial da Universidad de Chile sobre sua criação pelo Estado chileno em 1842."
+    },
+    {
+      "id": "ev-onda6b-humboldt-marx",
+      "sourceId": "src-onda6b-sep-marx-humboldt",
+      "locator": "Seção biográfica: estudos de Marx em Berlim (1836–1841) e vínculo com os jovens hegelianos",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Stanford Encyclopedia of Philosophy documentando a formação de Marx na Universidade de Berlim (atual Humboldt)."
     }
   ],
   "citations": [
@@ -3451,6 +3507,68 @@
         "url": "https://www.wikidata.org/wiki/Q76422#P737",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-onda6b-escolastica-aristoteles",
+      "fromEntityId": "wiki-topic-escolastica",
+      "toEntityId": "wiki-topic-aristoteles",
+      "type": "influenced_by",
+      "label": "incorporou e comentou sistematicamente a filosofia de",
+      "reverseLabel": "forneceu o arcabouço filosófico e lógico à",
+      "context": "[conferência de IA] O método escolástico das universidades medievais europeias buscou conciliar a teologia cristã com a filosofia de Aristóteles.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-escolastica-aristoteles"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-museu-britanico-marx",
+      "fromEntityId": "wiki-topic-museu-britanico",
+      "toEntityId": "person-karl-marx",
+      "type": "associated_with",
+      "label": "abrigou na Sala de Leitura as pesquisas de longo prazo de",
+      "reverseLabel": "pesquisou obras de economia política na Sala de Leitura do",
+      "context": "[conferência de IA] Exilado em Londres, Karl Marx utilizou cotidianamente a Sala de Leitura do Museu Britânico ao pesquisar e redigir O Capital.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-museu-britanico-marx"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-uchile-chile",
+      "fromEntityId": "wiki-topic-universidade-do-chile",
+      "toEntityId": "wiki-topic-chile",
+      "type": "associated_with",
+      "label": "foi fundada em 1842 como primeira universidade republicana do",
+      "reverseLabel": "instituiu em 1842 como universidade nacional a",
+      "context": "[conferência de IA] Criada em 17 de setembro de 1842 em Santiago, tendo Andrés Bello como primeiro reitor, a Universidade do Chile é a mais antiga do país republicano.",
+      "temporalExtent": {
+        "startYear": 1842,
+        "endYear": null,
+        "precision": "year",
+        "label": "fundada em 1842"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-uchile-chile"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-humboldt-marx",
+      "fromEntityId": "wiki-topic-universidade-humboldt-de-berlim",
+      "toEntityId": "person-karl-marx",
+      "type": "associated_with",
+      "label": "recebeu entre 1836 e 1841 a formação em direito e filosofia de",
+      "reverseLabel": "cursou direito e filosofia hegeliana entre 1836 e 1841 na",
+      "context": "[conferência de IA] Karl Marx matriculou-se em 1836 na Universidade de Berlim (hoje Humboldt), onde estudou até 1841 em contato com o hegelianismo.",
+      "temporalExtent": {
+        "startYear": 1836,
+        "endYear": 1841,
+        "precision": "range",
+        "label": "1836–1841"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-humboldt-marx"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

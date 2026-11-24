@@ -445,6 +445,20 @@
       "url": "https://blogdabn.wordpress.com/2017/06/02/fbn-serie-de-documentos-literarios-dois-bilhetes-de-giuseppe-garibaldi/",
       "edition": "Fundação Biblioteca Nacional (FBN) — publicação institucional pública",
       "publicationDate": "2017-06-02"
+    },
+    {
+      "id": "src-onda6b-britannica-commonwealth",
+      "title": "Encyclopædia Britannica — The Commonwealth",
+      "url": "https://www.britannica.com/topic/The-Commonwealth",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-g7",
+      "title": "Encyclopædia Britannica — Group of Seven (G7)",
+      "url": "https://www.britannica.com/topic/Group-of-Seven",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -902,6 +916,20 @@
       "locator": "Nota institucional da FBN sobre os bilhetes de Garibaldi no Brasil durante a Revolução Farroupilha",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Paráfrase atribuída à nota documental da Fundação Biblioteca Nacional sobre a participação de Giuseppe Garibaldi na Revolução Farroupilha no sul do Brasil."
+    },
+    {
+      "id": "ev-onda6b-commonwealth-uk",
+      "sourceId": "src-onda6b-britannica-commonwealth",
+      "locator": "Evolução da Comunidade das Nações a partir da Declaração Balfour (1926) e Estatuto de Westminster (1931)",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica documentando o vínculo histórico da Commonwealth com o Reino Unido."
+    },
+    {
+      "id": "ev-onda6b-g7-ue",
+      "sourceId": "src-onda6b-britannica-g7",
+      "locator": "Composição do G7 pelos sete países membros e participação da União Europeia como membro não enumerado",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica confirmando a participação institucional da União Europeia nas cúpulas do G7."
     }
   ],
   "citations": [
@@ -2342,6 +2370,37 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda5b-garibaldi-brasil"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-commonwealth-uk",
+      "fromEntityId": "wiki-topic-commonwealth",
+      "toEntityId": "wiki-topic-reino-unido",
+      "type": "associated_with",
+      "label": "estruturou-se na reconfiguração pós-imperial centrada no",
+      "reverseLabel": "integra e sedia o secretariado da",
+      "context": "[conferência de IA] Formalizada pelo Estatuto de Westminster (1931), a Commonwealth reúne ex-domínios e territórios ligados ao Reino Unido.",
+      "temporalExtent": {
+        "startYear": 1931,
+        "endYear": null,
+        "precision": "year",
+        "label": "Estatuto de Westminster (1931)"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-commonwealth-uk"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-g7-ue",
+      "fromEntityId": "wiki-topic-g7",
+      "toEntityId": "wiki-topic-uniao-europeia",
+      "type": "associated_with",
+      "label": "conta com participação permanente nas cúpulas da",
+      "reverseLabel": "participa como membro não enumerado das cúpulas do",
+      "context": "[conferência de IA] Iniciado nos anos 1970 para coordenação econômica das grandes economias industriais, o G7 inclui a União Europeia em suas cúpulas.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-g7-ue"],
       "editorialStatus": "pending"
     }
   ],

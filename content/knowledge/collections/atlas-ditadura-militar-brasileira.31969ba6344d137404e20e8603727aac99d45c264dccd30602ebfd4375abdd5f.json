@@ -834,6 +834,27 @@
       "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm",
       "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
       "publicationDate": "1968-12-13"
+    },
+    {
+      "id": "src-onda6b-ibge-fortaleza",
+      "title": "IBGE Cidades — Fortaleza (CE)",
+      "url": "https://cidades.ibge.gov.br/brasil/ce/fortaleza/panorama",
+      "edition": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-mendoza",
+      "title": "Encyclopædia Britannica — Mendoza, Argentina",
+      "url": "https://www.britannica.com/place/Mendoza-Argentina",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-ibge-salvador",
+      "title": "IBGE Cidades — Salvador (BA)",
+      "url": "https://cidades.ibge.gov.br/brasil/ba/salvador/panorama",
+      "edition": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1676,6 +1697,27 @@
       "locator": "Arts. 2º, 4º, 10 e 11 do Ato Institucional nº 5, de 13 de dezembro de 1968",
       "accessedAt": "2026-11-23",
       "note": "Texto oficial histórico publicado pelo Portal da Legislação da Presidência da República."
+    },
+    {
+      "id": "ev-onda6b-fortaleza-brasil",
+      "sourceId": "src-onda6b-ibge-fortaleza",
+      "locator": "Panorama municipal e histórico de Fortaleza (CE)",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Registro oficial do IBGE documentando Fortaleza como capital do estado do Ceará no Brasil."
+    },
+    {
+      "id": "ev-onda6b-mendoza-argentina",
+      "sourceId": "src-onda6b-britannica-mendoza",
+      "locator": "Cidade e província de Mendoza, no oeste da Argentina",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica situando Mendoza no oeste andino da Argentina."
+    },
+    {
+      "id": "ev-onda6b-salvador-brasil",
+      "sourceId": "src-onda6b-ibge-salvador",
+      "locator": "Panorama municipal e histórico de Salvador (BA)",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Registro oficial do IBGE situando Salvador na Bahia e documentando sua história colonial e republicana."
     }
   ],
   "citations": [
@@ -4576,6 +4618,45 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-10"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-fortaleza-brasil",
+      "fromEntityId": "wiki-topic-fortaleza",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "é capital estadual e metrópole nordestina do",
+      "reverseLabel": "tem como capital estadual nordestina",
+      "context": "[conferência de IA] Fortaleza é capital do Ceará e uma das principais metrópoles da Região Nordeste do Brasil.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-fortaleza-brasil"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-mendoza-argentina",
+      "fromEntityId": "wiki-topic-mendoza",
+      "toEntityId": "wiki-topic-argentina",
+      "type": "associated_with",
+      "label": "é capital provincial andina situada no oeste da",
+      "reverseLabel": "tem como capital provincial andina",
+      "context": "[conferência de IA] Fundada em 1561 no sopé oriental dos Andes, Mendoza é capital provincial e polo urbano da Argentina.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-mendoza-argentina"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-salvador-brasil",
+      "fromEntityId": "wiki-topic-salvador",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "foi primeira capital colonial e é metrópole histórica do",
+      "reverseLabel": "teve como primeira sede colonial",
+      "context": "[conferência de IA] Fundada em 1549 como sede do Governo-Geral, Salvador foi a primeira capital do Brasil até 1763.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-salvador-brasil"],
       "editorialStatus": "pending"
     }
   ],

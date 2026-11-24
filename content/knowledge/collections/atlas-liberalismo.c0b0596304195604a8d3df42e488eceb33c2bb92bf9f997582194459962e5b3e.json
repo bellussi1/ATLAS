@@ -581,6 +581,13 @@
       "url": "https://en.wikisource.org/wiki/1911_Encyclop%C3%A6dia_Britannica/Cora%C3%ABs,_Adamantios",
       "edition": "Encyclopaedia Britannica (11th ed., 1911), Wikisource — texto histórico em domínio público",
       "publicationDate": "1911-01-01"
+    },
+    {
+      "id": "src-onda6b-wiki-ali-latifiyan",
+      "title": "Wikipedia — Ali Latifiyan",
+      "url": "https://en.wikipedia.org/wiki/Ali_Latifiyan",
+      "edition": "Wikipedia",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1206,6 +1213,13 @@
       "locator": "Verbete \"Coraës, Adamantios\" — atuação intelectual em Paris",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Paráfrase de verbete histórico em domínio público sobre a atuação de Adamántios Koraís em Paris e o contato com ideias do Iluminismo."
+    },
+    {
+      "id": "ev-onda6b-latifiyan-ira",
+      "sourceId": "src-onda6b-wiki-ali-latifiyan",
+      "locator": "Biobibliografia sobre história intelectual, liberalismo e iluminismo no Irã",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete enciclopédico indicando o foco de Ali Latifiyan nos intelectuais e no liberalismo no Irã entre 1941 e 1979."
     }
   ],
   "citations": [
@@ -3245,6 +3259,19 @@
       "temporalExtent": null,
       "uncertainty": "moderate",
       "evidenceIds": ["ev-onda5b-korais-iluminismo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-latifiyan-ira",
+      "fromEntityId": "wiki-topic-ali-latifiyan",
+      "toEntityId": "wiki-topic-ira",
+      "type": "associated_with",
+      "label": "pesquisou a história intelectual e o pensamento liberal no",
+      "reverseLabel": "teve a história intelectual do século XX estudada por",
+      "context": "[conferência de IA] Historiador e pesquisador iraniano nascido em Teerã, Ali Latifiyan dedicou estudos aos intelectuais e ao liberalismo no Irã.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-latifiyan-ira"],
       "editorialStatus": "pending"
     }
   ],

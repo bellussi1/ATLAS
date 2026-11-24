@@ -825,6 +825,20 @@
       "url": "https://pt.wikipedia.org/wiki/Washington_Lu%C3%ADs",
       "edition": "revisão 73394898; licença CC BY-SA 4.0; extração assistida por IA (claude-haiku-5-5)",
       "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-stock-exchange",
+      "title": "Encyclopædia Britannica — Stock Exchange",
+      "url": "https://www.britannica.com/topic/stock-exchange",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-obelisk",
+      "title": "Encyclopædia Britannica — Obelisk",
+      "url": "https://www.britannica.com/topic/obelisk",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1730,6 +1744,20 @@
       "locator": "Diante disso, este artigo defende a tese de que a política econômica de Washington Luís representou um insucesso estrutural",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-onda6b-bolsa-nyse",
+      "sourceId": "src-onda6b-britannica-stock-exchange",
+      "locator": "Definição e história institucional das bolsas de valores mobiliários",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete de referência explicando a função das bolsas de valores, tendo a NYSE como praça paradigmática."
+    },
+    {
+      "id": "ev-onda6b-obelisco-egito",
+      "sourceId": "src-onda6b-britannica-obelisk",
+      "locator": "Origem dos obeliscos como monumentos solares na arquitetura egípcia antiga",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica situando a origem dos obeliscos no Antigo Egito."
     }
   ],
   "citations": [
@@ -4948,6 +4976,32 @@
         "url": "https://pt.wikipedia.org/wiki/Bolsa_de_Valores_de_Nova_Iorque",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-onda6b-bolsa-nyse",
+      "fromEntityId": "wiki-topic-bolsa-de-valores",
+      "toEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
+      "type": "related_to",
+      "label": "tem como uma das principais praças históricas a",
+      "reverseLabel": "exemplifica historicamente a categoria",
+      "context": "[conferência de IA] Criada pelo Buttonwood Agreement de 1792, a Bolsa de Valores de Nova Iorque é caso central da instituição bolsa de valores.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-bolsa-nyse"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-obelisco-egito",
+      "fromEntityId": "wiki-topic-obelisco",
+      "toEntityId": "wiki-topic-egito",
+      "type": "associated_with",
+      "label": "teve origem monumental e solar no Antigo",
+      "reverseLabel": "originou a tradição monumental do",
+      "context": "[conferência de IA] O obelisco surgiu como monumento quadrangular monolítico no Antigo Egito, depois adaptado em memoriais cívicos modernos.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-obelisco-egito"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

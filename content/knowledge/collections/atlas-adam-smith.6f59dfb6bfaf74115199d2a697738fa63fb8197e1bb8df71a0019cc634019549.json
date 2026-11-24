@@ -839,6 +839,34 @@
       "url": "https://pt.wikipedia.org/wiki/Universidade_Federal_da_Bahia",
       "edition": "revisão 73325061; licença CC BY-SA 4.0; extração assistida por IA (claude-haiku-5-5)",
       "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-ibge-mariana",
+      "title": "IBGE Cidades — Mariana (MG)",
+      "url": "https://cidades.ibge.gov.br/brasil/mg/mariana/panorama",
+      "edition": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-ibge-nova-lima",
+      "title": "IBGE Cidades — Nova Lima (MG)",
+      "url": "https://cidades.ibge.gov.br/brasil/mg/nova-lima/panorama",
+      "edition": "Instituto Brasileiro de Geografia e Estatística (IBGE)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-unesco-ouro-preto",
+      "title": "UNESCO World Heritage Centre — Historic Town of Ouro Preto",
+      "url": "https://whc.unesco.org/en/list/124/",
+      "edition": "UNESCO World Heritage List",
+      "publicationDate": "1980-01-01"
+    },
+    {
+      "id": "src-onda6b-ufba-institucional",
+      "title": "Universidade Federal da Bahia — Portal Institucional",
+      "url": "https://www.ufba.br",
+      "edition": "UFBA",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1611,6 +1639,34 @@
       "locator": "é uma instituição de ensino superior pública brasileira sediada em Salvador, município capital do estado da Bahia",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-onda6b-mariana-brasil",
+      "sourceId": "src-onda6b-ibge-mariana",
+      "locator": "Panorama municipal e histórico de Mariana (MG)",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Registro oficial do IBGE situando Mariana em Minas Gerais, primeira vila e cidade da capitania mineira."
+    },
+    {
+      "id": "ev-onda6b-nova-lima-brasil",
+      "sourceId": "src-onda6b-ibge-nova-lima",
+      "locator": "Panorama municipal e histórico de Nova Lima (MG)",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Registro oficial do IBGE sobre o município minerador de Nova Lima, em Minas Gerais."
+    },
+    {
+      "id": "ev-onda6b-ouro-preto-brasil",
+      "sourceId": "src-onda6b-unesco-ouro-preto",
+      "locator": "Inscrição da Cidade Histórica de Ouro Preto na Lista do Patrimônio Mundial (1980)",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Ficha oficial da UNESCO registrando Ouro Preto como polo do ciclo do ouro e primeiro patrimônio mundial inscrito no Brasil."
+    },
+    {
+      "id": "ev-onda6b-ufba-salvador",
+      "sourceId": "src-onda6b-ufba-institucional",
+      "locator": "Instituição federal sediada em Salvador com origem na Escola de Cirurgia da Bahia (1808) e constituição em 1946",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Portal institucional da Universidade Federal da Bahia confirmando sua sede em Salvador."
     }
   ],
   "citations": [
@@ -4215,6 +4271,63 @@
         "url": "https://pt.wikipedia.org/wiki/Transfer%C3%AAncia_da_corte_portuguesa_para_o_Brasil",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-onda6b-mariana-brasil",
+      "fromEntityId": "wiki-topic-mariana",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "integra historicamente o território colonial e a federação do",
+      "reverseLabel": "abrange o município histórico de",
+      "context": "[conferência de IA] Mariana integrou a formação colonial da Capitania de Minas Gerais e compõe a federação do Brasil.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-mariana-brasil"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-nova-lima-brasil",
+      "fromEntityId": "wiki-topic-nova-lima",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "integra a economia mineradora e a federação do",
+      "reverseLabel": "abrange o município minerador de",
+      "context": "[conferência de IA] Nova Lima originou-se de arraial de mineração do século XVIII em Minas Gerais e integra a federação brasileira.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-nova-lima-brasil"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-ouro-preto-brasil",
+      "fromEntityId": "wiki-topic-ouro-preto",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "foi polo do ciclo do ouro e primeiro patrimônio da UNESCO no",
+      "reverseLabel": "abriga a cidade histórica colonial de",
+      "context": "[conferência de IA] Antiga Vila Rica, Ouro Preto foi centro do ciclo do ouro e tornou-se em 1980 o primeiro sítio do Brasil reconhecido pela UNESCO.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-ouro-preto-brasil"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-ufba-salvador",
+      "fromEntityId": "wiki-topic-universidade-federal-da-bahia",
+      "toEntityId": "wiki-topic-salvador",
+      "type": "associated_with",
+      "label": "tem sede histórica e reitoria em",
+      "reverseLabel": "sediou as origens e os campi da",
+      "context": "[conferência de IA] Constituída em 1946 a partir de faculdades pioneiras iniciadas em 1808, a UFBA tem sede em Salvador.",
+      "temporalExtent": {
+        "startYear": 1946,
+        "endYear": null,
+        "precision": "year",
+        "label": "constituída em 1946"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-ufba-salvador"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

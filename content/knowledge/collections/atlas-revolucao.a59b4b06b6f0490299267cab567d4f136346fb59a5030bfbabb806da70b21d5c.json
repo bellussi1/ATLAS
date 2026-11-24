@@ -1254,6 +1254,13 @@
       "url": "https://commons.wikimedia.org/wiki/Category:Mart%C3%ADn_Tovar_y_Tovar",
       "edition": "Wikimedia Commons (Domínio Público)",
       "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-britannica-amish",
+      "title": "Encyclopædia Britannica — Amish",
+      "url": "https://www.britannica.com/topic/Amish",
+      "edition": "Encyclopædia Britannica",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -2418,6 +2425,13 @@
       "locator": "Categoria iconográfica de Martín Tovar y Tovar — retratos e cenas das guerras de independência ligadas a Simón Bolívar",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Registro iconográfico em domínio público de retratos e cenas históricas associadas a Simón Bolívar pintados por Martín Tovar y Tovar."
+    },
+    {
+      "id": "ev-onda6b-amish-eua",
+      "sourceId": "src-onda6b-britannica-amish",
+      "locator": "Migração de congregações anabatistas amish no século XVIII para a Pensilvânia e outros estados dos EUA",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Encyclopædia Britannica sobre a fixação histórica das comunidades amish nos Estados Unidos."
     }
   ],
   "citations": [
@@ -6501,6 +6515,19 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda5b-tovar-bolivar"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-amish-eua",
+      "fromEntityId": "wiki-topic-amish",
+      "toEntityId": "wiki-topic-estados-unidos",
+      "type": "associated_with",
+      "label": "estabeleceu a partir do século XVIII suas maiores comunidades nos",
+      "reverseLabel": "abriga desde o século XVIII as maiores congregações",
+      "context": "[conferência de IA] Surgido de cisma anabatista suíço em 1693, o movimento amish migrou no século XVIII para a Pensilvânia e estados vizinhos nos Estados Unidos.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-amish-eua"],
       "editorialStatus": "pending"
     }
   ],

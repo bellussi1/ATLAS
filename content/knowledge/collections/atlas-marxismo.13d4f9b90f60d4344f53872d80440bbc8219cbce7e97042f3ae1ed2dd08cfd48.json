@@ -4,7 +4,7 @@
   "title": "Marxismo (rascunhos da Wikipédia)",
   "description": "Rascunhos assistidos por IA extraídos da Wikipédia, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-09",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-topic-burguesia",
     "wiki-topic-capital-economia",
@@ -576,6 +576,20 @@
       "url": "https://www.cverdad.org.pe/ifinal/",
       "edition": "Comisión de la Verdad y Reconciliación (CVR) do Peru — relatório oficial público (2003)",
       "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-sep-marx-capital",
+      "title": "Stanford Encyclopedia of Philosophy — Karl Marx",
+      "url": "https://plato.stanford.edu/entries/marx/",
+      "edition": "Stanford University",
+      "publicationDate": null
+    },
+    {
+      "id": "src-onda6b-mia-gotha",
+      "title": "Karl Marx — Critique of the Gotha Programme (1875)",
+      "url": "https://www.marxists.org/archive/marx/works/1875/gotha/index.htm",
+      "edition": "Marxists Internet Archive",
+      "publicationDate": "1875-05-05"
     }
   ],
   "evidences": [
@@ -998,6 +1012,20 @@
       "locator": "Tomo II, Sección Segunda, Capítulo 1, apartado 1.1",
       "accessedAt": "2026-11-23",
       "note": "[conferência de IA] Relatório oficial público da Comisión de la Verdad y Reconciliación do Peru (2003), com referência de seção ao Tomo II."
+    },
+    {
+      "id": "ev-onda6b-capital-ocapital",
+      "sourceId": "src-onda6b-sep-marx-capital",
+      "locator": "Análise marxiana de capital constante, capital variável e mais-valia em O Capital",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Verbete da Stanford Encyclopedia of Philosophy examinando o conceito de capital e sua decomposição em O Capital."
+    },
+    {
+      "id": "ev-onda6b-livre-associacao-marxismo",
+      "sourceId": "src-onda6b-mia-gotha",
+      "locator": "Parte I: sociedade cooperativa baseada na propriedade comum dos meios de produção",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Fonte primária na qual Marx caracteriza a sociedade pós-capitalista de produtores associados sem mediação mercantil."
     }
   ],
   "citations": [
@@ -2819,6 +2847,32 @@
       "temporalExtent": null,
       "uncertainty": "moderate",
       "evidenceIds": ["ev-onda1b-mlm-cvr-peru"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-capital-ocapital",
+      "fromEntityId": "wiki-topic-capital-economia",
+      "toEntityId": "work-capital-volume-i",
+      "type": "related_to",
+      "label": "recebe crítica teórica e distinção entre constante e variável em",
+      "reverseLabel": "desenvolve a análise crítica da composição e valorização do",
+      "context": "[conferência de IA] Em O Capital (volume I), Marx redefine o conceito econômico de capital como relação social de produção entre capital constante e variável.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-capital-ocapital"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda6b-livre-associacao-marxismo",
+      "fromEntityId": "wiki-topic-livre-associacao-conceito",
+      "toEntityId": "ideology-marxism",
+      "type": "associated_with",
+      "label": "formula a sociedade cooperativa sem classes e sem Estado no",
+      "reverseLabel": "projeta a superação do Estado rumo a uma",
+      "context": "[conferência de IA] Presente tanto no anarquismo quanto no marxismo, a livre associação de produtores aparece na Crítica do Programa de Gotha e no Manifesto.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda6b-livre-associacao-marxismo"],
       "editorialStatus": "pending"
     }
   ],
