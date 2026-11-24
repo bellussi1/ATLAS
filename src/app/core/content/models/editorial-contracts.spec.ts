@@ -50,7 +50,10 @@ describe('content translation publication and fallback', () => {
   const entity = contentFixture.graph.atlases
     .flatMap((a) => a.entities)
     .find((e) => e.id === 'country-brazil')!;
-  const translation = contentFixture.search.find((e) => e.id === entity.id)!.translations![0];
+  const translation = contentFixture.locales!.en!.entities!.entries[entity.id]!;
+  it('keeps zero non-default translation bytes in the PT-BR search index', () => {
+    expect(contentFixture.search.every((entry) => !entry.translations?.length)).toBe(true);
+  });
   it('uses an approved, revision-bound translation without changing the identity or review status', () => {
     const result = localizedEntity(entity, 'en', [translation]);
     expect(result.entity.title).toBe('Brazil');

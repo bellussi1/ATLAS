@@ -1,5 +1,6 @@
 import { contentFixture } from '@testing/content-fixture';
 
+import { localizeDiscoveryIndex } from './discovery-index';
 import {
   explorerCatalogues,
   explorerContentGroup,
@@ -30,11 +31,16 @@ describe('Knowledge Explorer', () => {
     expect(results[0].title).toBe('Luiz Inácio Lula da Silva');
     expect(results.map((e) => e.title)).not.toContain('Partido dos Trabalhadores');
     expect(explorerMatchKind(discoveryIndex, { query: 'lula' })).toBe('name');
-    // A query that names no record still finds the translation that cites it.
-    expect(explorerMatchKind(discoveryIndex, { query: 'federative' })).toBe('text');
-    expect(explorerEntries(discoveryIndex, { query: 'federative' }).map((e) => e.title)).toContain(
-      'Brasil',
+    // PT-BR index omits non-default translation bytes; localized index merges the EN pack on demand.
+    expect(explorerMatchKind(discoveryIndex, { query: 'federative' })).toBe('none');
+    const enDiscoveryIndex = localizeDiscoveryIndex(
+      discoveryIndex,
+      contentFixture.locales!.en!.entities!,
     );
+    expect(explorerMatchKind(enDiscoveryIndex, { query: 'federative' })).toBe('text');
+    expect(
+      explorerEntries(enDiscoveryIndex, { query: 'federative' }).map((e) => e.title),
+    ).toContain('Brasil');
     const naturalQuery = 'O que a Constituição Federal de 1988 prevê sobre igualdade';
     expect(explorerMatchKind(discoveryIndex, { query: naturalQuery })).toBe('text');
     expect(explorerEntries(discoveryIndex, { query: naturalQuery }).map((e) => e.path)).toContain(

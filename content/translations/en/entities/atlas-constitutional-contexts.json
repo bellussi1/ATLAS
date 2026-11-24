@@ -1,7 +1,8 @@
 {
-  "schemaVersion": 1,
-  "defaultLocale": "pt-BR",
-  "locales": ["pt-BR", "en"],
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "entities",
+  "shard": "atlas-constitutional-contexts",
   "entries": [
     {
       "entityId": "country-brazil",

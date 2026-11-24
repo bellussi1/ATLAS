@@ -295,6 +295,42 @@ export function parsePointer(text) {
   return contentPointerSchema.parse(JSON.parse(text));
 }
 
+export function collectLocaleResources(locales) {
+  if (!locales) return [];
+  const resources = [];
+  for (const pack of Object.values(locales)) {
+    if (!pack) continue;
+    if (pack.entities) resources.push(pack.entities);
+    if (pack.readings) resources.push(...Object.values(pack.readings));
+    if (pack.itineraries) resources.push(pack.itineraries);
+    if (pack.search) resources.push(pack.search);
+  }
+  return resources;
+}
+
+export function serializeLocalePointers(locales) {
+  if (!locales) return undefined;
+  const pick = (resource) => ({ sha256: resource.sha256, bytes: resource.bytes });
+  const mapped = {};
+  for (const [locale, pack] of Object.entries(locales)) {
+    if (!pack) continue;
+    const entry = {
+      ...(pack.entities ? { entities: pick(pack.entities) } : {}),
+      ...(pack.readings && Object.keys(pack.readings).length
+        ? {
+            readings: Object.fromEntries(
+              Object.entries(pack.readings).map(([slug, resource]) => [slug, pick(resource)]),
+            ),
+          }
+        : {}),
+      ...(pack.itineraries ? { itineraries: pick(pack.itineraries) } : {}),
+      ...(pack.search ? { search: pick(pack.search) } : {}),
+    };
+    if (Object.keys(entry).length) mapped[locale] = entry;
+  }
+  return Object.keys(mapped).length ? mapped : undefined;
+}
+
 export function buildPointer({
   baseUrl,
   release,
@@ -306,7 +342,9 @@ export function buildPointer({
   mirror = null,
   readingBundle = null,
   readingPackages,
+  locales,
 }) {
+  const serializedLocales = serializeLocalePointers(locales);
   return contentPointerSchema.parse({
     schemaVersion: 1,
     baseUrl,
@@ -317,6 +355,7 @@ export function buildPointer({
     mirror,
     readingBundle,
     ...(readingPackages && Object.keys(readingPackages).length ? { readingPackages } : {}),
+    ...(serializedLocales ? { locales: serializedLocales } : {}),
     artifacts,
     media,
   });

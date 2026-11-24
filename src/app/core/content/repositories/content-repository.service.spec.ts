@@ -58,6 +58,20 @@ describe('ContentRepository generated assets', () => {
     expect(reads).toHaveLength(contentManifestFixture.collections.length + 5);
     expect(new Set(reads).size).toBe(reads.length);
     expect(repository.discoveryIndex.some((entry) => entry.id === 'person-karl-marx')).toBe(true);
+    const enPackKey = contentManifestFixture.locales?.en?.entities
+      ? `c/${contentManifestFixture.locales.en.entities.sha256}.json`
+      : null;
+    expect(enPackKey).not.toBeNull();
+    expect(reads).not.toContain(enPackKey);
+    expect(await repository.loadLocaleEntities('pt-BR')).toBeNull();
+    expect(reads).not.toContain(enPackKey);
+    const enPack = await repository.loadLocaleEntities('en');
+    expect(enPack?.entries['country-brazil'].text.title).toBe('Brazil');
+    expect(reads).toContain(enPackKey);
+    expect(repository.entityTranslations('country-brazil', 'en')[0]?.text.title).toBe('Brazil');
+    // Cached: second call triggers no extra read.
+    await repository.loadLocaleEntities('en');
+    expect(reads.filter((path) => path === enPackKey)).toHaveLength(1);
   });
 
   it('loads only the network projection and layouts for the full-screen network', async () => {
