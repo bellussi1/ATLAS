@@ -39,7 +39,11 @@
       }
     ]
   },
-  "review": { "status": "com-fontes", "reviewer": null, "updatedAt": "2026-11-06" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-06"
+  },
   "identity": {
     "accent": "indigo",
     "signature": "Linhas de argumento, bifurcações e contrapontos",
@@ -198,7 +202,10 @@
           "mode": "concepts",
           "notes": {}
         },
-        { "type": "argument", "topic": "smith-marx" }
+        {
+          "type": "argument",
+          "topic": "smith-marx"
+        }
       ],
       "gap": null,
       "question": "O que explica o valor das coisas?",
@@ -233,12 +240,36 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "epoch-formation", "start": 1840, "end": 1848 },
-            { "itemId": "epoch-first-international", "start": 1864, "end": 1876 },
-            { "itemId": "epoch-second-international", "start": 1889, "end": 1914 },
-            { "itemId": "epoch-1917", "start": 1917, "end": 1943 },
-            { "itemId": "epoch-western", "start": 1920, "end": 1970 },
-            { "itemId": "epoch-global", "start": 1945, "end": 1991 }
+            {
+              "itemId": "epoch-formation",
+              "start": 1840,
+              "end": 1848
+            },
+            {
+              "itemId": "epoch-first-international",
+              "start": 1864,
+              "end": 1876
+            },
+            {
+              "itemId": "epoch-second-international",
+              "start": 1889,
+              "end": 1914
+            },
+            {
+              "itemId": "epoch-1917",
+              "start": 1917,
+              "end": 1943
+            },
+            {
+              "itemId": "epoch-western",
+              "start": 1920,
+              "end": 1970
+            },
+            {
+              "itemId": "epoch-global",
+              "start": 1945,
+              "end": 1991
+            }
           ],
           "entityIds": [
             "person-karl-marx",
@@ -648,7 +679,7 @@
       "minutes": 1,
       "narrative": [
         "A tradição circula por cidades, exílios, bibliotecas, fábricas e prisões. Trier, Paris, Bruxelas, Londres, Petrogrado e Turim não são apenas cenários: cada lugar condiciona o que foi possível escrever, organizar e disputar.",
-        "O recorte situa a tradição no espaço, sem sugerir uma origem única nem um mapa completo. Coordenadas verificadas ainda não estão registradas.",
+        "O recorte situa a tradição no espaço, sem sugerir uma origem única nem um mapa completo; experiências asiáticas, africanas e outras correntes latino-americanas seguem como lacunas declaradas.",
         "O marxismo chegou ao Brasil antes de 1922, mas foi o PCB, fundado naquele ano, que deu à tradição sua primeira organização partidária duradoura. Intelectuais como Caio Prado Jr. e Florestan Fernandes usaram o materialismo histórico para interpretar a formação colonial, a dependência e a revolução burguesa. A série História do Marxismo no Brasil acompanha essa recepção em seis volumes e mostra que a tradução brasileira não foi cópia: ela disputou o diagnóstico do país com o nacional-desenvolvimentismo e com a sociologia acadêmica."
       ],
       "sourceIds": [
@@ -656,7 +687,12 @@
         "source-hobsbawm-change-world",
         "source-marxismo-brasil-unicamp",
         "source-caio-prado-formacao",
-        "source-florestan-revolucao-burguesa"
+        "source-florestan-revolucao-burguesa",
+        "src-lote2-19",
+        "src-lote2-22",
+        "src-lote2-18",
+        "src-lote2-20",
+        "source-marx-duarte-tmd-2021"
       ],
       "gap": "A história do marxismo na Ásia e na África exige bibliografia própria, ainda não incorporada a este recorte. O caso brasileiro foi incluído; a comparação com outras experiências latino-americanas continua parcial.",
       "blocks": [
@@ -730,18 +766,27 @@
               "kicker": "PCB · 1922 em diante",
               "summary": "O marxismo brasileiro organizou-se em partido e em interpretações da formação nacional.",
               "paragraphs": [
-                "O Partido Comunista do Brasil foi fundado em 1922 e passou por ilegalidades, frentes e rupturas. A série História do Marxismo no Brasil situa o PCB entre a Internacional Comunista e a política nacional.",
-                "Caio Prado Jr., em Formação do Brasil Contemporâneo, e Florestan Fernandes, em A Revolução Burguesa no Brasil, leram a sociedade brasileira com categorias históricas e sociológicas próprias. As obras não são documentos partidários; são interpretações acadêmicas em diálogo com o marxismo."
+                "[conferência de IA] O Partido Comunista do Brasil foi fundado em março de 1922 por nove delegados, entre eles o ex-militante anarquista Astrogildo Pereira, eleito seu primeiro secretário-geral, conectando greves operárias da Primeira República ao debate internacional da Terceira Internacional.",
+                "Caio Prado Jr., em Formação do Brasil Contemporâneo, e Florestan Fernandes, em A Revolução Burguesa no Brasil, leram a sociedade brasileira com categorias históricas e sociológicas próprias, diferenciando-se das teses partidárias oficiais sobre o passado colonial e o padrão autocrático burguês.",
+                "[conferência de IA] Nos anos 1960 e 1970, a Teoria Marxista da Dependência — formulada por autores como Ruy Mauro Marini — dialogou criticamente com o estruturalismo da CEPAL e com economistas como Celso Furtado, argumentando que o intercâmbio desigual e a superexploração da força de trabalho não eram etapas atrasadas superáveis apenas por industrialização nacional."
               ],
               "sourceIds": [
                 "source-marxismo-brasil-unicamp",
                 "source-caio-prado-formacao",
-                "source-florestan-revolucao-burguesa"
+                "source-florestan-revolucao-burguesa",
+                "src-lote2-19",
+                "src-lote2-22",
+                "src-lote2-18",
+                "src-lote2-20",
+                "source-marx-duarte-tmd-2021"
               ],
               "entityIds": [
+                "person-astrogildo-pereira",
                 "person-luiz-carlos-prestes",
                 "person-caio-prado-junior",
-                "person-florestan-fernandes"
+                "person-florestan-fernandes",
+                "person-celso-furtado",
+                "wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe"
               ],
               "classification": "interpretação"
             }
@@ -1027,7 +1072,12 @@
       "sourceIds": ["source-marxismo-brasil-unicamp", "source-marx-gomes-trabalhismo"],
       "gap": "Relações tipadas com outras tradições (liberalismo, anarquismo, social-democracia) ainda não foram documentadas com fontes; o acervo abaixo serve à descoberta. O caso brasileiro foi incorporado como contexto, não como aresta histórica.",
       "layout": "graph",
-      "blocks": [{ "type": "atlas", "rootEntityId": "ideology-marxism" }],
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "ideology-marxism"
+        }
+      ],
       "coverage": "partial",
       "review": {
         "question": "O que o marxismo compartilha com liberalismo e anarquismo, e onde a comparação deixa de ser convergência?",
@@ -1071,7 +1121,17 @@
               "theme": "História e política",
               "why": "Curto e direto: apresenta a luta de classes e o programa político de 1848.",
               "kind": "primária",
-              "entityId": "work-communist-manifesto"
+              "entityId": "work-communist-manifesto",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Manifesto Comunista",
+                "publisher": "Boitempo Editorial",
+                "translator": "Álvaro Pina e Ivana Jinkings",
+                "year": "1998",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/manifesto-comunista-152683",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
               "title": "Trabalho assalariado e capital",
@@ -1082,7 +1142,17 @@
               "theme": "Economia",
               "why": "Introdução acessível às ideias de salário, capital e exploração.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Trabalho assalariado e capital & Salário, preço e lucro",
+                "publisher": "Expressão Popular",
+                "translator": null,
+                "year": "2006",
+                "sourceUrl": "https://www.travessa.com.br/trabalho-assalariado-e-capital-e-salario-preco-e-lucro/artigo/559d67f1-e5ca-45b8-afd3-d35306bcbb92",
+                "sourceLabel": "Livraria da Travessa (Expressão Popular)",
+                "review": "assistant"
+              }
             },
             {
               "title": "Do socialismo utópico ao socialismo científico",
@@ -1093,7 +1163,17 @@
               "theme": "Teoria",
               "why": "Síntese de divulgação sobre materialismo histórico e crítica aos socialistas anteriores.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Do socialismo utópico ao socialismo científico",
+                "publisher": "Boitempo Editorial",
+                "translator": "Nélio Schneider",
+                "year": "2025",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/do-socialismo-utopico-ao-socialismo-cientifico-153099",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
               "title": "Marx: A Very Short Introduction",
@@ -1104,7 +1184,17 @@
               "theme": "Panorama",
               "why": "Panorama breve e crítico da obra de Marx, escrito por um filósofo não marxista.",
               "kind": "introdução",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Marx",
+                "publisher": "Edições Loyola",
+                "translator": "Paula Mattos",
+                "year": "2004",
+                "sourceUrl": "https://jesuitasbrasil.org.br/edicoes-loyola-reedita-importantes-obras/",
+                "sourceLabel": "Jesuítas Brasil / Edições Loyola",
+                "review": "assistant"
+              }
             },
             {
               "title": "Salário, preço e lucro",
@@ -1115,7 +1205,17 @@
               "theme": "Economia",
               "why": "Ponte entre os textos curtos e O capital: valor, salário e lucro em linguagem falada.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Salário, preço e lucro",
+                "publisher": "Edipro",
+                "translator": "Eduardo Saló",
+                "year": "2020",
+                "sourceUrl": "https://edipro.com.br/livro/salario-preco-e-lucro/",
+                "sourceLabel": "Edipro",
+                "review": "assistant"
+              }
             },
             {
               "title": "O 18 de Brumário de Luís Bonaparte",
@@ -1126,7 +1226,17 @@
               "theme": "História e política",
               "why": "Análise de conjuntura sobre classes, Estado e o golpe de 1851 na França.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O 18 de brumário de Luís Bonaparte",
+                "publisher": "Boitempo Editorial",
+                "translator": "Nélio Schneider",
+                "year": "2011",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/o-18-de-brumario-de-luis-bonaparte-152733",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
               "title": "Reforma ou revolução?",
@@ -1137,7 +1247,17 @@
               "theme": "Debates",
               "why": "A resposta clássica a Bernstein sobre o caminho para o socialismo.",
               "kind": "primária",
-              "entityId": "person-rosa-luxemburg"
+              "entityId": "person-rosa-luxemburg",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Reforma ou revolução?",
+                "publisher": "Expressão Popular",
+                "translator": "Lívio Xavier",
+                "year": "1999",
+                "sourceUrl": "https://www.travessa.com.br/reforma-ou-revolucao/artigo/7e68e252-f08d-430e-a5d1-b53e5f9ed433",
+                "sourceLabel": "Livraria da Travessa (Expressão Popular)",
+                "review": "assistant"
+              }
             },
             {
               "title": "O Estado e a revolução",
@@ -1148,7 +1268,17 @@
               "theme": "Estado",
               "why": "A leitura leninista do Estado, central para entender 1917 e suas críticas.",
               "kind": "primária",
-              "entityId": "person-vladimir-lenin"
+              "entityId": "person-vladimir-lenin",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O Estado e a revolução",
+                "publisher": "Boitempo Editorial",
+                "translator": "Paula Vaz de Almeida",
+                "year": "2017",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/o-estado-e-a-revolucao-152757",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
               "title": "Como mudar o mundo",
@@ -1159,7 +1289,17 @@
               "theme": "História da tradição",
               "why": "Ensaios de um historiador sobre como as ideias de Marx circularam e mudaram.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Como mudar o mundo: Marx e o marxismo, 1840-2011",
+                "publisher": "Companhia das Letras",
+                "translator": "Donaldson M. Garschagen",
+                "year": "2011",
+                "sourceUrl": "https://www.companhiadasletras.com.br/9788535919707-como-mudar-o-mundo-4628/p",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
             },
             {
               "title": "O capital, livro I",
@@ -1170,7 +1310,17 @@
               "theme": "Economia",
               "why": "A obra central: mercadoria, valor, mais-valia e acumulação.",
               "kind": "primária",
-              "entityId": "work-capital-volume-i"
+              "entityId": "work-capital-volume-i",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O capital — Livro I: O processo de produção do capital",
+                "publisher": "Boitempo Editorial",
+                "translator": "Rubens Enderle",
+                "year": "2013",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/o-capital-livro-1-capa-dura-153062",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
               "title": "História e consciência de classe",
@@ -1181,7 +1331,17 @@
               "theme": "Filosofia",
               "why": "Base do marxismo ocidental: reificação e consciência de classe.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "História e consciência de classe: estudos sobre a dialética marxista",
+                "publisher": "WMF Martins Fontes",
+                "translator": "Rodnei Nascimento",
+                "year": "2003",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/historia-e-consciencia-de-classe-861726/p",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
             },
             {
               "title": "Cadernos do cárcere",
@@ -1192,7 +1352,17 @@
               "theme": "Cultura e hegemonia",
               "why": "Hegemonia, intelectuais e sociedade civil, em notas escritas na prisão.",
               "kind": "primária",
-              "entityId": "person-antonio-gramsci"
+              "entityId": "person-antonio-gramsci",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Cadernos do cárcere (6 vols.)",
+                "publisher": "Civilização Brasileira",
+                "translator": "Carlos Nelson Coutinho",
+                "year": "1999–2002",
+                "sourceUrl": "https://www.record.com.br/collections/carlos-nelson-coutinho",
+                "sourceLabel": "Grupo Editorial Record / Civilização Brasileira",
+                "review": "assistant"
+              }
             },
             {
               "title": "Main Currents of Marxism",
@@ -1203,7 +1373,17 @@
               "theme": "Crítica e história",
               "why": "História monumental das correntes marxistas, com balanço crítico.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Principais correntes do marxismo (3 vols.)",
+                "publisher": "Vide Editorial",
+                "translator": "Thomaz Peroni",
+                "year": "2022",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/kit-3-volumes---principais-correntes-do-marxismo-990203/p",
+                "sourceLabel": "Martins Fontes Paulista (Vide Editorial)",
+                "review": "assistant"
+              }
             }
           ]
         }
@@ -1245,7 +1425,12 @@
         "source-marxismo-brasil-unicamp",
         "source-caio-prado-formacao",
         "source-florestan-revolucao-burguesa",
-        "source-marx-gomes-trabalhismo"
+        "source-marx-gomes-trabalhismo",
+        "src-lote2-19",
+        "src-lote2-22",
+        "src-lote2-18",
+        "src-lote2-20",
+        "source-marx-duarte-tmd-2021"
       ],
       "blocks": [
         {
@@ -1273,7 +1458,12 @@
             "source-marxismo-brasil-unicamp",
             "source-caio-prado-formacao",
             "source-florestan-revolucao-burguesa",
-            "source-marx-gomes-trabalhismo"
+            "source-marx-gomes-trabalhismo",
+            "src-lote2-19",
+            "src-lote2-22",
+            "src-lote2-18",
+            "src-lote2-20",
+            "source-marx-duarte-tmd-2021"
           ]
         }
       ],
@@ -1283,5 +1473,8 @@
       "coverage": "complete"
     }
   ],
-  "portrait": { "entityId": "person-karl-marx", "assetId": "asset-marx-portrait" }
+  "portrait": {
+    "entityId": "person-karl-marx",
+    "assetId": "asset-marx-portrait"
+  }
 }
