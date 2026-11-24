@@ -44,6 +44,8 @@ describe('ItineraryPageComponent', () => {
 
     const root = fixture.nativeElement as HTMLElement;
     expect(root.querySelector('h1')?.textContent).toContain(fixtureItinerary.title);
+    expect(root.querySelectorAll('.roadmap-overview__node').length).toBe(6);
+    expect(root.querySelectorAll('.roadmap-node__pin').length).toBe(6);
     expect(root.querySelectorAll('.stop').length).toBe(6);
     expect(root.querySelectorAll('.branch').length).toBe(2);
     expect(root.querySelectorAll('input[type="checkbox"]').length).toBe(0);

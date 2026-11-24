@@ -23,6 +23,53 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.14.0',
+    date: '24/11/2026',
+    isoDate: '2026-11-24',
+    title: 'Cobertura completa de coordenadas no mapa, perfis de regimes e nova linha do tempo',
+    summary:
+      'Alcance de 100% dos lugares com coordenadas verificadas, adição de 12 perfis de países e 10 regimes históricos no mapa e nas leituras, e redesenho das visualizações de espectro, linha do tempo e roteiros em trilhos.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.14.0',
+    sections: [
+      {
+        title: 'Novidades',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Reformulação do espectro de posições, linha do tempo, galerias unificadas e integração de estratégias de estudo.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Itinerários',
+            text: 'Ampliação do mapa de percurso com fio visual contínuo e codificação cromática por pigmentos.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Mapa-múndi',
+            text: 'Cobertura de 100% das coordenadas geográficas, ampliação de datas históricas, 12 novos perfis de países e 10 regimes históricos com evidências verificadas (#10, #119).',
+            route: '/mapa',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Leituras e verbetes',
+            text: 'Inclusão automática de evidências e países de regimeProfile nos pacotes de leitura e ajuste na rolagem de âncoras abaixo do cabeçalho.',
+            route: '/leituras',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.13.0',
     date: '24/11/2026',
     isoDate: '2026-11-24',

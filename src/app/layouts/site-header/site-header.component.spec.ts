@@ -1,6 +1,8 @@
+import { ViewportScroller } from '@angular/common';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter, Router } from '@angular/router';
 import { LOCALE_STORAGE_KEY } from '@core/i18n/i18n.service';
+import { vi } from 'vitest';
 
 import { SiteHeaderComponent } from './site-header.component';
 
@@ -196,5 +198,22 @@ describe('SiteHeaderComponent', () => {
     document.body.dispatchEvent(new Event('pointerdown', { bubbles: true }));
     fixture.detectChanges();
     expect(root.querySelector('.locale-menu')).toBeNull();
+  });
+
+  it('registers and clears the ViewportScroller header offset', () => {
+    const viewportScroller = TestBed.inject(ViewportScroller);
+    const setOffsetSpy = vi.spyOn(viewportScroller, 'setOffset');
+    const fixture = TestBed.createComponent(SiteHeaderComponent);
+    const host = fixture.nativeElement as HTMLElement;
+    vi.spyOn(host, 'offsetHeight', 'get').mockReturnValue(68);
+
+    fixture.detectChanges();
+
+    const offsetFnCall = setOffsetSpy.mock.calls.find(([arg]) => typeof arg === 'function');
+    expect(offsetFnCall).toBeDefined();
+    expect((offsetFnCall![0] as () => [number, number])()).toEqual([0, 92]);
+
+    fixture.destroy();
+    expect(setOffsetSpy).toHaveBeenCalledWith([0, 0]);
   });
 });

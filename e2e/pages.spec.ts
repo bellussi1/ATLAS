@@ -182,10 +182,10 @@ test('the four readings do not repeat an entity index above the graph', async ({
   for (const slug of ['marxismo', 'liberalismo', 'social-democracia', 'anarquismo']) {
     await page.goto(`/leitura/${slug}/`);
     await expect(page.locator('.index, #atlas-search')).toHaveCount(0);
-    const graph = page.locator('app-knowledge-network').first();
-    await expect(graph).toBeVisible();
-    await expect(graph.locator('#graph-search')).toBeVisible();
-    await expect(page.getByText('Busque um nome na barra do grafo').first()).toBeVisible();
+    await expect(page.locator('#conexoes app-knowledge-network')).toHaveCount(0);
+    const graphCta = page.locator('#conexoes .graph-cta');
+    await expect(graphCta).toBeVisible();
+    await expect(graphCta).toHaveAttribute('href', /\/grafos\?no=/);
   }
 });
 
@@ -198,15 +198,15 @@ test('all four readings open one shared context sheet from the graph', async ({ 
   ] as const;
   for (const [slug, name] of readings) {
     await page.goto(`/leitura/${slug}#conexoes`);
-    const network = page.locator('#conexoes app-knowledge-network');
+    await page.locator('#conexoes .graph-cta').click();
+    await expect(page).toHaveURL(/\/grafos\?no=/);
+    const network = page.locator('app-knowledge-network');
     await expect(network).toBeVisible();
     await network.locator('#graph-search').fill(name);
     await network.locator('#graph-search').press('Enter');
-    const dialog = page.getByRole('dialog');
-    await expect(dialog).toBeVisible();
-    await expect(dialog.locator('#knowledge-context-title')).toHaveText(name);
-    await page.keyboard.press('Escape');
-    await expect(dialog).toHaveCount(0);
+    const detail = page.getByRole('complementary', { name: 'Detalhes do verbete' });
+    await expect(detail).toBeVisible();
+    await expect(detail.getByRole('heading', { level: 2 })).toContainText(name);
     await expect(network.locator('.node.is-selected')).toHaveCount(1);
   }
 });
@@ -216,15 +216,15 @@ test('mobile: a graph node opens the shared context sheet without losing the sel
 }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/leitura/anarquismo#conexoes');
-  const network = page.locator('#conexoes app-knowledge-network');
+  await page.locator('#conexoes .graph-cta').click();
+  await expect(page).toHaveURL(/\/grafos\?no=/);
+  const network = page.locator('app-knowledge-network');
   await expect(network).toBeVisible();
   await network.locator('#graph-search').fill('Mikhail Bakunin');
   await network.locator('#graph-search').press('Enter');
-  const dialog = page.getByRole('dialog');
-  await expect(dialog).toBeVisible();
-  await expect(dialog.locator('#knowledge-context-title')).toHaveText('Mikhail Bakunin');
-  await page.keyboard.press('Escape');
-  await expect(dialog).toHaveCount(0);
+  const detail = page.getByRole('complementary', { name: 'Detalhes do verbete' });
+  await expect(detail).toBeVisible();
+  await expect(detail.getByRole('heading', { level: 2 })).toContainText('Mikhail Bakunin');
   await expect(network.locator('.node.is-selected')).toHaveCount(1);
 });
 
@@ -483,7 +483,12 @@ test('the connections chapter draws the tradition as a graph scoped to its atlas
   page,
 }) => {
   await page.goto('/leitura/marxismo#conexoes');
-  const network = page.locator('#conexoes app-knowledge-network');
+  await expect(page.locator('#conexoes app-knowledge-network')).toHaveCount(0);
+  const graphCta = page.locator('#conexoes .graph-cta');
+  await expect(graphCta).toHaveAttribute('href', /\/grafos\?no=ideology-marxism/);
+  await graphCta.click();
+  await expect(page).toHaveURL(/\/grafos\?no=ideology-marxism/);
+  const network = page.locator('app-knowledge-network');
   await expect(network).toBeVisible();
   const nodes = network.locator('[data-node]');
   await expect(nodes.first()).toBeVisible();
@@ -495,47 +500,36 @@ test('the connections chapter draws the tradition as a graph scoped to its atlas
   await expect(network.locator('.node.is-selected')).toHaveCount(1);
   await expect(network.locator('.node__selection')).toHaveCount(1);
   await expect(network.locator('.zoom__level')).toHaveText('100%');
-  await expect(network.locator('.detail')).toHaveCount(0);
   await network.locator('#graph-search').fill('Friedrich Engels');
   await network.locator('#graph-search').press('Enter');
-  const dialog = page.getByRole('dialog', { name: 'Friedrich Engels' });
-  await expect(dialog).toBeVisible();
-  await expect(dialog.locator('#knowledge-context-title')).toHaveText('Friedrich Engels');
+  const detail = page.getByRole('complementary', { name: 'Detalhes do verbete' });
+  await expect(detail).toBeVisible();
+  await expect(detail.getByRole('heading', { level: 2 })).toContainText('Friedrich Engels');
   await expect(network.locator('.node.is-selected')).toHaveCount(1);
   await expect(network.locator('.node__selection')).toHaveCount(1);
   await expect(network.locator('.label.is-selected')).toContainText('Friedrich Engels');
   // The selection lights the node and its neighbours; the rest of the map fades.
   await expect(network.locator('.nodes.is-dimmed')).toHaveCount(1);
   await expect(network.locator('.nodes--lit .node.is-related').first()).toBeVisible();
-  await page.keyboard.press('Escape');
-  await expect(dialog).toHaveCount(0);
-  const selection = network.locator('.selection-pill');
-  await expect(selection).toContainText('Selecionado');
-  await expect(selection).toContainText('Friedrich Engels');
-  await expect(selection.getByRole('link', { name: /Verbete/ })).toHaveAttribute(
+  await expect(detail.getByRole('link', { name: /Abrir o verbete/ })).toHaveAttribute(
     'href',
     /\/verbete\//,
   );
-  await selection.getByRole('button', { name: 'Ver ficha' }).click();
-  const reopened = page.getByRole('dialog', { name: 'Friedrich Engels' });
-  await expect(reopened).toBeVisible();
-  await expect(reopened.locator('#knowledge-context-title')).toBeFocused();
 });
 
 test('the embedded graph lets the reading page scroll with the wheel', async ({ page }) => {
   await page.setViewportSize({ width: 1280, height: 800 });
   await page.goto('/leitura/marxismo#conexoes');
-  const network = page.locator('#conexoes app-knowledge-network');
-  await network.scrollIntoViewIfNeeded();
+  const linkCard = page.locator('#conexoes .reading-graph-link');
+  await linkCard.scrollIntoViewIfNeeded();
   await page.waitForTimeout(400);
-  const box = await network.boundingBox();
+  const box = await linkCard.boundingBox();
   expect(box).not.toBeNull();
   const before = await page.evaluate(() => window.scrollY);
   await page.mouse.move(box!.x + box!.width / 2, box!.y + box!.height / 2);
   await page.mouse.wheel(0, 500);
   await page.waitForTimeout(300);
   expect(await page.evaluate(() => window.scrollY)).toBeGreaterThan(before);
-  await expect(network.locator('.zoom__level')).toHaveText('100%');
 });
 
 test('each image appears once in the narrative; only the archive catalogue repeats', async ({
@@ -551,21 +545,15 @@ test('each image appears once in the narrative; only the archive catalogue repea
   }
 });
 
-test('épocas list dated records and the relations explain each kind of connection', async ({
+test('épocas list dated records in sequence and the relations explain each kind of connection', async ({
   page,
 }) => {
   for (const slug of ['marxismo', 'liberalismo']) {
     await openReadingFixture(page, slug);
     const era = page.locator('.era-chart').first();
-    await expect(era.locator('.epoch-row').first()).toBeVisible();
-    await expect(era.locator('.era-epoch.is-selected .marker-note').first()).toContainText(
-      'Por que importa',
-    );
-    await era.locator('.era-epoch .epoch-row').nth(1).click();
-    await expect(era.locator('.era-epoch.is-selected .epoch-summary')).toBeVisible();
-    await expect(era.locator('.era-epoch.is-selected .alive-list').first()).toBeVisible();
-    await era.getByRole('button', { name: /^Pessoas/ }).click();
-    await expect(era.locator('.era-filter[aria-pressed="true"]')).toContainText('Pessoas');
+    await expect(era.locator('.era-epoch').first()).toBeVisible();
+    await expect(era.locator('.epoch-highlights .milestone-link').first()).toBeVisible();
+    await expect(era.locator('.epoch-summary').first()).toBeVisible();
 
     const relations = page.locator('.relations').first();
     await expect(relations.locator('.relation-legend li').first()).toBeVisible();
@@ -577,22 +565,16 @@ test('épocas list dated records and the relations explain each kind of connecti
   }
 });
 
-test('opening an epoch animates the collapse without moving the page', async ({ page }) => {
+test('expanding extra epoch records does not shift prior scroll position', async ({ page }) => {
   await page.goto('/leitura/marxismo/');
   const era = page.locator('.era-chart').first();
-  const rows = era.locator('.epoch-row');
-  await expect(rows.nth(1)).toBeVisible();
+  const more = era.locator('.epoch-more summary').first();
+  await expect(more).toBeVisible();
+  await more.scrollIntoViewIfNeeded();
   const before = await page.evaluate(() => Math.round(scrollY));
-  await page.evaluate(() =>
-    document.querySelectorAll<HTMLButtonElement>('app-era-chart .epoch-row')[1].click(),
-  );
-  await expect(rows.nth(1)).toHaveAttribute('aria-expanded', 'true');
-  await page.waitForTimeout(60);
-  await expect(era.locator('.epoch-body.is-leaving')).toHaveCount(1);
+  await more.click();
+  await expect(era.locator('.epoch-more').first()).toHaveJSProperty('open', true);
   expect(await page.evaluate(() => Math.round(scrollY))).toBe(before);
-  await expect(era.locator('.epoch-body.is-leaving')).toHaveCount(0, { timeout: 1000 });
-  await expect(era.locator('.epoch-body')).toHaveCount(1);
-  await expect(era.locator('.epoch-body')).toHaveAttribute('id', /^epoch-/);
 });
 
 test('reading roadmap shows a first step and expands works in place', async ({ page }) => {
@@ -861,41 +843,35 @@ test('debates show estimated positions with their evidence, in words and not onl
   await page.goto('/leitura/marxismo/');
   const positions = page.locator('#debates section.positions');
   await expect(positions).toBeVisible();
-  await expect(positions.getByRole('heading', { name: 'Posições estimadas' })).toBeVisible();
-  const contrast = positions.locator('.contrast');
-  await expect(contrast).toContainText('Método de mudança social');
-  await expect(contrast.locator('.compare-head strong')).toHaveCount(2);
-  await expect(contrast.locator('.compare-row .track')).toHaveCount(2);
-  await expect(contrast).not.toContainText('diferença de');
-  await expect(positions).toContainText('Não são fatos históricos');
-  await contrast.locator('.compare-open').nth(1).click();
-  await expect(positions.locator('.carousel-count')).not.toHaveText(/^\s*1[–-]/);
+  await expect(positions.getByRole('heading', { name: 'Posições em comparação' })).toBeVisible();
+  await expect(positions).toContainText('não são notas nem fatos fechados');
+  const tabs = positions.locator('.axis-tabs .axis-tab');
+  expect(await tabs.count()).toBeGreaterThan(1);
+  await positions.locator('.axis-tab', { hasText: 'Mudança social' }).click();
+  await expect(positions.locator('.spectrum-title')).toHaveText('Método de mudança social');
 
-  const bernstein = positions
-    .locator('article.entity')
-    .filter({ has: page.getByRole('heading', { name: 'Eduard Bernstein', exact: true }) });
-  await expect(bernstein.locator('.status-chip').first()).toContainText('Estimada · 2 fontes');
-  await expect(bernstein.locator('.track').first()).toHaveAttribute(
+  const bernstein = positions.locator('li.spectrum-row').filter({ hasText: 'Eduard Bernstein' });
+  await expect(bernstein.locator('.status-tag')).toContainText('Estimada · 2 fontes');
+  await expect(bernstein.locator('.track')).toHaveAttribute(
     'aria-label',
     /Eduard Bernstein, Método de mudança social: Estimada · 2 fontes/,
   );
-  await expect(bernstein.locator('.axis-panel .marker')).toHaveCount(1);
+  await expect(bernstein.locator('.marker')).toHaveCount(1);
 });
 
 test('estimated positions show their claims and open the entity record in place', async ({
   page,
 }) => {
   await page.goto('/leitura/marxismo/');
-  const bernstein = page
-    .locator('#debates section.positions article.entity')
-    .filter({ has: page.getByRole('heading', { name: 'Eduard Bernstein', exact: true }) });
-  const claims = bernstein.locator('.axis-panel .claims');
+  const positions = page.locator('#debates section.positions');
+  await positions.locator('.axis-tab', { hasText: 'Mudança social' }).click();
+  const bernstein = positions.locator('li.spectrum-row').filter({ hasText: 'Eduard Bernstein' });
+  const claims = bernstein.locator('details.claims');
   await claims.locator('summary').click();
   await expect(claims).toContainText('movimento significa tudo');
   await expect(claims).toContainText('Evolutionary Socialism');
   await expect(claims.locator('a').first()).toHaveAttribute('href', /^https?:/);
-  await expect(bernstein.locator('.hidden-axes summary')).toContainText('Eixos sem evidência (4)');
-  await bernstein.getByRole('button', { name: 'Ver ficha de Eduard Bernstein' }).click();
+  await bernstein.getByRole('button', { name: 'Eduard Bernstein' }).click();
   await expect(page.getByRole('dialog')).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(page.getByRole('dialog')).toHaveCount(0);
@@ -906,24 +882,20 @@ test('positions distinguish divergence, indicative evidence and missing evidence
 }) => {
   await page.goto('/leitura/marxismo/');
   const positions = page.locator('#debates section.positions');
-  const card = (title: string) =>
-    positions
-      .locator('article.entity')
-      .filter({ has: page.getByRole('heading', { name: title, exact: true }) });
+  await positions.locator('.axis-tab', { hasText: 'Limites do Estado' }).click();
+  await expect(positions.locator('.spectrum-title')).toHaveText('Limites ao poder do Estado');
 
-  const marx = card('Karl Marx');
-  await expect(marx.locator('.axis-chip[aria-pressed="true"]')).toContainText('Limites do Estado');
-  await expect(marx.locator('.axis-panel')).toHaveAttribute('data-status', 'divergente');
-  await expect(marx.locator('.axis-panel .end')).toHaveCount(2);
-  await expect(marx.locator('.axis-panel .marker')).toHaveCount(0);
-  await expect(marx.locator('.status-chip')).toContainText('Divergente · 2 fontes');
+  const marx = positions.locator('li.spectrum-row').filter({ hasText: 'Karl Marx' });
+  await expect(marx).toHaveAttribute('data-status', 'divergente');
+  await expect(marx.locator('.end')).toHaveCount(2);
+  await expect(marx.locator('.marker')).toHaveCount(0);
+  await expect(marx.locator('.status-tag')).toContainText('Divergente · 2 fontes');
 
-  const lenin = card('Lenin');
-  await expect(lenin.locator('.status-chip')).toContainText('Indicativa · 1 afirmação');
-  await expect(lenin.locator('.axis-panel')).toHaveAttribute('data-status', 'indicativa');
+  const lenin = positions.locator('li.spectrum-row').filter({ hasText: 'Lenin' });
+  await expect(lenin.locator('.status-tag')).toContainText('Indicativa · 1 afirmação');
+  await expect(lenin).toHaveAttribute('data-status', 'indicativa');
 
-  const mao = card('Mao Tsé-Tung');
-  await expect(mao.locator('.hidden-axes summary')).toContainText('Eixos sem evidência (5)');
+  await expect(positions.locator('.spectrum-missing')).toContainText('Mao Tsé-Tung');
 });
 
 test('chapter jumps enter the history and Back returns to the previous chapter', async ({

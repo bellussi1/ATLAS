@@ -1,6 +1,7 @@
 import { provideHttpClient } from '@angular/common/http';
 import { TestBed } from '@angular/core/testing';
 import { provideRouter } from '@angular/router';
+import type { StudyStatus } from '@ideologies/models/ideology-reading-section';
 import type { ChapterReview } from '@ideologies/utils/chapter-review';
 import { provideContentFixture } from '@testing/content-fixture';
 
@@ -91,5 +92,41 @@ describe('ChapterReviewComponent', () => {
     const host = fixture.nativeElement as HTMLElement;
     expect(host.querySelector('.review-revisit')).toBeNull();
     expect(host.querySelector('.review-question')).not.toBeNull();
+  });
+
+  it('emits study status changes from active recall self-assessment buttons', () => {
+    const fixture = setup({
+      question: 'Qual a tese central do capítulo?',
+      answer: 'A organização social define os limites práticos da liberdade.',
+      rationale: 'Recupere o argumento antes de conferir.',
+      sources: [],
+      revisit: [],
+    });
+    const emitted: StudyStatus[] = [];
+    fixture.componentInstance.statusChanged.subscribe((next) => emitted.push(next));
+
+    const host = fixture.nativeElement as HTMLElement;
+    expect(host.querySelector('.review-self-check')).toBeNull();
+
+    host.querySelector<HTMLButtonElement>('.review-toggle')!.click();
+    fixture.detectChanges();
+
+    const masteredBtn = host.querySelector<HTMLButtonElement>('.self-check-btn--mastered')!;
+    const reviewBtn = host.querySelector<HTMLButtonElement>('.self-check-btn--review')!;
+    expect(masteredBtn.getAttribute('aria-pressed')).toBe('false');
+    expect(reviewBtn.getAttribute('aria-pressed')).toBe('false');
+
+    masteredBtn.click();
+    expect(emitted).toEqual(['mastered']);
+
+    fixture.componentRef.setInput('status', 'mastered');
+    fixture.detectChanges();
+    expect(masteredBtn.getAttribute('aria-pressed')).toBe('true');
+
+    masteredBtn.click();
+    expect(emitted).toEqual(['mastered', 'unmarked']);
+
+    reviewBtn.click();
+    expect(emitted).toEqual(['mastered', 'unmarked', 'review']);
   });
 });

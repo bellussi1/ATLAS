@@ -6,6 +6,7 @@ import test from 'node:test';
 
 import { buildContent } from './build-content.mjs';
 import { buildExplorationLayout } from './exploration-layout.mjs';
+import { buildReadingPackage } from './reading-package.mjs';
 import {
   readSourceGraph,
   readSourceGraphBytes,
@@ -208,5 +209,66 @@ test('content fixture ships an asset entry for every collection, reading and iti
         fixture.assets[`c/${item.sha256}.json`].length > 0,
       `fixture sem asset para ${item.file}`,
     );
+  }
+});
+
+test('buildReadingPackage preserves regimeProfile classification evidences and referenced countries across atlases', async () => {
+  const { publishedIdeologies } =
+    await import('../../src/app/features/ideologies/data/published-ideologies.ts');
+  const { readingBundleSchema } =
+    await import('../../src/app/core/content/models/content-artifacts.ts');
+  const graph = await readSourceGraph();
+  const baseSource = publishedIdeologies.marxismo;
+  assert.ok(baseSource);
+  const page = JSON.parse(
+    await readFile(new URL(`../../${baseSource.page}`, import.meta.url), 'utf8'),
+  );
+  const supplement = JSON.parse(
+    await readFile(new URL(`../../${baseSource.supplement}`, import.meta.url), 'utf8'),
+  );
+
+  let regimeEntry = null;
+  for (const atlas of graph.atlases) {
+    if (atlas.id === page.atlasId || atlas.id === 'atlas-marx-valor') continue;
+    const candidate = atlas.entities.find(
+      (entity) =>
+        (entity.regimeProfile?.classifications.length ?? 0) > 0 &&
+        (entity.regimeProfile?.countryIds.length ?? 0) > 0,
+    );
+    if (candidate) {
+      regimeEntry = { atlasId: atlas.id, entity: candidate };
+      break;
+    }
+  }
+  assert.ok(regimeEntry, 'expected at least one regime entity outside required atlases');
+
+  page.chapters[0].title = `${page.chapters[0].title} ${regimeEntry.entity.title}`;
+  const pkg = readingBundleSchema.parse(
+    buildReadingPackage({
+      slug: 'marxismo',
+      page,
+      supplement,
+      graph,
+      leanSearch: [],
+      adjacency: {},
+      layouts: buildExplorationLayout(graph),
+    }),
+  );
+
+  const packagedEntities = pkg.graph.atlases.flatMap((atlas) => atlas.entities);
+  const packagedEntityIds = new Set(packagedEntities.map((entity) => entity.id));
+  const packagedEvidenceIds = new Set(
+    pkg.graph.atlases.flatMap((atlas) => (atlas.evidences ?? []).map((evidence) => evidence.id)),
+  );
+  for (const countryId of regimeEntry.entity.regimeProfile.countryIds) {
+    assert.ok(packagedEntityIds.has(countryId), `missing referenced country ${countryId}`);
+  }
+  for (const classification of regimeEntry.entity.regimeProfile.classifications) {
+    for (const evidenceId of classification.evidenceIds) {
+      assert.ok(
+        packagedEvidenceIds.has(evidenceId),
+        `missing classification evidence ${evidenceId}`,
+      );
+    }
   }
 });

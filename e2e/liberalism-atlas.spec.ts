@@ -2,7 +2,7 @@ import AxeBuilder from '@axe-core/playwright';
 
 import { expect, openReadingFixture, test } from './content-fixture';
 
-test('explores entities, graph, timeline and returns to prior context', async ({ page }) => {
+test('explores relations, timeline and links to the graph desk', async ({ page }) => {
   await openReadingFixture(page, 'liberalismo');
   await expect(
     page.getByRole('heading', { name: 'Liberalismo', exact: true, level: 1 }),
@@ -13,9 +13,12 @@ test('explores entities, graph, timeline and returns to prior context', async ({
     path: 'output/playwright/atlas-liberalismo-continuous-desktop.png',
     fullPage: true,
   });
-  const network = page.locator('#conexoes app-knowledge-network');
-  await network.locator('#graph-search').fill('John Locke');
-  await network.locator('#graph-search').press('Enter');
+  await expect(page.locator('#conexoes app-knowledge-network')).toHaveCount(0);
+  await expect(page.locator('#conexoes .graph-cta')).toHaveAttribute('href', /\/grafos\?no=/);
+
+  const johnLocke = page.getByRole('button', { name: /John Locke/ }).first();
+  await johnLocke.scrollIntoViewIfNeeded();
+  await johnLocke.click();
   const dialog = page.getByRole('dialog');
   await expect(page.getByRole('dialog', { name: 'John Locke' })).toBeVisible();
   await expect(dialog.locator('#knowledge-context-title')).toHaveText('John Locke');
@@ -30,26 +33,19 @@ test('explores entities, graph, timeline and returns to prior context', async ({
 
   await page.keyboard.press('Escape');
   await expect(dialog).toHaveCount(0);
-  await expect(network.locator('.node.is-selected')).toHaveCount(1);
-  await network.getByRole('button', { name: 'Ver ficha' }).click();
-  await expect(page.getByRole('dialog', { name: 'John Locke' })).toBeVisible();
-  await page.keyboard.press('Escape');
 
   await page.locator('#epocas').scrollIntoViewIfNeeded();
   const era = page.locator('#epocas .era-chart');
-  await expect(era.locator('.marker-note').first()).toContainText('Por que importa');
+  await expect(era.locator('.epoch-highlights').first()).toBeVisible();
   await era
-    .locator('.marker-list .era-marker')
+    .locator('.epoch-highlights .milestone-link')
     .filter({ hasText: 'Revolução Gloriosa' })
-    .locator('button')
     .click();
   const contextDialog = page.getByRole('dialog', { name: 'Revolução Gloriosa' });
   await expect(contextDialog).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(contextDialog).toHaveCount(0);
-  await expect(era.locator('.marker-list')).toContainText('Revolução Gloriosa');
-  await page.locator('#atlas-section-rede').scrollIntoViewIfNeeded();
-  await expect(page.locator('.text-network summary')).toBeVisible();
+  await expect(era.locator('.epoch-highlights')).toContainText('Revolução Gloriosa');
   const violations = (await new AxeBuilder({ page }).analyze()).violations;
   expect(
     violations.filter((item) => item.impact === 'critical' || item.impact === 'serious'),
@@ -60,17 +56,17 @@ test('mobile keeps entity navigation available without horizontal overflow', asy
   await page.setViewportSize({ width: 390, height: 844 });
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.goto('/leitura/liberalismo/');
-  await expect(page.locator('.text-network')).toHaveJSProperty('open', true);
-  await expect(page.locator('.text-network li[data-relation-id]').first()).toBeVisible();
+  await expect(page.locator('#conexoes app-knowledge-network')).toHaveCount(0);
+  await expect(page.locator('#conexoes .graph-cta')).toBeVisible();
+  await expect(page.locator('#conexoes .graph-cta')).toHaveAttribute('href', /\/grafos\?no=/);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   await page.screenshot({
     path: 'output/playwright/atlas-liberalismo-continuous-mobile.png',
     fullPage: true,
   });
-  const network = page.locator('#conexoes app-knowledge-network');
-  await network.scrollIntoViewIfNeeded();
-  await network.locator('#graph-search').fill('John Locke');
-  await network.locator('#graph-search').press('Enter');
+  const johnLocke = page.getByRole('button', { name: /John Locke/ }).first();
+  await johnLocke.scrollIntoViewIfNeeded();
+  await johnLocke.click();
   const dialog = page.getByRole('dialog', { name: 'John Locke' });
   await expect(dialog).toBeVisible();
   await expect(dialog.locator('#knowledge-context-title')).toHaveText('John Locke');
@@ -85,15 +81,14 @@ test('mobile keeps entity navigation available without horizontal overflow', asy
 test('mobile reopens the selected entity in one shared sheet', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 });
   await page.goto('/leitura/liberalismo/');
-  const network = page.locator('#conexoes app-knowledge-network');
-  await network.scrollIntoViewIfNeeded();
-  await network.locator('#graph-search').fill('John Locke');
-  await network.locator('#graph-search').press('Enter');
+  const johnLocke = page.getByRole('button', { name: /John Locke/ }).first();
+  await johnLocke.scrollIntoViewIfNeeded();
+  await johnLocke.click();
   const dialog = page.getByRole('dialog', { name: 'John Locke' });
   await expect(dialog).toBeVisible();
   await page.keyboard.press('Escape');
   await expect(dialog).toHaveCount(0);
-  await network.getByRole('button', { name: 'Ver ficha' }).click();
+  await johnLocke.click();
   await expect(page.getByRole('dialog', { name: 'John Locke' })).toBeVisible();
   await expect(page.getByRole('dialog')).toHaveCount(1);
   await page.keyboard.press('Escape');
