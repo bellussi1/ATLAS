@@ -44,47 +44,47 @@ Erros, fontes faltando e sugestões são bem-vindos (veja [Contribuir](#contribu
 
 O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é uma leitura contínua, e as palavras, retratos, linhas do tempo e grafos abrem novos caminhos sem tirar você do contexto.
 
-| | |
-| --- | --- |
-| **Leituras contínuas** | Textos longos por tradição, em capítulos, com índice e fontes ao lado de cada afirmação. |
-| **Acervo de verbetes** | Pessoas, obras, conceitos, acontecimentos, países, regimes, partidos, instituições e lugares, cada um com página permanente. |
-| **Rede de conhecimento** | Entidades com IDs estáveis e relações tipadas, reaproveitadas em todas as telas. |
-| **Contexto por demanda** | Termos e nós abrem fichas com fontes por hover, foco, toque ou clique. |
-| **Tipo de afirmação à vista** | Fato documentado, interpretação, controvérsia ou lacuna, sempre marcados. |
-| **Interface bilíngue (PT-BR / EN)** | Seletor de idioma no cabeçalho preservando a rota; conteúdo editorial em português. |
+|                                     |                                                                                                                              |
+| ----------------------------------- | ---------------------------------------------------------------------------------------------------------------------------- |
+| **Leituras contínuas**              | Textos longos por tradição, em capítulos, com índice e fontes ao lado de cada afirmação.                                     |
+| **Acervo de verbetes**              | Pessoas, obras, conceitos, acontecimentos, países, regimes, partidos, instituições e lugares, cada um com página permanente. |
+| **Rede de conhecimento**            | Entidades com IDs estáveis e relações tipadas, reaproveitadas em todas as telas.                                             |
+| **Contexto por demanda**            | Termos e nós abrem fichas com fontes por hover, foco, toque ou clique.                                                       |
+| **Tipo de afirmação à vista**       | Fato documentado, interpretação, controvérsia ou lacuna, sempre marcados.                                                    |
+| **Interface bilíngue (PT-BR / EN)** | Seletor de idioma no cabeçalho preservando a rota; conteúdo editorial em português.                                          |
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.8.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.9.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
   <br />
   <sub>Navegação em produção: Início → Mapa-múndi → Grafo → Leitura.</sub>
 </p>
 
 ## O conteúdo, em números
 
-Do release publicado `v0.8.0` ([changelog](https://atlas.bellussi.dev/changelog)):
+Do release publicado `v0.9.0` ([changelog](https://atlas.bellussi.dev/changelog)):
 
-| | |
-| --- | --- |
-| **1.318** entidades | pessoas, obras, conceitos, acontecimentos, instituições, partidos, lugares, ideologias (`1.316` nós visíveis no grafo) |
-| **12.146** afirmações | todas com citação |
-| **1.482** fontes | |
-| **3.125** relações tipadas | `2.955` documentadas, `2.630` ligações visíveis em `/grafos` |
-| **14** leituras listadas, **21** itinerários | 168 capítulos (12 por leitura) |
+|                                              |                                                                                                                        |
+| -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
+| **1.318** entidades                          | pessoas, obras, conceitos, acontecimentos, instituições, partidos, lugares, ideologias (`1.316` nós visíveis no grafo) |
+| **12.146** afirmações                        | todas com citação                                                                                                      |
+| **1.482** fontes                             |                                                                                                                        |
+| **3.138** relações tipadas                   | `2.955` documentadas, `2.630` ligações visíveis em `/grafos`                                                           |
+| **14** leituras listadas, **21** itinerários | 168 capítulos (12 por leitura)                                                                                         |
 
 ## Rotas
 
-| Rota | Conteúdo |
-| --- | --- |
-| `/` | Página inicial: busca universal, entrada para as leituras, mapa, grafo e itinerários |
-| `/leituras` | Catálogo de leituras contínuas por tradição e tema |
-| `/leitura/:slug` | Leituras contínuas em capítulos (`/marxismo`, `/liberalismo`, `/social-democracia`, `/anarquismo`, `/nazismo`, `/stalinismo` e `/trabalhismo` redirecionam) |
-| `/itinerarios` e `/itinerario/:slug` | Percursos guiados ligando leituras, verbetes e nós do grafo |
-| `/acervo` | Busca no acervo, com filtros que ficam na URL |
-| `/acervo/<catálogo>` | Catálogos por tipo: entidades, ideologias, pessoas, obras, conceitos, países, estados, cidades, locais, regimes, partidos, instituições, acontecimentos, lugares e fontes. As antigas rotas de catálogo respondem 301 para cá |
-| `/grafos` | Rede de ligações em tela cheia (`/grafo` e `/rede` redirecionam para cá) |
-| `/mapa` | Mapa-múndi histórico com linha do tempo de 1750 a 2026 (`/mapa-mundi` redireciona para cá) |
-| `/verbete/:slug` | Página permanente de uma entidade, com contexto, fontes e conexões |
-| `/changelog` | Histórico público de versões e novidades do ATLAS |
+| Rota                                 | Conteúdo                                                                                                                                                                                                                      |
+| ------------------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `/`                                  | Página inicial: busca universal, entrada para as leituras, mapa, grafo e itinerários                                                                                                                                          |
+| `/leituras`                          | Catálogo de leituras contínuas por tradição e tema                                                                                                                                                                            |
+| `/leitura/:slug`                     | Leituras contínuas em capítulos (`/marxismo`, `/liberalismo`, `/social-democracia`, `/anarquismo`, `/nazismo`, `/stalinismo` e `/trabalhismo` redirecionam)                                                                   |
+| `/itinerarios` e `/itinerario/:slug` | Percursos guiados ligando leituras, verbetes e nós do grafo                                                                                                                                                                   |
+| `/acervo`                            | Busca no acervo, com filtros que ficam na URL                                                                                                                                                                                 |
+| `/acervo/<catálogo>`                 | Catálogos por tipo: entidades, ideologias, pessoas, obras, conceitos, países, estados, cidades, locais, regimes, partidos, instituições, acontecimentos, lugares e fontes. As antigas rotas de catálogo respondem 301 para cá |
+| `/grafos`                            | Rede de ligações em tela cheia (`/grafo` e `/rede` redirecionam para cá)                                                                                                                                                      |
+| `/mapa`                              | Mapa-múndi histórico com linha do tempo de 1750 a 2026 (`/mapa-mundi` redireciona para cá)                                                                                                                                    |
+| `/verbete/:slug`                     | Página permanente de uma entidade, com contexto, fontes e conexões                                                                                                                                                            |
+| `/changelog`                         | Histórico público de versões e novidades do ATLAS                                                                                                                                                                             |
 
 `/conhecimento` e `/comparar` redirecionam para `/acervo`. Caminhos desconhecidos mostram "Página não encontrada", sem redirecionar.
 
@@ -103,28 +103,28 @@ npm start
 
 Abra `http://localhost:4200`. Para apenas inspecionar o ambiente sem alterar arquivos, use `npm run setup:check`.
 
-| Comando | Uso |
-| --- | --- |
-| `npm run setup` | Prepara o ambiente completo em 1 comando (`node_modules`, cache R2, `content:build`, `experiments/rag/.venv` e diagnóstico de modelos/credenciais) |
-| `npm run setup:check` | Diagnostica Node, conteúdo, GPU, modelos Ollama/HuggingFace e credenciais R2 sem alterar nada |
-| `npm start` (ou `npm run dev`) | Compila o conteúdo e sobe o servidor local (`ng serve`) |
-| `npm run build` | Build de produção, prerender e cabeçalhos de segurança |
-| `npm run preview` | Serve a saída estática em `127.0.0.1:4305` |
-| `npm run publish:check` | Compila e simula a publicação no R2 e no Cloudflare Pages (`--dry-run`, sem alterar produção) |
-| `npm run content:publish` | Compila e publica o conteúdo no Cloudflare R2 em 1 comando |
-| `npm test` | Testes unitários (Vitest) |
-| `npm run test:e2e` | Jornadas no navegador, acessibilidade (axe) e estabilidade de layout (Playwright) |
-| `npm run test:content` | Testes dos scripts de conteúdo e setup |
-| `npm run test:ingestion` | Testes da ingestão Wikimedia |
-| `npm run lint` | ESLint, limites arquiteturais, Biome e Prettier |
-| `npm run typecheck` | TypeScript da aplicação e dos testes |
-| `npm run check:links` | Verifica links da saída estática |
-| `npm run verify` | Pipeline completo: auditoria, lint, testes, ingestão, build, links e E2E |
-| `npm run content:build` | Compila `content` nos artefatos que o app carrega |
-| `npm run rag:models` | Lista modelos locais configurados (Ollama + HuggingFace GPU) |
-| `npm run rag:ingest -- --topic trabalhismo` | Limpa, extrai afirmações com citação literal verificada e embebeda fontes públicas localmente |
-| `npm run rag:mine` | Minera filas humanas do acervo localmente (`bge-m3` + `bge-reranker-v2-m3`) |
-| `npm run rag:eval` | Verifica os gates de regressão da suíte experimental RAG |
+| Comando                                     | Uso                                                                                                                                                |
+| ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run setup`                             | Prepara o ambiente completo em 1 comando (`node_modules`, cache R2, `content:build`, `experiments/rag/.venv` e diagnóstico de modelos/credenciais) |
+| `npm run setup:check`                       | Diagnostica Node, conteúdo, GPU, modelos Ollama/HuggingFace e credenciais R2 sem alterar nada                                                      |
+| `npm start` (ou `npm run dev`)              | Compila o conteúdo e sobe o servidor local (`ng serve`)                                                                                            |
+| `npm run build`                             | Build de produção, prerender e cabeçalhos de segurança                                                                                             |
+| `npm run preview`                           | Serve a saída estática em `127.0.0.1:4305`                                                                                                         |
+| `npm run publish:check`                     | Compila e simula a publicação no R2 e no Cloudflare Pages (`--dry-run`, sem alterar produção)                                                      |
+| `npm run content:publish`                   | Compila e publica o conteúdo no Cloudflare R2 em 1 comando                                                                                         |
+| `npm test`                                  | Testes unitários (Vitest)                                                                                                                          |
+| `npm run test:e2e`                          | Jornadas no navegador, acessibilidade (axe) e estabilidade de layout (Playwright)                                                                  |
+| `npm run test:content`                      | Testes dos scripts de conteúdo e setup                                                                                                             |
+| `npm run test:ingestion`                    | Testes da ingestão Wikimedia                                                                                                                       |
+| `npm run lint`                              | ESLint, limites arquiteturais, Biome e Prettier                                                                                                    |
+| `npm run typecheck`                         | TypeScript da aplicação e dos testes                                                                                                               |
+| `npm run check:links`                       | Verifica links da saída estática                                                                                                                   |
+| `npm run verify`                            | Pipeline completo: auditoria, lint, testes, ingestão, build, links e E2E                                                                           |
+| `npm run content:build`                     | Compila `content` nos artefatos que o app carrega                                                                                                  |
+| `npm run rag:models`                        | Lista modelos locais configurados (Ollama + HuggingFace GPU)                                                                                       |
+| `npm run rag:ingest -- --topic trabalhismo` | Limpa, extrai afirmações com citação literal verificada e embebeda fontes públicas localmente                                                      |
+| `npm run rag:mine`                          | Minera filas humanas do acervo localmente (`bge-m3` + `bge-reranker-v2-m3`)                                                                        |
+| `npm run rag:eval`                          | Verifica os gates de regressão da suíte experimental RAG                                                                                           |
 
 `start`, `build`, `test`, `lint` e `typecheck` executam `content:build` antes. Depois de editar `content` com o servidor aberto, reinicie `npm start`.
 
@@ -174,17 +174,17 @@ docs/                 arquitetura, design, editorial, pesquisa e qualidade
 
 ### Mapa da raiz
 
-| Entrada | Papel | Versionada? |
-|---|---|---|
-| `src/`, `content/`, `public/`, `scripts/`, `e2e/` | Código, conteúdo-fonte, marca e pipeline | sim |
-| `docs/` | Arquitetura, design, operação, pesquisas e histórico | sim |
-| `AGENTS.md`, `README.md`, `LICENSE*`, `SECURITY.md`, `CITATION.cff` | Contrato, apresentação, licenças e citação | sim |
-| `angular.json`, `package*.json`, `tsconfig*.json`, `eslint.config.js`, `biome.json`, `*.config.*` | Configuração de build, tipos e qualidade | sim |
-| `generated/` | Cache de conteúdo, respostas pagas, avaliações e capturas locais | não; recriável |
-| `dist/`, `.angular/`, `node_modules/` | Saída de build, cache do Angular e dependências | não; recriável |
-| `tmp/`, `output/` | Rascunhos de sessão e mídia de lançamento | não; local |
-| `.claude/worktrees/` | Worktrees de sessões paralelas | não; podem ser removidos após o merge |
-| `prompts/`, `templates/`, `animation-plans/` | Antigos artefatos de trabalho | agora em `docs/archive/2026-11/` e `docs/design/animation-plans/` |
+| Entrada                                                                                           | Papel                                                            | Versionada?                                                       |
+| ------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------- |
+| `src/`, `content/`, `public/`, `scripts/`, `e2e/`                                                 | Código, conteúdo-fonte, marca e pipeline                         | sim                                                               |
+| `docs/`                                                                                           | Arquitetura, design, operação, pesquisas e histórico             | sim                                                               |
+| `AGENTS.md`, `README.md`, `LICENSE*`, `SECURITY.md`, `CITATION.cff`                               | Contrato, apresentação, licenças e citação                       | sim                                                               |
+| `angular.json`, `package*.json`, `tsconfig*.json`, `eslint.config.js`, `biome.json`, `*.config.*` | Configuração de build, tipos e qualidade                         | sim                                                               |
+| `generated/`                                                                                      | Cache de conteúdo, respostas pagas, avaliações e capturas locais | não; recriável                                                    |
+| `dist/`, `.angular/`, `node_modules/`                                                             | Saída de build, cache do Angular e dependências                  | não; recriável                                                    |
+| `tmp/`, `output/`                                                                                 | Rascunhos de sessão e mídia de lançamento                        | não; local                                                        |
+| `.claude/worktrees/`                                                                              | Worktrees de sessões paralelas                                   | não; podem ser removidos após o merge                             |
+| `prompts/`, `templates/`, `animation-plans/`                                                      | Antigos artefatos de trabalho                                    | agora em `docs/archive/2026-11/` e `docs/design/animation-plans/` |
 
 Limpeza segura de build e testes: `npm run clean` mostra o que sairia; `npm run clean -- --yes` remove. O comando não toca em `content/`, `docs/` nem em `output/`.
 
@@ -203,15 +203,15 @@ Leia antes de contribuir: [arquitetura](docs/architecture/ARCHITECTURE.md), [pad
 
 Novas tradições e verbetes entram por uma pipeline com portas de verificação em cada estágio, e não por edição manual:
 
-| Comando | Uso |
-| --- | --- |
-| `npm run tradicao -- <slug> --stage N --dry-run` | Roda um estágio da pipeline de uma tradição (estado retomável, sem gastar nada no `--dry-run`) |
-| `npm run tradicao:coverage -- <slug>` | Mede o quanto falta para a tradição chegar ao piso de /marxismo e /liberalismo |
-| `npm run ideology:new` | Cria o esqueleto de uma leitura |
-| `npm run wiki:extract` | Extração de rascunhos a partir da Wikipedia (exige `ANTHROPIC_API_KEY`; os rascunhos ficam em um bucket privado) |
-| `npm run ingest:fetch-raw` e `npm run ingest:verify` | Baixam as respostas brutas do R2 e reproduzem as capturas Wikimedia offline |
-| `npm run publish:check` e `npm run content:publish` | Simula (`--dry-run`) ou compila e publica o conteúdo no R2 em 1 comando (exige credenciais em `~/.atlas/r2.env`) |
-| `npm run rag:ingest` e `npm run rag:mine` | Extração e mineração local de fontes públicas com modelos Ollama e `bge-m3` na GPU (sem gastar API paga; itens entram com revisão de IA e `ok: null`) |
+| Comando                                              | Uso                                                                                                                                                   |
+| ---------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm run tradicao -- <slug> --stage N --dry-run`     | Roda um estágio da pipeline de uma tradição (estado retomável, sem gastar nada no `--dry-run`)                                                        |
+| `npm run tradicao:coverage -- <slug>`                | Mede o quanto falta para a tradição chegar ao piso de /marxismo e /liberalismo                                                                        |
+| `npm run ideology:new`                               | Cria o esqueleto de uma leitura                                                                                                                       |
+| `npm run wiki:extract`                               | Extração de rascunhos a partir da Wikipedia (exige `ANTHROPIC_API_KEY`; os rascunhos ficam em um bucket privado)                                      |
+| `npm run ingest:fetch-raw` e `npm run ingest:verify` | Baixam as respostas brutas do R2 e reproduzem as capturas Wikimedia offline                                                                           |
+| `npm run publish:check` e `npm run content:publish`  | Simula (`--dry-run`) ou compila e publica o conteúdo no R2 em 1 comando (exige credenciais em `~/.atlas/r2.env`)                                      |
+| `npm run rag:ingest` e `npm run rag:mine`            | Extração e mineração local de fontes públicas com modelos Ollama e `bge-m3` na GPU (sem gastar API paga; itens entram com revisão de IA e `ok: null`) |
 
 A pipeline não publica sozinha: publicar é decisão humana. Conteúdo extraído com IA é marcado como revisão de IA até que uma pessoa o revise. Os estágios estão em `.claude/skills/atlas-pipeline-tradicao/SKILL.md`.
 
