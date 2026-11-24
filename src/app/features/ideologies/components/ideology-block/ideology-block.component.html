@@ -3,13 +3,19 @@
     <app-reading-path [works]="$any(block()).works" />
   }
   @case ('atlas') {
-    <app-ideology-atlas
-      [atlasId]="dossier().page.atlasId"
-      [rootEntityId]="$any(block()).rootEntityId"
-      [origin]="readingPath(dossier().page.slug)"
-      [embedded]="true"
-      [continuous]="true"
-    />
+    <aside class="reading-graph-link" aria-label="Rede de relações no Grafo">
+      <p>
+        A rede completa de conceitos, autores e obras desta tradição está disponível na mesa
+        interativa do Grafo.
+      </p>
+      <a
+        class="graph-cta"
+        [routerLink]="['/grafos']"
+        [queryParams]="{ no: $any(block()).rootEntityId }"
+      >
+        Explorar rede de relações no Grafo <app-icon name="arrow-right" />
+      </a>
+    </aside>
   }
   @case ('chronology') {
     <app-era-chart
@@ -25,24 +31,39 @@
   }
   @case ('entities') {
     <div class="entity-gallery" [id]="blockId() + '-gallery'" appReveal>
-      @for (entity of entities(); track entity.id; let e = $index) {
-        <button
-          appRecordCard
-          [entityId]="entity.id"
-          [title]="entity.title"
-          [note]="note(entity.id) ?? null"
-          [picture]="entityPicture(entity)?.assetPath ?? null"
-          [hidden]="e >= entityPreviewCount && !showAllEntities()"
-          [appKnowledgeContext]="{
-            entityId: entity.id,
-            relevance: { note: note(entity.id), chapter: chapterTitle() },
-          }"
-        ></button>
+      @for (entry of galleryItems(); track entry.key; let e = $index) {
+        @if (entry.kind === 'entity') {
+          <button
+            appRecordCard
+            [entityId]="entry.entity.id"
+            [title]="entry.entity.title"
+            [note]="entry.note"
+            [picture]="entry.picture"
+            [hidden]="e >= galleryPreviewCount() && !showAllEntities()"
+            [appKnowledgeContext]="{
+              entityId: entry.entity.id,
+              relevance: { note: entry.note ?? undefined, chapter: chapterTitle() },
+            }"
+          ></button>
+        } @else {
+          <button
+            appRecordCard
+            class="exploration-card"
+            [icon]="entry.card.icon"
+            [kindLabel]="entry.item.kicker"
+            [title]="entry.item.title"
+            [period]="entry.card.period"
+            [note]="entry.item.classification"
+            [picture]="entry.picture"
+            [hidden]="e >= galleryPreviewCount() && !showAllEntities()"
+            [appKnowledgeContext]="{ record: explorationContext(entry.item) }"
+          ></button>
+        }
       } @empty {
         <p class="reading-empty" role="status">{{ 'ideologyBlock.entitiesEmpty' | t }}</p>
       }
     </div>
-    @if (entities().length > entityPreviewCount) {
+    @if (galleryItems().length > galleryPreviewCount()) {
       <button
         type="button"
         class="gallery-toggle atlas-press"
@@ -54,7 +75,7 @@
           showAllEntities()
             ? ('ideologyBlock.showLess' | t)
             : ('ideologyBlock.showAllEntities'
-              | t: { count: entities().length, noun: entityNoun() })
+              | t: { count: galleryItems().length, noun: entityNoun() })
         }}
       </button>
     }
@@ -138,22 +159,53 @@
     }
   }
   @case ('explorations') {
-    <div class="exploration-set" appReveal>
-      @for (item of explorationItems(); track item.id) {
-        @let card = itemCard(item);
-        <button
-          appRecordCard
-          class="exploration-card"
-          [icon]="card.icon"
-          [kindLabel]="item.kicker"
-          [title]="item.title"
-          [period]="card.period"
-          [note]="item.classification"
-          [picture]="itemMedia(item)?.assetPath ?? null"
-          [appKnowledgeContext]="{ record: explorationContext(item) }"
-        ></button>
+    <div class="entity-gallery" [id]="blockId() + '-gallery'" appReveal>
+      @for (entry of galleryItems(); track entry.key; let e = $index) {
+        @if (entry.kind === 'exploration') {
+          <button
+            appRecordCard
+            class="exploration-card"
+            [icon]="entry.card.icon"
+            [kindLabel]="entry.item.kicker"
+            [title]="entry.item.title"
+            [period]="entry.card.period"
+            [note]="entry.item.classification"
+            [picture]="entry.picture"
+            [hidden]="e >= galleryPreviewCount() && !showAllEntities()"
+            [appKnowledgeContext]="{ record: explorationContext(entry.item) }"
+          ></button>
+        } @else {
+          <button
+            appRecordCard
+            [entityId]="entry.entity.id"
+            [title]="entry.entity.title"
+            [note]="entry.note"
+            [picture]="entry.picture"
+            [hidden]="e >= galleryPreviewCount() && !showAllEntities()"
+            [appKnowledgeContext]="{
+              entityId: entry.entity.id,
+              relevance: { note: entry.note ?? undefined, chapter: chapterTitle() },
+            }"
+          ></button>
+        }
       }
     </div>
+    @if (galleryItems().length > galleryPreviewCount()) {
+      <button
+        type="button"
+        class="gallery-toggle atlas-press"
+        [attr.aria-expanded]="showAllEntities()"
+        [attr.aria-controls]="blockId() + '-gallery'"
+        (click)="toggleEntities()"
+      >
+        {{
+          showAllEntities()
+            ? ('ideologyBlock.showLess' | t)
+            : ('ideologyBlock.showAllEntities'
+              | t: { count: galleryItems().length, noun: entityNoun() })
+        }}
+      </button>
+    }
   }
   @case ('debate') {
     <div
@@ -175,28 +227,22 @@
       <p class="debate-scope">{{ topic.scope }}</p>
       @for (shown of [topic]; track shown.id) {
         <div class="argument-board" [attr.aria-label]="'ideologyBlock.debateBoardAria' | t">
-          @for (phase of phases(); track phase.key; let p = $index) {
-            <button
-              appRecordCard
-              class="argument-card"
-              [attr.data-position]="phase.key"
-              [icon]="'thesis'"
-              [kindLabel]="phase.label"
-              [title]="topic[phase.key].title"
-              period=""
-              [note]="topic[phase.key].classification"
-              [picture]="null"
-              [tone]="
-                phase.key === 'criticism'
-                  ? 'event'
-                  : phase.key === 'response'
-                    ? 'concept'
-                    : phase.key === 'limits'
-                      ? 'reading'
-                      : 'work'
-              "
-              [appKnowledgeContext]="{ record: explorationContext(topic[phase.key]) }"
-            ></button>
+          @for (phase of phases(); track phase.key) {
+            <article class="argument-card" [attr.data-position]="phase.key">
+              <div class="argument-card__head">
+                <span class="argument-card__phase">{{ phase.label }}</span>
+                <span class="argument-card__kind">{{ topic[phase.key].classification }}</span>
+              </div>
+              <h4 class="argument-card__title">{{ topic[phase.key].title }}</h4>
+              <p class="argument-card__summary">{{ topic[phase.key].summary }}</p>
+              <button
+                type="button"
+                class="argument-card__open"
+                [appKnowledgeContext]="{ record: explorationContext(topic[phase.key]) }"
+              >
+                Ler desenvolvimento e fontes <app-icon name="arrow-right" />
+              </button>
+            </article>
           }
         </div>
       }
