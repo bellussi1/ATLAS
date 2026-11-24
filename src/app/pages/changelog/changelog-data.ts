@@ -23,6 +23,28 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.13.0',
+    date: '24/11/2026',
+    isoDate: '2026-11-24',
+    title: 'Desempenho de renderização, zoom fluido e navegação refinada no grafo',
+    summary:
+      'Reestruturação interativa da visualização de redes em /grafos com índice espacial para clique e hover, histerese contra oscilações, zoom centrado no cursor e movimentação fluida.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.13.0',
+    sections: [
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Otimização da renderização, zoom centrado no cursor, arraste fluido, índice espacial e áreas clicáveis com histerese em /grafos (#123).',
+            route: '/grafos',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.12.0',
     date: '24/11/2026',
     isoDate: '2026-11-24',

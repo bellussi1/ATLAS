@@ -809,4 +809,127 @@ describe('KnowledgeNetworkComponent', () => {
     fixture.detectChanges();
     expect(instance.kindsOpen()).toBe(false);
   });
+
+  it('clears selection on empty canvas click, keeps it on node click and after pan', async () => {
+    const fixture = await render();
+    const component = fixture.componentInstance;
+    component.size.set({ width: 1400, height: 900 });
+    component.fit();
+    fixture.detectChanges();
+
+    const item = component.drawnNodes()[0];
+    const { k, x: vx, y: vy } = component.view();
+    const canvas = root(fixture).querySelector<SVGSVGElement>('svg.canvas')!;
+    const clearSpy = vi.spyOn(component, 'clearSelection');
+
+    // Pointer sequence on a node must select without clearing first on pointerup.
+    canvas.dispatchEvent(
+      new MouseEvent('pointerdown', {
+        clientX: item.x * k + vx,
+        clientY: item.y * k + vy,
+        bubbles: true,
+      }),
+    );
+    canvas.dispatchEvent(
+      new MouseEvent('pointerup', {
+        clientX: item.x * k + vx,
+        clientY: item.y * k + vy,
+        bubbles: true,
+      }),
+    );
+    expect(clearSpy).not.toHaveBeenCalled();
+    canvas.dispatchEvent(
+      new MouseEvent('click', {
+        clientX: item.x * k + vx,
+        clientY: item.y * k + vy,
+        bubbles: true,
+      }),
+    );
+    expect(component.selectedId()).toBe(item.node.id);
+    expect(clearSpy).not.toHaveBeenCalled();
+
+    // Dragging followed by click suppresses accidental background clearing.
+    const PointerEvt = globalThis.PointerEvent ?? MouseEvent;
+    canvas.dispatchEvent(
+      new PointerEvt('pointerdown', { pointerId: 1, clientX: 50, clientY: 50, bubbles: true }),
+    );
+    canvas.dispatchEvent(
+      new PointerEvt('pointermove', { pointerId: 1, clientX: 90, clientY: 90, bubbles: true }),
+    );
+    canvas.dispatchEvent(
+      new PointerEvt('pointerup', { pointerId: 1, clientX: 90, clientY: 90, bubbles: true }),
+    );
+    canvas.dispatchEvent(new MouseEvent('click', { clientX: -100, clientY: -100, bubbles: true }));
+    expect(component.selectedId()).toBe(item.node.id);
+
+    // Real click on empty space clears selection once suppressClick flushes.
+    await new Promise((resolve) => setTimeout(resolve, 10));
+    canvas.dispatchEvent(new MouseEvent('click', { clientX: -100, clientY: -100, bubbles: true }));
+    expect(component.selectedId()).toBeNull();
+  });
+
+  it('shows pointer cursor over nodes on canvas and clears on empty space or stage leave', async () => {
+    const fixture = await render();
+    const component = fixture.componentInstance;
+    component.size.set({ width: 1400, height: 900 });
+    component.fit();
+    fixture.detectChanges();
+
+    const item = component.drawnNodes()[0];
+    const { k, x: vx, y: vy } = component.view();
+    const stage = root(fixture).querySelector('.stage')!;
+    const canvas = root(fixture).querySelector('svg.canvas')!;
+
+    canvas.dispatchEvent(
+      new MouseEvent('pointermove', {
+        clientX: item.x * k + vx,
+        clientY: item.y * k + vy,
+        bubbles: true,
+      }),
+    );
+    fixture.detectChanges();
+    expect(component.pointerOverNode()).toBe(true);
+    expect(stage.classList.contains('stage--interactive')).toBe(true);
+
+    stage.dispatchEvent(new MouseEvent('pointerleave', { bubbles: false }));
+    fixture.detectChanges();
+    expect(component.pointerOverNode()).toBe(false);
+    expect(stage.classList.contains('stage--interactive')).toBe(false);
+
+    // Moving onto empty space on canvas keeps neutral grab cursor.
+    canvas.dispatchEvent(
+      new MouseEvent('pointermove', {
+        clientX: item.x * k + vx,
+        clientY: item.y * k + vy,
+        bubbles: true,
+      }),
+    );
+    fixture.detectChanges();
+    expect(component.pointerOverNode()).toBe(true);
+
+    canvas.dispatchEvent(
+      new MouseEvent('pointermove', {
+        clientX: -100,
+        clientY: -100,
+        bubbles: true,
+      }),
+    );
+    fixture.detectChanges();
+    expect(component.pointerOverNode()).toBe(false);
+    expect(stage.classList.contains('stage--interactive')).toBe(false);
+  });
+
+  it('accumulates consecutive zoomStep calls during an active glide', async () => {
+    const fixture = await render();
+    const component = fixture.componentInstance;
+    component.size.set({ width: 1400, height: 900 });
+    component.fit();
+    const baseK = component.view().k;
+    component.reducedMotion.set(false);
+
+    component.zoomStep(1.25);
+    component.zoomStep(1.25);
+    await vi.waitFor(() => expect(component.animating()).toBe(false), { timeout: 1000 });
+    expect(component.view().k).toBeCloseTo(baseK * 1.25 * 1.25, 4);
+  });
 });
