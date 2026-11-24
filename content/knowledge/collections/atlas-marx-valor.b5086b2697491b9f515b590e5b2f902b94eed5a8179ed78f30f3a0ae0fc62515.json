@@ -2761,6 +2761,20 @@
       "url": "https://www.wikidata.org/wiki/Q9381",
       "edition": "Wikidata; dados estruturados sob CC0; rótulo de contribuidores",
       "publicationDate": null
+    },
+    {
+      "id": "src-primary-mia-manifesto-en",
+      "title": "Manifesto of the Communist Party",
+      "url": "https://www.marxists.org/archive/marx/works/1848/manifesto/index.htm",
+      "edition": "Marxists Internet Archive — tradução inglesa de Samuel Moore e Friedrich Engels (1888), original de fevereiro de 1848 em domínio público",
+      "publicationDate": null
+    },
+    {
+      "id": "src-primary-mia-manifesto-pt",
+      "title": "Manifesto do Partido Comunista",
+      "url": "https://www.marxists.org/portugues/marx/1848/ManifestoDoPartidoComunista/index.htm",
+      "edition": "Marxists Internet Archive (Seção em Português) — obra clássica de Karl Marx e Friedrich Engels (fevereiro de 1848) em domínio público",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -5108,6 +5122,34 @@
       "locator": "alguns economistas e intelectuais argumentaram que, na prática, o modelo funcionava como uma forma de capitalismo",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-primary-manifesto-intro",
+      "sourceId": "src-primary-mia-manifesto-pt",
+      "locator": "Introdução — \"Um espectro ronda a Europa — o espectro do comunismo.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Texto integral em domínio público com citação literal da frase de abertura da Introdução."
+    },
+    {
+      "id": "ev-primary-manifesto-intro-en",
+      "sourceId": "src-primary-mia-manifesto-en",
+      "locator": "Preamble — \"A spectre is haunting Europe — the spectre of communism.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Edição inglesa em domínio público (tradução de Samuel Moore e Friedrich Engels, 1888) conferindo a abertura da obra."
+    },
+    {
+      "id": "ev-primary-capital-vol1-ch1-commodities",
+      "sourceId": "source-marx-capital",
+      "locator": "Chapter 1, Section 1 — \"The wealth of those societies in which the capitalist mode of production prevails, presents itself as “an immense accumulation of commodities,” its unit being a single commodity.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Primeira tradução inglesa em domínio público (Samuel Moore e Edward Aveling, ed. Friedrich Engels, 1887), com citação literal da abertura do Capítulo 1."
+    },
+    {
+      "id": "ev-wiki-revolucao-russa-1917-lenin-bolchevique",
+      "sourceId": "src-wiki-topic-revolucao-russa-de-1917",
+      "locator": "Dualidade de poderes: *Dvoyevlastiye* — \"O grupo político que mais problemas causou a Kerensky, e que acabaria por derrubá-lo, foi o Partido Bolchevique, liderado por Lenin.\"",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Trecho literal da seção indicada na fonte enciclopédica sob licença CC BY-SA 4.0."
     }
   ],
   "citations": [
@@ -6354,6 +6396,21 @@
     {
       "id": "cit-wiki-topic-socialismo-014",
       "evidenceId": "ev-wiki-topic-socialismo-014",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-manifesto-intro",
+      "evidenceId": "ev-primary-manifesto-intro",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-manifesto-intro-en",
+      "evidenceId": "ev-primary-manifesto-intro-en",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-capital-vol1-ch1-commodities",
+      "evidenceId": "ev-primary-capital-vol1-ch1-commodities",
       "relation": "supports"
     }
   ],
@@ -8349,6 +8406,22 @@
       "classification": "contested-claim",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-socialismo-014"]
+    },
+    {
+      "id": "claim-primary-communist-manifesto-001",
+      "entityId": "work-communist-manifesto",
+      "text": "Publicado em fevereiro de 1848 por Karl Marx e Friedrich Engels, o Manifesto do Partido Comunista abre afirmando a presença política do comunismo na Europa e apresentando os fundamentos teóricos e programáticos do movimento.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-primary-manifesto-intro", "cit-ev-primary-manifesto-intro-en"]
+    },
+    {
+      "id": "claim-primary-capital-vol1-001",
+      "entityId": "work-capital-volume-i",
+      "text": "Publicado originalmente em alemão em 1867 por Karl Marx e traduzido ao inglês em 1887 por Samuel Moore e Edward Aveling sob edição de Friedrich Engels, O Capital (Volume I) inicia a análise do modo de produção capitalista pelo exame da mercadoria.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-primary-capital-vol1-ch1-commodities"]
     }
   ],
   "reviews": [
@@ -10343,6 +10416,22 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-claim-primary-communist-manifesto-001",
+      "claimId": "claim-primary-communist-manifesto-001",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Registro baseado no texto em domínio público de Karl Marx e Friedrich Engels (1848); revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-primary-capital-vol1-001",
+      "claimId": "claim-primary-capital-vol1-001",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Registro baseado na abertura do Capítulo 1 de O Capital (Volume I) em domínio público; revisão humana não registrada."
     }
   ],
   "assetLicenses": [
@@ -11641,42 +11730,6 @@
       }
     },
     {
-      "id": "marxism-statement-work-communist-manifesto-p50-person-karl-marx",
-      "fromEntityId": "person-karl-marx",
-      "toEntityId": "work-communist-manifesto",
-      "type": "authored",
-      "label": "é listado como autor de (afirmação estruturada no Wikidata)",
-      "reverseLabel": "tem autoria atribuída a (afirmação estruturada no Wikidata)",
-      "context": "Mapeado da declaração P50 em Q40591; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["marxism-evidence-work-communist-manifesto-p50-person-karl-marx"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q40591",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-statement-work-communist-manifesto-p50-person-friedrich-engels",
-      "fromEntityId": "person-friedrich-engels",
-      "toEntityId": "work-communist-manifesto",
-      "type": "authored",
-      "label": "é listado como autor de (afirmação estruturada no Wikidata)",
-      "reverseLabel": "tem autoria atribuída a (afirmação estruturada no Wikidata)",
-      "context": "Mapeado da declaração P50 em Q40591; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["marxism-evidence-work-communist-manifesto-p50-person-friedrich-engels"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q40591",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "marxism-discovery-person-karl-marx-person-adam-smith",
       "fromEntityId": "person-karl-marx",
       "toEntityId": "person-adam-smith",
@@ -12955,82 +13008,6 @@
       }
     },
     {
-      "id": "marxism-statement-work-anti-duhring-p50-person-friedrich-engels",
-      "fromEntityId": "person-friedrich-engels",
-      "toEntityId": "work-anti-duhring",
-      "type": "authored",
-      "label": "é listado como autor de (afirmação estruturada no Wikidata)",
-      "reverseLabel": "tem autoria atribuída a (afirmação estruturada no Wikidata)",
-      "context": "Mapeado da declaração P50 em Q574630; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["marxism-evidence-work-anti-duhring-p50-person-friedrich-engels"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q574630",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-statement-work-critique-of-the-gotha-program-p50-person-karl-marx",
-      "fromEntityId": "person-karl-marx",
-      "toEntityId": "work-critique-of-the-gotha-program",
-      "type": "authored",
-      "label": "é listado como autor de (afirmação estruturada no Wikidata)",
-      "reverseLabel": "tem autoria atribuída a (afirmação estruturada no Wikidata)",
-      "context": "Mapeado da declaração P50 em Q1273940; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": ["marxism-evidence-work-critique-of-the-gotha-program-p50-person-karl-marx"],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q1273940",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-statement-work-imperialism-the-highest-stage-of-capitalism-p50-person-vladimir-lenin",
-      "fromEntityId": "person-vladimir-lenin",
-      "toEntityId": "work-imperialism-the-highest-stage-of-capitalism",
-      "type": "authored",
-      "label": "é listado como autor de (afirmação estruturada no Wikidata)",
-      "reverseLabel": "tem autoria atribuída a (afirmação estruturada no Wikidata)",
-      "context": "Mapeado da declaração P50 em Q1194558; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": [
-        "marxism-evidence-work-imperialism-the-highest-stage-of-capitalism-p50-person-vladimir-lenin"
-      ],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q1194558",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
-      "id": "marxism-statement-work-materialism-and-empirio-criticism-p50-person-vladimir-lenin",
-      "fromEntityId": "person-vladimir-lenin",
-      "toEntityId": "work-materialism-and-empirio-criticism",
-      "type": "authored",
-      "label": "é listado como autor de (afirmação estruturada no Wikidata)",
-      "reverseLabel": "tem autoria atribuída a (afirmação estruturada no Wikidata)",
-      "context": "Mapeado da declaração P50 em Q706081; a declaração estruturada precisa de revisão editorial e não é, por si, validação historiográfica.",
-      "temporalExtent": null,
-      "uncertainty": "moderate",
-      "evidenceIds": [
-        "marxism-evidence-work-materialism-and-empirio-criticism-p50-person-vladimir-lenin"
-      ],
-      "editorialStatus": "pending",
-      "provenance": {
-        "source": "wikidata",
-        "url": "https://www.wikidata.org/wiki/Q706081",
-        "retrievedAt": "2026-11-02"
-      }
-    },
-    {
       "id": "rel-wiki-topic-eduard-bernstein-002",
       "fromEntityId": "person-rosa-luxemburg",
       "toEntityId": "person-eduard-bernstein",
@@ -13076,7 +13053,10 @@
       "context": "Engels escreveu o Manifesto Comunista junto com Marx, entre dezembro de 1847 e janeiro de 1848.",
       "temporalExtent": null,
       "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-topic-friedrich-engels-rel-002"],
+      "evidenceIds": [
+        "ev-wiki-topic-friedrich-engels-rel-002",
+        "marxism-evidence-work-communist-manifesto-p50-person-friedrich-engels"
+      ],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -13400,7 +13380,10 @@
       "context": "Lenin usou a Sala de Leitura do Museu Britânico para escrever Materialismo e Empiriocriticismo.",
       "temporalExtent": null,
       "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-topic-lenin-rel-002"],
+      "evidenceIds": [
+        "ev-wiki-topic-lenin-rel-002",
+        "marxism-evidence-work-materialism-and-empirio-criticism-p50-person-vladimir-lenin"
+      ],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -13472,7 +13455,10 @@
       "context": "O livro Anti-Dühring foi escrito por Friedrich Engels.",
       "temporalExtent": null,
       "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-work-anti-duhring-rel-001"],
+      "evidenceIds": [
+        "ev-wiki-work-anti-duhring-rel-001",
+        "marxism-evidence-work-anti-duhring-p50-person-friedrich-engels"
+      ],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -13490,7 +13476,10 @@
       "context": "A Crítica ao Programa de Gotha foi escrita por Karl Marx como carta em 1875.",
       "temporalExtent": null,
       "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-work-critique-of-the-gotha-program-rel-001"],
+      "evidenceIds": [
+        "ev-wiki-work-critique-of-the-gotha-program-rel-001",
+        "marxism-evidence-work-critique-of-the-gotha-program-p50-person-karl-marx"
+      ],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -13508,7 +13497,10 @@
       "context": "A obra foi escrita por Vladimir Lênin.",
       "temporalExtent": null,
       "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-rel-001"],
+      "evidenceIds": [
+        "ev-wiki-work-imperialism-the-highest-stage-of-capitalism-rel-001",
+        "marxism-evidence-work-imperialism-the-highest-stage-of-capitalism-p50-person-vladimir-lenin"
+      ],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -13791,7 +13783,10 @@
       "context": "Karl Marx escreveu o Manifesto Comunista junto com Friedrich Engels.",
       "temporalExtent": null,
       "uncertainty": "unknown",
-      "evidenceIds": ["ev-wiki-topic-manifesto-comunista-rel-001"],
+      "evidenceIds": [
+        "ev-wiki-topic-manifesto-comunista-rel-001",
+        "marxism-evidence-work-communist-manifesto-p50-person-karl-marx"
+      ],
       "editorialStatus": "pending",
       "provenance": {
         "source": "wikipedia",
@@ -14420,6 +14415,47 @@
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Karl_Marx",
         "retrievedAt": "2026-11-09"
+      }
+    },
+    {
+      "id": "rel-primary-manifesto-capital-vol1",
+      "fromEntityId": "work-communist-manifesto",
+      "toEntityId": "work-capital-volume-i",
+      "type": "developed_into",
+      "label": "antecedeu a crítica econômica desenvolvida em",
+      "reverseLabel": "aprofundou a crítica econômica após o",
+      "context": "[conferência de IA] O Manifesto do Partido Comunista (1848) precedeu a crítica sistemática do modo de produção capitalista apresentada em O Capital (Volume I, 1867).",
+      "temporalExtent": {
+        "startYear": 1848,
+        "endYear": 1867,
+        "precision": "range",
+        "label": "1848–1867"
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-primary-manifesto-intro", "ev-primary-capital-vol1-ch1-commodities"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-wiki-lenin-bolchevique",
+      "fromEntityId": "person-vladimir-lenin",
+      "toEntityId": "wiki-topic-bolchevique",
+      "type": "participated_in",
+      "label": "liderou o partido",
+      "reverseLabel": "foi liderado por",
+      "context": "[conferência de IA] Lenin liderou o Partido Bolchevique durante a Revolução Russa de 1917, conduzindo a oposição ao Governo Provisório de Kerensky.",
+      "temporalExtent": {
+        "startYear": 1917,
+        "endYear": 1917,
+        "precision": "year",
+        "label": "1917"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-wiki-revolucao-russa-1917-lenin-bolchevique"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Russa_de_1917",
+        "retrievedAt": "2026-11-23"
       }
     }
   ],

@@ -243,26 +243,28 @@ export async function deleteR2Objects(config, keys) {
 export async function putImmutable(
   config,
   { key, body, contentType, compress = false },
-  { dryRun = false, quiet = false } = {},
+  { dryRun = false, quiet = false, skipHead = false } = {},
 ) {
   if (dryRun) {
     if (!quiet) console.log(`[dry-run] ${key} (${body.byteLength} bytes)`);
     return;
   }
-  const head = await r2(config, 'HEAD', key);
-  if (head.status !== 200 && head.status !== 404)
-    throw new Error(`Falha ao consultar ${key}: HTTP ${head.status}`);
-  if (head.status === 200) {
-    const stored = head.headers.get('content-encoding');
-    if (compress && stored === 'gzip') {
-      if (!quiet) console.log(`já publicado: ${key}`);
-      return;
-    }
-    if (Number(head.headers.get('content-length')) !== body.byteLength)
-      throw new Error(`Objeto imutável com tamanho divergente: ${key}`);
-    if (!compress) {
-      if (!quiet) console.log(`já publicado: ${key}`);
-      return;
+  if (!skipHead) {
+    const head = await r2(config, 'HEAD', key);
+    if (head.status !== 200 && head.status !== 404)
+      throw new Error(`Falha ao consultar ${key}: HTTP ${head.status}`);
+    if (head.status === 200) {
+      const stored = head.headers.get('content-encoding');
+      if (compress && stored === 'gzip') {
+        if (!quiet) console.log(`já publicado: ${key}`);
+        return;
+      }
+      if (Number(head.headers.get('content-length')) !== body.byteLength)
+        throw new Error(`Objeto imutável com tamanho divergente: ${key}`);
+      if (!compress) {
+        if (!quiet) console.log(`já publicado: ${key}`);
+        return;
+      }
     }
   }
   const put = await r2(config, 'PUT', key, {

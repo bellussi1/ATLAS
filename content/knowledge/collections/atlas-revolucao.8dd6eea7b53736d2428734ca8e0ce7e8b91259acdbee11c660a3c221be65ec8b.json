@@ -1198,6 +1198,20 @@
       "url": "https://www.wikidata.org/wiki/Q619",
       "edition": "Wikidata; dados estruturados sob CC0; rótulo de contribuidores",
       "publicationDate": null
+    },
+    {
+      "id": "src-primary-bdsf-dallari-1987",
+      "title": "Constituinte e consciência constitucional (Folha de S. Paulo, p. A3)",
+      "url": "https://www2.senado.leg.br/bdsf/handle/id/127386",
+      "edition": "Senado Federal — Biblioteca Digital do Senado Federal (BDSF), acervo documental público",
+      "publicationDate": "1987-09-04"
+    },
+    {
+      "id": "src-institutional-fdusp-dallari-2022",
+      "title": "Morre Dalmo de Abreu Dallari: Faculdade de Direito perde parte de sua história",
+      "url": "https://direito.usp.br/noticia/morre-dalmo-de-abreu-dallari-faculdade-de-direito-perde-parte-de-sua-historia",
+      "edition": "Faculdade de Direito da Universidade de São Paulo (FDUSP) — consulta pública para paráfrase atribuída; sem licença aberta de reuso declarada",
+      "publicationDate": "2022-04-08"
     }
   ],
   "evidences": [
@@ -2299,6 +2313,20 @@
       "locator": "San Martín é considerado um herói nacional da Argentina, Chile e Peru",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-primary-bdsf-dallari-1987",
+      "sourceId": "src-primary-bdsf-dallari-1987",
+      "locator": "BDSF (04/09/1987) — registro documental de intervenção sobre a Constituinte de 1987",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Acervo documental público da Biblioteca Digital do Senado Federal (BDSF) referente à intervenção de Dalmo Dallari sobre o processo constituinte."
+    },
+    {
+      "id": "ev-institutional-fdusp-dallari-2022",
+      "sourceId": "src-institutional-fdusp-dallari-2022",
+      "locator": "FDUSP — Nota institucional pública de 8 de abril de 2022",
+      "accessedAt": "2026-11-23",
+      "note": "[conferência de IA] Paráfrase atribuída com referência à nota institucional da Faculdade de Direito da USP (FDUSP), sem transcrição literal de trecho protegido."
     }
   ],
   "citations": [
@@ -3075,6 +3103,16 @@
     {
       "id": "cit-wiki-topic-jose-de-san-martin-010",
       "evidenceId": "ev-wiki-topic-jose-de-san-martin-010",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-primary-bdsf-dallari-1987",
+      "evidenceId": "ev-primary-bdsf-dallari-1987",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-ev-institutional-fdusp-dallari-2022",
+      "evidenceId": "ev-institutional-fdusp-dallari-2022",
       "relation": "supports"
     }
   ],
@@ -4318,6 +4356,14 @@
       "classification": "interpretation",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-jose-de-san-martin-010"]
+    },
+    {
+      "id": "claim-primary-dalmo-dallari-001",
+      "entityId": "wiki-topic-dalmo-dallari",
+      "text": "Dalmo de Abreu Dallari (1931–2022) foi jurista, professor titular e diretor da Faculdade de Direito da USP, atuou na Comissão de Justiça e Paz da Arquidiocese de São Paulo em defesa de perseguidos políticos durante a ditadura militar e interveio no debate sobre a Constituinte de 1987.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-primary-bdsf-dallari-1987", "cit-ev-institutional-fdusp-dallari-2022"]
     }
   ],
   "reviews": [
@@ -5560,6 +5606,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-claim-primary-dalmo-dallari-001",
+      "claimId": "claim-primary-dalmo-dallari-001",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Síntese documental baseada na Biblioteca Digital do Senado Federal (BDSF) e na Faculdade de Direito da USP (FDUSP); revisão humana não registrada."
     }
   ],
   "assetLicenses": [
@@ -5960,6 +6014,42 @@
         "url": "https://pt.wikipedia.org/wiki/Guerras_Civis_Afeg%C3%A3s",
         "retrievedAt": "2026-11-17"
       }
+    },
+    {
+      "id": "rel-primary-dallari-anc-1987",
+      "fromEntityId": "wiki-topic-dalmo-dallari",
+      "toEntityId": "wiki-topic-assembleia-nacional-constituinte-de-1987",
+      "type": "documented-association",
+      "label": "analisou e interveio no debate público sobre a",
+      "reverseLabel": "foi objeto de análise jurídica e cívica por",
+      "context": "[conferência de IA] Dalmo de Abreu Dallari participou do debate público sobre a Assembleia Nacional Constituinte de 1987 por meio de intervenções publicadas na imprensa e registradas em acervo documental.",
+      "temporalExtent": {
+        "startYear": 1987,
+        "endYear": 1987,
+        "precision": "year",
+        "label": "1987"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-primary-bdsf-dallari-1987"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-institutional-dallari-ditadura-militar",
+      "fromEntityId": "wiki-topic-dalmo-dallari",
+      "toEntityId": "wiki-topic-ditadura-militar-brasileira",
+      "type": "reacted_against",
+      "label": "atuou na resistência jurídica e de direitos humanos contra a",
+      "reverseLabel": "enfrentou a oposição jurídica e de direitos humanos de",
+      "context": "[conferência de IA] Segundo nota institucional da Faculdade de Direito da USP, Dalmo de Abreu Dallari atuou na Comissão de Justiça e Paz de São Paulo em defesa de perseguidos políticos durante a ditadura militar brasileira.",
+      "temporalExtent": {
+        "startYear": 1964,
+        "endYear": 1985,
+        "precision": "range",
+        "label": "1964–1985"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-institutional-fdusp-dallari-2022"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

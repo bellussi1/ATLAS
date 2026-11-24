@@ -9,10 +9,12 @@ import { join } from 'node:path';
 
 import { formatJson } from './content/source-graph.mjs';
 import { compactIndex, mirrorFile } from './infra/media-mirror.mjs';
+import { DEFAULT_MAX_GB, DEFAULT_WARN_GB, evaluateBudget } from './infra/r2-budget.mjs';
 import {
   artifactKey,
   atomicFile,
   buildPointer,
+  listR2Objects,
   loadR2Config,
   mediaContentType,
   mediaKey,
@@ -29,7 +31,15 @@ const { contentManifestSchema } =
   await import('../src/app/core/content/models/content-artifacts.ts');
 const { DEFAULT_CONTENT_BASE_URL } =
   await import('../src/app/core/content/models/content-pointer.ts');
-const dryRun = process.argv.includes('--dry-run');
+const args = process.argv.slice(2);
+const dryRun = args.includes('--dry-run');
+const force = args.includes('--force');
+const maxGbIndex = args.indexOf('--max-gb');
+const maxGb =
+  maxGbIndex >= 0
+    ? Number(args[maxGbIndex + 1])
+    : Number(process.env.ATLAS_R2_MAX_GB ?? DEFAULT_MAX_GB);
+if (!Number.isFinite(maxGb) || maxGb <= 0) throw new Error('--max-gb deve ser um número positivo.');
 const compiled = join(projectRoot, 'generated/content');
 const mediaSource = join(projectRoot, 'generated/media-source');
 const putImmutable = (config, object) => putObject(config, object, { dryRun });
@@ -130,7 +140,7 @@ async function checkPinnedMedia(config, item) {
  * index is published as one more immutable artifact and pinned in the pointer; a mirrored object
  * missing from the bucket stops the release before the pointer changes.
  */
-async function loadMirror(config) {
+async function loadMirror(config, existingMediaMap = null) {
   const entries = await readFile(join(projectRoot, mirrorFile), 'utf8')
     .then((text) => JSON.parse(text).entries)
     .catch((error) => {
@@ -140,7 +150,13 @@ async function loadMirror(config) {
   if (entries.length === 0) return null;
   const body = Buffer.from(compactIndex(entries));
   const sha256 = sha256Hex(body);
-  if (config) {
+  if (existingMediaMap) {
+    for (const entry of entries) {
+      const stored = existingMediaMap.get(entry.key);
+      if (!stored || stored.size !== entry.bytes)
+        throw new Error(`Imagem espelhada ausente ou divergente no R2: ${entry.key}`);
+    }
+  } else if (config) {
     for (let offset = 0; offset < entries.length; offset += 8) {
       await Promise.all(
         entries.slice(offset, offset + 8).map(async (entry) => {
@@ -161,6 +177,24 @@ async function main() {
     console.log(`[dry-run] sem credenciais: ${error.message}`);
     return null;
   });
+  let existingMediaMap = null;
+  if (config && !dryRun) {
+    const bucketObjects = await listR2Objects(config, '');
+    const totalBytes = bucketObjects.reduce((sum, item) => sum + item.size, 0);
+    const budget = evaluateBudget({ totalBytes, warnGb: DEFAULT_WARN_GB, maxGb });
+    if (budget.status === 'warn') {
+      console.warn(
+        `Aviso de cota R2: ${budget.projectedGb} GB (${budget.percentOfLimit}% de 10 GB). Considere rodar \`npm run infra:raw-prune -- --orphans --apply\` e \`npm run infra:prune-releases -- --apply\`.`,
+      );
+    } else if (budget.status === 'exceeded' && !force) {
+      throw new Error(
+        `Cota de segurança R2 excedida (${budget.projectedGb} GB > ${maxGb} GB). Rode \`npm run infra:raw-prune -- --orphans --apply\` e \`npm run infra:prune-releases -- --apply\` (ou use --force).`,
+      );
+    }
+    existingMediaMap = new Map(
+      bucketObjects.filter((item) => item.key.startsWith('m/')).map((item) => [item.key, item]),
+    );
+  }
   const existing = await readFile(pointerPath, 'utf8')
     .then(parsePointer)
     .catch(() => null);
@@ -169,7 +203,7 @@ async function main() {
 
   const { manifest, manifestBody, manifestEntry, artifacts } = await loadArtifacts();
   const { media, skipped } = await loadMedia(manifest, existing ?? { media: [] });
-  const mirror = await loadMirror(config);
+  const mirror = await loadMirror(config, existingMediaMap);
   if (mirror) {
     await putImmutable(config, {
       key: artifactKey(mirror.sha256),
