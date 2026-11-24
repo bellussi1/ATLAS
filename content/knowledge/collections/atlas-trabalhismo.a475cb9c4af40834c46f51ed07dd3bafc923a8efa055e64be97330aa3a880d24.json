@@ -4,7 +4,7 @@
   "title": "Trabalhismo: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "wiki-ideologia-trabalhismo-brasileiro",
     "wiki-topic-alberto-pasqualini",
@@ -787,7 +787,12 @@
         "República de 46"
       ],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": { "startYear": 1945, "endYear": 1964, "precision": "range", "label": null },
+      "temporalExtent": {
+        "startYear": 1945,
+        "endYear": 1964,
+        "precision": "range",
+        "label": "1945–1964"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -843,12 +848,26 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73396516, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "regime",
       "coordinates": {
         "lat": -22.9111,
         "lon": -43.2056,
         "source": "Wikidata (P36/P625 — Rio de Janeiro)",
         "url": "https://www.wikidata.org/wiki/Q8678",
         "retrievedAt": "2026-11-23"
+      },
+      "regimeProfile": {
+        "countryIds": ["country-brazil"],
+        "periodNote": "O recorte de 1945–1964 designa o ciclo democrático brasileiro aberto com o fim do Estado Novo em 1945, regido pela Constituição de 1946 e encerrado pelo golpe civil-militar de 1964. Inclui o intervalo parlamentarista de 1961–1963.",
+        "classifications": [
+          {
+            "label": "República federativa democrática pluripartidária (Constituição de 1946)",
+            "attribution": "Constituição dos Estados Unidos do Brasil, de 18 de setembro de 1946, arts. 1º, 132 e 141",
+            "edition": "Portal da Legislação — Planalto",
+            "limits": "Autodescrição normativa da Carta de 1946; mantinha restrição de voto a analfabetos e praças de pré, e o registro do PCB foi cassado em 1947. Na historiografia, o conceito de 'populismo' para o período é objeto de debate.",
+            "evidenceIds": ["ev-regime2-03"]
+          }
+        ]
       }
     },
     {
@@ -910,7 +929,12 @@
       "summary": "A Primeira República Brasileira foi o período entre a Proclamação da República, em 15 de novembro de 1889, e a Revolução de 1930, que depôs Washington Luís e encerrou a vigência da Constituição de 1891. A historiografia o divide em República da Espada (1889-1894), dominada por militares, e República Oligárquica (1894-1930), marcada pela política dos governadores e pelo predomínio das oligarquias de São Paulo e Minas Gerais. O período é relevante por fixar o federalismo republicano, o coronelismo e as disputas que levaram à ruptura de 1930.",
       "aliases": ["República Velha", "Primeira República", "República Oligárquica"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": { "startYear": 1889, "endYear": 1930, "precision": "range", "label": null },
+      "temporalExtent": {
+        "startYear": 1889,
+        "endYear": 1930,
+        "precision": "range",
+        "label": "1889–1930"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -948,12 +972,26 @@
         "attribution": "Texto da Wikipédia (pt), revisão 73401195, CC BY-SA 4.0"
       },
       "kind": "place",
+      "placeType": "regime",
       "coordinates": {
         "lat": -14,
         "lon": -53,
         "source": "Wikidata (P625)",
         "url": "https://www.wikidata.org/wiki/Q2414171",
         "retrievedAt": "2026-11-23"
+      },
+      "regimeProfile": {
+        "countryIds": ["country-brazil"],
+        "periodNote": "O recorte de 1889–1930 abrange a Primeira República brasileira desde a proclamação em 15 de novembro de 1889 até a Revolução de 1930. Não equivale ao conjunto da República brasileira nem às cartas constitucionais posteriores.",
+        "classifications": [
+          {
+            "label": "República federativa presidencialista representativa (Constituição de 1891)",
+            "attribution": "Constituição da República dos Estados Unidos do Brasil, de 24 de fevereiro de 1891, arts. 1º, 15 e 70",
+            "edition": "Portal da Legislação — Planalto",
+            "limits": "Autodescrição jurídico-constitucional da Carta de 1891; o artigo 70 excluía analfabetos e praças de pré, além da exclusão prática do voto feminino e da dinâmica eleitoral oligárquica.",
+            "evidenceIds": ["ev-regime2-02"]
+          }
+        ]
       }
     },
     {
@@ -1308,6 +1346,20 @@
       "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del5452.htm",
       "edition": "Portal da Legislação — Planalto, texto compilado oficial (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
       "publicationDate": "1943-05-01"
+    },
+    {
+      "id": "src-regime2-02",
+      "title": "Constituição da República dos Estados Unidos do Brasil (de 24 de fevereiro de 1891)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm",
+      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
+      "publicationDate": "1891-02-24"
+    },
+    {
+      "id": "src-regime2-03",
+      "title": "Constituição dos Estados Unidos do Brasil (de 18 de setembro de 1946)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm",
+      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
+      "publicationDate": "1946-09-18"
     }
   ],
   "evidences": [
@@ -2640,6 +2692,20 @@
       "locator": "Ementa, Art. 1º e Título V (Organização Sindical) do Decreto-Lei nº 5.452/1943",
       "accessedAt": "2026-11-23",
       "note": "Texto compilado oficial publicado pelo Portal da Legislação da Presidência da República."
+    },
+    {
+      "id": "ev-regime2-02",
+      "sourceId": "src-regime2-02",
+      "locator": "Artigos 1º, 15, 41 e 70",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Institui a República Federativa presidencialista e define as regras e exclusões eleitorais."
+    },
+    {
+      "id": "ev-regime2-03",
+      "sourceId": "src-regime2-03",
+      "locator": "Artigos 1º, 132 e 141",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Restabelece eleições diretas, pluripartidarismo e direitos individuais, mantendo a exclusão eleitoral de analfabetos."
     }
   ],
   "citations": [
@@ -8764,6 +8830,24 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-09", "ev-wiki-ideologia-trabalhismo-brasileiro-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-03",
+      "fromEntityId": "wiki-topic-primeira-republica-brasileira",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "foi o primeiro regime republicano do",
+      "reverseLabel": "viveu sob o regime republicano da",
+      "context": "[conferência de IA] A Primeira República designa o período republicano brasileiro iniciado em 1889 e encerrado pela Revolução de 1930.",
+      "temporalExtent": {
+        "startYear": 1889,
+        "endYear": 1930,
+        "precision": "range",
+        "label": "1889–1930"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-regime2-02"],
       "editorialStatus": "pending"
     }
   ],

@@ -4,7 +4,7 @@
   "title": "Processo Constituinte de 1987–1988",
   "description": "Pessoas, instituições, evento, obra e lugar documentados na promulgação da Constituição Federal.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-23",
+  "updatedAt": "2026-11-24",
   "entityIds": [
     "person-ulysses-guimaraes",
     "institution-constituinte-1987",
@@ -880,6 +880,60 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-07", "ev-lote2-26", "evidence-anc-period"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-02",
+      "fromEntityId": "work-constituicao-brasileira-de-1824",
+      "toEntityId": "wiki-topic-imperio-do-brasil",
+      "type": "associated_with",
+      "label": "foi a carta constitucional que regeu o",
+      "reverseLabel": "teve como lei fundamental a",
+      "context": "[conferência de IA] Outorgada em 25 de março de 1824, a Constituição Política do Império do Brazil estruturou os poderes do Estado imperial até 1889.",
+      "temporalExtent": {
+        "startYear": 1824,
+        "endYear": 1889,
+        "precision": "range",
+        "label": "1824–1889"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-04"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-04",
+      "fromEntityId": "work-constituicao-brasileira-de-1891",
+      "toEntityId": "wiki-topic-primeira-republica-brasileira",
+      "type": "associated_with",
+      "label": "estruturou a ordem jurídica da",
+      "reverseLabel": "foi regida constitucionalmente pela",
+      "context": "[conferência de IA] Promulgada em 24 de fevereiro de 1891, a primeira Constituição republicana instituiu o federalismo presidencialista na Primeira República.",
+      "temporalExtent": {
+        "startYear": 1891,
+        "endYear": 1930,
+        "precision": "range",
+        "label": "1891–1930"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-05"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-regime2-05",
+      "fromEntityId": "work-constituicao-brasileira-de-1946",
+      "toEntityId": "wiki-topic-periodo-populista",
+      "type": "associated_with",
+      "label": "regeu a ordem constitucional democrática do",
+      "reverseLabel": "teve como base constitucional a",
+      "context": "[conferência de IA] A Constituição de 18 de setembro de 1946 regeu o período democrático brasileiro de 1946 a 1964, restabelecendo eleições diretas e pluripartidarismo.",
+      "temporalExtent": {
+        "startYear": 1946,
+        "endYear": 1964,
+        "precision": "range",
+        "label": "1946–1964"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-07"],
       "editorialStatus": "pending"
     }
   ],
