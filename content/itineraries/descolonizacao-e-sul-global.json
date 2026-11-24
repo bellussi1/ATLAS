@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-descolonizacao-e-sul-global",
+  "slug": "descolonizacao-e-sul-global",
+  "kind": "historico",
+  "title": "Descolonização, anti-imperialismo e a formação do Sul Global",
+  "question": "Como a crítica anticolonial e as lutas de independência na Ásia e na África reconfiguraram a ordem mundial do século XX?",
+  "deck": "Do neocolonialismo imperial do século XIX à Conferência de Bandung, ao pan-africanismo e ao desafio de construir soberania econômica após a independência política.",
+  "summary": "Este itinerário investiga os mecanismos econômicos e ideológicos do colonialismo moderno e do imperialismo, o ciclo de descolonizações pós-1945 na Ásia e na África, o pensamento de Aimé Césaire, Frantz Fanon e Amílcar Cabral e os impasses da soberania no Sul Global.",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 13 com fontes acadêmicas (SEP Colonialism, IEP Fanon), documentação diplomática (US Office of the Historian — Bandung 1955), arquivo primário (Marxists Internet Archive — Cabral) e edição brasileira Veneta (Césaire); aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "sistemas-coloniais-e-imperialismo",
+      "title": "Colonialismo moderno e partilha imperial",
+      "reason": "A expansão europeia do século XIX combinou ocupação militar, fronteiras administrativas impostas, racismo pseudocientífico e divisão internacional assimétrica do trabalho entre metrópoles e colônias.",
+      "question": "O que diferenciou o colonialismo mercantil inicial do imperialismo industrial do século XIX?",
+      "destination": {
+        "type": "verbete",
+        "slug": "colonialismo"
+      },
+      "justification": "Estabelece a base histórica dos sistemas de dominação territorial e econômica.",
+      "contextEntityId": "wiki-topic-colonialismo",
+      "sourceIds": ["src-sep-colonialism", "src-veneta-cesaire"]
+    },
+    {
+      "id": "imperialismo-e-teoria-critica",
+      "title": "Teorias do imperialismo e dependência econômica",
+      "reason": "Correntes marxistas e nacionalistas interpretaram o imperialismo não apenas como conquista de territórios, mas como exportação de capitais e subordinação financeira de regiões periféricas.",
+      "question": "Por que a dominação econômica pode persistir mesmo após o fim formal do status de colônia?",
+      "destination": {
+        "type": "verbete",
+        "slug": "imperialismo"
+      },
+      "justification": "Distingue ocupação colonial formal de mecanismos financeiros e geopolíticos.",
+      "contextEntityId": "wiki-topic-imperialismo",
+      "sourceIds": ["src-sep-colonialism", "src-iep-fanon"]
+    },
+    {
+      "id": "bandung-e-descolonizacao-afro-asiatica",
+      "title": "Descolonização, Bandung e Não Alinhamento",
+      "reason": "Após 1945, lutas nacionalistas, revoluções de libertação e o esgotamento das potências europeias levaram dezenas de países da Ásia e da África à independência e à articulação coletiva na Conferência de Bandung (1955).",
+      "question": "Como as independências afro-asiáticas desafiaram a polarização exclusiva da Guerra Fria?",
+      "destination": {
+        "type": "verbete",
+        "slug": "descolonizacao"
+      },
+      "justification": "Situa o ciclo pós-Segunda Guerra e a emergência diplomática do Terceiro Mundo.",
+      "contextEntityId": "wiki-topic-descolonizacao",
+      "sourceIds": ["src-statedept-bandung", "src-mia-cabral", "src-iep-fanon"]
+    },
+    {
+      "id": "revolucoes-e-libertacao-nacional",
+      "title": "Revoluções anticoloniais e soberania comparada",
+      "reason": "Experiências de libertação nacional na África lusófona, Argélia, Índia e Caribe colocaram em debate a relação entre soberania política, reforma agrária e heranças do Estado colonial.",
+      "question": "Que vínculos e tensões aproximaram os processos de independência anticolonial de revoluções sociais do século XX?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao",
+        "anchor": "experiencias"
+      },
+      "justification": "Relaciona descolonização e mudanças estruturais nas estruturas de poder.",
+      "sourceIds": ["src-mia-cabral", "src-iep-fanon"]
+    },
+    {
+      "id": "rede-descolonizacao-no-grafo",
+      "title": "Mapa relacional do anti-imperialismo",
+      "reason": "No grafo, o nó de descolonização articula pan-africanismo, movimentos na Índia e África do Sul e debates latino-americanos sobre soberania e desenvolvimento.",
+      "question": "Quais conexões ligam as lutas afro-asiáticas ao debate político da América Latina?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-descolonizacao"
+      },
+      "justification": "Integra os atores históricos, países e correntes do percurso em rede.",
+      "sourceIds": ["src-wiki-panafricanismo", "src-statedept-bandung"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-pan-africanismo",
+      "fromStop": "bandung-e-descolonizacao-afro-asiatica",
+      "title": "Pan-africanismo e solidariedade atlântica",
+      "reason": "Acompanhar a circulação intelectual e política entre diáspora africana nas Américas, movimentos anticoloniais e independências africanas.",
+      "question": "Que papel o pan-africanismo desempenhou na articulação cultural e política contra o racismo colonial?",
+      "destination": {
+        "type": "verbete",
+        "slug": "pan-africanismo"
+      },
+      "justification": "Conecta diáspora negra e independência africana numa mesma rede conceitual.",
+      "convergesAt": "rede-descolonizacao-no-grafo"
+    },
+    {
+      "id": "ramo-apartheid-africa-do-sul",
+      "fromStop": "revolucoes-e-libertacao-nacional",
+      "title": "Apartheid e transição sul-africana",
+      "reason": "Analisar o regime de segregação institucionalizado na África do Sul e a campanha internacional e interna liderada pelo Congresso Nacional Africano.",
+      "question": "Por que a derrubada tardia do apartheid em 1994 representou o encerramento simbólico da era colonial na África Austral?",
+      "destination": {
+        "type": "verbete",
+        "slug": "africa-do-sul"
+      },
+      "justification": "Estudo de caso concreto de desmonte tardio de regime racial minoritário.",
+      "exit": "Saída para o verbete sobre África do Sul e o fim do apartheid."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "estado"
+      },
+      "reason": "Complementa o percurso examinando formas modernas de soberania estatal e autodeterminação."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
+      "reason": "Permite consultar os países e formações políticas afetados pela partilha e descolonização."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sep-colonialism",
+      "title": "Margaret Kohn e Kavita Reddy — Colonialism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/colonialism/"
+    },
+    {
+      "id": "src-iep-fanon",
+      "title": "Internet Encyclopedia of Philosophy — Frantz Fanon",
+      "url": "https://iep.utm.edu/fanon/"
+    },
+    {
+      "id": "src-statedept-bandung",
+      "title": "Office of the Historian (U.S. Department of State) — Bandung Conference (Asian-African Conference), 1955",
+      "url": "https://history.state.gov/milestones/1953-1960/bandung-conf"
+    },
+    {
+      "id": "src-mia-cabral",
+      "title": "Amílcar Cabral — Arquivo de textos políticos (Marxists Internet Archive)",
+      "url": "https://www.marxists.org/portugues/cabral/index.htm"
+    },
+    {
+      "id": "src-veneta-cesaire",
+      "title": "Aimé Césaire — Discurso sobre o colonialismo (Editora Veneta, 2020)",
+      "url": "https://veneta.com.br/products/discurso-sobre-o-colonialismo"
+    },
+    {
+      "id": "src-wiki-panafricanismo",
+      "title": "Pan-africanismo (Wikipédia em português)",
+      "url": "https://pt.wikipedia.org/wiki/Pan-africanismo"
+    }
+  ],
+  "updatedAt": "2026-11-24",
+  "version": "1.0.0"
+}

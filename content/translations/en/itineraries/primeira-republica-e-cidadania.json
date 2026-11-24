@@ -5,10 +5,10 @@
   "slug": "primeira-republica-e-cidadania",
   "itineraryId": "itinerary-primeira-republica-e-cidadania",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.1.0",
-  "sourceDigest": "d2c81a72ae97a1567ec35b529463b565a8ddca0a16ce8a1b48090f6f87bbc806",
+  "sourceVersion": "1.2.0",
+  "sourceDigest": "9008d77877b91d5cf30870acaa65bd290abe4e46ec7466fe604a4c92f5a8b494",
   "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
-  "preparedAt": "2026-11-23",
+  "preparedAt": "2026-11-24",
   "text": {
     "title": "The First Republic and Limited Citizenship",
     "question": "How did the Constitution of 1891 shape citizenship in Brazil during the First Republic?",
@@ -49,6 +49,13 @@
         "reason": "Rural and urban uprisings — such as those in Canudos, Contestado, the Vaccine Revolt, Tenentismo, and the General Strike of 1917 — exposed the social conflicts within the regime.",
         "question": "Which conflicts and movements challenged the oligarchic order of the First Republic?",
         "justification": "It allows users to view, within a network of entities, the actors, strikes, and revolts that characterized this period."
+      },
+      {
+        "id": "crise-de-1930-e-fim-da-primeira-republica",
+        "title": "The Crisis of 1930 and Breakdown of the Oligarchic Pact",
+        "reason": "The split between São Paulo and Minas Gerais over the presidential succession, the economic impact of 1929, and the Liberal Alliance uprising ended the First Republic and ushered in the Vargas era.",
+        "question": "How did the 1930 crisis undo the oligarchic equilibrium established by the 1891 Constitution?",
+        "justification": "It connects the limits of citizenship in the First Republic to the institutional rupture of October 1930."
       }
     ],
     "branches": [
@@ -78,7 +85,7 @@
     "status": "approved",
     "method": "assistant",
     "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-23",
+    "reviewedAt": "2026-11-24",
     "reference": "ATLAS-TR-2026-11-23-EN-F1A",
     "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
   }
