@@ -78,6 +78,7 @@ import {
   type NetworkNextStep,
 } from './network-next/network-next.component';
 import { shapePath } from './network-shapes';
+import { SpatialNodeIndex } from './network-spatial-index';
 import {
   AtlasNetworkStartComponent,
   type NetworkStartEntry,
@@ -276,6 +277,7 @@ export class KnowledgeNetworkComponent {
   /** On a phone the detail sheet can step aside so the map keeps the screen. */
   readonly detailsCollapsed = signal(false);
   readonly hoveredId = signal<string | null>(null);
+  readonly pointerOverNode = signal(false);
   readonly hoveredFamilyId = signal<RelationFamilyId | null>(null);
   readonly hoveredKindId = signal<NetworkKindId | null>(null);
   readonly focusId = signal<string | null>(null);
@@ -665,6 +667,7 @@ export class KnowledgeNetworkComponent {
       ];
     });
   });
+  private readonly spatialIndex = computed(() => new SpatialNodeIndex(this.drawnNodes()));
   /**
    * Copy of the highlighted records drawn above the dimmed base map: the lit neighbourhood, or
    * the search matches. Redrawing a few dozen shapes is far cheaper than toggling a dim class on
@@ -1078,12 +1081,16 @@ export class KnowledgeNetworkComponent {
   private pinch: { distance: number; origin: View } | null = null;
   /** The view follows window resizes until the reader moves or zooms it. */
   private autoFit = true;
+  private stageRect: DOMRect | null = null;
+  private panFrame = 0;
+  private pendingPan: View | null = null;
   private pointerFrame = 0;
   private lastPointer: { x: number; y: number } | null = null;
   /** Hover is settled before labels are recalculated; sweeping across nodes must not rebuild them. */
   private hoverTimer: ReturnType<typeof setTimeout> | undefined;
   private hoverTargetId: string | null = null;
   private tweenToken = 0;
+  private glideTarget: View | null = null;
   private glideTimer: ReturnType<typeof setTimeout> | undefined;
   private allK = 0.1;
   private cycleOrigin: string | null = null;
@@ -1185,6 +1192,7 @@ export class KnowledgeNetworkComponent {
       const observer = new (globalThis.ResizeObserver ?? FallbackObserver)(() => {
         // A hidden or collapsed stage reports no size; keep the last real one.
         if (!element?.clientWidth || !element.clientHeight) return;
+        this.stageRect = element.getBoundingClientRect();
         this.measureBar(element);
         this.size.set({ width: element.clientWidth, height: element.clientHeight });
         if (this.positions() && (!fitted || this.autoFit)) {
@@ -1253,6 +1261,7 @@ export class KnowledgeNetworkComponent {
         if (this.wheelFrame) cancelAnimationFrame(this.wheelFrame);
         clearTimeout(this.slideTimer);
         if (this.slideFrame) cancelAnimationFrame(this.slideFrame);
+        if (this.panFrame) cancelAnimationFrame(this.panFrame);
         if (this.pointerFrame) cancelAnimationFrame(this.pointerFrame);
         observer.disconnect();
         media?.removeEventListener('change', onMedia);
@@ -1636,13 +1645,14 @@ export class KnowledgeNetworkComponent {
     return classificationLabels[value] ?? value;
   }
 
-  /** A click selects the node whose icon is under the pointer; pointer up clears the background. */
+  /** A click selects the node under the pointer, or clears selection when clicking empty canvas. */
   canvasClick(event: MouseEvent): void {
     if (this.suppressClick) return;
-    const rect = this.stage()?.nativeElement.getBoundingClientRect();
-    if (!rect) return;
-    const node = this.nodeAt({ x: event.clientX - rect.left, y: event.clientY - rect.top });
+    const box = this.stageBox();
+    if (!box) return;
+    const node = this.nodeAt({ x: event.clientX - box.left, y: event.clientY - box.top });
     if (node) this.pickNode(node.id);
+    else if (!this.embedded()) this.clearSelection();
   }
   nodeKey(event: KeyboardEvent, id: string): void {
     if (event.key === 'Enter' || event.key === ' ') {
@@ -1688,14 +1698,30 @@ export class KnowledgeNetworkComponent {
     if (id && this.busy()) return;
     this.hoveredEdgeId.set(id);
   }
+  stageEnter(): void {
+    const stage = this.stage()?.nativeElement;
+    if (stage?.clientWidth) this.stageRect = stage.getBoundingClientRect();
+  }
   stagePointer(event: PointerEvent): void {
-    if (event.pointerType === 'touch' || this.busy()) return;
-    const rect = this.stage()?.nativeElement.getBoundingClientRect();
-    if (!rect) return;
-    const at = { x: event.clientX - rect.left, y: event.clientY - rect.top };
+    if (event.pointerType === 'touch' || this.busy()) {
+      if (this.pointerOverNode()) this.pointerOverNode.set(false);
+      return;
+    }
+    const target = event.target as Element | null;
+    if (target && !target.closest('svg.canvas')) {
+      if (this.pointerOverNode()) this.pointerOverNode.set(false);
+      if (this.hoverTargetId !== null) this.scheduleHover(null);
+      return;
+    }
+    const box = this.stageBox();
+    if (!box) return;
+    const at = { x: event.clientX - box.left, y: event.clientY - box.top };
     this.lastPointer = at;
     const node = this.nodeAt(at);
-    if (node?.id !== this.hoverTargetId) this.scheduleHover(node?.id ?? null);
+    const overNode = !!node;
+    if (overNode !== this.pointerOverNode()) this.pointerOverNode.set(overNode);
+    const nextId = node?.id ?? null;
+    if (nextId !== this.hoverTargetId) this.scheduleHover(nextId);
     // The card only exists over a node (or a lit link up close); elsewhere no signal is written.
     if (!node && !this.hoveredEdgeId() && !this.near()) return;
     this.schedulePointer();
@@ -1707,6 +1733,7 @@ export class KnowledgeNetworkComponent {
     this.hoverTimer = undefined;
     this.hoverTargetId = null;
     this.lastPointer = null;
+    this.pointerOverNode.set(false);
     this.pointerAt.set(null);
     this.hoveredId.set(null);
     this.hoveredEdgeId.set(null);
@@ -1743,12 +1770,16 @@ export class KnowledgeNetworkComponent {
   zoomStep(factor: number): void {
     this.clearHover();
     const { width, height } = this.size();
-    const { x, y, k } = this.view();
-    const next = Math.min(this.fitK() * 12, Math.max(this.minK(), k * factor));
-    const ratio = next / k;
+    const base = this.animating() && this.glideTarget ? this.glideTarget : this.view();
+    const next = Math.min(this.fitK() * 12, Math.max(this.minK(), base.k * factor));
+    const ratio = next / base.k;
     this.autoFit = false;
     this.glideTo(
-      { k: next, x: width / 2 - (width / 2 - x) * ratio, y: height / 2 - (height / 2 - y) * ratio },
+      {
+        k: next,
+        x: width / 2 - (width / 2 - base.x) * ratio,
+        y: height / 2 - (height / 2 - base.y) * ratio,
+      },
       true,
       200,
     );
@@ -1843,11 +1874,12 @@ export class KnowledgeNetworkComponent {
     if (this.embedded() && !event.ctrlKey && !event.metaKey) return;
     event.preventDefault();
     this.clearHover();
-    const rect = this.stage()?.nativeElement.getBoundingClientRect();
-    if (!rect) return;
+    this.stageEnter();
+    const box = this.stageBox();
+    if (!box) return;
     this.wheeling.set(true);
     clearTimeout(this.wheelTimer);
-    this.wheelTimer = setTimeout(() => this.wheeling.set(false), 240);
+    this.wheelTimer = setTimeout(() => this.wheeling.set(false), 140);
     const rawDelta =
       event.deltaMode === 1
         ? event.deltaY * 16
@@ -1856,7 +1888,7 @@ export class KnowledgeNetworkComponent {
           : event.deltaY;
     const clampedDelta = Math.max(-600, Math.min(600, rawDelta));
     this.wheelFactor *= Math.exp(-clampedDelta * 0.0015);
-    this.wheelAround = { x: event.clientX - rect.left, y: event.clientY - rect.top };
+    this.wheelAround = { x: event.clientX - box.left, y: event.clientY - box.top };
     if (this.wheelFrame) return;
     this.wheelFrame = requestAnimationFrame(() => {
       this.wheelFrame = 0;
@@ -1870,6 +1902,7 @@ export class KnowledgeNetworkComponent {
   pointerDown(event: PointerEvent): void {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
     this.clearHover();
+    this.stageEnter();
     this.suppressClick = false;
     this.stopGlide();
     this.touches.set(event.pointerId, { x: event.clientX, y: event.clientY });
@@ -1897,15 +1930,15 @@ export class KnowledgeNetworkComponent {
     if (this.touches.has(event.pointerId))
       this.touches.set(event.pointerId, { x: event.clientX, y: event.clientY });
     if (this.pinch && this.touches.size === 2) {
-      const rect = this.stage()?.nativeElement.getBoundingClientRect();
-      if (!rect) return;
+      const box = this.stageBox();
+      if (!box) return;
       const [a, b] = [...this.touches.values()];
       const ratio = (Math.hypot(a.x - b.x, a.y - b.y) || 1) / this.pinch.distance;
       const { x, y, k } = this.pinch.origin;
       const next = Math.min(this.fitK() * 12, Math.max(this.minK(), k * ratio));
-      const mid = { x: (a.x + b.x) / 2 - rect.left, y: (a.y + b.y) / 2 - rect.top };
+      const mid = { x: (a.x + b.x) / 2 - box.left, y: (a.y + b.y) / 2 - box.top };
       this.autoFit = false;
-      this.view.set({
+      this.schedulePan({
         k: next,
         x: mid.x - (mid.x - x) * (next / k),
         y: mid.y - (mid.y - y) * (next / k),
@@ -1921,11 +1954,12 @@ export class KnowledgeNetworkComponent {
       pointer.moved = true;
       this.dragging.set(true);
       this.autoFit = false;
-      (event.currentTarget as Element).setPointerCapture(event.pointerId);
+      (event.currentTarget as Element).setPointerCapture?.(event.pointerId);
     }
-    this.view.set({ ...pointer.origin, x: pointer.origin.x + dx, y: pointer.origin.y + dy });
+    this.schedulePan({ ...pointer.origin, x: pointer.origin.x + dx, y: pointer.origin.y + dy });
   }
   pointerUp(event: PointerEvent): void {
+    this.flushPan();
     this.touches.delete(event.pointerId);
     if (this.pinch) {
       if (this.touches.size < 2) {
@@ -1942,9 +1976,6 @@ export class KnowledgeNetworkComponent {
       this.suppressClick = true;
       // A drag ends with a click on whatever is under the pointer; let it pass first.
       setTimeout(() => (this.suppressClick = false));
-    } else if (!this.embedded() && (event.target as Element).closest('[data-node]') === null) {
-      // In a chapter the selection mirrors the record below: there is no empty state to clear to.
-      this.clearSelection();
     }
     this.pointer = null;
     this.dragging.set(false);
@@ -1963,14 +1994,14 @@ export class KnowledgeNetworkComponent {
     handler();
   }
   canvasDoubleClick(event: MouseEvent): void {
-    const rect = this.stage()?.nativeElement.getBoundingClientRect();
-    const node = rect
-      ? this.nodeAt({ x: event.clientX - rect.left, y: event.clientY - rect.top })
+    const box = this.stageBox();
+    const node = box
+      ? this.nodeAt({ x: event.clientX - box.left, y: event.clientY - box.top })
       : null;
     if (node) {
       void this.router.navigate(['/verbete', node.slug]);
-    } else if (rect) {
-      this.zoomBy(1.7, { x: event.clientX - rect.left, y: event.clientY - rect.top });
+    } else if (box) {
+      this.zoomBy(1.7, { x: event.clientX - box.left, y: event.clientY - box.top });
     }
   }
 
@@ -2003,26 +2034,58 @@ export class KnowledgeNetworkComponent {
     this.hoverTimer = undefined;
     this.hoverTargetId = null;
     this.lastPointer = null;
+    this.pointerOverNode.set(false);
     this.pointerAt.set(null);
     this.hoveredId.set(null);
     this.hoveredEdgeId.set(null);
     this.hoveredFamilyId.set(null);
     this.hoveredKindId.set(null);
   }
-  /** Pointer sweeps settle before labels are recalculated; crossing nodes must not rebuild them. */
+  /** Pointer sweeps settle before labels are recalculated; crossing dense areas must not flicker. */
   private scheduleHover(id: string | null): void {
     if (id && this.busy()) return;
     if (this.hoverTimer) clearTimeout(this.hoverTimer);
     this.hoverTimer = undefined;
+    this.hoverTargetId = id;
     if (id === null) {
-      this.hoverNode(null);
+      if (this.hoveredId() === null) return;
+      this.hoverTimer = setTimeout(() => {
+        this.hoverTimer = undefined;
+        if (this.hoverTargetId === null) this.hoverNode(null);
+      }, 45);
       return;
     }
-    this.hoverTargetId = id;
     this.hoverTimer = setTimeout(() => {
       this.hoverTimer = undefined;
       if (this.hoverTargetId === id && !this.busy()) this.hoverNode(id);
-    }, 70);
+    }, 85);
+  }
+  private schedulePan(view: View): void {
+    this.pendingPan = view;
+    if (typeof requestAnimationFrame !== 'function') {
+      this.flushPan();
+      return;
+    }
+    if (this.panFrame) return;
+    this.panFrame = requestAnimationFrame(() => {
+      this.panFrame = 0;
+      const next = this.pendingPan;
+      this.pendingPan = null;
+      if (next) this.view.set(next);
+    });
+  }
+  private flushPan(): void {
+    if (this.panFrame && typeof cancelAnimationFrame === 'function') {
+      cancelAnimationFrame(this.panFrame);
+    }
+    this.panFrame = 0;
+    const next = this.pendingPan;
+    this.pendingPan = null;
+    if (next) this.view.set(next);
+  }
+  private stageBox(): { left: number; top: number } | null {
+    if (this.stageRect) return this.stageRect;
+    return this.stage()?.nativeElement.getBoundingClientRect() ?? null;
   }
   private schedulePointer(): void {
     if (
@@ -2108,10 +2171,12 @@ export class KnowledgeNetworkComponent {
     if (this.glideTimer) clearTimeout(this.glideTimer);
     this.glideTimer = undefined;
     if (!animate || this.reducedMotion() || typeof requestAnimationFrame === 'undefined') {
+      this.glideTarget = null;
       this.animating.set(false);
       this.view.set(target);
       return;
     }
+    this.glideTarget = target;
     const from = this.view();
     const start = performance.now();
     let done = false;
@@ -2120,6 +2185,7 @@ export class KnowledgeNetworkComponent {
       done = true;
       if (this.glideTimer) clearTimeout(this.glideTimer);
       this.glideTimer = undefined;
+      this.glideTarget = null;
       this.view.set(target);
       this.animating.set(false);
     };
@@ -2142,6 +2208,7 @@ export class KnowledgeNetworkComponent {
   }
   private stopGlide(): void {
     this.tweenToken++;
+    this.glideTarget = null;
     if (this.glideTimer) clearTimeout(this.glideTimer);
     this.glideTimer = undefined;
     this.animating.set(false);
@@ -2218,22 +2285,33 @@ export class KnowledgeNetworkComponent {
 
   private nodeAt(point: { x: number; y: number }): NetworkNode | null {
     const { k, x: vx, y: vy } = this.view();
+    if (!k) return null;
     const scale = this.nodeScale();
-    const maxReach = Math.max(13 * scale * k + 6, 16);
-    let best: { node: NetworkNode; distance: number } | null = null;
-    for (const item of this.drawnNodes()) {
-      const x = item.x * k + vx;
-      const dx = point.x - x;
-      if (dx > maxReach || dx < -maxReach) continue;
-      const y = item.y * k + vy;
-      const dy = point.y - y;
-      if (dy > maxReach || dy < -maxReach) continue;
-      const reach = Math.max(item.r * scale * k + 6, 16);
-      const distance = Math.hypot(dx, dy);
-      if (distance > reach) continue;
-      if (!best || distance < best.distance) best = { node: item.node, distance };
-    }
-    return best?.node ?? null;
+    const maxScreenReach = Math.max(13 * scale * k + 6, 16);
+    const worldX = (point.x - vx) / k;
+    const worldY = (point.y - vy) / k;
+    const maxWorldReach = maxScreenReach / k;
+    let bestNode: NetworkNode | null = null;
+    let bestDistance = Infinity;
+    this.spatialIndex().forEachInBox(
+      worldX - maxWorldReach,
+      worldY - maxWorldReach,
+      worldX + maxWorldReach,
+      worldY + maxWorldReach,
+      (item) => {
+        const dx = point.x - (item.x * k + vx);
+        if (dx > maxScreenReach || dx < -maxScreenReach) return;
+        const dy = point.y - (item.y * k + vy);
+        if (dy > maxScreenReach || dy < -maxScreenReach) return;
+        const reach = Math.max(item.r * scale * k + 6, 16);
+        const distance = Math.hypot(dx, dy);
+        if (distance <= reach && distance < bestDistance) {
+          bestDistance = distance;
+          bestNode = item.node;
+        }
+      },
+    );
+    return bestNode;
   }
 
   private nearestInDirection(id: string, dx: number, dy: number): string | null {

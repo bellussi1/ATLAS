@@ -596,6 +596,13 @@ summary::-webkit-details-marker {
     outline-offset: -4px;
   }
 }
+.stage--picking .canvas {
+  cursor: crosshair;
+}
+.stage--interactive .canvas,
+.stage--picking.stage--interactive .canvas {
+  cursor: pointer;
+}
 .stage--dragging .canvas {
   cursor: grabbing;
 }
