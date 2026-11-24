@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-revolucao-russa-e-estado-sovietico",
+  "slug": "revolucao-russa-e-estado-sovietico",
+  "kind": "historico",
+  "title": "Da autocracia czarista ao Estado soviético: 1917 e suas interpretações",
+  "question": "Como o colapso do Império Russo em 1917 deu origem aos sovietes, à tomada bolchevique do poder e à formação da União Soviética?",
+  "deck": "Do ensaio de 1905 ao duplo poder entre Governo Provisório e sovietes, à Guerra Civil Russa e aos debates marxistas e historiográficos sobre Outubro.",
+  "summary": "Este itinerário acompanha as causas sociais e militares do colapso da monarquia czarista, a dinâmica institucional dos conselhos operários em 1917, a estratégia bolchevique nas Teses de Abril e em O Estado e a revolução, a Guerra Civil Russa e as polêmicas contemporâneas sobre continuidade ou ruptura até o stalinismo.",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 14 com enciclopédia histórica acadêmica (1914-1918-online International Encyclopedia), textos primários (Marxists Internet Archive: Lênin e Rosa Luxemburgo) e edição brasileira (Companhia das Letras — John Reed); aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "crise-imperio-e-ensaio-1905",
+      "title": "Autocracia imperial, 1905 e colapso na Primeira Guerra",
+      "reason": "A combinação entre autocracia sem parlamento soberano, questão agrária não resolvida, radicalização operária desde 1905 e perdas catastróficas na Primeira Guerra Mundial abriu caminho para a ruptura de fevereiro de 1917.",
+      "question": "Por que o Império Russo ruiu antes das demais potências beligerantes europeias em 1917?",
+      "destination": {
+        "type": "verbete",
+        "slug": "revolucao-russa-de-1905"
+      },
+      "justification": "Estabelece os antecedentes estruturais e o ensaio institucional dos primeiros sovietes.",
+      "contextEntityId": "wiki-topic-revolucao-russa-de-1905",
+      "sourceIds": ["src-encyclopedia-1917", "src-companhia-reed"]
+    },
+    {
+      "id": "duplo-poder-e-sovietes",
+      "title": "Fevereiro de 1917 e o duplo poder nos sovietes",
+      "reason": "Entre março e novembro de 1917, o Governo Provisório dividiu autoridade real com conselhos eleitos de operários, soldados e camponeses que controlavam ferrovias, fábricas e guarnições militares.",
+      "question": "Em que consistiu o duplo poder e por que os sovietes ganharam adesão operária e militar?",
+      "destination": {
+        "type": "verbete",
+        "slug": "conselhos-operarios"
+      },
+      "justification": "Explora o mecanismo institucional específico dos conselhos populares na crise de 1917.",
+      "contextEntityId": "wiki-topic-conselhos-operarios",
+      "sourceIds": ["src-encyclopedia-1917", "src-mia-lenin-abril", "src-mia-lenin-staterev"]
+    },
+    {
+      "id": "outubro-bolchevique-e-guerra-civil",
+      "title": "A insurreição de Outubro e a Guerra Civil Russa",
+      "reason": "Sob a palavra de ordem de \"Paz, Pão e Terra\", os bolcheviques tomaram o poder em Petrogrado em outubro, dissolveram a Assembleia Constituinte em janeiro de 1918 e enfrentaram uma devastadora Guerra Civil até 1922.",
+      "question": "Como a defesa militar do novo poder sob o comunismo de guerra redefiniu o Estado soviético?",
+      "destination": {
+        "type": "verbete",
+        "slug": "revolucao-de-outubro"
+      },
+      "justification": "Focaliza a transição da insurreição revolucionária para a guerra civil e a formação da URSS.",
+      "contextEntityId": "wiki-topic-revolucao-de-outubro",
+      "sourceIds": ["src-companhia-reed", "src-mia-luxemburg-1918", "src-encyclopedia-1917"]
+    },
+    {
+      "id": "teoria-revolucionaria-comparada",
+      "title": "Revolução em perspectiva comparada e tradição marxista",
+      "reason": "O exame de 1917 ilumina o debate clássico entre marxismo ortodoxo, anarquismo e social-democracia sobre tomada do poder estatal, democracia de conselhos e transição econômica.",
+      "question": "Que lições históricas Outubro legou às teorias modernas da revolução e do Estado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao",
+        "anchor": "experiencias"
+      },
+      "justification": "Conecta o processo russo a outras revoluções modernas na leitura comparada do ATLAS.",
+      "sourceIds": ["src-mia-lenin-staterev", "src-mia-luxemburg-1918"]
+    },
+    {
+      "id": "grafo-revolucao-russa",
+      "title": "Rede histórica de 1917 no grafo do acervo",
+      "reason": "No grafo, o nó da Revolução de Outubro articula bolcheviques, mencheviques, Vladimir Lenin, Leon Trótski, Guerra Civil Russa, Internacional Comunista e stalinismo.",
+      "question": "Quais organizações, lideranças e conflitos convergem em torno de Outubro no mapa relacional?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-revolucao-de-outubro"
+      },
+      "justification": "Permite navegar pelas conexões diretas entre atores, frações e países do ciclo revolucionário.",
+      "sourceIds": ["src-encyclopedia-1917"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-critica-rosa-luxemburgo",
+      "fromStop": "outubro-bolchevique-e-guerra-civil",
+      "title": "A crítica socialista de Rosa Luxemburgo em 1918",
+      "reason": "Mesmo apoiando a ousadia de Outubro contra o imperialismo alemão, Rosa Luxemburgo advertiu em 1918 que suprimir eleições livres, imprensa e pluralismo nos sovietes atrofiaria a democracia socialista.",
+      "question": "Quais riscos políticos Rosa Luxemburgo identificou ainda durante o primeiro ano da revolução?",
+      "destination": {
+        "type": "verbete",
+        "slug": "bolchevique"
+      },
+      "justification": "Apresenta a controvérsia interna à esquerda europeia já no calor de 1918.",
+      "convergesAt": "teoria-revolucionaria-comparada"
+    },
+    {
+      "id": "ramo-burocratizacao-stalinismo",
+      "fromStop": "teoria-revolucionaria-comparada",
+      "title": "Dos anos 1920 à consolidação do stalinismo",
+      "reason": "Após o fim da Guerra Civil e a morte de Lenin em 1924, a vitória da burocracia partidária sob Stalin combinou coletivização forçada, planos quinquenais e expurgos políticos.",
+      "question": "Como a URSS passou da NEP nos anos 1920 para o modelo estatal stalinista da década de 1930?",
+      "destination": {
+        "type": "verbete",
+        "slug": "uniao-sovietica"
+      },
+      "justification": "Conclui o desdobramento institucional da revolução na consolidação soviética.",
+      "exit": "Saída para o verbete sobre a União Soviética e sua trajetória pós-revolucionária."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "marxismo"
+      },
+      "reason": "Relaciona a estratégia bolchevique e os debates de 1917 à tradição teórica marxista."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite explorar as tradições leninista, trotskista, stalinista e social-democrata derivadas dessas cisões."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-encyclopedia-1917",
+      "title": "1914-1918-online International Encyclopedia — Russian Revolutions of 1917",
+      "url": "https://encyclopedia.1914-1918-online.net/article/russian-revolutions-of-1917/"
+    },
+    {
+      "id": "src-mia-lenin-abril",
+      "title": "Vladimir Lenin — As tarefas do proletariado na presente revolução (Teses de Abril, 1917, MIA)",
+      "url": "https://www.marxists.org/portugues/lenin/1917/04/04.htm"
+    },
+    {
+      "id": "src-mia-lenin-staterev",
+      "title": "Vladimir Lenin — The State and Revolution (1917, Marxists Internet Archive)",
+      "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/"
+    },
+    {
+      "id": "src-mia-luxemburg-1918",
+      "title": "Rosa Luxemburg — The Russian Revolution (1918, Marxists Internet Archive)",
+      "url": "https://www.marxists.org/archive/luxemburg/1918/russian-revolution/"
+    },
+    {
+      "id": "src-companhia-reed",
+      "title": "John Reed — Dez dias que abalaram o mundo (Companhia das Letras / Penguin-Companhia)",
+      "url": "https://www.companhiadasletras.com.br/9788563560087-dez-dias-que-abalaram-o-mundo-4869/p"
+    }
+  ],
+  "updatedAt": "2026-11-24",
+  "version": "1.0.0"
+}

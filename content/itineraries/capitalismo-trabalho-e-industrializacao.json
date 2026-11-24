@@ -7,13 +7,13 @@
   "question": "Como a industrialização transformou o trabalho assalariado e provocou respostas sindicais, estatais e revolucionárias?",
   "deck": "Da formação do capitalismo fabril à greve geral de 1917 e aos pactos de bem-estar social, o percurso acompanha seis estações históricas sobre trabalho, disciplina industrial e organização coletiva.",
   "summary": "O trajeto articula a gênese mercantil e fabril do capitalismo com a mecanização produtiva, a crítica marxista da exploração assalariada, as greves operárias no Brasil da Primeira República e as respostas regulatórias do Estado social no século XX.",
-  "updatedAt": "2026-11-18",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-24",
+  "version": "1.2.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Percurso padronizado e conferido com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Enriquecido na Onda 14 com substituição das fontes exclusivamente enciclopédicas por fontes acadêmicas (Stanford Encyclopedia of Philosophy: Marx, Weber, Exploitation), documentação institucional (OIT/ILO History), texto primário (Marxists Internet Archive — O Capital, Liv. I) e edições brasileiras verificadas (Boitempo Editorial; Contraponto Editora — Polanyi); aguarda revisão humana."
   },
   "stops": [
     {
@@ -21,60 +21,79 @@
       "title": "Gênese do capitalismo e assalariamento moderno",
       "reason": "Define propriedade privada dos meios produtivos, circulação monetária ampliada e separação histórica entre trabalhadores e instrumentos de produção como base institucional que reorganizou a vida material europeia a partir da Idade Moderna.",
       "question": "Que transformações jurídicas e agrárias converteram o trabalho humano em força contratada por salário?",
-      "destination": { "type": "verbete", "slug": "capitalismo" },
+      "destination": {
+        "type": "verbete",
+        "slug": "capitalismo"
+      },
       "justification": "Delimita o quadro econômico de partida antes de examinar a transição tecnológica das manufaturas às fábricas.",
       "contextEntityId": "wiki-topic-capitalismo",
-      "sourceIds": ["src-capitalismo", "src-leitura-marxismo"]
+      "sourceIds": ["src-sep-weber", "src-contraponto-polanyi"]
     },
     {
       "id": "processo-industrializacao",
       "title": "Industrialização, energia mecânica e disciplina fabril",
       "reason": "Examina a passagem do artesanato disperso para grandes unidades fabris movidas a vapor e eletricidade, mostrando como a divisão técnica das tarefas elevou a produtividade enquanto impôs jornadas extensas e risco urbano.",
       "question": "De que maneira a mecanização alterou o controle sobre o tempo de trabalho e a estrutura demográfica das cidades?",
-      "destination": { "type": "verbete", "slug": "industrializacao" },
+      "destination": {
+        "type": "verbete",
+        "slug": "industrializacao"
+      },
       "justification": "Conecta a acumulação capitalista à base tecnológica e espacial em que emergiu o operariado moderno.",
       "contextEntityId": "wiki-topic-industrializacao",
-      "sourceIds": ["src-industrializacao", "src-capitalismo"]
+      "sourceIds": ["src-mia-capital", "src-sep-marx"]
     },
     {
       "id": "leitura-marxismo-trabalho",
       "title": "Crítica da economia política e mais-valor no marxismo",
       "reason": "Apresenta o argumento segundo o qual a equivalência jurídica do contrato salarial convive com apropriação de trabalho excedente na produção, explicando as crises cíclicas de acumulação e a organização política operária.",
       "question": "Por que a igualdade formal de troca no mercado de trabalho não elimina a assimetria material dentro da fábrica?",
-      "destination": { "type": "leitura", "slug": "marxismo", "anchor": "principios" },
+      "destination": {
+        "type": "leitura",
+        "slug": "marxismo",
+        "anchor": "principios"
+      },
       "justification": "Aprofunda o núcleo conceitual crítico diretamente na leitura contínua antes de acompanhar episódios de confronto.",
       "contextEntityId": "ideology-marxism",
-      "sourceIds": ["src-leitura-marxismo", "src-capitalismo"]
+      "sourceIds": ["src-sep-exploitation", "src-boitempo-capital"]
     },
     {
       "id": "greve-geral-1917-br",
       "title": "A greve geral de 1917 na industrialização brasileira",
       "reason": "Desloca a análise para São Paulo e o eixo sudeste na Primeira República, acompanhando a paralisação operária liderada por comitês sindicais e militantes libertários frente à carestia de guerra e às condições precárias das fábricas.",
       "question": "Como assalariados e imigrantes organizaram reivindicações por jornada e proteção fabril antes da legislação de 1930?",
-      "destination": { "type": "verbete", "slug": "greve-geral-de-1917" },
+      "destination": {
+        "type": "verbete",
+        "slug": "greve-geral-de-1917"
+      },
       "justification": "Ancora o conflito capital-trabalho em uma experiência brasileira documentada fora do eixo norte-atlântico.",
       "contextEntityId": "wiki-topic-greve-geral-de-1917",
-      "sourceIds": ["src-greve-1917", "src-industrializacao"]
+      "sourceIds": ["src-ilo-history", "src-contraponto-polanyi"]
     },
     {
       "id": "estado-social-regulacao",
       "title": "Mediação estatal, previdência e bem-estar social",
       "reason": "Analisa a resposta institucional construída após as grandes crises do entreguerras por meio de negociação coletiva, seguro-desemprego e seguridade pública, tensionada entre contenção de conflitos e ampliação de cidadania.",
       "question": "Em que medida políticas fiscais e trabalhistas alteraram o equilíbrio distributivo sem abolir a propriedade privada?",
-      "destination": { "type": "verbete", "slug": "estado-de-bem-estar-social" },
+      "destination": {
+        "type": "verbete",
+        "slug": "estado-de-bem-estar-social"
+      },
       "justification": "Contrapõe a via reformista de regulação social do capitalismo às alternativas de ruptura revolucionária.",
       "contextEntityId": "wiki-topic-estado-de-bem-estar-social",
-      "sourceIds": ["src-bem-estar", "src-capitalismo"]
+      "sourceIds": ["src-contraponto-polanyi", "src-ilo-history"]
     },
     {
       "id": "rede-trabalho-capital",
       "title": "Síntese relacional: fábricas, doutrinas e movimentos",
       "reason": "Reúne no grafo os nexos entre acumulação capitalista, industrialização periférica, socialismo operário e reformas sociais do século XX, permitindo conferir obras, personagens e eventos associados ao debate sobre trabalho.",
       "question": "Que vínculos conectam as interpretações liberais, marxistas e reformistas sobre o conflito industrial?",
-      "destination": { "type": "grafo", "nodeId": "wiki-topic-capitalismo" },
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-capitalismo"
+      },
       "justification": "Retorna ao nó central do capitalismo na visualização relacional para sintetizar as conexões percorridas.",
       "contextEntityId": "wiki-topic-capitalismo",
-      "sourceIds": ["src-capitalismo", "src-industrializacao", "src-bem-estar"]
+      "sourceIds": ["src-sep-marx", "src-sep-weber", "src-contraponto-polanyi"]
     }
   ],
   "branches": [
@@ -84,7 +103,10 @@
       "title": "Max Weber e a racionalização burocrática",
       "reason": "Contrapõe à leitura centrada exclusivamente no conflito de classes a interpretação sociológica sobre ética econômica, contabilidade racional e burocratização estatal.",
       "question": "Que fatores culturais e institucionais explicam o capitalismo ocidental segundo Max Weber?",
-      "destination": { "type": "verbete", "slug": "max-weber" },
+      "destination": {
+        "type": "verbete",
+        "slug": "max-weber"
+      },
       "justification": "Amplia o repertório explicativo da gênese capitalista antes de seguir para a fábrica moderna.",
       "convergesAt": "processo-industrializacao"
     },
@@ -94,50 +116,73 @@
       "title": "Ação direta e sindicalismo libertário",
       "reason": "Examina a matriz organizativa dos militantes que conduziram paralisações em 1917 sem vinculação partidária nem mediação do Estado.",
       "question": "Por que o anarcossindicalismo privilegiou a greve geral e os sindicatos autônomos diante do parlamento?",
-      "destination": { "type": "leitura", "slug": "anarquismo", "anchor": "epocas" },
+      "destination": {
+        "type": "leitura",
+        "slug": "anarquismo",
+        "anchor": "epocas"
+      },
       "justification": "Explora em detalhe a tradição libertária associada às greves fabris da Primeira República.",
       "exit": "Saída temática para a leitura sobre anarquismo após examinar a greve de 1917."
     }
   ],
   "connections": [
     {
-      "destination": { "type": "leitura", "slug": "social-democracia" },
+      "destination": {
+        "type": "leitura",
+        "slug": "social-democracia"
+      },
       "reason": "Aprofunda o debate sobre reformas salariais, negociação sindical e regulação democrática do capitalismo industrial no século XX."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Reúne revoluções industriais, crises econômicas e marcos trabalhistas situados cronologicamente ao longo do acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "conceitos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
       "reason": "Permite contrastar categorias como mais-valor, fordismo, cidadania social e divisão do trabalho em entradas autônomas."
     }
   ],
   "sources": [
     {
-      "id": "src-capitalismo",
-      "title": "Registro enciclopédico: Capitalismo",
-      "url": "https://pt.wikipedia.org/wiki/Capitalismo"
+      "id": "src-sep-marx",
+      "title": "Jonathan Wolff e David Leopold — Karl Marx (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/marx/"
     },
     {
-      "id": "src-industrializacao",
-      "title": "Registro enciclopédico: Industrialização",
-      "url": "https://pt.wikipedia.org/wiki/Industrializa%C3%A7%C3%A3o"
+      "id": "src-sep-weber",
+      "title": "Sung Ho Kim — Max Weber (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/weber/"
     },
     {
-      "id": "src-leitura-marxismo",
-      "title": "Síntese histórica: Marxismo",
-      "url": "https://pt.wikipedia.org/wiki/Marxismo"
+      "id": "src-sep-exploitation",
+      "title": "Matt Zwolinski, Benjamin Ferguson e Alan Wertheimer — Exploitation (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/exploitation/"
     },
     {
-      "id": "src-greve-1917",
-      "title": "Registro histórico: Greve geral de 1917",
-      "url": "https://pt.wikipedia.org/wiki/Greve_geral_de_1917"
+      "id": "src-ilo-history",
+      "title": "Organização Internacional do Trabalho (OIT/ILO) — History of the ILO",
+      "url": "https://www.ilo.org/global/about-the-ilo/history/lang--en/index.htm"
     },
     {
-      "id": "src-bem-estar",
-      "title": "Registro institucional: Estado de bem-estar social",
-      "url": "https://pt.wikipedia.org/wiki/Estado_de_bem-estar_social"
+      "id": "src-mia-capital",
+      "title": "Karl Marx — Capital, Volume I (Marxists Internet Archive)",
+      "url": "https://www.marxists.org/archive/marx/works/1867-c1/"
+    },
+    {
+      "id": "src-boitempo-capital",
+      "title": "Karl Marx — O capital: crítica da economia política, Livro I (Boitempo Editorial)",
+      "url": "https://www.boitempoeditorial.com.br/produto/o-capital-livro-1-capa-dura-153062"
+    },
+    {
+      "id": "src-contraponto-polanyi",
+      "title": "Karl Polanyi — A grande transformação: as origens políticas e econômicas de nossa época (Contraponto Editora)",
+      "url": "https://www.contrapontoeditora.com.br/produto.php?id=10032"
     }
   ]
 }
