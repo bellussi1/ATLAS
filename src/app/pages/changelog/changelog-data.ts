@@ -23,6 +23,58 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.10.0',
+    date: '24/11/2026',
+    isoDate: '2026-11-24',
+    title: 'Coordenadas verificadas com fonte e data, receitas de verbetes e estabilidade SSR',
+    summary:
+      'Exigência de fonte e data para coordenadas geográficas verificadas no mapa, receitas declarativas por tipo de entidade nos verbetes, correção de caminhos relativos em subrotas e zero CLS na legenda do grafo em SSR.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.10.0',
+    sections: [
+      {
+        title: 'Novidades',
+        items: [
+          {
+            scope: 'Mapa-múndi',
+            text: 'Coordenadas geográficas verificadas passaram a exigir fonte e data de registro (#10).',
+            route: '/mapa',
+          },
+          {
+            scope: 'Verbetes',
+            text: 'Receitas declarativas adaptam a organização e os blocos de cada verbete conforme o tipo de entidade.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Expansão de datas históricas e relações verificadas via conferência assistida por IA.',
+            route: '/grafos',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Legenda em desktop inicializada no SSR para eliminar deslocamento cumulativo de layout (CLS).',
+            route: '/grafos',
+          },
+          {
+            scope: 'SEO e roteamento',
+            text: 'Normalização de chunks e estilos na raiz para renderização íntegra em subrotas.',
+            route: '/',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.9.0',
     date: '22/11/2026',
     isoDate: '2026-11-22',

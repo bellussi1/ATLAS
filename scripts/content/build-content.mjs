@@ -216,21 +216,19 @@ export async function buildContent({
             }
           : {}),
       })),
-      claims: [...new Set(atlas.claims.map((claim) => claim.entityId))]
-        .map((entityId) =>
-          rankClaims(
-            atlas.claims
-              .filter((claim) => claim.entityId === entityId)
-              .map((claim) => ({
-                id: claim.id,
-                entityId: claim.entityId,
-                text: claim.text,
-                classification: claim.classification,
-                editorialStatus: claim.editorialStatus,
-              })),
-          ).slice(0, 3),
-        )
-        .flat(),
+      claims: [...new Set(atlas.claims.map((claim) => claim.entityId))].flatMap((entityId) =>
+        rankClaims(
+          atlas.claims
+            .filter((claim) => claim.entityId === entityId)
+            .map((claim) => ({
+              id: claim.id,
+              entityId: claim.entityId,
+              text: claim.text,
+              classification: claim.classification,
+              editorialStatus: claim.editorialStatus,
+            })),
+        ).slice(0, 3),
+      ),
       assetLicenses: atlas.assetLicenses,
       relations: atlas.relations,
     })),

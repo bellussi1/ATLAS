@@ -208,6 +208,33 @@ e sitemap nessa mesma forma para não duplicar a URL, usando
 domínio ao projeto no painel e defina `ATLAS_SITE_URL`; o `ATLAS_CDN_URL` continua apontando
 para o Worker de conteúdo.
 
+### Cache de HTML e bundles (#117)
+
+Medido em 23/11/2026 com `curl -sI` no edge de produção (somente leitura):
+
+- `/`, `/leitura/marxismo/`, `/mapa/` e `/grafos/` respondem `Cache-Control: public, max-age=0, must-revalidate`.
+- `/styles-*.css` e `/chunk-*.js` respondem `Cache-Control: public, max-age=31536000, immutable`.
+- `/leitura/marxismo` (sem barra) responde `308` para `/leitura/marxismo/`. É o comportamento do Pages para rotas de diretório; `_headers` não o altera.
+
+Limitação das regras estáticas: o Pages aplica **todas** as regras que casam com o caminho e
+une valores repetidos do mesmo header por vírgula. Um `/*` com `Cache-Control` de revalidação
+somaria `max-age=0, must-revalidate` ao `immutable` dos bundles hasheados. Além disso, o
+`_headers` aceita até 100 regras, um único `*` por caminho e não tem exclusão por padrão.
+
+Alternativa não aplicada: `/*` com revalidação e, em cada regra de asset, `! Cache-Control`
+(desanexa o header herdado) antes do próprio `Cache-Control`. Não foi aplicada porque o
+comportamento de `!` na mesma ordem de regras não está documentado e não é modelado por
+`scripts/preview.mjs`; validá-lo exige um deploy de preview. Se um dia for feita, a conferência
+mínima é `curl -sI` em um bundle hasheado (deve manter só `immutable`) e em `/` (deve manter
+`max-age=0`).
+
+Como o edge já revalida o HTML, a causa dos chunks 404 em HTML antigo não está, pelo que foi
+medido, no header de HTML do edge. Não há service worker no repositório. Próximo passo sugerido:
+identificar o cliente ou cache intermediário que serve o HTML antigo nos casos da issue (com a
+URL, a data e os headers da resposta) antes de mudar `_headers`. Caso seja necessário forçar
+revalidação, a opção mais simples é uma regra de Cache Rule ou Transform Rule no painel da
+Cloudflare que exclua assets por extensão, fora do repositório e com aprovação humana.
+
 ## Armazenamento dos deployments
 
 Os HTMLs estáticos incluíam cópias dos objetos do grafo via TransferState.
@@ -242,10 +269,19 @@ npx wrangler r2 bucket lifecycle set atlas-public --file scripts/infra/raw-lifec
 
 O comando da API S3 (`npm run infra:raw-lifecycle -- --days 90 --apply`) só funciona se a chave
 S3 também tiver permissão de lifecycle; hoje ela responde 403. A regra não apaga imediatamente
-objetos recém-enviados: eles expiram 90 dias depois do upload. 3. **manter as N capturas mais recentes**: `npm run infra:raw-prune -- --keep 20` mostra o plano;
-`--apply` apaga os objetos `raw/` que não são referenciados pelos manifests das N capturas mais
-novas. Isso reduz o espaço agora, mas capturas antigas deixam de ser reexecutáveis por
-`ingest:fetch-raw`; use apenas se a retenção menor for uma decisão editorial.
+objetos recém-enviados: eles expiram 90 dias depois do upload.
+
+3. **aposentadoria de capturas intermediárias (`retired.json`)**: capturas intermediárias de
+   `scripts/ingestion/wiki-extract/raw/` substituídas por coleta mais recente da mesma tradição
+   recebem um marcador `retired.json` e mantêm o `manifest.json` no Git para proveniência, deixando
+   ativa apenas a captura mais recente de cada tradição. Tanto `listJsonResponses` quanto
+   `verifyCaptures` ignoram capturas aposentadas.
+4. **poda segura de órfãos (`--orphans`)**: `npm run infra:raw-prune -- --orphans` executa em
+   dry-run por padrão e seleciona somente objetos `raw/<sha256>.bin` sem referência em manifestos
+   ativos, preservando integralmente `npm run ingest:fetch-raw` e `npm run ingest:verify`. A
+   operação destrutiva com `--apply` exige aprovação humana explícita. Para retenção manual por
+   recorte temporal, `--keep N` e `--days N` continuam disponíveis com aviso quando houver objetos
+   ativos fora do recorte.
 
 O ciclo de vida não toca `pointer.json`, `c/` nem `m/`. O `atlas-drafts` nunca entra nesse bucket.
 

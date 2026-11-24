@@ -270,6 +270,161 @@ h1 {
 }
 .reading {
   max-width: 72ch;
+  min-width: 0;
+}
+.recipe-section {
+  min-width: 0;
+  padding-top: var(--space-4);
+  border-top: 1px solid var(--color-border);
+}
+.recipe-timeline {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 var(--space-6);
+  list-style: none;
+  border-left: 2px solid var(--color-border-strong);
+}
+.recipe-timeline__item {
+  position: relative;
+  padding: 0 0 var(--space-4);
+  border-bottom: 1px solid var(--color-border);
+  margin-bottom: var(--space-4);
+}
+.recipe-timeline__item:last-child {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  border-bottom: 0;
+}
+.recipe-timeline__marker {
+  position: absolute;
+  left: calc(-1 * var(--space-6) - 0.35rem);
+  top: 0.3rem;
+  width: 0.5625rem;
+  height: 0.5625rem;
+  background: var(--color-ink);
+  border: 2px solid var(--color-canvas);
+}
+.recipe-timeline__item--life .recipe-timeline__marker {
+  background: var(--color-accent);
+  border-radius: var(--radius-circle);
+}
+.recipe-timeline__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: var(--space-1) var(--space-3);
+  margin-bottom: var(--space-1);
+}
+.recipe-timeline__year {
+  font-weight: 700;
+  font-size: var(--text-body);
+  color: var(--color-ink);
+}
+.recipe-timeline__category {
+  font: 600 var(--text-caption)/1.4 var(--font-sans);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-ink-muted);
+}
+.reading .recipe-timeline__body {
+  margin: 0;
+  font: var(--text-body)/1.55 var(--font-serif);
+}
+.recipe-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--color-border);
+  li {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    padding-block: var(--space-3);
+    border-bottom: 1px solid var(--color-border);
+  }
+}
+.recipe-list--compact {
+  border-top: 0;
+  li {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: baseline;
+    gap: var(--space-1);
+    padding-block: var(--space-2);
+  }
+  li:last-child {
+    border-bottom: 0;
+    padding-bottom: 0;
+  }
+}
+.recipe-list__link {
+  display: inline-block;
+  font: 700 var(--text-body)/1.45 var(--font-sans);
+  color: var(--color-accent);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.2em;
+}
+.recipe-list__link:focus-visible {
+  outline: var(--focus-width) solid var(--color-focus);
+  outline-offset: var(--focus-offset);
+}
+.recipe-list__statement {
+  font: var(--text-body)/1.55 var(--font-serif);
+  color: var(--color-ink);
+}
+.recipe-list__meta {
+  font: var(--text-small)/1.45 var(--font-sans);
+  color: var(--color-ink-muted);
+}
+.recipe-authorship {
+  display: grid;
+  gap: var(--space-3);
+  margin: 0;
+  border-top: 1px solid var(--color-border);
+  padding-top: var(--space-3);
+}
+.recipe-authorship__row {
+  display: grid;
+  grid-template-columns: minmax(0, 10rem) minmax(0, 1fr);
+  gap: var(--space-2) var(--space-4);
+  padding-bottom: var(--space-3);
+  border-bottom: 1px solid var(--color-border);
+  dt {
+    margin: 0;
+    font: 600 var(--text-caption)/1.5 var(--font-sans);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-ink-muted);
+  }
+  dd {
+    margin: 0;
+    min-width: 0;
+    font: var(--text-body)/1.5 var(--font-serif);
+  }
+}
+.reading .recipe-period {
+  margin: 0 0 var(--space-4);
+  font: var(--text-small)/1.5 var(--font-sans);
+  color: var(--color-ink-muted);
+  strong {
+    color: var(--color-ink);
+  }
+}
+.recipe-sequence {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+.recipe-sequence__column {
+  min-width: 0;
+  h3 {
+    margin: 0 0 var(--space-2);
+    font: 700 var(--text-small)/1.4 var(--font-sans);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--color-ink-muted);
+  }
 }
 .continuous-reading {
   margin: 0 0 2.5rem;
@@ -407,6 +562,10 @@ small {
   .facts div {
     flex-basis: 4.5rem;
     padding-inline: 0.5rem;
+  }
+  .recipe-authorship__row,
+  .recipe-sequence {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 

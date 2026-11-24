@@ -63,7 +63,13 @@ describe('world map queries', () => {
               placeCategory: 'country' as const,
               isoAlpha2: 'BR',
               isoNumeric: '076',
-              coordinates: { lat: -14.235, lon: -51.9253 },
+              coordinates: {
+                lat: -14.235,
+                lon: -51.9253,
+                source: 'Wikidata (P625)',
+                url: 'https://www.wikidata.org/wiki/Q155',
+                retrievedAt: '2026-11-23',
+              },
               countryProfile: {
                 officialName: 'República Federativa do Brasil',
                 territorialScope: 'Escopo 1988.',
@@ -86,7 +92,13 @@ describe('world map queries', () => {
               placeCategory: 'country' as const,
               isoAlpha2: 'DE',
               isoNumeric: '276',
-              coordinates: { lat: 51.1657, lon: 10.4515 },
+              coordinates: {
+                lat: 51.1657,
+                lon: 10.4515,
+                source: 'Wikidata (P625)',
+                url: 'https://www.wikidata.org/wiki/Q183',
+                retrievedAt: '2026-11-23',
+              },
             },
             {
               id: 'wiki-topic-alemanha-nazista',
@@ -106,7 +118,13 @@ describe('world map queries', () => {
               sections: [{ heading: 'Resumo', paragraphs: ['Texto.'] }],
               kind: 'place' as const,
               placeCategory: 'country' as const,
-              coordinates: { lat: 52.51, lon: 13.38 },
+              coordinates: {
+                lat: 52.51,
+                lon: 13.38,
+                source: 'Wikidata (P625)',
+                url: 'https://www.wikidata.org/wiki/Q7318',
+                retrievedAt: '2026-11-23',
+              },
             },
             {
               id: 'regime-brazil-constitution-1988',
@@ -302,7 +320,13 @@ describe('world map queries', () => {
       revision: 1,
       sections: [{ heading: 'Resumo', paragraphs: ['Texto.'] }],
       kind: 'place' as const,
-      coordinates: { lat: -14.235, lon: -51.9253 },
+      coordinates: {
+        lat: -14.235,
+        lon: -51.9253,
+        source: 'Wikidata (P625)',
+        url: 'https://www.wikidata.org/wiki/Q155',
+        retrievedAt: '2026-11-23',
+      },
     };
     const graph = {
       id: 'knowledge-graph-atlas',
@@ -374,5 +398,78 @@ describe('world map queries', () => {
     expect(brazil).toHaveLength(2);
     const country = brazil.find((item) => item.layer === 'country');
     expect(country?.memberSlugs).toEqual(['brasil', 'brasil-wikipedia']);
+    expect(country?.coordinates).toEqual({
+      lat: -14.235,
+      lon: -51.9253,
+      source: 'Wikidata (P625)',
+      url: 'https://www.wikidata.org/wiki/Q155',
+      retrievedAt: '2026-11-23',
+    });
+  });
+
+  it('excludes places without verified coordinates even when they carry an ISO code', () => {
+    const base = {
+      aliases: [],
+      context: 'Contexto.',
+      uncertainty: 'low' as const,
+      revision: 1,
+      sections: [{ heading: 'Resumo', paragraphs: ['Texto.'] }],
+      temporalExtent: null,
+      kind: 'place' as const,
+    };
+    const graph = {
+      id: 'knowledge-graph-atlas',
+      version: '1.1.0',
+      updatedAt: '2026-11-23',
+      atlases: [
+        {
+          id: 'atlas-teste',
+          slug: 'teste',
+          title: 'Teste',
+          description: 'Atlas de teste.',
+          version: '1.0.0',
+          updatedAt: '2026-11-23',
+          entityIds: [],
+          sources: [],
+          evidences: [],
+          citations: [],
+          reviews: [],
+          assetLicenses: [],
+          claims: [],
+          learningPaths: [],
+          relations: [],
+          entities: [
+            {
+              ...base,
+              id: 'country-no-coords',
+              slug: 'pais-sem-coord',
+              title: 'País sem coordenada',
+              summary: 'Registro sem coordenadas.',
+              placeType: 'country' as const,
+              placeCategory: 'country' as const,
+              isoAlpha2: 'UY',
+              isoNumeric: '858',
+            },
+            {
+              ...base,
+              id: 'place-no-coords',
+              slug: 'lugar-sem-coord',
+              title: 'Lugar sem coordenada',
+              summary: 'Sítio sem coordenadas.',
+              placeCategory: 'site' as const,
+            },
+          ],
+        },
+      ],
+    } as unknown as KnowledgeGraph;
+
+    const model = buildWorldMapModel(graph, [
+      { isoNumeric: '858', name: 'Uruguay', cx: 340, cy: 330, lat: -32.8, lon: -56.0 },
+    ]);
+
+    expect(model.territories).toHaveLength(0);
+    for (const entity of graph.atlases[0].entities) {
+      expect(mapQueryParamsForEntity(entity, graph)).toBeNull();
+    }
   });
 });

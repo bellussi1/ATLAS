@@ -464,6 +464,11 @@
   font-family: var(--font-numeric);
   font-variant-numeric: tabular-nums;
 }
+.desk-ref__source a {
+  color: var(--color-ink);
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
 
 @media (max-width: 62rem) {
   .detail__collapse {
