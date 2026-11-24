@@ -23,6 +23,43 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.15.0',
+    date: '24/11/2026',
+    isoDate: '2026-11-24',
+    title: 'Edições brasileiras nas leituras, dossiê do conservadorismo e novos itinerários',
+    summary:
+      'Suporte estruturado a edições brasileiras verificadas no roteiro de leitura, levantamento de 24 obras em marxismo e liberalismo, dossiê completo em rascunho de conservadorismo, revisão de fontes de trabalhismo e 2 novos itinerários.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.15.0',
+    sections: [
+      {
+        title: 'Novidades',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Exibição de edições brasileiras verificadas (editora, tradução, ano e ligação de catálogo) nos cartões do roteiro de leitura (#32).',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Conteúdo',
+        items: [
+          {
+            scope: 'Leituras',
+            text: '24 obras mapeadas com edição brasileira e aprofundamento Brasil/América Latina em Marxismo e Liberalismo (#8, #32); dossiê em rascunho de Conservadorismo em 12 capítulos (#6).',
+            route: '/leituras',
+          },
+          {
+            scope: 'Itinerários',
+            text: 'Revisão documental do itinerário sobre trabalhismo e Estado social (#92) e publicação de dois novos percursos sobre constituições e regimes históricos (#119).',
+            route: '/itinerarios',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.14.0',
     date: '24/11/2026',
     isoDate: '2026-11-24',
