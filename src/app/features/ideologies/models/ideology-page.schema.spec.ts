@@ -14,6 +14,7 @@ import { canonicalChapters, legacyChapterAnchors } from './ideology-chapters';
 import {
   ideologyGraphSchema,
   ideologyPageSchema,
+  type PageBlock,
   validateIdeologyDossier,
 } from './ideology-page.schema';
 
@@ -286,5 +287,48 @@ describe('seeded positions estimates', () => {
     expect(axis('person-rosa-luxemburg', 'revolucao')).toMatchObject({ status: 'indicativa' });
     expect(axis('person-vladimir-lenin', 'revolucao')).toMatchObject({ status: 'indicativa' });
     expect(estimateEntity(claims, 'person-karl-marx')).toHaveLength(6);
+  });
+});
+
+describe('reading-path brazilianEdition schema (#32)', () => {
+  it('accepts verified available and unavailable Brazilian editions and rejects available without sourceUrl', () => {
+    const valid = structuredClone(marxismo);
+    const readingBlock = valid.chapters
+      .find((c) => c.id === 'leituras')
+      ?.blocks.find((b) => b.type === 'reading-path') as
+      Extract<PageBlock, { type: 'reading-path' }> | undefined;
+    expect(readingBlock).toBeDefined();
+    if (!readingBlock) return;
+
+    readingBlock.works[0].brazilianEdition = {
+      status: 'available',
+      publisher: 'Boitempo',
+      translator: 'Álvaro Pina e Ivana Jinkings',
+      year: '2010',
+      sourceUrl: 'https://www.boitempoeditorial.com.br/',
+      sourceLabel: 'Catálogo Boitempo',
+      review: 'assistant',
+    };
+    readingBlock.works[1].brazilianEdition = {
+      status: 'unavailable',
+      note: 'Sem edição brasileira comercial verificada.',
+      review: 'assistant',
+    };
+    expect(ideologyPageSchema.safeParse(valid).success).toBe(true);
+
+    const missingSource = structuredClone(valid);
+    const brokenBlock = missingSource.chapters
+      .find((c) => c.id === 'leituras')
+      ?.blocks.find((b) => b.type === 'reading-path') as
+      Extract<PageBlock, { type: 'reading-path' }> | undefined;
+    if (brokenBlock) {
+      brokenBlock.works[0].brazilianEdition = {
+        status: 'available',
+        publisher: 'Boitempo',
+        year: '2010',
+        sourceLabel: 'Catálogo Boitempo',
+      } as never;
+    }
+    expect(ideologyPageSchema.safeParse(missingSource).success).toBe(false);
   });
 });

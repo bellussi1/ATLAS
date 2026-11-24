@@ -54,9 +54,7 @@
       "question": "O que um governo pode legitimamente exigir de você?",
       "bridge": "Para entender essas respostas, comece pelos textos e revoluções que as formularam.",
       "gap": null,
-      "sourceIds": [
-        "source-sep-liberalism"
-      ],
+      "sourceIds": ["source-sep-liberalism"],
       "id": "introducao",
       "anchor": "introducao",
       "title": "Liberdade contra o poder",
@@ -74,20 +72,14 @@
         "question": "Por que a pergunta liberal é sobre limites do poder, e não apenas sobre liberdade individual?",
         "answer": "Porque a tradição nasce da pergunta sobre por que obedecer e até onde o governo pode ir; a liberdade individual é uma das respostas, junto com consentimento, direitos e limites institucionais.",
         "rationale": "Distinga a pergunta fundadora das respostas que ela recebe.",
-        "sourceIds": [
-          "source-sep-liberalism"
-        ]
+        "sourceIds": ["source-sep-liberalism"]
       }
     },
     {
       "question": "Que problemas os primeiros liberais tentavam resolver?",
       "bridge": "Dessas obras saem os princípios que atravessam a tradição.",
       "gap": null,
-      "sourceIds": [
-        "source-sep-locke-political",
-        "source-sep-montesquieu",
-        "source-sep-smith"
-      ],
+      "sourceIds": ["source-sep-locke-political", "source-sep-montesquieu", "source-sep-smith"],
       "id": "origens",
       "anchor": "origens",
       "title": "Contratos, poderes e comércio",
@@ -104,11 +96,7 @@
         {
           "type": "entities",
           "mode": "thinkers",
-          "entityIds": [
-            "person-john-locke",
-            "person-montesquieu",
-            "person-adam-smith"
-          ],
+          "entityIds": ["person-john-locke", "person-montesquieu", "person-adam-smith"],
           "notes": {
             "person-john-locke": "Fundamenta o governo no consentimento e nos direitos naturais.",
             "person-montesquieu": "Propõe separar poderes para proteger a liberdade política.",
@@ -120,19 +108,14 @@
         "question": "Como Locke liga consentimento, propriedade e direito de resistência?",
         "answer": "O poder político existe para proteger vida, liberdade e propriedade; se viola essa finalidade, perde legitimidade, e o consentimento dos governados fundamenta o direito de resistência.",
         "rationale": "Reconstrua a cadeia de argumentos, não apenas o nome do autor.",
-        "sourceIds": [
-          "source-sep-locke-political"
-        ]
+        "sourceIds": ["source-sep-locke-political"]
       }
     },
     {
       "question": "O que torna um governo legítimo?",
       "bridge": "Esses compromissos dependem de conceitos que descrevem como a sociedade funciona.",
       "gap": null,
-      "sourceIds": [
-        "source-sep-liberalism",
-        "source-sep-liberty"
-      ],
+      "sourceIds": ["source-sep-liberalism", "source-sep-liberty"],
       "id": "principios",
       "anchor": "principios",
       "title": "Limites ao poder",
@@ -158,13 +141,8 @@
               "paragraphs": [
                 "No Segundo tratado, Locke sustenta que as pessoas têm direitos à vida, à liberdade e à propriedade anteriores ao governo, e que instituem a autoridade política para protegê-los. Um governo que os viola pode ser resistido."
               ],
-              "sourceIds": [
-                "source-locke-two-treatises",
-                "source-sep-locke-political"
-              ],
-              "entityIds": [
-                "person-john-locke"
-              ],
+              "sourceIds": ["source-locke-two-treatises", "source-sep-locke-political"],
+              "entityIds": ["person-john-locke"],
               "classification": "tese atribuída"
             },
             {
@@ -175,13 +153,8 @@
               "paragraphs": [
                 "Em O espírito das leis, Montesquieu argumenta que a liberdade política depende de que nenhum poder concentre as funções de fazer leis, executá-las e julgar."
               ],
-              "sourceIds": [
-                "source-montesquieu-esprit",
-                "source-sep-montesquieu"
-              ],
-              "entityIds": [
-                "person-montesquieu"
-              ],
+              "sourceIds": ["source-montesquieu-esprit", "source-sep-montesquieu"],
+              "entityIds": ["person-montesquieu"],
               "classification": "tese atribuída"
             },
             {
@@ -192,13 +165,8 @@
               "paragraphs": [
                 "Em Sobre a liberdade, Mill defende ampla liberdade de pensamento, expressão e modos de vida, e restringe a interferência social aos casos de dano a terceiros."
               ],
-              "sourceIds": [
-                "source-mill-on-liberty",
-                "source-sep-mill"
-              ],
-              "entityIds": [
-                "person-john-stuart-mill"
-              ],
+              "sourceIds": ["source-mill-on-liberty", "source-sep-mill"],
+              "entityIds": ["person-john-stuart-mill"],
               "classification": "tese atribuída"
             }
           ]
@@ -208,9 +176,7 @@
         "question": "Quais são os três compromissos liberais e por que eles podem entrar em tensão?",
         "answer": "Consentimento e direitos, poder dividido e limitação da esfera individual; a tensão aparece quando a proteção da liberdade exige intervenção ou quando a maioria pressiona direitos.",
         "rationale": "Compare princípios e localize seus conflitos.",
-        "sourceIds": [
-          "source-sep-liberalism"
-        ],
+        "sourceIds": ["source-sep-liberalism"],
         "revisit": [
           {
             "entityId": "person-john-locke",
@@ -223,10 +189,7 @@
       "question": "Liberdade de quê, e para quê?",
       "bridge": "Antes de ver quem as defendeu, situe essas ideias no tempo.",
       "gap": null,
-      "sourceIds": [
-        "source-sep-liberalism",
-        "source-sep-liberty"
-      ],
+      "sourceIds": ["source-sep-liberalism", "source-sep-liberty"],
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Mercado, maioria e liberdade",
@@ -252,14 +215,8 @@
               "paragraphs": [
                 "Smith explica o crescimento da riqueza pela divisão do trabalho, limitada pela extensão do mercado. Ele também defendia educação pública e criticava monopólios e acordos entre comerciantes."
               ],
-              "sourceIds": [
-                "source-smith-wealth",
-                "source-sep-smith"
-              ],
-              "entityIds": [
-                "person-adam-smith",
-                "work-wealth-of-nations"
-              ],
+              "sourceIds": ["source-smith-wealth", "source-sep-smith"],
+              "entityIds": ["person-adam-smith", "work-wealth-of-nations"],
               "classification": "tese atribuída"
             },
             {
@@ -270,13 +227,8 @@
               "paragraphs": [
                 "Tocqueville admirou a igualdade de condições nos Estados Unidos, mas alertou que a maioria pode exercer um poder difuso sobre o pensamento e os costumes."
               ],
-              "sourceIds": [
-                "source-tocqueville-democracy",
-                "source-sep-tocqueville"
-              ],
-              "entityIds": [
-                "person-alexis-de-tocqueville"
-              ],
+              "sourceIds": ["source-tocqueville-democracy", "source-sep-tocqueville"],
+              "entityIds": ["person-alexis-de-tocqueville"],
               "classification": "tese atribuída"
             },
             {
@@ -287,13 +239,8 @@
               "paragraphs": [
                 "Berlin distingue a liberdade negativa, ausência de interferência, da positiva, autogoverno. Ele alerta que a segunda pode justificar coerção em nome do verdadeiro interesse das pessoas."
               ],
-              "sourceIds": [
-                "source-berlin-two-concepts",
-                "source-sep-liberty"
-              ],
-              "entityIds": [
-                "person-isaiah-berlin"
-              ],
+              "sourceIds": ["source-berlin-two-concepts", "source-sep-liberty"],
+              "entityIds": ["person-isaiah-berlin"],
               "classification": "tese atribuída"
             }
           ]
@@ -303,9 +250,7 @@
         "question": "Como a divisão do trabalho produz riqueza e, ao mesmo tempo, dependência e desigualdade em Smith?",
         "answer": "A divisão aumenta a produtividade e a cooperação, mas especializa os trabalhadores, cria dependência mútua e distribui de forma desigual os ganhos.",
         "rationale": "Reconheça um efeito ambivalente, não uma virtude ou um defeito único.",
-        "sourceIds": [
-          "source-sep-liberalism"
-        ]
+        "sourceIds": ["source-sep-liberalism"]
       }
     },
     {
@@ -421,10 +366,7 @@
                 "source-mill-on-liberty",
                 "source-sep-liberalism"
               ],
-              "entityIds": [
-                "person-alexis-de-tocqueville",
-                "person-john-stuart-mill"
-              ],
+              "entityIds": ["person-alexis-de-tocqueville", "person-john-stuart-mill"],
               "classification": "interpretação"
             },
             {
@@ -436,12 +378,8 @@
                 "Autores como T. H. Green e L. T. Hobhouse argumentaram que a liberdade não é só ausência de coerção: depende de condições materiais que o Estado pode garantir.",
                 "Esse liberalismo social, ou novo liberalismo, dialogou com reformas trabalhistas e com a economia de Keynes, e afastou-se do laissez-faire."
               ],
-              "sourceIds": [
-                "source-sep-liberalism"
-              ],
-              "entityIds": [
-                "ideology-social-liberalism"
-              ],
+              "sourceIds": ["source-sep-liberalism"],
+              "entityIds": ["ideology-social-liberalism"],
               "classification": "interpretação"
             },
             {
@@ -458,10 +396,7 @@
                 "source-mont-pelerin-1947",
                 "source-berlin-two-concepts"
               ],
-              "entityIds": [
-                "person-friedrich-hayek",
-                "person-isaiah-berlin"
-              ],
+              "entityIds": ["person-friedrich-hayek", "person-isaiah-berlin"],
               "classification": "tese atribuída"
             },
             {
@@ -477,9 +412,7 @@
                 "liberalism-source-wikipedia-ideology-neoliberalism",
                 "source-sep-liberalism"
               ],
-              "entityIds": [
-                "ideology-neoliberalism"
-              ],
+              "entityIds": ["ideology-neoliberalism"],
               "classification": "alegação empírica"
             }
           ]
@@ -490,9 +423,7 @@
         "question": "Por que a periodização do liberalismo não é uma sucessão de doutrinas que se substituem?",
         "answer": "Porque clássico, social e neoliberal convivem e disputam o mesmo vocabulário; a periodização destaca ênfases históricas, não o desaparecimento das correntes anteriores.",
         "rationale": "Diferencie periodização didática de substituição histórica.",
-        "sourceIds": [
-          "source-sep-liberalism"
-        ]
+        "sourceIds": ["source-sep-liberalism"]
       }
     },
     {
@@ -544,9 +475,7 @@
         "question": "Compare a liberdade em Mill e Berlin: o que muda na preocupação central?",
         "answer": "Mill investiga os limites da maioria sobre o indivíduo; Berlin distingue liberdade negativa e positiva e alerta para os riscos de ambas. A pergunta se desloca da tirania da maioria para a natureza da liberdade.",
         "rationale": "Compare duas formulações do mesmo valor.",
-        "sourceIds": [
-          "source-sep-liberalism"
-        ]
+        "sourceIds": ["source-sep-liberalism"]
       }
     },
     {
@@ -583,12 +512,8 @@
               "paragraphs": [
                 "Enfatiza direitos individuais, Estado de direito e comércio livre. Diverge internamente sobre quanto o Estado deve fazer além de proteger direitos."
               ],
-              "sourceIds": [
-                "source-sep-liberalism"
-              ],
-              "entityIds": [
-                "ideology-classical-liberalism"
-              ],
+              "sourceIds": ["source-sep-liberalism"],
+              "entityIds": ["ideology-classical-liberalism"],
               "classification": "interpretação"
             },
             {
@@ -599,13 +524,8 @@
               "paragraphs": [
                 "Defende educação, saúde e proteção social como meios de ampliar a liberdade real, sem abandonar direitos civis e políticos."
               ],
-              "sourceIds": [
-                "source-sep-liberalism"
-              ],
-              "entityIds": [
-                "ideology-social-liberalism",
-                "person-john-stuart-mill"
-              ],
+              "sourceIds": ["source-sep-liberalism"],
+              "entityIds": ["ideology-social-liberalism", "person-john-stuart-mill"],
               "classification": "interpretação"
             },
             {
@@ -620,10 +540,7 @@
                 "liberalism-source-wikipedia-ideology-neoliberalism",
                 "source-hayek-road"
               ],
-              "entityIds": [
-                "ideology-neoliberalism",
-                "person-friedrich-hayek"
-              ],
+              "entityIds": ["ideology-neoliberalism", "person-friedrich-hayek"],
               "classification": "interpretação"
             }
           ]
@@ -646,9 +563,7 @@
         "question": "O que distingue liberalismo clássico, social e neoliberal?",
         "answer": "O clássico desconfia do Estado e valoriza o mercado; o social aceita intervenção para garantir liberdade efetiva; o neoliberal reforça o mercado e critica o planejamento estatal.",
         "rationale": "Compare as três correntes cartografadas pelo critério de intervenção e liberdade efetiva.",
-        "sourceIds": [
-          "source-sep-liberalism"
-        ],
+        "sourceIds": ["source-sep-liberalism"],
         "revisit": [
           {
             "entityId": "person-john-stuart-mill",
@@ -661,12 +576,20 @@
     {
       "question": "Em que cidades essas ideias viraram instituições?",
       "bridge": "As experiências concretas também expõem os limites e as críticas ao liberalismo.",
-      "gap": "O acervo ainda não registra coordenadas verificadas; por isso não há mapa. O caso brasileiro foi incluído como interpretação historiográfica, não como comparação exaustiva.",
+      "gap": "O recorte inclui o caso brasileiro e experiências latino-americanas (Argentina oitocentista e Chile), mantendo como lacuna declarada a comparação exaustiva com Ásia, África e demais tradições da América Latina (como México e Colômbia).",
       "sourceIds": [
         "source-sep-liberalism",
         "source-lib-carvalho-ordem",
         "source-lib-escravidao",
-        "source-lib-cf88"
+        "source-lib-cf88",
+        "src-lote2-04",
+        "src-lote2-05",
+        "src-lote2-16",
+        "source-lib-nabuco-abolicionismo",
+        "source-lib-alberdi-bases",
+        "source-lib-chile-neoliberalismo-mc",
+        "source-lib-chile-constitucion-1980-bcn",
+        "source-lib-chile-hybris-2021"
       ],
       "id": "experiencias",
       "anchor": "experiencias",
@@ -676,7 +599,7 @@
       "minutes": 1,
       "narrative": [
         "A tradição se disputa em lugares concretos: a Inglaterra das revoluções, a Escócia do Iluminismo, a França absolutista e os Estados Unidos da Constituição.",
-        "O recorte situa a tradição no espaço, sem mapa completo nem coordenadas verificadas.",
+        "O recorte situa a tradição no espaço, sem sugerir um mapa completo; experiências em outras regiões seguem como lacunas declaradas.",
         "No Brasil, o liberalismo foi apropriado por elites que defendiam direitos individuais e representação ao mesmo tempo que preservavam a escravidão e o poder centralizado. A Constituição de 1824 combinou direitos e poder moderador; a abolição e a República ampliaram a cidadania de forma excludente. A Constituição de 1988 retomou liberdades individuais e acrescentou direitos sociais, em uma linguagem que não é apenas liberal."
       ],
       "blocks": [
@@ -692,13 +615,8 @@
               "paragraphs": [
                 "A Revolução Gloriosa e a Declaração de Direitos de 1689 limitaram a Coroa. Locke voltou do exílio e publicou os Dois tratados no mesmo ano."
               ],
-              "sourceIds": [
-                "source-sep-locke-political"
-              ],
-              "entityIds": [
-                "event-glorious-revolution",
-                "person-john-locke"
-              ],
+              "sourceIds": ["source-sep-locke-political"],
+              "entityIds": ["event-glorious-revolution", "person-john-locke"],
               "classification": "alegação empírica"
             },
             {
@@ -709,12 +627,8 @@
               "paragraphs": [
                 "Smith lecionou filosofia moral em Glasgow antes de publicar A riqueza das nações (Londres, 1776)."
               ],
-              "sourceIds": [
-                "source-sep-smith"
-              ],
-              "entityIds": [
-                "person-adam-smith"
-              ],
+              "sourceIds": ["source-sep-smith"],
+              "entityIds": ["person-adam-smith"],
               "classification": "alegação empírica"
             },
             {
@@ -725,12 +639,8 @@
               "paragraphs": [
                 "A Declaração de 1776 e a Constituição de 1787 incorporaram linguagem de direitos e separação de poderes, convivendo com a escravidão."
               ],
-              "sourceIds": [
-                "liberalism-source-wikipedia-event-american-revolution"
-              ],
-              "entityIds": [
-                "event-american-revolution"
-              ],
+              "sourceIds": ["liberalism-source-wikipedia-event-american-revolution"],
+              "entityIds": ["event-american-revolution"],
               "classification": "alegação empírica"
             },
             {
@@ -745,9 +655,7 @@
                 "liberalism-source-wikipedia-event-french-revolution",
                 "source-burke-reflections"
               ],
-              "entityIds": [
-                "event-french-revolution"
-              ],
+              "entityIds": ["event-french-revolution"],
               "classification": "alegação empírica"
             },
             {
@@ -758,31 +666,54 @@
               "paragraphs": [
                 "A reunião de abril de 1947 fundou a Mont Pelerin Society, que se tornou uma rede internacional de economistas e intelectuais liberais."
               ],
-              "sourceIds": [
-                "source-mont-pelerin-1947"
-              ],
-              "entityIds": [
-                "person-friedrich-hayek"
-              ],
+              "sourceIds": ["source-mont-pelerin-1947"],
+              "entityIds": ["person-friedrich-hayek"],
               "classification": "alegação empírica"
             },
             {
               "id": "lib-place-brazil",
               "title": "Brasil: liberalismo, escravidão e Constituição",
-              "kicker": "Império · 1824–1988",
+              "kicker": "Império e República · 1824–1988",
               "summary": "O liberalismo brasileiro combinou direitos individuais, exclusão e, depois, direitos sociais.",
               "paragraphs": [
-                "A Constituição de 1824 organizou um Império constitucional com direitos individuais, eleições restritas e poder moderador. A historiografia mostra que o liberalismo imperial conviveu com a escravidão e com um Estado centralizado.",
+                "A Constituição de 1824 organizou um Império constitucional com garantias individuais, eleições censitárias e Poder Moderador. A historiografia mostra que o liberalismo imperial conviveu com a escravidão e com um Estado centralizado; em O Abolicionismo (1883), Joaquim Nabuco denunciou o cativeiro como deformação estrutural das instituições representativas.",
+                "[conferência de IA] Após 1889, Rui Barbosa atuou na revisão da Constituição de 1891 — que instituiu o federalismo, a separação entre Estado e Igreja e o habeas corpus (Art. 72), ao mesmo tempo em que o Art. 70 excluía analfabetos e mendigos do alistamento eleitoral.",
                 "A Constituição de 1988 inscreveu direitos individuais e sociais no mesmo texto. O debate brasileiro posterior não opõe liberalismo e direitos sociais de forma abstrata: discute alcance, financiamento e efetividade."
               ],
               "sourceIds": [
                 "source-lib-carvalho-ordem",
                 "source-lib-escravidao",
-                "source-lib-cf88"
+                "source-lib-cf88",
+                "src-lote2-04",
+                "src-lote2-05",
+                "src-lote2-16",
+                "source-lib-nabuco-abolicionismo"
               ],
               "entityIds": [
+                "work-constituicao-brasileira-de-1824",
+                "work-constituicao-brasileira-de-1891",
+                "person-rui-barbosa",
+                "person-joaquim-nabuco",
                 "article-constituicao-1988"
               ],
+              "classification": "interpretação"
+            },
+            {
+              "id": "lib-place-latin-america",
+              "title": "América Latina: constitucionalismo oitocentista e laboratório chileno",
+              "kicker": "Cone Sul · 1852–1990",
+              "summary": "O liberalismo latino-americano combinou constituições republicanas com Executivos fortes no século XIX e reformas neoliberais sob ditadura no Chile.",
+              "paragraphs": [
+                "[conferência de IA] Em Bases y puntos de partida (1852), Juan Bautista Alberdi influenciou a Constituição argentina de 1853 ao defender garantias civis, livre comércio e imigração combinados a um Poder Executivo forte contra guerras civis regionais — arranjo que a historiografia também aponta como associado à consolidação oligárquica.",
+                "[conferência de IA] No século XX, a partir do convênio de 1955 entre a Universidad Católica de Chile e a Universidade de Chicago e do programa El Ladrillo (1972–1973), o regime militar chileno implementou privatizações, abertura comercial e o princípio econômico de subsidiariedade inscrito na Constituição de 1980, gerando controvérsia duradoura com a garantia de direitos sociais."
+              ],
+              "sourceIds": [
+                "source-lib-alberdi-bases",
+                "source-lib-chile-neoliberalismo-mc",
+                "source-lib-chile-constitucion-1980-bcn",
+                "source-lib-chile-hybris-2021"
+              ],
+              "entityIds": ["wiki-topic-chile", "wiki-topic-argentina"],
               "classification": "interpretação"
             }
           ]
@@ -793,9 +724,7 @@
         "question": "Como Inglaterra, Escócia, França e Estados Unidos disputam o liberalismo de formas diferentes?",
         "answer": "Cada lugar coloca problemas institucionais distintos, como revoluções, Iluminismo, absolutismo e constituição; a tradição responde a esses contextos, não a uma essência única.",
         "rationale": "Relacione instituições e conjunturas nacionais à tradição.",
-        "sourceIds": [
-          "source-sep-liberalism"
-        ]
+        "sourceIds": ["source-sep-liberalism"]
       }
     },
     {
@@ -839,13 +768,8 @@
                   "Em Dois conceitos de liberdade (1958), Berlin distingue duas perguntas: qual é a área em que alguém pode agir sem interferência, e quem ou o que controla suas ações. Ele vê na segunda resposta, a do autodomínio, um risco: dividir a pessoa num eu “superior” e outro “inferior” permitiria coagir alguém em nome do que seria seu verdadeiro interesse.",
                   "Como avaliar: separar a distinção conceitual do alerta político que Berlin formula no contexto da Guerra Fria, que a enciclopédia registra."
                 ],
-                "sourceIds": [
-                  "source-berlin-two-concepts",
-                  "source-sep-liberty"
-                ],
-                "entityIds": [
-                  "person-isaiah-berlin"
-                ],
+                "sourceIds": ["source-berlin-two-concepts", "source-sep-liberty"],
+                "entityIds": ["person-isaiah-berlin"],
                 "classification": "tese atribuída"
               },
               "criticism": {
@@ -857,9 +781,7 @@
                   "Em What’s Wrong with Negative Liberty (1979), Charles Taylor contrapõe um “conceito de oportunidade”, centrado no que a pessoa pode fazer, a um “conceito de exercício”, centrado em agir de fato segundo escolhas próprias. Para ele, a versão negativa deixa de fora essa segunda dimensão.",
                   "Como criticar com rigor: identificar qual premissa é contestada (o que conta como obstáculo, e se obstáculos internos contam) em vez de reduzir a posição de Berlin à defesa de um mercado sem regras."
                 ],
-                "sourceIds": [
-                  "source-sep-liberty"
-                ],
+                "sourceIds": ["source-sep-liberty"],
                 "entityIds": [],
                 "classification": "interpretação"
               },
@@ -872,9 +794,7 @@
                   "A enciclopédia registra a proposta de Gerald MacCallum: liberdade é sempre a de um agente, livre de certos obstáculos, para fazer ou ser algo. Nessa leitura, negativos e positivos divergem sobre o que conta como agente, obstáculo e fim, e não sobre dois conceitos opostos.",
                   "Eric Nelson (2005) argumenta, além disso, que autores classificados como positivos também definiam liberdade como ausência de restrições. Não se apresenta aqui uma réplica direta de Berlin a Taylor: ela não foi incorporada ao recorte."
                 ],
-                "sourceIds": [
-                  "source-sep-liberty"
-                ],
+                "sourceIds": ["source-sep-liberty"],
                 "entityIds": [],
                 "classification": "interpretação"
               },
@@ -887,9 +807,7 @@
                   "O debate é conceitual. Avaliar políticas concretas (tributação, assistência, regulação) exige evidência empírica específica, que este recorte não apresenta.",
                   "Há ainda uma terceira posição, republicana (Pettit, Skinner), que define liberdade como ausência de dominação. A enciclopédia registra que segue em aberto se ela constitui de fato um terceiro conceito."
                 ],
-                "sourceIds": [
-                  "source-sep-liberty"
-                ],
+                "sourceIds": ["source-sep-liberty"],
                 "entityIds": [],
                 "classification": "limitação editorial"
               }
@@ -908,12 +826,8 @@
               "paragraphs": [
                 "Nas Reflexões sobre a Revolução na França, Burke critica a pretensão de reconstruir a sociedade a partir de princípios racionais e direitos universais."
               ],
-              "sourceIds": [
-                "source-burke-reflections"
-              ],
-              "entityIds": [
-                "event-french-revolution"
-              ],
+              "sourceIds": ["source-burke-reflections"],
+              "entityIds": ["event-french-revolution"],
               "classification": "tese atribuída"
             },
             {
@@ -924,12 +838,8 @@
               "paragraphs": [
                 "Marx distingue emancipação política e emancipação humana e vê nos direitos do homem a proteção do indivíduo egoísta, separado da comunidade. A crítica antecipa o debate posterior entre liberalismo e socialismo."
               ],
-              "sourceIds": [
-                "source-marx-jewish-question"
-              ],
-              "entityIds": [
-                "person-karl-marx"
-              ],
+              "sourceIds": ["source-marx-jewish-question"],
+              "entityIds": ["person-karl-marx"],
               "classification": "tese atribuída"
             },
             {
@@ -940,9 +850,7 @@
               "paragraphs": [
                 "Em A grande transformação, Polanyi argumenta que o mercado autorregulado do século XIX nunca existiu sem intervenção estatal e gerou contramovimentos sociais."
               ],
-              "sourceIds": [
-                "source-polanyi-transformation"
-              ],
+              "sourceIds": ["source-polanyi-transformation"],
               "entityIds": [],
               "classification": "tese atribuída"
             },
@@ -954,9 +862,7 @@
               "paragraphs": [
                 "Autores como Michael Sandel, Alasdair MacIntyre, Charles Taylor e Michael Walzer criticaram a concepção liberal de pessoa e de neutralidade do Estado; liberais responderam distinguindo teoria política e metafísica."
               ],
-              "sourceIds": [
-                "source-sep-communitarianism"
-              ],
+              "sourceIds": ["source-sep-communitarianism"],
               "entityIds": [],
               "classification": "interpretação"
             }
@@ -968,9 +874,7 @@
         "question": "Por que a crítica de Berlin à liberdade positiva é interna ao liberalismo, e não apenas uma crítica externa?",
         "answer": "Porque Berlin reconhece a liberdade positiva como parte da tradição, mas mostra o risco de que um ideal de autonomia justifique coerção; a crítica vem dos próprios valores liberais.",
         "rationale": "Examine uma objeção que nasce dos próprios valores liberais.",
-        "sourceIds": [
-          "source-berlin-two-concepts"
-        ],
+        "sourceIds": ["source-berlin-two-concepts"],
         "revisit": [
           {
             "entityId": "person-john-stuart-mill",
@@ -1010,9 +914,7 @@
         "question": "O que separa liberalismo de republicanismo, conservadorismo e socialismo?",
         "answer": "Compartilham perguntas sobre liberdade, ordem e igualdade, mas divergem sobre consentimento, mercado, tradição e intervenção; a comparação não deve transformar diálogo em fusão.",
         "rationale": "Compare tradições por suas respostas, não por rótulos.",
-        "sourceIds": [
-          "source-lib-cf88"
-        ],
+        "sourceIds": ["source-lib-cf88"],
         "revisit": [
           {
             "entityId": "ideology-classical-liberalism",
@@ -1050,7 +952,17 @@
               "theme": "Estado e direitos",
               "why": "Consentimento, propriedade e direito de resistência em linguagem direta.",
               "kind": "primária",
-              "entityId": "person-john-locke"
+              "entityId": "person-john-locke",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Segundo tratado sobre o governo civil",
+                "publisher": "Edipro",
+                "translator": "Marsely de Marco Dantas",
+                "year": "2014",
+                "sourceUrl": "https://edipro.com.br/livro/segundo-tratado-sobre-o-governo-civil/",
+                "sourceLabel": "Edipro",
+                "review": "assistant"
+              }
             },
             {
               "title": "Sobre a liberdade",
@@ -1061,7 +973,17 @@
               "theme": "Liberdade individual",
               "why": "O princípio do dano e a defesa da liberdade de expressão.",
               "kind": "primária",
-              "entityId": "person-john-stuart-mill"
+              "entityId": "person-john-stuart-mill",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Sobre a liberdade",
+                "publisher": "L&PM Editores",
+                "translator": "Denise Bottmann",
+                "year": "2016",
+                "sourceUrl": "https://www.lpm.com.br/site/default.asp?Template=../livros/layout_produto.asp&CategoriaID=526091&ID=519188",
+                "sourceLabel": "L&PM Editores",
+                "review": "assistant"
+              }
             },
             {
               "title": "Liberalism: A Very Short Introduction",
@@ -1072,7 +994,12 @@
               "theme": "Panorama",
               "why": "Mapa curto das camadas e vertentes do liberalismo.",
               "kind": "introdução",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "unavailable",
+                "note": "Sem edição brasileira publicada confirmada até o momento; circula no Brasil no original em inglês (Oxford University Press, 2015).",
+                "review": "assistant"
+              }
             },
             {
               "title": "O espírito das leis",
@@ -1083,7 +1010,17 @@
               "theme": "Instituições",
               "why": "Separação dos poderes e relação entre leis, clima e costumes.",
               "kind": "primária",
-              "entityId": "person-montesquieu"
+              "entityId": "person-montesquieu",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O espírito das leis",
+                "publisher": "Martins Fontes",
+                "translator": "Cristina Murachco",
+                "year": "1993",
+                "sourceUrl": "https://livrosdigitais.martinsfontespaulista.com.br/library/publication/o-espiritos-das-leis-montesquieu",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
             },
             {
               "title": "A riqueza das nações (livros I e IV)",
@@ -1094,7 +1031,17 @@
               "theme": "Economia",
               "why": "Divisão do trabalho, mercado e crítica ao mercantilismo.",
               "kind": "primária",
-              "entityId": "work-wealth-of-nations"
+              "entityId": "work-wealth-of-nations",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A riqueza das nações (2 vols.)",
+                "publisher": "WMF Martins Fontes",
+                "translator": "Alexandre Amaral Rodrigues e Eunice Ostrensky",
+                "year": "2003",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/a-riqueza-das-nacoes---box-2-volumes-789009/p?idsku=789009",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
             },
             {
               "title": "A democracia na América",
@@ -1105,7 +1052,17 @@
               "theme": "Democracia",
               "why": "Igualdade, associações e tirania da maioria vistas nos Estados Unidos.",
               "kind": "primária",
-              "entityId": "person-alexis-de-tocqueville"
+              "entityId": "person-alexis-de-tocqueville",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A democracia na América",
+                "publisher": "Martins Fontes",
+                "translator": "Eduardo Brandão",
+                "year": "1998–2000",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/a-democracia-na-america-737557/p",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
             },
             {
               "title": "Dois conceitos de liberdade",
@@ -1116,7 +1073,17 @@
               "theme": "Filosofia política",
               "why": "A distinção entre liberdade negativa e positiva em uma aula curta.",
               "kind": "primária",
-              "entityId": "person-isaiah-berlin"
+              "entityId": "person-isaiah-berlin",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Estudos sobre a humanidade: uma antologia de ensaios",
+                "publisher": "Companhia das Letras",
+                "translator": "Rosaura Eichenberg",
+                "year": "2002",
+                "sourceUrl": "https://biblio.cultura.rs.gov.br/bib/37852",
+                "sourceLabel": "Biblioteca Pública do Estado RS",
+                "review": "assistant"
+              }
             },
             {
               "title": "O caminho da servidão",
@@ -1127,7 +1094,17 @@
               "theme": "Economia e Estado",
               "why": "A crítica liberal ao planejamento econômico no pós-guerra.",
               "kind": "primária",
-              "entityId": "person-friedrich-hayek"
+              "entityId": "person-friedrich-hayek",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O caminho da servidão",
+                "publisher": "LVM Editora / Instituto Ludwig von Mises Brasil",
+                "translator": "Anna Maria Capovilla, José Ítalo Stelle e Liane de Morais Ribeiro",
+                "year": "2010",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/o-caminho-da-servidao-815683/p",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
             },
             {
               "title": "Uma teoria da justiça",
@@ -1138,7 +1115,17 @@
               "theme": "Justiça",
               "why": "O liberalismo igualitário: justiça como equidade.",
               "kind": "primária",
-              "entityId": "wiki-obra-a-theory-of-justice"
+              "entityId": "wiki-obra-a-theory-of-justice",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Uma teoria da justiça",
+                "publisher": "WMF Martins Fontes",
+                "translator": "Jussara Simões",
+                "year": "2008",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/uma-teoria-da-justica-778702/p",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
             },
             {
               "title": "A grande transformação",
@@ -1149,7 +1136,17 @@
               "theme": "Crítica",
               "why": "A crítica mais influente ao mercado autorregulado.",
               "kind": "crítica",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A grande transformação: as origens políticas e econômicas de nossa época",
+                "publisher": "Contraponto Editora",
+                "translator": "Vera Ribeiro",
+                "year": "2021",
+                "sourceUrl": "https://www.contrapontoeditora.com.br/produto.php?id=10032",
+                "sourceLabel": "Contraponto Editora",
+                "review": "assistant"
+              }
             },
             {
               "title": "Liberalism: The Life of an Idea",
@@ -1160,7 +1157,17 @@
               "theme": "História",
               "why": "História do liberalismo como prática política desde o século XIX.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Liberalismo: a vida de uma ideia",
+                "publisher": "Edições 70 (Grupo Almedina)",
+                "translator": null,
+                "year": "2022",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/liberalismo-1000191/p",
+                "sourceLabel": "Martins Fontes Paulista (Edições 70)",
+                "review": "assistant"
+              }
             }
           ]
         }
@@ -1198,7 +1205,14 @@
         "source-lib-nabuco-abolicionismo",
         "liberalism-source-wikipedia-event-american-revolution",
         "liberalism-source-wikipedia-event-french-revolution",
-        "liberalism-source-wikipedia-ideology-liberalism"
+        "liberalism-source-wikipedia-ideology-liberalism",
+        "src-lote2-04",
+        "src-lote2-05",
+        "src-lote2-16",
+        "source-lib-alberdi-bases",
+        "source-lib-chile-neoliberalismo-mc",
+        "source-lib-chile-constitucion-1980-bcn",
+        "source-lib-chile-hybris-2021"
       ],
       "id": "fontes",
       "anchor": "fontes",
@@ -1241,7 +1255,14 @@
             "source-lib-nabuco-abolicionismo",
             "liberalism-source-wikipedia-event-american-revolution",
             "liberalism-source-wikipedia-event-french-revolution",
-            "liberalism-source-wikipedia-ideology-liberalism"
+            "liberalism-source-wikipedia-ideology-liberalism",
+            "src-lote2-04",
+            "src-lote2-05",
+            "src-lote2-16",
+            "source-lib-alberdi-bases",
+            "source-lib-chile-neoliberalismo-mc",
+            "source-lib-chile-constitucion-1980-bcn",
+            "source-lib-chile-hybris-2021"
           ]
         }
       ],

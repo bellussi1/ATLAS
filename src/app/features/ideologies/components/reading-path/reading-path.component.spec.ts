@@ -1,14 +1,17 @@
 import { TestBed } from '@angular/core/testing';
+import type { PageBlock } from '@ideologies/models/ideology-page.schema';
 
 import { ReadingPathComponent } from './reading-path.component';
 
+type Work = Extract<PageBlock, { type: 'reading-path' }>['works'][number];
+
 const work = (
   title: string,
-  level: string,
+  level: Work['level'],
   theme: string,
-  kind: string | null = 'primária',
+  kind: Work['kind'] = 'primária',
   entityId: string | null = null,
-) => ({
+): Work => ({
   title,
   author: 'Autor',
   year: '1900',
@@ -160,5 +163,43 @@ describe('ReadingPathComponent', () => {
     );
     expect(root.querySelectorAll('.work-detail')[1].querySelector('.work-unregistered')).toBeNull();
     expect(root.querySelectorAll('.work-detail')[1].querySelector('button')).not.toBeNull();
+  });
+
+  it('renders verified Brazilian edition link with AI review tag and unavailable note', () => {
+    const { fixture, root } = setup([
+      {
+        ...work('Obra com edição', 'introdutório', 'Panorama'),
+        brazilianEdition: {
+          status: 'available' as const,
+          publisher: 'Boitempo',
+          translator: 'Fulano de Tal',
+          year: '2013',
+          sourceUrl: 'https://www.boitempoeditorial.com.br/',
+          sourceLabel: 'Catálogo Boitempo',
+          review: 'assistant' as const,
+        },
+      },
+      {
+        ...work('Obra sem edição', 'intermediário', 'Economia'),
+        brazilianEdition: {
+          status: 'unavailable' as const,
+          note: 'Sem edição brasileira comercial verificada.',
+          review: 'assistant' as const,
+        },
+      },
+    ]);
+    root.querySelectorAll<HTMLButtonElement>('.work-toggle')[0].click();
+    root.querySelectorAll<HTMLButtonElement>('.work-toggle')[1].click();
+    fixture.detectChanges();
+
+    const first = root.querySelectorAll('.work-detail')[0].querySelector('.work-br-edition');
+    expect(text(first)).toContain('Boitempo, 2013 (trad. Fulano de Tal)');
+    expect(first?.querySelector('a')?.getAttribute('href')).toBe(
+      'https://www.boitempoeditorial.com.br/',
+    );
+    expect(text(first)).toContain('[conferência de IA]');
+
+    const second = root.querySelectorAll('.work-detail')[1].querySelector('.work-br-edition');
+    expect(text(second)).toContain('Sem edição brasileira comercial verificada.');
   });
 });
