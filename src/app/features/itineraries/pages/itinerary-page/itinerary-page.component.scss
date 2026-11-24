@@ -9,6 +9,49 @@
   padding: 1.5rem var(--grid-gutter) 4.5rem;
 }
 
+.itinerary {
+  --itinerary-accent: var(--color-accent);
+}
+
+.itinerary[data-kind='comparativo'] {
+  --itinerary-accent: var(--color-indigo);
+}
+
+.itinerary[data-kind='conceitual'] {
+  --itinerary-accent: var(--color-cartographic);
+}
+
+.itinerary[data-kind='institucional'] {
+  --itinerary-accent: var(--color-archive);
+}
+
+/* Pigment tokens per stop destination type (Mesa register). */
+[data-type='leitura'],
+[data-type='roteiro'] {
+  --stop-accent: var(--color-indigo);
+  --stop-tint: color-mix(in srgb, var(--color-indigo) 9%, var(--color-surface-raised));
+}
+
+[data-type='verbete'] {
+  --stop-accent: var(--color-ochre-strong);
+  --stop-tint: color-mix(in srgb, var(--color-ochre-paper) 20%, var(--color-surface-raised));
+}
+
+[data-type='grafo'] {
+  --stop-accent: var(--color-orange-strong);
+  --stop-tint: color-mix(in srgb, var(--color-orange-paper) 16%, var(--color-surface-raised));
+}
+
+[data-type='mapa'] {
+  --stop-accent: var(--color-cartographic);
+  --stop-tint: color-mix(in srgb, var(--color-teal-paper) 15%, var(--color-surface-raised));
+}
+
+[data-type='catalogo'] {
+  --stop-accent: var(--color-tradition-rose);
+  --stop-tint: color-mix(in srgb, var(--color-rose-paper) 22%, var(--color-surface-raised));
+}
+
 .itinerary__crumb {
   margin-block-end: 1rem;
 }
@@ -95,7 +138,7 @@
 .itinerary__question {
   margin: 1rem 0 0.55rem;
   padding-inline-start: 0.9rem;
-  border-inline-start: 5px solid var(--color-accent);
+  border-inline-start: 5px solid var(--itinerary-accent);
   font: 700 clamp(1.1rem, 2vw, 1.35rem) / 1.35 var(--font-sans);
 }
 
@@ -167,13 +210,17 @@
   }
 }
 
-/* Body: route index on the side, stops in a reading column */
+/* Body: route index on the side, widened roadmap column */
 .itinerary__body {
   display: grid;
-  grid-template-columns: minmax(14rem, 17rem) minmax(0, 46rem);
-  gap: clamp(1.5rem, 4vw, 3.5rem);
+  grid-template-columns: minmax(14rem, 16.5rem) minmax(0, 1fr);
+  gap: clamp(1.25rem, 2.5vw, 2.25rem);
   align-items: start;
   margin-block-start: clamp(2rem, 4vw, 3rem);
+}
+
+.roadmap-section {
+  min-inline-size: 0;
 }
 
 .itinerary-index {
@@ -191,7 +238,7 @@
   gap: var(--space-2);
   margin: 0 0 var(--space-3);
   padding-block-end: var(--space-2);
-  border-bottom: 2.5px solid var(--color-ink);
+  border-bottom: 3px solid var(--itinerary-accent);
   font: 700 var(--text-caption) / 1.2 var(--font-mono);
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -230,7 +277,7 @@
   }
 
   &.is-past::before {
-    background: var(--color-ink);
+    background: var(--itinerary-accent);
   }
 
   > a {
@@ -257,12 +304,14 @@
   place-items: center;
   inline-size: 1.75rem;
   block-size: 1.75rem;
-  border: 2px solid var(--color-ink);
+  border: 2px solid var(--stop-accent, var(--color-ink));
   background: var(--color-canvas);
+  color: var(--stop-accent, var(--color-ink));
   font: 700 var(--text-caption) / 1 var(--font-mono);
   transition:
     background-color var(--motion-selection) var(--ease-out),
-    color var(--motion-selection) var(--ease-out);
+    color var(--motion-selection) var(--ease-out),
+    border-color var(--motion-selection) var(--ease-out);
 
   &[data-shape='circle'] {
     border-radius: var(--radius-circle);
@@ -278,13 +327,14 @@
 }
 
 .is-past .itinerary-index__marker {
+  border-color: var(--color-ink);
   background: var(--color-ink);
   color: var(--color-canvas);
 }
 
 .is-active .itinerary-index__marker {
-  border-color: var(--color-accent);
-  background: var(--color-accent);
+  border-color: var(--stop-accent, var(--itinerary-accent));
+  background: var(--stop-accent, var(--itinerary-accent));
   color: var(--color-on-strong-surface);
 }
 
@@ -324,7 +374,136 @@
   border-style: dashed;
 }
 
-/* Stops */
+/* Overview strip: connected horizontal map of all stops */
+.roadmap-overview {
+  margin-block-end: 1.25rem;
+  padding: 0.6rem 0;
+  border: 0;
+  border-block: 1px solid var(--color-border-strong);
+  background: transparent;
+}
+
+.roadmap-overview__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: var(--space-3) var(--space-2);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.roadmap-overview__node {
+  position: relative;
+  flex: 1 1 7.5rem;
+  min-inline-size: 6.25rem;
+  max-inline-size: 13rem;
+
+  &::before {
+    content: '';
+    position: absolute;
+    inset-block-start: 1rem;
+    inset-inline-start: 1rem;
+    inset-inline-end: calc(-1 * var(--space-2));
+    block-size: 2px;
+    background: var(--color-border-strong);
+  }
+
+  &:last-child::before {
+    display: none;
+  }
+
+  &.is-past::before {
+    background: var(--itinerary-accent);
+  }
+}
+
+.roadmap-overview__link {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  justify-items: start;
+  gap: 0.35rem;
+  min-block-size: var(--control-min-size);
+  color: var(--color-ink);
+  text-decoration: none;
+
+  &:hover .roadmap-overview__label,
+  &:focus-visible .roadmap-overview__label {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  &:focus-visible {
+    outline: var(--focus-width) solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}
+
+.roadmap-overview__pin {
+  position: relative;
+  display: grid;
+  place-items: center;
+  inline-size: 2rem;
+  block-size: 2rem;
+  border: 2px solid var(--stop-accent, var(--color-ink));
+  background: var(--stop-tint, var(--color-canvas));
+  color: var(--stop-accent, var(--color-ink));
+  font: 700 var(--text-caption) / 1 var(--font-mono);
+  transition:
+    background-color var(--motion-selection) var(--ease-out),
+    color var(--motion-selection) var(--ease-out),
+    border-color var(--motion-selection) var(--ease-out);
+
+  &[data-shape='circle'] {
+    border-radius: var(--radius-circle);
+  }
+
+  &[data-shape='half'] {
+    border-radius: var(--radius-pill) var(--radius-pill) var(--radius-tight) var(--radius-tight);
+  }
+
+  &[data-shape='quarter'] {
+    border-start-end-radius: 100%;
+  }
+}
+
+.roadmap-overview__node.is-past .roadmap-overview__pin {
+  border-color: var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-canvas);
+}
+
+.roadmap-overview__node.is-active .roadmap-overview__pin {
+  border-color: var(--color-ink);
+  background: var(--stop-accent, var(--itinerary-accent));
+  color: var(--color-on-strong-surface);
+  outline: 2px solid var(--stop-accent, var(--itinerary-accent));
+  outline-offset: 2px;
+}
+
+.roadmap-overview__node.has-branch .roadmap-overview__pin::after {
+  content: '';
+  position: absolute;
+  inset-block-start: -0.25rem;
+  inset-inline-end: -0.25rem;
+  inline-size: 0.5rem;
+  block-size: 0.5rem;
+  border: 1.5px solid var(--color-canvas);
+  border-radius: var(--radius-circle);
+  background: var(--color-indigo);
+}
+
+.roadmap-overview__label {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  font: 650 var(--text-caption) / 1.25 var(--font-sans);
+}
+
+/* Stops & vertical roadmap spine ("Fio") */
 .roadmap-track {
   display: grid;
   margin: 0;
@@ -333,12 +512,105 @@
 }
 
 .roadmap-item {
+  display: grid;
+  grid-template-columns: 3rem minmax(0, 1fr);
+  column-gap: 1.15rem;
   scroll-margin-block-start: calc(var(--header-offset, 0px) + var(--space-4));
-  padding-block-end: var(--space-6);
+}
+
+.roadmap-node {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.roadmap-node__pin {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 2.5rem;
+  block-size: 2.5rem;
+  margin-block-start: 1.15rem;
+  border: 2.5px solid var(--stop-accent, var(--color-ink));
+  background: var(--stop-tint, var(--color-canvas));
+  color: var(--stop-accent, var(--color-ink));
+  font: 750 var(--text-small) / 1 var(--font-mono);
+  transition:
+    background-color var(--motion-selection) var(--ease-out),
+    color var(--motion-selection) var(--ease-out),
+    border-color var(--motion-selection) var(--ease-out);
+
+  &[data-shape='circle'] {
+    border-radius: var(--radius-circle);
+  }
+
+  &[data-shape='half'] {
+    border-radius: var(--radius-pill) var(--radius-pill) var(--radius-tight) var(--radius-tight);
+  }
+
+  &[data-shape='quarter'] {
+    border-start-end-radius: 100%;
+  }
+
+  &::after {
+    content: '';
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline-start: 100%;
+    inline-size: 1.35rem;
+    block-size: 2px;
+    background: var(--stop-accent, var(--color-border-strong));
+    transform: translateY(-50%);
+  }
+}
+
+.roadmap-item.is-past .roadmap-node__pin {
+  border-color: var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-canvas);
+}
+
+.roadmap-item.is-active .roadmap-node__pin {
+  border-color: var(--color-ink);
+  background: var(--stop-accent, var(--itinerary-accent));
+  color: var(--color-on-strong-surface);
+  box-shadow: var(--shadow-offset-sm) var(--color-ink);
+}
+
+.roadmap-node__rail {
+  flex: 1 1 auto;
+  inline-size: 3px;
+  min-block-size: 1.5rem;
+  background: var(--color-border-strong);
+}
+
+.roadmap-item.is-past .roadmap-node__rail {
+  background: var(--itinerary-accent);
+}
+
+.roadmap-item.is-last .roadmap-node__rail {
+  background: repeating-linear-gradient(
+    to bottom,
+    var(--itinerary-accent) 0 6px,
+    transparent 6px 12px
+  );
+}
+
+.roadmap-item__body {
+  min-inline-size: 0;
+  padding-block-end: 1.15rem;
 }
 
 .stop__stamp {
-  --stamp-padding: calc(var(--perforation-size) + 1rem) calc(var(--perforation-size) + 1.15rem);
+  --stamp-padding: calc(var(--perforation-size) + 0.65rem) calc(var(--perforation-size) + 0.9rem);
+  transition: filter var(--motion-selection) var(--ease-out);
+}
+
+.roadmap-item.is-active .stop__stamp {
+  filter: drop-shadow(var(--shadow-offset-md) var(--stop-accent, var(--itinerary-accent)));
 }
 
 .stop__kicker {
@@ -347,19 +619,22 @@
   align-items: center;
   gap: var(--space-2) var(--space-3);
   margin: 0 0 var(--space-3);
-  color: var(--color-ink-muted);
+  padding: 0 0 0.45rem;
+  border-bottom: 2px solid var(--stop-accent, var(--color-ink));
+  background: transparent;
+  color: var(--color-ink);
   font: 700 var(--text-caption) / 1.2 var(--font-mono);
   text-transform: uppercase;
 }
 
 .stop__number {
-  display: grid;
+  display: none;
   place-items: center;
   inline-size: 2rem;
   block-size: 2rem;
-  border: 2px solid var(--color-ink);
+  border: 2px solid var(--stop-accent, var(--color-ink));
   background: var(--color-canvas);
-  color: var(--color-ink);
+  color: var(--stop-accent, var(--color-ink));
   font: 700 var(--text-small) / 1 var(--font-mono);
   transition:
     background-color var(--motion-selection) var(--ease-out),
@@ -367,8 +642,8 @@
 }
 
 .roadmap-item.is-active .stop__number {
-  border-color: var(--color-accent);
-  background: var(--color-accent);
+  border-color: var(--color-ink);
+  background: var(--stop-accent, var(--itinerary-accent));
   color: var(--color-on-strong-surface);
 }
 
@@ -377,10 +652,10 @@
   align-items: center;
   gap: 0.35rem;
   margin-inline-start: auto;
-  padding: 0.2rem 0.5rem;
-  border: 1.5px solid var(--color-ink);
-  background: var(--color-canvas);
-  color: var(--color-ink);
+  padding: 0.25rem 0.55rem;
+  border: 1.5px solid var(--stop-accent, var(--color-ink));
+  background: var(--stop-accent, var(--color-ink));
+  color: var(--color-on-strong-surface);
 }
 
 .stop__shape {
@@ -417,19 +692,19 @@
 .stop__question {
   margin: 0 0 var(--space-3);
   padding-inline-start: var(--space-3);
-  border-inline-start: 4px solid var(--color-accent);
+  border-inline-start: 4px solid var(--stop-accent, var(--color-accent));
   font: 650 var(--text-subhead) / 1.4 var(--font-sans);
 }
 
 .stop__reason {
-  max-inline-size: var(--measure-reading);
+  max-inline-size: min(82ch, 100%);
   margin: 0 0 var(--space-3);
   color: var(--color-ink);
   font: var(--text-body) / 1.6 var(--font-serif);
 }
 
 .stop__justification {
-  max-inline-size: var(--measure-reading);
+  max-inline-size: min(82ch, 100%);
   margin: 0 0 var(--space-4);
   color: var(--color-ink-muted);
   font: var(--text-small) / 1.5 var(--font-serif);
@@ -625,27 +900,29 @@
   font: var(--text-small) / 1.4 var(--font-sans);
 }
 
-/* Optional detours: lighter than the stop, tied to it by a dashed rail */
+/* Optional detours: fork off the main track with a colored dashed rail */
 .branches {
   display: grid;
-  gap: var(--space-3);
-  margin: var(--space-4) 0 0 var(--space-4);
-  padding-inline-start: var(--space-4);
-  border-inline-start: 3px dashed var(--color-ink-muted);
+  gap: 0.65rem;
+  margin: 0.75rem 0 0 0.5rem;
+  padding-inline-start: 0.85rem;
+  border-inline-start: 3px dashed var(--color-indigo);
 }
 
 .branch {
-  padding: var(--space-3) var(--space-4);
-  border: 1.5px solid var(--color-border-strong);
-  background: var(--color-surface-raised);
+  padding: 0.7rem 0.85rem;
+  border: 2px solid var(--color-indigo);
+  background: color-mix(in srgb, var(--color-indigo) 6%, var(--color-surface-raised));
 }
 
 .branch__kicker {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  margin: 0 0 var(--space-1);
-  color: var(--color-ink-muted);
+  margin: 0 0 var(--space-2);
+  padding: 0.15rem 0.45rem;
+  background: var(--color-indigo);
+  color: var(--color-on-strong-surface);
   font: 700 var(--text-caption) / 1.2 var(--font-mono);
   text-transform: uppercase;
 }
@@ -693,6 +970,9 @@
 
 .branch .branch__target {
   margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
   color: var(--color-ink);
   font: 600 var(--text-caption) / 1.45 var(--font-sans);
 }
@@ -704,7 +984,7 @@
   text-underline-offset: 0.16em;
 }
 
-/* Step to the next stop: the main way forward while reading */
+/* Step to the next stop: flat editorial roadmap step */
 .roadmap-connector {
   display: grid;
   grid-template-columns: minmax(0, 1fr) auto;
@@ -712,19 +992,30 @@
   align-items: center;
   inline-size: 100%;
   min-block-size: var(--control-min-size);
-  margin-block-start: var(--space-4);
-  padding: var(--space-3) var(--space-4);
+  margin-block-start: 0.75rem;
+  padding: 0.5rem 0.75rem;
   border: 0;
-  border-block: 2px solid var(--color-ink);
+  border-bottom: 1px solid var(--color-border-strong);
+  border-inline-start: 3px solid var(--itinerary-accent);
   background: transparent;
   color: var(--color-ink);
   text-align: start;
   cursor: pointer;
-  transition: background-color var(--motion-fast) var(--ease-out);
+  transition:
+    background-color var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast) var(--ease-out);
 
   &:hover,
   &:focus-visible {
     background: var(--color-surface-raised);
+    border-bottom-color: var(--itinerary-accent);
+  }
+
+  &:hover .roadmap-connector__arrow,
+  &:focus-visible .roadmap-connector__arrow {
+    border-color: var(--itinerary-accent);
+    background: var(--itinerary-accent);
+    color: var(--color-on-strong-surface);
   }
 }
 
@@ -957,6 +1248,27 @@
     box-shadow: var(--shadow-offset-md) var(--color-ink);
   }
 
+  .roadmap-overview {
+    padding: var(--space-3);
+  }
+
+  .roadmap-overview__node {
+    flex: 1 1 6.5rem;
+    min-inline-size: 5.5rem;
+  }
+
+  .roadmap-item {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .roadmap-node {
+    display: none;
+  }
+
+  .stop__number {
+    display: grid;
+  }
+
   .stop__stamp {
     --stamp-padding: calc(var(--perforation-size) + 0.7rem) calc(var(--perforation-size) + 0.75rem);
   }
@@ -974,6 +1286,9 @@
 @media (prefers-reduced-motion: reduce) {
   .itinerary__start,
   .itinerary-index__marker,
+  .roadmap-overview__pin,
+  .roadmap-node__pin,
+  .stop__stamp,
   .stop__number,
   .stop__link,
   .stop__preview,
