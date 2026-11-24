@@ -7,8 +7,9 @@ describe('Marxism atlas content', () => {
     const atlas = methodologyKnowledgeGraph.atlases.find((item) => item.id === 'atlas-marx-valor')!;
     const entities = methodologyKnowledgeGraph.atlases.flatMap((item) => item.entities);
     const records = atlas.entityIds.map((id) => entities.find((entity) => entity.id === id)!);
-    // 27 curated and imported records plus 15 from the Wikidata discovery selection.
-    expect(records).toHaveLength(42);
+    // 27 curated and imported records plus wave-1 discovery and reconciled entities.
+    expect(records).toHaveLength(atlas.entities.length);
+    expect(records.length).toBeGreaterThanOrEqual(42);
     expect(new Set(records.map((entity) => entity.id)).size).toBe(records.length);
     expect(records.filter((entity) => entity.kind === 'person').length).toBeGreaterThanOrEqual(13);
     expect(records.some((entity) => entity.kind === 'work')).toBe(true);
@@ -75,7 +76,7 @@ describe('Marxism atlas content', () => {
 
   it('registers sourced records with pending reviews and documented directed relations', () => {
     const atlas = methodologyKnowledgeGraph.atlases.find((item) => item.id === 'atlas-marx-valor')!;
-    expect(atlas.entities).toHaveLength(42);
+    expect(atlas.entities.length).toBeGreaterThanOrEqual(42);
     expect(
       atlas.claims.every(
         (claim) => claim.editorialStatus === 'pending' && claim.citationIds.length > 0,
