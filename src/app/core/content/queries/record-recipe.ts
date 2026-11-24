@@ -1,4 +1,4 @@
-import { relationReading } from '@core/content/editorial/reader-voice';
+import { readerProse, relationReading } from '@core/content/editorial/reader-voice';
 import type {
   Entity,
   EntityKind,
@@ -13,7 +13,7 @@ import { classifyRelation, type RelationFamilyId } from './relation-category';
 
 export type RecordRecipeVariant = 'person' | 'work' | 'event' | 'default';
 
-export type RecordHeroMediaMode = 'halftone-portrait' | 'licensed-asset' | 'geometric-illustration';
+export type RecordHeroMediaMode = 'licensed-asset' | 'geometric-illustration';
 
 export interface RecordLinkedItem {
   readonly id: string;
@@ -22,6 +22,7 @@ export interface RecordLinkedItem {
   readonly path: string;
   readonly kind: EntityKind;
   readonly predicate: string;
+  readonly summary: string | null;
   readonly yearLabel: string | null;
   readonly startYear: number | null;
   readonly nature: string | null;
@@ -219,11 +220,11 @@ export function recipeVariantForKind(kind: EntityKind): RecordRecipeVariant {
 }
 
 function resolveHeroMedia(
-  entity: Entity,
+  _entity: Entity,
   hasMedia: boolean,
   hasIllustration: boolean,
 ): RecordHeroMediaMode | null {
-  if (hasMedia) return entity.kind === 'person' ? 'halftone-portrait' : 'licensed-asset';
+  if (hasMedia) return 'licensed-asset';
   return hasIllustration ? 'geometric-illustration' : null;
 }
 
@@ -285,6 +286,7 @@ function toLinkedItem(
     path: `/verbete/${item.target.slug}`,
     kind: item.target.kind,
     predicate: item.predicate,
+    summary: readerProse(item.target.summary) ?? null,
     yearLabel: formatTemporalExtent(extent),
     startYear: extent?.startYear ?? extent?.endYear ?? null,
     nature: item.nature,

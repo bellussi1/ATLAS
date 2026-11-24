@@ -8,6 +8,7 @@ import {
   readerProse,
   relationGroups,
 } from '@core/content/editorial/reader-voice';
+import type { EntityKind } from '@core/content/models/content-schema';
 import { amazonBookLink } from '@core/content/queries/amazon-books';
 import { itinerariesForEntity, readingsForEntity } from '@core/content/queries/cross-links';
 import { entityContext } from '@core/content/queries/entity-context';
@@ -24,16 +25,29 @@ import { mapQueryParamsForEntity } from '@core/content/queries/world-map';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
 import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
+import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 import { EntityProfileComponent } from '@exploration/components/entity-profile/entity-profile.component';
 import { AtlasClaimReferencesComponent } from '@shared/ui/claim-references/claim-references.component';
 import { AtlasGeometricIllustrationComponent } from '@shared/ui/geometric-illustration/geometric-illustration.component';
 import { illustrationPalette } from '@shared/ui/geometric-illustration/illustration';
-import { AtlasHalftoneFigureComponent } from '@shared/ui/halftone-figure/halftone-figure.component';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 import { AtlasLicensedAssetComponent } from '@shared/ui/licensed-asset/licensed-asset.component';
 import { NotFoundMessageComponent } from '@shared/ui/not-found-message/not-found-message.component';
 import { RelationEntryComponent } from '@shared/ui/relation-entry/relation-entry.component';
 import { AtlasSealComponent } from '@shared/ui/seal/seal.component';
+
+const LINKED_KIND_KEY: Partial<Record<EntityKind, UiTranslationKey>> = {
+  person: 'recordCard.kind.person',
+  work: 'recordCard.kind.work',
+  concept: 'recordCard.kind.concept',
+  event: 'recordCard.kind.event',
+  ideology: 'recordCard.kind.ideology',
+  institution: 'recordCard.kind.institution',
+  party: 'recordCard.kind.party',
+  place: 'recordCard.kind.place',
+  government: 'recordCard.kind.government',
+  'historical-polity': 'recordCard.kind.historical-polity',
+};
 
 function formatCoordinatesFact(coords: {
   lat: number;
@@ -55,7 +69,6 @@ function formatCoordinatesFact(coords: {
     AtlasGeometricIllustrationComponent,
     RouterLink,
     AtlasLicensedAssetComponent,
-    AtlasHalftoneFigureComponent,
     AtlasSealComponent,
     AtlasClaimReferencesComponent,
     EntityProfileComponent,
@@ -307,6 +320,9 @@ export class RecordComponent {
   readonly consulted = readerDate;
   timelineCategoryKey(category: PersonTimelineCategory) {
     return `record.recipe.person.timeline.category.${category}` as const;
+  }
+  linkedKindKey(kind: EntityKind): UiTranslationKey {
+    return LINKED_KIND_KEY[kind] ?? 'recordCard.kind.record';
   }
   pathFor(id: string): string {
     return (
