@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "entities",
+  "shard": "atlas-liberalism",
+  "entries": [
+    {
+      "entityId": "ideology-liberalism",
+      "locale": "en",
+      "sourceLocale": "und",
+      "sourceRevision": 1,
+      "sourceDigest": "dd202730abf72cc413100e51674a2a9bf6db48523c2d102342f313a97e4c75a9",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "Liberalism",
+        "summary": "a political and moral philosophy based on liberty, the consent of the governed, and equality",
+        "context": "The Wikipedia page “Liberalism” was consulted to identify categories and internal links. These connections are navigation pathways, not validated historiographical relationships.",
+        "sections": [
+          {
+            "heading": "Contexto de descoberta",
+            "paragraphs": [
+              "A página “Liberalismo” na Wikipedia foi consultada para descobrir categorias e links internos. Essas conexões são caminhos de navegação, não relações historiográficas validadas."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2-BENCH",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "entities",
+  "shard": "atlas-marx-valor",
+  "entries": [
+    {
+      "entityId": "ideology-marxism",
+      "locale": "en",
+      "sourceLocale": "und",
+      "sourceRevision": 1,
+      "sourceDigest": "a127097a04a8a48adbfec40a265d9ec3f4d32a2e89d2269221d4b856f98fea5d",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "Marxism",
+        "summary": "a worldview inspired by the works of Karl Marx",
+        "context": "The Wikipedia page “Marxism” was consulted to identify categories and internal links. These connections are navigation pathways, not validated historical relationships.",
+        "sections": [
+          {
+            "heading": "Discovery Context",
+            "paragraphs": [
+              "The Wikipedia page on “Marxism” was consulted to identify categories and internal links. These connections represent navigation pathways, not validated historiographical relationships."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2-BENCH",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    }
+  ]
+}

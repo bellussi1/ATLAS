@@ -17,7 +17,8 @@ const catalogue = await readTranslationCatalogue();
 test('translation reviews explicitly identify assistant review and classify source drift as stale without throwing', async () => {
   const graph = await readSourceGraph();
   const initial = compileTranslationsDetailed(catalogue, graph);
-  assert.equal(initial.approved.length, 4);
+  assert.equal(initial.approved.length, catalogue.entries.length);
+  assert.ok(initial.approved.length >= 22);
   assert.equal(initial.pending.length, 0);
   assert.equal(initial.stale.length, 0);
   assert.ok(
@@ -32,7 +33,7 @@ test('translation reviews explicitly identify assistant review and classify sour
   entity.summary += ' Alteração sintética.';
   entity.revision += 1;
   const drifted = compileTranslationsDetailed(catalogue, graph);
-  assert.equal(drifted.approved.length, 3);
+  assert.equal(drifted.approved.length, catalogue.entries.length - 1);
   assert.equal(drifted.stale.length, 1);
   assert.equal(drifted.stale[0].entityId, entity.id);
   assert.deepEqual(drifted.stale[0].reasons, ['sourceRevision', 'sourceDigest']);

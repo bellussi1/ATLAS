@@ -26,7 +26,8 @@ test('partitioned English translations and glossary pass automated validation wi
     graph,
     glossaries: { en: glossaryEn },
   });
-  assert.equal(report.approved, 4);
+  assert.equal(report.approved, catalogue.entries.length);
+  assert.ok(report.approved >= 22);
   assert.equal(report.stale, 0);
   assert.deepEqual(report.errors, []);
 });
