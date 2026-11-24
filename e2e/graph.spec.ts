@@ -315,18 +315,35 @@ test('zoomed out the links are plain lines; up close they carry their wording', 
   for (let step = 0; step < 4; step++) {
     await page.getByRole('button', { name: 'Aproximar', exact: true }).click();
   }
-  await expect(page.locator('.zoom__level')).not.toHaveText('100%');
+  await expect(async () => {
+    const level = Number.parseInt((await page.locator('.zoom__level').textContent()) ?? '0', 10);
+    expect(level).toBeGreaterThanOrEqual(180);
+  }).toPass();
   await expect(page.locator('.stage')).not.toHaveClass(/stage--busy/, { timeout: 3000 });
-  // Hover is suppressed while zooming; it returns on the next pointer move over a linked node.
-  const after = await page.locator(linkedNode).evaluateAll((nodes) => {
-    for (const el of nodes) {
-      const rect = el.getBoundingClientRect();
-      const x = rect.x + rect.width / 2;
-      const y = rect.y + rect.height / 2;
-      if (x > 360 && x < 920 && y > 180 && y < 640) return { x, y };
-    }
-    return null;
-  });
+  // Hover is suppressed while zooming; it returns on the next pointer move over a settled linked node.
+  const findAfter = () =>
+    page.locator(linkedNode).evaluateAll((nodes) => {
+      for (const el of nodes) {
+        const rect = el.getBoundingClientRect();
+        const x = rect.x + rect.width / 2;
+        const y = rect.y + rect.height / 2;
+        if (x > 360 && x < 920 && y > 180 && y < 640) return { x, y };
+      }
+      return null;
+    });
+  let prev = await findAfter();
+  let after = prev;
+  await expect(async () => {
+    await page.waitForTimeout(120);
+    const next = await findAfter();
+    expect(next).not.toBeNull();
+    const old = prev;
+    prev = next;
+    expect(old).not.toBeNull();
+    expect(Math.abs(next!.x - old!.x)).toBeLessThan(1);
+    expect(Math.abs(next!.y - old!.y)).toBeLessThan(1);
+    after = next;
+  }).toPass();
   expect(after).not.toBeNull();
   await page.mouse.move(after!.x, after!.y);
   await expect(page.locator('.label--edge').first()).toBeVisible();
