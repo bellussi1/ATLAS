@@ -18,7 +18,7 @@ import {
   scopeSchema,
   temporalExtentSchema,
 } from './content-schema';
-import { contentTranslationSchema } from './content-translation';
+import { contentTranslationSchema, type LocaleEntitiesPack } from './content-translation';
 import { explorationLayoutSchema } from './exploration-layout';
 
 const resourceSchema = z.object({
@@ -28,6 +28,12 @@ const resourceSchema = z.object({
 });
 const networkIdentifier = z.string().regex(/^[a-z][a-z0-9-]*$/);
 const networkSlug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
+const localeManifestPackSchema = z.object({
+  entities: resourceSchema.optional(),
+  readings: z.record(networkSlug, resourceSchema).optional(),
+  itineraries: resourceSchema.optional(),
+  search: resourceSchema.optional(),
+});
 const networkKinds = z.enum([
   'person',
   'ideology',
@@ -167,6 +173,8 @@ export const contentManifestSchema = z.object({
   readingBundle: resourceSchema.nullable().default(null),
   /** Per-reading self-contained packages, keyed by reading slug. */
   readingPackages: z.record(networkSlug, resourceSchema).optional(),
+  /** Optional locale translation packs loaded strictly on demand by the requested UI locale. */
+  locales: z.partialRecord(z.enum(['en']), localeManifestPackSchema).optional(),
   /** Optional so releases published before itineraries keep working. */
   itineraries: z.array(resourceSchema.extend({ id: z.string(), slug: networkSlug })).optional(),
 });
@@ -306,4 +314,6 @@ export interface ContentPackage {
   ideologies?: Readonly<Record<string, IdeologyBundle>>;
   /** Present when the release carries verified itineraries. */
   itineraries?: Readonly<Record<string, unknown>>;
+  /** Optional on-demand locale packs bundled in test fixtures. */
+  locales?: Readonly<Partial<Record<'en', { entities?: LocaleEntitiesPack }>>>;
 }

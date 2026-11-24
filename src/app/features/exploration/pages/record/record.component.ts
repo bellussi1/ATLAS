@@ -1,5 +1,12 @@
-import { DOCUMENT } from '@angular/common';
-import { ChangeDetectionStrategy, Component, computed, inject, signal } from '@angular/core';
+import { DOCUMENT, Location } from '@angular/common';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  effect,
+  inject,
+  signal,
+} from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import {
@@ -84,6 +91,7 @@ export class RecordComponent {
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   private readonly doc = inject(DOCUMENT);
+  private readonly location = inject(Location);
   private readonly i18n = inject(I18nService);
   readonly repository = inject(ContentRepository);
   readonly copyStatus = signal('');
@@ -104,15 +112,15 @@ export class RecordComponent {
   readonly originalEntity = computed(() =>
     this.repository.findEntityBySlug(this.params().get('slug')),
   );
+  readonly requestedLocale = computed(
+    () =>
+      this.query().get('idioma') ?? (this.i18n.locale() === 'pt-BR' ? null : this.i18n.locale()),
+  );
   readonly presentation = computed(() => {
     const entity = this.originalEntity();
+    const locale = this.requestedLocale();
     return entity
-      ? localizedEntity(
-          entity,
-          this.query().get('idioma') ??
-            (this.i18n.locale() === 'pt-BR' ? null : this.i18n.locale()),
-          this.repository.discoveryIndex.find((e) => e.id === entity.id)?.translations,
-        )
+      ? localizedEntity(entity, locale, this.repository.entityTranslations(entity.id, locale))
       : undefined;
   });
   readonly entity = computed(() => this.presentation()?.entity);
@@ -318,6 +326,15 @@ export class RecordComponent {
     origem: this.query().get('origem'),
   }));
   readonly consulted = readerDate;
+
+  constructor() {
+    effect(() => {
+      if (this.requestedLocale() === 'en') {
+        void this.repository.loadLocaleEntities('en').catch(() => null);
+      }
+    });
+  }
+
   timelineCategoryKey(category: PersonTimelineCategory) {
     return `record.recipe.person.timeline.category.${category}` as const;
   }
@@ -328,6 +345,48 @@ export class RecordComponent {
     return (
       this.repository.discoveryIndex.find((e) => e.id === id)?.path ?? catalogueUrl('entidades')
     );
+  }
+  anchorHref(id: string): string {
+    const path = this.entry()?.path ?? this.doc.location?.pathname ?? '';
+    const params = new URLSearchParams();
+    const query = this.query();
+    for (const key of query.keys) {
+      for (const value of query.getAll(key)) {
+        params.append(key, value);
+      }
+    }
+    const search = params.toString();
+    return `${path}${search ? `?${search}` : ''}#${encodeURIComponent(id)}`;
+  }
+  scrollToSection(event: MouseEvent, id: string): void {
+    if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
+      return;
+    }
+    event.preventDefault();
+    const href = this.anchorHref(id);
+    if (this.location.path(true) !== href) {
+      this.location.go(href);
+    }
+    const target = this.doc.getElementById(id);
+    const win = this.doc.defaultView;
+    if (!target || !win) return;
+    const focusEl = target.matches('h1, h2, h3, h4, h5, h6')
+      ? target
+      : (target.querySelector<HTMLElement>('h2, h3') ?? target);
+    const headerOffset =
+      Number.parseFloat(
+        win.getComputedStyle(this.doc.documentElement).getPropertyValue('--header-offset'),
+      ) || 0;
+    const headerClearance = headerOffset + 16;
+    const rect = focusEl.getBoundingClientRect();
+    const available = Math.max(0, win.innerHeight - headerClearance);
+    const desiredTop = headerClearance + Math.max(24, Math.round((available - rect.height) * 0.4));
+    const top = Math.max(0, Math.round(win.scrollY + rect.top - desiredTop));
+    const reducedMotion =
+      this.doc.documentElement.classList.contains('atlas-reduced-motion') ||
+      Boolean(win.matchMedia?.('(prefers-reduced-motion: reduce)').matches);
+    win.scrollTo({ top, behavior: reducedMotion ? 'auto' : 'smooth' });
+    target.focus?.({ preventScroll: true });
   }
   /** Copies the record's permanent address; the button replaces the link to the page itself. */
   async copyLink(): Promise<void> {
