@@ -115,7 +115,7 @@ describe('SiteHeaderComponent', () => {
     document.documentElement.lang = 'pt-BR';
   });
 
-  it('switches header language between PT and EN while preserving route and query params', async () => {
+  it('switches header language via flag dropdown between PT and EN while preserving route and query params', async () => {
     const fixture = TestBed.createComponent(SiteHeaderComponent);
     const router = TestBed.inject(Router);
     await router.navigateByUrl('/acervo?q=marx');
@@ -124,14 +124,29 @@ describe('SiteHeaderComponent', () => {
     const root = fixture.nativeElement as HTMLElement;
     const toggleBtn = root.querySelector<HTMLButtonElement>('.locale-toggle')!;
 
-    expect(toggleBtn.getAttribute('aria-label')).toContain('Português (Brasil)');
+    expect(toggleBtn.getAttribute('aria-expanded')).toBe('false');
     expect(toggleBtn.querySelector('svg.locale-toggle__flag')).not.toBeNull();
+    expect(toggleBtn.textContent).toContain('PT');
+    expect(root.querySelector('.locale-menu')).toBeNull();
 
     toggleBtn.click();
+    fixture.detectChanges();
+
+    expect(toggleBtn.getAttribute('aria-expanded')).toBe('true');
+    const items = [...root.querySelectorAll<HTMLButtonElement>('.locale-menu__item')];
+    expect(items).toHaveLength(2);
+    expect(items[0].getAttribute('aria-checked')).toBe('true');
+    expect(items[1].getAttribute('aria-checked')).toBe('false');
+    expect(items.every((item) => item.querySelector('svg.locale-toggle__flag') !== null)).toBe(
+      true,
+    );
+
+    items[1].click();
     await fixture.whenStable();
     fixture.detectChanges();
 
-    expect(toggleBtn.getAttribute('aria-label')).toContain('English');
+    expect(toggleBtn.getAttribute('aria-expanded')).toBe('false');
+    expect(toggleBtn.textContent).toContain('EN');
     expect(links(root)).toEqual([
       'Readings',
       'Itineraries',
@@ -143,9 +158,12 @@ describe('SiteHeaderComponent', () => {
     expect(router.url).toBe('/acervo?q=marx&idioma=en');
 
     toggleBtn.click();
+    fixture.detectChanges();
+    root.querySelectorAll<HTMLButtonElement>('.locale-menu__item')[0].click();
     await fixture.whenStable();
     fixture.detectChanges();
 
+    expect(toggleBtn.textContent).toContain('PT');
     expect(links(root)).toEqual([
       'Leituras',
       'Itinerários',
@@ -155,5 +173,28 @@ describe('SiteHeaderComponent', () => {
       'Como usar',
     ]);
     expect(router.url).toBe('/acervo?q=marx');
+  });
+
+  it('closes the language dropdown on Escape and outside pointer press', () => {
+    const fixture = TestBed.createComponent(SiteHeaderComponent);
+    fixture.detectChanges();
+    const root = fixture.nativeElement as HTMLElement;
+    const toggleBtn = root.querySelector<HTMLButtonElement>('.locale-toggle')!;
+
+    toggleBtn.click();
+    fixture.detectChanges();
+    expect(root.querySelector('.locale-menu')).not.toBeNull();
+
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+    fixture.detectChanges();
+    expect(root.querySelector('.locale-menu')).toBeNull();
+
+    toggleBtn.click();
+    fixture.detectChanges();
+    expect(root.querySelector('.locale-menu')).not.toBeNull();
+
+    document.body.dispatchEvent(new Event('pointerdown', { bubbles: true }));
+    fixture.detectChanges();
+    expect(root.querySelector('.locale-menu')).toBeNull();
   });
 });
