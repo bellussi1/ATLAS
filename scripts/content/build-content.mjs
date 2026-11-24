@@ -6,7 +6,14 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 import { formatJson, readSourceGraph, sha256, validateSourceGraph } from './source-graph.mjs';
 import { buildExplorationLayout } from './exploration-layout.mjs';
-import { compileTranslationsDetailed, readTranslationCatalogue } from './translations.mjs';
+import {
+  compileItineraryTranslationsDetailed,
+  compileReadingTranslationsDetailed,
+  compileTranslationsDetailed,
+  readItineraryTranslations,
+  readReadingTranslations,
+  readTranslationCatalogue,
+} from './translations.mjs';
 import { artifactKey, buildPointer, serializeLocalePointers } from './r2-content.mjs';
 import { buildReadingPackage } from './reading-package.mjs';
 import { auditReviewSeals } from './review-seals.mjs';
@@ -39,7 +46,7 @@ const {
   adjacencySchema,
   layoutsSchema,
 } = await import('../../src/app/core/content/models/content-artifacts.ts');
-const { localeEntitiesPackSchema } =
+const { localeEntitiesPackSchema, localeItinerariesPackSchema, localeReadingPackSchema } =
   await import('../../src/app/core/content/models/content-translation.ts');
 const projectRoot = fileURLToPath(new URL('../../', import.meta.url));
 const homeStatsPath = join(projectRoot, 'generated/home-stats.json');
@@ -155,6 +162,8 @@ export async function buildContent({
   outputDirectory = join(projectRoot, 'generated/content'),
   fixture = false,
   translationCatalogue,
+  itineraryTranslations,
+  readingTranslations,
   staleQueuePath,
 } = {}) {
   const graph = validateSourceGraph(input ?? (await readSourceGraph()));
@@ -346,6 +355,7 @@ export async function buildContent({
       { listed: !entry?.unlisted },
     ]),
   );
+  const parsedItineraries = [];
   const verifiedItineraries = [];
   for (const file of itineraryFiles) {
     const raw = JSON.parse(await readFile(join(projectRoot, 'content/itineraries', file), 'utf8'));
@@ -353,8 +363,24 @@ export async function buildContent({
     if (!checked.ok) {
       throw new Error(`Itinerário inválido (${file}): ${checked.errors.join('; ')}`);
     }
+    parsedItineraries.push(checked.value);
     if (checked.value.status === 'verified' || checked.value.status === 'reviewed-ai')
       verifiedItineraries.push(checked.value);
+  }
+  const verifiedItinerarySlugs = new Set(verifiedItineraries.map((item) => item.slug));
+  const compiledItineraries = compileItineraryTranslationsDetailed(
+    itineraryTranslations ?? (await readItineraryTranslations()),
+    parsedItineraries,
+  );
+  const compiledReadings = compileReadingTranslationsDetailed(
+    readingTranslations ?? (await readReadingTranslations()),
+    readings,
+  );
+  const domainSealIssues = auditReviewSeals({
+    translations: [...compiledItineraries.approved, ...compiledReadings.approved],
+  });
+  if (domainSealIssues.length) {
+    throw new Error(`Selos de revisão: ${domainSealIssues.join('; ')}`);
   }
   const itineraryResources = [];
   for (const itinerary of verifiedItineraries) {
@@ -409,6 +435,8 @@ export async function buildContent({
   }
   const locales = {};
   const localePackValues = {};
+  const enLocale = {};
+  const enLocaleValues = {};
   const enEntries = translations
     .filter((entry) => entry.locale === 'en')
     .sort((a, b) => a.entityId.localeCompare(b.entityId));
@@ -419,8 +447,43 @@ export async function buildContent({
       domain: 'entities',
       entries: Object.fromEntries(enEntries.map((entry) => [entry.entityId, entry])),
     });
-    locales.en = { entities: await asset('locale-en-entities', enEntitiesPack) };
-    localePackValues.en = { entities: enEntitiesPack };
+    enLocale.entities = await asset('locale-en-entities', enEntitiesPack);
+    enLocaleValues.entities = enEntitiesPack;
+  }
+  const enItineraries = compiledItineraries.approved
+    .filter((entry) => entry.locale === 'en' && verifiedItinerarySlugs.has(entry.slug))
+    .sort((a, b) => a.slug.localeCompare(b.slug));
+  if (enItineraries.length) {
+    const enItinerariesPack = localeItinerariesPackSchema.parse({
+      schemaVersion: 1,
+      locale: 'en',
+      domain: 'itineraries',
+      entries: Object.fromEntries(enItineraries.map((entry) => [entry.slug, entry])),
+    });
+    enLocale.itineraries = await asset('locale-en-itineraries', enItinerariesPack);
+    enLocaleValues.itineraries = enItinerariesPack;
+  }
+  const enReadings = compiledReadings.approved
+    .filter((entry) => entry.locale === 'en')
+    .sort((a, b) => a.slug.localeCompare(b.slug));
+  if (enReadings.length) {
+    enLocale.readings = {};
+    enLocaleValues.readings = {};
+    for (const entry of enReadings) {
+      const pack = localeReadingPackSchema.parse({
+        schemaVersion: 1,
+        locale: 'en',
+        domain: 'readings',
+        slug: entry.slug,
+        entry,
+      });
+      enLocale.readings[entry.slug] = await asset(`locale-en-reading-${entry.slug}`, pack);
+      enLocaleValues.readings[entry.slug] = pack;
+    }
+  }
+  if (Object.keys(enLocale).length) {
+    locales.en = enLocale;
+    localePackValues.en = enLocaleValues;
   }
   const resources = {
     schemaVersion: 1,
@@ -447,14 +510,23 @@ export async function buildContent({
     await atomicFile(join(outputDirectory, resource.file), resource.body);
   await atomicFile(join(outputDirectory, 'manifest.json'), await formatJson(manifest));
   if (resolvedStaleQueuePath) {
+    const totalPending =
+      compiledTranslations.pending.length +
+      compiledItineraries.pending.length +
+      compiledReadings.pending.length;
+    const staleItems = [
+      ...compiledTranslations.stale,
+      ...compiledItineraries.stale,
+      ...compiledReadings.stale,
+    ];
     await atomicFile(
       resolvedStaleQueuePath,
       `${JSON.stringify(
         {
           schemaVersion: 1,
-          totalPending: compiledTranslations.pending.length,
-          totalStale: compiledTranslations.stale.length,
-          items: compiledTranslations.stale,
+          totalPending,
+          totalStale: staleItems.length,
+          items: staleItems,
         },
         null,
         2,

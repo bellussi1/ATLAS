@@ -18,7 +18,12 @@ import {
   scopeSchema,
   temporalExtentSchema,
 } from './content-schema';
-import { contentTranslationSchema, type LocaleEntitiesPack } from './content-translation';
+import {
+  contentTranslationSchema,
+  type LocaleEntitiesPack,
+  type LocaleItinerariesPack,
+  type LocaleReadingPack,
+} from './content-translation';
 import { explorationLayoutSchema } from './exploration-layout';
 
 const resourceSchema = z.object({
@@ -315,5 +320,16 @@ export interface ContentPackage {
   /** Present when the release carries verified itineraries. */
   itineraries?: Readonly<Record<string, unknown>>;
   /** Optional on-demand locale packs bundled in test fixtures. */
-  locales?: Readonly<Partial<Record<'en', { entities?: LocaleEntitiesPack }>>>;
+  locales?: Readonly<
+    Partial<
+      Record<
+        'en',
+        {
+          entities?: LocaleEntitiesPack;
+          itineraries?: LocaleItinerariesPack;
+          readings?: Readonly<Record<string, LocaleReadingPack>>;
+        }
+      >
+    >
+  >;
 }
