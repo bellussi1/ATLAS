@@ -66,6 +66,7 @@ export class ContextPanelService {
     const overlay = this.injector.get(Overlay);
     const record = this.resolve(request);
     const narrow = !this.window?.matchMedia('(min-width: 64rem)').matches;
+    const savedScrollY = this.window?.scrollY;
     this.window?.document.documentElement.classList.add(OPEN_CLASS);
     const ref = this.injector
       .get(Dialog)
@@ -105,6 +106,32 @@ export class ContextPanelService {
       const doc = this.window?.document;
       if (trigger?.isConnected && (!doc?.activeElement || doc.activeElement === doc.body)) {
         trigger.focus({ preventScroll: true });
+      }
+      const win = this.window;
+      if (!narrow && win && savedScrollY !== undefined) {
+        const restoreScroll = () => {
+          if (Math.abs(win.scrollY - savedScrollY) > 1) {
+            win.scrollTo({ top: savedScrollY, behavior: 'instant' });
+          }
+        };
+        const body = win.document.body;
+        const onTransitionEnd = (event: TransitionEvent) => {
+          if (event.target === body && event.propertyName === 'padding-inline-end') {
+            body.removeEventListener('transitionend', onTransitionEnd);
+            win.clearTimeout(fallbackTimer);
+            restoreScroll();
+          }
+        };
+        const fallbackTimer = win.setTimeout(() => {
+          body?.removeEventListener('transitionend', onTransitionEnd);
+          restoreScroll();
+        }, 400);
+        body?.addEventListener('transitionend', onTransitionEnd);
+        if (typeof win.requestAnimationFrame === 'function') {
+          win.requestAnimationFrame(restoreScroll);
+        } else {
+          restoreScroll();
+        }
       }
     });
   }
