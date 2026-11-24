@@ -72,6 +72,7 @@
     "infra:raw-lifecycle": "node scripts/infra/raw-lifecycle.mjs",
     "infra:raw-prune": "node scripts/infra/raw-prune.mjs",
     "infra:prune-releases": "node scripts/infra/prune-releases.mjs",
+    "infra:r2-budget": "node scripts/infra/r2-budget.mjs",
     "infra:pages": "node scripts/infra/pages-deploy.mjs",
     "infra:pages:check": "node scripts/infra/pages-deploy.mjs --dry-run",
     "release": "node scripts/release/release.mjs",
