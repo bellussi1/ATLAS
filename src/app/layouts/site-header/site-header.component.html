@@ -127,6 +127,7 @@
             [attr.aria-expanded]="localeMenuOpen()"
             aria-controls="header-locale-menu"
             [attr.aria-label]="
+              (i18n.locale() === 'pt-BR' ? 'PT — ' : 'EN — ') +
               ('header.locale.label' | t) +
               ': ' +
               (i18n.locale() === 'pt-BR' ? 'Português (Brasil)' : 'English')
