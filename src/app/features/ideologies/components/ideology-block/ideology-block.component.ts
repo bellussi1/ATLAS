@@ -1,6 +1,6 @@
 import { Component, computed, inject, input, signal } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
-import { ActivatedRoute, Router } from '@angular/router';
+import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { readerProse, type RelationEvidence } from '@core/content/editorial/reader-voice';
 import type { Entity, Source } from '@core/content/models/content-schema';
 import { type KnowledgeContext } from '@core/content/models/knowledge-context';
@@ -13,7 +13,6 @@ import {
   EraChartComponent,
   type EraChartEpoch,
 } from '@ideologies/components/era-chart/era-chart.component';
-import { IdeologyAtlasComponent } from '@ideologies/components/ideology-atlas/ideology-atlas.component';
 import { PositionsEstimateComponent } from '@ideologies/components/positions-estimate/positions-estimate.component';
 import { ReadingPathComponent } from '@ideologies/components/reading-path/reading-path.component';
 import { ValueDebateComponent } from '@ideologies/components/value-debate/value-debate.component';
@@ -32,13 +31,37 @@ import { eraTemporalNotesForPeople } from '@ideologies/utils/chronology-temporal
 import { type PageMedia } from '@ideologies/utils/page-media-plan';
 import { KnowledgeContextDirective } from '@shared/directives/knowledge-context/knowledge-context.directive';
 import { AtlasRevealDirective } from '@shared/directives/reveal/reveal.directive';
+import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 import { type IconKind, iconKind } from '@shared/ui/kind-icon/kind-icon.component';
 import { RecordCardComponent } from '@shared/ui/record-card/record-card.component';
 import { RelationEntryComponent } from '@shared/ui/relation-entry/relation-entry.component';
 
+export interface ExtraGalleryBlock {
+  block: PageBlock;
+  blockId: string;
+}
+
+export type GalleryCardEntry =
+  | {
+      kind: 'entity';
+      key: string;
+      entity: Entity;
+      note: string | null;
+      picture: string | null;
+    }
+  | {
+      kind: 'exploration';
+      key: string;
+      item: ExplorationItem;
+      card: { icon: IconKind; period: string };
+      picture: string | null;
+    };
+
 @Component({
   selector: 'app-ideology-block',
   imports: [
+    RouterLink,
+    AtlasIconComponent,
     RecordCardComponent,
     RelationEntryComponent,
     EditorialSourcesComponent,
@@ -46,7 +69,6 @@ import { RelationEntryComponent } from '@shared/ui/relation-entry/relation-entry
     KnowledgeContextDirective,
     AtlasRevealDirective,
     EraChartComponent,
-    IdeologyAtlasComponent,
     ReadingPathComponent,
     PositionsEstimateComponent,
     TranslatePipe,
@@ -61,6 +83,7 @@ import { RelationEntryComponent } from '@shared/ui/relation-entry/relation-entry
 })
 export class IdeologyBlockComponent {
   readonly block = input.required<PageBlock>();
+  readonly extraGalleryBlocks = input<readonly ExtraGalleryBlock[]>([]);
   readonly dossier = input.required<IdeologyDossier>();
   readonly blockId = input.required<string>();
   readonly readingPath = readingPath;
@@ -201,6 +224,50 @@ export class IdeologyBlockComponent {
   });
   /** Card pictures planned for the whole page; see `planPageMedia`. */
   readonly mediaPlan = input<ReadonlyMap<string, PageMedia>>(new Map());
+  /** Flattened gallery combining adjacent entity and exploration blocks into a single grid. */
+  readonly galleryItems = computed<readonly GalleryCardEntry[]>(() => {
+    const blocks: readonly ExtraGalleryBlock[] = [
+      { block: this.block(), blockId: this.blockId() },
+      ...this.extraGalleryBlocks(),
+    ];
+    const plan = this.mediaPlan();
+    const seenEntityIds = new Set<string>();
+    const seenExplorationIds = new Set<string>();
+    const out: GalleryCardEntry[] = [];
+    for (const entry of blocks) {
+      if (entry.block.type === 'entities') {
+        for (const id of entry.block.entityIds) {
+          if (seenEntityIds.has(id)) continue;
+          const entity = this.entity(id);
+          if (!entity) continue;
+          seenEntityIds.add(id);
+          out.push({
+            kind: 'entity',
+            key: id,
+            entity,
+            note: entry.block.notes[id] ?? null,
+            picture: plan.get(`${entry.blockId}/${id}`)?.assetPath ?? null,
+          });
+        }
+      } else if (entry.block.type === 'explorations') {
+        for (const item of entry.block.items) {
+          if (seenExplorationIds.has(item.id)) continue;
+          seenExplorationIds.add(item.id);
+          out.push({
+            kind: 'exploration',
+            key: `exp-${item.id}`,
+            item,
+            card: this.itemCard(item),
+            picture: plan.get(`${entry.blockId}/${item.id}`)?.assetPath ?? null,
+          });
+        }
+      }
+    }
+    return out;
+  });
+  readonly galleryPreviewCount = computed(() =>
+    this.galleryItems().some((item) => item.kind === 'exploration') ? 12 : this.entityPreviewCount,
+  );
 
   note(id: string): string | undefined {
     const block = this.block();
