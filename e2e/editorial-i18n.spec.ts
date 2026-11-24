@@ -239,6 +239,7 @@ async function setupTrackedFixtureRoutes(page: Page) {
       locales?: {
         en?: {
           entities?: { sha256: string };
+          entityShards?: Record<string, { sha256: string }>;
           itineraries?: { sha256: string };
           readings?: Record<string, { sha256: string }>;
         };
@@ -339,4 +340,35 @@ test('on-demand EN reading translation adds zero requests in PT-BR and loads onl
   await expect(page.getByTestId('ai-translation-notice')).toBeVisible();
   expect(requested.filter((key) => key === marxKey)).toHaveLength(1);
   for (const key of otherReadingKeys) expect(requested).not.toContain(key);
+});
+
+test('on-demand EN record translation adds zero requests in PT-BR and loads only the owning collection shard in EN', async ({
+  page,
+}) => {
+  const { fixture, requested } = await setupTrackedFixtureRoutes(page);
+  const enEntitiesSha = fixture.manifest.locales?.en?.entities?.sha256;
+  const entityShards = fixture.manifest.locales?.en?.entityShards ?? {};
+  const brazilShardSha = entityShards['atlas-constitutional-contexts']?.sha256;
+  expect(enEntitiesSha).toBeTruthy();
+  expect(brazilShardSha).toBeTruthy();
+  const monolithicKey = `c/${enEntitiesSha}.json`;
+  const brazilShardKey = `c/${brazilShardSha}.json`;
+  const otherShardKeys = Object.entries(entityShards)
+    .filter(([shard]) => shard !== 'atlas-constitutional-contexts')
+    .map(([, ref]) => `c/${ref.sha256}.json`);
+
+  await page.goto('/verbete/brasil');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Brasil');
+  expect(requested).not.toContain(monolithicKey);
+  expect(requested).not.toContain(brazilShardKey);
+  for (const key of otherShardKeys) expect(requested).not.toContain(key);
+
+  await page.getByRole('banner').locator('button.locale-toggle').click();
+  await page.getByRole('banner').getByRole('menuitemradio', { name: 'English' }).click();
+  await expect(page.locator('html')).toHaveAttribute('lang', 'en');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Brazil');
+  await expect(page.locator('.record')).toContainText('AI-assisted');
+  expect(requested.filter((key) => key === brazilShardKey)).toHaveLength(1);
+  expect(requested).not.toContain(monolithicKey);
+  for (const key of otherShardKeys) expect(requested).not.toContain(key);
 });

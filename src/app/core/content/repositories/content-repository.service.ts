@@ -98,6 +98,10 @@ export class ContentRepository {
   private readonly readings = new Map<string, Promise<IdeologyBundle | null>>();
   private readonly localeEntities = signal<Readonly<Partial<Record<'en', LocaleEntitiesPack>>>>({});
   private readonly localeEntitiesLoads = new Map<'en', Promise<LocaleEntitiesPack | null>>();
+  private readonly localeEntityShards = signal<
+    Readonly<Partial<Record<'en', Readonly<Record<string, LocaleEntitiesPack>>>>>
+  >({});
+  private readonly localeEntityShardLoads = new Map<string, Promise<LocaleEntitiesPack | null>>();
   private readonly localeItineraries = signal<
     Readonly<Partial<Record<'en', LocaleItinerariesPack>>>
   >({});
@@ -254,6 +258,81 @@ export class ContentRepository {
     if (locale !== 'en') return null;
     return this.localeEntities().en ?? this.state?.locales?.en?.entities ?? null;
   }
+  entityShardFor(entityId: string): string | null {
+    if (!this.state || !entityId) return null;
+    return this.atlasForEntity(entityId, this.state.graph)?.id ?? null;
+  }
+  /**
+   * Fetches a single collection's English entity shard (`locale-en-entity-shard-<shardId>`) on
+   * demand when `locale === 'en'` is active; returns null cleanly if absent or unreachable.
+   */
+  loadLocaleEntityShard(
+    locale: string | null | undefined,
+    shardId: string,
+  ): Promise<LocaleEntitiesPack | null> {
+    if (locale !== 'en' || !shardId) return Promise.resolve(null);
+    const loaded = this.localeEntityShards().en?.[shardId];
+    if (loaded) return Promise.resolve(loaded);
+    const bundled = this.state?.locales?.en?.entityShards?.[shardId];
+    if (bundled) {
+      this.localeEntityShards.update((current) => ({
+        ...current,
+        en: { ...current.en, [shardId]: bundled },
+      }));
+      return Promise.resolve(bundled);
+    }
+    const key = `${locale}:${shardId}`;
+    let pending = this.localeEntityShardLoads.get(key);
+    if (!pending) {
+      pending = (async () => {
+        const pointer = await this.getPointer();
+        const resource =
+          pointer.locales?.en?.entityShards?.[shardId] ??
+          (await this.getManifest()).locales?.en?.entityShards?.[shardId];
+        if (!resource) return null;
+        const pack = localeEntitiesPackSchema.parse(
+          await this.resource(resource, `locale-en-entity-shard-${shardId}.json`),
+        );
+        this.localeEntityShards.update((current) => ({
+          ...current,
+          en: { ...current.en, [shardId]: pack },
+        }));
+        return pack;
+      })().catch(() => {
+        this.localeEntityShardLoads.delete(key);
+        return null;
+      });
+      this.localeEntityShardLoads.set(key, pending);
+    }
+    return pending;
+  }
+  /**
+   * Loads only the owning collection's English entity shard for `/verbete/:slug` when `entityShards`
+   * exists in the release, avoiding monolithic downloads and skipping empty sharded collections;
+   * falls back to the monolithic pack on older releases without `entityShards`.
+   */
+  async loadLocaleEntity(
+    locale: string | null | undefined,
+    entityId: string,
+  ): Promise<LocaleEntitiesPack | null> {
+    if (locale !== 'en' || !entityId) return null;
+    const loadedPack = this.localeEntitiesPack('en');
+    if (loadedPack) return loadedPack;
+    const shardId = this.entityShardFor(entityId);
+    if (!shardId) return this.loadLocaleEntities('en');
+    if (
+      this.localeEntityShards().en?.[shardId] ??
+      this.state?.locales?.en?.entityShards?.[shardId]
+    ) {
+      return this.loadLocaleEntityShard('en', shardId);
+    }
+    const pointer = await this.getPointer();
+    const shards =
+      pointer.locales?.en?.entityShards ?? (await this.getManifest()).locales?.en?.entityShards;
+    if (!shards) return this.loadLocaleEntities('en');
+    if (!shards[shardId]) return null;
+    return this.loadLocaleEntityShard('en', shardId);
+  }
   /**
    * Fetches the on-demand English itinerary pack only when `locale === 'en'` is active, returning
    * null cleanly on `pt-BR`, older releases without `itineraries`, or network failures.
@@ -354,6 +433,15 @@ export class ContentRepository {
     locale: string | null | undefined,
   ): readonly ContentTranslation[] {
     if (locale === 'en') {
+      const shards = this.localeEntityShards().en;
+      const shardId = this.entityShardFor(entityId);
+      const fromShard = shardId
+        ? (shards?.[shardId]?.entries[entityId] ??
+          this.state?.locales?.en?.entityShards?.[shardId]?.entries[entityId])
+        : Object.values(shards ?? this.state?.locales?.en?.entityShards ?? {})
+            .map((pack) => pack.entries[entityId])
+            .find(Boolean);
+      if (fromShard) return [fromShard];
       const fromPack = this.localeEntitiesPack('en')?.entries[entityId];
       if (fromPack) return [fromPack];
     }

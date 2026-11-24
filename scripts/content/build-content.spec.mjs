@@ -91,6 +91,19 @@ test('build is deterministic offline and emits search, directed adjacency and st
   const enEntitiesPack = await read(manifest.locales.en.entities);
   assert.equal(enEntitiesPack.locale, 'en');
   assert.equal(enEntitiesPack.entries['country-brazil'].text.title, 'Brazil');
+  assert.ok(manifest.locales.en.entityShards);
+  const shardIds = Object.keys(manifest.locales.en.entityShards);
+  assert.ok(shardIds.length > 0);
+  const shardedEntryIds = [];
+  for (const shardId of shardIds) {
+    const shardPack = await read(manifest.locales.en.entityShards[shardId]);
+    assert.equal(shardPack.locale, 'en');
+    assert.equal(shardPack.domain, 'entities');
+    shardedEntryIds.push(...Object.keys(shardPack.entries));
+  }
+  assert.deepEqual(shardedEntryIds.sort(), Object.keys(enEntitiesPack.entries).sort());
+  const brazilShard = await read(manifest.locales.en.entityShards['atlas-constitutional-contexts']);
+  assert.equal(brazilShard.entries['country-brazil'].text.title, 'Brazil');
   assert.ok(bundle.adjacency['person-karl-marx'].length > 0);
   assert.deepEqual(bundle.layouts, { network: layouts.network });
   assert.ok(Object.keys(bundle.ideologies).length > 0);
@@ -203,6 +216,7 @@ test('content fixture ships an asset entry for every collection, reading and iti
     ...fixture.manifest.ideologies,
     ...(fixture.manifest.itineraries ?? []),
     ...(fixture.manifest.locales?.en?.entities ? [fixture.manifest.locales.en.entities] : []),
+    ...Object.values(fixture.manifest.locales?.en?.entityShards ?? {}),
   ]) {
     assert.ok(
       typeof fixture.assets[`c/${item.sha256}.json`] === 'string' &&

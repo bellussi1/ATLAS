@@ -449,6 +449,33 @@ export async function buildContent({
     });
     enLocale.entities = await asset('locale-en-entities', enEntitiesPack);
     enLocaleValues.entities = enEntitiesPack;
+
+    const atlasByEntityId = new Map();
+    for (const atlas of graph.atlases) {
+      for (const entity of atlas.entities) {
+        if (!atlasByEntityId.has(entity.id)) atlasByEntityId.set(entity.id, atlas.id);
+      }
+    }
+    const enShards = new Map();
+    for (const entry of enEntries) {
+      const atlasId = atlasByEntityId.get(entry.entityId);
+      if (!atlasId) throw new Error(`Entidade traduzida sem coleção de origem: ${entry.entityId}`);
+      const shardEntries = enShards.get(atlasId);
+      if (shardEntries) shardEntries.push(entry);
+      else enShards.set(atlasId, [entry]);
+    }
+    enLocale.entityShards = {};
+    enLocaleValues.entityShards = {};
+    for (const atlasId of [...enShards.keys()].sort((a, b) => a.localeCompare(b))) {
+      const shardPack = localeEntitiesPackSchema.parse({
+        schemaVersion: 1,
+        locale: 'en',
+        domain: 'entities',
+        entries: Object.fromEntries(enShards.get(atlasId).map((entry) => [entry.entityId, entry])),
+      });
+      enLocale.entityShards[atlasId] = await asset(`locale-en-entity-shard-${atlasId}`, shardPack);
+      enLocaleValues.entityShards[atlasId] = shardPack;
+    }
   }
   const enItineraries = compiledItineraries.approved
     .filter((entry) => entry.locale === 'en' && verifiedItinerarySlugs.has(entry.slug))

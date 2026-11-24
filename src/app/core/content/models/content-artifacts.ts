@@ -35,6 +35,7 @@ const networkIdentifier = z.string().regex(/^[a-z][a-z0-9-]*$/);
 const networkSlug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const localeManifestPackSchema = z.object({
   entities: resourceSchema.optional(),
+  entityShards: z.record(networkIdentifier, resourceSchema).optional(),
   readings: z.record(networkSlug, resourceSchema).optional(),
   itineraries: resourceSchema.optional(),
   search: resourceSchema.optional(),
@@ -326,6 +327,7 @@ export interface ContentPackage {
         'en',
         {
           entities?: LocaleEntitiesPack;
+          entityShards?: Readonly<Record<string, LocaleEntitiesPack>>;
           itineraries?: LocaleItinerariesPack;
           readings?: Readonly<Record<string, LocaleReadingPack>>;
         }

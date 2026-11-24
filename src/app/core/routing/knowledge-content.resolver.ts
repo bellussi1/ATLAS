@@ -33,7 +33,13 @@ export const readingContentResolver: ResolveFn<unknown> = async (route) => {
   const repository = injector.get(ContentRepository);
   const graph = await firstValueFrom(repository.loadReadingGraph());
   if (requestedLocale(route, injector) === 'en') {
-    await repository.loadLocaleEntities('en').catch(() => null);
+    const slug = route.paramMap.get('slug');
+    const entity = slug ? repository.findEntityBySlug(slug, graph) : undefined;
+    if (entity) {
+      await repository.loadLocaleEntity('en', entity.id).catch(() => null);
+    } else if (!slug) {
+      await repository.loadLocaleEntities('en').catch(() => null);
+    }
   }
   return graph;
 };
