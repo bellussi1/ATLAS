@@ -64,10 +64,7 @@
       ],
       "question": "Por que a social-democracia é tantas vezes confundida com o socialismo?",
       "bridge": "Para separar as duas coisas, é preciso voltar à Alemanha do século XIX, onde o nome ganhou organização.",
-      "sourceIds": [
-        "src-wiki-topic-social-democracia",
-        "src-wiki-topic-social-democracy"
-      ],
+      "sourceIds": ["src-wiki-topic-social-democracia", "src-wiki-topic-social-democracy"],
       "gap": "Definição baseada em fontes enciclopédicas; faltam literatura acadêmica e textos primários.",
       "coverage": "partial",
       "layout": "introduction",
@@ -76,9 +73,7 @@
         "question": "O que distingue social-democracia de socialismo revolucionário e de liberalismo social?",
         "answer": "A social-democracia quer reformar o capitalismo pela via política, com eleições, sindicatos e bem-estar, sem abolir o mercado; o socialismo revolucionário rompe com a ordem, e o liberalismo social prioriza liberdades individuais e mercado com menos ênfase em proteção coletiva.",
         "rationale": "Compare três respostas sobre mercado, Estado e mudança.",
-        "sourceIds": [
-          "src-wiki-topic-social-democracia"
-        ]
+        "sourceIds": ["src-wiki-topic-social-democracia"]
       }
     },
     {
@@ -102,7 +97,9 @@
         "src-wiki-topic-wilhelm-liebknecht",
         "src-wiki-topic-august-bebel",
         "src-wiki-topic-otto-von-bismarck",
-        "src-wiki-topic-leis-antissocialistas"
+        "src-wiki-topic-leis-antissocialistas",
+        "source-sd-sep-socialism",
+        "source-sd-bernstein-evsoc"
       ],
       "gap": "Recorte limitado ao caso alemão. As origens britânica e escandinava ainda não foram cobertas.",
       "coverage": "partial",
@@ -129,9 +126,7 @@
         "question": "Por que a unificação do partido em 1875 e as leis antissocialistas são decisivas para o SPD?",
         "answer": "A unificação organiza correntes operárias; a repressão de Bismarck força o partido a construir imprensa, sindicatos e rede eleitoral, moldando a social-democracia de massas.",
         "rationale": "Relacione organização partidária e repressão estatal.",
-        "sourceIds": [
-          "src-wiki-topic-leis-antissocialistas"
-        ]
+        "sourceIds": ["src-wiki-topic-leis-antissocialistas"]
       }
     },
     {
@@ -151,7 +146,9 @@
       "sourceIds": [
         "src-wiki-topic-social-democracia",
         "src-wiki-topic-social-democracy",
-        "src-wiki-topic-terceira-via"
+        "src-wiki-topic-terceira-via",
+        "source-sd-sep-socialism",
+        "source-sd-ghdi-godesberg"
       ],
       "gap": "Pilares formulados a partir de fontes secundárias; falta comparar com programas partidários originais.",
       "coverage": "partial",
@@ -169,13 +166,8 @@
               "paragraphs": [
                 "A estratégia gradualista transforma a sociedade por eleições, legislação e instituições, sem ruptura revolucionária. A igualdade social é buscada por reformas sucessivas e negociação, não pela abolição imediata do mercado."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracia",
-                "src-wiki-topic-social-democracy"
-              ],
-              "entityIds": [
-                "wiki-topic-social-democracia"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracia", "src-wiki-topic-social-democracy"],
+              "entityIds": ["wiki-topic-social-democracia"],
               "classification": "interpretação"
             },
             {
@@ -186,9 +178,7 @@
               "paragraphs": [
                 "O Programa de Godesberg, aprovado pelo SPD em 1959, rejeitou a luta de classes e o marxismo como base partidária. A decisão documenta a virada reformista do pós-guerra; é uma data e uma escolha política, não uma interpretação."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracia"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracia"],
               "entityIds": [],
               "classification": "alegação empírica"
             },
@@ -200,10 +190,7 @@
               "paragraphs": [
                 "O Estado de bem-estar social combina serviços públicos, transferências e regulação para reduzir desigualdades. Sindicatos fortes e democracia representativa são apresentados como instrumentos de justiça social dentro do capitalismo."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracia",
-                "src-wiki-topic-social-democracy"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracia", "src-wiki-topic-social-democracy"],
               "entityIds": [],
               "classification": "interpretação"
             }
@@ -214,9 +201,7 @@
         "question": "Como a social-democracia justifica corrigir o mercado sem aboli-lo?",
         "answer": "Por impostos, serviços públicos, regulação e negociação coletiva, que reduzem desigualdades e riscos sem substituir a economia de mercado.",
         "rationale": "Explique o mecanismo de proteção social dentro do mercado.",
-        "sourceIds": [
-          "src-wiki-topic-social-democracia"
-        ]
+        "sourceIds": ["src-wiki-topic-social-democracia"]
       }
     },
     {
@@ -240,7 +225,8 @@
         "src-wiki-topic-estado-de-bem-estar-social",
         "src-wiki-topic-democracia-representativa",
         "src-wiki-topic-leis-antissocialistas",
-        "src-wiki-topic-bolsa-familia"
+        "src-wiki-topic-bolsa-familia",
+        "source-sd-scielo-esping-andersen"
       ],
       "gap": "Glossário ainda sem entradas próprias no acervo, como Estado de bem-estar e economia mista.",
       "coverage": "partial",
@@ -267,9 +253,7 @@
         "question": "Qual é a diferença entre reformismo e revisionismo?",
         "answer": "Reformismo é a estratégia política de transformar por eleições e instituições; revisionismo é a revisão teórica do marxismo que acompanha essa estratégia.",
         "rationale": "Distinga estratégia política e revisão teórica.",
-        "sourceIds": [
-          "src-wiki-topic-social-democracy"
-        ],
+        "sourceIds": ["src-wiki-topic-social-democracy"],
         "revisit": [
           {
             "entityId": "wiki-topic-leis-antissocialistas",
@@ -299,7 +283,8 @@
         "src-wiki-topic-terceira-via",
         "source-sd-gomes-trabalhismo",
         "source-sd-cpdoc-vargas",
-        "source-sd-cf88"
+        "source-sd-cf88",
+        "source-sd-ghdi-godesberg"
       ],
       "gap": "A linha do tempo europeia foi complementada por marcos brasileiros; faltam datas e instituições de outros países da América Latina.",
       "coverage": "partial",
@@ -322,10 +307,7 @@
                 "src-wiki-topic-ferdinand-lassalle",
                 "src-wiki-topic-august-bebel"
               ],
-              "entityIds": [
-                "wiki-topic-ferdinand-lassalle",
-                "wiki-topic-august-bebel"
-              ],
+              "entityIds": ["wiki-topic-ferdinand-lassalle", "wiki-topic-august-bebel"],
               "classification": "alegação empírica"
             },
             {
@@ -340,10 +322,7 @@
                 "src-wiki-topic-leis-antissocialistas",
                 "src-wiki-topic-otto-von-bismarck"
               ],
-              "entityIds": [
-                "wiki-topic-leis-antissocialistas",
-                "wiki-topic-otto-von-bismarck"
-              ],
+              "entityIds": ["wiki-topic-leis-antissocialistas", "wiki-topic-otto-von-bismarck"],
               "classification": "alegação empírica"
             },
             {
@@ -354,14 +333,8 @@
               "paragraphs": [
                 "A publicação de As premissas do socialismo (1899) abriu controvérsia direta com Karl Kautsky e Rosa Luxemburgo sobre o peso das reformas parlamentares e sindicais frente à ruptura revolucionária."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracy",
-                "src-wiki-topic-social-democracia"
-              ],
-              "entityIds": [
-                "person-eduard-bernstein",
-                "person-karl-kautsky"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracy", "src-wiki-topic-social-democracia"],
+              "entityIds": ["person-eduard-bernstein", "person-karl-kautsky"],
               "classification": "alegação empírica"
             },
             {
@@ -372,14 +345,8 @@
               "paragraphs": [
                 "No Congresso de Bad Godesberg, o partido alemão substituiu a referência à luta de classes pela defesa da democracia pluralista, da economia social de mercado e da rede universal de proteção."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracia",
-                "src-wiki-topic-social-democracy"
-              ],
-              "entityIds": [
-                "wiki-topic-social-democracia",
-                "wiki-topic-willy-brandt"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracia", "src-wiki-topic-social-democracy"],
+              "entityIds": ["wiki-topic-social-democracia", "wiki-topic-willy-brandt"],
               "classification": "alegação empírica"
             },
             {
@@ -390,13 +357,8 @@
               "paragraphs": [
                 "No Brasil, a Constituição de 1988 constitucionalizou saúde universal, previdência e seguridade social, dialogando com tradições trabalhistas anteriores e com programas social-democratas contemporâneos."
               ],
-              "sourceIds": [
-                "source-sd-cf88",
-                "source-sd-gomes-trabalhismo"
-              ],
-              "entityIds": [
-                "wiki-topic-constituicao-brasileira-de-1988"
-              ],
+              "sourceIds": ["source-sd-cf88", "source-sd-gomes-trabalhismo"],
+              "entityIds": ["wiki-topic-constituicao-brasileira-de-1988"],
               "classification": "interpretação"
             }
           ]
@@ -430,9 +392,7 @@
               "end": 1988
             }
           ],
-          "entityIds": [
-            "wiki-topic-social-democracia"
-          ],
+          "entityIds": ["wiki-topic-social-democracia"],
           "markerIds": [],
           "markerNotes": {}
         }
@@ -441,9 +401,7 @@
         "question": "Por que a periodização inclui a crise dos anos 1970 e a Terceira Via?",
         "answer": "Porque o Estado de bem-estar e o compromisso keynesiano são contestados, e a Terceira Via reajusta a relação entre Estado, mercado e responsabilidade individual.",
         "rationale": "Relacione mudança histórica e reajuste programático.",
-        "sourceIds": [
-          "src-wiki-topic-social-democracy"
-        ]
+        "sourceIds": ["src-wiki-topic-social-democracy"]
       }
     },
     {
@@ -470,7 +428,8 @@
         "src-wiki-topic-social-democracy",
         "source-sd-brizola-trabalhismo",
         "source-sd-pdt",
-        "source-sd-gomes-trabalhismo"
+        "source-sd-gomes-trabalhismo",
+        "source-sd-bernstein-evsoc"
       ],
       "gap": "As obras dos pensadores não foram consultadas diretamente. Os registros de Bernstein e Kautsky vêm de outra coleção do acervo.",
       "coverage": "partial",
@@ -507,9 +466,7 @@
         "question": "Compare Bernstein, Kautsky e Jaurès: o que cada um defende sobre reforma e revolução?",
         "answer": "Bernstein revisa o marxismo em direção à reforma; Kautsky representa a ortodoxia da Segunda Internacional; Jaurès articula socialismo e República na França. As respostas variam dentro da mesma tradição.",
         "rationale": "Compare posições dentro da mesma tradição.",
-        "sourceIds": [
-          "src-wiki-topic-jean-jaures"
-        ]
+        "sourceIds": ["src-wiki-topic-jean-jaures"]
       }
     },
     {
@@ -533,7 +490,9 @@
         "src-wiki-topic-terceira-via",
         "source-sd-gomes-trabalhismo",
         "source-sd-pdt",
-        "source-sd-brizola-trabalhismo"
+        "source-sd-brizola-trabalhismo",
+        "source-sd-sep-socialism",
+        "source-sd-ghdi-godesberg"
       ],
       "gap": "Vertentes da América Latina e da Escandinávia não foram detalhadas; o caso brasileiro foi incorporado como tradição própria, não como cópia da social-democracia europeia. O modelo nórdico e o sindicalismo aparecem na narrativa, mas não recebem cartão próprio.",
       "coverage": "partial",
@@ -555,9 +514,7 @@
                 "src-wiki-topic-social-democracia",
                 "src-wiki-topic-internacional-socialista"
               ],
-              "entityIds": [
-                "wiki-topic-internacional-socialista"
-              ],
+              "entityIds": ["wiki-topic-internacional-socialista"],
               "classification": "interpretação"
             },
             {
@@ -568,12 +525,8 @@
               "paragraphs": [
                 "A Terceira Via, associada ao New Labour de Blair, propõe conciliar mercado e política social, com ênfase em investimento, responsabilidade e reforma das instituições. É uma releitura da social-democracia, não uma doutrina única."
               ],
-              "sourceIds": [
-                "src-wiki-topic-terceira-via"
-              ],
-              "entityIds": [
-                "wiki-topic-terceira-via"
-              ],
+              "sourceIds": ["src-wiki-topic-terceira-via"],
+              "entityIds": ["wiki-topic-terceira-via"],
               "classification": "interpretação"
             },
             {
@@ -584,9 +537,7 @@
               "paragraphs": [
                 "Parte dos analistas caracteriza a Terceira Via como neoliberal, por sua aceitação do mercado e da disciplina fiscal. A classificação é controversa e não é consenso entre estudiosos."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracy"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracy"],
               "entityIds": [],
               "classification": "tese atribuída"
             }
@@ -597,9 +548,7 @@
         "question": "O que diferencia a social-democracia reformista da Terceira Via?",
         "answer": "A reformista defende reformas graduais e Estado de bem-estar dentro da democracia representativa; a Terceira Via aproxima-se do liberalismo social e enfatiza responsabilidade individual e mercado.",
         "rationale": "Compare as duas correntes que recebem cartão neste recorte.",
-        "sourceIds": [
-          "src-wiki-topic-terceira-via"
-        ]
+        "sourceIds": ["src-wiki-topic-terceira-via"]
       }
     },
     {
@@ -642,12 +591,8 @@
               "paragraphs": [
                 "Olof Palme governou a Suécia de 1969 a 1976 e de 1982 a 1986, à frente do Partido Operário Social-Democrata."
               ],
-              "sourceIds": [
-                "src-wiki-topic-olof-palme"
-              ],
-              "entityIds": [
-                "wiki-topic-olof-palme"
-              ],
+              "sourceIds": ["src-wiki-topic-olof-palme"],
+              "entityIds": ["wiki-topic-olof-palme"],
               "classification": "alegação empírica"
             },
             {
@@ -658,12 +603,8 @@
               "paragraphs": [
                 "Willy Brandt foi chanceler da Alemanha Ocidental entre 1969 e 1974, conduziu a Ostpolitik e recebeu o Nobel da Paz em 1971."
               ],
-              "sourceIds": [
-                "src-wiki-topic-willy-brandt"
-              ],
-              "entityIds": [
-                "wiki-topic-willy-brandt"
-              ],
+              "sourceIds": ["src-wiki-topic-willy-brandt"],
+              "entityIds": ["wiki-topic-willy-brandt"],
               "classification": "alegação empírica"
             },
             {
@@ -674,12 +615,8 @@
               "paragraphs": [
                 "Bruno Kreisky foi chanceler da Áustria entre 1970 e 1983. Seu mandato de 13 anos é o mais longo da Áustria republicana e ficou associado à expansão do Estado de bem-estar e à política externa ativa."
               ],
-              "sourceIds": [
-                "src-wiki-topic-bruno-kreisky"
-              ],
-              "entityIds": [
-                "wiki-topic-bruno-kreisky"
-              ],
+              "sourceIds": ["src-wiki-topic-bruno-kreisky"],
+              "entityIds": ["wiki-topic-bruno-kreisky"],
               "classification": "alegação empírica"
             },
             {
@@ -690,9 +627,7 @@
               "paragraphs": [
                 "Os indicadores de bem-estar nos países nórdicos vêm de relatórios que a fonte consultada marca como a melhorar. Eles não bastam, sozinhos, para atribuir esses resultados à social-democracia."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracy"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracy"],
               "entityIds": [],
               "classification": "limitação editorial"
             },
@@ -727,9 +662,7 @@
         "question": "Por que Alemanha, Suécia, Áustria e França não produzem o mesmo modelo social-democrata?",
         "answer": "Porque instituições, partidos, sindicatos e conjunturas nacionais diferentes produzem arranjos distintos, ainda que compartilhem reformismo e proteção social.",
         "rationale": "Relacione instituições nacionais e conjuntura.",
-        "sourceIds": [
-          "src-wiki-topic-olof-palme"
-        ],
+        "sourceIds": ["src-wiki-topic-olof-palme"],
         "revisit": [
           {
             "entityId": "wiki-topic-leis-antissocialistas",
@@ -775,9 +708,7 @@
               "paragraphs": [
                 "Lenin criticou o revisionismo social-democrata nas Teses de Abril, em 1917, por considerar que a reforma política não bastava para enfrentar o capitalismo e a guerra. A crítica é uma posição atribuída, não um veredito."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracia"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracia"],
               "entityIds": [],
               "classification": "tese atribuída"
             },
@@ -789,9 +720,7 @@
               "paragraphs": [
                 "Walter Benjamin atribuiu à social-democracia parte da responsabilidade pela ascensão do nazismo, ao aceitar a ordem política que facilitou a crise. A tese é uma interpretação controversa, não um fato estabelecido."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracy"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracy"],
               "entityIds": [],
               "classification": "tese atribuída"
             },
@@ -803,9 +732,7 @@
               "paragraphs": [
                 "Outros socialistas argumentam que administrar o capitalismo por reformas pode fortalecer o sistema que a social-democracia diz querer substituir. O conflito entre administração e transformação é o núcleo da crítica."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracy"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracy"],
               "entityIds": [],
               "classification": "tese atribuída"
             },
@@ -817,9 +744,7 @@
               "paragraphs": [
                 "As posições reunidas aqui vêm de fontes secundárias; não há resposta sistemática dos defensores nem leitura direta de todas as obras citadas. A seção organiza o debate, sem esgotá-lo."
               ],
-              "sourceIds": [
-                "src-wiki-topic-social-democracia"
-              ],
+              "sourceIds": ["src-wiki-topic-social-democracia"],
               "entityIds": [],
               "classification": "limitação editorial"
             }
@@ -830,9 +755,7 @@
         "question": "Qual é o núcleo da disputa entre Bernstein e Luxemburgo, e o que ela revela sobre os limites da reforma?",
         "answer": "A disputa é se reformas podem transformar as relações de produção ou apenas administrar o capitalismo; revela que a estratégia reformista depende de uma tese sobre o que o Estado e as instituições podem mudar.",
         "rationale": "Examine a objeção e o que ela exige da estratégia reformista.",
-        "sourceIds": [
-          "src-wiki-topic-social-democracy"
-        ],
+        "sourceIds": ["src-wiki-topic-social-democracy"],
         "revisit": [
           {
             "entityId": "wiki-topic-terceira-via",
@@ -873,9 +796,7 @@
         "question": "O que a social-democracia compartilha e o que rejeita no liberalismo e no comunismo?",
         "answer": "Do liberalismo, o Estado de direito e o mercado; do comunismo, a origem socialista; rejeita a ruptura revolucionária e a abolição do mercado, mas disputa proteção social e igualdade.",
         "rationale": "Compare tradições por suas respostas sobre mercado e ruptura.",
-        "sourceIds": [
-          "source-sd-cf88"
-        ]
+        "sourceIds": ["source-sd-cf88"]
       }
     },
     {
@@ -892,8 +813,8 @@
       "question": "O que ler depois desta introdução?",
       "bridge": "Para conferir cada argumento, volte às fontes desta leitura.",
       "sourceIds": [],
-      "gap": "Roteiro baseado em obras clássicas e estudos; edições brasileiras e datas de tradução ainda não foram conferidas.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
@@ -908,7 +829,17 @@
               "theme": "Reforma e revisionismo",
               "why": "Texto central da revisão reformista: propõe transformar o capitalismo pela democracia e pelas reformas.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Socialismo Evolucionário",
+                "publisher": "Jorge Zahar Editor / Instituto Teotônio Vilela",
+                "translator": "Manuel Teles",
+                "year": "1997",
+                "sourceUrl": "https://lburlamaqui.com.br/wp-content/uploads/2021/02/Bernstein-Socialismo-Evoluciona%CC%81rio-1997-Instituto-Teoto%CC%82nio-Vilela.pdf",
+                "sourceLabel": "Instituto Teotônio Vilela / Jorge Zahar Editor (acervo digital)",
+                "review": "assistant"
+              }
             },
             {
               "title": "Manifesto do Partido Comunista",
@@ -919,7 +850,17 @@
               "theme": "Contexto",
               "why": "Programa de 1848 que define o campo socialista do qual a social-democracia se separa.",
               "kind": "primária",
-              "entityId": "work-communist-manifesto"
+              "entityId": "work-communist-manifesto",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Manifesto Comunista",
+                "publisher": "Boitempo Editorial",
+                "translator": "Álvaro Pina e Ivana Jinkings",
+                "year": "1998",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/manifesto-comunista-152683",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
               "title": "O Estado e a revolução",
@@ -930,7 +871,17 @@
               "theme": "Estado e revolução",
               "why": "Crítica à estratégia reformista e defesa da ruptura revolucionária.",
               "kind": "primária",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O Estado e a revolução",
+                "publisher": "Boitempo Editorial",
+                "translator": "Paula Vaz de Almeida",
+                "year": "2017",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/o-estado-e-a-revolucao-152757",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
               "title": "The Three Worlds of Welfare Capitalism",
@@ -941,7 +892,13 @@
               "theme": "Estado de bem-estar",
               "why": "Estudo comparado dos regimes de bem-estar e das diferenças entre modelos sociais.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "unavailable",
+                "note": "Sem edição brasileira publicada do livro integral. Há tradução brasileira em acesso aberto do capítulo 1 (\"As três economias políticas do welfare state\", trad. Dinah de Abreu Azevedo, Lua Nova n. 24, 1991).",
+                "sourceUrl": "https://www.scielo.br/j/ln/a/99DPRg4vVqLrQ4XbpBRHc5H/?lang=pt",
+                "review": "assistant"
+              }
             },
             {
               "title": "One Hundred Years of Socialism",
@@ -952,7 +909,13 @@
               "theme": "História da tradição",
               "why": "História dos partidos socialistas e social-democratas europeus no século XX.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "unavailable",
+                "note": "Sem edição brasileira publicada. Circula em língua portuguesa apenas a edição publicada em Portugal (Cem Anos de Socialismo, trad. Mário Dias Correia).",
+                "sourceUrl": "https://garimpodoslivros.com.br/products/2508dg289",
+                "review": "assistant"
+              }
             },
             {
               "title": "A Terceira Via",
@@ -963,7 +926,17 @@
               "theme": "Terceira Via",
               "why": "Formulação intelectual da Terceira Via e do debate com a social-democracia tradicional.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A Terceira Via: reflexões sobre o impasse político atual e o futuro da social-democracia",
+                "publisher": "Editora Record",
+                "translator": "Maria Luiza X. de A. Borges",
+                "year": "1999",
+                "sourceUrl": "https://pergamumweb.udesc.br/acervo/50107",
+                "sourceLabel": "Catálogo UDESC (Editora Record)",
+                "review": "assistant"
+              }
             }
           ]
         }
@@ -1003,9 +976,13 @@
         "source-sd-pdt",
         "src-wiki-topic-estado-de-bem-estar-social",
         "src-wiki-topic-democracia-representativa",
-        "src-wiki-topic-bolsa-familia"
+        "src-wiki-topic-bolsa-familia",
+        "source-sd-sep-socialism",
+        "source-sd-bernstein-evsoc",
+        "source-sd-ghdi-godesberg",
+        "source-sd-scielo-esping-andersen"
       ],
-      "gap": "Faltam fontes primárias e acadêmicas. A revisão humana ainda não foi registrada.",
+      "gap": "A leitura reúne documentação constitucional brasileira, textos programáticos históricos (Bernstein, Programa de Bad Godesberg) e estudos acadêmicos abertos (SEP, SciELO, FGV CPDOC, UFRGS, PUC Minas); revisão humana completa pendente.",
       "coverage": "partial",
       "layout": "sources",
       "blocks": [
@@ -1032,7 +1009,11 @@
             "source-sd-pdt",
             "src-wiki-topic-estado-de-bem-estar-social",
             "src-wiki-topic-democracia-representativa",
-            "src-wiki-topic-bolsa-familia"
+            "src-wiki-topic-bolsa-familia",
+            "source-sd-sep-socialism",
+            "source-sd-bernstein-evsoc",
+            "source-sd-ghdi-godesberg",
+            "source-sd-scielo-esping-andersen"
           ]
         }
       ]
