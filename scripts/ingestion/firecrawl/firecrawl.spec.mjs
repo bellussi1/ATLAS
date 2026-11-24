@@ -25,6 +25,12 @@ import {
   loadSeeds,
   sha256Text,
 } from './extract.mjs';
+import {
+  detectSoftErrorOrGate,
+  extractWithLadder,
+  tryHtmlExtraction,
+  tryPublicApi,
+} from './ladder.mjs';
 
 describe('firecrawl-local ingestion', () => {
   it('validates the curated seeds catalog and enforces unique slugs/urls', async () => {
@@ -400,5 +406,133 @@ describe('firecrawl discovery', () => {
       () => discoverFromMarxists('https://example.com/index.htm'),
       /não autorizado/,
     );
+  });
+});
+
+describe('extraction ladder', () => {
+  it('Degrau 1: resolve Wikipedia via MediaWiki Action API sem browser', async () => {
+    const requestedUrls = [];
+    const extractText =
+      'Introdução histórica abrangente sobre o conceito estudado. '.repeat(12) +
+      '\n\n== Origem ==\n\n' +
+      'Detalhamento institucional com fontes primárias preservadas. '.repeat(10);
+    const mockFetch = async (url) => {
+      requestedUrls.push(url);
+      return {
+        ok: true,
+        status: 200,
+        json: async () => ({
+          query: {
+            pages: [{ title: 'Marxismo', extract: extractText }],
+          },
+        }),
+      };
+    };
+
+    const hit = await tryPublicApi('https://pt.wikipedia.org/wiki/Marxismo', {
+      fetchImpl: mockFetch,
+    });
+    assert.equal(hit.tier, 'api');
+    assert.ok(requestedUrls[0].includes('/w/api.php?action=query&prop=extracts'));
+    assert.ok(hit.markdown.includes('## Origem'));
+    assert.equal(hit.metadata.title, 'Marxismo');
+  });
+
+  it('Degrau 2A: extrai corpo integral de application/ld+json antes do HTML genérico', async () => {
+    const articleBody = 'Parágrafo histórico documentado em fonte pública institucional. '.repeat(
+      18,
+    );
+    const html = `<!doctype html><html><head><script type="application/ld+json">${JSON.stringify({
+      '@type': 'Article',
+      headline: 'Constituição de 1988',
+      articleBody,
+    })}</script></head><body><main><p>Resumo curto.</p></main></body></html>`;
+
+    const hit = await tryHtmlExtraction('https://example.org/doc', {
+      fetchImpl: async () => ({
+        ok: true,
+        status: 200,
+        headers: new Headers({ 'content-type': 'text/html; charset=utf-8' }),
+        text: async () => html,
+      }),
+    });
+
+    assert.equal(hit.tier, 'html-json');
+    assert.ok(hit.markdown.startsWith('# Constituição de 1988'));
+  });
+
+  it('Degrau 2B: extrai HTML SSR limpo removendo navegação e scripts', async () => {
+    const body = 'Texto acadêmico rigoroso com contexto histórico detalhado e verificável. '.repeat(
+      15,
+    );
+    const html = `<!doctype html><html><head><title>Verbete SEP</title></head><body>
+      <nav>Menu que não deve aparecer</nav>
+      <script>window.__noise = 1;</script>
+      <article><h1>Socialismo</h1><p>${body}</p></article>
+    </body></html>`;
+
+    const hit = await tryHtmlExtraction('https://example.org/sep', {
+      fetchImpl: async () => ({
+        ok: true,
+        status: 200,
+        headers: new Headers({ 'content-type': 'text/html' }),
+        text: async () => html,
+      }),
+    });
+
+    assert.equal(hit.tier, 'html-ssr');
+    assert.ok(hit.markdown.includes('# Socialismo'));
+    assert.ok(!hit.markdown.includes('Menu que não deve aparecer'));
+  });
+
+  it('escala para o Degrau 3 apenas quando o HTML exige JS no cliente', async () => {
+    let firecrawlCalls = 0;
+    const result = await extractWithLadder('https://spa.example.org/page', {
+      fetchImpl: async () => ({
+        ok: true,
+        status: 200,
+        headers: new Headers({ 'content-type': 'text/html' }),
+        text: async () =>
+          '<html><body>You need to enable JavaScript to run this app.</body></html>',
+      }),
+      firecrawlScrape: async () => {
+        firecrawlCalls++;
+        return {
+          tier: 'firecrawl-http',
+          markdown: '# SPA Renderizada\n\n' + 'Conteúdo completo carregado no cliente. '.repeat(20),
+          metadata: { title: 'SPA Renderizada' },
+        };
+      },
+    });
+
+    assert.equal(firecrawlCalls, 1);
+    assert.equal(result.tier, 'firecrawl-http');
+  });
+
+  it('para imediatamente em HTTP 403 ou CAPTCHA sem escalar nem tentar contorno', async () => {
+    let firecrawlCalls = 0;
+    assert.equal(
+      detectSoftErrorOrGate('Please verify you are human (Cloudflare CAPTCHA)', { statusCode: 200 })
+        .blocked,
+      true,
+    );
+
+    await assert.rejects(
+      () =>
+        extractWithLadder('https://protected.example.org/doc', {
+          fetchImpl: async () => ({
+            ok: false,
+            status: 403,
+            headers: new Headers({ 'content-type': 'text/html' }),
+            text: async () => 'Forbidden',
+          }),
+          firecrawlScrape: async () => {
+            firecrawlCalls++;
+            return { markdown: 'should never run' };
+          },
+        }),
+      /bloqueado/i,
+    );
+    assert.equal(firecrawlCalls, 0);
   });
 });

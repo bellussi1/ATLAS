@@ -2,10 +2,10 @@
 /**
  * Extração local de fontes políticas, históricas, sociológicas e filosóficas via Firecrawl Local.
  *
- *   node scripts/ingestion/firecrawl/extract.mjs [--domain <domínio>] [--limit N] [--concurrency N] [--force]
+ *   node scripts/ingestion/firecrawl/extract.mjs [--domain <domínio>] [--limit N] [--concurrency N] [--strategy ladder|firecrawl] [--force]
  *
  * Os corpos em Markdown e metadados ficam em `generated/firecrawl-corpus/` (ignorado pelo Git),
- * preservando proveniência completa (`url`, `license`, `usagePolicy`, `sha256`, `scrapedAt`).
+ * preservando proveniência completa (`url`, `license`, `usagePolicy`, `sha256`, `scrapedAt`, `extractionTier`).
  * Nunca envia tráfego para o Firecrawl Cloud (`FIRECRAWL_CLOUD=off`).
  */
 import { createHash } from 'node:crypto';
@@ -16,6 +16,7 @@ import { parseArgs } from 'node:util';
 import { z } from 'zod';
 
 import { scrapeViaCli, scrapeViaHttp, startLocalServer } from './client.mjs';
+import { detectSoftErrorOrGate, extractWithLadder } from './ladder.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 export const projectRoot = resolve(here, '../../..');
@@ -75,16 +76,7 @@ export function sha256Text(text) {
 }
 
 export function detectHttpOrSoftError(markdown, metadata = {}) {
-  const statusCode = Number(metadata?.statusCode ?? metadata?.status_code ?? 0);
-  if (statusCode >= 400) return `HTTP ${statusCode}`;
-  const words = countWords(markdown);
-  if (
-    words < 60 &&
-    /\b(404|not found|object not found|página não encontrada|page not found)\b/i.test(markdown)
-  ) {
-    return 'Página 404 / Not Found detectada no conteúdo';
-  }
-  return null;
+  return detectSoftErrorOrGate(markdown, metadata).error;
 }
 
 export async function loadSeeds(seedsPath = defaultSeedsPath) {
@@ -117,7 +109,12 @@ export async function runExtraction({
   concurrency = 4,
   force = false,
   port = 3002,
+  strategy = 'ladder',
+  fetchImpl = fetch,
 } = {}) {
+  if (strategy !== 'ladder' && strategy !== 'firecrawl') {
+    throw new Error(`Estratégia inválida: "${strategy}". Use "ladder" ou "firecrawl".`);
+  }
   const { seeds } = await loadSeeds(seedsPath);
   let selected = domain ? seeds.filter((s) => s.domain === domain) : seeds;
   if (slug?.length) {
@@ -128,16 +125,39 @@ export async function runExtraction({
 
   await mkdir(outputDir, { recursive: true });
 
-  let server = null;
-  let useHttp = false;
-  try {
-    server = await startLocalServer({ port });
-    useHttp = true;
-    console.log(
-      `[firecrawl-local] Servidor local ativo em ${server.apiUrl} (reused=${server.reused}, FIRECRAWL_CLOUD=off)`,
-    );
-  } catch (err) {
-    console.warn(`[firecrawl-local] Aviso ao subir serve (${err.message}); usando fallback CLI.`);
+  // Em `strategy=ladder`, o servidor `firecrawl-local` só sobe sob demanda se algum seed
+  // precisar escalar ao Degrau 3 (evitando abrir browser para API pública, JSON no HTML e SSR).
+  let serverPromise = null;
+  let startedServer = null;
+  async function ensureFirecrawlRunner() {
+    if (!serverPromise) {
+      serverPromise = (async () => {
+        try {
+          const srv = await startLocalServer({ port });
+          startedServer = srv;
+          console.log(
+            `[firecrawl-local] Servidor local ativo em ${srv.apiUrl} (reused=${srv.reused}, FIRECRAWL_CLOUD=off)`,
+          );
+          return async (url) => {
+            const res = await scrapeViaHttp(url, { apiUrl: srv.apiUrl });
+            return { ...res, tier: 'firecrawl-http' };
+          };
+        } catch (err) {
+          console.warn(
+            `[firecrawl-local] Aviso ao subir serve (${err.message}); usando fallback CLI.`,
+          );
+          return async (url) => {
+            const res = await scrapeViaCli(url);
+            return { ...res, tier: 'firecrawl-cli' };
+          };
+        }
+      })();
+    }
+    return serverPromise;
+  }
+
+  if (strategy === 'firecrawl' && selected.length > 0) {
+    await ensureFirecrawlRunner();
   }
 
   const results = [];
@@ -161,9 +181,15 @@ export async function runExtraction({
 
       const startedAt = Date.now();
       try {
-        const scraped = useHttp
-          ? await scrapeViaHttp(seed.url, { apiUrl: server.apiUrl })
-          : await scrapeViaCli(seed.url);
+        const scraped = await extractWithLadder(seed.url, {
+          strategy,
+          fetchImpl,
+          onWarning: (msg) => console.warn(`[ladder] ${msg}`),
+          firecrawlScrape: async (targetUrl) => {
+            const runFirecrawl = await ensureFirecrawlRunner();
+            return runFirecrawl(targetUrl);
+          },
+        });
         const markdown = (scraped.markdown || '').trim();
         if (!markdown) throw new Error('Markdown vazio retornado pelo scraper');
         const softErr = detectHttpOrSoftError(markdown, scraped.metadata);
@@ -175,6 +201,7 @@ export async function runExtraction({
         const entry = {
           ...seed,
           status: 'ok',
+          extractionTier: scraped.tier || 'firecrawl',
           scrapedAt: new Date().toISOString(),
           durationMs: Date.now() - startedAt,
           bytes: Buffer.byteLength(markdown, 'utf8'),
@@ -187,7 +214,7 @@ export async function runExtraction({
         };
         await writeFile(metaPath, `${JSON.stringify(entry, null, 2)}\n`, 'utf8');
         console.log(
-          `[ok] ${seed.domain}/${seed.slug} — ${entry.wordCount} palavras (${entry.durationMs} ms)`,
+          `[ok:${entry.extractionTier}] ${seed.domain}/${seed.slug} — ${entry.wordCount} palavras (${entry.durationMs} ms)`,
         );
         results.push(entry);
       } catch (error) {
@@ -210,7 +237,7 @@ export async function runExtraction({
     );
     await Promise.all(workers);
   } finally {
-    server?.stop();
+    startedServer?.stop();
   }
 
   const okItems = results.filter((r) => r.status === 'ok');
@@ -243,6 +270,11 @@ export async function runExtraction({
         acc[item.usagePolicy] = (acc[item.usagePolicy] || 0) + 1;
         return acc;
       }, {}),
+      byTier: mergedOk.reduce((acc, item) => {
+        const tier = item.extractionTier || 'firecrawl';
+        acc[tier] = (acc[tier] || 0) + 1;
+        return acc;
+      }, {}),
     },
     items,
   };
@@ -263,6 +295,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       concurrency: { type: 'string', default: '4' },
       force: { type: 'boolean', default: false },
       port: { type: 'string', default: '3002' },
+      strategy: { type: 'string', default: 'ladder' },
     },
   });
 
@@ -273,6 +306,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     concurrency: Number.parseInt(values.concurrency, 10) || 4,
     force: values.force,
     port: Number.parseInt(values.port, 10) || 3002,
+    strategy: values.strategy,
   });
 
   if (manifest.summary.succeeded === 0 && manifest.summary.totalSeeds > 0) {

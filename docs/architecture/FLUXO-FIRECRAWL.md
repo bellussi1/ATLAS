@@ -36,14 +36,23 @@ O acesso à Wikimedia passa por `scripts/ingestion/wikimedia/client.mjs`, que li
 
 `--apply` só acrescenta seeds com score acima de `--min-score`, sem duplicar URL, com `origin: "discovery"`, `review: "pending"` e `discoveredFrom`. O `seeds.json` curado nunca é reescrito além do append.
 
-## 2. Extração
+## 2. Extração (escada leve + Firecrawl sob demanda)
 
 ```bash
-npm run firecrawl:extract                    # corpus inteiro, ignorando o que já está em disco
+npm run firecrawl:extract                                      # estratégia ladder (padrão), ignorando já extraídos
 npm run firecrawl:extract -- --slug wiki-pt-marxismo --slug mia-gramsci-pt
+npm run firecrawl:extract -- --strategy firecrawl              # força Degrau 3 (Firecrawl Local) direto
 ```
 
-Cada item grava Markdown, `status`, `scrapedAt`, `bytes`, `wordCount`, `sha256`, título e cabeçalhos. Lotes parciais mesclam o manifesto com o que já existia, em vez de apagar o corpus. O binário `firecrawl-local` roda com `FIRECRAWL_CLOUD=off`; a API local é usada quando disponível, com fallback para o CLI `--public-only`.
+Para evitar abrir navegador completo quando o dado já está disponível em formato leve, `extract.mjs` segue uma escada de três degraus (`ladder.mjs`) e só sobe de degrau quando o anterior falha ou devolve casca vazia:
+
+1. **Degrau 1 — API pública / texto direto (`api`):** Wikipedia e Wikisource consultam a Action API oficial (`/w/api.php?action=query&prop=extracts&explaintext=1`); URLs terminadas em `.md`/`.txt` são baixadas diretamente.
+2. **Degrau 2 — JSON embutido / HTML SSR (`html-json` / `html-ssr`):** lê o HTML com `fetch` e busca primeiro `application/ld+json` com corpo integral (`articleBody`/`text`); caso ausente, extrai `<article>`/`<main>` removendo `<nav>`, `<header>`, `<footer>` e `<script>`.
+3. **Degrau 3 — Firecrawl Local (`firecrawl-http` / `firecrawl-cli`):** o servidor `firecrawl-local serve` (`FIRECRAWL_CLOUD=off`) só é iniciado sob demanda quando nenhum degrau leve entrega conteúdo suficiente (`>= 60` palavras).
+
+O validador `detectSoftErrorOrGate` inspeciona status e corpo (`200` também mente): respostas com `HTTP 401/403/451`, `404` ou barreira anti-bot/CAPTCHA param imediatamente sem tentar contorno pelo navegador.
+
+Cada item grava Markdown, `status`, `extractionTier`, `scrapedAt`, `bytes`, `wordCount`, `sha256`, título e cabeçalhos; `manifest.json` agrega `summary.byTier`. Lotes parciais mesclam o manifesto com o que já existia.
 
 ## 3. Indexação incremental
 
