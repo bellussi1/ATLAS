@@ -551,21 +551,15 @@ test('each image appears once in the narrative; only the archive catalogue repea
   }
 });
 
-test('épocas list dated records and the relations explain each kind of connection', async ({
+test('épocas list dated records in sequence and the relations explain each kind of connection', async ({
   page,
 }) => {
   for (const slug of ['marxismo', 'liberalismo']) {
     await openReadingFixture(page, slug);
     const era = page.locator('.era-chart').first();
-    await expect(era.locator('.epoch-row').first()).toBeVisible();
-    await expect(era.locator('.era-epoch.is-selected .marker-note').first()).toContainText(
-      'Por que importa',
-    );
-    await era.locator('.era-epoch .epoch-row').nth(1).click();
-    await expect(era.locator('.era-epoch.is-selected .epoch-summary')).toBeVisible();
-    await expect(era.locator('.era-epoch.is-selected .alive-list').first()).toBeVisible();
-    await era.getByRole('button', { name: /^Pessoas/ }).click();
-    await expect(era.locator('.era-filter[aria-pressed="true"]')).toContainText('Pessoas');
+    await expect(era.locator('.era-epoch').first()).toBeVisible();
+    await expect(era.locator('.epoch-highlights .milestone-link').first()).toBeVisible();
+    await expect(era.locator('.epoch-summary').first()).toBeVisible();
 
     const relations = page.locator('.relations').first();
     await expect(relations.locator('.relation-legend li').first()).toBeVisible();
@@ -577,22 +571,16 @@ test('épocas list dated records and the relations explain each kind of connecti
   }
 });
 
-test('opening an epoch animates the collapse without moving the page', async ({ page }) => {
+test('expanding extra epoch records does not shift prior scroll position', async ({ page }) => {
   await page.goto('/leitura/marxismo/');
   const era = page.locator('.era-chart').first();
-  const rows = era.locator('.epoch-row');
-  await expect(rows.nth(1)).toBeVisible();
+  const more = era.locator('.epoch-more summary').first();
+  await expect(more).toBeVisible();
+  await more.scrollIntoViewIfNeeded();
   const before = await page.evaluate(() => Math.round(scrollY));
-  await page.evaluate(() =>
-    document.querySelectorAll<HTMLButtonElement>('app-era-chart .epoch-row')[1].click(),
-  );
-  await expect(rows.nth(1)).toHaveAttribute('aria-expanded', 'true');
-  await page.waitForTimeout(60);
-  await expect(era.locator('.epoch-body.is-leaving')).toHaveCount(1);
+  await more.click();
+  await expect(era.locator('.epoch-more').first()).toHaveJSProperty('open', true);
   expect(await page.evaluate(() => Math.round(scrollY))).toBe(before);
-  await expect(era.locator('.epoch-body.is-leaving')).toHaveCount(0, { timeout: 1000 });
-  await expect(era.locator('.epoch-body')).toHaveCount(1);
-  await expect(era.locator('.epoch-body')).toHaveAttribute('id', /^epoch-/);
 });
 
 test('reading roadmap shows a first step and expands works in place', async ({ page }) => {

@@ -61,7 +61,7 @@ test('argument cards and current cards expose evidence on touch', async ({ brows
   await page.locator('#vertentes .exploration-card').first().tap();
   await expect(page.getByRole('dialog')).toContainText('Bernstein');
   await page.getByRole('button', { name: 'Fechar contexto' }).tap();
-  await page.locator('#debates .argument-card').first().tap();
+  await page.locator('#debates .argument-card .argument-card__open').first().tap();
   await expect(page.getByRole('dialog').getByRole('region', { name: 'Fontes' })).toContainText(
     'Bernstein',
   );
@@ -71,17 +71,16 @@ test('argument cards and current cards expose evidence on touch', async ({ brows
   await context.close();
 });
 
-test('chronology opens a record sheet and keeps the epoch in place', async ({ page }) => {
+test('chronology opens a record sheet and keeps the timeline in place', async ({ page }) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await openReadingFixture(page, 'marxismo');
   const era = page.locator('#epocas .era-chart');
   await era.scrollIntoViewIfNeeded();
   const before = await era.boundingBox();
   await era
-    .locator('.marker-list .era-marker')
+    .locator('.epoch-highlights .milestone-link')
     .filter({ hasText: 'Manifesto Comunista' })
     .first()
-    .locator('button')
     .click();
   const dialog = page.getByRole('dialog', { name: 'Manifesto Comunista' });
   await expect(dialog).toBeVisible();
@@ -90,7 +89,9 @@ test('chronology opens a record sheet and keeps the epoch in place', async ({ pa
   expect((await era.boundingBox())?.height).toBe(before?.height);
 });
 
-test('the chronology filters dense epochs and stays readable on a phone', async ({ page }) => {
+test('the chronology stays readable and free of horizontal overflow on a phone', async ({
+  page,
+}) => {
   await page.emulateMedia({ reducedMotion: 'reduce' });
   await page.setViewportSize({ width: 360, height: 740 });
   const errors: string[] = [];
@@ -99,22 +100,10 @@ test('the chronology filters dense epochs and stays readable on a phone', async 
   const era = page.locator('#epocas .era-chart');
   await expect(era).toBeVisible();
   await era.scrollIntoViewIfNeeded();
-  await expect(era.locator('.epoch-row').first()).toBeVisible();
-  await expect(era.locator('.marker-note').first()).toContainText('Por que importa');
-
-  await era.locator('.epoch-row').nth(1).click();
-  const selected = era.locator('.era-epoch.is-selected');
-  await era.getByRole('button', { name: /^Acontecimentos/ }).click();
-  await expect(era.locator('.era-filter[aria-pressed="true"]')).toContainText('Acontecimentos');
-  await expect(selected.locator('.marker-list')).toContainText('Comuna de Paris');
-  await expect(selected.locator('.alive-list:not(.dated-list)')).toContainText(
-    'não inclui pessoas',
-  );
-
-  await era.getByRole('button', { name: /^Tudo/ }).click();
-  await era.locator('.epoch-row').first().focus();
-  await page.keyboard.press('ArrowDown');
-  await expect(era.locator('.era-epoch.is-selected .epoch-title')).toBeVisible();
+  await expect(era.locator('.era-epoch').first()).toBeVisible();
+  await expect(era.locator('.epoch-highlights .milestone-link').first()).toBeVisible();
+  await era.locator('.epoch-more summary').first().click();
+  await expect(era.locator('.epoch-more').first()).toHaveJSProperty('open', true);
   expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth)).toBe(true);
   expect(errors).toEqual([]);
 });
