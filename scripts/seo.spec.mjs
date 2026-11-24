@@ -4,13 +4,14 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 
-import { applySeo } from './seo.mjs';
+import { initialFiles } from './metrics/perf.mjs';
+import { applySeo, normalizeBundleAssetUrls } from './seo.mjs';
 
 test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted previews, and marks previews noindex', async () => {
   const dir = await mkdtemp(join(tmpdir(), 'atlas-seo-test-'));
   try {
-    const html = (extra = '') =>
-      `<!doctype html><html lang="pt-BR"><head><title>ATLAS</title>${extra}</head><body></body></html>`;
+    const html = (extra = '', body = '') =>
+      `<!doctype html><html lang="pt-BR"><head><title>ATLAS</title>${extra}</head><body>${body}</body></html>`;
     const writePage = async (rel, content = html()) => {
       const target = join(dir, rel);
       await mkdir(join(target, '..'), { recursive: true });
@@ -18,7 +19,13 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
     };
 
     await writePage('index.html', html('<meta name="robots" content="index, follow">'));
-    await writePage('index.csr.html');
+    await writePage(
+      'index.csr.html',
+      html(
+        '<link rel="stylesheet" href="styles-CSR.css">',
+        '<link rel="modulepreload" href="chunk-CSR.js"><script src="main-CSR.js" type="module"></script>',
+      ),
+    );
     await writePage('404.html');
     await writePage('marxismo/index.html');
     await writePage('nazismo/index.html');
@@ -28,10 +35,19 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
     await writePage('leitura/marxismo/index.html');
     await writePage(
       'leitura/stalinismo/index.html',
-      html('<meta name="robots" content="index, follow">'),
+      html(
+        '<meta name="robots" content="index, follow"><link rel="stylesheet" href="styles-PREV.css">',
+        '<link rel="modulepreload" href="chunk-PREV.js"><script src="main-PREV.js" type="module"></script>',
+      ),
     );
     await writePage('verbete/karl-marx/index.html');
-    await writePage('mapa/index.html');
+    await writePage(
+      'mapa/index.html',
+      html(
+        '<link rel="stylesheet" href="styles-NRMX6UV2.css" media="print" onload="this.media=\'all\'"><noscript><link rel="stylesheet" href="styles-NRMX6UV2.css"></noscript>',
+        '<link rel="modulepreload" href="chunk-S6TPWOWI.js"><script src="main-SX4MKZUR.js" type="module"></script>',
+      ),
+    );
     await writePage('itinerario/america-latina-revolucoes-e-ditaduras/index.html');
     await writeFile(join(dir, 'robots.txt'), 'User-agent: *\nAllow: /\n');
     await writeFile(join(dir, 'llms.txt'), '- [Mapa](/mapa/)\n');
@@ -145,6 +161,26 @@ test('applySeo emits Open Graph/Twitter cards, excludes /index.csr and unlisted 
     const map = await readFile(join(dir, 'mapa/index.html'), 'utf8');
     assert.match(map, /<meta property="og:type" content="website">/);
     assert.match(map, /<link rel="canonical" href="https:\/\/atlas\.bellussi\.dev\/mapa\/">/);
+    assert.match(map, /href="\/styles-NRMX6UV2\.css"/);
+    assert.match(
+      map,
+      /<noscript><link rel="stylesheet" href="\/styles-NRMX6UV2\.css"><\/noscript>/,
+    );
+    assert.match(map, /<link rel="modulepreload" href="\/chunk-S6TPWOWI\.js">/);
+    assert.match(map, /<script src="\/main-SX4MKZUR\.js" type="module"><\/script>/);
+
+    assert.match(preview, /href="\/styles-PREV\.css"/);
+    assert.match(preview, /href="\/chunk-PREV\.js"/);
+    assert.match(preview, /src="\/main-PREV\.js"/);
+
+    const csr = await readFile(join(dir, 'index.csr.html'), 'utf8');
+    assert.match(csr, /href="\/styles-CSR\.css"/);
+    assert.match(csr, /href="\/chunk-CSR\.js"/);
+    assert.match(csr, /src="\/main-CSR\.js"/);
+
+    for (const loc of sitemapLocs) {
+      assert.ok(new URL(loc).pathname.endsWith('/'), `Sitemap URL sem barra final: ${loc}`);
+    }
 
     const extractUrls = (text) => new Set(text.match(/https:\/\/[^\s)]+/g) ?? []);
 
@@ -197,4 +233,31 @@ test('public _redirects pairs every rule with and without trailing slash includi
   ]) {
     assert.ok(bySource.has(required), `Regra obrigatória ausente: ${required}`);
   }
+});
+
+test('normalizeBundleAssetUrls roots chunk/style/main refs idempotently and preserves perf initialFiles (#117)', () => {
+  const raw =
+    '<link rel="stylesheet" href="styles-ABC123.css" media="print" onload="this.media=\'all\'">' +
+    '<link rel="modulepreload" href="chunk-DEF456.js">' +
+    '<script type="module" src="main-GHI789.js"></script>' +
+    '<script src="/analytics-config.js"></script>' +
+    '<a href="chunk-DEF456.js">link</a>' +
+    '<script id="ng-state" type="application/json">{"ref":"href=\\"chunk-DEF456.js\\""}</script>';
+
+  const normalized = normalizeBundleAssetUrls(raw);
+  assert.match(normalized, /href="\/styles-ABC123\.css"/);
+  assert.match(normalized, /href="\/chunk-DEF456\.js"/);
+  assert.match(normalized, /src="\/main-GHI789\.js"/);
+  assert.match(normalized, /<script src="\/analytics-config\.js"><\/script>/);
+  assert.match(normalized, /<a href="chunk-DEF456\.js">link<\/a>/);
+  assert.match(normalized, /"ref":"href=\\"chunk-DEF456\.js\\""/);
+  assert.equal(normalizeBundleAssetUrls(normalized), normalized);
+
+  assert.deepEqual(initialFiles(normalized).sort(), [
+    'analytics-config.js',
+    'chunk-DEF456.js',
+    'main-GHI789.js',
+    'styles-ABC123.css',
+  ]);
+  assert.deepEqual(initialFiles(normalized), initialFiles(raw));
 });

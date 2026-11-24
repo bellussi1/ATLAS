@@ -82,4 +82,31 @@ describe('map study desk', () => {
       'Ocorreu em Brasil',
     );
   });
+
+  it('displays verified coordinate source link and retrieval date in geographic reference', () => {
+    TestBed.configureTestingModule({ providers: [provideRouter([])] });
+    const fixture = TestBed.createComponent(MapStudyDeskComponent);
+    fixture.componentRef.setInput('territoryEntry', {
+      ...entry,
+      territory: {
+        ...entry.territory,
+        isoAlpha2: 'BR',
+        coordinates: {
+          lat: -14,
+          lon: -53,
+          source: 'Wikidata (P625)',
+          url: 'https://www.wikidata.org/wiki/Q155',
+          retrievedAt: '2026-11-23',
+        },
+      },
+    });
+    fixture.detectChanges();
+    const ref = (fixture.nativeElement as HTMLElement).querySelector('.desk-ref');
+
+    expect(ref?.textContent).toContain('-14°, -53°');
+    const sourceLink = ref?.querySelector<HTMLAnchorElement>('.desk-ref__source a');
+    expect(sourceLink?.getAttribute('href')).toBe('https://www.wikidata.org/wiki/Q155');
+    expect(sourceLink?.textContent).toContain('Wikidata (P625)');
+    expect(ref?.textContent).toContain('23 de novembro de 2026');
+  });
 });

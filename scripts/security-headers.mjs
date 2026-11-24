@@ -2,6 +2,8 @@ import { createHash } from 'node:crypto';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 
+import { normalizeBundleAssetUrls } from './bundle-assets.mjs';
+
 // CSP exceptions kept on purpose: style-src keeps 'unsafe-inline' because the build inlines the
 // critical CSS, and script-src lists the sha256 hashes of the inline scripts the prerender emits
 // (plus the onload of the async stylesheet). Removing either needs a build change, not a header change.
@@ -22,7 +24,9 @@ async function collect(directory) {
 }
 const hashes = new Set();
 for (const file of await collect(root)) {
-  const html = await readFile(file, 'utf8');
+  const rawHtml = await readFile(file, 'utf8');
+  const html = normalizeBundleAssetUrls(rawHtml);
+  if (html !== rawHtml) await writeFile(file, html);
   if (html.includes('onload="this.media=\'all\'"')) {
     hashes.add(`'sha256-${createHash('sha256').update("this.media='all'").digest('base64')}'`);
   }

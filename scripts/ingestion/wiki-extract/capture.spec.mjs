@@ -1,13 +1,14 @@
 import assert from 'node:assert/strict';
-import { mkdtemp, rm, writeFile } from 'node:fs/promises';
+import { mkdir, mkdtemp, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 
+import { retirementFile } from '../wikimedia/retired.mjs';
 import { fetchArticle } from './article.mjs';
 import { rankMentions } from './discovery.mjs';
 import { createHttp, recordingHttp, replayHttp } from './http.mjs';
-import { loadCapture, saveCapture } from './raw.mjs';
+import { loadCapture, saveCapture, verifyCaptures } from './raw.mjs';
 
 const pageHtml = `<html><body>
 <section><p>Social-democracia é um movimento reformista. <a rel="mw:WikiLink" href="./Eduard_Bernstein">Bernstein</a> defendeu reformas.</p></section>
@@ -187,6 +188,56 @@ test('saves a capture with digests, loads it back and rejects a tampered body', 
     const html = [...loaded.manifest.requests].find((request) => request.kind === 'html');
     await writeFile(join(saved, 'blobs', `${html.sha256}.bin`), 'corrompido');
     await assert.rejects(() => loadCapture(saved), /Falha de integridade\/hash/);
+  } finally {
+    await rm(directory, { recursive: true, force: true });
+  }
+});
+
+test('verifyCaptures ignores retired captures without local blobs while validating active captures', async () => {
+  const directory = await mkdtemp(join(tmpdir(), 'atlas-wiki-verify-'));
+  try {
+    const recorder = recordingHttp(fakeTransport([]));
+    await fetchArticle('pt', 'Social-democracia', recorder.http);
+    const active = await saveCapture('social-democracia', recorder.responses, {
+      root: directory,
+      capturedAt: new Date(
+        '2026-11-05T20-29-17-742Z'.replace(/T(\d{2})-(\d{2})-(\d{2})-(\d{3})Z$/, 'T$1:$2:$3.$4Z'),
+      ),
+    });
+
+    const retiredDir = join(directory, 'social-democracia', '2026-11-04T21-47-43-756Z');
+    await mkdir(retiredDir, { recursive: true });
+    await writeFile(
+      join(retiredDir, 'manifest.json'),
+      JSON.stringify(
+        {
+          schemaVersion: 1,
+          kind: 'wikipedia-capture',
+          tradition: 'social-democracia',
+          capturedAt: '2026-11-04T21:47:43.756Z',
+          requests: [
+            {
+              url: 'https://pt.wikipedia.org/w/api.php?action=query&titles=Social-democracia',
+              kind: 'json',
+              contentType: 'application/json',
+              etag: null,
+              sha256: 'a'.repeat(64),
+              license: 'CC BY-SA 4.0',
+            },
+          ],
+        },
+        null,
+        2,
+      ),
+    );
+    await writeFile(
+      join(retiredDir, retirementFile),
+      JSON.stringify({ retiredAt: '2026-11-23', issue: 116, reason: 'Substituída' }),
+    );
+
+    const checked = await verifyCaptures(directory);
+    assert.equal(checked.length, 1);
+    assert.equal(checked[0].directory, active);
   } finally {
     await rm(directory, { recursive: true, force: true });
   }

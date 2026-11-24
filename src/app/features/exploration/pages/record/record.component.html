@@ -97,35 +97,49 @@
           }
         }
       </div>
-      @if (context()?.media; as media) {
-        <div class="hero-media">
-          @if (atlas(); as atlas) {
-            @if (entity.kind === 'person') {
-              <!-- People get the poster portrait; flags and documents stay untouched. -->
-              <app-halftone-figure
-                [atlas]="atlas"
-                [assetPath]="media.assetPath"
-                [alt]="'record.media.alt' | t: { title: entity.title }"
-                tone="rosa"
-              />
-            } @else {
-              <app-licensed-asset
-                [atlas]="atlas"
-                [assetPath]="media.assetPath"
-                [alt]="'record.media.alt' | t: { title: entity.title }"
-              />
+      @if (recipe()?.heroMedia; as heroMedia) {
+        @switch (heroMedia) {
+          @case ('halftone-portrait') {
+            @if (context()?.media; as media) {
+              @if (atlas(); as atlas) {
+                <div class="hero-media">
+                  <!-- People get the poster portrait; flags and documents stay untouched. -->
+                  <app-halftone-figure
+                    [atlas]="atlas"
+                    [assetPath]="media.assetPath"
+                    [alt]="'record.media.alt' | t: { title: entity.title }"
+                    tone="rosa"
+                  />
+                </div>
+              }
             }
           }
-        </div>
-      } @else if (illustration(); as art) {
-        <div class="hero-media hero-media--illustration">
-          <app-geometric-illustration
-            [entityId]="art.id"
-            [kind]="art.kind"
-            [palette]="art.palette"
-            [title]="entity.title"
-          />
-        </div>
+          @case ('licensed-asset') {
+            @if (context()?.media; as media) {
+              @if (atlas(); as atlas) {
+                <div class="hero-media">
+                  <app-licensed-asset
+                    [atlas]="atlas"
+                    [assetPath]="media.assetPath"
+                    [alt]="'record.media.alt' | t: { title: entity.title }"
+                  />
+                </div>
+              }
+            }
+          }
+          @case ('geometric-illustration') {
+            @if (illustration(); as art) {
+              <div class="hero-media hero-media--illustration">
+                <app-geometric-illustration
+                  [entityId]="art.id"
+                  [kind]="art.kind"
+                  [palette]="art.palette"
+                  [title]="entity.title"
+                />
+              </div>
+            }
+          }
+        }
       }
     </header>
 
@@ -184,92 +198,427 @@
             </ul>
           </aside>
         }
-        @if (entity.kind === 'place') {
-          @if (entity.countryProfile || entity.regimeProfile) {
-            <app-entity-profile [entity]="originalEntity()!" [graph]="repository.knowledgeGraph" />
-          }
-        }
-        @for (item of readableSections(); track item.index) {
-          <section [attr.lang]="presentation()?.locale" [id]="'section-' + item.index">
-            <h2>{{ item.section.heading }}</h2>
-            @for (paragraph of item.section.paragraphs; track $index) {
-              <p>{{ paragraph }}</p>
-            }
-          </section>
-        }
-        <section aria-labelledby="claims-title" [attr.lang]="originalEntity()?.textLocale ?? 'und'">
-          <h2 id="claims-title">{{ 'record.claims.heading' | t }}</h2>
-          @for (item of claims(); track item.claim.id) {
-            <app-claim-references [claim]="item.claim" [atlas]="item.atlas" />
-          } @empty {
-            <p>
-              {{ 'record.claims.empty' | t }}
-            </p>
-          }
-          @if (claims().length) {
-            <a class="source-library-link" routerLink="/acervo/fontes">{{
-              'record.claims.openLibrary' | t
-            }}</a>
-          }
-        </section>
-        <section aria-labelledby="connections-title">
-          <h2 id="connections-title">{{ 'record.connections.heading' | t }}</h2>
-          @for (group of connectionGroups(); track group.tier) {
-            <details class="connection-group" [open]="!group.collapsed">
-              <summary class="group-label">
-                {{ group.title }} <span>{{ group.items.length }}</span>
-              </summary>
-              @if (group.hint; as hint) {
-                <p class="note">{{ hint }}</p>
+        @if (recipe(); as currentRecipe) {
+          @for (block of currentRecipe.blocks; track block.id) {
+            @switch (block.kind) {
+              @case ('person-timeline') {
+                <section class="recipe-section" [attr.aria-labelledby]="block.id">
+                  <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
+                  @if (block.entries.length) {
+                    <ol class="recipe-timeline">
+                      @for (item of block.entries; track item.id) {
+                        <li
+                          class="recipe-timeline__item"
+                          [class.recipe-timeline__item--life]="item.category === 'life'"
+                        >
+                          <span class="recipe-timeline__marker" aria-hidden="true"></span>
+                          <div class="recipe-timeline__meta">
+                            <span class="recipe-timeline__year atlas-num">{{
+                              item.yearLabel
+                            }}</span>
+                            <span class="recipe-timeline__category">{{
+                              timelineCategoryKey(item.category) | t
+                            }}</span>
+                          </div>
+                          <p class="recipe-timeline__body">
+                            @if (item.path; as path) {
+                              <a
+                                class="recipe-list__link"
+                                [routerLink]="path"
+                                [queryParams]="linkQueryParams()"
+                                queryParamsHandling="merge"
+                                >{{ item.title }}</a
+                              >
+                            } @else {
+                              <strong>{{ item.title }}</strong>
+                            }
+                            @if (item.predicate; as predicate) {
+                              <span class="recipe-list__meta"> · {{ predicate }}</span>
+                            }
+                          </p>
+                        </li>
+                      }
+                    </ol>
+                  } @else {
+                    <p class="reading-empty">{{ block.emptyKey | t }}</p>
+                  }
+                </section>
               }
-              <div class="connection-list">
-                @for (item of group.items; track item.connection.id ?? item.connection.entityId) {
-                  <article class="connection">
-                    <app-relation-entry
-                      [nature]="group.tier === 'lead' ? null : item.reading?.nature"
-                      [meta]="item.reading?.meta"
-                      [prose]="item.reading?.prose"
-                      [evidence]="item.reading?.evidence ?? []"
-                    >
-                      <strong>{{ entity.title }}</strong> {{ item.reading?.predicate }}
-                      <a
-                        class="relation-party"
-                        [routerLink]="pathFor(item.connection.entityId)"
-                        [queryParams]="{
-                          idioma: query().get('idioma'),
-                          origem: query().get('origem'),
-                        }"
-                        queryParamsHandling="merge"
-                        >{{ item.connection.label }}</a
-                      >
-                    </app-relation-entry>
-                  </article>
+              @case ('person-works') {
+                <section class="recipe-section" [attr.aria-labelledby]="block.id">
+                  <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
+                  @if (block.items.length) {
+                    <ul class="recipe-list">
+                      @for (item of block.items; track item.id) {
+                        <li>
+                          <a
+                            class="recipe-list__link"
+                            [routerLink]="item.path"
+                            [queryParams]="linkQueryParams()"
+                            queryParamsHandling="merge"
+                            >{{ item.title }}</a
+                          >
+                          <span class="recipe-list__meta">
+                            @if (item.yearLabel; as year) {
+                              <span class="atlas-num">{{ year }}</span> ·
+                            }
+                            {{ item.predicate }}
+                          </span>
+                        </li>
+                      }
+                    </ul>
+                  } @else {
+                    <p class="reading-empty">{{ block.emptyKey | t }}</p>
+                  }
+                </section>
+              }
+              @case ('person-influences') {
+                <section class="recipe-section" [attr.aria-labelledby]="block.id">
+                  <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
+                  @if (block.items.length) {
+                    <ul class="recipe-list">
+                      @for (item of block.items; track item.id) {
+                        <li>
+                          <span class="recipe-list__statement">
+                            <strong>{{ entity.title }}</strong> {{ item.predicate }}
+                            <a
+                              class="recipe-list__link"
+                              [routerLink]="item.path"
+                              [queryParams]="linkQueryParams()"
+                              queryParamsHandling="merge"
+                              >{{ item.title }}</a
+                            >
+                          </span>
+                          @if (item.nature; as nature) {
+                            <span class="recipe-list__meta">{{ nature }}</span>
+                          }
+                        </li>
+                      }
+                    </ul>
+                  } @else {
+                    <p class="reading-empty">{{ block.emptyKey | t }}</p>
+                  }
+                </section>
+              }
+              @case ('work-authorship') {
+                <section class="recipe-section" [attr.aria-labelledby]="block.id">
+                  <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
+                  @if (!block.data.dateLabel && !block.data.authors.length) {
+                    <p class="reading-empty">{{ block.emptyKey | t }}</p>
+                  } @else {
+                    <dl class="recipe-authorship">
+                      <div class="recipe-authorship__row">
+                        <dt>{{ 'record.recipe.work.authorship.dateLabel' | t }}</dt>
+                        <dd>
+                          @if (block.data.dateLabel; as dateLabel) {
+                            <span class="atlas-num">{{ dateLabel }}</span>
+                          } @else {
+                            <span class="reading-empty">{{
+                              'record.recipe.work.authorship.dateEmpty' | t
+                            }}</span>
+                          }
+                        </dd>
+                      </div>
+                      <div class="recipe-authorship__row">
+                        <dt>{{ 'record.recipe.work.authorship.authorsLabel' | t }}</dt>
+                        <dd>
+                          @if (block.data.authors.length) {
+                            <ul class="recipe-list recipe-list--compact">
+                              @for (author of block.data.authors; track author.id) {
+                                <li>
+                                  <a
+                                    class="recipe-list__link"
+                                    [routerLink]="author.path"
+                                    [queryParams]="linkQueryParams()"
+                                    queryParamsHandling="merge"
+                                    >{{ author.title }}</a
+                                  >
+                                  @if (author.nature; as nature) {
+                                    <span class="recipe-list__meta"> · {{ nature }}</span>
+                                  }
+                                </li>
+                              }
+                            </ul>
+                          } @else {
+                            <span class="reading-empty">{{
+                              'record.recipe.work.authorship.authorsEmpty' | t
+                            }}</span>
+                          }
+                        </dd>
+                      </div>
+                    </dl>
+                  }
+                </section>
+              }
+              @case ('work-themes') {
+                <section class="recipe-section" [attr.aria-labelledby]="block.id">
+                  <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
+                  @if (block.items.length) {
+                    <ul class="recipe-list">
+                      @for (item of block.items; track item.id) {
+                        <li>
+                          <a
+                            class="recipe-list__link"
+                            [routerLink]="item.path"
+                            [queryParams]="linkQueryParams()"
+                            queryParamsHandling="merge"
+                            >{{ item.title }}</a
+                          >
+                          <span class="recipe-list__meta">{{ item.predicate }}</span>
+                        </li>
+                      }
+                    </ul>
+                  } @else {
+                    <p class="reading-empty">{{ block.emptyKey | t }}</p>
+                  }
+                </section>
+              }
+              @case ('work-reception') {
+                <section class="recipe-section" [attr.aria-labelledby]="block.id">
+                  <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
+                  @if (block.items.length) {
+                    <ul class="recipe-list">
+                      @for (item of block.items; track item.id) {
+                        <li>
+                          <span class="recipe-list__statement">
+                            <strong>{{ entity.title }}</strong> {{ item.predicate }}
+                            <a
+                              class="recipe-list__link"
+                              [routerLink]="item.path"
+                              [queryParams]="linkQueryParams()"
+                              queryParamsHandling="merge"
+                              >{{ item.title }}</a
+                            >
+                          </span>
+                          @if (item.nature; as nature) {
+                            <span class="recipe-list__meta">{{ nature }}</span>
+                          }
+                        </li>
+                      }
+                    </ul>
+                  } @else {
+                    <p class="reading-empty">{{ block.emptyKey | t }}</p>
+                  }
+                </section>
+              }
+              @case ('event-sequence') {
+                <section class="recipe-section" [attr.aria-labelledby]="block.id">
+                  <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
+                  @if (block.data.periodLabel; as periodLabel) {
+                    <p class="recipe-period">
+                      {{ 'record.recipe.event.sequence.periodLabel' | t }}:
+                      <strong class="atlas-num">{{ periodLabel }}</strong>
+                    </p>
+                  }
+                  @if (!block.data.before.length && !block.data.after.length) {
+                    <p class="reading-empty">{{ block.emptyKey | t }}</p>
+                  } @else {
+                    <div class="recipe-sequence">
+                      <div class="recipe-sequence__column">
+                        <h3>{{ 'record.recipe.event.sequence.beforeHeading' | t }}</h3>
+                        @if (block.data.before.length) {
+                          <ul class="recipe-list">
+                            @for (item of block.data.before; track item.id) {
+                              <li>
+                                <a
+                                  class="recipe-list__link"
+                                  [routerLink]="item.path"
+                                  [queryParams]="linkQueryParams()"
+                                  queryParamsHandling="merge"
+                                  >{{ item.title }}</a
+                                >
+                                <span class="recipe-list__meta">
+                                  @if (item.yearLabel; as year) {
+                                    <span class="atlas-num">{{ year }}</span> ·
+                                  }
+                                  {{ item.predicate }}
+                                </span>
+                              </li>
+                            }
+                          </ul>
+                        } @else {
+                          <p class="reading-empty">
+                            {{ 'record.recipe.event.sequence.beforeEmpty' | t }}
+                          </p>
+                        }
+                      </div>
+                      <div class="recipe-sequence__column">
+                        <h3>{{ 'record.recipe.event.sequence.afterHeading' | t }}</h3>
+                        @if (block.data.after.length) {
+                          <ul class="recipe-list">
+                            @for (item of block.data.after; track item.id) {
+                              <li>
+                                <a
+                                  class="recipe-list__link"
+                                  [routerLink]="item.path"
+                                  [queryParams]="linkQueryParams()"
+                                  queryParamsHandling="merge"
+                                  >{{ item.title }}</a
+                                >
+                                <span class="recipe-list__meta">
+                                  @if (item.yearLabel; as year) {
+                                    <span class="atlas-num">{{ year }}</span> ·
+                                  }
+                                  {{ item.predicate }}
+                                </span>
+                              </li>
+                            }
+                          </ul>
+                        } @else {
+                          <p class="reading-empty">
+                            {{ 'record.recipe.event.sequence.afterEmpty' | t }}
+                          </p>
+                        }
+                      </div>
+                    </div>
+                  }
+                </section>
+              }
+              @case ('event-places') {
+                <section class="recipe-section" [attr.aria-labelledby]="block.id">
+                  <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
+                  @if (block.items.length) {
+                    <ul class="recipe-list">
+                      @for (item of block.items; track item.id) {
+                        <li>
+                          <a
+                            class="recipe-list__link"
+                            [routerLink]="item.path"
+                            [queryParams]="linkQueryParams()"
+                            queryParamsHandling="merge"
+                            >{{ item.title }}</a
+                          >
+                          <span class="recipe-list__meta">{{ item.predicate }}</span>
+                        </li>
+                      }
+                    </ul>
+                  } @else {
+                    <p class="reading-empty">{{ block.emptyKey | t }}</p>
+                  }
+                </section>
+              }
+              @case ('event-participants') {
+                <section class="recipe-section" [attr.aria-labelledby]="block.id">
+                  <h2 [id]="block.id">{{ block.headingKey | t }}</h2>
+                  @if (block.items.length) {
+                    <ul class="recipe-list">
+                      @for (item of block.items; track item.id) {
+                        <li>
+                          <a
+                            class="recipe-list__link"
+                            [routerLink]="item.path"
+                            [queryParams]="linkQueryParams()"
+                            queryParamsHandling="merge"
+                            >{{ item.title }}</a
+                          >
+                          <span class="recipe-list__meta">{{ item.predicate }}</span>
+                        </li>
+                      }
+                    </ul>
+                  } @else {
+                    <p class="reading-empty">{{ block.emptyKey | t }}</p>
+                  }
+                </section>
+              }
+              @case ('entity-profile') {
+                <app-entity-profile
+                  [entity]="originalEntity()!"
+                  [graph]="repository.knowledgeGraph"
+                />
+              }
+              @case ('narrative') {
+                @for (item of block.sections; track item.index) {
+                  <section [attr.lang]="presentation()?.locale" [id]="'section-' + item.index">
+                    <h2>{{ item.section.heading }}</h2>
+                    @for (paragraph of item.section.paragraphs; track $index) {
+                      <p>{{ paragraph }}</p>
+                    }
+                  </section>
                 }
-              </div>
-            </details>
-          } @empty {
-            <p class="reading-empty">{{ 'record.connections.empty' | t }}</p>
-          }
-        </section>
-        @if (related().length) {
-          <section aria-labelledby="related-title">
-            <h2 id="related-title">
-              {{
-                'record.related.heading'
-                  | t: { kind: catalogue()?.title ?? entry()?.kindLabel ?? '' }
-              }}
-            </h2>
-            <ul class="related">
-              @for (item of related(); track item.id) {
-                <li>
-                  <a [routerLink]="item.path">
-                    <strong>{{ item.title }}</strong>
-                    <span>{{ item.summary }}</span>
-                  </a>
-                </li>
               }
-            </ul>
-          </section>
+              @case ('claims') {
+                <section
+                  aria-labelledby="claims-title"
+                  [attr.lang]="originalEntity()?.textLocale ?? 'und'"
+                >
+                  <h2 id="claims-title">{{ block.headingKey | t }}</h2>
+                  @for (item of claims(); track item.claim.id) {
+                    <app-claim-references [claim]="item.claim" [atlas]="item.atlas" />
+                  } @empty {
+                    <p class="reading-empty">
+                      {{ block.emptyKey | t }}
+                    </p>
+                  }
+                  @if (claims().length) {
+                    <a class="source-library-link" routerLink="/acervo/fontes">{{
+                      'record.claims.openLibrary' | t
+                    }}</a>
+                  }
+                </section>
+              }
+              @case ('connections') {
+                <section aria-labelledby="connections-title">
+                  <h2 id="connections-title">{{ block.headingKey | t }}</h2>
+                  @for (group of connectionGroups(); track group.tier) {
+                    <details class="connection-group" [open]="!group.collapsed">
+                      <summary class="group-label">
+                        {{ group.title }} <span>{{ group.items.length }}</span>
+                      </summary>
+                      @if (group.hint; as hint) {
+                        <p class="note">{{ hint }}</p>
+                      }
+                      <div class="connection-list">
+                        @for (
+                          item of group.items;
+                          track item.connection.id ?? item.connection.entityId
+                        ) {
+                          <article class="connection">
+                            <app-relation-entry
+                              [nature]="group.tier === 'lead' ? null : item.reading?.nature"
+                              [meta]="item.reading?.meta"
+                              [prose]="item.reading?.prose"
+                              [evidence]="item.reading?.evidence ?? []"
+                            >
+                              <strong>{{ entity.title }}</strong> {{ item.reading?.predicate }}
+                              <a
+                                class="relation-party"
+                                [routerLink]="pathFor(item.connection.entityId)"
+                                [queryParams]="linkQueryParams()"
+                                queryParamsHandling="merge"
+                                >{{ item.connection.label }}</a
+                              >
+                            </app-relation-entry>
+                          </article>
+                        }
+                      </div>
+                    </details>
+                  } @empty {
+                    <p class="reading-empty">{{ block.emptyKey | t }}</p>
+                  }
+                </section>
+              }
+              @case ('related') {
+                <section aria-labelledby="related-title">
+                  <h2 id="related-title">
+                    {{
+                      'record.related.heading'
+                        | t: { kind: catalogue()?.title ?? entry()?.kindLabel ?? '' }
+                    }}
+                  </h2>
+                  <ul class="related">
+                    @for (item of related(); track item.id) {
+                      <li>
+                        <a [routerLink]="item.path">
+                          <strong>{{ item.title }}</strong>
+                          <span>{{ item.summary }}</span>
+                        </a>
+                      </li>
+                    }
+                  </ul>
+                </section>
+              }
+            }
+          }
         }
         <p class="reading-top">
           <a [routerLink]="[]" fragment="top">{{ 'record.backToTop' | t }}</a>

@@ -1,0 +1,12 @@
+name = "atlas-raw-delivery"
+main = "raw-delivery.worker.mjs"
+compatibility_date = "2026-11-06"
+workers_dev = true
+
+[[r2_buckets]]
+binding = "PUBLIC_CAPTURES"
+bucket_name = "atlas-public"
+
+[observability]
+enabled = true
+head_sampling_rate = 0.1

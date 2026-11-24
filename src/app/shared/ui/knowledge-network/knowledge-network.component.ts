@@ -292,7 +292,7 @@ export class KnowledgeNetworkComponent {
   });
   /** Explicit choice of the reader; until then the panel follows the screen size. */
   readonly controlsOpen = signal<boolean | null>(null);
-  readonly wide = signal(false);
+  readonly wide = signal(true);
   /** Room for legend, map and detail side by side; below it the detail takes the legend's place. */
   readonly roomy = signal(false);
   /** Bottom edge of the toolbar inside the stage, measured: it wraps to two or three rows. */

@@ -4,7 +4,7 @@
 //
 //   node scripts/content/enrich-wikidata-dates.mjs --dry-run
 //   node scripts/content/enrich-wikidata-dates.mjs
-import { readFile, writeFile } from 'node:fs/promises';
+import { writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 

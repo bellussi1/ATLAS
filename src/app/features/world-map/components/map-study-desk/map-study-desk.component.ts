@@ -8,7 +8,7 @@ import {
   output,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
-import { readerProse } from '@core/content/editorial/reader-voice';
+import { readerDate, readerProse } from '@core/content/editorial/reader-voice';
 import { ContentMediaPipe } from '@core/content/media/content-media.pipe';
 import type { AssetLicense, TemporalExtent } from '@core/content/models/content-schema';
 import type { LinkedItinerary, LinkedReading } from '@core/content/queries/cross-links';
@@ -93,6 +93,7 @@ function splitLeadSummary(fullText: string): { lead: string; truncated: boolean 
 })
 export class MapStudyDeskComponent {
   private readonly i18n = inject(I18nService);
+  readonly consulted = readerDate;
   readonly territoryEntry = input<WorldMapFilteredTerritory | null>(null);
   readonly connection = input<WorldMapConnection | null>(null);
   readonly territoryConnections = input<readonly WorldMapConnection[]>([]);

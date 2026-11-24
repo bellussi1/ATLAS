@@ -390,6 +390,24 @@
             }
           </p>
         }
+        @if (t.coordinates; as c) {
+          @if (c.source) {
+            <p class="desk-ref__source">
+              <strong>{{ 'mapDesk.coordSource' | t }}</strong>
+              @if (c.url) {
+                <a [href]="c.url" target="_blank" rel="noopener noreferrer">
+                  {{ c.source
+                  }}<span class="visually-hidden"> ({{ 'mapDesk.opensNewTab' | t }})</span>
+                </a>
+              } @else {
+                {{ c.source }}
+              }
+              @if (c.retrievedAt) {
+                · {{ 'mapDesk.coordRetrievedAt' | t: { date: consulted(c.retrievedAt) } }}
+              }
+            </p>
+          }
+        }
       </div>
     </details>
   }

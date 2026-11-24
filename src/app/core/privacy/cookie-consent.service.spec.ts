@@ -6,6 +6,7 @@ import { CookieConsentService } from './cookie-consent.service';
 function clearAllCookies(): void {
   for (const part of document.cookie.split(';')) {
     const name = part.split('=')[0]?.trim();
+    // biome-ignore lint/suspicious/noDocumentCookie: teste precisa limpar cookies reais do jsdom/navegador entre casos; não há Cookie Store API síncrona no ambiente de teste.
     if (name) document.cookie = `${name}=; Path=/; Max-Age=0; SameSite=Lax`;
   }
 }
