@@ -23,6 +23,42 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.11.0',
+    date: '24/11/2026',
+    isoDate: '2026-11-24',
+    title: 'Seletor de idioma com bandeira e renovação visual dos verbetes',
+    summary:
+      'Novo menu suspenso com bandeiras no seletor de idioma PT-BR/EN, cartões interativos para participantes, lugares associados e linha do tempo nos verbetes, remoção de filtros nas fotografias e compactação de rascunhos no armazenamento.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.11.0',
+    sections: [
+      {
+        title: 'Novidades',
+        items: [
+          {
+            scope: 'Cabeçalho',
+            text: 'Seletor de idioma transformado em dropdown com bandeira para alternância direta entre português e inglês.',
+            route: '/',
+          },
+          {
+            scope: 'Verbetes',
+            text: 'Reformulação visual das seções de participantes, lugares associados e antes e depois, além da remoção de filtros sobre as fotografias históricas.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Armazenamento',
+            text: 'Compactação gzip e poda automática de órfãos para rascunhos e arquivos antigos no R2 (#116).',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.10.1',
     date: '24/11/2026',
     isoDate: '2026-11-24',
