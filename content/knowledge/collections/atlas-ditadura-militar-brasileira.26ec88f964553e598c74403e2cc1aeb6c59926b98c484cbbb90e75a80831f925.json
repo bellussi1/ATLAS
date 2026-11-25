@@ -1738,6 +1738,13 @@
       "locator": "Panorama municipal e histórico de Salvador (BA)",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Registro oficial do IBGE situando Salvador na Bahia e documentando sua história colonial e republicana."
+    },
+    {
+      "id": "ev-fc-61435dfc",
+      "sourceId": "src-lote2-10",
+      "locator": "Art. 2º - O Presidente da República poderá decretar o recesso do Congresso Nacional, das Assembléias Legislativas e das Câmaras de Vereadores, por Ato Complementar, em estado de sitio ou fora dele, só voltando os mesmos a funcionar quando convocados pelo Presidente da República.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -2326,7 +2333,8 @@
       "evidenceId": "ev-onda1b-eva-peron-argentina-gob",
       "relation": "supports"
     },
-    { "id": "cit-lote2-10", "evidenceId": "ev-lote2-10", "relation": "supports" }
+    { "id": "cit-lote2-10", "evidenceId": "ev-lote2-10", "relation": "supports" },
+    { "id": "cit-ev-fc-61435dfc", "evidenceId": "ev-fc-61435dfc", "relation": "supports" }
   ],
   "claims": [
     {
@@ -3280,6 +3288,14 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-lote2-10"]
+    },
+    {
+      "id": "claim-fc-work-ato-institucional-numero-cinco-1ce6331e",
+      "entityId": "work-ato-institucional-numero-cinco",
+      "text": "O AI-5 autorizava o Presidente da República a decretar o recesso do Congresso Nacional, das Assembléias Legislativas e das Câmaras de Vereadores.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-61435dfc"]
     }
   ],
   "reviews": [
@@ -4234,6 +4250,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-claim-fc-work-ato-institucional-numero-cinco-1ce6331e",
+      "claimId": "claim-fc-work-ato-institucional-numero-cinco-1ce6331e",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [

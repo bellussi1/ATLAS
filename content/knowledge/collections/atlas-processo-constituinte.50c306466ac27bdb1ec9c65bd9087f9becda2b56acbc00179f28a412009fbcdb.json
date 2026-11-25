@@ -430,6 +430,13 @@
       "locator": "A Assembleia Nacional Constituinte de 1987 foi instalada no Congresso Nacional, em Brasília, a 1.º de fevereiro de 1987",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-216dc36a",
+      "sourceId": "src-lote2-06",
+      "locator": "S�o org�os da soberania nacional, dentro dos limites constitucionaes, os Poderes Legislativo, Executivo e Judiciario, independentes e coordenados entre si.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -437,7 +444,8 @@
     { "id": "cit-lote2-05", "evidenceId": "ev-lote2-05", "relation": "supports" },
     { "id": "cit-lote2-06", "evidenceId": "ev-lote2-06", "relation": "supports" },
     { "id": "cit-lote2-07", "evidenceId": "ev-lote2-07", "relation": "supports" },
-    { "id": "cit-ev-fc-2e690c52", "evidenceId": "ev-fc-2e690c52", "relation": "supports" }
+    { "id": "cit-ev-fc-2e690c52", "evidenceId": "ev-fc-2e690c52", "relation": "supports" },
+    { "id": "cit-ev-fc-216dc36a", "evidenceId": "ev-fc-216dc36a", "relation": "supports" }
   ],
   "claims": [
     {
@@ -511,6 +519,14 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-ev-fc-2e690c52"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1934-a9be7b77",
+      "entityId": "work-constituicao-brasileira-de-1934",
+      "text": "A Constituição de 1934 estabeleceu que a soberania nacional pertence aos Poderes Legislativo, Executivo e Judiciário, independentes e coordenados entre si.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-216dc36a"]
     }
   ],
   "reviews": [
@@ -581,6 +597,14 @@
     {
       "id": "rev-claim-fc-institution-constituinte-1987-b663e91f",
       "claimId": "claim-fc-institution-constituinte-1987-b663e91f",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1934-a9be7b77",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1934-a9be7b77",
       "status": "pending",
       "reviewer": null,
       "reviewedAt": null,

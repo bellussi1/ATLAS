@@ -219,6 +219,13 @@
       "url": "https://www.nationalarchives.gov.uk/education/resources/magna-carta/",
       "edition": "The National Archives (Reino Unido), dossiê educativo público sobre contexto e legado constitucional",
       "publicationDate": null
+    },
+    {
+      "id": "src-fc-declaracao-dos-direitos-do-homem-e-do-cidadao-17-55decd06",
+      "title": "Declaração dos Direitos do Homem e do Cidadão (1789)",
+      "url": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
+      "edition": "Avalon Project (Yale Law School); licença Public Domain (Historical primary text); extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -263,6 +270,27 @@
       "locator": "Contexto histórico de 1215 e recepção constitucional nos séculos XVII e XVIII",
       "accessedAt": "2026-11-23",
       "note": "Dossiê institucional de The National Archives sobre a Magna Carta e sua reinterpretação parlamentar e constitucional posterior."
+    },
+    {
+      "id": "ev-fc-15ebec1a",
+      "sourceId": "src-fc-declaracao-dos-direitos-do-homem-e-do-cidadao-17-55decd06",
+      "locator": "Approved by the National Assembly of France, August 26, 1789",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-91e5d0bf",
+      "sourceId": "src-lote2-08",
+      "locator": "A Princeza Imperial Regente, em Nome de Sua Magestade o Imperador o Senhor D. Pedro II, Faz saber a todos os subditos do Imperio que a Assembl�a Geral decretou e Ella sanccionou a Lei seguinte:",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-2ecc96d1",
+      "sourceId": "src-lote2-08",
+      "locator": "Art. 1.� E� declarada extincta, desde a data desta Lei, a escravid�o no Brazil.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -274,7 +302,10 @@
     { "id": "cit-lote2-01", "evidenceId": "ev-lote2-01", "relation": "supports" },
     { "id": "cit-lote2-02", "evidenceId": "ev-lote2-02", "relation": "supports" },
     { "id": "cit-lote2-03", "evidenceId": "ev-lote2-03", "relation": "supports" },
-    { "id": "cit-lote2-08", "evidenceId": "ev-lote2-08", "relation": "supports" }
+    { "id": "cit-lote2-08", "evidenceId": "ev-lote2-08", "relation": "supports" },
+    { "id": "cit-ev-fc-15ebec1a", "evidenceId": "ev-fc-15ebec1a", "relation": "supports" },
+    { "id": "cit-ev-fc-91e5d0bf", "evidenceId": "ev-fc-91e5d0bf", "relation": "supports" },
+    { "id": "cit-ev-fc-2ecc96d1", "evidenceId": "ev-fc-2ecc96d1", "relation": "supports" }
   ],
   "claims": [
     {
@@ -348,6 +379,30 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-lote2-08"]
+    },
+    {
+      "id": "claim-fc-work-declaracao-dos-direitos-do-homem-e-do-cidadao-accbb9b4",
+      "entityId": "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
+      "text": "A Declaração dos Direitos do Homem e do Cidadão foi aprovada pela Assembleia Nacional Constituinte francesa em 26 de agosto de 1789.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-15ebec1a"]
+    },
+    {
+      "id": "claim-fc-work-lei-aurea-edbaa225",
+      "entityId": "work-lei-aurea",
+      "text": "A Lei Áurea foi promulgada pela princesa regente Isabel em nome do imperador Dom Pedro II.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-91e5d0bf"]
+    },
+    {
+      "id": "claim-fc-work-lei-aurea-786b2099",
+      "entityId": "work-lei-aurea",
+      "text": "A Lei Áurea tornou a escravidão no Brasil extinta a partir de 13 de maio de 1888.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-2ecc96d1"]
     }
   ],
   "reviews": [
@@ -422,6 +477,30 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-claim-fc-work-declaracao-dos-direitos-do-homem-e-do-cidadao-accbb9b4",
+      "claimId": "claim-fc-work-declaracao-dos-direitos-do-homem-e-do-cidadao-accbb9b4",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-lei-aurea-edbaa225",
+      "claimId": "claim-fc-work-lei-aurea-edbaa225",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-lei-aurea-786b2099",
+      "claimId": "claim-fc-work-lei-aurea-786b2099",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [],

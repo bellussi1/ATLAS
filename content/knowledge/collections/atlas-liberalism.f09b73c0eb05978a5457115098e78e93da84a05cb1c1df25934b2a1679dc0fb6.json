@@ -4245,6 +4245,13 @@
       "locator": "Tocqueville enfatizou, em particular, a possível evolução da democracia em direção a uma ditadura da maioria em nome da igualdade e rejeitou claramente qualquer orientação socialista a esse respeito.",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-b71c1cf8",
+      "sourceId": "liberalism-source-wikipedia-person-friedrich-hayek",
+      "locator": "Recebeu o Prêmio de Ciências Econômicas em Memória de Alfred Nobel de 1974, \"por seu trabalho pioneiro na teoria da moeda e flutuações econômicas e pela análise penetrante da interdependência dos fenômenos econômicos, sociais e institucionais\", que dividiu com seu rival ideológico Gunnar Myrdal.",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -5400,7 +5407,8 @@
     { "id": "cit-lote2-15", "evidenceId": "ev-lote2-15", "relation": "supports" },
     { "id": "cit-lote2-16", "evidenceId": "ev-lote2-16", "relation": "supports" },
     { "id": "cit-lote2-17", "evidenceId": "ev-lote2-17", "relation": "supports" },
-    { "id": "cit-ev-fc-3620a541", "evidenceId": "ev-fc-3620a541", "relation": "supports" }
+    { "id": "cit-ev-fc-3620a541", "evidenceId": "ev-fc-3620a541", "relation": "supports" },
+    { "id": "cit-ev-fc-b71c1cf8", "evidenceId": "ev-fc-b71c1cf8", "relation": "supports" }
   ],
   "claims": [
     {
@@ -7354,6 +7362,14 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-ev-fc-3620a541"]
+    },
+    {
+      "id": "claim-fc-person-friedrich-hayek-2ec96690",
+      "entityId": "person-friedrich-hayek",
+      "text": "Hayek recebeu o Prêmio de Ciências Econômicas em Memória de Alfred Nobel de 1974, dividido com Gunnar Myrdal.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-b71c1cf8"]
     }
   ],
   "reviews": [
@@ -9304,6 +9320,14 @@
     {
       "id": "rev-claim-fc-person-alexis-de-tocqueville-432a753c",
       "claimId": "claim-fc-person-alexis-de-tocqueville-432a753c",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-person-friedrich-hayek-2ec96690",
+      "claimId": "claim-fc-person-friedrich-hayek-2ec96690",
       "status": "pending",
       "reviewer": null,
       "reviewedAt": null,

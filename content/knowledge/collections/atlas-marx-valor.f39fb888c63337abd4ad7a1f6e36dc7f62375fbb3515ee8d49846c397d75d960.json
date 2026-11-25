@@ -5262,6 +5262,13 @@
       "locator": "Lenin viveu brevemente em Londres em maio de 1908, onde usou a Sala de Leitura do Museu Britânico para escrever Materialismo e Empiriocriticismo",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-0913123b",
+      "sourceId": "marxism-source-wikipedia-person-caio-prado-junior",
+      "locator": "As suas obras inauguraram, no país, uma tradição historiográfica identificada com o marxismo",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -6532,7 +6539,8 @@
     { "id": "cit-ev-fc-0adaf28a", "evidenceId": "ev-fc-0adaf28a", "relation": "supports" },
     { "id": "cit-ev-fc-3637125a", "evidenceId": "ev-fc-3637125a", "relation": "supports" },
     { "id": "cit-ev-fc-215b89bc", "evidenceId": "ev-fc-215b89bc", "relation": "supports" },
-    { "id": "cit-ev-fc-39426797", "evidenceId": "ev-fc-39426797", "relation": "supports" }
+    { "id": "cit-ev-fc-39426797", "evidenceId": "ev-fc-39426797", "relation": "supports" },
+    { "id": "cit-ev-fc-0913123b", "evidenceId": "ev-fc-0913123b", "relation": "supports" }
   ],
   "claims": [
     {
@@ -8606,6 +8614,14 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-ev-fc-39426797"]
+    },
+    {
+      "id": "claim-fc-person-caio-prado-junior-6894a111",
+      "entityId": "person-caio-prado-junior",
+      "text": "Caio Prado Júnior foi um intelectual brasileiro que contribuiu para a tradição historiográfica marxista no país.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-0913123b"]
     }
   ],
   "reviews": [
@@ -10676,6 +10692,14 @@
     {
       "id": "rev-claim-fc-work-materialism-and-empirio-criticism-64c7cfae",
       "claimId": "claim-fc-work-materialism-and-empirio-criticism-64c7cfae",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-person-caio-prado-junior-6894a111",
+      "claimId": "claim-fc-person-caio-prado-junior-6894a111",
       "status": "pending",
       "reviewer": null,
       "reviewedAt": null,

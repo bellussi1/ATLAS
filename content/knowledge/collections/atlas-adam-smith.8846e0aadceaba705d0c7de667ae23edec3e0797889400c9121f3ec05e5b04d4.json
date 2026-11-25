@@ -902,6 +902,13 @@
       "url": "https://www.ufba.br",
       "edition": "UFBA",
       "publicationDate": null
+    },
+    {
+      "id": "src-fc-boston-aa985984",
+      "title": "Boston",
+      "url": "https://pt.wikipedia.org/wiki/Boston",
+      "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1702,6 +1709,13 @@
       "locator": "Instituição federal sediada em Salvador com origem na Escola de Cirurgia da Bahia (1808) e constituição em 1946",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Portal institucional da Universidade Federal da Bahia confirmando sua sede em Salvador."
+    },
+    {
+      "id": "ev-fc-3cfbb5db",
+      "sourceId": "src-fc-boston-aa985984",
+      "locator": "A Universidade de Harvard, a mais antiga do país, está localizado em frente ao Charles River em Cambridge.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -2244,7 +2258,8 @@
       "id": "cit-wiki-topic-universidade-federal-da-bahia-003",
       "evidenceId": "ev-wiki-topic-universidade-federal-da-bahia-003",
       "relation": "supports"
-    }
+    },
+    { "id": "cit-ev-fc-3cfbb5db", "evidenceId": "ev-fc-3cfbb5db", "relation": "supports" }
   ],
   "claims": [
     {
@@ -3110,6 +3125,14 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-universidade-federal-da-bahia-003"]
+    },
+    {
+      "id": "claim-fc-wiki-topic-cambridge-7b062e30",
+      "entityId": "wiki-topic-cambridge",
+      "text": "A Universidade de Harvard está localizada em Cambridge, na cidade de Boston.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-3cfbb5db"]
     }
   ],
   "reviews": [
@@ -3976,6 +3999,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-claim-fc-wiki-topic-cambridge-7b062e30",
+      "claimId": "claim-fc-wiki-topic-cambridge-7b062e30",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [

@@ -1390,6 +1390,13 @@
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm",
       "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial normativo; Lei nº 9.610/1998, art. 8º, IV)",
       "publicationDate": "1946-09-18"
+    },
+    {
+      "id": "src-fc-consolidacao-das-leis-do-trabalho-262b4ca1",
+      "title": "Consolidação das Leis do Trabalho",
+      "url": "https://pt.wikipedia.org/wiki/Consolida%C3%A7%C3%A3o_das_Leis_do_Trabalho",
+      "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -2736,6 +2743,13 @@
       "locator": "Artigos 1º, 132 e 141",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Restabelece eleições diretas, pluripartidarismo e direitos individuais, mantendo a exclusão eleitoral de analfabetos."
+    },
+    {
+      "id": "ev-fc-802830ba",
+      "sourceId": "src-fc-consolidacao-das-leis-do-trabalho-262b4ca1",
+      "locator": "É por vezes afirmado que a CLT foi fortemente inspirada na Carta del Lavoro, documento italiano promulgado em 1927, pelo governo fascista de Benito Mussolini.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -3619,7 +3633,8 @@
       "evidenceId": "ev-wiki-topic-tenentismo-009",
       "relation": "supports"
     },
-    { "id": "cit-lote2-09", "evidenceId": "ev-lote2-09", "relation": "supports" }
+    { "id": "cit-lote2-09", "evidenceId": "ev-lote2-09", "relation": "supports" },
+    { "id": "cit-ev-fc-802830ba", "evidenceId": "ev-fc-802830ba", "relation": "supports" }
   ],
   "claims": [
     {
@@ -5045,6 +5060,14 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-lote2-09"]
+    },
+    {
+      "id": "claim-fc-work-consolidacao-das-leis-do-trabalho-8037174c",
+      "entityId": "work-consolidacao-das-leis-do-trabalho",
+      "text": "A CLT foi inspirada na Carta del Lavoro, documento italiano promulgado em 1927.",
+      "classification": "attributed-thesis",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-802830ba"]
     }
   ],
   "reviews": [
@@ -6471,6 +6494,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-claim-fc-work-consolidacao-das-leis-do-trabalho-8037174c",
+      "claimId": "claim-fc-work-consolidacao-das-leis-do-trabalho-8037174c",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [
