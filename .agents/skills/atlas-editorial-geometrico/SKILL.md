@@ -1,19 +1,19 @@
 ---
 name: atlas-editorial-geometrico
-description: Projetar e revisar a identidade, o design system e as interações do ATLAS, com três registros (leitura, mesa, cartaz), paleta de pigmentos brasileiros, selo perfurado, retícula e geometria informacional. Usar em telas, componentes, tokens, leitura e exploração do ATLAS; não aplicar esta identidade a outros projetos.
+description: Projetar e revisar a identidade, o design system e as interações do ATLAS: três registros (leitura, mesa, cartaz), selos perfurados, carimbos, linguagem de jornal/editorial, geometria informacional, brasilidade e referência afro-brasileira, retícula e cores vivas (pigmentos). Usar em telas, componentes, tokens, leitura e exploração do ATLAS; não aplicar esta identidade a outros projetos.
 ---
 
 # ATLAS editorial geométrico · v2 (19/11/2026)
 
 Direção artística do ATLAS, aprovada pelo responsável do projeto. O produto é um acervo educacional público de história, política, economia e sociedade. Toda interface abre uma descoberta compreensível e um próximo caminho.
 
-A v2 funde a base aprovada (mesa de pesquisa, modernismo suíço, atlas editorial, museografia digital) com a gramática da gráfica popular brasileira: selo postal, carimbo, retícula de impressão, grão de papel e cor com procedência territorial. A versão anterior, com o histórico datado das rodadas de outubro e novembro, está em `docs/archive/2026-11/skill-editorial-geometrico-v1.md`.
+A v2 funde a base aprovada (mesa de pesquisa, modernismo suíço, jornal e atlas editorial, museografia digital) com a gramática da gráfica popular brasileira e referência afro-brasileira: selos perfurados, carimbos, retícula de impressão, grão de papel, geometria expressiva e cores vivas com procedência territorial. A versão anterior, com o histórico datado das rodadas de outubro e novembro, está em `docs/archive/2026-11/skill-editorial-geometrico-v1.md`.
 
 ## 1. Fontes de verdade
 
 1. Tokens e componentes reais em `src/styles.scss` e `src/app/shared/ui` mandam no que existe hoje.
 2. Esta skill define o alvo. Os tokens de pigmento (`--pig-*`) e os registros só passam a existir quando a migração os implementar; até lá, não referenciá-los no código.
-3. `references/` traz os detalhes: [paleta e tokens](references/tokens.md), [o que as referências de 11/2026 acrescentaram](references/referencias-2026-11.md), [contrato de exploração](references/ideology-interaction.md) e [a mesa aprovada](references/mesa-aprovada.png).
+3. `references/` traz os detalhes: [paleta e tokens](references/tokens.md), [o que as referências de 11/2026 acrescentaram](references/referencias-2026-11.md), [contrato de exploração](references/ideology-interaction.md) e [telas aprovadas por registro](references/telas-aprovadas/README.md).
 4. Imagens de referência são inspiração, nunca ativos. Não copiar peças, lettering, ilustrações ou símbolos de terceiros. As peças da Feira Afro ficam em `references/feira-afro/` (fora do git); antes de desenhar selo, cor ou retícula, abrir as imagens e comparar o resultado renderizado com elas.
 
 ## 2. Três registros
@@ -123,5 +123,5 @@ Header e footer entram no registro cartaz: podem usar faixa escura de terra, gr�
 5. Reduced motion imediato; nenhuma mudança de layout após input.
 6. Sem estouro em 375, 768 e 1366 px; reflow em 320 px.
 7. Licença e tratamento de imagem registrados na área de fontes.
-8. Composição comparada com esta skill e com a mesa aprovada; captura da interface quando o visual mudou.
+8. Composição comparada com esta skill e com `references/telas-aprovadas/`. Gate de inspeção visual: abrir o PNG/JPG renderizado da tela alterada antes de concluir; em mudanças visuais relevantes, fazer a conferência em sessão limpa ou subagente separado (recebendo apenas a referência e a captura) para evitar viés de auto-revisão.
 9. `lint`, `typecheck`, `test`, `build` e E2E pertinentes executados e relatados.

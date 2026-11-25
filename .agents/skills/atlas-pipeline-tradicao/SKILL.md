@@ -67,15 +67,7 @@ O orquestrador **nunca** executa `content:publish`, `publish-drafts`, `ingest:pu
 | 13 | Verificação | `content:build` (+ `--full`: testes, lint, typecheck) | dossiê válido e **piso de cobertura atingido** |
 | 14 | Publicação | só humano | revisão `revisado` com pessoa e data; depois, `content:publish` por pessoa |
 
-Os seis pontos do estágio 12 estão em `registrationPoints` (`scripts/tradicao/stages.mjs`): `published-ideologies.ts`, `ideology-readings.ts`, `public-readings.ts`, `declaredDestinations` do e2e, e2e do explorador e o mapa do verbete.
-
-## Método do 12axes (só o método)
-
-- Progresso numa fonte única (`STATE.json`), por estágio e por entidade.
-- README autossuficiente para retomar em sessão nova (gerado).
-- Orientação por tipo de entidade: dica por tipo na mensagem do pedido (`typeHints` em `prompts.mjs`), sem quebrar o cache do prompt fixo.
-- Saída temporária e validação **antes** do merge: a extração grava em `generated/`; só a consolidação (estágio 6) toca `content/`.
-- Relatórios de cobertura (`tradicao:coverage`) e catálogos processados **um tipo por vez**.
+Para detalhes de `registrationPoints`, método do 12axes, tarifas do Haiku 5.5 e lacunas conhecidas, consultar [detalhes de método, custo e registro](references/detalhes-pipeline.md) e `docs/architecture/FLUXO-DE-POPULACAO.md`.
 
 ## Fluxo
 
@@ -94,11 +86,3 @@ Os seis pontos do estágio 12 estão em `registrationPoints` (`scripts/tradicao/
 - Dados do repositório 12axes têm direitos reservados: só a ideia e o método, nunca os arquivos.
 - Rótulo do Wikidata (P1142, P737) é rótulo, não influência. Relação exige fonte e natureza.
 - Uma tradição não vira pública sem aprovação humana explícita; o estágio 14 nunca é automático.
-
-## Custo
-
-Haiku 5.5: US$ 0,10 por MTok de entrada e US$ 0,50 de saída até 100 mil tokens por pedido; lote 50%; leitura de cache 0,1×, escrita de 1 hora 2×. O pensamento conta em `max_tokens` e é cobrado como saída. `--dry-run` imprime o esperado e o pior caso; o teto compara o pior caso, que é o máximo que a API pode cobrar por aqueles pedidos. Saída esperada é hipótese até a primeira medição. O custo real é a revisão humana, não a API.
-
-## Lacunas conhecidas
-
-Ver a seção "Quebrado ou manual" de `docs/architecture/FLUXO-DE-POPULACAO.md`.

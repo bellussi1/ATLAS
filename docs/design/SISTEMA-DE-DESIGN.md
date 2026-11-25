@@ -117,7 +117,7 @@ Catálogo de skills com prefixo `atlas-`. Frontend e interação orientaram a co
 
 Mesa aprovada pelo usuário. Tokens adicionados: `color-teal-paper` (#85BDB5), `color-ochre-paper` (#EDC45B), `color-rose-paper` (#E9B4BF), `color-indigo` (#37395E); papel, tinta e vermelho continuam base. Texto principal nas três superfícies claras e branco sobre índigo com cobertura de contraste automatizada.
 
-Skill própria: `.agents/skills/atlas-editorial-geometrico/SKILL.md` (v2). A cópia versionada é a fonte; não há instalação local sincronizada nesta máquina (conferido em 19/11/2026). `references/mesa-aprovada.png` preserva a composição aprovada antes da ampliação de cores. O validador estrutural passou; a validação concreta cobre esta aplicação, não a skill em geral.
+Skill própria: `.agents/skills/atlas-editorial-geometrico/SKILL.md` (v2). A cópia versionada é a fonte; não há instalação local sincronizada nesta máquina (conferido em 19/11/2026). `references/telas-aprovadas/` reúne as capturas atuais aprovadas por registro (Cartaz, Leitura e Mesa). O validador estrutural passou; a validação concreta cobre esta aplicação, não a skill em geral.
 
 **Verificação no Chrome:** em 320 px, documento e viewport com 320 px; termos com sublinhado computado. Trocar para o artigo atualizou título, motivo rosa e destino. Contexto por Enter abriu o artigo real Conhecimento com contexto. Leitura sem overflow horizontal. Movimento reduzido ativo. Suíte automatizada: 100 testes em seis arquivos.
 

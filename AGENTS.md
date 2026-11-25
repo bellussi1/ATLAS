@@ -6,6 +6,7 @@ Construir plataforma educacional pública, gratuita, interativa e rigorosa sobre
 
 - Para métricas do release publicado, ler [`generated/release-summary.json`](generated/release-summary.json) antes de abrir arquivos grandes.
 - Em tarefas de desenvolvimento, ler [`docs/ACTIVE_CONTEXT.md`](docs/ACTIVE_CONTEXT.md) (≤ 5 KB) no início e atualizar no fim; relatos extensos vão para `docs/archive/<ano-mês>/`.
+- **Handoff por fase:** em tarefas longas com troca de fase (ex.: pesquisa/extração → redação → UI/QA), gravar handoff curto (objetivo, decisões verificadas e caminhos exatos) e abrir nova sessão em vez de compactar no meio do trabalho.
 - Mapa de camadas: [`docs/agents/PROMPT-SYSTEM.md`](docs/agents/PROMPT-SYSTEM.md) · Detalhes completos: [`docs/agents/REGRAS-DETALHADAS.md`](docs/agents/REGRAS-DETALHADAS.md).
 
 ## Stack, dados e segredos
@@ -30,18 +31,19 @@ Use Node.js 24 e npm 11; rode as checagens pertinentes após mudanças e reporte
 
 ## Design, conteúdo e revisão por IA
 
-- **Critério de aceite UI (v2):** seguir integralmente `.agents/skills/atlas-editorial-geometrico/SKILL.md` (três registros leitura/mesa/cartaz, pigmentos, selo perfurado, retícula, geometria); rejeitar dashboards genéricos, tema escuro uniforme e cards repetitivos. Inspirações em `referencias/` não são ativos publicáveis.
+- **Critério de aceite UI (v2):** seguir integralmente `.agents/skills/atlas-editorial-geometrico/SKILL.md` (três registros leitura/mesa/cartaz, selos perfurados, carimbos, linguagem de jornal/editorial, geometria, brasilidade e referência afro-brasileira, retícula e cores vivas de pigmentos); rejeitar dashboards genéricos, tema escuro uniforme e cards repetitivos. Referências visuais ficam em `.agents/skills/atlas-editorial-geometrico/references/` (`telas-aprovadas/` e `feira-afro/`, que não são ativos publicáveis).
+- **Verificação visual:** após alterar UI, inspecionar a captura renderizada comparada a `telas-aprovadas/` antes de declarar pronto.
 - **Voz e fontes:** seguir [`docs/design/GUIA-DE-VOZ.md`](docs/design/GUIA-DE-VOZ.md) (prosa não fala do projeto; atribuição, licença e fontes confiáveis no selo/área de fontes; jamais inventar fonte, data ou citação).
 - **Revisão por IA:** autorizada quando a humana não for viável (`review: { by: 'ai', model, stage, verdict, reviewedAt }` + `[conferência de IA]`); nunca alegar revisão/`ok` humano; publicação é decisão humana.
 
 ## Padrão V4, skills e arquitetura
 
 - Consultar [`docs/design/PAGE_STANDARD.md`](docs/design/PAGE_STANDARD.md) e [`docs/architecture/ARCHITECTURE.md`](docs/architecture/ARCHITECTURE.md) antes de criar/mover código; reutilizar `IdeologyPageComponent` / `IdeologyBlockComponent` / `IdeologyAtlasComponent`.
-- **Skills sob demanda** (carregar só o pertinente): `atlas-editorial-geometrico`, `angular-developer`, `atlas-pipeline-tradicao` (`.agents/skills/`), `atlas-create-ideology`, `atlas-create-reading`, `frontend-design`, `interaction-design`, `find-animation-opportunities`, `animate`, `improve-animations`, `impeccable`.
+- **Skills sob demanda:** carregar somente as pertinentes pelo índice em [`docs/agents/PROMPT-SYSTEM.md`](docs/agents/PROMPT-SYSTEM.md).
 - **Limites arquiteturais (`architecture/boundaries`):** `core` não depende de `shared`/features/pages/layouts; `shared` não depende de features/pages/layouts; features não importam entre si; sem ciclos ou barrels indiscriminados; componente com diretório próprio (`*.component.{ts,html,scss}`), testes `*.spec.ts` ao lado e sem arquivos vazios.
 
 ## Commits, releases e travas
 
 - Commits atômicos por escopo no formato Conventional Commits (`tipo(escopo): resumo minúsculo sem ponto final`, validado por `.husky/commit-msg`).
 - Nunca rodar `content:publish`, `npm run release --apply` ou `git push` sem aprovação humana explícita.
-- **Changelog e GitHub Releases obrigatórios:** toda release `vX.Y.Z` precisa de entrada `curated: true` em `src/app/pages/changelog/changelog-data.ts` antes da tag e manter na GitHub Release o formato padrão (`vX.Y.Z — <Título curto PT>`, resumo 1–2 frases, `## <Categoria>` com `- **<Escopo>:** <Descrição>`, linha final `**Full Changelog**`), exportado por `scripts/release/export-release-notes.mjs`.
+- **Changelog e GitHub Releases:** toda release `vX.Y.Z` exige entrada `curated: true` em `src/app/pages/changelog/changelog-data.ts` antes da tag e notas no padrão exportado por `scripts/release/export-release-notes.mjs` (detalhes em [`docs/operations/PRODUCAO.md`](docs/operations/PRODUCAO.md)).
