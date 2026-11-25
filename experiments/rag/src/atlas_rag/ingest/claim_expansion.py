@@ -121,13 +121,17 @@ def validate_claims(
         if len(text) < 40 or len(text) > 480 or url not in allowed_urls:
             dropped += 1
             continue
-        passage = unit_by_url.get(url, {}).get("text", "") or ""
+        source_meta = unit_by_url.get(url, {})
+        passage = source_meta.get("text", "") or ""
+        source_title_norm = _normalize_for_match(str(source_meta.get("title") or ""))
         normalized_quote = _normalize_for_match(quote)
         if len(normalized_quote) < 25 or normalized_quote not in _normalize_for_match(passage):
             dropped += 1
             continue
         if normalized_terms:
-            if not any(term in normalized_quote for term in normalized_terms):
+            quote_matches = any(term in normalized_quote for term in normalized_terms)
+            title_matches = any(term in source_title_norm for term in normalized_terms)
+            if not (quote_matches or title_matches):
                 dropped += 1
                 continue
         if is_duplicate_claim(text, existing_claims) or is_duplicate_claim(

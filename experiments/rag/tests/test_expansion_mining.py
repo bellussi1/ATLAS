@@ -338,6 +338,32 @@ def test_claim_expansion_drops_duplicates_and_ungrounded_sources() -> None:
     assert irrelevant == []
     assert dropped_irrelevant == 1
 
+    # Quando o título do artigo-fonte já corresponde à entidade, aceita citação com sobrenome/pronome.
+    canonical, dropped_canonical = validate_claims(
+        {
+            "claims": [
+                {
+                    "text": "Friedrich Hayek argumentou que a ordem espontânea emerge sem planejamento central.",
+                    "quote": "Hayek defendeu a ordem espontânea como fundamento das instituições livres.",
+                    "classification": "documented-fact",
+                    "source_url": "https://pt.wikipedia.org/wiki/Friedrich_Hayek",
+                }
+            ]
+        },
+        allowed_urls={"https://pt.wikipedia.org/wiki/Friedrich_Hayek"},
+        unit_by_url={
+            "https://pt.wikipedia.org/wiki/Friedrich_Hayek": {
+                "title": "Friedrich Hayek",
+                "section": "Pensamento",
+                "text": "Hayek defendeu a ordem espontânea como fundamento das instituições livres.",
+            }
+        },
+        existing_claims=[],
+        entity_terms=["Friedrich Hayek"],
+    )
+    assert len(canonical) == 1
+    assert dropped_canonical == 0
+
 
 def test_relation_pattern_queue_requires_verb_between_titles_and_keeps_direction(tmp_path) -> None:
     bundle = {
