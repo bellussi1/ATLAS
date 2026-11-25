@@ -5,10 +5,10 @@
   "slug": "guerra-fria-e-ordem-internacional",
   "itineraryId": "itinerary-guerra-fria-e-ordem-internacional",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.1.0",
+  "sourceVersion": "1.2.0",
   "sourceDigest": "183c14f33bc430b7831857aadf197773806ebbef0b827eac054e9846161c8569",
   "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M, hf.co/IndexTeam/Index-Translate-9B-GGUF:Q4_K_M]",
-  "preparedAt": "2026-11-23",
+  "preparedAt": "2026-11-25",
   "text": {
     "title": "The Cold War and the Reconfiguration of the International Order",
     "question": "How did the bipolar rivalry between the United States and the Soviet Union shape multilateral institutions, military alliances, and peripheral conflicts?",
@@ -39,14 +39,14 @@
       {
         "id": "wiki-topic-ruptura-sino-sovietica",
         "title": "The Sino-Soviet split and the fragmentation of the socialist bloc",
-        "reason": "Analyzes the ideological and geopolitical differences between Beijing and Moscow from the late 1950s — from criticism of de-Stalinization to competition for leadership in the Third World —, refuting the image of a monolithic communist field.",
+        "reason": "Analyzes the ideological and geopolitical differences between Beijing and Moscow from the late 1950s — from criticism of de-Stalinization to competition for leadership in the Third World — refuting the image of a monolithic communist bloc.",
         "question": "What impact did the rupture between China and the Soviet Union have on the strategic balance of the Cold War?",
         "justification": "Highlights decisive internal fractures that altered both Asian diplomacy and communist parties around the world."
       },
       {
         "id": "wiki-topic-crise-de-suez",
         "title": "Suez Crisis, decolonization and peripheral nationalism",
-        "reason": "Examines the 1956 conflict around the nationalization of the Suez Canal by Egypt under Nasser, marking the decline of Franco-British as colonial powers and the rise of non-alignment and competition for influence in the Middle East.",
+        "reason": "Examines the 1956 conflict around the nationalization of the Suez Canal by Egypt under Nasser, marking the Franco-British decline as colonial powers and the rise of non-alignment and competition for influence in the Middle East.",
         "question": "How did the Suez Crisis accelerate the crisis of European colonial empires in the face of emerging superpowers?",
         "justification": "Illustrates the intersection between anti-colonial nationalist movements and strategic calculations by the United States and the USSR."
       },
@@ -97,9 +97,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-23",
-    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
-    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+    "reviewer": "Ollama Hy-MT2-7B (IA) + revisão assistida por IA (atlas-dev)",
+    "reviewedAt": "2026-11-25",
+    "reference": "ATLAS-TR-2026-11-25-EN-ITIN-W2",
+    "note": "Tradução assistida por IA [conferência de IA]: sourceVersion sincronizada para 1.2.0 após upgrade de fontes de guerra-fria-e-ordem-internacional e ajustes pontuais de redação EN; glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
   }
 }

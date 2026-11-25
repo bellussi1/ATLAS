@@ -7,13 +7,13 @@
   "question": "Como a rivalidade bipolar entre Estados Unidos e União Soviética moldou organismos multilaterais, alianças militares e conflitos periféricos?",
   "deck": "Das origens da bipolaridade no pós-1945 à ONU, às alianças militares, à cisão sino-soviética e às crises de Suez e do Vietnã, seis estações examinam a geopolítica global entre 1945 e 1991.",
   "summary": "O trajeto analisa a arquitetura internacional erguida após a Segunda Guerra Mundial, contrastando instituições de cooperação multilateral e dissuasão nuclear com fraturas internas nos blocos, descolonização armada e guerras regionais fora da Europa.",
-  "updatedAt": "2026-11-18",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-25",
+  "version": "1.2.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Percurso padronizado e conferido com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Onda 2 (#141/#134): fontes exclusivamente da Wikipédia substituídas por 12 referências diplomáticas, arquivísticas e enciclopédicas verificadas (HTTP 200: Treccani Guerra fredda, Avalon Truman/Yalta/OTAN/Pacto de Varsóvia, National Archives Marshall Plan e Tonkin Gulf Resolution, Carta da ONU e Office of the Historian/U.S. State Dept. para Coreia, Bandung, Suez e aproximação China/ruptura sino-soviética); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
       "destination": { "type": "verbete", "slug": "guerra-fria" },
       "justification": "Fixa o quadro geopolítico geral antes da análise dos fóruns diplomáticos e conflitos localizados.",
       "contextEntityId": "wiki-topic-guerra-fria",
-      "sourceIds": ["src-guerra-fria"]
+      "sourceIds": ["src-treccani-guerra-fredda", "src-avalon-truman", "src-nara-marshall"]
     },
     {
       "id": "wiki-topic-organizacao-das-nacoes-unidas",
@@ -34,7 +34,7 @@
       "destination": { "type": "verbete", "slug": "organizacao-das-nacoes-unidas" },
       "justification": "Mostra a principal arena institucional erguida para evitar um terceiro conflito mundial.",
       "contextEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
-      "sourceIds": ["src-onu"]
+      "sourceIds": ["src-un-charter", "src-state-korean-war"]
     },
     {
       "id": "wiki-topic-aliados-da-segunda-guerra-mundial",
@@ -44,7 +44,7 @@
       "destination": { "type": "verbete", "slug": "aliados-da-segunda-guerra-mundial" },
       "justification": "Esclarece a continuidade e a ruptura entre a Segunda Guerra Mundial e o sistema de segurança bipolar.",
       "contextEntityId": "wiki-topic-aliados-da-segunda-guerra-mundial",
-      "sourceIds": ["src-aliados", "src-guerra-fria"]
+      "sourceIds": ["src-avalon-yalta", "src-avalon-nato", "src-avalon-warsaw"]
     },
     {
       "id": "wiki-topic-ruptura-sino-sovietica",
@@ -54,7 +54,11 @@
       "destination": { "type": "verbete", "slug": "ruptura-sino-sovietica" },
       "justification": "Evidencia fraturas internas decisivas que alteraram tanto a diplomacia asiática quanto partidos comunistas pelo mundo.",
       "contextEntityId": "wiki-topic-ruptura-sino-sovietica",
-      "sourceIds": ["src-sino-sov"]
+      "sourceIds": [
+        "src-state-rapprochement-china",
+        "src-treccani-guerra-fredda",
+        "src-nara-tonkin"
+      ]
     },
     {
       "id": "wiki-topic-crise-de-suez",
@@ -64,7 +68,7 @@
       "destination": { "type": "verbete", "slug": "crise-de-suez" },
       "justification": "Ilustra a interseção entre movimentos nacionalistas anticoloniais e cálculo estratégico de EUA e URSS.",
       "contextEntityId": "wiki-topic-crise-de-suez",
-      "sourceIds": ["src-suez"]
+      "sourceIds": ["src-state-suez", "src-state-bandung"]
     },
     {
       "id": "rede-guerra-fria-global",
@@ -74,7 +78,13 @@
       "destination": { "type": "grafo", "nodeId": "wiki-topic-guerra-fria" },
       "justification": "Integra no grafo todas as dimensões diplomáticas, militares e ideológicas percorridas.",
       "contextEntityId": "wiki-topic-guerra-fria",
-      "sourceIds": ["src-guerra-fria", "src-onu", "src-sino-sov"]
+      "sourceIds": [
+        "src-treccani-guerra-fredda",
+        "src-un-charter",
+        "src-avalon-nato",
+        "src-avalon-warsaw",
+        "src-state-bandung"
+      ]
     }
   ],
   "branches": [
@@ -125,34 +135,64 @@
   ],
   "sources": [
     {
-      "id": "src-guerra-fria",
-      "title": "Registro histórico: Guerra Fria",
-      "url": "https://pt.wikipedia.org/wiki/Guerra_Fria"
+      "id": "src-treccani-guerra-fredda",
+      "title": "Treccani — Guerra fredda (Enciclopedia)",
+      "url": "https://www.treccani.it/enciclopedia/guerra-fredda/"
     },
     {
-      "id": "src-onu",
-      "title": "Registro institucional: Organização das Nações Unidas",
-      "url": "https://pt.wikipedia.org/wiki/Organiza%C3%A7%C3%A3o_das_Na%C3%A7%C3%B5es_Unidas"
+      "id": "src-avalon-truman",
+      "title": "The Avalon Project (Yale Law School) — Truman Doctrine (1947)",
+      "url": "https://avalon.law.yale.edu/20th_century/trudoc.asp"
     },
     {
-      "id": "src-aliados",
-      "title": "Registro histórico: Aliados da Segunda Guerra Mundial",
-      "url": "https://pt.wikipedia.org/wiki/Aliados_da_Segunda_Guerra_Mundial"
+      "id": "src-nara-marshall",
+      "title": "U.S. National Archives — Marshall Plan (1948)",
+      "url": "https://www.archives.gov/milestone-documents/marshall-plan"
     },
     {
-      "id": "src-sino-sov",
-      "title": "Registro histórico: Ruptura sino-soviética",
-      "url": "https://pt.wikipedia.org/wiki/Ruptura_sino-sovi%C3%A9tica"
+      "id": "src-un-charter",
+      "title": "United Nations — Charter of the United Nations (1945)",
+      "url": "https://www.un.org/en/about-us/un-charter/full-text"
     },
     {
-      "id": "src-suez",
-      "title": "Registro histórico: Crise de Suez",
-      "url": "https://pt.wikipedia.org/wiki/Crise_de_Suez"
+      "id": "src-avalon-yalta",
+      "title": "The Avalon Project (Yale Law School) — Yalta (Crimea) Conference Protocol (1945)",
+      "url": "https://avalon.law.yale.edu/wwii/yalta.asp"
     },
     {
-      "id": "src-vietna",
-      "title": "Registro histórico: Guerra do Vietnã",
-      "url": "https://pt.wikipedia.org/wiki/Guerra_do_Vietn%C3%A3"
+      "id": "src-avalon-nato",
+      "title": "The Avalon Project (Yale Law School) — North Atlantic Treaty (NATO, 1949)",
+      "url": "https://avalon.law.yale.edu/20th_century/nato.asp"
+    },
+    {
+      "id": "src-avalon-warsaw",
+      "title": "The Avalon Project (Yale Law School) — The Warsaw Security Pact (1955)",
+      "url": "https://avalon.law.yale.edu/20th_century/warsaw.asp"
+    },
+    {
+      "id": "src-state-rapprochement-china",
+      "title": "Office of the Historian (U.S. Dept. of State) — Rapprochement with China and the Sino-Soviet Rift (1969–1976)",
+      "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+    },
+    {
+      "id": "src-state-bandung",
+      "title": "Office of the Historian (U.S. Dept. of State) — Bandung Conference (1955) and Non-Alignment",
+      "url": "https://history.state.gov/milestones/1953-1960/bandung-conf"
+    },
+    {
+      "id": "src-state-suez",
+      "title": "Office of the Historian (U.S. Dept. of State) — The Suez Crisis (1956)",
+      "url": "https://history.state.gov/milestones/1953-1960/suez"
+    },
+    {
+      "id": "src-state-korean-war",
+      "title": "Office of the Historian (U.S. Dept. of State) — The Korean War (1950–1953)",
+      "url": "https://history.state.gov/milestones/1945-1952/korean-war"
+    },
+    {
+      "id": "src-nara-tonkin",
+      "title": "U.S. National Archives — Tonkin Gulf Resolution (1964)",
+      "url": "https://www.archives.gov/milestone-documents/tonkin-gulf-resolution"
     }
   ]
 }
