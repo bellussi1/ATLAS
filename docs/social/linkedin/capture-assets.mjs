@@ -85,6 +85,50 @@ try {
     });
     console.log(`  -> assets/${shot.file}`);
   }
+  // 1b) Leitura com ficha aberta e roteiro com edição brasileira (02-leituras)
+  console.log(`[capture] ${BASE}/leitura/marxismo/ (ficha contextual aberta)`);
+  await page.goto(`${BASE}/leitura/marxismo/`, { waitUntil: 'networkidle', timeout: 60000 });
+  await page.waitForTimeout(1800);
+  // Topo da leitura: nada passa por baixo do cabeçalho fixo.
+  await page
+    .locator('#introducao .knowledge-term')
+    .filter({ hasText: /Karl Marx/ })
+    .first()
+    .click();
+  await page.waitForTimeout(1200);
+  await page.screenshot({
+    path: join(assetsDir, 'leitura-ficha.jpg'),
+    type: 'jpeg',
+    quality: 88,
+    fullPage: false,
+  });
+  console.log('  -> assets/leitura-ficha.jpg');
+
+  console.log(`[capture] ${BASE}/leitura/marxismo/ (roteiro com edição brasileira aberta)`);
+  await page.goto(`${BASE}/leitura/marxismo/`, { waitUntil: 'networkidle', timeout: 60000 });
+  await page.waitForTimeout(1800);
+  await page.evaluate(() => document.querySelector('#leituras').scrollIntoView({ block: 'start' }));
+  await page.waitForTimeout(500);
+  await page
+    .locator('#leituras button')
+    .filter({ hasText: /Manifesto do Partido/ })
+    .first()
+    .click();
+  await page.waitForTimeout(900);
+  await page.evaluate(() => {
+    const h = [...document.querySelectorAll('#leituras h3, #leituras h4')].find((e) =>
+      /Comece aqui/.test(e.textContent),
+    );
+    window.scrollTo(0, h.getBoundingClientRect().top + window.scrollY - 140);
+  });
+  await page.waitForTimeout(600);
+  await page.screenshot({
+    path: join(assetsDir, 'roteiro-edicao.jpg'),
+    type: 'jpeg',
+    quality: 88,
+    clip: { x: 0, y: 12, width: 1440, height: 1588 },
+  });
+  console.log('  -> assets/roteiro-edicao.jpg');
   await pageCtx.close();
 
   // 2) Telas interativas (Mapa e Grafo) em viewport focado (1120x960) com painéis recolhidos para leitura mobile

@@ -36,6 +36,8 @@ const ASSETS = {
   leiturasAtual: asset('leituras-atual.jpg'),
   leituraTop: asset('leitura-top.jpg'),
   leitura: asset('leitura.jpg'),
+  leituraFicha: asset('leitura-ficha.jpg'),
+  roteiroEdicao: asset('roteiro-edicao.jpg'),
   grafoLocal: asset('grafo-local.jpg'),
   grafoDetalhe: asset('grafo-detalhe.jpg'),
   karlMarx: asset('karl-marx.jpg'),
@@ -887,7 +889,7 @@ function renderSlide3(post) {
         ${esc(m.titleBefore)}<span class="accent-ochre">${esc(m.titleOchre)}</span>
       </h2>
     </div>
-    <div class="paper-card">
+    ${m.image ? `<div class="shot-frame"><img class="shot" src="${m.image}" style="object-position: ${m.pos ?? 'center top'};" alt="" /></div>` : `    <div class="paper-card">
       <div class="table-head"><span>${esc(m.colA)}</span><span>${esc(m.colB)}</span></div>
       ${m.rows
         .map(
@@ -913,7 +915,7 @@ function renderSlide3(post) {
         </div>`,
         )
         .join('')}
-    </div>
+    </div>`}
     <div class="callout-strip">
       <div class="callout-strip__kicker">${esc(m.takeawayKicker)}</div>
       <div class="callout-strip__text">${esc(m.takeaway)}</div>
@@ -1057,32 +1059,21 @@ const POSTS = [
       kind: 'screenshot',
       titleBefore: 'A fonte fica ',
       titleRed: 'ao lado.',
-      image: ASSETS.leitura,
+      image: ASSETS.leituraFicha,
       pos: 'center top',
-      noteKicker: 'LEITURA EM PRODUÇÃO · /LEITURA/MARXISMO/',
+      noteKicker: 'FICHA ABERTA NO CAPÍTULO · /LEITURA/MARXISMO/',
       noteText:
-        'Cada termo sublinhado abre uma ficha no próprio contexto, mantendo o fio da leitura e ligando direto ao grafo.',
+        'Clicar num termo abre a ficha com relações, grau de incerteza e fonte, sem sair do parágrafo.',
       footer: '14 leituras · 168 capítulos pré-renderizados',
     },
     mechanics: {
-      titleBefore: 'Quatro marcas ',
-      titleOchre: 'por frase.',
-      colA: 'CLASSIFICAÇÃO',
-      colB: 'USO PRÁTICO NA LEITURA',
-      rows: [
-        { left: 'Fato documentado', right: 'dá para conferir na fonte' },
-        { left: 'Interpretação', right: 'leitura com autoria' },
-        { left: 'Controvérsia', right: 'correntes em disputa' },
-        { left: 'Lacuna', right: 'marcada para revisão' },
-      ],
-      steps: [
-        { title: '1. Entender (1 a 4)', desc: 'Definição e contexto.' },
-        { title: '2. Situar (5 a 8)', desc: 'Épocas e vertentes.' },
-        { title: '3. Avaliar (9 a 12)', desc: 'Críticas e fontes.' },
-      ],
-      takeawayKicker: 'ANGULAR 21 E ACESSIBILIDADE',
-      takeaway: 'Prerender estático, foco por teclado e ligação direta ao grafo.',
-      footer: 'Release v0.9.0 · 14 leituras e 168 capítulos',
+      image: ASSETS.roteiroEdicao,
+      pos: 'center top',
+      titleBefore: 'Roteiro com ',
+      titleOchre: 'edição brasileira.',
+      takeawayKicker: 'CADA CARTÃO MOSTRA A EDIÇÃO',
+      takeaway: 'Obra, ano, tradução e editora, com a conferência por IA sinalizada.',
+      footer: 'Release v0.16.0 · 14 leituras e 168 capítulos',
     },
     cta: {
       titleBefore: '168 capítulos com ',
