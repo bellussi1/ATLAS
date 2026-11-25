@@ -5,10 +5,10 @@
   "slug": "criticas-aos-autoritarismos",
   "itineraryId": "itinerary-criticas-aos-autoritarismos",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.1.0",
+  "sourceVersion": "1.2.0",
   "sourceDigest": "bcf15e573bf2667e129878a4d9c0c23c3ccb52b7c6dd94e8a1fe04575076d144",
   "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback hf.co/IndexTeam/Index-Translate-9B-GGUF:Q4_K_M, qwen3:8b-q4_K_M]",
-  "preparedAt": "2026-11-23",
+  "preparedAt": "2026-11-25",
   "text": {
     "title": "Critiques of Authoritarianism: Totalitarianism, Freedom, and Dissent",
     "question": "Under what criteria did competing political traditions diagnose Nazism, Stalinism, and the one-party regimes of the 20th century?",
@@ -71,7 +71,7 @@
         "title": "Comparing regimes classified in the collection",
         "reason": "Opens the regime forms catalog to examine methodological classification criteria, bibliographic attributions, and conceptual limits.",
         "question": "How does political science distinguish representative democracy, autocracy, fascism, and totalitarianism?",
-        "justification": "Connects the comparative path to the political regime typological fichas.",
+        "justification": "Connects the comparative path to the political regime typological records.",
         "exit": "Exit to the regime catalog and political typologies."
       }
     ],
@@ -90,9 +90,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-23",
-    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
-    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+    "reviewer": "Ollama Hy-MT2-7B (IA) + revisão assistida por IA (atlas-dev)",
+    "reviewedAt": "2026-11-25",
+    "reference": "ATLAS-TR-2026-11-25-EN-ITIN-W1",
+    "note": "Tradução assistida por IA [conferência de IA]: sourceVersion sincronizada para 1.2.0 após upgrade de fontes de criticas-aos-autoritarismos e ajuste lexical (typological records); glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
   }
 }

@@ -7,13 +7,13 @@
   "question": "Sob que critérios tradições políticas concorrentes diagnosticaram o nazismo, o stalinismo e os regimes de partido único do século XX?",
   "deck": "Partindo da categoria de totalitarismo e das experiências nazista e soviética, seis estações confrontam críticas liberais, socialistas antistalinistas e libertárias aos aparelhos policiais de partido único.",
   "summary": "O trajeto compara como tradições distintas explicaram os regimes totalitários e autoritários modernos: a análise liberal da concentração estatal, a crítica anarquista a qualquer poder soberano e a oposição marxista antistalinista à burocracia repressiva.",
-  "updatedAt": "2026-11-18",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-25",
+  "version": "1.2.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Percurso padronizado e conferido com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Onda 1 (#132/#141): fontes exclusivamente da Wikipédia substituídas por referências acadêmicas e primárias verificadas (HTTP 200: SEP Hannah Arendt/Anarchism/Liberalism, Treccani Totalitarismo, USHMM Third Reich, Avalon Weimar 1919 e Estatuto de Nuremberg 1945, Gulag History/GMU e Trotsky 1936/MIA); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
       "destination": { "type": "verbete", "slug": "totalitarismo" },
       "justification": "Define a ferramenta analítica de partida antes do exame dos casos históricos e das respostas ideológicas.",
       "contextEntityId": "wiki-topic-totalitarismo",
-      "sourceIds": ["src-totalitarismo"]
+      "sourceIds": ["src-sep-arendt", "src-treccani-totalitarismo"]
     },
     {
       "id": "caso-nazismo",
@@ -34,7 +34,7 @@
       "destination": { "type": "leitura", "slug": "nazismo", "anchor": "introducao" },
       "justification": "Ancora a reflexão conceitual no caso histórico mais extremo de Estado policial e genocida do século XX.",
       "contextEntityId": "wiki-topic-nazismo",
-      "sourceIds": ["src-leitura-nazismo", "src-totalitarismo"]
+      "sourceIds": ["src-ushmm-third-reich", "src-avalon-weimar", "src-avalon-imt"]
     },
     {
       "id": "sistema-gulag-sovietico",
@@ -44,7 +44,7 @@
       "destination": { "type": "verbete", "slug": "gulag" },
       "justification": "Introduz o segundo grande referente histórico do século XX para evitar análises restritas a um único polo ideológico.",
       "contextEntityId": "wiki-topic-gulag",
-      "sourceIds": ["src-gulag", "src-totalitarismo"]
+      "sourceIds": ["src-gulag-history", "src-mia-trotsky-1936", "src-sep-arendt"]
     },
     {
       "id": "critica-anarquista-estado",
@@ -54,7 +54,7 @@
       "destination": { "type": "leitura", "slug": "anarquismo", "anchor": "debates" },
       "justification": "Contrasta o diagnóstico estrutural libertário com explicações centradas apenas em desvios de liderança.",
       "contextEntityId": "wiki-topic-anarquismo",
-      "sourceIds": ["src-leitura-anarquismo"]
+      "sourceIds": ["src-sep-anarchism"]
     },
     {
       "id": "critica-liberal-direitos",
@@ -64,7 +64,7 @@
       "destination": { "type": "leitura", "slug": "liberalismo", "anchor": "debates" },
       "justification": "Contrapõe a tradição dos freios e contrapesos institucionais às propostas antiautoritárias sem Estado.",
       "contextEntityId": "ideology-liberalism",
-      "sourceIds": ["src-leitura-liberalismo"]
+      "sourceIds": ["src-sep-liberalism"]
     },
     {
       "id": "rede-regimes",
@@ -74,7 +74,12 @@
       "destination": { "type": "grafo", "nodeId": "wiki-topic-totalitarismo" },
       "justification": "Fecha o arco comparativo no nó do totalitarismo para exame direto das relações historiográficas.",
       "contextEntityId": "wiki-topic-totalitarismo",
-      "sourceIds": ["src-totalitarismo", "src-leitura-nazismo", "src-gulag"]
+      "sourceIds": [
+        "src-sep-arendt",
+        "src-treccani-totalitarismo",
+        "src-ushmm-third-reich",
+        "src-gulag-history"
+      ]
     }
   ],
   "branches": [
@@ -115,29 +120,49 @@
   ],
   "sources": [
     {
-      "id": "src-totalitarismo",
-      "title": "Registro conceitual: Totalitarismo",
-      "url": "https://pt.wikipedia.org/wiki/Totalitarismo"
+      "id": "src-sep-arendt",
+      "title": "Stanford Encyclopedia of Philosophy — Hannah Arendt",
+      "url": "https://plato.stanford.edu/entries/arendt/"
     },
     {
-      "id": "src-leitura-nazismo",
-      "title": "Registro histórico: Nazismo",
-      "url": "https://pt.wikipedia.org/wiki/Nazismo"
+      "id": "src-treccani-totalitarismo",
+      "title": "Treccani — Totalitarismo (Enciclopedia)",
+      "url": "https://www.treccani.it/enciclopedia/totalitarismo/"
     },
     {
-      "id": "src-gulag",
-      "title": "Registro histórico: Sistema Gulag",
-      "url": "https://pt.wikipedia.org/wiki/Gulag"
+      "id": "src-ushmm-third-reich",
+      "title": "United States Holocaust Memorial Museum — Third Reich: An Overview (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/third-reich-an-overview"
     },
     {
-      "id": "src-leitura-anarquismo",
-      "title": "Registro histórico: Anarquismo",
-      "url": "https://pt.wikipedia.org/wiki/Anarquismo"
+      "id": "src-avalon-weimar",
+      "title": "The Avalon Project (Yale Law School) — Constitution of the German Reich (Weimar, 1919, Doc. 2050-PS)",
+      "url": "https://avalon.law.yale.edu/imt/2050-ps.asp"
     },
     {
-      "id": "src-leitura-liberalismo",
-      "title": "Registro conceitual: Liberalismo",
-      "url": "https://pt.wikipedia.org/wiki/Liberalismo"
+      "id": "src-avalon-imt",
+      "title": "The Avalon Project (Yale Law School) — Charter of the International Military Tribunal (Nuremberg, 1945)",
+      "url": "https://avalon.law.yale.edu/imt/imtconst.asp"
+    },
+    {
+      "id": "src-gulag-history",
+      "title": "Gulag: Many Days, Many Lives (GMU/RRCHNM) — Soviet Forced Labor Camps and the Struggle for Freedom",
+      "url": "https://gulaghistory.org/nps/onlineexhibit/stalin/"
+    },
+    {
+      "id": "src-mia-trotsky-1936",
+      "title": "Leon Trotsky — The Revolution Betrayed (1936, Marxists Internet Archive)",
+      "url": "https://www.marxists.org/archive/trotsky/1936/revbet/index.htm"
+    },
+    {
+      "id": "src-sep-anarchism",
+      "title": "Stanford Encyclopedia of Philosophy — Anarchism",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
+    },
+    {
+      "id": "src-sep-liberalism",
+      "title": "Stanford Encyclopedia of Philosophy — Liberalism",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
     }
   ]
 }
