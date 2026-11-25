@@ -208,7 +208,12 @@
       "summary": "Cargo de líder administrativo, geralmente eleito, que detém a autoridade máxima do poder executivo em uma província, distrito ou estado de uma federação. No Brasil, o artigo descreve eleição por voto popular a cada quatro anos, com possibilidade de reeleição, e mudanças de denominação desde a colonização portuguesa até o termo governador de estado, estabelecido em 1947. Importa por mostrar a continuidade da função com nomes distintos e pelo caso português do governador civil, nomeado pelo Conselho de Ministros.",
       "aliases": ["governador de estado"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1947,
+        "endYear": null,
+        "precision": "year",
+        "label": "1947–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -305,7 +310,12 @@
       "summary": "Os huguenotes eram protestantes franceses de tradição reformada (calvinista). O termo era de uso comum em meados do século 16 e sua origem é controversa. O grupo cresceu no século XVI, sofreu perseguição a partir de Francisco I e foi alvo das Guerras Religiosas Francesas, encerradas com o Édito de Nantes em 1598. Com o Édito de Fontainebleau de 1685, de Luís XIV, o protestantismo perdeu reconhecimento legal e muitos fugiram para outros países, o que o artigo associa a efeitos econômicos e culturais em regiões de refúgio.",
       "aliases": ["Huguenots"],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1562,
+        "endYear": 1685,
+        "precision": "year",
+        "label": "1562–1685"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -958,6 +968,13 @@
       "title": "Encyclopædia Britannica — Theocracy",
       "url": "https://www.britannica.com/topic/theocracy",
       "edition": "Encyclopædia Britannica",
+      "publicationDate": null
+    },
+    {
+      "id": "src-fc-raizes-do-brasil-d4f5f9bf",
+      "title": "Raízes do Brasil",
+      "url": "https://pt.wikipedia.org/wiki/Ra%C3%ADzes_do_Brasil",
+      "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
       "publicationDate": null
     }
   ],
@@ -1787,6 +1804,13 @@
       "locator": "Definição de teocracia e menção ao Estado da Cidade do Vaticano",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Verbete da Encyclopædia Britannica sobre teocracia e casos institucionais modernos."
+    },
+    {
+      "id": "ev-fc-e9b0e4fb",
+      "sourceId": "src-fc-raizes-do-brasil-d4f5f9bf",
+      "locator": "*Raízes do Brasil* é um livro do historiador brasileiro Sérgio Buarque de Holanda. Escrito como um ensaio, foi publicado originalmente pela Editora José Olympio, em 1936, tendo sido posteriormente objeto de várias reedições ao longo do século XX e é considerado um dos mais importantes clássicos da historiografia e da sociologia brasileiras. A obra foi traduzida e editada também em italiano (1954), espanhol (1955) e japonês (1971, 1976), bem como em alemão, em francês e em inglês.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -2339,7 +2363,8 @@
       "id": "cit-wiki-topic-teocracia-005",
       "evidenceId": "ev-wiki-topic-teocracia-005",
       "relation": "supports"
-    }
+    },
+    { "id": "cit-ev-fc-e9b0e4fb", "evidenceId": "ev-fc-e9b0e4fb", "relation": "supports" }
   ],
   "claims": [
     {
@@ -3221,6 +3246,14 @@
       "classification": "interpretation",
       "editorialStatus": "pending",
       "citationIds": ["cit-wiki-topic-teocracia-005"]
+    },
+    {
+      "id": "claim-fc-wiki-topic-sergio-buarque-de-holanda-6419ba5c",
+      "entityId": "wiki-topic-sergio-buarque-de-holanda",
+      "text": "A obra Raízes do Brasil foi traduzida e editada em múltiplos idiomas, incluindo italiano, espanhol, japonês, alemão, francês e inglês.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-e9b0e4fb"]
     }
   ],
   "reviews": [
@@ -4103,6 +4136,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-claim-fc-wiki-topic-sergio-buarque-de-holanda-6419ba5c",
+      "claimId": "claim-fc-wiki-topic-sergio-buarque-de-holanda-6419ba5c",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [

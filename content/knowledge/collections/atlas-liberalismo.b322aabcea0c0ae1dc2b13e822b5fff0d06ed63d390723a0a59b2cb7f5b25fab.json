@@ -588,6 +588,13 @@
       "url": "https://en.wikipedia.org/wiki/Ali_Latifiyan",
       "edition": "Wikipedia",
       "publicationDate": null
+    },
+    {
+      "id": "src-fc-mary-wollstonecraft-fe563679",
+      "title": "Mary Wollstonecraft",
+      "url": "https://pt.wikipedia.org/wiki/Mary_Wollstonecraft",
+      "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1220,6 +1227,13 @@
       "locator": "Biobibliografia sobre história intelectual, liberalismo e iluminismo no Irã",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Verbete enciclopédico indicando o foco de Ali Latifiyan nos intelectuais e no liberalismo no Irã entre 1941 e 1979."
+    },
+    {
+      "id": "ev-fc-3ffd0b0f",
+      "sourceId": "src-fc-mary-wollstonecraft-fe563679",
+      "locator": "27 de abril de 1759[[1]](https://pt.wikipedia.org/wiki/Mary_Wollstonecraft#cite_note-1) Spitalfields, Londres, Inglaterra, Reino da Grã-Bretanha[[2]](https://pt.wikipedia.org/wiki/Mary_Wollstonecraft#cite_note-2)",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -1582,7 +1596,8 @@
       "id": "cit-onda1b-igualitarismo-udhr",
       "evidenceId": "ev-onda1b-igualitarismo-udhr",
       "relation": "supports"
-    }
+    },
+    { "id": "cit-ev-fc-3ffd0b0f", "evidenceId": "ev-fc-3ffd0b0f", "relation": "supports" }
   ],
   "claims": [
     {
@@ -2160,6 +2175,14 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-onda1b-igualitarismo-udhr"]
+    },
+    {
+      "id": "claim-fc-wiki-topic-mary-wollstonecraft-79376db9",
+      "entityId": "wiki-topic-mary-wollstonecraft",
+      "text": "Mary Wollstonecraft nasceu em 27 de abril de 1759 em Spitalfields, Londres.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-3ffd0b0f"]
     }
   ],
   "reviews": [
@@ -2738,6 +2761,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Síntese vinculada ao Artigo 1º da Declaração Universal dos Direitos Humanos (1948); aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-claim-fc-wiki-topic-mary-wollstonecraft-79376db9",
+      "claimId": "claim-fc-wiki-topic-mary-wollstonecraft-79376db9",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [

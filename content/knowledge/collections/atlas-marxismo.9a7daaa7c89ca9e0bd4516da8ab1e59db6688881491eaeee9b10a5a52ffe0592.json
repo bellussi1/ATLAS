@@ -428,7 +428,12 @@
       "summary": "Marxismo-leninismo-maoismo (MLM) é uma corrente do marxismo-leninismo originada do maoismo após a ruptura sino-soviética. Defende a guerra popular e a guerrilha rural, considera a China e outros países capitalistas de Estado e não é uma doutrina única, pois há correntes divergentes.",
       "aliases": [],
       "context": "Rascunho assistido por IA a partir da Wikipédia (pt), revisão 73023081. Leitura parcial do artigo; cobertura incompleta. Revisão humana não registrada.",
-      "temporalExtent": null,
+      "temporalExtent": {
+        "startYear": 1937,
+        "endYear": null,
+        "precision": "year",
+        "label": "1937–"
+      },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -590,6 +595,13 @@
       "url": "https://www.marxists.org/archive/marx/works/1875/gotha/index.htm",
       "edition": "Marxists Internet Archive",
       "publicationDate": "1875-05-05"
+    },
+    {
+      "id": "src-fc-economia-7d29e754",
+      "title": "Economia",
+      "url": "https://pt.wikipedia.org/wiki/Economia",
+      "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -1026,6 +1038,13 @@
       "locator": "Parte I: sociedade cooperativa baseada na propriedade comum dos meios de produção",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Fonte primária na qual Marx caracteriza a sociedade pós-capitalista de produtores associados sem mediação mercantil."
+    },
+    {
+      "id": "ev-fc-be7441e1",
+      "sourceId": "src-fc-economia-7d29e754",
+      "locator": "Os meios de produção são portanto a base para compreender a alocação de recursos entre as classes, já que é nesta esfera que a riqueza é produzida.",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -1298,7 +1317,8 @@
       "id": "cit-onda1b-mlm-cvr-peru",
       "evidenceId": "ev-onda1b-mlm-cvr-peru",
       "relation": "supports"
-    }
+    },
+    { "id": "cit-ev-fc-be7441e1", "evidenceId": "ev-fc-be7441e1", "relation": "supports" }
   ],
   "claims": [
     {
@@ -1732,6 +1752,14 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-onda1b-mlm-cvr-peru"]
+    },
+    {
+      "id": "claim-fc-wiki-topic-meios-de-producao-8669e1b8",
+      "entityId": "wiki-topic-meios-de-producao",
+      "text": "Segundo a teoria marxista, os meios de produção são fundamentais para a compreensão da alocação de recursos entre as classes sociais.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-be7441e1"]
     }
   ],
   "reviews": [
@@ -2166,6 +2194,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Síntese vinculada ao Informe Final da CVR do Peru (2003); aguarda revisão editorial humana."
+    },
+    {
+      "id": "rev-claim-fc-wiki-topic-meios-de-producao-8669e1b8",
+      "claimId": "claim-fc-wiki-topic-meios-de-producao-8669e1b8",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [

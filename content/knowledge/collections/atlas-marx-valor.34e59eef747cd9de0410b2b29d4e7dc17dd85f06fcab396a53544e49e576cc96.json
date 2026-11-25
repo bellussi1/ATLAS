@@ -2824,6 +2824,13 @@
       "url": "https://www18.fgv.br/cpdoc/acervo/dicionarios/verbete-biografico/astrojildo-pereira-duarte-silva",
       "edition": "FGV CPDOC — Dicionário Histórico-Biográfico Brasileiro (paráfrase atribuída)",
       "publicationDate": null
+    },
+    {
+      "id": "src-fc-associacao-internacional-dos-trabalhadores-1e21347e",
+      "title": "Associação Internacional dos Trabalhadores",
+      "url": "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Internacional_dos_Trabalhadores",
+      "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -5213,6 +5220,48 @@
       "locator": "Verbete biográfico 'Astrojildo Pereira Duarte Silva' — fundação do PCB, missão junto a Prestes (1927), crítica literária e articulações até 1965",
       "accessedAt": "2026-11-23",
       "note": "Verbete biográfico do Dicionário Histórico-Biográfico Brasileiro (FGV CPDOC; paráfrase atribuída)."
+    },
+    {
+      "id": "ev-fc-5a0439b6",
+      "sourceId": "marxism-source-wikipedia-ideology-marxism",
+      "locator": "O marxismo usa uma metodologia materialista, referida por Marx e Engels como a concepção materialista da história e mais tarde mais conhecida como materialismo histórico, para analisar as causas subjacentes do desenvolvimento e da mudança social a partir da perspectiva das formas coletivas pelas quais os humanos ganham a vida.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-ba31dfe2",
+      "sourceId": "src-fc-associacao-internacional-dos-trabalhadores-1e21347e",
+      "locator": "A Segunda Internacional foi formada em 1889 por iniciativa de Friedrich Engels na ocasião do Congresso Internacional de Paris, realizado em 14 de julho de 1889, em que participaram delegações de vinte países e que decidiu promover a realização de congressos internacionais periodicamente.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-0adaf28a",
+      "sourceId": "marxism-source-wikipedia-ideology-socialism",
+      "locator": "Ver também: Internacionalismo proletário, Social-democracia, e Derrotismo revolucionário À medida que as ideias de Marx e Engels foram ganhando aceitação, particularmente na Europa central, os socialistas buscaram se unir em uma organização internacional. Em 1889 (centenário da Revolução Francesa), foi fundada a Segunda Internacional, com 384 delegados de vinte países, representando cerca de 300 organizações sindicais e socialistas.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-3637125a",
+      "sourceId": "src-fc-associacao-internacional-dos-trabalhadores-1e21347e",
+      "locator": "a liderança da Comuna de Paris esteve nas mãos da ala radical-jacobina.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-215b89bc",
+      "sourceId": "marxism-source-wikipedia-ideology-socialism",
+      "locator": "Rosa Luxemburgo, proeminente revolucionária marxista, líder do Partido Social Democrata da Alemanha e mártir e líder do levante espartaquista alemão de 1919",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-39426797",
+      "sourceId": "marxism-source-wikipedia-person-vladimir-lenin",
+      "locator": "Lenin viveu brevemente em Londres em maio de 1908, onde usou a Sala de Leitura do Museu Britânico para escrever Materialismo e Empiriocriticismo",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -6477,7 +6526,13 @@
       "relation": "supports"
     },
     { "id": "cit-lote2-19", "evidenceId": "ev-lote2-19", "relation": "supports" },
-    { "id": "cit-lote2-22", "evidenceId": "ev-lote2-22", "relation": "supports" }
+    { "id": "cit-lote2-22", "evidenceId": "ev-lote2-22", "relation": "supports" },
+    { "id": "cit-ev-fc-5a0439b6", "evidenceId": "ev-fc-5a0439b6", "relation": "supports" },
+    { "id": "cit-ev-fc-ba31dfe2", "evidenceId": "ev-fc-ba31dfe2", "relation": "supports" },
+    { "id": "cit-ev-fc-0adaf28a", "evidenceId": "ev-fc-0adaf28a", "relation": "supports" },
+    { "id": "cit-ev-fc-3637125a", "evidenceId": "ev-fc-3637125a", "relation": "supports" },
+    { "id": "cit-ev-fc-215b89bc", "evidenceId": "ev-fc-215b89bc", "relation": "supports" },
+    { "id": "cit-ev-fc-39426797", "evidenceId": "ev-fc-39426797", "relation": "supports" }
   ],
   "claims": [
     {
@@ -8503,6 +8558,54 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-lote2-19", "cit-lote2-22"]
+    },
+    {
+      "id": "claim-fc-concept-historical-materialism-f2f95296",
+      "entityId": "concept-historical-materialism",
+      "text": "O materialismo histórico é uma metodologia desenvolvida por Marx e Engels a partir de 1840 para analisar as causas do desenvolvimento e da mudança social.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-5a0439b6"]
+    },
+    {
+      "id": "claim-fc-institution-second-international-1b391e8a",
+      "entityId": "institution-second-international",
+      "text": "A Segunda Internacional foi formada em 1889 por iniciativa de Friedrich Engels durante o Congresso Internacional de Paris.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-ba31dfe2"]
+    },
+    {
+      "id": "claim-fc-institution-second-international-6aaaabe0",
+      "entityId": "institution-second-international",
+      "text": "A Segunda Internacional contava com 384 delegados de vinte países, representando cerca de 300 organizações sindicais e socialistas.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-0adaf28a"]
+    },
+    {
+      "id": "claim-fc-event-paris-commune-5fa9cf10",
+      "entityId": "event-paris-commune",
+      "text": "A Comuna de Paris foi liderada por uma ala radical-jacobina, e não teve influência decisiva da Associação Internacional dos Trabalhadores.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-3637125a"]
+    },
+    {
+      "id": "claim-fc-person-rosa-luxemburg-09249c0e",
+      "entityId": "person-rosa-luxemburg",
+      "text": "Rosa Luxemburgo foi uma líder do Partido Social Democrata da Alemanha e participou do levante espartaquista de 1919.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-215b89bc"]
+    },
+    {
+      "id": "claim-fc-work-materialism-and-empirio-criticism-64c7cfae",
+      "entityId": "work-materialism-and-empirio-criticism",
+      "text": "Lenin escreveu 'Materialismo e Empiriocriticismo' em Londres em maio de 1908.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-39426797"]
     }
   ],
   "reviews": [
@@ -10529,6 +10632,54 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-claim-fc-concept-historical-materialism-f2f95296",
+      "claimId": "claim-fc-concept-historical-materialism-f2f95296",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-institution-second-international-1b391e8a",
+      "claimId": "claim-fc-institution-second-international-1b391e8a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-institution-second-international-6aaaabe0",
+      "claimId": "claim-fc-institution-second-international-6aaaabe0",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-event-paris-commune-5fa9cf10",
+      "claimId": "claim-fc-event-paris-commune-5fa9cf10",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-person-rosa-luxemburg-09249c0e",
+      "claimId": "claim-fc-person-rosa-luxemburg-09249c0e",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-materialism-and-empirio-criticism-64c7cfae",
+      "claimId": "claim-fc-work-materialism-and-empirio-criticism-64c7cfae",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [

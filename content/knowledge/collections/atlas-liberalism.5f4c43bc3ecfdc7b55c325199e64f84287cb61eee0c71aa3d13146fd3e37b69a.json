@@ -4238,6 +4238,13 @@
       "locator": "Seções sobre o Contrato Social, vontade geral, soberania e recepção política",
       "accessedAt": "2026-11-23",
       "note": "Verbete acadêmico da Stanford Encyclopedia of Philosophy (paráfrase atribuída)."
+    },
+    {
+      "id": "ev-fc-3620a541",
+      "sourceId": "liberalism-source-wikipedia-person-alexis-de-tocqueville",
+      "locator": "Tocqueville enfatizou, em particular, a possível evolução da democracia em direção a uma ditadura da maioria em nome da igualdade e rejeitou claramente qualquer orientação socialista a esse respeito.",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -5392,7 +5399,8 @@
     { "id": "cit-lote2-14", "evidenceId": "ev-lote2-14", "relation": "supports" },
     { "id": "cit-lote2-15", "evidenceId": "ev-lote2-15", "relation": "supports" },
     { "id": "cit-lote2-16", "evidenceId": "ev-lote2-16", "relation": "supports" },
-    { "id": "cit-lote2-17", "evidenceId": "ev-lote2-17", "relation": "supports" }
+    { "id": "cit-lote2-17", "evidenceId": "ev-lote2-17", "relation": "supports" },
+    { "id": "cit-ev-fc-3620a541", "evidenceId": "ev-fc-3620a541", "relation": "supports" }
   ],
   "claims": [
     {
@@ -7338,6 +7346,14 @@
       "classification": "attributed-thesis",
       "editorialStatus": "pending",
       "citationIds": ["cit-lote2-17"]
+    },
+    {
+      "id": "claim-fc-person-alexis-de-tocqueville-432a753c",
+      "entityId": "person-alexis-de-tocqueville",
+      "text": "Tocqueville identificou os riscos inerentes à democracia, incluindo a possibilidade de evolução para uma ditadura da maioria.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-3620a541"]
     }
   ],
   "reviews": [
@@ -9284,6 +9300,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-claim-fc-person-alexis-de-tocqueville-432a753c",
+      "claimId": "claim-fc-person-alexis-de-tocqueville-432a753c",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [

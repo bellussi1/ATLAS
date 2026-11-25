@@ -351,6 +351,13 @@
       "url": "https://www2.senado.leg.br/bdsf/bitstream/handle/id/137483/Constituicoes_Brasileiras_v3_1934.pdf",
       "edition": "Senado Federal — Biblioteca Digital (BDSF), série Constituições Brasileiras (publicação institucional pública)",
       "publicationDate": null
+    },
+    {
+      "id": "src-fc-constituicao-brasileira-de-1988-3e8c4e5f",
+      "title": "Constituição brasileira de 1988",
+      "url": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1988",
+      "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -416,13 +423,21 @@
       "locator": "Estudo histórico introdutório da série Constituições Brasileiras (Senado Federal / BDSF)",
       "accessedAt": "2026-11-23",
       "note": "Publicação institucional do Senado Federal sobre a história constitucional brasileira."
+    },
+    {
+      "id": "ev-fc-2e690c52",
+      "sourceId": "src-fc-constituicao-brasileira-de-1988-3e8c4e5f",
+      "locator": "A Assembleia Nacional Constituinte de 1987 foi instalada no Congresso Nacional, em Brasília, a 1.º de fevereiro de 1987",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
     { "id": "cit-lote2-04", "evidenceId": "ev-lote2-04", "relation": "supports" },
     { "id": "cit-lote2-05", "evidenceId": "ev-lote2-05", "relation": "supports" },
     { "id": "cit-lote2-06", "evidenceId": "ev-lote2-06", "relation": "supports" },
-    { "id": "cit-lote2-07", "evidenceId": "ev-lote2-07", "relation": "supports" }
+    { "id": "cit-lote2-07", "evidenceId": "ev-lote2-07", "relation": "supports" },
+    { "id": "cit-ev-fc-2e690c52", "evidenceId": "ev-fc-2e690c52", "relation": "supports" }
   ],
   "claims": [
     {
@@ -488,6 +503,14 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-lote2-07"]
+    },
+    {
+      "id": "claim-fc-institution-constituinte-1987-b663e91f",
+      "entityId": "institution-constituinte-1987",
+      "text": "A Assembleia Nacional Constituinte foi instalada no Congresso Nacional em Brasília no dia 1º de fevereiro de 1987.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-2e690c52"]
     }
   ],
   "reviews": [
@@ -554,6 +577,14 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-claim-fc-institution-constituinte-1987-b663e91f",
+      "claimId": "claim-fc-institution-constituinte-1987-b663e91f",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
     }
   ],
   "assetLicenses": [],
