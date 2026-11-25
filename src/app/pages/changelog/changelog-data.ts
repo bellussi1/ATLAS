@@ -24,12 +24,12 @@ export interface ChangelogRelease {
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
     version: 'v0.17.0',
-    date: '24/11/2026',
-    isoDate: '2026-11-24',
+    date: '25/11/2026',
+    isoDate: '2026-11-25',
     title:
-      'Tradução EN sob demanda, cobertura de edições brasileiras e expansão do grafo e dos itinerários',
+      'Tradução EN sob demanda, cobertura de edições brasileiras e expansão do grafo, das leituras e dos itinerários',
     summary:
-      'Importação sob demanda de traduções em inglês para itinerários, leituras e entidades (133 entidades em 14 shards via entityShards, 23 itinerários e 15 leituras — 171/171 aprovadas), ampliação de edições brasileiras verificadas e novos rascunhos de leitura, conexão dos últimos nós isolados e de novos pares históricos no grafo (3.481 relações), além de 4 novos itinerários, melhorias no mapa e no pipeline de extração.',
+      'Carregamento sob demanda de traduções em inglês via entityShards (191/191 traduções aprovadas: 148 entidades em 16 shards, 28/28 itinerários e 15 leituras, 0 stale), ampliação de edições brasileiras (157/157 obras) e novos rascunhos de leitura, conexão dos últimos nós isolados e de novos pares históricos (3.481 relações), enriquecimento de datas (109/155) e +23 afirmações verificadas (zeroClaims 38 → 24, 12.253 afirmações), 5 novos itinerários e remoção total de fontes exclusivas da Wikipédia (0/28 wikiOnly), além de melhorias no mapa e no pipeline de extração.',
     curated: true,
     githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.17.0',
     sections: [
@@ -43,7 +43,7 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
           },
           {
             scope: 'Conteúdo',
-            text: 'Importação das traduções em inglês da fase 1 para 23 itinerários e 15 leituras, mais os Lotes 2A/2B com +111 entidades (133 entidades em 14 shards) e revisão de glossário (171/171 traduções aprovadas).',
+            text: 'Cobertura ampliada para 191/191 traduções em inglês aprovadas (148 entidades em 16 shards, 28/28 itinerários e 15 leituras, com 0 stale e 0 erros) após importação das Fases 1–2, Lotes 2A/2B, núcleo de outras ideologias e social-democracia e correção de 7 avisos de glossário.',
             route: '/leituras',
           },
         ],
@@ -53,12 +53,12 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
         items: [
           {
             scope: 'Grafo',
-            text: 'Conexão dos 26 últimos nós isolados (zerando nós com grau zero), ondas 6, 7 e 8 de enriquecimento (24, 27 e 20 nós) e novos pares históricos conectados nas ondas 13 e 14, chegando a 3.481 relações.',
+            text: 'Conexão dos 26 últimos nós isolados (zerando nós com grau zero), ondas 6, 7 e 8 de enriquecimento (24, 27 e 20 nós) e novos pares históricos nas ondas 13 e 14 (3.481 relações), somados ao enriquecimento de datas (109/155) e +23 afirmações verificadas em duas ondas (zeroClaims 38 → 24; 12.253 afirmações).',
             route: '/grafos',
           },
           {
             scope: 'Mapa',
-            text: 'Melhorias de hover, timeline, menus laterais e botão de seções no mapa-múndi.',
+            text: 'Melhorias de hover, seleção com filtro por foco, timeline em duas trilhas sem colisão, menus laterais e botão de seções no mapa-múndi.',
             route: '/mapa',
           },
         ],
@@ -68,12 +68,12 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
         items: [
           {
             scope: 'Leituras',
-            text: 'Cobertura ampliada de edições brasileiras verificadas (157/157 obras), enriquecimento de Constituição de 1988 e Feminismo e novos rascunhos de Redemocratização do Brasil e Revolução Russa.',
+            text: 'Cobertura ampliada de edições brasileiras verificadas (157/157 obras), enriquecimento de Constituição brasileira de 1988 e Feminismo e criação dos rascunhos Redemocratização do Brasil e Revolução Russa.',
             route: '/leituras',
           },
           {
             scope: 'Itinerários',
-            text: 'Enriquecimento de itinerários com fontes primárias e acadêmicas (incluindo Primeira República e Capitalismo) e criação de 4 novos itinerários, chegando a 27 percursos.',
+            text: 'Upgrade de fontes primárias e acadêmicas (HTTP 200) em Críticas aos autoritarismos, Guerra Fria e ordem internacional, Primeira República e Capitalismo (zerando itinerários exclusivamente enciclopédicos: 0/28 wikiOnly) e criação de 5 novos itinerários, chegando a 28 percursos.',
             route: '/itinerarios',
           },
         ],
@@ -82,8 +82,8 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
         title: 'Infraestrutura de conteúdo',
         items: [
           {
-            scope: 'Firecrawl',
-            text: 'Adoção de escada de extração leve antes do navegador local, camada bronze, robots, limite por host e retry 429, mais expansão de seeds temáticas até a onda 12.',
+            scope: 'Firecrawl & RAG',
+            text: 'Adoção de escada de extração leve antes do navegador local, camada bronze, robots, limite por host e retry 429, expansão do corpus até 182/182 (8.262 chunks) e opções de expansão de afirmações aceitando citações de artigo canônico.',
           },
         ],
       },
