@@ -169,6 +169,16 @@ def main(argv: Sequence[str] | None = None) -> int:
     p_expand.add_argument("--max-entities", type=int, default=3)
     p_expand.add_argument("--model", default=DEFAULT_DRAFT_MODEL)
     p_expand.add_argument("--force", action="store_true", help="Regrava rascunhos existentes")
+    p_expand.add_argument(
+        "--include-zero-claims",
+        action="store_true",
+        help="Inclui também entidades sem afirmações nem fontes (queueMode = fonte)",
+    )
+    p_expand.add_argument(
+        "--open-reuse-only",
+        action="store_true",
+        help="Considera apenas passagens com usagePolicy = open-reuse",
+    )
 
     p_enrich = sub.add_parser(
         "enrich",
@@ -331,6 +341,8 @@ def main(argv: Sequence[str] | None = None) -> int:
             max_entities=args.max_entities,
             model=args.model,
             force=args.force,
+            include_zero_claims=args.include_zero_claims,
+            open_reuse_only=args.open_reuse_only,
         )
         print(json.dumps(res, indent=2, ensure_ascii=False))
     elif args.cmd == "enrich":

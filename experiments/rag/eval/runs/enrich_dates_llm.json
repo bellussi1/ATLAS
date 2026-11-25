@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-11-24T03:20:17.389Z",
+  "generated_at": "2026-11-25T18:21:41.851Z",
   "model": "gemma2:9b-instruct-q4_K_M",
-  "dry_run": true,
-  "total_undated_with_year_claims": 342,
-  "evaluated": 150,
-  "updated": 114,
-  "skipped": 36,
+  "dry_run": false,
+  "total_undated_with_year_claims": 155,
+  "evaluated": 155,
+  "updated": 109,
+  "skipped": 46,
   "results": [
     {
       "id": "wiki-topic-humano",
@@ -60,26 +60,12 @@
     {
       "id": "wiki-topic-tecelagem",
       "title": "Tecelagem",
-      "status": "updated",
-      "extent": {
-        "startYear": 1805,
-        "endYear": null,
-        "precision": "year",
-        "label": "1805–"
-      },
-      "reason": "A passagem 3 menciona a dominância do tear mecânico a partir de 1805."
-    },
-    {
-      "id": "wiki-topic-bolsa-de-valores-de-nova-iorque",
-      "title": "Bolsa de Valores de Nova Iorque",
-      "status": "updated",
-      "extent": {
-        "startYear": 1792,
-        "endYear": null,
-        "precision": "year",
-        "label": "1792–"
-      },
-      "reason": "Fundada em 1792 com o Acordo de Buttonwood."
+      "status": "skipped",
+      "has_date": false,
+      "start": null,
+      "end": null,
+      "label": null,
+      "reason": "As passagens descrevem invenções e evolução da tecelagem, mas não fornecem data de início ou fim para a tecelagem em si."
     },
     {
       "id": "wiki-topic-budismo",
@@ -94,26 +80,12 @@
     {
       "id": "wiki-topic-cidade-estado",
       "title": "Cidade-estado",
-      "status": "updated",
-      "extent": {
-        "startYear": 1000,
-        "endYear": null,
-        "precision": "year",
-        "label": "1000–800 a.C."
-      },
+      "status": "skipped",
+      "has_date": true,
+      "start": 1000,
+      "end": null,
+      "label": "1000–800 a.C.",
       "reason": "Emergência das cidades-estado gregas entre 1000 e 800 a.C."
-    },
-    {
-      "id": "wiki-organizacao-clube-dos-trinta",
-      "title": "Clube dos Trinta",
-      "status": "updated",
-      "extent": {
-        "startYear": 1788,
-        "endYear": null,
-        "precision": "year",
-        "label": "1788–"
-      },
-      "reason": "Constituição do movimento patriota no início de 1788."
     },
     {
       "id": "wiki-topic-commonwealth",
@@ -195,7 +167,7 @@
       "start": null,
       "end": null,
       "label": "2009",
-      "reason": "Lei de 2009 tornou o ensino secundário obrigatório."
+      "reason": "Lei de 2009 tornou o ensino secundário universal em Portugal."
     },
     {
       "id": "wiki-topic-estado-comunista",
@@ -253,7 +225,7 @@
         "precision": "year",
         "label": "1649–"
       },
-      "reason": "A construção do Forte Schoonenborch, origem de Fortaleza, iniciou em 1649."
+      "reason": "A cidade teve sua origem com a construção do Forte Schoonenborch em 1649."
     },
     {
       "id": "wiki-topic-freikorps",
@@ -268,30 +240,6 @@
       "reason": "Passagens 1, 3 indicam o surgimento em dezembro de 1918."
     },
     {
-      "id": "wiki-topic-fundacao-fernando-henrique-cardoso",
-      "title": "Fundação Fernando Henrique Cardoso",
-      "status": "updated",
-      "extent": {
-        "startYear": 2002,
-        "endYear": null,
-        "precision": "year",
-        "label": "2002–"
-      },
-      "reason": "Lançamento em 2002"
-    },
-    {
-      "id": "wiki-topic-g7",
-      "title": "G7",
-      "status": "updated",
-      "extent": {
-        "startYear": 1973,
-        "endYear": null,
-        "precision": "year",
-        "label": "1973–"
-      },
-      "reason": "A origem do G7 é explicitamente datada em 1973."
-    },
-    {
       "id": "wiki-topic-governador",
       "title": "Governador",
       "status": "updated",
@@ -304,18 +252,6 @@
       "reason": "A denominação 'governador de estado' passa a vigorar em 1947."
     },
     {
-      "id": "wiki-topic-gulag",
-      "title": "Gulag",
-      "status": "updated",
-      "extent": {
-        "startYear": 1930,
-        "endYear": 1960,
-        "precision": "year",
-        "label": "1930–1960"
-      },
-      "reason": "Passagens 1, 2 e 3 fornecem as datas de início e fim do Gulag."
-    },
-    {
       "id": "wiki-topic-huguenotes",
       "title": "Huguenotes",
       "status": "updated",
@@ -325,7 +261,7 @@
         "precision": "year",
         "label": "1562–1685"
       },
-      "reason": "Guerras Religiosas Francesas (1562-1598) e Édito de Fontainebleau (1685) marcam o período."
+      "reason": "Guerras Religiosas Francesas (1562-1598) e Édito de Fontainebleau (1685)"
     },
     {
       "id": "wiki-topic-humanismo",
@@ -349,7 +285,7 @@
         "precision": "year",
         "label": "500–1500"
       },
-      "reason": "Passagens referem-se a eventos dentro desse período."
+      "reason": "Passagens indicam eventos que marcaram o início e o fim da Idade Média."
     },
     {
       "id": "wiki-topic-igreja-da-inglaterra",
@@ -395,7 +331,7 @@
         "startYear": 1946,
         "endYear": null,
         "precision": "year",
-        "label": "1946-"
+        "label": "1946–"
       },
       "reason": "A Justiça do Trabalho foi inserida no Poder Judiciário brasileiro em 1946."
     },
@@ -421,7 +357,7 @@
         "precision": "year",
         "label": "1717–"
       },
-      "reason": "Fundação da primeira Grande Loja em 1717."
+      "reason": "Fundada em 1717."
     },
     {
       "id": "wiki-topic-mariana",
@@ -467,7 +403,7 @@
         "precision": "year",
         "label": "1688–"
       },
-      "reason": "A primeira passagem menciona a monarquia constitucional em 1688."
+      "reason": "A primeira passagem menciona a implementação de uma monarquia constitucional em 1688."
     },
     {
       "id": "wiki-topic-movimento-social",
@@ -482,18 +418,6 @@
       "reason": "Início da Parada do Orgulho Gay em 1995."
     },
     {
-      "id": "wiki-topic-museu-britanico",
-      "title": "Museu Britânico",
-      "status": "updated",
-      "extent": {
-        "startYear": 1753,
-        "endYear": null,
-        "precision": "year",
-        "label": "1753–"
-      },
-      "reason": "Fundação em 1753"
-    },
-    {
       "id": "wiki-topic-nova-lima",
       "title": "Nova Lima",
       "status": "updated",
@@ -506,18 +430,6 @@
       "reason": "Criação do distrito em 1836 e subsequentes mudanças de nome."
     },
     {
-      "id": "wiki-organizacao-opportunity-nyc",
-      "title": "Opportunity NYC",
-      "status": "updated",
-      "extent": {
-        "startYear": 2007,
-        "endYear": 2010,
-        "precision": "year",
-        "label": "2007–2010"
-      },
-      "reason": "Criação e encerramento explicitamente mencionados."
-    },
-    {
       "id": "wiki-topic-organizacao",
       "title": "Organização",
       "status": "skipped",
@@ -526,18 +438,6 @@
       "end": null,
       "label": null,
       "reason": "Nenhuma passagem fornece data de início ou fim para a organização."
-    },
-    {
-      "id": "wiki-topic-organizacao-das-nacoes-unidas",
-      "title": "Organização das Nações Unidas",
-      "status": "updated",
-      "extent": {
-        "startYear": 1945,
-        "endYear": null,
-        "precision": "year",
-        "label": "1945–"
-      },
-      "reason": "A organização foi estabelecida em 24 de outubro de 1945."
     },
     {
       "id": "wiki-topic-organizacao-internacional",
@@ -552,18 +452,6 @@
       "reason": "Primeira menção da expressão 'international organization' em 1871."
     },
     {
-      "id": "wiki-topic-organizacao-latino-americana-de-solidariedade",
-      "title": "Organização Latino-Americana de Solidariedade",
-      "status": "updated",
-      "extent": {
-        "startYear": 1967,
-        "endYear": null,
-        "precision": "year",
-        "label": "1967–"
-      },
-      "reason": "A OLAS foi criada em 1967."
-    },
-    {
       "id": "wiki-topic-ouro-preto",
       "title": "Ouro Preto",
       "status": "updated",
@@ -573,7 +461,7 @@
         "precision": "year",
         "label": "1698–"
       },
-      "reason": "Fundação da cidade em 1698"
+      "reason": "A cidade foi criada em 1698."
     },
     {
       "id": "wiki-topic-parlamento",
@@ -598,18 +486,6 @@
         "label": "1901–"
       },
       "reason": "A primeira reunião que deu origem ao Pentecostalismo ocorreu em 1901."
-    },
-    {
-      "id": "wiki-topic-plano-real",
-      "title": "Plano Real",
-      "status": "updated",
-      "extent": {
-        "startYear": 1994,
-        "endYear": null,
-        "precision": "year",
-        "label": "1994"
-      },
-      "reason": "Início do programa em 1994"
     },
     {
       "id": "wiki-topic-poder-judiciario",
@@ -703,7 +579,7 @@
         "precision": "year",
         "label": "1549–1763"
       },
-      "reason": "Fundação em 1549 e fim como capital em 1763"
+      "reason": "Fundação em 1549 e fim como capital em 1763."
     },
     {
       "id": "wiki-topic-santa-se",
@@ -714,30 +590,6 @@
       "end": null,
       "label": null,
       "reason": "Nenhuma passagem informa a data de início ou fim da Santa Sé."
-    },
-    {
-      "id": "wiki-topic-selecao-brasileira-de-futebol",
-      "title": "Seleção Brasileira de Futebol",
-      "status": "updated",
-      "extent": {
-        "startYear": 1914,
-        "endYear": null,
-        "precision": "year",
-        "label": "1914–"
-      },
-      "reason": "Fundação da Seleção Brasileira em 1914."
-    },
-    {
-      "id": "wiki-topic-sociedade-esportiva-palmeiras",
-      "title": "Sociedade Esportiva Palmeiras",
-      "status": "updated",
-      "extent": {
-        "startYear": 1942,
-        "endYear": null,
-        "precision": "year",
-        "label": "1942–"
-      },
-      "reason": "A entidade mudou seu nome para Sociedade Esportiva Palmeiras em 1942."
     },
     {
       "id": "wiki-topic-sufragio",
@@ -784,54 +636,6 @@
       "reason": "Fundação da Universidade de Bolonha em 1088."
     },
     {
-      "id": "wiki-topic-universidade-de-cambridge",
-      "title": "Universidade de Cambridge",
-      "status": "updated",
-      "extent": {
-        "startYear": 1209,
-        "endYear": null,
-        "precision": "year",
-        "label": "1209–"
-      },
-      "reason": "Fundação da universidade em 1209."
-    },
-    {
-      "id": "wiki-topic-universidade-de-edimburgo",
-      "title": "Universidade de Edimburgo",
-      "status": "updated",
-      "extent": {
-        "startYear": 1582,
-        "endYear": null,
-        "precision": "year",
-        "label": "1582–"
-      },
-      "reason": "A fundação da universidade é explicitamente mencionada em 1582."
-    },
-    {
-      "id": "wiki-topic-universidade-de-glasgow",
-      "title": "Universidade de Glasgow",
-      "status": "updated",
-      "extent": {
-        "startYear": 1451,
-        "endYear": null,
-        "precision": "year",
-        "label": "1451–"
-      },
-      "reason": "Fundada em 1451."
-    },
-    {
-      "id": "wiki-topic-universidade-de-havana",
-      "title": "Universidade de Havana",
-      "status": "updated",
-      "extent": {
-        "startYear": 1728,
-        "endYear": null,
-        "precision": "year",
-        "label": "1728–"
-      },
-      "reason": "A passagem 3 menciona a fundação da universidade em 1728."
-    },
-    {
       "id": "wiki-topic-universidade-de-oxford",
       "title": "Universidade de Oxford",
       "status": "updated",
@@ -844,18 +648,6 @@
       "reason": "Mencionado como tendo atividades de ensino em 1096."
     },
     {
-      "id": "wiki-topic-universidade-do-chile",
-      "title": "Universidade do Chile",
-      "status": "updated",
-      "extent": {
-        "startYear": 1842,
-        "endYear": null,
-        "precision": "year",
-        "label": "1842–"
-      },
-      "reason": "A fundação da universidade é explicitamente mencionada em 1842."
-    },
-    {
       "id": "wiki-topic-universidade-federal-da-bahia",
       "title": "Universidade Federal da Bahia",
       "status": "updated",
@@ -866,18 +658,6 @@
         "label": "1950–"
       },
       "reason": "Recebeu o nome atual em 1950."
-    },
-    {
-      "id": "wiki-topic-universidade-humboldt-de-berlim",
-      "title": "Universidade Humboldt de Berlim",
-      "status": "updated",
-      "extent": {
-        "startYear": 1810,
-        "endYear": null,
-        "precision": "year",
-        "label": "1810–"
-      },
-      "reason": "Fundação em 1810 mencionada."
     },
     {
       "id": "wiki-topic-absolutismo",
@@ -931,7 +711,7 @@
         "startYear": 1870,
         "endYear": null,
         "precision": "year",
-        "label": "1870–"
+        "label": "1870s"
       },
       "reason": "Passagem menciona o desenvolvimento da ideologia em meados de 1870."
     },
@@ -955,7 +735,7 @@
       "start": null,
       "end": null,
       "label": null,
-      "reason": "As passagens referem-se a um evento histórico (Revolução Espanhola) e não à existência do anarquismo social."
+      "reason": "As passagens referem-se ao auge do anarcossindicalismo durante a Revolução Espanhola, mas não especificam a data de início ou fim do anarquismo social."
     },
     {
       "id": "wiki-topic-anti-imperialismo",
@@ -1053,11 +833,11 @@
       "id": "wiki-topic-capitalismo-de-estado",
       "title": "Capitalismo de Estado",
       "status": "skipped",
-      "has_date": true,
+      "has_date": false,
       "start": null,
       "end": null,
-      "label": "1896–1938",
-      "reason": "Mencionado em textos de 1896, 1935 e 1938."
+      "label": null,
+      "reason": "As passagens mencionam o Capitalismo de Estado em contextos históricos, mas não fornecem sua data de início ou fim."
     },
     {
       "id": "wiki-topic-carlismo",
@@ -1137,7 +917,7 @@
       "start": null,
       "end": null,
       "label": null,
-      "reason": "Não há menção à data de início ou fim do comunitarismo."
+      "reason": "A passagem menciona o livro de Putnam sobre o declínio do capital social, mas não fornece informações sobre o início ou fim do comunitarismo."
     },
     {
       "id": "wiki-topic-conservadorismo-nos-estados-unidos",
@@ -1166,13 +946,11 @@
     {
       "id": "wiki-topic-cristianismo",
       "title": "Cristianismo",
-      "status": "updated",
-      "extent": {
-        "startYear": 1517,
-        "endYear": null,
-        "precision": "year",
-        "label": "1517"
-      },
+      "status": "skipped",
+      "has_date": true,
+      "start": 1,
+      "end": null,
+      "label": "1517",
       "reason": "Ano de início da Reforma Protestante, um evento chave no desenvolvimento do Cristianismo."
     },
     {
@@ -1185,7 +963,7 @@
         "precision": "year",
         "label": "1789"
       },
-      "reason": "Ano da primeira eleição presidencial dos EUA, associada à democracia."
+      "reason": "Primeira eleição presidencial dos EUA, associada à democracia."
     },
     {
       "id": "wiki-topic-democracia-direta",
@@ -1373,7 +1151,7 @@
         "precision": "year",
         "label": "1603"
       },
-      "reason": "Ano de publicação da obra de Althusius que descreve as bases do federalismo."
+      "reason": "Ano de publicação da obra de Althusius que descreveu as bases do federalismo."
     },
     {
       "id": "wiki-topic-feminismo",
@@ -1407,7 +1185,7 @@
       "start": null,
       "end": null,
       "label": null,
-      "reason": "As passagens mencionam obras sobre imperialismo e eventos relacionados, mas não definem um período específico para o próprio conceito."
+      "reason": "As passagens referem-se a obras sobre imperialismo, mas não definem um período específico para o próprio conceito."
     },
     {
       "id": "wiki-topic-integralismo-brasileiro",
@@ -1505,7 +1283,7 @@
       "start": null,
       "end": null,
       "label": null,
-      "reason": "As passagens não fornecem informações sobre o início ou fim do Marxismo."
+      "reason": "As passagens fornecem datas para eventos históricos, mas não para o surgimento do Marxismo."
     },
     {
       "id": "ideology-marxism-leninism",
@@ -1551,7 +1329,7 @@
         "precision": "year",
         "label": "1920s"
       },
-      "reason": "O texto menciona o surgimento do movimento na década de 1920."
+      "reason": "O texto menciona que o movimento surgiu na década de 1920."
     },
     {
       "id": "wiki-topic-nacionalismo-etnico",
@@ -1631,7 +1409,7 @@
       "start": null,
       "end": null,
       "label": null,
-      "reason": "A passagem menciona um evento histórico relacionado ao Pan-africanismo, mas não a sua data de início ou fim."
+      "reason": "A passagem menciona um evento histórico relacionado, mas não o início do Pan-africanismo."
     },
     {
       "id": "wiki-topic-peronismo",
@@ -1643,7 +1421,7 @@
         "precision": "year",
         "label": "1945–"
       },
-      "reason": "Passagem 4 menciona a criação do peronismo em 1945."
+      "reason": "Criação do peronismo em 1945."
     },
     {
       "id": "wiki-topic-plebiscito",
@@ -1734,6 +1512,268 @@
       "end": null,
       "label": null,
       "reason": "As passagens não fornecem a data de início ou fim do racismo."
+    },
+    {
+      "id": "wiki-topic-radicalismo",
+      "title": "Radicalismo",
+      "status": "updated",
+      "extent": {
+        "startYear": 1797,
+        "endYear": null,
+        "precision": "year",
+        "label": "1797-"
+      },
+      "reason": "Ano de introdução do termo por Charles James Fox."
+    },
+    {
+      "id": "wiki-topic-referendo",
+      "title": "Referendo",
+      "status": "updated",
+      "extent": {
+        "startYear": 1933,
+        "endYear": null,
+        "precision": "year",
+        "label": "1933–"
+      },
+      "reason": "Mencionado um referendo em Portugal em 1933."
+    },
+    {
+      "id": "wiki-topic-reformismo",
+      "title": "Reformismo",
+      "status": "skipped",
+      "has_date": true,
+      "start": null,
+      "end": null,
+      "label": "1859–1988",
+      "reason": "Menciona eventos relacionados ao reformismo em 1859 e 1988."
+    },
+    {
+      "id": "wiki-topic-reformismo-marxismo",
+      "title": "Reformismo (marxismo)",
+      "status": "skipped",
+      "has_date": false,
+      "start": null,
+      "end": null,
+      "label": null,
+      "reason": "As passagens fornecem datas de publicações e eventos, mas não a data de início ou fim do Reformismo (marxismo)."
+    },
+    {
+      "id": "ideology-revisionism",
+      "title": "Revisionismo (marxismo)",
+      "status": "skipped",
+      "has_date": false,
+      "start": null,
+      "end": null,
+      "label": null,
+      "reason": "A passagem menciona o uso do termo 'revisionismo' em 1960, mas não a data de início da ideologia."
+    },
+    {
+      "id": "wiki-topic-sindicalismo",
+      "title": "Sindicalismo",
+      "status": "updated",
+      "extent": {
+        "startYear": 1884,
+        "endYear": null,
+        "precision": "year",
+        "label": "1884–"
+      },
+      "reason": "Passagem 2 menciona o reconhecimento da legalidade dos sindicatos na França em 1884."
+    },
+    {
+      "id": "wiki-topic-sindicalismo-revolucionario",
+      "title": "Sindicalismo revolucionário",
+      "status": "updated",
+      "extent": {
+        "startYear": 1902,
+        "endYear": null,
+        "precision": "year",
+        "label": "1902–"
+      },
+      "reason": "A passagem 1 menciona a formulação do sindicalismo revolucionário em 1902."
+    },
+    {
+      "id": "wiki-topic-sionismo",
+      "title": "Sionismo",
+      "status": "updated",
+      "extent": {
+        "startYear": 1897,
+        "endYear": null,
+        "precision": "year",
+        "label": "1897–"
+      },
+      "reason": "O primeiro congresso sionista ocorreu em 1897."
+    },
+    {
+      "id": "wiki-topic-social-democracia",
+      "title": "Social-democracia",
+      "status": "skipped",
+      "has_date": false,
+      "start": null,
+      "end": null,
+      "label": null,
+      "reason": "Nenhuma passagem fornece a data de início ou fim da social-democracia."
+    },
+    {
+      "id": "wiki-topic-socialismo-democratico",
+      "title": "Socialismo democrático",
+      "status": "skipped",
+      "has_date": false,
+      "start": null,
+      "end": null,
+      "label": null,
+      "reason": "A passagem menciona um evento histórico (golpe de estado) mas não a data de início ou fim do socialismo democrático."
+    },
+    {
+      "id": "wiki-topic-socialismo-libertario",
+      "title": "Socialismo libertário",
+      "status": "updated",
+      "extent": {
+        "startYear": 1857,
+        "endYear": null,
+        "precision": "year",
+        "label": "1857–"
+      },
+      "reason": "O termo 'libertário' foi criado em 1857."
+    },
+    {
+      "id": "wiki-topic-socialismo-revolucionario",
+      "title": "Socialismo revolucionário",
+      "status": "skipped",
+      "has_date": false,
+      "start": null,
+      "end": null,
+      "label": null,
+      "reason": "Não há menção a um período específico para o socialismo revolucionário."
+    },
+    {
+      "id": "wiki-topic-socialismo-utopico",
+      "title": "Socialismo utópico",
+      "status": "updated",
+      "extent": {
+        "startYear": 1864,
+        "endYear": null,
+        "precision": "year",
+        "label": "1864–"
+      },
+      "reason": "A passagem menciona a fundação da Associação Internacional dos Trabalhadores em 1864."
+    },
+    {
+      "id": "wiki-topic-solidarismo",
+      "title": "Solidarismo",
+      "status": "updated",
+      "extent": {
+        "startYear": 1896,
+        "endYear": null,
+        "precision": "year",
+        "label": "1896-"
+      },
+      "reason": "A obra 'Solidarité' foi publicada em 1896."
+    },
+    {
+      "id": "wiki-topic-stalinismo",
+      "title": "Stalinismo",
+      "status": "updated",
+      "extent": {
+        "startYear": 1922,
+        "endYear": 1953,
+        "precision": "year",
+        "label": "1922–1953"
+      },
+      "reason": "Stalin passou a ser secretário-geral em 1922 e morreu em 1953."
+    },
+    {
+      "id": "wiki-ideologia-taoismo",
+      "title": "Taoismo",
+      "status": "skipped",
+      "has_date": false,
+      "start": null,
+      "end": null,
+      "label": null,
+      "reason": "A passagem menciona a fundação de uma sociedade, não a origem do Taoismo."
+    },
+    {
+      "id": "wiki-topic-tecnocracia",
+      "title": "Tecnocracia",
+      "status": "updated",
+      "extent": {
+        "startYear": 1814,
+        "endYear": null,
+        "precision": "year",
+        "label": "1814–"
+      },
+      "reason": "O Conde de Saint-Simon concebeu a Tecnocracia em 1814."
+    },
+    {
+      "id": "wiki-topic-tenentismo",
+      "title": "Tenentismo",
+      "status": "updated",
+      "extent": {
+        "startYear": 1922,
+        "endYear": null,
+        "precision": "year",
+        "label": "1922–"
+      },
+      "reason": "A passagem 3 menciona a primeira revolta com influência dos tenentes em 1922."
+    },
+    {
+      "id": "wiki-topic-terrorismo",
+      "title": "Terrorismo",
+      "status": "updated",
+      "extent": {
+        "startYear": 1972,
+        "endYear": null,
+        "precision": "year",
+        "label": "1972–"
+      },
+      "reason": "Primeira menção ao terrorismo em debates da ONU em 1972."
+    },
+    {
+      "id": "wiki-topic-titoismo",
+      "title": "Titoísmo",
+      "status": "updated",
+      "extent": {
+        "startYear": 1948,
+        "endYear": null,
+        "precision": "year",
+        "label": "1948–"
+      },
+      "reason": "A ruptura Tito-Stalin ocorreu em 1948."
+    },
+    {
+      "id": "wiki-topic-totalitarismo",
+      "title": "Totalitarismo",
+      "status": "updated",
+      "extent": {
+        "startYear": 1920,
+        "endYear": null,
+        "precision": "year",
+        "label": "1920s–"
+      },
+      "reason": "First use of the term 'totalitarian' in the early 1920s."
+    },
+    {
+      "id": "wiki-ideologia-trabalhismo-brasileiro",
+      "title": "Trabalhismo brasileiro",
+      "status": "updated",
+      "extent": {
+        "startYear": 1930,
+        "endYear": null,
+        "precision": "year",
+        "label": "1930–"
+      },
+      "reason": "A passagem 1 menciona a criação do Ministério do Trabalho em 1930, marcando o início do trabalhismo brasileiro."
+    },
+    {
+      "id": "wiki-topic-vanguardismo-leninismo",
+      "title": "Vanguardismo (leninismo)",
+      "status": "updated",
+      "extent": {
+        "startYear": 1902,
+        "endYear": null,
+        "precision": "year",
+        "label": "1902–"
+      },
+      "reason": "O panfleto de Lenin 'Que Fazer?' (1902) introduziu o conceito de partido de vanguarda."
     }
   ]
 }

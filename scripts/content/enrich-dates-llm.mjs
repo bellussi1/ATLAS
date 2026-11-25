@@ -53,6 +53,7 @@ async function extractDateWithOllama(entity, claims) {
 
 async function main() {
   const dryRun = process.argv.includes('--dry-run');
+  const includeConcepts = process.argv.includes('--include-concepts');
   const limit = parseLimit();
   const graph = await readSourceGraph(resolve('content/knowledge'));
 
@@ -71,7 +72,12 @@ async function main() {
   for (const atlas of graph.atlases) {
     if (atlas.id === 'atlas-methodology') continue;
     for (const entity of atlas.entities) {
-      if (entity.temporalExtent || entity.kind === 'place') continue;
+      if (
+        entity.temporalExtent ||
+        entity.kind === 'place' ||
+        (!includeConcepts && entity.kind === 'concept')
+      )
+        continue;
       const claims = (claimsByEntity.get(entity.id) ?? []).filter((c) => YEAR_RE.test(c.text));
       if (!claims.length) continue;
       candidates.push({ entity, claims });
@@ -104,11 +110,13 @@ async function main() {
     const res = await extractDateWithOllama(entity, claims);
     const start = Number.isInteger(res.start) ? res.start : null;
     const end = Number.isInteger(res.end) ? res.end : null;
+    const mentionsBce = /\b(bc|bce)\b|a\.c\./i.test(`${res.label ?? ''} ${res.reason ?? ''}`);
     const valid =
       Boolean(res.has_date) &&
       start !== null &&
       start >= 500 &&
       start <= 2026 &&
+      !(mentionsBce && start > 0) &&
       (end === null || (end >= start && end <= 2026));
 
     if (!valid) {
