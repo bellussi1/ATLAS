@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "meio-ambiente-crise-climatica-e-justica",
+  "itineraryId": "itinerary-meio-ambiente-crise-climatica-e-justica",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "b95f8968e94150257a2ef32107b04903b4805d25d817848ae619e3fe30aa3b50",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-25",
+  "text": {
+    "title": "Environment, climate crisis, and socioenvironmental justice",
+    "question": "How does modern political thought respond to the ecological limits of growth and the inequalities of the global climate crisis?",
+    "deck": "From the emergence of environmentalism and sustainable development to distributive ecological conflicts, ecosocialism, and the voices of indigenous peoples from the Global South.",
+    "summary": "This path examines the entry of nature and biophysical limits into contemporary political theory: the debate over climate change and multilateral agreements, the contrast between market environmentalism, deep ecology, and ecosocialism, and Latin American critiques rooted in the environmentalism of the poor and territorial rights.",
+    "stops": [
+      {
+        "id": "crise-climatica-e-governanca-global",
+        "title": "Climate change and global environmental governance",
+        "reason": "The increase in greenhouse gas emissions since industrialization has turned climate stability into a central political issue involving international coordination, historical responsibilities, and energy transition.",
+        "question": "Why does the climate crisis challenge traditional boundaries of state sovereignty and international justice?",
+        "justification": "It presents the material and scientific basis of the climate issue in political debates."
+      },
+      {
+        "id": "ambientalismo-e-etica-ecologica",
+        "title": "Environmentalism, ecological ethics, and the limits of growth",
+        "reason": "Since the 1960s–1970s, movements and philosophers have begun to challenge productivist anthropocentrism, questioning whether the value of ecosystems lies solely in immediate economic utility.",
+        "question": "What distinguishes preservationist approaches, environmental management reforms, and ecocentric ethics?",
+        "justification": "It traces the emergence of green movements and contemporary environmental ethics."
+      },
+      {
+        "id": "ecossocialismo-e-critica-do-capital",
+        "title": "Ecosocialism and metabolic rift",
+        "reason": "Ecological socialist currents argue that the relentless expansion of capitalist accumulation is structurally incompatible with the limits of the biosphere, proposing democratic planning focused on use value.",
+        "question": "Can the ecological crisis be resolved through market mechanisms or does it require transforming the mode of accumulation?",
+        "justification": "Contrasts the political economy of the environmental crisis with post-capitalist transition proposals."
+      },
+      {
+        "id": "desenvolvimento-e-justica-socioambiental",
+        "title": "Sustainable development, Global South, and indigenous voices",
+        "reason": "In the Global South and Latin America, thinkers such as Joan Martínez Alier and Ailton Krenak show that rural populations, riverine communities, and indigenous peoples defend their territories against extractivism and bear the uneven costs of environmental degradation.",
+        "question": "Who bears the immediate costs of the ecological crisis, and what knowledge provides alternatives to developmentalism?",
+        "justification": "It integrates distributive justice, Brazilian territorial conflicts, and criticism of conventional development."
+      },
+      {
+        "id": "grafo-ecologia-politica",
+        "title": "Ecology and climate crisis in the network of concepts",
+        "reason": "In the graph, environmentalism, ecosocialism, deep ecology, environment, and sustainable development connect political traditions and global treaties.",
+        "question": "What concepts, agreements, and traditions connect environmental issues to debates about economy and the state?",
+        "justification": "It visualizes the connections between ecological currents and classical traditions in the collection."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-ecologia-profunda",
+        "title": "Deep ecology and critique of anthropocentrism",
+        "reason": "The philosophy developed by Arne Næss advocates for the intrinsic value of all non-human forms of life, regardless of their economic utility.",
+        "question": "What ethical implications arise from assigning intrinsic value to the biosphere and not only to humans?",
+        "justification": "It deepens the non-anthropocentric philosophical aspect within the environmental spectrum."
+      },
+      {
+        "id": "ramo-critica-marxista-trabalho",
+        "title": "Marxist critique of nature and social metabolism",
+        "reason": "Revisiting the chapter on concepts and criticisms of Marxism in the collection helps to understand the notion of metabolic fracture between industrial society and the land.",
+        "question": "How does contemporary Marxist debate reinterpret the relationship between labor, technology, and nature?",
+        "justification": "It connects contemporary ecological agenda to the fundamental categories of political economy critique.",
+        "exit": "Introduction to the conceptual chapter of the reading on Marxism."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "It expands on the reflection regarding state sovereignty, environmental regulation, and transnational common goods."
+      },
+      {
+        "reason": "It allows for the identification of historical asymmetries in emissions and territories between the Global North and South."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-25",
+    "reference": "ATLAS-TR-2026-11-25-EN-ITIN-W1",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}
