@@ -7689,6 +7689,13 @@
       "locator": "Verbete Wikipedia sobre Crise dos mísseis de Cuba",
       "accessedAt": "2026-11-26",
       "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda18a-labour-thatcher",
+      "sourceId": "src-wiki-topic-partido-trabalhista-reino-unido",
+      "locator": "Verbete Wikipedia sobre Partido Trabalhista (Reino Unido)",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -24203,6 +24210,19 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda16a-crise-misseis-urss"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda18a-labour-thatcher",
+      "fromEntityId": "wiki-topic-partido-trabalhista-reino-unido",
+      "toEntityId": "wiki-topic-margaret-thatcher",
+      "type": "reacted_against",
+      "label": "fez oposição parlamentar às privatizações e cortes sociais dos governos de",
+      "reverseLabel": "governou contra o modelo trabalhista do pós-guerra entre 1979 e 1990 enfrentando o",
+      "context": "[conferência de IA] Após sucessivas derrotas eleitorais para Thatcher, o Partido Trabalhista reformulou seu programa na década de 1990 sob o Novo Trabalhismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda18a-labour-thatcher"],
       "editorialStatus": "pending"
     }
   ],

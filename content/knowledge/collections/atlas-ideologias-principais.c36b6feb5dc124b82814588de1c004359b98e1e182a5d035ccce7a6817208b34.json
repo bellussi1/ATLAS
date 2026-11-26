@@ -6137,6 +6137,27 @@
       "locator": "Verbete Wikipedia sobre Austrofascismo",
       "accessedAt": "2026-11-25",
       "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda18a-keynesiana-capitalismo",
+      "sourceId": "src-wiki-topic-escola-keynesiana",
+      "locator": "Verbete Wikipedia sobre Escola keynesiana",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda18a-keynesiana-neoliberalismo",
+      "sourceId": "src-wiki-topic-escola-keynesiana",
+      "locator": "Verbete Wikipedia sobre Escola keynesiana",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda18a-keynesiana-social-democracia",
+      "sourceId": "src-wiki-topic-escola-keynesiana",
+      "locator": "Verbete Wikipedia sobre Escola keynesiana",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -16633,6 +16654,45 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda15a-austrofascismo-fascismo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda18a-keynesiana-capitalismo",
+      "fromEntityId": "wiki-topic-escola-keynesiana",
+      "toEntityId": "wiki-topic-capitalismo",
+      "type": "associated_with",
+      "label": "defendeu política fiscal anticíclica e pleno emprego para estabilizar o",
+      "reverseLabel": "adotou políticas de demanda agregada e seguridade social sob influência da",
+      "context": "[conferência de IA] Após a Grande Depressão de 1929 e a Segunda Guerra Mundial, políticas keynesianas orientaram o gerenciamento macroeconômico ocidental.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda18a-keynesiana-capitalismo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda18a-keynesiana-neoliberalismo",
+      "fromEntityId": "wiki-topic-escola-keynesiana",
+      "toEntityId": "ideology-neoliberalism",
+      "type": "reacted_against",
+      "label": "foi alvo da ofensiva monetarista e desregulamentadora nos anos 1970 do",
+      "reverseLabel": "construiu sua hegemonia acadêmica e política em crítica direta à",
+      "context": "[conferência de IA] Diante da estagflação dos anos 1970, monetaristas e liberais de mercado criticaram o intervencionismo fiscal keynesiano.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda18a-keynesiana-neoliberalismo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda18a-keynesiana-social-democracia",
+      "fromEntityId": "wiki-topic-escola-keynesiana",
+      "toEntityId": "wiki-topic-social-democracia",
+      "type": "influenced",
+      "label": "forneceu instrumental econômico para os Estados de bem-estar da",
+      "reverseLabel": "apoiou programas de pleno emprego e gasto social na teoria da",
+      "context": "[conferência de IA] Partidos social-democratas europeus conciliaram propriedade privada e seguridade universal mediante políticas fiscais inspiradas em Keynes.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda18a-keynesiana-social-democracia"],
       "editorialStatus": "pending"
     }
   ],
