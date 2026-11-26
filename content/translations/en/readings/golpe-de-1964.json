@@ -5,16 +5,16 @@
   "slug": "golpe-de-1964",
   "readingId": "ideology-page-golpe-de-1964",
   "sourceLocale": "pt-BR",
-  "sourceUpdatedAt": "2026-11-19",
-  "sourceDigest": "0e102bc8b6e8e43195e5bd8232fed37b0ce4477ed08d9b4e124a88d4f286ab39",
+  "sourceUpdatedAt": "2026-11-26",
+  "sourceDigest": "b8a446476dea639a5d57e942adefe8182f8b13ad79622cc0404b9fda574b7118",
   "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
-  "preparedAt": "2026-11-24",
+  "preparedAt": "2026-11-26",
   "text": {
     "title": "1964 coup",
-    "kicker": "Political ideology",
+    "kicker": "Historical event · Brazil (1964)",
     "summary": "Between March 31 and April 1, 1964, a military rebellion overthrew President João Goulart, who went into exile in Uruguay on April 4. The Congress declared the presidency vacant, and Ranieri Mazzilli assumed temporary office until Castelo Branco was elected by the Congress. This event marked the end of the Fourth Republic and the beginning of the military dictatorship (1964–1985). Historians disagree regarding its nature, including whether it was a coup or a revolution, as well as the relative influence of military forces, civilians, and the U.S. government.",
     "classificationNote": "The excerpts and classifications follow the text of the cited source without editorial revision. Any stated political position is that presented by the source.",
-    "identitySignature": "Graph-based interpretation",
+    "identitySignature": "Enriched reading · Wave 23 [AI conference]",
     "chapters": [
       {
         "id": "introducao",
@@ -32,7 +32,8 @@
         "title": "Origins and development",
         "kicker": "Origins and development",
         "narrative": [
-          "The removal from power began as a military rebellion and was followed by the National Congress declaring the presidency vacant."
+          "The removal from office began as a military rebellion launched on March 31, 1964, in Minas Gerais and was formalized in the early hours of April 2, when the National Congress declared the presidency vacant while João Goulart was still on Brazilian soil.",
+          "Its roots go back to the institutional crisis opened in August 1961 by Jânio Quadros’s resignation, amid disputes over the economic model, an independent foreign policy, and Cold War ideological polarization in Latin America following the 1959 Cuban Revolution. The 1961 parliamentary compromise failed to stabilize the political system, and the restoration of presidentialism in January 1963 placed the reformas de base (structural reforms) proposed by the executive back at the center of the conflict."
         ],
         "question": "How and in what context did the 1964 coup arise?",
         "bridge": "Given the context of its emergence, the following outline presents the key aspects and processes involved.",
@@ -59,7 +60,8 @@
         "title": "Causes and ruptures",
         "kicker": "Causes and ruptures",
         "narrative": [
-          "There are various academic interpretations: the event served both as the establishment of a dictatorship and as the final stage in a series of crises within the Populist Republic."
+          "Historical scholarship interprets the episode both as the last in a series of crises of the 1946 democratic republic and as the founding act of a dictatorship that lasted until 1985.",
+          "Structurally, three drivers of rupture converged: a deadlock between an executive seeking to advance social reforms by decree and a conservative Congress resistant to altering property rights; fear among business, rural, and middle-class sectors facing trade union mobilization and inflation; and the spread within the armed forces of the national security doctrine formulated at the Higher War School."
         ],
         "question": "What immediate causes and structural ruptures led to the 1964 coup?",
         "bridge": "With the main themes established, the next chapter organizes the key concepts.",
@@ -86,8 +88,8 @@
         "title": "Concepts and Key Terms",
         "kicker": "Concepts and Key Terms",
         "narrative": [
-          "It is also referred to as the 1964 coup.",
-          "Concepts related to the tradition: Vargas Era, State, Torture."
+          "Also referred to as the 1964 coup or the civil-military coup of 1964, the event reshaped the Brazilian political vocabulary on emergency rule and legality.",
+          "Concepts linked to the process include Vargas Era, State, Torture, Institutional Act, rule of law, and democracy: the distinction between a military coup and a civil-military coup addresses the weight of business and civilian involvement in the conspiracy, while the notion of state of exception describes the suspension of constitutional guarantees initiated under the first Institutional Act in 1964 and radicalized by AI-5 in 1968."
         ],
         "question": "Which terms and concepts help in understanding the 1964 coup?",
         "bridge": "With this vocabulary, reading allows one to identify historical milestones and periods.",
@@ -181,7 +183,8 @@
         "title": "Key figures and accounts",
         "kicker": "Key figures and accounts",
         "narrative": [
-          "Records related to the ideology: Humberto Castelo Branco, Getúlio Vargas, Fidel Castro, Juan Domingo Perón, Juscelino Kubitschek, João Goulart, Fulgencio Batista, Che Guevara, Raúl Castro, José Martí, Eva Perón, Oscar Niemeyer, Leon Trotsky, Gabriela Mistral, Pablo Neruda, Miguel Ángel Asturias, Augusto Pinochet, Rubén Darío, Pedro II of Brazil, Rafael Correa, Nicolás Maduro."
+          "Records associated with the event bring together political protagonists, military commanders, union leaders, and international observers: Humberto Castelo Branco, João Goulart, Juscelino Kubitschek, Getúlio Vargas, Leonel Brizola, Jânio Quadros, Carlos Lacerda, Fidel Castro, Che Guevara, Augusto Pinochet, and Oscar Niemeyer, alongside contemporary Latin American writers and chroniclers.",
+          "In subsequent historiography, interpretations of 1964 drew on U.S. diplomatic records, the 2014 reports of the National Truth Commission, and studies by René Dreifuss on the IPES/IBAD network, Caio Navarro de Toledo on the reformas de base (structural reforms), Argelina Figueiredo on parliamentary paralysis, and Carlos Fico and Marcos Napolitano on the military and institutional dynamics of the rupture."
         ],
         "question": "Who were the key figures involved, and what accounts document the 1964 coup?",
         "bridge": "From the individuals and works involved, we move on to the related ideological currents and their consequences.",
@@ -200,7 +203,8 @@
         "title": "Fighting factions",
         "kicker": "Fighting factions",
         "narrative": [
-          "In a given event, the factions refer to the various forces that competed for control of the outcome. In 1964, these forces did not form two cohesive blocs; there were divisions within the government’s base, among civilian opponents, and within the armed forces themselves, with some actors switching sides in the final months."
+          "In a historical event, factions represent the forces that competed to shape the outcome. In 1964, they did not form two homogeneous blocs: there were tensions within the government’s base, tactical differences among civilian opponents, and internal splits within the armed forces themselves, with decisive actors shifting sides in the final months.",
+          "Within Goulart’s coalition, moderate wings of the Brazilian Labor Party (PTB) and the PSD sought parliamentary alliances, while the General Workers’ Command (CGT), the Popular Mobilization Front, and the PCB pressed for rapid reforms. On the opposition side, governors tied to the UDN and business organizations such as IPES and IBAD coordinated anticommunist propaganda and conspiracy, converging with anti-government officers after hierarchy crises such as the March 1964 sailors’ revolt."
         ],
         "question": "Who supported and who opposed the Goulart government on the eve of the coup?",
         "bridge": "These forces clashed in specific instances, which are discussed in the following chapter.",
@@ -245,7 +249,8 @@
         "title": "Historical experiences",
         "kicker": "Historical experiences",
         "narrative": [
-          "Records related to ideology: Brazilian military dictatorship, Cold War, trade union, Cuban Revolution, Cuban Missile Crisis, Central Intelligence Agency, Eastern Bloc, Sino-Soviet split, World War II, Vietnam War, Fortaleza, capitalism, Federal University of Minas Gerais, Korean War, United Nations, Movement of Non-Aligned Countries, human rights, Bay of Pigs invasion, 1956 Hungarian Revolution, Enlightenment, Allies in World War II, Southern Common Market, Industrial Revolution, Bolsheviks, Axis powers, League of Nations, Jews, First Indochina War, Salvador, 2010 Haiti earthquake."
+          "Records related to the process include Brazilian military dictatorship, Cold War, Trade union, Cuban Revolution, Cuban Missile Crisis, Central Intelligence Agency, Capitalism, Human rights, and Eastern Bloc, situating the Brazilian crisis within the broader framework of twentieth-century hemispheric interventions and alignments.",
+          "Domestically, the April 1964 rupture resulted immediately in the revocation of legislative mandates, the ten-year suspension of political rights, intervention in urban and rural trade unions, the closure of student organizations such as the UNE, purges inside the armed forces, and the opening of Military Police Inquiries (IPMs) across the country."
         ],
         "question": "In which events, parties, and institutions did the 1964 coup manifest itself?",
         "bridge": "From historical experiences, the focus shifts to controversies and debates.",
@@ -256,7 +261,8 @@
         "title": "Arguments, criticisms, and responses",
         "kicker": "Arguments, criticisms, and responses",
         "narrative": [
-          "Two questions dominate scholarship on 1964. The first is who carried out the coup: solely the military, or in alliance with business leaders, politicians, and civil organizations. The second is whether the breakdown of democracy was inevitable or resulted from decisions that eliminated negotiated exits. The answers influence how the regime that followed is characterized."
+          "Two questions divide scholarship on 1964. The first asks who carried out the coup: the military leadership alone or a civil-military coalition coordinated by business leaders, state governors, the press, and conservative organizations in preparing Goulart’s removal. The second assesses whether the breakdown was structurally inevitable or resulted from political choices that eliminated negotiated exits.",
+          "A third controversy examines the scope of U.S. involvement: declassified American records show diplomatic monitoring, financial backing for the opposition, and the logistical mobilization of Operation Brother Sam, yet most historians emphasize that the outcome depended primarily on domestic power alignments and decisions made within Brazil."
         ],
         "question": "What are the criticisms and controversies surrounding the 1964 coup?",
         "bridge": "After mapping the disputes, the following chapter explores the connections within the graph.",
@@ -380,7 +386,8 @@
         "title": "Connections to other traditions",
         "kicker": "Connections to other traditions",
         "narrative": [
-          "Records related to ideology: Brazil, Trabalhismo (Brazilian laborism), Democracy, Authoritarianism, Nationalism, Communism, Left (politics), Marxism-Leninism, Socialism, Anarchism, social democracy."
+          "Records related to the topic: Brazil, trabalhismo (Brazilian laborism), Democracy, Authoritarianism, Nationalism, Communism, Left (politics), Marxism-Leninism, Socialism, Anarchism, and Social democracy.",
+          "In the broader Brazilian historical landscape, 1964 closed the reformist cycle opened during the Vargas Era and under the 1946 Constitution, inaugurated the Brazilian military dictatorship (1964–1985) alongside authoritarian regimes across the Southern Cone, and shaped the subsequent agenda of redemocratization that culminated in the Diretas Já campaign and the 1988 Constitution."
         ],
         "question": "How is the 1964 coup linked to the rest of the network?",
         "bridge": "For further exploration beyond the map, the following reading references are provided.",
@@ -391,7 +398,8 @@
         "title": "Reading guide",
         "kicker": "Reading guide",
         "narrative": [
-          "Works associated with this tradition: Los Angeles Times, The Communist Manifesto."
+          "Works associated with the collection include international press sources such as the Los Angeles Times and classic reference texts such as The Communist Manifesto, alongside historiographical studies devoted specifically to the 1961–1964 crisis.",
+          "The critical reading path connects six core analyses: René Dreifuss reconstructs the business conspiracy behind the IPES/IBAD network; Caio Navarro de Toledo examines the backlash against the reformas de base (structural reforms); Argelina Figueiredo analyzes decision-making paralysis in Congress; and Jorge Ferreira, Angela de Castro Gomes, Carlos Fico, and Marcos Napolitano trace Goulart’s overthrow and the institutionalization of the dictatorship."
         ],
         "question": "Which works and documents provide in-depth study of the 1964 coup?",
         "bridge": "Finally, a complete list of the sources cited in this reading guide.",
@@ -462,7 +470,7 @@
     "status": "approved",
     "method": "assistant",
     "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-24",
+    "reviewedAt": "2026-11-26",
     "reference": "ATLAS-TR-2026-11-23-EN-F1B",
     "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
   }
