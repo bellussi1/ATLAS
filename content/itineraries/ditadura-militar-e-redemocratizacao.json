@@ -13,7 +13,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Fontes Wikipédia substituídas em 26/11/2026 por atos normativos primários (AI-1, AI-2, Constituição de 1967, AI-5, Lei da Anistia, EC nº 26/1985 e Constituição de 1988 — Planalto/Câmara) e acervo histórico Memórias da Ditadura; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Fontes Wikipédia substituídas em 26/11/2026 por atos normativos primários (AI-1, AI-2, Constituição de 1967, AI-5, Lei da Anistia, EC nº 26/1985 e Constituição de 1988 — Planalto/Câmara) acervo histórico Memórias da Ditadura e FRUS 1964–1968 (Office of the Historian); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
       "destination": { "type": "verbete", "slug": "golpe-de-estado-no-brasil-em-1964" },
       "justification": "Situa a ruptura inaugural que interrompeu o ciclo constitucional de 1946 e deu origem ao regime de exceção.",
       "contextEntityId": "wiki-topic-golpe-de-estado-no-brasil-em-1964",
-      "sourceIds": ["src-memorias-origens-golpe", "src-ai-1-1964"]
+      "sourceIds": ["src-memorias-origens-golpe", "src-ai-1-1964", "src-frus-1964-68-brasil"]
     },
     {
       "id": "wiki-topic-ditadura-militar-brasileira",
@@ -44,7 +44,7 @@
       "destination": { "type": "verbete", "slug": "diretas-ja" },
       "justification": "Evidencia a inflexão popular da abertura política mesmo após a derrota parlamentar da emenda em 1984.",
       "contextEntityId": "wiki-topic-diretas-ja",
-      "sourceIds": ["src-lei-anistia-1979", "src-memorias-diretas-ja"]
+      "sourceIds": ["src-memorias-diretas-ja"]
     },
     {
       "id": "wiki-topic-assembleia-nacional-constituinte-de-1987",
@@ -133,6 +133,11 @@
       "id": "src-memorias-origens-golpe",
       "title": "Memórias da Ditadura (Instituto Vladimir Herzog) — Origens do golpe de 1964",
       "url": "https://memoriasdaditadura.org.br/origens-do-golpe/"
+    },
+    {
+      "id": "src-frus-1964-68-brasil",
+      "title": "Office of the Historian (U.S. Department of State) — Foreign Relations of the United States, 1964–1968, Volume XXXI, capítulo Brasil",
+      "url": "https://history.state.gov/historicaldocuments/frus1964-68v31/ch5"
     },
     {
       "id": "src-ai-1-1964",

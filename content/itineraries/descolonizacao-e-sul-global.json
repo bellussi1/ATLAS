@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Fonte Wikipédia substituída em 26/11/2026 por fontes acadêmicas e diplomáticas verificadas (SEP Colonialism e Africana Philosophy, IEP Fanon, US Office of the Historian — Bandung 1955 e Descolonização 1945–1960, Enciclopedia Treccani, Marxists Internet Archive — Cabral e Veneta — Césaire); aguarda revisão humana."
+    "notes": "[conferência de IA] Fonte Wikipédia substituída em 26/11/2026 por fontes acadêmicas e diplomáticas verificadas (SEP Colonialism e Africana Philosophy, IEP Fanon, US Office of the Historian — Bandung 1955 e Descolonização 1945–1960, Enciclopedia Treccani — Colonialismo, Imperialismo e Panafricanismo, e Marxists Internet Archive — Cabral); aguarda revisão humana."
   },
   "stops": [
     {
@@ -25,7 +25,7 @@
       },
       "justification": "Estabelece a base histórica dos sistemas de dominação territorial e econômica.",
       "contextEntityId": "wiki-topic-colonialismo",
-      "sourceIds": ["src-sep-colonialism", "src-veneta-cesaire"]
+      "sourceIds": ["src-sep-colonialism", "src-treccani-colonialismo"]
     },
     {
       "id": "imperialismo-e-teoria-critica",
@@ -38,7 +38,7 @@
       },
       "justification": "Distingue ocupação colonial formal de mecanismos financeiros e geopolíticos.",
       "contextEntityId": "wiki-topic-imperialismo",
-      "sourceIds": ["src-sep-colonialism", "src-iep-fanon"]
+      "sourceIds": ["src-sep-colonialism", "src-treccani-imperialismo"]
     },
     {
       "id": "bandung-e-descolonizacao-afro-asiatica",
@@ -51,12 +51,7 @@
       },
       "justification": "Situa o ciclo pós-Segunda Guerra e a emergência diplomática do Terceiro Mundo.",
       "contextEntityId": "wiki-topic-descolonizacao",
-      "sourceIds": [
-        "src-statedept-bandung",
-        "src-statedept-decolonization",
-        "src-mia-cabral",
-        "src-iep-fanon"
-      ]
+      "sourceIds": ["src-statedept-bandung", "src-statedept-decolonization"]
     },
     {
       "id": "revolucoes-e-libertacao-nacional",
@@ -150,9 +145,14 @@
       "url": "https://www.marxists.org/portugues/cabral/index.htm"
     },
     {
-      "id": "src-veneta-cesaire",
-      "title": "Aimé Césaire — Discurso sobre o colonialismo (Editora Veneta, 2020)",
-      "url": "https://veneta.com.br/products/discurso-sobre-o-colonialismo"
+      "id": "src-treccani-colonialismo",
+      "title": "Enciclopedia Treccani — Colonialismo",
+      "url": "https://www.treccani.it/enciclopedia/colonialismo/"
+    },
+    {
+      "id": "src-treccani-imperialismo",
+      "title": "Enciclopedia Treccani — Imperialismo",
+      "url": "https://www.treccani.it/enciclopedia/imperialismo/"
     },
     {
       "id": "src-treccani-panafricanismo",
