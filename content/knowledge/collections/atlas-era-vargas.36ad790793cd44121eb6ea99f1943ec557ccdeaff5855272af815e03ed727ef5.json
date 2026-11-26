@@ -1758,6 +1758,13 @@
       "locator": "Origem dos obeliscos como monumentos solares na arquitetura egípcia antiga",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Verbete da Encyclopædia Britannica situando a origem dos obeliscos no Antigo Egito."
+    },
+    {
+      "id": "ev-onda16a-pedro-ii-guerra-paraguai",
+      "sourceId": "src-wiki-topic-pedro-ii-do-brasil",
+      "locator": "Verbete Wikipedia sobre Pedro II do Brasil",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -5001,6 +5008,19 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-obelisco-egito"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-pedro-ii-guerra-paraguai",
+      "fromEntityId": "wiki-topic-pedro-ii-do-brasil",
+      "toEntityId": "wiki-topic-guerra-do-paraguai",
+      "type": "participated_in",
+      "label": "sustentou a recusa de negociação com Solano López durante a",
+      "reverseLabel": "contou com engajamento pessoal do imperador",
+      "context": "[conferência de IA] Pedro II acompanhou a rendição de Uruguaiana em 1865 e condicionou a paz à deposição do governo paraguaio.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-pedro-ii-guerra-paraguai"],
       "editorialStatus": "pending"
     }
   ],

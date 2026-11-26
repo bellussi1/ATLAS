@@ -7626,6 +7626,69 @@
       "locator": "Em 2010, foi a instituição brasileira que mais depositou pedidos de patente, segundo dados do Instituto Nacional da Propriedade Industrial (INPI)",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-onda16a-rev-ind-imperio-britanico",
+      "sourceId": "src-wiki-topic-revolucao-industrial",
+      "locator": "Verbete Wikipedia sobre Revolução Industrial",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-rev-ind-adam-smith",
+      "sourceId": "src-wiki-topic-revolucao-industrial",
+      "locator": "Verbete Wikipedia sobre Revolução Industrial",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-rev-ind-friedrich-engels",
+      "sourceId": "src-wiki-topic-revolucao-industrial",
+      "locator": "Verbete Wikipedia sobre Revolução Industrial",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-rev-ind-karl-marx",
+      "sourceId": "src-wiki-topic-revolucao-industrial",
+      "locator": "Verbete Wikipedia sobre Revolução Industrial",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-rev-ind-david-ricardo",
+      "sourceId": "src-wiki-topic-revolucao-industrial",
+      "locator": "Verbete Wikipedia sobre Revolução Industrial",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-rev-ind-o-capital",
+      "sourceId": "src-wiki-topic-revolucao-industrial",
+      "locator": "Verbete Wikipedia sobre Revolução Industrial",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-rev-ind-classe-trabalhadora",
+      "sourceId": "src-wiki-topic-revolucao-industrial",
+      "locator": "Verbete Wikipedia sobre Revolução Industrial",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-rev-ind-sindicalismo",
+      "sourceId": "src-wiki-topic-revolucao-industrial",
+      "locator": "Verbete Wikipedia sobre Revolução Industrial",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-crise-misseis-urss",
+      "sourceId": "src-wiki-topic-crise-dos-misseis-de-cuba",
+      "locator": "Verbete Wikipedia sobre Crise dos mísseis de Cuba",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -24024,6 +24087,123 @@
         "url": "https://pt.wikipedia.org/wiki/Bernardo_Ar%C3%A9valo",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-onda16a-rev-ind-imperio-britanico",
+      "fromEntityId": "wiki-topic-revolucao-industrial",
+      "toEntityId": "wiki-topic-imperio-britanico",
+      "type": "associated_with",
+      "label": "articulou matérias-primas coloniais e supremacia marítima do",
+      "reverseLabel": "forneceu mercados ultramarinos, algodão e hegemonia comercial à",
+      "context": "[conferência de IA] A hegemonia naval e colonial britânica ampliou mercados exportadores para têxteis e bens de capital gerados pela industrialização.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-rev-ind-imperio-britanico"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-rev-ind-adam-smith",
+      "fromEntityId": "wiki-topic-revolucao-industrial",
+      "toEntityId": "person-adam-smith",
+      "type": "associated_with",
+      "label": "ofereceu o cenário inicial da divisão manufatureira do trabalho analisada por",
+      "reverseLabel": "formulou a teoria da divisão do trabalho no limiar da",
+      "context": "[conferência de IA] Publicada em 1776, A riqueza das nações analisou a produtividade manufatureira nas origens da transformação industrial britânica.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-rev-ind-adam-smith"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-rev-ind-friedrich-engels",
+      "fromEntityId": "wiki-topic-revolucao-industrial",
+      "toEntityId": "person-friedrich-engels",
+      "type": "associated_with",
+      "label": "teve a degradação urbana e fabril em Manchester documentada por",
+      "reverseLabel": "investigou empiricamente as condições operárias geradas pela",
+      "context": "[conferência de IA] Em A situação da classe trabalhadora na Inglaterra (1845), Engels registrou o impacto social das fábricas têxteis sobre o proletariado industrial.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-rev-ind-friedrich-engels"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-rev-ind-karl-marx",
+      "fromEntityId": "wiki-topic-revolucao-industrial",
+      "toEntityId": "person-karl-marx",
+      "type": "influenced",
+      "label": "forneceu o caso empírico central da crítica à grande indústria formulada por",
+      "reverseLabel": "analisou a passagem da manufatura à maquinaria fabril na",
+      "context": "[conferência de IA] No livro I d’O Capital, Marx apoiou-se nos relatórios fabris ingleses da era industrial para teorizar mais-valia relativa e mecanização.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-rev-ind-karl-marx"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-rev-ind-david-ricardo",
+      "fromEntityId": "wiki-topic-revolucao-industrial",
+      "toEntityId": "wiki-topic-david-ricardo",
+      "type": "influenced",
+      "label": "motivou o debate sobre renda, lucro, comércio e maquinaria na obra de",
+      "reverseLabel": "discutiu os efeitos distributivos da mecanização trazida pela",
+      "context": "[conferência de IA] Nos Princípios de Economia Política e Tributação (1817–1821), Ricardo examinou os conflitos distributivos entre renda da terra, lucros industriais e salários.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-rev-ind-david-ricardo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-rev-ind-o-capital",
+      "fromEntityId": "wiki-topic-revolucao-industrial",
+      "toEntityId": "wiki-topic-o-capital",
+      "type": "influenced",
+      "label": "inspirou os capítulos sobre jornada de trabalho, maquinaria e acumulação em",
+      "reverseLabel": "tomou o desenvolvimento fabril britânico como laboratório empírico da",
+      "context": "[conferência de IA] O Capital utiliza estatísticas parlamentares inglesas dos séculos XVIII e XIX para examinar a subsunção real do trabalho ao capital.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-rev-ind-o-capital"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-rev-ind-classe-trabalhadora",
+      "fromEntityId": "wiki-topic-revolucao-industrial",
+      "toEntityId": "wiki-topic-classe-trabalhadora",
+      "type": "influenced",
+      "label": "concentrou assalariados urbanos em fábricas e impulsionou a formação da",
+      "reverseLabel": "emergiu historicamente das transformações fabris e urbanas da",
+      "context": "[conferência de IA] A proletarização camponesa e o trabalho assalariado fabril deram origem à classe operária industrial descrita por historiadores como E. P. Thompson.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-rev-ind-classe-trabalhadora"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-rev-ind-sindicalismo",
+      "fromEntityId": "wiki-topic-revolucao-industrial",
+      "toEntityId": "wiki-topic-sindicalismo",
+      "type": "influenced",
+      "label": "gerou conflitos sobre salários, jornada e segurança que impulsionaram o",
+      "reverseLabel": "organizou-se originalmente em resposta às condições fabris da",
+      "context": "[conferência de IA] As associações operárias de auxílio mútuo e trade unions britânicas surgiram para negociar coletivamente diante da mecanização industrial.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-rev-ind-sindicalismo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-crise-misseis-urss",
+      "fromEntityId": "wiki-topic-crise-dos-misseis-de-cuba",
+      "toEntityId": "wiki-topic-uniao-sovietica",
+      "type": "associated_with",
+      "label": "envolveu a instalação secreta de mísseis balísticos nucleares pela",
+      "reverseLabel": "negociou diretamente com Washington o recuo na",
+      "context": "[conferência de IA] Em outubro de 1962, a liderança soviética de Nikita Khrushchev e o governo Kennedy negociaram a retirada dos mísseis em Cuba e na Turquia.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-crise-misseis-urss"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

@@ -2750,6 +2750,20 @@
       "locator": "É por vezes afirmado que a CLT foi fortemente inspirada na Carta del Lavoro, documento italiano promulgado em 1927, pelo governo fascista de Benito Mussolini.",
       "accessedAt": "2026-11-19",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-onda16a-exercito-br-guerra-paraguai",
+      "sourceId": "src-wiki-topic-exercito-brasileiro",
+      "locator": "Verbete Wikipedia sobre Exército Brasileiro",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-exercito-br-primeira-republica",
+      "sourceId": "src-wiki-topic-exercito-brasileiro",
+      "locator": "Verbete Wikipedia sobre Exército Brasileiro",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -8945,6 +8959,32 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-regime2-03"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-exercito-br-guerra-paraguai",
+      "fromEntityId": "wiki-topic-exercito-brasileiro",
+      "toEntityId": "wiki-topic-guerra-do-paraguai",
+      "type": "participated_in",
+      "label": "profissionalizou seu corpo de oficiais e ganhou peso político na",
+      "reverseLabel": "transformou institucionalmente a corporação militar do",
+      "context": "[conferência de IA] A mobilização prolongada no conflito platino consolidou identidade corporativa própria entre os oficiais, base da futura Questão Militar.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-exercito-br-guerra-paraguai"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-exercito-br-primeira-republica",
+      "fromEntityId": "wiki-topic-exercito-brasileiro",
+      "toEntityId": "wiki-topic-primeira-republica-brasileira",
+      "type": "participated_in",
+      "label": "protagonizou o movimento militar de 1889 que instituiu a",
+      "reverseLabel": "teve governos militares iniciais conduzidos por lideranças do",
+      "context": "[conferência de IA] Da Proclamação da República com Deodoro e Floriano Peixoto ao tenentismo dos anos 1920, as Forças Armadas atuaram como ator político central da Primeira República.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-exercito-br-primeira-republica"],
       "editorialStatus": "pending"
     }
   ],

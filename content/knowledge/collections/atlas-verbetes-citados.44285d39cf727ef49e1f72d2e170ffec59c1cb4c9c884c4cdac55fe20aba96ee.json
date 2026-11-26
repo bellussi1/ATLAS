@@ -130447,6 +130447,34 @@
       "locator": "Verbete Wikipedia sobre Primeira Guerra Mundial",
       "accessedAt": "2026-11-25",
       "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-independencia-portugal",
+      "sourceId": "src-wiki-topic-independencia-do-brasil",
+      "locator": "Verbete Wikipedia sobre Independência do Brasil",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-imperio-br-escravatura",
+      "sourceId": "src-wiki-topic-imperio-do-brasil",
+      "locator": "Verbete Wikipedia sobre Império do Brasil",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-imperio-br-primeira-republica",
+      "sourceId": "src-wiki-topic-imperio-do-brasil",
+      "locator": "Verbete Wikipedia sobre Império do Brasil",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-rev-cubana-crise-misseis",
+      "sourceId": "src-wiki-topic-revolucao-cubana",
+      "locator": "Verbete Wikipedia sobre Revolução Cubana",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -364060,6 +364088,58 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda15a-primeira-guerra-mundial-imperio-otomano"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-independencia-portugal",
+      "fromEntityId": "wiki-topic-independencia-do-brasil",
+      "toEntityId": "country-portugal",
+      "type": "reacted_against",
+      "label": "rompeu o vínculo político e dinástico de subordinação a",
+      "reverseLabel": "enfrentou a separação política de sua antiga colônia americana com a",
+      "context": "[conferência de IA] Após a Revolução Liberal do Porto de 1820 e a exigência das Cortes pela recolonização administrativa, o Brasil rompeu com Lisboa em 1822.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-independencia-portugal"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-imperio-br-escravatura",
+      "fromEntityId": "wiki-topic-imperio-do-brasil",
+      "toEntityId": "wiki-topic-escravatura",
+      "type": "associated_with",
+      "label": "assentou sua economia agrária de exportação até 1888 sobre a",
+      "reverseLabel": "estruturou a economia e as hierarquias sociais do",
+      "context": "[conferência de IA] Último país independente das Américas a abolir o trabalho escravo, o Império promulgou leis graduais de 1850 até a Lei Áurea em 1888.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-imperio-br-escravatura"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-imperio-br-primeira-republica",
+      "fromEntityId": "wiki-topic-imperio-do-brasil",
+      "toEntityId": "wiki-topic-primeira-republica-brasileira",
+      "type": "developed_into",
+      "label": "foi deposto pelo golpe de 15 de novembro de 1889 que inaugurou a",
+      "reverseLabel": "sucedeu ao regime monárquico constitucional do",
+      "context": "[conferência de IA] A coalizão militar, republicana e de setores agrários pós-abolição encerrou a monarquia em 1889 e instituiu a república federativa.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-imperio-br-primeira-republica"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-rev-cubana-crise-misseis",
+      "fromEntityId": "wiki-topic-revolucao-cubana",
+      "toEntityId": "wiki-topic-crise-dos-misseis-de-cuba",
+      "type": "influenced",
+      "label": "aproximou Havana de Moscou e desencadeou a confrontação geopolítica da",
+      "reverseLabel": "decorreu do alinhamento defensivo após a vitória da",
+      "context": "[conferência de IA] Após a invasão da Baía dos Porcos e o embargo norte-americano, a aproximação cubano-soviética levou à crise nuclear de outubro de 1962.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-rev-cubana-crise-misseis"],
       "editorialStatus": "pending"
     }
   ],
