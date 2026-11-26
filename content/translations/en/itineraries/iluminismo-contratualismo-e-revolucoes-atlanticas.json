@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "iluminismo-contratualismo-e-revolucoes-atlanticas",
+  "itineraryId": "itinerary-iluminismo-contratualismo-e-revolucoes-atlanticas",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "dc3e46501219ffb1d8bd48b5eeec725590bd6a83810c21a3c60d5e8da44bb954",
+  "preparedBy": "Revisão assistida por IA (atlas-dev)",
+  "preparedAt": "2026-11-26",
+  "text": {
+    "title": "The Enlightenment, Social Contract Theory, and the Atlantic Revolutions",
+    "question": "How were the Enlightenment and modern social contract theory converted into political and institutional language by the revolutions of the Atlantic world?",
+    "deck": "Between 1689 and 1804, the Enlightenment debate over reason, contract, and sovereignty was converted into declarations of rights and constitutions by the revolutions of the Atlantic world. The arc runs from Locke and Montesquieu to Rousseau, passes through the French Revolution, and reaches American independence and the Haitian Revolution.",
+    "summary": "Across six stops, the itinerary brings together the Enlightenment public sphere, consent in Locke, the separation of powers in Montesquieu, popular sovereignty in Rousseau, the Declaration of the Rights of Man and of the Citizen, and the network of connections to the political economy of Adam Smith. Three branches contrast Hobbes with Locke, link Rousseau to American independence, and carry the Declaration of 1789 to the Haitian Revolution, exposing the practical limits of the proclaimed universalism.",
+    "stops": [
+      {
+        "id": "iluminismo-esfera-publica",
+        "title": "The Enlightenment: critical reason and the public sphere",
+        "reason": "In the seventeenth and eighteenth centuries, the defense of the autonomy of reason gained dedicated spaces for debate, such as academies and coffeehouses, where readers discussed science, politics, and religious toleration. The Encyclopédie organized and disseminated this intellectual program across Europe.",
+        "question": "How did academies, coffeehouses, and the Encyclopédie transform the public use of reason into political criticism and a defense of religious toleration?",
+        "justification": "The entry brings together the intellectual and social context of the Enlightenment, the starting point of the arc that culminates in the Atlantic revolutions."
+      },
+      {
+        "id": "locke-contratualismo-consentimento",
+        "title": "Locke: the consent of the governed",
+        "reason": "In the Second Treatise of Government (1689), John Locke grounds political legitimacy in the consent of the governed and in the natural rights to life, liberty, and property. The right of resistance completes the argument: a government that violates the trust placed in it forfeits its claim to obedience.",
+        "question": "Why, for Locke, is a government legitimate only when it is founded on consent and preserves the natural rights to life, liberty, and property?",
+        "justification": "The entry presents the 1689 work that gave social contract theory a limited, rights-protecting form, a direct point of reference for the constitutionalism that followed."
+      },
+      {
+        "id": "montesquieu-separacao-poderes",
+        "title": "Montesquieu: the separation of powers",
+        "reason": "In The Spirit of the Laws (1748), Montesquieu subjects regimes, laws, and customs to a wide-ranging comparative analysis. From this comparison emerges the central thesis: political liberty requires that the powers to legislate, execute, and judge remain in distinct hands, a separation that functions as an institutional antidote to despotism.",
+        "question": "How does the comparative analysis of regimes lead Montesquieu to the conclusion that liberty depends on separating the powers to legislate, execute, and judge?",
+        "justification": "The entry examines the 1748 work that turned the organization of the powers into a theoretical problem posed against despotism."
+      },
+      {
+        "id": "rousseau-soberania-popular",
+        "title": "Rousseau: popular sovereignty",
+        "reason": "In The Social Contract (1762), Rousseau recasts the pact in other terms: sovereignty belongs to the people assembled as a body, and it is inalienable and indivisible. Laws are legitimate only when they express the general will, to which the government itself remains subject.",
+        "question": "In what sense does the general will render popular sovereignty inalienable and subject the laws to the entire body of citizens?",
+        "justification": "The entry presents the 1762 work that radicalized social contract theory by grounding law in the general will and sovereignty in the people."
+      },
+      {
+        "id": "declaracao-1789-cidadania",
+        "title": "The Declaration of 1789 and the limits of citizenship",
+        "reason": "On August 26, 1789, the National Assembly converted the vocabulary of social contract theory into articles of law: legal equality, national sovereignty, freedom of opinion, and the separation of powers. The later distinction between active and passive citizens, and the persistence of slavery in the colonies, revealed the practical limits of the universal proclamation.",
+        "question": "How did the Declaration of August 26, 1789 translate natural rights into positive rights, and what practical limits on citizenship soon became apparent?",
+        "justification": "The entry documents the text approved on August 26, 1789, and its immediate reception in the French Revolution."
+      },
+      {
+        "id": "rede-iluminismo-atlantico-grafo",
+        "title": "The network of the Atlantic Enlightenment",
+        "reason": "The graph visualization links the Enlightenment node to the works and events presented individually in the previous stops: the social contract theory of Locke and Rousseau, the political economy of Adam Smith (1776), the American and French Revolutions, and constitutionalism. The network highlights how ideas circulated between Europe and the Americas and were converted into institutions.",
+        "question": "What connections link Enlightenment philosophy, social contract theory, and the political economy of Smith to the revolutions and constitutions of the Atlantic world?",
+        "justification": "The graph visualization gathers the works, authors, and events of the Enlightenment arc and of the Atlantic revolutions into a single navigable network."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-leviata-hobbes",
+        "title": "Hobbes: the contract that institutes indivisible sovereignty",
+        "reason": "In Leviathan (1651), Thomas Hobbes derives the state from a pact in which individuals give up their natural liberty in favor of an indivisible and irresistible sovereign. There, contractualism assumes the absolutist form that Locke would combat, defining the two poles of modern contract theory.",
+        "question": "How does Hobbes's contract, which institutes indivisible sovereignty, stand opposed to the contract theory that Locke limits by consent and natural rights?",
+        "justification": "The entry presents the absolutist pole of modern contract theory, a direct counterpoint to the stop on the Second Treatise."
+      },
+      {
+        "id": "ramo-revolucao-americana",
+        "title": "The American Revolution: independence and republican constitutionalism",
+        "reason": "The independence proclaimed in 1776 applied the vocabulary of social contract theory to the founding of a state: consensus, natural rights, and distrust of concentrated power were converted into written constitutions, culminating in that of 1787. The American experiment served as a reference for the French deputies of 1789.",
+        "question": "How did the independence of the United States transform consent and natural rights into republican constitutionalism in the Atlantic world?",
+        "justification": "The entry brings together the events of independence and constitutional formation that preceded and influenced the French Revolution."
+      },
+      {
+        "id": "ramo-revolucao-haitiana",
+        "title": "The Haitian Revolution: universalism put to the test",
+        "reason": "Between 1791 and 1804, enslaved people rose up against the slaveholding order of Saint-Domingue, won the abolition of slavery and, in 1804, independence, giving rise to the first state born of a revolution of the enslaved. The revolution drove the universalism of the declaration of 1789 to its limit, exposing the tension between the proclaimed rights and colonialism in the Americas.",
+        "question": "How did the Haitian Revolution, between 1791 and 1804, force Enlightenment universalism to recognize the freedom of enslaved people?",
+        "justification": "The entry examines the revolution that extended the promise of the universality of rights to the slaveholding Caribbean and exposed the confrontation with colonialism.",
+        "exit": "Exit to the entry on Haiti and the developments of the Haitian Revolution in the archive."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "The thematic reading on the Enlightenment deepens the debate on the public sphere, religious toleration, and the spread of the Encyclopédie presented in the first stop."
+      },
+      {
+        "reason": "The thematic reading on revolutions brings together the American, French, and Haitian contexts that the final stops connect to the vocabulary of social contract theory."
+      },
+      {
+        "reason": "The catalog of works brings together the editions cited along the route, from Hobbes and Locke to Montesquieu, Rousseau, and Smith, as well as the documents of 1789."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Revisão assistida por IA (atlas-dev)",
+    "reviewedAt": "2026-11-26",
+    "reference": "ATLAS-TR-2026-11-26-EN-ITIN-W24",
+    "note": "Tradução assistida por IA [conferência de IA]: tradução integral do itinerário iluminismo-contratualismo-e-revolucoes-atlanticas sincronizada com sourceDigest; glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}
