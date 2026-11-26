@@ -1328,6 +1328,76 @@
       "locator": "a divulgação de uma obra de impacto tão negativo ainda causa polêmica",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-onda15a-mein-kampf-nazismo",
+      "sourceId": "src-wiki-topic-mein-kampf",
+      "locator": "Verbete Wikipedia sobre Mein Kampf",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-hermann-goring-alemanha-nazista",
+      "sourceId": "src-wiki-topic-hermann-goring",
+      "locator": "Verbete Wikipedia sobre Hermann Göring",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-hermann-goring-partido-nacional-socialista-dos-trabalhadores-ale",
+      "sourceId": "src-wiki-topic-hermann-goring",
+      "locator": "Verbete Wikipedia sobre Hermann Göring",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-joseph-goebbels-alemanha-nazista",
+      "sourceId": "src-wiki-topic-joseph-goebbels",
+      "locator": "Verbete Wikipedia sobre Joseph Goebbels",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-heinrich-himmler-alemanha-nazista",
+      "sourceId": "src-wiki-topic-heinrich-himmler",
+      "locator": "Verbete Wikipedia sobre Heinrich Himmler",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-heinrich-himmler-partido-nacional-socialista-dos-trabalhadores-a",
+      "sourceId": "src-wiki-topic-heinrich-himmler",
+      "locator": "Verbete Wikipedia sobre Heinrich Himmler",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-paul-von-hindenburg-republica-de-weimar",
+      "sourceId": "src-wiki-topic-paul-von-hindenburg",
+      "locator": "Verbete Wikipedia sobre Paul von Hindenburg",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-paul-von-hindenburg-adolf-hitler",
+      "sourceId": "src-wiki-topic-paul-von-hindenburg",
+      "locator": "Verbete Wikipedia sobre Paul von Hindenburg",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-munique-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "sourceId": "src-wiki-topic-munique",
+      "locator": "Verbete Wikipedia sobre Munique",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-guilherme-ii-da-alemanha-primeira-guerra-mundial",
+      "sourceId": "src-wiki-topic-guilherme-ii-da-alemanha",
+      "locator": "Verbete Wikipedia sobre Guilherme II da Alemanha",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -3956,6 +4026,140 @@
         "url": "https://pt.wikipedia.org/wiki/Guilherme_II_da_Alemanha",
         "retrievedAt": "2026-11-09"
       }
+    },
+    {
+      "id": "rel-onda15a-mein-kampf-nazismo",
+      "fromEntityId": "wiki-topic-mein-kampf",
+      "toEntityId": "wiki-topic-nazismo",
+      "type": "associated_with",
+      "label": "expôs a doutrina racial e geopolítica fundadora do",
+      "reverseLabel": "teve seu programa ideológico inicial formulado em",
+      "context": "[conferência de IA] Mein Kampf (1925–1926) sistematizou o antissemitismo racial, o expansionismo e o anticomunismo do nazismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-mein-kampf-nazismo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-hermann-goring-alemanha-nazista",
+      "fromEntityId": "wiki-topic-hermann-goring",
+      "toEntityId": "wiki-topic-alemanha-nazista",
+      "type": "associated_with",
+      "label": "ocupou o comando da Luftwaffe e do Plano Quadrienal na",
+      "reverseLabel": "teve Hermann Göring como ministro da Aviação e dirigente econômico no regime da",
+      "context": "[conferência de IA] Hermann Göring foi um dos principais dirigentes estatais e militares da Alemanha Nazista até ser condenado em Nuremberg.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-hermann-goring-alemanha-nazista"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-hermann-goring-partido-nacional-socialista-dos-trabalhadores-ale",
+      "fromEntityId": "wiki-topic-hermann-goring",
+      "toEntityId": "wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "type": "associated_with",
+      "label": "integrou a cúpula dirigente e organizou a SA no",
+      "reverseLabel": "teve Hermann Göring entre seus líderes históricos no",
+      "context": "[conferência de IA] Hermann Göring ingressou no NSDAP em 1922 e participou da organização paramilitar do partido.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-onda15a-hermann-goring-partido-nacional-socialista-dos-trabalhadores-ale"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-joseph-goebbels-alemanha-nazista",
+      "fromEntityId": "wiki-topic-joseph-goebbels",
+      "toEntityId": "wiki-topic-alemanha-nazista",
+      "type": "associated_with",
+      "label": "chefiou o Ministério da Propaganda e controle cultural da",
+      "reverseLabel": "centralizou imprensa, rádio e cinema sob Joseph Goebbels na",
+      "context": "[conferência de IA] Joseph Goebbels dirigiu o Ministério da Instrução Pública e Propaganda do Reich entre 1933 e 1945.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-joseph-goebbels-alemanha-nazista"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-heinrich-himmler-alemanha-nazista",
+      "fromEntityId": "wiki-topic-heinrich-himmler",
+      "toEntityId": "wiki-topic-alemanha-nazista",
+      "type": "associated_with",
+      "label": "comandou a SS, a Gestapo e o aparato policial da",
+      "reverseLabel": "estruturou o terror policial e concentracionário sob Heinrich Himmler na",
+      "context": "[conferência de IA] Heinrich Himmler acumulou o comando da SS e da polícia alemã na Alemanha Nazista.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-heinrich-himmler-alemanha-nazista"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-heinrich-himmler-partido-nacional-socialista-dos-trabalhadores-a",
+      "fromEntityId": "wiki-topic-heinrich-himmler",
+      "toEntityId": "wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "type": "associated_with",
+      "label": "dirigiu o braço paramilitar e racial da SS no interior do",
+      "reverseLabel": "subordinou a SS a Heinrich Himmler desde 1929 no",
+      "context": "[conferência de IA] Himmler assumiu o posto de Reichsführer-SS em 1929 dentro da estrutura do NSDAP.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-onda15a-heinrich-himmler-partido-nacional-socialista-dos-trabalhadores-a"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-paul-von-hindenburg-republica-de-weimar",
+      "fromEntityId": "wiki-topic-paul-von-hindenburg",
+      "toEntityId": "wiki-topic-republica-de-weimar",
+      "type": "associated_with",
+      "label": "exerceu a presidência do Reich de 1925 a 1934 na",
+      "reverseLabel": "teve Paul von Hindenburg como chefe de Estado em sua fase final na",
+      "context": "[conferência de IA] Paul von Hindenburg foi presidente da República de Weimar entre 1925 e sua morte em 1934.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-paul-von-hindenburg-republica-de-weimar"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-paul-von-hindenburg-adolf-hitler",
+      "fromEntityId": "wiki-topic-paul-von-hindenburg",
+      "toEntityId": "wiki-topic-adolf-hitler",
+      "type": "associated_with",
+      "label": "nomeou como chanceler do Reich em 30 de janeiro de 1933",
+      "reverseLabel": "foi empossado chanceler pelo presidente",
+      "context": "[conferência de IA] Em 30 de janeiro de 1933, o presidente Hindenburg nomeou Adolf Hitler chanceler da Alemanha.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-paul-von-hindenburg-adolf-hitler"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-munique-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "fromEntityId": "wiki-topic-munique",
+      "toEntityId": "wiki-topic-partido-nacional-socialista-dos-trabalhadores-alemaes",
+      "type": "associated_with",
+      "label": "sediou a fundação, o Putsch de 1923 e a sede central do",
+      "reverseLabel": "nasceu politicamente e manteve sua Casa Parda na cidade de",
+      "context": "[conferência de IA] Munique foi o berço organizacional do NSDAP e palco do frustrado Putsch da Cervejaria em 1923.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-munique-partido-nacional-socialista-dos-trabalhadores-alemaes"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-guilherme-ii-da-alemanha-primeira-guerra-mundial",
+      "fromEntityId": "wiki-topic-guilherme-ii-da-alemanha",
+      "toEntityId": "wiki-topic-primeira-guerra-mundial",
+      "type": "associated_with",
+      "label": "governava o Império Alemão durante o desencadeamento e colapso da",
+      "reverseLabel": "levou à abdicação do imperador alemão em novembro de 1918 na",
+      "context": "[conferência de IA] Guilherme II reinou até novembro de 1918, quando a derrota na Primeira Guerra Mundial precipitou sua abdicação.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-guilherme-ii-da-alemanha-primeira-guerra-mundial"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []
