@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "nazismo-crise-de-weimar-e-holocausto",
+  "itineraryId": "itinerary-nazismo-crise-de-weimar-e-holocausto",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "9a336bc79bed4b0ed39be44e7462e9f52f9ac2d7740dddaafffad2528788bc17",
+  "preparedBy": "Revisão assistida por IA (atlas-dev)",
+  "preparedAt": "2026-11-25",
+  "text": {
+    "title": "Nazism, the Weimar Crisis, and the Holocaust",
+    "question": "How did the collapse of the Weimar Republic pave the way for the Nazi dictatorship, the racial state, and systematic extermination in the Holocaust?",
+    "deck": "From the 1919 Weimar Constitution to the rise of the NSDAP, the Nuremberg Laws, mass propaganda, total war, and the Holocaust, six stations reconstruct the destruction of German democracy and the Nuremberg Trials.",
+    "summary": "This itinerary analyzes the political and economic crisis of the Weimar Republic between 1919 and 1933, the concentration of power under Adolf Hitler, the institutionalization of state antisemitism, the propagandistic and police mobilization of the Third Reich, and the genocide carried out during World War II.",
+    "stops": [
+      {
+        "id": "crise-republica-de-weimar",
+        "title": "Crisis of the Weimar Republic and constitutional fragility",
+        "reason": "Examines the 1919 Weimar Constitution, the hyperinflation of 1923, the impact of the 1929 depression, and the growing reliance on presidential decrees under Article 48 to govern without a parliamentary majority.",
+        "question": "Which institutional and economic tensions undermined the legitimacy of German democracy before 1933?",
+        "justification": "Establishes the historical conditions of crisis that enabled the electoral and paramilitary growth of the far right."
+      },
+      {
+        "id": "ascensao-nsdap-e-hitler",
+        "title": "Rise of Adolf Hitler and demolition of civil liberties",
+        "reason": "Examines the appointment of Adolf Hitler as chancellor in January 1933, the Reichstag fire, the Enabling Act, and the dismantling of opposition parties and independent trade unions.",
+        "question": "How did legal maneuvering and paramilitary intimidation consolidate a one-party dictatorship within months?",
+        "justification": "Traces the shift from a conservative coalition to total control of the state apparatus by the NSDAP."
+      },
+      {
+        "id": "estado-racial-e-antissemitismo",
+        "title": "Racial state, Nuremberg Laws, and Kristallnacht",
+        "reason": "Follows the transformation of antisemitism into state law through the 1935 Nuremberg Laws, which stripped German Jews of citizenship, culminating in the coordinated pogrom of November 1938.",
+        "question": "How did racial laws and public violence institutionalize the systematic exclusion of citizens?",
+        "justification": "Documents the escalation of legal and physical persecution that preceded the extermination camps."
+      },
+      {
+        "id": "terceiro-reich-e-guerra",
+        "title": "Third Reich, expansionism, and mobilization for war",
+        "reason": "Analyzes the expansionist doctrine of Lebensraum, the annexation of Austria and the Sudetenland, the invasion of Poland in 1939, and the reorganization of the German economy and society around total war.",
+        "question": "How did the imperialist project in Eastern Europe radicalize police repression and forced labor?",
+        "justification": "Connects aggressive foreign policy to the expansion of terror across occupied territories."
+      },
+      {
+        "id": "holocausto-e-exterminio",
+        "title": "The Holocaust and the Nuremberg Trials",
+        "reason": "Examines the establishment of ghettos, mass shootings by mobile killing units, the network of extermination camps between 1941 and 1945, and the creation of the International Military Tribunal at Nuremberg in 1945.",
+        "question": "How did the state and military bureaucracy execute genocide, and what legal categories emerged after 1945?",
+        "justification": "Focuses on systematic extermination and the founding precedents of international criminal law."
+      },
+      {
+        "id": "rede-nazismo-e-totalitarismo",
+        "title": "Network of leadership, terror, and interpretations of totalitarianism",
+        "reason": "Maps in the graph the connections among Nazi leaders, repressive institutions, World War II events, and historiographical debates on totalitarianism and fascism.",
+        "question": "Which institutional ties and theoretical interpretations explain the combined functioning of the Nazi regime?",
+        "justification": "Brings together the biographical, conceptual, and military nodes of the path for relational examination in the graph."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-propaganda-goebbels",
+        "title": "Mass propaganda and cultural control under Joseph Goebbels",
+        "reason": "Examines how the Ministry of Propaganda aligned the press, radio, cinema, schools, and book censorship to manufacture consensus and stigmatize minorities.",
+        "question": "Why was symbolic control over communications media decisive in sustaining the Nazi dictatorship?",
+        "justification": "Complements the analysis of repression with the regime's cultural and communications engineering."
+      },
+      {
+        "id": "ramo-aparelho-ss-himmler",
+        "title": "The police apparatus of the SS and Heinrich Himmler",
+        "reason": "Traces the fusion of regular police, secret police, and SS paramilitary formations in administering the concentration camp network.",
+        "question": "How did the SS concentrate autonomous powers above ordinary state courts?",
+        "justification": "Explains the organizational mechanism that carried out persecution and concentration camp policy."
+      },
+      {
+        "id": "ramo-leitura-nazismo",
+        "title": "Explore further in the continuous reading on Nazism",
+        "reason": "Brings together chapters on origins, chronology, historiographical controversies, core concepts, and annotated bibliography on Nazism.",
+        "question": "Which interpretations compete to explain the social, economic, and ideological origins of the Third Reich?",
+        "justification": "Directs the reader from itinerary milestones to the structured chapters of the thematic reading.",
+        "exit": "Exit to the continuous reading on Nazism and its historiographical controversies."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Consolidates the history, vocabulary, and debates on the Nazi regime across twelve chapters."
+      },
+      {
+        "reason": "Situates the racial and expansionist policy of the Third Reich within the global military framework from 1939 to 1945."
+      },
+      {
+        "reason": "Allows chronological consultation of treaties, crises, and battles associated with the period."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Revisão assistida por IA (atlas-dev)",
+    "reviewedAt": "2026-11-25",
+    "reference": "ATLAS-TR-2026-11-25-EN-ITIN-W3",
+    "note": "Tradução assistida por IA [conferência de IA]: tradução integral do itinerário nazismo-crise-de-weimar-e-holocausto sincronizada com sourceDigest; glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

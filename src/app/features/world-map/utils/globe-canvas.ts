@@ -106,6 +106,7 @@ export interface GlobeRenderState {
   readonly selectedConnectionId: string | null;
   readonly hoveredConnectionId: string | null;
   readonly hoveredFamilyId: RelationFamilyId | null;
+  readonly connectionsMode?: 'focus' | 'all';
   readonly familyColors: Readonly<Record<RelationFamilyId, string>>;
   readonly familyDash: Readonly<Record<RelationFamilyId, readonly number[]>>;
   readonly palette?: GlobePalette;
@@ -265,8 +266,8 @@ function resolveConnectionStyle(
       focusTerritoryId !== null &&
       (conn.fromTerritoryId === focusTerritoryId || conn.toTerritoryId === focusTerritoryId);
     return {
-      alpha: siblingMatch ? 0.22 : 0.06,
-      lineWidth: 1.1,
+      alpha: siblingMatch ? 0.22 : 0.03,
+      lineWidth: siblingMatch ? 1.1 : 0.7,
       drawShadow: false,
       drawArrow: false,
     };
@@ -275,19 +276,21 @@ function resolveConnectionStyle(
   if (state.hoveredFamilyId) {
     return conn.family === state.hoveredFamilyId
       ? { alpha: 1, lineWidth: 2.4, drawShadow: true, drawArrow: conn.directed }
-      : { alpha: 0.06, lineWidth: 1.0, drawShadow: false, drawArrow: false };
+      : { alpha: 0.04, lineWidth: 0.8, drawShadow: false, drawArrow: false };
   }
 
   if (focusTerritoryId) {
     const matchesFocus =
       conn.fromTerritoryId === focusTerritoryId || conn.toTerritoryId === focusTerritoryId;
     return matchesFocus
-      ? { alpha: 0.96, lineWidth: 2.2, drawShadow: true, drawArrow: conn.directed }
-      : { alpha: 0.06, lineWidth: 1.0, drawShadow: false, drawArrow: false };
+      ? { alpha: 0.96, lineWidth: 2.3, drawShadow: true, drawArrow: conn.directed }
+      : { alpha: 0.025, lineWidth: 0.7, drawShadow: false, drawArrow: false };
   }
 
   if (denseAmbient) {
-    return { alpha: 0.14, lineWidth: 0.9, drawShadow: false, drawArrow: false };
+    return state.connectionsMode === 'all'
+      ? { alpha: 0.24, lineWidth: 1.0, drawShadow: false, drawArrow: false }
+      : { alpha: 0.08, lineWidth: 0.75, drawShadow: false, drawArrow: false };
   }
 
   return { alpha: 0.88, lineWidth: 2.0, drawShadow: true, drawArrow: conn.directed };
@@ -476,7 +479,7 @@ export function renderGlobeFrame(
 
   // 8. Elevated 3D great-circle connections with progressive disclosure.
   const denseAmbient =
-    state.connections.length > 28 &&
+    state.connections.length > 20 &&
     !state.selectedTerritoryId &&
     !state.hoveredTerritoryId &&
     !state.selectedConnectionId &&
@@ -538,7 +541,17 @@ export function renderGlobeFrame(
     }
     ctx.restore();
 
-    hitConnections.push({ connection: conn, segments: proj.elevatedSegments });
+    const isInspectable =
+      conn.id === state.selectedConnectionId ||
+      conn.id === state.hoveredConnectionId ||
+      (state.hoveredFamilyId !== null
+        ? conn.family === state.hoveredFamilyId
+        : focusTerritoryId !== null
+          ? conn.fromTerritoryId === focusTerritoryId || conn.toTerritoryId === focusTerritoryId
+          : !denseAmbient || (state.connectionsMode === 'all' && state.zoomFactor >= 1.6));
+    if (isInspectable) {
+      hitConnections.push({ connection: conn, segments: proj.elevatedSegments });
+    }
   }
 
   // 9. Matched country anchor dots on surface.

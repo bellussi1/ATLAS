@@ -1,6 +1,6 @@
 {
   "name": "atlas",
-  "version": "0.16.0",
+  "version": "0.17.0",
   "license": "MIT",
   "type": "module",
   "scripts": {
@@ -58,9 +58,8 @@
     "watch": "ng build --watch --configuration development",
     "test": "ng test --watch=false",
     "typecheck": "ngc -p tsconfig.app.json --noEmit && tsc --noEmit -p tsconfig.spec.json",
-    "lint": "ng lint && npm run lint:architecture && npm run lint:biome && npm run format:check",
+    "lint": "ng lint && npm run lint:architecture && npm run format:check",
     "lint:architecture": "node --test scripts/architecture/eslint-boundaries.spec.cjs",
-    "lint:biome": "biome lint",
     "format": "prettier --write \"src/**/*.{ts,html,scss,css,json}\" \"scripts/**/*.{mjs,js,cjs,json}\" \"e2e/**/*.{ts,js,mjs}\" \"*.{json,js,cjs,mjs}\"",
     "format:check": "prettier --check \"src/**/*.{ts,html,scss,css,json}\" \"scripts/**/*.{mjs,js,cjs,json}\" \"e2e/**/*.{ts,js,mjs}\" \"*.{json,js,cjs,mjs}\"",
     "preview": "node scripts/preview.mjs",
@@ -130,7 +129,6 @@
     "@angular/compiler-cli": "^21.2.26",
     "@anthropic-ai/sdk": "^1.8.0",
     "@axe-core/playwright": "^4.14.0",
-    "@biomejs/biome": "^2.6.7",
     "@emnapi/core": "^1.11.3",
     "@emnapi/runtime": "^1.11.3",
     "@eslint/js": "^10.0.1",

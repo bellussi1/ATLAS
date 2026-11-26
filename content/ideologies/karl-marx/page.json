@@ -38,10 +38,7 @@
       ],
       "question": "Quem foi Karl Marx e qual o eixo de sua crítica à economia política?",
       "bridge": "Situado o ponto de partida, o capítulo seguinte acompanha sua formação intelectual e política.",
-      "sourceIds": [
-        "src-wiki-topic-karl-marx",
-        "source-marx-marx-bio"
-      ],
+      "sourceIds": ["src-wiki-topic-karl-marx", "source-marx-marx-bio"],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -62,9 +59,7 @@
       ],
       "question": "Como e em que contexto Karl Marx surgiu?",
       "bridge": "Visto o contexto de formação, seguem os eixos e processos centrais.",
-      "sourceIds": [
-        "source-marx-marx-bio"
-      ],
+      "sourceIds": ["source-marx-marx-bio"],
       "review": null,
       "gap": "Usa passagens de contexto histórico porque a fonte principal não separa uma seção de origens.",
       "coverage": "partial",
@@ -82,12 +77,8 @@
               "paragraphs": [
                 "Filósofo e crítico da economia política; publicou o primeiro volume de O capital em 1867."
               ],
-              "sourceIds": [
-                "source-marx-marx-bio"
-              ],
-              "entityIds": [
-                "person-karl-marx"
-              ],
+              "sourceIds": ["source-marx-marx-bio"],
+              "entityIds": ["person-karl-marx"],
               "classification": "alegação empírica"
             }
           ]
@@ -111,9 +102,7 @@
       ],
       "question": "Quais ideias, escolhas e posições políticas marcaram Karl Marx?",
       "bridge": "Com os eixos principais definidos, o próximo capítulo organiza os conceitos-chave.",
-      "sourceIds": [
-        "src-wiki-topic-karl-marx"
-      ],
+      "sourceIds": ["src-wiki-topic-karl-marx"],
       "review": null,
       "gap": "Reúne passagens descritivas registradas na fonte principal; síntese doutrinária estruturada ainda pendente.",
       "coverage": "partial",
@@ -131,12 +120,8 @@
               "paragraphs": [
                 "Marx nasceu em Tréveris, na Prússia, e estudou direito e filosofia nas universidades de Bona e Berlim, aproximando-se depois dos hegelianos de esquerda."
               ],
-              "sourceIds": [
-                "src-wiki-topic-karl-marx"
-              ],
-              "entityIds": [
-                "person-karl-marx"
-              ],
+              "sourceIds": ["src-wiki-topic-karl-marx"],
+              "entityIds": ["person-karl-marx"],
               "classification": "alegação empírica"
             },
             {
@@ -147,12 +132,8 @@
               "paragraphs": [
                 "Segundo as teorias de Marx, as sociedades humanas se desenvolvem através da luta de classes, entre a burguesia, que controla os meios de produção, e o proletariado."
               ],
-              "sourceIds": [
-                "src-wiki-topic-karl-marx"
-              ],
-              "entityIds": [
-                "person-karl-marx"
-              ],
+              "sourceIds": ["src-wiki-topic-karl-marx"],
+              "entityIds": ["person-karl-marx"],
               "classification": "tese atribuída"
             },
             {
@@ -163,12 +144,8 @@
               "paragraphs": [
                 "A obra de Marx teve grande influência sobre intelectuais, sindicatos e partidos políticos em todo o mundo, e muitos a modificaram ou adaptaram."
               ],
-              "sourceIds": [
-                "src-wiki-topic-karl-marx"
-              ],
-              "entityIds": [
-                "person-karl-marx"
-              ],
+              "sourceIds": ["src-wiki-topic-karl-marx"],
+              "entityIds": ["person-karl-marx"],
               "classification": "alegação empírica"
             },
             {
@@ -179,12 +156,8 @@
               "paragraphs": [
                 "Uma das obras listadas na bibliografia do verbete é Classical Sociological Theory, de Craig J. Calhoun, publicada em 2002."
               ],
-              "sourceIds": [
-                "src-wiki-topic-karl-marx"
-              ],
-              "entityIds": [
-                "person-karl-marx"
-              ],
+              "sourceIds": ["src-wiki-topic-karl-marx"],
+              "entityIds": ["person-karl-marx"],
               "classification": "alegação empírica"
             }
           ]
@@ -217,11 +190,7 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": [
-            "wiki-topic-estado",
-            "wiki-conceito-revolucao",
-            "wiki-topic-advogado"
-          ],
+          "entityIds": ["wiki-topic-estado", "wiki-conceito-revolucao", "wiki-topic-advogado"],
           "mode": "concepts",
           "notes": {}
         }
@@ -241,10 +210,7 @@
       ],
       "question": "Em que períodos históricos Karl Marx se formou e mudou?",
       "bridge": "Da cronologia, passamos aos atores, protagonistas e obras ligadas ao recorte.",
-      "sourceIds": [
-        "src-wiki-topic-karl-marx",
-        "source-marx-marx-bio"
-      ],
+      "sourceIds": ["src-wiki-topic-karl-marx", "source-marx-marx-bio"],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -259,15 +225,9 @@
               "title": "1872",
               "kicker": "Marco datado",
               "summary": "Publicação da primeira tradução do Tomo I de O Capital, na Rússia.",
-              "paragraphs": [
-                "Publicação da primeira tradução do Tomo I de O Capital, na Rússia."
-              ],
-              "sourceIds": [
-                "src-wiki-topic-karl-marx"
-              ],
-              "entityIds": [
-                "person-karl-marx"
-              ],
+              "paragraphs": ["Publicação da primeira tradução do Tomo I de O Capital, na Rússia."],
+              "sourceIds": ["src-wiki-topic-karl-marx"],
+              "entityIds": ["person-karl-marx"],
               "classification": "alegação empírica"
             },
             {
@@ -278,12 +238,8 @@
               "paragraphs": [
                 "Filósofo e crítico da economia política; publicou o primeiro volume de O capital em 1867."
               ],
-              "sourceIds": [
-                "source-marx-marx-bio"
-              ],
-              "entityIds": [
-                "person-karl-marx"
-              ],
+              "sourceIds": ["source-marx-marx-bio"],
+              "entityIds": ["person-karl-marx"],
               "classification": "alegação empírica"
             }
           ]
@@ -297,9 +253,7 @@
               "end": 1872
             }
           ],
-          "entityIds": [
-            "person-karl-marx"
-          ],
+          "entityIds": ["person-karl-marx"],
           "markerIds": [],
           "markerNotes": {}
         },
@@ -568,9 +522,7 @@
       ],
       "question": "Quais críticas e controvérsias cercam Karl Marx?",
       "bridge": "Mapeadas as disputas, o próximo capítulo abre as conexões no grafo.",
-      "sourceIds": [
-        "src-wiki-topic-karl-marx"
-      ],
+      "sourceIds": ["src-wiki-topic-karl-marx"],
       "review": null,
       "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
       "coverage": "partial",
@@ -588,12 +540,8 @@
               "paragraphs": [
                 "Opositores culpam Marx por milhões de mortes ligadas a regimes marxistas, o que é contestado por muitos marxistas."
               ],
-              "sourceIds": [
-                "src-wiki-topic-karl-marx"
-              ],
-              "entityIds": [
-                "person-karl-marx"
-              ],
+              "sourceIds": ["src-wiki-topic-karl-marx"],
+              "entityIds": ["person-karl-marx"],
               "classification": "alegação empírica"
             }
           ]
@@ -701,7 +649,17 @@
               "theme": "Síntese política e história",
               "why": "Apresenta em forma direta a visão de Marx e Engels sobre burguesia, proletariado e luta de classes.",
               "kind": "primária",
-              "entityId": "work-communist-manifesto"
+              "entityId": "work-communist-manifesto",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Manifesto Comunista",
+                "publisher": "Boitempo Editorial",
+                "translator": "Álvaro Pina e Ivana Jinkings",
+                "year": "1998",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/manifesto-comunista-152683",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
               "title": "Crítica ao Programa de Gotha",
@@ -712,7 +670,17 @@
               "theme": "Estado, trabalho e transição",
               "why": "Discute a distribuição do produto social e a relação entre movimento operário e Estado.",
               "kind": "primária",
-              "entityId": "work-critique-of-the-gotha-program"
+              "entityId": "work-critique-of-the-gotha-program",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Crítica do Programa de Gotha",
+                "publisher": "Boitempo Editorial",
+                "translator": "Rubens Enderle",
+                "year": "2012",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/critica-do-programa-de-gotha-152544",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
               "title": "O Capital (Tomo I)",
@@ -723,7 +691,17 @@
               "theme": "Crítica da economia política",
               "why": "Desenvolve a análise da mercadoria, do dinheiro, da mais-valia e da acumulação capitalista.",
               "kind": "primária",
-              "entityId": "wiki-topic-o-capital"
+              "entityId": "wiki-topic-o-capital",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O capital — Livro I: O processo de produção do capital",
+                "publisher": "Boitempo Editorial",
+                "translator": "Rubens Enderle",
+                "year": "2013",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/o-capital-livro-1-capa-dura-153062",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
               "title": "Marx: uma introdução",
@@ -734,18 +712,38 @@
               "theme": "Recepção brasileira",
               "why": "Introduz em língua portuguesa as categorias centrais da crítica da economia política e da dialética marxiana.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Marx: uma introdução",
+                "publisher": "Boitempo Editorial",
+                "translator": null,
+                "year": "2021",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/marx-uma-introducao-152696",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
             },
             {
-              "title": "Os dez dias que abalaram o mundo / O que é marxismo",
+              "title": "O que é dialética",
               "author": "Leandro Konder",
               "year": "1981",
               "edition": "São Paulo, Brasiliense",
               "level": "intermediário",
               "theme": "Caso brasileiro",
-              "why": "Exposição acessível da tradição marxista e de sua circulação intelectual no Brasil.",
+              "why": "Exposição acessível da dialética na tradição marxista e de sua circulação intelectual no Brasil.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O que é dialética",
+                "publisher": "Editora Brasiliense",
+                "translator": null,
+                "year": "1981",
+                "sourceUrl": "http://www.editorabrasiliense.com.br/catalogo.php?id=313",
+                "sourceLabel": "Editora Brasiliense",
+                "review": "assistant"
+              }
             }
           ]
         }

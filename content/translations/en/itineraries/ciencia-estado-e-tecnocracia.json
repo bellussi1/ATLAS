@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "ciencia-estado-e-tecnocracia",
+  "itineraryId": "itinerary-ciencia-estado-e-tecnocracia",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.1.0",
+  "sourceDigest": "16313b23016da8cf9db2a2cf761deb189c5f76935590d5feb911b73d6e9ceaa4",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Science, State, and Technocracy: Expertise, Planning, and Public Decision-Making",
+    "question": "How has the relationship between science, the state, and technocracy shaped public decision-making?",
+    "deck": "This guide explores the complex interaction among science, the state, and technocracy, examining how technical expertise has influenced the formulation of public policies throughout history.",
+    "summary": "The guide analyzes the role of technocracy, the impact of various ideologies, and the historical context in which science and the state intersect in decision-making processes.",
+    "stops": [
+      {
+        "id": "wiki-topic-tecnocracia",
+        "title": "Technocracy",
+        "reason": "An introduction to the concept of technocracy, exploring its definition, characteristics, and history.",
+        "question": "What are the fundamental principles of technocracy?",
+        "justification": "A starting point for understanding the relationship between science and the state."
+      },
+      {
+        "id": "wiki-topic-forma-de-governo",
+        "title": "Forms of Government",
+        "reason": "An analysis of different forms of government and how the involvement of technical expertise varies in each model.",
+        "question": "How does the political structure influence the integration of technical expertise in decision-making?",
+        "justification": "It explains the diversity of contexts in which technocracy manifests itself."
+      },
+      {
+        "id": "wiki-topic-governo",
+        "title": "Government",
+        "reason": "An exploration of the government’s role in formulating public policies and the influence of technocracy in this process.",
+        "question": "To what extent does the government rely on technical expertise to formulate public policies?",
+        "justification": "It deepens the understanding of the relationship between the state and technocracy in practice."
+      },
+      {
+        "id": "wiki-topic-partido-republicano-estados-unidos",
+        "title": "Republican Party (U.S.)",
+        "reason": "Analysis of the role of technocracy within a specific political party, the Republican Party of the United States.",
+        "question": "How does technocracy manifest within a political party?",
+        "justification": "It provides a concrete example of the influence of technocracy in a political context."
+      },
+      {
+        "id": "wiki-topic-trabalhismo-brasileiro",
+        "title": "Brazilian Trabalhismo",
+        "reason": "Exploration of the relationship between technocracy and Brazilian Trabalhismo, including the role of the state in regulating labor.",
+        "question": "How does Brazilian Trabalhismo relate to technocracy and the state?",
+        "justification": "It addresses technocracy within a specific context of Brazilian political history."
+      },
+      {
+        "id": "grafo-ciencia-estado-tecnocracia",
+        "title": "Network of Connections",
+        "reason": "A graphical visualization of the relationships between science, the state, and technocracy, showing the interdependencies and influences among these elements.",
+        "question": "What are the main connections between science, the state, and technocracy?",
+        "justification": "A visual synthesis of the knowledge acquired throughout the study."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-descentralizacao",
+        "title": "Decentralization",
+        "reason": "To explore how decentralization may affect the involvement of technocracy in decision-making.",
+        "question": "How does decentralization influence the relationship among science, the state, and technocracy?",
+        "justification": "It examines an alternative to centralized power and its impact on technocracy."
+      },
+      {
+        "id": "ramo-ideologias",
+        "title": "Ideologies and Technocracy",
+        "reason": "To investigate how various ideologies influence the perception and role of technocracy.",
+        "question": "How do different ideologies relate to technocracy?",
+        "justification": "It enhances understanding of technocracy within diverse ideological contexts.",
+        "exit": "true"
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Connect technocracy to relevant historical events"
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

@@ -648,6 +648,12 @@ export const ptBrCatalogue = {
     'Este percurso ainda não foi publicado ou o endereço não corresponde a um itinerário ativo.',
   'itinerary.notFound.metaDescription': 'Este endereço não corresponde a um itinerário do acervo.',
   'itinerary.notFound.backLabel': 'Ver itinerários',
+  'itinerary.kind.historico': 'Itinerário histórico',
+  'itinerary.kind.comparativo': 'Itinerário comparativo',
+  'itinerary.kind.conceitual': 'Itinerário conceitual',
+  'itinerary.kind.institucional': 'Itinerário institucional',
+  'itinerary.aiTranslationNotice':
+    'Tradução para o inglês assistida por IA (sem revisão humana registrada).',
   // World Map
   'map.homeAria': 'ATLAS, voltar ao início',
   'map.title': 'Mapa-múndi',
@@ -821,6 +827,20 @@ export const ptBrCatalogue = {
   'ideologyPage.unavailable.title': 'Esta leitura ainda não está disponível',
   'ideologyPage.unavailable.body': 'Consulte as páginas publicadas no índice.',
   'ideologyPage.backToIndex': 'Voltar ao índice',
+  'ideologyPage.review.fallbackSeal': 'Recorte e classificação',
+  'ideologyPage.review.summaryPattern': '{{status}} · {{reviewer}} · recorte e classificação',
+  'ideologyPage.review.updatedAt': 'Atualizado em {{date}}. {{signature}}.',
+  'ideologyPage.review.aiTranslationNotice':
+    'Tradução para o inglês assistida por IA (sem revisão humana registrada).',
+  'ideologyPage.meta.titleReady': '{{title}}: ideias e divergências — ATLAS',
+  'ideologyPage.meta.titleMissing': 'Página não encontrada — ATLAS',
+  'ideologyPage.meta.titleLoading': 'Leitura de ideologia — ATLAS',
+  'ideologyPage.status.reviewed': 'Revisão registrada',
+  'ideologyPage.status.draft': 'Versão preliminar',
+  'ideologyPage.status.sourced': 'Conteúdo com fontes',
+  'ideologyPage.reviewer.named': 'revisão de {{reviewer}}',
+  'ideologyPage.reviewer.pending': 'revisão humana pendente',
+  'ideologyPage.status.ai': 'Conferência assistida por IA',
 
   // Ideologies: reading-index
   'readingIndex.chaptersCount': '{{count}} capítulos',
@@ -1557,6 +1577,11 @@ export const enCatalogue: Partial<Record<UiTranslationKey, string>> = {
   'itinerary.notFound.metaDescription':
     'This address does not correspond to an itinerary in the archive.',
   'itinerary.notFound.backLabel': 'View itineraries',
+  'itinerary.kind.historico': 'Historical itinerary',
+  'itinerary.kind.comparativo': 'Comparative itinerary',
+  'itinerary.kind.conceitual': 'Conceptual itinerary',
+  'itinerary.kind.institucional': 'Institutional itinerary',
+  'itinerary.aiTranslationNotice': 'AI-assisted English translation (no human review recorded).',
   // World Map
   'map.homeAria': 'ATLAS, back to home',
   'map.title': 'World map',
@@ -1730,6 +1755,20 @@ export const enCatalogue: Partial<Record<UiTranslationKey, string>> = {
   'ideologyPage.unavailable.title': 'This reading is not available yet',
   'ideologyPage.unavailable.body': 'Browse published pages in the index.',
   'ideologyPage.backToIndex': 'Back to index',
+  'ideologyPage.review.fallbackSeal': 'Scope and classification',
+  'ideologyPage.review.summaryPattern': '{{status}} · {{reviewer}} · scope and classification',
+  'ideologyPage.review.updatedAt': 'Updated on {{date}}. {{signature}}.',
+  'ideologyPage.review.aiTranslationNotice':
+    'AI-assisted English translation (no human review recorded).',
+  'ideologyPage.meta.titleReady': '{{title}}: ideas and divergences — ATLAS',
+  'ideologyPage.meta.titleMissing': 'Page not found — ATLAS',
+  'ideologyPage.meta.titleLoading': 'Ideology reading — ATLAS',
+  'ideologyPage.status.reviewed': 'Recorded review',
+  'ideologyPage.status.draft': 'Preliminary draft',
+  'ideologyPage.status.sourced': 'Sourced content',
+  'ideologyPage.reviewer.named': 'reviewed by {{reviewer}}',
+  'ideologyPage.reviewer.pending': 'human review pending',
+  'ideologyPage.status.ai': 'AI-assisted check',
 
   // Ideologies: reading-index
   'readingIndex.chaptersCount': '{{count}} chapters',

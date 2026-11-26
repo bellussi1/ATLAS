@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "revolucoes-e-contrarrevolucoes",
+  "itineraryId": "itinerary-revolucoes-e-contrarrevolucoes",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.2.0",
+  "sourceDigest": "c4ee6e57f0b21f12924bad6168357d9a2e4a3a99eb9e9f92052051ba634fa793",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback hf.co/IndexTeam/Index-Translate-9B-GGUF:Q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Revolutions and Counterrevolutions: Modern Cycles in Comparative Perspective",
+    "question": "How did the revolutions of 1789, 1917, 1949, and 1959 reshape the state, and what were the conservative responses to them?",
+    "deck": "From revolution theory to the milestones of 1789, 1917, 1949, and 1959, six stops examine causes, institutional ruptures, and conservative reactions.",
+    "summary": "This overview analyzes four major modern revolutionary cycles — from 18th-century France to Russia, China, and Cuba in the 20th century — as well as the counterrevolutionary responses that shaped contemporary politics.",
+    "stops": [
+      {
+        "id": "leitura-revolucao",
+        "title": "The historical concept of revolution",
+        "reason": "It presents the conceptual and historiographical framework of modern revolutions, distinguishing between deep social ruptures, coups d’état, and gradual reforms.",
+        "question": "What defines a political and social revolution, and why does the concept change starting from the 18th century?",
+        "justification": "It establishes the analytical categories before examining historical cases from 1789 to 1959."
+      },
+      {
+        "id": "revolucao-francesa",
+        "title": "The French Revolution (1789)",
+        "reason": "The French Revolution of 1789 was a pivotal event in history, overthrowing absolute monarchy and marking the beginning of the modern era.",
+        "question": "What were the causes and main characteristics of the French Revolution?",
+        "justification": "We begin with the French Revolution as a starting point for understanding the dynamics of revolutions and their consequences."
+      },
+      {
+        "id": "revolucao-russa",
+        "title": "The Russian Revolution of 1917",
+        "reason": "The Russian Revolution of 1917, with the rise of communism, had a profound impact on the 20th century, influencing revolutionary movements around the world.",
+        "question": "How did the Russian Revolution differ from the French Revolution, and what were its consequences?",
+        "justification": "The Russian Revolution, as a socialist revolution, is analyzed in contrast to the French Revolution, examining their differences and impacts."
+      },
+      {
+        "id": "china-1949",
+        "title": "The 1949 Chinese Revolution",
+        "reason": "The victory of the Chinese Communist Party in 1949 marked the rise of a new communist power and intensified the Cold War.",
+        "question": "What factors led to the Chinese Revolution, and how did it affect global geopolitics?",
+        "justification": "The Chinese Revolution is viewed as a success case of communism in a context distinct from the Soviet Union."
+      },
+      {
+        "id": "cuba-1959",
+        "title": "The 1959 Cuban Revolution",
+        "reason": "The 1959 Cuban Revolution, led by Fidel Castro, represented a victory for communism in Latin America and posed a challenge to the United States.",
+        "question": "How does the Cuban Revolution fit into the context of the Cold War, and what were its consequences for the region?",
+        "justification": "The Cuban Revolution is considered an example of a communist revolution within a specific geopolitical context."
+      },
+      {
+        "id": "contra-revol",
+        "title": "Conservative Responses to Revolutions",
+        "reason": "The revolutions of 1789, 1917, 1949, and 1959 triggered conservative reactions in various countries aimed at curbing the spread of revolutionary ideas.",
+        "question": "What were the main conservative strategies and movements that emerged in response to these revolutions?",
+        "justification": "This section summarizes conservative responses to revolutions, illustrating the complexity of reactions to social change."
+      }
+    ],
+    "branches": [
+      {
+        "id": "anticomunismo",
+        "title": "The Rise of Anticommunism",
+        "reason": "The 1917 Russian Revolution spurred the anticommunist movement, which became an important political force in the 20th century.",
+        "question": "How did anticommunism develop after the Russian Revolution, and what were its impacts?",
+        "justification": "This branch explores the rise of anticommunism as a direct response to the Russian Revolution."
+      },
+      {
+        "id": "estado-pos-ruptura",
+        "title": "Sovereignty and the Recomposition of the State",
+        "reason": "Examines how revolutionary ruptures and conservative reactions compete for the monopoly of coercion, bureaucracy, and state legitimacy.",
+        "question": "How does the state apparatus recompose itself after a revolution or an authoritarian reaction?",
+        "justification": "Connects revolutionary cycles to state theory and forms of sovereignty.",
+        "exit": "Exit to continue reading about the State."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Deepens understanding of theories, historical cycles, and the challenges faced by modern revolutions."
+      },
+      {
+        "reason": "Examines Marx’s formulation of class struggle and revolutionary transition."
+      },
+      {
+        "reason": "Provides further insight into historical events related to revolutions."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "ditadura-militar-e-redemocratizacao",
+  "itineraryId": "itinerary-ditadura-militar-e-redemocratizacao",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.1.0",
+  "sourceDigest": "a9b661d9d25662132e3d3a97aaf55b0d1a051d2e9762c9d43fc0943423f4fdc6",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Military Dictatorship and Redemocratization in Brazil",
+    "question": "How did the 1964 coup establish a military regime in Brazil, and what civil and political movements led to the 1988 Constituent Assembly?",
+    "deck": "From the institutional breakdown of 1964 to political repression, the Diretas Já campaign, and the 1988 Constitution, six sections examine the structure of Brazil’s authoritarian regime and the process of democratic transition.",
+    "summary": "This overview covers the twenty-one years of Brazil’s military dictatorship, from the overthrow of João Goulart to the democratic reorganization of the 1980s, exploring the repressive apparatus, legal and clandestine opposition, and constitutional reconstruction.",
+    "stops": [
+      {
+        "id": "wiki-topic-golpe-de-estado-no-brasil-em-1964",
+        "title": "The April 1964 civil-military coup",
+        "reason": "Examines the conspiracy involving military factions, business leaders, the press, and conservative governors — with support from U.S. diplomacy — that overthrew João Goulart and paved the way for the enactment of the first Institutional Acts.",
+        "question": "What internal political factors and international pressures from the Cold War contributed to the 1964 coup?",
+        "justification": "It explains the initial rupture that ended the constitutional cycle of 1946 and led to the establishment of the emergency regime."
+      },
+      {
+        "id": "wiki-topic-ditadura-militar-brasileira",
+        "title": "Anatomy of the military regime: Institutional Acts and repression",
+        "reason": "Analyzes the operation of the authoritarian state from 1964 to 1985, including compulsory bipartisanship (ARENA and MDB), indirect elections, press censorship, political dismissals, and systematic police persecution following AI-5 in 1968.",
+        "question": "How did the military regime combine a controlled parliamentary facade with arbitrary mechanisms for national security?",
+        "justification": "It describes the enduring structure of the regime before covering the processes of resistance and political opening."
+      },
+      {
+        "id": "wiki-topic-diretas-ja",
+        "title": "The Diretas Já campaign and civic mobilization",
+        "reason": "Depicts the major rallies in 1983–1984 calling for the approval of the Dante de Oliveira amendment, uniting opposition parties, militant unions, student movements, and civil society in pursuit of direct presidential voting.",
+        "question": "In what way did the mass mobilization associated with Diretas Já accelerate the political exhaustion of the controlled transition?",
+        "justification": "It illustrates the popular push for political opening despite the parliamentary defeat of the amendment in 1984."
+      },
+      {
+        "id": "wiki-topic-assembleia-nacional-constituinte-de-1987",
+        "title": "The National Constituent Assembly of 1987–1988",
+        "reason": "Follows the installation of the constituent works after the civilian inauguration in 1985, highlighting the open regulation allowing popular amendments, the clash between progressive blocks and the parliamentary Centrão, and the redefinition of public competencies.",
+        "question": "How did organized civil society directly influence the debates and texts of the constituent committees?",
+        "justification": "Shows the transition from street democratic mobilization to institutional negotiation of the new political pact."
+      },
+      {
+        "id": "wiki-topic-constituicao-brasileira-de-1988",
+        "title": "The 1988 Constitution and the democratic refounding",
+        "reason": "Examines the text promulgated on October 5, 1988, which reestablished individual guarantees against torture and censorship, enshrined partisan pluralism, expanded the right to vote, and created the integrated social security system.",
+        "question": "Which legal clauses and social rights consolidated the formal break with the authoritarian military apparatus?",
+        "justification": "Consolidates the institutional conclusion of the redemocratization process examined in the previous stages."
+      },
+      {
+        "id": "rede-ditadura-redemocratizacao",
+        "title": "Actors, organizations and events in the relational graph",
+        "reason": "Integrates into the entity map the links between general presidents, armed resistance organizations and trade unions, campaigns for amnesty, exiled labor leaderships, and the constitutional text of the New Republic.",
+        "question": "What relationships between military elites, opposition parties and social movements traverse the cycle 1964–1988?",
+        "justification": "Synthesizes in a network the authoritarian period and its democratic developments."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-repressao-e-censura",
+        "title": "Political Dissent, Censorship, and Exile",
+        "reason": "Examines the mechanisms of cultural, student, and party-based resistance to censorship, political arrests, and exile imposed on legislators and intellectuals.",
+        "question": "What forms of civil and cultural resistance emerged to counter the restrictions on freedoms during the dictatorship?",
+        "justification": "Expands the concept of resistance beyond purely military or parliamentary divisions."
+      },
+      {
+        "id": "ramo-movimentos-de-oposicao",
+        "title": "Armed Struggle and Clandestine Organizations",
+        "reason": "Tracks the emergence of urban and rural guerrilla groups following AI-5, assessing their tactics, their limited base among students and workers, and their dismantling by repressive forces.",
+        "question": "Why did some elements of the opposition abandon institutional channels after 1968 in favor of clandestine guerrilla activity?",
+        "justification": "Documents the clandestine faction that operated in parallel to the parliamentary opposition permitted by the regime."
+      },
+      {
+        "id": "ramo-trabalhismo-pos-anistia",
+        "title": "Reorganization of Trabalhismo After 1979",
+        "reason": "Links the return of political exiles after the Amnesty Law to the party competition between the Brazilian Labor Party (PTB) and PDT during the democratic opening period.",
+        "question": "How did the return of leaders ousted in 1964 reshape the Trabalhismo sphere during the democratic transition?",
+        "justification": "Connects the redemocratization process to contemporary developments within Brazil’s Trabalhismo tradition.",
+        "exit": "Exit point for reading on Trabalhismo during the post-amnesty transition."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Provides further reading on Institutional Acts, censorship, repression, the economy, and the transition from 1964 to 1985."
+      },
+      {
+        "reason": "Explains in detail the political crisis, civil and military actors, and the rationale behind the breakdown in April 1964."
+      },
+      {
+        "reason": "Provides context for the political project overthrown in April 1964 and the realignment of labor parties after the 1979 amnesty."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

@@ -11,6 +11,7 @@ const artifact = z.object({ sha256: digest, bytes: z.number().int().nonnegative(
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const localePointerPackSchema = z.object({
   entities: artifact.optional(),
+  entityShards: z.record(slug, artifact).optional(),
   readings: z.record(slug, artifact).optional(),
   itineraries: artifact.optional(),
   search: artifact.optional(),

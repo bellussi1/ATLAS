@@ -38,8 +38,8 @@ jobs:
         with:
           name: metrics-${{ github.run_id }}
           path: |
-            metrics/popularity.json
-            metrics/history/
+            content/metrics/popularity.json
+            content/metrics/history/
           retention-days: 30
 
       - name: Abrir PR semanal
@@ -47,14 +47,14 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          if git diff --quiet -- metrics; then
+          if git diff --quiet -- content/metrics; then
             echo "Sem mudanças de métricas."
             exit 0
           fi
           git config user.name "atlas-metrics"
           git config user.email "actions@users.noreply.github.com"
           git checkout -B metrics/popularity
-          git add metrics
+          git add content/metrics
           git commit -m "chore(metricas): atualiza popularidade"
           git push --force origin metrics/popularity
           gh pr create \

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "entities",
+  "shard": "atlas-methodology",
+  "entries": [
+    {
+      "entityId": "article-constituicao-1988",
+      "locale": "en",
+      "sourceLocale": "und",
+      "sourceRevision": 1,
+      "sourceDigest": "f1217e63dd696434200654cff4ed0124c4258bad2b590c8a3c5d6a1a057c633d",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "The preamble to Article 5 of the 1988 Constitution",
+        "summary": "A brief example of a statement related to an identifiable primary source, still awaiting human editorial review.",
+        "context": "A brief example of a statement related to an identifiable primary source, still awaiting human editorial review.",
+        "sections": [
+          {
+            "heading": "Equality before the law",
+            "paragraphs": [
+              "The opening clause of Article 5 of the 1988 Federal Constitution states that all persons are equal before the law and enumerates rights and guarantees. This paraphrase is based on the current version of the constitutional text provided by the Chamber of Deputies and remains pending human editorial review."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2A",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    },
+    {
+      "entityId": "concept-methodology",
+      "locale": "en",
+      "sourceLocale": "und",
+      "sourceRevision": 1,
+      "sourceDigest": "805de8697f697ab0db6c182bc00853532561407a2c91929bec07174593b83cc5",
+      "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+      "preparedAt": "2026-11-24",
+      "text": {
+        "title": "ATLAS Methodology",
+        "summary": "How the project contextualizes statements, distinguishes categories of knowledge, and organizes its references.",
+        "context": "How the project contextualizes statements, distinguishes categories of knowledge, and organizes its references.",
+        "sections": [
+          {
+            "heading": "Context and evidence",
+            "paragraphs": [
+              "The repository’s editorial guidelines require contextual evidence for historical claims. The text must enable readers to understand the scope and limitations of each assertion.",
+              "Documented facts, interpretations, hypotheses, and controversial assertions are distinct categories and should not be presented as equivalent."
+            ]
+          },
+          {
+            "heading": "Relationships between contents",
+            "paragraphs": [
+              "The ATLAS framework connects entities, assertions, and sources to clarify what supports each passage and how the contents are interrelated.",
+              "This entry describes the project’s methodology. It does not present historical facts nor state that human review of content was conducted."
+            ]
+          }
+        ]
+      },
+      "review": {
+        "status": "approved",
+        "method": "assistant",
+        "reviewer": "Ollama Hy-MT2-7B (IA)",
+        "reviewedAt": "2026-11-24",
+        "reference": "ATLAS-TR-2026-11-24-EN-F2A",
+        "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+      }
+    }
+  ]
+}

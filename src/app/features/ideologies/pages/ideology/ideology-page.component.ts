@@ -5,6 +5,7 @@ import { ActivatedRoute, RouterLink } from '@angular/router';
 import { isUnlistedReading } from '@core/content/editorial/public-readings';
 import type { Source } from '@core/content/models/content-schema';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { readingPath } from '@core/routing/reading-routes';
 import { ChapterReviewComponent } from '@ideologies/components/chapter-review/chapter-review.component';
@@ -24,6 +25,10 @@ import type {
 } from '@ideologies/models/ideology-reading-section';
 import { IdeologyRepository } from '@ideologies/services/ideology-repository.service';
 import { chapterReviews } from '@ideologies/utils/chapter-review';
+import {
+  isAiTranslatedReading,
+  localizeIdeologyDossier,
+} from '@ideologies/utils/localized-reading';
 import { planPageMedia } from '@ideologies/utils/page-media-plan';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import { AtlasSealComponent, type SealTone } from '@shared/ui/seal/seal.component';
@@ -116,10 +121,23 @@ export class IdeologyPageComponent {
   private readonly ideologies = inject(IdeologyRepository);
   private readonly title = inject(Title);
   private readonly meta = inject(Meta);
+  private readonly i18n = inject(I18nService);
   private readonly retry = new BehaviorSubject(0);
   private readonly injector = inject(Injector);
   readonly state = signal<PageState>({ status: 'loading', dossier: null });
-  readonly page = computed(() => this.state().dossier?.page);
+  private readonly activeTranslation = computed(() => {
+    const base = this.state().dossier;
+    if (!base || this.i18n.locale() !== 'en') return null;
+    return this.repository.readingTranslation?.(base.page.slug, 'en') ?? null;
+  });
+  readonly dossier = computed(() => {
+    const base = this.state().dossier;
+    if (!base) return null;
+    return localizeIdeologyDossier(base, this.activeTranslation());
+  });
+  readonly page = computed(() => this.dossier()?.page);
+  readonly showingAiTranslation = computed(() => isAiTranslatedReading(this.activeTranslation()));
+  readonly contentLang = computed(() => (this.activeTranslation() ? 'en' : null));
   readonly basePath = computed(() => readingPath(this.page()?.slug ?? ''));
   readonly palette = computed(() => {
     const page = this.page();
@@ -128,18 +146,19 @@ export class IdeologyPageComponent {
   /** The editorial seal reads the recorded status; a draft never presents itself as reviewed. */
   readonly reviewSummary = computed(() => {
     const review = this.page()?.review;
-    if (!review) return 'Recorte e classificação';
-    const status =
+    if (!review) return this.i18n.t('ideologyPage.review.fallbackSeal');
+    const status = this.i18n.t(
       review.status === 'rascunho'
-        ? 'Versão preliminar'
+        ? 'ideologyPage.status.draft'
         : review.status === 'revisado'
-          ? 'Revisão registrada'
-          : 'Conteúdo com fontes';
+          ? 'ideologyPage.status.reviewed'
+          : 'ideologyPage.status.sourced',
+    );
     const reviewer =
       review.status === 'revisado' && review.reviewer
-        ? `revisão de ${review.reviewer}`
-        : 'revisão humana pendente';
-    return `${status} · ${reviewer} · recorte e classificação`;
+        ? this.i18n.t('ideologyPage.reviewer.named', { reviewer: review.reviewer })
+        : this.i18n.t('ideologyPage.reviewer.pending');
+    return this.i18n.t('ideologyPage.review.summaryPattern', { status, reviewer });
   });
   /** Ink of the editorial seal: green once a review is recorded, neutral for drafts. */
   readonly reviewTone = computed<SealTone>(() => {
@@ -209,6 +228,24 @@ export class IdeologyPageComponent {
       const slug = this.page()?.slug ?? '';
       this.studyMap.set(loadStudyMap(slug));
     });
+    effect(() => {
+      const slug = this.state().dossier?.page.slug;
+      if (slug && this.i18n.locale() === 'en') {
+        void this.repository.loadLocaleReading?.('en', slug);
+      }
+    });
+    effect(() => {
+      const state = this.state();
+      const currentDossier = this.dossier();
+      this.i18n.locale();
+      this.title.setTitle(
+        currentDossier
+          ? this.i18n.t('ideologyPage.meta.titleReady', { title: currentDossier.page.title })
+          : state.status === 'missing'
+            ? this.i18n.t('ideologyPage.meta.titleMissing')
+            : this.i18n.t('ideologyPage.meta.titleLoading'),
+      );
+    });
     combineLatest([this.route.paramMap, this.retry])
       .pipe(
         switchMap(([params]) =>
@@ -225,13 +262,6 @@ export class IdeologyPageComponent {
       )
       .subscribe((state) => {
         this.state.set(state);
-        this.title.setTitle(
-          state.dossier
-            ? `${state.dossier.page.title}: ideias e divergências — ATLAS`
-            : state.status === 'missing'
-              ? 'Página não encontrada — ATLAS'
-              : 'Leitura de ideologia — ATLAS',
-        );
         if (
           (state.dossier &&
             (isUnlistedReading(state.dossier.page.slug) ||

@@ -3,7 +3,12 @@
     <p>{{ 'itinerary.loading' | t }}</p>
   </section>
 } @else if (itinerary(); as item) {
-  <article class="itinerary" [attr.data-kind]="item.kind" aria-labelledby="itinerary-title">
+  <article
+    class="itinerary"
+    [attr.data-kind]="item.kind"
+    [attr.lang]="contentLang()"
+    aria-labelledby="itinerary-title"
+  >
     <nav class="itinerary__crumb" [attr.aria-label]="'itinerary.crumb.aria' | t">
       <a routerLink="/itinerarios"
         ><app-icon name="arrow-left" /> {{ 'itinerary.crumb.all' | t }}</a
@@ -13,7 +18,7 @@
     <header class="itinerary__head">
       <div class="itinerary__head-copy">
         <p class="itinerary__kicker">
-          <span class="itinerary__kind-pill">{{ kindLabels[item.kind] }}</span>
+          <span class="itinerary__kind-pill">{{ kindUiKeys[item.kind] | t }}</span>
           <span class="itinerary__count-pill">{{
             'itineraries.meta.stops' | t: { count: item.stops.length }
           }}</span>
@@ -55,6 +60,11 @@
         @if (item.status === 'reviewed-ai') {
           <p class="itinerary__coverage" role="note">
             {{ 'itinerary.aiNotice' | t }}
+          </p>
+        }
+        @if (showingAiTranslation()) {
+          <p class="itinerary__coverage" role="note" data-testid="ai-translation-notice">
+            {{ 'itinerary.aiTranslationNotice' | t }}
           </p>
         }
         @if (item.coverage !== 'complete' && item.coverageNote) {

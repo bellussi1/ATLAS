@@ -3,21 +3,21 @@
   "id": "ideology-page-feminismo",
   "slug": "feminismo",
   "kind": "tradicao",
-  "classificationNote": "Tradição política, social e teórica voltada à igualdade de direitos e crítica às hierarquias de gênero, com recepção mundial e brasileira; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 14 ([conferência de IA]). Tradição política, social e filosófica voltada à igualdade de direitos e crítica às hierarquias de gênero, com recepção mundial e brasileira; sem revisão humana registrada.",
   "title": "Feminismo",
-  "kicker": "Versão preliminar",
-  "summary": "Feminismo: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Tradição e emancipação política",
+  "summary": "Articulado desde o século XVIII contra a exclusão das mulheres da cidadania e da razão pública, o feminismo desdobrou-se em correntes liberais, socialistas, existencialistas e interseccionais em torno de sufrágio, autonomia corporal, trabalho reprodutivo e igualdade substantiva.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-24"
   },
   "identity": {
     "accent": "teal",
-    "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "palette": "feminismo",
+    "signature": "Rascunho enriquecido · Onda 14 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,17 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O feminismo reúne um conjunto plural de movimentos sociais, teorias políticas e tradições filosóficas que questionam a subordinação histórica das mulheres e as hierarquias de gênero na vida jurídica, econômica, familiar e simbólica.",
+        "Longe de formar uma doutrina única, ele abrange desde reivindicações iluministas e liberais por acesso à educação, propriedade e sufrágio até críticas socialistas ao trabalho doméstico não remunerado e análises interseccionais que articulam gênero, classe e raça."
+      ],
+      "question": "O que define o feminismo como tradição política e campo teórico plural?",
+      "bridge": "Delimitado o conceito, o capítulo seguinte examina as origens modernas da crítica feminista no século XVIII e XIX.",
+      "sourceIds": ["src-wiki-topic-feminismo", "src-onda1b-sep-feminist-philosophy"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,95 +49,235 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Embora contestações à inferioridade jurídica feminina remontem a períodos anteriores, o feminismo moderno emergiu nas tensões do Iluminismo e das revoluções atlânticas do fim do século XVIII, quando declarações universalistas de direitos mantiveram as mulheres fora da cidadania política.",
+        "Em 1791, Olympe de Gouges redigiu a Declaração dos Direitos da Mulher e da Cidadã na França revolucionária; no ano seguinte, Mary Wollstonecraft publicou Reivindicação dos direitos da mulher (1792), defendendo educação racional e autonomia civil contra a exclusão política consagrada por pensadores iluministas."
+      ],
+      "question": "Como as contradições das revoluções iluministas impulsionaram os primeiros textos feministas modernos?",
+      "bridge": "Traçadas as origens, o próximo capítulo sintetiza os princípios normativos que estruturam o debate feminista.",
+      "sourceIds": [
+        "src-wiki-topic-feminismo",
+        "src-onda1b-sep-feminist-philosophy",
+        "src-lote2-01"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "fem-iluminismo-direitos",
+              "title": "Crítica à cidadania excludente das revoluções modernas",
+              "kicker": "1791–1792",
+              "summary": "Textos fundadores confrontaram declarações universalistas que restringiam voto, propriedade e instrução pública aos cidadãos homens.",
+              "paragraphs": [
+                "Wollstonecraft argumentou que a dependência feminina decorria de educação e leis desiguais, não de inferioridade natural."
+              ],
+              "sourceIds": ["src-onda1b-sep-feminist-philosophy", "src-lote2-01"],
+              "entityIds": [
+                "wiki-topic-mary-wollstonecraft",
+                "work-declaracao-dos-direitos-do-homem-e-do-cidadao"
+              ],
+              "classification": "interpretação"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre os pilares transversais às diversas correntes feministas destacam-se a igualdade jurídica e política perante a lei, o reconhecimento da autonomia corporal e reprodutiva, a desnaturalização dos papéis sociais atribuídos ao sexo e a problematização da fronteira rígida entre esfera pública e privada.",
+        "No século XIX, John Stuart Mill, em A sujeição das mulheres (1869), articulou a defesa utilitarista e liberal da plena igualdade legal e do sufrágio feminino, enquanto autores socialistas e anarquistas passaram a vincular a emancipação feminina à transformação do casamento e da divisão social do trabalho."
+      ],
+      "question": "Quais princípios normativos atravessam as diferentes tradições do pensamento feminista?",
+      "bridge": "Apresentados os pilares, o capítulo seguinte organiza os conceitos fundamentais do vocabulário feminista.",
+      "sourceIds": [
+        "src-onda1b-mill-subjection-of-women",
+        "source-sep-mill",
+        "src-wiki-topic-sufragio-universal"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "fem-sufragio-autonomia",
+              "title": "Igualdade jurídica, sufrágio e autonomia civil",
+              "kicker": "Séculos XIX–XX",
+              "summary": "A conquista do direito ao voto, à educação superior, ao patrimônio próprio e ao divórcio formou o eixo jurídico inicial das mobilizações organizadas.",
+              "paragraphs": [
+                "O alargamento da cidadania eleitoral evidenciou que direitos formais coexistiam com desigualdades salariais, raciais e domésticas persistentes."
+              ],
+              "sourceIds": [
+                "src-onda1b-mill-subjection-of-women",
+                "src-wiki-topic-sufragio-universal"
+              ],
+              "entityIds": ["wiki-topic-sufragio-universal", "concept-igualdade-perante-lei"],
+              "classification": "normativa"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A análise feminista mobiliza conceitos próprios para descrever mecanismos de desigualdade que frequentemente escapam à teoria política convencional: patriarcado, divisão sexual do trabalho, trabalho reprodutivo e de cuidado, e a distinção entre sexo biológico e gênero como construção histórica e social.",
+        "A partir do último terço do século XX, ganhou centralidade o conceito de interseccionalidade, formulado no pensamento feminista negro para explicar como gênero, raça e classe operam de forma articulada em vez de camadas isoladas."
+      ],
+      "question": "Que conceitos-chave permitem analisar as desigualdades de gênero na vida pública e privada?",
+      "bridge": "Com esse vocabulário conceitual, o próximo capítulo percorre a periodização histórica do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-feminismo",
+        "src-onda1b-sep-feminist-philosophy",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-direitos-humanos"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-feminismo",
+            "wiki-topic-sufragio-universal",
+            "concept-igualdade-perante-lei",
+            "wiki-topic-cidadania",
+            "wiki-topic-direitos-humanos"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A historiografia costuma organizar o feminismo moderno em grandes ciclos — frequentemente chamados de \"ondas\", embora críticos ressaltem sobreposições e lutas paralelas fora do eixo euro-norte-americano. A primeira onda (século XIX ao início do século XX) concentrou-se nos direitos civis e no sufrágio feminino.",
+        "A segunda onda (décadas de 1960–1980) politizou família, sexualidade, direitos reprodutivos e trabalho doméstico sob o lema \"o pessoal é político\"; ciclos recentes incorporam feminismos negros, decoloniais, comunitários latino-americanos e mobilizações digitais contra a violência de gênero."
+      ],
+      "question": "Como se transformaram as prioridades do movimento feminista entre o século XIX e a contemporaneidade?",
+      "bridge": "Definida a cronologia, o capítulo seguinte destaca figuras e referências teóricas centrais catalogadas no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-feminismo",
+        "src-onda1b-sep-feminist-philosophy",
+        "src-wiki-topic-sufragio"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "fem-iluminismo-direitos",
+              "start": 1791,
+              "end": 1848
+            },
+            {
+              "itemId": "fem-sufragio-autonomia",
+              "start": 1869,
+              "end": 1948
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-mary-wollstonecraft",
+            "person-john-stuart-mill",
+            "wiki-topic-sufragio-universal",
+            "work-declaracao-universal-dos-direitos-humanos"
+          ],
+          "markerIds": [
+            "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
+            "work-constituicao-federal-1988"
+          ],
+          "markerNotes": {
+            "work-declaracao-dos-direitos-do-homem-e-do-cidadao": "Marco revolucionário de 1789 cuja exclusão das mulheres motivou respostas de Olympe de Gouges e Mary Wollstonecraft.",
+            "work-constituicao-federal-1988": "Consagrou igualdade jurídica entre homens e mulheres e ampliou licenças e proteções após forte incidência feminista na Constituinte."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre as referências iniciais estão Mary Wollstonecraft (1759–1797), autora de Reivindicação dos direitos da mulher, Charles Fourier (1772–1837), que vinculou o grau de emancipação feminina ao progresso social, e John Stuart Mill (1806–1873), defensor parlamentar do voto feminino no Reino Unido.",
+        "No século XX e início do XXI, Simone de Beauvoir (O segundo sexo, 1949), Angela Davis (Mulheres, raça e classe, 1981) e pensadoras brasileiras como Nísia Floresta, Bertha Lutz, Heleieth Saffioti e Lélia Gonzalez expandiram a crítica feminista para o existencialismo, o marxismo e o racismo estrutural."
+      ],
+      "question": "Quais autores e autoras marcaram a formulação teórica do feminismo?",
+      "bridge": "Conhecidos os referenciais teóricos, o capítulo seguinte mapeia as principais correntes internas do feminismo.",
+      "sourceIds": [
+        "src-onda1b-mill-subjection-of-women",
+        "source-sep-mill",
+        "src-wiki-topic-charles-fourier"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda incorporação no grafo de verbetes específicos para Simone de Beauvoir, Angela Davis, Bertha Lutz e Lélia Gonzalez.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-mary-wollstonecraft",
+            "person-john-stuart-mill",
+            "wiki-topic-charles-fourier"
+          ],
+          "mode": "thinkers",
+          "notes": {
+            "wiki-topic-mary-wollstonecraft": "Inaugurou no debate iluminista inglês a defesa sistemática da educação e autonomia civil das mulheres (1792).",
+            "person-john-stuart-mill": "Levou ao Parlamento britânico em 1867 a defesa do sufrágio feminino e analisou a desigualdade conjugal em A sujeição das mulheres (1869)."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "As tradições feministas distinguem-se pelo diagnóstico sobre a raiz da opressão e pelas estratégias de mudança: o feminismo liberal prioriza igualdade legal, acesso institucional e liberdade individual; o feminismo socialista e marxista enfatiza a relação entre trabalho doméstico não pago, reprodução da força de trabalho e acumulação capitalista.",
+        "Já o feminismo radical focaliza o patriarcado como estrutura autônoma de poder sobre corpos e sexualidade, enquanto o feminismo negro e o feminismo decolonial demonstram que o sujeito \"mulher\" nunca é neutro em termos raciais ou geopolíticos."
+      ],
+      "question": "Em que divergem os diagnósticos do feminismo liberal, socialista, radical e interseccional?",
+      "bridge": "Distintas as vertentes, o capítulo seguinte examina experiências históricas concretas, incluindo o caso brasileiro.",
+      "sourceIds": ["src-onda1b-sep-feminist-philosophy", "src-wiki-topic-feminismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda expansão no grafo com nós individuais dedicados às vertentes socialista, interseccional e decolonial.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
@@ -142,64 +285,226 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "As campanhas sufragistas do início do século XX conquistaram o voto feminino em etapas distintas — da Nova Zelândia (1893) e Finlândia (1906) ao Reino Unido (1918–1928) e Estados Unidos (1920), frequentemente após mobilizações massivas e repressão policial.",
+        "No Brasil, a Federação Brasileira pelo Progresso Feminino, liderada por Bertha Lutz, pressionou pela inclusão do voto feminino no Código Eleitoral de 1932 e na Constituição de 1934; na redemocratização, o movimento de mulheres articulou a Carta das Mulheres aos Constituintes na Assembleia de 1987–1988, consolidando direitos civis e proteção social na Carta Cidadã."
+      ],
+      "question": "Como as lutas sufragistas e o movimento brasileiro de mulheres alteraram leis e constituições?",
+      "bridge": "Observadas as conquistas e tensões históricas, o capítulo seguinte contrapõe argumentos no interior do debate feminista.",
+      "sourceIds": [
+        "src-wiki-topic-sufragio-universal",
+        "src-wiki-topic-sufragio",
+        "source-rights-constitution"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda ampliação de fontes primárias brasileiras sobre o Código Eleitoral de 1932 e a Carta das Mulheres de 1987.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-sufragio-universal",
+            "work-constituicao-brasileira-de-1934",
+            "work-constituicao-federal-1988"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Além das oposições conservadoras históricas contra a cidadania feminina, o próprio campo feminista trava debates profundos sobre universalismo versus diferença, reconhecimento versus redistribuição e autonomia individual versus regulação protetiva.",
+        "Uma das controvérsias contemporâneas mais fecundas contrapõe abordagens centradas em reformas jurídicas e representatividade institucional às críticas que exigem transformação estrutural das condições materiais de raça e classe."
+      ],
+      "question": "Reformas jurídicas liberais bastam para a emancipação de gênero ou exigem crítica ao capitalismo e ao racismo?",
+      "bridge": "Mapeadas as controvérsias, o capítulo seguinte situa o feminismo na rede conceitual do acervo.",
+      "sourceIds": ["src-onda1b-sep-feminist-philosophy", "src-wiki-topic-feminismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-fem-universalismo-interseccionalidade",
+              "title": "Igualdade jurídica formal ou transformação material interseccional?",
+              "scope": "Controvérsia interna às tradições feministas sobre os limites das reformas legais liberais frente às desigualdades de classe e raça.",
+              "defence": {
+                "id": "debate-fem-defesa",
+                "title": "Centralidade das garantias jurídicas universais",
+                "kicker": "Tradição liberal-igualitária",
+                "summary": "A conquista de direitos civis, paridade eleitoral, acesso à propriedade e proteção legal contra a violência cria o chão institucional indispensável para qualquer autonomia.",
+                "paragraphs": [
+                  "Sem instrumentos jurídicos exigíveis diante do Estado, as reivindicações emancipatórias permanecem vulneráveis ao arbítrio familiar e patronal."
+                ],
+                "sourceIds": [
+                  "src-onda1b-mill-subjection-of-women",
+                  "src-wiki-topic-direitos-civis"
+                ],
+                "entityIds": ["person-john-stuart-mill", "concept-igualdade-perante-lei"],
+                "classification": "normativa"
+              },
+              "criticism": {
+                "id": "debate-fem-critica",
+                "title": "Limites da igualdade formal diante de raça e classe",
+                "kicker": "Crítica socialista e feminista negra",
+                "summary": "Pensadoras como Angela Davis e Nancy Fraser observam que direitos formais podem coexistir com exploração intensificada de mulheres trabalhadoras, negras e migrantes no trabalho precarizado e doméstico.",
+                "paragraphs": [
+                  "A simples ascensão de parcelas minoritárias a cargos de poder deixa intacta a sobrecarga social do trabalho de cuidado não remunerado."
+                ],
+                "sourceIds": ["src-onda1b-sep-feminist-philosophy", "src-wiki-topic-feminismo"],
+                "entityIds": ["wiki-topic-feminismo"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-fem-resposta",
+                "title": "Articulação entre direitos e redistribuição",
+                "kicker": "Síntese contemporânea",
+                "summary": "Grande parte da teoria política feminista atual recusa a oposição excludente, combinando garantias constitucionais e representação política com políticas públicas de cuidado, renda e justiça racial.",
+                "paragraphs": [
+                  "A experiência da Constituinte brasileira de 1988 ilustra essa convergência ao unir direitos civis, creche, proteção laboral e saúde pública."
+                ],
+                "sourceIds": ["src-onda1b-sep-feminist-philosophy", "source-rights-constitution"],
+                "entityIds": ["work-constituicao-federal-1988"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-fem-limites",
+                "title": "Ausência de verbetes biográficos do feminismo negro brasileiro",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda requer ingestão específica de fontes para pensadoras brasileiras contemporâneas da interseccionalidade.",
+                "paragraphs": [
+                  "Novas extrações deverão ampliar a cobertura dos debates latino-americanos e afro-diaspóricos."
+                ],
+                "sourceIds": ["src-wiki-topic-feminismo"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No acervo, o feminismo cruza diretamente o Liberalismo (pelos direitos individuais e pela crítica de John Stuart Mill e Wollstonecraft), o Socialismo utópico e o Marxismo (pela crítica à família e ao trabalho reprodutivo), os Direitos humanos e a história da Cidadania no Brasil.",
+        "Dialoga ainda com o itinerário dedicado a Feminismo, cidadania, sufrágio e justiça de gênero e com a leitura sobre a Constituição brasileira de 1988."
+      ],
+      "question": "Com quais tradições políticas e nós do grafo o feminismo mantém interlocução direta?",
+      "bridge": "Mapeadas as conexões, o capítulo seguinte apresenta um roteiro introdutório de leitura com edições brasileiras.",
+      "sourceIds": ["src-wiki-topic-feminismo", "src-wiki-topic-progressismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Conexões baseadas nos verbetes atualmente presentes na coleção de referências citadas.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-feminismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Este roteiro reúne três obras fundamentais com circulação consolidada no Brasil: a defesa iluminista pioneira da educação e razão feminina (1792), o balanço existencialista e histórico de Simone de Beauvoir (1949) e a análise histórica e interseccional de Angela Davis (1981)."
+      ],
+      "question": "Por quais clássicos começar a estudar a teoria e a história do feminismo?",
+      "bridge": "Apresentadas as obras, o capítulo final consolida as fontes consultadas e o estágio de revisão.",
+      "sourceIds": ["src-onda1b-sep-feminist-philosophy", "src-wiki-topic-feminismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Reivindicação dos direitos da mulher",
+              "author": "Mary Wollstonecraft",
+              "year": "1792",
+              "edition": "São Paulo, Boitempo",
+              "level": "introdutório",
+              "theme": "Iluminismo e direitos civis",
+              "why": "Texto fundador que confronta o pensamento iluminista masculino ao exigir acesso igualitário à razão, educação formal e cidadania.",
+              "kind": "primária",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Reivindicação dos direitos da mulher",
+                "publisher": "Boitempo",
+                "translator": "Ivania Pocinho Motta",
+                "year": "2016",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/reivindicacao-dos-direitos-da-mulher-152861",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "O segundo sexo",
+              "author": "Simone de Beauvoir",
+              "year": "1949",
+              "edition": "Rio de Janeiro, Nova Fronteira",
+              "level": "intermediário",
+              "theme": "Filosofia e condição feminina",
+              "why": "Investiga como história, biologia, psicanálise e cultura construíram a mulher como \"Outro\", formulando a base do conceito moderno de gênero.",
+              "kind": "primária",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O segundo sexo (edição comemorativa)",
+                "publisher": "Nova Fronteira",
+                "translator": "Sérgio Milliet",
+                "year": "2019",
+                "sourceUrl": "https://www.novafronteira.com.br/o-segundo-sexo-70-anos",
+                "sourceLabel": "Editora Nova Fronteira",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Mulheres, raça e classe",
+              "author": "Angela Davis",
+              "year": "1981",
+              "edition": "São Paulo, Boitempo",
+              "level": "intermediário",
+              "theme": "Interseccionalidade e trabalho",
+              "why": "Reconstrói a história estadunidense do abolicionismo ao sufrágio e aos direitos reprodutivos, mostrando a inseparabilidade entre opressão racial, exploração econômica e gênero.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Mulheres, raça e classe",
+                "publisher": "Boitempo",
+                "translator": "Heci Regina Candiani",
+                "year": "2016",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/mulheres-raca-e-classe-152721",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +512,48 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 14 ([conferência de IA]) com apoio de verbetes filosóficos da Stanford Encyclopedia of Philosophy, fontes constitucionais catalogadas e referências primárias da tradição feminista. Permanece sem revisão humana."
+      ],
+      "question": "Quais fontes documentais e historiográficas sustentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-feminismo",
+        "src-onda1b-sep-feminist-philosophy",
+        "src-lote2-01",
+        "src-onda1b-mill-subjection-of-women",
+        "source-sep-mill",
+        "src-wiki-topic-sufragio-universal",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-sufragio",
+        "src-wiki-topic-charles-fourier",
+        "source-rights-constitution",
+        "src-wiki-topic-direitos-civis",
+        "src-wiki-topic-progressismo"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Texto em estágio de rascunho ([conferência de IA]); aguarda incorporação de verbetes sobre feminismo negro e revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-feminismo"]
+          "sourceIds": [
+            "src-wiki-topic-feminismo",
+            "src-onda1b-sep-feminist-philosophy",
+            "src-lote2-01",
+            "src-onda1b-mill-subjection-of-women",
+            "source-sep-mill",
+            "src-wiki-topic-sufragio-universal",
+            "src-wiki-topic-cidadania",
+            "src-wiki-topic-direitos-humanos",
+            "src-wiki-topic-sufragio",
+            "src-wiki-topic-charles-fourier",
+            "source-rights-constitution",
+            "src-wiki-topic-direitos-civis",
+            "src-wiki-topic-progressismo"
+          ]
         }
       ]
     }

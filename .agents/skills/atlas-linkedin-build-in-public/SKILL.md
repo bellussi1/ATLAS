@@ -49,15 +49,16 @@ Execute a partir da raiz `c:\Users\Bellussi\Documents\Workspace\ATLAS`:
    ```bash
    node docs/social/linkedin/prepare.mjs
    ```
-3. **Atualizar pauta local** (`pauta.md` e `pauta.json` ignorados pelo git):
+3. **Inspeção visual obrigatória:** abrir os 4 JPGs (`1080 × 1350`) gerados em `docs/social/linkedin/posts/<pasta>/imagens/` e conferir cortes de texto, alinhamento, contraste e hierarquia antes de avançar ou pedir aprovação humana.
+4. **Atualizar pauta local** (`pauta.md` e `pauta.json` ignorados pelo git):
    ```bash
    node docs/social/linkedin/schedule.mjs --write
    ```
-4. **Dry-run obrigatório** (valida texto, 3 links, barra final + UTM, PDF e monta o payload sem enviar nada):
+5. **Dry-run obrigatório** (valida texto, 3 links, barra final + UTM, PDF e monta o payload sem enviar nada):
    ```bash
    node docs/social/linkedin/publish.mjs --post <pasta> --dry-run
    ```
-5. **Publicação (somente após aprovação humana explícita):**
+6. **Publicação (somente após aprovação humana explícita):**
    Carregar `C:\Users\Bellussi\.atlas\linkedin.env` na sessão (sem imprimir nem gravar no repositório) e rodar:
    ```powershell
    node docs/social/linkedin/publish.mjs --post <pasta> --publish

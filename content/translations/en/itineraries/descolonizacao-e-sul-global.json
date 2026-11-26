@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "descolonizacao-e-sul-global",
+  "itineraryId": "itinerary-descolonizacao-e-sul-global",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "9885497ea971f5286e0f057494e240a2f56d6a8b46ee8e2adeecb1099b2d71e7",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-25",
+  "text": {
+    "title": "Decolonization, anti-imperialism, and the formation of the Global South",
+    "question": "How did anti-colonial criticism and independence struggles in Asia and Africa reconfigure the world order of the 20th century?",
+    "deck": "From 19th-century imperial neocolonialism to the Bandung Conference, pan-Africanism, and the challenge of building economic sovereignty after political independence.",
+    "summary": "This itinerary explores the economic and ideological mechanisms of modern colonialism and imperialism, the cycle of decolonizations in Asia and Africa after 1945, the thought of Aimé Césaire, Frantz Fanon, and Amílcar Cabral, and the challenges of sovereignty in the Global South.",
+    "stops": [
+      {
+        "id": "sistemas-coloniais-e-imperialismo",
+        "title": "Modern colonialism and imperial partition",
+        "reason": "19th-century European expansion combined military occupation, imposed administrative borders, pseudoscientific racism, and an asymmetric international division of labor between metropoles and colonies.",
+        "question": "What distinguished the initial mercantilist colonialism from the industrial imperialism of the 19th century?",
+        "justification": "It establishes the historical basis of systems of territorial and economic domination."
+      },
+      {
+        "id": "imperialismo-e-teoria-critica",
+        "title": "Theories of imperialism and economic dependence",
+        "reason": "Marxist and nationalist currents interpreted imperialism not only as the conquest of territories, but also as the export of capital and the financial subordination of peripheral regions.",
+        "question": "Why can economic domination persist even after the formal end of colonial status?",
+        "justification": "Distinguishes formal colonial occupation from financial and geopolitical mechanisms."
+      },
+      {
+        "id": "bandung-e-descolonizacao-afro-asiatica",
+        "title": "Decolonization, Bandung, and Non-Alignment",
+        "reason": "After 1945, nationalist struggles, liberation revolutions, and the exhaustion of European powers led to dozens of countries in Asia and Africa achieving independence and uniting collectively at the Bandung Conference (1955).",
+        "question": "How did Afro-Asian independence movements challenge the exclusive polarization of the Cold War?",
+        "justification": "It places the post-World War II era and the diplomatic emergence of the Third World."
+      },
+      {
+        "id": "revolucoes-e-libertacao-nacional",
+        "title": "Anti-colonial revolutions and comparative sovereignty",
+        "reason": "Experiences of national liberation in Lusophone Africa, Algeria, India, and the Caribbean raised questions about the relationship between political sovereignty, land reform, and the legacies of colonialism.",
+        "question": "What connections and tensions brought the anti-colonial independence movements and the social revolutions of the 20th century closer together?",
+        "justification": "Connects decolonization with structural changes in power structures."
+      },
+      {
+        "id": "rede-descolonizacao-no-grafo",
+        "title": "Map of anti-imperialism relationships",
+        "reason": "In the graph, the decolonization node connects pan-Africanism, movements in India and South Africa, and Latin American debates on sovereignty and development.",
+        "question": "What connections link Afro-Asian struggles to political debates in Latin America?",
+        "justification": "It integrates the historical actors, countries, and currents of the networked journey."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-pan-africanismo",
+        "title": "Pan-Africanism and Atlantic solidarity",
+        "reason": "Tracking intellectual and political exchanges among the African diaspora in the Americas, anti-colonial movements, and African independence movements.",
+        "question": "What role did Pan-Africanism play in the cultural and political articulation against colonial racism?",
+        "justification": "It connects the Black diaspora and African independence within a single conceptual framework."
+      },
+      {
+        "id": "ramo-apartheid-africa-do-sul",
+        "title": "Apartheid and South African transition",
+        "reason": "Analyzing the institutionalized segregation regime in South Africa and the international and domestic campaign led by the African National Congress.",
+        "question": "Why did the late end of apartheid in 1994 represent the symbolic conclusion of the colonial era in Southern Africa?",
+        "justification": "A concrete case study of the late dismantling of a minority racial regime.",
+        "exit": "Link to the entry on South Africa and the end of apartheid."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "It complements the itinerary by examining modern forms of state sovereignty and self-determination."
+      },
+      {
+        "reason": "Allows viewing the countries and political formations affected by partition and decolonization."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-25",
+    "reference": "ATLAS-TR-2026-11-25-EN-ITIN-W1",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

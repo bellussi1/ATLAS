@@ -18,10 +18,10 @@ async function loadedRepository() {
 async function knowledgeEntity(slug: string | null, queryLocale: string | null) {
   const { repository, i18n } = await loadedRepository();
   const locale = queryLocale ?? (i18n.locale() === 'pt-BR' ? null : i18n.locale());
-  if (locale === 'en') {
-    await repository.loadLocaleEntities('en').catch(() => null);
-  }
   const entity = repository.findEntityBySlug(slug);
+  if (locale === 'en' && entity) {
+    await repository.loadLocaleEntity('en', entity.id).catch(() => null);
+  }
   return entity
     ? localizedEntity(entity, locale, repository.entityTranslations(entity.id, locale)).entity
     : undefined;

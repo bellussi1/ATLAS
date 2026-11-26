@@ -1,0 +1,772 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "readings",
+  "slug": "liberalismo",
+  "readingId": "page-liberalismo",
+  "sourceLocale": "pt-BR",
+  "sourceUpdatedAt": "2026-11-06",
+  "sourceDigest": "5048cee5eb725a4cd847583a99ce2b3128bc3bfbb2942bcac85b57a1778880ba",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-24",
+  "text": {
+    "title": "Liberalism",
+    "kicker": "Political tradition · from the 17th century onward",
+    "summary": "Liberalism is a philosophical, political, and economic tradition that advocates for individual freedom, civil rights, equality before the law, and government limited by constitutions. It developed between the 17th and 19th centuries with thinkers such as John Locke, Montesquieu, Adam Smith, and John Stuart Mill, laying the foundation for modern constitutionalism and the defense of free markets. Throughout the 19th and 20th centuries, it branched into classical liberalism, social liberalism, and neoliberalism, playing a significant role in institutional debates in Brazil.",
+    "classificationNote": "A family of political and economic doctrines that regard individual freedom as a central value, with substantial differences regarding market roles, the state’s function, and concepts of equality. These categorical classifications do not replace this editorial interpretation.",
+    "identitySignature": "Contracts, limits on power, and contested freedoms",
+    "posterFigures": [
+      {
+        "assetId": "liberalism-asset-person-john-locke",
+        "note": "Natural rights and consent as the basis of government."
+      },
+      {
+        "assetId": "liberalism-asset-person-montesquieu",
+        "note": "The separation of powers as a check on arbitrary authority."
+      },
+      {
+        "assetId": "liberalism-asset-person-adam-smith",
+        "note": "The market and division of labor in critiques of mercantilism."
+      },
+      {
+        "assetId": "liberalism-asset-ideology-liberalism",
+        "label": "Declaration of the Rights of Man, 1789",
+        "note": "He transformed liberal principles into political language."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "introducao",
+        "title": "Freedom against state power",
+        "kicker": "What is it?",
+        "narrative": [
+          "Liberalism offers responses to a fundamental question regarding limits: why obey a government and to what extent can it exert authority? These responses place emphasis on the individual, his or her rights, and the consent of those governed, but they differ in their views on the roles of the state and the market.",
+          "The tradition of liberalism is not monolithic. Thinkers such as Locke, Smith, Mill, Berlin, and Hayek began from different premises and arrived at distinct conclusions regarding freedom, property, and government intervention. This overview traces these differences.",
+          "The discussion spans from the English Revolutions of the 17th century to debates about neoliberalism, without treating liberalism as a single, unified doctrine.",
+          "Liberalism expanded alongside the American and French Revolutions and the constitutions that sought to limit governmental power. In the 19th century, it became associated with the rule of law, representative government, and the market; in the 20th century, it diverged regarding the role of the welfare state."
+        ],
+        "question": "What can a government legitimately demand from its citizens?",
+        "bridge": "To understand these various responses, one should begin with the texts and revolutions that gave rise to them.",
+        "review": {
+          "question": "Why is the liberal question focused on the limits of power rather than merely on individual liberty?",
+          "answer": "Because the tradition stems from the question of why one should obey and to what extent government can extend its authority; individual liberty is one of the answers, along with consent, rights, and institutional limits.",
+          "rationale": "Distinguish between the foundational question and the responses it generates."
+        },
+        "blocks": []
+      },
+      {
+        "id": "origens",
+        "title": "Contracts, powers, and commerce",
+        "kicker": "Origins and development",
+        "narrative": [
+          "In England during the Civil Wars and the Glorious Revolution, Locke argued that political power exists to protect life, liberty, and property and loses its legitimacy when it violates these. Consent and the right to resist became part of political discourse.",
+          "In absolute monarchy France, Montesquieu argued that only power can limit power. In Enlightenment-era Scotland, Smith described how the division of labor and trade generate wealth without a central plan.",
+          "These origins do not form a single continuous line. Liberalism developed through dialogue and conflict with absolutism, religion, property rights, and democracy.",
+          "The United States Constitution of 1787 and the Declaration of the Rights of Man and of the Citizen of 1789 institutionalized concepts such as consent, rights, and the separation of powers."
+        ],
+        "question": "What problems did the early liberals attempt to address?",
+        "bridge": "It is from these works that the principles underlying this tradition originate.",
+        "review": {
+          "question": "How does Locke connect consent, property rights, and the right to resist?",
+          "answer": "Political power exists to protect life, liberty, and property; if it fails to fulfill this purpose, it loses its legitimacy, and the consent of those governed underpins the right to resist.",
+          "rationale": "Reconstruct the chain of reasoning, not merely the author’s name."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "person-john-locke": "It bases government on consent and natural rights.",
+              "person-montesquieu": "It advocates for the separation of powers to safeguard political liberty.",
+              "person-adam-smith": "It explains wealth through the division of labor and commerce. This concept also appears in discussions of Marxism."
+            }
+          }
+        ]
+      },
+      {
+        "id": "principios",
+        "title": "Limits on power",
+        "kicker": "Pillars and principles",
+        "narrative": [
+          "Three commitments underlie this tradition: government based on consent and rights; a divided and limited power structure; and protection of the individual sphere from arbitrary interference. Each of these was articulated by identifiable authors and may give rise to different interpretations.",
+          "Negative liberty asks what external obstacles prevent action, while positive liberty asks who governs one’s own life. Berlin illustrates that these two concepts can conflict with one another.",
+          "The rule of law, the Constitution, and the separation of powers are mechanisms, not automatic guarantees. The tradition explores which institutions make rights effective.",
+          "The rule of law subjects power to public and predictable rules; the separation of powers and judicial protection are mechanisms designed to ensure that rights are enforceable, rather than merely declared."
+        ],
+        "question": "What constitutes a legitimate government?",
+        "bridge": "These commitments rely on concepts that describe how society functions.",
+        "review": {
+          "question": "What are the three liberal commitments and why might they come into conflict?",
+          "answer": "Consent and rights, separation of powers, and limits on the individual sphere; tension arises when protecting freedom requires intervention or when the majority pressures rights.",
+          "rationale": "Compare the principles and identify their conflicts.",
+          "revisit": [
+            {
+              "entityId": "person-john-locke",
+              "why": "Refer to Locke to see how consent and rights establish limits on power."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "lib-concept-consent",
+                "title": "Consent and natural rights",
+                "kicker": "Locke · 1689",
+                "summary": "Government is legitimate when it protects rights and is based on the consent of those governed.",
+                "paragraphs": [
+                  "In the Second Treatise, Locke argues that people possess rights to life, liberty, and property that exist prior to the establishment of government, and that they create political authority to safeguard these rights. A government that violates them may be resisted."
+                ]
+              },
+              {
+                "id": "lib-concept-powers",
+                "title": "Separation of powers",
+                "kicker": "Montesquieu · 1748",
+                "summary": "Legislative, executive, and judicial functions should be assigned to separate branches to prevent abuse.",
+                "paragraphs": [
+                  "In The Spirit of the Laws, Montesquieu argues that political liberty depends on preventing any single power from concentrating the functions of making laws, enforcing them, and judging."
+                ]
+              },
+              {
+                "id": "lib-concept-harm",
+                "title": "Duty to avoid harm principle",
+                "kicker": "Mill · 1859",
+                "summary": "The only legitimate reason to restrict someone’s freedom is to prevent harm to others.",
+                "paragraphs": [
+                  "In On Liberty, Mill advocates for broad freedom of thought, expression, and lifestyle, limiting social interference to cases where harm is caused to third parties."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conceitos",
+        "title": "Market, majority, and liberty",
+        "kicker": "Concepts and key terms",
+        "narrative": [
+          "The division of labor increases productivity and fosters mutual dependence; the market coordinates dispersed decisions through prices and incentives. Smith viewed this as a source of wealth, but also of inequality and repetitive labor.",
+          "Mill warned about the tyranny of the majority: public opinion can oppress just as much as the state. Berlin distinguished between freedom from interference and freedom to self-govern. Hayek described the spontaneous order of the market as a constraint on central planning.",
+          "These concepts do not constitute a single unified program. They shape debates regarding regulation, redistribution, and the private sphere.",
+          "State neutrality and religious tolerance are responses to religious wars; freedom of expression and the private sphere define the limits of governmental reach."
+        ],
+        "question": "Freedom from what, and for what purpose?",
+        "bridge": "Before examining who advocated for these ideas, consider their historical context.",
+        "review": {
+          "question": "How does Smith explain how the division of labor generates wealth while simultaneously fostering dependence and inequality?",
+          "answer": "The division of labor enhances productivity and cooperation, but it also specializes workers, creates mutual dependence, and distributes gains unevenly.",
+          "rationale": "It is appropriate to view this as an ambivalent effect rather than a single virtue or flaw."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "lib-concept-market",
+                "title": "Division of labor and market",
+                "kicker": "Smith · 1776",
+                "summary": "Specialization and exchange increase wealth without requiring anyone to plan for it.",
+                "paragraphs": [
+                  "Smith explained the growth of wealth through the division of labor, which is constrained by the size of the market. He also advocated for public education and criticized monopolies and agreements among merchants."
+                ]
+              },
+              {
+                "id": "lib-concept-majority",
+                "title": "Tyranny of the majority",
+                "kicker": "Tocqueville · 1835",
+                "summary": "Democracy can oppress minorities through public opinion and laws.",
+                "paragraphs": [
+                  "Tocqueville admired the equality of conditions in the United States, but warned that the majority may exert broad influence over thought and customs."
+                ]
+              },
+              {
+                "id": "lib-concept-two-liberties",
+                "title": "Negative and positive liberty",
+                "kicker": "Berlin · 1958",
+                "summary": "Being free from interference is not the same as being master of oneself; conflating the two carries risks.",
+                "paragraphs": [
+                  "Berlin distinguishes negative liberty, which refers to the absence of interference, from positive liberty, which denotes self-governance. He warns that positive liberty may justify coercion in the name of the true interests of individuals."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "epocas",
+        "title": "Eras of liberalism",
+        "kicker": "History and eras",
+        "narrative": [
+          "The periodization is of a didactic nature: the revolutions and political philosophy of the 17th and 18th centuries; classical liberalism and utilitarianism in the 19th century; social liberalism and the debate with Keynesianism in the 20th century; neoliberalism and the crisis of the welfare state.",
+          "The boundaries are approximate. Liberalism in Latin America, including during the imperial and republican periods in Brazil, requires its own specialized bibliography.",
+          "In Brazil, liberal milestones correspond to Independence (1822), the Constitution of 1824, abolition (1888), the establishment of the Republic (1889), and the Constitution of 1988. This sequence does not represent linear democratization, as each milestone expanded rights while also perpetuating certain exclusions."
+        ],
+        "question": "How did the same word change meaning over three centuries?",
+        "bridge": "During these periods, various thinkers formulated and revised the liberal tradition.",
+        "gap": "The periodization follows Anglo-French frameworks and has been supplemented by Brazilian milestones. Liberalism in other regions requires its own specialized bibliography, which has not yet been incorporated.",
+        "review": {
+          "question": "Why is the periodization of liberalism not a sequence of doctrines that succeed one another?",
+          "answer": "Because classical, social, and neoliberal liberalism coexist and compete for the same conceptual vocabulary; such periodization highlights historical emphases rather than the disappearance of earlier schools of thought.",
+          "rationale": "Distinguish between didactic periodization and historical substitution."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "chronology",
+            "markerNotes": {
+              "event-glorious-revolution": "It limited royal power through law and began to model governance on the principle of consent.",
+              "work-wealth-of-nations": "It provided classical liberalism with an economic framework for the market, the division of labor, and criticism of mercantilism.",
+              "event-american-revolution": "It transformed natural rights into a written Constitution and a federal system, including exclusions that are subject to scholarly debate.",
+              "event-french-revolution": "It placed popular sovereignty and legal equality at the core of liberal discourse, without eliminating class and gender-based exclusions."
+            }
+          },
+          {
+            "index": 1,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "lib-epoch-revolutions",
+                "title": "Revolutions and Contract, 1688–1799",
+                "kicker": "1688–1799 · London, Philadelphia, Paris",
+                "summary": "Limited government, consent, and rights evolved from philosophical theories into programs for revolutionary action.",
+                "paragraphs": [
+                  "The Glorious Revolution of 1688 and Locke’s Two Treatises, published in 1689, linked political legitimacy to consent and the protection of rights. Montesquieu (1748) and Smith (1776) added the concepts of separation of powers and advocacy for commerce.",
+                  "The American and French Revolutions transformed this framework into written declarations of rights and constitutions, which had significantly different scopes and exclusions."
+                ]
+              },
+              {
+                "id": "lib-epoch-classical",
+                "title": "Classical liberalism and reforms, 1800–1870",
+                "kicker": "1800–1870 · London, Paris",
+                "summary": "Freedom of expression, free trade, and representative government, amid concerns about the tyranny of the majority.",
+                "paragraphs": [
+                  "Tocqueville observed in the United States the strength of equal conditions and the risk of tyranny by the majority. Mill, in On Liberty (1859), argued that society may limit individual freedom only to prevent harm to others.",
+                  "This period saw the expansion of free trade and suffrage alongside severe class, gender, and racial restrictions on citizenship."
+                ]
+              },
+              {
+                "id": "lib-epoch-social",
+                "title": "New liberalism and the social question, 1880–1945",
+                "kicker": "1880–1945 · Oxford, London",
+                "summary": "Liberals began to argue that freedom required education, healthcare, and protection from poverty.",
+                "paragraphs": [
+                  "Thinkers such as T. H. Green and L. T. Hobhouse contended that freedom was not merely the absence of coercion but depended on material conditions that the state could provide.",
+                  "This social liberalism, or new liberalism, engaged with labor reforms and Keynesian economics, moving away from laissez-faire principles."
+                ]
+              },
+              {
+                "id": "lib-epoch-postwar",
+                "title": "Post-war era: welfare states and their critics, 1944–1973",
+                "kicker": "1944–1973 · London, Mont Pèlerin, Oxford",
+                "summary": "Consensus surrounding the welfare state coexists with liberal criticism of economic planning.",
+                "paragraphs": [
+                  "In The Road to Serfdom (1944), Hayek argued that centralized economic planning threatened individual freedoms. In 1947, he brought together liberal intellectuals at the Mont Pelerin Society.",
+                  "In Two Concepts of Liberty (1958), Berlin distinguished between negative and positive liberty, warning about the authoritarian uses of the latter."
+                ]
+              },
+              {
+                "id": "lib-epoch-neoliberal",
+                "title": "Neoliberalism and globalization, 1973–2008",
+                "kicker": "1973–2008 · London, Washington",
+                "summary": "Market liberalization, privatizations, and deregulation gained momentum under a contested framework.",
+                "paragraphs": [
+                  "Following the crises of the 1970s, governments and international organizations adopted policies of liberalization, a practice that critics have associated with the term neoliberalism; many of those labeled as adherents to this approach reject such characterization.",
+                  "The assessment of this period, particularly after the 2008 financial crisis, remains a subject of empirical and political debate."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pensadores",
+        "title": "Voices of Freedom",
+        "kicker": "Thinkers and Works",
+        "narrative": [
+          "John Locke articulated the concept of natural law and government by consent; Adam Smith developed political economy and the idea of the invisible hand; John Stuart Mill discussed individual freedom and the limits of majority rule; Isaiah Berlin explored two distinct concepts of freedom; Friedrich Hayek emphasized spontaneous order and criticized central planning.",
+          "This selection constitutes a study guide rather than an exhaustive list of works. The authors differ in their views on property, democracy, and government intervention.",
+          "In Brazil, liberal discourse was mobilized in various ways. Joaquim Nabuco, in his work O Abolicionismo (1883), combined liberalism with criticism of slavery; property-owning groups advocated for civil liberties without extending citizenship to enslaved people. Historical scholarship indicates that imperial liberalism did not constitute a single unified doctrine."
+        ],
+        "question": "Who formulated, revised, and challenged these ideas?",
+        "bridge": "Differences among these perspectives gave rise to various schools of thought that compete over the same legacy.",
+        "review": {
+          "question": "Compare freedom as conceived by Mill and Berlin: what changes in their central focus?",
+          "answer": "Mill examines the limits of the majority over the individual; Berlin distinguishes between negative and positive freedom and warns about the risks associated with each. The focus shifts from the tyranny of the majority to the nature of freedom.",
+          "rationale": "Compare two different formulations of the same concept."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "person-john-locke": "Consent, property, and the right to resist.",
+              "person-montesquieu": "Separation of powers and the spirit of the law.",
+              "person-adam-smith": "Commerce, division of labor, and criticism of monopolies.",
+              "person-alexis-de-tocqueville": "Democracy, associations, and the tyranny of the majority.",
+              "person-john-stuart-mill": "The harm principle, freedom of expression, and social reforms.",
+              "person-friedrich-hayek": "Criticism of central planning and spontaneous market order.",
+              "person-isaiah-berlin": "A distinction between negative liberty and positive liberty."
+            }
+          }
+        ]
+      },
+      {
+        "id": "vertentes",
+        "title": "Three competing forms of liberalism",
+        "kicker": "Schools and branches",
+        "narrative": [
+          "Classical liberalism is skeptical of the state and emphasizes the market; social liberalism accepts state intervention to ensure genuine freedom; egalitarian or capability liberalism shifts focus to what individuals are able to accomplish.",
+          "The network illustrates documented influences and criticisms. Lines of influence are not necessarily linear descendants.",
+          "In Brazil, liberalism did not organize itself into a single school of thought; it coexisted with imperial conservatism, republicanism, and, in the 20th century, the social liberalism embodied in the 1988 Constitution. Comparisons with European variants should avoid direct adoption of names and programs without appropriate contextual mediation."
+        ],
+        "question": "Does the state protect or threaten freedom?",
+        "bridge": "These ideological currents were put to the test in specific locations and institutions.",
+        "gap": "Rawls’s egalitarian liberalism and the capability approach do not receive dedicated treatment in this analysis; rather, the review compares the three identified ideological streams.",
+        "review": {
+          "question": "What distinguishes classical liberalism, social liberalism, and neoliberalism?",
+          "answer": "Classical liberalism is skeptical of the state and emphasizes the market; social liberalism accepts state intervention to ensure genuine freedom; neoliberalism strengthens the market while criticizing state planning.",
+          "rationale": "Compare the three ideological streams based on the criteria of state intervention and genuine freedom.",
+          "revisit": [
+            {
+              "entityId": "person-john-stuart-mill",
+              "why": "Mill is invoked to distinguish social liberalism from classical liberalism and neoliberalism."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "lib-school-classical",
+                "title": "Classical liberalism",
+                "kicker": "Key figures: Locke, Smith, Montesquieu",
+                "summary": "A limited government, property rights, and free markets are regarded as safeguards for liberty.",
+                "paragraphs": [
+                  "It emphasizes individual rights, rule of law, and free trade. There are internal disagreements regarding the extent to which the state should go beyond merely protecting rights."
+                ]
+              },
+              {
+                "id": "lib-school-social",
+                "title": "Social liberalism",
+                "kicker": "Profile: Mill, Green, Hobhouse",
+                "summary": "True freedom requires material conditions ensured by the state.",
+                "paragraphs": [
+                  "He advocated for education, healthcare, and social welfare as means to expand genuine freedom, without compromising civil and political rights."
+                ]
+              },
+              {
+                "id": "lib-school-neoliberal",
+                "title": "neoliberalism",
+                "kicker": "Profile: Hayek and the Mont Pelerin Society",
+                "summary": "A term used to describe the renewed advocacy for the market in opposition to planning and the welfare state.",
+                "paragraphs": [
+                  "The term is primarily used by critics to refer to policies of liberalization since the 1970s; scholars associated with it often prefer classical liberalism."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "experiencias",
+        "title": "Where freedom was contested",
+        "kicker": "Historical experiences",
+        "narrative": [
+          "This tradition developed in specific locations: England during the revolutions, Scotland during the Enlightenment, absolute France, and the United States under its Constitution.",
+          "This framing situates the tradition within a particular geographical context without presenting a complete overview; experiences in other regions remain as acknowledged gaps.",
+          "In Brazil, liberalism was adopted by elites who advocated for individual rights and representation while maintaining slavery and centralized power. The Constitution of 1824 combined rights with moderating powers; abolition and the establishment of the Republic expanded citizenship in an exclusive manner. The Constitution of 1988 restored individual freedoms and added social rights, using language that is not solely liberal in nature."
+        ],
+        "question": "In which cities did these ideas become institutionalized?",
+        "bridge": "Concrete examples also highlight the limitations and criticisms of liberalism.",
+        "gap": "The analysis includes the Brazilian case and Latin American experiences (19th-century Argentina and Chile), with a stated gap remaining in a comprehensive comparison with Asia, Africa, and other Latin American traditions (such as Mexico and Colombia).",
+        "review": {
+          "question": "How do England, Scotland, France, and the United States compete for dominance in liberalism in distinct ways?",
+          "answer": "Each region presents unique institutional challenges, such as revolutions, the Enlightenment, absolutism, and constitutions; the tradition adapts to these specific contexts rather than adhering to a single universal essence.",
+          "rationale": "Connect institutions and national circumstances to the broader tradition."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "lib-place-london",
+                "title": "London",
+                "kicker": "Glorious Revolution · 1688–1689",
+                "summary": "The period during which the monarchy became dependent on Parliament and Locke published his treatises.",
+                "paragraphs": [
+                  "The Glorious Revolution and the Bill of Rights of 1689 restricted the powers of the Crown. Locke returned from exile and published Two Treatises of Government in the same year."
+                ]
+              },
+              {
+                "id": "lib-place-scotland",
+                "title": "Glasgow and Edinburgh",
+                "kicker": "Scottish Enlightenment · 18th century",
+                "summary": "Universities and clubs where Smith and his contemporaries discussed morality and commerce.",
+                "paragraphs": [
+                  "Smith taught moral philosophy in Glasgow before publishing The Wealth of Nations (London, 1776)."
+                ]
+              },
+              {
+                "id": "lib-place-philadelphia",
+                "title": "Philadelphia",
+                "kicker": "Independence and Constitution · 1776–1787",
+                "summary": "The city where the Declaration of Independence and the Constitutional Convention took place.",
+                "paragraphs": [
+                  "The 1776 Declaration and the 1787 Constitution incorporated language related to rights and the separation of powers, existing alongside slavery."
+                ]
+              },
+              {
+                "id": "lib-place-paris",
+                "title": "Paris",
+                "kicker": "Revolution · 1789",
+                "summary": "Where the Declaration of the Rights of Man and of the Citizen was proclaimed.",
+                "paragraphs": [
+                  "The 1789 Declaration affirmed natural rights and national sovereignty; the revolution also gave rise to Burke’s criticisms and, later, Tocqueville’s reflections."
+                ]
+              },
+              {
+                "id": "lib-place-mont-pelerin",
+                "title": "Mont Pèlerin",
+                "kicker": "Liberal society · 1947",
+                "summary": "A Swiss village where Hayek gathered intellectuals to oppose economic planning.",
+                "paragraphs": [
+                  "The meeting in April 1947 established the Mont Pelerin Society, which evolved into an international network of liberal economists and intellectuals."
+                ]
+              },
+              {
+                "id": "lib-place-brazil",
+                "title": "Brazil: liberalism, slavery, and the Constitution",
+                "kicker": "Empire and Republic · 1824–1988",
+                "summary": "Brazilian liberalism combined individual rights, exclusion, and later social rights.",
+                "paragraphs": [
+                  "The Constitution of 1824 established a constitutional empire with guarantees of individual rights, property-based voting, and a Moderating Power. Historical scholarship indicates that imperial liberalism coexisted with slavery and a centralized state; in his work O Abolicionismo (1883), Joaquim Nabuco criticized slavery as a structural distortion of representative institutions.",
+                  "[AI conference] After 1889, Rui Barbosa was involved in revising the 1891 Constitution — which established federalism, separation between the state and the Church, and habeas corpus (Article 72) — while Article 70 excluded illiterate individuals and beggars from voting.",
+                  "The 1988 Constitution incorporated individual and social rights into a single document. Subsequent debates in Brazil did not present liberalism and social rights as abstract opposing forces; instead, they focused on issues such as the scope, financing, and effectiveness of these rights."
+                ]
+              },
+              {
+                "id": "lib-place-latin-america",
+                "title": "Latin America: 19th-century constitutionalism and the Chilean experiment",
+                "kicker": "Southern Cone · 1852–1990",
+                "summary": "Latin American liberalism combined republican constitutions with strong executive branches in the 19th century, along with neoliberal reforms implemented under dictatorship in Chile.",
+                "paragraphs": [
+                  "[AI conference] In Bases y puntos de partida (1852), Juan Bautista Alberdi influenced Argentina’s 1853 Constitution by advocating for civil liberties, free trade, and immigration, along with a strong executive branch to prevent regional civil wars — an arrangement that historical scholarship also links to the consolidation of oligarchic power.",
+                  "[AI conference] In the 20th century, beginning with an agreement in 1955 between the Universidad Católica de Chile and the University of Chicago and through the El Ladrillo program (1972–1973), Chile’s military regime carried out privatizations, trade liberalization, and the economic principle of subsidiarity established in the 1980 Constitution, sparking enduring controversy over the protection of social rights."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "debates",
+        "title": "Critiques of liberal freedom",
+        "kicker": "Arguments, criticisms, and responses",
+        "narrative": [
+          "The debate between negative and positive liberty is internal: Berlin reconstructs both positions and illustrates the risks associated with each. Burke, Marx, Polanyi, and communitarians criticize liberalism for different reasons.",
+          "Each critique has its own author and target; they do not combine to form a single verdict. Only a debate encompasses the full framework of defense, criticism, response, and limitations.",
+          "In Brazil, criticism of liberalism was linked to slavery and political exclusion; in the 20th century, the debate shifted to the role of the state and social rights. The 1988 Constitution represents a point of convergence and tension between individual freedoms and social rights, rather than a victory for one side."
+        ],
+        "question": "What does liberalism fail to consider, according to its critics?",
+        "bridge": "Beyond criticism, liberalism engages in dialogue with other traditions.",
+        "gap": "Only one type of debate follows the pattern of defense → criticism → response → limitations; the Brazilian case was included as context, but Burke, Marx, Polanyi, and communitarians still lack documented responses.",
+        "review": {
+          "question": "Why is Berlin’s criticism of positive liberty an internal critique within liberalism, rather than merely an external one?",
+          "answer": "Because Berlin recognizes positive liberty as part of the tradition, but he points out the risk that an ideal of autonomy may justify coercion; the criticism stems from liberal values themselves.",
+          "rationale": "Consider an objection that arises from liberal values themselves.",
+          "revisit": [
+            {
+              "entityId": "person-john-stuart-mill",
+              "why": "Examine Mill to understand how Berlin reinterprets the issue of individual liberty."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "debate",
+            "topics": [
+              {
+                "id": "debate-liberty-concepts",
+                "title": "Negative or positive liberty",
+                "scope": "A conceptual debate within liberal political theory and its counterparts, involving Berlin and Taylor. The positions are presented as attributed views; no judgment is given regarding which conception is correct.",
+                "defence": {
+                  "id": "defence-liberty-negative",
+                  "title": "Berlin: an area free from interference",
+                  "kicker": "An attributed defense",
+                  "summary": "Negative liberty refers to the absence of obstacles imposed by others, whereas positive liberty involves self-control.",
+                  "paragraphs": [
+                    "In Dois conceitos de liberdade (1958), Berlin distinguishes between two questions: what is the realm in which one can act without interference, and who or what controls one’s actions. He views the answer to the second question, namely self-mastery, as posing a risk—dividing a person into a \"superior\" self and an \"inferior\" self could allow others to coerce that person in the name of what they claim to be their true interests.",
+                    "An evaluation should separate this conceptual distinction from the political warning Berlin offered in the context of the Cold War, as recorded by encyclopedias."
+                  ]
+                },
+                "criticism": {
+                  "id": "criticism-liberty-exercise",
+                  "title": "Taylor: freedom is also exercise",
+                  "kicker": "Attributed criticism",
+                  "summary": "Having open opportunities is not sufficient; true freedom involves effectively directing one’s own life.",
+                  "paragraphs": [
+                    "In What’s Wrong with Negative Liberty (1979), Charles Taylor contrasts a \"concept of opportunity,\" which focuses on what a person can do, with a \"concept of exercise,\" which emphasizes acting according to one’s own choices. In his view, the negative version of liberty overlooks this second dimension.",
+                    "How to criticize rigorously: identify which premise is being challenged (what constitutes an obstacle and whether internal obstacles count) rather than reducing Berlin’s position to a defense of an unregulated market."
+                  ]
+                },
+                "response": {
+                  "id": "response-liberty-triadic",
+                  "title": "A concept, different interpretations",
+                  "kicker": "Documented response",
+                  "summary": "For MacCallum and subsequent readers, the two positions differ in how they interpret the same concept.",
+                  "paragraphs": [
+                    "The encyclopedia records Gerald MacCallum’s proposal: freedom is always that of an agent, free from certain obstacles, to do or be something. In this view, positivists and negativists disagree over what counts as an agent, an obstacle, and an end, rather than over two opposing concepts.",
+                    "Eric Nelson (2005) further argues that authors classified as positivists also defined freedom as the absence of constraints. A direct reply from Berlin to Taylor is not presented here, as it was not included in this discussion."
+                  ]
+                },
+                "limits": {
+                  "id": "limits-liberty-concepts",
+                  "title": "Concepts do not measure outcomes",
+                  "kicker": "Limitations and controversies",
+                  "summary": "The debate organizes arguments but does not determine which institutions generate the most freedom.",
+                  "paragraphs": [
+                    "The discussion is conceptual in nature. Evaluating specific policies such as taxation, welfare, and regulation requires specific empirical evidence, which this approach does not provide.",
+                    "There is also a third position, republican in orientation (Pettit, Skinner), which defines freedom as the absence of domination. Encyclopedic sources indicate that it remains uncertain whether this constitutes a distinct third concept."
+                  ]
+                }
+              }
+            ]
+          },
+          {
+            "index": 1,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "lib-critic-burke",
+                "title": "Tradition versus abstraction",
+                "kicker": "Burke's Critique · 1790",
+                "summary": "Abstract rights overlook inherited institutions and customs that make liberty possible.",
+                "paragraphs": [
+                  "In his Reflections on the Revolution in France, Burke criticizes the attempt to reconstruct society based on rational principles and universal rights."
+                ]
+              },
+              {
+                "id": "lib-critic-marx",
+                "title": "Formal liberty and human emancipation",
+                "kicker": "Marx's Critique · 1844",
+                "summary": "Liberal rights emancipate citizens but leave the inequality in civil society intact.",
+                "paragraphs": [
+                  "Marx distinguishes between political emancipation and human emancipation, viewing human rights as a means of protecting the selfish individual separated from the community. This critique predates the subsequent debate between liberalism and socialism."
+                ]
+              },
+              {
+                "id": "lib-critic-polanyi",
+                "title": "The self-regulating market as an utopia",
+                "kicker": "Polanyi’s critique · 1944",
+                "summary": "Transforming labor, land, and money into commodities triggers protective reactions from society.",
+                "paragraphs": [
+                  "In The Great Transformation, Polanyi argues that the self-regulating market of the 19th century never existed without state intervention and gave rise to social countermovements."
+                ]
+              },
+              {
+                "id": "lib-critic-communitarian",
+                "title": "The rootless individual",
+                "kicker": "Communitarian critique · 1980s",
+                "summary": "Liberalism assumes the existence of an individual prior to communities and the values that define him.",
+                "paragraphs": [
+                  "Authors such as Michael Sandel, Alasdair MacIntyre, Charles Taylor, and Michael Walzer criticized the liberal conception of the individual and state neutrality; liberals responded by distinguishing between political theory and metaphysics."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conexoes",
+        "title": "Collection: records, networks, and images",
+        "kicker": "Connections with other traditions",
+        "narrative": [
+          "Liberalism is defined in relation to conservatism, socialism, and republicanism. It shares with them questions regarding freedom, order, and equality, but approaches them in distinct ways.",
+          "The archive network includes discovery records; relationships with other traditions have not yet been documented with sources.",
+          "In Brazil, liberalism is linked to trabalhismo and social democracy through debates over social rights and the limits of the state. The 1988 Constitution represents the point where these ideological frameworks intersect and clash."
+        ],
+        "question": "Which individuals, works, and traditions is liberalism associated with?",
+        "bridge": "Before examining the sources, here is a guide for continuing independent research.",
+        "gap": "Relationships with other traditions such as conservatism, socialism, and republicanism have not yet been documented with sources; the archive below is intended for discovery purposes. The Brazilian case is included as context rather than as a specific historical focal point.",
+        "review": {
+          "question": "What distinguishes liberalism from republicanism, conservatism, and socialism?",
+          "answer": "They exchange questions regarding freedom, order, and equality, but disagree on topics such as consent, the market, tradition, and intervention; such comparison should not turn dialogue into fusion.",
+          "rationale": "Compare traditions based on their responses, rather than on labels.",
+          "revisit": [
+            {
+              "entityId": "ideology-classical-liberalism",
+              "why": "Recourse to classical liberalism allows for comparing its responses with those of republicanism and socialism."
+            }
+          ]
+        },
+        "blocks": []
+      },
+      {
+        "id": "leituras",
+        "title": "Reading guide",
+        "kicker": "Reading plan",
+        "narrative": [
+          "Translating and comparing English, French, and Scottish authors from the 17th to the 19th century requires careful attention to the institutional vocabulary of each era: terms such as property, tolerance, interest, and representation do not carry exactly the same meanings in the works of Locke, Montesquieu, and Mill.",
+          "Primary texts provide access to the original arguments regarding consent and the limits of power; introductions and comparative studies place the debate between classical liberalism, social liberalism, and contemporary liberalism within its historical context.",
+          "When examining their reception in Brazil, comparing European treatises with constitutional drafts and political speeches from the 19th and 20th centuries helps to assess the extent and limitations of these ideas in societies characterized by strict hierarchies."
+        ],
+        "question": "Where should one begin reading about liberals and their critics?",
+        "bridge": "To examine each argument in detail, one should return to the primary sources cited in this reading.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "reading-path",
+            "works": [
+              {
+                "title": "Second treatise on government",
+                "author": "John Locke",
+                "edition": "London: Awnsham Churchill, 1689",
+                "theme": "State and rights",
+                "why": "Consent, property, and the right of resistance expressed in straightforward language."
+              },
+              {
+                "title": "On liberty",
+                "author": "John Stuart Mill",
+                "edition": "London: John W. Parker and Son, 1859",
+                "theme": "Individual liberty",
+                "why": "The harm principle and the protection of freedom of expression."
+              },
+              {
+                "title": "Liberalism: A Very Short Introduction",
+                "author": "Michael Freeden",
+                "edition": "Oxford University Press, 2015",
+                "theme": "Panorama",
+                "why": "Brief map of the various strands and factions within liberalism."
+              },
+              {
+                "title": "The spirit of the laws",
+                "author": "Montesquieu",
+                "edition": "Geneva: Barrillot & fils, 1748",
+                "theme": "Institutions",
+                "why": "Separation of powers and the relationship between laws, climate, and customs."
+              },
+              {
+                "title": "The Wealth of Nations (Books I and IV)",
+                "author": "Adam Smith",
+                "edition": "London: W. Strahan and T. Cadell, 1776",
+                "theme": "Economics",
+                "why": "Division of labor, market, and critique of mercantilism."
+              },
+              {
+                "title": "Democracy in the Americas",
+                "author": "Alexis de Tocqueville",
+                "edition": "Paris: Gosselin, 1835 and 1840",
+                "theme": "Democracy",
+                "why": "Equality, associations, and the tyranny of the majority as observed in the United States."
+              },
+              {
+                "title": "Two concepts of liberty",
+                "author": "Isaiah Berlin",
+                "edition": "Oxford: Clarendon Press, 1958",
+                "theme": "Political Philosophy",
+                "why": "The distinction between negative and positive liberty in a brief lecture."
+              },
+              {
+                "title": "The Road to Serfdom",
+                "author": "Friedrich Hayek",
+                "edition": "London: Routledge, 1944",
+                "theme": "Economics and the State",
+                "why": "Liberal criticism of economic planning in the post-war period."
+              },
+              {
+                "title": "A theory of justice",
+                "author": "John Rawls",
+                "edition": "Cambridge, MA: Harvard University Press, 1971",
+                "theme": "Justice",
+                "why": "The egalitarian liberalism: justice as equity."
+              },
+              {
+                "title": "The great transformation",
+                "author": "Karl Polanyi",
+                "edition": "New York: Farrar & Rinehart, 1944",
+                "theme": "Criticism",
+                "why": "The most influential critique of the self-regulating market."
+              },
+              {
+                "title": "Liberalism: The Life of an Idea",
+                "author": "Edmund Fawcett",
+                "edition": "Princeton University Press, 2014",
+                "theme": "History",
+                "why": "The history of liberalism as a political practice since the 19th century."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fontes",
+        "title": "Return to evidence",
+        "kicker": "Sources and Methodology",
+        "narrative": [
+          "Each chapter identifies the treaties, compendiums, and entries it relies on. In sections marked as partial, the text itself indicates which contemporary perspectives still require additional documentation.",
+          "The distinction between conceptual definition, institutional development, and normative controversy allows one to determine in each source what constitutes the authors’ original formulation and what results from subsequent interpretation.",
+          "The bibliography includes classical philosophical treatises, entries from academic encyclopedias, and references to documents on comparative constitutional experiences."
+        ],
+        "question": "How can one verify the content presented here?",
+        "blocks": []
+      }
+    ],
+    "edges": [
+      {
+        "id": "lib-edge-locke-classical",
+        "label": "Consent and Natural Rights",
+        "context": "The Second Treatise is regarded by scholarly literature as a foundational text of classical liberalism; labeling it simply as “liberalism” is a retrospective classification."
+      },
+      {
+        "id": "lib-edge-smith-classical",
+        "label": "Market and division of labor",
+        "context": "The Wealth of Nations became a key reference for liberal arguments in support of free trade, although Smith acknowledged important roles for the state."
+      },
+      {
+        "id": "lib-edge-montesquieu-classical",
+        "label": "Separation of powers",
+        "context": "The advocacy for the distribution of powers as a safeguard for political freedom was integrated into liberal constitutionalism."
+      },
+      {
+        "id": "lib-edge-mill-social",
+        "label": "Bridge to social liberalism",
+        "context": "Mill advocated for individual freedom and, in later writings, for social reforms; his role as a precursor to liberalism is a widely held but not universally accepted interpretation."
+      },
+      {
+        "id": "lib-edge-social-classical",
+        "label": "Effective freedom requires certain conditions.",
+        "context": "The new liberalism of the late 19th century criticized laissez-faire and advocated for state intervention to achieve effective freedom."
+      },
+      {
+        "id": "lib-edge-hayek-neoliberal",
+        "label": "Market order versus planning.",
+        "context": "Hayek is associated with neoliberalism due to his criticism of planning and his founding of the Mont Pelerin Society; this label is primarily used by his critics."
+      },
+      {
+        "id": "lib-edge-neoliberal-social",
+        "label": "Criticism of the welfare state",
+        "context": "Authors associated with neoliberalism challenged the expansion of post-war social welfare programs and economic planning."
+      },
+      {
+        "id": "lib-edge-marx-liberalism",
+        "label": "Human rights as bourgeois rights",
+        "context": "In On the Jewish Question, Marx distinguishes between political emancipation and human emancipation, criticizing liberal rights as rights of the individual separated from the community."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-24",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1B",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

@@ -78,6 +78,52 @@ describe('ContentRepository generated assets', () => {
     expect(reads.filter((path) => path === enPackKey)).toHaveLength(1);
   });
 
+  it('loads only the owning collection shard for an EN entity and skips monolithic fallback when a sharded collection has no EN pack', async () => {
+    const repository = TestBed.inject(ContentRepository);
+    await firstValueFrom(repository.loadReadingGraph());
+    const enLocales = contentManifestFixture.locales?.en;
+    const monolithicKey = enLocales?.entities ? `c/${enLocales.entities.sha256}.json` : null;
+    const entityShards: Readonly<Record<string, { sha256: string } | undefined>> =
+      enLocales?.entityShards ?? {};
+    const trabalismoSha = entityShards['atlas-trabalhismo']?.sha256;
+    const constitutionalSha = entityShards['atlas-constitutional-contexts']?.sha256;
+    expect(monolithicKey).toBeTruthy();
+    expect(trabalismoSha).toBeTruthy();
+    expect(constitutionalSha).toBeTruthy();
+    const trabalismoKey = `c/${trabalismoSha}.json`;
+    const constitutionalKey = `c/${constitutionalSha}.json`;
+
+    reads.length = 0;
+    expect(
+      await repository.loadLocaleEntity('pt-BR', 'wiki-ideologia-trabalhismo-brasileiro'),
+    ).toBeNull();
+    expect(reads).toEqual([]);
+
+    const pack = await repository.loadLocaleEntity('en', 'wiki-ideologia-trabalhismo-brasileiro');
+    expect(pack?.entries['wiki-ideologia-trabalhismo-brasileiro']?.text.title).toBeTruthy();
+    expect(
+      repository.entityTranslations('wiki-ideologia-trabalhismo-brasileiro', 'en')[0]?.locale,
+    ).toBe('en');
+    expect(reads).toContain(trabalismoKey);
+    expect(reads).not.toContain(monolithicKey);
+    expect(reads).not.toContain(constitutionalKey);
+
+    // Cached shard triggers no extra read.
+    await repository.loadLocaleEntity('en', 'wiki-ideologia-trabalhismo-brasileiro');
+    expect(reads.filter((path) => path === trabalismoKey)).toHaveLength(1);
+
+    // Untranslated collection with `entityShards` present returns null without downloading the monolithic pack.
+    const untranslatedAtlas = methodologyKnowledgeGraph.atlases.find(
+      (atlas) => !entityShards[atlas.id] && atlas.entities.length > 0,
+    );
+    expect(untranslatedAtlas).toBeTruthy();
+    const untranslatedEntity = untranslatedAtlas!.entities[0];
+    const readCountBefore = reads.length;
+    expect(await repository.loadLocaleEntity('en', untranslatedEntity.id)).toBeNull();
+    expect(reads).toHaveLength(readCountBefore);
+    expect(reads).not.toContain(monolithicKey);
+  });
+
   it('loads only the network projection and layouts for the full-screen network', async () => {
     const repository = TestBed.inject(ContentRepository);
     await firstValueFrom(repository.loadNetworkGraph());

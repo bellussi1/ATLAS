@@ -11,24 +11,20 @@ const isPending = (status) => status === 'pending' || status === 'draft';
 export function auditReviewSeals({ graph = { atlases: [] }, translations = [], readings = [] }) {
   const issues = [];
   for (const entry of translations) {
+    const target =
+      entry.entityId ?? entry.itineraryId ?? entry.readingId ?? entry.slug ?? 'desconhecido';
     const review = entry.review;
     if (!review) {
-      issues.push(`Tradução ${entry.entityId}:${entry.locale} sem registro de revisão.`);
+      issues.push(`Tradução ${target}:${entry.locale} sem registro de revisão.`);
       continue;
     }
     if (review.status !== 'approved') continue;
     if (!review.reviewer || !review.reviewedAt || !review.reference)
-      issues.push(
-        `Tradução ${entry.entityId}:${entry.locale} aprovada sem revisor, data ou referência.`,
-      );
+      issues.push(`Tradução ${target}:${entry.locale} aprovada sem revisor, data ou referência.`);
     if (review.method === 'assistant' && !AI_MARKER.test(review.note ?? ''))
-      issues.push(
-        `Tradução ${entry.entityId}:${entry.locale} assistida por IA sem marca de IA na nota.`,
-      );
+      issues.push(`Tradução ${target}:${entry.locale} assistida por IA sem marca de IA na nota.`);
     if (review.method === 'human' && AI_REVIEWER.test(review.reviewer))
-      issues.push(
-        `Tradução ${entry.entityId}:${entry.locale} declarada humana, mas o revisor é de IA.`,
-      );
+      issues.push(`Tradução ${target}:${entry.locale} declarada humana, mas o revisor é de IA.`);
   }
   for (const atlas of graph.atlases ?? []) {
     for (const review of atlas.reviews ?? []) {

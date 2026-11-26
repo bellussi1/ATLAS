@@ -338,6 +338,32 @@ def test_claim_expansion_drops_duplicates_and_ungrounded_sources() -> None:
     assert irrelevant == []
     assert dropped_irrelevant == 1
 
+    # Quando o título do artigo-fonte já corresponde à entidade, aceita citação com sobrenome/pronome.
+    canonical, dropped_canonical = validate_claims(
+        {
+            "claims": [
+                {
+                    "text": "Friedrich Hayek argumentou que a ordem espontânea emerge sem planejamento central.",
+                    "quote": "Hayek defendeu a ordem espontânea como fundamento das instituições livres.",
+                    "classification": "documented-fact",
+                    "source_url": "https://pt.wikipedia.org/wiki/Friedrich_Hayek",
+                }
+            ]
+        },
+        allowed_urls={"https://pt.wikipedia.org/wiki/Friedrich_Hayek"},
+        unit_by_url={
+            "https://pt.wikipedia.org/wiki/Friedrich_Hayek": {
+                "title": "Friedrich Hayek",
+                "section": "Pensamento",
+                "text": "Hayek defendeu a ordem espontânea como fundamento das instituições livres.",
+            }
+        },
+        existing_claims=[],
+        entity_terms=["Friedrich Hayek"],
+    )
+    assert len(canonical) == 1
+    assert dropped_canonical == 0
+
 
 def test_relation_pattern_queue_requires_verb_between_titles_and_keeps_direction(tmp_path) -> None:
     bundle = {
@@ -407,3 +433,118 @@ def test_relation_pattern_queue_requires_verb_between_titles_and_keeps_direction
     assert item["relation"]["direction"] == "b->a"
     assert item["confidence"] in {"lexical-pattern", "lexical-pattern-conflict"}
     assert item["ok"] is None
+
+
+def test_expand_claims_supports_include_zero_claims_and_open_reuse_only(tmp_path, monkeypatch) -> None:
+    import json
+    from types import SimpleNamespace
+
+    from atlas_rag.ingest import claim_expansion as ce
+
+    queue_path = tmp_path / "lacunas.json"
+    queue_path.write_text(
+        json.dumps(
+            {
+                "items": [
+                    {
+                        "id": "gap-0",
+                        "entityId": "person-caio",
+                        "entitySlug": "caio-prado-junior",
+                        "topic": "Caio Prado Júnior",
+                        "kind": "person",
+                        "query": "Caio Prado Júnior historiador brasileiro",
+                        "queueMode": "fonte",
+                        "claims": 0,
+                        "score": 90,
+                        "reasons": ["sem_afirmacao", "sem_fonte"],
+                    }
+                ]
+            }
+        ),
+        encoding="utf-8",
+    )
+    idx_dir = tmp_path / "index"
+    claim_idx = LocalVectorIndex(
+        name="claim_raw",
+        vectors=np.zeros((0, 2), dtype=np.float32),
+        units=[],
+        manifest={},
+    )
+    claim_idx.save(idx_dir)
+    ref_unit = _unit(
+        "fc-ref",
+        "firecrawl::ref",
+        "Fonte Fechada",
+        "Caio Prado Júnior publicou Formação do Brasil Contemporâneo em 1942.",
+        "https://ref.example/caio",
+    )
+    ref_unit = RetrievalUnit(**{**ref_unit.__dict__, "metadata": {"usagePolicy": "reference-only"}})
+    open_unit = _unit(
+        "fc-open",
+        "firecrawl::open",
+        "Wikipédia",
+        "Caio Prado Júnior foi um historiador e pensador marxista brasileiro.",
+        "https://pt.wikipedia.org/wiki/Caio_Prado_Junior",
+    )
+    open_unit = RetrievalUnit(
+        **{
+            **open_unit.__dict__,
+            "metadata": {"usagePolicy": "open-reuse", "license": "CC BY-SA 4.0"},
+        }
+    )
+    fc_idx = LocalVectorIndex(
+        name="firecrawl_corpus",
+        vectors=np.array([[1.0, 0.0], [0.9, 0.1]], dtype=np.float32),
+        units=[ref_unit, open_unit],
+        manifest={},
+    )
+    fc_idx.save(idx_dir)
+
+    class FakeEmbedder:
+        def encode_texts(self, texts, batch_size=16):
+            vecs = np.tile(np.array([[1.0, 0.0]], dtype=np.float32), (len(texts), 1))
+            return vecs, SimpleNamespace(elapsed_seconds=0.01, device="cpu")
+
+        def unload(self):
+            pass
+
+    monkeypatch.setattr(ce, "unload_ollama_gpu", lambda: None)
+    monkeypatch.setattr(ce, "BgeM3Embedder", FakeEmbedder)
+    monkeypatch.setattr(
+        ce,
+        "call_ollama_json",
+        lambda prompt, model: {
+            "claims": [
+                {
+                    "text": "Caio Prado Júnior atuou como historiador e pensador marxista brasileiro.",
+                    "quote": "Caio Prado Júnior foi um historiador e pensador marxista brasileiro.",
+                    "classification": "historiographical-interpretation",
+                    "source_url": "https://pt.wikipedia.org/wiki/Caio_Prado_Junior",
+                }
+            ]
+        },
+    )
+
+    drafts_dir = tmp_path / "drafts"
+    without_zero = ce.expand_claims_with_ollama(
+        max_entities=5,
+        include_zero_claims=False,
+        queue_path=queue_path,
+        drafts_dir=drafts_dir,
+        base_index_dir=idx_dir,
+    )
+    assert without_zero["generated_now"] == 0
+
+    with_zero = ce.expand_claims_with_ollama(
+        max_entities=5,
+        include_zero_claims=True,
+        open_reuse_only=True,
+        queue_path=queue_path,
+        drafts_dir=drafts_dir,
+        base_index_dir=idx_dir,
+    )
+    assert with_zero["generated_now"] == 1
+    saved = json.loads((drafts_dir / "caio-prado-junior.json").read_text(encoding="utf-8"))
+    assert len(saved["claims"]) == 1
+    assert saved["claims"][0]["classification"] == "interpretation"
+    assert saved["claims"][0]["usagePolicy"] == "open-reuse"

@@ -9,7 +9,11 @@
   "summary": "Stalinismo é o nome dado à ideologia e às políticas implementadas por Josef Stalin na União Soviética entre 1927 e 1953 e em Estados satélites soviéticos entre 1944 e 1953. O termo abrange a industrialização acelerada, a coletivização forçada, o culto de personalidade, a repressão em massa e a subordinação dos partidos comunistas estrangeiros ao Partido Comunista da União Soviética. Após a morte de Stalin, a desestalinização iniciada por Khrushchov reduziu a influência dessa ideologia.",
   "published": false,
   "atlasId": "atlas-stalinismo",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-16" },
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-16"
+  },
   "identity": {
     "accent": "teal",
     "palette": "marx",
@@ -17,7 +21,9 @@
     "keyVisualization": "timeline"
   },
   "portrait": null,
-  "poster": { "figures": [] },
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
@@ -223,7 +229,9 @@
           "type": "entities",
           "entityIds": ["wiki-topic-stalinismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-stalinismo": "Nomes alternativos: Estalinismo, Stalinism." }
+          "notes": {
+            "wiki-topic-stalinismo": "Nomes alternativos: Estalinismo, Stalinism."
+          }
         },
         {
           "type": "entities",
@@ -321,10 +329,26 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "ep-stal-1924", "start": 1924, "end": 1928 },
-            { "itemId": "ep-stal-1932", "start": 1932, "end": 1933 },
-            { "itemId": "ep-stal-1936", "start": 1936, "end": 1938 },
-            { "itemId": "marco-1", "start": 1956, "end": 1956 }
+            {
+              "itemId": "ep-stal-1924",
+              "start": 1924,
+              "end": 1928
+            },
+            {
+              "itemId": "ep-stal-1932",
+              "start": 1932,
+              "end": 1933
+            },
+            {
+              "itemId": "ep-stal-1936",
+              "start": 1936,
+              "end": 1938
+            },
+            {
+              "itemId": "marco-1",
+              "start": 1956,
+              "end": 1956
+            }
           ],
           "entityIds": ["wiki-topic-stalinismo"],
           "markerIds": [],
@@ -624,7 +648,10 @@
       "coverage": "complete",
       "layout": "graph",
       "blocks": [
-        { "type": "atlas", "rootEntityId": "wiki-topic-stalinismo" },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-stalinismo"
+        },
         {
           "type": "entities",
           "entityIds": [
@@ -678,7 +705,17 @@
               "theme": "Crítica marxista de oposição à burocracia soviética e à consolidação stalinista",
               "why": "Texto clássico que formula a interpretação trotskista da degeneração burocrática do Estado operário.",
               "kind": "primária",
-              "entityId": "person-leon-trotsky"
+              "entityId": "person-leon-trotsky",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A revolução traída: o que é e para onde vai a URSS",
+                "publisher": "Editora Sundermann",
+                "translator": "Henrique Canary, Paula Maffei e Rodrigo Ricupero",
+                "year": "2005",
+                "sourceUrl": "https://www.travessa.com.br/a-revolucao-traida-o-que-e-e-para-onde-vai-a-urss/artigo/e4de30c1-5e00-466f-a04c-5319c01d62c7",
+                "sourceLabel": "Livraria da Travessa (Editora Sundermann)",
+                "review": "assistant"
+              }
             },
             {
               "title": "Stalin: o século soviético",
@@ -689,7 +726,17 @@
               "theme": "Burocracia estatal, camponeses, industrialização e dinâmica de poder na URSS",
               "why": "Analisa a relação estrutural entre sociedade agrária, máquina burocrática e autocracia pessoal.",
               "kind": "estudo",
-              "entityId": "person-joseph-stalin"
+              "entityId": "person-joseph-stalin",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O século soviético: da revolução de 1917 ao colapso da URSS",
+                "publisher": "Editora Record",
+                "translator": "Silvia de Souza Costa",
+                "year": "2007",
+                "sourceUrl": "https://www.travessa.com.br/o-seculo-sovietico-da-revolucao-de-1917-ao-colapso-da-urss/artigo/c04b4a97-869c-470a-8a70-c032264418f0",
+                "sourceLabel": "Livraria da Travessa (Editora Record)",
+                "review": "assistant"
+              }
             },
             {
               "title": "Arquipélago Gulag",
@@ -700,7 +747,17 @@
               "theme": "Memória literária e documental do sistema prisional e de trabalho forçado soviético",
               "why": "Marco histórico na denúncia internacional da amplitude repressiva dos campos de trabalho na URSS.",
               "kind": "crítica",
-              "entityId": "wiki-topic-gulag"
+              "entityId": "wiki-topic-gulag",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Arquipélago Gulag",
+                "publisher": "Carambaia",
+                "translator": "Lucas Simone",
+                "year": "2019",
+                "sourceUrl": "https://carambaia.com.br/arquipelago-gulag.html",
+                "sourceLabel": "Editora Carambaia",
+                "review": "assistant"
+              }
             },
             {
               "title": "A Revolução Russa",
@@ -711,7 +768,17 @@
               "theme": "Síntese histórica de 1917 ao Grande Expurgo dos anos 1930",
               "why": "Introdução concisa para acompanhar a passagem da crise revolucionária para a institucionalização stalinista.",
               "kind": "introdução",
-              "entityId": "event-russian-revolution"
+              "entityId": "event-russian-revolution",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A Revolução Russa",
+                "publisher": "Todavia",
+                "translator": "José Geraldo Couto",
+                "year": "2017",
+                "sourceUrl": "https://todavialivros.com.br/livros/a-revolucao-russa",
+                "sourceLabel": "Editora Todavia",
+                "review": "assistant"
+              }
             }
           ]
         }

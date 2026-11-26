@@ -301,6 +301,7 @@ export function collectLocaleResources(locales) {
   for (const pack of Object.values(locales)) {
     if (!pack) continue;
     if (pack.entities) resources.push(pack.entities);
+    if (pack.entityShards) resources.push(...Object.values(pack.entityShards));
     if (pack.readings) resources.push(...Object.values(pack.readings));
     if (pack.itineraries) resources.push(pack.itineraries);
     if (pack.search) resources.push(pack.search);
@@ -316,6 +317,13 @@ export function serializeLocalePointers(locales) {
     if (!pack) continue;
     const entry = {
       ...(pack.entities ? { entities: pick(pack.entities) } : {}),
+      ...(pack.entityShards && Object.keys(pack.entityShards).length
+        ? {
+            entityShards: Object.fromEntries(
+              Object.entries(pack.entityShards).map(([shard, resource]) => [shard, pick(resource)]),
+            ),
+          }
+        : {}),
       ...(pack.readings && Object.keys(pack.readings).length
         ? {
             readings: Object.fromEntries(

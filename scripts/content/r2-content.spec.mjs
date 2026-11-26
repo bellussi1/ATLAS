@@ -8,10 +8,12 @@ import { gunzipSync } from 'node:zlib';
 import {
   assertPublicBucket,
   buildPointer,
+  collectLocaleResources,
   loadR2Config,
   mediaContentType,
   parseEnvFile,
   parsePointer,
+  serializeLocalePointers,
   sha256Hex,
   signRequest,
   verifyBytes,
@@ -229,4 +231,45 @@ test('putImmutable with skipHead skips HEAD and uploads compressed payload direc
   assert.deepEqual(methods, ['PUT']);
   assert.equal(putInit.headers['content-encoding'], 'gzip');
   assert.equal(gunzipSync(putInit.body).toString(), '{"skip":true}');
+});
+
+test('collectLocaleResources and serializeLocalePointers preserve entityShards without altering digests', () => {
+  const shardADigest = expected.sha256;
+  const shardBPayload = Buffer.from('{"shard":"b"}\n');
+  const shardBDigest = sha256Hex(shardBPayload);
+  const shardA = { file: `locale-en-entity-shard-a.${shardADigest}.json`, ...expected };
+  const shardB = {
+    file: `locale-en-entity-shard-b.${shardBDigest}.json`,
+    sha256: shardBDigest,
+    bytes: shardBPayload.byteLength,
+  };
+  const locales = {
+    en: {
+      entities: { file: `locale-en-entities.${expected.sha256}.json`, ...expected },
+      entityShards: { 'atlas-a': shardA, 'atlas-b': shardB },
+    },
+  };
+  assert.deepEqual(
+    collectLocaleResources(locales).map((item) => item.sha256),
+    [expected.sha256, shardA.sha256, shardB.sha256],
+  );
+  const serialized = serializeLocalePointers(locales);
+  assert.deepEqual(serialized, {
+    en: {
+      entities: { sha256: expected.sha256, bytes: expected.bytes },
+      entityShards: {
+        'atlas-a': { sha256: shardA.sha256, bytes: shardA.bytes },
+        'atlas-b': { sha256: shardB.sha256, bytes: shardB.bytes },
+      },
+    },
+  });
+  const pointer = buildPointer({
+    baseUrl: 'https://pub.example.test',
+    release: expected.sha256,
+    manifest: expected,
+    locales,
+    artifacts: [{ file: `search.${expected.sha256}.json`, ...expected }],
+    media: [],
+  });
+  assert.deepEqual(parsePointer(JSON.stringify(pointer)).locales, serialized);
 });

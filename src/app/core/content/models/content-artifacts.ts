@@ -18,7 +18,12 @@ import {
   scopeSchema,
   temporalExtentSchema,
 } from './content-schema';
-import { contentTranslationSchema, type LocaleEntitiesPack } from './content-translation';
+import {
+  contentTranslationSchema,
+  type LocaleEntitiesPack,
+  type LocaleItinerariesPack,
+  type LocaleReadingPack,
+} from './content-translation';
 import { explorationLayoutSchema } from './exploration-layout';
 
 const resourceSchema = z.object({
@@ -30,6 +35,7 @@ const networkIdentifier = z.string().regex(/^[a-z][a-z0-9-]*$/);
 const networkSlug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
 const localeManifestPackSchema = z.object({
   entities: resourceSchema.optional(),
+  entityShards: z.record(networkIdentifier, resourceSchema).optional(),
   readings: z.record(networkSlug, resourceSchema).optional(),
   itineraries: resourceSchema.optional(),
   search: resourceSchema.optional(),
@@ -315,5 +321,17 @@ export interface ContentPackage {
   /** Present when the release carries verified itineraries. */
   itineraries?: Readonly<Record<string, unknown>>;
   /** Optional on-demand locale packs bundled in test fixtures. */
-  locales?: Readonly<Partial<Record<'en', { entities?: LocaleEntitiesPack }>>>;
+  locales?: Readonly<
+    Partial<
+      Record<
+        'en',
+        {
+          entities?: LocaleEntitiesPack;
+          entityShards?: Readonly<Record<string, LocaleEntitiesPack>>;
+          itineraries?: LocaleItinerariesPack;
+          readings?: Readonly<Record<string, LocaleReadingPack>>;
+        }
+      >
+    >
+  >;
 }

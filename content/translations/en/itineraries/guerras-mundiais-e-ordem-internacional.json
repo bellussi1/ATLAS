@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "guerras-mundiais-e-ordem-internacional",
+  "itineraryId": "itinerary-guerras-mundiais-e-ordem-internacional",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.2.0",
+  "sourceDigest": "aa740408c8b8516207bac3bd7eedc0ed209fe7f7dee82224011469e2bee75d4b",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "World Wars and the International Order: From the League of Nations to the UN and the Cold War",
+    "question": "How did world wars shape the development of the international order, from the League of Nations to the Cold War?",
+    "deck": "This itinerary explores the journey toward global peace and security, from the failure of the League of Nations to the creation of the UN and the emergence of the Cold War.",
+    "summary": "This course analyzes the evolution of the international order following the two world wars, highlighting the institutions, ideologies, and events that defined this period.",
+    "stops": [
+      {
+        "id": "wiki-topic-sociedade-das-nacoes",
+        "title": "The League of Nations: An Initial Attempt",
+        "reason": "The League of Nations was the first international organization established to prevent wars. This entry provides insight into the aspirations and limitations of that era.",
+        "question": "What were the objectives of the League of Nations, and why did it fail to prevent World War II?",
+        "justification": "It introduces the theme of the pursuit of peace and international security following World War I."
+      },
+      {
+        "id": "wiki-topic-segunda-guerra-mundial",
+        "title": "World War II: A Global Catastrophe",
+        "reason": "World War II was a catastrophic event that exposed the flaws in the international order and led to the creation of the UN.",
+        "question": "What were the causes and consequences of World War II for the international order?",
+        "justification": "It provides the historical context that led to the establishment of the UN."
+      },
+      {
+        "id": "leitura-segunda-guerra",
+        "title": "World War II: Total War and a New Order",
+        "reason": "It summarizes military fronts, opposing regimes, the Holocaust, Brazilian participation in the FEB, and the geopolitical realignment that marked the post-1945 era.",
+        "question": "How did the experience of total war redefine sovereignty, human rights, and diplomatic structures?",
+        "justification": "It further explores this central event, linking the collapse of the Versailles system to the founding of the UN."
+      },
+      {
+        "id": "wiki-topic-organizacao-das-nacoes-unidas",
+        "title": "The United Nations: A New Hope",
+        "reason": "The UN was established after World War II with the goal of promoting international peace and security. This section examines its structure and functioning.",
+        "question": "How does the UN differ from the League of Nations, and what are its main challenges?",
+        "justification": "It explores the creation of the UN and its role in maintaining peace."
+      },
+      {
+        "id": "wiki-topic-conselho-de-seguranca-das-nacoes-unidas",
+        "title": "The Security Council: The Guardian of Peace?",
+        "reason": "The Security Council is the main body of the UN responsible for maintaining international peace and security. This section analyzes its operations and limitations.",
+        "question": "How does the UN Security Council function, and what are the challenges to its effectiveness?",
+        "justification": "It addresses the complexities of peacekeeping and the influence of great powers."
+      },
+      {
+        "id": "wiki-topic-guerra-fria",
+        "title": "The Cold War: A Divided World",
+        "reason": "The Cold War was a period of geopolitical tension between the United States and the Soviet Union. This section analyzes its causes, characteristics, and impact on the international order.",
+        "question": "How did the Cold War shape the international order, and what were its main consequences?",
+        "justification": "It concludes the discussion by examining the legacy of the Cold War and the emergence of new challenges for the international order."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ideologias-e-movimentos",
+        "title": "Ideologies and Social Movements",
+        "reason": "The rise of ideologies such as fascism and communism influenced the international order. This branch explores these movements and their impacts.",
+        "question": "How did ideologies and social movements influence the international order after World War I?",
+        "justification": "Exposes the influence of ideologies in the historical context."
+      },
+      {
+        "id": "o-papel-do-onu",
+        "title": "The Role of the UN in the Cold War",
+        "reason": "The UN played a crucial role in managing the Cold War, seeking to avoid conflicts and promote international cooperation. This branch explores this role.",
+        "question": "How did the UN deal with the challenges of the Cold War and what were its successes and failures?",
+        "justification": "Analyzes the UN's actions in a context of geopolitical tension.",
+        "exit": "Exit to the Cold War entry in the collection."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Explores the origins, fronts, Brazilian participation, and outcomes of the conflict from 1939 to 1945."
+      },
+      {
+        "reason": "Examines the ideology and structure of the regime that triggered the war in Europe."
+      },
+      {
+        "reason": "Provides further insight into the historical events discussed in the itinerary."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

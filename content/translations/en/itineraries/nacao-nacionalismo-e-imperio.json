@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "nacao-nacionalismo-e-imperio",
+  "itineraryId": "itinerary-nacao-nacionalismo-e-imperio",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.1.0",
+  "sourceDigest": "7537a699cad9f4619fb0a12055f781eb8ad38d3598fec7618197f80c8c2e38b4",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Nation, Nationalism, and Empire: A Study Guide",
+    "question": "How did the ideas of nation, nationalism, and empire shape global history?",
+    "deck": "This guide explores the complex relationship between nation, nationalism, and empire, from their origins to contemporary challenges such as decolonization and identity formation.",
+    "summary": "An overview of the formation of the nation-state, imperial expansion, and the independence movements that redrew the map of sovereignty.",
+    "stops": [
+      {
+        "id": "wiki-topic-estado-nacao",
+        "title": "The Concept of Nation-State",
+        "reason": "The nation-state is the foundation for understanding nations and nationalism. This entry defines the concept and its historical evolution.",
+        "question": "What are the essential characteristics of a nation-state?",
+        "justification": "This entry introduces the fundamental concept that underpins the topic."
+      },
+      {
+        "id": "wiki-topic-imperialismo",
+        "title": "The Empire and Colonial Expansion",
+        "reason": "Imperialism was an important driving force behind the formation of nations and the development of national identities. This section examines the causes and consequences of imperialism.",
+        "question": "How did imperialism shape the formation of nations and identities?",
+        "justification": "This section links the concept of the nation-state to the phenomenon of imperialism."
+      },
+      {
+        "id": "wiki-topic-colonialismo",
+        "title": "Colonial Experiences and Resistance",
+        "reason": "Colonialism had a profound impact on colonized societies, generating resistance movements and contributing to the formation of national identities.",
+        "question": "What were the impacts of colonialism on colonized societies?",
+        "justification": "This stop explores the consequences of imperialism in the formation of nations."
+      },
+      {
+        "id": "wiki-topic-dissolucao-da-uniao-sovietica",
+        "title": "Decolonization and the New World Order",
+        "reason": "The dissolution of the Soviet Union marked the end of the Cold War and the beginning of a new era of globalization and redefinition of national identities.",
+        "question": "How did decolonization and the collapse of the Soviet bloc affect the world order?",
+        "justification": "This entry connects the topic to contemporary events and the complexities of nation-building in the post-colonial world."
+      },
+      {
+        "id": "descolonizacao",
+        "title": "Decolonization and New Sovereignties",
+        "reason": "African and Asian independence movements redefined empire, nation, and sovereignty in the 20th century.",
+        "question": "How did decolonization reshape the international order?",
+        "justification": "It connects empire, nationalism, and self-determination without treating the Cold War as the sole cause."
+      },
+      {
+        "id": "grafo-nacao",
+        "title": "Nationalism and Self-Determination in a Network",
+        "reason": "The graph brings together states, empires, parties, and movements that contest the meaning of nation.",
+        "question": "Which connections in the collection help compare national projects?",
+        "justification": "It completes the exploration of the collection without establishing a single definition of nation."
+      }
+    ],
+    "branches": [
+      {
+        "id": "branch-nacionalismo-e-identidades",
+        "title": "Nationalism and Identities",
+        "reason": "To explore the various forms of nationalism and their influence on the formation of identities.",
+        "question": "How does nationalism shape individual and collective identities?",
+        "justification": "This branch delves into the relationship between the nation-state and nationalism."
+      },
+      {
+        "id": "branch-imperios-e-poder",
+        "title": "Empires and Power",
+        "reason": "Analyze the relationship between empires, power, and the construction of identities in different historical contexts.",
+        "question": "How do empires exert influence on the formation of nations and identities?",
+        "justification": "This branch explores the dynamics of power and the influence of empires.",
+        "exit": "true"
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Connect the topic to relevant historical events"
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

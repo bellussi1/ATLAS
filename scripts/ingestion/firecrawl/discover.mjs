@@ -243,36 +243,88 @@ export async function fetchPageInfo(lang, titles) {
   return pages;
 }
 
-export async function discoverCategoryMembers(lang, category, limit = 200) {
-  const host = WIKIPEDIA_LANGUAGES[lang]?.host;
-  if (!host) throw new Error(`Idioma de Wikipédia não suportado: ${lang}`);
-  const data = await queryWikipedia(host, {
-    action: 'query',
-    list: 'categorymembers',
-    cmtitle: category,
-    cmnamespace: '0',
-    cmlimit: String(Math.min(Math.max(limit, 1), 500)),
-  });
-  return (data.query?.categorymembers ?? [])
-    .map((member) => member.title)
-    .filter((title) => !isDisqualifiedTitle(title));
+async function paginateWikipediaList({
+  host,
+  baseParams,
+  limit,
+  continueKey,
+  extractTitles,
+  queryImpl = queryWikipedia,
+}) {
+  const seenCursors = new Set();
+  const seenTitles = new Set();
+  const titles = [];
+  let cursorToken = null;
+
+  while (titles.length < limit) {
+    const params = cursorToken ? { ...baseParams, [continueKey]: cursorToken } : baseParams;
+    const data = await queryImpl(host, params);
+    const batch = extractTitles(data);
+    if (!Array.isArray(batch) || batch.length === 0) break;
+
+    for (const rawTitle of batch) {
+      if (isDisqualifiedTitle(rawTitle) || seenTitles.has(rawTitle)) continue;
+      seenTitles.add(rawTitle);
+      titles.push(rawTitle);
+      if (titles.length >= limit) break;
+    }
+
+    const nextCursor = data?.continue?.[continueKey] ?? null;
+    if (!nextCursor || seenCursors.has(nextCursor)) break;
+    seenCursors.add(nextCursor);
+    cursorToken = nextCursor;
+  }
+
+  return titles;
 }
 
-export async function discoverLinkedArticles(lang, title, limit = 200) {
+export async function discoverCategoryMembers(
+  lang,
+  category,
+  limit = 200,
+  { queryImpl = queryWikipedia } = {},
+) {
   const host = WIKIPEDIA_LANGUAGES[lang]?.host;
   if (!host) throw new Error(`Idioma de Wikipédia não suportado: ${lang}`);
-  const data = await queryWikipedia(host, {
-    action: 'query',
-    prop: 'links',
-    titles: title,
-    plnamespace: '0',
-    pllimit: String(Math.min(Math.max(limit, 1), 500)),
-    redirects: '1',
+  return paginateWikipediaList({
+    host,
+    baseParams: {
+      action: 'query',
+      list: 'categorymembers',
+      cmtitle: category,
+      cmnamespace: '0',
+      cmlimit: String(Math.min(Math.max(limit, 1), 500)),
+    },
+    limit,
+    continueKey: 'cmcontinue',
+    extractTitles: (data) => (data.query?.categorymembers ?? []).map((member) => member.title),
+    queryImpl,
   });
-  const page = (data.query?.pages ?? [])[0];
-  return (page?.links ?? [])
-    .map((link) => link.title)
-    .filter((linkTitle) => !isDisqualifiedTitle(linkTitle));
+}
+
+export async function discoverLinkedArticles(
+  lang,
+  title,
+  limit = 200,
+  { queryImpl = queryWikipedia } = {},
+) {
+  const host = WIKIPEDIA_LANGUAGES[lang]?.host;
+  if (!host) throw new Error(`Idioma de Wikipédia não suportado: ${lang}`);
+  return paginateWikipediaList({
+    host,
+    baseParams: {
+      action: 'query',
+      prop: 'links',
+      titles: title,
+      plnamespace: '0',
+      pllimit: String(Math.min(Math.max(limit, 1), 500)),
+      redirects: '1',
+    },
+    limit,
+    continueKey: 'plcontinue',
+    extractTitles: (data) => ((data.query?.pages ?? [])[0]?.links ?? []).map((link) => link.title),
+    queryImpl,
+  });
 }
 
 /** Busca artigos por texto na Wikipédia (usado para lacunas do grafo). */

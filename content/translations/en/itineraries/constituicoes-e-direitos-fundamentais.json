@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "constituicoes-e-direitos-fundamentais",
+  "itineraryId": "itinerary-constituicoes-e-direitos-fundamentais",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "c8f6c41f00e04cb1bfee4aece49b6b4c94b7e5b9c8800f72ac022594a0e1a8d9",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Constitutions, Power Agreements, and Declarations of Rights",
+    "question": "How did the legal limitation of political power evolve from medieval estate privileges to universal declarations and Brazilian constitutions?",
+    "deck": "From the Magna Carta (1215) to Enlightenment contractualism, the Declaration of 1789, Brazil’s constitutions of 1824, 1891, and 1988, and the Universal Declaration of 1948, six key milestones trace the written constitutionalization of rights.",
+    "summary": "This overview examines primary documents in the public domain and official legislation to compare how various political agreements defined sovereignty, electoral citizenship, the separation of powers, and fundamental rights.",
+    "stops": [
+      {
+        "id": "carta-magna-1215",
+        "title": "Magna Carta (1215): Legislative Limits on the Crown",
+        "reason": "It examines the 1215 English document as a feudal agreement between King John and the barons, which conditioned extraordinary taxes on the consent of the council and established procedural safeguards for free men.",
+        "question": "Why was a 13th-century feudal agreement invoked centuries later as a precedent for due process of law?",
+        "justification": "It highlights the contrast between medieval legislative privileges and modern constitutions based on civic equality."
+      },
+      {
+        "id": "origens-contratualismo",
+        "title": "Contractualism and Modern Constitutionalism",
+        "reason": "It revisits the modern formulations of consent, separation of powers, and limited government within the liberal tradition, examining how the idea of contract replaced dynastic legitimacy.",
+        "question": "In what way did the social contract theory alter the basis of validity for fundamental laws?",
+        "justification": "It connects the normative framework to the theoretical tradition that inspired the 18th-century declarations."
+      },
+      {
+        "id": "declaracao-1789",
+        "title": "Declaration of the Rights of Man and of the Citizen (1789)",
+        "reason": "It analyzes the articles adopted by the French National Assembly in August 1789, which linked sovereignty to the nation, legal freedom to equal laws, and the separation of powers to the existence of a Constitution (Article 16).",
+        "question": "Why does Article 16 state that any society without guarantees of rights and a separation of powers does not possess a Constitution?",
+        "justification": "It establishes the conceptual framework for liberal declarations in 19th-century Europe and the Americas."
+      },
+      {
+        "id": "constituicao-imperio-1824",
+        "title": "Constitution of 1824 and the Moderating Power in Brazil",
+        "reason": "It examines how Brazil’s first constitutional charter combined a list of individual rights (Article 179) with censitary voting, an official religion, slavery, and a Moderating Power concentrated in the emperor (Article 98).",
+        "question": "How did the Constitution of the Empire reconcile liberal constitutional language with monarchical centralization?",
+        "justification": "It illustrates the tensions between the constitutional text, sovereignty, and social exclusion in the formation of the Brazilian State."
+      },
+      {
+        "id": "dudh-1948",
+        "title": "Universal Declaration of Human Rights (1948)",
+        "reason": "It examines UN General Assembly Resolution 217 A (III) of the post-war period, which universalized civil, political, economic, and social rights in the face of the totalitarian catastrophe.",
+        "question": "In what ways did the 1948 Declaration expand the scope of the liberal charters of the 18th century?",
+        "justification": "It incorporated economic, social, and international rights into the constitutional agenda of the 20th century."
+      },
+      {
+        "id": "rede-constituicao-1988",
+        "title": "Constitutional Network Surrounding the 1988 Charter",
+        "reason": "Displays in the graph the historical relationships between the 1988 Federal Constitution, its promulgation at the National Constituent Assembly, the democratic precedent set by the 1946 Charter, the contrast with AI-5 (1968), and the Universal Declaration of Human Rights (1948).",
+        "question": "What ruptures and continuities link the 1946 Charter, AI-5 (1968), and the 1948 Declaration to the text promulgated in October 1988?",
+        "justification": "Concludes by comparing the historical connections of the 1988 Charter within this body of work."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-contrato-social",
+        "title": "From Feudal Pact to General Will in Rousseau",
+        "reason": "Contrasts the aristocratic limitations on monarchical power with the formulation of inalienable popular sovereignty in The Social Contract (1762).",
+        "question": "Why did Rousseau conceive of the political pact as a transfer to the entire community rather than to a single ruler?",
+        "justification": "Explains the theoretical shift from estate-based guarantees to modern democratic sovereignty."
+      },
+      {
+        "id": "ramo-carta-1891",
+        "title": "Constitution of 1891: Federalism and Voting Restrictions",
+        "reason": "It covers the transition to a presidential federal republic, the separation of church and state, and the exclusion of illiterate individuals from voting under Article 70.",
+        "question": "What changes and exclusions characterized the constitutional transition from a unitary monarchy to the First Republic?",
+        "justification": "It documents the republican shift prior to the consolidation of individual and social rights in 1988."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "It encompasses all constitutions, declarations, and political treaties listed in this collection."
+      },
+      {
+        "reason": "It links constitutional assemblies, the Atlantic revolutions, and redemocratization processes."
+      },
+      {
+        "reason": "It explores theoretical concepts of sovereignty, the monopoly on force, and state legitimacy."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

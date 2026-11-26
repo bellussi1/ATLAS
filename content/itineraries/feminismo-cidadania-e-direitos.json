@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-feminismo-cidadania-e-direitos",
+  "slug": "feminismo-cidadania-e-direitos",
+  "kind": "conceitual",
+  "title": "Feminismo, sufrágio e cidadania: lutas por direitos civis e políticos",
+  "question": "Como as reivindicações feministas e sufragistas transformaram o conceito moderno de cidadania e direitos humanos?",
+  "deck": "Da crítica pioneira de Mary Wollstonecraft às campanhas pelo voto feminino e ao debate sobre igualdade substantiva na esfera pública contemporânea.",
+  "summary": "Este itinerário percorre a formulação filosófica dos direitos das mulheres na modernidade, as mobilizações pelo sufrágio universal entre os séculos XIX e XX, a ampliação jurídica dos direitos humanos e os conceitos de cidadania em rede no acervo.",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 13 a partir de verbetes publicados no grafo, Stanford Encyclopedia of Philosophy (Mary Wollstonecraft, Political Feminism e Human Rights) e documentação histórica brasileira (Companhia das Letras / TSE); aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "wollstonecraft-e-os-direitos",
+      "title": "Iluminismo e direitos das mulheres",
+      "reason": "Em 1792, Mary Wollstonecraft criticou a exclusão feminina nos projetos iluministas e revolucionários, reivindicando educação racional e cidadania jurídica para as mulheres.",
+      "question": "De que maneira Mary Wollstonecraft tensionou as promessas universais do Iluminismo e do primeiro liberalismo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "mary-wollstonecraft"
+      },
+      "justification": "Marco filosófico inicial da crítica feminista à cidadania restrita.",
+      "contextEntityId": "wiki-topic-mary-wollstonecraft",
+      "sourceIds": ["src-sep-wollstonecraft", "src-sep-feminism-political"]
+    },
+    {
+      "id": "sufragio-e-voto-feminino",
+      "title": "Campanhas sufragistas e voto universal",
+      "reason": "Entre meados do século XIX e as primeiras décadas do século XX, movimentos sufragistas pressionaram parlamentos e constituintes pela inclusão política das mulheres — conquista incorporada no Brasil pelo Código Eleitoral de 1932.",
+      "question": "Por que o direito ao voto se tornou eixo central de disputa entre democracias liberais e movimentos feministas?",
+      "destination": {
+        "type": "verbete",
+        "slug": "sufragio-universal"
+      },
+      "justification": "Acompanha a passagem da exclusão censitária e de gênero para o sufrágio ampliado.",
+      "contextEntityId": "wiki-topic-sufragio-universal",
+      "sourceIds": ["src-wiki-sufragio-feminino", "src-sep-feminism-political"]
+    },
+    {
+      "id": "feminismo-e-trabalhismo-liberalismo",
+      "title": "Debates entre igualdade formal e direitos sociais",
+      "reason": "O pensamento feminista dialogou criticamente com a tradição liberal clássica — que separava esfera pública masculina e esfera doméstica — e com movimentos socialistas sobre trabalho e reprodução social.",
+      "question": "Onde os debates feministas convergem e divergem da agenda clássica dos direitos individuais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo",
+        "anchor": "debates"
+      },
+      "justification": "Situa a crítica feminista em diálogo direto com as controvérsias do liberalismo.",
+      "sourceIds": ["src-sep-feminism-political", "src-sep-rights-human"]
+    },
+    {
+      "id": "cidadania-e-direitos-humanos",
+      "title": "Cidadania jurídica e tratados internacionais",
+      "reason": "No século XX, a igualdade de direitos entre homens e mulheres foi inscrita na Declaração Universal de 1948 e em convenções internacionais, abrindo disputas sobre efetividade social e violência de gênero.",
+      "question": "Como a agenda dos direitos humanos absorveu e ampliou as pautas de igualdade civil e política?",
+      "destination": {
+        "type": "verbete",
+        "slug": "direitos-humanos"
+      },
+      "justification": "Articula conquistas civis nacionais ao marco normativo internacional pós-1945.",
+      "contextEntityId": "wiki-topic-direitos-humanos",
+      "sourceIds": ["src-sep-rights-human", "src-wiki-sufragio-feminino"]
+    },
+    {
+      "id": "rede-do-feminismo-no-grafo",
+      "title": "Rede de conceitos e ativismo no grafo",
+      "reason": "O mapa relacional mostra conexões entre feminismo, ativismo, cidadania, sufrágio universal e movimentos democráticos contemporâneos.",
+      "question": "Quais atores, ideias e movimentos se articulam ao redor do conceito de feminismo no acervo?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-feminismo"
+      },
+      "justification": "Síntese visual das conexões históricas e conceituais do percurso.",
+      "sourceIds": ["src-sep-feminism-political", "src-wiki-feminismo"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-cidadania-republicana",
+      "fromStop": "sufragio-e-voto-feminino",
+      "title": "Cidadania e restrições republicanas",
+      "reason": "Contrastar a conquista do voto feminino com o histórico mais amplo de restrições civis e alfabetização na cidadania brasileira.",
+      "question": "Que barreiras jurídicas limitaram historicamente o conceito de cidadania no Brasil e no mundo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "cidadania"
+      },
+      "justification": "Contextualiza a conquista do sufrágio dentro da evolução geral da cidadania.",
+      "convergesAt": "cidadania-e-direitos-humanos"
+    },
+    {
+      "id": "ramo-trabalhismo-social",
+      "fromStop": "feminismo-e-trabalhismo-liberalismo",
+      "title": "Trabalho, proteção social e Estado",
+      "reason": "Explorar como a legislação trabalhista e previdenciária interagiu com a incorporação desigual das mulheres no mercado de trabalho urbano.",
+      "question": "Como agendas de bem-estar e trabalhismo moldaram direitos sociais vinculados ao emprego?",
+      "destination": {
+        "type": "leitura",
+        "slug": "social-democracia",
+        "anchor": "principios"
+      },
+      "justification": "Amplia a comparação entre liberdades civis e direitos sociais.",
+      "exit": "Saída para aprofundamento na leitura sobre social-democracia."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
+      "reason": "Aprofunda a institucionalização de direitos trabalhistas e sociais no Brasil moderno."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
+      "reason": "Permite pesquisar verbetes conceituais correlatos sobre igualdade, cidadania e representação."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sep-wollstonecraft",
+      "title": "Sylvana Tomaselli — Mary Wollstonecraft (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/wollstonecraft/"
+    },
+    {
+      "id": "src-sep-feminism-political",
+      "title": "Noëlle McAfee — Feminist Philosophy / Political Philosophy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/feminism-political/"
+    },
+    {
+      "id": "src-sep-rights-human",
+      "title": "James Nickel e Adam Etinson — Human Rights (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/rights-human/"
+    },
+    {
+      "id": "src-wiki-sufragio-feminino",
+      "title": "Sufrágio feminino (Wikipédia em português)",
+      "url": "https://pt.wikipedia.org/wiki/Sufr%C3%A1gio_feminino"
+    },
+    {
+      "id": "src-wiki-feminismo",
+      "title": "Feminismo (Wikipédia em português)",
+      "url": "https://pt.wikipedia.org/wiki/Feminismo"
+    }
+  ],
+  "updatedAt": "2026-11-24",
+  "version": "1.0.0"
+}

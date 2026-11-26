@@ -3,21 +3,21 @@
   "id": "ideology-page-constituicao-brasileira-de-1988",
   "slug": "constituicao-brasileira-de-1988",
   "kind": "instituicao",
-  "classificationNote": "Carta constitucional da redemocratização brasileira, promulgada em 5 de outubro de 1988; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 13 ([conferência de IA]). Carta constitucional promulgada em 5 de outubro de 1988, seus antecedentes republicanos, direitos fundamentais e debates sobre implementação; sem revisão humana registrada.",
   "title": "Constituição brasileira de 1988",
-  "kicker": "Versão preliminar",
-  "summary": "Constituição brasileira de 1988: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Instituição e pacto constitucional",
+  "summary": "Promulgada em 5 de outubro de 1988 pela Assembleia Nacional Constituinte presidida por Ulysses Guimarães, a chamada \"Constituição Cidadã\" restaurou garantias individuais e liberdades políticas após o regime militar, ampliou direitos sociais, redefiniu o federalismo fiscal e consolidou controles constitucionais no Brasil contemporâneo.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-24"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 13 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,22 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A Constituição da República Federativa do Brasil de 1988 é a sétima carta constitucional da história independente do país e o marco jurídico fundador da ordem democrática pós-1985. Elaborada ao longo de vinte meses por uma Assembleia Nacional Constituinte eleita em 1986 e promulgada em 5 de outubro de 1988, ela substituiu a arquitetura autoritária do regime militar inaugurado em 1964.",
+        "Ao contrário das constituições liberais clássicas restritas à organização dos poderes e às liberdades negativas, o texto de 1988 combinou Estado democrático de direito, sufrágio universal estendido a analfabetos e jovens de 16 e 17 anos, amplo catálogo de direitos individuais e sociais no artigo 5º e nos artigos 6º a 11, sistema único de saúde, previdência pública e autonomia reforçada de estados e municípios.",
+        "Por essa abrangência de direitos civis, políticos, sociais e difusos — e pela participação inédita de emendas populares e movimentos sociais durante os trabalhos constituintes — tornou-se amplamente conhecida na expressão de Ulysses Guimarães como \"Constituição Cidadã\"."
+      ],
+      "question": "O que distingue a Constituição de 1988 das cartas constitucionais brasileiras anteriores?",
+      "bridge": "Definido o texto, o próximo capítulo examina como a crise do regime militar e o histórico constitucional brasileiro moldaram a Constituinte.",
+      "sourceIds": [
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "source-rights-constitution",
+        "source-camara-constituinte"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,160 +54,467 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A convocação da Assembleia Nacional Constituinte resultou de um longo ciclo de pressões sociais e rearranjos políticos iniciado ainda nos anos 1970, passando pela revogação dos atos institucionais, pela Lei da Anistia de 1979 e pela campanha das Diretas Já em 1984. Com a eleição indireta de Tancredo Neves e a posse de José Sarney em 1985, o Congresso aprovou a Emenda Constitucional nº 26, convocando parlamentares para redigir uma nova Carta.",
+        "Instalada em 1º de fevereiro de 1987 sob a presidência do deputado Ulysses Guimarães, a Constituinte rompeu com o modelo fechado de comissão de notáveis (como a Comissão Afonso Arinos, cujas propostas foram preteridas como anteprojeto único). Em seu lugar, organizou-se em 24 subcomissões temáticas, 8 comissões e uma Comissão de Sistematização, acolhendo mais de cem emendas populares com milhões de assinaturas.",
+        "O texto final refletiu compromissos complexos entre blocos progressistas, lideranças sindicais, juristas, movimentos indígenas e feministas, de um lado, e o bloco conservador conhecido como \"Centrão\", além de pressões das Forças Armadas sobre temas como mandato presidencial, reforma agrária e artigo 142."
+      ],
+      "question": "Como funcionou a Assembleia Nacional Constituinte de 1987–1988 e por que o anteprojeto único foi rejeitado?",
+      "bridge": "Vistas as origens políticas da Constituinte, o capítulo seguinte detalha os pilares normativos da nova Carta.",
+      "sourceIds": [
+        "source-camara-constituinte",
+        "source-diario-promulgacao",
+        "source-camara-ulysses",
+        "src-wiki-topic-redemocratizacao-do-brasil"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "cf88-emenda-convocatoria",
+              "title": "Subcomissões e participação popular na Constituinte",
+              "kicker": "Processo constituinte (1987–1988)",
+              "summary": "Em vez de adotar um texto pré-redigido pelo Executivo, os constituintes partiram de audiência pública em 24 subcomissões e admitiram emendas populares.",
+              "paragraphs": [
+                "Esse desenho abriu espaço para articulações da sociedade civil em torno de direitos trabalhistas, saúde pública, preservação ambiental, direitos indígenas e garantias penais."
+              ],
+              "sourceIds": ["source-camara-constituinte", "source-diario-promulgacao"],
+              "entityIds": ["institution-constituinte-1987", "person-ulysses-guimaraes"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Logo no Título I, a Constituição de 1988 definiu a República Federativa do Brasil como Estado Democrático de Direito fundado na soberania, na cidadania, na dignidade da pessoa humana, nos valores sociais do trabalho e da livre iniciativa e no pluralismo político.",
+        "Ao situar os direitos e garantias fundamentais antes mesmo da organização dos Poderes, o texto sinalizou uma inversão simbólica e normativa em relação às cartas autoritárias anteriores. O artigo 5º elencou igualdade perante a lei, liberdade de expressão sem censura prévia, direito de defesa, habeas corpus, mandado de injunção e habeas data, além de tornar as cláusulas pétreas imunes a emendas tendentes a aboli-las.",
+        "No capítulo federativo e econômico-social, ampliou receitas tributárias de estados e municípios, instituiu a seguridade social (saúde, previdência e assistência social) e reconheceu aos povos indígenas a posse originária sobre as terras que tradicionalmente ocupam."
+      ],
+      "question": "Quais princípios estruturaram o desenho institucional e os direitos fundamentais em 1988?",
+      "bridge": "Examinados os princípios, o próximo capítulo organiza os conceitos jurídicos e políticos centrais do texto.",
+      "sourceIds": [
+        "source-rights-constitution",
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-estado-de-direito"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "cf88-clausulas-petreas",
+              "title": "Cláusulas pétreas e rigidez constitucional",
+              "kicker": "Artigo 60, § 4º",
+              "summary": "Não pode ser objeto de deliberação proposta de emenda constitucional tendente a abolir a forma federativa, o voto direto, secreto, universal e periódico, a separação dos Poderes e os direitos e garantias individuais.",
+              "paragraphs": [
+                "Combinadas ao controle concentrado e difuso de constitucionalidade pelo Supremo Tribunal Federal, essas travas buscaram blindar o núcleo democrático contra regressões institucionais."
+              ],
+              "sourceIds": ["source-rights-constitution", "src-wiki-topic-separacao-de-poderes"],
+              "entityIds": [
+                "work-constituicao-federal-1988",
+                "wiki-topic-separacao-de-poderes",
+                "wiki-topic-federalismo"
+              ],
+              "classification": "normativa"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A leitura da Carta de 1988 apoia-se em conceitos constitucionais que articulam o Estado brasileiro às tradições democráticas modernas: Estado democrático de direito, cidadania ampliada, federalismo de três esferas (União, estados, Distrito Federal e municípios) e separação de poderes.",
+        "Também assumem peso próprio categorias como controle de constitucionalidade (ADIN, ADPF e mandado de injunção), seguridade social como direito universal não restrito ao contribuinte formal e emendas constitucionais que explicam a alta frequência de reformas no texto desde a década de 1990."
+      ],
+      "question": "Quais conceitos articulam direitos, federação e controle institucional na Constituição de 1988?",
+      "bridge": "Definido o vocabulário constitucional, o capítulo seguinte situa a Carta de 1988 na sequência das constituições brasileiras.",
+      "sourceIds": [
+        "src-wiki-topic-estado-de-direito",
+        "src-wiki-topic-separacao-de-poderes",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-federalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "work-constituicao-federal-1988",
+            "wiki-topic-estado-de-direito",
+            "wiki-topic-separacao-de-poderes",
+            "wiki-topic-cidadania",
+            "wiki-topic-federalismo"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A Constituição de 1988 dialoga diretamente com uma sequência de rupturas constitucionais brasileiras que remontam à Carta imperial outorgada de 1824, à Constituição republicana federalista de 1891, à Carta social e corporativa de 1934, ao texto autoritário do Estado Novo em 1937, à redemocratização de 1946 e às cartas militares de 1967 e 1969.",
+        "Desde sua promulgação em 1988, a trajetória da Carta comporta três fases principais: o período imediato de regulamentação e plebiscito do sistema de governo em 1993 (que manteve a república presidencialista), a onda de emendas econômicas e fiscais dos anos 1990–2000 e as disputas interpretativas recentes sobre papel do STF, teto de gastos, emendas orçamentárias e defesa institucional da democracia."
+      ],
+      "question": "Como a Constituição de 1988 se situa na história constitucional do Brasil e evoluiu após a promulgação?",
+      "bridge": "Traçada a linha histórica, o próximo capítulo destaca protagonistas da Constituinte e documentos constitucionais de referência.",
+      "sourceIds": [
+        "src-lote2-04",
+        "src-lote2-05",
+        "src-lote2-06",
+        "src-lote2-07",
+        "source-diario-promulgacao"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "cf88-emenda-convocatoria",
+              "start": 1987,
+              "end": 1988
+            },
+            {
+              "itemId": "cf88-clausulas-petreas",
+              "start": 1988,
+              "end": 2026
+            }
+          ],
+          "entityIds": [
+            "work-constituicao-brasileira-de-1824",
+            "work-constituicao-brasileira-de-1891",
+            "work-constituicao-brasileira-de-1934",
+            "work-constituicao-brasileira-de-1946",
+            "work-constituicao-federal-1988"
+          ],
+          "markerIds": ["institution-constituinte-1987", "event-promulgacao-constituicao-1988"],
+          "markerNotes": {
+            "institution-constituinte-1987": "Assembleia eleita em 1986 e instalada em fevereiro de 1987 para elaborar a nova ordem democrática.",
+            "event-promulgacao-constituicao-1988": "Sessão solene de 5 de outubro de 1988 no Plenário da Câmara em que Ulysses Guimarães proclamou promulgada a Carta."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Dirigentes e documentos",
+      "kicker": "Dirigentes e documentos",
+      "minutes": 3,
+      "narrative": [
+        "Entre as lideranças políticas da Constituinte sobressai Ulysses Guimarães (PMDB-SP), presidente da Assembleia Nacional Constituinte e da Câmara dos Deputados, símbolo da resistência civil à ditadura e autor do discurso de promulgação contra retrocessos autoritários.",
+        "Ao lado dos anais da Assembleia e do próprio texto constitucional de 5 de outubro de 1988, o acervo compara a Carta brasileira a documentos basilares de direitos humanos e limitação do poder, como a Declaração dos Direitos do Homem e do Cidadão de 1789 e a Declaração Universal de 1948."
+      ],
+      "question": "Quais figuras públicas e documentos históricos ajudam a ler o projeto constituinte de 1988?",
+      "bridge": "Vistos os protagonistas e documentos, o capítulo seguinte examina as correntes em disputa dentro da Constituinte.",
+      "sourceIds": [
+        "source-camara-ulysses",
+        "source-diario-promulgacao",
+        "src-lote2-01",
+        "src-lote2-02"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda incorporação no grafo de juristas e relatores específicos (como Bernardo Cabral, Afonso Arinos e José Afonso da Silva).",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "person-ulysses-guimaraes",
+            "institution-constituinte-1987",
+            "work-constituicao-federal-1988",
+            "work-declaracao-universal-dos-direitos-humanos"
+          ],
+          "mode": "thinkers",
+          "notes": {
+            "person-ulysses-guimaraes": "Presidiu a Assembleia Nacional Constituinte de 1987–1988 e liderou a defesa da soberania dos trabalhos congressuais.",
+            "work-declaracao-universal-dos-direitos-humanos": "Referência normativa internacional incorporada ao espírito do artigo 5º e à abertura aos tratados de direitos humanos."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Correntes em disputa na Constituinte",
+      "kicker": "Correntes em disputa na Constituinte",
+      "minutes": 2,
+      "narrative": [
+        "A Assembleia de 1987–1988 não expressou consenso único, mas uma negociação tensa entre correntes distintas. De um lado, partidos e frentes reformistas defendiam parlamentarismo, reforma agrária incisiva, redução da jornada de trabalho, proteção trabalhista robusta e monopólios estatais estratégicos.",
+        "De outro, o agrupamento suprapartidário conhecido como Centrão articulou-se a partir do segundo turno regimental para preservar o mandato de cinco anos do presidente José Sarney, o sistema presidencialista, garantias à propriedade rural produtiva e limites à intervenção econômica direta do Estado."
+      ],
+      "question": "Quais projetos políticos disputaram a redação final da Carta de 1988?",
+      "bridge": "Mapeadas as forças internas da Constituinte, o capítulo seguinte aborda experiências institucionais e efeitos concretos pós-1988.",
+      "sourceIds": ["source-camara-constituinte", "src-wiki-topic-constituicao-brasileira-de-1988"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda detalhamento quantitativo de bancadas e subcomissões por votação nominal.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Experiências institucionais",
+      "kicker": "Experiências institucionais",
+      "minutes": 3,
+      "narrative": [
+        "Sob a vigência da Constituição de 1988, o Brasil experimentou a mais longa estabilidade eleitoral de sua história republicana: sucessivas eleições diretas com alternância de partidos distintos no Planalto, consolidação do Sistema Único de Saúde (SUS), criação do Ministério Público autônomo e institucionalização do plebiscito de 1993.",
+        "Ao mesmo tempo, a mesma arquitetura demonstrou flexibilidade elevada por meio de mais de cem emendas constitucionais aprovadas desde 1992 — alterando regras econômicas, previdenciárias, reeleição presidencial (EC nº 16/1997) e regimes fiscais — além de enfrentar dois processos de impeachment (1992 e 2016) conduzidos dentro de ritos formais disputados judicial e politicamente."
+      ],
+      "question": "Como a Constituição de 1988 operou na prática política e social brasileira desde 1988?",
+      "bridge": "Observados seus efeitos práticos, o próximo capítulo examina os debates críticos sobre os alcances e limites do texto.",
+      "sourceIds": [
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-redemocratizacao-do-brasil",
+        "src-wiki-topic-federalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda vínculo com dados específicos das emendas constitucionais fiscais e sociais e acórdãos do STF.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "place-plenario-camara",
+            "event-promulgacao-constituicao-1988",
+            "wiki-topic-redemocratizacao-do-brasil"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Desde os primeiros anos após 1988, constitucionalistas, economistas e cientistas políticos debatem se o caráter analítico e detalhado da Constituição — ao incorporar políticas públicas, corporações e vinculações orçamentárias no texto maior — promoveu inclusão social real ou produziu rigidez fiscal e \"governabilidade por emenda\".",
+        "Outro eixo de controvérsia envolve a força normativa versus a efetividade social: críticos apontam o descompasso entre a ambição igualitária do artigo 5º e dos direitos sociais e a persistência da desigualdade e da violência policial no Brasil contemporâneo."
+      ],
+      "question": "A Constituição detalhada e programática fortaleceu direitos ou gerou rigidez institucional e emendismo?",
+      "bridge": "Mapeados os debates, o capítulo seguinte conecta a Carta de 1988 ao restante do acervo.",
+      "sourceIds": ["src-wiki-topic-constituicao-brasileira-de-1988", "source-rights-constitution"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-cf88-analitica",
+              "title": "Constituição dirigente detalhada ou texto sintético de garantias?",
+              "scope": "Avaliação institucional da extensão normativa da Carta de 1988 e do ritmo posterior de emendas constitucionais.",
+              "defence": {
+                "id": "debate-cf88-defesa",
+                "title": "Constitucionalização como escudo social",
+                "kicker": "Constitucionalismo dirigente",
+                "summary": "Após vinte e um anos de autoritarismo e regressão social, inscrever saúde, previdência, direitos trabalhistas e controle externo diretamente na Carta protegeu essas garantias contra maiorias legislativas ocasionais.",
+                "paragraphs": [
+                  "A constitucionalização criou parâmetros acionáveis judicialmente e permitiu políticas universais como o SUS e o fortalecimento do Ministério Público."
+                ],
+                "sourceIds": ["source-rights-constitution", "source-camara-constituinte"],
+                "entityIds": ["work-constituicao-federal-1988", "wiki-topic-cidadania"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-cf88-critica",
+                "title": "Rigidez fiscal e excesso de emendas",
+                "kicker": "Crítica econômico-institucional",
+                "summary": "Ao constitucionalizar políticas específicas, orçamentos e regras corporativas, o texto tornou reformas administrativas e econômicas dependentes de quóruns qualificados contínuos, favorecendo o presidencialismo de coalizão oneroso e dezenas de emendas.",
+                "paragraphs": [
+                  "Críticos também apontam que a promessa textual excessivamente ampla alimenta judicialização intensa sem resolver por si só carências estruturais de financiamento."
+                ],
+                "sourceIds": ["src-wiki-topic-constituicao-brasileira-de-1988"],
+                "entityIds": ["wiki-topic-constituicao-brasileira-de-1988"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-cf88-resposta",
+                "title": "Estabilidade democrática apesar dos ajustes fiscais",
+                "kicker": "Balanço político pós-1988",
+                "summary": "Cientistas políticos como Marcos Nobre e juristas destacam que, mesmo com mais de cem emendas e tensões no presidencialismo de coalizão, o núcleo das cláusulas pétreas preservou a alternância eleitoral e a abertura institucional.",
+                "paragraphs": [
+                  "O conflito deslocou-se para o desenho fiscal e tributário dentro das regras constitucionais, sem rupturas constituintes sucessivas como ocorrera entre 1934 e 1967."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-redemocratizacao-do-brasil",
+                  "source-camara-constituinte"
+                ],
+                "entityIds": ["wiki-topic-redemocratizacao-do-brasil"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-cf88-limites",
+                "title": "Ausência de série quantitativa das PECs neste rascunho",
+                "kicker": "Limitação editorial",
+                "summary": "Este rascunho ainda não integra série cronológica das emendas constitucionais nem comparação quantitativa com decisões diretas do STF.",
+                "paragraphs": [
+                  "Novas fontes primárias e séries do Congresso podem ampliar este capítulo futuramente."
+                ],
+                "sourceIds": ["src-wiki-topic-constituicao-brasileira-de-1988"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
-      "title": "Conexões com outras tradições",
-      "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Conexões no acervo",
+      "kicker": "Conexões no acervo",
+      "minutes": 2,
+      "narrative": [
+        "A Constituição de 1988 articula-se diretamente com Redemocratização do Brasil, Ditadura militar brasileira, Estado, Direitos humanos e com os itinerários Constituições, cidadania e rupturas republicanas no Brasil e Ditadura militar e redemocratização no Brasil."
+      ],
+      "question": "Com quais leituras e nós do grafo a Constituição de 1988 se conecta?",
+      "bridge": "Vistas as conexões no acervo, o próximo capítulo indica obras fundamentais de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-redemocratizacao-do-brasil"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Conexões ancoradas nos nós publicados da coleção constituinte e verbetes citados.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "work-constituicao-federal-1988"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
-      "title": "Roteiro de leitura",
-      "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Para ler depois",
+      "kicker": "Para ler depois",
+      "minutes": 2,
+      "narrative": [
+        "O roteiro a seguir combina o texto constitucional atualizado disponibilizado pelo Senado Federal, a doutrina constitucional clássica de referência e um estudo político contemporâneo sobre o sistema institucional pós-1988."
+      ],
+      "question": "Por quais documentos e estudos começar a estudar a Constituição de 1988?",
+      "bridge": "Indicadas as obras, o capítulo final consolida as fontes e o estado de revisão.",
+      "sourceIds": ["source-rights-constitution", "src-wiki-topic-constituicao-brasileira-de-1988"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Constituição da República Federativa do Brasil de 1988",
+              "author": "Assembleia Nacional Constituinte",
+              "year": "1988",
+              "edition": "Brasília, Senado Federal",
+              "level": "introdutório",
+              "theme": "Texto constitucional primário",
+              "why": "Fonte primária indispensável para consultar os direitos fundamentais, as competências federativas e a evolução das emendas.",
+              "kind": "primária",
+              "entityId": "work-constituicao-federal-1988",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Constituição da República Federativa do Brasil (texto compilado)",
+                "publisher": "Senado Federal (Biblioteca Digital)",
+                "translator": null,
+                "year": "1988",
+                "sourceUrl": "https://www2.senado.leg.br/bdsf/handle/id/864911",
+                "sourceLabel": "Biblioteca Digital do Senado Federal (acesso aberto)",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Curso de Direito Constitucional Positivo",
+              "author": "José Afonso da Silva",
+              "year": "1992",
+              "edition": "São Paulo, Malheiros / Editora Juspodivm",
+              "level": "avançado",
+              "theme": "Dogmática e interpretação constitucional",
+              "why": "Manual clássico da doutrina brasileira sobre aplicabilidade das normas constitucionais, direitos sociais e organização do Estado sob a Carta de 1988.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Curso de Direito Constitucional Positivo (47ª ed.)",
+                "publisher": "Malheiros / Editora Juspodivm",
+                "translator": null,
+                "year": "2026",
+                "sourceUrl": "https://www.editorajuspodivm.com.br/curso-de-direito-constitucional-positivo-2026-silva",
+                "sourceLabel": "Editora Juspodivm / Malheiros",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Imobilismo em movimento: da abertura democrática ao governo Dilma",
+              "author": "Marcos Nobre",
+              "year": "2013",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "intermediário",
+              "theme": "Sistema político e presidencialismo pós-1988",
+              "why": "Interpreta o arranjo partidário-institucional estruturado após a redemocratização e a Carta de 1988 até a crise política contemporânea.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Imobilismo em movimento: da abertura democrática ao governo Dilma",
+                "publisher": "Companhia das Letras",
+                "translator": null,
+                "year": "2013",
+                "sourceUrl": "https://www.companhiadasletras.com.br/9788535923346-imobilismo-em-movimento-457/p",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +522,50 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 13 ([conferência de IA]) a partir das fontes oficiais da Câmara dos Deputados, anais da Constituinte, textos constitucionais comparados (1824–1988) e referências catalogadas no grafo. Aguarda revisão humana antes de eventual publicação."
+      ],
+      "question": "Quais fontes fundamentam este rascunho sobre a Constituição de 1988?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "source-rights-constitution",
+        "source-camara-constituinte",
+        "source-camara-ulysses",
+        "source-diario-promulgacao",
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-redemocratizacao-do-brasil",
+        "src-wiki-topic-estado-de-direito",
+        "src-wiki-topic-separacao-de-poderes",
+        "src-wiki-topic-cidadania",
+        "src-wiki-topic-federalismo",
+        "src-lote2-04",
+        "src-lote2-05",
+        "src-lote2-06",
+        "src-lote2-07"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Texto em estágio de rascunho ([conferência de IA]); revisão humana pendente.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-constituicao-brasileira-de-1988"]
+          "sourceIds": [
+            "source-rights-constitution",
+            "source-camara-constituinte",
+            "source-camara-ulysses",
+            "source-diario-promulgacao",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-redemocratizacao-do-brasil",
+            "src-wiki-topic-estado-de-direito",
+            "src-wiki-topic-separacao-de-poderes",
+            "src-wiki-topic-cidadania",
+            "src-wiki-topic-federalismo",
+            "src-lote2-04",
+            "src-lote2-05",
+            "src-lote2-06",
+            "src-lote2-07"
+          ]
         }
       ]
     }

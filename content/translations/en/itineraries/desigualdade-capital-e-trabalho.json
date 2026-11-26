@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "desigualdade-capital-e-trabalho",
+  "itineraryId": "itinerary-desigualdade-capital-e-trabalho",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.2.0",
+  "sourceDigest": "224e60a2afd7950ef173666881f753c9372851e42571bb3a55869d9dbc78bda0",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA) [fallback qwen3:8b-q4_K_M]",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Inequality, Capital, and Labor: A Historical Journey",
+    "question": "How did industrialization, labor unions, and the welfare state shape the relationship between capital and labor?",
+    "deck": "This guide explores the evolution of the relationship between capital and labor, from the Industrial Revolution to the emergence of welfare state models.",
+    "summary": "This overview analyzes the impact of industrialization, the rise of labor unions, and the development of welfare state models on the dynamics between capital and labor.",
+    "stops": [
+      {
+        "id": "revolucao-industrial",
+        "title": "The Industrial Revolution",
+        "reason": "The Industrial Revolution marked the transition to a new era of production, with profound impacts on the organization of work and income distribution.",
+        "question": "What were the main characteristics of the Industrial Revolution and how did it affect the relationship between capital and labor?",
+        "justification": "It serves as a starting point for understanding the social and economic transformations that led to the need for labor regulation."
+      },
+      {
+        "id": "proletariado-e-capitalismo",
+        "title": "Proletariat and Capitalism",
+        "reason": "The rise of the proletariat and the logic of capitalism defined the new labor relationship and gave rise to social conflicts.",
+        "question": "How did the division between the proletariat and capitalists shape the social and economic dynamics of the industrial era?",
+        "justification": "This stop provides context for the emergence of labor movements and the pursuit of labor regulation."
+      },
+      {
+        "id": "leitura-karl-marx",
+        "title": "Karl Marx and the Critique of Political Economy",
+        "reason": "It examines Marx’s analysis of labor value, capital accumulation, alienation, and class conflict in industrial society.",
+        "question": "How did Marx formulate his critique of capitalism through dialogue and a break from classical political economy?",
+        "justification": "It connects the emergence of the industrial proletariat to the main critical tradition of the 19th century."
+      },
+      {
+        "id": "sindicatos-e-luta-por-direitos",
+        "title": "Unions and the Struggle for Rights",
+        "reason": "Union organization served as a response to the challenges faced by workers and drove the pursuit of labor rights.",
+        "question": "How were unions formed, and what were their main achievements in the struggle for labor rights?",
+        "justification": "This stop explores the importance of unions in shaping a model of social state."
+      },
+      {
+        "id": "estado-social-e-bem-estar",
+        "title": "The Social State and Welfare",
+        "reason": "Starting in the 20th century, various countries implemented social state policies to ensure rights and protection for workers.",
+        "question": "What were the main models of social state, and how did they affect the relationship between capital and labor?",
+        "justification": "This stop analyzes the evolution of social state models and their influence on income distribution and social protection."
+      },
+      {
+        "id": "desigualdade-e-capitalismo-atual",
+        "title": "Inequality and Contemporary Capitalism",
+        "reason": "Social inequality remains a challenge in the contemporary world, with debates surrounding social justice and wealth distribution.",
+        "question": "What are the causes and consequences of social inequality in the context of modern capitalism?",
+        "justification": "This stop encourages reflection on contemporary challenges and prospects for the future relationship between capital and labor."
+      }
+    ],
+    "branches": [
+      {
+        "id": "anarquismo-social",
+        "title": "Social Anarchism",
+        "reason": "Social anarchism offers a critical perspective on capitalism and advocates the abolition of the State.",
+        "question": "How does social anarchism propose to transform the relationship between capital and labor?",
+        "justification": "This branch explores an alternative to the capitalist model and the social State."
+      },
+      {
+        "id": "libertarianismo",
+        "title": "Libertarianism",
+        "reason": "Libertarianism defends individual freedom and minimal state intervention in the economy.",
+        "question": "How does libertarianism position itself regarding the social State and market regulation?",
+        "justification": "This branch explores a view opposed to the social State and state intervention in the economy.",
+        "exit": "Exit to the entry on libertarianism in the collection."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Compares the division of labor, the market, and the role of the state in classical political economy."
+      },
+      {
+        "reason": "Deepens the critique of political economy and the theory of capitalist accumulation."
+      },
+      {
+        "reason": "Shows how labor rights and the welfare state were institutionalized in Brazil."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

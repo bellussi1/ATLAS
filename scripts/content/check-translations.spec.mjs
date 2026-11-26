@@ -5,6 +5,8 @@ import test from 'node:test';
 import { auditTranslations } from './check-translations.mjs';
 import { readSourceGraph } from './source-graph.mjs';
 import {
+  itineraryTranslationDigest,
+  readingTranslationDigest,
   readTranslationCatalogue,
   readTranslationGlossary,
   translationDigest,
@@ -24,7 +26,8 @@ test('partitioned English translations and glossary pass automated validation wi
     graph,
     glossaries: { en: glossaryEn },
   });
-  assert.equal(report.approved, 4);
+  assert.equal(report.approved, catalogue.entries.length);
+  assert.ok(report.approved >= 22);
   assert.equal(report.stale, 0);
   assert.deepEqual(report.errors, []);
 });
@@ -114,4 +117,181 @@ test('auditTranslations enforces structure parity, years, URLs, quote disclosure
   assert.ok(fail.errors.some((e) => e.includes('New State')));
   assert.ok(fail.errors.some((e) => e.includes("Brazilian Workers' Party")));
   assert.ok(fail.errors.some((e) => e.includes('"laborism"')));
+});
+
+test('auditTranslations validates itinerary and reading parity, seals, stale degradation and glossary rules', () => {
+  const sampleItinerary = {
+    id: 'itinerary-demo',
+    slug: 'demo-itinerary',
+    version: '1.0.0',
+    title: 'Trabalhismo e Estado Novo entre 1937 e 1945',
+    question: 'Como funcionou?',
+    deck: 'Leitura introdutória.',
+    summary: 'Resumo do percurso sobre a CLT.',
+    stops: [
+      {
+        id: 'stop-1',
+        title: 'Parada inicial',
+        reason: 'Contextualiza 1937.',
+        question: 'Qual o contexto?',
+        justification: 'Define a entrada.',
+      },
+    ],
+    branches: [],
+    connections: [{ reason: 'Seguir adiante.' }],
+  };
+  const validItineraryTranslation = {
+    schemaVersion: 2,
+    locale: 'en',
+    domain: 'itineraries',
+    slug: 'demo-itinerary',
+    itineraryId: 'itinerary-demo',
+    sourceLocale: 'pt-BR',
+    sourceVersion: '1.0.0',
+    sourceDigest: itineraryTranslationDigest(sampleItinerary),
+    preparedBy: 'Ollama Hy-MT2-7B:Q4_K_M (IA)',
+    preparedAt: '2026-11-24',
+    text: {
+      title: 'Trabalhismo (Brazilian laborism) and Estado Novo between 1937 and 1945',
+      question: 'How did it work?',
+      deck: 'Introductory reading.',
+      summary: 'Summary of the path on the Consolidation of Labor Laws (CLT).',
+      stops: [
+        {
+          id: 'stop-1',
+          title: 'Initial stop',
+          reason: 'Contextualizes 1937.',
+          question: 'What was the context?',
+          justification: 'Defines the entry.',
+        },
+      ],
+      branches: [],
+      connections: [{ reason: 'Move ahead.' }],
+    },
+    review: {
+      status: 'approved',
+      method: 'assistant',
+      reviewer: 'Ollama Hy-MT2-7B (IA)',
+      reviewedAt: '2026-11-24',
+      reference: 'ATLAS-TR-TEST-IT',
+      note: 'Tradução assistida por IA [conferência de IA]. Sem revisão humana registrada.',
+    },
+  };
+
+  const sampleReading = {
+    slug: 'demo-reading',
+    page: {
+      id: 'ideology-page-demo',
+      title: 'Trabalhismo em 1943',
+      kicker: 'Corrente política',
+      summary: 'Resumo sobre a CLT em https://atlas.bellussi.dev.',
+      classificationNote: 'Nota de recorte.',
+      identity: { signature: 'Assinatura visual' },
+      review: { updatedAt: '2026-11-24' },
+      chapters: [
+        {
+          id: 'cap-1',
+          title: 'Capítulo 1',
+          kicker: 'Abertura',
+          narrative: ['Texto inicial de 1943.'],
+          blocks: [],
+        },
+      ],
+    },
+    supplement: { edges: [], positions: [] },
+  };
+  const validReadingTranslation = {
+    schemaVersion: 2,
+    locale: 'en',
+    domain: 'readings',
+    slug: 'demo-reading',
+    readingId: 'ideology-page-demo',
+    sourceLocale: 'pt-BR',
+    sourceUpdatedAt: '2026-11-24',
+    sourceDigest: readingTranslationDigest(sampleReading.page, sampleReading.supplement),
+    preparedBy: 'Ollama Hy-MT2-7B:Q4_K_M (IA)',
+    preparedAt: '2026-11-24',
+    text: {
+      title: 'Trabalhismo (Brazilian laborism) in 1943',
+      kicker: 'Political current',
+      summary: 'Summary on the Consolidation of Labor Laws (CLT) at https://atlas.bellussi.dev.',
+      classificationNote: 'Scope note.',
+      identitySignature: 'Visual signature',
+      chapters: [
+        {
+          id: 'cap-1',
+          title: 'Chapter 1',
+          kicker: 'Opening',
+          narrative: ['Opening text from 1943.'],
+          blocks: [],
+        },
+      ],
+    },
+    review: {
+      status: 'approved',
+      method: 'assistant',
+      reviewer: 'Ollama Hy-MT2-7B (IA)',
+      reviewedAt: '2026-11-24',
+      reference: 'ATLAS-TR-TEST-RD',
+      note: 'Tradução assistida por IA [conferência de IA]. Sem revisão humana registrada.',
+    },
+  };
+
+  const emptyCat = {
+    schemaVersion: 1,
+    defaultLocale: 'pt-BR',
+    locales: ['pt-BR', 'en'],
+    entries: [],
+  };
+  const ok = auditTranslations({
+    catalogue: emptyCat,
+    graph,
+    glossaries: { en: glossaryEn },
+    itineraries: [sampleItinerary],
+    itineraryTranslations: [validItineraryTranslation],
+    readings: [sampleReading],
+    readingTranslations: [validReadingTranslation],
+  });
+  assert.deepEqual(ok.errors, []);
+  assert.equal(ok.approved, 2);
+
+  // Stale degrades into warnings + staleItems rather than failing the build
+  const staleIt = structuredClone(validItineraryTranslation);
+  staleIt.sourceDigest = '0'.repeat(64);
+  const staleReport = auditTranslations({
+    catalogue: emptyCat,
+    graph,
+    glossaries: { en: glossaryEn },
+    itineraries: [sampleItinerary],
+    itineraryTranslations: [staleIt],
+    readings: [sampleReading],
+    readingTranslations: [validReadingTranslation],
+  });
+  assert.deepEqual(staleReport.errors, []);
+  assert.equal(staleReport.stale, 1);
+  assert.equal(staleReport.approved, 1);
+
+  // Structural parity, missing AI marker, dropped year, forbidden glossary term
+  const badReading = structuredClone(validReadingTranslation);
+  badReading.text.summary = 'Broken translation using New State without link or year.';
+  badReading.text.chapters[0].narrative = ['One', 'Two'];
+  badReading.review.note = 'Nota sem marcador de IA';
+  const badIt = structuredClone(validItineraryTranslation);
+  badIt.text.stops[0].id = 'other-stop';
+  badIt.text.title = 'Broken itinerary in New State without year';
+
+  const failReport = auditTranslations({
+    catalogue: emptyCat,
+    graph,
+    glossaries: { en: glossaryEn },
+    itineraries: [sampleItinerary],
+    itineraryTranslations: [badIt],
+    readings: [sampleReading],
+    readingTranslations: [badReading],
+  });
+  assert.ok(failReport.errors.some((e) => e.includes('id divergente')));
+  assert.ok(failReport.errors.some((e) => e.includes('parágrafos divergente')));
+  assert.ok(failReport.errors.some((e) => e.includes('sem marca de IA na nota')));
+  assert.ok(failReport.errors.some((e) => e.includes('link/URL de origem ausente')));
+  assert.ok(failReport.errors.some((e) => e.includes('New State')));
 });

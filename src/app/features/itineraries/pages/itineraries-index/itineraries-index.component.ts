@@ -13,6 +13,7 @@ import { pendingUntilEvent, takeUntilDestroyed } from '@angular/core/rxjs-intero
 import { Router, RouterLink } from '@angular/router';
 import { rankByPopularity } from '@core/analytics/popularity';
 import { explorerPage } from '@core/content/queries/knowledge-explorer';
+import { ContentRepository } from '@core/content/repositories/content-repository.service';
 import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
 import {
@@ -24,6 +25,7 @@ import {
 } from '@itineraries/models/itinerary.schema';
 import { ItineraryRepository } from '@itineraries/services/itinerary-repository.service';
 import { resolveItineraryDestination } from '@itineraries/utils/itinerary-destination';
+import { ITINERARY_KIND_UI_KEYS, localizeItinerary } from '@itineraries/utils/localized-itinerary';
 import popularity from '@metrics/popularity.json';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
@@ -60,14 +62,23 @@ const KIND_PALETTES: Record<ItineraryKind, MosaicPalette> = {
 })
 export class ItinerariesIndexComponent {
   private readonly repository = inject(ItineraryRepository);
+  private readonly content = inject(ContentRepository);
   private readonly router = inject(Router);
   private readonly injector = inject(Injector);
   private readonly document = inject(DOCUMENT);
   private readonly i18n = inject(I18nService);
   readonly kindLabels = itineraryKindLabels;
+  readonly kindUiKeys = ITINERARY_KIND_UI_KEYS;
   readonly kinds = itineraryKinds;
   readonly loading = signal(true);
-  readonly items = signal<readonly Itinerary[]>([]);
+  private readonly rawItems = signal<readonly Itinerary[]>([]);
+  readonly items = computed(() => {
+    const list = this.rawItems();
+    if (this.i18n.locale() !== 'en') return list;
+    return list.map((item) =>
+      localizeItinerary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
+    );
+  });
   readonly selectedKind = signal<ItineraryKind | 'all'>('all');
   readonly filteredItems = computed(() => {
     const kind = this.selectedKind();
@@ -80,6 +91,11 @@ export class ItinerariesIndexComponent {
   );
 
   constructor() {
+    effect(() => {
+      if (this.i18n.locale() === 'en') {
+        void this.content.loadLocaleItineraries?.('en');
+      }
+    });
     // A new filter starts from the first page.
     effect(() => {
       this.selectedKind();
@@ -89,7 +105,9 @@ export class ItinerariesIndexComponent {
       .pipe(pendingUntilEvent(this.injector), takeUntilDestroyed())
       .subscribe({
         next: (items) => {
-          this.items.set(rankByPopularity(items, (item) => `/itinerario/${item.slug}`, popularity));
+          this.rawItems.set(
+            rankByPopularity(items, (item) => `/itinerario/${item.slug}`, popularity),
+          );
           this.loading.set(false);
         },
         error: () => {

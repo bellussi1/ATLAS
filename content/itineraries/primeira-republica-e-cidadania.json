@@ -75,6 +75,19 @@
       },
       "justification": "Permite visualizar na rede de entidades os atores, greves e revoltas que marcaram o período.",
       "sourceIds": ["src-fgv-primeira-rep", "src-cpdoc-greve-1917"]
+    },
+    {
+      "id": "crise-de-1930-e-fim-da-primeira-republica",
+      "title": "Crise de 1930 e ruptura do pacto oligárquico",
+      "reason": "O racha entre São Paulo e Minas Gerais na sucessão presidencial, o impacto da crise econômica de 1929 e o levante da Aliança Liberal encerraram a Primeira República e abriram o período Vargas.",
+      "question": "Como a crise de 1930 desestruturou o equilíbrio oligárquico da Constituição de 1891?",
+      "destination": {
+        "type": "verbete",
+        "slug": "revolucao-de-1930"
+      },
+      "justification": "Conecta os limites da cidadania na Primeira República à ruptura institucional de outubro de 1930.",
+      "contextEntityId": "wiki-topic-revolucao-de-1930",
+      "sourceIds": ["src-cl-revolucao-1930", "src-fgv-era-vargas", "src-cl-coronelismo"]
     }
   ],
   "branches": [
@@ -139,8 +152,23 @@
       "id": "src-cpdoc-greve-1917",
       "title": "FGV CPDOC — Greve Geral de 1917 em São Paulo",
       "url": "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/GREVE%20GERAL%20DE%201917%20EM%20S%C3%83O%20PAULO.pdf"
+    },
+    {
+      "id": "src-cl-coronelismo",
+      "title": "Victor Nunes Leal — Coronelismo, enxada e voto (7ª ed., Companhia das Letras, 2012)",
+      "url": "https://www.companhiadasletras.com.br/9788535921304-coronelismo-enxada-e-voto/p"
+    },
+    {
+      "id": "src-cl-revolucao-1930",
+      "title": "Boris Fausto — A revolução de 1930: historiografia e história (Companhia das Letras, 1997)",
+      "url": "https://www.companhiadasletras.com.br/9788571647138-a-revolucao-de-1930-4862/p"
+    },
+    {
+      "id": "src-fgv-era-vargas",
+      "title": "FGV CPDOC — Atlas Histórico do Brasil: O Período Vargas (1930–1945)",
+      "url": "https://atlas.fgv.br/capitulos/periodo-vargas-1930-1945"
     }
   ],
   "updatedAt": "2026-11-24",
-  "version": "1.1.0"
+  "version": "1.2.0"
 }

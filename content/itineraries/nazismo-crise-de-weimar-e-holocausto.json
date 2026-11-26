@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-nazismo-crise-de-weimar-e-holocausto",
+  "slug": "nazismo-crise-de-weimar-e-holocausto",
+  "kind": "historico",
+  "title": "Nazismo, crise de Weimar e Holocausto",
+  "question": "Como o colapso da República de Weimar abriu caminho para a ditadura nazista, o Estado racial e o extermínio sistemático no Holocausto?",
+  "deck": "Da Constituição de Weimar de 1919 à ascensão do NSDAP, às Leis de Nuremberg, à propaganda de massa, à guerra total e ao Holocausto, seis estações reconstroem a destruição da democracia alemã e o julgamento de Nuremberg.",
+  "summary": "O trajeto analisa a crise política e econômica da República de Weimar entre 1919 e 1933, a concentração de poder sob Adolf Hitler, a institucionalização do antissemitismo estatal, a mobilização propagandística e policial do Terceiro Reich e o genocídio conduzido durante a Segunda Guerra Mundial.",
+  "updatedAt": "2026-11-25",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 3 (#132/#141) com 10 fontes acadêmicas e documentais verificadas com HTTP 200 (USHMM Holocaust Encyclopedia, The Avalon Project/Yale Law School e Stanford Encyclopedia of Philosophy); aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "crise-republica-de-weimar",
+      "title": "Crise da República de Weimar e fragilidade constitucional",
+      "reason": "Analisa a Constituição de Weimar de 1919, a hiperinflação de 1923, o impacto da depressão de 1929 e o recurso crescente a decretos presidenciais baseados no artigo 48 para governar sem maioria parlamentar.",
+      "question": "Quais tensões institucionais e econômicas minaram a legitimidade da democracia alemã antes de 1933?",
+      "destination": { "type": "verbete", "slug": "republica-de-weimar" },
+      "justification": "Fixa as condições históricas de crise que permitiram o crescimento eleitoral e paramilitar da extrema direita.",
+      "contextEntityId": "wiki-topic-republica-de-weimar",
+      "sourceIds": ["src-ushmm-weimar", "src-avalon-weimar"]
+    },
+    {
+      "id": "ascensao-nsdap-e-hitler",
+      "title": "Ascensão de Adolf Hitler e demolição das liberdades civis",
+      "reason": "Examina a nomeação de Adolf Hitler como chanceler em janeiro de 1933, o incêndio do Reichstag, a Lei de Plenos Poderes e a liquidação de partidos de oposição e sindicatos independentes.",
+      "question": "Como a manobra legal e a intimidação paramilitar consolidaram a ditadura de partido único em poucos meses?",
+      "destination": { "type": "verbete", "slug": "adolf-hitler" },
+      "justification": "Mostra a passagem de uma coalizão conservadora para o controle total do aparato estatal pelo NSDAP.",
+      "contextEntityId": "wiki-topic-adolf-hitler",
+      "sourceIds": ["src-ushmm-third-reich", "src-ushmm-propaganda"]
+    },
+    {
+      "id": "estado-racial-e-antissemitismo",
+      "title": "Estado racial, Leis de Nuremberg e Noite dos Cristais",
+      "reason": "Acompanha a transformação do antissemitismo em direito estatal mediante as Leis de Nuremberg de 1935, que retiraram a cidadania dos judeus alemães, culminando no pogrom coordenado de novembro de 1938.",
+      "question": "De que modo leis raciais e violência pública institucionalizaram a exclusão sistemática de cidadãos?",
+      "destination": { "type": "verbete", "slug": "antissemitismo" },
+      "justification": "Documenta a escalada da perseguição jurídica e física que precedeu os campos de extermínio.",
+      "contextEntityId": "wiki-topic-antissemitismo",
+      "sourceIds": ["src-ushmm-nuremberg-laws", "src-ushmm-kristallnacht"]
+    },
+    {
+      "id": "terceiro-reich-e-guerra",
+      "title": "Terceiro Reich, expansionismo e mobilização para a guerra",
+      "reason": "Analisa a doutrina expansionista de Lebensraum, a anexação da Áustria e dos Sudetos, a invasão da Polônia em 1939 e a reorganização da economia e da sociedade alemãs sob a lógica da guerra total.",
+      "question": "Como o projeto imperialista no Leste Europeu radicalizou a repressão policial e o trabalho forçado?",
+      "destination": { "type": "verbete", "slug": "alemanha-nazista" },
+      "justification": "Liga a política externa belicista à expansão do terror sobre territórios ocupados.",
+      "contextEntityId": "wiki-topic-alemanha-nazista",
+      "sourceIds": ["src-ushmm-third-reich", "src-ushmm-propaganda"]
+    },
+    {
+      "id": "holocausto-e-exterminio",
+      "title": "O Holocausto e os Julgamentos de Nuremberg",
+      "reason": "Examina a instalação dos guetos, os fuzilamentos em massa por esquadrões móveis, a rede de campos de extermínio entre 1941 e 1945 e o estabelecimento do Tribunal Militar Internacional em Nuremberg em 1945.",
+      "question": "Como a burocracia estatal e militar executou o genocídio e quais categorias jurídicas surgiram após 1945?",
+      "destination": { "type": "verbete", "slug": "holocausto" },
+      "justification": "Centraliza o estudo do extermínio sistemático e dos precedentes do direito penal internacional.",
+      "contextEntityId": "wiki-topic-holocausto",
+      "sourceIds": ["src-ushmm-holocaust", "src-ushmm-nuremberg-trials", "src-avalon-imt"]
+    },
+    {
+      "id": "rede-nazismo-e-totalitarismo",
+      "title": "Rede de lideranças, terror e interpretações do totalitarismo",
+      "reason": "Articula no grafo as conexões entre lideranças nazistas, instituições repressivas, eventos da Segunda Guerra Mundial e debates historiográficos sobre totalitarismo e fascismo.",
+      "question": "Que vínculos institucionais e interpretações teóricas explicam o funcionamento combinado do regime nazista?",
+      "destination": { "type": "grafo", "nodeId": "wiki-topic-nazismo" },
+      "justification": "Reúne os nós biográficos, conceituais e militares do percurso para exame relacional no grafo.",
+      "contextEntityId": "wiki-topic-nazismo",
+      "sourceIds": ["src-sep-arendt", "src-ushmm-holocaust", "src-avalon-imt"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-propaganda-goebbels",
+      "fromStop": "ascensao-nsdap-e-hitler",
+      "title": "Propaganda de massa e controle cultural sob Joseph Goebbels",
+      "reason": "Examina como o Ministério da Propaganda alinhou imprensa, rádio, cinema, escolas e censura de livros para fabricar consenso e estigmatizar minorias.",
+      "question": "Por que o controle simbólico dos meios de comunicação foi decisivo para sustentar a ditadura nazista?",
+      "destination": { "type": "verbete", "slug": "joseph-goebbels" },
+      "justification": "Complementa a análise repressiva com a engenharia cultural e comunicacional do regime.",
+      "convergesAt": "terceiro-reich-e-guerra"
+    },
+    {
+      "id": "ramo-aparelho-ss-himmler",
+      "fromStop": "terceiro-reich-e-guerra",
+      "title": "O aparelho policial da SS e Heinrich Himmler",
+      "reason": "Acompanha a fusão entre polícia regular, polícia secreta e formações paramilitares da SS na administração da rede de campos de concentração.",
+      "question": "Como a SS concentrou poderes autônomos acima da justiça ordinária do Estado?",
+      "destination": { "type": "verbete", "slug": "heinrich-himmler" },
+      "justification": "Explica o mecanismo organizacional que executou a perseguição e a política concentracionária.",
+      "convergesAt": "holocausto-e-exterminio"
+    },
+    {
+      "id": "ramo-leitura-nazismo",
+      "fromStop": "holocausto-e-exterminio",
+      "title": "Aprofundar na leitura contínua sobre o nazismo",
+      "reason": "Reúne capítulos sobre origens, cronologia, controvérsias historiográficas, conceitos fundamentais e bibliografia comentada sobre o nazismo.",
+      "question": "Quais interpretações disputam a explicação sobre a gênese social, econômica e ideológica do Terceiro Reich?",
+      "destination": { "type": "leitura", "slug": "nazismo", "anchor": "introducao" },
+      "justification": "Encaminha o leitor dos marcos do percurso para os capítulos estruturados da leitura temática.",
+      "exit": "Saída para a leitura contínua sobre o nazismo e suas controvérsias historiográficas."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "leitura", "slug": "nazismo" },
+      "reason": "Consolida em doze capítulos a história, o vocabulário e os debates sobre o regime nazista."
+    },
+    {
+      "destination": { "type": "leitura", "slug": "segunda-guerra-mundial" },
+      "reason": "Situa a política racial e expansionista do Terceiro Reich no quadro militar global de 1939 a 1945."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Permite consultar em sequência cronológica os tratados, crises e batalhas associados ao período."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ushmm-weimar",
+      "title": "United States Holocaust Memorial Museum — The Weimar Republic (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-weimar-republic"
+    },
+    {
+      "id": "src-avalon-weimar",
+      "title": "The Avalon Project (Yale Law School) — Constitution of the German Reich (Weimar, 1919, Doc. 2050-PS)",
+      "url": "https://avalon.law.yale.edu/imt/2050-ps.asp"
+    },
+    {
+      "id": "src-ushmm-third-reich",
+      "title": "United States Holocaust Memorial Museum — Third Reich: An Overview (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/third-reich-an-overview"
+    },
+    {
+      "id": "src-ushmm-propaganda",
+      "title": "United States Holocaust Memorial Museum — Nazi Propaganda (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/nazi-propaganda"
+    },
+    {
+      "id": "src-ushmm-nuremberg-laws",
+      "title": "United States Holocaust Memorial Museum — Nuremberg Laws (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/nuremberg-laws"
+    },
+    {
+      "id": "src-ushmm-kristallnacht",
+      "title": "United States Holocaust Memorial Museum — Kristallnacht (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/kristallnacht"
+    },
+    {
+      "id": "src-ushmm-holocaust",
+      "title": "United States Holocaust Memorial Museum — Introduction to the Holocaust (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust"
+    },
+    {
+      "id": "src-ushmm-nuremberg-trials",
+      "title": "United States Holocaust Memorial Museum — Nuremberg Trials (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nuremberg-trials"
+    },
+    {
+      "id": "src-avalon-imt",
+      "title": "The Avalon Project (Yale Law School) — Charter of the International Military Tribunal (Nuremberg, 1945)",
+      "url": "https://avalon.law.yale.edu/imt/imtconst.asp"
+    },
+    {
+      "id": "src-sep-arendt",
+      "title": "Stanford Encyclopedia of Philosophy — Hannah Arendt",
+      "url": "https://plato.stanford.edu/entries/arendt/"
+    }
+  ]
+}

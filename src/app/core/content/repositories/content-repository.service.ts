@@ -37,8 +37,14 @@ import {
 } from '@core/content/models/content-schema';
 import {
   type ContentTranslation,
+  type ItineraryTranslation,
   type LocaleEntitiesPack,
   localeEntitiesPackSchema,
+  type LocaleItinerariesPack,
+  localeItinerariesPackSchema,
+  type LocaleReadingPack,
+  localeReadingPackSchema,
+  type ReadingTranslation,
 } from '@core/content/models/content-translation';
 import {
   filterKnowledgeRelations,
@@ -92,6 +98,18 @@ export class ContentRepository {
   private readonly readings = new Map<string, Promise<IdeologyBundle | null>>();
   private readonly localeEntities = signal<Readonly<Partial<Record<'en', LocaleEntitiesPack>>>>({});
   private readonly localeEntitiesLoads = new Map<'en', Promise<LocaleEntitiesPack | null>>();
+  private readonly localeEntityShards = signal<
+    Readonly<Partial<Record<'en', Readonly<Record<string, LocaleEntitiesPack>>>>>
+  >({});
+  private readonly localeEntityShardLoads = new Map<string, Promise<LocaleEntitiesPack | null>>();
+  private readonly localeItineraries = signal<
+    Readonly<Partial<Record<'en', LocaleItinerariesPack>>>
+  >({});
+  private readonly localeItinerariesLoads = new Map<'en', Promise<LocaleItinerariesPack | null>>();
+  private readonly localeReadings = signal<
+    Readonly<Partial<Record<'en', Readonly<Record<string, LocaleReadingPack>>>>>
+  >({});
+  private readonly localeReadingsLoads = new Map<string, Promise<LocaleReadingPack | null>>();
 
   get knowledgeGraph(): KnowledgeGraph {
     if (!this.state) throw new Error('Carregue o conteúdo antes de criar a página.');
@@ -240,11 +258,190 @@ export class ContentRepository {
     if (locale !== 'en') return null;
     return this.localeEntities().en ?? this.state?.locales?.en?.entities ?? null;
   }
+  entityShardFor(entityId: string): string | null {
+    if (!this.state || !entityId) return null;
+    return this.atlasForEntity(entityId, this.state.graph)?.id ?? null;
+  }
+  /**
+   * Fetches a single collection's English entity shard (`locale-en-entity-shard-<shardId>`) on
+   * demand when `locale === 'en'` is active; returns null cleanly if absent or unreachable.
+   */
+  loadLocaleEntityShard(
+    locale: string | null | undefined,
+    shardId: string,
+  ): Promise<LocaleEntitiesPack | null> {
+    if (locale !== 'en' || !shardId) return Promise.resolve(null);
+    const loaded = this.localeEntityShards().en?.[shardId];
+    if (loaded) return Promise.resolve(loaded);
+    const bundled = this.state?.locales?.en?.entityShards?.[shardId];
+    if (bundled) {
+      this.localeEntityShards.update((current) => ({
+        ...current,
+        en: { ...current.en, [shardId]: bundled },
+      }));
+      return Promise.resolve(bundled);
+    }
+    const key = `${locale}:${shardId}`;
+    let pending = this.localeEntityShardLoads.get(key);
+    if (!pending) {
+      pending = (async () => {
+        const pointer = await this.getPointer();
+        const resource =
+          pointer.locales?.en?.entityShards?.[shardId] ??
+          (await this.getManifest()).locales?.en?.entityShards?.[shardId];
+        if (!resource) return null;
+        const pack = localeEntitiesPackSchema.parse(
+          await this.resource(resource, `locale-en-entity-shard-${shardId}.json`),
+        );
+        this.localeEntityShards.update((current) => ({
+          ...current,
+          en: { ...current.en, [shardId]: pack },
+        }));
+        return pack;
+      })().catch(() => {
+        this.localeEntityShardLoads.delete(key);
+        return null;
+      });
+      this.localeEntityShardLoads.set(key, pending);
+    }
+    return pending;
+  }
+  /**
+   * Loads only the owning collection's English entity shard for `/verbete/:slug` when `entityShards`
+   * exists in the release, avoiding monolithic downloads and skipping empty sharded collections;
+   * falls back to the monolithic pack on older releases without `entityShards`.
+   */
+  async loadLocaleEntity(
+    locale: string | null | undefined,
+    entityId: string,
+  ): Promise<LocaleEntitiesPack | null> {
+    if (locale !== 'en' || !entityId) return null;
+    const loadedPack = this.localeEntitiesPack('en');
+    if (loadedPack) return loadedPack;
+    const shardId = this.entityShardFor(entityId);
+    if (!shardId) return this.loadLocaleEntities('en');
+    if (
+      this.localeEntityShards().en?.[shardId] ??
+      this.state?.locales?.en?.entityShards?.[shardId]
+    ) {
+      return this.loadLocaleEntityShard('en', shardId);
+    }
+    const pointer = await this.getPointer();
+    const shards =
+      pointer.locales?.en?.entityShards ?? (await this.getManifest()).locales?.en?.entityShards;
+    if (!shards) return this.loadLocaleEntities('en');
+    if (!shards[shardId]) return null;
+    return this.loadLocaleEntityShard('en', shardId);
+  }
+  /**
+   * Fetches the on-demand English itinerary pack only when `locale === 'en'` is active, returning
+   * null cleanly on `pt-BR`, older releases without `itineraries`, or network failures.
+   */
+  loadLocaleItineraries(locale: string | null | undefined): Promise<LocaleItinerariesPack | null> {
+    if (locale !== 'en') return Promise.resolve(null);
+    const loaded = this.localeItineraries().en;
+    if (loaded) return Promise.resolve(loaded);
+    const bundled = this.state?.locales?.en?.itineraries;
+    if (bundled) {
+      this.localeItineraries.update((current) => ({ ...current, en: bundled }));
+      return Promise.resolve(bundled);
+    }
+    let pending = this.localeItinerariesLoads.get('en');
+    if (!pending) {
+      pending = (async () => {
+        const pointer = await this.getPointer();
+        const resource =
+          pointer.locales?.en?.itineraries ?? (await this.getManifest()).locales?.en?.itineraries;
+        if (!resource) return null;
+        const pack = localeItinerariesPackSchema.parse(
+          await this.resource(resource, 'locale-en-itineraries.json'),
+        );
+        this.localeItineraries.update((current) => ({ ...current, en: pack }));
+        return pack;
+      })().catch(() => {
+        this.localeItinerariesLoads.delete('en');
+        return null;
+      });
+      this.localeItinerariesLoads.set('en', pending);
+    }
+    return pending;
+  }
+  localeItinerariesPack(locale: string | null | undefined): LocaleItinerariesPack | null {
+    if (locale !== 'en') return null;
+    return this.localeItineraries().en ?? this.state?.locales?.en?.itineraries ?? null;
+  }
+  itineraryTranslation(
+    slug: string,
+    locale: string | null | undefined,
+  ): ItineraryTranslation | null {
+    if (locale !== 'en' || !slug) return null;
+    return this.localeItinerariesPack('en')?.entries[slug] ?? null;
+  }
+  /**
+   * Fetches a single on-demand English reading translation pack (`locale-en-reading-<slug>`)
+   * only when `locale === 'en'` is active; returns null cleanly if absent or unreachable.
+   */
+  loadLocaleReading(
+    locale: string | null | undefined,
+    slug: string,
+  ): Promise<LocaleReadingPack | null> {
+    if (locale !== 'en' || !slug) return Promise.resolve(null);
+    const loaded = this.localeReadings().en?.[slug];
+    if (loaded) return Promise.resolve(loaded);
+    const bundled = this.state?.locales?.en?.readings?.[slug];
+    if (bundled) {
+      this.localeReadings.update((current) => ({
+        ...current,
+        en: { ...current.en, [slug]: bundled },
+      }));
+      return Promise.resolve(bundled);
+    }
+    const key = `${locale}:${slug}`;
+    let pending = this.localeReadingsLoads.get(key);
+    if (!pending) {
+      pending = (async () => {
+        const pointer = await this.getPointer();
+        const resource =
+          pointer.locales?.en?.readings?.[slug] ??
+          (await this.getManifest()).locales?.en?.readings?.[slug];
+        if (!resource) return null;
+        const pack = localeReadingPackSchema.parse(
+          await this.resource(resource, `locale-en-reading-${slug}.json`),
+        );
+        this.localeReadings.update((current) => ({
+          ...current,
+          en: { ...current.en, [slug]: pack },
+        }));
+        return pack;
+      })().catch(() => {
+        this.localeReadingsLoads.delete(key);
+        return null;
+      });
+      this.localeReadingsLoads.set(key, pending);
+    }
+    return pending;
+  }
+  localeReadingPack(locale: string | null | undefined, slug: string): LocaleReadingPack | null {
+    if (locale !== 'en' || !slug) return null;
+    return this.localeReadings().en?.[slug] ?? this.state?.locales?.en?.readings?.[slug] ?? null;
+  }
+  readingTranslation(slug: string, locale: string | null | undefined): ReadingTranslation | null {
+    return this.localeReadingPack(locale, slug)?.entry ?? null;
+  }
   entityTranslations(
     entityId: string,
     locale: string | null | undefined,
   ): readonly ContentTranslation[] {
     if (locale === 'en') {
+      const shards = this.localeEntityShards().en;
+      const shardId = this.entityShardFor(entityId);
+      const fromShard = shardId
+        ? (shards?.[shardId]?.entries[entityId] ??
+          this.state?.locales?.en?.entityShards?.[shardId]?.entries[entityId])
+        : Object.values(shards ?? this.state?.locales?.en?.entityShards ?? {})
+            .map((pack) => pack.entries[entityId])
+            .find(Boolean);
+      if (fromShard) return [fromShard];
       const fromPack = this.localeEntitiesPack('en')?.entries[entityId];
       if (fromPack) return [fromPack];
     }

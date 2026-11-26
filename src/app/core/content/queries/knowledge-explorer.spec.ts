@@ -37,9 +37,14 @@ describe('Knowledge Explorer', () => {
       discoveryIndex,
       contentFixture.locales!.en!.entities!,
     );
-    expect(explorerMatchKind(enDiscoveryIndex, { query: 'federative' })).toBe('text');
+    expect(explorerMatchKind(enDiscoveryIndex, { query: 'federative' })).toBe('name');
+    expect(explorerMatchKind(enDiscoveryIndex, { catalogue: 'paises', query: 'federative' })).toBe(
+      'text',
+    );
     expect(
-      explorerEntries(enDiscoveryIndex, { query: 'federative' }).map((e) => e.title),
+      explorerEntries(enDiscoveryIndex, { catalogue: 'paises', query: 'federative' }).map(
+        (e) => e.title,
+      ),
     ).toContain('Brasil');
     const naturalQuery = 'O que a Constituição Federal de 1988 prevê sobre igualdade';
     expect(explorerMatchKind(discoveryIndex, { query: naturalQuery })).toBe('text');

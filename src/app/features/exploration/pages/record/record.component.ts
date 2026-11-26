@@ -329,8 +329,10 @@ export class RecordComponent {
 
   constructor() {
     effect(() => {
-      if (this.requestedLocale() === 'en') {
-        void this.repository.loadLocaleEntities('en').catch(() => null);
+      if (this.requestedLocale() !== 'en') return;
+      const entity = this.originalEntity();
+      if (entity) {
+        void this.repository.loadLocaleEntity('en', entity.id).catch(() => null);
       }
     });
   }

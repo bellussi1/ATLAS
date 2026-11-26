@@ -1,0 +1,590 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "readings",
+  "slug": "social-democracia",
+  "readingId": "ideology-page-social-democracia",
+  "sourceLocale": "pt-BR",
+  "sourceUpdatedAt": "2026-11-06",
+  "sourceDigest": "499b324645e9872621a7aeb45e92f9f0c3c1603ce90c68c4ec7a4923b446ec5c",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-24",
+  "text": {
+    "title": "social democracy",
+    "kicker": "Political-intellectual tradition · from the late 19th century onward",
+    "summary": "Social democracy is a political tradition that seeks to reform capitalism through democratic, parliamentary, and trade union means, reconciling a market economy with income redistribution and a welfare state. Originating in the European labor movement of the late 19th century—initially linked to the socialist tradition of the Second International—it moved away from revolutionary approaches after 1914 and solidified in the post-1945 era through programs of social rights, universal public services, and collective bargaining.",
+    "classificationNote": "A political-intellectual and party-based tradition without a single unified doctrine. It primarily covers Europe starting from the late 19th century and considers the Third Way as a more recent reinterpretation of it.",
+    "identitySignature": "Reforms, agreements, and contested boundaries",
+    "posterFigures": [
+      {
+        "assetId": "asset-wiki-topic-august-bebel",
+        "note": "It organized the SPD as a mass party."
+      },
+      {
+        "assetId": "marxism-asset-person-eduard-bernstein",
+        "note": "He developed a reformist reinterpretation of Marxism."
+      },
+      {
+        "assetId": "asset-wiki-topic-jean-jaures",
+        "note": "He linked socialism with a parliamentary republic in France."
+      },
+      {
+        "assetId": "asset-wiki-topic-olof-palme",
+        "note": "A symbol of the Nordic welfare state."
+      }
+    ],
+    "chapters": [
+      {
+        "id": "introducao",
+        "title": "Reforming capitalism through politics",
+        "kicker": "What is it?",
+        "narrative": [
+          "Social democracy is a center-left tradition that seeks to reform capitalism through political means. It advocates for elections, labor unions, a welfare state, and social rights, without abolishing a market economy.",
+          "The term refers to parties, governments, and an international network. There is debate regarding whether it constitutes a distinct current from socialism or part of the broader socialist movement; this interpretation does not resolve the dispute.",
+          "Its development is tied to the formation in Germany, its expansion across Europe, and discussions on reform, the crisis of the welfare state, and the Third Way.",
+          "The tradition is organized through mass parties, trade unions, and cooperatives, and it came to power in various European countries during the 20th century. Experiences of governance altered its promises and internal divisions."
+        ],
+        "question": "Why is social democracy often confused with socialism?",
+        "bridge": "To distinguish between the two, one must turn to 19th-century Germany, where the term first took organized form.",
+        "gap": "Definition based on encyclopedic sources; academic literature and primary texts are lacking.",
+        "review": {
+          "question": "What distinguishes social democracy from revolutionary socialism and social liberalism?",
+          "answer": "Social democracy seeks to reform capitalism through political means, such as elections, trade unions, and welfare programs, without abolishing the market; revolutionary socialism aims to overthrow the existing order, while social liberalism emphasizes individual freedoms and the market with less focus on collective protection.",
+          "rationale": "Compare three approaches regarding the market, the state, and change."
+        },
+        "blocks": []
+      },
+      {
+        "id": "origens",
+        "title": "From Lassalle to the SPD",
+        "kicker": "Origins and development",
+        "narrative": [
+          "Social democracy took shape in 19th-century Germany through workers' associations, trade unions, and political parties. Figures such as Lassalle, Bebel, and Liebknecht competed for leadership within the movement, and the unification in 1875 led to the formation of the party, which adopted the name SPD in 1890.",
+          "Bismarck’s anti-socialist laws, in effect from 1878 to 1890, forced the organization to operate in secret and through the press. Legalization and rising electoral success later enabled a parliamentary strategy.",
+          "In 1899, Bernstein formulated a revision of orthodox Marxism, arguing that gradual reforms and democracy could transform capitalism without revolution. The Second International brought together various parties and factions, but it did not resolve the debate between reform and revolution.",
+          "World War I and the Russian Revolution divided the left: social democrats favored parliamentary order, while communists advocated for rupture. The split of 1919 marked the course of the 20th century."
+        ],
+        "question": "Where did social democracy begin to organize, and under what pressures?",
+        "bridge": "Repression and increasing electoral success prompted the SPD to discuss what socialism should entail.",
+        "gap": "This overview is limited to the German case; the British and Scandinavian origins have not yet been covered.",
+        "review": {
+          "question": "Why were the party’s unification in 1875 and the antisocialist laws decisive for the SPD?",
+          "answer": "The unification brought together various working-class factions; Bismarck’s repression forced the party to develop its own press, trade unions, and electoral network, thereby shaping mass social democracy.",
+          "rationale": "Explain the relationship between party organization and state repression."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "wiki-topic-ferdinand-lassalle": "He organized the General Association of German Workers in 1863, advocating for universal suffrage as a means to achieve social reform.",
+              "wiki-topic-august-bebel": "He was a co-founder of the party in Eisenach and served as a key leader of the SPD during both legal and antisocialist regimes.",
+              "wiki-topic-wilhelm-liebknecht": "He worked with Bebel to facilitate the merger with the Lassallians in Gotha in 1875 and oversaw the party’s socialist press.",
+              "wiki-topic-otto-von-bismarck": "German Chancellor whose Anti-Socialist Laws (1878–1890) prohibited labor organizations while establishing the first state-run social insurance programs."
+            }
+          }
+        ]
+      },
+      {
+        "id": "principios",
+        "title": "Reform, democracy, and equality",
+        "kicker": "Pillars and principles",
+        "narrative": [
+          "Social democracy accepts a market economy and seeks to correct its outcomes through taxation, public services, regulation, and collective bargaining. The welfare state and social protection are central to this approach.",
+          "Representative democracy, universal suffrage, and trade union freedom serve both as means and ends: they enable competition for power and limit arbitrary decision-making. This tradition is not inherently pacifist or revolutionary; its characteristics vary throughout history.",
+          "There are disagreements regarding the size of the state, public ownership, and European integration. This overview presents various positions without declaring one as the essence of the tradition.",
+          "The postwar consensus emphasized full employment, collective bargaining, and universal services. The crises of the 1970s and globalization challenged this framework, prompting renewed discussions about market mechanisms and protective measures."
+        ],
+        "question": "What does social democracy seek to preserve and what does it seek to change?",
+        "bridge": "These principles rely on terminology whose meaning varies depending on the specific political agenda.",
+        "gap": "These pillars were developed from secondary sources; they lack comparison with the original party programs.",
+        "review": {
+          "question": "How does social democracy justify correcting market imperfections without eliminating the market system itself?",
+          "answer": "Through taxation, public services, regulation, and collective bargaining, which help reduce inequality and risk while not replacing the market economy.",
+          "rationale": "Explain the mechanism of social protection within the market."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "principio-reforma-gradual",
+                "title": "Gradual reform",
+                "kicker": "Gradualism",
+                "summary": "Social change occurs through democratic institutions and successive reforms.",
+                "paragraphs": [
+                  "The gradualist strategy transforms society via elections, legislation, and institutions, without revolutionary upheaval. Social equality is achieved through successive reforms and negotiation, rather than through the immediate abolition of the market."
+                ]
+              },
+              {
+                "id": "principio-godesberg",
+                "title": "Rejection of class struggle",
+                "kicker": "Godesberg Program, 1959",
+                "summary": "In 1959, the SPD rejected class struggle and Marxism as its party foundations.",
+                "paragraphs": [
+                  "The Godesberg Program, adopted by the SPD in 1959, rejected class struggle and Marxism as its party foundations. This decision reflects the party’s shift toward reformism in the postwar period; it represents a political choice and a historical milestone, rather than a theoretical interpretation."
+                ]
+              },
+              {
+                "id": "principio-estado-bem-estar",
+                "title": "welfare state",
+                "kicker": "institutions",
+                "summary": "State intervention aimed at reducing inequalities, characterized by strong labor unions and representative democracy.",
+                "paragraphs": [
+                  "A welfare state incorporates public services, transfers, and regulation to reduce inequalities. Strong unions and representative democracy are viewed as instruments of social justice within capitalism."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conceitos",
+        "title": "Words that change meaning",
+        "kicker": "Concepts and key terms",
+        "narrative": [
+          "Reformism is the strategy of transforming society through elections, legislation, and institutions rather than through revolutionary upheaval. Revisionism refers to the theoretical reevaluation of Marxism that accompanies this strategy.",
+          "The welfare state, social citizenship, and collective bargaining describe institutional arrangements aimed at protecting workers and their livelihoods from market pressures. The Third Way, in the 1990s, advocated for combining market mechanisms with social policy, with an emphasis on responsibility and investment.",
+          "These concepts are historical: they evolve with economic growth, fiscal crises, and changes in class composition.",
+          "Social citizenship is the notion that rights to protection and participation belong to everyone, not only those who can afford them. This concept helps distinguish between private insurance, welfare assistance, and universal services."
+        ],
+        "question": "Why does the same term refer to such different political projects?",
+        "bridge": "Before examining the various approaches, place these terms within the historical context that shaped them.",
+        "gap": "The glossary currently lacks its own entries, such as those related to the welfare state and mixed economy.",
+        "review": {
+          "question": "What is the difference between reformism and revisionism?",
+          "answer": "Reformism is the political strategy of bringing about change through elections and institutions; revisionism is the theoretical reevaluation of Marxism that accompanies this strategy.",
+          "rationale": "Distinguish between political strategy and theoretical revision.",
+          "revisit": [
+            {
+              "entityId": "wiki-topic-leis-antissocialistas",
+              "why": "Examine the antisocialist laws to understand how repression shaped reformist strategies."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "wiki-topic-estado-de-bem-estar-social": "An institutional framework for social security, health care, education, and labor regulation designed to address market asymmetries.",
+              "wiki-topic-democracia-representativa": "A system of universal suffrage and multi-party politics adopted as a permanent approach and goal in social-democratic competition.",
+              "wiki-topic-leis-antissocialistas": "Repressive legislation enacted in Germany from 1878 to 1890 that tested the organizational and electoral resilience of the SPD.",
+              "wiki-topic-bolsa-familia": "A Brazilian program of conditional cash transfers discussed in debates regarding social protection in peripheral economies."
+            }
+          }
+        ]
+      },
+      {
+        "id": "epocas",
+        "title": "From Bismarck’s Germany to the 21st century",
+        "kicker": "History and periods",
+        "narrative": [
+          "Periodization serves an educational purpose: the formation of political parties in the 19th century; mass mobilization prior to 1914; the interwar period and the split with communists; the peak of the welfare state after 1945; the crises of the 1970s and the Third Way.",
+          "These boundaries are approximate. Social democracy outside Europe, including Latin America, requires separate scholarly references.",
+          "In Brazil, a possible periodization begins with social legislation from the 1930s, progresses through the Consolidation of Labor Laws (CLT) in 1943, the Brazilian Labor Party (PTB) in 1945, the 1964 coup, and ends with the 1988 Constitution. These milestones do not mirror the European trajectory, as they combine state intervention, union mobilization, and redemocratization."
+        ],
+        "question": "How has social democracy changed from the 19th century to the present day?",
+        "bridge": "These periods were experienced by individuals who shaped and contested traditional frameworks.",
+        "gap": "The European timeline was supplemented by Brazilian milestones; dates and institutions from other Latin American countries are missing.",
+        "review": {
+          "question": "Why does the periodization include the crises of the 1970s and the Third Way?",
+          "answer": "Because the welfare state and Keynesian principles are challenged, and the Third Way redefines the relationship between the state, the market, and individual responsibility.",
+          "rationale": "Connect historical change with programmatic adjustments."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "ep-sd-1875",
+                "title": "1875 · Congress of Gotha",
+                "kicker": "German Unification",
+                "summary": "The merger of Lassallians and Eisenachians formed the foundational party structure of the SPD.",
+                "paragraphs": [
+                  "In 1875, German working-class factions gathered in Gotha to unite competing organizations into a single national party, which was established as the SPD in 1890."
+                ]
+              },
+              {
+                "id": "ep-sd-1878",
+                "title": "1878–1890 · Underground operations and social insurance",
+                "kicker": "German Empire",
+                "summary": "Anti-Socialist Laws coexisted with the pioneering establishment of state-sponsored social welfare programs.",
+                "paragraphs": [
+                  "Under Bismarck, the prohibition of socialist newspapers and associations between 1878 and 1890 did not prevent the party’s electoral growth in the Reichstag, alongside the introduction of compulsory insurance against illness and accidents."
+                ]
+              },
+              {
+                "id": "ep-sd-1899",
+                "title": "1899 · Revisionist dispute",
+                "kicker": "Second International",
+                "summary": "Eduard Bernstein advocated abandoning the prospect of revolutionary collapse.",
+                "paragraphs": [
+                  "The publication of The Premises of Socialism (1899) sparked direct controversy with Karl Kautsky and Rosa Luxemburg regarding the significance of parliamentary and trade union reforms compared to revolutionary upheaval."
+                ]
+              },
+              {
+                "id": "ep-sd-1959",
+                "title": "1959 · Godesberg Program",
+                "kicker": "Post-war period",
+                "summary": "The SPD redefined democratic socialism as a mixed economy without a Marxist basis.",
+                "paragraphs": [
+                  "At the Congress of Bad Godesberg, the German party replaced references to class struggle with a commitment to pluralistic democracy, a social market economy, and a universal welfare system."
+                ]
+              },
+              {
+                "id": "ep-sd-1988",
+                "title": "1988 · Brazilian constitutional pact",
+                "kicker": "Brazilian case study",
+                "summary": "The 1988 Federal Constitution expanded social rights in a peripheral context.",
+                "paragraphs": [
+                  "In Brazil, the 1988 Constitution established universal health care, pensions, and social security, building upon previous labor traditions and contemporary social democracy programs."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pensadores",
+        "title": "Who formulated it and who debated it",
+        "kicker": "Thinkers and their works",
+        "narrative": [
+          "Bernstein developed revisionism; Kautsky represented the orthodoxy of the Second International; Bebel and Liebknecht organized the German party; Jaurès linked socialism with the Republic in France; Brandt, Palme, and Kreisky shaped the post-war social democracy.",
+          "This selection serves as a study guide rather than a comprehensive list of sources. The authors differ in their views regarding revolution, the state, and reform.",
+          "In Brazil, Leonel Brizola was the leader who publicly reworked trabalhismo as a \"new trabalhismo\" and founded the PDT. Scholarly works regard him as a continuation and reinvention of this tradition, rather than merely a successor to Vargas."
+        ],
+        "question": "Who shaped social democracy, and how did each individual understand it?",
+        "bridge": "The ideas of these thinkers are organized into various schools of thought that debate strategic approaches.",
+        "gap": "The works of these thinkers were not consulted directly. The records of Bernstein and Kautsky come from another collection within the archive.",
+        "review": {
+          "question": "Compare Bernstein, Kautsky, and Jaurès: what do each of them advocate regarding reform and revolution?",
+          "answer": "Bernstein revised Marxism to support reform; Kautsky represented the orthodoxy of the Second International; Jaurès combined socialism with the Republic in France. Responses varied even within the same tradition.",
+          "rationale": "Compare positions within the same tradition."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "wiki-topic-ferdinand-lassalle": "He founded ADAV, one of the origins of the German social democracy party.",
+              "wiki-topic-wilhelm-liebknecht": "He was one of the main founders of the SPD.",
+              "wiki-topic-august-bebel": "He participated in the 1875 merger that created the SPD.",
+              "person-eduard-bernstein": "His ideas laid the groundwork for the reformist social democracy of the post-war period.",
+              "person-karl-kautsky": "He criticized Bernstein during internal SPD debates.",
+              "wiki-topic-jean-jaures": "He advocated for a non-violent social democratic revolution.",
+              "wiki-topic-olof-palme": "A representative of Scandinavian social democracy.",
+              "wiki-topic-willy-brandt": "He implemented Ostpolitik as Chancellor of West Germany.",
+              "wiki-topic-bruno-kreisky": "Chancellor of Austria for over a decade."
+            }
+          }
+        ]
+      },
+      {
+        "id": "vertentes",
+        "title": "Reformists, third ways, and criticisms",
+        "kicker": "Schools of thought and movements",
+        "narrative": [
+          "Classical post-war social democracy advocates for gradual reforms, collective bargaining, full employment, and a welfare state within a mixed economy. The market is regulated rather than abolished.",
+          "In the 1990s, the Third Way embraced greater openness to markets and sought to balance social justice with competitiveness, along with partial privatizations and fiscal responsibility.",
+          "Left-wing critics view the Third Way as a step backward toward neoliberalism, while its supporters argue it represents an adaptation to the economic constraints of financial globalization.",
+          "Outside Europe, this tradition encompasses parties that combine distributive agendas, targeted social policies, and varying fiscal approaches, depending on each country’s industrial structure, labor union strength, and fiscal space."
+        ],
+        "question": "Do all social democrats agree among themselves?",
+        "bridge": "These ideological currents have been put to the test through actual governments and reforms.",
+        "gap": "Branches of the movement in Latin America and Scandinavia were not detailed; the Brazilian case was treated as a distinct tradition rather than a copy of European social democracy. The Nordic model and trade unionism appear in the narrative but do not receive their own dedicated section.",
+        "review": {
+          "question": "What distinguishes reformist social democracy from the Third Way?",
+          "answer": "Reformist social democracy advocates for gradual reforms and a welfare state within representative democracy, whereas the Third Way leans toward social liberalism and emphasizes individual responsibility and the market.",
+          "rationale": "Compare these two ideological currents as discussed in this context."
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "vertente-reformista",
+                "title": "Reformist social democracy",
+                "kicker": "Post-war period",
+                "summary": "Gradualism and a welfare state within representative democracy.",
+                "paragraphs": [
+                  "Linked to the Socialist International, this faction accepts capitalism as the underlying framework and seeks to shape its direction through reforms."
+                ]
+              },
+              {
+                "id": "vertente-terceira-via",
+                "title": "Third Way",
+                "kicker": "1980s and 1990s",
+                "summary": "An attempt to reconcile measures from both center-right and center-left perspectives.",
+                "paragraphs": [
+                  "The Third Way, associated with Blair’s New Labour, advocates for balancing the market with social policy, with an emphasis on investment, accountability, and institutional reform. It represents a reinterpretation of social democracy rather than a single unified doctrine."
+                ]
+              },
+              {
+                "id": "vertente-leitura-neoliberal",
+                "title": "A critical analysis of the Third Way",
+                "kicker": "Controversy",
+                "summary": "Some analysts classify the Third Way as neoliberal.",
+                "paragraphs": [
+                  "Some analysts describe the Third Way as neoliberal due to its acceptance of the market and fiscal discipline. This classification is controversial and lacks consensus among scholars."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "experiencias",
+        "title": "Governments and reforms",
+        "kicker": "Historical experiences",
+        "narrative": [
+          "This tradition can be observed in specific countries: Germany under the SPD and its antisocialist laws; Sweden with its Nordic model; Austria under Kreisky; France under Jaurès.",
+          "The excerpt situates this tradition within a specific context, though without a complete map.",
+          "Brazil did not develop a classical form of social democracy, but rather combined social legislation, labor parties, and struggles for democracy. The Consolidation of Labor Laws (CLT) of 1943, the Brazilian Labor Party (PTB) established in 1945, and the PDT founded in 1980 all contributed to a socially protected citizenry that was the subject of political contention; the 1988 Constitution further expanded social rights amid a process of redemocratization. Scholarly works on trabalhismo discuss whether this arrangement constitutes a variant of social democracy or a distinct tradition of its own."
+        ],
+        "question": "Where has social democracy governed, and what have been the outcomes?",
+        "bridge": "The limitations of these outcomes have given rise to debates about what this tradition has actually achieved.",
+        "gap": "The Brazilian case has been included in studies, but other Latin American experiences as well as a systematic comparison between trabalhismo, social democracy, and authoritarian regimes are still lacking.",
+        "review": {
+          "question": "Why do Germany, Sweden, Austria, and France not produce the same model of social democracy?",
+          "answer": "Because different institutions, political parties, labor unions, and national contexts give rise to distinct arrangements, even when they share reformist policies and social welfare measures.",
+          "rationale": "Connect national institutions with their respective contexts.",
+          "revisit": [
+            {
+              "entityId": "wiki-topic-leis-antissocialistas",
+              "why": "Reexamine the anti-socialist laws to compare Bismarck’s methods of repression with the welfare models of the post-war era."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "experiencia-palme-suecia",
+                "title": "Palme’s Sweden",
+                "kicker": "Governments from 1969 to 1986",
+                "summary": "Olof Palme’s two terms as leader of Sweden’s social democracy.",
+                "paragraphs": [
+                  "Olof Palme served as Sweden’s prime minister from 1969 to 1976 and from 1982 to 1986, leading the Social Democratic Labour Party."
+                ]
+              },
+              {
+                "id": "experiencia-brandt-ostpolitik",
+                "title": "Brandt’s Ostpolitik",
+                "kicker": "West Germany, 1969 to 1974",
+                "summary": "A policy of rapprochement with the Eastern Bloc pursued by Willy Brandt.",
+                "paragraphs": [
+                  "Willy Brandt was chancellor of West Germany from 1969 to 1974; he implemented Brandt’s Ostpolitik and was awarded the Nobel Peace Prize in 1971."
+                ]
+              },
+              {
+                "id": "experiencia-kreisky-austria",
+                "title": "Kreisky era",
+                "kicker": "Austria, 1970 to 1983",
+                "summary": "The longest chancellorship in Austrian republicanism.",
+                "paragraphs": [
+                  "Bruno Kreisky served as Austria’s chancellor from 1970 to 1983. His 13-year term was the longest in Austrian republicanism and was associated with the expansion of the welfare state as well as an active foreign policy."
+                ]
+              },
+              {
+                "id": "experiencia-limite-dados",
+                "title": "Limitations of comparative data",
+                "kicker": "Editorial caution",
+                "summary": "The Nordic indicators are drawn from cited reports and do not, on their own, prove a causal effect.",
+                "paragraphs": [
+                  "Well-being indicators in Nordic countries, according to reports cited by the source, are showing improvement. However, these indicators alone are insufficient to attribute such outcomes to social democracy."
+                ]
+              },
+              {
+                "id": "experiencia-brasil-trabalhismo",
+                "title": "Brazil: Consolidation of Labor Laws (CLT), Brazilian Labor Party (PTB), and Constitution",
+                "kicker": "1943–1988",
+                "summary": "Social rights, labor parties, and redemocratization.",
+                "paragraphs": [
+                  "The Consolidation of Labor Laws, enacted in 1943, centralized labor rights under state oversight. The Brazilian Labor Party (PTB), founded in 1945, institutionalized trabalhismo; the PDT, established in 1980, advocated for a renewed form of trabalhismo.",
+                  "The Constitution of 1988 established social and universal rights in the context of emerging from a dictatorship. Comparisons with European social democracy must differentiate between universalism, clientelism, and state oversight, without reducing one tradition to another."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "debates",
+        "title": "Objections and Responses",
+        "kicker": "Arguments, Criticisms, and Replies",
+        "narrative": [
+          "In 1914, Rosa Luxemburg and Lenin accused the reformist approach of accepting bourgeois order and betraying workers’ internationalism. Social democrats responded by claiming that the Bolshevik dictatorship had destroyed political freedoms.",
+          "Communists continue to hold the SPD accountable for the fragmentation of the German left during the Weimar Republic; historians debate to what extent this division prevented a unified front against Nazism.",
+          "On the liberal right, Friedrich Hayek argued that redistribution and state intervention threaten individual freedoms; on the left, critics contend that reforms without fundamental change merely stabilize capitalism.",
+          "In recent decades, the debate has shifted to the demographic sustainability of pension systems, progressive taxation in open economies, and the national limits of redistributive policy in the face of capital mobility."
+        ],
+        "question": "What are the strongest objections, and what do their proponents reply?",
+        "bridge": "These objections also shape the relationships and distinctions with other traditions.",
+        "gap": "The proponents' responses to the criticisms of Benjamin and Schumpeter, along with original sources, are lacking. The Brazilian case was included as part of a memory-based debate rather than as a definitive response.",
+        "review": {
+          "question": "What is the core of the dispute between Bernstein and Luxemburg, and what does it reveal about the limits of reform?",
+          "answer": "The debate centers on whether reforms can transform production relations or merely manage capitalism; it shows that the reformist strategy depends on an assumption about what the state and institutions can change.",
+          "rationale": "Examine the objection and what it demands of the reformist strategy.",
+          "revisit": [
+            {
+              "entityId": "wiki-topic-terceira-via",
+              "why": "Reconsider the Third Way to compare Bernstein’s critique with contemporary objections to social democracy."
+            }
+          ]
+        },
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "debate-revisionismo",
+                "title": "Marxist critique of revisionism",
+                "kicker": "April Theses, 1917",
+                "summary": "Lenin attacked social democratic revisionism following the Russian Revolution.",
+                "paragraphs": [
+                  "In the April Theses of 1917, Lenin criticized social democratic revisionism, arguing that political reform alone was insufficient to address capitalism and war. This critique represents a position attributed to him, not an official verdict."
+                ]
+              },
+              {
+                "id": "debate-responsabilidade-nazismo",
+                "title": "Responsibility for Nazism",
+                "kicker": "Walter Benjamin",
+                "summary": "Benjamin attributed some of the blame for the rise of Nazism to social democracy.",
+                "paragraphs": [
+                  "Walter Benjamin held social democracy partially responsible for the rise of Nazism, as it accepted the political order that contributed to the crisis. This view is a controversial interpretation rather than an established fact."
+                ]
+              },
+              {
+                "id": "debate-fortalecer-capitalismo",
+                "title": "Reforms that strengthen capitalism",
+                "kicker": "Socialist critique",
+                "summary": "Other socialists see social democracy as a reinforcement of the system it is supposed to replace.",
+                "paragraphs": [
+                  "Other socialists argue that managing capitalism through reforms can strengthen the system that social democracy claims to seek to replace. The conflict between management and transformation lies at the heart of this criticism."
+                ]
+              },
+              {
+                "id": "debate-limites-leitura",
+                "title": "Limits of this interpretation",
+                "kicker": "Editorial caution",
+                "summary": "The discussions stem from secondary sources, without direct examination of all relevant works.",
+                "paragraphs": [
+                  "The views presented here originate from secondary sources; there is no comprehensive response from proponents nor a direct analysis of all cited works. This section organizes the debate without covering it in exhaustive detail."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conexoes",
+        "title": "With whom social democracy engages in dialogue",
+        "kicker": "Connections to Other Traditions",
+        "narrative": [
+          "Social democracy is defined in relation to liberalism, communism, and syndicalism. It shares with liberalism the defense of rule of law and the market, but places greater emphasis on social protection; it shares a socialist origin with communism, yet rejects revolutionary upheaval.",
+          "The links between these traditions are largely avenues for exploration; systematic relationships have not yet been documented through reliable sources.",
+          "In Brazil, social democracy is connected to trabalhismo and the social liberalism outlined in the 1988 Constitution. Debates over universalism, state intervention, and social rights span across these traditions."
+        ],
+        "question": "How does social democracy relate to liberalism and Marxism?",
+        "bridge": "To continue on your own, follow the suggested reading list.",
+        "gap": "No documented cases of such influence have yet been recorded; the Brazilian example was included as context rather than as a fully established historical relationship.",
+        "review": {
+          "question": "What does social democracy have in common with, and what does it reject from, liberalism and communism?",
+          "answer": "It adopts liberalism’s concepts of rule of law and market economy; it adopts communism’s socialist origins; it rejects revolutionary upheaval and the abolition of the market economy, but it debates issues such as social welfare and equality.",
+          "rationale": "Compare these traditions based on their approaches to the market economy and revolutionary change."
+        },
+        "blocks": []
+      },
+      {
+        "id": "leituras",
+        "title": "Reading guide",
+        "kicker": "Reading guide",
+        "narrative": [
+          "Translating and studying sources on social democracy requires attention to the historical context of each country, as the term denotes different concepts in Germany in 1899, in Sweden in 1970, and within party debates in Latin America.",
+          "The works compiled below include classic programmatic texts, comparative historical summaries of European parties, and analyses of contemporary transformations in welfare state regimes.",
+          "The combination of primary sources with comparative studies helps explain why reformist terminology evolved from gradual abolition of capitalism to regulated management of mixed economies."
+        ],
+        "question": "What should be read after this introduction?",
+        "bridge": "To examine each argument in detail, refer back to the sources included in this reading.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "reading-path",
+            "works": [
+              {
+                "title": "The evolution of socialism",
+                "author": "Eduard Bernstein",
+                "edition": "Berlin, 1899",
+                "theme": "Reform and revisionism",
+                "why": "The core text of reformist revisionism: it advocates transforming capitalism through democracy and reforms."
+              },
+              {
+                "title": "The Communist Manifesto",
+                "author": "Karl Marx and Friedrich Engels",
+                "edition": "London, 1848",
+                "theme": "Context",
+                "why": "The 1848 program that outlines the socialist framework from which social democracy diverged."
+              },
+              {
+                "title": "The State and Revolution",
+                "author": "Vladimir Lenin",
+                "edition": "Petrograd, 1917",
+                "theme": "State and Revolution",
+                "why": "Criticism of reformist strategies and advocacy for revolutionary rupture."
+              },
+              {
+                "title": "The Three Worlds of Welfare Capitalism",
+                "author": "Gøsta Esping-Andersen",
+                "edition": "Cambridge, 1990",
+                "theme": "Welfare State",
+                "why": "A comparative study of welfare regimes and the differences between various social models."
+              },
+              {
+                "title": "One Hundred Years of Socialism",
+                "author": "Donald Sassoon",
+                "edition": "London, 1996",
+                "theme": "History of the Tradition",
+                "why": "History of European socialist and social-democratic parties in the 20th century."
+              },
+              {
+                "title": "The Third Way",
+                "author": "Anthony Giddens",
+                "edition": "London, 1998",
+                "theme": "Third Way",
+                "why": "The intellectual formulation of the Third Way and its discussion with traditional social democracy."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fontes",
+        "title": "Sources and evidence",
+        "kicker": "Sources and methodology",
+        "narrative": [
+          "The preceding paragraphs draw upon encyclopedic articles, historical records of the German labor movement, and bibliographic references to European models and the Brazilian case.",
+          "Each chapter identifies the documents used and the ongoing research gaps, clearly distinguishing between historically agreed-upon facts and contested interpretations.",
+          "The compiled bibliography below lists all sources cited in the chapters, providing access to URLs, thematic selections, and the scope of the available materials."
+        ],
+        "question": "How do I know what is presented here is accurate?",
+        "gap": "The compilation includes Brazilian constitutional documents, historical programmatic texts (Bernstein, Bad Godesberg Program), and open academic studies (SEP, SciELO, FGV CPDOC, UFRGS, PUC Minas); a full human review is pending.",
+        "blocks": []
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-24",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1B",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "direitos-humanos-e-efetividade",
+  "itineraryId": "itinerary-direitos-humanos-e-efetividade",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.1.0",
+  "sourceDigest": "53ad1651218aff955f66856b7ede37531284830903d69268a813e65711d729c4",
+  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
+  "preparedAt": "2026-11-23",
+  "text": {
+    "title": "Human Rights: From Declaration to Reality",
+    "question": "How is the effectiveness of human rights realized at the global and national levels?",
+    "deck": "This outline explores the evolution of human rights, from their philosophical roots and multilateral treaties to their incorporation in constitutions and the practical challenges related to their effectiveness.",
+    "summary": "It examines the trajectory of human rights, from the UN Charter and contemporary philosophical formulations to Brazil’s 1988 Constitution, analyzing the legal and institutional mechanisms aimed at realizing these rights.",
+    "stops": [
+      {
+        "id": "wiki-topic-direitos-humanos",
+        "title": "Human Rights: Concept and History",
+        "reason": "Introduces the concept of human rights as moral and legal standards aimed at protecting against severe abuses and ensuring freedoms and basic conditions of existence.",
+        "question": "What are the conceptual and historical foundations of human rights?",
+        "justification": "A philosophical and historical starting point prior to constitutional and international analysis."
+      },
+      {
+        "id": "wiki-topic-constituicao",
+        "title": "Constitutions and Human Rights",
+        "reason": "Explains how fundamental guarantees are enshrined in states' supreme laws to bind legislators, rulers, and courts.",
+        "question": "How do constitutions transform rights principles into enforceable legal guarantees?",
+        "justification": "Analyzes the constitutional mechanism that links normative declarations to domestic legal protection."
+      },
+      {
+        "id": "wiki-topic-organizacao-das-nacoes-unidas",
+        "title": "International Organizations and Human Rights",
+        "reason": "It examines the role of the United Nations since its Charter of 1945 in establishing the multilateral human rights system.",
+        "question": "How do the UN Charter and its agencies shape international cooperation in human rights?",
+        "justification": "It expands the analysis to the post-1945 multilateral framework."
+      },
+      {
+        "id": "wiki-topic-direitos-politicos",
+        "title": "Political Rights and Participation",
+        "reason": "It examines political rights — voting, eligibility, association, and participation in government — as a condition for democratic legitimacy and public oversight of other rights.",
+        "question": "How do political rights connect citizen participation with the protection of other freedoms?",
+        "justification": "It addresses the participatory dimension of fundamental rights."
+      },
+      {
+        "id": "wiki-topic-constituicao-brasileira-de-1988",
+        "title": "The 1988 Brazilian Constitution and Human Rights",
+        "reason": "It examines the catalogue of individual, collective, and social rights contained in the 1988 Constitution and its explicit openness to international human rights treaties.",
+        "question": "How does the 1988 Constitution incorporate fundamental rights and international treaties into Brazil’s legal framework?",
+        "justification": "It connects conceptual and international frameworks to the structural design of Brazil’s Constitution."
+      },
+      {
+        "id": "grafo-direitos-humanos",
+        "title": "Network of Actors and Institutions",
+        "reason": "Provides a relational map of treaties, multilateral organizations, constitutions, and historical processes related to human rights.",
+        "question": "How do actors, documents, and institutions connect within the historical network of human rights?",
+        "justification": "Concludes the overview with an integrated analysis of the institutional network."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-descolonizacao",
+        "title": "Decolonization and Human Rights",
+        "reason": "Decolonization in Asia and Africa reshaped the international discourse on self-determination of peoples and the universality of rights.",
+        "question": "How did decolonization processes redefine the human rights agenda in the 20th century?",
+        "justification": "It explores a pivotal historical context for the global expansion of the human rights agenda."
+      },
+      {
+        "id": "ramo-direito-internacional",
+        "title": "International Law and Human Rights",
+        "reason": "Public international law establishes treaties, obligations between states, and courts responsible for addressing serious violations.",
+        "question": "How do instruments of international law function in protecting human rights?",
+        "justification": "It deepens the normative and judicial dimensions of the international system.",
+        "exit": "Exit for further legal exploration of international law."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Fundamental historical milestones in the formulation and institutionalization of human rights."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Ollama Hy-MT2-7B (IA)",
+    "reviewedAt": "2026-11-23",
+    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
+    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

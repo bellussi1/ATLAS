@@ -526,7 +526,13 @@
               "theme": "História global",
               "why": "Integra a disputa EUA-URSS aos processos de descolonização e transformação social na Ásia, África e América Latina.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "unavailable",
+                "note": "Sem edição brasileira publicada confirmada; circula em português na edição publicada em Portugal (A Guerra Fria: uma história do mundo, Temas e Debates, trad. Luís Miguel Oliveira Santos, 2018).",
+                "sourceUrl": "http://id.bnportugal.gov.pt/bib/bibnacional/2002312",
+                "review": "assistant"
+              }
             },
             {
               "title": "A Era dos Extremos: o breve século XX (1914–1991)",
@@ -537,7 +543,17 @@
               "theme": "Visão panorâmica do século XX",
               "why": "Situa a Guerra Fria como eixo da segunda metade do século XX até o colapso soviético.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Era dos extremos: o breve século XX (1914-1991)",
+                "publisher": "Companhia das Letras",
+                "translator": "Marcos Santarrita",
+                "year": "1995",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788571644687/era-dos-extremos",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
             },
             {
               "title": "História da Guerra Fria",
@@ -548,7 +564,17 @@
               "theme": "Diplomacia e estratégia",
               "why": "Síntese acessível baseada em arquivos diplomáticos sobre crises nucleares, lideranças e negociações.",
               "kind": "estudo",
-              "entityId": null
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "História da Guerra Fria",
+                "publisher": "Nova Fronteira",
+                "translator": "Gleuber Vieira",
+                "year": "2006",
+                "sourceUrl": "https://www.travessa.com.br/historia-da-guerra-fria/artigo/e3ce5c07-09c3-42c0-8c1f-634a5570c0f0",
+                "sourceLabel": "Livraria da Travessa (Nova Fronteira)",
+                "review": "assistant"
+              }
             }
           ]
         }

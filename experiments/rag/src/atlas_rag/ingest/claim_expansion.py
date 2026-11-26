@@ -24,8 +24,11 @@ from atlas_rag.ingest.firecrawl_corpus import FIRECRAWL_INDEX_NAME
 from atlas_rag.paths import eval_dir, index_dir
 
 ALLOWED_CLASSIFICATIONS = frozenset(
-    {"documented-fact", "attributed-thesis", "historiographical-interpretation", "contested-claim"}
+    {"documented-fact", "attributed-thesis", "interpretation", "contested-claim"}
 )
+CLASSIFICATION_ALIASES = {
+    "historiographical-interpretation": "interpretation",
+}
 
 
 def _tokens(text: str) -> set[str]:
@@ -88,7 +91,7 @@ def build_expansion_prompt(
         "    {\n"
         '      "text": "afirmação nova em português, 1 a 2 frases",\n'
         '      "quote": "trecho literal copiado da fonte, sem alterar palavras",\n'
-        '      "classification": "documented-fact|attributed-thesis|historiographical-interpretation|contested-claim",\n'
+        '      "classification": "documented-fact|attributed-thesis|interpretation|contested-claim",\n'
         '      "source_url": "URL exata de uma das fontes acima",\n'
         '      "source_title": "Título da fonte",\n'
         '      "section": "Seção da fonte"\n'
@@ -118,13 +121,17 @@ def validate_claims(
         if len(text) < 40 or len(text) > 480 or url not in allowed_urls:
             dropped += 1
             continue
-        passage = unit_by_url.get(url, {}).get("text", "") or ""
+        source_meta = unit_by_url.get(url, {})
+        passage = source_meta.get("text", "") or ""
+        source_title_norm = _normalize_for_match(str(source_meta.get("title") or ""))
         normalized_quote = _normalize_for_match(quote)
         if len(normalized_quote) < 25 or normalized_quote not in _normalize_for_match(passage):
             dropped += 1
             continue
         if normalized_terms:
-            if not any(term in normalized_quote for term in normalized_terms):
+            quote_matches = any(term in normalized_quote for term in normalized_terms)
+            title_matches = any(term in source_title_norm for term in normalized_terms)
+            if not (quote_matches or title_matches):
                 dropped += 1
                 continue
         if is_duplicate_claim(text, existing_claims) or is_duplicate_claim(
@@ -132,7 +139,8 @@ def validate_claims(
         ):
             dropped += 1
             continue
-        classification = str(claim.get("classification") or "documented-fact").strip()
+        raw_classification = str(claim.get("classification") or "documented-fact").strip()
+        classification = CLASSIFICATION_ALIASES.get(raw_classification, raw_classification)
         source = unit_by_url.get(url, {})
         accepted.append(
             {
@@ -158,6 +166,8 @@ def expand_claims_with_ollama(
     max_entities: int = 5,
     model: str = DEFAULT_DRAFT_MODEL,
     force: bool = False,
+    include_zero_claims: bool = False,
+    open_reuse_only: bool = False,
     queue_path: Path | None = None,
     drafts_dir: Path | None = None,
     base_index_dir: Path | None = None,
@@ -175,10 +185,22 @@ def expand_claims_with_ollama(
         for item in queue.get("items", [])
         if item.get("queueMode") == "conteudo"
         or (0 < int(item.get("claims") or 0) <= 2)
+        or (
+            include_zero_claims
+            and (item.get("queueMode") == "fonte" or int(item.get("claims") or 0) == 0)
+        )
     ]
     # Ordena por score e percorre uma janela maior: entidades sem passagem
     # relevante no corpus são puladas sem gastar chamada de LLM.
-    targets.sort(key=lambda item: -int(item.get("score") or 0))
+    if include_zero_claims:
+        targets.sort(
+            key=lambda item: (
+                0 if (item.get("queueMode") == "fonte" or int(item.get("claims") or 0) == 0) else 1,
+                -int(item.get("score") or 0),
+            )
+        )
+    else:
+        targets.sort(key=lambda item: -int(item.get("score") or 0))
     targets = targets[: max(max_entities * 20, 60)]
     if not targets:
         return {"model": model, "generated_now": 0, "skipped_existing": 0, "drafts": []}
@@ -218,9 +240,13 @@ def expand_claims_with_ollama(
         passages: list[dict[str, Any]] = []
         allowed_urls: set[str] = set()
         unit_by_url: dict[str, dict[str, Any]] = {}
-        for unit, score in fc_index.search_vector(query_vectors[position], top_k=top_k):
+        search_k = top_k * 3 if open_reuse_only else top_k
+        for unit, score in fc_index.search_vector(query_vectors[position], top_k=search_k):
             url = unit.source_urls[0] if unit.source_urls else None
             if not url:
+                continue
+            usage_policy = unit.metadata.get("usagePolicy", "reference-only")
+            if open_reuse_only and usage_policy != "open-reuse":
                 continue
             passage = {
                 "score": round(score, 4),
@@ -228,12 +254,14 @@ def expand_claims_with_ollama(
                 "section": unit.locators[0] if unit.locators else None,
                 "url": url,
                 "license": unit.metadata.get("license"),
-                "usagePolicy": unit.metadata.get("usagePolicy", "reference-only"),
+                "usagePolicy": usage_policy,
                 "text": unit.text_raw[:1100],
             }
             passages.append(passage)
             allowed_urls.add(url)
             unit_by_url.setdefault(url, passage)
+            if len(passages) >= top_k:
+                break
         if not passages:
             continue
         terms = [item["topic"], *(item.get("aliases") or [])]

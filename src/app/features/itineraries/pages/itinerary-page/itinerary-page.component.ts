@@ -5,6 +5,7 @@ import {
   Component,
   computed,
   DestroyRef,
+  effect,
   ElementRef,
   inject,
   Injector,
@@ -38,6 +39,11 @@ import {
   type ResolvedDestination,
   resolveItineraryDestination,
 } from '@itineraries/utils/itinerary-destination';
+import {
+  isAiTranslatedItinerary,
+  ITINERARY_KIND_UI_KEYS,
+  localizeItinerary,
+} from '@itineraries/utils/localized-itinerary';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
@@ -117,13 +123,41 @@ export class ItineraryPageComponent {
   private readonly injector = inject(Injector);
 
   readonly kindLabels = itineraryKindLabels;
+  readonly kindUiKeys = ITINERARY_KIND_UI_KEYS;
   readonly loading = signal(true);
-  readonly itinerary = signal<Itinerary | null>(null);
+  private readonly rawItinerary = signal<Itinerary | null>(null);
+  private readonly rawCatalogue = signal<readonly Itinerary[]>([]);
+  private readonly activeTranslation = computed(() => {
+    const current = this.rawItinerary();
+    if (!current || this.i18n.locale() !== 'en') return null;
+    return this.content.itineraryTranslation?.(current.slug, 'en') ?? null;
+  });
+  readonly itinerary = computed(() => {
+    const current = this.rawItinerary();
+    if (!current) return null;
+    return this.i18n.locale() === 'en'
+      ? localizeItinerary(current, this.activeTranslation())
+      : current;
+  });
+  readonly catalogue = computed(() => {
+    const list = this.rawCatalogue();
+    if (this.i18n.locale() !== 'en') return list;
+    return list.map((item) =>
+      localizeItinerary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
+    );
+  });
+  readonly showingAiTranslation = computed(() =>
+    Boolean(
+      this.rawItinerary() &&
+      this.i18n.locale() === 'en' &&
+      isAiTranslatedItinerary(this.activeTranslation()),
+    ),
+  );
+  readonly contentLang = computed(() => (this.activeTranslation() ? 'en' : null));
   readonly activeStopId = signal<string | null>(null);
   /** Path of this page without fragment, for in-page anchors that bypass the router. */
   readonly pagePath = signal('');
   private readonly graphSignal = signal<KnowledgeGraph | null>(null);
-  private readonly catalogue = signal<readonly Itinerary[]>([]);
   private observer: IntersectionObserver | null = null;
 
   readonly branchesByStop = computed(() => {
@@ -298,7 +332,7 @@ export class ItineraryPageComponent {
         slug: item.slug,
         title: item.title,
         question: item.question,
-        kindLabel: itineraryKindLabels[item.kind],
+        kindLabel: this.i18n.t(ITINERARY_KIND_UI_KEYS[item.kind]),
         stopCount: item.stops.length,
         shared,
       }));
@@ -332,6 +366,38 @@ export class ItineraryPageComponent {
   });
 
   constructor() {
+    effect(() => {
+      if (this.i18n.locale() === 'en') {
+        void this.content.loadLocaleItineraries?.('en');
+      }
+    });
+
+    effect(() => {
+      if (this.loading()) return;
+      const item = this.itinerary();
+      this.i18n.locale();
+      const pageTitle = item
+        ? `${item.title} — ATLAS`
+        : this.i18n.t('itinerary.notFound.metaTitle');
+      const rawDescription = item
+        ? item.summary || item.deck || item.question
+        : this.i18n.t('itinerary.notFound.metaDescription');
+      const description =
+        rawDescription.length <= 155
+          ? rawDescription
+          : `${rawDescription.slice(0, 152).replace(/\s+\S*$/, '')}…`;
+      this.title.setTitle(pageTitle);
+      this.meta.updateTag({ name: 'description', content: description });
+      this.meta.updateTag({ property: 'og:title', content: pageTitle });
+      this.meta.updateTag({ property: 'og:description', content: description });
+      this.meta.updateTag({ name: 'twitter:title', content: pageTitle });
+      this.meta.updateTag({ name: 'twitter:description', content: description });
+      this.meta.updateTag({
+        name: 'robots',
+        content: item ? 'index, follow, max-image-preview:large' : 'noindex, follow',
+      });
+    });
+
     this.content
       .loadKnowledgeGraph()
       .pipe(
@@ -347,7 +413,7 @@ export class ItineraryPageComponent {
         catchError(() => of([] as readonly Itinerary[])),
         takeUntilDestroyed(),
       )
-      .subscribe((items) => this.catalogue.set(items));
+      .subscribe((items) => this.rawCatalogue.set(items));
 
     this.route.paramMap
       .pipe(
@@ -359,7 +425,7 @@ export class ItineraryPageComponent {
         takeUntilDestroyed(),
       )
       .subscribe((item) => {
-        this.itinerary.set(item);
+        this.rawItinerary.set(item);
         this.pagePath.set(this.location.path(false).split('#')[0]);
         const hashStop = this.route.snapshot?.fragment?.replace(/^parada-/, '');
         const initialStop =
@@ -368,26 +434,6 @@ export class ItineraryPageComponent {
             : (item?.stops[0]?.id ?? null);
         this.activeStopId.set(initialStop);
         this.loading.set(false);
-        const pageTitle = item
-          ? `${item.title} — ATLAS`
-          : this.i18n.t('itinerary.notFound.metaTitle');
-        const rawDescription = item
-          ? item.summary || item.deck || item.question
-          : this.i18n.t('itinerary.notFound.metaDescription');
-        const description =
-          rawDescription.length <= 155
-            ? rawDescription
-            : `${rawDescription.slice(0, 152).replace(/\s+\S*$/, '')}…`;
-        this.title.setTitle(pageTitle);
-        this.meta.updateTag({ name: 'description', content: description });
-        this.meta.updateTag({ property: 'og:title', content: pageTitle });
-        this.meta.updateTag({ property: 'og:description', content: description });
-        this.meta.updateTag({ name: 'twitter:title', content: pageTitle });
-        this.meta.updateTag({ name: 'twitter:description', content: description });
-        this.meta.updateTag({
-          name: 'robots',
-          content: item ? 'index, follow, max-image-preview:large' : 'noindex, follow',
-        });
         afterNextRender(() => this.observeStops(), { injector: this.injector });
       });
 

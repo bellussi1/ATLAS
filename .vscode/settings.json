@@ -1,0 +1,11 @@
+{
+  "explorer.fileNesting.enabled": true,
+  "explorer.fileNesting.patterns": {
+    "package.json": "package-lock.json, .postcssrc.json, tailwind.config.*, angular.json",
+    "tsconfig.json": "tsconfig.*.json",
+    ".prettierrc.json": ".prettierignore",
+    "LICENSE": "LICENSE-*",
+    ".gitignore": ".gitattributes, .editorconfig",
+    "AGENTS.md": "CLAUDE.md"
+  }
+}
