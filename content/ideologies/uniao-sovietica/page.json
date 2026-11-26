@@ -3,21 +3,21 @@
   "id": "ideology-page-uniao-sovietica",
   "slug": "uniao-sovietica",
   "kind": "periodo",
-  "classificationNote": "Estado socialista multinacional (1922–1991) que moldou o século XX, a economia planificada e a Guerra Fria; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 17 ([conferência de IA]). Estado socialista federativo (1922–1991): economia planificada, stalinismo, desestalinização, Guerra Fria, Perestroika e dissolução; sem revisão humana.",
   "title": "União Soviética",
-  "kicker": "Versão preliminar",
-  "summary": "União Soviética: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Formação estatal e história do século XX",
+  "summary": "Constituída em dezembro de 1922 sobre os escombros do Império Russo após a Revolução de 1917 e a Guerra Civil, a União das Repúblicas Socialistas Soviéticas organizou um regime de partido único (PCUS) e economia estatal planificada que se tornou superpotência na Segunda Guerra Mundial e na Guerra Fria até sua dissolução em 1991.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 17 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,21 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A União das Repúblicas Socialistas Soviéticas (URSS) foi uma federação socialista multinacional existente entre 1922 e 1991 na Eurásia, estruturada constitucionalmente pela união de repúblicas soviéticas sob direção política centralizada do Partido Comunista da União Soviética (PCUS).",
+        "Sua trajetória marcou o século XX ao combinar industrialização estatal acelerada, derrota militar da Alemanha nazista na Segunda Guerra Mundial, bipolaridade nuclear e geopolítica na Guerra Fria com repressão política stalinista, crise econômica tardia e fragmentação nacional em quinze Estados independentes."
+      ],
+      "question": "Como a União Soviética articulou arquitetura federativa multinacional, partido único e economia planificada entre 1922 e 1991?",
+      "bridge": "Delimitar essa formação estatal exige recuar às rupturas de 1917–1922 que deram origem ao tratado da União.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-republica-socialista-federativa-sovietica-da-russia",
+        "src-wiki-topic-partido-comunista-da-uniao-sovietica"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,160 +53,512 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A criação da URSS em 30 de dezembro de 1922 coroou a vitória do Exército Vermelho na Guerra Civil Russa (1918–1922), reunindo a República Socialista Federativa Soviética da Rússia às repúblicas da Ucrânia, Bielorrússia e Transcaucásia após o colapso do Império Russo em 1917.",
+        "Ainda na década de 1920, a Nova Política Econômica (NEP) de recuperação pós-guerra cedeu lugar, após a morte de Vladimir Lenin em 1924 e a ascensão de Josef Stalin, aos planos quinquenais e à coletivização agrária forçada iniciados em 1928–1929."
+      ],
+      "question": "Como a guerra civil pós-1917 e os debates sobre a sucessão de Lenin moldaram o Estado soviético na década de 1920?",
+      "bridge": "Identificada a fundação institucional de 1922, o capítulo seguinte examina o modelo econômico, partidário e estratégico consolidado nas décadas seguintes.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-republica-socialista-federativa-sovietica-da-russia",
+        "src-wiki-topic-stalinismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "urss-fundacao-stalinismo",
+              "title": "Da fundação de 1922 aos planos quinquenais e ao stalinismo",
+              "kicker": "1922–1953",
+              "summary": "A constituição de 1922 institucionalizou o federalismo de repúblicas sob monopólio do PCUS, enquanto os anos 1930 consolidaram coletivização rural, industrialização pesada e expurgos políticos.",
+              "paragraphs": [
+                "O esforço industrial da década de 1930 ampliou a capacidade siderúrgica e energética antes de 1941, ao custo de fomes massivas, controle policial e trabalho forçado no Gulag."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-uniao-sovietica",
+                "src-wiki-topic-stalinismo",
+                "src-wiki-topic-partido-comunista-da-uniao-sovietica"
+              ],
+              "entityIds": [
+                "wiki-topic-uniao-sovietica",
+                "wiki-topic-republica-socialista-federativa-sovietica-da-russia",
+                "wiki-topic-stalinismo"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Estrutura institucional e reformas",
+      "kicker": "Estrutura institucional e reformas",
+      "minutes": 3,
+      "narrative": [
+        "O sistema soviético combinava propriedade estatal quase integral dos meios de produção, planejamento econômico centralizado pelo Gosplan, seguridade social abrangente em habitação, saúde e educação básica e controle político-ideológico pelo partido único.",
+        "Após a morte de Stalin em 1953, o XX Congresso do PCUS (1956) iniciou a desestalinização sob Nikita Khrushchov, reduzindo o terror em massa sem extinguir o monopólio partidário, até as reformas tardias da Perestroika e Glasnost nos anos 1980."
+      ],
+      "question": "Que mecanismos mantiveram a coesão estatal soviética por sete décadas e por que as reformas de 1985 aceleraram sua crise?",
+      "bridge": "Analisada a organização interna do Estado soviético, o capítulo seguinte reúne categorias conceituais centrais do período.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-desestalinizacao",
+        "src-wiki-topic-mikhail-gorbatchov"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "urss-guerra-fria-dissolucao",
+              "title": "Desestalinização, bloco socialista e dissolução de 1991",
+              "kicker": "1953–1991",
+              "summary": "A URSS liderou o Pacto de Varsóvia no Leste Europeu, rompeu com a China nos anos 1960 e entrou em crise fiscal e nacional até a desagregação de dezembro de 1991.",
+              "paragraphs": [
+                "A abertura política promovida por Mikhail Gorbatchov libertou movimentos nacionalistas nas repúblicas bálticas, no Cáucaso e na própria Rússia, culminando na declaração do fim da União em dezembro de 1991."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-desestalinizacao",
+                "src-wiki-topic-pacto-de-varsovia",
+                "src-wiki-topic-dissolucao-da-uniao-sovietica"
+              ],
+              "entityIds": [
+                "wiki-topic-desestalinizacao",
+                "wiki-topic-pacto-de-varsovia",
+                "wiki-topic-dissolucao-da-uniao-sovietica"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O vocabulário político soviético reúne noções específicas como partido-Estado (PCUS), planejamento centralizado quinquenal, stalinismo, desestalinização, coexistência pacífica, Perestroika e Glasnost.",
+        "No campo internacional, o período consagrou categorias geopolíticas ligadas à URSS: Cortina de Ferro, Pacto de Varsóvia, ruptura sino-soviética, corrida espacial e dissolução federativa."
+      ],
+      "question": "Quais conceitos distinguem as fases políticas e econômicas da União Soviética entre 1922 e 1991?",
+      "bridge": "Fixados os conceitos, o próximo capítulo acompanha os grandes ciclos históricos da URSS.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-desestalinizacao",
+        "src-wiki-topic-pacto-de-varsovia"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-uniao-sovietica",
+            "wiki-topic-stalinismo",
+            "wiki-topic-desestalinizacao",
+            "wiki-topic-pacto-de-varsovia",
+            "wiki-topic-dissolucao-da-uniao-sovietica"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre 1922 e 1953, a URSS passou da reconstrução pós-revolucionária à industrialização acelerada, venceu a guerra contra a Alemanha nazista (1941–1945) com mais de vinte milhões de mortos soviéticos e consolidou regimes alinhados no Leste Europeu, enfrentando crises como o Bloqueio de Berlim (1948–1949).",
+        "De 1953 a 1991, sucederam-se a era Khrushchov (desestalinização, Muro de Berlim em 1961 e Crise dos Mísseis de 1962), a estagnação do período Brejnev com o desgaste no Afeganistão e, por fim, as reformas de Gorbatchov que precederam o colapso de 1989–1991."
+      ],
+      "question": "Como se dividem as grandes etapas da União Soviética da fundação em 1922 à dissolução de 1991?",
+      "bridge": "Situada a cronologia, o capítulo seguinte apresenta dirigentes e intérpretes críticos catalogados no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-bloqueio-de-berlim",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "urss-fundacao-stalinismo",
+              "start": 1922,
+              "end": 1953
+            },
+            {
+              "itemId": "urss-guerra-fria-dissolucao",
+              "start": 1953,
+              "end": 1991
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-uniao-sovietica",
+            "wiki-topic-bloqueio-de-berlim",
+            "wiki-topic-muro-de-berlim",
+            "wiki-topic-crise-dos-misseis-de-cuba",
+            "wiki-topic-dissolucao-da-uniao-sovietica"
+          ],
+          "markerIds": ["wiki-topic-uniao-sovietica", "wiki-topic-dissolucao-da-uniao-sovietica"],
+          "markerNotes": {
+            "wiki-topic-uniao-sovietica": "Tratado da União em dezembro de 1922 após a Guerra Civil Russa.",
+            "wiki-topic-dissolucao-da-uniao-sovietica": "Extinção formal da URSS e renúncia de Mikhail Gorbatchov em dezembro de 1991."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Dirigentes e críticos internos",
+      "kicker": "Dirigentes e críticos internos",
+      "minutes": 3,
+      "narrative": [
+        "Vladimir Lenin, Josef Stalin, Nikita Khrushchov e Mikhail Gorbatchov encarnaram guinadas estratégicas distintas do Estado soviético — da construção revolucionária inicial ao poder autocrático dos planos quinquenais, ao reformismo pós-stalinista e à abertura terminal de 1985–1991.",
+        "Já Leon Trótski tornou-se o principal crítico marxista da burocratização estatal em A revolução traída (1936), interpretando o regime stalinista como degeneração burocrática de um Estado operário isolado."
+      ],
+      "question": "Que lideranças políticas e interpretações críticas marcam o balanço histórico da URSS?",
+      "bridge": "Apresentados dirigentes e críticos, o capítulo seguinte compara as principais vertentes do campo soviético e socialista.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-nikita-khrushchov",
+        "src-wiki-topic-mikhail-gorbatchov"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda inclusão no grafo de verbetes específicos para Leonid Brejnev e Nikolai Bukhárin.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "person-vladimir-lenin",
+            "person-joseph-stalin",
+            "person-leon-trotsky",
+            "wiki-topic-nikita-khrushchov",
+            "wiki-topic-mikhail-gorbatchov"
+          ],
+          "mode": "thinkers",
+          "notes": {
+            "person-vladimir-lenin": "Principal dirigente bolchevique até 1924 e fundador da República Soviética que originou a URSS.",
+            "person-joseph-stalin": "Secretário-geral do PCUS (1922–1953) associado à industrialização forçada, ao Grande Terror e à vitória na Segunda Guerra Mundial.",
+            "person-leon-trotsky": "Organizador do Exército Vermelho e líder da Oposição de Esquerda contra a burocracia stalinista.",
+            "wiki-topic-nikita-khrushchov": "Líder soviético (1953–1964) responsável pela denúncia de Stalin em 1956 e protagonista da Crise dos Mísseis.",
+            "wiki-topic-mikhail-gorbatchov": "Último dirigente da URSS, impulsionou Perestroika, Glasnost e o desarmamento negociado com Washington."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Fases e clivagens do modelo soviético",
+      "kicker": "Fases e clivagens do modelo soviético",
+      "minutes": 2,
+      "narrative": [
+        "A experiência soviética nunca foi imutável: da economia mista da NEP (1921–1928) passou ao comando hipercentralizado stalinista, às tentativas frustradas de descentralização produtiva nos anos 1960 e, por fim, às cooperativas e abertura eleitoral da Perestroika.",
+        "Externamente, o modelo soviético entrou em choque com o comunismo iugoslavo de Tito (1948) e com o maoismo chinês na ruptura sino-soviética (1956–1961), abrindo modelos concorrentes no movimento comunista."
+      ],
+      "question": "Como as disputas entre NEP, stalinismo, reformismo khrushchovista e maoismo fraturaram o modelo soviético?",
+      "bridge": "Contrastadas essas fases, o capítulo seguinte focaliza o impacto geopolítico soviético e seus ecos no Brasil e na América Latina.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-stalinismo",
+        "src-wiki-topic-ruptura-sino-sovietica"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda ampliação no grafo de verbetes específicos sobre a Nova Política Econômica (NEP) e a Perestroika.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Projeção global e reflexos na América Latina",
+      "kicker": "Projeção global e reflexos na América Latina",
+      "minutes": 3,
+      "narrative": [
+        "Na Europa Oriental, a URSS ergueu o COMECON e o Pacto de Varsóvia e interveio militarmente na Hungria (1956) e na Tchecoslováquia (1968), ao mesmo tempo em que forneceu apoio econômico, técnico e diplomático a governos e lutas anticoloniais da Ásia, África e Caribe — com destaque para Cuba após 1960.",
+        "No Brasil e na América Latina, a presença soviética reverberou duplamente: na orientação dos partidos comunistas ligados ao PCUS durante décadas e no uso político do anticomunismo como justificativa para golpes militares e regimes de segurança nacional durante a Guerra Fria."
+      ],
+      "question": "De que modo a União Soviética influenciou alianças, crises nucleares e polarizações políticas na América Latina?",
+      "bridge": "Observada a projeção internacional soviética, o capítulo seguinte sintetiza o debate historiográfico sobre seu caráter e colapso.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-fria",
+        "src-wiki-topic-pacto-de-varsovia",
+        "src-wiki-topic-crise-dos-misseis-de-cuba"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda expansão no grafo de registros específicos sobre o COMECON e os acordos diplomáticos Brasil–URSS.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-guerra-fria",
+            "wiki-topic-pacto-de-varsovia",
+            "wiki-topic-muro-de-berlim",
+            "wiki-topic-crise-dos-misseis-de-cuba",
+            "wiki-topic-ruptura-sino-sovietica"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Duas grandes controvérsias atravessam a historiografia da URSS: primeiro, se o autoritarismo stalinista decorreu de forma contínua do modelo bolchevique de 1917 ou representou uma ruptura contrarrevolucionária associada à Guerra Civil e à burocratização; segundo, o que explica a rapidez da implosão de 1989–1991.",
+        "Enquanto análises enfatizam a ineficiência produtiva e o peso militar da corrida armamentista dos anos 1980, estudos políticos destacam que a própria reforma de Gorbatchov desfez o pacto coercitivo do partido sem substituir a legitimidade da União."
+      ],
+      "question": "O colapso soviético de 1991 resultou de estagnação econômica inevitável ou das contradições políticas desencadeadas pelas reformas pós-1985?",
+      "bridge": "Examinada a controvérsia historiográfica, o próximo capítulo mapeia as conexões da URSS no grafo.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica",
+        "src-wiki-topic-mikhail-gorbatchov"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-urss-colapso-estrutural-vs-politico",
+              "title": "Colapso estrutural da economia planificada ou crise política das reformas?",
+              "scope": "Controvérsia historiográfica sobre as causas imediatas e profundas da dissolução soviética entre 1985 e 1991.",
+              "defence": {
+                "id": "debate-urss-defesa",
+                "title": "Tese da exaustão estrutural do modelo de comando",
+                "kicker": "História econômica comparada",
+                "summary": "Argumenta que a rigidez da planificação central falhou em transitar da industrialização extensiva para a economia de informação e consumo, agravada pela queda do petróleo nos anos 1980 e pelos gastos militares.",
+                "paragraphs": [
+                  "Sem incentivos de produtividade nem eficiência tecnológica civil, a estagnação de longo prazo teria tornado insustentável o império externo e o orçamento estatal."
+                ],
+                "sourceIds": ["src-wiki-topic-uniao-sovietica", "src-wiki-topic-guerra-fria"],
+                "entityIds": ["wiki-topic-uniao-sovietica", "wiki-topic-guerra-fria"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-urss-critica",
+                "title": "Tese da desarticulação política e crise das nacionalidades",
+                "kicker": "História política e institucional",
+                "summary": "Pesquisas sobre o período 1985–1991 mostram que a URSS não estava à beira de rebelião generalizada antes da Perestroika: o enfraquecimento deliberado do controle partidário liberou elites republicanas e pleitos nacionalistas centrífugos.",
+                "paragraphs": [
+                  "O Pacto de Varsóvia ruiu quando Moscou renunciou ao uso da força em 1989, abrindo caminho para a queda do Muro de Berlim e para declarações de soberania das repúblicas em 1990–1991."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-mikhail-gorbatchov",
+                  "src-wiki-topic-dissolucao-da-uniao-sovietica"
+                ],
+                "entityIds": [
+                  "wiki-topic-mikhail-gorbatchov",
+                  "wiki-topic-dissolucao-da-uniao-sovietica"
+                ],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-urss-resposta",
+                "title": "Interação entre crise econômica crônica e ruptura institucional",
+                "kicker": "Síntese historiográfica pós-arquivos",
+                "summary": "Estudos com arquivos soviéticos combinam os dois planos: a estagnação econômica motivou as reformas de 1985, mas a forma caótica da transição política e fiscal destruiu a autoridade do centro federativo.",
+                "paragraphs": [
+                  "O fracasso da tentativa de golpe conservador de agosto de 1991 acelerou a independência da Ucrânia e da Rússia, encerrando a federação em dezembro."
+                ],
+                "sourceIds": ["src-wiki-topic-dissolucao-da-uniao-sovietica", "src-wiki-topic-muro-de-berlim"],
+                "entityIds": ["wiki-topic-dissolucao-da-uniao-sovietica", "wiki-topic-muro-de-berlim"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-urss-limites",
+                "title": "Aguarda verbete específico para o Acordo de Belavezha e a Perestroika",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não possui verbetes individuais para a Perestroika e a Comunidade dos Estados Independentes (CEI).",
+                "paragraphs": [
+                  "Novas entradas detalharão os passos jurídicos da dissolução de dezembro de 1991."
+                ],
+                "sourceIds": ["src-wiki-topic-dissolucao-da-uniao-sovietica"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No grafo relacional, a União Soviética conecta o Império Russo e a Revolução de Outubro ao PCUS, Stalinismo, Desestalinização, Khrushchov, Bloqueio e Muro de Berlim, Pacto de Varsóvia, Ruptura Sino-Soviética, Crise dos Mísseis de Cuba, Gorbatchov e Dissolução da URSS.",
+        "Articula-se diretamente às leituras sobre Marxismo, Stalinismo, Revolução Russa, Revolução Cubana e Guerra Fria."
+      ],
+      "question": "Como o nó União Soviética conecta o século XX entre revoluções, blocos militares e dissolução no grafo?",
+      "bridge": "Mapeadas as conexões no grafo, o capítulo seguinte recomenda estudos essenciais com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-guerra-fria",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nas conexões soviéticas e da Guerra Fria ampliadas na Onda 17A.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-uniao-sovietica"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "As quatro indicações oferecem uma entrada equilibrada da Revolução de 1917 ao colapso de 1991: síntese social de longa duração (Moshe Lewin), crítica oposicionista clássica (Leon Trótski), síntese introdutória do ciclo revolucionário-stalinista (Sheila Fitzpatrick) e panorama do breve século XX (Eric Hobsbawm)."
+      ],
+      "question": "Por quais livros começar para entender a ascensão, a consolidação burocrática e o fim da União Soviética?",
+      "bridge": "Indicadas as referências bibliográficas, o último capítulo consolida as fontes catalogadas.",
+      "sourceIds": ["src-wiki-topic-uniao-sovietica", "src-wiki-topic-stalinismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Stalin: o século soviético",
+              "author": "Moshe Lewin",
+              "year": "2005",
+              "edition": "Rio de Janeiro: Record",
+              "level": "avançado",
+              "theme": "Burocracia estatal e sociedade soviética",
+              "why": "Analisa a trajetória estrutural da URSS de 1917 a 1991, cruzando burocracia estatal, campesinato e crise tardia.",
+              "kind": "estudo",
+              "entityId": "person-joseph-stalin",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O século soviético: da revolução de 1917 ao colapso da URSS",
+                "publisher": "Editora Record",
+                "translator": "Silvia de Souza Costa",
+                "year": "2007",
+                "sourceUrl": "https://www.travessa.com.br/o-seculo-sovietico-da-revolucao-de-1917-ao-colapso-da-urss/artigo/c04b4a97-869c-470a-8a70-c032264418f0",
+                "sourceLabel": "Livraria da Travessa (Editora Record)",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A revolução traída",
+              "author": "Leon Trótski",
+              "year": "1936",
+              "edition": "São Paulo: Sundermann",
+              "level": "intermediário",
+              "theme": "Crítica marxista da burocracia soviética",
+              "why": "Formula a crítica clássica da oposição de esquerda à consolidação burocrática da década de 1930.",
+              "kind": "primária",
+              "entityId": "person-leon-trotsky",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A revolução traída: o que é e para onde vai a URSS",
+                "publisher": "Editora Sundermann",
+                "translator": "Henrique Canary, Paula Maffei e Rodrigo Ricupero",
+                "year": "2005",
+                "sourceUrl": "https://www.travessa.com.br/a-revolucao-traida-o-que-e-e-para-onde-vai-a-urss/artigo/e4de30c1-5e00-466f-a04c-5319c01d62c7",
+                "sourceLabel": "Livraria da Travessa (Editora Sundermann)",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A Revolução Russa",
+              "author": "Sheila Fitzpatrick",
+              "year": "1982",
+              "edition": "São Paulo: Todavia",
+              "level": "introdutório",
+              "theme": "De 1917 aos expurgos de 1930",
+              "why": "Apresenta de forma acessível a passagem do ciclo revolucionário à consolidação do Estado stalinista.",
+              "kind": "introdução",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A Revolução Russa",
+                "publisher": "Todavia",
+                "translator": "José Geraldo Couto",
+                "year": "2017",
+                "sourceUrl": "https://todavialivros.com.br/livros/a-revolucao-russa",
+                "sourceLabel": "Editora Todavia",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Era dos Extremos: o breve século XX (1914–1991)",
+              "author": "Eric Hobsbawm",
+              "year": "1994",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "introdutório",
+              "theme": "A URSS na história global do século XX",
+              "why": "Situa a ascensão e a queda do bloco soviético como eixo estruturante da história política e econômica do século XX.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Era dos extremos: o breve século XX (1914-1991)",
+                "publisher": "Companhia das Letras",
+                "translator": "Marcos Santarrita",
+                "year": "1995",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788571644687/era-dos-extremos",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +566,50 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 17 ([conferência de IA]) a partir da coleção de verbetes citados e das relações adicionadas na Onda 17A. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-republica-socialista-federativa-sovietica-da-russia",
+        "src-wiki-topic-partido-comunista-da-uniao-sovietica",
+        "src-wiki-topic-stalinismo",
+        "src-wiki-topic-desestalinizacao",
+        "src-wiki-topic-mikhail-gorbatchov",
+        "src-wiki-topic-pacto-de-varsovia",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica",
+        "src-wiki-topic-bloqueio-de-berlim",
+        "src-wiki-topic-nikita-khrushchov",
+        "src-wiki-topic-ruptura-sino-sovietica",
+        "src-wiki-topic-guerra-fria",
+        "src-wiki-topic-crise-dos-misseis-de-cuba",
+        "src-wiki-topic-muro-de-berlim"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda incorporação de fontes arquivísticas sobre NEP/Perestroika e revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-uniao-sovietica"]
+          "sourceIds": [
+            "src-wiki-topic-uniao-sovietica",
+            "src-wiki-topic-republica-socialista-federativa-sovietica-da-russia",
+            "src-wiki-topic-partido-comunista-da-uniao-sovietica",
+            "src-wiki-topic-stalinismo",
+            "src-wiki-topic-desestalinizacao",
+            "src-wiki-topic-mikhail-gorbatchov",
+            "src-wiki-topic-pacto-de-varsovia",
+            "src-wiki-topic-dissolucao-da-uniao-sovietica",
+            "src-wiki-topic-bloqueio-de-berlim",
+            "src-wiki-topic-nikita-khrushchov",
+            "src-wiki-topic-ruptura-sino-sovietica",
+            "src-wiki-topic-guerra-fria",
+            "src-wiki-topic-crise-dos-misseis-de-cuba",
+            "src-wiki-topic-muro-de-berlim"
+          ]
         }
       ]
     }

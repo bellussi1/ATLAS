@@ -3,21 +3,21 @@
   "id": "ideology-page-revolucao-cubana",
   "slug": "revolucao-cubana",
   "kind": "acontecimento",
-  "classificationNote": "Processo revolucionário de 1953–1959 em Cuba e seus desdobramentos na Guerra Fria e na América Latina; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 17 ([conferência de IA]). Processo revolucionário de 1953–1959 em Cuba, reforma agrária, alinhamento à URSS, Crise dos Mísseis de 1962 e repercussões na América Latina; sem revisão humana.",
   "title": "Revolução Cubana",
-  "kicker": "Versão preliminar",
-  "summary": "Revolução Cubana: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Revolução política e geopolítica latino-americana",
+  "summary": "Iniciada com o assalto ao Quartel Moncada em 1953 e consolidada com a entrada guerrilheira em Havana em janeiro de 1959 sob liderança de Fidel Castro e do Movimento 26 de Julho, a Revolução Cubana derrubou a ditadura de Fulgencio Batista, implantou um Estado socialista em 1961 e redefiniu a Guerra Fria e a política latino-americana.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 17 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,21 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A Revolução Cubana designa o movimento armado e político que derrubou o regime autoritário de Fulgencio Batista em 1º de janeiro de 1959 e promoveu uma transformação profunda das estruturas agrárias, econômicas, educacionais e estatais de Cuba.",
+        "De revolta nacionalista e democrática antiditatorial nos anos 1950, o processo evoluiu entre 1959 e 1965 para a nacionalização da economia, adoção de um sistema político de partido único (Partido Comunista de Cuba) e aliança estratégica com a União Soviética em pleno Caribe durante a Guerra Fria."
+      ],
+      "question": "Como uma insurreição nacionalista contra a ditadura de Batista converteu-se na primeira revolução socialista do continente americano?",
+      "bridge": "Definido o alcance histórico do processo, o capítulo seguinte examina suas origens na República cubana pós-1898 e na crise de 1952.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-cubana",
+        "src-wiki-topic-cuba",
+        "src-wiki-topic-fidel-castro"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,160 +53,497 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Após a independência formal frente à Espanha em 1898 — condicionada até 1934 pela Emenda Platt norte-americana —, a economia cubana permaneceu fortemente dependente da monocultura açucareira, de capitais externos e de instabilidade institucional marcada por golpes e desigualdade social rural.",
+        "O golpe militar de Fulgencio Batista em março de 1952 fechou a via eleitoral e catalisou a resistência armada a partir do ataque ao Quartel Moncada (26 de julho de 1953), da expedição do iate Granma em 1956 e da campanha guerrilheira na Sierra Maestra articulada com o movimento urbano."
+      ],
+      "question": "Por que a dependência açucareira e o golpe de 1952 criaram as condições políticas para a luta armada em Cuba?",
+      "bridge": "Identificadas as raízes republicanas, o capítulo seguinte analisa o programa de transformações e a institucionalização pós-1959.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-cubana",
+        "src-wiki-topic-cuba",
+        "src-wiki-topic-estados-unidos"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "rev-cub-moncada-triunfo",
+              "title": "Do assalto ao Moncada ao triunfo guerrilheiro em Havana",
+              "kicker": "1953–1959",
+              "summary": "O Movimento 26 de Julho uniu guerrilha rural na Sierra Maestra, greves e sabotagens urbanas do Diretório Revolucionário até a fuga de Batista em 1º de janeiro de 1959.",
+              "paragraphs": [
+                "Em sua autodefesa A história me absolverá (1953), Fidel Castro sintetizou reivindicações constitucionais, reforma agrária, alfabetização e soberania sobre recursos básicos."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-revolucao-cubana",
+                "src-wiki-topic-fidel-castro",
+                "src-wiki-topic-che-guevara"
+              ],
+              "entityIds": [
+                "wiki-topic-revolucao-cubana",
+                "wiki-topic-fidel-castro",
+                "wiki-topic-che-guevara"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Transformações econômicas e regime político",
+      "kicker": "Transformações econômicas e regime político",
+      "minutes": 3,
+      "narrative": [
+        "Entre 1959 e 1961, o governo revolucionário decretou a reforma agrária, reduziu aluguéis urbanos, lançou campanhas massivas de alfabetização e saúde pública e nacionalizou refinarias, bancos, engenhos e propriedades norte-americanas e cubanas.",
+        "Diante de sanções econômicas de Washington, do rompimento diplomático e da invasão frustrada da Baía dos Porcos (abril de 1961), o Estado proclamou o caráter socialista da revolução, aproximou-se militar e comercialmente da URSS e unificou suas organizações no Partido Comunista de Cuba."
+      ],
+      "question": "Como a radicalização das reformas internas e o conflito com os Estados Unidos moldaram o Estado socialista cubano?",
+      "bridge": "Compreendida a institucionalização do regime, o próximo capítulo organiza conceitos-chave ligados ao processo cubano.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-cubana",
+        "src-wiki-topic-partido-comunista-de-cuba",
+        "src-wiki-topic-uniao-sovietica"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "rev-cub-socialismo-misseis",
+              "title": "Embargo, Partido Comunista de Cuba e Crise dos Mísseis",
+              "kicker": "1960–1965",
+              "summary": "A escalada com os Estados Unidos consolidou o bloqueio econômico, a aliança soviético-cubana, o confronto nuclear de outubro de 1962 e a fundação do PCC em 1965.",
+              "paragraphs": [
+                "Na Crise dos Mísseis de 1962, a retirada dos artefatos nucleares soviéticos foi negociada diretamente entre Moscou e Washington mediante compromisso norte-americano de não invadir militarmente a ilha."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-crise-dos-misseis-de-cuba",
+                "src-wiki-topic-partido-comunista-de-cuba",
+                "src-wiki-topic-guerra-fria"
+              ],
+              "entityIds": [
+                "wiki-topic-crise-dos-misseis-de-cuba",
+                "wiki-topic-partido-comunista-de-cuba",
+                "wiki-topic-uniao-sovietica"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O estudo da Revolução Cubana articula conceitos políticos e geopolíticos específicos: anti-imperialismo caribenho, guerra de guerrilhas (foquismo), reforma agrária, estatização, partido único e embargo econômico.",
+        "No plano internacional, o episódio integra as categorias de não alinhamento, internacionalismo militar e crise nuclear bipolar em plena Guerra Fria."
+      ],
+      "question": "Que categorias políticas e geopolíticas definem o léxico histórico da Revolução Cubana?",
+      "bridge": "Estabelecidos os conceitos, o capítulo seguinte acompanha a periodização de 1953 ao pós-Guerra Fria.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-cubana",
+        "src-wiki-topic-cuba",
+        "src-wiki-topic-partido-comunista-de-cuba"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-revolucao-cubana",
+            "wiki-topic-cuba",
+            "wiki-topic-partido-comunista-de-cuba",
+            "wiki-topic-crise-dos-misseis-de-cuba",
+            "wiki-topic-guerra-fria"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre 1953 e 1959 ocorreu a fase insurrecional contra Fulgencio Batista, culminando na vitória rebelde de janeiro de 1959; entre 1959 e 1965 desenrolaram-se as reformas agrárias, a ruptura com os Estados Unidos, a Crise dos Mísseis de 1962 e a estruturação do Partido Comunista de Cuba.",
+        "Nas décadas seguintes, Cuba integrou o bloco econômico soviético (1972–1991), enviou missões civis e militares à África (como Angola) e, após o fim da URSS em 1991, enfrentou a severa retração do \"Período Especial\" seguida por reformas graduais limitadas."
+      ],
+      "question": "Quais etapas marcam a passagem da insurreição de 1953–1959 à institucionalização socialista e à crise pós-1991?",
+      "bridge": "Traçada a cronologia, o capítulo seguinte reúne lideranças revolucionárias catalogadas no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-cubana",
+        "src-wiki-topic-crise-dos-misseis-de-cuba",
+        "src-wiki-topic-partido-comunista-de-cuba"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "rev-cub-moncada-triunfo",
+              "start": 1953,
+              "end": 1959
+            },
+            {
+              "itemId": "rev-cub-socialismo-misseis",
+              "start": 1960,
+              "end": 1965
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-revolucao-cubana",
+            "wiki-topic-crise-dos-misseis-de-cuba",
+            "wiki-topic-partido-comunista-de-cuba",
+            "wiki-topic-uniao-sovietica"
+          ],
+          "markerIds": ["wiki-topic-revolucao-cubana", "wiki-topic-crise-dos-misseis-de-cuba"],
+          "markerNotes": {
+            "wiki-topic-revolucao-cubana": "Assalto ao Moncada (1953) e vitória revolucionária sobre Fulgencio Batista em janeiro de 1959.",
+            "wiki-topic-crise-dos-misseis-de-cuba": "Impasses nucleares de outubro de 1962 entre Estados Unidos e União Soviética envolvendo mísseis instalados na ilha."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Lideranças e teóricos",
+      "kicker": "Lideranças e teóricos",
+      "minutes": 3,
+      "narrative": [
+        "Fidel Castro concentrou a direção política e militar do Movimento 26 de Julho e governou Cuba como primeiro-ministro e depois presidente entre 1959 e 2008, conduzindo a política nacionalista, a transição ao socialismo estatal e a projeção internacional cubana.",
+        "O médico argentino Ernesto \"Che\" Guevara desempenhou papel decisivo na campanha guerrilheira, na condução econômica e bancária inicial pós-1959 e na formulação da teoria do foco guerrilheiro antes de partir para o Congo e para a Bolívia, onde foi morto em 1967."
+      ],
+      "question": "Qual o papel de Fidel Castro e Che Guevara na condução prática e na formulação estratégica da Revolução Cubana?",
+      "bridge": "Apresentadas as lideranças principais, o capítulo seguinte contrasta projetos políticos presentes no processo.",
+      "sourceIds": ["src-wiki-topic-fidel-castro", "src-wiki-topic-che-guevara"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda inclusão no grafo de verbetes biográficos para Raúl Castro, Camilo Cienfuegos e Fulgencio Batista.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-fidel-castro", "wiki-topic-che-guevara"],
+          "mode": "thinkers",
+          "notes": {
+            "wiki-topic-fidel-castro": "Líder do Movimento 26 de Julho e dirigente máximo do Estado cubano entre 1959 e 2008.",
+            "wiki-topic-che-guevara": "Comandante guerrilheiro e teórico do foquismo; dirigiu reformas econômicas em Havana até 1965."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Correntes internas e estratégias",
+      "kicker": "Correntes internas e estratégias",
+      "minutes": 2,
+      "narrative": [
+        "Nos primeiros anos do pós-1959 conviveram e entraram em atrito setores liberais moderados (que defendiam restauração da Constituição de 1940), militantes urbanos do llano, o núcleo guerrilheiro da Sierra Maestra e os comunistas ortodoxos do Partido Socialista Popular.",
+        "Já na década de 1960, a política externa cubana também oscilou entre o incentivo a focos guerrilheiros rurais na América Latina (disputando orientação com partidos comunistas pró-Moscou) e a integração institucional mais estreita ao modelo econômico soviético a partir dos anos 1970."
+      ],
+      "question": "Que correntes divergiram quanto ao ritmo socialista interno e à exportação de guerrilhas para a América Latina?",
+      "bridge": "Mapeadas as clivagens internas, o capítulo seguinte analisa os reflexos continentais e brasileiros pós-1959.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-cubana",
+        "src-wiki-topic-partido-comunista-de-cuba"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda incorporação no grafo de nós dedicados ao Movimento 26 de Julho e à Conferência Tricontinental.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Repercussões hemisféricas e no Brasil",
+      "kicker": "Repercussões hemisféricas e no Brasil",
+      "minutes": 3,
+      "narrative": [
+        "No continente americano, a vitória cubana alterou profundamente tanto as esquerdas quanto a reação conservadora: inspirou organizações guerrilheiras e dissidências estudantis, ao passo que levou os Estados Unidos a lançar a Aliança para o Progresso e ampliar a assistência contrainsurgente a forças armadas latino-americanas.",
+        "No Brasil, a visita de Fidel Castro em 1959, a condecoração de Che Guevara por Jânio Quadros em 1961 e o debate sobre as Ligas Camponesas acirraram a polarização ideológica do pré-1964, levando a ditadura militar instalada após o golpe a romper relações com Havana e justificar políticas de segurança nacional."
+      ],
+      "question": "Como 1959 reconfigurou simultaneamente as esquerdas armadas e o bloco civil-militar anticomunista no Brasil e na América Latina?",
+      "bridge": "Observado o impacto regional, o capítulo seguinte examina as controvérsias historiográficas em torno do processo cubano.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-cubana",
+        "src-wiki-topic-guerra-fria",
+        "src-wiki-topic-estados-unidos"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda conexão direta no grafo com os verbetes sobre Operação Condor e Ligas Camponesas.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-cuba",
+            "wiki-topic-crise-dos-misseis-de-cuba",
+            "wiki-topic-guerra-fria",
+            "wiki-topic-estados-unidos",
+            "country-brazil"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "A historiografia debate por que a revolução de 1959 rompeu com o capitalismo e alinhou-se à URSS em menos de três anos: uma corrente vê na reação hostil dos Estados Unidos — cortes da cota açucareira, embargo e Baía dos Porcos — o empurrão decisivo, enquanto outra aponta projeto socialista prévio e concentração personalista de poder no núcleo castrista.",
+        "Discute-se igualmente o balanço histórico entre conquistas sociais duradouras (alfabetização universal, baixa mortalidade infantil, soberania educacional) e a ausência de liberdades políticas pluripartidárias, censura e estagnação econômica crônica."
+      ],
+      "question": "A transição cubana ao bloco soviético decorreu principalmente da pressão norte-americana ou de escolhas estratégicas prévias da liderança revolucionária?",
+      "bridge": "Examinado o debate historiográfico, o próximo capítulo situa a Revolução Cubana na rede do grafo.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-cubana",
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-uniao-sovietica"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-rev-cub-pressao-vs-projeto",
+              "title": "Alinhamento soviético: reação ao cerco dos EUA ou projeto estratégico prévio?",
+              "scope": "Controvérsia entre leituras que priorizam a dinâmica de ação e reação entre Washington e Havana (1959–1961) e interpretações centradas na hegemonia interna da ala radical.",
+              "defence": {
+                "id": "debate-rev-cub-defesa",
+                "title": "Tese da radicalização reativa frente a Washington",
+                "kicker": "Historiografia diplomática interamericana",
+                "summary": "Argumenta que o programa original de 1953–1959 era nacional-reformista, mas a recusa das petrolíferas norte-americanas, o corte da cota de açúcar em 1960 e a invasão da Baía dos Porcos empurraram Havana para a proteção econômica e militar da URSS.",
+                "paragraphs": [
+                  "Sem alternativa comercial ou garantia de segurança frente aos Estados Unidos, o governo revolucionário buscou apoio soviético para sobreviver."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-estados-unidos",
+                  "src-wiki-topic-crise-dos-misseis-de-cuba"
+                ],
+                "entityIds": ["wiki-topic-estados-unidos", "wiki-topic-crise-dos-misseis-de-cuba"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-rev-cub-critica",
+                "title": "Tese da opção socialista endógena e monopólio partidário",
+                "kicker": "Ciência política comparada",
+                "summary": "Enfatiza que Fidel Castro e Che Guevara já visavam ruptura anticapitalista profunda com os interesses agrários e financeiros externos, marginalizando a ala liberal moderada e centralizando o poder militar e partidário antes mesmo do embargo total.",
+                "paragraphs": [
+                  "Essa corrente sublinha a rápida supressão da imprensa independente e o adiamento indefinido de eleições pluripartidárias logo em 1959–1960."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-fidel-castro",
+                  "src-wiki-topic-partido-comunista-de-cuba"
+                ],
+                "entityIds": ["wiki-topic-fidel-castro", "wiki-topic-partido-comunista-de-cuba"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-rev-cub-resposta",
+                "title": "Convergência entre nacionalismo radical e oportunidade da Guerra Fria",
+                "kicker": "Leitura histórica integradora",
+                "summary": "Análises documentais contemporâneas apontam convergência: o projeto de soberania e reforma agrária radical tornava provável o choque com Washington, enquanto a Guerra Fria ofereceu na URSS um aliado material para sustentar a guinada socialista.",
+                "paragraphs": [
+                  "O resultado combinou ampla redistribuição social interna com rígido fechamento político e dependência comercial externa primeiro soviética e depois venezuelana."
+                ],
+                "sourceIds": ["src-wiki-topic-revolucao-cubana", "src-wiki-topic-uniao-sovietica"],
+                "entityIds": ["wiki-topic-revolucao-cubana", "wiki-topic-uniao-sovietica"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-rev-cub-limites",
+                "title": "Ausência de verbete específico para a Emenda Platt e a Baía dos Porcos",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda aguarda entidades próprias para a Emenda Platt (1901) e a invasão da Baía dos Porcos (1961).",
+                "paragraphs": [
+                  "Essas incorporações detalharão os antecedentes diplomáticos imediatos de 1959–1962."
+                ],
+                "sourceIds": ["src-wiki-topic-revolucao-cubana"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No grafo, a Revolução Cubana liga diretamente Cuba, Fidel Castro, Che Guevara, o Partido Comunista de Cuba, a Crise dos Mísseis de 1962, a União Soviética e a Guerra Fria.",
+        "Conecta-se ainda ao itinerário Revoluções, Reformas e Ditaduras na América Latina no Século XX e às leituras sobre Marxismo, Revolução e Golpe de 1964."
+      ],
+      "question": "Como a Revolução Cubana articula América Latina, movimento comunista e Guerra Fria no grafo?",
+      "bridge": "Exploradas as conexões no grafo, o capítulo seguinte recomenda estudos com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-cubana",
+        "src-wiki-topic-guerra-fria",
+        "src-wiki-topic-crise-dos-misseis-de-cuba"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nas conexões caribenhas e da Guerra Fria consolidadas nas Ondas 16A e 17A.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-revolucao-cubana"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "As quatro indicações permitem situar a Revolução Cubana na história global da Guerra Fria (Eric Hobsbawm), nos debates latino-americanos sobre revolução e reforma agrária (Caio Prado Júnior) e no impacto político direto sobre o Brasil do pré e pós-1964 (Thomas Skidmore e Daniel Aarão Reis), todas com edição brasileira verificada."
+      ],
+      "question": "Por quais obras iniciar o estudo sobre a Revolução Cubana e suas repercussões latino-americanas e brasileiras?",
+      "bridge": "Indicadas as obras de referência, o capítulo final consolida as fontes catalogadas.",
+      "sourceIds": ["src-wiki-topic-revolucao-cubana", "src-wiki-topic-guerra-fria"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Era dos Extremos: o breve século XX (1914–1991)",
+              "author": "Eric Hobsbawm",
+              "year": "1994",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "introdutório",
+              "theme": "Cuba na Guerra Fria global",
+              "why": "Contextualiza o impacto internacional da Revolução Cubana e o papel do Terceiro Mundo na bipolaridade pós-1945.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Era dos extremos: o breve século XX (1914-1991)",
+                "publisher": "Companhia das Letras",
+                "translator": "Marcos Santarrita",
+                "year": "1995",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788571644687/era-dos-extremos",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A revolução brasileira",
+              "author": "Caio Prado Júnior",
+              "year": "1966",
+              "edition": "São Paulo, Brasiliense",
+              "level": "intermediário",
+              "theme": "Reforma agrária e revolução na América Latina",
+              "why": "Analisa a questão agrária e critica transposições mecânicas de modelos revolucionários externos no Brasil dos anos 1960.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A revolução brasileira e a questão agrária no Brasil",
+                "publisher": "Companhia das Letras",
+                "translator": null,
+                "year": "2014",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788535933220/a-revolucao-brasileira-e-a-questao-agraria-no-brasil",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Brasil: de Getúlio a Castelo",
+              "author": "Thomas Skidmore",
+              "year": "1967",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "introdutório",
+              "theme": "Ecos políticos no Brasil pré-1964",
+              "why": "Examina como a política externa independente de Jânio Quadros e a radicalização após 1959 influenciaram a crise de 1961–1964.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Brasil: de Getúlio a Castelo (1930-64)",
+                "publisher": "Companhia das Letras",
+                "translator": "Berilo Vargas",
+                "year": "2010",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788535917703/brasil-de-getulio-a-castello-1930-64",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Ditadura e democracia no Brasil",
+              "author": "Daniel Aarão Reis",
+              "year": "2014",
+              "edition": "Rio de Janeiro, Zahar",
+              "level": "intermediário",
+              "theme": "Luta armada, exílio e Guerra Fria no Cone Sul",
+              "why": "Contextualiza a recepção do modelo guerrilheiro cubano e a resposta repressiva dos regimes militares sul-americanos.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Ditadura e democracia no Brasil",
+                "publisher": "Zahar (Companhia das Letras)",
+                "translator": null,
+                "year": "2014",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788537811825/ditadura-e-democracia-no-brasil",
+                "sourceLabel": "Companhia das Letras / Zahar",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +551,40 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 17 ([conferência de IA]) a partir da coleção de verbetes citados e das conexões caribenhas adicionadas nas Ondas 16A e 17A. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-revolucao-cubana",
+        "src-wiki-topic-cuba",
+        "src-wiki-topic-fidel-castro",
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-che-guevara",
+        "src-wiki-topic-partido-comunista-de-cuba",
+        "src-wiki-topic-uniao-sovietica",
+        "src-wiki-topic-crise-dos-misseis-de-cuba",
+        "src-wiki-topic-guerra-fria"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda incorporação de documentos primários sobre a Baía dos Porcos e revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-revolucao-cubana"]
+          "sourceIds": [
+            "src-wiki-topic-revolucao-cubana",
+            "src-wiki-topic-cuba",
+            "src-wiki-topic-fidel-castro",
+            "src-wiki-topic-estados-unidos",
+            "src-wiki-topic-che-guevara",
+            "src-wiki-topic-partido-comunista-de-cuba",
+            "src-wiki-topic-uniao-sovietica",
+            "src-wiki-topic-crise-dos-misseis-de-cuba",
+            "src-wiki-topic-guerra-fria"
+          ]
         }
       ]
     }
