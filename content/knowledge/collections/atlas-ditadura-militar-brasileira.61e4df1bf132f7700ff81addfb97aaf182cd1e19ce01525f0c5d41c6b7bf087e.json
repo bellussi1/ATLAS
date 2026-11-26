@@ -1745,6 +1745,20 @@
       "locator": "Art. 2º - O Presidente da República poderá decretar o recesso do Congresso Nacional, das Assembléias Legislativas e das Câmaras de Vereadores, por Ato Complementar, em estado de sitio ou fora dele, só voltando os mesmos a funcionar quando convocados pelo Presidente da República.",
       "accessedAt": "2026-11-19",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-onda15a-segunda-guerra-sino-japonesa-segunda-guerra-mundial",
+      "sourceId": "src-wiki-topic-segunda-guerra-sino-japonesa",
+      "locator": "Verbete Wikipedia sobre Segunda Guerra Sino-Japonesa",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-primeira-guerra-da-indochina-descolonizacao",
+      "sourceId": "src-wiki-topic-primeira-guerra-da-indochina",
+      "locator": "Verbete Wikipedia sobre Primeira Guerra da Indochina",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -4701,6 +4715,32 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-salvador-brasil"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-segunda-guerra-sino-japonesa-segunda-guerra-mundial",
+      "fromEntityId": "wiki-topic-segunda-guerra-sino-japonesa",
+      "toEntityId": "wiki-topic-segunda-guerra-mundial",
+      "type": "associated_with",
+      "label": "confluiu com a guerra do Pacífico a partir de 1941 no teatro asiático da",
+      "reverseLabel": "absorveu o conflito aberto desde 1937 entre China e Japão na",
+      "context": "[conferência de IA] A guerra iniciada em 1937 entre Japão e China tornou-se parte integral do teatro asiático da Segunda Guerra Mundial.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-segunda-guerra-sino-japonesa-segunda-guerra-mundial"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-primeira-guerra-da-indochina-descolonizacao",
+      "fromEntityId": "wiki-topic-primeira-guerra-da-indochina",
+      "toEntityId": "wiki-topic-descolonizacao",
+      "type": "associated_with",
+      "label": "marcou a derrota colonial francesa em Dien Bien Phu no ciclo da",
+      "reverseLabel": "teve na guerra da Indochina entre 1946 e 1954 um marco asiático da",
+      "context": "[conferência de IA] A Primeira Guerra da Indochina culminou nos Acordos de Genebra de 1954 e no avanço das independências no Sudeste Asiático.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-primeira-guerra-da-indochina-descolonizacao"],
       "editorialStatus": "pending"
     }
   ],

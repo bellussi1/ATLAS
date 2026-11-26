@@ -6130,6 +6130,13 @@
       "locator": "Verbete Wikipedia sobre Anarcocomunismo",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-austrofascismo-fascismo",
+      "sourceId": "src-wiki-topic-austrofascismo",
+      "locator": "Verbete Wikipedia sobre Austrofascismo",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -16613,6 +16620,19 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda13a-anarcocomunismo-comunismo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-austrofascismo-fascismo",
+      "fromEntityId": "wiki-topic-austrofascismo",
+      "toEntityId": "wiki-topic-fascismo",
+      "type": "associated_with",
+      "label": "adaptou o corporativismo católico e autoritário da década de 1930 ao modelo do",
+      "reverseLabel": "influenciou experiências autoritárias europeias do entreguerras como o",
+      "context": "[conferência de IA] O austrofascismo de Dollfuss e Schuschnigg inspirou-se no modelo corporativo do fascismo italiano antes do Anschluss de 1938.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-austrofascismo-fascismo"],
       "editorialStatus": "pending"
     }
   ],

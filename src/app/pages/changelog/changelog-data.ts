@@ -23,6 +23,126 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.18.0',
+    date: '25/11/2026',
+    isoDate: '2026-11-25',
+    title:
+      'Nazismo, Fascismo e Guerras Mundiais no grafo, rascunhos de Capitalismo e 1ª Guerra e traduções EN de Marxismo e Liberalismo',
+    summary:
+      'Expansão do grafo com +20 relações históricas sobre nazismo, fascismo e guerras mundiais (3.501 relações, 0 nós isolados), enriquecimento completo dos rascunhos de Capitalismo e Primeira Guerra Mundial (163/163 obras com edição brasileira verificada), novo itinerário Primeira Guerra Mundial e o fim dos impérios em PT e EN (29 itinerários, 0/29 wikiOnly), tradução EN integral das coleções Marxismo e Liberalismo (217/217 traduções aprovadas) e preservação de entradas curadas ainda sem tag no changelog.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.18.0',
+    sections: [
+      {
+        title: 'Grafo e leituras',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Adição de 20 pares históricos entre nazismo, fascismo, austrofascismo, República de Weimar, Primeira e Segunda Guerra Mundial e colapsos imperiais (3.501 relações, 0 nós deg0).',
+            route: '/grafos',
+          },
+          {
+            scope: 'Leituras',
+            text: 'Enriquecimento dos rascunhos de Capitalismo e Primeira Guerra Mundial para 7 capítulos completos e 5 parciais cada, elevando a cobertura para 163/163 obras com edição brasileira verificada (147 disponíveis, 16 indisponíveis).',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Itinerários e tradução',
+        items: [
+          {
+            scope: 'Itinerários',
+            text: 'Criação do itinerário Primeira Guerra Mundial e o fim dos impérios em PT e EN e remoção de rascunho duplicado, consolidando 29 percursos sem fontes exclusivas da Wikipédia (0/29 wikiOnly).',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'i18n',
+            text: 'Tradução EN integral das coleções atlas-marxismo e atlas-liberalismo, atingindo 173 entidades em 18 shards, 29/29 itinerários e 15 leituras (217/217 traduções aprovadas, 0 stale, 0 erros).',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Release',
+            text: 'Atualização do sync-changelog.mjs para preservar entradas curadas ainda sem tag Git e restauração da entrada curada v0.17.0 na página de histórico.',
+            route: '/changelog',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    version: 'v0.17.0',
+    date: '25/11/2026',
+    isoDate: '2026-11-25',
+    title:
+      'Tradução EN sob demanda, cobertura de edições brasileiras e expansão do grafo, das leituras e dos itinerários',
+    summary:
+      'Carregamento sob demanda de traduções em inglês via entityShards (191/191 traduções aprovadas: 148 entidades em 16 shards, 28/28 itinerários e 15 leituras, 0 stale), ampliação de edições brasileiras (157/157 obras) e novos rascunhos de leitura, conexão dos últimos nós isolados e de novos pares históricos (3.481 relações), enriquecimento de datas (109/155) e +23 afirmações verificadas (zeroClaims 38 → 24, 12.253 afirmações), 5 novos itinerários e remoção total de fontes exclusivas da Wikipédia (0/28 wikiOnly), além de melhorias no mapa e no pipeline de extração.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.17.0',
+    sections: [
+      {
+        title: 'Conteúdo e tradução',
+        items: [
+          {
+            scope: 'i18n',
+            text: 'Carregamento sob demanda de traduções de itinerários, leituras e entidades por shard de coleção (entityShards), com overlay em inglês, selo de IA e zero bytes extras em pt-BR.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Conteúdo',
+            text: 'Cobertura ampliada para 191/191 traduções em inglês aprovadas (148 entidades em 16 shards, 28/28 itinerários e 15 leituras, com 0 stale e 0 erros) após importação das Fases 1–2, Lotes 2A/2B, núcleo de outras ideologias e social-democracia e correção de 7 avisos de glossário.',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Grafo e mapa',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Conexão dos 26 últimos nós isolados (zerando nós com grau zero), ondas 6, 7 e 8 de enriquecimento (24, 27 e 20 nós) e novos pares históricos nas ondas 13 e 14 (3.481 relações), somados ao enriquecimento de datas (109/155) e +23 afirmações verificadas em duas ondas (zeroClaims 38 → 24; 12.253 afirmações).',
+            route: '/grafos',
+          },
+          {
+            scope: 'Mapa',
+            text: 'Melhorias de hover, seleção com filtro por foco, timeline em duas trilhas sem colisão, menus laterais e botão de seções no mapa-múndi.',
+            route: '/mapa',
+          },
+        ],
+      },
+      {
+        title: 'Leituras e itinerários',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Cobertura ampliada de edições brasileiras verificadas (157/157 obras), enriquecimento de Constituição brasileira de 1988 e Feminismo e criação dos rascunhos Redemocratização do Brasil e Revolução Russa.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Itinerários',
+            text: 'Upgrade de fontes primárias e acadêmicas (HTTP 200) em Críticas aos autoritarismos, Guerra Fria e ordem internacional, Primeira República e Capitalismo (zerando itinerários exclusivamente enciclopédicos: 0/28 wikiOnly) e criação de 5 novos itinerários, chegando a 28 percursos.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Infraestrutura de conteúdo',
+        items: [
+          {
+            scope: 'Firecrawl & RAG',
+            text: 'Adoção de escada de extração leve antes do navegador local, camada bronze, robots, limite por host e retry 429, expansão do corpus até 182/182 (8.262 chunks) e opções de expansão de afirmações aceitando citações de artigo canônico.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.16.0',
     date: '24/11/2026',
     isoDate: '2026-11-24',

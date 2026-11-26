@@ -3,21 +3,21 @@
   "id": "ideology-page-primeira-guerra-mundial",
   "slug": "primeira-guerra-mundial",
   "kind": "acontecimento",
-  "classificationNote": "Conflito global de 1914–1918 que redesenhou impérios, fronteiras e ideologias do século XX; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 15 ([conferência de IA]). Primeira Guerra Mundial (1914–1918): antecedentes diplomáticos, guerra total, revoluções de 1917, entrada brasileira e Tratado de Versalhes; sem revisão humana.",
   "title": "Primeira Guerra Mundial",
-  "kicker": "Versão preliminar",
-  "summary": "Primeira Guerra Mundial: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Acontecimento histórico e conflito global",
+  "summary": "Travada entre 1914 e 1918 pelas Potências Centrais e pelos Aliados da Entente, a Primeira Guerra Mundial inaugurou a guerra industrial total, precipitou a queda dos impérios Alemão, Russo, Austro-Húngaro e Otomano, envolveu o Brasil a partir de 1917 e redesenhou a geopolítica que antecedeu a Segunda Guerra Mundial.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-25"
   },
   "identity": {
-    "accent": "teal",
+    "accent": "indigo",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 15 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,21 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A Primeira Guerra Mundial (1914–1918), chamada pelos contemporâneos de Grande Guerra, foi o primeiro conflito militar industrial envolvendo potências europeias com seus impérios coloniais em escala planetária, além dos Estados Unidos, Japão e Brasil.",
+        "Ao longo de quatro anos de guerra de atrito em trincheiras, bloqueios navais e uso inédito de artilharia pesada, aviação, submarinos e armas químicas, o conflito deixou milhões de mortos militares e civis, derrubou quatro impérios seculares e abriu caminho direto para a Revolução Russa de 1917 e para as crises democráticas do entreguerras."
+      ],
+      "question": "Por que o conflito de 1914–1918 inaugurou a era contemporânea das guerras totais?",
+      "bridge": "Apresentado o escopo do conflito, o capítulo seguinte examina suas raízes diplomáticas e imperialistas pré-1914.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-guerra-mundial",
+        "src-wiki-topic-potencias-centrais",
+        "src-wiki-topic-nacionalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,160 +53,464 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A eclosão de 1914 resultou da convergência entre disputas imperialistas por mercados e colônias, corrida naval entre Reino Unido e Império Alemão, tensões nacionalistas nos Bálcãs e uma rede rígida de alianças militares rivais (Tríplice Entente versus Potências Centrais).",
+        "Após o assassinato do arquiduque Francisco Ferdinando em Sarajevo (28 de junho de 1914), o ultimato austro-húngaro à Sérvia ativou planos automáticos de mobilização ferroviária na Rússia, Alemanha e França, transformando uma crise balcânica em guerra geral europeia em menos de cinco semanas."
+      ],
+      "question": "Como disputas imperiais e alianças militares converteram o atentado de Sarajevo em guerra continental?",
+      "bridge": "Examinadas as origens, o capítulo seguinte analisa a transformação estrutural do Estado na guerra total.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-guerra-mundial",
+        "src-wiki-topic-imperio-alemao",
+        "src-wiki-topic-imperio-russo",
+        "src-wiki-topic-imperio-otomano"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "pgm-crise-julho-1914",
+              "title": "Alianças rígidas e a crise diplomática de julho de 1914",
+              "kicker": "1871–1914",
+              "summary": "Tratados secretos, corrida armamentista e prazos rígidos de mobilização militar reduziram a margem de recuo diplomático em julho de 1914.",
+              "paragraphs": [
+                "A invasão alemã da Bélgica neutra pelo Plano Schlieffen levou o Reino Unido a declarar guerra em 4 de agosto, consolidando os dois blocos principais."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-primeira-guerra-mundial",
+                "src-wiki-topic-imperio-alemao"
+              ],
+              "entityIds": [
+                "wiki-topic-primeira-guerra-mundial",
+                "wiki-topic-imperio-alemao",
+                "wiki-topic-potencias-centrais"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Dinâmicas da guerra total",
+      "kicker": "Dinâmicas da guerra total",
+      "minutes": 3,
+      "narrative": [
+        "Contrariando as expectativas iniciais de uma campanha rápida em 1914, a estabilização das trincheiras na Frente Ocidental obrigou Estados a assumir direção inédita sobre indústria, crédito, mão de obra feminina nas fábricas, censura de imprensa e propaganda patriótica de massas.",
+        "A guerra total apagou a fronteira clássica entre combatentes e retaguarda civil: bloqueios navais provocaram fome severa nos Impérios Centrais, enquanto a guerra submarina irrestrita atraiu potências até então neutras, como os Estados Unidos e o Brasil em 1917."
+      ],
+      "question": "De que maneira a estagnação militar transformou economia, propaganda e cidadania durante o conflito?",
+      "bridge": "Compreendida a guerra total, o capítulo seguinte organiza os conceitos geopolíticos centrais do período.",
+      "sourceIds": ["src-wiki-topic-primeira-guerra-mundial", "src-wiki-topic-potencias-centrais"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "pgm-armisticio-versalhes",
+              "title": "Colapso imperial de 1917–1918 e Conferência de Paz",
+              "kicker": "1917–1920",
+              "summary": "A exaustão militar e social derrubou os Romanov em 1917 e, em 1918, os tronos de Berlim, Viena e posteriormente Istambul, levando à assinatura do Tratado de Versalhes (1919).",
+              "paragraphs": [
+                "Na Alemanha, o fim do Império abriu espaço para a República de Weimar sob forte contestação de esquerda e de direita nacionalista."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-republica-de-weimar",
+                "src-wiki-topic-revolucao-russa-de-1917"
+              ],
+              "entityIds": [
+                "wiki-topic-republica-de-weimar",
+                "wiki-topic-imperio-otomano",
+                "wiki-topic-imperio-russo"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A análise de 1914–1918 mobiliza categorias políticas e militares duradouras: Potências Centrais, guerra de trincheiras, guerra total, neutralidade armada, reparações de guerra, autodeterminação nacional e colapso imperial.",
+        "Também assumiram nova feição os conceitos de propaganda estatal, censura de guerra e segurança coletiva internacional após 1919."
+      ],
+      "question": "Quais conceitos geopolíticos e institucionais explicam o desenlace de 1914–1919?",
+      "bridge": "Com os conceitos estabelecidos, o próximo capítulo acompanha a sequência cronológica da guerra.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-guerra-mundial",
+        "src-wiki-topic-potencias-centrais",
+        "src-wiki-topic-nacionalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-primeira-guerra-mundial",
+            "wiki-topic-potencias-centrais",
+            "wiki-topic-imperio-alemao",
+            "wiki-topic-imperio-russo",
+            "wiki-topic-imperio-otomano"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A guerra evoluiu da fase de movimento (agosto–novembro de 1914) para os impasses sangrentos de Verdun e do Somme (1915–1916), até o ponto de inflexão de 1917: a Revolução Russa no front oriental e a entrada dos Estados Unidos no conflito.",
+        "Após a ofensiva final aliada e a Revolução Alemã de novembro de 1918, o armistício de 11 de novembro encerrou os combates e abriu a Conferência de Paz de Paris (1919–1920), cujos tratados redefiniram o mapa da Europa Central e do Oriente Médio."
+      ],
+      "question": "Por que 1917 representou o divisor de águas estratégico da Primeira Guerra Mundial?",
+      "bridge": "Delimitada a cronologia, o capítulo seguinte apresenta chefes de Estado, blocos e marcos políticos catalogados.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-guerra-mundial",
+        "src-wiki-topic-revolucao-russa-de-1917",
+        "src-wiki-topic-republica-de-weimar"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "pgm-crise-julho-1914",
+              "start": 1914,
+              "end": 1916
+            },
+            {
+              "itemId": "pgm-armisticio-versalhes",
+              "start": 1917,
+              "end": 1920
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-primeira-guerra-mundial",
+            "event-russian-revolution",
+            "wiki-topic-republica-de-weimar",
+            "wiki-topic-segunda-guerra-mundial"
+          ],
+          "markerIds": ["wiki-topic-guilherme-ii-da-alemanha", "wiki-topic-republica-de-weimar"],
+          "markerNotes": {
+            "wiki-topic-guilherme-ii-da-alemanha": "Abdicou em 9 de novembro de 1918 após motins navais, colapso militar e proclamação da República em Berlim.",
+            "wiki-topic-republica-de-weimar": "Regime constitucional alemão instituído em 1919 sob o peso das reparações de Versalhes e da polarização interna."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Dirigentes e intérpretes",
+      "kicker": "Dirigentes e intérpretes",
+      "minutes": 3,
+      "narrative": [
+        "Entre as figuras centrais da derrocada imperial estão o cáiser Guilherme II da Alemanha e o czar Nicolau II da Rússia, ambos depostos por revoluções domésticas desencadeadas pelo desgaste bélico.",
+        "No campo das interpretações contemporâneas ao conflito, Vladimir Lenin (Imperialismo, fase superior do capitalismo, 1916) e Rosa Luxemburgo interpretaram a guerra como choque interimperialista, enquanto John Maynard Keynes criticou em 1919 o caráter punitivo das reparações econômicas impostas à Alemanha."
+      ],
+      "question": "Que líderes políticos e críticos contemporâneos marcaram o curso e a interpretação de 1914–1919?",
+      "bridge": "Apresentados dirigentes e intérpretes, o capítulo seguinte analisa os impactos distintos nos impérios beligerantes.",
+      "sourceIds": [
+        "src-wiki-topic-guilherme-ii-da-alemanha",
+        "src-wiki-topic-nicolau-ii-da-russia",
+        "src-wiki-topic-lenin"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda incorporação no grafo de verbetes específicos para Woodrow Wilson, Georges Clemenceau e David Lloyd George.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-guilherme-ii-da-alemanha",
+            "wiki-topic-nicolau-ii-da-russia",
+            "person-vladimir-lenin"
+          ],
+          "mode": "thinkers",
+          "notes": {
+            "wiki-topic-guilherme-ii-da-alemanha": "Imperador alemão cuja abdicação em novembro de 1918 encerrou a dinastia Hohenzollern e a monarquia na Alemanha.",
+            "wiki-topic-nicolau-ii-da-russia": "Último czar do Império Russo, forçado a abdicar na Revolução de Fevereiro de 1917 em meio ao esgotamento militar."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Frentes e teatros de conflito",
+      "kicker": "Frentes e teatros de conflito",
+      "minutes": 2,
+      "narrative": [
+        "Longe de se limitar à lama da Frente Ocidental entre França e Alemanha, o conflito envolveu a vasta Frente Oriental (Rússia, Alemanha e Áustria-Hungria), a frente alpina italiana, os Bálcãs, campanhas no Império Otomano (Galípoli, Mesopotâmia e Levante) e operações navais no Atlântico Sul e África.",
+        "As diferentes regiões viveram desfechos políticos igualmente distintos: guerras civis na Rússia e no antigo espaço austro-húngaro, partilha de mandatos franco-britânicos no Oriente Médio e substituição industrial parcial na América Latina."
+      ],
+      "question": "Como as distintas frentes militares produziram desfechos políticos divergentes após 1918?",
+      "bridge": "Vistas as frentes globais, o capítulo seguinte focaliza o impacto da guerra no Brasil e suas repercussões sociais.",
+      "sourceIds": ["src-wiki-topic-primeira-guerra-mundial", "src-wiki-topic-imperio-otomano"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda expansão no grafo de nós dedicados à Liga das Nações e aos mandatos no Oriente Médio.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Experiências e participação brasileira",
+      "kicker": "Experiências e participação brasileira",
+      "minutes": 3,
+      "narrative": [
+        "O Brasil declarou inicialmente neutralidade em 1914, mas o torpedeamento de navios mercantes brasileiros por submarinos alemães levou o governo Venceslau Brás a declarar estado de guerra em outubro de 1917 — único país sul-americano a enviar divisão naval (DNOG) e missão médica à Europa.",
+        "No plano doméstico, a interrupção das importações europeias impulsionou a substituição industrial e acelerou a inflação sobre gêneros básicos, agravando o conflito social que culminou na greve geral operária de 1917 em São Paulo e no Rio de Janeiro."
+      ],
+      "question": "Qual foi o papel militar e diplomático do Brasil em 1917–1918 e seus efeitos internos?",
+      "bridge": "Conhecida a experiência brasileira e global, o capítulo seguinte examina a controvérsia historiográfica sobre as causas de 1914.",
+      "sourceIds": ["src-wiki-topic-primeira-guerra-mundial", "src-wiki-topic-greve-geral-de-1917"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda ligação direta no grafo com fontes diplomáticas brasileiras sobre a participação na Conferência de Paris de 1919.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-greve-geral-de-1917", "wiki-topic-republica-de-weimar"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "A pergunta sobre quem desencadeou a guerra de 1914 atravessa um século de controvérsias políticas e historiográficas: desde a \"cláusula de culpa\" do Artigo 231 do Tratado de Versalhes até a chamada \"tese Fischer\" nos anos 1960 e o revisionismo sistêmico contemporâneo.",
+        "Outro debate persistente avalia se Versalhes condenou inevitavelmente a República de Weimar ao colapso ou se as fragilidades internas alemãs e a Grande Depressão de 1929 pesaram mais do que o tratado de paz."
+      ],
+      "question": "A guerra de 1914 resultou da agressão deliberada de Berlim e Viena ou de um erro coletivo de cálculo das grandes potências?",
+      "bridge": "Apresentado o debate historiográfico, o próximo capítulo conecta o tema ao restante do acervo.",
+      "sourceIds": ["src-wiki-topic-primeira-guerra-mundial", "src-wiki-topic-imperio-alemao"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-pgm-culpa-vs-sistemico",
+              "title": "Responsabilidade alemã-austríaca ou \"sonambulismo\" diplomático multilateral?",
+              "scope": "Controvérsia historiográfica sobre as origens imediatas de julho de 1914 (tese Fritz Fischer versus leituras sistêmicas como a de Christopher Clark).",
+              "defence": {
+                "id": "debate-pgm-defesa",
+                "title": "Tese da responsabilidade primária das Potências Centrais",
+                "kicker": "Historiografia alemã crítica (Fritz Fischer)",
+                "summary": "Com base em arquivos do Império Alemão, Fritz Fischer e seguidores sustentaram que a liderança civil e militar de Berlim encorajou o ultimato austríaco à Sérvia buscando quebrar o cerco diplomático e expandir sua hegemonia na Europa Central.",
+                "paragraphs": [
+                  "Essa corrente vê continuidade entre objetivos expansionistas alemães de 1914 e a política radical do entreguerras."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-imperio-alemao",
+                  "src-wiki-topic-guilherme-ii-da-alemanha"
+                ],
+                "entityIds": ["wiki-topic-imperio-alemao", "wiki-topic-guilherme-ii-da-alemanha"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-pgm-critica",
+                "title": "Tese da responsabilidade partilhada e crise sistêmica",
+                "kicker": "Historiografia diplomática comparada",
+                "summary": "Historiadores como Christopher Clark argumentam que todas as chancelarias europeias — incluindo Rússia, França, Sérvia e Áustria-Hungria — tomaram decisões arriscadas em julho de 1914 sem antever a escalada global de longo prazo.",
+                "paragraphs": [
+                  "Sob essa perspectiva, reduzir o conflito a um plano unilateral único subestima a dinâmica das alianças e a mobilização russa precoce."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-primeira-guerra-mundial",
+                  "src-wiki-topic-imperio-russo"
+                ],
+                "entityIds": ["wiki-topic-primeira-guerra-mundial", "wiki-topic-imperio-russo"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-pgm-resposta",
+                "title": "Síntese entre risco assimétrico e sistema de alianças",
+                "kicker": "Consenso historiográfico contemporâneo",
+                "summary": "Sínteses recentes combinam os dois planos: reconhecem que a decisão do \"cheque em branco\" de Berlim a Viena foi o gatilho decisivo, mas dentro de um sistema europeu estruturalmente instável de blocos armados.",
+                "paragraphs": [
+                  "Mesma nuance aplica-se a Versalhes: embora politicamente humilhante, estudos econômicos mostram que a crise interna de Weimar decorreu também da hiperinflação doméstica e do choque de 1929."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-primeira-guerra-mundial",
+                  "src-wiki-topic-republica-de-weimar"
+                ],
+                "entityIds": ["wiki-topic-republica-de-weimar"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-pgm-limites",
+                "title": "Ausência de fonte primária específica para o Tratado de Versalhes no grafo",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não contém entidade `work` isolada para o texto do Tratado de Versalhes de 1919.",
+                "paragraphs": [
+                  "Sua inclusão futura completará a ponte jurídica entre 1919 e a República de Weimar."
+                ],
+                "sourceIds": ["src-wiki-topic-primeira-guerra-mundial"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No ATLAS, a Primeira Guerra Mundial articula diretamente a Revolução Russa de 1917, a República de Weimar, a ascensão do Fascismo e do Nazismo, a Segunda Guerra Mundial, o Nacionalismo e o itinerário Primeira Guerra Mundial, tratados de paz e o colapso dos impérios."
+      ],
+      "question": "Como o conflito de 1914–1918 conecta impérios dissolvidos, revoluções e guerras no grafo?",
+      "bridge": "Apresentadas as conexões, o próximo capítulo sugere três leituras com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-guerra-mundial",
+        "src-wiki-topic-revolucao-russa-de-1917",
+        "src-wiki-topic-segunda-guerra-mundial"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nos verbetes citados e nas conexões militares e políticas adicionadas na Onda 15.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-primeira-guerra-mundial"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A seleção cobre as origens globais da partilha pré-1914 (Eric Hobsbawm), a crise diplomática de julho de 1914 (Christopher Clark) e a síntese do século XX inaugurado pela Grande Guerra (Era dos Extremos), todas com edição brasileira verificada."
+      ],
+      "question": "Por quais estudos começar a compreender as causas e consequências da Primeira Guerra Mundial?",
+      "bridge": "Indicadas as obras, o último capítulo consolida as fontes catalogadas.",
+      "sourceIds": ["src-wiki-topic-primeira-guerra-mundial", "src-wiki-topic-imperio-alemao"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "A Era dos Impérios (1875–1914)",
+              "author": "Eric Hobsbawm",
+              "year": "1987",
+              "edition": "Rio de Janeiro, Paz e Terra",
+              "level": "introdutório",
+              "theme": "Antecedentes imperiais e econômicos",
+              "why": "Contextualiza a partilha colonial, a corrida armamentista e a crise das democracias e impérios europeus até o verão de 1914.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A era dos impérios (1875–1914)",
+                "publisher": "Paz e Terra (Grupo Editorial Record)",
+                "translator": "Sieni Maria Campos e Yolanda Steidel de Toledo",
+                "year": "2012",
+                "sourceUrl": "https://www.record.com.br/products/a-era-dos-imperios",
+                "sourceLabel": "Grupo Editorial Record / Paz e Terra",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Os sonâmbulos: como a Europa entrou em guerra em 1914",
+              "author": "Christopher Clark",
+              "year": "2012",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "intermediário",
+              "theme": "História diplomática da crise de julho",
+              "why": "Reconstrói passo a passo as decisões das chancelarias de Viena, Berlim, Belgrado, São Petersburgo, Paris e Londres entre junho e agosto de 1914.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Os sonâmbulos: como a Europa entrou em guerra em 1914",
+                "publisher": "Companhia das Letras",
+                "translator": null,
+                "year": "2014",
+                "sourceUrl": "https://www.companhiadasletras.com.br/9788535924312-os-sonambulos-4910/p",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Era dos Extremos: o breve século XX (1914–1991)",
+              "author": "Eric Hobsbawm",
+              "year": "1994",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "introdutório",
+              "theme": "Impacto no século XX",
+              "why": "Situa a Grande Guerra como abertura da \"Era da Catástrofe\" (1914–1945) e matriz das revoluções e totalitarismos contemporâneos.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Era dos extremos: o breve século XX (1914-1991)",
+                "publisher": "Companhia das Letras",
+                "translator": "Marcos Santarrita",
+                "year": "1995",
+                "sourceUrl": "https://www.companhiadasletras.com.br/9788571644687-era-dos-extremos-3230/p",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +518,48 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 15 ([conferência de IA]) a partir da coleção de verbetes citados e conexões adicionadas na Onda 15A. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-primeira-guerra-mundial",
+        "src-wiki-topic-potencias-centrais",
+        "src-wiki-topic-nacionalismo",
+        "src-wiki-topic-imperio-alemao",
+        "src-wiki-topic-imperio-russo",
+        "src-wiki-topic-imperio-otomano",
+        "src-wiki-topic-republica-de-weimar",
+        "src-wiki-topic-revolucao-russa-de-1917",
+        "src-wiki-topic-guilherme-ii-da-alemanha",
+        "src-wiki-topic-nicolau-ii-da-russia",
+        "src-wiki-topic-lenin",
+        "src-wiki-topic-greve-geral-de-1917",
+        "src-wiki-topic-segunda-guerra-mundial"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda inclusão de verbete próprio para Tratado de Versalhes e revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-primeira-guerra-mundial"]
+          "sourceIds": [
+            "src-wiki-topic-primeira-guerra-mundial",
+            "src-wiki-topic-potencias-centrais",
+            "src-wiki-topic-nacionalismo",
+            "src-wiki-topic-imperio-alemao",
+            "src-wiki-topic-imperio-russo",
+            "src-wiki-topic-imperio-otomano",
+            "src-wiki-topic-republica-de-weimar",
+            "src-wiki-topic-revolucao-russa-de-1917",
+            "src-wiki-topic-guilherme-ii-da-alemanha",
+            "src-wiki-topic-nicolau-ii-da-russia",
+            "src-wiki-topic-lenin",
+            "src-wiki-topic-greve-geral-de-1917",
+            "src-wiki-topic-segunda-guerra-mundial"
+          ]
         }
       ]
     }

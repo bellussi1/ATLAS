@@ -521,6 +521,13 @@
       "locator": "Simón Bolívar foi o líder maior desse nacionalismo revolucionário latino-americano",
       "accessedAt": "2026-11-17",
       "note": null
+    },
+    {
+      "id": "ev-onda15a-fascismo-nazismo",
+      "sourceId": "src-wiki-topic-fascismo",
+      "locator": "Verbete Wikipedia sobre Fascismo",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -1594,6 +1601,19 @@
         "url": "https://pt.wikipedia.org/wiki/Fascismo",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-onda15a-fascismo-nazismo",
+      "fromEntityId": "wiki-topic-fascismo",
+      "toEntityId": "wiki-topic-nazismo",
+      "type": "associated_with",
+      "label": "compartilha matriz ultranacionalista e antidemocrática entre guerras com o",
+      "reverseLabel": "constituiu variante racialista extrema da família histórica do",
+      "context": "[conferência de IA] A historiografia comparada analisa o nazismo como variante radicalizada e racialista dentro do campo histórico dos fascismos.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-fascismo-nazismo"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

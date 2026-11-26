@@ -130405,6 +130405,48 @@
       "locator": "A imprensa brasileira nasceu oficialmente no Rio de Janeiro em 13 de maio de 1808, com a criação da Impressão Régia, hoje Imprensa Nacional, pelo príncipe-regente Dom João.",
       "accessedAt": "2026-11-19",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-onda15a-holocausto-segunda-guerra-mundial",
+      "sourceId": "src-wiki-topic-holocausto",
+      "locator": "Verbete Wikipedia sobre Holocausto",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-benito-mussolini-adolf-hitler",
+      "sourceId": "src-wiki-topic-benito-mussolini",
+      "locator": "Verbete Wikipedia sobre Benito Mussolini",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-italia-fascista-alemanha-nazista",
+      "sourceId": "src-wiki-topic-italia-fascista",
+      "locator": "Verbete Wikipedia sobre Itália Fascista",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-primeira-guerra-mundial-imperio-russo",
+      "sourceId": "src-wiki-topic-primeira-guerra-mundial",
+      "locator": "Verbete Wikipedia sobre Primeira Guerra Mundial",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-primeira-guerra-mundial-imperio-alemao",
+      "sourceId": "src-wiki-topic-primeira-guerra-mundial",
+      "locator": "Verbete Wikipedia sobre Primeira Guerra Mundial",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda15a-primeira-guerra-mundial-imperio-otomano",
+      "sourceId": "src-wiki-topic-primeira-guerra-mundial",
+      "locator": "Verbete Wikipedia sobre Primeira Guerra Mundial",
+      "accessedAt": "2026-11-25",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -363940,6 +363982,84 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda14a-comercio-industria"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-holocausto-segunda-guerra-mundial",
+      "fromEntityId": "wiki-topic-holocausto",
+      "toEntityId": "wiki-topic-segunda-guerra-mundial",
+      "type": "associated_with",
+      "label": "foi perpetrado pelos regimes do Eixo sob ocupação militar durante a",
+      "reverseLabel": "enquadrou territorialmente os guetos, fuzilamentos e campos de extermínio do",
+      "context": "[conferência de IA] O genocídio sistemático de judeus europeus e outras minorias intensificou-se entre 1941 e 1945 no curso da Segunda Guerra Mundial.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-holocausto-segunda-guerra-mundial"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-benito-mussolini-adolf-hitler",
+      "fromEntityId": "wiki-topic-benito-mussolini",
+      "toEntityId": "wiki-topic-adolf-hitler",
+      "type": "associated_with",
+      "label": "selou o Eixo Roma–Berlim e o Pacto de Aço com",
+      "reverseLabel": "aliou-se politicamente e militarmente ao regime fascista de",
+      "context": "[conferência de IA] Benito Mussolini e Adolf Hitler formaram a aliança do Eixo entre a Itália Fascista e a Alemanha Nazista.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-benito-mussolini-adolf-hitler"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-italia-fascista-alemanha-nazista",
+      "fromEntityId": "wiki-topic-italia-fascista",
+      "toEntityId": "wiki-topic-alemanha-nazista",
+      "type": "associated_with",
+      "label": "integrou as potências do Eixo na Segunda Guerra ao lado da",
+      "reverseLabel": "manteve aliança militar e leis raciais convergentes com a",
+      "context": "[conferência de IA] A Itália Fascista alinhou-se à Alemanha Nazista no Pacto Anticomintern e no Pacto de Aço (1939).",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-italia-fascista-alemanha-nazista"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-primeira-guerra-mundial-imperio-russo",
+      "fromEntityId": "wiki-topic-primeira-guerra-mundial",
+      "toEntityId": "wiki-topic-imperio-russo",
+      "type": "associated_with",
+      "label": "precipitou o colapso militar e a queda da dinastia Romanov no",
+      "reverseLabel": "entrou em crise revolucionária em 1917 em decorrência da",
+      "context": "[conferência de IA] A mobilização e as derrotas na Primeira Guerra Mundial aceleraram a Revolução Russa de 1917 e o fim do Império Russo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-primeira-guerra-mundial-imperio-russo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-primeira-guerra-mundial-imperio-alemao",
+      "fromEntityId": "wiki-topic-primeira-guerra-mundial",
+      "toEntityId": "wiki-topic-imperio-alemao",
+      "type": "associated_with",
+      "label": "encerrou-se em novembro de 1918 com a derrota militar e revolução no",
+      "reverseLabel": "combateu nas Potências Centrais até sua dissolução em 1918 na",
+      "context": "[conferência de IA] A derrota na Primeira Guerra Mundial conduziu à Revolução Alemã de 1918 e à transição do Império Alemão para Weimar.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-primeira-guerra-mundial-imperio-alemao"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda15a-primeira-guerra-mundial-imperio-otomano",
+      "fromEntityId": "wiki-topic-primeira-guerra-mundial",
+      "toEntityId": "wiki-topic-imperio-otomano",
+      "type": "associated_with",
+      "label": "culminou na partilha territorial do Oriente Médio e dissolução do",
+      "reverseLabel": "aliou-se às Potências Centrais e colapsou após a derrota na",
+      "context": "[conferência de IA] A derrota otomana na Primeira Guerra Mundial levou aos tratados de Sèvres e Lausanne e à dissolução do Império Otomano.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda15a-primeira-guerra-mundial-imperio-otomano"],
       "editorialStatus": "pending"
     }
   ],
