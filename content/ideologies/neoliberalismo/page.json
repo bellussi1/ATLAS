@@ -3,21 +3,21 @@
   "id": "ideology-page-neoliberalismo",
   "slug": "neoliberalismo",
   "kind": "corrente",
-  "classificationNote": "Corrente político-econômica do século XX associada à desregulamentação, abertura comercial e redefinição do papel do Estado; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 18 ([conferência de IA]). Corrente político-econômica do século XX associada à Sociedade Mont Pèlerin, monetarismo, desregulamentação e redefinição do papel do Estado; sem revisão humana.",
   "title": "Neoliberalismo",
-  "kicker": "Versão preliminar",
-  "summary": "Neoliberalismo: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Corrente político-econômica contemporânea",
+  "summary": "Formulado entre o Colóquio Walter Lippmann de 1938 e a fundação da Sociedade Mont Pèlerin em 1947 em reação ao planejamento centralizado e ao keynesianismo, o neoliberalismo ganhou força acadêmica com Hayek e Milton Friedman e orientou reformas de privatização, desregulação financeira e contenção sindical a partir dos anos 1970 e 1980.",
   "published": false,
   "atlasId": "atlas-liberalism",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "liberal",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 18 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,21 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O termo neoliberalismo designa um conjunto heterogêneo de doutrinas econômicas, jurídicas e políticas surgidas no entreguerras e no pós-1945 com o objetivo de reabilitar a ordem concorrencial de mercado diante do avanço do planejamento estatal soviético, do corporativismo e do keynesianismo de bem-estar social.",
+        "Ao contrário de um retorno simples ao laissez-faire do século XIX, seus teóricos iniciais defenderam que mercados livres exigem regras jurídicas ativas, proteção à propriedade privada e restrição institucional às pressões redistributivas sobre o orçamento e a moeda."
+      ],
+      "question": "Por que o neoliberalismo do século XX difere tanto do liberalismo clássico oitocentista quanto do consenso keynesiano do pós-1945?",
+      "bridge": "Definido o conceito, o capítulo seguinte acompanha sua gestação intelectual entre 1938 e a crise dos anos 1970.",
+      "sourceIds": [
+        "src-wiki-topic-neoliberalismo",
+        "source-hayek-road",
+        "src-wiki-topic-escola-keynesiana"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,223 +53,482 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A primeira formulação sistemática emergiu no Colóquio Walter Lippmann em Paris (1938) e consolidou-se com o lançamento de O caminho da servidão (1944), de Friedrich Hayek, seguido pela fundação da Sociedade Mont Pèlerin (1947) como rede internacional de economistas, juristas e filósofos críticos ao intervencionismo.",
+        "Minoritário durante a expansão keynesiana dos chamados Trinta Anos Gloriosos (1945–1973), o ideário ganhou protagonismo após o colapso do padrão dólar-ouro de Bretton Woods (1971), os choques do petróleo e a estagflação dos anos 1970."
+      ],
+      "question": "Como a rede intelectual criada entre 1938 e 1947 transformou-se em programa de governo após a crise dos anos 1970?",
+      "bridge": "Identificadas as origens teóricas, o capítulo seguinte analisa os pilares programáticos consolidados nas décadas de 1970 e 1980.",
+      "sourceIds": [
+        "src-wiki-topic-neoliberalismo",
+        "source-hayek-road",
+        "src-wiki-topic-acordos-de-bretton-woods"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "neolib-mont-pelerin",
+              "title": "Do Colóquio Lippmann à Sociedade Mont Pèlerin",
+              "kicker": "1938–1973",
+              "summary": "Economistas liberais criaram think tanks e fóruns acadêmicos no pós-guerra para contestar planejamento econômico, controle de preços e políticas fiscais expansivas.",
+              "paragraphs": [
+                "O debate teórico opôs Friedrich Hayek e Milton Friedman ao consenso keynesiano dominante nas universidades e ministérios ocidentais entre 1945 e o início dos anos 1970."
+              ],
+              "sourceIds": [
+                "source-hayek-road",
+                "src-wiki-topic-escola-keynesiana",
+                "src-wiki-topic-milton-friedman"
+              ],
+              "entityIds": [
+                "ideology-neoliberalism",
+                "person-friedrich-hayek",
+                "wiki-topic-escola-keynesiana"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Pilares e medidas econômicas",
+      "kicker": "Pilares e medidas econômicas",
+      "minutes": 3,
+      "narrative": [
+        "Nas políticas públicas implementadas a partir do final dos anos 1970, a agenda associada ao neoliberalismo combinou estabilidade monetária via metas ou restrição da base monetária, contenção de déficits fiscais e privatização de empresas estatais.",
+        "Incluíram-se igualmente a desregulamentação financeira, cortes de impostos marginais sobre rendas altas e empresas, abertura comercial unilateral ou multilateral e flexibilização trabalhista com restrição ao poder sindical."
+      ],
+      "question": "Que instrumentos macroeconômicos e regulatórios caracterizaram a virada neoliberal das décadas de 1970 a 1990?",
+      "bridge": "Delimitados os princípios programáticos, o capítulo seguinte organiza os conceitos centrais desse debate.",
+      "sourceIds": [
+        "src-wiki-topic-neoliberalismo",
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-sindicalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "neolib-thatcher-reagan",
+              "title": "Privatizações, desregulação e reforma de mercado global",
+              "kicker": "1979–2008",
+              "summary": "Os governos Margaret Thatcher no Reino Unido e Ronald Reagan nos Estados Unidos generalizaram privatizações, desregulação financeira e combate sindical, depois difundidos nos anos 1990.",
+              "paragraphs": [
+                "Na América Latina e no Leste Europeu pós-1989, pacotes de liberalização comercial, equilíbrio fiscal e privatização ganharam corpo no chamado Consenso de Washington e em programas de ajuste estrutural."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-margaret-thatcher",
+                "src-wiki-topic-ronald-reagan",
+                "src-wiki-topic-globalizacao"
+              ],
+              "entityIds": [
+                "wiki-topic-margaret-thatcher",
+                "wiki-topic-ronald-reagan",
+                "wiki-topic-globalizacao"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O léxico dessa corrente articula noções como concorrência institucionalizada, monetarismo, desregulamentação, privatização, Estado mínimo ou regulador, mobilidade de capitais e austeridade fiscal.",
+        "Na análise histórica, contrapõe-se diretamente ao keynesianismo e ao Estado de bem-estar social, ao mesmo tempo em que se entrelaça com o debate contemporâneo sobre globalização econômica."
+      ],
+      "question": "Quais conceitos distinguem a agenda neoliberal das políticas sociais e keynesianas do pós-guerra?",
+      "bridge": "Fixados os conceitos, o próximo capítulo percorre a sequência cronológica entre 1938 e o século XXI.",
+      "sourceIds": [
+        "src-wiki-topic-neoliberalismo",
+        "src-wiki-topic-escola-keynesiana",
+        "src-wiki-topic-estado-de-bem-estar-social"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "ideology-neoliberalism",
+            "wiki-topic-escola-keynesiana",
+            "wiki-topic-estado-de-bem-estar-social",
+            "wiki-topic-capitalismo",
+            "wiki-topic-globalizacao"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre 1938 e o início da década de 1970, o neoliberalismo operou sobretudo como movimento intelectual de oposição minoritária nas escolas de Viena, Friburgo (ordoliberalismo alemão) e Chicago, ganhando projeção pública após as crises do petróleo de 1973.",
+        "De experimentos no Chile pós-golpe de 1973 e das reformas britânica e norte-americana entre 1979 e 1989, o modelo expandiu-se na década de 1990 com a liberalização de mercados emergentes e entrou em intensa reavaliação após a crise financeira global de 2008."
+      ],
+      "question": "Quais marcos assinalam a transição de corrente marginal nos anos 1940 a paradigma hegemônico nas décadas de 1980 e 1990?",
+      "bridge": "Situada a cronologia, o capítulo seguinte reúne teóricos e líderes políticos catalogados no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-neoliberalismo",
+        "src-wiki-topic-margaret-thatcher",
+        "src-wiki-topic-ronald-reagan"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "timeline",
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "neolib-mont-pelerin",
+              "start": 1938,
+              "end": 1973
+            },
+            {
+              "itemId": "neolib-thatcher-reagan",
+              "start": 1979,
+              "end": 2008
+            }
+          ],
           "entityIds": [
-            "person-john-locke",
-            "event-glorious-revolution",
-            "person-montesquieu",
-            "person-voltaire",
-            "person-immanuel-kant",
-            "person-emmanuel-joseph-sieyes",
-            "event-american-revolution",
-            "event-french-revolution",
-            "person-alexis-de-tocqueville",
-            "person-john-stuart-mill",
-            "person-lorenz-von-stein",
-            "person-ion-c-bratianu",
-            "person-ion-i-c-bratianu",
-            "person-friedrich-hayek",
-            "person-isaiah-berlin",
-            "person-john-rawls"
-          ]
+            "ideology-neoliberalism",
+            "wiki-topic-acordos-de-bretton-woods",
+            "wiki-topic-margaret-thatcher",
+            "wiki-topic-ronald-reagan"
+          ],
+          "markerIds": ["ideology-neoliberalism", "wiki-topic-acordos-de-bretton-woods"],
+          "markerNotes": {
+            "ideology-neoliberalism": "Cunhagem do termo no Colóquio Walter Lippmann em Paris (1938) antes da rede de 1947.",
+            "wiki-topic-acordos-de-bretton-woods": "Sistema monetário internacional de 1944–1971 cujo encerramento precedeu a guinada cambial e financeira dos anos 1970."
+          }
         }
       ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Teóricos e governantes",
+      "kicker": "Teóricos e governantes",
+      "minutes": 3,
+      "narrative": [
+        "Friedrich Hayek articulou a defesa epistemológica dos preços de mercado e a crítica ao planejamento econômico em O caminho da servidão (1944), enquanto Milton Friedman liderou a Escola de Chicago e formulou o monetarismo e políticas de desregulamentação.",
+        "No plano governamental, Margaret Thatcher (1979–1990) e Ronald Reagan (1981–1989) traduziram essas recomendações em privatizações, cortes de impostos e confronto aberto com sindicatos, contrastando diretamente com o legado de John Maynard Keynes."
+      ],
+      "question": "Como teóricos como Hayek e Friedman se articularam com lideranças governamentais como Thatcher e Reagan?",
+      "bridge": "Apresentados teóricos e governantes, o capítulo seguinte distingue as correntes internas desse campo.",
+      "sourceIds": [
+        "source-hayek-road",
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-john-maynard-keynes"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Aguarda inclusão no grafo de verbetes específicos para Walter Eucken, Ludwig von Mises e James Buchanan.",
       "coverage": "partial",
-      "layout": "documents",
+      "layout": "thinkers",
       "blocks": [
         {
-          "type": "timeline",
+          "type": "entities",
           "entityIds": [
-            "person-john-locke",
-            "person-montesquieu",
-            "person-voltaire",
-            "person-immanuel-kant",
-            "person-emmanuel-joseph-sieyes",
-            "person-alexis-de-tocqueville",
-            "person-john-stuart-mill",
-            "person-lorenz-von-stein",
-            "person-ion-c-bratianu",
-            "person-ion-i-c-bratianu",
             "person-friedrich-hayek",
-            "person-isaiah-berlin",
-            "person-john-rawls"
-          ]
+            "wiki-topic-milton-friedman",
+            "wiki-topic-margaret-thatcher",
+            "wiki-topic-ronald-reagan",
+            "wiki-topic-john-maynard-keynes"
+          ],
+          "mode": "thinkers",
+          "notes": {
+            "person-friedrich-hayek": "Economista e filósofo político austríaco, articulador da Sociedade Mont Pèlerin e crítico do planejamento estatal.",
+            "wiki-topic-milton-friedman": "Principal expoente da Escola de Chicago e defensor do monetarismo, câmbio flutuante e privatizações.",
+            "wiki-topic-margaret-thatcher": "Primeira-ministra britânica (1979–1990) que privatizou estatais e reduziu o peso sindical no Reino Unido.",
+            "wiki-topic-ronald-reagan": "Presidente dos Estados Unidos (1981–1989) associado a cortes fiscais e desregulação setorial.",
+            "wiki-topic-john-maynard-keynes": "Principal referência teórica do consenso macroeconômico do pós-guerra contestado pela virada neoliberal."
+          }
         }
       ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Vertentes: ordoliberalismo, Chicago e consenso dos anos 1990",
+      "kicker": "Vertentes: ordoliberalismo, Chicago e consenso dos anos 1990",
+      "minutes": 2,
+      "narrative": [
+        "O campo neoliberal nunca foi monolítico: o ordoliberalismo alemão dos anos 1930–1950 atribuía ao Estado forte o dever constitucional de reprimir cartéis e preservar a concorrência, enquanto a Escola de Chicago tolerava grande concentração corporativa desde que o consumidor não fosse prejudicado no curto prazo.",
+        "Já na década de 1990, governos de centro-esquerda europeus e americanos incorporaram disciplina fiscal e abertura financeira à linguagem da Terceira Via e do Novo Trabalhismo."
+      ],
+      "question": "Quais diferenças separam o ordoliberalismo alemão, a Escola de Chicago e o chamado neoliberalismo regulatório dos anos 1990?",
+      "bridge": "Contrastadas essas vertentes, o capítulo seguinte focaliza os efeitos práticos na América Latina e no Brasil.",
+      "sourceIds": [
+        "src-wiki-topic-neoliberalismo",
+        "src-wiki-topic-capitalismo"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Aguarda ampliação no grafo de verbetes próprios para Escola Austríaca e Escola de Economia de Chicago.",
       "coverage": "partial",
-      "layout": "documents",
-      "blocks": [
-        {
-          "type": "timeline",
-          "entityIds": [
-            "ideology-classical-liberalism",
-            "ideology-liberalism",
-            "ideology-social-liberalism",
-            "ideology-liberal-socialism",
-            "ideology-neoliberalism",
-            "ideology-ordoliberalism",
-            "ideology-green-liberalism"
-          ]
-        }
-      ]
+      "layout": "concepts",
+      "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Experiências históricas e caso brasileiro",
+      "kicker": "Experiências históricas e caso brasileiro",
+      "minutes": 3,
+      "narrative": [
+        "Na América Latina, reformas associadas aos \"Chicago Boys\" no Chile sob a ditadura militar de 1973–1990 antecederam o ciclo democrático dos anos 1990 em países como Argentina, México e Peru.",
+        "No Brasil, a abertura comercial, o programa de privatizações de telecomunicações, siderurgia e mineração e a estabilização monetária do Plano Real e da Lei de Responsabilidade Fiscal nos anos 1990 redefiniram o papel produtivo do Estado herdado da Era Vargas, alimentando controvérsia política contínua entre estabilidade monetária, desindustrialização e investimento social."
+      ],
+      "question": "De que modo as reformas pró-mercado das décadas de 1980 e 1990 repercutiram na América Latina e no Brasil?",
+      "bridge": "Observada a experiência comparada e brasileira, o capítulo seguinte organiza os principais debates teóricos e normativos.",
+      "sourceIds": [
+        "src-wiki-topic-neoliberalismo",
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-antiglobalizacao"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Aguarda expansão no grafo de nós dedicados ao Consenso de Washington e ao Plano Real brasileiro.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
-          "type": "timeline",
+          "type": "entities",
           "entityIds": [
-            "event-glorious-revolution",
-            "event-american-revolution",
-            "event-french-revolution"
-          ]
+            "wiki-topic-margaret-thatcher",
+            "wiki-topic-ronald-reagan",
+            "wiki-topic-globalizacao",
+            "wiki-topic-antiglobalizacao"
+          ],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "A controvérsia em torno do neoliberalismo confronta avaliações econômicas que lhe creditam a superação da estagflação dos anos 1970, controle inflacionário e estímulo à eficiência e à inovação com críticas sobre concentração de renda, fragilidade financeira culminando em 2008 e precarização do trabalho.",
+        "Há também intenso debate historiográfico sobre o próprio conceito: enquanto alguns autores recusam o rótulo por considerá-lo impreciso ou meramente polêmico, historiadores intelectuais mostram sua coerência desde 1938 na tentativa de proteger mercados da interferência democrática direta."
+      ],
+      "question": "O projeto neoliberal promoveu eficiência e liberdade econômica ou ampliou a desigualdade e a instabilidade financeira?",
+      "bridge": "Analisada a controvérsia, o próximo capítulo conecta o tema aos nós vizinhos no grafo.",
+      "sourceIds": [
+        "src-wiki-topic-neoliberalismo",
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-antiglobalizacao"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-neolib-eficiencia-vs-desigualdade",
+              "title": "Eficiência de mercado e controle inflacionário ou concentração de renda e crise?",
+              "scope": "Disputa entre economistas defensores das reformas pró-mercado pós-1979 e críticos institucionais, pós-keynesianos e marxistas sobre seus efeitos de longo prazo.",
+              "defence": {
+                "id": "debate-neolib-defesa",
+                "title": "Tese da eficiência alocativa e estabilidade monetária",
+                "kicker": "Economia política liberal e monetarista",
+                "summary": "Argumenta que privatizações, disciplina fiscal, bancos centrais independentes e abertura comercial contiveram a inflação crônica dos anos 1970, estimularam competição e retiraram centenas de milhões de pessoas da pobreza extrema via integração global.",
+                "paragraphs": [
+                  "Defensores também apontam que o fracasso de controles de preços e de estatais deficitárias justificou reformas pró-concorrência."
+                ],
+                "sourceIds": ["source-hayek-road", "src-wiki-topic-milton-friedman"],
+                "entityIds": ["person-friedrich-hayek", "wiki-topic-milton-friedman"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-neolib-critica",
+                "title": "Tese da desigualdade, financeirização e regressão social",
+                "kicker": "Crítica institucional e economia política crítica",
+                "summary": "Sustenta que a desregulação financeira desencadeou crises recorrentes culminando no colapso de 2008, comprimiu a participação dos salários na renda nacional e enfraqueceu mecanismos democráticos diante de credores e mercados globais.",
+                "paragraphs": [
+                  "Estudos empíricos ressaltam o crescimento acentuado do topo da pirâmide de renda em economias anglo-saxônicas após 1980."
+                ],
+                "sourceIds": ["src-wiki-topic-antiglobalizacao", "src-wiki-topic-sindicalismo"],
+                "entityIds": ["wiki-topic-antiglobalizacao", "wiki-topic-sindicalismo"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-neolib-resposta",
+                "title": "Distinção entre estabilidade macroeconômica e regulação social",
+                "kicker": "Consenso analítico contemporâneo pós-2008",
+                "summary": "Análises recentes reconhecem que políticas monetárias credíveis contiveram hiperinflações e certas desregulações reduziram gargalos, mas documentam que a desregulação financeira irrestrita e o enfraquecimento fiscal agravaram vulnerabilidades sistêmicas e desigualdades regionais.",
+                "paragraphs": [
+                  "Mesmo economistas de organismos multilaterais passaram a admitir limites da austeridade procíclica e da liberalização de capitais de curto prazo."
+                ],
+                "sourceIds": ["src-wiki-topic-escola-keynesiana", "src-wiki-topic-globalizacao"],
+                "entityIds": ["wiki-topic-escola-keynesiana", "wiki-topic-globalizacao"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-neolib-limites",
+                "title": "Aguarda inclusão no grafo de verbete dedicado à Grande Recessão de 2008",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não contém entidade específica para a crise financeira global de 2008.",
+                "paragraphs": [
+                  "Sua adição completará a ponte empírica com os debates contemporâneos sobre regulação bancária e política industrial."
+                ],
+                "sourceIds": ["src-wiki-topic-neoliberalismo"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No grafo relacional, o Neoliberalismo articula-se diretamente a Friedrich Hayek, Milton Friedman, Margaret Thatcher, Ronald Reagan, Escola keynesiana, Globalização e Antiglobalização.",
+        "Conecta-se também às leituras sobre Liberalismo, Capitalismo, Social-democracia e Adam Smith."
+      ],
+      "question": "Como o Neoliberalismo dialoga e diverge com liberalismo clássico, keynesianismo e globalização no grafo?",
+      "bridge": "Mapeadas as conexões no grafo, o capítulo seguinte sugere estudos com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-neoliberalismo",
+        "src-wiki-topic-escola-keynesiana",
+        "src-wiki-topic-globalizacao"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: conexões verificadas com liberalismo clássico, ordoliberalismo e social-democracia ainda precisam ser curadas.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nas conexões econômicas e políticas ampliadas na Onda 18A.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "ideology-neoliberalism"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "As três indicações permitem confrontar a formulação teórica seminal do projeto neoliberal (Friedrich Hayek), a crítica histórica clássica à utopia do mercado autorregulado (Karl Polanyi) e uma história intelectual ampla das transformações do liberalismo contemporâneo (Edmund Fawcett)."
+      ],
+      "question": "Por quais textos começar para entender as ideias e as críticas ao neoliberalismo?",
+      "bridge": "Indicadas as obras de estudo, o último capítulo consolida as fontes catalogadas.",
+      "sourceIds": ["source-hayek-road", "src-wiki-topic-neoliberalismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "O caminho da servidão",
+              "author": "Friedrich Hayek",
+              "year": "1944",
+              "edition": "Londres: Routledge, 1944",
+              "level": "intermediário",
+              "theme": "Crítica ao planejamento econômico",
+              "why": "Manifesto fundador contra o planejamento estatal centralizado, argumentando que ele corrói as liberdades políticas.",
+              "kind": "primária",
+              "entityId": "person-friedrich-hayek",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O caminho da servidão",
+                "publisher": "LVM Editora / Instituto Ludwig von Mises Brasil",
+                "translator": "Anna Maria Capovilla, José Ítalo Stelle e Liane de Morais Ribeiro",
+                "year": "2010",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/o-caminho-da-servidao-815683/p",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A grande transformação",
+              "author": "Karl Polanyi",
+              "year": "1944",
+              "edition": "Nova York: Farrar & Rinehart, 1944",
+              "level": "intermediário",
+              "theme": "Crítica histórica ao mercado autorregulado",
+              "why": "Demonstra que mercados autorregulados exigem construção estatal permanente e geram reações sociais protetoras.",
+              "kind": "crítica",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A grande transformação: as origens políticas e econômicas de nossa época",
+                "publisher": "Contraponto Editora",
+                "translator": "Vera Ribeiro",
+                "year": "2021",
+                "sourceUrl": "https://www.contrapontoeditora.com.br/produto.php?id=10032",
+                "sourceLabel": "Contraponto Editora",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Liberalism: The Life of an Idea",
+              "author": "Edmund Fawcett",
+              "year": "2014",
+              "edition": "Princeton University Press, 2014",
+              "level": "avançado",
+              "theme": "Transformações do liberalismo no século XX",
+              "why": "Situa a guinada neoliberal dos anos 1970–1990 dentro de dois séculos de conflitos internos da tradição liberal.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Liberalismo: a vida de uma ideia",
+                "publisher": "Edições 70 (Grupo Almedina)",
+                "translator": null,
+                "year": "2022",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/liberalismo-1000191/p",
+                "sourceLabel": "Martins Fontes Paulista (Edições 70)",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -270,107 +536,47 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 18 ([conferência de IA]) a partir da coleção de liberalismo e das conexões macroeconômicas e políticas adicionadas na Onda 18A. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-neoliberalismo",
+        "source-hayek-road",
+        "src-wiki-topic-escola-keynesiana",
+        "src-wiki-topic-acordos-de-bretton-woods",
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-margaret-thatcher",
+        "src-wiki-topic-ronald-reagan",
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-estado-de-bem-estar-social",
+        "src-wiki-topic-john-maynard-keynes",
+        "src-wiki-topic-capitalismo",
+        "src-wiki-topic-antiglobalizacao"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda inclusão de fontes primárias sobre o Colóquio Lippmann e o Consenso de Washington e revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
           "sourceIds": [
-            "liberalism-source-wikipedia-ideology-liberalism",
-            "liberalism-source-wikidata-ideology-liberalism",
-            "liberalism-source-wikipedia-person-john-locke",
-            "liberalism-source-wikidata-person-john-locke",
-            "liberalism-source-wikipedia-person-adam-smith",
-            "liberalism-source-wikidata-person-adam-smith",
-            "liberalism-source-wikipedia-person-john-stuart-mill",
-            "liberalism-source-wikidata-person-john-stuart-mill",
-            "liberalism-source-wikipedia-person-montesquieu",
-            "liberalism-source-wikidata-person-montesquieu",
-            "liberalism-source-wikipedia-person-alexis-de-tocqueville",
-            "liberalism-source-wikidata-person-alexis-de-tocqueville",
-            "liberalism-source-wikipedia-person-friedrich-hayek",
-            "liberalism-source-wikidata-person-friedrich-hayek",
-            "liberalism-source-wikipedia-person-isaiah-berlin",
-            "liberalism-source-wikidata-person-isaiah-berlin",
-            "liberalism-source-wikipedia-ideology-classical-liberalism",
-            "liberalism-source-wikidata-ideology-classical-liberalism",
-            "liberalism-source-wikipedia-ideology-social-liberalism",
-            "liberalism-source-wikidata-ideology-social-liberalism",
-            "liberalism-source-wikipedia-ideology-neoliberalism",
-            "liberalism-source-wikidata-ideology-neoliberalism",
-            "liberalism-source-wikipedia-event-glorious-revolution",
-            "liberalism-source-wikidata-event-glorious-revolution",
-            "liberalism-source-wikipedia-event-american-revolution",
-            "liberalism-source-wikidata-event-american-revolution",
-            "liberalism-source-wikipedia-event-french-revolution",
-            "liberalism-source-wikidata-event-french-revolution",
-            "liberalism-source-wikipedia-ideology-conservative-liberalism",
-            "liberalism-source-wikidata-ideology-conservative-liberalism",
-            "liberalism-source-wikipedia-ideology-cultural-liberalism",
-            "liberalism-source-wikidata-ideology-cultural-liberalism",
-            "liberalism-source-wikipedia-ideology-economic-liberalism",
-            "liberalism-source-wikidata-ideology-economic-liberalism",
-            "liberalism-source-wikipedia-ideology-green-liberalism",
-            "liberalism-source-wikidata-ideology-green-liberalism",
-            "liberalism-source-wikipedia-ideology-liberal-socialism",
-            "liberalism-source-wikidata-ideology-liberal-socialism",
-            "liberalism-source-wikipedia-ideology-national-liberalism",
-            "liberalism-source-wikidata-ideology-national-liberalism",
-            "liberalism-source-wikipedia-ideology-ordoliberalism",
-            "liberalism-source-wikidata-ideology-ordoliberalism",
-            "liberalism-source-wikipedia-person-emmanuel-joseph-sieyes",
-            "liberalism-source-wikidata-person-emmanuel-joseph-sieyes",
-            "liberalism-source-wikipedia-person-immanuel-kant",
-            "liberalism-source-wikidata-person-immanuel-kant",
-            "liberalism-source-wikipedia-person-ion-c-bratianu",
-            "liberalism-source-wikidata-person-ion-c-bratianu",
-            "liberalism-source-wikipedia-person-ion-i-c-bratianu",
-            "liberalism-source-wikidata-person-ion-i-c-bratianu",
-            "liberalism-source-wikipedia-person-john-rawls",
-            "liberalism-source-wikidata-person-john-rawls",
-            "liberalism-source-wikipedia-person-lorenz-von-stein",
-            "liberalism-source-wikidata-person-lorenz-von-stein",
-            "liberalism-source-wikipedia-person-voltaire",
-            "liberalism-source-wikidata-person-voltaire",
             "src-wiki-topic-neoliberalismo",
-            "src-wiki-topic-revolucao-francesa",
-            "src-wiki-topic-liberalismo-classico",
-            "src-wiki-topic-liberalismo-social",
-            "src-wiki-topic-ordoliberalismo",
-            "src-wiki-ideology-conservative-liberalism",
-            "src-wiki-ideology-cultural-liberalism",
-            "src-wiki-ideology-economic-liberalism",
-            "src-wiki-ideology-green-liberalism",
-            "src-wiki-ideology-liberal-socialism",
-            "src-wiki-ideology-national-liberalism",
-            "src-wiki-ideology-ordoliberalism",
-            "src-wiki-person-emmanuel-joseph-sieyes",
-            "src-wiki-person-immanuel-kant",
-            "src-wiki-person-ion-c-bratianu",
-            "src-wiki-person-ion-i-c-bratianu",
-            "src-wiki-person-john-rawls",
-            "src-wiki-person-lorenz-von-stein",
-            "src-wiki-person-voltaire",
-            "src-wiki-topic-isaiah-berlin",
-            "src-wiki-topic-john-locke",
-            "src-wiki-topic-john-stuart-mill",
-            "src-wiki-topic-liberalismo",
-            "src-wiki-topic-montesquieu",
-            "source-sep-locke-political",
-            "source-sep-smith",
-            "source-sep-montesquieu",
-            "source-sep-mill",
-            "source-sep-liberalism",
             "source-hayek-road",
-            "source-marx-jewish-question",
-            "src-wiki-wd-q9353",
-            "src-wiki-topic-revolucao-americana"
+            "src-wiki-topic-escola-keynesiana",
+            "src-wiki-topic-acordos-de-bretton-woods",
+            "src-wiki-topic-milton-friedman",
+            "src-wiki-topic-sindicalismo",
+            "src-wiki-topic-margaret-thatcher",
+            "src-wiki-topic-ronald-reagan",
+            "src-wiki-topic-globalizacao",
+            "src-wiki-topic-estado-de-bem-estar-social",
+            "src-wiki-topic-john-maynard-keynes",
+            "src-wiki-topic-capitalismo",
+            "src-wiki-topic-antiglobalizacao"
           ]
         }
       ]
