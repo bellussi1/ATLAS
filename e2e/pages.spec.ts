@@ -571,6 +571,10 @@ test('expanding extra epoch records does not shift prior scroll position', async
   const more = era.locator('.epoch-more summary').first();
   await expect(more).toBeVisible();
   await more.scrollIntoViewIfNeeded();
+  await expect(era).not.toHaveClass(/is-pending/);
+  await era.evaluate((el) =>
+    Promise.all(el.getAnimations().map((animation) => animation.finished)).catch(() => undefined),
+  );
   const before = await page.evaluate(() => Math.round(scrollY));
   await more.click();
   await expect(era.locator('.epoch-more').first()).toHaveJSProperty('open', true);
