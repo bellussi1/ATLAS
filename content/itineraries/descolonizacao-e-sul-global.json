@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Criado na Onda 13 com fontes acadêmicas (SEP Colonialism, IEP Fanon), documentação diplomática (US Office of the Historian — Bandung 1955), arquivo primário (Marxists Internet Archive — Cabral) e edição brasileira Veneta (Césaire); aguarda revisão humana."
+    "notes": "[conferência de IA] Fonte Wikipédia substituída em 26/11/2026 por fontes acadêmicas e diplomáticas verificadas (SEP Colonialism e Africana Philosophy, IEP Fanon, US Office of the Historian — Bandung 1955 e Descolonização 1945–1960, Enciclopedia Treccani, Marxists Internet Archive — Cabral e Veneta — Césaire); aguarda revisão humana."
   },
   "stops": [
     {
@@ -51,7 +51,12 @@
       },
       "justification": "Situa o ciclo pós-Segunda Guerra e a emergência diplomática do Terceiro Mundo.",
       "contextEntityId": "wiki-topic-descolonizacao",
-      "sourceIds": ["src-statedept-bandung", "src-mia-cabral", "src-iep-fanon"]
+      "sourceIds": [
+        "src-statedept-bandung",
+        "src-statedept-decolonization",
+        "src-mia-cabral",
+        "src-iep-fanon"
+      ]
     },
     {
       "id": "revolucoes-e-libertacao-nacional",
@@ -76,7 +81,7 @@
         "nodeId": "wiki-topic-descolonizacao"
       },
       "justification": "Integra os atores históricos, países e correntes do percurso em rede.",
-      "sourceIds": ["src-wiki-panafricanismo", "src-statedept-bandung"]
+      "sourceIds": ["src-treccani-panafricanismo", "src-sep-africana", "src-statedept-bandung"]
     }
   ],
   "branches": [
@@ -150,11 +155,21 @@
       "url": "https://veneta.com.br/products/discurso-sobre-o-colonialismo"
     },
     {
-      "id": "src-wiki-panafricanismo",
-      "title": "Pan-africanismo (Wikipédia em português)",
-      "url": "https://pt.wikipedia.org/wiki/Pan-africanismo"
+      "id": "src-treccani-panafricanismo",
+      "title": "Enciclopedia Treccani — Panafricanismo",
+      "url": "https://www.treccani.it/enciclopedia/panafricanismo/"
+    },
+    {
+      "id": "src-sep-africana",
+      "title": "Lucius T. Outlaw Jr. — Africana Philosophy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/africana/"
+    },
+    {
+      "id": "src-statedept-decolonization",
+      "title": "Office of the Historian (U.S. Department of State) — Decolonization of Asia and Africa, 1945–1960",
+      "url": "https://history.state.gov/milestones/1945-1952/asia-and-africa"
     }
   ],
-  "updatedAt": "2026-11-24",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-26",
+  "version": "1.1.0"
 }
