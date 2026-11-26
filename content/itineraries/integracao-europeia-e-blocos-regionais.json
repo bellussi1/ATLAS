@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-integracao-europeia-e-blocos-regionais",
+  "slug": "integracao-europeia-e-blocos-regionais",
+  "kind": "historico",
+  "title": "Integração europeia e blocos regionais",
+  "question": "Como a reconstrução da Europa pós-1945 deu origem a instituições supranacionais de partilha de soberania e como elas contrastam com zonas de livre comércio?",
+  "deck": "Da Segunda Guerra Mundial ao Conselho da Europa em 1949, à Comunidade Econômica Europeia de 1957, ao Tratado de Maastricht em 1992 e ao Parlamento Europeu, seis estações examinam a arquitetura do bloco.",
+  "summary": "O trajeto percorre a pacificação pós-1945 entre França e Alemanha Ocidental, a criação do Conselho da Europa em 1949, o mercado comum lançado em 1951 e 1957, a consolidação da União Europeia entre 1992 e 2013, o papel do Parlamento Europeu desde 1979 e as tensões entre integração de mercado, moeda única e proteção social.",
+  "updatedAt": "2026-11-26",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 20 com referências multilaterais, enciclopédicas e bibliográficas verificadas no acervo (ONU/OHCHR, Treccani, Stanford Encyclopedia of Philosophy, Companhia das Letras, Contraponto, Martins Fontes / Edições 70 e UDESC/Record); aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "pos-1945-europa",
+      "title": "Europa pós-1945 e o imperativo de pacificação continental",
+      "reason": "Examina como a devastação da Segunda Guerra Mundial encerrada em 1945 e a divisão da Guerra Fria estimularam a reconciliação franco-alemã e o controle comum de recursos estratégicos.",
+      "question": "Por que lideranças europeias de 1945 a 1950 apostaram na interdependência econômica como barreira contra novas guerras entre potências vizinhas?",
+      "destination": { "type": "verbete", "slug": "segunda-guerra-mundial" },
+      "justification": "Define o ponto de partida histórico e geopolítico da integração europeia.",
+      "contextEntityId": "wiki-topic-segunda-guerra-mundial",
+      "sourceIds": ["src-companhiadasletras-hobsbawm", "src-treccani-guerra-fredda"]
+    },
+    {
+      "id": "conselho-europa-1949",
+      "title": "O Conselho da Europa de 1949 e os direitos fundamentais",
+      "reason": "Analisa a fundação do Conselho da Europa em 1949 e da Convenção Europeia de Direitos Humanos de 1950, inaugurando jurisdição supranacional autônoma distinta do mercado comum econômico.",
+      "question": "Qual foi a inovação jurídica de criar tribunais regionais capazes de julgar violações de direitos cometidas por Estados signatários?",
+      "destination": { "type": "verbete", "slug": "conselho-da-europa" },
+      "justification": "Distingue a arquitetura intergovernamental de direitos humanos da integração econômica posterior.",
+      "contextEntityId": "wiki-topic-conselho-da-europa",
+      "sourceIds": ["src-ohchr-dudh", "src-sep-liberalism"]
+    },
+    {
+      "id": "cee-tratados-roma-1957",
+      "title": "Da CECA de 1951 aos Tratados de Roma de 1957",
+      "reason": "Acompanha a passagem da Comunidade Europeia do Carvão e do Aço de 1951 à Comunidade Econômica Europeia de 1957, estabelecendo união aduaneira entre seis membros fundadores e o Ato Único de 1986.",
+      "question": "Como a abertura comercial progressiva entre seis países fundadores combinou tarifas comuns externas com mecanismos de compensação agrícola e regional?",
+      "destination": { "type": "verbete", "slug": "comunidade-economica-europeia" },
+      "justification": "Mostra a construção gradual do mercado comum que precedeu a união política.",
+      "contextEntityId": "wiki-topic-comunidade-economica-europeia",
+      "sourceIds": ["src-treccani-guerra-fredda", "src-contraponto-polanyi"]
+    },
+    {
+      "id": "uniao-europeia-maastricht-1992",
+      "title": "União Europeia: Maastricht (1992), euro e ampliação",
+      "reason": "Examina a criação da União Europeia pelo Tratado de Maastricht em 1992–1993, o lançamento do euro em 1999–2002 e o alargamento ao Leste Europeu entre 2004 e 2013.",
+      "question": "Que tensões surgiram entre moeda única supranacional e políticas fiscais nacionais a partir da crise de 2010?",
+      "destination": { "type": "verbete", "slug": "uniao-europeia" },
+      "justification": "Apresenta a consolidação institucional e os dilemas monetários contemporâneos do bloco.",
+      "contextEntityId": "wiki-topic-uniao-europeia",
+      "sourceIds": ["src-companhiadasletras-hobsbawm", "src-martins-fawcett"]
+    },
+    {
+      "id": "parlamento-europeu-democracia",
+      "title": "Parlamento Europeu (1979) e o debate sobre legitimidade",
+      "reason": "Analisa a introdução do sufrágio direto para o Parlamento Europeu em 1979 e a ampliação de seus poderes legislativos até o Tratado de Lisboa de 2007 diante das críticas ao déficit democrático.",
+      "question": "Até que ponto eleições diretas para o Parlamento Europeu compensam o peso decisório de comissões e bancos centrais autônomos?",
+      "destination": { "type": "verbete", "slug": "parlamento-europeu" },
+      "justification": "Centraliza a discussão constitucional sobre representação cidadã em escala supranacional.",
+      "contextEntityId": "wiki-topic-parlamento-europeu",
+      "sourceIds": ["src-martins-fawcett", "src-record-giddens"]
+    },
+    {
+      "id": "rede-integracao-europeia-grafo",
+      "title": "Rede da União Europeia e blocos regionais no grafo",
+      "reason": "Articula no grafo União Europeia, Segunda Guerra Mundial, França, Alemanha, Itália, Portugal, Reino Unido, Parlamento Europeu, Federalismo, Globalização e NAFTA.",
+      "question": "Como as ligações históricas e institucionais no grafo explicam os contrastes entre integração europeia e tratados puramente comerciais?",
+      "destination": { "type": "grafo", "nodeId": "wiki-topic-uniao-europeia" },
+      "justification": "Permite navegar diretamente pelos países fundadores, tratados e conceitos constitucionais conectados.",
+      "contextEntityId": "wiki-topic-uniao-europeia",
+      "sourceIds": ["src-ohchr-icescr", "src-contraponto-polanyi", "src-record-giddens"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-reino-unido-brexit",
+      "fromStop": "uniao-europeia-maastricht-1992",
+      "title": "Reino Unido na Europa: da adesão de 1973 ao Brexit de 2020",
+      "reason": "Examina a posição diferenciada britânica — da entrada em 1973 à oposição à união monetária após 1992 até o referendo de 2016 e a saída efetivada em 2020.",
+      "question": "Quais conflitos sobre soberania parlamentar, imigração e regulação conduziram à primeira saída de um Estado-membro?",
+      "destination": { "type": "verbete", "slug": "reino-unido" },
+      "justification": "Ilustra os limites políticos do projeto supranacional frente a pressões soberanistas.",
+      "convergesAt": "parlamento-europeu-democracia"
+    },
+    {
+      "id": "ramo-nafta-comparacao",
+      "fromStop": "cee-tratados-roma-1957",
+      "title": "Contraste com zonas de livre comércio: o NAFTA de 1994",
+      "reason": "Compara a união aduaneira e institucional europeia com o Tratado Norte-Americano de Livre Comércio iniciado em 1994, restrito a tarifas e investimentos sem parlamento nem livre circulação laboral.",
+      "question": "O que distingue uma zona comercial regional de uma comunidade dotada de direito supranacional vinculante?",
+      "destination": { "type": "verbete", "slug": "tratado-norte-americano-de-livre-comercio" },
+      "justification": "Esclarece a especificidade jurídica do modelo europeu em comparação com outros blocos regionais.",
+      "convergesAt": "rede-integracao-europeia-grafo"
+    },
+    {
+      "id": "ramo-bem-estar-europeu",
+      "fromStop": "parlamento-europeu-democracia",
+      "title": "Mercado único e Estado de bem-estar social",
+      "reason": "Analisa a tensão contínua entre regras de concorrência e austeridade na zona do euro e a preservação de sistemas nacionais de proteção social construídos após 1945.",
+      "question": "É possível compatibilizar livre circulação de capitais em escala continental com políticas solidárias nacionais sem união fiscal?",
+      "destination": { "type": "verbete", "slug": "estado-de-bem-estar-social" },
+      "justification": "Encerra o itinerário ligando arquitetura supranacional e cidadania social.",
+      "exit": "Saída para o verbete sobre Estado de bem-estar social no acervo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "leitura", "slug": "segunda-guerra-mundial" },
+      "reason": "Reconstitui o conflito de 1939–1945 e a reorganização internacional de onde emergiu a integração europeia."
+    },
+    {
+      "destination": { "type": "leitura", "slug": "social-democracia" },
+      "reason": "Examina os partidos social-democratas europeus, o Estado de bem-estar social e os debates da Terceira Via a partir de 1998."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite explorar outras tradições políticas e econômicas ligadas ao constitucionalismo e à integração global."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ohchr-dudh",
+      "title": "ONU / OHCHR — Declaração Universal dos Direitos Humanos (Resolução 217 A (III), 1948)",
+      "url": "https://www.ohchr.org/en/human-rights/universal-declaration/translations/portuguese?LangID=por"
+    },
+    {
+      "id": "src-ohchr-icescr",
+      "title": "ONU / OHCHR — International Covenant on Economic, Social and Cultural Rights (1966)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-economic-social-and-cultural-rights"
+    },
+    {
+      "id": "src-treccani-guerra-fredda",
+      "title": "Treccani — Guerra fredda (Enciclopedia)",
+      "url": "https://www.treccani.it/enciclopedia/guerra-fredda/"
+    },
+    {
+      "id": "src-companhiadasletras-hobsbawm",
+      "title": "Eric Hobsbawm — Era dos Extremos: o breve século XX (Companhia das Letras, 1995)",
+      "url": "https://www.companhiadasletras.com.br/livro/9788571644687/era-dos-extremos"
+    },
+    {
+      "id": "src-contraponto-polanyi",
+      "title": "Karl Polanyi — A grande transformação (Contraponto Editora, 2021)",
+      "url": "https://www.contrapontoeditora.com.br/produto.php?id=10032"
+    },
+    {
+      "id": "src-martins-fawcett",
+      "title": "Edmund Fawcett — Liberalismo: a vida de uma ideia (Edições 70 / Martins Fontes, 2022)",
+      "url": "https://www.martinsfontespaulista.com.br/liberalismo-1000191/p"
+    },
+    {
+      "id": "src-sep-liberalism",
+      "title": "Stanford Encyclopedia of Philosophy — Liberalism",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+      "id": "src-record-giddens",
+      "title": "Anthony Giddens — A Terceira Via (Editora Record, 1999)",
+      "url": "https://pergamumweb.udesc.br/acervo/50107"
+    }
+  ]
+}

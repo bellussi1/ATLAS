@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "integracao-europeia-e-blocos-regionais",
+  "itineraryId": "itinerary-integracao-europeia-e-blocos-regionais",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "d66de538a8ed222a0c1537a1d8a4d339b7d72b052011061edbc41a7cd19c4e80",
+  "preparedBy": "Revisão assistida por IA (atlas-dev)",
+  "preparedAt": "2026-11-26",
+  "text": {
+    "title": "European integration and regional blocs",
+    "question": "How did postwar reconstruction in Europe after 1945 give rise to supranational sovereignty-sharing institutions, and how do they contrast with free-trade zones?",
+    "deck": "From World War II to the Council of Europe in 1949, the European Economic Community of 1957, the Maastricht Treaty in 1992, and the European Parliament, six stations examine the bloc's architecture.",
+    "summary": "This itinerary traces postwar pacification after 1945 between France and West Germany, the creation of the Council of Europe in 1949, the common market launched in 1951 and 1957, the consolidation of the European Union between 1992 and 2013, the role of the European Parliament since 1979, and tensions among market integration, single currency, and social protection.",
+    "stops": [
+      {
+        "id": "pos-1945-europa",
+        "title": "Post-1945 Europe and the imperative of continental pacification",
+        "reason": "Examines how the devastation of World War II ending in 1945 and Cold War division spurred Franco-German reconciliation and joint oversight of strategic resources.",
+        "question": "Why did European leaders from 1945 to 1950 bet on economic interdependence as a barrier against new wars between neighboring powers?",
+        "justification": "Defines the historical and geopolitical starting point of European integration."
+      },
+      {
+        "id": "conselho-europa-1949",
+        "title": "The 1949 Council of Europe and fundamental rights",
+        "reason": "Analyzes the founding of the Council of Europe in 1949 and the 1950 European Convention on Human Rights, establishing an autonomous supranational court distinct from the economic common market.",
+        "question": "What was the legal innovation of creating regional courts able to adjudicate rights violations committed by signatory states?",
+        "justification": "Distinguishes the intergovernmental human-rights framework from later economic integration."
+      },
+      {
+        "id": "cee-tratados-roma-1957",
+        "title": "From the 1951 ECSC to the 1957 Treaties of Rome",
+        "reason": "Follows the transition from the European Coal and Steel Community of 1951 to the European Economic Community of 1957, establishing a customs union among six founding members and the Single European Act of 1986.",
+        "question": "How did gradual trade opening among six founding countries combine external common tariffs with agricultural and regional compensation mechanisms?",
+        "justification": "Shows the gradual construction of the common market that preceded political union."
+      },
+      {
+        "id": "uniao-europeia-maastricht-1992",
+        "title": "European Union: Maastricht (1992), the euro, and enlargement",
+        "reason": "Examines the creation of the European Union by the Maastricht Treaty in 1992–1993, the launch of the euro in 1999–2002, and eastward enlargement to Eastern Europe between 2004 and 2013.",
+        "question": "What tensions emerged between a supranational single currency and national fiscal policies from the 2010 crisis onward?",
+        "justification": "Presents the bloc's institutional consolidation and contemporary monetary dilemmas."
+      },
+      {
+        "id": "parlamento-europeu-democracia",
+        "title": "European Parliament (1979) and the legitimacy debate",
+        "reason": "Analyzes the introduction of direct suffrage for the European Parliament in 1979 and the expansion of its legislative powers through the Lisbon Treaty of 2007 amid critiques of a democratic deficit.",
+        "question": "To what extent do direct elections to the European Parliament offset the decision-making weight of autonomous commissions and central banks?",
+        "justification": "Centers the constitutional discussion on citizen representation at the supranational scale."
+      },
+      {
+        "id": "rede-integracao-europeia-grafo",
+        "title": "Network of the European Union and regional blocs in the graph",
+        "reason": "Connects in the graph the European Union, World War II, France, Germany, Italy, Portugal, the United Kingdom, the European Parliament, Federalism, Globalization, and NAFTA.",
+        "question": "How do the historical and institutional links in the graph explain the contrasts between European integration and purely commercial treaties?",
+        "justification": "Allows browsing directly through connected founding countries, treaties, and constitutional concepts."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-reino-unido-brexit",
+        "title": "The United Kingdom in Europe: from 1973 accession to Brexit in 2020",
+        "reason": "Examines Britain's distinct position — from joining in 1973 and opting out of monetary union after 1992 to the 2016 referendum and withdrawal completed in 2020.",
+        "question": "Which conflicts over parliamentary sovereignty, immigration, and regulation led to the first exit of a member state?",
+        "justification": "Illustrates the political limits of the supranational project when faced with sovereignist pressures."
+      },
+      {
+        "id": "ramo-nafta-comparacao",
+        "title": "Contrast with free-trade zones: NAFTA of 1994",
+        "reason": "Compares the European customs and institutional union with the North American Free Trade Agreement launched in 1994, limited to tariffs and investment without a parliament or free movement of labor.",
+        "question": "What distinguishes a regional trade zone from a community endowed with binding supranational law?",
+        "justification": "Clarifies the legal specificity of the European model compared with other regional blocs."
+      },
+      {
+        "id": "ramo-bem-estar-europeu",
+        "title": "Single market and the welfare state",
+        "reason": "Analyzes the ongoing tension between competition and austerity rules in the eurozone and preserving national systems of social protection built after 1945.",
+        "question": "Is it possible to reconcile free movement of capital on a continental scale with national solidarity policies without fiscal union?",
+        "justification": "Closes the itinerary by linking supranational architecture to social citizenship.",
+        "exit": "Exit to the entry on the welfare state in the archive."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Reconstructs the 1939–1945 conflict and the international reorganization from which European integration emerged."
+      },
+      {
+        "reason": "Examines European social-democratic parties, the welfare state, and Third Way debates from 1998 onward."
+      },
+      {
+        "reason": "Allows exploring other political and economic traditions linked to constitutionalism and global integration."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Revisão assistida por IA (atlas-dev)",
+    "reviewedAt": "2026-11-26",
+    "reference": "ATLAS-TR-2026-11-26-EN-ITIN-W20",
+    "note": "Tradução assistida por IA [conferência de IA]: tradução integral do itinerário integracao-europeia-e-blocos-regionais sincronizada com sourceDigest; glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}
