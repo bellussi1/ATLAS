@@ -3,21 +3,21 @@
   "id": "ideology-page-imperio-do-brasil",
   "slug": "imperio-do-brasil",
   "kind": "periodo",
-  "classificationNote": "Regime monárquico constitucional brasileiro (1822–1889), marcado por centralização, escravidão e transição republicana; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 20 ([conferência de IA]). Período da história do Brasil sob monarquia constitucional unitária (1822–1889), marcado pela Constituição de 1824, escravidão africana, consolidação territorial e crise republicana; sem revisão humana.",
   "title": "Império do Brasil",
-  "kicker": "Versão preliminar",
-  "summary": "Império do Brasil: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Monarquia constitucional e Estado unitário (1822–1889)",
+  "summary": "Instituído com a Independência de 1822 e estruturado pela Constituição outorgada de 1824, o Império do Brasil manteve a unidade territorial da antiga América portuguesa sob os reinados de Dom Pedro I e Dom Pedro II, combinando parlamentarismo monárquico censitário, Poder Moderador e economia escravista até a abolição de 1888 e a proclamação republicana em 1889.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 20 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,21 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O Império do Brasil designa o Estado nacional soberano instituído em 1822 após a separação de Portugal e preservado como monarquia constitucional hereditária até 15 de novembro de 1889, atravessando o Primeiro Reinado (1822–1831), o Período Regencial (1831–1840) e o Segundo Reinado (1840–1889).",
+        "À diferença das ex-colônias hispano-americanas que se fragmentaram em múltiplas repúblicas, o Brasil manteve extensa unidade territorial apoiada na continuidade dinástica da Casa de Bragança, em elites jurídicas formadas em Coimbra e na preservação da ordem escravista e latifundiária."
+      ],
+      "question": "Como uma antiga colônia portuguesa preservou a unidade continental sob forma monárquica enquanto quase toda a América Latina adotava o republicanismo?",
+      "bridge": "Definido o recorte histórico do Império, o capítulo seguinte acompanha sua formação institucional entre 1822 e 1840.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-independencia-do-brasil",
+        "src-lote2-04"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,160 +53,481 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A formação do Estado imperial decorreu da emancipação de 1822 liderada pelo príncipe regente Dom Pedro, seguida pela dissolução da Assembleia Constituinte de 1823 e pela outorga da Constituição de 25 de março de 1824, que instituiu quatro poderes — Executivo, Legislativo, Judiciário e Poder Moderador.",
+        "Após a abdicação de Dom Pedro I em 1831, o Período Regencial enfrentou intensas rebeliões provinciais e disputas entre descentralização (Ato Adicional de 1834) e centralização conservadora (Regresso e Maioridade de Dom Pedro II em 1840)."
+      ],
+      "question": "Por que a dissolução da Constituinte de 1823 e os conflitos regenciais dos anos 1830 moldaram um Estado fortemente centralizado?",
+      "bridge": "Estabelecidas as origens entre 1822 e 1840, o capítulo seguinte analisa os pilares jurídicos e sociais da ordem imperial.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-lote2-04",
+        "src-wiki-topic-monarquia-constitucional"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "imperio-centralizacao-regencial",
+              "title": "Constituição de 1824 e consolidação centralizadora",
+              "kicker": "1822–1847",
+              "summary": "Da carta outorgada de 1824 ao Conselho de Estado restaurado e à criação da Presidência do Conselho de Ministros em 1847, o Império institucionalizou o parlamentarismo às avessas sob controle do Poder Moderador.",
+              "paragraphs": [
+                "Presidentes de província nomeados pelo governo central garantiam a coesão fiscal e militar frente às rebeliões liberais, separatistas e populares do ciclo regencial."
+              ],
+              "sourceIds": [
+                "src-lote2-04",
+                "src-wiki-topic-imperio-do-brasil",
+                "src-wiki-topic-pedro-ii-do-brasil"
+              ],
+              "entityIds": [
+                "wiki-topic-imperio-do-brasil",
+                "work-constituicao-brasileira-de-1824",
+                "wiki-topic-monarquia-constitucional"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Pilares institucionais e econômicos",
+      "kicker": "Pilares institucionais e econômicos",
+      "minutes": 3,
+      "narrative": [
+        "O edifício imperial sustentou-se em voto censitário e indireto (até a Lei Saraiva de 1881 instituir voto direto mantendo restrição de renda e excluindo analfabetos), religião oficial católica sob regime de padroado e unitarismo administrativo avesso ao federalismo.",
+        "No plano socioeconômico, a transição do ciclo açucareiro para a cafeicultura do Vale do Paraíba e do Oeste Paulista coexistiu com a escravidão africana até 1888 e com a dependência externa de capitais e tratados comerciais frente ao Império Britânico."
+      ],
+      "question": "Como coexistiram instituições liberais de fachada parlamentar com o escravismo em larga escala e a exclusão eleitoral?",
+      "bridge": "Delimitados esses pilares, o próximo capítulo organiza os conceitos centrais da política imperial.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-imperio-britanico"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "imperio-crise-escravismo",
+              "title": "Crise da escravidão, Guerra do Paraguai e questão republicana",
+              "kicker": "1850–1889",
+              "summary": "Entre a Lei Eusébio de Queirós (1850), a Guerra do Paraguai (1864–1870), o Manifesto Republicano de 1870 e a Lei Áurea (1888), ruíram sucessivamente os apoios escravista, militar e eclesiástico da Coroa.",
+              "paragraphs": [
+                "A abolição sem indenização em 1888 afastou fazendeiros fluminenses conservadores da monarquia enquanto oficiais positivistas e setores urbanos avançavam na campanha republicana."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-escravatura",
+                "src-wiki-topic-guerra-do-paraguai",
+                "src-wiki-topic-primeira-republica-brasileira"
+              ],
+              "entityIds": [
+                "wiki-topic-escravatura",
+                "wiki-topic-guerra-do-paraguai",
+                "work-lei-aurea"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O vocabulário político do Império reúne monarquia constitucional, Poder Moderador, Estado unitário, escravidão, abolicionismo, parlamentarismo às avessas, federalismo e republicanismo.",
+        "Expressa também a distinção entre os partidos Conservador (saquarema, centralizador) e Liberal (luzia, favorável a maior autonomia provincial), além do Movimento Republicano surgido em 1870."
+      ],
+      "question": "Quais conceitos distinguem a monarquia unitária imperial do projeto federalista e republicano proclamado em 1889?",
+      "bridge": "Fixado o léxico político, o capítulo seguinte percorre os períodos do Império de 1822 a 1889.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-monarquia-constitucional",
+        "src-wiki-topic-federalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-imperio-do-brasil",
+            "wiki-topic-monarquia-constitucional",
+            "wiki-topic-monarquia",
+            "wiki-topic-federalismo",
+            "wiki-topic-escravatura"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre 1822 e 1847, o Império atravessou a guerra de independência, o reconhecimento português de 1825, a crise da abdicação de 1831, as revoltas regenciais (Cabanagem, Farroupilha, Sabinada, Balaiada) e o arranjo conservador-parlamentar do Segundo Reinado.",
+        "De 1850 a 1889, a proibição do tráfico atlântico, a expansão cafeeira e ferroviária, a Guerra do Paraguai (1864–1870), as leis graduais contra a escravidão (1871 e 1885), a Lei Áurea (1888) e a Questão Militar culminaram na queda da monarquia."
+      ],
+      "question": "Quais marcos assinalam a transição da instabilidade regencial à hegemonia imperial dos anos 1850 e à crise terminal dos anos 1880?",
+      "bridge": "Situada a cronologia, o capítulo seguinte apresenta governantes, parlamentares e opositores catalogados no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-independencia-do-brasil",
+        "src-wiki-topic-guerra-do-paraguai"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "imperio-centralizacao-regencial",
+              "start": 1822,
+              "end": 1847
+            },
+            {
+              "itemId": "imperio-crise-escravismo",
+              "start": 1850,
+              "end": 1889
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-independencia-do-brasil",
+            "work-constituicao-brasileira-de-1824",
+            "wiki-topic-guerra-do-paraguai",
+            "work-lei-aurea"
+          ],
+          "markerIds": ["wiki-topic-independencia-do-brasil", "wiki-topic-guerra-do-paraguai"],
+          "markerNotes": {
+            "wiki-topic-independencia-do-brasil": "Ponto de partida do Estado soberano brasileiro em 1822 sob coroa constitucional.",
+            "wiki-topic-guerra-do-paraguai": "Conflito de 1864–1870 que remodelou finanças públicas, abolicionismo e peso político do Exército."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Atores, monarcas e intérpretes",
+      "kicker": "Atores, monarcas e intérpretes",
+      "minutes": 3,
+      "narrative": [
+        "Dom Pedro II exerceu o Poder Moderador por quase cinquenta anos (1840–1889), arbitrando a alternância entre ministérios conservadores e liberais, conduzindo uma política externa firme no Prata e adotando uma postura abolicionista gradualista que desagradou tanto escravistas quanto abolicionistas radicais.",
+        "Ao redor da Coroa organizaram-se estadistas centralizadores do Partido Conservador e lideranças liberais, além da dissidência republicana e militar que rompeu o pacto imperial em 1889."
+      ],
+      "question": "Qual papel desempenhou o Poder Moderador de Dom Pedro II no equilíbrio partidário e na crise final da monarquia?",
+      "bridge": "Apresentados esses protagonistas, o capítulo seguinte distingue as correntes políticas que disputaram o Império.",
+      "sourceIds": ["src-wiki-topic-pedro-ii-do-brasil", "src-wiki-topic-conservadorismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda inclusão no grafo de verbetes biográficos dedicados a José Bonifácio, Joaquim Nabuco, Rui Barbosa e Luís Gama.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pedro-ii-do-brasil"],
+          "mode": "thinkers",
+          "notes": {
+            "wiki-topic-pedro-ii-do-brasil": "Segundo e último imperador do Brasil (1831–1889), figura central do parlamentarismo monárquico e do Segundo Reinado."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Correntes políticas no Império",
+      "kicker": "Correntes políticas no Império",
+      "minutes": 3,
+      "narrative": [
+        "A arena institucional do Segundo Reinado polarizou-se entre conservadores (defensores da centralização policial-judiciária e da transição lenta) e liberais (favoráveis à ampliação do eleitorado e à descentralização provincial), muitas vezes unificados na Conciliação da década de 1850.",
+        "Fora do eixo monárquico cresceram após 1870 o republicanismo federalista (em versões evolucionista paulista e jacobina/positivista) e o movimento abolicionista popular de ruas, imprensa e quilombos."
+      ],
+      "question": "Por que conservadores e liberais do Império compartilhavam limites sociais semelhantes até a irrupção do abolicionismo e do republicanismo?",
+      "bridge": "Contrastadas as correntes políticas, o capítulo seguinte examina experiências concretas de conflito e resistência no território imperial.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-conservadorismo",
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-republicanismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda inclusão no grafo de verbetes específicos para Partido Conservador (Império) e Partido Liberal (Império).",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Conflitos provinciais, Prata e abolição",
+      "kicker": "Conflitos provinciais, Prata e abolição",
+      "minutes": 3,
+      "narrative": [
+        "Nas províncias, o Império afirmou autoridade reprimindo movimentos armados de natureza diversa — da Confederação do Equador (1824) às rebeliões regenciais (1835–1845) e à Revolução Praieira (1848) — e projetou poder regional nas intervenções platinas e na Guerra do Paraguai (1864–1870).",
+        "No plano social, a resistência negra — fugas coletivas, insurreições como a dos Malês (1835), quilombos e campanhas jurídicas — somou-se à mobilização abolicionista urbana da década de 1880 para tornar insustentável o cativeiro em 1888."
+      ],
+      "question": "Como conflitos internos, guerras no Prata e mobilização antiescravista redefiniram as bases do Império entre 1824 e 1888?",
+      "bridge": "Observadas as experiências históricas, o próximo capítulo sintetiza os principais debates historiográficos sobre o período.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda inclusão no grafo de verbetes próprios para Guerra dos Farrapos, Cabanagem e Lei Áurea como verbete temático.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "work-constituicao-brasileira-de-1824",
+            "wiki-topic-guerra-do-paraguai",
+            "work-lei-aurea",
+            "country-portugal",
+            "wiki-topic-primeira-republica-brasileira"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias historiográficas",
+      "kicker": "Debates e controvérsias historiográficas",
+      "minutes": 3,
+      "narrative": [
+        "A historiografia brasileira diverge sobre o significado estrutural do Império: interpretações clássicas enfatizaram ora a estabilidade institucional e a construção de um Estado nacional coeso frente ao caos caudilhista vizinho, ora o caráter elitista de uma modernização conservadora que preservou escravidão e concentração fundiária.",
+        "Estudos mais recentes superaram visões puramente apologéticas ou deterministas ao mostrar tanto a margem de conflito parlamentar quanto a agência decisiva de pessoas escravizadas e setores populares no desgaste do regime."
+      ],
+      "question": "O Império garantiu estabilidade nacional exemplar ou cristalizou desigualdades escravistas e oligárquicas herdadas pela República?",
+      "bridge": "Analisada a controvérsia, o capítulo seguinte explora as ligações do Império no grafo.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-imperio-ordem-vs-escravismo",
+              "title": "Construção bem-sucedida da unidade estatal ou ordem excludente escravista?",
+              "scope": "Debate historiográfico sobre o balanço político, territorial e social da monarquia constitucional brasileira (1822–1889).",
+              "defence": {
+                "id": "debate-imperio-defesa",
+                "title": "Tese da consolidação estatal, unidade e legalidade parlamentar",
+                "kicker": "Historiografia da construção do Estado nacional",
+                "summary": "Destaca que o Império evitou a fragmentação territorial da América portuguesa, institucionalizou rotatividade partidária regular no Parlamento a partir de 1847 e manteve liberdades de imprensa superiores às de várias monarquias europeias coeavas.",
+                "paragraphs": [
+                  "Ressalta o papel da burocracia judiciária treinada em Coimbra e depois nas faculdades de São Paulo e Olinda/Recife na integração do território."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-imperio-do-brasil",
+                  "src-wiki-topic-monarquia-constitucional"
+                ],
+                "entityIds": [
+                  "wiki-topic-imperio-do-brasil",
+                  "wiki-topic-monarquia-constitucional"
+                ],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-imperio-critica",
+                "title": "Tese do pacto escravista, voto censitário e patrimonialismo",
+                "kicker": "Historiografia social e crítica da escravidão",
+                "summary": "Aponta que a estabilidade imperial baseou-se na manutenção tardia do trabalho escravo — o Brasil foi o último país das Américas a aboli-lo, em 1888 —, na restrição eleitoral da maioria pobre e na captura do Estado por estamentos senhoriais.",
+                "paragraphs": [
+                  "Sublinha que a transição republicana de 1889 deu-se por pronunciamento militar sem participação popular e manteve exclusões agrárias."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-escravatura",
+                  "src-wiki-topic-primeira-republica-brasileira"
+                ],
+                "entityIds": ["wiki-topic-escravatura", "wiki-topic-primeira-republica-brasileira"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-imperio-resposta",
+                "title": "Unidade estatal construída dentro dos limites do escravismo",
+                "kicker": "Síntese historiográfica contemporânea",
+                "summary": "A pesquisa contemporânea mostra que centralização política e economia escravista não eram contradições acidentais, mas engrenagens interdependentes cuja ruptura — pela crise do tráfico e pela mobilização abolicionista — inviabilizou a própria monarquia.",
+                "paragraphs": [
+                  "A queda de 1889 refletiu simultaneamente o desgaste do poder central unitário e o fim da base escravista que o financiava."
+                ],
+                "sourceIds": ["src-lote2-04", "src-wiki-topic-guerra-do-paraguai"],
+                "entityIds": ["work-constituicao-brasileira-de-1824", "wiki-topic-guerra-do-paraguai"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-imperio-limites",
+                "title": "Aguarda inclusão no grafo de verbete dedicado ao Movimento Abolicionista Brasileiro",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não possui verbete autônomo dedicado às sociedades abolicionistas e à imprensa negra imperial.",
+                "paragraphs": [
+                  "Sua inclusão ampliará a articulação entre história institucional e resistência social no século XIX."
+                ],
+                "sourceIds": ["src-wiki-topic-imperio-do-brasil"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No grafo relacional, o Império do Brasil conecta-se a Independência do Brasil, Constituição de 1824, Dom Pedro II, Escravatura, Guerra do Paraguai, Monarquia constitucional, Federalismo, Império Britânico, Portugal e Primeira República Brasileira.",
+        "Articula-se diretamente com as leituras sobre Independência do Brasil, Guerra do Paraguai, Conservadorismo e Era Vargas."
+      ],
+      "question": "Como o Império do Brasil se conecta às tradições constitucionais, monárquicas e republicanas no grafo?",
+      "bridge": "Mapeadas as conexões no grafo, o capítulo seguinte indica obras essenciais com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-independencia-do-brasil",
+        "src-wiki-topic-federalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nas conexões constitucionais, platinas e republicanas ampliadas na Onda 20.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-imperio-do-brasil"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Três obras clássicas da historiografia e ciência política brasileira permitem examinar o Império sob ângulos complementares: a formação das elites dirigentes imperiais (José Murilo de Carvalho), a interpretação patrimonialista do estamento burocrático (Raymundo Faoro) e a crise do trabalho escravo até 1888 (Emília Viotti da Costa)."
+      ],
+      "question": "Por quais estudos começar para compreender o Estado, as elites e o escravismo no Império do Brasil?",
+      "bridge": "Indicadas as obras de estudo, o último capítulo consolida as fontes catalogadas.",
+      "sourceIds": ["src-wiki-topic-imperio-do-brasil", "src-lote2-04"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "A construção da ordem",
+              "author": "José Murilo de Carvalho",
+              "year": "1980",
+              "edition": "Rio de Janeiro, Campus, 1980",
+              "level": "introdutório",
+              "theme": "Elites dirigentes e centralização imperial",
+              "why": "Analisa como magistrados e políticos educados em Coimbra forjaram a unidade territorial e o equilíbrio parlamentar do Império.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A construção da ordem / Teatro das sombras",
+                "publisher": "Civilização Brasileira (Grupo Editorial Record)",
+                "translator": null,
+                "year": "1980",
+                "sourceUrl": "https://www.record.com.br/produtos/a-construcao-da-ordem-e-teatro-das-sombras/",
+                "sourceLabel": "Grupo Editorial Record / Civilização Brasileira",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Os donos do poder",
+              "author": "Raymundo Faoro",
+              "year": "1958",
+              "edition": "Porto Alegre, Globo, 1958",
+              "level": "intermediário",
+              "theme": "Patrimonialismo e estamento burocrático",
+              "why": "Interpretação clássica sobre a continuidade de um estamento estatal burocrático do período colonial ao Império e à República.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Os donos do poder: formação do patronato político brasileiro",
+                "publisher": "Companhia de Bolso / Companhia das Letras",
+                "translator": null,
+                "year": "2021",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9786559210961/os-donos-do-poder",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Da Senzala à Colônia",
+              "author": "Emília Viotti da Costa",
+              "year": "1966",
+              "edition": "São Paulo, Difel, 1966",
+              "level": "intermediário",
+              "theme": "Escravidão, cafeicultura e abolição",
+              "why": "Examina a desagregação do trabalho escravo nas zonas cafeeiras e a transição para o trabalho livre na reta final do Império.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Da senzala à colônia",
+                "publisher": "Editora Unesp",
+                "translator": null,
+                "year": "2012",
+                "sourceUrl": "https://editoraunesp.com.br/catalogo/9788539300334,da-senzala-a-colonia-5-edicao",
+                "sourceLabel": "Fundação Editora Unesp",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +535,46 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 20 ([conferência de IA]) a partir da Constituição de 1824 e dos verbetes e relações imperiais consolidados no grafo. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-independencia-do-brasil",
+        "src-lote2-04",
+        "src-wiki-topic-monarquia-constitucional",
+        "src-wiki-topic-pedro-ii-do-brasil",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-imperio-britanico",
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-conservadorismo",
+        "src-wiki-topic-republicanismo"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda incorporação de atas parlamentares do Senado imperial e estudos regionais regenciais antes de revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-imperio-do-brasil"]
+          "sourceIds": [
+            "src-wiki-topic-imperio-do-brasil",
+            "src-wiki-topic-independencia-do-brasil",
+            "src-lote2-04",
+            "src-wiki-topic-monarquia-constitucional",
+            "src-wiki-topic-pedro-ii-do-brasil",
+            "src-wiki-topic-escravatura",
+            "src-wiki-topic-imperio-britanico",
+            "src-wiki-topic-guerra-do-paraguai",
+            "src-wiki-topic-primeira-republica-brasileira",
+            "src-wiki-topic-federalismo",
+            "src-wiki-topic-conservadorismo",
+            "src-wiki-topic-republicanismo"
+          ]
         }
       ]
     }

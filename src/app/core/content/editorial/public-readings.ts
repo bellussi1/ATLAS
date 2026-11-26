@@ -94,6 +94,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Regime de 1964–1985: Atos Institucionais, censura, repressão, economia, resistência e transição.',
   },
+  {
+    slug: 'capitalismo',
+    title: 'Capitalismo',
+    summary:
+      'Propriedade privada, trabalho assalariado, mercados, crises cíclicas, variedades históricas e debates.',
+  },
+  {
+    slug: 'feminismo',
+    title: 'Feminismo',
+    summary:
+      'Sufrágio, direitos civis e reprodutivos, divisão sexual do trabalho, ondas históricas e caso brasileiro.',
+  },
+  {
+    slug: 'constituicao-brasileira-de-1988',
+    title: 'Constituição Brasileira de 1988',
+    summary:
+      'Assembleia Constituinte, direitos fundamentais, SUS, federalismo cooperativo e impasses contemporâneos.',
+  },
+  {
+    slug: 'democracia',
+    title: 'Democracia',
+    summary:
+      'Sufrágio universal, Estado de direito, parlamentarismo, presidencialismo, redemocratização e desafios.',
+  },
+  {
+    slug: 'fascismo',
+    title: 'Fascismo',
+    summary:
+      'Fascismo italiano, ultranacionalismo, corporativismo, comparações com o nazismo e o Integralismo Brasileiro.',
+  },
+  {
+    slug: 'guerra-fria',
+    title: 'Guerra Fria',
+    summary:
+      'Ordem bipolar EUA–URSS (1947–1991), dissuasão nuclear, conflitos periféricos, América Latina e dissolução soviética.',
+  },
+  {
+    slug: 'iluminismo',
+    title: 'Iluminismo',
+    summary:
+      'Século das Luzes: razão pública, contratualismo, separação de poderes, tolerância e tensões coloniais.',
+  },
+  {
+    slug: 'escravidao-e-abolicao',
+    title: 'Escravidão e abolição',
+    summary:
+      'Sistema escravista no Brasil, resistência negra, abolicionismo, Lei Áurea (1888) e pós-abolição.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

@@ -3,21 +3,21 @@
   "id": "ideology-page-revolucao-industrial",
   "slug": "revolucao-industrial",
   "kind": "acontecimento",
-  "classificationNote": "Transformação produtiva, tecnológica e social iniciada na Grã-Bretanha no século XVIII com impacto global; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 16 ([conferência de IA]). Transformação produtiva, energética, tecnológica e social iniciada na Grã-Bretanha no século XVIII e sua difusão global; sem revisão humana.",
   "title": "Revolução Industrial",
-  "kicker": "Versão preliminar",
-  "summary": "Revolução Industrial: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Transformação produtiva e social",
+  "summary": "Iniciada na Grã-Bretanha na segunda metade do século XVIII e expandida em ondas sucessivas pelos séculos XIX e XX, a Revolução Industrial substituiu a produção artesanal e doméstica pelo sistema fabril mecanizado a vapor, reconfigurou o trabalho assalariado, a urbanização e os mercados mundiais e originou o movimento operário moderno.",
   "published": false,
   "atlasId": "atlas-social-democracia",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 16 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,21 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A Revolução Industrial designa a transição histórica de economias predominantemente agrárias, artesanais e manufatureiras para economias baseadas na mecanização fabril, no uso sistemático de fontes inanimadas de energia (carvão, vapor e depois eletricidade e petróleo) e no trabalho assalariado concentrado.",
+        "Mais do que uma sequência de invenções mecânicas na fiação de algodão e na metalurgia britânica, o processo transformou profundamente a demografia, as cidades, o tempo cotidiano regulado pelo relógio da fábrica, a divisão internacional do trabalho e as disputas políticas entre burguesia industrial e proletariado."
+      ],
+      "question": "Por que a passagem da manufatura para a fábrica mecanizada representou uma ruptura econômica e social irreversível?",
+      "bridge": "Definido o escopo histórico da transformação, o capítulo seguinte examina as condições que permitiram sua eclosão na Grã-Bretanha.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-industrial",
+        "src-wiki-topic-industrializacao",
+        "src-wiki-topic-capitalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,160 +53,503 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Na Inglaterra da segunda metade do século XVIII convergiram cercamentos de terras comunais (liberando mão de obra rural para as cidades), aumento da produtividade agrícola, jazidas acessíveis de carvão e ferro, capital mercantil acumulado e supremacia naval colonial.",
+        "O controle marítimo e os mercados ultramarinos do Império Britânico asseguraram fornecimento contínuo de algodão bruto — em grande parte cultivado em plantations escravistas das Américas — e escoamento em larga escala para têxteis e artefatos metálicos."
+      ],
+      "question": "Que fatores agrários, energéticos e imperiais explicam a primazia britânica na industrialização do século XVIII?",
+      "bridge": "Identificadas as origens britânicas, o capítulo seguinte analisa a estrutura organizacional e energética do sistema fabril.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-industrial",
+        "src-wiki-topic-imperio-britanico"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "rev-ind-vapor-fabrica",
+              "title": "Fábrica mecanizada, máquina a vapor e trabalho assalariado",
+              "kicker": "1760–1830",
+              "summary": "A combinação de teares mecânicos e da máquina a vapor aperfeiçoada por James Watt rompeu os limites geográficos da energia hidráulica e concentrou operários em centros urbanos como Manchester.",
+              "paragraphs": [
+                "A mecanização reduziu o controle do artesão sobre o ritmo de produção, introduziu jornadas prolongadas de trabalho feminino e infantil e ampliou drasticamente o volume de mercadorias por trabalhador."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-revolucao-industrial",
+                "src-wiki-topic-industrializacao"
+              ],
+              "entityIds": [
+                "wiki-topic-revolucao-industrial",
+                "wiki-topic-industrializacao",
+                "wiki-topic-imperio-britanico"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Dinâmica produtiva e segunda onda",
+      "kicker": "Dinâmica produtiva e segunda onda",
+      "minutes": 3,
+      "narrative": [
+        "Enquanto a primeira fase apoiou-se em algodão, carvão, ferro e ferrovia, a segunda metade do século XIX inaugurou uma nova escala tecnológica centrada no aço Bessemer, na indústria química, no motor a combustão e na eletricidade, deslocando parte da dianteira para a Alemanha e os Estados Unidos.",
+        "Essa concentração de capital em grandes corporações, bancos de investimento e cartéis alterou a concorrência liberal do século anterior e gerou tensões diretas em torno da proteção alfandegária e da disputa por colônias."
+      ],
+      "question": "Como a transição do vapor para o aço, a química e a eletricidade redefiniu o capitalismo industrial?",
+      "bridge": "Compreendida a dinâmica das duas ondas fabris, o capítulo seguinte reúne conceitos essenciais para analisar a sociedade industrial.",
+      "sourceIds": ["src-wiki-topic-revolucao-industrial", "src-wiki-topic-capitalismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "rev-ind-segunda-onda",
+              "title": "Ferrovias, aço e organização operária",
+              "kicker": "1840–1914",
+              "summary": "A expansão ferroviária e siderúrgica integrou mercados nacionais e impulsionou sindicatos, legislações fabris e partidos operários na Europa.",
+              "paragraphs": [
+                "Relatórios parlamentares e inspeções fabris no Reino Unido passaram a limitar progressivamente a jornada de crianças e mulheres sob pressão de greves, cartistas e sindicatos."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-revolucao-industrial",
+                "src-wiki-topic-sindicalismo"
+              ],
+              "entityIds": [
+                "wiki-topic-classe-trabalhadora",
+                "wiki-topic-sindicalismo",
+                "wiki-topic-o-capital"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O estudo da Revolução Industrial mobiliza categorias econômicas e sociais duradouras: industrialização, divisão do trabalho, sistema fabril, acumulação de capital, classe trabalhadora, sindicalismo e urbanização.",
+        "Diferencia também industrialização originária (britânica) de processos tardios conduzidos sob forte coordenação estatal e financeira, como na Alemanha unificada, no Japão da Era Meiji ou em países latino-americanos no século XX."
+      ],
+      "question": "Quais conceitos estruturam o contraste entre manufatura, grande indústria e formação operária?",
+      "bridge": "Estabelecidos os conceitos, o próximo capítulo acompanha a periodização das transformações industriais.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-industrial",
+        "src-wiki-topic-industrializacao",
+        "src-wiki-topic-classe-trabalhadora"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-revolucao-industrial",
+            "wiki-topic-industrializacao",
+            "wiki-topic-capitalismo",
+            "wiki-topic-classe-trabalhadora",
+            "wiki-topic-sindicalismo"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre cerca de 1760 e 1830–1840, a mecanização têxtil, a fundição a coque e a difusão do vapor transformaram regiões como Lancashire e as Midlands no núcleo fabril mundial, acompanhada pelos primeiros conflitos luditas e pela reforma eleitoral britânica de 1832.",
+        "A partir da década de 1840, ferrovias, navios a vapor, telegrafia e depois siderurgia elétrica expandiram a industrialização para o continente europeu, os Estados Unidos e o Leste Asiático, culminando em economias urbanas integradas até a Primeira Guerra Mundial."
+      ],
+      "question": "Quais fases demarcam a primeira industrialização britânica e sua expansão continental a partir de meados do século XIX?",
+      "bridge": "Situada a cronologia, o capítulo seguinte apresenta economistas políticos e críticos clássicos catalogados.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-industrial",
+        "src-wiki-topic-o-capital",
+        "src-wiki-topic-sindicalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "rev-ind-vapor-fabrica",
+              "start": 1760,
+              "end": 1830
+            },
+            {
+              "itemId": "rev-ind-segunda-onda",
+              "start": 1840,
+              "end": 1914
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-revolucao-industrial",
+            "wiki-topic-imperio-britanico",
+            "wiki-topic-o-capital",
+            "wiki-topic-sindicalismo"
+          ],
+          "markerIds": ["wiki-topic-revolucao-industrial", "wiki-topic-o-capital"],
+          "markerNotes": {
+            "wiki-topic-revolucao-industrial": "Abertura do ciclo fabril mecanizado na Grã-Bretanha a partir de meados do século XVIII.",
+            "wiki-topic-o-capital": "Publicação do Livro I em 1867 analisando a transição da manufatura à maquinaria fabril."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Intérpretes e obras clássicas",
+      "kicker": "Intérpretes e obras clássicas",
+      "minutes": 3,
+      "narrative": [
+        "No limiar dessa transição, Adam Smith (A riqueza das nações, 1776) analisou a divisão do trabalho na manufatura e defendeu a ampliação de mercados contra regulações mercantilistas, enquanto David Ricardo formalizou as leis da distribuição entre renda, lucro e salário diante da introdução de máquinas.",
+        "Na geração seguinte, Friedrich Engels documentou os bairros operários de Manchester em A situação da classe trabalhadora na Inglaterra (1845), fornecendo base empírica para a crítica de Karl Marx em O capital (1867) sobre jornada fabril e subsunção real do trabalho ao capital."
+      ],
+      "question": "Como economistas clássicos e críticos socialistas diagnosticaram de modos opostos a fábrica moderna?",
+      "bridge": "Examinados os intérpretes, o capítulo seguinte analisa caminhos distintos de industrialização nacional.",
+      "sourceIds": [
+        "source-marx-smith",
+        "src-wiki-topic-david-ricardo",
+        "marxism-source-wikipedia-person-friedrich-engels",
+        "source-marx-capital"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda inclusão de verbetes específicos para James Watt e E. P. Thompson no acervo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "person-adam-smith",
+            "wiki-topic-david-ricardo",
+            "person-friedrich-engels",
+            "person-karl-marx"
+          ],
+          "mode": "thinkers",
+          "notes": {
+            "person-adam-smith": "Formulou a teoria da divisão do trabalho manufatureira na abertura do ciclo industrial britânico (1776).",
+            "wiki-topic-david-ricardo": "Examinou os efeitos da mecanização sobre salários, lucro industrial e comércio internacional.",
+            "person-friedrich-engels": "Investigou em Manchester as condições sanitárias, habitacionais e salariais da classe operária fabril.",
+            "person-karl-marx": "Analisou a transição da cooperação e manufatura para a grande indústria mecanizada no Livro I d'O capital."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Modelos de industrialização e trabalho",
+      "kicker": "Modelos de industrialização e trabalho",
+      "minutes": 2,
+      "narrative": [
+        "A difusão internacional da industrialização seguiu trajetórias diversas: enquanto a Grã-Bretanha combinou capitais privados descentralizados e livre comércio tardio, Alemanha e Japão recorreram a bancos mistos, tarifas protecionistas e planejamento estatal estratégico.",
+        "Do lado do trabalho, as respostas oscilaram entre o associativismo sindical reformista, o cooperativismo, o socialismo parlamentar social-democrata e correntes revolucionárias sindicais e marxistas."
+      ],
+      "question": "Por que os processos tardios de industrialização dependeram mais diretamente da coordenação estatal e financeira?",
+      "bridge": "Contrastados os modelos internacionais, o capítulo seguinte volta-se aos reflexos no Brasil e no mundo colonial.",
+      "sourceIds": [
+        "src-wiki-topic-industrializacao",
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-imperio-britanico"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda ampliação no grafo de verbetes dedicados ao cartismo, ao ludismo e à Segunda Revolução Industrial.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Experiência global e reflexos no Brasil",
+      "kicker": "Experiência global e reflexos no Brasil",
+      "minutes": 3,
+      "narrative": [
+        "Na periferia agrária do século XIX, o avanço industrial britânico consolidou a especialização exportadora de bens primários e financiou ferrovias, portos e infraestrutura urbana subordinada ao comércio externo; no caso brasileiro, os primeiros surtos fabris concentraram-se em têxteis e bens leves no fim do Império e na Primeira República.",
+        "Somente a partir da crise de 1929 e das políticas estatais da Era Vargas consolidou-se a industrialização por substituição de importações e a siderurgia de base no Brasil, acompanhada pela formação do movimento sindical e da legislação trabalhista."
+      ],
+      "question": "De que modo a industrialização europeia condicionou tanto a divisão internacional do trabalho quanto a industrialização tardia brasileira?",
+      "bridge": "Observada a experiência comparada, o capítulo seguinte aborda as principais controvérsias historiográficas.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-industrial",
+        "src-wiki-topic-industrializacao",
+        "src-wiki-topic-classe-trabalhadora"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda conexão direta no grafo com nós específicos sobre a Era Mauá e a industrialização brasileira do pós-1930.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-industrializacao",
+            "wiki-topic-o-capital",
+            "wiki-topic-classe-trabalhadora",
+            "wiki-topic-sindicalismo"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Desde o século XIX trava-se o chamado \"debate sobre o padrão de vida\" (standard of living debate): enquanto intérpretes otimistas ressaltam o crescimento econômico de longo prazo e a redução de preços de manufaturados, historiadores sociais como E. P. Thompson e Eric Hobsbawm enfatizam a queda da saúde urbana, a perda de autonomia laboral e as longas jornadas até meados do século XIX.",
+        "Outra controvérsia contemporânea examina em que proporção o comércio atlântico e o trabalho escravizado nas Américas contribuíram para acumular o capital e baratear o algodão da decolagem industrial britânica (tese de Eric Williams)."
+      ],
+      "question": "A primeira fase da Revolução Industrial elevou o bem-estar material dos trabalhadores ou agravou inicialmente suas condições de vida?",
+      "bridge": "Apresentado o debate historiográfico, o próximo capítulo situa o conceito na rede de relações do grafo.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-industrial",
+        "src-wiki-topic-classe-trabalhadora",
+        "src-wiki-topic-imperio-britanico"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-rev-ind-padrao-vida",
+              "title": "Padrão de vida operário: melhoria gradual ou deterioração social inicial?",
+              "scope": "Controvérsia econômica e social entre interpretações baseadas em salários reais de longo prazo e estudos sobre condições sanitárias, jornada e cultura de trabalho (1780–1850).",
+              "defence": {
+                "id": "debate-rev-ind-defesa",
+                "title": "Tese da melhoria gradual do poder de compra",
+                "kicker": "História econômica quantitativa",
+                "summary": "Série de salários reais após 1820–1830 e barateamento de vestuário e alimentos sugerem que a industrialização evitou armadilhas malthusianas de estagnação agrária e sustentou população crescente.",
+                "paragraphs": [
+                  "Autores dessa vertente argumentam que alternativas rurais pré-industriais ofereciam rendimentos ainda menores diante do aumento demográfico."
+                ],
+                "sourceIds": ["src-wiki-topic-revolucao-industrial", "source-marx-smith"],
+                "entityIds": ["wiki-topic-revolucao-industrial", "person-adam-smith"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-rev-ind-critica",
+                "title": "Tese da exploração fabril e crise urbana",
+                "kicker": "Historiografia social do trabalho",
+                "summary": "Indicadores de estatura média, mortalidade infantil em bairros operários e aumento das horas semanais mostram deterioração severa da qualidade de vida entre 1780 e 1840.",
+                "paragraphs": [
+                  "Para além de médias salariais, Engels e a história social destacam a perda de descanso sazonal, o trabalho infantil e a insalubridade urbana."
+                ],
+                "sourceIds": [
+                  "marxism-source-wikipedia-person-friedrich-engels",
+                  "src-wiki-topic-classe-trabalhadora"
+                ],
+                "entityIds": ["person-friedrich-engels", "wiki-topic-classe-trabalhadora"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-rev-ind-resposta",
+                "title": "Assimetria temporal entre ruptura social e ganhos reais tardios",
+                "kicker": "Consenso historiográfico contemporâneo",
+                "summary": "Estimativas recentes combinam estagnação ou queda de bem-estar nas primeiras décadas fabris com recuperação progressiva apenas após 1840–1850, impulsionada também pela legislação fabril e organização sindical.",
+                "paragraphs": [
+                  "Sem ação coletiva operária e regulação pública da jornada e da higiene urbana, os ganhos de produtividade demoraram décadas para se traduzir em melhoria cotidiana."
+                ],
+                "sourceIds": ["src-wiki-topic-sindicalismo", "source-marx-capital"],
+                "entityIds": ["wiki-topic-sindicalismo", "person-karl-marx"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-rev-ind-limites",
+                "title": "Ausência de verbete autônomo para Eric Williams e E. P. Thompson",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não conta com entidades biográficas próprias para E. P. Thompson e Eric Williams.",
+                "paragraphs": [
+                  "Sua adição futura permitirá articular diretamente no grafo o debate entre escravidão atlântica e industrialização britânica."
+                ],
+                "sourceIds": ["src-wiki-topic-revolucao-industrial"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No grafo, a Revolução Industrial articula diretamente a Industrialização, o Império Britânico, Adam Smith, David Ricardo, Friedrich Engels, Karl Marx, O capital, a Classe trabalhadora e o Sindicalismo.",
+        "Conecta-se ainda às leituras sobre Capitalismo, Liberalismo, Social-democracia e Marxismo, além do itinerário Capitalismo, trabalho assalariado e industrialização."
+      ],
+      "question": "Como a Revolução Industrial conecta economia política clássica, movimento operário e imperialismo no grafo?",
+      "bridge": "Exploradas as conexões no grafo, o capítulo seguinte sugere leituras fundamentais com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-industrial",
+        "src-wiki-topic-industrializacao",
+        "src-wiki-topic-sindicalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nas conexões produtivas, teóricas e operárias consolidadas na Onda 16A.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-revolucao-industrial"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "As quatro indicações combinam síntese historiográfica global (Eric Hobsbawm), economia política clássica (Adam Smith), crítica à grande indústria (Karl Marx) e sociologia econômica dos mercados autorregulados (Karl Polanyi), todas com edição brasileira verificada."
+      ],
+      "question": "Por quais obras iniciar o estudo econômico e social da Revolução Industrial?",
+      "bridge": "Indicadas as obras de referência, o capítulo final reúne as fontes catalogadas.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-industrial",
+        "source-marx-smith",
+        "source-marx-capital"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "A Era das Revoluções (1789–1848)",
+              "author": "Eric Hobsbawm",
+              "year": "1962",
+              "edition": "Rio de Janeiro, Paz e Terra",
+              "level": "introdutório",
+              "theme": "Dupla revolução e decolagem industrial",
+              "why": "Apresenta o conceito de dupla revolução, ligando a decolagem fabril britânica às transformações políticas da era das revoluções.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A Era das Revoluções (1789–1848)",
+                "publisher": "Paz e Terra",
+                "translator": "Maria Tereza Teixeira e Marcos Penchel",
+                "year": "2015",
+                "sourceUrl": "https://www.travessa.com.br/a-era-das-revolucoes-1789-1848-1-ed-2015/artigo/9bd61b87-2470-4039-8862-05a80e443cd2",
+                "sourceLabel": "Livraria da Travessa (Paz e Terra)",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A riqueza das nações (livros I e IV)",
+              "author": "Adam Smith",
+              "year": "1776",
+              "edition": "Londres: W. Strahan e T. Cadell, 1776",
+              "level": "intermediário",
+              "theme": "Divisão do trabalho e mercados",
+              "why": "Formulação original da divisão manufatureira do trabalho e da crítica aos privilégios mercantilistas no início da era industrial.",
+              "kind": "primária",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A riqueza das nações (2 vols.)",
+                "publisher": "WMF Martins Fontes",
+                "translator": "Alexandre Amaral Rodrigues e Eunice Ostrensky",
+                "year": "2003",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/a-riqueza-das-nacoes---box-2-volumes-789009/p?idsku=789009",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "O capital, livro I",
+              "author": "Karl Marx",
+              "year": "1867",
+              "edition": "Hamburgo: Otto Meissner, 1867",
+              "level": "avançado",
+              "theme": "Maquinaria e jornada de trabalho",
+              "why": "Disseca a passagem da manufatura para a grande indústria fabril a partir dos relatórios parlamentares ingleses.",
+              "kind": "primária",
+              "entityId": "wiki-topic-o-capital",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "O capital — Livro I: O processo de produção do capital",
+                "publisher": "Boitempo Editorial",
+                "translator": "Rubens Enderle",
+                "year": "2013",
+                "sourceUrl": "https://www.boitempoeditorial.com.br/produto/o-capital-livro-1-capa-dura-153062",
+                "sourceLabel": "Boitempo Editorial",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A grande transformação",
+              "author": "Karl Polanyi",
+              "year": "1944",
+              "edition": "Nova York: Farrar & Rinehart, 1944",
+              "level": "intermediário",
+              "theme": "Mercado autorregulado e sociedade",
+              "why": "Analisa a transformação da terra e do trabalho em mercadorias fictícias durante o século XIX e a reação protetora da sociedade.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A grande transformação: as origens políticas e econômicas de nossa época",
+                "publisher": "Contraponto Editora",
+                "translator": "Vera Ribeiro",
+                "year": "2021",
+                "sourceUrl": "https://www.contrapontoeditora.com.br/produto.php?id=10032",
+                "sourceLabel": "Contraponto Editora",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +557,44 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 16 ([conferência de IA]) a partir da coleção de social-democracia, dos clássicos da economia política em Marx/Valor e das conexões fabris adicionadas na Onda 16A. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-revolucao-industrial",
+        "src-wiki-topic-industrializacao",
+        "src-wiki-topic-capitalismo",
+        "src-wiki-topic-imperio-britanico",
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-classe-trabalhadora",
+        "src-wiki-topic-o-capital",
+        "source-marx-smith",
+        "src-wiki-topic-david-ricardo",
+        "marxism-source-wikipedia-person-friedrich-engels",
+        "source-marx-capital"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda incorporação de verbetes para cartismo e James Watt e revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-revolucao-industrial"]
+          "sourceIds": [
+            "src-wiki-topic-revolucao-industrial",
+            "src-wiki-topic-industrializacao",
+            "src-wiki-topic-capitalismo",
+            "src-wiki-topic-imperio-britanico",
+            "src-wiki-topic-sindicalismo",
+            "src-wiki-topic-classe-trabalhadora",
+            "src-wiki-topic-o-capital",
+            "source-marx-smith",
+            "src-wiki-topic-david-ricardo",
+            "marxism-source-wikipedia-person-friedrich-engels",
+            "source-marx-capital"
+          ]
         }
       ]
     }

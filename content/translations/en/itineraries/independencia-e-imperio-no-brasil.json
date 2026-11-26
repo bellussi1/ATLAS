@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "independencia-e-imperio-no-brasil",
+  "itineraryId": "itinerary-independencia-e-imperio-no-brasil",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "b2c7871503bae8504cfc6c416cc59f46409fa2686bb21d5767f47c95903e1d49",
+  "preparedBy": "Revisão assistida por IA (atlas-dev)",
+  "preparedAt": "2026-11-26",
+  "text": {
+    "title": "Independence, the Constitution of 1824, and the Empire of Brazil",
+    "question": "How did the transfer of the court in 1808, the rupture of 1822, and the Constitution of 1824 structure a unitary, slaveholding monarchical state until 1889?",
+    "deck": "From the arrival of the royal family in 1808 to the declaration of 1822, the Moderating Power of 1824, the persistence of slavery, and the Paraguayan War, six stations trace the foundation and crisis of the Brazilian Empire.",
+    "summary": "This itinerary examines the reversal of colonial status in Rio de Janeiro in 1808, the break with the Lisbon Cortes in 1822, the unitary architecture of the Constitution of 1824, the preservation of slave labor until 1888, the military and fiscal strain of the Paraguayan War, and the transition to the First Republic.",
+    "stops": [
+      {
+        "id": "transferencia-corte-1808",
+        "title": "Transfer of the Portuguese court and practical end of the colonial pact",
+        "reason": "Examines how establishing the seat of the Lusitanian monarchy in Rio de Janeiro in 1808, opening the ports, and elevating Brazil to a United Kingdom in 1815 shifted organs of sovereignty onto Brazilian territory.",
+        "question": "Why did the presence of the court in Rio de Janeiro make a return to colonial status politically unviable?",
+        "justification": "Establishes the administrative and economic starting point that preceded 1822."
+      },
+      {
+        "id": "rompimento-1822",
+        "title": "The Lisbon Cortes and the political rupture of 1822",
+        "reason": "Analyzes the conflict between the recolonizing demands of the Porto Cortes after 1820 and the coalition led by Pedro I and center-south elites through the decrees of August and September 7, 1822.",
+        "question": "Which provincial alliances and armed tensions led to the proclamation of Independence in 1822?",
+        "justification": "Shows the shift from the Portuguese imperial crisis to the formation of a new sovereign state."
+      },
+      {
+        "id": "constituicao-de-1824",
+        "title": "Constitution of 1824, unitarism, and Moderating Power",
+        "reason": "Examines the Charter granted by Pedro I after the dissolution of the Constituent Assembly of 1823, consolidating a unitary monarchy, census-based male suffrage, Catholic patronage, and the imperial Moderating Power.",
+        "question": "How did the Constitution of 1824 combine liberal representative institutions with monarchical centralization?",
+        "justification": "Presents the legal design that governed the imperial state for 65 years."
+      },
+      {
+        "id": "escravidao-no-imperio",
+        "title": "Census liberalism and the persistence of slavery",
+        "reason": "Analyzes the structural contradiction of an independent state that proclaimed constitutional civil rights while keeping the Atlantic slave trade until 1850 and African bondage until the Golden Law of 1888.",
+        "question": "How did the slave economy sustain the alliance between the Crown and large landowners?",
+        "justification": "Highlights the deepest social limit of citizenship built under the imperial monarchy."
+      },
+      {
+        "id": "guerra-do-paraguai",
+        "title": "The Paraguayan War, public finances, and political crisis",
+        "reason": "Follows the largest South American conflict of the nineteenth century between 1864 and 1870, examining imperial foreign debt, the professional reorganization of the Army, and military challenges to the regime.",
+        "question": "How did the prolonged mobilization from 1864 to 1870 alter the political weight of the Armed Forces within the Empire?",
+        "justification": "Connects Platine foreign policy to the military and fiscal wear of the Second Reign."
+      },
+      {
+        "id": "rede-imperio-no-grafo",
+        "title": "Network of the Empire of Brazil in the graph",
+        "reason": "Connects in the relational view the transfer of the court in 1808, the Independence of 1822, the Constitution of 1824, the abolitionist campaign, the Paraguayan War, and the rupture of 1889.",
+        "question": "Which connections link the institutions founded in 1822–1824 to the fall of the monarchy and the First Republic?",
+        "justification": "Gathers in the graph the political actors, legal charters, and conflicts traced across the Empire."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-segundo-reinado",
+        "title": "The Second Reign and Pedro II's arbitration",
+        "reason": "Follows how imperial parliamentarism and the use of Moderating Power between 1840 and 1889 stabilized alternation between liberals and conservatives until the collapse of the slaveholding consensus.",
+        "question": "How did Pedro II manage the rivalry between imperial parties and the final crisis of the monarchy?",
+        "justification": "Details the personal and institutional leadership that defined the Second Reign."
+      },
+      {
+        "id": "ramo-campanha-abolicionista",
+        "title": "Joaquim Nabuco and the public abolitionist campaign",
+        "reason": "Examines how Joaquim Nabuco's parliamentary and journalistic critique denounced the incompatibility between slavery and civic progress in the 1880s.",
+        "question": "Why did abolitionists regard ending bondage as a precondition for any liberal reform in Brazil?",
+        "justification": "Links the legal debate on slavery to the reformist mobilization that preceded 1888."
+      },
+      {
+        "id": "ramo-transicao-1889",
+        "title": "From the military crisis to the First Republic (1889–1891)",
+        "reason": "Analyzes the convergence of positivist officers, dissenting coffee planters, and republican propagandists in the proclamation of November 15, 1889 and the federalist Charter of 1891.",
+        "question": "What changed and what endured in Brazilian citizenship after the fall of the Empire in 1889?",
+        "justification": "Connects the exhaustion of the monarchy to the establishment of republican federalism.",
+        "exit": "Exit to the entry on the First Brazilian Republic and the constitutional order of 1891."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Examines the historical formation of state bureaucracy, political centralization, and the debate over patrimonialism in imperial Brazil."
+      },
+      {
+        "reason": "Allows comparing European liberal constitutionalism with its selective, census-based reception in imperial Brazil."
+      },
+      {
+        "reason": "Situates 1808, 1822, 1864, and 1889 alongside other political ruptures in Atlantic history."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Revisão assistida por IA (atlas-dev)",
+    "reviewedAt": "2026-11-26",
+    "reference": "ATLAS-TR-2026-11-26-EN-ITIN-W16",
+    "note": "Tradução assistida por IA [conferência de IA]: tradução integral do itinerário independencia-e-imperio-no-brasil sincronizada com sourceDigest; glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

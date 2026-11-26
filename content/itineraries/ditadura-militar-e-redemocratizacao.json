@@ -7,13 +7,13 @@
   "question": "Como o golpe de 1964 instaurou o regime militar no Brasil e que mobilizações civis e políticas conduziram à Constituinte de 1988?",
   "deck": "Do rompimento institucional de 1964 ao fechamento político, à campanha das Diretas Já e à Constituição de 1988, seis paradas documentam a anatomia do regime autoritário brasileiro e o processo de transição democrática.",
   "summary": "O trajeto percorre os vinte e um anos da ditadura militar brasileira desde a deposição de João Goulart até a reorganização democrática da década de 1980, articulando aparato repressivo, oposição legal e clandestina e reconstrução constitucional.",
-  "updatedAt": "2026-11-18",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-26",
+  "version": "1.2.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Percurso padronizado e conferido com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Fontes Wikipédia substituídas em 26/11/2026 por atos normativos primários (AI-1, AI-2, Constituição de 1967, AI-5, Lei da Anistia, EC nº 26/1985 e Constituição de 1988 — Planalto/Câmara) acervo histórico Memórias da Ditadura e FRUS 1964–1968 (Office of the Historian); aguarda revisão humana para promoção a verified."
   },
   "stops": [
     {
@@ -24,7 +24,7 @@
       "destination": { "type": "verbete", "slug": "golpe-de-estado-no-brasil-em-1964" },
       "justification": "Situa a ruptura inaugural que interrompeu o ciclo constitucional de 1946 e deu origem ao regime de exceção.",
       "contextEntityId": "wiki-topic-golpe-de-estado-no-brasil-em-1964",
-      "sourceIds": ["src-golpe-1964"]
+      "sourceIds": ["src-memorias-origens-golpe", "src-ai-1-1964", "src-frus-1964-68-brasil"]
     },
     {
       "id": "wiki-topic-ditadura-militar-brasileira",
@@ -34,7 +34,7 @@
       "destination": { "type": "verbete", "slug": "ditadura-militar-brasileira" },
       "justification": "Apresenta a estrutura duradoura do regime antes de acompanhar os processos de resistência e abertura.",
       "contextEntityId": "wiki-topic-ditadura-militar-brasileira",
-      "sourceIds": ["src-ditadura-1964"]
+      "sourceIds": ["src-ai-2-1965", "src-constituicao-1967", "src-ai-5-1968"]
     },
     {
       "id": "wiki-topic-diretas-ja",
@@ -44,7 +44,7 @@
       "destination": { "type": "verbete", "slug": "diretas-ja" },
       "justification": "Evidencia a inflexão popular da abertura política mesmo após a derrota parlamentar da emenda em 1984.",
       "contextEntityId": "wiki-topic-diretas-ja",
-      "sourceIds": ["src-diretas-ja"]
+      "sourceIds": ["src-memorias-diretas-ja"]
     },
     {
       "id": "wiki-topic-assembleia-nacional-constituinte-de-1987",
@@ -54,7 +54,7 @@
       "destination": { "type": "verbete", "slug": "assembleia-nacional-constituinte-de-1987" },
       "justification": "Mostra a passagem da mobilização democrática de rua para a negociação institucional do novo pacto político.",
       "contextEntityId": "wiki-topic-assembleia-nacional-constituinte-de-1987",
-      "sourceIds": ["src-constituinte-1987", "src-camara-constituinte"]
+      "sourceIds": ["src-ec-26-1985", "src-camara-constituinte"]
     },
     {
       "id": "wiki-topic-constituicao-brasileira-de-1988",
@@ -74,7 +74,12 @@
       "destination": { "type": "grafo", "nodeId": "wiki-topic-ditadura-militar-brasileira" },
       "justification": "Sintetiza em rede o período autoritário e seus desdobramentos democráticos.",
       "contextEntityId": "wiki-topic-ditadura-militar-brasileira",
-      "sourceIds": ["src-ditadura-1964", "src-golpe-1964", "src-cf-1988"]
+      "sourceIds": [
+        "src-memorias-origens-golpe",
+        "src-ai-5-1968",
+        "src-lei-anistia-1979",
+        "src-cf-1988"
+      ]
     }
   ],
   "branches": [
@@ -125,24 +130,49 @@
   ],
   "sources": [
     {
-      "id": "src-golpe-1964",
-      "title": "Registro histórico: Golpe de Estado no Brasil em 1964",
-      "url": "https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Brasil_em_1964"
+      "id": "src-memorias-origens-golpe",
+      "title": "Memórias da Ditadura (Instituto Vladimir Herzog) — Origens do golpe de 1964",
+      "url": "https://memoriasdaditadura.org.br/origens-do-golpe/"
     },
     {
-      "id": "src-ditadura-1964",
-      "title": "Registro histórico: Ditadura militar brasileira",
-      "url": "https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira"
+      "id": "src-frus-1964-68-brasil",
+      "title": "Office of the Historian (U.S. Department of State) — Foreign Relations of the United States, 1964–1968, Volume XXXI, capítulo Brasil",
+      "url": "https://history.state.gov/historicaldocuments/frus1964-68v31/ch5"
     },
     {
-      "id": "src-diretas-ja",
-      "title": "Registro histórico: Diretas Já",
-      "url": "https://pt.wikipedia.org/wiki/Diretas_J%C3%A1"
+      "id": "src-ai-1-1964",
+      "title": "Brasil — Ato Institucional nº 1, de 9 de abril de 1964 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-01-64.htm"
     },
     {
-      "id": "src-constituinte-1987",
-      "title": "Registro institucional: Assembleia Nacional Constituinte de 1987",
-      "url": "https://pt.wikipedia.org/wiki/Assembleia_Nacional_Constituinte_de_1987"
+      "id": "src-ai-2-1965",
+      "title": "Brasil — Ato Institucional nº 2, de 27 de outubro de 1965 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-02-65.htm"
+    },
+    {
+      "id": "src-constituicao-1967",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1967 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao67.htm"
+    },
+    {
+      "id": "src-ai-5-1968",
+      "title": "Brasil — Ato Institucional nº 5, de 13 de dezembro de 1968 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm"
+    },
+    {
+      "id": "src-lei-anistia-1979",
+      "title": "Brasil — Lei nº 6.683, de 28 de agosto de 1979 (Lei da Anistia — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6683.htm"
+    },
+    {
+      "id": "src-memorias-diretas-ja",
+      "title": "Memórias da Ditadura (Instituto Vladimir Herzog) — Diretas Já!",
+      "url": "https://memoriasdaditadura.org.br/fotografia/diretas-ja/"
+    },
+    {
+      "id": "src-ec-26-1985",
+      "title": "Brasil — Emenda Constitucional nº 26, de 27 de novembro de 1985 (Convocação da Assembleia Nacional Constituinte — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc_anterior1988/emc26-85.htm"
     },
     {
       "id": "src-cf-1988",

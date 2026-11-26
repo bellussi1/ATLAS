@@ -1716,6 +1716,20 @@
       "locator": "A Universidade de Harvard, a mais antiga do país, está localizado em frente ao Charles River em Cambridge.",
       "accessedAt": "2026-11-19",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-onda16a-corte-independencia",
+      "sourceId": "src-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+      "locator": "Verbete Wikipedia sobre Transferência da corte portuguesa para o Brasil",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-corte-imperio-br",
+      "sourceId": "src-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+      "locator": "Verbete Wikipedia sobre Transferência da corte portuguesa para o Brasil",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -4393,6 +4407,32 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-ufba-salvador"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-corte-independencia",
+      "fromEntityId": "wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+      "toEntityId": "wiki-topic-independencia-do-brasil",
+      "type": "influenced",
+      "label": "reorganizou o aparelho administrativo e abriu caminho à",
+      "reverseLabel": "decorreu do rearranjo político e econômico iniciado pela",
+      "context": "[conferência de IA] A instalação da sede da monarquia portuguesa no Rio de Janeiro em 1808 e a elevação a Reino Unido alteraram o estatuto colonial e antecederam a emancipação de 1822.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-corte-independencia"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-corte-imperio-br",
+      "fromEntityId": "wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+      "toEntityId": "wiki-topic-imperio-do-brasil",
+      "type": "influenced",
+      "label": "estabeleceu no Rio de Janeiro as instituições centrais herdadas pelo",
+      "reverseLabel": "herdou tribunais, imprensa régia e centralização administrativa da",
+      "context": "[conferência de IA] Bancos, ministérios, academias e tribunais instalados no período joanino serviram de base estatal ao Império proclamado em 1822.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-corte-imperio-br"],
       "editorialStatus": "pending"
     }
   ],

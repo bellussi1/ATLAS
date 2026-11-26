@@ -2,6 +2,9 @@
  * Builds a self-contained, minimal `readingBundle`-shaped package for a single reading route
  * (`/leitura/:slug`), so opening a reading does not download all 24 collections (~23 MB).
  */
+/** Collections too large to bundle in full on a single reading route; scoped to used entities and 1-hop neighbors. */
+const SHARED_LARGE_ATLAS_IDS = new Set(['atlas-verbetes-citados']);
+
 export function buildReadingPackage({
   slug,
   page,
@@ -11,7 +14,8 @@ export function buildReadingPackage({
   adjacency,
   layouts,
 }) {
-  const requiredAtlasIds = new Set([page.atlasId]);
+  const usesSharedLargeAtlas = SHARED_LARGE_ATLAS_IDS.has(page.atlasId);
+  const requiredAtlasIds = new Set(usesSharedLargeAtlas ? [] : [page.atlasId]);
   if (
     slug === 'marxismo' ||
     page.chapters.some((chapter) => chapter.blocks.some((block) => block.type === 'value-debate'))
@@ -98,6 +102,28 @@ export function buildReadingPackage({
       for (const evidenceId of relation.evidenceIds ?? []) referencedEvidenceIds.add(evidenceId);
       for (const evidence of relation.evidence ?? []) {
         if (evidence.sourceId) referencedSourceIds.add(evidence.sourceId);
+      }
+    }
+  }
+
+  const scopedRelations = [];
+  const scopedRelationIds = new Set();
+  if (usesSharedLargeAtlas) {
+    const sharedAtlas = graph.atlases.find((atlas) => atlas.id === page.atlasId);
+    if (sharedAtlas) {
+      const seedEntityIds = new Set(referencedEntityIds);
+      for (const relation of sharedAtlas.relations) {
+        if (!seedEntityIds.has(relation.fromEntityId) && !seedEntityIds.has(relation.toEntityId)) {
+          continue;
+        }
+        scopedRelations.push(relation);
+        scopedRelationIds.add(relation.id);
+        referencedEntityIds.add(relation.fromEntityId);
+        referencedEntityIds.add(relation.toEntityId);
+        for (const evidenceId of relation.evidenceIds ?? []) referencedEvidenceIds.add(evidenceId);
+        for (const evidence of relation.evidence ?? []) {
+          if (evidence.sourceId) referencedSourceIds.add(evidence.sourceId);
+        }
       }
     }
   }
@@ -220,7 +246,14 @@ export function buildReadingPackage({
         referencedAssetIds.has(asset.id) ||
         (asset.entityId ? referencedEntityIds.has(asset.entityId) : false),
     );
-    if (entities.length || evidences.length || sources.length || assetLicenses.length) {
+    const atlasRelations = usesSharedLargeAtlas && atlas.id === page.atlasId ? scopedRelations : [];
+    if (
+      entities.length ||
+      evidences.length ||
+      sources.length ||
+      assetLicenses.length ||
+      atlasRelations.length
+    ) {
       atlases.push({
         ...atlas,
         entities,
@@ -231,7 +264,7 @@ export function buildReadingPackage({
         reviews,
         sources,
         assetLicenses,
-        relations: [],
+        relations: atlasRelations,
       });
     }
   }
@@ -239,7 +272,13 @@ export function buildReadingPackage({
   const packageAdjacency = {};
   for (const [entityId, relations] of Object.entries(adjacency)) {
     if (!referencedEntityIds.has(entityId)) continue;
-    const filtered = relations.filter((relation) => requiredAtlasIds.has(relation.atlasId));
+    const filtered = relations.filter(
+      (relation) =>
+        requiredAtlasIds.has(relation.atlasId) ||
+        (usesSharedLargeAtlas &&
+          relation.atlasId === page.atlasId &&
+          scopedRelationIds.has(relation.relationId)),
+    );
     if (filtered.length) packageAdjacency[entityId] = filtered;
   }
 

@@ -4252,6 +4252,20 @@
       "locator": "Recebeu o Prêmio de Ciências Econômicas em Memória de Alfred Nobel de 1974, \"por seu trabalho pioneiro na teoria da moeda e flutuações econômicas e pela análise penetrante da interdependência dos fenômenos econômicos, sociais e institucionais\", que dividiu com seu rival ideológico Gunnar Myrdal.",
       "accessedAt": "2026-11-24",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-onda16a-nabuco-escravatura",
+      "sourceId": "src-lote2-17",
+      "locator": "Joaquim Nabuco, O Abolicionismo (1883)",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda16a-nabuco-imperio-br",
+      "sourceId": "src-lote2-17",
+      "locator": "Joaquim Nabuco, O Abolicionismo (1883)",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
     }
   ],
   "citations": [
@@ -13552,6 +13566,32 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-17"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-nabuco-escravatura",
+      "fromEntityId": "person-joaquim-nabuco",
+      "toEntityId": "wiki-topic-escravatura",
+      "type": "reacted_against",
+      "label": "combateu no Parlamento e na imprensa a permanência da",
+      "reverseLabel": "foi sistematicamente denunciada na campanha pública de",
+      "context": "[conferência de IA] Em O Abolicionismo (1883) e na Sociedade Brasileira Contra a Escravidão, Nabuco articulou reforma política, trabalho livre e crítica ao cativeiro.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-nabuco-escravatura"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda16a-nabuco-imperio-br",
+      "fromEntityId": "person-joaquim-nabuco",
+      "toEntityId": "wiki-topic-imperio-do-brasil",
+      "type": "participated_in",
+      "label": "atuou como deputado reformista e diplomata vinculado ao",
+      "reverseLabel": "abrigou a atuação parlamentar reformista de",
+      "context": "[conferência de IA] Monarquista constitucional de orientação liberal-reformista, Nabuco buscou conciliar a sobrevivência da Coroa com reformas sociais no Segundo Reinado.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda16a-nabuco-imperio-br"],
       "editorialStatus": "pending"
     }
   ],

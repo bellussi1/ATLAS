@@ -3,32 +3,46 @@
   "id": "ideology-page-democracia-crista",
   "slug": "democracia-crista",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Rascunho enriquecido da Onda 21 ([conferência de IA]). Tradição político-partidária desenvolvida entre a encíclica Rerum Novarum (1891) e a reconstrução democrática europeia pós-1945, articulando personalismo, subsidiariedade e economia social de mercado; sem revisão humana.",
   "title": "Democracia cristã",
-  "kicker": "Ideologia política",
-  "summary": "A democracia cristã é uma ideologia política que une a fé cristã a um modelo de governança democrática voltado à promoção do estado de bem-estar social numa economia mista. O verbete situa sua origem no século XIX, na Europa, como resposta à urbanização e à emergência do socialismo. Descreve sua presença em partidos de vários países, em organizações internacionais e regionais, em Portugal e no Brasil. Também registra posições sociais e morais em geral conservadoras e a classificação histórica de centro-esquerda em economia e de centro-direita em temas morais, que é objeto de debate.",
+  "kicker": "Ideologia e tradição partidária",
+  "summary": "Emergida na Europa do século XIX entre o catolicismo social e o pluralismo constitucional e consolidada como força governante na Alemanha Ocidental, Itália e União Europeia após 1945, a democracia cristã combina economia social de mercado, subsidiariedade e políticas de bem-estar social com posições morais e familiares tradicionalmente conservadoras.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-26"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "palette": "atlas",
+    "signature": "Rascunho enriquecido · Onda 21 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 3,
       "narrative": [
-        "A democracia cristã é uma ideologia política que une a fé cristã a um modelo de governança democrática voltado à promoção do estado de bem-estar social numa economia mista. O verbete situa sua origem no século XIX, na Europa, como resposta à urbanização e à emergência do socialismo. Descreve sua presença em partidos de vários países, em organizações internacionais e regionais, em Portugal e no Brasil. Também registra posições sociais e morais em geral conservadoras e a classificação histórica de centro-esquerda em economia e de centro-direita em temas morais, que é objeto de debate."
+        "A democracia cristã é uma corrente política que busca traduzir valores éticos da tradição cristã — como dignidade da pessoa humana, solidariedade comunitária e subsidiariedade — em programas partidários compatíveis com o Estado democrático de direito e a economia mista.",
+        "Diferencia-se tanto do integrismo confessional hostil ao parlamentarismo quanto do individualismo liberal irrestrito e do socialismo marxista, ocupando frequentemente posições de centro social em política econômica e de centro-direita em costumes."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-democracia-crista"],
+      "question": "Por que a democracia cristã distingue-se tanto do conservadorismo secularizado quanto da social-democracia trabalhista?",
+      "bridge": "Definida a tradição, o capítulo seguinte reconstitui suas origens no catolicismo social do século XIX.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-crista",
+        "src-wiki-topic-doutrina-social-da-igreja",
+        "src-wiki-topic-democracia"
+      ],
+      "review": null,
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
@@ -39,13 +53,19 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 3,
       "narrative": [
-        "A origem do movimento é situada no século XIX, na Europa, como resposta à urbanização crescente e à emergência do socialismo."
+        "Suas raízes brotaram na Europa do século XIX diante da urbanização industrial, dos conflitos entre Estados laicos e Igreja Católica e do avanço do movimento operário socialista, encontrando marco doutrinário na encíclica Rerum Novarum de Leão XIII (1891).",
+        "No entreguerras surgiram partidos democrata-cristãos como o Partito Popolare Italiano (1919) de Luigi Sturzo e movimentos resistentes ao fascismo e ao nazismo, abrindo caminho à adesão inequívoca à democracia constitucional após 1945."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-democracia-crista"],
+      "question": "Como movimentos ligados à Igreja Católica transitaram de reservas oitocentistas ao liberalismo para a liderança democrática no pós-1945?",
+      "bridge": "Identificadas as raízes, o capítulo seguinte sintetiza os conceitos e pilares programáticos da corrente.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-crista",
+        "src-wiki-topic-doutrina-social-da-igreja",
+        "src-wiki-topic-igreja-catolica"
+      ],
+      "review": null,
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -55,15 +75,23 @@
           "mode": "principles",
           "items": [
             {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "A origem do movimento é situada no século XIX, na Europa, como resposta à urbanização crescente e à emergência do socialismo.",
+              "id": "demcrista-rerum-novarum-1945",
+              "title": "Da Rerum Novarum à reconstrução democrática europeia",
+              "kicker": "1891–1945",
+              "summary": "Entre a encíclica Rerum Novarum (1891) e a resistência antifascista europeia, pensadores personalistas como Jacques Maritain lançaram as bases não confessionais dos partidos democratas-cristãos do pós-guerra.",
               "paragraphs": [
-                "A origem do movimento é situada no século XIX, na Europa, como resposta à urbanização crescente e à emergência do socialismo."
+                "Esses partidos assumiram o pluralismo eleitoral e as liberdades públicas em aliança com setores protestantes, como na CDU alemã."
               ],
-              "sourceIds": ["src-wiki-topic-democracia-crista"],
-              "entityIds": ["wiki-topic-democracia-crista"],
+              "sourceIds": [
+                "src-wiki-topic-doutrina-social-da-igreja",
+                "src-wiki-topic-igreja-catolica",
+                "src-wiki-topic-democracia"
+              ],
+              "entityIds": [
+                "wiki-topic-democracia-crista",
+                "wiki-topic-doutrina-social-da-igreja",
+                "wiki-topic-igreja-catolica"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -73,15 +101,21 @@
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "title": "Pilares e economia social de mercado",
+      "kicker": "Pilares e economia social de mercado",
+      "minutes": 3,
       "narrative": [
-        "A corrente busca levar para a política princípios e valores que seus defensores consideram intrínsecos ao cristianismo, como solidariedade, personalismo e humanismo."
+        "O tripé programático articula personalismo (centralidade da pessoa sobre Estado e mercado), subsidiariedade (decisões devem permanecer na comunidade ou ente menor capaz de resolvê-las) e economia social de mercado.",
+        "Formulada na Alemanha Ocidental por ordoliberais e governos democratas-cristãos após 1948, a economia social de mercado associa proteção à livre concorrência e estabilidade monetária com previdência universal e direitos trabalhistas."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-democracia-crista"],
+      "question": "Como os princípios de subsidiariedade e economia social de mercado orientaram políticas econômicas e de bem-estar social?",
+      "bridge": "Delimitados os princípios, o próximo capítulo organiza os conceitos centrais da corrente.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-crista",
+        "src-wiki-topic-estado-de-bem-estar-social",
+        "src-wiki-topic-alemanha-ocidental"
+      ],
+      "review": null,
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
@@ -91,16 +125,24 @@
           "mode": "principles",
           "items": [
             {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "A corrente busca levar para a política princípios e valores que seus defensores consideram intrínsecos ao cristianismo, como solidariedade, personalismo e humanismo.",
+              "id": "demcrista-europa-pos-guerra",
+              "title": "Hegemonia na Europa Ocidental e integração comunitária",
+              "kicker": "1945–1993",
+              "summary": "Sob Konrad Adenauer, Alcide De Gasperi e Robert Schuman, governos democratas-cristãos conduziram a reconciliação franco-alemã, a fundação da CECA (1951), os Tratados de Roma (1957) e o alicerce da União Europeia.",
               "paragraphs": [
-                "A corrente busca levar para a política princípios e valores que seus defensores consideram intrínsecos ao cristianismo, como solidariedade, personalismo e humanismo."
+                "O Partido Popular Europeu reuniu as famílias democratas-cristãs no Parlamento Europeu enquanto variantes regionais emergiam na América Latina."
               ],
-              "sourceIds": ["src-wiki-topic-democracia-crista"],
-              "entityIds": ["wiki-topic-democracia-crista"],
-              "classification": "tese atribuída"
+              "sourceIds": [
+                "src-wiki-topic-uniao-europeia",
+                "src-wiki-topic-alemanha",
+                "src-wiki-topic-italia"
+              ],
+              "entityIds": [
+                "wiki-topic-uniao-europeia",
+                "wiki-topic-alemanha",
+                "wiki-topic-italia"
+              ],
+              "classification": "alegação empírica"
             }
           ]
         }
@@ -111,20 +153,34 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de democrata-cristão."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-democracia-crista"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 3,
+      "narrative": [
+        "O léxico democrata-cristão articula personalismo, subsidiariedade, doutrina social da Igreja, economia social de mercado, Estado de bem-estar social corporativo e bem comum.",
+        "No plano partidário, inclui noções como partido catch-all interclassista e integração supranacional europeia."
+      ],
+      "question": "Quais conceitos distinguem a doutrina social democrata-cristã do laissez-faire liberal e do estatismo socialista?",
+      "bridge": "Fixado o léxico, o capítulo seguinte percorre os grandes períodos da corrente de 1891 ao final do século XX.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-crista",
+        "src-wiki-topic-doutrina-social-da-igreja",
+        "src-wiki-topic-estado-de-bem-estar-social"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-democracia-crista"],
+          "entityIds": [
+            "wiki-topic-democracia-crista",
+            "wiki-topic-doutrina-social-da-igreja",
+            "wiki-topic-estado-de-bem-estar-social",
+            "wiki-topic-uniao-europeia",
+            "wiki-topic-democracia"
+          ],
           "mode": "concepts",
-          "notes": { "wiki-topic-democracia-crista": "Nomes alternativos: democrata-cristão." }
+          "notes": {}
         }
       ]
     },
@@ -133,92 +189,238 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo traz datas ou contexto histórico.",
-      "coverage": "pending",
-      "layout": "timeline",
-      "blocks": []
+      "minutes": 3,
+      "narrative": [
+        "Entre 1891 e 1945, o catolicismo social evoluiu de redes sindicais e cooperativas para partidos democráticos perseguidos por ditaduras fascistas e consolidados na resistência clandestina durante a Segunda Guerra Mundial.",
+        "Entre 1945 e 1993, a democracia cristã liderou governos de reconstrução na Europa Ocidental (Alemanha Ocidental com a CDU/CSU desde 1949, Itália com a Democrazia Cristiana até 1994) e expandiu-se na América Latina (Chile, Venezuela) e em legendas brasileiras a partir de 1945."
+      ],
+      "question": "Quais transformações explicam o auge europeu pós-1945 e a crise de partidos históricos como a Democrazia Cristiana italiana nos anos 1990?",
+      "bridge": "Estabelecida a cronologia, o capítulo seguinte aponta lideranças, expressões nacionais e lacunas no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-crista",
+        "src-wiki-topic-europa-ocidental",
+        "src-wiki-topic-italia"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "demcrista-rerum-novarum-1945",
+              "start": 1891,
+              "end": 1945
+            },
+            {
+              "itemId": "demcrista-europa-pos-guerra",
+              "start": 1945,
+              "end": 1993
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-doutrina-social-da-igreja",
+            "wiki-topic-alemanha-ocidental",
+            "wiki-topic-italia",
+            "wiki-topic-uniao-europeia"
+          ],
+          "markerIds": ["wiki-topic-doutrina-social-da-igreja", "wiki-topic-uniao-europeia"],
+          "markerNotes": {
+            "wiki-topic-doutrina-social-da-igreja": "Encíclicas sociais a partir de 1891 legitimaram direitos trabalhistas e propriedade com função social.",
+            "wiki-topic-uniao-europeia": "Projeto comunitário europeu de 1951–1993 fortemente moldado por governos democratas-cristãos."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "title": "Pensadores, estadistas e instituições",
+      "kicker": "Pensadores, estadistas e instituições",
+      "minutes": 3,
+      "narrative": [
+        "Filósofos como Jacques Maritain e Emmanuel Mounier formularam o humanismo integral e o personalismo que dissociaram o compromisso cívico cristão de regimes autoritários confessionais, enquanto estadistas como Konrad Adenauer, Alcide De Gasperi e Robert Schuman aplicaram a economia social de mercado e a integração europeia.",
+        "No plano eclesial e doutrinário, a Doutrina Social da Igreja e o Concílio Vaticano II ampliaram o diálogo com os direitos humanos e a democracia pluralista."
+      ],
+      "question": "Como intelectuais personalistas e chefes de governo europeus consolidaram a identidade democrática da tradição?",
+      "bridge": "Apresentadas essas referências, o capítulo seguinte contrasta as vertentes internas dessa família política.",
+      "sourceIds": [
+        "src-wiki-topic-doutrina-social-da-igreja",
+        "src-wiki-topic-igreja-catolica",
+        "src-wiki-topic-alemanha"
+      ],
+      "review": null,
+      "gap": "Aguarda inclusão no grafo de verbetes biográficos dedicados a Jacques Maritain, Konrad Adenauer, Alcide De Gasperi e Eduardo Frei Montalva.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-doutrina-social-da-igreja",
+            "wiki-topic-igreja-catolica",
+            "wiki-topic-alemanha-ocidental"
+          ],
+          "mode": "thinkers",
+          "notes": {
+            "wiki-topic-doutrina-social-da-igreja": "Conjunto de encíclicas e textos sociais iniciados em 1891 que influenciaram programas democratas-cristãos.",
+            "wiki-topic-igreja-catolica": "Instituição cujo laicato e organizações sociais forneceram quadros originais à corrente na Europa e América Latina.",
+            "wiki-topic-alemanha-ocidental": "Laboratório da economia social de mercado e da coalizão cristã-democrata de Adenauer."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "title": "Vertentes: ala social, liberal-conservadora e esquerda cristã",
+      "kicker": "Vertentes: ala social, liberal-conservadora e esquerda cristã",
+      "minutes": 3,
+      "narrative": [
+        "Internamente convivem uma ala social-solidarista próxima a sindicatos cristãos e ao Estado de bem-estar social, uma ala ordoliberal e conservadora voltada à estabilidade fiscal e valores tradicionais e correntes cristãs progressistas que na América Latina dialogaram com reformas estruturais e com a esquerda.",
+        "No pós-Guerra Fria, parte dos partidos europeus aproximou-se do conservadorismo liberal de centro-direita, mantendo tensão com suas origens solidaristas."
+      ],
+      "question": "Por que partidos democratas-cristãos abrigaram tanto alas sindicais progressistas quanto tendências conservadoras de mercado?",
+      "bridge": "Contrastadas as vertentes, o capítulo seguinte examina experiências europeias e o caso brasileiro.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-crista",
+        "src-wiki-topic-conservadorismo",
+        "src-wiki-topic-social-democracia"
+      ],
+      "review": null,
+      "gap": "Aguarda inclusão no grafo de verbetes dedicados à Democracia Cristã no Chile e ao Partido Popular Europeu.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "title": "Experiências históricas e caso brasileiro",
+      "kicker": "Experiências históricas e caso brasileiro",
+      "minutes": 3,
+      "narrative": [
+        "Na Alemanha Ocidental (CDU/CSU) e na Itália (Democrazia Cristiana até seu colapso em 1992–1994 na Operação Mãos Limpas), a corrente governou por décadas, moldando a arquitetura institucional da União Europeia e o modelo de bem-estar continental.",
+        "No Brasil, a tradição manifestou-se no Partido Democrata Cristão (PDC, 1945–1965) — ao qual se ligaram figuras como Franco Montoro e Queiroz Filho — e em movimentos estudantis e populares católicos como a Ação Popular nos anos 1960, antes de suas heranças se dispersarem após 1979 entre legendas de centro, centro-esquerda e partidos evangélico-conservadores posteriores."
+      ],
+      "question": "Como a democracia cristã moldou a Europa pós-1945 e por que teve presença partidária mais fragmentada no Brasil?",
+      "bridge": "Observadas essas experiências, o capítulo seguinte organiza os principais debates normativos e classificatórios.",
+      "sourceIds": [
+        "src-wiki-topic-alemanha",
+        "src-wiki-topic-italia",
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-acao-popular-esquerda-crista"
+      ],
+      "review": null,
+      "gap": "Aguarda inclusão no grafo de verbete próprio para o Partido Democrata Cristão (Brasil, 1945–1965) e Democrazia Cristiana (Itália).",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-alemanha",
+            "wiki-topic-italia",
+            "wiki-topic-europa-ocidental",
+            "wiki-topic-uniao-europeia",
+            "wiki-topic-acao-popular-esquerda-crista"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
       "narrative": [
-        "Segundo o verbete, a democracia cristã tem sido historicamente considerada de centro-esquerda em questões econômicas e laborais e de centro-direita em questões sociais e morais."
+        "Cientistas políticos debatem a posição da democracia cristã no eixo esquerda-direita: ela articula proteção trabalhista e economia social com defesa tradicional da família e da propriedade privada, além de enfrentar tensões entre secularização crescente e apelo a valores religiosos.",
+        "Discute-se também em que medida o declínio eleitoral de partidos democratas-cristãos clássicos decorreu da perda de identidades confessionais na Europa ou da captura de pautas econômicas pelo neoliberalismo e morais pela direita radical."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-democracia-crista"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "A democracia cristã é um conservadorismo modernizado e compassivo ou uma terceira via autônoma entre liberalismo e socialismo?",
+      "bridge": "Analisada a controvérsia, o próximo capítulo mapeia as conexões da tradição no grafo.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-crista",
+        "src-wiki-topic-conservadorismo",
+        "src-wiki-topic-social-democracia"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
+          "type": "debate",
+          "topics": [
             {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Segundo o verbete, a democracia cristã tem sido historicamente considerada de centro-esquerda em questões econômicas e laborais e de centro-direita em questões sociais e morais.",
-              "paragraphs": [
-                "Segundo o verbete, a democracia cristã tem sido historicamente considerada de centro-esquerda em questões econômicas e laborais e de centro-direita em questões sociais e morais."
-              ],
-              "sourceIds": ["src-wiki-topic-democracia-crista"],
-              "entityIds": ["wiki-topic-democracia-crista"],
-              "classification": "alegação empírica"
+              "id": "debate-demcrista-identidade-eixo",
+              "title": "Família ideológica autônoma ou variante confessional do conservadorismo?",
+              "scope": "Debate da ciência política comparada sobre a singularidade programática e o declínio recente da democracia cristã clássica.",
+              "defence": {
+                "id": "debate-demcrista-autonomia",
+                "title": "Tese da terceira via personalista e economia social",
+                "kicker": "Historiografia e ciência política europeia",
+                "summary": "Argumenta que a democracia cristã distinguiu-se nitidamente do conservadorismo de mercado ao defender negociação sindical, previdência social robusta, subsidiariedade e integração supranacional europeia.",
+                "paragraphs": [
+                  "Ressalta que suas grandes coalizões com a social-democracia viabilizaram os Estados sociais da Europa continental."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-estado-de-bem-estar-social",
+                  "src-wiki-topic-uniao-europeia"
+                ],
+                "entityIds": [
+                  "wiki-topic-estado-de-bem-estar-social",
+                  "wiki-topic-uniao-europeia"
+                ],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-demcrista-conservadora",
+                "title": "Tese do alinhamento conservador e dependência clientelista",
+                "kicker": "Crítica laica, liberal e socialista",
+                "summary": "Aponta que partidos democratas-cristãos funcionaram na Guerra Fria como barreiras anticomunistas conservadoras na propriedade e nos costumes, gerando na Itália redes de clientelismo estatal e convergindo nos anos 1990 com o liberalismo pró-mercado.",
+                "paragraphs": [
+                  "Críticos laicos acrescentam tensões persistentes entre normas morais confessionais e autonomia civil em temas como divórcio, reprodução e direitos civis."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-conservadorismo",
+                  "src-wiki-topic-italia"
+                ],
+                "entityIds": ["wiki-topic-conservadorismo", "wiki-topic-italia"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-demcrista-resposta",
+                "title": "Síntese histórica de centro que se reconfigura com a secularização",
+                "kicker": "Consenso analítico contemporâneo",
+                "summary": "Pesquisadores concordam que a combinação de centrismo social e tradicionalismo moral foi altamente eficaz nas sociedades europeias do pós-1945, mas perdeu coesão à medida que a prática religiosa declinou e o conflito cultural se polarizou.",
+                "paragraphs": [
+                  "Ainda assim, sua marca institucional permanece inscrita na arquitetura jurídica da União Europeia."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-social-democracia",
+                  "src-wiki-topic-europa-ocidental"
+                ],
+                "entityIds": ["wiki-topic-social-democracia", "wiki-topic-europa-ocidental"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-demcrista-limites",
+                "title": "Aguarda inclusão no grafo de verbetes sobre democracia cristã latino-americana",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não contém verbetes específicos para os partidos democratas-cristãos chileno, venezuelano e brasileiro de 1945.",
+                "paragraphs": [
+                  "Sua inclusão ampliará a comparação entre o modelo europeu e os processos latino-americanos da Guerra Fria."
+                ],
+                "sourceIds": ["src-wiki-topic-democracia-crista"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
             }
           ]
         }
@@ -229,30 +431,115 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
-      "layout": "graph",
-      "blocks": []
+      "minutes": 2,
+      "narrative": [
+        "No grafo relacional, a Democracia cristã articula-se diretamente a União Europeia, Alemanha, Itália, Europa Ocidental, Estado de bem-estar social, Conservadorismo, Social-democracia, Democracia e Doutrina social da Igreja.",
+        "Dialoga com as leituras sobre Conservadorismo, Social-democracia, União Europeia e Liberalismo."
+      ],
+      "question": "Como a democracia cristã liga tradições morais conservadoras, reformas sociais europeias e a integração da União Europeia no grafo?",
+      "bridge": "Mapeadas as conexões no grafo, o capítulo seguinte sugere obras históricas e políticas com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-democracia-crista",
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-conservadorismo"
+      ],
+      "review": null,
+      "gap": "Grafo ancorado nas relações europeias, sociais e partidárias ampliadas na Onda 21.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-democracia-crista"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Três obras permitem situar a emergência, o auge europeu pós-1945 e as tensões contemporâneas dessa tradição: a história global do século XX (Eric Hobsbawm), a análise do duplo movimento protetor contra o mercado autorregulado (Karl Polanyi) e a evolução das ideias políticas europeias modernas (Edmund Fawcett)."
+      ],
+      "question": "Por quais estudos começar para compreender o contexto europeu pós-1945 e o modelo social em que atuou a democracia cristã?",
+      "bridge": "Indicadas as obras de estudo, o capítulo final consolida as fontes catalogadas.",
+      "sourceIds": ["src-wiki-topic-democracia-crista", "src-wiki-topic-uniao-europeia"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Era dos Extremos: o breve século XX (1914–1991)",
+              "author": "Eric Hobsbawm",
+              "year": "1994",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "introdutório",
+              "theme": "Europa pós-1945, Guerra Fria e Era de Ouro",
+              "why": "Contextualiza a reconstrução ocidental europeia, o compromisso social do pós-guerra e a perda de peso de partidos tradicionais nos anos 1990.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Era dos extremos: o breve século XX (1914-1991)",
+                "publisher": "Companhia das Letras",
+                "translator": "Marcos Santarrita",
+                "year": "1995",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788571644687/era-dos-extremos",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A grande transformação",
+              "author": "Karl Polanyi",
+              "year": "1944",
+              "edition": "Nova York: Farrar & Rinehart, 1944",
+              "level": "intermediário",
+              "theme": "Proteção social contra mercados autorregulados",
+              "why": "Fornece quadro teórico útil para entender a convergência pós-1945 em torno de seguridade social e regulação.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A grande transformação: as origens políticas e econômicas de nossa época",
+                "publisher": "Contraponto Editora",
+                "translator": "Vera Ribeiro",
+                "year": "2021",
+                "sourceUrl": "https://www.contrapontoeditora.com.br/produto.php?id=10032",
+                "sourceLabel": "Contraponto Editora",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Liberalism: The Life of an Idea",
+              "author": "Edmund Fawcett",
+              "year": "2014",
+              "edition": "Princeton University Press, 2014",
+              "level": "avançado",
+              "theme": "Consenso democrático europeu e concorrentes ideológicos",
+              "why": "Analisa a interação europeia entre liberais, social-democratas e democratas-cristãos na construção do centro democrático após 1945.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Liberalismo: a vida de uma ideia",
+                "publisher": "Edições 70 (Grupo Almedina)",
+                "translator": null,
+                "year": "2022",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/liberalismo-1000191/p",
+                "sourceLabel": "Martins Fontes Paulista (Edições 70)",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -261,15 +548,49 @@
       "kicker": "Fontes e metodologia",
       "minutes": 1,
       "narrative": [
-        "Reúne 4 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Rascunho enriquecido na Onda 21 ([conferência de IA]) a partir da coleção de ideologias principais e das conexões europeias e sociais adicionadas ao grafo. Permanece inédito até revisão editorial humana."
       ],
-      "question": null,
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-democracia-crista"],
-      "gap": null,
-      "coverage": "complete",
-      "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-democracia-crista"] }]
+      "sourceIds": [
+        "src-wiki-topic-democracia-crista",
+        "src-wiki-topic-doutrina-social-da-igreja",
+        "src-wiki-topic-democracia",
+        "src-wiki-topic-igreja-catolica",
+        "src-wiki-topic-estado-de-bem-estar-social",
+        "src-wiki-topic-alemanha-ocidental",
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-alemanha",
+        "src-wiki-topic-italia",
+        "src-wiki-topic-europa-ocidental",
+        "src-wiki-topic-conservadorismo",
+        "src-wiki-topic-social-democracia",
+        "src-wiki-topic-acao-popular-esquerda-crista"
+      ],
+      "review": null,
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda inclusão de fontes primárias das encíclicas sociais e manifestos partidários europeus antes de revisão humana.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-democracia-crista",
+            "src-wiki-topic-doutrina-social-da-igreja",
+            "src-wiki-topic-democracia",
+            "src-wiki-topic-igreja-catolica",
+            "src-wiki-topic-estado-de-bem-estar-social",
+            "src-wiki-topic-alemanha-ocidental",
+            "src-wiki-topic-uniao-europeia",
+            "src-wiki-topic-alemanha",
+            "src-wiki-topic-italia",
+            "src-wiki-topic-europa-ocidental",
+            "src-wiki-topic-conservadorismo",
+            "src-wiki-topic-social-democracia",
+            "src-wiki-topic-acao-popular-esquerda-crista"
+          ]
+        }
+      ]
     }
   ]
 }

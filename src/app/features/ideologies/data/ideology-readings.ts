@@ -528,6 +528,237 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'capitalismo',
+    label: 'Capitalismo',
+    metaDescription:
+      'O que é capitalismo: propriedade privada, acumulação, trabalho assalariado, crises cíclicas, modelos institucionais e debates.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o ideário liberal justifica propriedade privada, concorrência e mercados?',
+        reason: 'Examina as bases jurídicas e econômicas da economia de mercado.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Por que a crítica marxista vê exploração e crise na acumulação de capital?',
+        reason: 'Confronta mais-valia, divisão de classes e limites estruturais do capital.',
+      },
+      {
+        slug: 'adam-smith',
+        relation: 'aprofundamento',
+        question: 'Que papel Adam Smith atribui à divisão do trabalho e ao Estado na riqueza?',
+        reason: 'Retoma o texto fundador da economia política clássica sobre mercado e comércio.',
+      },
+    ],
+  },
+  {
+    slug: 'feminismo',
+    label: 'Feminismo',
+    metaDescription:
+      'O que é feminismo: cidadania, sufrágio, autonomia corporal, trabalho reprodutivo, vertentes e lutas brasileiras.',
+    palette: 'feminismo',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como autoras feministas tensionaram o universalismo liberal desde 1791?',
+        reason: 'Retoma Wollstonecraft, Mill e a ampliação da igualdade civil e política.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'divergencia',
+        question: 'Qual a relação entre trabalho reprodutivo doméstico e exploração capitalista?',
+        reason: 'Analisa o diálogo e os atritos entre feminismo socialista e crítica de classe.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question: 'O que o movimento de mulheres conquistou na Constituinte de 1987–1988?',
+        reason: 'Liga a Carta das Mulheres aos direitos civis e sociais inscritos em 1988.',
+      },
+    ],
+  },
+  {
+    slug: 'constituicao-brasileira-de-1988',
+    label: 'Constituição Brasileira de 1988',
+    metaDescription:
+      'Constituição de 1988: Assembleia Constituinte, direitos fundamentais, cláusulas pétreas, SUS, federalismo e debates.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        lead: true,
+        question: 'Como a Constituição Cidadã rompeu com os Atos Institucionais de 1964–1985?',
+        reason:
+          'Contrasta o ordenamento autoritário anterior com as garantias fundamentais de 1988.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'Como cláusulas pétreas e sufrágio universal sustentam o ciclo democrático?',
+        reason: 'Aproxima a arquitetura constitucional de 1988 da teoria democrática comparada.',
+      },
+      {
+        slug: 'estado',
+        relation: 'continuidade',
+        question: 'Como a Carta redesenhou o federalismo, os três Poderes e a seguridade social?',
+        reason: 'Examina a organização jurídica e administrativa do Estado brasileiro vigente.',
+      },
+    ],
+  },
+  {
+    slug: 'democracia',
+    label: 'Democracia',
+    metaDescription:
+      'O que é democracia: sufrágio universal, Estado de direito, parlamentarismo, presidencialismo, poliarquia e erosão institucional.',
+    palette: 'liberal',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como constituições e separação de poderes limitam o poder estatal?',
+        reason: 'Conecta legitimidade eleitoral à arquitetura jurídica do Estado moderno.',
+      },
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        question:
+          'Onde a democracia representativa converge e tensiona com o liberalismo político?',
+        reason: 'Examina direitos de minorias, imprensa livre e regra majoritária.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'aprofundamento',
+        question:
+          'Como a Constituição de 1988 institucionalizou o mais longo ciclo democrático brasileiro?',
+        reason: 'Observa regras eleitorais, participação social e desafios pós-redemocratização.',
+      },
+    ],
+  },
+  {
+    slug: 'fascismo',
+    label: 'Fascismo',
+    metaDescription:
+      'O que é fascismo: ultranacionalismo, partido único, violência política, corporativismo e comparações históricas.',
+    palette: 'fascismo',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Onde o fascismo italiano converge com o nazismo e onde deles diverge?',
+        reason: 'Compara corporativismo estatal, racismo biológico e mobilização de massas.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'contraste',
+        question: 'Como o Estado Novo brasileiro se diferenciou do fascismo europeu?',
+        reason: 'Confronta censura e corporativismo sindical com a repressão ao integralismo.',
+      },
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'continuidade',
+        question: 'Como a expansão fascista levou às alianças e frentes da guerra total?',
+        reason: 'Conecta regimes do Eixo, mobilização militar e derrota em 1945.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-fria',
+    label: 'Guerra Fria',
+    metaDescription:
+      'Ordem bipolar EUA–URSS (1947–1991): contenção, dissuasão nuclear, conflitos periféricos, América Latina e dissolução.',
+    palette: 'tissi',
+    connections: [
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o desfecho de 1945 dividiu a Europa e originou os blocos rivais?',
+        reason: 'Liga as conferências aliadas do pós-guerra à ordem bipolar.',
+      },
+      {
+        slug: 'golpe-de-1964',
+        relation: 'aprofundamento',
+        question: 'Como a disputa hemisférica influenciou rupturas democráticas na América Latina?',
+        reason: 'Analisa doutrina de segurança nacional e reação dos Estados Unidos em 1964.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como o alinhamento anticomunista moldou o regime de 1964–1985?',
+        reason: 'Acompanha geopolítica, segurança interna e transição política brasileira.',
+      },
+    ],
+  },
+  {
+    slug: 'iluminismo',
+    label: 'Iluminismo',
+    metaDescription:
+      'Século das Luzes: autonomia da razão, esfera pública, contratualismo, tolerância religiosa e tensões coloniais.',
+    palette: 'liberal',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a crítica iluminista ao absolutismo estruturou o ideário liberal?',
+        reason: 'Conecta direitos individuais, tolerância e governo limitado por leis.',
+      },
+      {
+        slug: 'adam-smith',
+        relation: 'aprofundamento',
+        question: 'Que lugar o Iluminismo escocês ocupa na obra de Adam Smith?',
+        reason: 'Articula filosofia moral, sociabilidade e economia política no século XVIII.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question:
+          'De que modo contratualismo e soberania popular abriram espaço à democracia moderna?',
+        reason: 'Examina cidadania, separação de poderes e limites do universalismo ilustrado.',
+      },
+    ],
+  },
+  {
+    slug: 'escravidao-e-abolicao',
+    label: 'Escravidão e abolição',
+    metaDescription:
+      'Sistema escravista no Brasil (séculos XVI–XIX), resistência negra, leis graduais, Lei Áurea e pós-abolição.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question:
+          'Como o trabalho escravizado se articulou à economia atlântica e ao mercado mundial?',
+        reason: 'Examina tráfico atlântico, plantation exportadora e acumulação de capital.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question:
+          'Por que a abolição formal em 1888 não assegurou cidadania plena à população negra?',
+        reason: 'Contrasta exclusão eleitoral, trabalho rural e disputas por direitos civis.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question:
+          'Como a Constituinte de 1988 tratou igualdade racial, racismo e terras quilombolas?',
+        reason: 'Liga as demandas históricas do movimento negro às garantias constitucionais.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-de-bretton-woods-a-globalizacao-neoliberal",
+  "slug": "de-bretton-woods-a-globalizacao-neoliberal",
+  "kind": "historico",
+  "title": "De Bretton Woods à globalização contemporânea",
+  "question": "Como a ordem financeira regulada de 1944 deu lugar à virada monetarista dos anos 1970 e às cadeias globais a partir dos anos 1990?",
+  "deck": "Dos acordos de 1944 ao consenso keynesiano, às privatizações de 1979, à União Europeia e ao ingresso chinês na OMC em 2001, seis estações reconstroem a economia política do pós-guerra.",
+  "summary": "O trajeto examina o sistema de taxas fixas de 1944 e seu colapso em 1971, a hegemonia keynesiana, a emergência do neoliberalismo e da Escola de Chicago, as reformas anglo-saxônicas, a integração produtiva global após 1991 até 2001 e as reações altermundistas.",
+  "updatedAt": "2026-11-26",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 18 (#141/#140) com referências multilaterais, enciclopédicas e bibliográficas verificadas no acervo (ONU/OHCHR, Treccani, Stanford Encyclopedia of Philosophy, Project Gutenberg, Contraponto, Martins Fontes, Companhia das Letras e Intrínseca); aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "bretton-woods-1944",
+      "title": "Os Acordos de Bretton Woods de 1944 e o dólar-ouro",
+      "reason": "Examina como a conferência de 1944 instituiu FMI, Banco Mundial e paridades cambiais fixas ancoradas no dólar norte-americano com controles de capitais até o rompimento de 1971.",
+      "question": "Por que os governos aliados de 1944 combinaram abertura comercial gradual com controle sobre fluxos financeiros internacionais?",
+      "destination": { "type": "verbete", "slug": "acordos-de-bretton-woods" },
+      "justification": "Estabelece o marco monetário e multilateral que sustentou a economia capitalista do pós-guerra.",
+      "contextEntityId": "wiki-topic-acordos-de-bretton-woods",
+      "sourceIds": ["src-treccani-guerra-fredda", "src-contraponto-polanyi"]
+    },
+    {
+      "id": "escola-keynesiana",
+      "title": "Escola keynesiana, pleno emprego e bem-estar social",
+      "reason": "Analisa a incorporação da política fiscal anticíclica após a crise de 1929 e a Segunda Guerra Mundial de 1945 para sustentar demanda efetiva, infraestrutura pública e seguridade trabalhista.",
+      "question": "Quais pressões inflacionárias e produtivas desafiaram o consenso keynesiano na década de 1970?",
+      "destination": { "type": "verbete", "slug": "escola-keynesiana" },
+      "justification": "Explica o modelo econômico predominante nos Estados sociais ocidentais antes da guinada liberal.",
+      "contextEntityId": "wiki-topic-escola-keynesiana",
+      "sourceIds": ["src-ohchr-icescr", "src-sep-socialism", "src-companhiadasletras-hobsbawm"]
+    },
+    {
+      "id": "neoliberalismo-mont-pelerin",
+      "title": "Neoliberalismo: de 1938 à virada institucional",
+      "reason": "Acompanha a matriz formulada desde o Colóquio Lippmann de 1938 e a Sociedade Mont Pèlerin em 1947 até ganhar força pública após os choques econômicos de 1973.",
+      "question": "Como a crítica ao planejamento econômico saiu dos fóruns acadêmicos para o centro das decisões estatais após 1970?",
+      "destination": { "type": "verbete", "slug": "neoliberalism" },
+      "justification": "Situa a rede doutrinária que disputou a sucessão do keynesianismo.",
+      "contextEntityId": "ideology-neoliberalism",
+      "sourceIds": ["src-martins-hayek", "src-gutenberg-wealth", "src-contraponto-polanyi"]
+    },
+    {
+      "id": "milton-friedman-reformas",
+      "title": "Monetarismo de Milton Friedman e reformas de 1979–1989",
+      "reason": "Examina a ofensiva monetarista dos anos 1970 e sua tradução em políticas de privatização, redução tributária e desregulamentação financeira nos governos britânico de 1979 e norte-americano de 1981.",
+      "question": "De que modo o controle da base monetária e a flexibilização de mercados redefiniram o papel do Estado nos anos seguintes?",
+      "destination": { "type": "verbete", "slug": "milton-friedman" },
+      "justification": "Conecta teoria monetarista e implementação governamental anglo-saxônica.",
+      "contextEntityId": "wiki-topic-milton-friedman",
+      "sourceIds": ["src-martins-hayek", "src-companhiadasletras-hobsbawm"]
+    },
+    {
+      "id": "globalizacao-cadeias",
+      "title": "Globalização pós-1991, OMC e cadeias produtivas",
+      "reason": "Analisa a aceleração comercial e digital após o fim do bloco soviético em 1991, a fundação da OMC em 1995 e a integração fabril asiática consolidada com a China em 2001.",
+      "question": "Como cadeias produtivas transnacionais e fluxos digitais reconfiguraram o trabalho e a soberania fiscal?",
+      "destination": { "type": "verbete", "slug": "globalizacao" },
+      "justification": "Mostra a síntese produtiva, financeira e tecnológica contemporânea.",
+      "contextEntityId": "wiki-topic-globalizacao",
+      "sourceIds": ["src-companhiadasletras-hobsbawm", "src-intrinseca-zuboff"]
+    },
+    {
+      "id": "rede-globalizacao-no-grafo",
+      "title": "Rede de Bretton Woods à globalização no grafo",
+      "reason": "Articula na visualização relacional Bretton Woods, Keynes, Hayek, Friedman, Thatcher, Reagan, União Europeia, capitalismo, globalização e movimento antiglobalização.",
+      "question": "Quais conexões entre doutrinas econômicas, tratados e movimentos críticos ligam 1944 aos impasses dos anos 1990 em diante?",
+      "destination": { "type": "grafo", "nodeId": "wiki-topic-globalizacao" },
+      "justification": "Permite explorar os vínculos históricos consolidados entre teoria econômica e geopolítica global.",
+      "contextEntityId": "wiki-topic-globalizacao",
+      "sourceIds": ["src-contraponto-polanyi", "src-intrinseca-zuboff", "src-ohchr-icescr"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-thatcher-trabalho",
+      "fromStop": "milton-friedman-reformas",
+      "title": "Governo Thatcher e confronto com os sindicatos britânicos",
+      "reason": "Examina a derrota da greve dos mineiros entre 1984 e 1985 como ponto de inflexão das relações trabalhistas e da privatização no Reino Unido.",
+      "question": "Por que o embate sindical britânico simbolizou a passagem do compromisso social do pós-guerra para a agenda neoliberal?",
+      "destination": { "type": "verbete", "slug": "margaret-thatcher" },
+      "justification": "Detalha o conflito social concreto por trás da mudança regulatória.",
+      "convergesAt": "globalizacao-cadeias"
+    },
+    {
+      "id": "ramo-uniao-europeia",
+      "fromStop": "globalizacao-cadeias",
+      "title": "Integração regional e União Europeia de 1993",
+      "reason": "Acompanha a passagem do mercado comum ao Tratado de Maastricht (1992–1993), institucionalizando livre circulação de bens, capitais e moeda única.",
+      "question": "Como blocos supranacionais buscam combinar escala econômica global com regras regulatórias comuns?",
+      "destination": { "type": "verbete", "slug": "uniao-europeia" },
+      "justification": "Ilustra a dimensão regional e monetária da integração contemporânea.",
+      "convergesAt": "rede-globalizacao-no-grafo"
+    },
+    {
+      "id": "ramo-altermundismo",
+      "fromStop": "globalizacao-cadeias",
+      "title": "Crítica transnacional e movimento antiglobalização",
+      "reason": "Analisa os protestos contra OMC, FMI e G8 — de Seattle em 1999 ao Fórum Social Mundial em Porto Alegre em 2001 — em defesa de regulação social e ambiental.",
+      "question": "Quais alternativas políticas e econômicas o altermundismo propôs frente à liberalização financeira irrestrita?",
+      "destination": { "type": "verbete", "slug": "antiglobalizacao" },
+      "justification": "Fecha o percurso expondo as contestações sociais à globalização neoliberal.",
+      "exit": "Saída para o verbete sobre o movimento antiglobalização no acervo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "leitura", "slug": "liberalismo" },
+      "reason": "Confronta o liberalismo clássico e o igualitarismo liberal contemporâneo com a guinada neoliberal."
+    },
+    {
+      "destination": { "type": "leitura", "slug": "social-democracia" },
+      "reason": "Examina a construção do Estado de bem-estar social e os dilemas social-democratas diante da abertura global."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite navegar pelas correntes políticas, econômicas e sociais envolvidas nesses debates."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-treccani-guerra-fredda",
+      "title": "Treccani — Guerra fredda (Enciclopedia)",
+      "url": "https://www.treccani.it/enciclopedia/guerra-fredda/"
+    },
+    {
+      "id": "src-contraponto-polanyi",
+      "title": "Karl Polanyi — A grande transformação (Contraponto Editora, 2021)",
+      "url": "https://www.contrapontoeditora.com.br/produto.php?id=10032"
+    },
+    {
+      "id": "src-gutenberg-wealth",
+      "title": "Adam Smith — A riqueza das nações / The Wealth of Nations (1776, Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/3300"
+    },
+    {
+      "id": "src-ohchr-icescr",
+      "title": "ONU / OHCHR — International Covenant on Economic, Social and Cultural Rights (1966)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-economic-social-and-cultural-rights"
+    },
+    {
+      "id": "src-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy, 2024)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    {
+      "id": "src-martins-hayek",
+      "title": "Friedrich Hayek — O caminho da servidão (Martins Fontes Paulista / LVM, 2010)",
+      "url": "https://www.martinsfontespaulista.com.br/o-caminho-da-servidao-815683/p"
+    },
+    {
+      "id": "src-companhiadasletras-hobsbawm",
+      "title": "Eric Hobsbawm — Era dos Extremos: o breve século XX (Companhia das Letras, 1995)",
+      "url": "https://www.companhiadasletras.com.br/livro/9788571644687/era-dos-extremos"
+    },
+    {
+      "id": "src-intrinseca-zuboff",
+      "title": "Shoshana Zuboff — A era do capitalismo de vigilância (Intrínseca, 2021)",
+      "url": "https://intrinseca.com.br/livro/a-era-do-capitalismo-de-vigilancia/"
+    }
+  ]
+}

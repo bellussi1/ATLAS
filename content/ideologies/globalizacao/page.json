@@ -3,21 +3,21 @@
   "id": "ideology-page-globalizacao",
   "slug": "globalizacao",
   "kind": "conceito",
-  "classificationNote": "Integração econômica, política, tecnológica e cultural em escala mundial e seus debates sobre soberania e desigualdade; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 18 ([conferência de IA]). Integração econômica, financeira, tecnológica e política em escala planetária; sem revisão humana.",
   "title": "Globalização",
-  "kicker": "Versão preliminar",
-  "summary": "Globalização: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Processo histórico e conceito contemporâneo",
+  "summary": "Intensificada no último quartel do século XX sobre bases institucionais lançadas após 1945 em Bretton Woods e acelerada pelo fim da Guerra Fria, pela revolução microeletrônica e pela entrada da China nas cadeias fabris mundiais, a globalização aprofundou a interdependência comercial e financeira ao mesmo tempo em que reabriu disputas sobre soberania, trabalho e desigualdade.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 18 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,21 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Globalização designa o processo de crescente interdependência econômica, tecnológica, cultural e institucional entre Estados, empresas e sociedades para além das fronteiras nacionais, reduzindo custos de transporte e comunicação em tempo real.",
+        "Na história política e econômica, o conceito compreende tanto ondas anteriores de comércio transoceânico e imperialismo no século XIX quanto a arquitetura multilateral pós-1945 e a explosão de cadeias produtivas globais, fluxos financeiros e redes digitais a partir das décadas de 1980 e 1990."
+      ],
+      "question": "Por que a globalização contemporânea combina integração inédita de cadeias e capitais com tensões permanentes sobre soberania nacional?",
+      "bridge": "Definido o conceito, o capítulo seguinte rastreia seus alicerces desde Bretton Woods em 1944 até a década de 1990.",
+      "sourceIds": [
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-capitalismo",
+        "src-wiki-topic-acordos-de-bretton-woods"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,160 +53,496 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Embora rotas comerciais de longa distância tenham conectado continentes entre o século XVI e a Primeira Guerra Mundial (1914), a infraestrutura multilateral da globalização contemporânea nasceu na Conferência de Bretton Woods (1944), que instituiu o Banco Mundial e o Fundo Monetário Internacional, seguida pelo GATT de redução tarifária.",
+        "A desregulação dos fluxos financeiros após 1971, a conteinerização marítima, a microeletrônica, a abertura chinesa a partir de 1978 e a dissolução do bloco soviético em 1991 transformaram mercados segmentados em um espaço produtivo e financeiro altamente integrado."
+      ],
+      "question": "Como as instituições de 1944 e a abertura pós-Guerra Fria remodelaram o comércio e as finanças internacionais?",
+      "bridge": "Examinadas as origens históricas, o capítulo seguinte detalha os mecanismos estruturais da integração global.",
+      "sourceIds": [
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-acordos-de-bretton-woods",
+        "src-wiki-topic-banco-mundial"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "glob-bretton-pos-guerra",
+              "title": "Arquitetura multilateral de Bretton Woods ao fim da Guerra Fria",
+              "kicker": "1944–1991",
+              "summary": "Banco Mundial, FMI, acordos tarifários e redução progressiva dos fretes criaram a moldura da integração econômica até a ruptura do padrão dólar-ouro e a abertura dos mercados pós-1989.",
+              "paragraphs": [
+                "O encerramento da divisão bipolar em 1989–1991 e o avanço dos tratados regionais incorporaram antigas economias planificadas e países asiáticos às cadeias globais de produção."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-acordos-de-bretton-woods",
+                "src-wiki-topic-banco-mundial",
+                "src-wiki-topic-globalizacao"
+              ],
+              "entityIds": [
+                "wiki-topic-acordos-de-bretton-woods",
+                "wiki-topic-banco-mundial",
+                "wiki-topic-globalizacao"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Mecanismos econômicos e blocos regionais",
+      "kicker": "Mecanismos econômicos e blocos regionais",
+      "minutes": 3,
+      "narrative": [
+        "Na esfera produtiva, empresas transnacionais passaram a fragmentar etapas de desenho, fabricação e montagem por diferentes países segundo custos salariais, incentivos fiscais e infraestrutura logística, enquanto mercados financeiros operam de forma contínua entre praças globais.",
+        "Em paralelo, Estados negociaram blocos regionais de integração profunda — com destaque para a União Europeia consolidada pelo Tratado de Maastricht (1992–1993) — e aderiram à Organização Mundial do Comércio (1995), cuja ampliação com o ingresso da China em 2001 alterou a geografia industrial planetária."
+      ],
+      "question": "Por que cadeias globais de valor e blocos regionais redefiniram a relação entre Estado nacional e empresas transnacionais?",
+      "bridge": "Analisados esses mecanismos, o capítulo seguinte organiza conceitos centrais ligados ao debate sobre globalização.",
+      "sourceIds": [
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-china"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "glob-cadeias-blocos-1990",
+              "title": "União Europeia, abertura comercial e deslocamento fabril para a Ásia",
+              "kicker": "1992–2024",
+              "summary": "A integração monetária europeia, a entrada chinesa nas redes exportadoras e a digitalização da economia consolidaram redes globais, seguidas por atritos geopolíticos e restrições recentes.",
+              "paragraphs": [
+                "Crises financeiras (1997, 2008), a pandemia iniciada em 2020 e disputas tecnológicas entre Estados Unidos e China reintroduziram debates sobre segurança de suprimentos e política industrial."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-uniao-europeia",
+                "src-wiki-topic-china",
+                "src-wiki-topic-antiglobalizacao"
+              ],
+              "entityIds": [
+                "wiki-topic-uniao-europeia",
+                "wiki-topic-china",
+                "wiki-topic-estados-unidos"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O debate contemporâneo sobre globalização emprega categorias como cadeias globais de valor, interdependência assimétrica, multilateralismo financeiro (FMI e Banco Mundial), livre mobilidade de capitais, blocos regionais e governança supranacional.",
+        "Abarca igualmente conceitos críticos e reativos: altermundismo e movimento antiglobalização, desindustrialização em economias avançadas, paraísos fiscais e soberania digital."
+      ],
+      "question": "Que categorias explicam as dinâmicas comerciais, financeiras e políticas da economia globalizada?",
+      "bridge": "Delimitados os conceitos, o capítulo seguinte situa os períodos de aceleração e inflexão da globalização.",
+      "sourceIds": [
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-antiglobalizacao",
+        "src-wiki-topic-uniao-europeia"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-globalizacao",
+            "wiki-topic-acordos-de-bretton-woods",
+            "wiki-topic-banco-mundial",
+            "wiki-topic-uniao-europeia",
+            "wiki-topic-antiglobalizacao"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre 1944 e 1991, a economia capitalista internacional reconstruiu regras comerciais sob a liderança norte-americana enquanto metade da Eurásia permanecia em bloco econômico separado até o colapso soviético.",
+        "De 1992 à década de 2020, o ciclo de hiperglobalização — União Europeia, OMC, expansão digital e ascensão industrial chinesa — cedeu espaço progressivo, após 2008 e 2020, à recomposição regional de cadeias, tarifas estratégicas e controles sobre semicondutores e dados."
+      ],
+      "question": "Quais fases demarcam o ciclo de Bretton Woods, a hiperglobalização pós-1991 e a fragmentação geoeconômica recente?",
+      "bridge": "Traçada a cronologia, o capítulo seguinte apresenta economistas e protagonistas políticos ligados a essas transições.",
+      "sourceIds": [
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-acordos-de-bretton-woods",
+        "src-wiki-topic-uniao-europeia"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "glob-bretton-pos-guerra",
+              "start": 1944,
+              "end": 1991
+            },
+            {
+              "itemId": "glob-cadeias-blocos-1990",
+              "start": 1992,
+              "end": 2024
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-acordos-de-bretton-woods",
+            "wiki-topic-banco-mundial",
+            "wiki-topic-uniao-europeia",
+            "wiki-topic-antiglobalizacao"
+          ],
+          "markerIds": ["wiki-topic-acordos-de-bretton-woods", "wiki-topic-uniao-europeia"],
+          "markerNotes": {
+            "wiki-topic-acordos-de-bretton-woods": "Fundação do FMI e do Banco Mundial (1944) como pilares financeiros do pós-guerra.",
+            "wiki-topic-uniao-europeia": "Instituição formal em 1993 pelo Tratado de Maastricht no auge da integração regional."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Intérpretes econômicos e formuladores",
+      "kicker": "Intérpretes econômicos e formuladores",
+      "minutes": 3,
+      "narrative": [
+        "John Maynard Keynes pensou em 1944 a arquitetura de cooperação financeira internacional voltada a evitar desequilíbrios deflacionários entre países superavitários e deficitários, enquanto Milton Friedman defendeu taxas de câmbio flutuantes e abolição de controles de capital.",
+        "Já críticas sociológicas e econômicas contemporâneas apontam como a abertura financeira irrestrita alterou o poder de tributação e regulação dos Estados nacionais diante de corporações globais."
+      ],
+      "question": "Que formulações teóricas orientaram o desenho multilateral e a liberalização financeira global?",
+      "bridge": "Apresentados os intérpretes, o capítulo seguinte compara caminhos políticos da integração.",
+      "sourceIds": [
+        "src-wiki-topic-john-maynard-keynes",
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-neoliberalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda incorporação no grafo de verbetes para Dani Rodrik, Joseph Stiglitz e Immanuel Wallerstein.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-john-maynard-keynes", "wiki-topic-milton-friedman"],
+          "mode": "thinkers",
+          "notes": {
+            "wiki-topic-john-maynard-keynes": "Negociou em Bretton Woods um sistema monetário internacional cooperativo para preservar políticas internas de emprego.",
+            "wiki-topic-milton-friedman": "Defensor do livre comércio e do câmbio flutuante contra o sistema de paridades fixas do pós-guerra."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Integração neoliberal, regionalismo e altermundismo",
+      "kicker": "Integração neoliberal, regionalismo e altermundismo",
+      "minutes": 2,
+      "narrative": [
+        "A globalização concreta desdobra-se em projetos distintos: desde programas multilaterais de redução tarifária e liberalização financeira orientados pelo neoliberalismo até blocos regulatórios regionais como a União Europeia ou acordos Sul-Sul.",
+        "Em oposição às cúpulas da OMC e do FMI surgiu o movimento antiglobalização — ou altermundista — articulando sindicatos, movimentos agrários e ambientais em defesa de outro ordenamento global centrado em direitos sociais e ecológicos."
+      ],
+      "question": "Que projetos competem sobre os rumos institucionais da economia interdependente contemporânea?",
+      "bridge": "Contrastadas essas vertentes, o capítulo seguinte analisa a inserção desigual do Brasil e da América Latina.",
+      "sourceIds": [
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-neoliberalismo",
+        "src-wiki-topic-antiglobalizacao"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda expansão no grafo de nós dedicados à OMC, ao Mercosul e ao Fórum Social Mundial.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Inserção asiática, crise ocidental e o caso brasileiro",
+      "kicker": "Inserção asiática, crise ocidental e o caso brasileiro",
+      "minutes": 3,
+      "narrative": [
+        "Enquanto economias do Leste Asiático — com destaque para a China — combinaram abertura exportadora com forte planejamento estatal para escalar cadeias tecnológicas, partes da África e da América Latina experimentaram especialização em commodities ou perda de peso industrial.",
+        "No Brasil, a abertura comercial da década de 1990 inseriu o país como grande exportador agroindustrial e mineral conectado à demanda asiática, mas ampliou o debate sobre reprimarização produtiva, dependência tecnológica e circulação de fluxos financeiros de curto prazo, além da projeção simbólica do Fórum Social Mundial em Porto Alegre (2001)."
+      ],
+      "question": "Por que países emergentes como China e Brasil colheram resultados industriais tão distintos na globalização pós-1990?",
+      "bridge": "Observada a experiência comparada, o capítulo seguinte sintetiza a controvérsia sobre ganhadores e perdedores da globalização.",
+      "sourceIds": [
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-china",
+        "src-wiki-topic-estados-unidos"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda conexão direta no grafo com verbetes sobre o Mercosul e o comércio exterior brasileiro contemporâneo.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-china",
+            "wiki-topic-estados-unidos",
+            "wiki-topic-uniao-europeia",
+            "country-brazil",
+            "wiki-topic-antiglobalizacao"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Duas questões centram o debate acadêmico contemporâneo: primeiro, se a globalização reduziu a desigualdade global entre países às custas de ampliar desigualdades internas nas economias industrializadas; segundo, se existe um trilema estrutural que impede manter simultaneamente hiperglobalização econômica, soberania estatal plena e democracia de massas (tese de Dani Rodrik).",
+        "A disputa ganhou novo fôlego após a crise de 2008 e os choques geopolíticos recentes, revalorizando políticas industriais nacionais e acordos ambientais vinculantes."
+      ],
+      "question": "É possível conciliar hiperglobalização econômica, soberania nacional e política democrática redistributiva?",
+      "bridge": "Examinada a controvérsia, o próximo capítulo situa a globalização na rede de relações do grafo.",
+      "sourceIds": [
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-antiglobalizacao",
+        "src-wiki-topic-capitalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-glob-convergencia-vs-soberania",
+              "title": "Redução global da pobreza ou erosão da soberania e do trabalho industrial?",
+              "scope": "Controvérsia entre avaliações centradas no crescimento de países emergentes via comércio e análises sobre assimetrias financeiras e perda de proteção laboral.",
+              "defence": {
+                "id": "debate-glob-defesa",
+                "title": "Tese da convergência de renda e difusão tecnológica",
+                "kicker": "Economia internacional aberta",
+                "summary": "Destaca que o comércio integrado e o investimento externo direto tiraram centenas de milhões de pessoas da pobreza absoluta, sobretudo na Ásia Oriental, ao mesmo tempo em que baratearam bens de consumo e ampliaram o acesso a tecnologias.",
+                "paragraphs": [
+                  "Nessa leitura, fechamentos protecionistas elevam custos e retardam o desenvolvimento de economias periféricas."
+                ],
+                "sourceIds": ["src-wiki-topic-globalizacao", "src-wiki-topic-china"],
+                "entityIds": ["wiki-topic-globalizacao", "wiki-topic-china"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-glob-critica",
+                "title": "Tese da corrida ao fundo regulatória e desindustrialização",
+                "kicker": "Movimento antiglobalização e crítica institucional",
+                "summary": "Aponta que a livre mobilidade de capitais pressiona Estados a reduzir tributação corporativa e direitos trabalhistas, concentra renda no setor financeiro e favorece multinacionais e paraísos fiscais.",
+                "paragraphs": [
+                  "Regiões industriais tradicionais dos EUA e da Europa enfrentaram fechamento de fábricas sem políticas equivalentes de reconversão."
+                ],
+                "sourceIds": ["src-wiki-topic-antiglobalizacao", "src-wiki-topic-capitalismo"],
+                "entityIds": ["wiki-topic-antiglobalizacao", "wiki-topic-capitalismo"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-glob-resposta",
+                "title": "Trilema institucional e governança regulatória seletiva",
+                "kicker": "Economia política contemporânea",
+                "summary": "Sínteses atuais observam que os ganhos da integração comercial dependeram de estratégias nacionais de investimento, educação e regulação pública — como no caso asiático — e que a falta de coordenação tributária e ambiental produziu fortes assimetrias políticas.",
+                "paragraphs": [
+                  "Propostas atuais buscam regras mínimas globais de tributação corporativa e padrões climáticos sem retornar ao isolacionismo autárquico."
+                ],
+                "sourceIds": ["src-wiki-topic-acordos-de-bretton-woods", "src-wiki-topic-uniao-europeia"],
+                "entityIds": ["wiki-topic-acordos-de-bretton-woods", "wiki-topic-uniao-europeia"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-glob-limites",
+                "title": "Aguarda inclusão no grafo de entidades específicas para a OMC e o FMI",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não contém verbetes próprios para a Organização Mundial do Comércio e o Fundo Monetário Internacional.",
+                "paragraphs": [
+                  "Novas entradas institucionalizarão as mediações financeiras e comerciais desde 1995."
+                ],
+                "sourceIds": ["src-wiki-topic-globalizacao"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No grafo relacional, a Globalização articula os Acordos de Bretton Woods, o Banco Mundial, o Capitalismo, o Neoliberalismo, a União Europeia, a China, os Estados Unidos e o movimento Antiglobalização.",
+        "Conecta-se às leituras sobre Capitalismo, Liberalismo, Social-democracia, Revolução Industrial e Tecnologia e Poder."
+      ],
+      "question": "Como a Globalização interliga finanças multilaterais, cadeias produtivas e crítica social no grafo?",
+      "bridge": "Mapeadas as conexões, o capítulo seguinte sugere obras fundamentais com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-neoliberalismo",
+        "src-wiki-topic-capitalismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nas conexões financeiras, comerciais e geopolíticas consolidadas nas Ondas 17A e 18A.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-globalizacao"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "As quatro indicações combinam síntese histórica do breve século XX até o limiar da hiperglobalização (Eric Hobsbawm), crítica fundadora à mercantilização globalizada (Karl Polanyi), economia clássica do comércio mundial (Adam Smith) e análise das plataformas digitais contemporâneas (Shoshana Zuboff)."
+      ],
+      "question": "Por quais estudos começar para analisar as raízes e os impasses atuais da economia globalizada?",
+      "bridge": "Indicadas as obras de estudo, o último capítulo consolida as fontes catalogadas.",
+      "sourceIds": ["src-wiki-topic-globalizacao", "src-wiki-topic-capitalismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Era dos Extremos: o breve século XX (1914–1991)",
+              "author": "Eric Hobsbawm",
+              "year": "1994",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "introdutório",
+              "theme": "Do pós-1945 ao mundo globalizado",
+              "why": "Traça a transição da era de ouro regulada do pós-guerra para a economia transnacional das últimas décadas do século XX.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Era dos extremos: o breve século XX (1914-1991)",
+                "publisher": "Companhia das Letras",
+                "translator": "Marcos Santarrita",
+                "year": "1995",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788571644687/era-dos-extremos",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A grande transformação",
+              "author": "Karl Polanyi",
+              "year": "1944",
+              "edition": "Nova York: Farrar & Rinehart, 1944",
+              "level": "intermediário",
+              "theme": "Padrão-ouro e limites dos mercados globais",
+              "why": "Referência indispensável para compreender por que mercados autorregulados globais entram em choque com a proteção social.",
+              "kind": "crítica",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A grande transformação: as origens políticas e econômicas de nossa época",
+                "publisher": "Contraponto Editora",
+                "translator": "Vera Ribeiro",
+                "year": "2021",
+                "sourceUrl": "https://www.contrapontoeditora.com.br/produto.php?id=10032",
+                "sourceLabel": "Contraponto Editora",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A riqueza das nações (livros I e IV)",
+              "author": "Adam Smith",
+              "year": "1776",
+              "edition": "Londres: W. Strahan e T. Cadell, 1776",
+              "level": "intermediário",
+              "theme": "Divisão do trabalho e comércio internacional",
+              "why": "Texto fundador sobre ampliação de mercados, vantagens das trocas e crítica aos monopólios comerciais.",
+              "kind": "primária",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A riqueza das nações (2 vols.)",
+                "publisher": "WMF Martins Fontes",
+                "translator": "Alexandre Amaral Rodrigues e Eunice Ostrensky",
+                "year": "2003",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/a-riqueza-das-nacoes---box-2-volumes-789009/p?idsku=789009",
+                "sourceLabel": "Martins Fontes Paulista",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A Era do Capitalismo de Vigilância",
+              "author": "Shoshana Zuboff",
+              "year": "2019",
+              "edition": "Rio de Janeiro, Intrínseca",
+              "level": "introdutório",
+              "theme": "Redes digitais e corporações globais",
+              "why": "Analisa a fase informacional e algorítmica da globalização liderada por plataformas transnacionais.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A era do capitalismo de vigilância: a luta por um futuro humano na nova fronteira do poder",
+                "publisher": "Intrínseca",
+                "translator": "George Schlesinger",
+                "year": "2021",
+                "sourceUrl": "https://intrinseca.com.br/livro/a-era-do-capitalismo-de-vigilancia/",
+                "sourceLabel": "Editora Intrínseca",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +550,44 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 18 ([conferência de IA]) a partir da coleção de verbetes citados e das relações adicionadas nas Ondas 17A e 18A. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-capitalismo",
+        "src-wiki-topic-acordos-de-bretton-woods",
+        "src-wiki-topic-banco-mundial",
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-china",
+        "src-wiki-topic-antiglobalizacao",
+        "src-wiki-topic-john-maynard-keynes",
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-neoliberalismo",
+        "src-wiki-topic-estados-unidos"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda incorporação de verbetes para OMC e FMI e revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-globalizacao"]
+          "sourceIds": [
+            "src-wiki-topic-globalizacao",
+            "src-wiki-topic-capitalismo",
+            "src-wiki-topic-acordos-de-bretton-woods",
+            "src-wiki-topic-banco-mundial",
+            "src-wiki-topic-uniao-europeia",
+            "src-wiki-topic-china",
+            "src-wiki-topic-antiglobalizacao",
+            "src-wiki-topic-john-maynard-keynes",
+            "src-wiki-topic-milton-friedman",
+            "src-wiki-topic-neoliberalismo",
+            "src-wiki-topic-estados-unidos"
+          ]
         }
       ]
     }

@@ -3,21 +3,21 @@
   "id": "ideology-page-uniao-europeia",
   "slug": "uniao-europeia",
   "kind": "instituicao",
-  "classificationNote": "Bloco supranacional europeu estruturado no pós-Segunda Guerra para integração econômica, jurídica e política; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 19 ([conferência de IA]). Bloco político-econômico supranacional europeu estruturado no pós-Segunda Guerra para integração jurídica, comercial e monetária; sem revisão humana.",
   "title": "União Europeia",
-  "kicker": "Versão preliminar",
-  "summary": "União Europeia: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Integração supranacional e arquitetura europeia",
+  "summary": "Construída gradualmente desde a Declaração Schuman de 1950, os Tratados de Roma de 1957 e o Tratado de Maastricht de 1992–1993, a União Europeia reúne 27 Estados-membros em uma união político-econômica singular que combina mercado interno, instituições supranacionais eleitas e moeda única parcial.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 19 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,21 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A União Europeia é uma associação supranacional e intergovernamental de Estados europeus dotada de personalidade jurídica própria, mercado único, parlamento diretamente eleito e competência legislativa compartilhada ou exclusiva em áreas como comércio exterior, concorrência e política monetária na zona do euro.",
+        "Não sendo nem federação estatal clássica nem mera organização internacional tradicional, articula partilha de soberania por tratados sucessivos com a preservação da autonomia constitucional e fiscal de seus países membros."
+      ],
+      "question": "Por que a União Europeia combina traços supranacionais de união jurídica com mecanismos intergovernamentais típicos de tratados internacionais?",
+      "bridge": "Definida a natureza institucional do bloco, o capítulo seguinte analisa suas raízes na reconstrução europeia pós-1945.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-europa",
+        "src-wiki-topic-parlamento-europeu"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,160 +53,518 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Após a devastação da Segunda Guerra Mundial e o início da Guerra Fria, líderes europeus buscaram vincular a produção de carvão e aço de França e Alemanha Ocidental sob autoridade comum para tornar novos conflitos armados materialmente impossíveis.",
+        "Desse impulso resultaram a criação do Conselho da Europa (1949), o Tratado de Paris instituindo a CECA (1951) entre seis países fundadores — França, Alemanha Ocidental, Itália, Bélgica, Países Baixos e Luxemburgo — e os Tratados de Roma (1957), que lançaram a Comunidade Econômica Europeia."
+      ],
+      "question": "Como a reconciliação franco-alemã e o contexto da Guerra Fria viabilizaram as primeiras comunidades supranacionais nos anos 1950?",
+      "bridge": "Identificadas as origens comunitárias, o capítulo seguinte examina os princípios e liberdades que organizam o bloco.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-segunda-guerra-mundial",
+        "src-wiki-topic-conselho-da-europa",
+        "src-wiki-topic-comunidade-economica-europeia"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "ue-ceca-tratados-roma",
+              "title": "Da CECA ao mercado comum de 1957",
+              "kicker": "1950–1986",
+              "summary": "Entre a Declaração Schuman de 1950, os Tratados de Roma (1957) e o Ato Único Europeu (1986), seis membros iniciais consolidaram uma união aduaneira e prepararam o mercado único sem barreiras internas.",
+              "paragraphs": [
+                "O bloco ampliou-se gradualmente pela Europa Ocidental — incorporando o Reino Unido em 1973 e as novas democracias ibéricas Portugal e Espanha em 1986 — até alcançar a transição institucional dos anos 1990."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-comunidade-economica-europeia",
+                "src-wiki-topic-franca",
+                "src-wiki-topic-alemanha",
+                "src-wiki-topic-italia"
+              ],
+              "entityIds": [
+                "wiki-topic-uniao-europeia",
+                "wiki-topic-comunidade-economica-europeia",
+                "wiki-topic-franca",
+                "wiki-topic-alemanha"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Pilares e arquitetura institucional",
+      "kicker": "Pilares e arquitetura institucional",
+      "minutes": 3,
+      "narrative": [
+        "O Tratado de Maastricht (assinado em 1992 e em vigor em novembro de 1993) instituiu formalmente a União Europeia, a cidadania europeia e o cronograma da moeda única (euro, adotada em formato escritural em 1999 e em circulação física em 2002), assentando a integração nas quatro liberdades de circulação de bens, serviços, capitais e pessoas.",
+        "Seu equilíbrio decisório distribui atribuições entre Comissão Europeia (iniciativa executiva e guarda dos tratados), Parlamento Europeu (eleito por sufrágio direto desde 1979), Conselho da União Europeia, Conselho Europeu de chefes de Estado e governo, Banco Central Europeu e Tribunal de Justiça."
+      ],
+      "question": "Quais instituições dividem o poder executivo, legislativo, monetário e jurisdicional dentro da União Europeia?",
+      "bridge": "Descrita a engrenagem institucional, o capítulo seguinte sintetiza os conceitos fundamentais dessa ordem jurídica.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-parlamento-europeu",
+        "src-wiki-topic-comunidade-economica-europeia"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "ue-maastricht-leste-brexit",
+              "title": "De Maastricht à expansão ao Leste e ao Brexit",
+              "kicker": "1992–2020",
+              "summary": "Com o fim da Guerra Fria, o Tratado de Maastricht e as ampliações de 2004–2013 integraram a maioria dos países do Leste Europeu ex-socialista, processo seguido por crises da dívida soberana (2010–2015) e pela retirada britânica concluída em 2020.",
+              "paragraphs": [
+                "O Tratado de Lisboa (2007, em vigor em 2009) reformou regras de voto, formalizou a Carta dos Direitos Fundamentais e regulamentou o mecanismo de saída de Estados-membros."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-uniao-europeia",
+                "src-wiki-topic-guerra-fria",
+                "src-wiki-topic-leste-europeu",
+                "src-wiki-topic-reino-unido"
+              ],
+              "entityIds": [
+                "wiki-topic-uniao-europeia",
+                "wiki-topic-guerra-fria",
+                "wiki-topic-leste-europeu",
+                "wiki-topic-reino-unido"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O estudo da integração europeia articula conceitos como supranacionalidade, subsidiariedade, mercado único, união aduaneira, eurozona, acervo comunitário (acquis) e alargamento.",
+        "No debate político-constitucional, opõe ainda modelos de federalismo europeu, intergovernamentalismo e euroceticismo."
+      ],
+      "question": "Qual é a diferença entre decisões supranacionais vinculantes e coordenação intergovernamental por unanimidade?",
+      "bridge": "Fixados os conceitos, o capítulo seguinte percorre os grandes períodos da integração desde o pós-guerra.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-europa-ocidental",
+        "src-wiki-topic-globalizacao"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-uniao-europeia",
+            "wiki-topic-comunidade-economica-europeia",
+            "wiki-topic-parlamento-europeu",
+            "wiki-topic-conselho-da-europa",
+            "wiki-topic-europa"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre 1950 e 1986 consolidou-se a fase comunitária: da CECA e da CEE ao primeiro alargamento setentrional (1973), às eleições diretas do Parlamento Europeu (1979) e à adesão mediterrânea de Grécia (1981), Portugal e Espanha (1986).",
+        "Entre 1992 e 2020 sucederam-se o aprofundamento monetário de Maastricht, a grande ampliação ao Leste Europeu (2004–2013), a crise da dívida soberana na eurozona a partir de 2010, a saída britânica (Brexit, 2016–2020) e novos pacotes fiscais conjuntos na pandemia."
+      ],
+      "question": "Quais crises e tratados redefiniram o equilíbrio entre alargamento territorial e aprofundamento institucional da União?",
+      "bridge": "Estabelecida a linha do tempo, o capítulo seguinte focaliza figuras políticas decisivas da integração.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-comunidade-economica-europeia",
+        "src-wiki-topic-reino-unido"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "ue-ceca-tratados-roma",
+              "start": 1950,
+              "end": 1986
+            },
+            {
+              "itemId": "ue-maastricht-leste-brexit",
+              "start": 1992,
+              "end": 2020
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-comunidade-economica-europeia",
+            "wiki-topic-uniao-europeia",
+            "wiki-topic-leste-europeu",
+            "wiki-topic-reino-unido"
+          ],
+          "markerIds": ["wiki-topic-comunidade-economica-europeia", "wiki-topic-reino-unido"],
+          "markerNotes": {
+            "wiki-topic-comunidade-economica-europeia": "Instituída pelos Tratados de Roma de 1957 para criar união aduaneira e mercado comum europeu.",
+            "wiki-topic-reino-unido": "Ingressou em 1973 e tornou-se em 2020 o primeiro país a deixar a União Europeia após o referendo de 2016."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Arquitetos políticos e críticos",
+      "kicker": "Arquitetos políticos e críticos",
+      "minutes": 3,
+      "narrative": [
+        "Ainda no pós-1945, Winston Churchill defendeu em 1946 uma forma de 'Estados Unidos da Europa' no continente enquanto preservava o protagonismo atlântico britânico; nos anos 1950–1960, o presidente francês Charles de Gaulle consolidou a aliança com a Alemanha Ocidental ao mesmo tempo em que resistiu a transferências supranacionais irrestritas ('Europa das Pátrias').",
+        "Na década de 1980, Margaret Thatcher apoiou o mercado único europeu de 1986 mas se opôs no Discurso de Bruges (1988) à centralização política e monetária, antecipando tensões eurocéticas posteriores."
+      ],
+      "question": "Como líderes de países fundadores e do Reino Unido divergiram entre federalismo supranacional e soberania nacional?",
+      "bridge": "Apresentados esses protagonistas, o capítulo seguinte distingue as correntes políticas que disputam o rumo europeu.",
+      "sourceIds": [
+        "src-wiki-topic-winston-churchill",
+        "src-wiki-topic-charles-de-gaulle",
+        "src-wiki-topic-margaret-thatcher"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda inclusão no grafo de verbetes biográficos dedicados a Jean Monnet, Robert Schuman, Altiero Spinelli e Jacques Delors.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-winston-churchill",
+            "wiki-topic-charles-de-gaulle",
+            "wiki-topic-margaret-thatcher"
+          ],
+          "mode": "thinkers",
+          "notes": {
+            "wiki-topic-winston-churchill": "Exortou em Zurique (1946) à reconciliação europeia pós-guerra, mantendo posição britânica diferenciada.",
+            "wiki-topic-charles-de-gaulle": "Selou o Tratado do Eliseu franco-alemão (1963) e defendeu cooperação intergovernamental frente ao federalismo.",
+            "wiki-topic-margaret-thatcher": "Endossou a abertura comercial do Ato Único (1986), mas rejeitou união monetária e social supranacional."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Correntes: federalismo, intergovernamentalismo e euroceticismo",
+      "kicker": "Correntes: federalismo, intergovernamentalismo e euroceticismo",
+      "minutes": 3,
+      "narrative": [
+        "Na teoria e prática da integração disputam espaço o federalismo supranacional (favorável ao reforço do Parlamento, tesouro comum e política externa unificada), o funcionalismo pragmático (integração setorial gradual) e o intergovernamentalismo (preponderância dos Estados nacionais e direito de veto).",
+        "No espectro partidário, forças social-democratas europeias, democratas-cristãs e liberais dividem o consenso pró-integração diante de correntes eurocéticas — tanto de direita soberanista quanto críticas à austeridade na esquerda."
+      ],
+      "question": "Quais projetos institucionais opõem federalistas europeus, intergovernamentalistas e movimentos eurocéticos?",
+      "bridge": "Contrastadas essas visões, o capítulo seguinte aproxima a experiência europeia de outros blocos e da relação com o Brasil.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-partido-socialista-europeu",
+        "src-wiki-topic-social-democracia"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda inclusão no grafo de verbete dedicado à Democracia Cristã europeia e ao Tratado de Maastricht.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Experiências comparadas e relação com o Brasil",
+      "kicker": "Experiências comparadas e relação com o Brasil",
+      "minutes": 3,
+      "narrative": [
+        "Comparada a arranjos puramente comerciais como o NAFTA/Tratado Norte-Americano de Livre Comércio (1994) ou a alianças militares como a OTAN (1949), a União Europeia construiu integração normativa, judicial e monetária sem paralelo contemporâneo, enfrentando todavia fortes assimetrias centro-periferia na eurozona após 2010.",
+        "Para o Brasil e o Mercosul, a experiência europeia serviu simultaneamente de referência institucional desde a década de 1990 e de contraparte nas longas negociações comerciais e ambientais entre os dois blocos, marcadas por debates sobre subsídios agrícolas, padrões regulatórios e política industrial."
+      ],
+      "question": "Em que a integração europeia difere de zonas de livre comércio como o NAFTA e como repercute sobre a inserção do Brasil e do Mercosul?",
+      "bridge": "Confrontadas as experiências, o capítulo seguinte organiza os debates normativos sobre democracia, moeda única e soberania.",
+      "sourceIds": [
+        "src-wiki-topic-tratado-norte-americano-de-livre-comercio",
+        "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte",
+        "src-wiki-topic-globalizacao"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda inclusão no grafo de verbete próprio dedicado ao Mercosul e ao Acordo Mercosul–União Europeia.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-franca",
+            "wiki-topic-alemanha",
+            "wiki-topic-italia",
+            "country-portugal",
+            "wiki-topic-tratado-norte-americano-de-livre-comercio"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Defensores da integração creditam à União Europeia sete décadas sem conflito armado entre seus membros ocidentais, convergência econômica do sul e do leste europeus e capacidade regulatória global em proteção de dados, concorrência e transição ambiental.",
+        "Críticos apontam o chamado déficit democrático de instâncias tecnocráticas não eleitas (Comissão e Banco Central Europeu), as restrições orçamentárias impostas durante a crise da eurozona e a assimetria entre uma moeda única sem união fiscal plena."
+      ],
+      "question": "A União Europeia fortalece direitos e estabilidade continental ou transfere decisões econômicas centrais para longe do controle democrático nacional?",
+      "bridge": "Examinada a controvérsia, o capítulo seguinte visualiza as conexões do bloco no grafo.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-parlamento-europeu",
+        "src-wiki-topic-estado-de-bem-estar-social"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-ue-supranacionalidade-vs-deficit-democratico",
+              "title": "Integração supranacional garantidora de paz ou déficit democrático?",
+              "scope": "Disputa institucional e econômica sobre legitimidade democrática, união monetária e distribuição fiscal entre os Estados-membros da União Europeia.",
+              "defence": {
+                "id": "debate-ue-defesa",
+                "title": "Tese da paz estável, escala econômica e padrão regulatório",
+                "kicker": "Institucionalismo europeu e federalismo moderado",
+                "summary": "Destaca a superação de rivalidades históricas franco-alemãs, a ampliação de liberdades de circulação e fundos de coesão para países como Portugal e do Leste Europeu, além da força de negociação coletiva em um mundo multipolar.",
+                "paragraphs": [
+                  "Sustenta ainda que o Parlamento Europeu ganhou poderes de co-decisão legislativa sucessivamente entre Maastricht (1992) e Lisboa (2007)."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-parlamento-europeu",
+                  "src-wiki-topic-segunda-guerra-mundial"
+                ],
+                "entityIds": [
+                  "wiki-topic-parlamento-europeu",
+                  "wiki-topic-segunda-guerra-mundial"
+                ],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-ue-critica",
+                "title": "Tese da rigidez monetária e do afastamento decisório",
+                "kicker": "Crítica soberanista e crítica social à austeridade",
+                "summary": "Sustenta que regras fiscais rígidas e um Banco Central independente sem orçamento federal comum penalizaram economias periféricas durante crises como a de 2010–2015, erodindo a legitimidade de governos e parlamentos nacionais.",
+                "paragraphs": [
+                  "Correntes soberanistas acrescentam que a primazia do direito comunitário reduz a margem de escolha democrática em fronteiras, indústria e bem-estar."
+                ],
+                "sourceIds": ["src-wiki-topic-reino-unido", "src-wiki-topic-uniao-europeia"],
+                "entityIds": ["wiki-topic-reino-unido", "ideology-neoliberalism"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-ue-resposta",
+                "title": "União incompleta dependente de reformas fiscais e representativas",
+                "kicker": "Consenso analítico pós-crise da eurozona",
+                "summary": "Pesquisadores convergem em que a arquitetura do euro combina coordenação supranacional na moeda com fragmentação fiscal nacional, exigindo maior transparência decisória e instrumentos solidários para evitar polarização entre centro e periferia.",
+                "paragraphs": [
+                  "Programas comuns de endividamento e recuperação lançados em 2020 reabriram o debate sobre capacidade fiscal própria do bloco."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-estado-de-bem-estar-social",
+                  "src-wiki-topic-globalizacao"
+                ],
+                "entityIds": [
+                  "wiki-topic-estado-de-bem-estar-social",
+                  "wiki-topic-globalizacao"
+                ],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-ue-limites",
+                "title": "Aguarda inclusão no grafo de verbete dedicado à Zona do Euro",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não dispõe de entidade específica para o euro e para a crise da dívida soberana europeia de 2010–2015.",
+                "paragraphs": [
+                  "Sua adição aprofundará a análise macroeconômica da integração monetária."
+                ],
+                "sourceIds": ["src-wiki-topic-uniao-europeia"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No grafo relacional, a União Europeia conecta-se a Segunda Guerra Mundial, Guerra Fria, Europa, França, Alemanha, Itália, Reino Unido, Portugal, Parlamento Europeu, Globalização e Estado de bem-estar social.",
+        "Dialoga diretamente com as leituras sobre Globalização, Neoliberalismo, Social-democracia e Segunda Guerra Mundial."
+      ],
+      "question": "Quais vínculos históricos, geográficos e econômicos ligam a União Europeia às tradições e países do grafo?",
+      "bridge": "Mapeadas as conexões no grafo, o capítulo seguinte sugere obras introdutórias e críticas com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-guerra-fria"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nas relações de fundação, alargamento e economia política ampliadas na Onda 19.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-uniao-europeia"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Quatro obras permitem situar a União Europeia em perspectiva histórica e político-econômica: o balanço do século XX europeu em Eric Hobsbawm, a sociologia do mercado e da proteção social em Karl Polanyi, a análise da renovação social-democrata em Anthony Giddens e a história das mutações do liberalismo contemporâneo em Edmund Fawcett."
+      ],
+      "question": "Quais leituras contextualizam a reconstrução europeia pós-1945 e os dilemas da integração contemporânea?",
+      "bridge": "Indicadas as obras de estudo, o último capítulo reúne as fontes catalogadas deste rascunho.",
+      "sourceIds": ["src-wiki-topic-uniao-europeia", "src-wiki-topic-globalizacao"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Era dos Extremos: o breve século XX (1914–1991)",
+              "author": "Eric Hobsbawm",
+              "year": "1994",
+              "edition": "São Paulo, Companhia das Letras",
+              "level": "introdutório",
+              "theme": "Reconstrução europeia, Guerra Fria e Maastricht",
+              "why": "Contextualiza os Trinta Anos Gloriosos da Europa Ocidental, a divisão continental até 1989 e os impasses que precederam a União Europeia.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Era dos extremos: o breve século XX (1914-1991)",
+                "publisher": "Companhia das Letras",
+                "translator": "Marcos Santarrita",
+                "year": "1995",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9788571644687/era-dos-extremos",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A grande transformação",
+              "author": "Karl Polanyi",
+              "year": "1944",
+              "edition": "Nova York: Farrar & Rinehart, 1944",
+              "level": "intermediário",
+              "theme": "Tensão entre integração de mercado e proteção social",
+              "why": "Ajuda a interpretar o conflito recorrente na União Europeia entre regras de mercado único e direitos sociais nacionais.",
+              "kind": "crítica",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A grande transformação: as origens políticas e econômicas de nossa época",
+                "publisher": "Contraponto Editora",
+                "translator": "Vera Ribeiro",
+                "year": "2021",
+                "sourceUrl": "https://www.contrapontoeditora.com.br/produto.php?id=10032",
+                "sourceLabel": "Contraponto Editora",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A Terceira Via",
+              "author": "Anthony Giddens",
+              "year": "1998",
+              "edition": "Londres: Polity Press, 1998",
+              "level": "intermediário",
+              "theme": "Social-democracia e integração europeia nos anos 1990",
+              "why": "Documenta o projeto político de centro-esquerda europeia que buscou compatibilizar globalização, mercado único e reforma do bem-estar.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A Terceira Via: reflexões sobre o impasse político atual e o futuro da social-democracia",
+                "publisher": "Editora Record",
+                "translator": "Maria Luiza X. de A. Borges",
+                "year": "1999",
+                "sourceUrl": "https://pergamumweb.udesc.br/acervo/50107",
+                "sourceLabel": "Catálogo UDESC (Editora Record)",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Liberalism: The Life of an Idea",
+              "author": "Edmund Fawcett",
+              "year": "2014",
+              "edition": "Princeton University Press, 2014",
+              "level": "avançado",
+              "theme": "Ordoliberalismo, democracia e ordem europeia",
+              "why": "Examina como tradições liberais e sociais europeias moldaram instituições jurídicas pós-1945 e enfrentaram o ascenso populista contemporâneo.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Liberalismo: a vida de uma ideia",
+                "publisher": "Edições 70 (Grupo Almedina)",
+                "translator": null,
+                "year": "2022",
+                "sourceUrl": "https://www.martinsfontespaulista.com.br/liberalismo-1000191/p",
+                "sourceLabel": "Martins Fontes Paulista (Edições 70)",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +572,66 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 19 ([conferência de IA]) a partir dos verbetes europeus do acervo e das conexões fundacionais e geopolíticas adicionadas ao grafo. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-uniao-europeia",
+        "src-wiki-topic-europa",
+        "src-wiki-topic-parlamento-europeu",
+        "src-wiki-topic-segunda-guerra-mundial",
+        "src-wiki-topic-conselho-da-europa",
+        "src-wiki-topic-comunidade-economica-europeia",
+        "src-wiki-topic-franca",
+        "src-wiki-topic-alemanha",
+        "src-wiki-topic-italia",
+        "src-wiki-topic-guerra-fria",
+        "src-wiki-topic-leste-europeu",
+        "src-wiki-topic-reino-unido",
+        "src-wiki-topic-europa-ocidental",
+        "src-wiki-topic-globalizacao",
+        "src-wiki-topic-winston-churchill",
+        "src-wiki-topic-charles-de-gaulle",
+        "src-wiki-topic-margaret-thatcher",
+        "src-wiki-topic-partido-socialista-europeu",
+        "src-wiki-topic-social-democracia",
+        "src-wiki-topic-tratado-norte-americano-de-livre-comercio",
+        "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte",
+        "src-wiki-topic-estado-de-bem-estar-social"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda inclusão de fontes primárias dos tratados de Paris, Roma, Maastricht e Lisboa antes de revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-uniao-europeia"]
+          "sourceIds": [
+            "src-wiki-topic-uniao-europeia",
+            "src-wiki-topic-europa",
+            "src-wiki-topic-parlamento-europeu",
+            "src-wiki-topic-segunda-guerra-mundial",
+            "src-wiki-topic-conselho-da-europa",
+            "src-wiki-topic-comunidade-economica-europeia",
+            "src-wiki-topic-franca",
+            "src-wiki-topic-alemanha",
+            "src-wiki-topic-italia",
+            "src-wiki-topic-guerra-fria",
+            "src-wiki-topic-leste-europeu",
+            "src-wiki-topic-reino-unido",
+            "src-wiki-topic-europa-ocidental",
+            "src-wiki-topic-globalizacao",
+            "src-wiki-topic-winston-churchill",
+            "src-wiki-topic-charles-de-gaulle",
+            "src-wiki-topic-margaret-thatcher",
+            "src-wiki-topic-partido-socialista-europeu",
+            "src-wiki-topic-social-democracia",
+            "src-wiki-topic-tratado-norte-americano-de-livre-comercio",
+            "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte",
+            "src-wiki-topic-estado-de-bem-estar-social"
+          ]
         }
       ]
     }

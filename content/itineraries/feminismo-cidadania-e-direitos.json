@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Criado na Onda 13 a partir de verbetes publicados no grafo, Stanford Encyclopedia of Philosophy (Mary Wollstonecraft, Political Feminism e Human Rights) e documentação histórica brasileira (Companhia das Letras / TSE); aguarda revisão humana."
+    "notes": "[conferência de IA] Fontes Wikipédia substituídas em 26/11/2026 por fontes primárias e acadêmicas verificadas (Stanford Encyclopedia of Philosophy, Código Eleitoral de 1932 na Câmara dos Deputados, ONU — Declaração Universal de 1948 e Enciclopedia Treccani); aguarda revisão humana."
   },
   "stops": [
     {
@@ -38,7 +38,11 @@
       },
       "justification": "Acompanha a passagem da exclusão censitária e de gênero para o sufrágio ampliado.",
       "contextEntityId": "wiki-topic-sufragio-universal",
-      "sourceIds": ["src-wiki-sufragio-feminino", "src-sep-feminism-political"]
+      "sourceIds": [
+        "src-codigo-eleitoral-1932",
+        "src-treccani-suffragette",
+        "src-sep-feminism-political"
+      ]
     },
     {
       "id": "feminismo-e-trabalhismo-liberalismo",
@@ -51,7 +55,11 @@
         "anchor": "debates"
       },
       "justification": "Situa a crítica feminista em diálogo direto com as controvérsias do liberalismo.",
-      "sourceIds": ["src-sep-feminism-political", "src-sep-rights-human"]
+      "sourceIds": [
+        "src-sep-feminism-political",
+        "src-sep-feminism-liberal",
+        "src-sep-rights-human"
+      ]
     },
     {
       "id": "cidadania-e-direitos-humanos",
@@ -64,7 +72,7 @@
       },
       "justification": "Articula conquistas civis nacionais ao marco normativo internacional pós-1945.",
       "contextEntityId": "wiki-topic-direitos-humanos",
-      "sourceIds": ["src-sep-rights-human", "src-wiki-sufragio-feminino"]
+      "sourceIds": ["src-un-udhr-1948", "src-sep-rights-human", "src-codigo-eleitoral-1932"]
     },
     {
       "id": "rede-do-feminismo-no-grafo",
@@ -76,7 +84,11 @@
         "nodeId": "wiki-topic-feminismo"
       },
       "justification": "Síntese visual das conexões históricas e conceituais do percurso.",
-      "sourceIds": ["src-sep-feminism-political", "src-wiki-feminismo"]
+      "sourceIds": [
+        "src-sep-feminist-philosophy",
+        "src-sep-feminism-political",
+        "src-treccani-femminismo"
+      ]
     }
   ],
   "branches": [
@@ -132,8 +144,18 @@
     },
     {
       "id": "src-sep-feminism-political",
-      "title": "Noëlle McAfee — Feminist Philosophy / Political Philosophy (Stanford Encyclopedia of Philosophy)",
+      "title": "Noëlle McAfee e Katie B. Howard — Feminist Political Philosophy (Stanford Encyclopedia of Philosophy)",
       "url": "https://plato.stanford.edu/entries/feminism-political/"
+    },
+    {
+      "id": "src-sep-feminist-philosophy",
+      "title": "Noëlle McAfee, Ann Garry e Anita Superson — Feminist Philosophy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/feminist-philosophy/"
+    },
+    {
+      "id": "src-sep-feminism-liberal",
+      "title": "Amy R. Baehr — Liberal Feminism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/feminism-liberal/"
     },
     {
       "id": "src-sep-rights-human",
@@ -141,16 +163,26 @@
       "url": "https://plato.stanford.edu/entries/rights-human/"
     },
     {
-      "id": "src-wiki-sufragio-feminino",
-      "title": "Sufrágio feminino (Wikipédia em português)",
-      "url": "https://pt.wikipedia.org/wiki/Sufr%C3%A1gio_feminino"
+      "id": "src-codigo-eleitoral-1932",
+      "title": "Brasil — Decreto nº 21.076, de 24 de fevereiro de 1932 (Código Eleitoral — Câmara dos Deputados)",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/1930-1939/decreto-21076-24-fevereiro-1932-507583-publicacaooriginal-1-pe.html"
     },
     {
-      "id": "src-wiki-feminismo",
-      "title": "Feminismo (Wikipédia em português)",
-      "url": "https://pt.wikipedia.org/wiki/Feminismo"
+      "id": "src-treccani-suffragette",
+      "title": "Enciclopedia Treccani — Suffragette",
+      "url": "https://www.treccani.it/enciclopedia/suffragette/"
+    },
+    {
+      "id": "src-un-udhr-1948",
+      "title": "United Nations — Universal Declaration of Human Rights (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "src-treccani-femminismo",
+      "title": "Enciclopedia Treccani — Femminismo",
+      "url": "https://www.treccani.it/enciclopedia/femminismo/"
     }
   ],
-  "updatedAt": "2026-11-24",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-26",
+  "version": "1.1.0"
 }

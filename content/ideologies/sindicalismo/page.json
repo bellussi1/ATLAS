@@ -3,21 +3,21 @@
   "id": "ideology-page-sindicalismo",
   "slug": "sindicalismo",
   "kind": "movimento",
-  "classificationNote": "Organização coletiva dos trabalhadores na defesa de direitos laborais e participação política mundial e brasileira; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 19 ([conferência de IA]). Movimento de organização coletiva dos trabalhadores assalariados na defesa de condições laborais, representação sindical e participação política mundial e brasileira; sem revisão humana.",
   "title": "Sindicalismo",
-  "kicker": "Versão preliminar",
-  "summary": "Sindicalismo: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Movimento trabalhista e organização coletiva",
+  "summary": "Nascido nas transformações fabris da Revolução Industrial e projetado em escala internacional a partir da Primeira Internacional (1864), o sindicalismo combina negociação coletiva, greve, proteção legal e disputa política, assumindo no Brasil feição própria entre as greves anarcossindicalistas da Primeira República, a estrutura corporativa da Era Vargas e o novo sindicalismo pós-1978.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 19 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,21 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O sindicalismo designa a organização contínua de trabalhadores por ofício, categoria profissional ou ramo produtivo para equilibrar a assimetria contratual frente a empregadores, negociar salários e jornadas e atuar como sujeito coletivo na esfera pública.",
+        "Historicamente, abrange desde associações voltadas exclusivamente à negociação econômica e à assistência mútua até correntes que vinculam o sindicato à reforma social-democrata do Estado, à tutela trabalhista ou à transformação revolucionária da propriedade."
+      ],
+      "question": "Como associações de trabalhadores passaram de sociedades de socorro mútuo proibidas a instituições centrais das democracias industriais?",
+      "bridge": "Definido o conceito, o capítulo seguinte reconstitui a formação histórica das primeiras ligas operárias e associações internacionais.",
+      "sourceIds": [
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-sindicato",
+        "src-wiki-topic-classe-trabalhadora"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,160 +53,523 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "As primeiras associações operárias modernas surgiram na Grã-Bretanha e na Europa continental entre o final do século XVIII e meados do XIX, inicialmente sob proibição legal como os Combination Acts britânicos (1799–1824) e a Lei Le Chapelier francesa (1791).",
+        "A revogação gradual dessas interdições e a fundação da Associação Internacional dos Trabalhadores em Londres (1864) consolidaram o sindicato como ferramenta de solidariedade transnacional, culminando no reconhecimento multilateral pela Organização Internacional do Trabalho em 1919."
+      ],
+      "question": "Quais barreiras jurídicas e produtivas os primeiros trabalhadores enfrentaram para conquistar o direito de associação?",
+      "bridge": "Identificadas as raízes oitocentistas, o próximo capítulo sintetiza os instrumentos e princípios de atuação sindical.",
+      "sourceIds": [
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-associacao-internacional-dos-trabalhadores",
+        "src-wiki-topic-organizacao-internacional-do-trabalho"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "sindicalismo-primeira-internacional",
+              "title": "Das sociedades mútuas à Primeira Internacional",
+              "kicker": "1824–1919",
+              "summary": "Da legalização britânica de 1824–1871 e da Associação Internacional dos Trabalhadores (1864) à criação da OIT no Tratado de Versalhes (1919), a associação sindical deixou a clandestinidade para tornar-se norma trabalhista internacional.",
+              "paragraphs": [
+                "Na segunda metade do século XIX, o movimento articulou sindicatos de ofício qualificado, sindicatos industriais de massa e a campanha internacional pela jornada de oito horas."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-associacao-internacional-dos-trabalhadores",
+                "src-wiki-topic-organizacao-internacional-do-trabalho",
+                "src-wiki-topic-trabalhador"
+              ],
+              "entityIds": [
+                "wiki-topic-sindicalismo",
+                "wiki-topic-associacao-internacional-dos-trabalhadores",
+                "wiki-topic-organizacao-internacional-do-trabalho"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Pilares e repertórios de ação",
+      "kicker": "Pilares e repertórios de ação",
+      "minutes": 3,
+      "narrative": [
+        "O núcleo operacional do sindicalismo apoia-se em liberdade de associação, autonomia organizativa, contratação coletiva e direito de greve como contrapeso à subordinação individual do contrato de trabalho.",
+        "Diferentes sistemas regulatórios dividem-se quanto ao modelo de representação — pluralismo sindical competitivo, unicidade por categoria ou comissões de fábrica — e quanto à relação entre negociação direta e mediação judicial do trabalho."
+      ],
+      "question": "Que mecanismos sustentam o poder de barganha coletiva e por que o estatuto jurídico da greve e da unicidade varia tanto entre países?",
+      "bridge": "Estabelecidos os pilares práticos, o capítulo seguinte reúne os conceitos estruturantes do léxico trabalhista.",
+      "sourceIds": [
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-greve",
+        "src-wiki-topic-organizacao-internacional-do-trabalho"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "sindicalismo-vargas-novo-sindicalismo",
+              "title": "Enquadramento corporativo e redemocratização sindical no Brasil",
+              "kicker": "1930–1988",
+              "summary": "Da estrutura sindical oficial organizada sob Getúlio Vargas e codificada na CLT (1943) às greves metalúrgicas do ABC e à Constituição de 1988, o Brasil combinou expansão de direitos sociais com disputas pela autonomia sindical.",
+              "paragraphs": [
+                "A Constituição de 1988 suprimiu a intervenção ministerial direta nos sindicatos e ampliou o direito de greve, preservando contudo a unicidade por base territorial e categoria."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-era-vargas",
+                "src-wiki-topic-justica-do-trabalho",
+                "src-wiki-topic-constituicao-brasileira-de-1988"
+              ],
+              "entityIds": [
+                "wiki-topic-era-vargas",
+                "wiki-topic-justica-do-trabalho",
+                "work-consolidacao-das-leis-do-trabalho"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O vocabulário sindical compreende sindicato, classe trabalhadora, greve, convenção coletiva, salário, jornada e justiça trabalhista, articulando conflito econômico e direitos sociais.",
+        "No caso brasileiro, somam-se termos específicos da arquitetura institucional como enquadramento sindical, unicidade por categoria, imposto ou contribuição sindical e dissídio coletivo."
+      ],
+      "question": "Quais conceitos distinguem a ação direta sindical da mediação estatal e da negociação coletiva institucional?",
+      "bridge": "Fixados os conceitos, o próximo capítulo acompanha a trajetória cronológica entre o século XIX e a era pós-industrial.",
+      "sourceIds": [
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-classe-trabalhadora",
+        "src-wiki-topic-greve"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-sindicalismo",
+            "wiki-topic-sindicato",
+            "wiki-topic-classe-trabalhadora",
+            "wiki-topic-greve",
+            "wiki-topic-trabalhador"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre 1864 e 1919, a organização operária passou de associações frequentemente reprimidas a federações nacionais, centrais industriais como a IWW (1905) e o sindicalismo revolucionário da CNT espanhola (1910), alcançando reconhecimento internacional com a OIT em 1919.",
+        "No pós-1945, acordos tripartites fortaleceram o Estado de bem-estar social na Europa e a institucionalidade da CLT no Brasil, enfrentando a partir dos anos 1980 pressões de reestruturação produtiva, desregulamentação neoliberal e precarização contratual."
+      ],
+      "question": "Como ciclos de industrialização, guerra e reestruturação tecnológica alteraram o alcance das organizações sindicais?",
+      "bridge": "Traçada a cronologia, o capítulo seguinte apresenta teóricos e lideranças políticas vinculadas ao movimento.",
+      "sourceIds": [
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-organizacao-internacional-do-trabalho",
+        "src-wiki-topic-justica-do-trabalho"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "sindicalismo-primeira-internacional",
+              "start": 1864,
+              "end": 1919
+            },
+            {
+              "itemId": "sindicalismo-vargas-novo-sindicalismo",
+              "start": 1930,
+              "end": 1988
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-associacao-internacional-dos-trabalhadores",
+            "wiki-topic-greve-geral-de-1917",
+            "wiki-topic-organizacao-internacional-do-trabalho",
+            "wiki-topic-era-vargas"
+          ],
+          "markerIds": [
+            "wiki-topic-associacao-internacional-dos-trabalhadores",
+            "wiki-topic-greve-geral-de-1917"
+          ],
+          "markerNotes": {
+            "wiki-topic-associacao-internacional-dos-trabalhadores": "Congregou delegações operárias europeias em Londres a partir de 1864 na campanha por redução da jornada e solidariedade de greve.",
+            "wiki-topic-greve-geral-de-1917": "Paralisação operária de julho de 1917 em São Paulo que projetou ligas libertárias e pautas trabalhistas na Primeira República."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Pensadores, ativistas e governantes",
+      "kicker": "Pensadores, ativistas e governantes",
+      "minutes": 3,
+      "narrative": [
+        "Os debates fundadores da Primeira Internacional confrontaram o socialismo científico de Karl Marx — que via nos sindicatos escolas de organização econômica insuficientes sem ação política — e as teses federalistas de Pierre-Joseph Proudhon e Mikhail Bakunin em torno da autonomia operária.",
+        "No século XX, governantes como Getúlio Vargas e João Goulart no Brasil redefiniram a incorporação sindical ao Estado, enquanto Margaret Thatcher no Reino Unido simbolizou a ofensiva desregulamentadora dos anos 1980 contra o poder das trade unions."
+      ],
+      "question": "Que leituras teóricas e projetos de Estado disputaram a direção dos sindicatos entre os séculos XIX e XX?",
+      "bridge": "Apresentados esses atores, o capítulo seguinte contrasta as grandes vertentes do sindicalismo mundial.",
+      "sourceIds": [
+        "src-wiki-topic-associacao-internacional-dos-trabalhadores",
+        "src-wiki-topic-mikhail-bakunin",
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-margaret-thatcher"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda inclusão no grafo de verbetes biográficos dedicados a Fernand Pelloutier, E. P. Thompson e Edgard Leuenroth.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "person-karl-marx",
+            "wiki-topic-pierre-joseph-proudhon",
+            "wiki-topic-mikhail-bakunin",
+            "wiki-topic-getulio-vargas",
+            "wiki-topic-margaret-thatcher"
+          ],
+          "mode": "thinkers",
+          "notes": {
+            "person-karl-marx": "Formulou os estatutos provisórios da AIT (1864) e analisou a luta por salário e jornada como terreno de conflito de classes.",
+            "wiki-topic-pierre-joseph-proudhon": "Teórico do mutualismo e do federalismo associativo influente entre artesãos franceses e no sindicalismo libertário.",
+            "wiki-topic-mikhail-bakunin": "Defendeu a autonomia federalista das associações operárias e a greve geral contra a conquista do poder estatal.",
+            "wiki-topic-getulio-vargas": "Consolidou legislação social, Justiça do Trabalho e estrutura sindical tutelada pelo Estado no Brasil.",
+            "wiki-topic-margaret-thatcher": "Conduziu reformas trabalhistas na década de 1980 que restringiram greves secundárias e poder sindical britânico."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Entre o final do século XIX e meados do XX consolidaram-se quatro grandes famílias: o sindicalismo de ofício e negociação contratual, o sindicalismo social-democrata articulado a partidos trabalhistas e ao Estado de bem-estar, o anarcossindicalismo de ação direta e o sindicalismo corporativo tutelado pelo Estado.",
+        "Nos Estados Unidos, a tradição da Industrial Workers of the World (IWW) propôs superar divisões de ofício e qualificação mediante a organização por ramo industrial em um único sindicato inclusivo."
+      ],
+      "question": "Quais divergências organizativas e políticas distinguem sindicalismo reformista, anarcossindicalismo e sindicalismo corporativo?",
+      "bridge": "Contrastadas as vertentes, o capítulo seguinte focaliza experiências históricas marcantes e o percurso brasileiro.",
+      "sourceIds": [
+        "src-wiki-topic-anarcossindicalismo",
+        "src-wiki-topic-social-democracia",
+        "src-wiki-topic-industrial-workers-of-the-world",
+        "src-wiki-topic-trabalhismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda inclusão no grafo de verbete dedicado ao novo sindicalismo brasileiro da década de 1970–1980.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Experiências históricas e caso brasileiro",
+      "kicker": "Experiências históricas e caso brasileiro",
+      "minutes": 3,
+      "narrative": [
+        "Na Espanha de 1910 a 1939, a Confederação Nacional do Trabalho (CNT) transformou o anarcossindicalismo em movimento de massas, enquanto na América do Norte a IWW protagonizou campanhas fabris e rurais no início do século XX.",
+        "No Brasil, o sindicalismo revolucionário da Greve Geral de 1917 em São Paulo antecedeu a criação do Ministério do Trabalho em 1930, a instalação da Justiça do Trabalho em 1941, a Consolidação das Leis do Trabalho em 1943, a mobilização das centrais operárias até o golpe de 1964 e o ciclo de greves a partir de 1978 que desembocou na redemocratização de 1988."
+      ],
+      "question": "Por que o movimento operário brasileiro transitou do anarcossindicalismo da Primeira República à estrutura da CLT e ao novo sindicalismo pós-1978?",
+      "bridge": "Observadas as experiências históricas, o capítulo seguinte examina as controvérsias contemporâneas em torno do sindicalismo.",
+      "sourceIds": [
+        "src-wiki-topic-confederacao-nacional-do-trabalho",
+        "src-wiki-topic-greve-geral-de-1917",
+        "src-wiki-topic-justica-do-trabalho",
+        "src-wiki-topic-joao-goulart"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda expansão no grafo de nós próprios para a Greve Geral de 1917 em detalhe regional e para a reforma trabalhista de 2017.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-confederacao-nacional-do-trabalho",
+            "wiki-topic-industrial-workers-of-the-world",
+            "wiki-topic-greve-geral-de-1917",
+            "wiki-topic-justica-do-trabalho",
+            "work-consolidacao-das-leis-do-trabalho"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Economistas liberais e defensores da flexibilização laboral sustentam que monopólios sindicais e rigidez contratual elevam custos de contratação, alimentam o desemprego estrutural e privilegiam trabalhadores formalizados em detrimento de entrantes e informais.",
+        "Sociólogos do trabalho e estudos comparativos da OIT e OCDE replicam que taxas elevadas de negociação coletiva reduzem a desigualdade salarial, protegem saúde ocupacional e estabilizam a demanda agregada sem impedir ganhos de produtividade."
+      ],
+      "question": "A regulação sindical protege a renda e a cidadania no trabalho ou engessa mercados de emprego?",
+      "bridge": "Analisada a controvérsia, o próximo capítulo mapeia as conexões do sindicalismo no grafo.",
+      "sourceIds": [
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-organizacao-internacional-do-trabalho",
+        "src-wiki-topic-margaret-thatcher"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-sindicalismo-flexibilizacao-vs-negociacao",
+              "title": "Negociação coletiva forte ou flexibilização contratual individual?",
+              "scope": "Controvérsia econômica e trabalhista sobre os efeitos da densidade sindical e dos acordos coletivos em emprego, salários e desigualdade.",
+              "defence": {
+                "id": "debate-sindicalismo-defesa",
+                "title": "Tese da redução da desigualdade e voz coletiva",
+                "kicker": "Economia política do trabalho e OIT",
+                "summary": "Evidências comparadas associam maior cobertura de acordos coletivos a menor dispersão salarial, proteção contra arbitrariedades patronais e transição pactuada diante de mudanças tecnológicas.",
+                "paragraphs": [
+                  "Organismos multilaterais enquadram a liberdade sindical como direito fundamental do trabalho nas convenções 87 e 98 da OIT."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-organizacao-internacional-do-trabalho",
+                  "src-wiki-topic-estado-de-bem-estar-social"
+                ],
+                "entityIds": [
+                  "wiki-topic-organizacao-internacional-do-trabalho",
+                  "wiki-topic-estado-de-bem-estar-social"
+                ],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-sindicalismo-critica",
+                "title": "Tese da rigidez salarial e segmentação insider-outsider",
+                "kicker": "Crítica liberal e ortodoxia de mercado de trabalho",
+                "summary": "Argumenta que sindicatos fortes e unicidade legal protegem trabalhadores estáveis (insiders) às custas de jovens, desempregados e setor informal, além de gerar corporativismo burocrático.",
+                "paragraphs": [
+                  "No Brasil, críticos apontaram igualmente a dependência financeira do imposto sindical compulsório anterior a 2017 como fator de descolamento das bases."
+                ],
+                "sourceIds": ["src-wiki-topic-margaret-thatcher", "src-wiki-topic-sindicalismo"],
+                "entityIds": ["wiki-topic-margaret-thatcher", "wiki-topic-sindicalismo"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-sindicalismo-resposta",
+                "title": "Impacto depende do desenho institucional e da autonomia",
+                "kicker": "Consenso comparativo recente",
+                "summary": "Pesquisas empíricas indicam que negociações coordenadas com autonomia sindical de base evitam inflação salarial descontrolada e protegem trabalhadores vulneráveis, enquanto modelos burocratizados ou fragmentados perdem representatividade.",
+                "paragraphs": [
+                  "O avanço do trabalho por plataformas digitais reabriu o debate sobre novas formas de representação fora da fábrica clássica."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-classe-trabalhadora",
+                  "src-wiki-topic-constituicao-brasileira-de-1988"
+                ],
+                "entityIds": [
+                  "wiki-topic-classe-trabalhadora",
+                  "wiki-topic-constituicao-brasileira-de-1988"
+                ],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-sindicalismo-limites",
+                "title": "Aguarda inclusão no grafo de verbete dedicado ao trabalho em plataformas digitais",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não contém entidade específica sobre trabalho intermitente, terceirização contemporânea e economia de plataformas.",
+                "paragraphs": [
+                  "Sua adição permitirá ligar os debates sindicais clássicos às disputas trabalhistas do século XXI."
+                ],
+                "sourceIds": ["src-wiki-topic-sindicalismo"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No grafo relacional, o Sindicalismo articula-se diretamente a Classe trabalhadora, Associação Internacional dos Trabalhadores, IWW, CNT, Anarcossindicalismo, Social-democracia e Organização Internacional do Trabalho.",
+        "No eixo brasileiro, liga-se ainda à Greve Geral de 1917, à Era Vargas, à Justiça do Trabalho e à Consolidação das Leis do Trabalho."
+      ],
+      "question": "Como o sindicalismo conecta movimentos anarquistas, social-democratas e o trabalhismo brasileiro no grafo?",
+      "bridge": "Mapeadas as conexões no grafo, o capítulo seguinte reúne obras fundamentais com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-anarcossindicalismo",
+        "src-wiki-topic-trabalhismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nas conexões sindicais, libertárias e trabalhistas ampliadas na Onda 19.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-sindicalismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Quatro obras oferecem base introdutória e historiográfica sólida: a análise clássica de Karl Marx sobre salário e conflito de classes, a interpretação de Karl Polanyi sobre a reação social protetora ao mercado autorregulado e dois estudos brasileiros de referência sobre trabalhismo e classe trabalhadora (Angela de Castro Gomes e Jorge Ferreira)."
+      ],
+      "question": "Por quais estudos começar para compreender o sindicalismo internacional e a história do trabalho no Brasil?",
+      "bridge": "Indicadas as obras de estudo, o último capítulo consolida as fontes catalogadas.",
+      "sourceIds": ["src-wiki-topic-sindicalismo", "src-wiki-topic-trabalhismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Trabalho assalariado e capital",
+              "author": "Karl Marx",
+              "year": "1849",
+              "edition": "Neue Rheinische Zeitung, 1849",
+              "level": "introdutório",
+              "theme": "Relação entre salário, capital e organização operária",
+              "why": "Texto clássico de intervenção política que explica os limites econômicos e o alcance da barganha salarial sob o capitalismo industrial.",
+              "kind": "primária",
+              "entityId": "person-karl-marx",
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Trabalho assalariado e capital & Salário, preço e lucro",
+                "publisher": "Expressão Popular",
+                "translator": null,
+                "year": "2006",
+                "sourceUrl": "https://www.travessa.com.br/trabalho-assalariado-e-capital-e-salario-preco-e-lucro/artigo/559d67f1-e5ca-45b8-afd3-d35306bcbb92",
+                "sourceLabel": "Livraria da Travessa (Expressão Popular)",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A grande transformação",
+              "author": "Karl Polanyi",
+              "year": "1944",
+              "edition": "Nova York: Farrar & Rinehart, 1944",
+              "level": "intermediário",
+              "theme": "Autodefesa social e legislação do trabalho",
+              "why": "Situa sindicatos e leis trabalhistas no duplo movimento histórico pelo qual a sociedade limita a mercantilização integral do trabalho.",
+              "kind": "crítica",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A grande transformação: as origens políticas e econômicas de nossa época",
+                "publisher": "Contraponto Editora",
+                "translator": "Vera Ribeiro",
+                "year": "2021",
+                "sourceUrl": "https://www.contrapontoeditora.com.br/produto.php?id=10032",
+                "sourceLabel": "Contraponto Editora",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A invenção do trabalhismo",
+              "author": "Angela de Castro Gomes",
+              "year": "1988",
+              "edition": "Rio de Janeiro: IUPERJ / Relume-Dumará",
+              "level": "intermediário",
+              "theme": "Sindicatos, Estado e identidade trabalhadora no Brasil",
+              "why": "Estudo clássico sobre como os trabalhadores brasileiros dialogaram criticamente com o projeto trabalhista varguista desde os anos 1930.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A invenção do trabalhismo",
+                "publisher": "Editora FGV",
+                "translator": null,
+                "year": "2005",
+                "sourceUrl": "https://editora.fgv.br/produto/a-invencao-do-trabalhismo",
+                "sourceLabel": "Editora FGV",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Trabalhadores do Brasil: o imaginário popular",
+              "author": "Jorge Ferreira",
+              "year": "1997",
+              "edition": "Rio de Janeiro: Editora FGV",
+              "level": "intermediário",
+              "theme": "Cultura operária e cidadania trabalhista",
+              "why": "Analisa cartas, reivindicações e expectativas de trabalhadores urbanos entre as décadas de 1930 e 1960 no Brasil.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Trabalhadores do Brasil: o imaginário popular",
+                "publisher": "Editora FGV",
+                "translator": null,
+                "year": "1997",
+                "sourceUrl": "https://hdl.handle.net/10438/6814",
+                "sourceLabel": "Repositório Digital FGV",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +577,64 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 19 ([conferência de IA]) a partir dos verbetes do acervo e das novas relações trabalhistas e internacionais adicionadas ao grafo. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-sindicato",
+        "src-wiki-topic-classe-trabalhadora",
+        "src-wiki-topic-associacao-internacional-dos-trabalhadores",
+        "src-wiki-topic-organizacao-internacional-do-trabalho",
+        "src-wiki-topic-trabalhador",
+        "src-wiki-topic-greve",
+        "src-wiki-topic-era-vargas",
+        "src-wiki-topic-justica-do-trabalho",
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-greve-geral-de-1917",
+        "src-wiki-topic-mikhail-bakunin",
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-margaret-thatcher",
+        "src-wiki-topic-anarcossindicalismo",
+        "src-wiki-topic-social-democracia",
+        "src-wiki-topic-industrial-workers-of-the-world",
+        "src-wiki-topic-trabalhismo",
+        "src-wiki-topic-confederacao-nacional-do-trabalho",
+        "src-wiki-topic-joao-goulart",
+        "src-wiki-topic-estado-de-bem-estar-social"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda inclusão de fontes primárias integrais da OIT e de estatutos sindicais brasileiros antes de revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-sindicalismo"]
+          "sourceIds": [
+            "src-wiki-topic-sindicalismo",
+            "src-wiki-topic-sindicato",
+            "src-wiki-topic-classe-trabalhadora",
+            "src-wiki-topic-associacao-internacional-dos-trabalhadores",
+            "src-wiki-topic-organizacao-internacional-do-trabalho",
+            "src-wiki-topic-trabalhador",
+            "src-wiki-topic-greve",
+            "src-wiki-topic-era-vargas",
+            "src-wiki-topic-justica-do-trabalho",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-greve-geral-de-1917",
+            "src-wiki-topic-mikhail-bakunin",
+            "src-wiki-topic-getulio-vargas",
+            "src-wiki-topic-margaret-thatcher",
+            "src-wiki-topic-anarcossindicalismo",
+            "src-wiki-topic-social-democracia",
+            "src-wiki-topic-industrial-workers-of-the-world",
+            "src-wiki-topic-trabalhismo",
+            "src-wiki-topic-confederacao-nacional-do-trabalho",
+            "src-wiki-topic-joao-goulart",
+            "src-wiki-topic-estado-de-bem-estar-social"
+          ]
         }
       ]
     }
