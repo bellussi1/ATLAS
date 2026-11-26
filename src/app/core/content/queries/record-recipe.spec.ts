@@ -69,11 +69,14 @@ describe('record-recipe', () => {
     const timeline = recipe.blocks.find((block) => block.kind === 'person-timeline');
     expect(timeline?.kind).toBe('person-timeline');
     if (timeline?.kind === 'person-timeline') {
-      expect(timeline.entries[0]).toMatchObject({
-        category: 'life',
+      const life = timeline.entries.find((entry) => entry.category === 'life');
+      expect(life).toMatchObject({
         yearLabel: '1818–1883',
         title: 'Karl Marx',
       });
+      // Chronological by design: dated context (e.g. Revolução Industrial) may precede the birth year.
+      const years = timeline.entries.map((entry) => entry.sortYear);
+      expect(years).toEqual([...years].sort((a, b) => a - b));
       expect(
         timeline.entries.some(
           (entry) => entry.category === 'work' && entry.title.includes('Manifesto'),
