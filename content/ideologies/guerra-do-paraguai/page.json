@@ -3,21 +3,21 @@
   "id": "ideology-page-guerra-do-paraguai",
   "slug": "guerra-do-paraguai",
   "kind": "acontecimento",
-  "classificationNote": "Maior conflito armado interestatal da América do Sul (1864–1870), com efeitos profundos sobre Paraguai, Brasil, Argentina e Uruguai; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 20 ([conferência de IA]). Maior conflito armado interestatal da América do Sul (1864–1870), travado entre Paraguai e a Tríplice Aliança (Brasil, Argentina e Uruguai), com impacto demográfico e político decisivo no Cone Sul; sem revisão humana.",
   "title": "Guerra do Paraguai",
-  "kicker": "Versão preliminar",
-  "summary": "Guerra do Paraguai: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Conflito da Tríplice Aliança (1864–1870)",
+  "summary": "Travada entre dezembro de 1864 e março de 1870 na Bacia do Prata, a Guerra do Paraguai (ou Guerra da Tríplice Aliança) opôs o Estado paraguaio de Francisco Solano López à coalizão de Império do Brasil, Argentina e Uruguai, provocando colapso demográfico no Paraguai, endividamento e fortalecimento político do Exército no Brasil e desgaste estrutural da monarquia escravista.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 20 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -28,178 +28,506 @@
     {
       "id": "introducao",
       "anchor": "introducao",
-      "title": "O que é?",
-      "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "O que foi?",
+      "kicker": "O que foi?",
+      "minutes": 3,
+      "narrative": [
+        "A Guerra do Paraguai (1864–1870), denominada Guerra da Tríplice Aliança na historiografia platina, foi o maior conflito militar interestatal da história da América do Sul em duração, efetivos mobilizados e mortalidade relativa.",
+        "Envolveu o Paraguai contra a coalizão formalizada em maio de 1865 entre Império do Brasil, República Argentina e Estado Oriental do Uruguai, transformando fronteiras, alianças diplomáticas e instituições militares em todo o Cone Sul."
+      ],
+      "question": "Por que uma disputa regional na Bacia do Prata transformou-se em guerra total de seis anos envolvendo quatro Estados sul-americanos?",
+      "bridge": "Delimitado o conflito, o capítulo seguinte reconstitui suas origens platinas desde os anos 1850 até 1864.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-america-do-sul",
+        "src-wiki-topic-imperio-do-brasil"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
     {
       "id": "origens",
       "anchor": "origens",
-      "title": "Origens e formação",
-      "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Origens e eclosão",
+      "kicker": "Origens e eclosão",
+      "minutes": 3,
+      "narrative": [
+        "As tensões de longo prazo remontam às disputas por livre navegação dos rios Paraná e Paraguai — artéria vital para Mato Grosso e para Assunção —, à definição inconclusa de fronteiras pós-coloniais e à rivalidade entre projetos estatais no Cone Sul após a consolidação paraguaia sob Carlos Antonio López e seu filho Francisco Solano López.",
+        "O estopim imediato ocorreu em 1864: a intervenção militar e diplomática do Império do Brasil na guerra civil uruguaia em apoio ao Partido Colorado levou Assunção a romper relações, apresar o navio brasileiro Marquês de Olinda em novembro de 1864 e invadir Mato Grosso em dezembro, seguido pela travessia armada do território argentino em 1865."
+      ],
+      "question": "Como a crise uruguaia de 1864 e as disputas fluviais precipitaram a formação da Tríplice Aliança em 1865?",
+      "bridge": "Explicada a eclosão do conflito, o próximo capítulo examina suas fases militares e políticas até 1870.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-uruguai",
+        "src-wiki-topic-argentina",
+        "src-wiki-topic-paraguai"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "guerra-paraguai-alianca-1865",
+              "title": "Da crise uruguaia ao Tratado da Tríplice Aliança",
+              "kicker": "1864–1866",
+              "summary": "Entre a intervenção brasileira no Uruguai (1864), a assinatura do Tratado da Tríplice Aliança (1º de maio de 1865) e a batalha naval do Riachuelo, a iniciativa ofensiva passou de Assunção para os exércitos aliados.",
+              "paragraphs": [
+                "O tratado secreto previa a deposição de Solano López, a livre navegação fluvial, o desmantelamento de fortificações paraguaias e reivindicações territoriais de Brasil e Argentina."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-guerra-do-paraguai",
+                "src-wiki-topic-argentina",
+                "src-wiki-topic-uruguai"
+              ],
+              "entityIds": [
+                "wiki-topic-guerra-do-paraguai",
+                "wiki-topic-argentina",
+                "wiki-topic-uruguai",
+                "wiki-topic-paraguai"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Frentes de guerra, logística e recrutamento",
+      "kicker": "Frentes de guerra, logística e recrutamento",
+      "minutes": 3,
+      "narrative": [
+        "A campanha consolidou a guerra moderna de posição e atrito na América do Sul, centrada nas fortificações de Humaitá, em batalhas campais sangrentas como Tuiuti (1866) e Curupaiti (1866), e no assédio prolongado sob comando brasileiro após a substituição de Bartolomé Mitre por Luís Alves de Lima e Silva (Duque de Caxias).",
+        "No Brasil, a mobilização dependeu da Guarda Nacional, dos corpos de Voluntários da Pátria, do recrutamento forçado e da compra ou alforria de homens escravizados para servir no front, alterando profundamente a composição e a consciência corporativa do Exército brasileiro."
+      ],
+      "question": "De que modo o recrutamento militar de 1865–1870 e a guerra de posições transformaram as sociedades brasileira e paraguaia?",
+      "bridge": "Analisada a logística do front, o capítulo seguinte organiza os conceitos centrais associados ao conflito.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-exercito-brasileiro",
+        "src-wiki-topic-escravatura"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "guerra-paraguai-desfecho-1870",
+              "title": "Dezenas de meses de atrito, Dezembrada e Cerro Corá",
+              "kicker": "1867–1870",
+              "summary": "Superado o bloqueio de Humaitá em 1868 e vencida a campanha da Dezembrada, tropas aliadas ocuparam Assunção em janeiro de 1869 até a morte de Solano López em Cerro Corá em 1º de março de 1870.",
+              "paragraphs": [
+                "O conflito terminou com o Paraguai devastado e submetido a dívida de guerra e redefinições de limites, enquanto no Brasil o retorno da oficialidade fortaleceu demandas abolicionistas e corporativas."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-guerra-do-paraguai",
+                "src-wiki-topic-paraguai",
+                "src-wiki-topic-exercito-brasileiro"
+              ],
+              "entityIds": [
+                "wiki-topic-guerra-do-paraguai",
+                "wiki-topic-paraguai",
+                "wiki-topic-exercito-brasileiro"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A análise do conflito mobiliza noções como equilíbrio platino, livre navegação fluvial, Tríplice Aliança, guerra total, Voluntários da Pátria, escravismo e Questão Militar.",
+        "Articula igualmente os debates sobre construção de Estados nacionais na América do Sul e inserção financeira britânica no Atlântico Sul."
+      ],
+      "question": "Quais conceitos ajudam a distinguir causas geopolíticas platinas de interpretações econômicas externas da guerra?",
+      "bridge": "Fixado o léxico, o próximo capítulo traça a cronologia de 1864 a 1870.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-america-do-sul",
+        "src-wiki-topic-escravatura"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-guerra-do-paraguai",
+            "wiki-topic-imperio-do-brasil",
+            "wiki-topic-paraguai",
+            "wiki-topic-argentina",
+            "wiki-topic-uruguai"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
-      "title": "História e épocas",
-      "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Fases do conflito (1864–1870)",
+      "kicker": "Fases do conflito (1864–1870)",
+      "minutes": 3,
+      "narrative": [
+        "Entre 1864 e 1866 sucederam-se a ofensiva paraguaia sobre Mato Grosso, Corrientes e Rio Grande do Sul, a formação da Tríplice Aliança, a retomada de Uruguaiana e a invasão aliada do sul do Paraguai até o impasse de Curupaiti.",
+        "De 1867 a 1870, a reorganização logística sob Caxias, a passagem de Humaitá (1868), a Dezembrada, a ocupação de Assunção (1869) e a Campanha das Cordilheiras culminaram em Cerro Corá, abrindo décadas de reconstrução paraguaia e crise política imperial no Brasil."
+      ],
+      "question": "Como a guerra passou de ofensiva relâmpago paraguaia em 1864–1865 a conflito prolongado de exaustão até 1870?",
+      "bridge": "Estabelecida a sequência de eventos, o capítulo seguinte focaliza lideranças políticas e militares centrais.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-pedro-ii-do-brasil",
+        "src-wiki-topic-exercito-brasileiro"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "guerra-paraguai-alianca-1865",
+              "start": 1864,
+              "end": 1866
+            },
+            {
+              "itemId": "guerra-paraguai-desfecho-1870",
+              "start": 1867,
+              "end": 1870
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-uruguai",
+            "wiki-topic-argentina",
+            "wiki-topic-paraguai",
+            "wiki-topic-imperio-do-brasil"
+          ],
+          "markerIds": ["wiki-topic-uruguai", "wiki-topic-paraguai"],
+          "markerNotes": {
+            "wiki-topic-uruguai": "Intervenção brasileira na guerra civil uruguaia em 1864 que detonou o rompimento diplomático com Assunção.",
+            "wiki-topic-paraguai": "Palco principal das operações entre 1866 e 1870, sofrendo severo colapso demográfico e perdas territoriais."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Governantes e comandantes",
+      "kicker": "Governantes e comandantes",
+      "minutes": 3,
+      "narrative": [
+        "No Brasil, Dom Pedro II insistiu na capitulação incondicional de Solano López — posição mantida mesmo após a retirada argentina parcial e em meio à queda do gabinete liberal de Zacarias em 1868 —, preservando o esforço bélico até 1870.",
+        "Do lado militar, o Exército Brasileiro profissionalizou-se como instituição nacional permanente durante as campanhas platinas, projetando oficiais que nas décadas seguintes se envolveriam na Questão Militar e na queda da monarquia em 1889."
+      ],
+      "question": "Como as decisões de Dom Pedro II e a institucionalização do Exército Brasileiro moldaram tanto a condução quanto os efeitos políticos da guerra?",
+      "bridge": "Apresentados esses atores, o capítulo seguinte contrasta as interpretações historiográficas rivais sobre as causas da guerra.",
+      "sourceIds": [
+        "src-wiki-topic-pedro-ii-do-brasil",
+        "src-wiki-topic-exercito-brasileiro",
+        "src-wiki-topic-guerra-do-paraguai"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda inclusão no grafo de verbetes biográficos dedicados a Francisco Solano López, Duque de Caxias, Bartolomé Mitre e Visconde do Rio Branco.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pedro-ii-do-brasil", "wiki-topic-exercito-brasileiro"],
+          "mode": "thinkers",
+          "notes": {
+            "wiki-topic-pedro-ii-do-brasil": "Recusou negociações sem a saída de Solano López e acompanhou pessoalmente a retomada de Uruguaiana em 1865.",
+            "wiki-topic-exercito-brasileiro": "Consolidou identidade corporativa, prestígio político e demandas próprias no curso e no pós-guerra do conflito."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Escolas interpretativas: tradicional, revisionista e nova historiografia",
+      "kicker": "Escolas interpretativas: tradicional, revisionista e nova historiografia",
+      "minutes": 3,
+      "narrative": [
+        "A historiografia passou por três grandes interpretações: a leitura patriótico-tradicional (século XIX a meados do XX), que atribuía a guerra exclusivamente à agressão expansionista de Solano López; o revisionismo dos anos 1960–1980, que apresentou o Paraguai como modelo industrialista autônomo destruído a mando do imperialismo britânico; e a nova historiografia a partir dos anos 1990.",
+        "Pesquisas documentais recentes em arquivos brasileiros, paraguaios, argentinos, uruguaios e britânicos descartam uma conspiração britânica direta, sublinhando antes a lógica própria das rivalidades de fronteira, navegação fluvial e sobrevivência de regimes no Prata."
+      ],
+      "question": "O que mudou entre a versão oficial oitocentista, o revisionismo anti-imperialista dos anos 1960–1970 e a historiografia documental contemporânea?",
+      "bridge": "Contrastadas essas escolas, o capítulo seguinte avalia as consequências sociais no Cone Sul e no Brasil.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-imperio-britanico",
+        "src-wiki-topic-america-do-sul"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda inclusão no grafo de verbete dedicado especificamente à historiografia comparada platina e ao revisionismo dos anos 1970.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Impactos no Paraguai, no Prata e no Brasil",
+      "kicker": "Impactos no Paraguai, no Prata e no Brasil",
+      "minutes": 3,
+      "narrative": [
+        "No Paraguai, a guerra provocou destruição da infraestrutura, ocupação militar aliada até meados da década de 1870, perda de territórios disputados ao norte e ao sul e colapso demográfico extremo — sobretudo da população masculina adulta — acompanhado por venda de terras públicas no pós-guerra.",
+        "No Brasil, a volta das tropas agravou o endividamento externo com bancos britânicos, evidenciou a incongruência de manter escravizados os familiares dos combatentes e abriu o ciclo do abolicionismo e do movimento republicano que encerraria o Império em 1889."
+      ],
+      "question": "Quais foram os custos demográficos no Paraguai e as consequências políticas internas para o Império do Brasil?",
+      "bridge": "Observados os impactos concretos, o capítulo seguinte organiza as principais controvérsias históricas.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-paraguai",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda inclusão no grafo de verbetes específicos para Questão Militar, Voluntários da Pátria e Tratados de limites pós-1870.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-imperio-do-brasil",
+            "wiki-topic-paraguai",
+            "wiki-topic-argentina",
+            "wiki-topic-uruguai",
+            "wiki-topic-primeira-republica-brasileira"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Duas controvérsias dominam o campo: a responsabilidade pelo desencadeamento do conflito e o papel do Império Britânico (se promotor oculto em defesa do livre-cambismo contra um Paraguai autárquico ou ator secundário voltado à neutralidade comercial e ao retorno dos empréstimos).",
+        "Há também debate demográfico rigoroso sobre a mortalidade total paraguaia entre 1864 e 1870, dado que estimativas antigas muito elevadas passaram a ser revisadas por censos críticos sem contudo negar a magnitude catastrófica das perdas civis e militares por combate, fome e epidemias."
+      ],
+      "question": "A guerra resultou do imperialismo britânico sobre um Paraguai autônomo ou das dinâmicas interestatais próprias da Bacia do Prata?",
+      "bridge": "Examinada a controvérsia, o capítulo seguinte mapeia as ligações do conflito no grafo.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-imperio-britanico",
+        "src-wiki-topic-imperio-do-brasil"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-guerra-paraguai-imperialismo-vs-prata",
+              "title": "Proxy econômico britânico ou conflito geopolítico autônomo do Cone Sul?",
+              "scope": "Disputa historiográfica sobre as causas estruturais da Guerra da Tríplice Aliança e o papel da Grã-Bretanha.",
+              "defence": {
+                "id": "debate-paraguai-geopolitica",
+                "title": "Tese da autonomia platina e construção de Estados nacionais",
+                "kicker": "Nova historiografia documental (pós-1990)",
+                "summary": "Documenta com arquivos diplomáticos britânicos e sul-americanos que Londres não incitou a guerra, protestou contra o tratado secreto de 1865 e atuou apenas segundo cálculos financeiros e comerciais, enquanto a guerra brotou de disputas platinas de fronteira, rios e partidos.",
+                "paragraphs": [
+                  "Destaca também que o modelo paraguaio dos López combinava estatização estratégica com abertura seletiva de exportações, não sendo um enclave socialista isolado."
+                ],
+                "sourceIds": ["src-wiki-topic-guerra-do-paraguai", "src-wiki-topic-argentina"],
+                "entityIds": ["wiki-topic-guerra-do-paraguai", "wiki-topic-argentina"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-paraguai-revisionismo",
+                "title": "Tese revisionista do estrangulamento de um projeto autônomo",
+                "kicker": "Revisionismo histórico latino-americano (anos 1960–1980)",
+                "summary": "Sustenta que o Paraguai desenvolvia manufatura estatal, ferrovias e ausência de dívida externa britânica, ameaçando o domínio financeiro inglês e as oligarquias liberais do Rio e de Buenos Aires interessadas na abertura de mercados.",
+                "paragraphs": [
+                  "Aponta os grandes empréstimos londrinos ao governo brasileiro como evidência do alinhamento estrutural entre Tríplice Aliança e capital britânico."
+                ],
+                "sourceIds": ["src-wiki-topic-imperio-britanico", "src-wiki-topic-paraguai"],
+                "entityIds": ["wiki-topic-imperio-britanico", "wiki-topic-paraguai"],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-paraguai-sintese",
+                "title": "Causalidade regional acoplada a assimetria financeira atlântica",
+                "kicker": "Consenso analítico contemporâneo",
+                "summary": "Historiadores contemporâneos distinguem causa e financiamento: as motivações diretas da guerra foram estritamente regionais (Uruguai, fronteiras e navegação), embora o acesso desigual aos mercados financeiros de Londres tenha sustentado a longa campanha militar aliada.",
+                "paragraphs": [
+                  "O impacto demográfico paraguaio e a desestabilização do escravismo brasileiro permanecem consensuais como grandes efeitos estruturais."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-imperio-do-brasil",
+                  "src-wiki-topic-escravatura"
+                ],
+                "entityIds": ["wiki-topic-imperio-do-brasil", "wiki-topic-escravatura"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-paraguai-limites",
+                "title": "Aguarda inclusão no grafo de fontes primárias do Tratado de 1865",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não conta com o texto diplomático integral do Tratado da Tríplice Aliança nem com os levantamentos censitários paraguaios comparados.",
+                "paragraphs": [
+                  "Sua inclusão refinará o cotejo quantitativo das perdas e cláusulas fronteiriças."
+                ],
+                "sourceIds": ["src-wiki-topic-guerra-do-paraguai"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No grafo relacional, a Guerra do Paraguai articula-se diretamente a Império do Brasil, Dom Pedro II, Paraguai, Argentina, Uruguai, Escravatura, Exército Brasileiro, Império Britânico e Primeira República Brasileira.",
+        "Conecta-se às leituras sobre Império do Brasil, Independência do Brasil e Nacionalismo."
+      ],
+      "question": "Que pontes conectam a Guerra do Paraguai à crise do Império escravista e à formação dos Estados sul-americanos no grafo?",
+      "bridge": "Mapeadas as conexões no grafo, o capítulo seguinte indica obras históricas com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nas relações platinas, abolicionistas e militares ampliadas na Onda 20.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-guerra-do-paraguai"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Três obras permitem situar a Guerra do Paraguai no quadro mais amplo do século XIX: a análise da formação estatal e das forças políticas do Império (José Murilo de Carvalho), o exame da crise do escravismo acelerada no pós-1870 (Emília Viotti da Costa) e a história comparada dos nacionalismos oitocentistas (Eric Hobsbawm)."
+      ],
+      "question": "Por quais estudos começar para compreender o Estado imperial brasileiro, o escravismo e o nacionalismo sul-americano do século XIX?",
+      "bridge": "Indicadas as obras de estudo, o capítulo final consolida as fontes catalogadas.",
+      "sourceIds": ["src-wiki-topic-guerra-do-paraguai", "src-wiki-topic-imperio-do-brasil"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "A construção da ordem",
+              "author": "José Murilo de Carvalho",
+              "year": "1980",
+              "edition": "Rio de Janeiro, Campus, 1980",
+              "level": "introdutório",
+              "theme": "Estado imperial, forças armadas e política",
+              "why": "Explica a arquitetura institucional do Império que sustentou cinco anos de campanha militar e entrou em crise após 1870.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A construção da ordem / Teatro das sombras",
+                "publisher": "Civilização Brasileira (Grupo Editorial Record)",
+                "translator": null,
+                "year": "1980",
+                "sourceUrl": "https://www.record.com.br/produtos/a-construcao-da-ordem-e-teatro-das-sombras/",
+                "sourceLabel": "Grupo Editorial Record / Civilização Brasileira",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Da Senzala à Colônia",
+              "author": "Emília Viotti da Costa",
+              "year": "1966",
+              "edition": "São Paulo, Difel, 1966",
+              "level": "intermediário",
+              "theme": "Impacto social e crise da escravidão",
+              "why": "Contextualiza as transformações econômicas, o recrutamento e o desgaste social do escravismo nas décadas que sucederam a guerra.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Da senzala à colônia",
+                "publisher": "Editora Unesp",
+                "translator": null,
+                "year": "2012",
+                "sourceUrl": "https://editoraunesp.com.br/catalogo/9788539300334,da-senzala-a-colonia-5-edicao",
+                "sourceLabel": "Fundação Editora Unesp",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Nações e Nacionalismo desde 1780",
+              "author": "Eric Hobsbawm",
+              "year": "1990",
+              "edition": "Rio de Janeiro, Paz e Terra",
+              "level": "intermediário",
+              "theme": "Construção estatal e nacionalismos do século XIX",
+              "why": "Fornece balizas comparativas para entender mobilização militar, fronteiras e identidades nacionais na consolidação dos Estados oitocentistas.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Nações e nacionalismo desde 1780: programa, mito e realidade",
+                "publisher": "Paz e Terra (Grupo Editorial Record)",
+                "translator": "Maria Celia Paoli e Anna Maria Quirino",
+                "year": "2012",
+                "sourceUrl": "https://www.record.com.br/products/nacoes-e-nacionalismo-desde-1780",
+                "sourceLabel": "Grupo Editorial Record / Paz e Terra",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +535,44 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 20 ([conferência de IA]) a partir dos verbetes do Cone Sul e das conexões platinas e militares adicionadas ao grafo. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-america-do-sul",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-uruguai",
+        "src-wiki-topic-argentina",
+        "src-wiki-topic-paraguai",
+        "src-wiki-topic-exercito-brasileiro",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-pedro-ii-do-brasil",
+        "src-wiki-topic-imperio-britanico",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda inclusão de obras especializadas sobre a Guerra do Paraguai (Francisco Doratioto) e fontes primárias do Arquivo Nacional antes de revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-guerra-do-paraguai"]
+          "sourceIds": [
+            "src-wiki-topic-guerra-do-paraguai",
+            "src-wiki-topic-america-do-sul",
+            "src-wiki-topic-imperio-do-brasil",
+            "src-wiki-topic-uruguai",
+            "src-wiki-topic-argentina",
+            "src-wiki-topic-paraguai",
+            "src-wiki-topic-exercito-brasileiro",
+            "src-wiki-topic-escravatura",
+            "src-wiki-topic-pedro-ii-do-brasil",
+            "src-wiki-topic-imperio-britanico",
+            "src-wiki-topic-primeira-republica-brasileira"
+          ]
         }
       ]
     }
