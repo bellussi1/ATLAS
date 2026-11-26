@@ -6158,6 +6158,41 @@
       "locator": "Verbete Wikipedia sobre Escola keynesiana",
       "accessedAt": "2026-11-26",
       "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda20-federalismo-primeira-republica",
+      "sourceId": "src-wiki-topic-federalismo",
+      "locator": "Pacto federativo republicano no Brasil",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica e conceitual consolidada na Onda 20 a partir dos verbetes e fontes já catalogados."
+    },
+    {
+      "id": "ev-onda20-federalismo-const-1891",
+      "sourceId": "src-wiki-topic-federalismo",
+      "locator": "Constituição republicana de 1891",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica e conceitual consolidada na Onda 20 a partir dos verbetes e fontes já catalogados."
+    },
+    {
+      "id": "ev-onda20-federalismo-cf88",
+      "sourceId": "src-wiki-topic-federalismo",
+      "locator": "Federalismo cooperativo de 1988",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica e conceitual consolidada na Onda 20 a partir dos verbetes e fontes já catalogados."
+    },
+    {
+      "id": "ev-onda20-federalismo-ue",
+      "sourceId": "src-wiki-topic-federalismo",
+      "locator": "Debate multinível e subsidiariedade europeia",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica e conceitual consolidada na Onda 20 a partir dos verbetes e fontes já catalogados."
+    },
+    {
+      "id": "ev-onda20-federalismo-republicanismo",
+      "sourceId": "src-wiki-topic-federalismo",
+      "locator": "Constitucionalismo republicano e federativo",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica e conceitual consolidada na Onda 20 a partir dos verbetes e fontes já catalogados."
     }
   ],
   "citations": [
@@ -16693,6 +16728,71 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda18a-keynesiana-social-democracia"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda20-federalismo-primeira-republica",
+      "fromEntityId": "wiki-topic-federalismo",
+      "toEntityId": "wiki-topic-primeira-republica-brasileira",
+      "type": "influenced",
+      "label": "estruturou a ampla autonomia fiscal e política dos estados na",
+      "reverseLabel": "materializou no Brasil a descentralização oligárquica inspirada no",
+      "context": "[conferência de IA] O decreto nº 1 de 1889 proclamou a República Federativa e fortaleceu os governadores estaduais na política dos governadores.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda20-federalismo-primeira-republica"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda20-federalismo-const-1891",
+      "fromEntityId": "wiki-topic-federalismo",
+      "toEntityId": "work-constituicao-brasileira-de-1891",
+      "type": "associated_with",
+      "label": "foi positivado pela primeira vez em carta constitucional brasileira pela",
+      "reverseLabel": "converteu as antigas províncias imperiais em estados autônomos sob o",
+      "context": "[conferência de IA] Inspirada no modelo norte-americano, a Constituição de 1891 instituiu os Estados Unidos do Brasil com senado paritário e presidencialismo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda20-federalismo-const-1891"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda20-federalismo-cf88",
+      "fromEntityId": "wiki-topic-federalismo",
+      "toEntityId": "wiki-topic-constituicao-brasileira-de-1988",
+      "type": "associated_with",
+      "label": "renovou-se como federalismo cooperativo em três entes — União, estados e municípios — na",
+      "reverseLabel": "consagrou os municípios como entes federados autônomos e cláusula pétrea do",
+      "context": "[conferência de IA] A Carta de 1988 reequilibrou transferências tributárias e combinou descentralização social com coordenação nacional.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda20-federalismo-cf88"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda20-federalismo-ue",
+      "fromEntityId": "wiki-topic-federalismo",
+      "toEntityId": "wiki-topic-uniao-europeia",
+      "type": "related_to",
+      "label": "inspira correntes de integração supranacional e o princípio de subsidiariedade na",
+      "reverseLabel": "tensiona arranjos intergovernamentais e aspirações constitucionais próximas ao",
+      "context": "[conferência de IA] Teóricos da integração europeia debatem desde o pós-guerra a partilha multinível de competências sob o princípio da subsidiariedade.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda20-federalismo-ue"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda20-federalismo-republicanismo",
+      "fromEntityId": "wiki-topic-federalismo",
+      "toEntityId": "wiki-topic-republicanismo",
+      "type": "associated_with",
+      "label": "articulou-se no pensamento constitucional moderno à divisão territorial do poder do",
+      "reverseLabel": "combinou soberania popular e equilíbrio territorial por meio do",
+      "context": "[conferência de IA] Do debate federalista norte-americano de 1787 ao Manifesto Republicano brasileiro de 1870, federalismo e república caminharam associados.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda20-federalismo-republicanismo"],
       "editorialStatus": "pending"
     }
   ],
