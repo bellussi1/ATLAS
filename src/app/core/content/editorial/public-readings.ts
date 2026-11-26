@@ -118,6 +118,30 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Sufrágio universal, Estado de direito, parlamentarismo, presidencialismo, redemocratização e desafios.',
   },
+  {
+    slug: 'fascismo',
+    title: 'Fascismo',
+    summary:
+      'Fascismo italiano, ultranacionalismo, corporativismo, comparações com o nazismo e o Integralismo Brasileiro.',
+  },
+  {
+    slug: 'guerra-fria',
+    title: 'Guerra Fria',
+    summary:
+      'Ordem bipolar EUA–URSS (1947–1991), dissuasão nuclear, conflitos periféricos, América Latina e dissolução soviética.',
+  },
+  {
+    slug: 'iluminismo',
+    title: 'Iluminismo',
+    summary:
+      'Século das Luzes: razão pública, contratualismo, separação de poderes, tolerância e tensões coloniais.',
+  },
+  {
+    slug: 'escravidao-e-abolicao',
+    title: 'Escravidão e abolição',
+    summary:
+      'Sistema escravista no Brasil, resistência negra, abolicionismo, Lei Áurea (1888) e pós-abolição.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

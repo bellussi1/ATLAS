@@ -37,4 +37,8 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   feminismo: readingSource('feminismo'),
   'constituicao-brasileira-de-1988': readingSource('constituicao-brasileira-de-1988'),
   democracia: readingSource('democracia'),
+  fascismo: readingSource('fascismo'),
+  'guerra-fria': readingSource('guerra-fria'),
+  iluminismo: readingSource('iluminismo'),
+  'escravidao-e-abolicao': readingSource('escravidao-e-abolicao'),
 };

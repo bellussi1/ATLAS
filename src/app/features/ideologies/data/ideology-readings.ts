@@ -643,6 +643,122 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'fascismo',
+    label: 'Fascismo',
+    metaDescription:
+      'O que é fascismo: ultranacionalismo, partido único, violência política, corporativismo e comparações históricas.',
+    palette: 'fascismo',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Onde o fascismo italiano converge com o nazismo e onde deles diverge?',
+        reason: 'Compara corporativismo estatal, racismo biológico e mobilização de massas.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'contraste',
+        question: 'Como o Estado Novo brasileiro se diferenciou do fascismo europeu?',
+        reason: 'Confronta censura e corporativismo sindical com a repressão ao integralismo.',
+      },
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'continuidade',
+        question: 'Como a expansão fascista levou às alianças e frentes da guerra total?',
+        reason: 'Conecta regimes do Eixo, mobilização militar e derrota em 1945.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-fria',
+    label: 'Guerra Fria',
+    metaDescription:
+      'Ordem bipolar EUA–URSS (1947–1991): contenção, dissuasão nuclear, conflitos periféricos, América Latina e dissolução.',
+    palette: 'tissi',
+    connections: [
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o desfecho de 1945 dividiu a Europa e originou os blocos rivais?',
+        reason: 'Liga as conferências aliadas do pós-guerra à ordem bipolar.',
+      },
+      {
+        slug: 'golpe-de-1964',
+        relation: 'aprofundamento',
+        question: 'Como a disputa hemisférica influenciou rupturas democráticas na América Latina?',
+        reason: 'Analisa doutrina de segurança nacional e reação dos Estados Unidos em 1964.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como o alinhamento anticomunista moldou o regime de 1964–1985?',
+        reason: 'Acompanha geopolítica, segurança interna e transição política brasileira.',
+      },
+    ],
+  },
+  {
+    slug: 'iluminismo',
+    label: 'Iluminismo',
+    metaDescription:
+      'Século das Luzes: autonomia da razão, esfera pública, contratualismo, tolerância religiosa e tensões coloniais.',
+    palette: 'liberal',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a crítica iluminista ao absolutismo estruturou o ideário liberal?',
+        reason: 'Conecta direitos individuais, tolerância e governo limitado por leis.',
+      },
+      {
+        slug: 'adam-smith',
+        relation: 'aprofundamento',
+        question: 'Que lugar o Iluminismo escocês ocupa na obra de Adam Smith?',
+        reason: 'Articula filosofia moral, sociabilidade e economia política no século XVIII.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question:
+          'De que modo contratualismo e soberania popular abriram espaço à democracia moderna?',
+        reason: 'Examina cidadania, separação de poderes e limites do universalismo ilustrado.',
+      },
+    ],
+  },
+  {
+    slug: 'escravidao-e-abolicao',
+    label: 'Escravidão e abolição',
+    metaDescription:
+      'Sistema escravista no Brasil (séculos XVI–XIX), resistência negra, leis graduais, Lei Áurea e pós-abolição.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question:
+          'Como o trabalho escravizado se articulou à economia atlântica e ao mercado mundial?',
+        reason: 'Examina tráfico atlântico, plantation exportadora e acumulação de capital.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question:
+          'Por que a abolição formal em 1888 não assegurou cidadania plena à população negra?',
+        reason: 'Contrasta exclusão eleitoral, trabalho rural e disputas por direitos civis.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question:
+          'Como a Constituinte de 1988 tratou igualdade racial, racismo e terras quilombolas?',
+        reason: 'Liga as demandas históricas do movimento negro às garantias constitucionais.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));
