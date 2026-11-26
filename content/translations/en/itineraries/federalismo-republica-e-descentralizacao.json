@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "federalismo-republica-e-descentralizacao",
+  "itineraryId": "itinerary-federalismo-republica-e-descentralizacao",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "d9870e992c6f56ebed82952243e148fd19a78e74bd0cc0279527e152ea47ac64",
+  "preparedBy": "Revisão assistida por IA (atlas-dev)",
+  "preparedAt": "2026-11-26",
+  "text": {
+    "title": "Federalism, republic, and decentralization",
+    "question": "How did the constitutional allocation of powers between central unions and subnational entities shape modern republicanism and Brazil's federative history?",
+    "deck": "From 1787 in the United States to republicanism, administrative decentralization, the 1891 Constitution, and the cooperative federalism of 1988, six stations examine the territorial division of power.",
+    "summary": "This itinerary analyzes the federal principle formulated between 1603 and 1787, its articulation with constitutional republicanism, mechanisms of fiscal and administrative decentralization, the oligarchic pact of the 1891 Constitution, the three-tier federation enshrined in 1988, and links with comparative constitutionalism.",
+    "stops": [
+      {
+        "id": "principio-federativo",
+        "title": "Federalism: constitutional compact and shared sovereignty",
+        "reason": "Examines the distinction among a centralized unitary state, a treaty-based confederation, and a constitutional federation from Althusius in 1603 and the 1787 model.",
+        "question": "Why do constitutional rigidity and territorial bicameralism sustain the coexistence of regional self-rule and national governance?",
+        "justification": "Establishes the core legal and political concepts of the itinerary."
+      },
+      {
+        "id": "republicanismo-moderno",
+        "title": "Republicanism, the rule of law, and the separation of powers",
+        "reason": "Analyzes how Atlantic republicanism combined popular sovereignty, fixed-term elected offices, and checks and balances against hereditary and absolutist rule.",
+        "question": "How did the republican tradition link freedom as non-domination to the institutional and territorial dispersion of power?",
+        "justification": "Connects federal design to critiques of monarchical and executive concentration."
+      },
+      {
+        "id": "descentralizacao-fiscal",
+        "title": "Administrative, fiscal, and political decentralization",
+        "reason": "Distinguishes technical deconcentration delegated by the center from fiscal and legislative autonomy protected by subnational powers.",
+        "question": "When does decentralization bring public policy closer to citizens, and when does it fuel regional fiscal disparities?",
+        "justification": "Highlights the practical dilemmas of coordination and financing across tiers of government."
+      },
+      {
+        "id": "primeira-republica-1891",
+        "title": "The 1891 Constitution and federalism in the First Republic",
+        "reason": "Examines Brazil's transition from imperial unitarism to federation in 1889 and 1891, combining broad state fiscal autonomy with local coronelismo and the politics of governors until 1930.",
+        "question": "Why did the federalism of the 1891 Constitution empower regional oligarchies without universalizing civil and electoral rights?",
+        "justification": "Contextualizes Brazil's first republican federative experience."
+      },
+      {
+        "id": "federalismo-cooperativo-1988",
+        "title": "The 1988 Constitution and three-tier cooperative federalism",
+        "reason": "Traces federative reconstruction after the centralizing cycles of 1937 and 1964, recognizing the Union, states, the Federal District, and municipalities as autonomous entities since 1988.",
+        "question": "How did the 1988 Charter combine municipal and state autonomy with concurrent powers and a national floor of social rights?",
+        "justification": "Shows the prevailing institutional synthesis of the Brazilian federal state."
+      },
+      {
+        "id": "rede-federalismo-grafo",
+        "title": "Network of federalism and constitutionalism in the graph",
+        "reason": "Connects in the graph Federalism, Republicanism, Decentralization, State, Democracy, United States, Germany, European Union, Empire of Brazil, and the 1988 Constitution.",
+        "question": "Which comparative ties link Brazilian federalism to North American, German, and European supranational models?",
+        "justification": "Allows browsing historical and theoretical connections consolidated in the archive."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-estados-unidos-1787",
+        "title": "The 1787 Constitution and the Federalist Papers debate",
+        "reason": "Examines how the Philadelphia Convention of 1787 transformed thirteen confederated former colonies into a federal republic with an equal-representation Senate and a Supreme Court.",
+        "question": "How did the balance between enumerated Union powers and powers reserved to the states address North America's continental scale?",
+        "justification": "Presents the inaugural historical case that served as a reference for Brazil's 1891 framers."
+      },
+      {
+        "id": "ramo-imperio-unitario",
+        "title": "Empire of Brazil (1824–1889): unitary centralization",
+        "reason": "Contrasts republican federalism with the imposed 1824 Constitution and the Moderating Power, which concentrated the appointment of provincial presidents in the Court.",
+        "question": "Why did monarchical unitarism prevail after 1822 over provincial federalist pressures?",
+        "justification": "Highlights the institutional break represented by the federative Republic of 1889."
+      },
+      {
+        "id": "ramo-subsidiariedade-ue",
+        "title": "Post-1992 European Union and the principle of subsidiarity",
+        "reason": "Explores how European integration since the 1992 Maastricht Treaty applies a multilevel logic between community powers and national governments without forming a classic federal state.",
+        "question": "How does European multilevel governance resemble or diverge from traditional national federations?",
+        "justification": "Closes the itinerary by projecting the federal concept onto the contemporary supranational scale.",
+        "exit": "Exit to the entry on the European Union in the archive."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Deepens the theory of the modern state, sovereignty, monopoly of force, and unitary versus federal legal forms."
+      },
+      {
+        "reason": "Examines liberal constitutionalism, checks and balances, individual rights, and limits on central power."
+      },
+      {
+        "reason": "Allows comparing republicanism, federalism, and other catalogued political traditions."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Revisão assistida por IA (atlas-dev)",
+    "reviewedAt": "2026-11-26",
+    "reference": "ATLAS-TR-2026-11-26-EN-ITIN-W21",
+    "note": "Tradução assistida por IA [conferência de IA]: tradução integral do itinerário federalismo-republica-e-descentralizacao sincronizada com sourceDigest; glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}

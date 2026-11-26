@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-federalismo-republica-e-descentralizacao",
+  "slug": "federalismo-republica-e-descentralizacao",
+  "kind": "conceitual",
+  "title": "Federalismo, república e descentralização",
+  "question": "Como a repartição constitucional de competências entre União e entes subnacionais moldou o republicanismo moderno e a história federativa brasileira?",
+  "deck": "De 1787 nos Estados Unidos ao republicanismo, à descentralização administrativa, à Constituição de 1891 e ao federalismo cooperativo de 1988, seis estações examinam a divisão territorial do poder.",
+  "summary": "O trajeto analisa o princípio federativo formulado entre 1603 e 1787, sua articulação com o republicanismo constitucional, os mecanismos de descentralização fiscal e administrativa, o pacto oligárquico da Constituição de 1891, a federação em três entes consagrada em 1988 e as conexões com o constitucionalismo comparado.",
+  "updatedAt": "2026-11-26",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 21 com referências constitucionais, históricas e bibliográficas verificadas no acervo (Planalto Constituições de 1824, 1891 e 1988, FGV CPDOC, Stanford Encyclopedia of Philosophy, Companhia das Letras e Civilização Brasileira); aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "principio-federativo",
+      "title": "Federalismo: pacto constitucional e soberania compartilhada",
+      "reason": "Examina a distinção entre Estado unitário centralizado, confederação por tratado e federação constitucional a partir de Althusius em 1603 e da matriz de 1787.",
+      "question": "Por que a rigidez constitucional e o bicameralismo territorial sustentam a coexistência entre autogoverno regional e governo nacional?",
+      "destination": { "type": "verbete", "slug": "federalismo" },
+      "justification": "Estabelece os conceitos jurídicos e políticos centrais do itinerário.",
+      "contextEntityId": "wiki-topic-federalismo",
+      "sourceIds": ["src-sep-liberalism", "src-planalto-cf88"]
+    },
+    {
+      "id": "republicanismo-moderno",
+      "title": "Republicanismo, império da lei e divisão de poderes",
+      "reason": "Analisa como o republicanismo atlântico associou soberania popular, mandatos eletivos temporários e freios e contrapesos contra o poder hereditário e absolutista.",
+      "question": "De que maneira a tradição republicana vinculou liberdade como não-dominação à dispersão institucional e territorial do poder?",
+      "destination": { "type": "verbete", "slug": "republicanismo" },
+      "justification": "Conecta o desenho federativo à crítica à concentração monárquica e executiva.",
+      "contextEntityId": "wiki-topic-republicanismo",
+      "sourceIds": ["src-sep-liberalism", "src-lote2-04"]
+    },
+    {
+      "id": "descentralizacao-fiscal",
+      "title": "Descentralização administrativa, tributária e política",
+      "reason": "Diferencia desconcentração técnica delegada pelo centro de autonomia tributária e legislativa protegida por competências próprias subnacionais.",
+      "question": "Quando a descentralização aproxima políticas públicas dos cidadãos e quando alimenta disparidades fiscais regionais?",
+      "destination": { "type": "verbete", "slug": "descentralizacao" },
+      "justification": "Ilumina os dilemas práticos de coordenação e financiamento entre esferas de governo.",
+      "contextEntityId": "wiki-topic-descentralizacao",
+      "sourceIds": ["src-cl-coronelismo", "src-planalto-cf88"]
+    },
+    {
+      "id": "primeira-republica-1891",
+      "title": "Constituição de 1891 e federalismo na Primeira República",
+      "reason": "Examina a passagem do unitarismo imperial à federação brasileira em 1889 e 1891, combinando ampla autonomia tributária estadual com coronelismo local e política dos governadores até 1930.",
+      "question": "Por que o federalismo da Constituição de 1891 fortaleceu oligarquias regionais sem universalizar direitos civis e eleitorais?",
+      "destination": { "type": "verbete", "slug": "primeira-republica-brasileira" },
+      "justification": "Contextualiza a primeira experiência federativa republicana do Brasil.",
+      "contextEntityId": "wiki-topic-primeira-republica-brasileira",
+      "sourceIds": ["src-regime2-02", "src-fgv-const-1891", "src-cl-coronelismo"]
+    },
+    {
+      "id": "federalismo-cooperativo-1988",
+      "title": "Constituição de 1988 e federalismo cooperativo em três entes",
+      "reason": "Acompanha a reconstrução federativa após o ciclo centralizador de 1937 e 1964, reconhecendo União, estados, Distrito Federal e municípios como entes autônomos desde 1988.",
+      "question": "Como a Carta de 1988 articulou autonomia municipal e estadual com competências concorrentes e piso nacional de direitos sociais?",
+      "destination": { "type": "verbete", "slug": "constituicao-brasileira-de-1988" },
+      "justification": "Mostra a síntese institucional vigente do Estado federal brasileiro.",
+      "contextEntityId": "wiki-topic-constituicao-brasileira-de-1988",
+      "sourceIds": ["src-planalto-cf88", "src-record-ordem"]
+    },
+    {
+      "id": "rede-federalismo-grafo",
+      "title": "Rede do federalismo e do constitucionalismo no grafo",
+      "reason": "Conecta no grafo Federalismo, Republicanismo, Descentralização, Estado, Democracia, Estados Unidos, Alemanha, União Europeia, Império do Brasil e Constituição de 1988.",
+      "question": "Quais vínculos comparados ligam o federalismo brasileiro às matrizes norte-americana, alemã e supranacional europeia?",
+      "destination": { "type": "grafo", "nodeId": "wiki-topic-federalismo" },
+      "justification": "Permite navegar pelas conexões históricas e teóricas consolidadas no acervo.",
+      "contextEntityId": "wiki-topic-federalismo",
+      "sourceIds": ["src-regime2-02", "src-fgv-const-1891", "src-record-ordem"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-estados-unidos-1787",
+      "fromStop": "principio-federativo",
+      "title": "Constituição de 1787 e o debate de O Federalista",
+      "reason": "Examina como a Convenção de Filadélfia de 1787 transformou treze ex-colônias confederadas em república federativa com Senado paritário e Suprema Corte.",
+      "question": "Como o equilíbrio entre poderes enumerados da União e poderes reservados aos estados resolveu a escala continental norte-americana?",
+      "destination": { "type": "verbete", "slug": "estados-unidos" },
+      "justification": "Apresenta o caso histórico inaugural que serviu de espelho aos constituintes de 1891.",
+      "convergesAt": "descentralizacao-fiscal"
+    },
+    {
+      "id": "ramo-imperio-unitario",
+      "fromStop": "republicanismo-moderno",
+      "title": "Império do Brasil (1824–1889): centralização unitária",
+      "reason": "Contrasta o federalismo republicano com a Constituição outorgada de 1824 e o Poder Moderador, que concentravam na Corte a nomeação dos presidentes de província.",
+      "question": "Por que o unitarismo monárquico prevaleceu após 1822 diante das pressões federalistas provinciais?",
+      "destination": { "type": "verbete", "slug": "imperio-do-brasil" },
+      "justification": "Evidencia a ruptura institucional representada pela República federativa de 1889.",
+      "convergesAt": "primeira-republica-1891"
+    },
+    {
+      "id": "ramo-subsidiariedade-ue",
+      "fromStop": "descentralizacao-fiscal",
+      "title": "União Europeia pós-1992 e o princípio da subsidiariedade",
+      "reason": "Explora como a integração europeia desde o Tratado de Maastricht de 1992 aplica uma lógica multinível entre competências comunitárias e governos nacionais sem constituir Estado federal clássico.",
+      "question": "Em que a governança multinível europeia se aproxima ou se afasta das federações nacionais tradicionais?",
+      "destination": { "type": "verbete", "slug": "uniao-europeia" },
+      "justification": "Fecha o trajeto projetando o conceito federativo na escala supranacional contemporânea.",
+      "exit": "Saída para o verbete sobre União Europeia no acervo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "leitura", "slug": "estado" },
+      "reason": "Aprofunda a teoria do Estado moderno, soberania, monopólio da força e formas jurídicas unitária e federada."
+    },
+    {
+      "destination": { "type": "leitura", "slug": "liberalismo" },
+      "reason": "Examina o constitucionalismo liberal, freios e contrapesos, direitos individuais e limitação do poder central."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite comparar republicanismo, federalismo e outras tradições políticas catalogadas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-regime2-02",
+      "title": "Planalto — Constituição da República dos Estados Unidos do Brasil (24 de fevereiro de 1891)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm"
+    },
+    {
+      "id": "src-planalto-cf88",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "id": "src-lote2-04",
+      "title": "Planalto — Constituição Política do Império do Brazil (25 de março de 1824)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao24.htm"
+    },
+    {
+      "id": "src-fgv-const-1891",
+      "title": "FGV CPDOC — Atlas Histórico do Brasil: Constituição de 1891",
+      "url": "https://atlas.fgv.br/verbetes/constituicao-de-1891"
+    },
+    {
+      "id": "src-cl-coronelismo",
+      "title": "Victor Nunes Leal — Coronelismo, enxada e voto (7ª ed., Companhia das Letras, 2012)",
+      "url": "https://www.companhiadasletras.com.br/9788535921304-coronelismo-enxada-e-voto/p"
+    },
+    {
+      "id": "src-sep-liberalism",
+      "title": "Stanford Encyclopedia of Philosophy — Liberalism",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+      "id": "src-record-ordem",
+      "title": "José Murilo de Carvalho — A construção da ordem / Teatro das sombras (Civilização Brasileira)",
+      "url": "https://www.record.com.br/produtos/a-construcao-da-ordem-e-teatro-das-sombras/"
+    }
+  ]
+}
