@@ -94,6 +94,30 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Regime de 1964–1985: Atos Institucionais, censura, repressão, economia, resistência e transição.',
   },
+  {
+    slug: 'capitalismo',
+    title: 'Capitalismo',
+    summary:
+      'Propriedade privada, trabalho assalariado, mercados, crises cíclicas, variedades históricas e debates.',
+  },
+  {
+    slug: 'feminismo',
+    title: 'Feminismo',
+    summary:
+      'Sufrágio, direitos civis e reprodutivos, divisão sexual do trabalho, ondas históricas e caso brasileiro.',
+  },
+  {
+    slug: 'constituicao-brasileira-de-1988',
+    title: 'Constituição Brasileira de 1988',
+    summary:
+      'Assembleia Constituinte, direitos fundamentais, SUS, federalismo cooperativo e impasses contemporâneos.',
+  },
+  {
+    slug: 'democracia',
+    title: 'Democracia',
+    summary:
+      'Sufrágio universal, Estado de direito, parlamentarismo, presidencialismo, redemocratização e desafios.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

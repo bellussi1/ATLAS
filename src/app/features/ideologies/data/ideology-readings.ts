@@ -528,6 +528,121 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'capitalismo',
+    label: 'Capitalismo',
+    metaDescription:
+      'O que é capitalismo: propriedade privada, acumulação, trabalho assalariado, crises cíclicas, modelos institucionais e debates.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o ideário liberal justifica propriedade privada, concorrência e mercados?',
+        reason: 'Examina as bases jurídicas e econômicas da economia de mercado.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Por que a crítica marxista vê exploração e crise na acumulação de capital?',
+        reason: 'Confronta mais-valia, divisão de classes e limites estruturais do capital.',
+      },
+      {
+        slug: 'adam-smith',
+        relation: 'aprofundamento',
+        question: 'Que papel Adam Smith atribui à divisão do trabalho e ao Estado na riqueza?',
+        reason: 'Retoma o texto fundador da economia política clássica sobre mercado e comércio.',
+      },
+    ],
+  },
+  {
+    slug: 'feminismo',
+    label: 'Feminismo',
+    metaDescription:
+      'O que é feminismo: cidadania, sufrágio, autonomia corporal, trabalho reprodutivo, vertentes e lutas brasileiras.',
+    palette: 'feminismo',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como autoras feministas tensionaram o universalismo liberal desde 1791?',
+        reason: 'Retoma Wollstonecraft, Mill e a ampliação da igualdade civil e política.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'divergencia',
+        question: 'Qual a relação entre trabalho reprodutivo doméstico e exploração capitalista?',
+        reason: 'Analisa o diálogo e os atritos entre feminismo socialista e crítica de classe.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question: 'O que o movimento de mulheres conquistou na Constituinte de 1987–1988?',
+        reason: 'Liga a Carta das Mulheres aos direitos civis e sociais inscritos em 1988.',
+      },
+    ],
+  },
+  {
+    slug: 'constituicao-brasileira-de-1988',
+    label: 'Constituição Brasileira de 1988',
+    metaDescription:
+      'Constituição de 1988: Assembleia Constituinte, direitos fundamentais, cláusulas pétreas, SUS, federalismo e debates.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        lead: true,
+        question: 'Como a Constituição Cidadã rompeu com os Atos Institucionais de 1964–1985?',
+        reason:
+          'Contrasta o ordenamento autoritário anterior com as garantias fundamentais de 1988.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'Como cláusulas pétreas e sufrágio universal sustentam o ciclo democrático?',
+        reason: 'Aproxima a arquitetura constitucional de 1988 da teoria democrática comparada.',
+      },
+      {
+        slug: 'estado',
+        relation: 'continuidade',
+        question: 'Como a Carta redesenhou o federalismo, os três Poderes e a seguridade social?',
+        reason: 'Examina a organização jurídica e administrativa do Estado brasileiro vigente.',
+      },
+    ],
+  },
+  {
+    slug: 'democracia',
+    label: 'Democracia',
+    metaDescription:
+      'O que é democracia: sufrágio universal, Estado de direito, parlamentarismo, presidencialismo, poliarquia e erosão institucional.',
+    palette: 'liberal',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como constituições e separação de poderes limitam o poder estatal?',
+        reason: 'Conecta legitimidade eleitoral à arquitetura jurídica do Estado moderno.',
+      },
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        question:
+          'Onde a democracia representativa converge e tensiona com o liberalismo político?',
+        reason: 'Examina direitos de minorias, imprensa livre e regra majoritária.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'aprofundamento',
+        question:
+          'Como a Constituição de 1988 institucionalizou o mais longo ciclo democrático brasileiro?',
+        reason: 'Observa regras eleitorais, participação social e desafios pós-redemocratização.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));
