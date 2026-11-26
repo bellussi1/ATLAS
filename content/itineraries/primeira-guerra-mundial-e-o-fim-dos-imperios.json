@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-primeira-guerra-mundial-e-o-fim-dos-imperios",
+  "slug": "primeira-guerra-mundial-e-o-fim-dos-imperios",
+  "kind": "historico",
+  "title": "Primeira Guerra Mundial e o fim dos impérios",
+  "question": "Como o conflito industrial de 1914 a 1918 derrubou quatro impérios dinásticos, redesenhou fronteiras na Europa e no Oriente Médio e instaurou a ordem frágil de Versalhes?",
+  "deck": "Das alianças imperiais de 1914 às trincheiras da guerra total, ao colapso dos impérios Russo, Alemão, Austro-Húngaro e Otomano e ao Tratado de Versalhes, seis estações reconstroem a ruptura do século XX.",
+  "summary": "O trajeto examina as rivalidades imperialistas que desencadearam a Primeira Guerra Mundial em 1914, o confronto entre Potências Centrais e Tríplice Entente, o desmoronamento simultâneo de impérios multiétnicos entre 1917 e 1918, a Conferência de Paz de Paris e os limites institucionais da Liga das Nações.",
+  "updatedAt": "2026-11-25",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 4 (#141/#134) com 11 fontes diplomáticas, arquivísticas e enciclopédicas verificadas com HTTP 200 (USHMM, Treccani, The Avalon Project/Yale, U.S. National Archives e Office of the Historian/Dept. de Estado dos EUA); aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "escalada-imperial-1914",
+      "title": "Rivalidades imperiais, crise de 1914 e guerra de trincheiras",
+      "reason": "Examina a corrida armamentista europeia, o sistema de alianças rígidas, o atentado de Sarajevo em junho de 1914 e a conversão rápida do conflito em guerra industrial de desgaste nas trincheiras.",
+      "question": "Como pactos militares defensivos e crises balcânicas escalaram para uma conflagração continental em 1914?",
+      "destination": { "type": "verbete", "slug": "primeira-guerra-mundial" },
+      "justification": "Estabelece a dinâmica militar e tecnológica que rompeu o equilíbrio europeu do século XIX.",
+      "contextEntityId": "wiki-topic-primeira-guerra-mundial",
+      "sourceIds": ["src-ushmm-wwi", "src-treccani-wwi"]
+    },
+    {
+      "id": "potencias-centrais-e-entente",
+      "title": "Potências Centrais, Tríplice Entente e guerra global",
+      "reason": "Contrasta a coalizão de Alemanha, Áustria-Hungria e Império Otomano com os Aliados da Entente, analisando frentes coloniais, bloqueio naval e a entrada decisiva dos Estados Unidos em 1917.",
+      "question": "De que modo a mobilização de impérios coloniais e a intervenção norte-americana em 1917 alteraram a correlação de forças?",
+      "destination": { "type": "verbete", "slug": "potencias-centrais" },
+      "justification": "Mostra a dimensão mundial dos dois blocos beligerantes e o peso dos recursos industriais no desfecho.",
+      "contextEntityId": "wiki-topic-potencias-centrais",
+      "sourceIds": ["src-treccani-wwi", "src-state-wwi"]
+    },
+    {
+      "id": "colapso-imperio-russo-1917",
+      "title": "Colapso do Império Russo e ruptura revolucionária de 1917",
+      "reason": "Analisa como derrotas no front oriental, escassez de abastecimento e greves em massa derrubaram a autocracia dos Romanov em 1917, levando o governo bolchevique a assinar a paz separada em 1918.",
+      "question": "Por que o esforço prolongado de guerra precipitou a queda do czarismo antes do armistício ocidental?",
+      "destination": { "type": "verbete", "slug": "imperio-russo" },
+      "justification": "Registra o primeiro grande colapso imperial provocado diretamente pela crise militar e social da guerra.",
+      "contextEntityId": "wiki-topic-imperio-russo",
+      "sourceIds": ["src-ushmm-wwi", "src-state-wwi"]
+    },
+    {
+      "id": "queda-imperio-alemao-e-weimar",
+      "title": "Derrocada do Império Alemão, armistício e Quatorze Pontos",
+      "reason": "Acompanha os motins navais e a revolução alemã de novembro de 1918, a abdicação de Guilherme II, o armistício e a recepção controversa dos Quatorze Pontos propostos por Woodrow Wilson.",
+      "question": "Em que condições a derrota militar de 1918 encerrou a monarquia dos Hohenzollern e inaugurou a república alemã?",
+      "destination": { "type": "verbete", "slug": "imperio-alemao" },
+      "justification": "Examina a transição abrupta do Estado imperial militarizado para uma democracia contestada.",
+      "contextEntityId": "wiki-topic-imperio-alemao",
+      "sourceIds": ["src-ushmm-aftermath", "src-nara-14-points"]
+    },
+    {
+      "id": "partilha-imperio-otomano-e-versalhes",
+      "title": "Dissolução otomana e Tratado de Versalhes",
+      "reason": "Examina o desmembramento dos impérios Otomano e Austro-Húngaro, a Conferência de Paz de Paris, as cláusulas territoriais e de reparações de Versalhes em 1919 e o sistema de mandatos no Oriente Médio.",
+      "question": "Como os tratados de 1919 redefiniram fronteiras nacionais e alimentaram tensões duradouras na Europa e no Oriente Médio?",
+      "destination": { "type": "verbete", "slug": "imperio-otomano" },
+      "justification": "Relaciona o fim dos impérios multiétnicos ao novo mapa geopolítico imposto pelas potências vencedoras.",
+      "contextEntityId": "wiki-topic-imperio-otomano",
+      "sourceIds": [
+        "src-treccani-ottomano",
+        "src-avalon-versailles",
+        "src-ushmm-treaties",
+        "src-state-paris-peace"
+      ]
+    },
+    {
+      "id": "nova-ordem-e-grafo-pos-1918",
+      "title": "Liga das Nações e rede pós-1918 no grafo",
+      "reason": "Articula no grafo o Pacto da Liga das Nações de 1919 e 1920, o surgimento de novos Estados nacionais, as revoluções operárias e os impasses econômicos que prepararam as crises das décadas de 1920 e 1930.",
+      "question": "Quais conexões entre impérios dissolvidos, tratados de paz e novas instituições explicam a fragilidade do entreguerras?",
+      "destination": { "type": "grafo", "nodeId": "wiki-topic-primeira-guerra-mundial" },
+      "justification": "Reúne no grafo os nós estatais, militares e diplomáticos da transição de 1914 a 1920.",
+      "contextEntityId": "wiki-topic-primeira-guerra-mundial",
+      "sourceIds": ["src-avalon-league", "src-state-league", "src-ushmm-treaties"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-aliados-entente",
+      "fromStop": "potencias-centrais-e-entente",
+      "title": "A coalizão dos Aliados e a coordenação interaliada",
+      "reason": "Examina como França, Reino Unido, Rússia, Itália e Estados Unidos articularam comando econômico, suprimentos navais e frentes estratégicas até a ofensiva final de 1918.",
+      "question": "Quais fatores econômicos e diplomáticos mantiveram coesa a coalizão aliada após a saída russa em 1917?",
+      "destination": { "type": "verbete", "slug": "aliados-da-primeira-guerra-mundial" },
+      "justification": "Detalha a composição e os interesses divergentes dentro do campo vencedor.",
+      "convergesAt": "colapso-imperio-russo-1917"
+    },
+    {
+      "id": "ramo-outubro-1917",
+      "fromStop": "colapso-imperio-russo-1917",
+      "title": "Revolução de Outubro e impacto europeu dos sovietes",
+      "reason": "Acompanha a tomada do poder pelos bolcheviques em outubro de 1917, a publicação dos tratados secretos aliados e a onda de conselhos operários na Europa Central entre 1918 e 1919.",
+      "question": "Como a revolução russa repercutiu nas mobilizações operárias e no fim da guerra na Alemanha?",
+      "destination": { "type": "verbete", "slug": "revolucao-de-outubro" },
+      "justification": "Conecta o colapso militar oriental às convulsões políticas que derrubaram os impérios centrais.",
+      "convergesAt": "queda-imperio-alemao-e-weimar"
+    },
+    {
+      "id": "ramo-republica-de-weimar",
+      "fromStop": "queda-imperio-alemao-e-weimar",
+      "title": "A República de Weimar e o peso de Versalhes",
+      "reason": "Examina os impasses constitucionais, econômicos e simbólicos herdados pela jovem república alemã diante da derrota militar e das reparações de guerra.",
+      "question": "De que maneira as consequências de 1918 condicionaram a instabilidade institucional da República de Weimar?",
+      "destination": { "type": "verbete", "slug": "republica-de-weimar" },
+      "justification": "Liga o desfecho da Primeira Guerra Mundial à crise democrática alemã do entreguerras.",
+      "exit": "Saída para o verbete sobre a República de Weimar e a instabilidade política do entreguerras."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "leitura", "slug": "revolucao" },
+      "reason": "Compara os processos revolucionários desencadeados pelo esgotamento bélico entre 1917 e 1919."
+    },
+    {
+      "destination": { "type": "leitura", "slug": "segunda-guerra-mundial" },
+      "reason": "Analisa como as tensões não resolvidas da ordem de Versalhes desembocaram em novo conflito mundial em 1939."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Permite consultar em sequência cronológica os tratados, armistícios e rupturas políticas de 1914 a 1920."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ushmm-wwi",
+      "title": "United States Holocaust Memorial Museum — World War I (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-i"
+    },
+    {
+      "id": "src-treccani-wwi",
+      "title": "Treccani — Prima guerra mondiale (Enciclopedia)",
+      "url": "https://www.treccani.it/enciclopedia/prima-guerra-mondiale/"
+    },
+    {
+      "id": "src-state-wwi",
+      "title": "Office of the Historian (U.S. Dept. of State) — World War I and U.S. Entry (1914–1920)",
+      "url": "https://history.state.gov/milestones/1914-1920/wwi"
+    },
+    {
+      "id": "src-treccani-ottomano",
+      "title": "Treccani — Impero ottomano (Enciclopedia)",
+      "url": "https://www.treccani.it/enciclopedia/impero-ottomano/"
+    },
+    {
+      "id": "src-nara-14-points",
+      "title": "U.S. National Archives — President Woodrow Wilson's 14 Points (1918)",
+      "url": "https://www.archives.gov/milestone-documents/president-woodrow-wilsons-14-points"
+    },
+    {
+      "id": "src-avalon-versailles",
+      "title": "The Avalon Project (Yale Law School) — The Versailles Treaty (June 28, 1919)",
+      "url": "https://avalon.law.yale.edu/subject_menus/versailles_menu.asp"
+    },
+    {
+      "id": "src-ushmm-treaties",
+      "title": "United States Holocaust Memorial Museum — World War I: Treaties and Reparations (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-i-treaties-and-reparations"
+    },
+    {
+      "id": "src-ushmm-aftermath",
+      "title": "United States Holocaust Memorial Museum — Germany After WWI: Economic, Social, and Political Aftermath (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/world-war-i-aftermath"
+    },
+    {
+      "id": "src-state-paris-peace",
+      "title": "Office of the Historian (U.S. Dept. of State) — The Paris Peace Conference and the Treaty of Versailles (1919)",
+      "url": "https://history.state.gov/milestones/1914-1920/paris-peace"
+    },
+    {
+      "id": "src-avalon-league",
+      "title": "The Avalon Project (Yale Law School) — The Covenant of the League of Nations (1919)",
+      "url": "https://avalon.law.yale.edu/20th_century/leagcov.asp"
+    },
+    {
+      "id": "src-state-league",
+      "title": "Office of the Historian (U.S. Dept. of State) — The League of Nations (1920)",
+      "url": "https://history.state.gov/milestones/1914-1920/league"
+    }
+  ]
+}
