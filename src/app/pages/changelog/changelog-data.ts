@@ -23,6 +23,59 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.18.0',
+    date: '25/11/2026',
+    isoDate: '2026-11-25',
+    title:
+      'Nazismo, Fascismo e Guerras Mundiais no grafo, rascunhos de Capitalismo e 1ª Guerra e traduções EN de Marxismo e Liberalismo',
+    summary:
+      'Expansão do grafo com +20 relações históricas sobre nazismo, fascismo e guerras mundiais (3.501 relações, 0 nós isolados), enriquecimento completo dos rascunhos de Capitalismo e Primeira Guerra Mundial (163/163 obras com edição brasileira verificada), novo itinerário Primeira Guerra Mundial e o fim dos impérios em PT e EN (29 itinerários, 0/29 wikiOnly), tradução EN integral das coleções Marxismo e Liberalismo (217/217 traduções aprovadas) e preservação de entradas curadas ainda sem tag no changelog.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.18.0',
+    sections: [
+      {
+        title: 'Grafo e leituras',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Adição de 20 pares históricos entre nazismo, fascismo, austrofascismo, República de Weimar, Primeira e Segunda Guerra Mundial e colapsos imperiais (3.501 relações, 0 nós deg0).',
+            route: '/grafos',
+          },
+          {
+            scope: 'Leituras',
+            text: 'Enriquecimento dos rascunhos de Capitalismo e Primeira Guerra Mundial para 7 capítulos completos e 5 parciais cada, elevando a cobertura para 163/163 obras com edição brasileira verificada (147 disponíveis, 16 indisponíveis).',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Itinerários e tradução',
+        items: [
+          {
+            scope: 'Itinerários',
+            text: 'Criação do itinerário Primeira Guerra Mundial e o fim dos impérios em PT e EN e remoção de rascunho duplicado, consolidando 29 percursos sem fontes exclusivas da Wikipédia (0/29 wikiOnly).',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'i18n',
+            text: 'Tradução EN integral das coleções atlas-marxismo e atlas-liberalismo, atingindo 173 entidades em 18 shards, 29/29 itinerários e 15 leituras (217/217 traduções aprovadas, 0 stale, 0 erros).',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Release',
+            text: 'Atualização do sync-changelog.mjs para preservar entradas curadas ainda sem tag Git e restauração da entrada curada v0.17.0 na página de histórico.',
+            route: '/changelog',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.17.0',
     date: '25/11/2026',
     isoDate: '2026-11-25',
