@@ -3,21 +3,21 @@
   "id": "ideology-page-independencia-do-brasil",
   "slug": "independencia-do-brasil",
   "kind": "acontecimento",
-  "classificationNote": "Processo político de emancipação do Brasil em relação a Portugal em 1822 e consolidação do Estado imperial; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Rascunho enriquecido da Onda 16 ([conferência de IA]). Processo político e jurídico de emancipação do Brasil em relação a Portugal (1808–1831) e consolidação do Estado imperial; sem revisão humana.",
   "title": "Independência do Brasil",
-  "kicker": "Versão preliminar",
-  "summary": "Independência do Brasil: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Processo histórico e formação estatal",
+  "summary": "Conduzida entre a transferência da corte portuguesa em 1808, a Revolução Liberal do Porto de 1820, o rompimento político de 1822 e a Constituição outorgada de 1824, a Independência do Brasil instituiu um Estado monárquico unitário na América preservando a escravidão e a grande propriedade.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
     "status": "rascunho",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Rascunho enriquecido · Onda 16 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,21 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A Independência do Brasil designa o processo de ruptura dos vínculos políticos e administrativos entre o território brasileiro e o Reino de Portugal entre 1821 e 1825, tradicionalmente simbolizado pelo 7 de setembro de 1822 e pela aclamação de Pedro I como imperador.",
+        "Diferentemente das repúblicas hispano-americanas vizinhas, a emancipação brasileira combinou mobilização política de elites provinciais e setores urbanos, guerras de independência na Bahia, no Grão-Pará, no Piauí e na Cisplatina, e a manutenção da forma monárquica e da integridade territorial sob a Casa de Bragança."
+      ],
+      "question": "Por que a emancipação brasileira de 1822 resultou em uma monarquia territorialmente contínua em vez de repúblicas fragmentadas?",
+      "bridge": "Delimitado o alcance do processo, o capítulo seguinte examina suas origens na crise do sistema colonial atlântico e na vinda da corte de 1808.",
+      "sourceIds": [
+        "src-wiki-topic-independencia-do-brasil",
+        "src-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+        "src-wiki-topic-imperio-do-brasil"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,160 +53,459 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "A inversão do estatuto colonial começou em 1808, quando a invasão napoleônica da Península Ibérica levou a corte portuguesa para o Rio de Janeiro, seguida pela abertura dos portos às nações amigas e, em 1815, pela elevação do Brasil a Reino Unido ao lado de Portugal e Algarves.",
+        "Após a Revolução Liberal do Porto (1820), as Cortes Constituintes de Lisboa tentaram restabelecer o monopólio comercial e subordinar novamente as juntas provinciais brasileiras ao governo metropolitano, acelerando a ruptura entre Rio de Janeiro e Lisboa em 1821–1822."
+      ],
+      "question": "Como a instalação da corte em 1808 e as exigências das Cortes do Porto precipitaram o rompimento com Lisboa?",
+      "bridge": "Estabelecidas as raízes joaninas, o capítulo seguinte analisa os pilares institucionais do novo Estado.",
+      "sourceIds": [
+        "src-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+        "src-wiki-topic-independencia-do-brasil"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "ind-br-corte-1808",
+              "title": "Abertura dos portos e criação do aparelho de Estado no Rio de Janeiro",
+              "kicker": "1808–1820",
+              "summary": "A transferência da corte instalou ministérios, tribunais superiores, Banco do Brasil e imprensa régia no Rio de Janeiro, rompendo na prática o pacto colonial.",
+              "paragraphs": [
+                "Com a elevação a Reino Unido em 1815 e o Tratado de Comércio com a Grã-Bretanha em 1810, produtores escravistas e negociantes radicados no Brasil passaram a defender a preservação dessa autonomia frente às Cortes de Lisboa."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+                "src-wiki-topic-imperio-do-brasil"
+              ],
+              "entityIds": [
+                "wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+                "wiki-topic-imperio-do-brasil",
+                "country-portugal"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Arquitetura do novo Estado",
+      "kicker": "Arquitetura do novo Estado",
+      "minutes": 3,
+      "narrative": [
+        "Depois da dissolução da Assembleia Constituinte de 1823 — episódio conhecido como Noite da Agonia —, Pedro I outorgou a Constituição Política do Império de 25 de março de 1824, que vigorou por 65 anos.",
+        "O texto constitucional adotou a monarquia hereditária, o catolicismo como religião oficial sob regime de padroado, o voto censitário masculino em dois graus e o Poder Moderador exercido privativamente pelo imperador acima dos poderes Executivo, Legislativo e Judiciário."
+      ],
+      "question": "De que modo a Constituição de 1824 articulou soberania nacional, liberalismo censitário e centralização dinástica?",
+      "bridge": "Examinada a estrutura constitucional de 1824, o próximo capítulo organiza as noções centrais do período.",
+      "sourceIds": ["src-lote2-04", "src-wiki-topic-imperio-do-brasil"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "ind-br-constituicao-1824",
+              "title": "Constituição de 1824, Poder Moderador e unitarismo",
+              "kicker": "1822–1831",
+              "summary": "A Carta de 1824 substituiu o pacto federalista reivindicado por províncias como Pernambuco pela nomeação imperial de presidentes provinciais e senadores vitalícios.",
+              "paragraphs": [
+                "A recusa à recolonização conviveu com a repressão à Confederação do Equador em 1824 e com o reconhecimento diplomático britânico condicionado à assinatura de tratados contra o tráfico atlântico de africanos."
+              ],
+              "sourceIds": ["src-lote2-04", "src-wiki-topic-independencia-do-brasil"],
+              "entityIds": [
+                "work-constituicao-brasileira-de-1824",
+                "wiki-topic-independencia-do-brasil",
+                "wiki-topic-imperio-do-brasil"
+              ],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "O léxico político da emancipação articula noções jurídicas e sociais específicas: pacto colonial, Reino Unido de Portugal, Brasil e Algarves, soberania constituinte, Poder Moderador, cidadania censitária e padroado régio.",
+        "Igualmente decisivo é o conceito de continuidade escravista: ao contrário do que propôs José Bonifácio de Andrada e Silva nos projetos graduais para a Constituinte, a propriedade sobre pessoas escravizadas foi mantida intacta para assegurar a adesão das oligarquias agrárias."
+      ],
+      "question": "Quais categorias jurídicas e sociais distinguem a emancipação brasileira de 1822–1824?",
+      "bridge": "Definidos os conceitos, o capítulo seguinte situa os marcos cronológicos entre 1808 e o fim do Império.",
+      "sourceIds": [
+        "src-wiki-topic-independencia-do-brasil",
+        "src-lote2-04",
+        "src-wiki-topic-escravatura"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-independencia-do-brasil",
+            "wiki-topic-imperio-do-brasil",
+            "work-constituicao-brasileira-de-1824",
+            "wiki-topic-escravatura",
+            "country-portugal"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 3,
+      "narrative": [
+        "Da transferência da família real em 1807–1808 ao Dia do Fico, ao grito do Ipiranga em 1822 e ao reconhecimento português no Tratado do Rio de Janeiro de 1825, o ciclo fundador consolidou a unidade estatal diante de conflitos armados nas províncias do Norte, Nordeste e Sul.",
+        "O desgaste político do Primeiro Reinado culminou na abdicação de Pedro I em 1831, abrindo o período regencial e, a partir de 1840, o longo Segundo Reinado sob Pedro II até a abolição em 1888 e a Proclamação da República em 1889."
+      ],
+      "question": "Como os marcos de 1808, 1822 e 1824 se prolongaram na consolidação do Estado imperial ao longo do século XIX?",
+      "bridge": "Traçada a cronologia, o capítulo seguinte reúne figuras políticas e pensadores críticos catalogados no acervo.",
+      "sourceIds": [
+        "src-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+        "src-wiki-topic-independencia-do-brasil",
+        "src-wiki-topic-pedro-ii-do-brasil"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "chronology",
+          "epochs": [
+            {
+              "itemId": "ind-br-corte-1808",
+              "start": 1808,
+              "end": 1820
+            },
+            {
+              "itemId": "ind-br-constituicao-1824",
+              "start": 1822,
+              "end": 1831
+            }
+          ],
+          "entityIds": [
+            "wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+            "wiki-topic-independencia-do-brasil",
+            "work-constituicao-brasileira-de-1824",
+            "wiki-topic-pedro-ii-do-brasil",
+            "wiki-topic-primeira-republica-brasileira"
+          ],
+          "markerIds": [
+            "wiki-topic-independencia-do-brasil",
+            "work-constituicao-brasileira-de-1824"
+          ],
+          "markerNotes": {
+            "wiki-topic-independencia-do-brasil": "Proclamação da emancipação política em 7 de setembro de 1822 e aclamação de Pedro I.",
+            "work-constituicao-brasileira-de-1824": "Outorga da Carta imperial em 25 de março de 1824, instituindo o Poder Moderador e o voto censitário."
+          }
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Atores e intérpretes",
+      "kicker": "Atores e intérpretes",
+      "minutes": 3,
+      "narrative": [
+        "Entre os dirigentes do Estado imperial consolidado após a independência destaca-se Pedro II do Brasil, cujo reinado (1840–1889) arbitrou a alternância entre liberais e conservadores e enfrentou o custo político e financeiro da Guerra do Paraguai e do fim gradual da escravidão.",
+        "Entre os intérpretes e críticos da ordem imperial construída desde 1822, Joaquim Nabuco demonstrou em O Abolicionismo (1883) que o atraso cívico e econômico do país decorria do compromisso fundador entre Estado nacional e trabalho cativo."
+      ],
+      "question": "Que lideranças políticas e críticos do Império explicam os limites cívicos da ordem fundada em 1822?",
+      "bridge": "Apresentados atores e críticos, o capítulo seguinte distingue projetos concorrentes durante a fundação do Estado.",
+      "sourceIds": ["src-wiki-topic-pedro-ii-do-brasil", "src-lote2-17"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Aguarda incorporação no grafo de verbetes biográficos dedicados a José Bonifácio, Pedro I e Frei Caneca.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pedro-ii-do-brasil", "person-joaquim-nabuco"],
+          "mode": "thinkers",
+          "notes": {
+            "wiki-topic-pedro-ii-do-brasil": "Segundo imperador do Brasil (1840–1889), figura central da estabilidade parlamentar e da crise final da monarquia.",
+            "person-joaquim-nabuco": "Deputado liberal e abolicionista que criticou a herança escravista mantida pelo Estado independente de 1822."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Projetos políticos em disputa",
+      "kicker": "Projetos políticos em disputa",
+      "minutes": 2,
+      "narrative": [
+        "A emancipação de 1822 não obedeceu a um programa único: o projeto monárquico-centralizador triunfante no Rio de Janeiro enfrentou tanto os radicais liberais e federalistas da Confederação do Equador quanto resistências populares contra a exclusão eleitoral e o recrutamento militar forçado.",
+        "Também coexistiram tensões regionais nas províncias do Norte (como Grão-Pará e Maranhão), inicialmente ligadas diretamente a Lisboa, e demandas por reformas sociais e abolição gradual apresentadas por setores minoritários em 1823."
+      ],
+      "question": "Que projetos alternativos de nação competiram com o centralismo monárquico entre 1821 e 1825?",
+      "bridge": "Contrastadas as vertentes políticas, o capítulo seguinte focaliza os impactos sociais e regionais da formação imperial.",
+      "sourceIds": ["src-wiki-topic-independencia-do-brasil", "src-lote2-04"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "gap": "Aguarda expansão no grafo de nós específicos sobre a Confederação do Equador e as guerras de independência na Bahia e no Pará.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Impactos sociais e herança republicana",
+      "kicker": "Impactos sociais e herança republicana",
+      "minutes": 3,
+      "narrative": [
+        "A preservação da escravidão após 1822 manteve milhões de africanos e afrodescendentes sob cativeiro por mais 66 anos e alimentou formas contínuas de resistência negra — dos quilombos e revoltas urbanas à pressão abolicionista — até 1888.",
+        "No plano externo e militar, o Estado imperial consolidado na independência enfrentou conflitos platinos como a Guerra do Paraguai (1864–1870), cujo impacto fiscal e institucional fortaleceu a corporação militar e contribuiu para a transição republicana de 1889."
+      ],
+      "question": "Como a manutenção da escravidão e os conflitos externos moldaram a trajetória do Império até 1889?",
+      "bridge": "Observadas as consequências sociais, o capítulo seguinte sintetiza o debate historiográfico sobre 1822.",
+      "sourceIds": [
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-quilombismo",
+        "src-wiki-topic-guerra-do-paraguai"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Aguarda incorporação no grafo de registros específicos sobre as rebeliões regenciais (Cabanagem, Balaiada, Sabinada e Farroupilha).",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-escravatura",
+            "wiki-topic-quilombismo",
+            "wiki-topic-guerra-do-paraguai",
+            "wiki-topic-primeira-republica-brasileira"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "A historiografia brasileira diverge sobre o alcance transformador de 1822: interpretações clássicas enfatizaram a conciliação conservadora conduzida pelo centro-sul agrário, enquanto estudos recentes recuperam a participação popular, militar e provincial em todo o território.",
+        "Também se debate em que medida a Constituição de 1824 produziu uma ordem liberal funcional ou uma fachada constitucional para o patrimonialismo estatal e a dominação escravista."
+      ],
+      "question": "A Independência de 1822 foi um arranjo conservador pelo alto ou uma ruptura política disputada por diferentes grupos sociais?",
+      "bridge": "Examinada a controvérsia historiográfica, o próximo capítulo conecta o tema aos nós vizinhos do grafo.",
+      "sourceIds": ["src-wiki-topic-independencia-do-brasil", "src-lote2-04"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-ind-br-conservadora-vs-disputada",
+              "title": "Transição conservadora das elites ou conflito aberto em múltiplas províncias?",
+              "scope": "Controvérsia entre a leitura da emancipação como continuidade oligárquica e as pesquisas que sublinham guerras provinciais, imprensa e participação popular.",
+              "defence": {
+                "id": "debate-ind-br-defesa",
+                "title": "Tese da transição conservadora e unidade escravista",
+                "kicker": "Historiografia estrutural clássica",
+                "summary": "Destaca que grandes proprietários e burocratas formados em Coimbra aceitaram Pedro I para evitar revoluções escravas ou republicanas como a do Haiti, mantendo intactas terra, monarquia e escravidão.",
+                "paragraphs": [
+                  "Nessa chave, o rompimento político externo garantiu a continuidade da estrutura socioeconômica colonial sob novo centro administrativo."
+                ],
+                "sourceIds": ["src-wiki-topic-imperio-do-brasil", "src-wiki-topic-escravatura"],
+                "entityIds": ["wiki-topic-imperio-do-brasil", "wiki-topic-escravatura"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-ind-br-critica",
+                "title": "Tese das guerras provinciais e politização da cidadania",
+                "kicker": "Nova história política do Império",
+                "summary": "Pesquisas sobre Bahia, Pará, Maranhão e Pernambuco mostram campanhas militares sangrentas em 1822–1823, ampla circulação de jornais e mobilização de libertos, milícias e setores médios urbanos.",
+                "paragraphs": [
+                  "Sob esse enfoque, o desfecho unitário de 1824 não estava dado de antemão, resultando da derrota armada das forças pró-Lisboa e dos projetos federalistas."
+                ],
+                "sourceIds": ["src-wiki-topic-independencia-do-brasil", "src-lote2-04"],
+                "entityIds": [
+                  "wiki-topic-independencia-do-brasil",
+                  "work-constituicao-brasileira-de-1824"
+                ],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-ind-br-resposta",
+                "title": "Síntese entre ruptura institucional e limites sociais",
+                "kicker": "Leitura integradora contemporânea",
+                "summary": "A maior parte da historiografia recente reconhece intensa conflituosidade política e regional entre 1821 e 1824, mas constata que o desfecho vencedor preservou o escravismo e restringiu a cidadania política até o fim do século XIX.",
+                "paragraphs": [
+                  "Assim, a emancipação política criou esfera pública constitucional efetiva, embora excludente quanto à propriedade e ao trabalho."
+                ],
+                "sourceIds": ["src-lote2-04", "src-lote2-17"],
+                "entityIds": ["person-joaquim-nabuco", "wiki-topic-primeira-republica-brasileira"],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-ind-br-limites",
+                "title": "Lacuna de verbetes específicos sobre a Bahia de 1823 e a Confederação do Equador",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda aguarda entidades próprias para o 2 de Julho baiano, Frei Caneca e a Confederação do Equador.",
+                "paragraphs": [
+                  "Novos verbetes enriquecerão a dimensão regional do debate sobre a unidade territorial."
+                ],
+                "sourceIds": ["src-wiki-topic-independencia-do-brasil"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A Independência do Brasil conecta no grafo a Transferência da corte portuguesa (1808), Portugal, o Império do Brasil, a Constituição de 1824, a escravidão e o abolicionismo de Joaquim Nabuco, a Guerra do Paraguai e a transição à Primeira República.",
+        "Articula-se também aos itinerários temáticos Escravidão, abolicionismo e cidadania no Brasil e Independência, Constituição de 1824 e Império do Brasil."
+      ],
+      "question": "Como a emancipação de 1822 conecta Império, Constituição de 1824, abolicionismo e República no grafo?",
+      "bridge": "Mapeadas as conexões no grafo, o capítulo seguinte recomenda estudos fundamentais com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-independencia-do-brasil",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Grafo ancorado nas conexões entre Portugal, corte joanina, Império, Constituição de 1824, escravidão e República.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-independencia-do-brasil"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "As três obras selecionadas permitem estudar a formação do Estado imperial brasileiro sob ângulos complementares: a construção das elites dirigentes no século XIX (José Murilo de Carvalho), a formação do estamento burocrático (Raymundo Faoro) e a crise do trabalho escravo (Emília Viotti da Costa)."
+      ],
+      "question": "Por quais estudos começar para compreender a formação do Estado brasileiro independente?",
+      "bridge": "Indicadas as referências bibliográficas, o capítulo final consolida as fontes catalogadas.",
+      "sourceIds": ["src-wiki-topic-imperio-do-brasil", "src-lote2-04"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "A construção da ordem",
+              "author": "José Murilo de Carvalho",
+              "year": "1980",
+              "edition": "Rio de Janeiro, Campus, 1980",
+              "level": "introdutório",
+              "theme": "Formação do Estado imperial",
+              "why": "Analisa como a elite política treinada em Coimbra estruturou a unidade territorial e a centralização estatal após 1822.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A construção da ordem / Teatro das sombras",
+                "publisher": "Civilização Brasileira (Grupo Editorial Record)",
+                "translator": null,
+                "year": "1980",
+                "sourceUrl": "https://www.record.com.br/produtos/a-construcao-da-ordem-e-teatro-das-sombras/",
+                "sourceLabel": "Grupo Editorial Record / Civilização Brasileira",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Os donos do poder",
+              "author": "Raymundo Faoro",
+              "year": "1958",
+              "edition": "Porto Alegre, Globo, 1958",
+              "level": "intermediário",
+              "theme": "Patrimonialismo e burocracia",
+              "why": "Interpreta o Estado brasileiro pela continuidade histórica de um estamento político-burocrático herdado da colonização portuguesa.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Os donos do poder: formação do patronato político brasileiro",
+                "publisher": "Companhia de Bolso / Companhia das Letras",
+                "translator": null,
+                "year": "2021",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9786559210961/os-donos-do-poder",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Da Senzala à Colônia",
+              "author": "Emília Viotti da Costa",
+              "year": "1966",
+              "edition": "São Paulo, Difel, 1966",
+              "level": "intermediário",
+              "theme": "Trabalho escravo e transição",
+              "why": "Examina os impasses da estrutura escravista mantida no Império independente até a abolição em 1888.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Da senzala à colônia",
+                "publisher": "Editora Unesp",
+                "translator": null,
+                "year": "2012",
+                "sourceUrl": "https://editoraunesp.com.br/catalogo/9788539300334,da-senzala-a-colonia-5-edicao",
+                "sourceLabel": "Fundação Editora Unesp",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -207,18 +513,42 @@
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
       "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
+      "narrative": [
+        "Rascunho enriquecido na Onda 16 ([conferência de IA]) a partir da coleção de verbetes citados, documentos constitucionais de 1824 e conexões históricas da Onda 16A. Permanece inédito até revisão editorial humana."
+      ],
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": [
+        "src-wiki-topic-independencia-do-brasil",
+        "src-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-lote2-04",
+        "src-wiki-topic-escravatura",
+        "src-wiki-topic-pedro-ii-do-brasil",
+        "src-lote2-17",
+        "src-wiki-topic-quilombismo",
+        "src-wiki-topic-guerra-do-paraguai",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda incorporação de biografias de José Bonifácio e Frei Caneca e revisão humana.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-independencia-do-brasil"]
+          "sourceIds": [
+            "src-wiki-topic-independencia-do-brasil",
+            "src-wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
+            "src-wiki-topic-imperio-do-brasil",
+            "src-lote2-04",
+            "src-wiki-topic-escravatura",
+            "src-wiki-topic-pedro-ii-do-brasil",
+            "src-lote2-17",
+            "src-wiki-topic-quilombismo",
+            "src-wiki-topic-guerra-do-paraguai",
+            "src-wiki-topic-primeira-republica-brasileira"
+          ]
         }
       ]
     }
