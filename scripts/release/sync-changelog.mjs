@@ -148,6 +148,14 @@ for (let i = 0; i < tags.length; i++) {
   });
 }
 
+const taggedVersions = new Set(tags.map((entry) => entry.tag));
+for (const [version, existing] of existingByVersion.entries()) {
+  if (existing?.curated && !taggedVersions.has(version)) {
+    releases.push(existing);
+  }
+}
+releases.sort((a, b) => compareSemverDesc({ tag: a.version }, { tag: b.version }));
+
 const content = `// Generated/updated by scripts/release/sync-changelog.mjs (curated entries preserved).
 export interface ChangelogItem {
   readonly scope: string | null;
