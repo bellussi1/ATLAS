@@ -23,6 +23,77 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.19.0',
+    date: '26/11/2026',
+    isoDate: '2026-11-26',
+    title: '8 novas leituras, 6 itinerários em PT e EN e 3.621 relações no grafo',
+    summary:
+      'Publicação de 8 leituras contínuas em 12 capítulos com conferência de IA (22 no catálogo público, 264 capítulos), aprofundamento de Era Vargas e Golpe de 1964 em português e inglês, ampliação de 12 leituras em preparo (205/205 edições brasileiras conferidas), +120 pares históricos no grafo (3.621 relações, 1.337 entidades, 0 nós isolados), 6 novos itinerários em PT e EN (35 percursos, 0 links da Wikipédia) e expansão das traduções em inglês com conferência de IA (255/255 traduções cadastradas aprovadas: 205 entidades em 21 coleções, 35/35 itinerários e 15 leituras; 0 desatualizadas).',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.19.0',
+    sections: [
+      {
+        title: 'Leituras',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Publicação de 8 leituras contínuas em 12 capítulos com conferência de IA (Capitalismo, Feminismo, Constituição brasileira de 1988, Democracia, Fascismo, Guerra Fria, Iluminismo e Escravidão e abolição), levando o catálogo público de 14 para 22 leituras (264 capítulos).',
+            route: '/leituras',
+          },
+          {
+            scope: 'Leituras',
+            text: 'Aprofundamento de Era Vargas e Golpe de 1964 em português com sincronização da tradução em inglês e ampliação de 12 leituras em preparo (conferência de IA), elevando as edições brasileiras conferidas para 205/205 (189 disponíveis, 16 indisponíveis).',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Grafo',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Adição de +120 pares históricos em seis ondas, alcançando 3.621 relações, 1.337 entidades e 0 nós isolados.',
+            route: '/grafos',
+          },
+        ],
+      },
+      {
+        title: 'Itinerários e fontes',
+        items: [
+          {
+            scope: 'Itinerários',
+            text: 'Criação de 6 novos itinerários em PT e EN com conferência de IA (Independência, Constituição de 1824 e Império do Brasil; União Soviética: do stalinismo à dissolução de 1991; De Bretton Woods à globalização contemporânea; Sindicalismo, trabalho e direitos sociais; Integração europeia e blocos regionais; e Federalismo, república e descentralização), alcançando 35 percursos (35/35 PT/EN).',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Fontes',
+            text: 'Substituição dos últimos 11 links da Wikipédia em 4 itinerários por 27 referências primárias e acadêmicas distintas (30 entradas no total, links conferidos em HTTP 200, conferência de IA), zerando ligações para a Wikipédia nos 35 percursos.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Tradução em inglês',
+        items: [
+          {
+            scope: 'i18n',
+            text: 'Adição de +32 entidades em inglês nas coleções Segunda Guerra Mundial, Karl Marx e Adam Smith, sincronização dos 6 novos itinerários e de Era Vargas e Golpe de 1964, atingindo 255/255 traduções cadastradas aprovadas com conferência de IA (205 entidades em 21 coleções, 35/35 itinerários e 15 leituras; 0 desatualizadas, 0 erros).',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Qualidade e testes',
+        items: [
+          {
+            scope: 'Qualidade',
+            text: 'Alinhamento dos testes da linha do tempo cronológica nos verbetes de pessoas à ordenação histórica por ano.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.18.0',
     date: '25/11/2026',
     isoDate: '2026-11-25',
