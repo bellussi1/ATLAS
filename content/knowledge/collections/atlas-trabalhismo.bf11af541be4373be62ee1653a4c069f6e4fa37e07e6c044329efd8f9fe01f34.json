@@ -2764,6 +2764,27 @@
       "locator": "Verbete Wikipedia sobre Exército Brasileiro",
       "accessedAt": "2026-11-26",
       "note": "[conferência de IA] Relação histórica evidente entre nós já catalogados."
+    },
+    {
+      "id": "ev-onda19-greve-1917-primeira-rep",
+      "sourceId": "src-wiki-topic-greve-geral-de-1917",
+      "locator": "Conflito urbano na Primeira República (1889–1930)",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica e conceitual consolidada na Onda 19 a partir dos verbetes e fontes já catalogados."
+    },
+    {
+      "id": "ev-onda19-justica-trabalho-era-vargas",
+      "sourceId": "src-wiki-topic-justica-do-trabalho",
+      "locator": "Instalação da Justiça do Trabalho em 1941",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica e conceitual consolidada na Onda 19 a partir dos verbetes e fontes já catalogados."
+    },
+    {
+      "id": "ev-onda19-justica-trabalho-classe-trabalhadora",
+      "sourceId": "src-wiki-topic-justica-do-trabalho",
+      "locator": "Litigância operária e direitos sociais",
+      "accessedAt": "2026-11-26",
+      "note": "[conferência de IA] Relação histórica e conceitual consolidada na Onda 19 a partir dos verbetes e fontes já catalogados."
     }
   ],
   "citations": [
@@ -8985,6 +9006,45 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-onda16a-exercito-br-primeira-republica"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda19-greve-1917-primeira-rep",
+      "fromEntityId": "wiki-topic-greve-geral-de-1917",
+      "toEntityId": "wiki-topic-primeira-republica-brasileira",
+      "type": "associated_with",
+      "label": "expôs a chamada questão social sob o regime oligárquico da",
+      "reverseLabel": "tratou conflitos operários como caso de polícia antes e durante a",
+      "context": "[conferência de IA] Realizada em julho de 1917 em São Paulo e irradiada a outros centros urbanos, a greve evidenciou a ausência de legislação social nacional na Primeira República.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda19-greve-1917-primeira-rep"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda19-justica-trabalho-era-vargas",
+      "fromEntityId": "wiki-topic-justica-do-trabalho",
+      "toEntityId": "wiki-topic-era-vargas",
+      "type": "associated_with",
+      "label": "foi instituída em âmbito administrativo e regulamentada durante a",
+      "reverseLabel": "estruturou tribunais paritários e normas laborais centrais na",
+      "context": "[conferência de IA] Prevista na Constituição de 1934 e instalada em 1º de maio de 1941, a Justiça do Trabalho integrou o projeto trabalhista varguista.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda19-justica-trabalho-era-vargas"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda19-justica-trabalho-classe-trabalhadora",
+      "fromEntityId": "wiki-topic-justica-do-trabalho",
+      "toEntityId": "wiki-topic-classe-trabalhadora",
+      "type": "associated_with",
+      "label": "tornou-se arena jurídica de reivindicação de férias, salário mínimo e contratos para a",
+      "reverseLabel": "recorreu em massa aos dissídios trabalhistas para efetivar direitos da",
+      "context": "[conferência de IA] A historiografia do trabalho no Brasil mostra o uso ativo das juntas e tribunais por operários para cobrar cumprimento da CLT.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-onda19-justica-trabalho-classe-trabalhadora"],
       "editorialStatus": "pending"
     }
   ],
