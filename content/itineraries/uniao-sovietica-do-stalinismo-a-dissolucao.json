@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-uniao-sovietica-do-stalinismo-a-dissolucao",
+  "slug": "uniao-sovietica-do-stalinismo-a-dissolucao",
+  "kind": "historico",
+  "title": "União Soviética: do stalinismo à dissolução de 1991",
+  "question": "Como a URSS passou da consolidação burocrática stalinista e do bloco do Leste à crise das reformas e à desagregação de 1991?",
+  "deck": "Da fundação de 1922 aos expurgos dos anos 1930, à desestalinização de 1956, ao Muro de Berlim e ao colapso de 1991, seis estações reconstroem a trajetória do Estado soviético.",
+  "summary": "O trajeto examina a construção institucional da União Soviética após 1922, o modelo stalinista de comando e repressão, o Discurso Secreto de Khrushchov e a desestalinização, a arquitetura militar e simbólica da Guerra Fria na Europa, as reformas de Gorbatchov e a dissolução em quinze repúblicas em 1991.",
+  "updatedAt": "2026-11-26",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 17 (#141/#140) com fontes históricas, arquivísticas, diplomáticas e edições verificadas no acervo (The Avalon Project/Yale, U.S. Office of the Historian, Treccani, 1914-1918-online, MIA e Editora Record/Sundermann); aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "fundacao-uniao-sovietica",
+      "title": "Tratado da União de 1922 e partido-Estado soviético",
+      "reason": "Examina como a vitória bolchevique na Guerra Civil Russa culminou no Tratado de dezembro de 1922, instituindo uma federação formal de repúblicas sob centralização real do Partido Comunista da União Soviética.",
+      "question": "Como a arquitetura federativa de 1922 combinou autonomia formal das nacionalidades e direção centralizada do PCUS?",
+      "destination": { "type": "verbete", "slug": "uniao-sovietica" },
+      "justification": "Estabelece a base institucional do Estado soviético antes dos planos quinquenais.",
+      "contextEntityId": "wiki-topic-uniao-sovietica",
+      "sourceIds": ["src-encyclopedia-1917", "src-mia-lenin-staterev", "src-travessa-lewin"]
+    },
+    {
+      "id": "consolidacao-stalinismo",
+      "title": "Planos quinquenais, coletivização e stalinismo",
+      "reason": "Analisa a guinada de fins da década de 1920 sob Josef Stalin: industrialização pesada acelerada, coletivização agrária forçada, aparato policial político e o sistema do Gulag até 1953.",
+      "question": "Por que a industrialização stalinista concentrou poder autocrático e desencadeou repressão em massa nos anos 1930?",
+      "destination": { "type": "verbete", "slug": "stalinismo" },
+      "justification": "Define o núcleo burocrático e coercitivo do período stalinista.",
+      "contextEntityId": "wiki-topic-stalinismo",
+      "sourceIds": ["src-travessa-lewin", "src-travessa-trotsky"]
+    },
+    {
+      "id": "desestalinizacao-1956",
+      "title": "XX Congresso de 1956 e limites da desestalinização",
+      "reason": "Acompanha a denúncia do culto à personalidade por Nikita Khrushchov em 1956, a reabilitação parcial de vítimas e o fechamento em massa de campos sem abolir o monopólio político do PCUS.",
+      "question": "Em que medida a desestalinização reformou a coerção policial preservando a estrutura de partido único?",
+      "destination": { "type": "verbete", "slug": "desestalinizacao" },
+      "justification": "Marca a transição política que redefiniu a União Soviética no pós-1953.",
+      "contextEntityId": "wiki-topic-desestalinizacao",
+      "sourceIds": ["src-treccani-guerra-fredda", "src-travessa-lewin"]
+    },
+    {
+      "id": "muro-berlim-e-bloco",
+      "title": "Cortina de Ferro, Pacto de Varsóvia e Muro de Berlim",
+      "reason": "Examina o controle estratégico soviético sobre o Leste Europeu — do Bloqueio de Berlim de 1948 ao Pacto de Varsóvia em 1955 e à construção do Muro de Berlim em 1961 — como pilar e limite do bloco.",
+      "question": "Como a contenção militar na Europa Oriental estabilizou a esfera soviética e acumulou tensões sociais até 1989?",
+      "destination": { "type": "verbete", "slug": "muro-de-berlim" },
+      "justification": "Situa o emblema físico e geopolítico da divisão europeia sustentada por Moscou.",
+      "contextEntityId": "wiki-topic-muro-de-berlim",
+      "sourceIds": ["src-avalon-warsaw", "src-avalon-nato", "src-treccani-guerra-fredda"]
+    },
+    {
+      "id": "perestroika-e-dissolucao-1991",
+      "title": "Perestroika, Glasnost e dissolução de dezembro de 1991",
+      "reason": "Avalia as reformas de Mikhail Gorbatchov entre 1985 e 1991 diante da estagnação econômica e da ascensão nacionalista nas repúblicas, culminando no fim da URSS em 1991.",
+      "question": "Por que as tentativas de reformar o socialismo soviético aceleraram a desintegração da União entre 1989 e 1991?",
+      "destination": { "type": "verbete", "slug": "dissolucao-da-uniao-sovietica" },
+      "justification": "Fecha o arco histórico explicando o encerramento formal do Estado soviético.",
+      "contextEntityId": "wiki-topic-dissolucao-da-uniao-sovietica",
+      "sourceIds": ["src-travessa-lewin", "src-treccani-guerra-fredda"]
+    },
+    {
+      "id": "rede-urss-no-grafo",
+      "title": "Rede da União Soviética no grafo relacional",
+      "reason": "Articula no grafo os vínculos entre URSS, PCUS, stalinismo, desestalinização, Pacto de Varsóvia, Muro de Berlim, ruptura sino-soviética, Crise dos Mísseis e dissolução de 1991.",
+      "question": "Quais atores políticos, tratados e crises ligam a história interna da URSS à geopolítica da Guerra Fria?",
+      "destination": { "type": "grafo", "nodeId": "wiki-topic-uniao-sovietica" },
+      "justification": "Permite explorar visualmente as conexões consolidadas em torno da URSS no grafo.",
+      "contextEntityId": "wiki-topic-uniao-sovietica",
+      "sourceIds": [
+        "src-treccani-guerra-fredda",
+        "src-avalon-warsaw",
+        "src-travessa-lewin",
+        "src-state-rapprochement-china"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-pacto-varsovia",
+      "fromStop": "desestalinizacao-1956",
+      "title": "O Pacto de Varsóvia e as intervenções no Leste Europeu",
+      "reason": "Examina a aliança militar criada em 1955 como contraponto à OTAN e seu papel nas intervenções da Hungria (1956) e da Tchecoslováquia (1968).",
+      "question": "Como o Pacto de Varsóvia operou tanto como aliança defensiva externa quanto como instrumento de tutela política?",
+      "destination": { "type": "verbete", "slug": "pacto-de-varsovia" },
+      "justification": "Detalha o braço militar que sustentou os regimes aliados de Moscou até 1991.",
+      "convergesAt": "muro-berlim-e-bloco"
+    },
+    {
+      "id": "ramo-cisao-china",
+      "fromStop": "desestalinizacao-1956",
+      "title": "A ruptura sino-soviética e a disputa no campo comunista",
+      "reason": "Acompanha a cisão ideológica e estratégica entre Moscou e Pequim entre 1956 e os anos 1960 em torno do legado stalinista e da coexistência pacífica.",
+      "question": "Por que o rompimento com a China redefiniu o equilíbrio asiático e dividiu partidos comunistas globais?",
+      "destination": { "type": "verbete", "slug": "ruptura-sino-sovietica" },
+      "justification": "Evidencia o fim da unidade política do bloco comunista já na década de 1960.",
+      "convergesAt": "perestroika-e-dissolucao-1991"
+    },
+    {
+      "id": "ramo-crise-caribe",
+      "fromStop": "muro-berlim-e-bloco",
+      "title": "Projeção extracontinental: Crise dos Mísseis de 1962",
+      "reason": "Analisa a decisão soviética de instalar armamentos nucleares em Cuba e o recuo negociado entre Khrushchov e Kennedy em outubro de 1962.",
+      "question": "O que revelou a Crise dos Mísseis sobre a paridade estratégica e os riscos nucleares da era Khrushchov?",
+      "destination": { "type": "verbete", "slug": "crise-dos-misseis-de-cuba" },
+      "justification": "Liga a política externa de Moscou à crise nuclear mais aguda da Guerra Fria.",
+      "exit": "Saída para o verbete sobre a Crise dos Mísseis de Cuba em 1962."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "leitura", "slug": "revolucao" },
+      "reason": "Relaciona a ruptura de 1917 e a construção do Estado soviético ao conceito moderno de revolução e à burocratização pós-revolucionária."
+    },
+    {
+      "destination": { "type": "leitura", "slug": "marxismo" },
+      "reason": "Contextualiza as polêmicas entre leninismo, oposição trotskista e social-democracia sobre o Estado soviético."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Permite consultar cronologicamente tratados, crises de Berlim, descolonização e rupturas do século XX."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-encyclopedia-1917",
+      "title": "1914-1918-online International Encyclopedia — Russian Revolutions of 1917",
+      "url": "https://encyclopedia.1914-1918-online.net/article/russian-revolutions-of-1917/"
+    },
+    {
+      "id": "src-mia-lenin-staterev",
+      "title": "Vladimir Lenin — The State and Revolution (1917, Marxists Internet Archive)",
+      "url": "https://www.marxists.org/archive/lenin/works/1917/staterev/"
+    },
+    {
+      "id": "src-travessa-lewin",
+      "title": "Moshe Lewin — O século soviético: da revolução de 1917 ao colapso da URSS (Editora Record, 2007)",
+      "url": "https://www.travessa.com.br/o-seculo-sovietico-da-revolucao-de-1917-ao-colapso-da-urss/artigo/c04b4a97-869c-470a-8a70-c032264418f0"
+    },
+    {
+      "id": "src-travessa-trotsky",
+      "title": "Leon Trótski — A revolução traída: o que é e para onde vai a URSS (Editora Sundermann, 2005)",
+      "url": "https://www.travessa.com.br/a-revolucao-traida-o-que-e-e-para-onde-vai-a-urss/artigo/e4de30c1-5e00-466f-a04c-5319c01d62c7"
+    },
+    {
+      "id": "src-treccani-guerra-fredda",
+      "title": "Treccani — Guerra fredda (Enciclopedia)",
+      "url": "https://www.treccani.it/enciclopedia/guerra-fredda/"
+    },
+    {
+      "id": "src-avalon-nato",
+      "title": "The Avalon Project (Yale Law School) — North Atlantic Treaty (NATO, 1949)",
+      "url": "https://avalon.law.yale.edu/20th_century/nato.asp"
+    },
+    {
+      "id": "src-avalon-warsaw",
+      "title": "The Avalon Project (Yale Law School) — The Warsaw Security Pact (1955)",
+      "url": "https://avalon.law.yale.edu/20th_century/warsaw.asp"
+    },
+    {
+      "id": "src-state-rapprochement-china",
+      "title": "Office of the Historian (U.S. Dept. of State) — Rapprochement with China and the Sino-Soviet Rift (1969–1976)",
+      "url": "https://history.state.gov/milestones/1969-1976/rapprochement-china"
+    }
+  ]
+}

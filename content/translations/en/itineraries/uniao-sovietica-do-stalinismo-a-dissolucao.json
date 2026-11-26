@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "uniao-sovietica-do-stalinismo-a-dissolucao",
+  "itineraryId": "itinerary-uniao-sovietica-do-stalinismo-a-dissolucao",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "07b38506e7544a91482f9c2ab0d9fd34b840227f4c258781bc50e66c09aa9f38",
+  "preparedBy": "Revisão assistida por IA (atlas-dev)",
+  "preparedAt": "2026-11-26",
+  "text": {
+    "title": "The Soviet Union: from Stalinism to the dissolution of 1991",
+    "question": "How did the USSR move from Stalinist bureaucratic consolidation and the Eastern bloc to the crisis of reform and breakup in 1991?",
+    "deck": "From the founding in 1922 to the purges of the 1930s, de-Stalinization in 1956, the Berlin Wall, and the collapse of 1991, six stations reconstruct the trajectory of the Soviet state.",
+    "summary": "This itinerary examines the institutional construction of the Soviet Union after 1922, the Stalinist model of command and repression, Khrushchev's Secret Speech and de-Stalinization, the military and symbolic architecture of the Cold War in Europe, Gorbachev's reforms, and the dissolution into fifteen republics in 1991.",
+    "stops": [
+      {
+        "id": "fundacao-uniao-sovietica",
+        "title": "The 1922 Union Treaty and the Soviet party-state",
+        "reason": "Examines how the Bolshevik victory in the Russian Civil War culminated in the Treaty of December 1922, creating a formal federation of republics under the real centralization of the Communist Party of the Soviet Union.",
+        "question": "How did the federative architecture of 1922 combine formal autonomy for nationalities with centralized CPSU rule?",
+        "justification": "Establishes the institutional foundation of the Soviet state before the five-year plans."
+      },
+      {
+        "id": "consolidacao-stalinismo",
+        "title": "Five-year plans, collectivization, and Stalinism",
+        "reason": "Analyzes the late 1920s turn under Joseph Stalin: rapid heavy industrialization, forced agrarian collectivization, political police apparatus, and the Gulag system until 1953.",
+        "question": "Why did Stalinist industrialization concentrate autocratic power and trigger mass repression in the 1930s?",
+        "justification": "Defines the bureaucratic and coercive core of the Stalinist period."
+      },
+      {
+        "id": "desestalinizacao-1956",
+        "title": "The 20th Congress of 1956 and the limits of de-Stalinization",
+        "reason": "Follows Nikita Khrushchev's 1956 denunciation of the cult of personality, the partial rehabilitation of victims, and the mass closure of labor camps without ending the CPSU's political monopoly.",
+        "question": "To what extent did de-Stalinization reform police coercion while preserving single-party rule?",
+        "justification": "Marks the political transition that reshaped the Soviet Union after 1953."
+      },
+      {
+        "id": "muro-berlim-e-bloco",
+        "title": "The Iron Curtain, the Warsaw Pact, and the Berlin Wall",
+        "reason": "Examines Soviet strategic control over Eastern Europe — from the Berlin Blockade of 1948 to the Warsaw Pact in 1955 and the construction of the Berlin Wall in 1961 — as both pillar and limit of the bloc.",
+        "question": "How did military containment in Eastern Europe stabilize the Soviet sphere while accumulating social tensions until 1989?",
+        "justification": "Situates the physical and geopolitical emblem of European division sustained by Moscow."
+      },
+      {
+        "id": "perestroika-e-dissolucao-1991",
+        "title": "Perestroika, Glasnost, and the dissolution of December 1991",
+        "reason": "Evaluates Mikhail Gorbachev's reforms between 1985 and 1991 amid economic stagnation and rising nationalism in the republics, culminating in the end of the USSR in 1991.",
+        "question": "Why did attempts to reform Soviet socialism accelerate the disintegration of the Union between 1989 and 1991?",
+        "justification": "Closes the historical arc by explaining the formal termination of the Soviet state."
+      },
+      {
+        "id": "rede-urss-no-grafo",
+        "title": "The Soviet Union network in the relational graph",
+        "reason": "Connects in the graph the links among the USSR, the CPSU, Stalinism, de-Stalinization, the Warsaw Pact, the Berlin Wall, the Sino-Soviet split, the Missile Crisis, and the 1991 dissolution.",
+        "question": "Which political actors, treaties, and crises tie the internal history of the USSR to Cold War geopolitics?",
+        "justification": "Allows visual exploration of the connections consolidated around the USSR in the graph."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-pacto-varsovia",
+        "title": "The Warsaw Pact and interventions in Eastern Europe",
+        "reason": "Examines the military alliance created in 1955 as a counterweight to NATO and its role in interventions in Hungary (1956) and Czechoslovakia (1968).",
+        "question": "How did the Warsaw Pact function both as an external defensive alliance and as an instrument of political tutelage?",
+        "justification": "Details the military arm that sustained Moscow-allied regimes until 1991."
+      },
+      {
+        "id": "ramo-cisao-china",
+        "title": "The Sino-Soviet split and division in the communist camp",
+        "reason": "Follows the ideological and strategic rupture between Moscow and Beijing between 1956 and the 1960s over the Stalinist legacy and peaceful coexistence.",
+        "question": "Why did the break with China reshape the Asian balance and divide communist parties worldwide?",
+        "justification": "Highlights the end of the communist bloc's political unity already in the 1960s."
+      },
+      {
+        "id": "ramo-crise-caribe",
+        "title": "Extracontinental projection: the 1962 Missile Crisis",
+        "reason": "Analyzes the Soviet decision to deploy nuclear weapons in Cuba and the negotiated withdrawal between Khrushchev and Kennedy in October 1962.",
+        "question": "What did the Missile Crisis reveal about strategic parity and nuclear risks in the Khrushchev era?",
+        "justification": "Links Moscow's foreign policy to the sharpest nuclear crisis of the Cold War.",
+        "exit": "Exit to the entry on the Cuban Missile Crisis in 1962."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Relates the 1917 rupture and the construction of the Soviet state to the modern concept of revolution and post-revolutionary bureaucratization."
+      },
+      {
+        "reason": "Contextualizes the polemics among Leninism, Trotskyist opposition, and social democracy over the Soviet state."
+      },
+      {
+        "reason": "Allows chronological consultation of treaties, Berlin crises, decolonization, and twentieth-century ruptures."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Revisão assistida por IA (atlas-dev)",
+    "reviewedAt": "2026-11-26",
+    "reference": "ATLAS-TR-2026-11-26-EN-ITIN-W17",
+    "note": "Tradução assistida por IA [conferência de IA]: tradução integral do itinerário uniao-sovietica-do-stalinismo-a-dissolucao sincronizada com sourceDigest; glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}
