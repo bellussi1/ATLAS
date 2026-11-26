@@ -3,32 +3,46 @@
   "id": "ideology-page-federalismo",
   "slug": "federalismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Rascunho enriquecido da Onda 21 ([conferência de IA]). Princípio constitucional e político de organização territorial do Estado baseado na repartição de competências entre união central e entes federados autônomos; sem revisão humana.",
   "title": "Federalismo",
-  "kicker": "Ideologia política",
-  "summary": "Federalismo é uma forma de governo que combina um nível geral de governo com níveis regionais e divide os poderes de governança entre eles. O termo deriva do latim foedus, pacto ou aliança. Desenvolveu-se historicamente desde ligas da Antiguidade até a Constituição dos Estados Unidos de 1787, que o consolidou no sentido moderno. O conceito é central na organização de países como Brasil, Estados Unidos, Alemanha e Austrália, e é contrastado com confederalismo e estado unitário, em debates sobre autonomia, soberania e prevenção de conflitos.",
+  "kicker": "Teoria constitucional e organização territorial",
+  "summary": "Derivado do latim foedus (pacto ou aliança) e sistematizado na Constituição norte-americana de 1787 e em O Federalista, o federalismo combina autogoverno regional e governo central compartilhado sob uma Constituição rígida, estruturando Estados como Estados Unidos, Alemanha e o Brasil republicano desde 1891 até o federalismo cooperativo de 1988.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "rascunho",
+    "reviewer": null,
+    "updatedAt": "2026-11-26"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "palette": "atlas",
+    "signature": "Rascunho enriquecido · Onda 21 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 3,
       "narrative": [
-        "Federalismo é uma forma de governo que combina um nível geral de governo com níveis regionais e divide os poderes de governança entre eles. O termo deriva do latim foedus, pacto ou aliança. Desenvolveu-se historicamente desde ligas da Antiguidade até a Constituição dos Estados Unidos de 1787, que o consolidou no sentido moderno. O conceito é central na organização de países como Brasil, Estados Unidos, Alemanha e Austrália, e é contrastado com confederalismo e estado unitário, em debates sobre autonomia, soberania e prevenção de conflitos."
+        "O federalismo é uma forma de organização político-constitucional que distribui autoridade entre uma esfera central de governo e esferas regionais ou locais dotadas de competências próprias protegidas pela Constituição.",
+        "Situa-se historicamente entre o Estado unitário centralizado — no qual subunidades exercem apenas poderes delegados pelo centro — e a confederação de Estados soberanos unidos por tratado revogável."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-federalismo"],
+      "question": "Como a repartição constitucional de soberania interna distingue uma federação tanto de um Estado unitário quanto de uma confederação?",
+      "bridge": "Definido o conceito, o capítulo seguinte acompanha sua gestação de Althusius à Convenção de Filadélfia em 1787.",
+      "sourceIds": [
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-soberania"
+      ],
+      "review": null,
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
@@ -39,13 +53,19 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 3,
       "narrative": [
-        "Os termos federalismo e confederalismo compartilham a raiz latina foedus, que significa tratado, pacto ou aliança."
+        "Prefigurado por ligas da Antiguidade, cantões suíços e pela obra Politica Methodice Digesta de Johannes Althusius (1603), o federalismo moderno consolidou-se na Constituição dos Estados Unidos de 1787 para superar a fragilidade confederativa dos Artigos da Confederação.",
+        "Nos artigos de O Federalista (1787–1788), Alexander Hamilton, James Madison e John Jay articularam um governo nacional capaz de agir diretamente sobre cidadãos junto à preservação legislativa e judicial dos estados."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-federalismo"],
+      "question": "Por que os constituintes de 1787 substituíram a confederação por uma federação de dupla esfera jurisdicional?",
+      "bridge": "Estabelecidas as origens modernas, o capítulo seguinte sintetiza os pilares institucionais das federações.",
+      "sourceIds": [
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-republicanismo"
+      ],
+      "review": null,
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -55,15 +75,23 @@
           "mode": "principles",
           "items": [
             {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "Os termos federalismo e confederalismo compartilham a raiz latina foedus, que significa tratado, pacto ou aliança.",
+              "id": "federalismo-althusius-1787",
+              "title": "Do foedus europeu à Constituição norte-americana de 1787",
+              "kicker": "1603–1787",
+              "summary": "Entre a síntese associativa de Althusius (1603) e a Convenção de Filadélfia (1787), a federação converteu-se em desenho constitucional de equilíbrio territorial em repúblicas extensas.",
               "paragraphs": [
-                "Os termos federalismo e confederalismo compartilham a raiz latina foedus, que significa tratado, pacto ou aliança."
+                "A criação de uma câmara alta paritária dos estados (Senado) e de uma Suprema Corte árbitra de conflitos federativos tornou-se referência duradoura."
               ],
-              "sourceIds": ["src-wiki-topic-federalismo"],
-              "entityIds": ["wiki-topic-federalismo"],
+              "sourceIds": [
+                "src-wiki-topic-federalismo",
+                "src-wiki-topic-estados-unidos",
+                "src-wiki-topic-republicanismo"
+              ],
+              "entityIds": [
+                "wiki-topic-federalismo",
+                "wiki-topic-estados-unidos",
+                "wiki-topic-republicanismo"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -73,15 +101,21 @@
     {
       "id": "principios",
       "anchor": "principios",
-      "title": "Pilares e princípios",
-      "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "title": "Pilares e arquitetura constitucional",
+      "kicker": "Pilares e arquitetura constitucional",
+      "minutes": 3,
       "narrative": [
-        "O federalismo é apresentado como a combinação de autogoverno e governo compartilhado, expressando a ideia de soberania compartilhada entre níveis de governo."
+        "Arranjos federativos apoiam-se em cinco elementos recorrentes: Constituição escrita e rígida irreformável unilateralmente pelo centro, repartição tributária e de competências, bicameralismo com câmara de representação territorial, corte constitucional árbitra e direito de participação dos entes nas emendas.",
+        "Diferem conforme a simetria ou assimetria de poderes entre regiões e segundo o grau de cooperação ou competição fiscal."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-federalismo"],
+      "question": "Quais garantias impedem que o governo central sufoque a autonomia dos entes federados ou que o país se desagregue?",
+      "bridge": "Delimitados os princípios institucionais, o capítulo seguinte reúne os conceitos centrais do léxico federativo.",
+      "sourceIds": [
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-descentralizacao",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "review": null,
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
@@ -91,16 +125,24 @@
           "mode": "principles",
           "items": [
             {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "O federalismo é apresentado como a combinação de autogoverno e governo compartilhado, expressando a ideia de soberania compartilhada entre níveis de governo.",
+              "id": "federalismo-brasil-1891-1988",
+              "title": "Do pacto oligárquico de 1891 ao federalismo cooperativo de 1988",
+              "kicker": "1891–1988",
+              "summary": "No Brasil, o federalismo nasceu centrífugo em 1891 contra o unitarismo do Império, sofreu forte centralização sob Vargas (1930–1945) e o regime militar (1964–1985) e foi reordenado em três entes na Constituição de 1988.",
               "paragraphs": [
-                "O federalismo é apresentado como a combinação de autogoverno e governo compartilhado, expressando a ideia de soberania compartilhada entre níveis de governo."
+                "A Carta de 1988 elevou os municípios a entes federados autônomos ao lado da União, dos estados e do Distrito Federal."
               ],
-              "sourceIds": ["src-wiki-topic-federalismo"],
-              "entityIds": ["wiki-topic-federalismo"],
-              "classification": "tese atribuída"
+              "sourceIds": [
+                "src-wiki-topic-primeira-republica-brasileira",
+                "src-wiki-topic-constituicao-brasileira-de-1988",
+                "src-wiki-topic-imperio-do-brasil"
+              ],
+              "entityIds": [
+                "work-constituicao-brasileira-de-1891",
+                "wiki-topic-primeira-republica-brasileira",
+                "wiki-topic-constituicao-brasileira-de-1988"
+              ],
+              "classification": "alegação empírica"
             }
           ]
         }
@@ -111,20 +153,34 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de federalism."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-federalismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 3,
+      "narrative": [
+        "O campo conceitual articula federalismo, descentralização, soberania compartilhada, Estado unitário, confederação, bicameralismo territorial e subsidiariedade.",
+        "Na ciência política comparada, opõe o federalismo dual (esferas estancas) ao federalismo cooperativo (competências concorrentes em saúde, educação e tributos)."
+      ],
+      "question": "Qual é a diferença jurídica e administrativa entre federalismo constitucional e simples descentralização administrativa?",
+      "bridge": "Fixado o vocabulário, o próximo capítulo acompanha os marcos históricos entre 1603 e o século XX.",
+      "sourceIds": [
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-descentralizacao",
+        "src-wiki-topic-soberania"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-federalismo"],
+          "entityIds": [
+            "wiki-topic-federalismo",
+            "wiki-topic-descentralizacao",
+            "wiki-topic-soberania",
+            "wiki-topic-estado",
+            "wiki-topic-democracia"
+          ],
           "mode": "concepts",
-          "notes": { "wiki-topic-federalismo": "Nomes alternativos: federalism." }
+          "notes": {}
         }
       ]
     },
@@ -133,145 +189,354 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 3,
       "narrative": [
-        "Althusius descreveu pela primeira vez as bases dessa filosofia política em sua obra Politica Methodice Digesta.",
-        "Segundo o texto, James Madison descreveu a nova Constituição dos Estados Unidos como uma composição de elementos nacionais e federais."
+        "Da formulação teórica de 1603 à síntese constitucional norte-americana de 1787 e à federação suíça de 1848, o modelo federativo expandiu-se pelas Américas no século XIX (incluindo o Brasil em 1889–1891) como solução para territórios extensos ou diversos.",
+        "Após 1945, a Lei Fundamental alemã de 1949 consagrou o federalismo como cláusula pétrea antitotalitária, enquanto o debate sobre subsidiariedade inspirou arranjos multinível na União Europeia e no Brasil pós-1988."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-federalismo"],
+      "question": "Como crises de fragmentação ou de centralização autoritária impulsionaram ondas de constitucionalismo federativo nos séculos XVIII a XX?",
+      "bridge": "Traçada a cronologia, o capítulo seguinte destaca pensadores fundamentais para a teoria territorial do poder.",
+      "sourceIds": [
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-alemanha"
+      ],
+      "review": null,
       "gap": null,
       "coverage": "complete",
-      "layout": "timeline",
+      "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
+          "type": "chronology",
+          "epochs": [
             {
-              "id": "marco-1",
-              "title": "1603",
-              "kicker": "Marco datado",
-              "summary": "Althusius descreveu pela primeira vez as bases dessa filosofia política em sua obra Politica Methodice Digesta.",
-              "paragraphs": [
-                "Althusius descreveu pela primeira vez as bases dessa filosofia política em sua obra Politica Methodice Digesta."
-              ],
-              "sourceIds": ["src-wiki-topic-federalismo"],
-              "entityIds": ["wiki-topic-federalismo"],
-              "classification": "alegação empírica"
+              "itemId": "federalismo-althusius-1787",
+              "start": 1603,
+              "end": 1787
             },
             {
-              "id": "contexto-1",
-              "title": "Contexto",
-              "kicker": "Situação histórica",
-              "summary": "Segundo o texto, James Madison descreveu a nova Constituição dos Estados Unidos como uma composição de elementos nacionais e federais.",
-              "paragraphs": [
-                "Segundo o texto, James Madison descreveu a nova Constituição dos Estados Unidos como uma composição de elementos nacionais e federais."
-              ],
-              "sourceIds": ["src-wiki-topic-federalismo"],
-              "entityIds": ["wiki-topic-federalismo"],
-              "classification": "alegação empírica"
+              "itemId": "federalismo-brasil-1891-1988",
+              "start": 1891,
+              "end": 1988
             }
-          ]
-        },
-        {
-          "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 1603, "end": 1603 }],
-          "entityIds": ["wiki-topic-federalismo"],
-          "markerIds": []
+          ],
+          "entityIds": [
+            "wiki-topic-estados-unidos",
+            "work-constituicao-brasileira-de-1891",
+            "wiki-topic-alemanha",
+            "wiki-topic-constituicao-brasileira-de-1988"
+          ],
+          "markerIds": [
+            "wiki-topic-estados-unidos",
+            "wiki-topic-constituicao-brasileira-de-1988"
+          ],
+          "markerNotes": {
+            "wiki-topic-estados-unidos": "Constituição de 1787 consagrou a primeira federação republicana moderna em escala continental.",
+            "wiki-topic-constituicao-brasileira-de-1988": "Instituiu o federalismo cooperativo de três esferas no Brasil redemocratizado."
+          }
         }
       ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
-      "title": "Pensadores e obras",
-      "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "title": "Pensadores e teóricos constitucionais",
+      "kicker": "Pensadores e teóricos constitucionais",
+      "minutes": 3,
+      "narrative": [
+        "Montesquieu examinou em O Espírito das Leis (1748) a 'república federativa' como artifício para unir a virtude de pequenas repúblicas à segurança externa dos grandes Estados.",
+        "No século XIX, Alexis de Tocqueville destacou em A Democracia na América (1835–1840) o papel do autogoverno local e do Judiciário na contenção da tirania da maioria e da centralização administrativa."
+      ],
+      "question": "Como Montesquieu e Tocqueville vincularam a divisão territorial do poder à preservação das liberdades políticas?",
+      "bridge": "Apresentados esses pensadores, o capítulo seguinte distingue modelos históricos e doutrinários de federação.",
+      "sourceIds": ["src-wiki-topic-federalismo", "src-wiki-topic-estados-unidos"],
+      "review": null,
+      "gap": "Aguarda inclusão no grafo de verbetes dedicados a Johannes Althusius, James Madison e Tavares Bastos.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-montesquieu", "person-alexis-de-tocqueville"],
+          "mode": "thinkers",
+          "notes": {
+            "person-montesquieu": "Formulou a teoria da separação de poderes e analisou ligas federativas como proteção contra o despotismo.",
+            "person-alexis-de-tocqueville": "Observou no sistema norte-americano a tensão criativa entre descentralização municipal e união constitucional."
+          }
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
-      "title": "Correntes e vertentes",
-      "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
-      "layout": "documents",
+      "title": "Modelos: federalismo dual, cooperativo e assimétrico",
+      "kicker": "Modelos: federalismo dual, cooperativo e assimétrico",
+      "minutes": 3,
+      "narrative": [
+        "Classificações comparadas distinguem o federalismo centrípeto (união de Estados antes independentes, como Estados Unidos e Suíça) do centrífugo (descentralização de antigos Estados unitários, como Brasil e Bélgica), bem como arranjos simétricos versus assimétricos para minorias nacionais.",
+        "Divergem igualmente o federalismo dual clássico (competências exclusivas rígidas) e o cooperativo contemporâneo (repasses vinculados e políticas nacionais descentralizadas)."
+      ],
+      "question": "Em que o federalismo centrífugo e cooperativo difere do modelo centrípeto e dual norte-americano clássico?",
+      "bridge": "Contrastados esses modelos, o capítulo seguinte examina experiências concretas em Brasil, Estados Unidos, Alemanha e Europa.",
+      "sourceIds": [
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-descentralizacao",
+        "src-wiki-topic-alemanha"
+      ],
+      "review": null,
+      "gap": "Aguarda inclusão no grafo de verbetes específicos para Canadá, Suíça e federalismo fiscal comparado.",
+      "coverage": "partial",
+      "layout": "concepts",
       "blocks": []
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
-      "title": "Experiências históricas",
-      "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "title": "Experiências comparadas e trajetória brasileira",
+      "kicker": "Experiências comparadas e trajetória brasileira",
+      "minutes": 3,
+      "narrative": [
+        "Nos Estados Unidos e na Alemanha pós-1949, federações estruturaram contrapesos robustos entre parlamentos regionais, cortes supremas e governo federal; na União Europeia pós-1992, o princípio da subsidiariedade aproxima sem unificar um modelo federativo supranacional.",
+        "No Brasil, após o Império unitário (1824–1889), a República de 1891 implantou forte autonomia estadual capturada pela política dos governadores, alternando-se depois entre centralizações autoritárias (1937, 1964) e a revalorização federativa de estados e municípios na Constituição de 1988."
+      ],
+      "question": "Por que o federalismo brasileiro oscilou historicamente entre oligarquias estaduais, centralização autoritária e cooperação redistributiva?",
+      "bridge": "Observadas essas trajetórias, o capítulo seguinte organiza as principais controvérsias normativas e fiscais.",
+      "sourceIds": [
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-alemanha",
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "review": null,
+      "gap": "Aguarda inclusão no grafo de verbete dedicado à Política dos Governadores e ao Ato Adicional de 1834.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-estados-unidos",
+            "wiki-topic-alemanha",
+            "work-constituicao-brasileira-de-1891",
+            "wiki-topic-primeira-republica-brasileira",
+            "wiki-topic-constituicao-brasileira-de-1988"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
-      "title": "Argumentos, críticas e respostas",
-      "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma controvérsia ou crítica consta no grafo para esta ideologia.",
-      "coverage": "pending",
+      "title": "Debates e controvérsias",
+      "kicker": "Debates e controvérsias",
+      "minutes": 3,
+      "narrative": [
+        "Defensores do federalismo salientam que a fragmentação territorial limita abusos do governo central, aproxima serviços do eleitor e permite inovação de políticas públicas em entes subnacionais ('laboratórios da democracia').",
+        "Críticos observam que a autonomia local historicamente acobertou oligarquias regionais e desigualdades civis (como a segregação racial nos EUA ou o coronelismo na Primeira República brasileira), além de gerar guerras fiscais e coordenação desigual em crises."
+      ],
+      "question": "A autonomia federativa protege liberdades democráticas ou aprofunda desigualdades regionais e bloqueios de coordenação?",
+      "bridge": "Analisada a controvérsia, o capítulo seguinte visualiza as conexões do federalismo no grafo.",
+      "sourceIds": [
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-democracia",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "debate",
+          "topics": [
+            {
+              "id": "debate-federalismo-autonomia-vs-desigualdade",
+              "title": "Salvaguarda contra o centralismo ou veto regional e desigualdade fiscal?",
+              "scope": "Debate da ciência política e do direito constitucional sobre os efeitos democráticos, sociais e fiscais do desenho federativo.",
+              "defence": {
+                "id": "debate-federalismo-defesa",
+                "title": "Tese da contenção do poder e respeito à diversidade regional",
+                "kicker": "Constitucionalismo federalista",
+                "summary": "Argumenta que dividir o poder verticalmente impede a captura totalitária do Estado, acomoda identidades regionais e torna governantes locais mais responsivos às demandas imediatas dos cidadãos.",
+                "paragraphs": [
+                  "Destaca o papel de câmaras altas e cortes constitucionais como barreiras institucionais contra maiorias eventuais."
+                ],
+                "sourceIds": ["src-wiki-topic-federalismo", "src-wiki-topic-alemanha"],
+                "entityIds": ["wiki-topic-federalismo", "wiki-topic-alemanha"],
+                "classification": "interpretação"
+              },
+              "criticism": {
+                "id": "debate-federalismo-critica",
+                "title": "Tese das oligarquias subnacionais e desigualdade de direitos",
+                "kicker": "Crítica democrática e sociologia política comparada",
+                "summary": "Documenta que entes federados autônomos frequentemente blindaram elites agrárias locais contra direitos civis — da escravidão e Jim Crow nos EUA ao coronelismo no Brasil — e produziram guerra fiscal e disparidade na provisão social.",
+                "paragraphs": [
+                  "Aponta ainda que super-representação senatorial de estados pouco populosos distorce o princípio 'uma pessoa, um voto'."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-primeira-republica-brasileira",
+                  "src-wiki-topic-estados-unidos"
+                ],
+                "entityIds": [
+                  "wiki-topic-primeira-republica-brasileira",
+                  "wiki-topic-estados-unidos"
+                ],
+                "classification": "interpretação"
+              },
+              "response": {
+                "id": "debate-federalismo-resposta",
+                "title": "Equilíbrio depende de piso nacional de direitos e equalização fiscal",
+                "kicker": "Síntese comparada contemporânea",
+                "summary": "Estudos recentes convergem em que federações equitativas combinam autonomia subnacional de gestão com padrões nacionais mínimos de direitos fundamentais e fundos de equalização tributária entre regiões.",
+                "paragraphs": [
+                  "É esse equilíbrio instável que caracteriza o federalismo cooperativo na Alemanha e no Brasil pós-1988."
+                ],
+                "sourceIds": [
+                  "src-wiki-topic-constituicao-brasileira-de-1988",
+                  "src-wiki-topic-descentralizacao"
+                ],
+                "entityIds": [
+                  "wiki-topic-constituicao-brasileira-de-1988",
+                  "wiki-topic-descentralizacao"
+                ],
+                "classification": "interpretação"
+              },
+              "limits": {
+                "id": "debate-federalismo-limites",
+                "title": "Aguarda inclusão no grafo de verbete dedicado à reforma tributária e federalismo fiscal",
+                "kicker": "Limitação editorial",
+                "summary": "O grafo ainda não dispõe de entidade específica sobre guerra fiscal e repartição de receitas entre entes federados.",
+                "paragraphs": [
+                  "Sua adição conectará o debate jurídico-constitucional às disputas orçamentárias contemporâneas."
+                ],
+                "sourceIds": ["src-wiki-topic-federalismo"],
+                "entityIds": [],
+                "classification": "limitação editorial"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
-      "layout": "graph",
-      "blocks": []
+      "minutes": 2,
+      "narrative": [
+        "No grafo relacional, o Federalismo articula-se diretamente a Republicanismo, Descentralização, Estado, Soberania, Democracia, Estados Unidos, Alemanha, União Europeia, Império do Brasil, Primeira República Brasileira e Constituição de 1988.",
+        "Conecta-se ainda às leituras sobre Estado, Liberalismo e Constituição Brasileira de 1988."
+      ],
+      "question": "Como o federalismo vincula constitucionalismo moderno, história republicana brasileira e governança supranacional no grafo?",
+      "bridge": "Mapeadas as conexões no grafo, o capítulo seguinte sugere obras clássicas com edição brasileira verificada.",
+      "sourceIds": [
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-uniao-europeia"
+      ],
+      "review": null,
+      "gap": "Grafo ancorado nas relações constitucionais, brasileiras e europeias ampliadas nas Ondas 20 e 21.",
+      "coverage": "partial",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-federalismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Três obras brasileiras de referência permitem acompanhar a tensão entre centralização estatal e pacto federativo no Brasil: a dogmática constitucional positiva de 1988 (José Afonso da Silva), a construção do Estado unitário imperial (José Murilo de Carvalho) e a interpretação do estamento centralizado brasileiro (Raymundo Faoro)."
+      ],
+      "question": "Por quais estudos começar para entender a organização constitucional federativa e a centralização estatal no Brasil?",
+      "bridge": "Indicadas as obras de estudo, o último capítulo consolida as fontes catalogadas.",
+      "sourceIds": [
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "reading-path",
+          "works": [
+            {
+              "title": "Curso de Direito Constitucional Positivo",
+              "author": "José Afonso da Silva",
+              "year": "1992",
+              "edition": "São Paulo, Malheiros / Editora Juspodivm",
+              "level": "intermediário",
+              "theme": "Repartição constitucional de competências no Brasil",
+              "why": "Sistematiza a arquitetura do Estado federal brasileiro na Carta de 1988, incluindo autonomia municipal e cláusulas pétreas.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Curso de Direito Constitucional Positivo (47ª ed.)",
+                "publisher": "Malheiros / Editora Juspodivm",
+                "translator": null,
+                "year": "2026",
+                "sourceUrl": "https://www.editorajuspodivm.com.br/curso-de-direito-constitucional-positivo-2026-silva",
+                "sourceLabel": "Editora Juspodivm / Malheiros",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "A construção da ordem",
+              "author": "José Murilo de Carvalho",
+              "year": "1980",
+              "edition": "Rio de Janeiro, Campus, 1980",
+              "level": "introdutório",
+              "theme": "Centralização unitária versus demandas provinciais",
+              "why": "Explica as razões políticas da opção unitária imperial que precedeu e condicionou o federalismo republicano de 1891.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "A construção da ordem / Teatro das sombras",
+                "publisher": "Civilização Brasileira (Grupo Editorial Record)",
+                "translator": null,
+                "year": "1980",
+                "sourceUrl": "https://www.record.com.br/produtos/a-construcao-da-ordem-e-teatro-das-sombras/",
+                "sourceLabel": "Grupo Editorial Record / Civilização Brasileira",
+                "review": "assistant"
+              }
+            },
+            {
+              "title": "Os donos do poder",
+              "author": "Raymundo Faoro",
+              "year": "1958",
+              "edition": "Porto Alegre, Globo, 1958",
+              "level": "intermediário",
+              "theme": "Centralização burocrática na história brasileira",
+              "why": "Oferece tese clássica sobre o peso duradouro do centro administrativo estatal frente às forças regionais.",
+              "kind": "estudo",
+              "entityId": null,
+              "brazilianEdition": {
+                "status": "available",
+                "title": "Os donos do poder: formação do patronato político brasileiro",
+                "publisher": "Companhia de Bolso / Companhia das Letras",
+                "translator": null,
+                "year": "2021",
+                "sourceUrl": "https://www.companhiadasletras.com.br/livro/9786559210961/os-donos-do-poder",
+                "sourceLabel": "Companhia das Letras",
+                "review": "assistant"
+              }
+            }
+          ]
+        }
+      ]
     },
     {
       "id": "fontes",
@@ -280,15 +545,47 @@
       "kicker": "Fontes e metodologia",
       "minutes": 1,
       "narrative": [
-        "Reúne 6 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Rascunho enriquecido na Onda 21 ([conferência de IA]) a partir da coleção de ideologias principais e das relações constitucionais e brasileiras consolidadas no grafo. Permanece inédito até revisão editorial humana."
       ],
-      "question": null,
+      "question": "Quais fontes catalogadas fundamentam este rascunho?",
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-federalismo"],
-      "gap": null,
-      "coverage": "complete",
-      "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-federalismo"] }]
+      "sourceIds": [
+        "src-wiki-topic-federalismo",
+        "src-wiki-topic-estado",
+        "src-wiki-topic-soberania",
+        "src-wiki-topic-estados-unidos",
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-descentralizacao",
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-alemanha",
+        "src-wiki-topic-democracia",
+        "src-wiki-topic-uniao-europeia"
+      ],
+      "review": null,
+      "gap": "Rascunho enriquecido ([conferência de IA]); aguarda inclusão de fontes primárias integrais de O Federalista e de estudos sobre federalismo fiscal antes de revisão humana.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-federalismo",
+            "src-wiki-topic-estado",
+            "src-wiki-topic-soberania",
+            "src-wiki-topic-estados-unidos",
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-descentralizacao",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-primeira-republica-brasileira",
+            "src-wiki-topic-imperio-do-brasil",
+            "src-wiki-topic-alemanha",
+            "src-wiki-topic-democracia",
+            "src-wiki-topic-uniao-europeia"
+          ]
+        }
+      ]
     }
   ]
 }
