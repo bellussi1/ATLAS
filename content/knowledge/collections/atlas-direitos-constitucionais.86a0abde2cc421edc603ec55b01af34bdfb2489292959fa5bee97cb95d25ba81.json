@@ -10,7 +10,11 @@
     "work-declaracao-universal-dos-direitos-humanos",
     "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
     "work-magna-carta",
-    "work-lei-aurea"
+    "work-lei-aurea",
+    "work-emenda-constitucional-25-de-1985",
+    "person-benedita-da-silva",
+    "person-carlos-alberto-cao",
+    "work-lei-7716-de-1989"
   ],
   "entities": [
     {
@@ -175,6 +179,101 @@
       "scope": "nucleo",
       "textLocale": "pt-BR",
       "kind": "work"
+    },
+    {
+      "id": "work-emenda-constitucional-25-de-1985",
+      "slug": "emenda-constitucional-25-de-1985",
+      "title": "Emenda Constitucional nº 25 de 1985",
+      "summary": "Emenda que alterou regras eleitorais e abriu o alistamento e o voto a pessoas analfabetas.",
+      "aliases": ["Emenda Constitucional nº 25/1985", "EC 25/1985"],
+      "context": "A emenda faz parte das mudanças nas regras de participação eleitoral durante a transição democrática.",
+      "temporalExtent": { "startYear": 1985, "endYear": 1985, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "A norma remeteu à lei a forma do alistamento e do exercício do voto por pessoas analfabetas e manteve sua inelegibilidade."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "person-benedita-da-silva",
+      "slug": "benedita-da-silva",
+      "title": "Benedita da Silva",
+      "summary": "Deputada constituinte pelo Rio de Janeiro, integrante da Comissão da Ordem Social.",
+      "aliases": ["Benedita Souza da Silva Sampaio"],
+      "context": "Benedita integrou a subcomissão encarregada de temas relativos à população negra, aos povos indígenas, às pessoas com deficiência e às minorias.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "A Câmara registra sua posse como deputada em 1º de fevereiro de 1987, sua titularidade na Comissão da Ordem Social e sua suplência na Mesa da Assembleia."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "externalIds": { "wikidata": "Q4887390", "wikipedia": "Benedita da Silva" },
+      "kind": "person"
+    },
+    {
+      "id": "person-carlos-alberto-cao",
+      "slug": "carlos-alberto-cao",
+      "title": "Carlos Alberto Caó",
+      "summary": "Jornalista e deputado constituinte pelo Rio de Janeiro, autor do projeto que deu origem à Lei nº 7.716 de 1989.",
+      "aliases": [
+        "Caó",
+        "Carlos Alberto de Oliveira",
+        "Carlos Alberto Oliveira dos Santos",
+        "Carlos Alberto Caó de Oliveira"
+      ],
+      "context": "Caó apresentou em 1988 o projeto de lei sobre crimes resultantes de preconceito de raça ou de cor.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "O projeto tramitou na Câmara como PL 668/1988 e no Senado como PLC 52/1988. A ficha do Congresso identifica Caó como autor da iniciativa."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "externalIds": { "wikidata": "Q9696838", "wikipedia": "Caó" },
+      "kind": "person"
+    },
+    {
+      "id": "work-lei-7716-de-1989",
+      "slug": "lei-7716-de-1989",
+      "title": "Lei nº 7.716 de 1989",
+      "summary": "Lei federal que definiu crimes resultantes de preconceito de raça ou de cor em sua redação original.",
+      "aliases": ["Lei Caó", "Lei nº 7.716/1989", "Lei dos Crimes Raciais de 1989"],
+      "context": "Sancionada após a promulgação da Constituição de 1988, a lei tratou de condutas discriminatórias e fixou penas para elas.",
+      "temporalExtent": { "startYear": 1989, "endYear": 1989, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "O texto original incluiu impedimentos de acesso ao trabalho, a estabelecimentos comerciais e a instituições de ensino. A lei entrou em vigor com a publicação em 6 de janeiro de 1989."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "kind": "work"
     }
   ],
   "sources": [
@@ -226,6 +325,41 @@
       "url": "https://avalon.law.yale.edu/18th_century/rightsof.asp",
       "edition": "Avalon Project (Yale Law School); licença Public Domain (Historical primary text); extração assistida por IA (qwen3:8b-q4_K_M)",
       "publicationDate": null
+    },
+    {
+      "id": "src-acervo-br-ec25",
+      "title": "Emenda Constitucional nº 25, de 15 de maio de 1985",
+      "url": "https://www2.camara.leg.br/legin/fed/emecon/1980-1987/emendaconstitucional-25-15-maio-1985-364956-publicacaooriginal-1-pl.html",
+      "edition": "Câmara dos Deputados, publicação original do Diário do Congresso Nacional",
+      "publicationDate": "1985-05-16"
+    },
+    {
+      "id": "src-acervo-br-benedita",
+      "title": "Benedita da Silva — repertório parlamentar",
+      "url": "https://www.camara.leg.br/deputados/73701/biografia",
+      "edition": "Câmara dos Deputados, ficha parlamentar",
+      "publicationDate": null
+    },
+    {
+      "id": "src-acervo-br-cao",
+      "title": "Carlos Alberto Caó — repertório parlamentar",
+      "url": "https://www.camara.leg.br/deputados/139164/biografia",
+      "edition": "Câmara dos Deputados, ficha parlamentar",
+      "publicationDate": null
+    },
+    {
+      "id": "src-acervo-br-pl668",
+      "title": "Projeto de Lei nº 668, de 1988",
+      "url": "https://www.congressonacional.leg.br/materias/materias-bicamerais/-/ver/pl-668-1988",
+      "edition": "Congresso Nacional, ficha de tramitação bicameral",
+      "publicationDate": null
+    },
+    {
+      "id": "src-acervo-br-lei7716",
+      "title": "Lei nº 7.716, de 5 de janeiro de 1989",
+      "url": "https://www2.camara.leg.br/legin/fed/lei/1989/lei-7716-5-janeiro-1989-356354-publicacaooriginal-1-pl.html",
+      "edition": "Diário Oficial da União, Câmara dos Deputados, publicação original",
+      "publicationDate": "1989-01-06"
     }
   ],
   "evidences": [
@@ -291,6 +425,48 @@
       "locator": "Art. 1.� E� declarada extincta, desde a data desta Lei, a escravid�o no Brazil.",
       "accessedAt": "2026-11-19",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-acervo-br-work-emenda-constitucional-25-de-1985-1",
+      "sourceId": "src-acervo-br-ec25",
+      "locator": "Art. 1º, nova redação dos arts. 147, § 4º, e 150",
+      "accessedAt": "2026-11-27",
+      "note": "Distingue o exercício do voto da possibilidade de candidatura."
+    },
+    {
+      "id": "ev-acervo-br-person-benedita-da-silva-1",
+      "sourceId": "src-acervo-br-benedita",
+      "locator": "Mandatos na Câmara dos Deputados e seção Assembleia Nacional Constituinte",
+      "accessedAt": "2026-11-27",
+      "note": "Registra a posse, as titularidades na comissão e na subcomissão e a suplência na Mesa."
+    },
+    {
+      "id": "ev-acervo-br-person-carlos-alberto-cao-1",
+      "sourceId": "src-acervo-br-cao",
+      "locator": "Mandatos na Câmara dos Deputados, mandato constituinte 1987–1991",
+      "accessedAt": "2026-11-27",
+      "note": "Registra a atuação de Caó como deputado constituinte pelo Rio de Janeiro."
+    },
+    {
+      "id": "ev-acervo-br-person-carlos-alberto-cao-2",
+      "sourceId": "src-acervo-br-pl668",
+      "locator": "Campos Iniciativa, Identificação e Norma gerada",
+      "accessedAt": "2026-11-27",
+      "note": "Identifica Carlos Alberto Caó como autor e a Lei nº 7.716 de 1989 como norma gerada."
+    },
+    {
+      "id": "ev-acervo-br-work-lei-7716-de-1989-1",
+      "sourceId": "src-acervo-br-lei7716",
+      "locator": "Arts. 1º, 3º–6º e 20, Diário Oficial da União de 6 de janeiro de 1989, p. 369",
+      "accessedAt": "2026-11-27",
+      "note": "Identifica o alcance da redação original, as primeiras condutas tipificadas e a vigência."
+    },
+    {
+      "id": "ev-acervo-br-constituicao-artigo-cinco-xlii",
+      "sourceId": "source-rights-constitution",
+      "locator": "Art. 5º, incisos XLI e XLII",
+      "accessedAt": "2026-11-27",
+      "note": "O inciso XLI prevê punição legal da discriminação atentatória a direitos e liberdades fundamentais. O inciso XLII trata do crime de racismo."
     }
   ],
   "citations": [
@@ -305,7 +481,32 @@
     { "id": "cit-lote2-08", "evidenceId": "ev-lote2-08", "relation": "supports" },
     { "id": "cit-ev-fc-15ebec1a", "evidenceId": "ev-fc-15ebec1a", "relation": "supports" },
     { "id": "cit-ev-fc-91e5d0bf", "evidenceId": "ev-fc-91e5d0bf", "relation": "supports" },
-    { "id": "cit-ev-fc-2ecc96d1", "evidenceId": "ev-fc-2ecc96d1", "relation": "supports" }
+    { "id": "cit-ev-fc-2ecc96d1", "evidenceId": "ev-fc-2ecc96d1", "relation": "supports" },
+    {
+      "id": "cit-acervo-br-work-emenda-constitucional-25-de-1985-1",
+      "evidenceId": "ev-acervo-br-work-emenda-constitucional-25-de-1985-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-person-benedita-da-silva-1",
+      "evidenceId": "ev-acervo-br-person-benedita-da-silva-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-person-carlos-alberto-cao-1",
+      "evidenceId": "ev-acervo-br-person-carlos-alberto-cao-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-person-carlos-alberto-cao-2",
+      "evidenceId": "ev-acervo-br-person-carlos-alberto-cao-2",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-work-lei-7716-de-1989-1",
+      "evidenceId": "ev-acervo-br-work-lei-7716-de-1989-1",
+      "relation": "supports"
+    }
   ],
   "claims": [
     {
@@ -403,6 +604,41 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-ev-fc-2ecc96d1"]
+    },
+    {
+      "id": "claim-acervo-br-work-emenda-constitucional-25-de-1985",
+      "entityId": "work-emenda-constitucional-25-de-1985",
+      "text": "A Emenda Constitucional nº 25 previu o alistamento e o exercício do voto por pessoas analfabetas e manteve sua inelegibilidade.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-acervo-br-work-emenda-constitucional-25-de-1985-1"]
+    },
+    {
+      "id": "claim-acervo-br-person-benedita-da-silva",
+      "entityId": "person-benedita-da-silva",
+      "text": "Benedita da Silva foi deputada constituinte e integrou a Comissão da Ordem Social e a subcomissão dedicada a grupos sujeitos à discriminação.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-acervo-br-person-benedita-da-silva-1"]
+    },
+    {
+      "id": "claim-acervo-br-person-carlos-alberto-cao",
+      "entityId": "person-carlos-alberto-cao",
+      "text": "Carlos Alberto Caó foi deputado constituinte e apresentou o PL 668/1988, que deu origem à Lei nº 7.716 de 1989.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": [
+        "cit-acervo-br-person-carlos-alberto-cao-1",
+        "cit-acervo-br-person-carlos-alberto-cao-2"
+      ]
+    },
+    {
+      "id": "claim-acervo-br-work-lei-7716-de-1989",
+      "entityId": "work-lei-7716-de-1989",
+      "text": "Na redação original, a Lei nº 7.716 previu penas para condutas discriminatórias que impedissem acesso a emprego, comércio e ensino.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-acervo-br-work-lei-7716-de-1989-1"]
     }
   ],
   "reviews": [
@@ -501,6 +737,38 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "review-acervo-br-work-emenda-constitucional-25-de-1985",
+      "claimId": "claim-acervo-br-work-emenda-constitucional-25-de-1985",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-person-benedita-da-silva",
+      "claimId": "claim-acervo-br-person-benedita-da-silva",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-person-carlos-alberto-cao",
+      "claimId": "claim-acervo-br-person-carlos-alberto-cao",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-work-lei-7716-de-1989",
+      "claimId": "claim-acervo-br-work-lei-7716-de-1989",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
     }
   ],
   "assetLicenses": [],
@@ -764,6 +1032,74 @@
       },
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-08"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-work-emenda-constitucional-25-de-1985",
+      "fromEntityId": "work-emenda-constitucional-25-de-1985",
+      "toEntityId": "wiki-topic-direitos-politicos",
+      "type": "documented-association",
+      "label": "alterou a disciplina de",
+      "reverseLabel": "foram objeto de mudança em",
+      "context": "A ampliação do alistamento e do voto alterou o alcance dos direitos políticos.",
+      "temporalExtent": { "startYear": 1985, "endYear": 1985, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-work-emenda-constitucional-25-de-1985-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-person-benedita-da-silva",
+      "fromEntityId": "person-benedita-da-silva",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "participated_in",
+      "label": "participou de",
+      "reverseLabel": "teve entre os constituintes",
+      "context": "Benedita participou da Constituinte como deputada federal pelo Rio de Janeiro.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1988, "precision": "range", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-person-benedita-da-silva-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-person-carlos-alberto-cao",
+      "fromEntityId": "person-carlos-alberto-cao",
+      "toEntityId": "work-lei-7716-de-1989",
+      "type": "documented-association",
+      "label": "propôs o projeto que deu origem a",
+      "reverseLabel": "teve origem em projeto de",
+      "context": "A ficha de tramitação liga o projeto de Caó à lei sancionada em 1989.",
+      "temporalExtent": { "startYear": 1988, "endYear": 1989, "precision": "range", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-person-carlos-alberto-cao-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-work-lei-7716-de-1989",
+      "fromEntityId": "work-lei-7716-de-1989",
+      "toEntityId": "work-constituicao-federal-1988",
+      "type": "editorial-link",
+      "label": "trata de matéria prevista em",
+      "reverseLabel": "serve de contexto constitucional para",
+      "context": "A Constituição de 1988 trata do crime de racismo no art. 5º, XLII. A lei de janeiro de 1989 definiu crimes resultantes de preconceito de raça ou de cor.",
+      "temporalExtent": { "startYear": 1988, "endYear": 1989, "precision": "range", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-acervo-br-work-lei-7716-de-1989-1",
+        "ev-acervo-br-constituicao-artigo-cinco-xlii"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-cao-constituinte",
+      "fromEntityId": "person-carlos-alberto-cao",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "participated_in",
+      "label": "participou de",
+      "reverseLabel": "teve entre os constituintes",
+      "context": "Caó exerceu mandato de deputado constituinte pelo Rio de Janeiro.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1988, "precision": "range", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-person-carlos-alberto-cao-1"],
       "editorialStatus": "pending"
     }
   ],

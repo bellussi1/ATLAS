@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "kind": "wikipedia-capture",
+  "tradition": "segunda-guerra-mundial",
+  "capturedAt": "2026-11-27T17:51:07.139Z",
+  "requests": [
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Plano_Marshall",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"72017449/34da2e9b-e924-11f1-8eb9-a7bb403c2e53/view\"",
+      "sha256": "94b1971de1fa89a10b50f4c9d941286f3c70ad305f0c8e4000e68c088cd03c6b",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Estados+Unidos%7CAliados%7CEuropa%7CSegunda+Guerra+Mundial%7CSecret%C3%A1rio+de+Estado+dos+Estados+Unidos%7CGeorge+Marshall%7CD%C3%B3lar+dos+Estados+Unidos%7CInfla%C3%A7%C3%A3o%7CInstituto+de+Pesquisa+Econ%C3%B4mica+Aplicada%7COrganiza%C3%A7%C3%A3o+para+a+Coopera%C3%A7%C3%A3o+e+Desenvolvimento+Econ%C3%B4mico%7CPlano+Morgenthau%7CBarreira+alfandeg%C3%A1ria%7CComunismo%7CProdutividade%7CSindicalismo%7CPer+capita%7CPot%C3%AAncias+do+Eixo%7CReino+Unido%7CFran%C3%A7a%7CAlemanha+Ocidental%7CUni%C3%A3o+Sovi%C3%A9tica%7CEuropa+Oriental%7CAlemanha+Oriental%7CChecoslov%C3%A1quia%7CHungria%7CPol%C3%B4nia%7C%C3%81sia%7CUnited+Nations+Relief+and+Rehabilitation+Administration%7CRenda%7CPIB%7CDecreto+Nero%7CCOMECON%7CMilagre+do+Reno%7CInternational+Standard+Book+Number%7CEspecial%3AFontes+de+livros%2F978-0739101605%7CPortal%3ANeg%C3%B3cios+e+economia%7CPortal%3AEstados+Unidos%7CPortal%3AEuropa%7CPortal%3AGuerra%7CPortal%3AGuerra+Fria%7CPortal%3AHist%C3%B3ria%7CPortal%3ARela%C3%A7%C3%B5es+internacionais&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "5d99f3f0865167273d35c2977bf877fcd9a96fae56df3bcf350a0cb946dcb5b1",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Plano+Marshall&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8f7c8734aabd51412fd38f1ec92fa1b423417a95a1df02d9d803f5a9a659b65e",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q110430875%7CQ820655%7CQ7243147%7CQ1006612&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "aa9e23ec88015f380e60bc6cdd3f8d152f70bc6a1669512a6f7dafb28a36de0b",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q141248195%7CQ49371%7CQ686822%7CQ63718619%7CQ7748&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "e47a51ef8281988f94f822160dc7cb00a99566236c593fa959e3848a773514b8",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q142282822%7CQ141756718%7CQ141444832%7CQ24229398%7CQ488383%7CQ58778%7CQ99527517%7CQ11024%7CQ135412187%7CQ142298393%7CQ142298543%7CQ142298419%7CQ141445295%7CQ141195637%7CQ141187155%7CQ142239726%7CQ110402867%7CQ386724%7CQ1151067%7CQ125542526%7CQ3249551%7CQ141187917%7CQ49447%7CQ141152439%7CQ33104129%7CQ3533467%7CQ2305441%7CQ2548752%7CQ1510761%7CQ24902509%7CQ20045456%7CQ124711455%7CQ142310813%7CQ3182649%7CQ55091441%7CQ5371079%7CQ141594779%7CQ11953984%7CQ115820013%7CQ8963063%7CQ23442%7CQ111972893%7CQ7551287%7CQ96088545%7CQ52551684%7CQ1620908%7CQ22676603%7CQ1140229%7CQ117405789%7CQ317&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ea3b03632724d9d15b31b0e251b381eb9b8b7a57f7474ec8973019b950a6461c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q19953632%7CQ19832712%7CQ43702%7CQ117405807%7CQ66747521%7CQ13473501%7CQ1646605%7CQ61964031%7CQ13341593%7CQ134599141%7CQ11420631%7CQ1151405%7CQ104481692%7CQ10541491%7CQ163740%7CQ708676%7CQ67518978%7CQ35120%7CQ103940464%7CQ12774177%7CQ1167393%7CQ1738991%7CQ1298239%7CQ9073584%7CQ159810%7CQ39680%7CQ176494%7CQ1334738%7CQ47461344%7CQ2680559%7CQ6545185%7CQ36989556%7CQ521568%7CQ57446692%7CQ774901%7CQ61694%7CQ1773882%7CQ853614%7CQ4656150%7CQ118555179%7CQ17379835&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "6ef987c3bea70bcdc4b497b945fb17cbd51e314e52858c0f11a5caa27ffa42ab",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q30%7CQ3612401%7CQ46%7CQ362%7CQ14213%7CQ151414%7CQ4917%7CQ35865%7CQ3054574%7CQ41550%7CQ661995%7CQ377302%7CQ6186%7CQ2111958%7CQ49780%7CQ558635%7CQ43056%7CQ145%7CQ142%7CQ713750%7CQ15180%7CQ27468%7CQ16957%7CQ33946%7CQ28%7CQ36%7CQ48%7CQ699140%7CQ1527264%7CQ12638%7CQ163067%7CQ191582%7CQ312390%7CQ33057%7CQ7348224%7CQ5365167%7CQ4997598%7CQ10632410%7CQ10729138%7CQ175361%7CQ14615939&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "674b39cb4afdb60fcf40a351d561dae6b99039709a2abe20baa1262d8b2fe949",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3624078%7CQ1489259%7CQ6256%7CQ99541706%7CQ1520223%7CQ5035794%7CQ4897819%7CQ56512863%7CQ2418896%7CQ5107%7CQ82794%7CQ2221906%7CQ103495%7CQ11514315%7CQ198%7CQ294414%7CQ7330070%7CQ736559%7CQ5%7CQ8142%7CQ14083%7CQ756202%7CQ29028649%7CQ139454452%7CQ1664720%7CQ4330260%7CQ1478378%7CQ484652%7CQ245065%7CQ43229%7CQ3918409%7CQ660651%7CQ1371819%7CQ546113%7CQ582577%7CQ1717246%7CQ12909644%7CQ273005%7CQ7272%7CQ17004438%7CQ3481047%7CQ5333510%7CQ208701%7CQ2447690%7CQ187931%7CQ1127126%7CQ20181813%7CQ112099%7CQ51576574%7CQ7270&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "feb8e88cc6935c60259bc38a30d7a9d5766589500d10d89e1ba717aacce89d87",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4576&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "5faf56d68b6b5397d73960429b6128595af9ee25d522cc483495d59eb6399487",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q476068&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f97b7b30cc3864c2ba5baf46cb9068e3de07a70a328224186a0f977f4de43cdb",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q6266%7CQ15617994%7CQ4835091%7CQ1048835%7CQ10711424%7CQ183039%7CQ1307214%7CQ124711104%7CQ141496165%7CQ96251598%7CQ123241435%7CQ141214312%7CQ937228%7CQ141890374%7CQ31208391%7CQ141857882%7CQ141973867%7CQ205895%7CQ35145263%7CQ137022846%7CQ3622002%7CQ98929991%7CQ124711484%7CQ96253971%7CQ137015716%7CQ27096213%7CQ141149247%7CQ142238051%7CQ124867660%7CQ17524420%7CQ186081%7CQ125092269%7CQ350604%7CQ1920219%7CQ1190554%7CQ15835236%7CQ17091170%7CQ4164871%7CQ83307%7CQ108290289%7CQ55983715%7CQ2250224%7CQ164509%7CQ154954%7CQ5891007%7CQ215627%7CQ11105360%7CQ47574%7CQ1368%7CQ65240001&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "730f70d453e73c22a9bdcec6fd1edc1c159b12a0354ef0e00d9c18dcc6031739",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q64513524%7CQ137429456%7CQ131362181%7CQ17990745%7CQ5341295%7CQ157031%7CQ2659904%7CQ155076%7CQ31855%7CQ17197366%7CQ7210356%7CQ1896989%7CQ141922094%7CQ134602570%7CQ151885%7CQ96116695%7CQ21146257%7CQ106559804%7CQ106668099%7CQ1639378%7CQ854457%7CQ131085629%7CQ132798322%7CQ22445448%7CQ37866906%7CQ49848%7CQ141177811%7CQ141439861%7CQ96251375%7CQ11862829%7CQ1156854%7CQ1914636%7CQ110401282%7CQ7257%7CQ1641112%7CQ49773%7CQ389647%7CQ124711438%7CQ41118%7CQ2738074%7CQ1786828%7CQ48937186%7CQ115786086%7CQ133250%7CQ878249%7CQ17149090%7CQ111018943%7CQ5589178%7CQ211606%7CQ96196009&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "5489179c294e1bdf2e3b5ce0b6989c7e3394c3f54894a34a714d022af85771c1",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q659390%7CQ33104069%7CQ16334295%7CQ24017414%7CQ104098715%7CQ117023459%7CQ56061%7CQ15239622%7CQ1063239%7CQ28108%7CQ19478619%7CQ2752458%7CQ16889133%7CQ23958852%7CQ141445193%7CQ123240632%7CQ141439664%7CQ125598647%7CQ142226904%7CQ141222582%7CQ6062223%7CQ142175156%7CQ714737%7CQ7048977%7CQ141445204%7CQ141214410%7CQ141878437%7CQ130324710%7CQ141710419%7CQ130901%7CQ20719696%7CQ618123%7CQ16686022%7CQ27096220%7CQ115385384%7CQ137018865%7CQ124711467%7CQ141159298%7CQ141913309%7CQ142198235%7CQ141495974%7CQ123349660%7CQ141250146%7CQ4406616%7CQ141905635%7CQ21040055%7CQ1047113%7CQ135524362%7CQ116505632%7CQ123345464&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d5707107136206c1cd9d1e095174924865eeed7c3a0eee129f79b205ed65e513",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q71266556%7CQ130286945%7CQ621184%7CQ108586636%7CQ141257229%7CQ141222791%7CQ141750035%7CQ141751599%7CQ2423459%7CQ180684%7CQ141749534%7CQ141523012%7CQ136649946%7CQ108300140%7CQ108289363%7CQ140059844%7CQ21871294%7CQ795052%7CQ141164427%7CQ72638%7CQ729%7CQ2135465%7CQ134601860%7CQ111360549%7CQ3778211%7CQ134264207%7CQ15978631%7CQ55597235%7CQ141148364%7CQ286583%7CQ141328123%7CQ141365972%7CQ141750218%7CQ931483%7CQ1643989%7CQ1659862%7CQ7598359%7CQ247506%7CQ123691918%7CQ137426749%7CQ12812139%7CQ483247%7CQ1549152%7CQ1269299%7CQ61964280%7CQ136410232%7CQ141444839%7CQ268592%7CQ142310010%7CQ134602526&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "1b9dd59290d6c62c8c7a089bbbbf78ccce30eda10a1724211873c1f52d58ff08",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q7275%7CQ3024240%7CQ512187%7CQ842112%7CQ849866%7CQ1323642%7CQ1335818%7CQ160016%7CQ6688521%7CQ113393649%7CQ17007978%7CQ325261%7CQ123480%7CQ127693126%7CQ63791824%7CQ79913%7CQ336473%7CQ2995644%7CQ1554231%7CQ9378373%7CQ454967%7CQ189833%7CQ15087423%7CQ36646373%7CQ357404%7CQ76497%7CQ83378208%7CQ420330%7CQ4663903&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "caae5a655a02731ea40b7e4b6cf3e756a793e8e1f7eb409d7913bcc287961014",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q815823%7CQ142249515%7CQ98038492%7CQ8191099%7CQ140785204%7CQ4135718%7CQ161243%7CQ45025415%7CQ106110771%7CQ141403457%7CQ104086571%7CQ136433660%7CQ134301389%7CQ1642334%7CQ1949963%7CQ317623%7CQ18208034%7CQ25472932%7CQ567696%7CQ694045%7CQ216200%7CQ3924736%7CQ1150070%7CQ17737%7CQ8134%7CQ138012087%7CQ133449656%7CQ15621286%7CQ142065159%7CQ142090925%7CQ856%7CQ1752667%7CQ80071%7CQ424583%7CQ138303935%7CQ11028%7CQ141445231%7CQ14204246%7CQ17442446%7CQ51728742%7CQ15474042%7CQ58494026&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "bac72161794b5e2dc000ef70ceb6d559144206bbfec617be52bc827fa1da5027",
+      "license": "CC0 1.0"
+    }
+  ]
+}

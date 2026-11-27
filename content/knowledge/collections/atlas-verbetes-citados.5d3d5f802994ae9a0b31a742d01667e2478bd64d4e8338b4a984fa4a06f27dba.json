@@ -4,7 +4,7 @@
   "title": "Verbetes citados: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-27",
   "entityIds": [
     "wiki-topic-1871",
     "wiki-topic-1945",
@@ -130951,6 +130951,48 @@
       "locator": "Representação direta e co-decisão europeia",
       "accessedAt": "2026-11-26",
       "note": "[conferência de IA] Relação histórica e conceitual consolidada na Onda 20 a partir dos verbetes e fontes já catalogados."
+    },
+    {
+      "id": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-009",
+      "sourceId": "src-wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "locator": "Uma sessão especial foi realizada em outubro de 1995",
+      "accessedAt": "2026-11-05",
+      "note": null
+    },
+    {
+      "id": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-010",
+      "sourceId": "src-wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "locator": "foi realizada em setembro de 2005 para comemorar o 60º aniversário da ONU",
+      "accessedAt": "2026-11-05",
+      "note": null
+    },
+    {
+      "id": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-011",
+      "sourceId": "src-wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "locator": "Cada país membro tem um voto.",
+      "accessedAt": "2026-11-05",
+      "note": null
+    },
+    {
+      "id": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-012",
+      "sourceId": "src-wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "locator": "é por maioria de dois terços dos membros presentes e votantes. Outras questões são decididas por maioria simples",
+      "accessedAt": "2026-11-05",
+      "note": null
+    },
+    {
+      "id": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-013",
+      "sourceId": "src-wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "locator": "A explicação usual é que os EUA falam em segundo lugar por serem o anfitrião da Assembleia",
+      "accessedAt": "2026-11-05",
+      "note": null
+    },
+    {
+      "id": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-014",
+      "sourceId": "src-wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "locator": "Em 2012, porém, o colunista do New York Times, Michael Pollack ofereceu uma interpretação alternativa para a ordem dos discursos",
+      "accessedAt": "2026-11-05",
+      "note": null
     }
   ],
   "citations": [
@@ -176141,7 +176183,37 @@
     { "id": "cit-ev-fc-6e2c15bd", "evidenceId": "ev-fc-6e2c15bd", "relation": "supports" },
     { "id": "cit-ev-fc-04b88abc", "evidenceId": "ev-fc-04b88abc", "relation": "supports" },
     { "id": "cit-ev-fc-3c85166c", "evidenceId": "ev-fc-3c85166c", "relation": "supports" },
-    { "id": "cit-ev-fc-46528294", "evidenceId": "ev-fc-46528294", "relation": "supports" }
+    { "id": "cit-ev-fc-46528294", "evidenceId": "ev-fc-46528294", "relation": "supports" },
+    {
+      "id": "cit-wiki-topic-assembleia-geral-das-nacoes-unidas-009",
+      "evidenceId": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-009",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-wiki-topic-assembleia-geral-das-nacoes-unidas-010",
+      "evidenceId": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-010",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-wiki-topic-assembleia-geral-das-nacoes-unidas-011",
+      "evidenceId": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-011",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-wiki-topic-assembleia-geral-das-nacoes-unidas-012",
+      "evidenceId": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-012",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-wiki-topic-assembleia-geral-das-nacoes-unidas-013",
+      "evidenceId": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-013",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-wiki-topic-assembleia-geral-das-nacoes-unidas-014",
+      "evidenceId": "ev-wiki-topic-assembleia-geral-das-nacoes-unidas-014",
+      "relation": "supports"
+    }
   ],
   "claims": [
     {
@@ -248570,6 +248642,54 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-ev-fc-46528294"]
+    },
+    {
+      "id": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-009",
+      "entityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "text": "Sessão especial realizada para comemorar o 50º aniversário da ONU. (1995-10).",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-wiki-topic-assembleia-geral-das-nacoes-unidas-009"]
+    },
+    {
+      "id": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-010",
+      "entityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "text": "Sessão especial (Cúpula Mundial de 2005) realizada para comemorar o 60º aniversário da ONU. (2005-09).",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-wiki-topic-assembleia-geral-das-nacoes-unidas-010"]
+    },
+    {
+      "id": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-011",
+      "entityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "text": "Cada país membro tem um voto na Assembleia Geral.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-wiki-topic-assembleia-geral-das-nacoes-unidas-011"]
+    },
+    {
+      "id": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-012",
+      "entityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "text": "Questões importantes são decididas por maioria de dois terços dos membros presentes e votantes; as demais, por maioria simples.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-wiki-topic-assembleia-geral-das-nacoes-unidas-012"]
+    },
+    {
+      "id": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-013",
+      "entityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "text": "A explicação usual para a ordem dos discursos atribui a posição dos Estados Unidos ao fato de serem anfitriões.",
+      "classification": "interpretation",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-wiki-topic-assembleia-geral-das-nacoes-unidas-013"]
+    },
+    {
+      "id": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-014",
+      "entityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "text": "Michael Pollack propôs, em 2012, outra interpretação para a ordem dos discursos.",
+      "classification": "contested-claim",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-wiki-topic-assembleia-geral-das-nacoes-unidas-014"]
     }
   ],
   "reviews": [
@@ -320900,6 +321020,54 @@
       "reviewer": null,
       "reviewedAt": null,
       "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-wiki-topic-assembleia-geral-das-nacoes-unidas-009",
+      "claimId": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-009",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-wiki-topic-assembleia-geral-das-nacoes-unidas-010",
+      "claimId": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-010",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-wiki-topic-assembleia-geral-das-nacoes-unidas-011",
+      "claimId": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-011",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-wiki-topic-assembleia-geral-das-nacoes-unidas-012",
+      "claimId": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-012",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-wiki-topic-assembleia-geral-das-nacoes-unidas-013",
+      "claimId": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-013",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "Revisão humana não registrada"
+    },
+    {
+      "id": "rev-wiki-topic-assembleia-geral-das-nacoes-unidas-014",
+      "claimId": "claim-wiki-topic-assembleia-geral-das-nacoes-unidas-014",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "Revisão humana não registrada"
     }
   ],
   "assetLicenses": [

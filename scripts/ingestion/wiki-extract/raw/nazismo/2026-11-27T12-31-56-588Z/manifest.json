@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 1,
+  "kind": "wikipedia-capture",
+  "tradition": "nazismo",
+  "capturedAt": "2026-11-27T12:31:56.588Z",
+  "requests": [
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Adolf+Eichmann&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "60d769a0bcbb474817e149b9dc72e669bb89e2d03bc064a5fbb110bdd8b44c64",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Confer%C3%AAncia+de+Wannsee&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "b4a69de2a18f2e0fc151f80918dfcfbbc45c24a93293bc5f200fa322b0210249",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Gestapo&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "03c34aec3ecc13377fe878a03cc0614599c4df6b3996018a5bdfbd0728eb8133",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Julgamentos+de+Nuremberga&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "a4ff00da5067690958fd11340d1566cab58e360c3c3975b6f24bd79ff008498d",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Julgamentos+de+Nuremberga&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2&gplcontinue=105105%7C0%7CPrisioneiros_de_guerra_alem%C3%A3es_nos_Estados_Unidos&continue=gplcontinue%7C%7C",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "c6a5649c858214a7b2273855958c3dd52615b55087db7f89c9b030af61c35c73",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Leis+de+Nuremberg&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d911b07512c6e2d7d0d09d53cab191325ee31749b07cb5e4dae3c9c084b3f1db",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Nazismo&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "e58a0ead7b25d4139ca915df01b6e07fad19d5186eec9b81a8ebb9486c959945",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Nazismo&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2&gplcontinue=1337%7C0%7CLenin&continue=gplcontinue%7C%7C",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "c49bb3e32954a2b1c578645e66388a4b62723ca559212d00f2709cb76c5bbd15",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Neonazismo&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "359c4180efe29dc791eda6a4ce53f40a7984aab00978f58c3badb656d2615572",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Noite+das+Facas+Longas&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "e7bf16474ec99fbfc79d37801be75ee7e0ce00ee24ab8dda05d5494db9dca31a",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Noite+dos+Cristais&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "6065b7d555ae94510af9cc7cb01fa7f3bb49d6db4c18dbccb496a81f1d8f21a5",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Partido+Nacional-Socialista+dos+Trabalhadores+Alem%C3%A3es&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "3744d2aef856494f019ddf8957ed9960898fb1b1fb3661e73cba71bf7358c679",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Partido+Nacional-Socialista+dos+Trabalhadores+Alem%C3%A3es&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2&gplcontinue=76214%7C0%7CNoite_dos_Cristais&continue=gplcontinue%7C%7C",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f2454f623929d6cf88276e51085039efee2d8f3f475d8feb6834ce321a3b6d02",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Putsch+da+Cervejaria&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "fd1ef569a64a27769c61af752bb84dcf9f242522be648ea47afaebbbf779ede9",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Reinhard+Heydrich&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "a695cf6128553f570c2e068e6ea044ca9edc72f296ee606666b1845522dfdb43",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Rudolf+Hess&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "49d875caa8ce7f2bf1bc30920ea515e0347208aebf740131cd1f22a032418c86",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Schutzstaffel&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8099465fb59b04224725bf1f4f185b320bbcf6be431ee958d30c9b5935cb0afc",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Schutzstaffel&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2&gplcontinue=35645%7C0%7CReiter-SS&continue=gplcontinue%7C%7C",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "eebb6d876636d43180389a1b97ea9f8f79d49e7032659a53bdc020853f1d69d2",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Sturmabteilung&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "37586aa9e5a0b816cc171e59f6d1a3916c4a32b1135926ab7467339c90807f0a",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Sturmabteilung&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2&gplcontinue=140470%7C0%7CFrente_de_Estudiantes_Sindicalistas&continue=gplcontinue%7C%7C",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "322b9bedd1b3cc539763cf5e319a041acf80b26a0c96f352ea4071393845daa2",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Sturmabteilung&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2&gplcontinue=140470%7C0%7CMovimento_v%C3%B6lkisch&continue=gplcontinue%7C%7C",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "38258767088ab8e1013f4c5d3a96816d016a8d01df85e3db8276e3898401ffea",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&generator=links&titles=Sturmabteilung&redirects=1&gpllimit=max&gplnamespace=0&prop=pageprops&ppprop=wikibase_item%7Cdisambiguation&format=json&formatversion=2&gplcontinue=140470%7C0%7CThe_Turner_Diaries&continue=gplcontinue%7C%7C",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "919f8a6d97501572ea4cfdb0b78ac22588b0f4a9128671a7d576dc7f77639bb3",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Adolf+Eichmann&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "95ca3bf4025695fb883d578449a44e808ae44c7d00e6af0f665dc60d5aab3da1",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Confer%C3%AAncia+de+Wannsee&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "56cb922712e1f9f3192c1ed2042475075ae97635aa79736e13c490a7ea7ed66e",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Gestapo&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "32732de0c98a02549ce7dacd112a08b518b06820aff5c94110bf68225bfdb49e",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Julgamentos+de+Nuremberg&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8e1afd7e0fe1f75f32926e7a4cefa7843d76cbc1f2e43e26eb5fc16f7a32a7b7",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Leis+de+Nuremberg&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "a242e507e76a6ec02e4bbd8ab9c0b770faab5f529d00dc1e5e713a7ef0b25357",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Nazismo&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "14625160f76ce51091e480fe3c2d90f52f5140cca4fc478d79b986752acef9ed",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Neonazismo&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "0130401dc68ff5e0d9b89d5694863d740a730d777a4c3d80ba99be7f07b614f7",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Noite+das+Facas+Longas&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "a471934db1bfe56df5194a1f407e58e93edba0498f6aed229e23b79424fa7ccd",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Noite+dos+Cristais&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f033b73483693fbba228a888019054d91dc752558a316ec3f2922f667046d4da",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Partido+Nazista&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "be26216123cd1d346f8dc9213e6ca28c5bd7e6b4e15e827499465bfcd24d8d0b",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Putsch+da+Cervejaria&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "7fd1931a992399938017d2588db9301234db7333ba06296708c4b8fc13448636",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Reinhard+Heydrich&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "cac9d91e934d7cc47e00430336a577e03b77a283b822148fc6e2e4efdf06c6b9",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Rudolf+Hess&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d11ac20949077dfb72f497baf24a6feda1df595a812cd5df6c52a647ce28e6ec",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Schutzstaffel&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "efd15add3fad0b9ced3362fd750b189379ff5800a368d43d01bd08f988ac2386",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Sturmabteilung&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "73ccb33729146c036c158dfd354c828540d8c71dcef52a57cfec1e34e7d04aa8",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q115431196%7CQ2672648%7CQ2352121%7CQ3308225%7CQ93121631%7CQ5438161%7CQ1456832%7CQ141222791%7CQ141750035%7CQ141751599%7CQ159904%7CQ742736%7CQ602884%7CQ131362181%7CQ11536499%7CQ5367036%7CQ119269474%7CQ851824%7CQ2029282%7CQ26256810%7CQ2515887%7CQ137774087%7CQ191797%7CQ1520311%7CQ3588250%7CQ2540524%7CQ2571535%7CQ123345464%7CQ71266556%7CQ130286945%7CQ621184%7CQ2423459%7CQ17197366%7CQ40357%7CQ1326028%7CQ96251598%7CQ111972893%7CQ138303935%7CQ11028%7CQ4897819%7CQ30241068%7CQ1969448%7CQ22087155%7CQ23009439%7CQ1150070%7CQ94643648%7CQ138012087%7CQ317623%7CQ142065159%7CQ141750218&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "7f3be3475b8081bac70e95667998bf62b6902df6744620865e9f3d1a8cabd325",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q121132955%7CQ39725049%7CQ110452794%7CQ2217301%7CQ340169%7CQ97621424%7CQ1572070%7CQ7210356%7CQ108586636%7CQ657449%7CQ30111082%7CQ625994%7CQ2495862%7CQ17195514%7CQ2100614%7CQ361733%7CQ20719690%7CQ15621274%7CQ15284%7CQ11618417%7CQ264441%7CQ12357832%7CQ486972%7CQ25397890%7CQ65768782%7CQ327333%7CQ105044823%7CQ783794%7CQ6881511%7CQ134602570%7CQ151885%7CQ96116695%7CQ21146257%7CQ106559804%7CQ106668099%7CQ1639378%7CQ854457%7CQ131085629%7CQ104624828%7CQ12139612%7CQ2668072%7CQ16686448%7CQ13136%7CQ1172284%7CQ6423319%7CQ86098365%7CQ35120%7CQ133449656%7CQ15621286%7CQ5398426&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "dac5da95acfe964b29cbd25352bb5689ecf227ddfaed5d4955568df257680d72",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q139659516%7CQ2288051%7CQ262882%7CQ261543%7CQ171441%7CQ667509%7CQ871419%7CQ13539802%7CQ22806%7CQ2085381%7CQ43229%7CQ2352616%7CQ15893266%7CQ47461344%7CQ108532376%7CQ4164871%7CQ1371819%7CQ105543609%7CQ11197007%7CQ6266%7CQ2472587%7CQ41710%7CQ62928%7CQ875508%7CQ1187811%7CQ1549591%7CQ1180262%7CQ1066984%7CQ85631896%7CQ1418640%7CQ134626%7CQ36524%7CQ1501855%7CQ135236649%7CQ859563%7CQ97220050%7CQ47913%7CQ781132%7CQ276548%7CQ589614%7CQ7310%7CQ107390%7CQ836915%7CQ596321&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d0c5c8d08f0cebb79ca13346b88de7b3ce86136aca073124f8b0632fb341d00c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q141445350%7CQ142293671%7CQ140354262%7CQ109551565%7CQ1792379%7CQ107715%7CQ7406919%7CQ17149090%7CQ15627509%7CQ49773%7CQ6235%7CQ38352698%7CQ180490%7CQ128135%7CQ1031455%7CQ189049&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "40ce1900c7df3edfaf76be63bc5f5c47f3ac10be853ce3b3f4221476d7ccae68",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q141749534%7CQ141523012%7CQ132798322%7CQ141177811%7CQ141439861%7CQ2188189%7CQ112807602%7CQ4392985%7CQ111252415%7CQ659390%7CQ16334295%7CQ82799%7CQ874405%7CQ5962346%7CQ3702971%7CQ851990%7CQ719642%7CQ4533081%7CQ181970%7CQ63361041%7CQ820655%7CQ27702623%7CQ16562419%7CQ208511%7CQ6501447%7CQ15734684%7CQ837766%7CQ470540%7CQ1469824%7CQ223393%7CQ99469810%7CQ4025884%7CQ183039%7CQ939616%7CQ121548474%7CQ176799%7CQ2738074%7CQ370744%7CQ6223%7CQ122167123&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "aed974abb51b4940f3c797d64b7b02816e0be75fa268046c620ea51b6826a977",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q142090925%7CQ856%7CQ1752667%7CQ80071%7CQ424583%7CQ141445231%7CQ839578%7CQ86923152%7CQ104098715%7CQ117023459%7CQ141104744%7CQ137022846%7CQ3622002%7CQ98929991%7CQ124711484%7CQ96634632%7CQ2083958%7CQ7189713%7CQ112965645%7CQ9415%7CQ2393196%7CQ3769299%7CQ3968640%7CQ5303685%7CQ781413%7CQ1580166%7CQ4026292%7CQ71966963%7CQ125598647%7CQ488383%7CQ141537802%7CQ41172303%7CQ2267705%7CQ12047513%7CQ855395%7CQ5720030%7CQ595523%7CQ2145290%7CQ13631330%7CQ16889133%7CQ137429456%7CQ121344523%7CQ137018865%7CQ124250988%7CQ7930989%7CQ14757767%7CQ41773366%7CQ15631850%7CQ96253971%7CQ1207505&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "fc5c37a82ad986f44e7b9e0fa7f8af4f5acd6806226dbd5c02fd606a4bd2b99b",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1673271%7CQ945895%7CQ1334738%7CQ2680559%7CQ6545185%7CQ36989556%7CQ521568%7CQ57446692%7CQ774901%7CQ61694%7CQ1773882%7CQ853614%7CQ85249348%7CQ180684%7CQ15617994%7CQ56061%7CQ82794%7CQ9332%7CQ169872%7CQ60539481%7CQ31172650%7CQ734611%7CQ34394%7CQ3800752%7CQ115667577%7CQ49447%7CQ141152439%7CQ160402%7CQ12558574%7CQ110401282%7CQ11976924%7CQ100912473%7CQ33104069%7CQ1306755%7CQ98966309%7CQ515%7CQ262166%7CQ1307779%7CQ13218276%7CQ1063239%7CQ22865%7CQ1789452%7CQ28872924%7CQ387917%7CQ406957%7CQ10864048%7CQ108178728%7CQ104086571%7CQ902814%7CQ244793&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ce306bf2da5771852b6403fb5df526e021a44fc86e3c40f6d703185eca6e22d5",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q19478619%7CQ21871294%7CQ795052%7CQ141164427%7CQ72638%7CQ729%7CQ2135465%7CQ10541491%7CQ134601860%7CQ111360549%7CQ3778211%7CQ134264207%7CQ15978631%7CQ55597235%7CQ141148364%7CQ1047113%7CQ124711104%7CQ135524362%7CQ96088545%7CQ52551684%7CQ1620908%7CQ4835091%7CQ1048835%7CQ211606%7CQ155076%7CQ1896989%7CQ2752458%7CQ28108%7CQ20076236%7CQ24017414%7CQ142077035%7CQ67518978%7CQ141182775%7CQ141257229%7CQ125542526%7CQ141187917%7CQ142238051%7CQ19610271%7CQ68614425%7CQ1756157%7CQ63718619%7CQ7748%7CQ1191925%7CQ1178984%7CQ118193027%7CQ11268999%7CQ536351%7CQ11869657%7CQ132821%7CQ1184244&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "9d7848667c48465f2c97a8d10f61bd4d3fa47b5c5e9179947d488535861c6b32",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q217334%7CQ41304%7CQ60145%7CQ57601%7CQ76975%7CQ153559%7CQ156652%7CQ701333%7CQ57237%7CQ980&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "b650674432300e0afcb2e09fa77de97ac90cbe29c1f19b9d03970a64b8e39e36",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q352%7CQ7318%7CQ27617%7CQ2763%7CQ41749%7CQ362%7CQ76887%7CQ75849%7CQ328468%7CQ60087%7CQ43067%7CQ47906%7CQ101886%7CQ76367%7CQ60045%7CQ650219%7CQ4684105%7CQ76876%7CQ78473%7CQ33057%7CQ76984%7CQ76437%7CQ153421%7CQ127013%7CQ154681%7CQ22649%7CQ64%7CQ209804%7CQ58583%7CQ38791%7CQ57576%7CQ76640%7CQ160225%7CQ1741%7CQ76989%7CQ193563%7CQ153813%7CQ562229%7CQ60259%7CQ455%7CQ484079%7CQ156115%7CQ76638%7CQ154059%7CQ57737%7CQ7325%7CQ310218%7CQ1726%7CQ620946%7CQ361&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "abbbb1973275db8fabdc3477fb3359b00a8a01fe3a30250e3a3a28bace7a28ad",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q386724%7CQ33104279%7CQ141756664%7CQ1063801%7CQ1348645%7CQ49848%7CQ11826511%7CQ111955339%7CQ3622126%7CQ141159005%7CQ110562117%7CQ140354053%7CQ15416%7CQ141681465%7CQ141445295%7CQ141328123%7CQ141195637%7CQ141187155%7CQ142239726%7CQ116474095%7CQ838948%7CQ24017465%7CQ141131708%7CQ844569%7CQ30103%7CQ1530022%7CQ51041800%7CQ131841%7CQ134601727%7CQ134261520%7CQ48937186%7CQ651943%7CQ12775893%7CQ37787614%7CQ61151961%7CQ135930417%7CQ5494543%7CQ178433%7CQ1047050%7CQ182545%7CQ1151067%7CQ141248195%7CQ123705%7CQ7188%7CQ699386%7CQ167037%7CQ27096235%7CQ135412187%7CQ6499736%7CQ121841020&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f6c95ddfd83889cc85a008c4270d196f9e60c9de998e28965a0345abd48cbd5f",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4057633%7CQ3268571%7CQ15042037%7CQ1799794%7CQ5119%7CQ115490628%7CQ23959932%7CQ1907114%7CQ6671777%7CQ7725310%7CQ732577%7CQ9261468%7CQ268592%7CQ1656682%7CQ3533467%7CQ898830%7CQ2761147%7CQ4358176%7CQ1752346%7CQ114834437%7CQ614593%7CQ2920592%7CQ15642541%7CQ2659904%7CQ16003513%7CQ163359%7CQ123964505%7CQ2221906%7CQ18247357%7CQ385994%7CQ3409269%7CQ4830453%7CQ134602526%7CQ141439664%7CQ142282822%7CQ23958852%7CQ7048977%7CQ141756718%7CQ141444832%7CQ24229398%7CQ58778%7CQ99527517%7CQ2085518%7CQ937228%7CQ58901077%7CQ1437361%7CQ138665581%7CQ16887380%7CQ1128340%7CQ11862829&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "c089ad9781accf8aa7b5366a0a1700b2e8541375bbcd66a8011ef689d63b71fb",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q5%7CQ11514315%7CQ3024240%7CQ3624078%7CQ317%7CQ10843872%7CQ13453519%7CQ2352818%7CQ41397%7CQ13634374%7CQ173462%7CQ459409%7CQ857833%7CQ2245405%7CQ8461%7CQ48136%7CQ103495%7CQ198%7CQ152081%7CQ1752649%7CQ20127274%7CQ30676252%7CQ15087423%7CQ36646373%7CQ357404%7CQ76497%7CQ83378208%7CQ420330%7CQ194465%7CQ183366%7CQ2729863%7CQ859781%7CQ169207%7CQ7257%7CQ7451247%7CQ12909644%7CQ166005%7CQ1901835%7CQ200250%7CQ15974307%7CQ42744322%7CQ133442%7CQ114401982%7CQ51929311%7CQ1221156%7CQ257391%7CQ707813%7CQ67123843%7CQ1002697%7CQ2493450&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8cab55abf3266ac98e7260d71b6916523a13cd1be23fe842109870870700e1f4",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q55983715%7CQ2250224%7CQ164509%7CQ154954%7CQ5891007%7CQ215627%7CQ17524420%7CQ186081%7CQ19953632%7CQ96196009%7CQ19832712%7CQ6256%7CQ7275%7CQ1307214%7CQ173424%7CQ10264652%7CQ116505632%7CQ3249551%7CQ1914636%7CQ1697305%7CQ146491%7CQ17781833%7CQ2438541%7CQ130583773%7CQ20820018%7CQ116250089%7CQ4817637%7CQ750215%7CQ5153967%7CQ766875%7CQ83267%7CQ1190554%7CQ179742%7CQ5431887%7CQ301585%7CQ124490%7CQ177716%7CQ124867660%7CQ125092269%7CQ350604%7CQ1920219%7CQ15835236%7CQ17091170%7CQ137863866%7CQ3354725%7CQ33104129%7CQ178706%7CQ59157079%7CQ21040055%7CQ483247&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d421951dd29e4fc10a8e6acf85b63c2738a11784920d386f3900159e3dc4ffc6",
+      "license": "CC0 1.0"
+    }
+  ]
+}
