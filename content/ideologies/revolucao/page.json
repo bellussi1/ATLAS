@@ -5,19 +5,19 @@
   "kind": "ideologia",
   "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
   "title": "Revolução",
-  "kicker": "Ideologia política",
+  "kicker": "Conceito e processo histórico",
   "summary": "Conceito da ciência política que designa mudança abrupta e duradoura no poder político ou na organização estrutural de uma sociedade, distinta da reforma gradual. O termo tinha sentido astronômico até o século XVI, quando Nicolau Copérnico o empregou em De revolutionibus orbium coelestium (1543). Após a Revolução Francesa passou às ciências humanas. O verbete discute definições, tipologias e gerações de estudos acadêmicos, e registra disputas sobre quais casos devem ser chamados de revolução.",
   "published": false,
   "atlasId": "atlas-revolucao",
   "review": {
     "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "marx",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura enriquecida · Onda 25 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -32,11 +32,14 @@
       "kicker": "O que é?",
       "minutes": 1,
       "narrative": [
-        "Conceito da ciência política que designa mudança abrupta e duradoura no poder político ou na organização estrutural de uma sociedade, distinta da reforma gradual. O termo tinha sentido astronômico até o século XVI, quando Nicolau Copérnico o empregou em De revolutionibus orbium coelestium (1543). Após a Revolução Francesa passou às ciências humanas. O verbete discute definições, tipologias e gerações de estudos acadêmicos, e registra disputas sobre quais casos devem ser chamados de revolução."
+        "Conceito da ciência política que designa mudança abrupta e duradoura no poder político ou na organização estrutural de uma sociedade, distinta da reforma gradual. O termo tinha sentido astronômico até o século XVI, quando Nicolau Copérnico o empregou em De revolutionibus orbium coelestium (1543). Após a Revolução Francesa passou às ciências humanas. O verbete discute definições, tipologias e gerações de estudos acadêmicos, e registra disputas sobre quais casos devem ser chamados de revolução.",
+        "Ao atravessar a filosofia política, a sociologia histórica e o direito constitucional, o conceito interroga quando a mobilização coletiva derruba regimes vigentes, refunda a soberania popular e altera relações sociais de propriedade e autoridade."
       ],
       "question": "O que define Revolução?",
       "bridge": "Situado o tema, o capítulo seguinte acompanha suas origens históricas.",
-      "sourceIds": ["src-wiki-conceito-revolucao"],
+      "sourceIds": [
+        "src-wiki-conceito-revolucao"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -50,11 +53,14 @@
       "kicker": "Origens e formação",
       "minutes": 1,
       "narrative": [
-        "O uso político do termo foi estabelecido em 1688 para designar a substituição do Rei Jaime II por Guilherme III, evento chamado de Revolução Gloriosa."
+        "O uso político moderno do termo consolidou-se na Inglaterra em 1688 para designar a deposição de Jaime II e a entronização de Guilherme III e Maria II, episódio chamado de Revolução Gloriosa.",
+        "Até o século XVI, porém, o vocábulo pertencia sobretudo à astronomia — como em De revolutionibus orbium coelestium, publicado por Nicolau Copérnico em 1543 — e sugeria um movimento circular de retorno ao ponto original. Ao longo dos séculos XVII e XVIII, primeiro na Inglaterra e depois com as revoluções Americana e Francesa de 1789, a palavra deslocou-se da restauração cíclica para a ideia de inauguração irreversível de uma ordem política e social nova."
       ],
       "question": "Como e em que contexto Revolução surgiu?",
       "bridge": "Visto o contexto de formação, seguem os eixos e processos centrais.",
-      "sourceIds": ["src-wiki-conceito-revolucao"],
+      "sourceIds": [
+        "src-wiki-conceito-revolucao"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -72,8 +78,12 @@
               "paragraphs": [
                 "O uso político do termo foi estabelecido em 1688 para designar a substituição do Rei Jaime II por Guilherme III, evento chamado de Revolução Gloriosa."
               ],
-              "sourceIds": ["src-wiki-conceito-revolucao"],
-              "entityIds": ["wiki-conceito-revolucao"],
+              "sourceIds": [
+                "src-wiki-conceito-revolucao"
+              ],
+              "entityIds": [
+                "wiki-conceito-revolucao"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -87,11 +97,14 @@
       "kicker": "Definições e critérios",
       "minutes": 1,
       "narrative": [
-        "Na perspectiva jurídica, revolução é a derrubada por meios ilegais da ordem jurídica vigente, seguida da instauração de uma nova ordem."
+        "Na perspectiva jurídica, revolução designa a ruptura por meios extraconstitucionais da ordem legal vigente seguida da instauração de um novo fundamento de legitimidade e de autoridade pública.",
+        "Nas ciências sociais, a literatura distingue frequentemente revoluções políticas — que alteram o regime governamental e as elites dirigentes — de revoluções sociais, conceituadas por autoras como Theda Skocpol como transformações rápidas e simultâneas das instituições estatais e da estrutura de classes apoiadas em revoltas populares vindas de baixo, em contraste com reformas graduais ou golpes de Estado palacianos."
       ],
       "question": "Quais ideias e práticas estruturam Revolução?",
       "bridge": "Com os eixos principais definidos, o próximo capítulo organiza os conceitos-chave.",
-      "sourceIds": ["src-wiki-conceito-revolucao"],
+      "sourceIds": [
+        "src-wiki-conceito-revolucao"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -109,8 +122,12 @@
               "paragraphs": [
                 "Na perspectiva jurídica, revolução é a derrubada por meios ilegais da ordem jurídica vigente, seguida da instauração de uma nova ordem."
               ],
-              "sourceIds": ["src-wiki-conceito-revolucao"],
-              "entityIds": ["wiki-conceito-revolucao"],
+              "sourceIds": [
+                "src-wiki-conceito-revolucao"
+              ],
+              "entityIds": [
+                "wiki-conceito-revolucao"
+              ],
               "classification": "tese atribuída"
             }
           ]
@@ -123,10 +140,15 @@
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
       "minutes": 1,
-      "narrative": ["Também chamada de revolution."],
+      "narrative": [
+        "Também referido como revolution na tradição comparada internacional, o conceito articula soberania popular, ruptura institucional, reforma e reação contrarrevolucionária.",
+        "Sua compreensão exige distinguir categorias vizinhas que frequentemente se confundem no debate público: golpe de Estado designa tomada abrupta de poder pelo alto sem transformação social estrutural; guerra civil indica conflito armado prolongado por soberania; e reforma designa alteração gradual dentro das regras constitucionais herdadas, enquanto revolução passiva ou pelo alto descreve modernizações conduzidas pelo próprio aparelho estatal sem mobilização autônoma popular."
+      ],
       "question": "Que termos e conceitos ajudam a compreender Revolução?",
       "bridge": "Com o vocabulário em mãos, a leitura situa os marcos e épocas históricas.",
-      "sourceIds": ["src-wiki-conceito-revolucao"],
+      "sourceIds": [
+        "src-wiki-conceito-revolucao"
+      ],
       "review": null,
       "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
       "coverage": "partial",
@@ -134,7 +156,9 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-conceito-revolucao"],
+          "entityIds": [
+            "wiki-conceito-revolucao"
+          ],
           "mode": "concepts",
           "notes": {
             "wiki-conceito-revolucao": "Nomes alternativos: revolution."
@@ -149,15 +173,18 @@
       "kicker": "História e épocas",
       "minutes": 1,
       "narrative": [
-        "Nicolau Copérnico emprega o termo revolução, com sentido astronômico, em De revolutionibus orbium coelestium.",
-        "Estabelece-se o uso político do termo para designar a substituição do Rei Jaime II por Guilherme III, chamada Revolução Gloriosa.",
-        "Estabelecimento do uso político do termo para designar a substituição do Rei Jaime II por Guilherme III, chamada Revolução Gloriosa.",
-        "Ocorrência da Revolução Russa, citada entre as revoluções recentes do século XX.",
-        "A Revolução Iraniana derrubou o Estado Imperial do Irã e instaurou uma república islâmica."
+        "Em 1543, Nicolau Copérnico empregou o termo revolução com sentido astronômico em De revolutionibus orbium coelestium.",
+        "Em 1688, a substituição de Jaime II por Guilherme III consolidou a acepção política moderna sob o nome de Revolução Gloriosa.",
+        "Um século depois, a independência norte-americana e a Revolução Francesa de 1789 universalizaram os léxicos da cidadania, dos direitos do homem e da refundação republicana.",
+        "No século XX, a Revolução Russa de 1917 e as revoluções chinesa e cubana deslocaram o eixo revolucionário para a transformação socioeconômica e anti-imperialista fora do núcleo atlântico.",
+        "Em 1979, a Revolução Iraniana derrubou o Estado Imperial do Irã e instaurou uma república islâmica, ampliando o repertório contemporâneo além das matrizes liberais e socialistas."
       ],
       "question": "Em que períodos históricos Revolução se formou e mudou?",
       "bridge": "Da cronologia, passamos aos atores, protagonistas e obras ligadas ao recorte.",
-      "sourceIds": ["src-wiki-conceito-revolucao", "src-wiki-topic-revolucao"],
+      "sourceIds": [
+        "src-wiki-conceito-revolucao",
+        "src-wiki-topic-revolucao"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -175,8 +202,12 @@
               "paragraphs": [
                 "Nicolau Copérnico emprega o termo revolução, com sentido astronômico, em De revolutionibus orbium coelestium."
               ],
-              "sourceIds": ["src-wiki-conceito-revolucao"],
-              "entityIds": ["wiki-conceito-revolucao"],
+              "sourceIds": [
+                "src-wiki-conceito-revolucao"
+              ],
+              "entityIds": [
+                "wiki-conceito-revolucao"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -187,8 +218,12 @@
               "paragraphs": [
                 "Estabelece-se o uso político do termo para designar a substituição do Rei Jaime II por Guilherme III, chamada Revolução Gloriosa."
               ],
-              "sourceIds": ["src-wiki-conceito-revolucao"],
-              "entityIds": ["wiki-conceito-revolucao"],
+              "sourceIds": [
+                "src-wiki-conceito-revolucao"
+              ],
+              "entityIds": [
+                "wiki-conceito-revolucao"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -199,8 +234,12 @@
               "paragraphs": [
                 "Estabelecimento do uso político do termo para designar a substituição do Rei Jaime II por Guilherme III, chamada Revolução Gloriosa."
               ],
-              "sourceIds": ["src-wiki-topic-revolucao"],
-              "entityIds": ["wiki-conceito-revolucao"],
+              "sourceIds": [
+                "src-wiki-topic-revolucao"
+              ],
+              "entityIds": [
+                "wiki-conceito-revolucao"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -211,8 +250,12 @@
               "paragraphs": [
                 "Ocorrência da Revolução Russa, citada entre as revoluções recentes do século XX."
               ],
-              "sourceIds": ["src-wiki-topic-revolucao"],
-              "entityIds": ["wiki-conceito-revolucao"],
+              "sourceIds": [
+                "src-wiki-topic-revolucao"
+              ],
+              "entityIds": [
+                "wiki-conceito-revolucao"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -223,8 +266,12 @@
               "paragraphs": [
                 "A Revolução Iraniana derrubou o Estado Imperial do Irã e instaurou uma república islâmica."
               ],
-              "sourceIds": ["src-wiki-topic-revolucao"],
-              "entityIds": ["wiki-conceito-revolucao"],
+              "sourceIds": [
+                "src-wiki-topic-revolucao"
+              ],
+              "entityIds": [
+                "wiki-conceito-revolucao"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -258,7 +305,9 @@
               "end": 1979
             }
           ],
-          "entityIds": ["wiki-conceito-revolucao"],
+          "entityIds": [
+            "wiki-conceito-revolucao"
+          ],
           "markerIds": [],
           "markerNotes": {}
         },
@@ -283,7 +332,8 @@
       "kicker": "Formuladores e usos",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Emmanuel Joseph Sieyès, Immanuel Kant, Lorenz von Stein, John Locke, Mao Tsé-Tung, Huber Matos, Jean Jaurès, José Martí, Olof Palme, Wilhelm Liebknecht, Daniel Ortega, Maximilien de Robespierre, Mikhail Bakunin, Pierre-Joseph Proudhon, Rafael Correa, Nicolau Copérnico, Jaime II de Inglaterra, Guilherme III de Inglaterra, Jean-Jacques Rousseau, Aristóteles, Samuel P. Huntington, Dalmo Dallari, Plinio Corrêa de Oliveira, Martín Tovar y Tovar, Fulgencio Batista, Fidel Castro, Che Guevara, Getúlio Vargas, José de San Martín, Raúl Castro, Simón Bolívar, Gabriela Mistral, Pablo Neruda, Miguel Ángel Asturias, Papa Francisco."
+        "Registros ligados ao tema reúnem filósofos, teóricos comparatistas, líderes revolucionários e intérpretes críticos: Aristóteles, Nicolau Copérnico, John Locke, Jean-Jacques Rousseau, Immanuel Kant, Emmanuel Joseph Sieyès, Maximilien de Robespierre, Karl Marx, Mikhail Bakunin, Pierre-Joseph Proudhon, Lorenz von Stein, Jean Jaurès, Wilhelm Liebknecht, Mao Tsé-Tung e Samuel P. Huntington.",
+        "Nas experiências americanas e latino-americanas, figuras como Simón Bolívar, José de San Martín, José Martí, Fidel Castro, Che Guevara, Huber Matos, Daniel Ortega, Rafael Correa, Olof Palme, Getúlio Vargas, Dalmo Dallari e Plinio Corrêa de Oliveira ilustram tanto as lutas de independência e projetos socialistas ou nacional-populares quanto o pensamento contrarrevolucionário."
       ],
       "question": "Quem formulou, liderou ou registrou Revolução?",
       "bridge": "Dos atores e obras, seguimos para as correntes e desdobramentos relacionados.",
@@ -396,7 +446,8 @@
       "kicker": "Usos disputados e historicidade",
       "minutes": 1,
       "narrative": [
-        "Correntes relacionadas: Liberalismo clássico, Nacional-liberalismo, Liberalismo, Direita (política), Esquerda (política), Social-democracia, Ecossocialismo."
+        "Correntes relacionadas incluem liberalismo, liberalismo clássico, nacional-liberalismo, direita (política), esquerda (política), social-democracia e ecossocialismo.",
+        "A Revolução Francesa de 1789 legou inclusive a topografia espacial entre esquerda e direita nas assembleias legislativas, enquanto o século XX aprofundou a cisão estratégica dentro do movimento operário: a social-democracia optou pela via parlamentar e reformista após 1917, ao passo que correntes comunistas, anarquistas e ecossocialistas sustentaram a necessidade de ruptura estrutural com o capitalismo."
       ],
       "question": "Que correntes dialogam ou disputam espaço com Revolução?",
       "bridge": "Vistos os desdobramentos, o capítulo seguinte examina experiências, partidos e instituições.",
@@ -445,7 +496,8 @@
       "kicker": "Experiências históricas",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Revolução Francesa, Partido Revolucionário Institucional, Revolução Industrial, União Cívica Radical, Iluminismo, Revolução Húngara de 1956, Golpe de Estado, Tenentismo, Revolução de Outubro, Revolução Cubana, Revolução Comunista Chinesa, Revolução de 1930, Academia, República islâmica, Guerra de Independência Argelina, Revolução Sandinista, Guerras Civis Afegãs, Batalha de Ayacucho, Golpe de Estado no Brasil em 1964, Guerra Fria, Igreja Católica, Ateísmo, Crise dos mísseis de Cuba, Renascimento, Judeus, Fortaleza, Crise de Suez, Guerra da Coreia, Mercado Comum do Sul, Grande Depressão, Maçonaria, Bloqueio de Berlim, Amish."
+        "Registros ligados ao conceito abrangem ciclos históricos decisivos — Revolução Francesa, Revolução Industrial, Revolução de Outubro, Revolução Comunista Chinesa, Revolução Cubana, Revolução Húngara de 1956, Guerra de Independência Argelina e Revolução Sandinista — além de processos de transformação econômica e conflitos da Guerra Fria.",
+        "Na América Latina e no Brasil, o repertório inclui a Batalha de Ayacucho nas independências hispano-americanas, o tenentismo e a Revolução de 1930, que pôs fim à República Velha, bem como partidos que reivindicaram o legado revolucionário, caso do Partido Revolucionário Institucional (PRI) no México. A comparação entre revoluções vitoriosas, levantes derrotados e transições negociadas evidencia como a mobilização urbana e rural, as alianças internacionais e as crises fiscais do Estado condicionam o desfecho das rupturas."
       ],
       "question": "Em quais acontecimentos, partidos e instituições Revolução se materializou?",
       "bridge": "Das experiências históricas, a leitura passa às controvérsias e debates.",
@@ -547,12 +599,17 @@
       "kicker": "Argumentos, críticas e respostas",
       "minutes": 1,
       "narrative": [
-        "As teorias da segunda geração receberam críticas quanto à extensão geográfica limitada e à dificuldade de verificação empírica.",
-        "Uma corrente minoritária de historiadores marxistas usa os termos Revolução Inglesa e Revolução Gloriosa para designar períodos distintos da mesma revolução."
+        "As teorias comparadas de segunda geração — centradas em variáveis psicológicas, frustração de expectativas ou disfunções sistêmicas — receberam críticas quanto ao recorte geográfico restrito e à dificuldade de verificação empírica antes de mudanças estruturais.",
+        "Outro debate historiográfico diz respeito à unidade ou fragmentação dos ciclos: uma corrente marxista minoritária e intérpretes ingleses discutem se os termos Revolução Inglesa (1640–1660) e Revolução Gloriosa (1688) designam etapas distintas de um mesmo processo ou rupturas de natureza diversa.",
+        "Discute-se ainda se episódios como a Revolução de 1930 no Brasil ou a Revolução Húngara de 1956 devem ser classificados como revoluções populares, arranjos entre elites ou movimentos classificados de forma oposta pelos contemporâneos.",
+        "A sociologia política contemporânea também compara o papel da violência armada e da mobilização civil não violenta, perguntando por que transições massivas desde o final do século XX produziram alterações profundas de regime sem recorrer necessariamente à insurreição militar clássica."
       ],
       "question": "Quais críticas e controvérsias cercam Revolução?",
       "bridge": "Mapeadas as disputas, o próximo capítulo abre as conexões no grafo.",
-      "sourceIds": ["src-wiki-conceito-revolucao", "src-wiki-topic-revolucao"],
+      "sourceIds": [
+        "src-wiki-conceito-revolucao",
+        "src-wiki-topic-revolucao"
+      ],
       "review": null,
       "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo. Este capítulo reúne apenas o que o grafo sustenta hoje: duas críticas registradas com fonte, uma sobre o alcance geográfico limitado das teorias de segunda geração e outra sobre o uso historicográfico dos termos Revolução Inglesa e Revolução Gloriosa. Não há, no acervo, passagem que registre a defesa original dessas teorias, a resposta dos autores criticados ou os limites aceitos por cada lado. Publicar esses papéis exigiria fonte que os nomeie; enquanto isso, o capítulo declara a lacuna em vez de preenchê-la com síntese. Quem quiser fechar a lacuna tem caminho curto: localizar a formulação original das teorias de segunda geração, registrar a citação que a defende e abrir a crítica correspondente com a mesma fonte. Enquanto isso, as duas entradas abaixo seguem marcadas como críticas, não como balanço do debate.",
       "coverage": "partial",
@@ -570,8 +627,12 @@
               "paragraphs": [
                 "As teorias da segunda geração receberam críticas quanto à extensão geográfica limitada e à dificuldade de verificação empírica."
               ],
-              "sourceIds": ["src-wiki-conceito-revolucao"],
-              "entityIds": ["wiki-conceito-revolucao"],
+              "sourceIds": [
+                "src-wiki-conceito-revolucao"
+              ],
+              "entityIds": [
+                "wiki-conceito-revolucao"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -582,8 +643,12 @@
               "paragraphs": [
                 "Uma corrente minoritária de historiadores marxistas usa os termos Revolução Inglesa e Revolução Gloriosa para designar períodos distintos da mesma revolução."
               ],
-              "sourceIds": ["src-wiki-topic-revolucao"],
-              "entityIds": ["wiki-conceito-revolucao"],
+              "sourceIds": [
+                "src-wiki-topic-revolucao"
+              ],
+              "entityIds": [
+                "wiki-conceito-revolucao"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -597,7 +662,8 @@
       "kicker": "Conexões com outras tradições",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Luta de classes, Leis Antissocialistas, Argentina, Porto Alegre, Venezuela, Era Vargas, Primeira República Brasileira, Marxismo, Liberalismo, Anarquismo, Comunismo, Socialismo, Protestantismo, Social-democracia, Secularismo."
+        "Registros ligados ao tema incluem Luta de classes, Leis Antissocialistas, Argentina, Porto Alegre, Venezuela, Era Vargas, Primeira República Brasileira, Marxismo, Liberalismo, Anarquismo, Comunismo, Socialismo, Protestantismo, Social-democracia e Secularismo.",
+        "Essas conexões permitem comparar transições atlânticas desde o século XVIII até os processos sul-americanos do século XIX — como a Revolução de Maio de 1810 na Argentina e a Revolução Farroupilha iniciada em Porto Alegre em 1835 — e os reordenamentos políticos do Brasil em 1930. Ao cruzar ideologias seculares, reformas sociais e rupturas republicanas, o mapa evidencia por que o conceito permanece disputado em contextos históricos distintos."
       ],
       "question": "Como Revolução se liga ao restante do grafo?",
       "bridge": "Para aprofundar além do mapa, seguem as referências de leitura.",
@@ -662,9 +728,9 @@
       "kicker": "Roteiro de leitura",
       "minutes": 1,
       "narrative": [
-        "A bibliografia do verbete lista Hannah Arendt, com a obra On Revolution, publicada em 1963.",
-        "O roteiro segue a sucessão das interpretações: a crítica contemporânea de Burke, a leitura de Marx, a continuidade apontada por Tocqueville, as teorias de primeira geração (Brinton) e de segunda geração (Skocpol), e a reflexão de Arendt.",
-        "Para o Brasil, Prado Júnior e Fausto tratam de sentidos diferentes de revolução: a transformação estrutural do país e o movimento de 1930."
+        "A bibliografia do tema inclui Hannah Arendt com Sobre a Revolução (On Revolution, 1963), obra fundamental que compara as experiências americana e francesa a partir da questão da liberdade política.",
+        "O roteiro percorre a crítica conservadora contemporânea de Edmund Burke em 1790, a análise de classes de Karl Marx em 1852, a tese da continuidade administrativa formulada por Alexis de Tocqueville em 1856 e o contraste entre Crane Brinton e Theda Skocpol nas teorias comparadas de 1938 e 1979.",
+        "Para a historiografia brasileira, Caio Prado Júnior e Boris Fausto representam dois marcos complementares sobre os sentidos distintos atribuídos à ideia de revolução no país entre transformação agrário-social e ruptura institucional de 1930, permitindo confrontar leituras estruturais da questão agrária com análises centradas no Estado de compromisso."
       ],
       "question": "Que obras e documentos aprofundam o estudo de Revolução?",
       "bridge": "Por fim, o inventário completo das fontes citadas nesta leitura.",
@@ -690,15 +756,23 @@
               "paragraphs": [
                 "A bibliografia do verbete lista Hannah Arendt, com a obra On Revolution, publicada em 1963."
               ],
-              "sourceIds": ["src-wiki-conceito-revolucao"],
-              "entityIds": ["wiki-conceito-revolucao"],
+              "sourceIds": [
+                "src-wiki-conceito-revolucao"
+              ],
+              "entityIds": [
+                "wiki-conceito-revolucao"
+              ],
               "classification": "alegação empírica"
             }
           ]
         },
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-ciencia-politica", "wiki-topic-jurista", "wiki-topic-biblia"],
+          "entityIds": [
+            "wiki-topic-ciencia-politica",
+            "wiki-topic-jurista",
+            "wiki-topic-biblia"
+          ],
           "mode": "documents",
           "notes": {}
         },
