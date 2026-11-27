@@ -1,11 +1,14 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter, Router } from '@angular/router';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
-import { I18nService } from '@core/i18n/i18n.service';
+import { I18nService, LOCALE_STORAGE_KEY } from '@core/i18n/i18n.service';
 
 import { ReadingsIndexComponent } from './readings-index.component';
 
 describe('ReadingsIndexComponent', () => {
+  // The English case persists `atlas.locale`; reset it so other specs keep pt-BR.
+  afterEach(() => localStorage.removeItem(LOCALE_STORAGE_KEY));
+
   it('lists readings and filters by query and editorial status', () => {
     TestBed.configureTestingModule({
       imports: [ReadingsIndexComponent],
