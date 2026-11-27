@@ -26,3 +26,13 @@ test('namesEntity drops a trailing parenthetical and accepts plural stems', () =
   assert.equal(namesEntity(quote, 'Bolchevique'), true);
   assert.equal(namesEntity(quote, 'Partido Liberal (2006)'), true);
 });
+
+test('namesEntity accepts verified aliases and English translated titles without loosening partial matches', () => {
+  const quote = normalizeText(
+    'The anti-Stalinist left opposed Joseph Stalin and Stalinism, such as Leon Trotsky.',
+  );
+  assert.equal(namesEntity(quote, 'Leon Trótski'), false);
+  assert.equal(namesEntity(quote, 'Leon Trótski', ['Leon Trotsky']), true);
+  assert.equal(namesEntity(quote, 'Stalinismo', ['Stalinism']), true);
+  assert.equal(namesEntity(quote, 'Partido Comunista', ['Communist Party']), false);
+});

@@ -21,10 +21,16 @@
       "title": "Sindicalismo e organização coletiva do trabalho",
       "reason": "Examina a emergência dos sindicatos modernos após as revogações das proibições britânicas de 1824 e francesas do século XIX, estruturando greves, fundos mútuos e contratação coletiva.",
       "question": "Por que associações de ofício e sindicatos industriais converteram reivindicações salariais em sujeito político permanente?",
-      "destination": { "type": "verbete", "slug": "sindicalismo" },
+      "destination": {
+        "type": "leitura",
+        "slug": "sindicalismo"
+      },
       "justification": "Define o conceito central e os repertórios de ação sindical.",
       "contextEntityId": "wiki-topic-sindicalismo",
-      "sourceIds": ["src-contraponto-polanyi", "src-sep-socialism"]
+      "sourceIds": [
+        "src-contraponto-polanyi",
+        "src-sep-socialism"
+      ]
     },
     {
       "id": "primeira-internacional-1864",
@@ -37,7 +43,10 @@
       },
       "justification": "Conecta o sindicalismo nacional nascente às correntes socialistas e anarquistas internacionais.",
       "contextEntityId": "wiki-topic-associacao-internacional-dos-trabalhadores",
-      "sourceIds": ["src-sep-socialism", "src-ilo-history"]
+      "sourceIds": [
+        "src-sep-socialism",
+        "src-ilo-history"
+      ]
     },
     {
       "id": "oit-1919",
@@ -50,37 +59,60 @@
       },
       "justification": "Registra a virada jurídica multilateral que legitimou a negociação coletiva.",
       "contextEntityId": "wiki-topic-organizacao-internacional-do-trabalho",
-      "sourceIds": ["src-ilo-history", "src-ohchr-icescr"]
+      "sourceIds": [
+        "src-ilo-history",
+        "src-ohchr-icescr"
+      ]
     },
     {
       "id": "greve-geral-1917",
       "title": "Greve Geral de 1917 em São Paulo e a questão social",
       "reason": "Reconstitui a paralisação operária de julho de 1917 na capital paulista, liderada por ligas operárias e militantes anarcossindicalistas contra a carestia e pela regulamentação do trabalho.",
       "question": "Por que o ciclo de greves entre 1917 e 1920 expôs os limites da política trabalhista na Primeira República brasileira?",
-      "destination": { "type": "verbete", "slug": "greve-geral-de-1917" },
+      "destination": {
+        "type": "verbete",
+        "slug": "greve-geral-de-1917"
+      },
       "justification": "Marca a entrada decisiva do movimento operário urbano na história republicana do Brasil.",
       "contextEntityId": "wiki-topic-greve-geral-de-1917",
-      "sourceIds": ["src-cpdoc-greve-1917", "src-fgv-trabalhismo"]
+      "sourceIds": [
+        "src-cpdoc-greve-1917",
+        "src-fgv-trabalhismo"
+      ]
     },
     {
       "id": "justica-trabalho-clt",
       "title": "Justiça do Trabalho de 1941, CLT de 1943 e Constituição de 1988",
       "reason": "Examina a instalação da Justiça do Trabalho em 1941, a sistematização sindical na CLT de 1943 e a ampliação da autonomia sindical e dos direitos sociais na Constituição de 1988.",
       "question": "Como a litigância operária e as disputas pela autonomia sindical conviveram dentro da estrutura legal desde 1943 até 1988?",
-      "destination": { "type": "verbete", "slug": "justica-do-trabalho" },
+      "destination": {
+        "type": "verbete",
+        "slug": "justica-do-trabalho"
+      },
       "justification": "Explica a arquitetura institucional singular das relações trabalhistas no Brasil.",
       "contextEntityId": "wiki-topic-justica-do-trabalho",
-      "sourceIds": ["src-planalto-clt", "src-planalto-cf88", "src-fgv-trabalhismo"]
+      "sourceIds": [
+        "src-planalto-clt",
+        "src-planalto-cf88",
+        "src-fgv-trabalhismo"
+      ]
     },
     {
       "id": "rede-sindicalismo-grafo",
       "title": "Rede do sindicalismo e dos direitos sociais no grafo",
       "reason": "Conecta na visualização relacional Sindicalismo, Classe trabalhadora, AIT, IWW, CNT, Anarcossindicalismo, Social-democracia, OIT, Greve Geral de 1917, CLT e Justiça do Trabalho.",
       "question": "Quais laços entre tradições operárias europeias, instituições multilaterais e legislação brasileira aparecem ligados no grafo?",
-      "destination": { "type": "grafo", "nodeId": "wiki-topic-sindicalismo" },
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-sindicalismo"
+      },
       "justification": "Permite explorar as pontes entre história internacional do trabalho e institucionalidade brasileira.",
       "contextEntityId": "wiki-topic-sindicalismo",
-      "sourceIds": ["src-ohchr-icescr", "src-contraponto-polanyi", "src-planalto-cf88"]
+      "sourceIds": [
+        "src-ohchr-icescr",
+        "src-contraponto-polanyi",
+        "src-planalto-cf88"
+      ]
     }
   ],
   "branches": [
@@ -90,7 +122,10 @@
       "title": "Anarcossindicalismo, ação direta e federações autônomas",
       "reason": "Acompanha a vertente libertária consolidada entre 1895 e 1939 — da CGT francesa à CNT espanhola de 1910 — que recusava partidos políticos e defendia a greve geral revolucionária.",
       "question": "Por que o anarcossindicalismo apostou no sindicato federado sem burocracia estatal como matriz de transformação social?",
-      "destination": { "type": "verbete", "slug": "anarcossindicalismo" },
+      "destination": {
+        "type": "verbete",
+        "slug": "anarcossindicalismo"
+      },
       "justification": "Contrasta a via autogestionária com os sindicatos parlamentares e corporativos.",
       "convergesAt": "greve-geral-1917"
     },
@@ -100,7 +135,10 @@
       "title": "Industrial Workers of the World e o sindicalismo industrial de 1905",
       "reason": "Examina a organização fundada em Chicago em 1905 para reunir trabalhadores industriais, imigrantes e não qualificados em um único sindicato de ramo.",
       "question": "Como a proposta de sindicato industrial inclusivo rompeu com as barreiras corporativas do sindicalismo de ofício?",
-      "destination": { "type": "verbete", "slug": "industrial-workers-of-the-world" },
+      "destination": {
+        "type": "verbete",
+        "slug": "industrial-workers-of-the-world"
+      },
       "justification": "Ilustra a inovação organizativa norte-americana antes da Primeira Guerra.",
       "convergesAt": "oit-1919"
     },
@@ -110,22 +148,34 @@
       "title": "Negociação coletiva e Estado de bem-estar social no pós-1945",
       "reason": "Analisa como pactos capital-trabalho entre 1945 e 1973 converteram densidade sindical em seguridade social, saúde pública e previdência em economias industriais.",
       "question": "Qual foi o papel das confederações sindicais na sustentação dos regimes de bem-estar social do pós-guerra?",
-      "destination": { "type": "verbete", "slug": "estado-de-bem-estar-social" },
+      "destination": {
+        "type": "verbete",
+        "slug": "estado-de-bem-estar-social"
+      },
       "justification": "Fecha o percurso ligando direitos do trabalho à proteção social ampla.",
       "exit": "Saída para o verbete sobre Estado de bem-estar social no acervo."
     }
   ],
   "connections": [
     {
-      "destination": { "type": "leitura", "slug": "trabalhismo" },
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
       "reason": "Aprofunda a tradição trabalhista brasileira, a CLT e os vínculos entre sindicatos e Estado de 1930 a 1964."
     },
     {
-      "destination": { "type": "leitura", "slug": "social-democracia" },
+      "destination": {
+        "type": "leitura",
+        "slug": "social-democracia"
+      },
       "reason": "Compara a trajetória reformista europeia, os partidos operários e a construção do Estado de bem-estar social."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite navegar pelas correntes socialistas, libertárias e trabalhistas ligadas à história do trabalho."
     }
   ],

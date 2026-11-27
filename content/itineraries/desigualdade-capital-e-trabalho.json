@@ -20,11 +20,13 @@
       "reason": "A Revolução Industrial marcou a transição para uma nova era de produção, com impactos profundos na organização do trabalho e na distribuição de renda.",
       "question": "Quais foram as principais características da Revolução Industrial e como ela impactou a relação entre capital e trabalho?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "revolucao-industrial"
       },
       "justification": "Ponto de partida para entender as transformações sociais e econômicas que levaram à necessidade de regulamentação do trabalho.",
-      "sourceIds": ["src-gutenberg-wealth"]
+      "sourceIds": [
+        "src-gutenberg-wealth"
+      ]
     },
     {
       "id": "proletariado-e-capitalismo",
@@ -32,11 +34,14 @@
       "reason": "A ascensão do proletariado e a lógica do capitalismo definiram a nova relação de trabalho e geraram conflitos sociais.",
       "question": "Como a divisão entre proletariado e capitalistas moldou a dinâmica social e econômica da era industrial?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "capitalismo"
       },
       "justification": "Esta parada contextualiza o surgimento dos movimentos trabalhistas e a busca por regulamentação do trabalho.",
-      "sourceIds": ["src-gutenberg-wealth", "src-manifesto-1848-pt"]
+      "sourceIds": [
+        "src-gutenberg-wealth",
+        "src-manifesto-1848-pt"
+      ]
     },
     {
       "id": "leitura-karl-marx",
@@ -49,7 +54,10 @@
         "anchor": "introducao"
       },
       "justification": "Conecta a emergência do proletariado industrial à principal tradição crítica do século XIX.",
-      "sourceIds": ["src-sep-karl-marx", "src-manifesto-1848-pt"]
+      "sourceIds": [
+        "src-sep-karl-marx",
+        "src-manifesto-1848-pt"
+      ]
     },
     {
       "id": "sindicatos-e-luta-por-direitos",
@@ -61,7 +69,10 @@
         "slug": "sindicato"
       },
       "justification": "Esta parada explora a importância dos sindicatos na construção de um modelo de Estado social.",
-      "sourceIds": ["src-planalto-clt", "src-ohchr-icescr"]
+      "sourceIds": [
+        "src-planalto-clt",
+        "src-ohchr-icescr"
+      ]
     },
     {
       "id": "estado-social-e-bem-estar",
@@ -73,7 +84,11 @@
         "slug": "estado-de-bem-estar-social"
       },
       "justification": "Esta parada analisa a evolução dos modelos de Estado social e sua influência na distribuição de renda e na proteção social.",
-      "sourceIds": ["src-ohchr-icescr", "src-planalto-cf88", "src-sep-socialism"]
+      "sourceIds": [
+        "src-ohchr-icescr",
+        "src-planalto-cf88",
+        "src-sep-socialism"
+      ]
     },
     {
       "id": "desigualdade-e-capitalismo-atual",
@@ -84,7 +99,11 @@
         "type": "grafo"
       },
       "justification": "Esta parada convida à reflexão sobre os desafios contemporâneos e as perspectivas para o futuro da relação entre capital e trabalho.",
-      "sourceIds": ["src-sep-karl-marx", "src-sep-socialism", "src-ohchr-icescr"]
+      "sourceIds": [
+        "src-sep-karl-marx",
+        "src-sep-socialism",
+        "src-ohchr-icescr"
+      ]
     }
   ],
   "branches": [

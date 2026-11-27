@@ -21,37 +21,60 @@
       "title": "Origens da bipolaridade e dissuasão nuclear",
       "reason": "Examina a partilha de zonas de influência na Europa entre 1945 e 1947, a Doutrina Truman, o Plano Marshall e a corrida armamentista atômica que estruturou por quatro décadas a disputa sistêmica entre Washington e Moscou.",
       "question": "Por que o colapso da aliança antifascista em 1945 deu lugar a blocos econômicos e militares antagônicos?",
-      "destination": { "type": "verbete", "slug": "guerra-fria" },
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
       "justification": "Fixa o quadro geopolítico geral antes da análise dos fóruns diplomáticos e conflitos localizados.",
       "contextEntityId": "wiki-topic-guerra-fria",
-      "sourceIds": ["src-treccani-guerra-fredda", "src-avalon-truman", "src-nara-marshall"]
+      "sourceIds": [
+        "src-treccani-guerra-fredda",
+        "src-avalon-truman",
+        "src-nara-marshall"
+      ]
     },
     {
       "id": "wiki-topic-organizacao-das-nacoes-unidas",
       "title": "A ONU e os limites do multilateralismo no pós-guerra",
       "reason": "Avalia a criação das Nações Unidas em 1945 e do Conselho de Segurança com poder de veto às grandes potências, analisando como a organização buscou mediar crises humanitárias e descolonização apesar do bloqueio bipolar constante.",
       "question": "Em que medida o poder de veto no Conselho de Segurança condicionou a atuação diplomática da ONU durante a Guerra Fria?",
-      "destination": { "type": "verbete", "slug": "organizacao-das-nacoes-unidas" },
+      "destination": {
+        "type": "verbete",
+        "slug": "organizacao-das-nacoes-unidas"
+      },
       "justification": "Mostra a principal arena institucional erguida para evitar um terceiro conflito mundial.",
       "contextEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
-      "sourceIds": ["src-un-charter", "src-state-korean-war"]
+      "sourceIds": [
+        "src-un-charter",
+        "src-state-korean-war"
+      ]
     },
     {
       "id": "wiki-topic-aliados-da-segunda-guerra-mundial",
       "title": "De coalizão aliada a blocos militares permanentes",
       "reason": "Acompanha a passagem dos pactos de guerra da coalizão aliada contra o Eixo para alianças estratégicas antagonistas na Europa e no Pacífico, revelando como antigas parcerias estratégicas cristalizaram fronteiras ideológicas duradouras.",
       "question": "Como acordos desenhados em conferências aliadas de 1945 derivaram em tratados militares rivais no pós-guerra?",
-      "destination": { "type": "verbete", "slug": "aliados-da-segunda-guerra-mundial" },
+      "destination": {
+        "type": "verbete",
+        "slug": "aliados-da-segunda-guerra-mundial"
+      },
       "justification": "Esclarece a continuidade e a ruptura entre a Segunda Guerra Mundial e o sistema de segurança bipolar.",
       "contextEntityId": "wiki-topic-aliados-da-segunda-guerra-mundial",
-      "sourceIds": ["src-avalon-yalta", "src-avalon-nato", "src-avalon-warsaw"]
+      "sourceIds": [
+        "src-avalon-yalta",
+        "src-avalon-nato",
+        "src-avalon-warsaw"
+      ]
     },
     {
       "id": "wiki-topic-ruptura-sino-sovietica",
       "title": "A ruptura sino-soviética e a fragmentação do bloco socialista",
       "reason": "Analisa as divergências ideológicas e geopolíticas entre Pequim e Moscou a partir do fim dos anos 1950 — da crítica à desestalinização à disputa por liderança no Terceiro Mundo —, desmentindo a imagem de um campo comunista monolítico.",
       "question": "Que impactos teve o rompimento entre China e União Soviética no equilíbrio estratégico da Guerra Fria?",
-      "destination": { "type": "verbete", "slug": "ruptura-sino-sovietica" },
+      "destination": {
+        "type": "verbete",
+        "slug": "ruptura-sino-sovietica"
+      },
       "justification": "Evidencia fraturas internas decisivas que alteraram tanto a diplomacia asiática quanto partidos comunistas pelo mundo.",
       "contextEntityId": "wiki-topic-ruptura-sino-sovietica",
       "sourceIds": [
@@ -65,17 +88,26 @@
       "title": "Crise de Suez, descolonização e nacionalismo periférico",
       "reason": "Examina o conflito de 1956 em torno da nacionalização do Canal de Suez pelo Egito de Nasser, marcando o declínio franco-britânico como potências coloniais e a ascensão do não-alinhamento e da disputa por influência no Oriente Médio.",
       "question": "Como a Crise de Suez acelerou a crise dos impérios coloniais europeus frente às superpotências emergentes?",
-      "destination": { "type": "verbete", "slug": "crise-de-suez" },
+      "destination": {
+        "type": "verbete",
+        "slug": "crise-de-suez"
+      },
       "justification": "Ilustra a interseção entre movimentos nacionalistas anticoloniais e cálculo estratégico de EUA e URSS.",
       "contextEntityId": "wiki-topic-crise-de-suez",
-      "sourceIds": ["src-state-suez", "src-state-bandung"]
+      "sourceIds": [
+        "src-state-suez",
+        "src-state-bandung"
+      ]
     },
     {
       "id": "rede-guerra-fria-global",
       "title": "A Guerra Fria no mapa relacional de alianças e guerras",
       "reason": "Conecta no grafo os conflitos regionais da Ásia e da África, a crise do golpe de 1964 na América Latina e os debates entre liberalismo, marxismo e socialismo real ao longo da disputa bipolar do século XX.",
       "question": "Como tratados, instituições internacionais e guerras regionais formam uma rede interdependente entre 1945 e 1991?",
-      "destination": { "type": "grafo", "nodeId": "wiki-topic-guerra-fria" },
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-guerra-fria"
+      },
       "justification": "Integra no grafo todas as dimensões diplomáticas, militares e ideológicas percorridas.",
       "contextEntityId": "wiki-topic-guerra-fria",
       "sourceIds": [
@@ -94,7 +126,10 @@
       "title": "A Guerra da Coreia e a militarização da Ásia Oriental",
       "reason": "Analisa o primeiro grande conflito armado indireto da Guerra Fria (1950–1953) e seu papel na expansão de pactos militares e do orçamento de defesa norte-americano.",
       "question": "De que maneira a divisão coreana testou os limites entre contenção localizada e escalada militar global?",
-      "destination": { "type": "verbete", "slug": "guerra-da-coreia" },
+      "destination": {
+        "type": "verbete",
+        "slug": "guerra-da-coreia"
+      },
       "justification": "Contextualiza a entrada precoce do Leste Asiático na lógica armada da bipolaridade.",
       "convergesAt": "wiki-topic-organizacao-das-nacoes-unidas"
     },
@@ -104,7 +139,10 @@
       "title": "Guerra do Vietnã: descolonização e intervenção armada",
       "reason": "Examina o conflito mais prolongado da Guerra Fria asiática, confrontando guerrilha nacionalista, guerra aérea convencional e crise interna na sociedade norte-americana.",
       "question": "Por que a Guerra do Vietnã se tornou o ponto mais agudo entre guerra anticolonial e contenção ideológica?",
-      "destination": { "type": "verbete", "slug": "guerra-do-vietna" },
+      "destination": {
+        "type": "verbete",
+        "slug": "guerra-do-vietna"
+      },
       "justification": "Aprofunda o impacto regional do conflito ideológico no Sudeste Asiático após a ruptura sino-soviética.",
       "convergesAt": "rede-guerra-fria-global"
     },
@@ -114,22 +152,34 @@
       "title": "Explorar crises e processos no catálogo de acontecimentos",
       "reason": "Permite navegar por revoluções, golpes de Estado e tratados internacionais do século XX vinculados aos blocos geopolíticos.",
       "question": "Quais eventos em África, Ásia e América Latina ilustram o impacto da bipolaridade fora da Europa?",
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "justification": "Amplia a perspectiva geográfica da Guerra Fria pelo catálogo cronológico do acervo.",
       "exit": "Saída paralela para consulta de episódios e crises internacionais."
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Situa as matrizes ideológicas — liberalismo, marxismo e tradições nacionalistas — em disputa durante o ciclo bipolar."
     },
     {
-      "destination": { "type": "leitura", "slug": "liberalismo" },
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo"
+      },
       "reason": "Examina o debate liberal do pós-guerra sobre contenção estatal, economia de mercado e democracias ocidentais."
     },
     {
-      "destination": { "type": "leitura", "slug": "marxismo" },
+      "destination": {
+        "type": "leitura",
+        "slug": "marxismo"
+      },
       "reason": "Acompanha as clivagens internas do campo socialista e comunista ao longo do século XX frente à experiência soviética."
     }
   ],

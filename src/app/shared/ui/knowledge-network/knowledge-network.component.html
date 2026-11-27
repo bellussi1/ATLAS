@@ -618,6 +618,15 @@
         </g>
         <g class="labels" aria-hidden="true">
           @for (item of edgeLabels(); track item.id) {
+            <rect
+              class="label-bg label-bg--edge"
+              [style.--delay.ms]="item.delay"
+              [attr.x]="item.x - item.boxWidth / 2"
+              [attr.y]="item.y - 8"
+              [attr.width]="item.boxWidth"
+              height="16"
+              rx="3"
+            />
             <text
               class="label label--edge"
               [style.--delay.ms]="item.delay"
@@ -630,6 +639,25 @@
             </text>
           }
           @for (label of shownLabels(); track label.id) {
+            <rect
+              class="label-bg"
+              [class.is-selected]="label.id === selectedId()"
+              [style.--delay.ms]="label.delay"
+              [attr.x]="
+                view().x +
+                label.worldX * view().k +
+                label.dx -
+                (label.anchor === 'start'
+                  ? 5
+                  : label.anchor === 'end'
+                    ? label.boxWidth - 5
+                    : label.boxWidth / 2)
+              "
+              [attr.y]="view().y + label.worldY * view().k + label.dy - 9.5"
+              [attr.width]="label.boxWidth"
+              height="19"
+              rx="3"
+            />
             <text
               class="label"
               [class.is-neighbour]="label.neighbour"

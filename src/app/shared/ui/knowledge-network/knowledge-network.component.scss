@@ -806,15 +806,28 @@ summary::-webkit-details-marker {
   stroke: var(--color-focus);
   stroke-width: 4;
 }
+.label-bg {
+  pointer-events: none;
+  fill: color-mix(in srgb, var(--color-surface-raised) 92%, transparent);
+  stroke: var(--rule);
+  stroke-width: 0.75px;
+  &.is-selected {
+    stroke: var(--signal);
+    stroke-width: 1px;
+  }
+  @media (forced-colors: active) {
+    fill: Canvas;
+    stroke: CanvasText;
+  }
+}
+.label-bg--edge {
+  fill: color-mix(in srgb, var(--paper) 88%, transparent);
+  stroke: none;
+}
 .label {
   pointer-events: none;
   fill: var(--ink);
   font: 600 12px/1 var(--serif);
-  /* Soft halo instead of SVG stroke so browser force-dark cannot merge stroke and fill into white blobs. */
-  text-shadow:
-    0 0 3px var(--paper),
-    0 0 6px var(--paper),
-    0 0 2px var(--paper);
   &.is-selected {
     fill: var(--signal);
     font-weight: 700;
@@ -825,10 +838,9 @@ summary::-webkit-details-marker {
   }
   @media (forced-colors: active) {
     fill: CanvasText;
-    text-shadow: none;
   }
 }
-.stage--animated .label {
+.stage--animated :is(.label, .label-bg) {
   animation: fade 220ms ease-out both;
   animation-delay: var(--delay, 0ms);
 }

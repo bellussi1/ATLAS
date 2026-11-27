@@ -25,7 +25,10 @@
       },
       "justification": "Esta parada serve como ponto de partida para a compreensão das ideologias políticas que serão exploradas posteriormente.",
       "contextEntityId": "wiki-topic-esquerda-politica",
-      "sourceIds": ["src-britannica-left", "src-acervo"]
+      "sourceIds": [
+        "src-britannica-left",
+        "src-acervo"
+      ]
     },
     {
       "id": "stop-trabalhismo-brasileiro",
@@ -38,7 +41,10 @@
       },
       "justification": "Compreender o trabalhismo brasileiro é crucial para entender a história da esquerda no país.",
       "contextEntityId": "wiki-ideologia-trabalhismo-brasileiro",
-      "sourceIds": ["src-fgv-ptb", "src-planalto-clt"]
+      "sourceIds": [
+        "src-fgv-ptb",
+        "src-planalto-clt"
+      ]
     },
     {
       "id": "stop-populismo-brasileiro",
@@ -46,12 +52,15 @@
       "reason": "Esta parada explora as manifestações do populismo no Brasil, desde o período Vargas até os dias atuais.",
       "question": "Quais são as características do populismo e como ele se manifestou no Brasil?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "era-vargas"
       },
       "justification": "O populismo é um fenômeno político complexo que tem se tornado cada vez mais relevante no Brasil.",
       "contextEntityId": "wiki-topic-era-vargas",
-      "sourceIds": ["src-britannica-populism", "src-planalto-cf46"]
+      "sourceIds": [
+        "src-britannica-populism",
+        "src-planalto-cf46"
+      ]
     },
     {
       "id": "stop-partidos-e-movimentos",
@@ -63,7 +72,10 @@
         "path": "partidos"
       },
       "justification": "A compreensão da atuação de partidos e movimentos políticos é fundamental para entender a dinâmica política brasileira.",
-      "sourceIds": ["src-planalto-cf88", "src-fgv-ptb"]
+      "sourceIds": [
+        "src-planalto-cf88",
+        "src-fgv-ptb"
+      ]
     },
     {
       "id": "stop-contexto-internacional",
@@ -74,7 +86,10 @@
         "type": "grafo"
       },
       "justification": "A compreensão do contexto internacional é crucial para uma análise mais completa das ideologias políticas brasileiras.",
-      "sourceIds": ["src-britannica-left", "src-britannica-populism"]
+      "sourceIds": [
+        "src-britannica-left",
+        "src-britannica-populism"
+      ]
     }
   ],
   "branches": [

@@ -21,37 +21,58 @@
       "title": "Transferência da corte portuguesa e fim prático do pacto colonial",
       "reason": "Examina como a instalação da sede da monarquia lusitana no Rio de Janeiro em 1808, a abertura dos portos e a elevação a Reino Unido em 1815 transferiram órgãos de soberania para o território brasileiro.",
       "question": "Por que a permanência da corte no Rio de Janeiro tornou politicamente inviável o retorno à condição colonial?",
-      "destination": { "type": "verbete", "slug": "transferencia-da-corte-portuguesa-para-o-brasil" },
+      "destination": {
+        "type": "verbete",
+        "slug": "transferencia-da-corte-portuguesa-para-o-brasil"
+      },
       "justification": "Estabelece o ponto de partida administrativo e econômico que precedeu 1822.",
       "contextEntityId": "wiki-topic-transferencia-da-corte-portuguesa-para-o-brasil",
-      "sourceIds": ["src-carvalho-ordem", "src-camara-decreto-1822"]
+      "sourceIds": [
+        "src-carvalho-ordem",
+        "src-camara-decreto-1822"
+      ]
     },
     {
       "id": "rompimento-1822",
       "title": "Cortes de Lisboa e ruptura política de 1822",
       "reason": "Analisa o conflito entre as exigências recolonizadoras das Cortes do Porto após 1820 e a coalizão liderada por Pedro I e elites do centro-sul até os decretos de agosto e o 7 de setembro de 1822.",
       "question": "Que alianças provinciais e tensões armadas conduziram à proclamação da Independência em 1822?",
-      "destination": { "type": "verbete", "slug": "independencia-do-brasil" },
+      "destination": {
+        "type": "leitura",
+        "slug": "independencia-do-brasil"
+      },
       "justification": "Mostra a passagem da crise imperial portuguesa à formação de um novo Estado soberano.",
       "contextEntityId": "wiki-topic-independencia-do-brasil",
-      "sourceIds": ["src-camara-decreto-1822", "src-carvalho-ordem"]
+      "sourceIds": [
+        "src-camara-decreto-1822",
+        "src-carvalho-ordem"
+      ]
     },
     {
       "id": "constituicao-de-1824",
       "title": "Constituição de 1824, unitarismo e Poder Moderador",
       "reason": "Examina a Carta outorgada por Pedro I após a dissolução da Constituinte de 1823, consolidando a monarquia unitária, o voto censitário masculino, o padroado católico e o Poder Moderador imperial.",
       "question": "Como a Constituição de 1824 conciliou instituições liberais representativas com centralização monárquica?",
-      "destination": { "type": "verbete", "slug": "constituicao-brasileira-de-1824" },
+      "destination": {
+        "type": "verbete",
+        "slug": "constituicao-brasileira-de-1824"
+      },
       "justification": "Apresenta o desenho jurídico que regeu o Estado imperial por 65 anos.",
       "contextEntityId": "work-constituicao-brasileira-de-1824",
-      "sourceIds": ["src-const-1824", "src-carvalho-ordem"]
+      "sourceIds": [
+        "src-const-1824",
+        "src-carvalho-ordem"
+      ]
     },
     {
       "id": "escravidao-no-imperio",
       "title": "Liberalismo censitário e persistência da escravidão",
       "reason": "Analisa a contradição estrutural do Estado independente que proclamou direitos civis constitucionais mantendo o tráfico até 1850 e o cativeiro africano até a Lei Áurea de 1888.",
       "question": "De que maneira a economia escravista sustentou a aliança entre Coroa e grande propriedade?",
-      "destination": { "type": "verbete", "slug": "escravatura" },
+      "destination": {
+        "type": "verbete",
+        "slug": "escravatura"
+      },
       "justification": "Evidencia o limite social mais profundo da cidadania construída sob a monarquia imperial.",
       "contextEntityId": "wiki-topic-escravatura",
       "sourceIds": [
@@ -66,20 +87,33 @@
       "title": "Guerra do Paraguai, finanças e crise política",
       "reason": "Acompanha o maior conflito sul-americano do século XIX entre 1864 e 1870, examinando o endividamento externo do Império, a reorganização profissional do Exército e os questionamentos militares ao regime.",
       "question": "Como a mobilização prolongada de 1864 a 1870 alterou o peso político das Forças Armadas no Império?",
-      "destination": { "type": "verbete", "slug": "guerra-do-paraguai" },
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-do-paraguai"
+      },
       "justification": "Conecta a política externa platina ao desgaste militar e fiscal do Segundo Reinado.",
       "contextEntityId": "wiki-topic-guerra-do-paraguai",
-      "sourceIds": ["src-carvalho-ordem", "src-scielo-pos-abolicao"]
+      "sourceIds": [
+        "src-carvalho-ordem",
+        "src-scielo-pos-abolicao"
+      ]
     },
     {
       "id": "rede-imperio-no-grafo",
       "title": "Rede do Império do Brasil no grafo",
       "reason": "Articula na visualização relacional a transferência da corte em 1808, a Independência de 1822, a Constituição de 1824, a campanha abolicionista, a Guerra do Paraguai e a ruptura de 1889.",
       "question": "Quais conexões ligam as instituições fundadas em 1822–1824 à queda da monarquia e à Primeira República?",
-      "destination": { "type": "grafo", "nodeId": "wiki-topic-imperio-do-brasil" },
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-imperio-do-brasil"
+      },
       "justification": "Reúne no grafo os atores políticos, normas e conflitos percorridos ao longo do Império.",
       "contextEntityId": "wiki-topic-imperio-do-brasil",
-      "sourceIds": ["src-const-1824", "src-lei-3353-1888", "src-const-1891"]
+      "sourceIds": [
+        "src-const-1824",
+        "src-lei-3353-1888",
+        "src-const-1891"
+      ]
     }
   ],
   "branches": [
@@ -89,7 +123,10 @@
       "title": "O Segundo Reinado e a arbitragem de Pedro II",
       "reason": "Acompanha como o parlamentarismo imperial e o uso do Poder Moderador entre 1840 e 1889 estabilizaram a alternância entre liberais e conservadores até o colapso do consenso escravista.",
       "question": "De que forma Pedro II administrou a disputa entre partidos imperiais e a crise final da monarquia?",
-      "destination": { "type": "verbete", "slug": "pedro-ii-do-brasil" },
+      "destination": {
+        "type": "verbete",
+        "slug": "pedro-ii-do-brasil"
+      },
       "justification": "Detalha a liderança pessoal e institucional que definiu o Segundo Reinado.",
       "convergesAt": "guerra-do-paraguai"
     },
@@ -99,7 +136,10 @@
       "title": "Joaquim Nabuco e a campanha pública abolicionista",
       "reason": "Examina como a crítica parlamentar e jornalística de Joaquim Nabuco denunciou a incompatibilidade entre escravidão e progresso cívico na década de 1880.",
       "question": "Por que os abolicionistas viam a extinção do cativeiro como condição prévia para qualquer reforma liberal no Brasil?",
-      "destination": { "type": "verbete", "slug": "joaquim-nabuco" },
+      "destination": {
+        "type": "verbete",
+        "slug": "joaquim-nabuco"
+      },
       "justification": "Liga o debate jurídico sobre escravidão à mobilização reformista que precedeu 1888.",
       "convergesAt": "rede-imperio-no-grafo"
     },
@@ -109,22 +149,34 @@
       "title": "Da crise militar à Primeira República (1889–1891)",
       "reason": "Analisa a convergência entre oficiais positivistas, cafeicultores dissidentes e propagandistas republicanos na proclamação de 15 de novembro de 1889 e na Carta federalista de 1891.",
       "question": "O que mudou e o que permaneceu na cidadania brasileira após a queda do Império em 1889?",
-      "destination": { "type": "verbete", "slug": "primeira-republica-brasileira" },
+      "destination": {
+        "type": "verbete",
+        "slug": "primeira-republica-brasileira"
+      },
       "justification": "Conecta o esgotamento da monarquia à instauração do federalismo republicano.",
       "exit": "Saída para o verbete sobre a Primeira República Brasileira e a ordem constitucional de 1891."
     }
   ],
   "connections": [
     {
-      "destination": { "type": "leitura", "slug": "estado" },
+      "destination": {
+        "type": "leitura",
+        "slug": "estado"
+      },
       "reason": "Examina a formação histórica da burocracia estatal, a centralização política e o debate sobre patrimonialismo no Brasil imperial."
     },
     {
-      "destination": { "type": "leitura", "slug": "liberalismo" },
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo"
+      },
       "reason": "Permite comparar o constitucionalismo liberal europeu com a recepção seletiva e censitária no Brasil imperial."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Situa 1808, 1822, 1864 e 1889 ao lado de outras rupturas políticas da história atlântica."
     }
   ],

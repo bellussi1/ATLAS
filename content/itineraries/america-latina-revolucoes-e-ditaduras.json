@@ -25,7 +25,10 @@
       },
       "justification": "Introduz o tema das ditaduras na América Latina.",
       "contextEntityId": "wiki-topic-uruguai",
-      "sourceIds": ["src-ohchr-dudh", "src-memorias-ditadura"]
+      "sourceIds": [
+        "src-ohchr-dudh",
+        "src-memorias-ditadura"
+      ]
     },
     {
       "id": "chile-1973",
@@ -38,7 +41,10 @@
       },
       "justification": "Expõe a influência da Revolução Cubana e as tensões ideológicas da época.",
       "contextEntityId": "wiki-topic-chile",
-      "sourceIds": ["src-bcn-chile-const", "src-memorias-ditadura"]
+      "sourceIds": [
+        "src-bcn-chile-const",
+        "src-memorias-ditadura"
+      ]
     },
     {
       "id": "cuba-1959",
@@ -46,12 +52,15 @@
       "reason": "A Revolução Cubana (1959) marcou um ponto de virada na história da América Latina, estabelecendo um regime socialista e influenciando movimentos revolucionários na região.",
       "question": "Quais foram as causas e as consequências da Revolução Cubana?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "revolucao-cubana"
       },
       "justification": "Aborda a Revolução Cubana como um marco importante na história da América Latina.",
       "contextEntityId": "wiki-topic-revolucao-cubana",
-      "sourceIds": ["src-castro-1953", "src-gaceta-cuba-const"]
+      "sourceIds": [
+        "src-castro-1953",
+        "src-gaceta-cuba-const"
+      ]
     },
     {
       "id": "venezuela-1999",
@@ -64,7 +73,10 @@
       },
       "justification": "Expõe a influência do Bolivarianismo na política latino-americana.",
       "contextEntityId": "wiki-topic-hugo-chavez",
-      "sourceIds": ["src-acervo", "src-ohchr-dudh"]
+      "sourceIds": [
+        "src-acervo",
+        "src-ohchr-dudh"
+      ]
     },
     {
       "id": "ditadura-militar",
@@ -76,7 +88,11 @@
       },
       "justification": "Aborda o tema das ditaduras militares como um fenômeno recorrente na região.",
       "contextEntityId": "wiki-topic-ditadura-militar",
-      "sourceIds": ["src-planalto-ai5", "src-memorias-ditadura", "src-ohchr-dudh"]
+      "sourceIds": [
+        "src-planalto-ai5",
+        "src-memorias-ditadura",
+        "src-ohchr-dudh"
+      ]
     }
   ],
   "branches": [

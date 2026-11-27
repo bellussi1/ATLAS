@@ -3,21 +3,21 @@
   "id": "ideology-page-revolucao-francesa",
   "slug": "revolucao-francesa",
   "kind": "ideologia",
-  "classificationNote": "Rascunho inicial da Onda 4A. Recorte histórico da Revolução Francesa (1789–1799) e suas reverberações atlânticas, sem revisão humana registrada.",
+  "classificationNote": "Leitura preparada na Onda 26 ([conferência de IA]). Recorte histórico da Revolução Francesa (1789–1799) e suas reverberações atlânticas, sem revisão humana registrada.",
   "title": "Revolução Francesa",
   "kicker": "Acontecimento e processo histórico",
   "summary": "A ruptura com o Antigo Regime na França (1789–1799): soberania popular, Declaração dos Direitos do Homem e do Cidadão, jacobinismo, Revolução do Haiti, ascensão napoleônica e impacto nas Américas e no Brasil.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-11-27"
   },
   "identity": {
     "accent": "teal",
     "palette": "liberal",
-    "signature": "Rascunho inicial · Onda 4A",
+    "signature": "Leitura preparada para publicação · Onda 26 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -86,8 +86,14 @@
               "paragraphs": [
                 "Ao se constituir em Assembleia Nacional, os representantes do Terceiro Estado afirmaram que a soberania pertencia à nação reunida e não aos privilégios estamentais."
               ],
-              "sourceIds": ["src-wiki-topic-franca", "src-wiki-topic-constituicao"],
-              "entityIds": ["wiki-topic-franca", "wiki-topic-constituicao"],
+              "sourceIds": [
+                "src-wiki-topic-franca",
+                "src-wiki-topic-constituicao"
+              ],
+              "entityIds": [
+                "wiki-topic-franca",
+                "wiki-topic-constituicao"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -130,8 +136,14 @@
               "paragraphs": [
                 "Foram justamente essas contradições que alimentaram reivindicações por sufrágio universal, igualdade civil feminina e abolição nas colônias."
               ],
-              "sourceIds": ["src-wiki-topic-cidadania", "src-wiki-topic-constituicao"],
-              "entityIds": ["wiki-topic-cidadania", "wiki-topic-constituicao"],
+              "sourceIds": [
+                "src-wiki-topic-cidadania",
+                "src-wiki-topic-constituicao"
+              ],
+              "entityIds": [
+                "wiki-topic-cidadania",
+                "wiki-topic-constituicao"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -337,8 +349,12 @@
               "paragraphs": [
                 "Afastados do poder pela insurreição de maio-junho de 1793, seus sobreviventes participaram da recomposição moderada após o Termidor."
               ],
-              "sourceIds": ["src-wiki-organizacao-convencao-revolucao-francesa"],
-              "entityIds": ["wiki-organizacao-convencao-revolucao-francesa"],
+              "sourceIds": [
+                "src-wiki-organizacao-convencao-revolucao-francesa"
+              ],
+              "entityIds": [
+                "wiki-organizacao-convencao-revolucao-francesa"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -435,8 +451,14 @@
                 "paragraphs": [
                   "A concepção rousseauniana de vontade geral indivisível teria dificultado a aceitação do pluralismo e transformado adversários políticos em traidores."
                 ],
-                "sourceIds": ["src-wiki-topic-jean-jacques-rousseau", "src-wiki-topic-franca"],
-                "entityIds": ["wiki-topic-jean-jacques-rousseau", "wiki-topic-franca"],
+                "sourceIds": [
+                  "src-wiki-topic-jean-jacques-rousseau",
+                  "src-wiki-topic-franca"
+                ],
+                "entityIds": [
+                  "wiki-topic-jean-jacques-rousseau",
+                  "wiki-topic-franca"
+                ],
                 "classification": "interpretação"
               },
               "response": {
@@ -447,8 +469,14 @@
                 "paragraphs": [
                   "A historiografia atual combina ambos os fatores: a pressão militar real interagiu com uma cultura política ainda sem regras estáveis de oposição leal."
                 ],
-                "sourceIds": ["src-wiki-topic-franca", "src-wiki-topic-republicanismo"],
-                "entityIds": ["wiki-topic-franca", "wiki-topic-republicanismo"],
+                "sourceIds": [
+                  "src-wiki-topic-franca",
+                  "src-wiki-topic-republicanismo"
+                ],
+                "entityIds": [
+                  "wiki-topic-franca",
+                  "wiki-topic-republicanismo"
+                ],
                 "classification": "interpretação"
               },
               "limits": {
@@ -459,7 +487,9 @@
                 "paragraphs": [
                   "Este rascunho aguarda a vinculação direta da Declaração dos Direitos do Homem e do Cidadão e de fontes da Revolução Haitiana."
                 ],
-                "sourceIds": ["src-wiki-topic-cidadania"],
+                "sourceIds": [
+                  "src-wiki-topic-cidadania"
+                ],
                 "entityIds": [],
                 "classification": "limitação editorial"
               }
@@ -506,7 +536,10 @@
       ],
       "question": "Quais livros aprofundam o estudo da Revolução Francesa?",
       "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
-      "sourceIds": ["src-wiki-topic-franca", "src-wiki-topic-iluminismo"],
+      "sourceIds": [
+        "src-wiki-topic-franca",
+        "src-wiki-topic-iluminismo"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",

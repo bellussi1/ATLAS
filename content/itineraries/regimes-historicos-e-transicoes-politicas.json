@@ -21,40 +21,64 @@
       "title": "Estado, soberania e arquitetura institucional",
       "reason": "Apresenta os fundamentos filosóficos modernos da soberania e da autoridade civil para distinguir a continuidade estatal dos regimes constitucionais ou autoritários que a administram em cada época.",
       "question": "Por que distinguir Estado, soberania e regime político evita anacronismos históricos?",
-      "destination": { "type": "leitura", "slug": "estado", "anchor": "introducao" },
+      "destination": {
+        "type": "leitura",
+        "slug": "estado",
+        "anchor": "introducao"
+      },
       "justification": "Fornece o vocabulário conceitual antes da passagem pelos regimes históricos do Brasil e da Europa.",
       "contextEntityId": "wiki-topic-estado",
-      "sourceIds": ["src-lote2-24"]
+      "sourceIds": [
+        "src-lote2-24"
+      ]
     },
     {
       "id": "imperio-e-primeira-republica",
       "title": "Império do Brasil (1822–1889): monarquia constitucional e escravidão",
       "reason": "Examina a monarquia constitucional hereditária organizada pela Carta de 1824 (que desenvolveu prática parlamentarista no Segundo Reinado) e encerrada pelo golpe de 15 de novembro de 1889, destacando a transição posterior para a República federativa de 1891.",
       "question": "Como coexistiram o arranjo constitucional imperial, o Poder Moderador e a escravidão até 1888–1889?",
-      "destination": { "type": "verbete", "slug": "imperio-do-brasil" },
+      "destination": {
+        "type": "leitura",
+        "slug": "imperio-do-brasil"
+      },
       "justification": "Documenta o primeiro regime nacional brasileiro em perspectiva temporal delimitada.",
       "contextEntityId": "wiki-topic-imperio-do-brasil",
-      "sourceIds": ["src-onda1b-constituicao-imperio-1824", "src-regime2-02"]
+      "sourceIds": [
+        "src-onda1b-constituicao-imperio-1824",
+        "src-regime2-02"
+      ]
     },
     {
       "id": "weimar-1918-1933",
       "title": "República de Weimar (1918–1933): democracia sob tensão extrema",
       "reason": "Observa o experimento constitucional alemão do entreguerras sob a Constituição de 1919 — combinando sufrágio universal, direitos sociais e poderes de exceção do Art. 48 — até a Lei de Concessão de Plenos Poderes em março de 1933.",
       "question": "Que mecanismos da Constituição de Weimar ampliaram direitos democráticos ao mesmo tempo em que permitiram o governo por decretos de emergência?",
-      "destination": { "type": "verbete", "slug": "republica-de-weimar" },
+      "destination": {
+        "type": "verbete",
+        "slug": "republica-de-weimar"
+      },
       "justification": "Ilustra a fragilidade de repúblicas democráticas diante de crises econômicas e polarização extrema.",
       "contextEntityId": "wiki-topic-republica-de-weimar",
-      "sourceIds": ["src-onda1b-weimar-constitution-1919", "src-onda1b-ermachtigungsgesetz-1933"]
+      "sourceIds": [
+        "src-onda1b-weimar-constitution-1919",
+        "src-onda1b-ermachtigungsgesetz-1933"
+      ]
     },
     {
       "id": "duas-alemanhas-1949",
       "title": "Alemanha Ocidental (1949–1990) e a reconstrução constitucional",
       "reason": "Analisa a República Federal da Alemanha fundada sob a Lei Fundamental de Bonn em maio de 1949 no bloco ocidental, em contraste com o Estado criado na zona soviética até a reunificação de 1990.",
       "question": "Como a Lei Fundamental de 1949 procurou impedir a repetição do colapso constitucional de Weimar?",
-      "destination": { "type": "verbete", "slug": "alemanha-ocidental" },
+      "destination": {
+        "type": "verbete",
+        "slug": "alemanha-ocidental"
+      },
       "justification": "Mostra a coexistência de dois regimes distintos dentro de um mesmo espaço histórico nacional durante a Guerra Fria.",
       "contextEntityId": "wiki-topic-alemanha-ocidental",
-      "sourceIds": ["src-regime2-08", "src-regime2-09"]
+      "sourceIds": [
+        "src-regime2-08",
+        "src-regime2-09"
+      ]
     },
     {
       "id": "brasil-1946-1964-ditadura",
@@ -68,14 +92,20 @@
       },
       "justification": "Articula a leitura contínua sobre o ciclo militar com o quadro constitucional anterior.",
       "contextEntityId": "wiki-topic-periodo-populista",
-      "sourceIds": ["src-regime2-03", "src-lote2-10"]
+      "sourceIds": [
+        "src-regime2-03",
+        "src-lote2-10"
+      ]
     },
     {
       "id": "rede-regimes-urss",
       "title": "Rede de regimes comparados: URSS e formações europeias do século XX",
       "reason": "Explora no grafo o nó da União Soviética (1922–1991) em diálogo com as referências constitucionais de Alemanha Oriental, Império Alemão, Terceira República Francesa e Itália Fascista, confrontando modelos parlamentares, ditaduras fascistas e Estados unipartidários.",
       "question": "Como a arquitetura constitucional soviética de 1936 e seu vínculo histórico com a Rússia se contrastam com os regimes alemães, francês e italiano deste percurso?",
-      "destination": { "type": "grafo", "nodeId": "wiki-topic-uniao-sovietica" },
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-uniao-sovietica"
+      },
       "justification": "Conecta os regimes europeus e o caso soviético em perspectiva relacional comparada.",
       "contextEntityId": "wiki-topic-uniao-sovietica",
       "sourceIds": [
@@ -94,7 +124,10 @@
       "title": "Itália Fascista (1922–1943): esvaziamento estatutário e partido único",
       "reason": "Examina como o regime de Benito Mussolini manteve formalmente o Statuto Albertino de 1848 enquanto suprimia a oposição partidária por leis excepcionais entre 1925 e 1928.",
       "question": "Em que o fascismo italiano divergiu tanto do parlamentarismo liberal quanto da ruptura formal imediata de uma nova carta constitucional?",
-      "destination": { "type": "verbete", "slug": "italia-fascista" },
+      "destination": {
+        "type": "verbete",
+        "slug": "italia-fascista"
+      },
       "justification": "Amplia a comparação do entreguerras europeu para além do caso alemão.",
       "exit": "Saída comparativa para examinar o regime da Itália Fascista (1922–1943)."
     },
@@ -104,22 +137,34 @@
       "title": "Alemanha Oriental (1949–1990): partido hegemônico e Bloco Oriental",
       "reason": "Contrapõe a República Democrática Alemã sob a Constituição de outubro de 1949 e o domínio do Partido Socialista Unificado ao arranjo parlamentar de Bonn.",
       "question": "Que modelo institucional e econômico distinguiu a Alemanha Oriental até a reunificação de 1990?",
-      "destination": { "type": "verbete", "slug": "alemanha-oriental" },
+      "destination": {
+        "type": "verbete",
+        "slug": "alemanha-oriental"
+      },
       "justification": "Completa o par comparado da divisão alemã na Guerra Fria.",
       "convergesAt": "rede-regimes-urss"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "regimes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
       "reason": "Lista os regimes históricos classificados no mapa e nos perfis políticos comparados."
     },
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Confronta os países contemporâneos com as formações estatais históricas que ocuparam os mesmos territórios."
     },
     {
-      "destination": { "type": "leitura", "slug": "segunda-guerra-mundial" },
+      "destination": {
+        "type": "leitura",
+        "slug": "segunda-guerra-mundial"
+      },
       "reason": "Contextualiza o choque entre democracias liberais, fascismo, nazismo e URSS que redefiniu o mapa político pós-1945."
     }
   ],
