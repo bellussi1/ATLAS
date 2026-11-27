@@ -22,14 +22,22 @@ function failure(status, headers = {}) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     if (!ALLOWED.has(request.method)) return failure(405, { Allow: 'GET, HEAD, OPTIONS' });
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: CORS });
 
-    const path = new URL(request.url).pathname;
+    const url = new URL(request.url);
+    const path = url.pathname;
     const pointer = path === '/pointer.json';
     if (!pointer && !ARTIFACT.test(path) && !RAW.test(path) && !MEDIA.test(path))
       return failure(404);
+
+    const cacheable = !pointer && request.method === 'GET';
+    const cacheKey = cacheable ? new Request(url.origin + path, { method: 'GET' }) : null;
+    if (cacheKey) {
+      const cached = await caches.default.match(cacheKey);
+      if (cached) return cached;
+    }
 
     const key = path.slice(1);
     const object =
@@ -52,11 +60,19 @@ export default {
       );
     // Some clients do not transparently decode a gzip object served with Content-Encoding. The
     // content contract hashes the original JSON, so deliver the decoded bytes and drop the header.
+    let response;
     if (request.method === 'GET' && headers.get('Content-Encoding') === 'gzip') {
       headers.delete('Content-Encoding');
       headers.delete('Content-Length');
-      return new Response(object.body.pipeThrough(new DecompressionStream('gzip')), { headers });
+      response = new Response(object.body.pipeThrough(new DecompressionStream('gzip')), {
+        headers,
+      });
+    } else {
+      response = new Response(request.method === 'HEAD' ? null : object.body, { headers });
     }
-    return new Response(request.method === 'HEAD' ? null : object.body, { headers });
+    if (cacheKey) {
+      ctx.waitUntil(caches.default.put(cacheKey, response.clone()));
+    }
+    return response;
   },
 };
