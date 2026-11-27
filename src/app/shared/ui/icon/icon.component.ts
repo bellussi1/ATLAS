@@ -15,9 +15,11 @@ import {
   LucideMaximize2,
   LucideMenu,
   LucideMinus,
+  LucideMoon,
   LucidePlus,
   LucideSearch,
   LucideShuffle,
+  LucideSun,
   LucideUsers,
   LucideX,
 } from '@lucide/angular';
@@ -41,9 +43,11 @@ const icons = {
   'map-pin': LucideMapPin.icon,
   menu: LucideMenu.icon,
   minus: LucideMinus.icon,
+  moon: LucideMoon.icon,
   plus: LucidePlus.icon,
   search: LucideSearch.icon,
   shuffle: LucideShuffle.icon,
+  sun: LucideSun.icon,
   users: LucideUsers.icon,
   close: LucideX.icon,
 } as const;

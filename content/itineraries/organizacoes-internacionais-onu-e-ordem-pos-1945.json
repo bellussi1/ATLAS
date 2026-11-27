@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-organizacoes-internacionais-onu-e-ordem-pos-1945",
+  "slug": "organizacoes-internacionais-onu-e-ordem-pos-1945",
+  "kind": "institucional",
+  "title": "Organizações internacionais, ONU e ordem pós-1945",
+  "question": "Como a arquitetura multilateral instituída pela Carta das Nações Unidas em 1945 organizou a cooperação entre Estados e quais de seus limites persistem?",
+  "deck": "A ordem internacional construída após a Segunda Guerra Mundial institucionalizou a cooperação entre Estados por meio de organizações intergovernamentais criadas por tratado, com a ONU ao centro. Órgãos políticos com decisões vinculantes, agências especializadas e organismos regionais compõem um sistema cujos desequilíbrios de poder seguem em disputa.",
+  "summary": "O percurso define o conceito jurídico de organização internacional, examina a Carta de 1945 e os órgãos principais da ONU, toma a OIT como caso de agência especializada e encerra no grafo do sistema multilateral, com ramos para a Sociedade das Nações, a OMS e o Movimento dos Países Não Alinhados.",
+  "updatedAt": "2026-11-26",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 24 com tratados multilaterais, fontes institucionais oficiais e referências históricas verificadas no acervo (ONU, OHCHR, OIT/ILO, OMS/WHO, The Avalon Project, Câmara dos Deputados, U.S. Department of State e Companhia das Letras); aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "conceito-organizacao-internacional",
+      "title": "O conceito de organização internacional",
+      "reason": "Organizações internacionais são associações de Estados criadas por tratado, dotadas de órgãos permanentes e de vontade jurídica distinta da dos membros, formulação consolidada em 1935 que sistematiza práticas de cooperação abertas desde o século XIX. A parada fixa o vocabulário jurídico e institucional que estrutura o multilateralismo posterior.",
+      "question": "O que distingue juridicamente uma organização internacional de uma simples coalizão de Estados?",
+      "destination": {
+        "type": "verbete",
+        "slug": "organizacao-internacional"
+      },
+      "justification": "Estabelece o conceito-base sobre o qual as demais paradas se apoiam.",
+      "contextEntityId": "wiki-topic-organizacao-internacional",
+      "sourceIds": ["src-avalon-league", "src-un-charter"]
+    },
+    {
+      "id": "carta-nacoes-unidas-1945",
+      "title": "A Carta das Nações Unidas de 1945",
+      "reason": "Negociada na Conferência de São Francisco e assinada em 26 de junho de 1945, a Carta entrou em vigor em 24 de outubro de 1945 e definiu propósitos de paz, cooperação econômica e social e igualdade soberana dos Estados. O Brasil a promulgou pelo Decreto nº 19.841, de 22 de outubro de 1945, integrando-se à nova ordem desde sua fundação.",
+      "question": "Como a Carta de 1945 equilibrou a soberania dos Estados com a exigência de segurança coletiva?",
+      "destination": {
+        "type": "verbete",
+        "slug": "carta-das-nacoes-unidas"
+      },
+      "justification": "Fornece o texto fundador da ordem multilateral examinada no itinerário.",
+      "contextEntityId": "wiki-topic-carta-das-nacoes-unidas",
+      "sourceIds": ["src-avalon-un45", "src-primary-onu-charter-1945", "src-decreto-19841-1945"]
+    },
+    {
+      "id": "assembleia-geral-onu",
+      "title": "A Assembleia Geral como foro universal",
+      "reason": "Reunida pela primeira vez em Londres em 1946 e sediada em Nova Iorque desde 1952, a Assembleia Geral atribui voto igual a todos os membros e debate paz, descolonização e desenvolvimento. Suas resoluções não vinculam juridicamente os Estados, mas fizeram do órgão o palco do diálogo Norte-Sul, com a Declaração Universal dos Direitos Humanos de 1948 como marco.",
+      "question": "Que peso político tem um foro universal cujas resoluções não são vinculantes?",
+      "destination": {
+        "type": "verbete",
+        "slug": "assembleia-geral-das-nacoes-unidas"
+      },
+      "justification": "Mostra o funcionamento deliberativo do multilateralismo na prática.",
+      "contextEntityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "sourceIds": ["src-un-charter", "src-un-udhr-1948"]
+    },
+    {
+      "id": "conselho-seguranca-veto",
+      "title": "O Conselho de Segurança e o poder de veto",
+      "reason": "O Conselho de Segurança reúne 15 membros, entre eles cinco permanentes com direito de veto, e é o único órgão cujas decisões vinculam todos os membros da organização. O desenho herdado de 1945 trava reformas de composição e explica impasses diante de conflitos em que potências permanentes têm interesses diretos.",
+      "question": "Como o veto moldou o comportamento do Conselho diante dos conflitos da Guerra Fria?",
+      "destination": {
+        "type": "verbete",
+        "slug": "conselho-de-seguranca-das-nacoes-unidas"
+      },
+      "justification": "Explica o núcleo de autoridade e o principal limite da ordem de 1945.",
+      "contextEntityId": "wiki-topic-conselho-de-seguranca-das-nacoes-unidas",
+      "sourceIds": ["src-avalon-un45", "src-companhiadasletras-hobsbawm"]
+    },
+    {
+      "id": "agencias-especializadas-oit",
+      "title": "Agências especializadas e o caso da OIT",
+      "reason": "A Organização Internacional do Trabalho, criada em 1919 pelo Tratado de Versalhes, foi incorporada em 1946 à arquitetura da ONU como agência especializada, mantendo representação tripartite de governos, empregadores e trabalhadores. Premiada com o Nobel da Paz em 1969, adotou em 1998 a Declaração de princípios e direitos fundamentais no trabalho.",
+      "question": "Como a governança tripartite da OIT diferencia a agência dos órgãos políticos da ONU?",
+      "destination": {
+        "type": "verbete",
+        "slug": "organizacao-internacional-do-trabalho"
+      },
+      "justification": "Toma a agência mais antiga do sistema como caso concreto da cooperação funcional.",
+      "contextEntityId": "wiki-topic-organizacao-internacional-do-trabalho",
+      "sourceIds": ["src-ilo-history", "src-ohchr-icescr"]
+    },
+    {
+      "id": "rede-sistema-onu-grafo",
+      "title": "O sistema ONU em rede",
+      "reason": "O nó da ONU no grafo conecta 51 membros fundadores, ampliados a 193 desde 2011, à Sociedade das Nações, às agências especializadas como OIT, OMS, FMI e Banco Mundial, aos instrumentos de direito internacional e aos blocos regionais. A topologia evidencia um sistema descentralizado articulado por acordos de cooperação entre organismos autônomos.",
+      "question": "Como se distribuem os vínculos entre o núcleo político da ONU e os organismos especializados do sistema?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-organizacao-das-nacoes-unidas"
+      },
+      "justification": "Traduz o percurso em visualização relacional do multilateralismo pós-1945.",
+      "contextEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
+      "sourceIds": ["src-un-charter", "src-ilo-history", "src-onda8a-who-portal"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-sociedade-das-nacoes",
+      "fromStop": "conceito-organizacao-internacional",
+      "title": "Sociedade das Nações",
+      "reason": "O Pacto aprovado em 1919 como parte do Tratado de Versalhes instituiu em 1920 o primeiro organismo universal de segurança coletiva, dissolvido em 1946 com a transferência de funções à ONU. A experiência de Genebra, marcada pela ausência de grandes potências e por fragilidade executiva, formou o precedente imediato da Conferência de São Francisco.",
+      "question": "Que lições do Pacto de 1919 foram incorporadas à Carta de 1945?",
+      "destination": {
+        "type": "verbete",
+        "slug": "sociedade-das-nacoes"
+      },
+      "justification": "Liga o conceito de organização internacional ao seu precedente histórico direto.",
+      "convergesAt": "carta-nacoes-unidas-1945"
+    },
+    {
+      "id": "ramo-oms-saude-global",
+      "fromStop": "assembleia-geral-onu",
+      "title": "Organização Mundial da Saúde",
+      "reason": "A constituição da OMS foi assinada em 1946 e a agência criada formalmente em 7 de abril de 1948 com mandato de coordenar a cooperação sanitária internacional. Liderou a campanha de erradicação da varíola, certificada em 1980, caso de referência da cooperação técnica multilateral.",
+      "question": "Por que a saúde pública global demanda uma agência especializada com mandato próprio?",
+      "destination": {
+        "type": "verbete",
+        "slug": "organizacao-mundial-da-saude"
+      },
+      "justification": "Ilustra a especialização funcional que completa o sistema ONU.",
+      "convergesAt": "agencias-especializadas-oit"
+    },
+    {
+      "id": "ramo-nao-alinhados-sul-global",
+      "fromStop": "conselho-seguranca-veto",
+      "title": "Movimento dos Países Não Alinhados",
+      "reason": "A Conferência de Bandung de 1955 reuniu Estados asiáticos e africanos recém-independentes e preparou a Conferência de Belgrado de 1961, que fundou o Movimento dos Países Não Alinhados. O agrupamento articulou o Sul Global diante da Guerra Fria e da assimetria de poder herdada no Conselho de Segurança.",
+      "question": "Como os países não alinhados converteram a exclusão do Conselho em agenda política autônoma?",
+      "destination": {
+        "type": "verbete",
+        "slug": "movimento-dos-paises-nao-alinhados"
+      },
+      "justification": "Abre a contestação pós-colonial à ordem institucional de 1945.",
+      "exit": "Saída para o verbete sobre o Movimento dos Países Não Alinhados no acervo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "segunda-guerra-mundial"
+      },
+      "reason": "A ordem institucional de 1945 nasceu do desfecho da Segunda Guerra Mundial, que forjou a coalizão fundadora e o consenso mínimo sobre segurança coletiva."
+    },
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "reason": "O uso recorrente do veto e os impasses do Conselho de Segurança só se explicam pela rivalidade bipolar entre Estados Unidos e União Soviética."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
+      "reason": "Amplia a consulta com os verbetes sobre instituições políticas e jurídicas relacionadas às paradas deste percurso."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-avalon-league",
+      "title": "The Avalon Project (Yale Law School) — The Covenant of the League of Nations (1919)",
+      "url": "https://avalon.law.yale.edu/20th_century/leagcov.asp"
+    },
+    {
+      "id": "src-un-charter",
+      "title": "Organização das Nações Unidas — Charter of the United Nations (1945)",
+      "url": "https://www.un.org/en/about-us/un-charter"
+    },
+    {
+      "id": "src-avalon-un45",
+      "title": "The Avalon Project (Yale Law School) — Charter of the United Nations (26 de junho de 1945)",
+      "url": "https://avalon.law.yale.edu/20th_century/un45.asp"
+    },
+    {
+      "id": "src-primary-onu-charter-1945",
+      "title": "Organização das Nações Unidas — Charter of the United Nations: Preamble and Chapter I (1945)",
+      "url": "https://www.un.org/en/about-us/un-charter/preamble"
+    },
+    {
+      "id": "src-decreto-19841-1945",
+      "title": "Brasil — Decreto nº 19.841, de 22 de outubro de 1945 (Promulga a Carta das Nações Unidas)",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/1940-1949/decreto-19841-22-outubro-1945-470723-publicacaooriginal-1-pe.html"
+    },
+    {
+      "id": "src-un-udhr-1948",
+      "title": "United Nations — Universal Declaration of Human Rights (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "src-companhiadasletras-hobsbawm",
+      "title": "Eric Hobsbawm — Era dos Extremos: o breve século XX (Companhia das Letras, 1995)",
+      "url": "https://www.companhiadasletras.com.br/livro/9788571644687/era-dos-extremos"
+    },
+    {
+      "id": "src-ilo-history",
+      "title": "Organização Internacional do Trabalho (OIT/ILO) — History of the ILO",
+      "url": "https://www.ilo.org/global/about-the-ilo/history/lang--en/index.htm"
+    },
+    {
+      "id": "src-ohchr-icescr",
+      "title": "ONU / OHCHR — International Covenant on Economic, Social and Cultural Rights (1966)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-economic-social-and-cultural-rights"
+    },
+    {
+      "id": "src-onda8a-who-portal",
+      "title": "World Health Organization (WHO) — Official Portal",
+      "url": "https://www.who.int"
+    }
+  ]
+}

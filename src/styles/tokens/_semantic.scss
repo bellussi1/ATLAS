@@ -176,3 +176,67 @@
   --motion-slow: 480ms;
   --stagger-step: 60ms;
 }
+
+/*
+ * Dark mode: grounded in the terra/tinta/cal pigment palette, with contrast pairs
+ * verified by ui-contrast.spec.ts. Explicit data-theme='dark' or system dark
+ * preference (when not overridden to light) activates these tokens.
+ */
+@mixin dark-theme-tokens {
+  color-scheme: dark;
+
+  --color-canvas: var(--pig-terra-900);
+  --color-surface: var(--pig-terra-900);
+  --color-surface-raised: #2b2726;
+  --color-surface-subtle: #36312f;
+  --color-ink: var(--pig-cal-50);
+  --color-ink-muted: #c8c0b4;
+  --color-border: #4a4440;
+  --color-border-strong: #948c80;
+  --color-accent: #f37c75;
+  --color-accent-hover: #f79a94;
+  --color-signal: #f37c75;
+  --color-on-strong-surface: var(--pig-tinta-900);
+  --color-accent-contrast: var(--color-on-strong-surface);
+  --color-focus: var(--color-focus-on-dark);
+  --color-info: #8fd0e0;
+  --color-info-surface: #17323b;
+  --color-success: #8fd1a6;
+  --color-success-surface: #163322;
+  --color-warning: #f2d48a;
+  --color-warning-surface: #3b2d0a;
+  --color-danger: #f49b94;
+  --color-danger-surface: #3d1916;
+  --color-teal-paper: var(--pig-mata-900);
+  --color-ochre-paper: #5e4208;
+  --color-ochre-strong: var(--pig-ocre-300);
+  --color-rose-paper: #5c2235;
+  --color-indigo: #9fa8da;
+  --color-moss: #6db883;
+  --color-violet: #b6a4e0;
+  --color-steel: #9aa8b3;
+  --color-orange-paper: #63310a;
+  --color-orange-strong: var(--pig-urucum-300);
+  --color-cartographic: #7fd19f;
+  --color-archive: #7bc7db;
+  --color-desk-card: #2e2924;
+  --color-map-land: #342f2b;
+  --color-tradition-rose: var(--pig-rosa-300);
+  --color-tradition-stone: #c8c0b4;
+  --color-tradition-ochre: var(--pig-ocre-300);
+  --color-tradition-moss: var(--pig-mata-300);
+
+  --seal-ink-accent: #f37c75;
+  --seal-ink-mata: var(--pig-mata-300);
+  --seal-ink-neutral: var(--pig-cal-50);
+}
+
+html[data-theme='dark'] {
+  @include dark-theme-tokens;
+}
+
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme='light']) {
+    @include dark-theme-tokens;
+  }
+}

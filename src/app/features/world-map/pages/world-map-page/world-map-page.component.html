@@ -2,9 +2,19 @@
   <div class="floating" [class.has-detail]="panelShown()" [class.has-legend]="legendShown()">
     <header #topBar class="bar card">
       <a class="bar__home" routerLink="/" [attr.aria-label]="'map.homeAria' | t">
-        <img src="/brand/atlas-logo.svg" alt="" width="105" height="30" />
+        <img [src]="theme.logoSrc()" alt="" width="105" height="30" />
       </a>
       <h1 id="world-map-title" class="bar__title">{{ 'map.title' | t }}</h1>
+      <button
+        type="button"
+        class="chip chip--icon bar__theme"
+        [attr.aria-pressed]="theme.isDark()"
+        [attr.aria-label]="(theme.isDark() ? 'header.theme.toLight' : 'header.theme.toDark') | t"
+        [title]="(theme.isDark() ? 'header.theme.toLight' : 'header.theme.toDark') | t"
+        (click)="theme.toggle()"
+      >
+        <app-icon [name]="theme.isDark() ? 'sun' : 'moon'" />
+      </button>
       <app-section-switcher current="/mapa" />
 
       <form class="search" role="search" (submit)="$event.preventDefault()">

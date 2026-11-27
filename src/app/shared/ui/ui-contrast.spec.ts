@@ -2,29 +2,49 @@ import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 const tokenFiles = ['src/styles/tokens/_primitives.scss', 'src/styles/tokens/_semantic.scss'];
-const declarations = new Map(
-  tokenFiles.flatMap((file) =>
-    [...readFileSync(resolve(process.cwd(), file), 'utf8').matchAll(/--([\w-]+):\s*([^;]+);/g)].map(
-      ([, name, value]) => [name, value.trim()] as const,
-    ),
-  ),
-);
+const primitiveContent = readFileSync(resolve(process.cwd(), tokenFiles[0]), 'utf8');
+const semanticContent = readFileSync(resolve(process.cwd(), tokenFiles[1]), 'utf8');
+
+function extractDeclarations(css: string): Map<string, string> {
+  return new Map(
+    [...css.matchAll(/--([\w-]+):\s*([^;]+);/g)].map(([, name, value]) => [name, value.trim()]),
+  );
+}
+
+const darkBlockMatch = semanticContent.match(/@mixin dark-theme-tokens\s*\{([\s\S]*?)\n\}/);
+const lightSection = darkBlockMatch
+  ? semanticContent.slice(0, darkBlockMatch.index)
+  : semanticContent;
+const lightDeclarations = extractDeclarations(`${primitiveContent}\n${lightSection}`);
+const darkDeclarations = new Map([
+  ...lightDeclarations,
+  ...extractDeclarations(darkBlockMatch?.[1] ?? ''),
+]);
 
 /** Follows `var(--x)` references until a six-digit hex colour, so semantic tokens resolve to primitives. */
-function resolveToken(name: string, seen = new Set<string>()): string | undefined {
+function resolveToken(
+  declarations: Map<string, string>,
+  name: string,
+  seen = new Set<string>(),
+): string | undefined {
   const value = declarations.get(name);
   if (!value || seen.has(name)) return undefined;
   if (/^#[\da-fA-F]{6}$/.test(value)) return value;
   const reference = value.match(/^var\(--([\w-]+)\)$/);
-  return reference ? resolveToken(reference[1], new Set(seen).add(name)) : undefined;
+  return reference ? resolveToken(declarations, reference[1], new Set(seen).add(name)) : undefined;
 }
 
-const tokens = Object.fromEntries(
-  [...declarations.keys()].flatMap((name) => {
-    const value = resolveToken(name);
-    return value ? [[name, value]] : [];
-  }),
-);
+function buildTokens(declarations: Map<string, string>): Record<string, string> {
+  return Object.fromEntries(
+    [...declarations.keys()].flatMap((name) => {
+      const value = resolveToken(declarations, name);
+      return value ? [[name, value]] : [];
+    }),
+  );
+}
+
+const tokens = buildTokens(lightDeclarations);
+const darkTokens = buildTokens(darkDeclarations);
 
 function luminance(color: string): number {
   const channels = color.match(/[\da-f]{2}/gi)!.map((value) => parseInt(value, 16) / 255);
@@ -40,7 +60,7 @@ function contrast(foreground: string, background: string): number {
 }
 
 describe('semantic design token contrast', () => {
-  it.each([
+  const pairs: readonly [string, string, number][] = [
     ['color-ink', 'color-canvas', 4.5],
     ['color-ink', 'color-teal-paper', 4.5],
     ['color-ink', 'color-ochre-paper', 4.5],
@@ -103,9 +123,25 @@ describe('semantic design token contrast', () => {
     ['pig-cal-50', 'pig-jenipapo-700', 4.5],
     ['pig-tinta-900', 'pig-ocre-500', 4.5],
     ['pig-tinta-900', 'pig-mata-300', 4.5],
-  ])('%s on %s meets its documented contrast minimum', (foreground, background, minimum) => {
-    expect(tokens[foreground]).toBeDefined();
-    expect(tokens[background]).toBeDefined();
-    expect(contrast(tokens[foreground], tokens[background])).toBeGreaterThanOrEqual(minimum);
-  });
+  ];
+
+  it.each(pairs)(
+    'light: %s on %s meets its documented contrast minimum',
+    (foreground, background, minimum) => {
+      expect(tokens[foreground]).toBeDefined();
+      expect(tokens[background]).toBeDefined();
+      expect(contrast(tokens[foreground], tokens[background])).toBeGreaterThanOrEqual(minimum);
+    },
+  );
+
+  it.each(pairs)(
+    'dark: %s on %s meets its documented contrast minimum',
+    (foreground, background, minimum) => {
+      expect(darkTokens[foreground]).toBeDefined();
+      expect(darkTokens[background]).toBeDefined();
+      expect(contrast(darkTokens[foreground], darkTokens[background])).toBeGreaterThanOrEqual(
+        minimum,
+      );
+    },
+  );
 });

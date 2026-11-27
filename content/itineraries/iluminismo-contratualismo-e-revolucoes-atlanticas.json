@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-iluminismo-contratualismo-e-revolucoes-atlanticas",
+  "slug": "iluminismo-contratualismo-e-revolucoes-atlanticas",
+  "kind": "historico",
+  "title": "Iluminismo, contratualismo e revoluções atlânticas",
+  "question": "Como o Iluminismo e o contratualismo moderno foram convertidos em linguagem política e institucional pelas revoluções do espaço atlântico?",
+  "deck": "Entre 1689 e 1804, o debate iluminista sobre razão, contrato e soberania foi convertido em declarações de direitos e constituições pelas revoluções do espaço atlântico. O arco vai de Locke e Montesquieu a Rousseau, atravessa a Revolução Francesa e alcança a independência americana e a Revolução Haitiana.",
+  "summary": "O roteiro reúne, em seis paradas, a esfera pública iluminista, o consentimento em Locke, a separação de poderes em Montesquieu, a soberania popular em Rousseau, a Declaração dos Direitos do Homem e do Cidadão e a rede de conexões com a economia política de Adam Smith. Três ramos contrastam Hobbes com Locke, ligam Rousseau à independência americana e levam a Declaração de 1789 à Revolução Haitiana, expondo os limites práticos do universalismo proclamado.",
+  "updatedAt": "2026-11-26",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Criado na Onda 24 com referências históricas, filosóficas e documentais verificadas no acervo (Stanford Encyclopedia of Philosophy, Project Gutenberg, Conseil Constitutionnel, The Avalon Project, Martins Fontes e Companhia das Letras); aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "iluminismo-esfera-publica",
+      "title": "Iluminismo: razão crítica e esfera pública",
+      "reason": "Nos séculos XVII e XVIII, a defesa da autonomia da razão ganhou espaços próprios de debate, como academias e cafés, onde leitores discutiam ciência, política e tolerância religiosa. A Enciclopédia organizou e difundiu esse programa intelectual por toda a Europa.",
+      "question": "Como academias, cafés e a Enciclopédia transformaram o uso público da razão em crítica política e em defesa da tolerância religiosa?",
+      "destination": {
+        "type": "verbete",
+        "slug": "iluminismo"
+      },
+      "justification": "O verbete reúne o contexto intelectual e social do Iluminismo, ponto de partida do arco que desemboca nas revoluções atlânticas.",
+      "contextEntityId": "wiki-topic-iluminismo",
+      "sourceIds": ["src-companhia-darnton", "src-sep-liberalism"]
+    },
+    {
+      "id": "locke-contratualismo-consentimento",
+      "title": "Locke: o consentimento dos governados",
+      "reason": "No Segundo Tratado sobre o Governo (1689), John Locke funda a legitimidade política no consentimento dos governados e nos direitos naturais à vida, liberdade e propriedade. O direito de resistência completa o argumento: um governo que viola a confiança depositada perde a razão de sua obediência.",
+      "question": "Por que, para Locke, um governo só é legítimo quando se funda no consentimento e preserva os direitos naturais à vida, liberdade e propriedade?",
+      "destination": {
+        "type": "verbete",
+        "slug": "segundo-tratado-sobre-o-governo"
+      },
+      "justification": "O verbete apresenta a obra de 1689 que deu ao contratualismo uma forma limitada e garantista, referência direta do constitucionalismo posterior.",
+      "contextEntityId": "work-segundo-tratado-sobre-o-governo",
+      "sourceIds": ["src-lote2-12", "src-academic-sep-locke-political"]
+    },
+    {
+      "id": "montesquieu-separacao-poderes",
+      "title": "Montesquieu: a separação dos poderes",
+      "reason": "Em O Espírito das Leis (1748), Montesquieu submete regimes, leis e costumes a uma análise comparada de grande alcance. Da comparação emerge a tese central: a liberdade política exige que legislar, executar e julgar fiquem em mãos distintas, separação que funciona como antídoto institucional ao despotismo.",
+      "question": "Como a análise comparada dos regimes conduz Montesquieu à conclusão de que a liberdade depende da separação entre legislar, executar e julgar?",
+      "destination": {
+        "type": "verbete",
+        "slug": "o-espirito-das-leis"
+      },
+      "justification": "O verbete examina a obra de 1748 que transformou a organização dos poderes em problema teórico contra o despotismo.",
+      "contextEntityId": "work-o-espirito-das-leis",
+      "sourceIds": ["src-onda7b-sep-montesquieu", "src-martins-espirito-leis"]
+    },
+    {
+      "id": "rousseau-soberania-popular",
+      "title": "Rousseau: a soberania popular",
+      "reason": "Em Do Contrato Social (1762), Rousseau recoloca o pacto em outros termos: a soberania pertence ao povo reunido em corpo e é inalienável e indivisível. As leis só são legítimas quando expressam a vontade geral, à qual o próprio governo permanece submetido.",
+      "question": "Em que sentido a vontade geral torna a soberania popular inalienável e submete as leis ao corpo inteiro dos cidadãos?",
+      "destination": {
+        "type": "verbete",
+        "slug": "do-contrato-social"
+      },
+      "justification": "O verbete apresenta a obra de 1762 que radicalizou o contratualismo ao fundar a lei na vontade geral e a soberania no povo.",
+      "contextEntityId": "work-do-contrato-social",
+      "sourceIds": ["src-lote2-13", "src-lote2-25"]
+    },
+    {
+      "id": "declaracao-1789-cidadania",
+      "title": "A Declaração de 1789 e os limites da cidadania",
+      "reason": "Em 26 de agosto de 1789, a Assembleia Nacional converteu o vocabulário contratualista em artigos de lei: igualdade jurídica, soberania nacional, liberdade de opinião e separação dos poderes. A distinção posterior entre cidadãos ativos e passivos e a permanência da escravidão nas colônias revelaram os limites práticos da proclamação universal.",
+      "question": "Como a Declaração de 26 de agosto de 1789 traduziu direitos naturais em direitos positivos e quais limites práticos de cidadania logo se revelaram?",
+      "destination": {
+        "type": "verbete",
+        "slug": "declaracao-dos-direitos-do-homem-e-do-cidadao"
+      },
+      "justification": "O verbete documenta o texto aprovado em 26 de agosto de 1789 e sua recepção imediata na Revolução Francesa.",
+      "contextEntityId": "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
+      "sourceIds": ["src-lote2-02", "src-avalon-1789"]
+    },
+    {
+      "id": "rede-iluminismo-atlantico-grafo",
+      "title": "A rede do Iluminismo atlântico",
+      "reason": "A visualização em grafo liga o nó do Iluminismo às obras e aos eventos apresentados isoladamente nas paradas anteriores: o contratualismo de Locke e Rousseau, a economia política de Adam Smith (1776), as revoluções americana e francesa e o constitucionalismo. A rede evidencia como as ideias circularam entre Europa e Américas e se converteram em instituições.",
+      "question": "Quais conexões ligam a filosofia iluminista, o contratualismo e a economia política de Smith às revoluções e às constituições do espaço atlântico?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-iluminismo"
+      },
+      "justification": "A visualização em grafo reúne em uma rede navegável as obras, os autores e os eventos do arco iluminista e das revoluções atlânticas.",
+      "contextEntityId": "wiki-topic-iluminismo",
+      "sourceIds": ["src-sep-liberalism", "src-lote2-02", "src-onda1b-smith-wealth-of-nations"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-leviata-hobbes",
+      "fromStop": "iluminismo-esfera-publica",
+      "title": "Hobbes: o contrato que institui soberania indivisível",
+      "reason": "Em Leviatã (1651), Thomas Hobbes deriva o Estado de um pacto em que os indivíduos abrem mão de sua liberdade natural em favor de um soberano indivisível e irresistível. O contratualismo ganha ali a forma absolutista que Locke combateria, definindo os dois polos da teoria moderna do contrato.",
+      "question": "Como o contrato de Hobbes, que institui soberania indivisível, se opõe ao contratualismo limitado pelo consentimento e pelos direitos naturais de Locke?",
+      "destination": {
+        "type": "verbete",
+        "slug": "leviata"
+      },
+      "justification": "O verbete apresenta o polo absolutista do contratualismo moderno, contraponto direto à parada sobre o Segundo Tratado.",
+      "convergesAt": "locke-contratualismo-consentimento"
+    },
+    {
+      "id": "ramo-revolucao-americana",
+      "fromStop": "rousseau-soberania-popular",
+      "title": "A Revolução Americana: independência e constitucionalismo republicano",
+      "reason": "A independência proclamada em 1776 aplicou o vocabulário contratualista à fundação de um Estado: consenso, direitos naturais e desconfiança do poder concentrado foram convertidos em constituições escritas, culminando na de 1787. O experimento americano serviu de referência para os deputados franceses de 1789.",
+      "question": "Como a independência dos Estados Unidos transformou consentimento e direitos naturais em constitucionalismo republicano no espaço atlântico?",
+      "destination": {
+        "type": "verbete",
+        "slug": "american-revolution"
+      },
+      "justification": "O verbete reúne os eventos da independência e da formação constitucional que antecederam e influenciaram a Revolução Francesa.",
+      "convergesAt": "declaracao-1789-cidadania"
+    },
+    {
+      "id": "ramo-revolucao-haitiana",
+      "fromStop": "declaracao-1789-cidadania",
+      "title": "A Revolução Haitiana: o universalismo à prova",
+      "reason": "Entre 1791 e 1804, pessoas escravizadas insurgiram-se contra a ordem escravista de Saint-Domingue, conquistaram a abolição da escravidão e, em 1804, a independência, no primeiro Estado nascido de uma revolução de escravizados. A revolução levou o universalismo da declaração de 1789 ao seu limite, expondo a tensão entre os direitos proclamados e o colonialismo nas Américas.",
+      "question": "Como a Revolução Haitiana, entre 1791 e 1804, forçou o universalismo iluminista a reconhecer a liberdade das pessoas escravizadas?",
+      "destination": {
+        "type": "verbete",
+        "slug": "haiti"
+      },
+      "justification": "O verbete examina a revolução que estendeu a promessa de universalidade dos direitos ao Caribe escravista e expôs o confronto com o colonialismo.",
+      "exit": "Saída para o verbete sobre o Haiti e os desdobramentos da Revolução Haitiana no acervo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "iluminismo"
+      },
+      "reason": "A leitura temática sobre o Iluminismo aprofunda o debate sobre a esfera pública, a tolerância religiosa e a difusão da Enciclopédia apresentado na primeira parada."
+    },
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao"
+      },
+      "reason": "A leitura temática sobre revoluções reúne os contextos americano, francês e haitiano que as últimas paradas conectam ao vocabulário contratualista."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
+      "reason": "O catálogo de obras reúne as edições citadas no percurso, de Hobbes e Locke a Montesquieu, Rousseau e Smith, além dos documentos de 1789."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-companhia-darnton",
+      "title": "Robert Darnton — Boemia literária e revolução (Companhia das Letras)",
+      "url": "https://www.companhiadasletras.com.br/livro/9788535938340/boemia-literaria-e-revolucao-nova-edicao"
+    },
+    {
+      "id": "src-sep-liberalism",
+      "title": "Gerald Gaus, Shane D. Courtland e David Schmidtz — Liberalism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+      "id": "src-lote2-12",
+      "title": "John Locke — Second Treatise of Government (1689, Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/7370"
+    },
+    {
+      "id": "src-academic-sep-locke-political",
+      "title": "Alex Tuckness — Locke's Political Philosophy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/locke-political/"
+    },
+    {
+      "id": "src-onda7b-sep-montesquieu",
+      "title": "Hilary Bok — Baron de Montesquieu, Charles-Louis de Secondat (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/montesquieu/"
+    },
+    {
+      "id": "src-martins-espirito-leis",
+      "title": "Montesquieu — O Espírito das Leis (Martins Fontes Paulista)",
+      "url": "https://livrosdigitais.martinsfontespaulista.com.br/library/publication/o-espiritos-das-leis-montesquieu"
+    },
+    {
+      "id": "src-lote2-13",
+      "title": "Jean-Jacques Rousseau — The Social Contract & Discourses (1762, Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/46333"
+    },
+    {
+      "id": "src-lote2-25",
+      "title": "Christopher Bertram — Jean Jacques Rousseau (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/rousseau/"
+    },
+    {
+      "id": "src-lote2-02",
+      "title": "Conseil Constitutionnel — Déclaration des Droits de l'Homme et du Citoyen de 1789",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/declaration-des-droits-de-l-homme-et-du-citoyen-de-1789"
+    },
+    {
+      "id": "src-avalon-1789",
+      "title": "The Avalon Project (Yale Law School) — Declaration of the Rights of Man (1789)",
+      "url": "https://avalon.law.yale.edu/18th_century/rightsof.asp"
+    },
+    {
+      "id": "src-onda1b-smith-wealth-of-nations",
+      "title": "Adam Smith — An Inquiry into the Nature and Causes of the Wealth of Nations (1776, Project Gutenberg)",
+      "url": "https://www.gutenberg.org/ebooks/3300"
+    }
+  ]
+}

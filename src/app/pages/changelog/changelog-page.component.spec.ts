@@ -26,7 +26,7 @@ describe('ChangelogPageComponent', () => {
     const versions = [...root.querySelectorAll('.release__version')].map((el) =>
       el.textContent?.trim(),
     );
-    expect(versions.length).toBe(CHANGELOG_RELEASES.length);
+    expect(versions.length).toBe(Math.min(8, CHANGELOG_RELEASES.length));
     expect(versions[0]).toBe(CHANGELOG_RELEASES[0].version);
     expect(root.querySelector('.release__header h2')?.textContent?.trim()).toBe(
       CHANGELOG_RELEASES[0].title,
@@ -81,5 +81,68 @@ describe('ChangelogPageComponent', () => {
     expect(root.querySelector('a.release__github-link')?.getAttribute('href')).toBe(
       'https://github.com/bellussi1/ATLAS/releases/tag/v0.6.0',
     );
+  });
+
+  it('preserves curated item routes when GitHub Releases omit markdown links', async () => {
+    const latest = CHANGELOG_RELEASES[0];
+    const remoteWithoutRoutes: ChangelogRelease[] = [
+      {
+        ...latest,
+        sections: latest.sections.map((section) => ({
+          ...section,
+          items: section.items.map(({ scope, text }) => ({ scope, text })),
+        })),
+      },
+    ];
+    const fetchReleases = vi.fn().mockResolvedValue(remoteWithoutRoutes);
+
+    TestBed.configureTestingModule({
+      imports: [ChangelogPageComponent],
+      providers: [
+        provideRouter([]),
+        { provide: ChangelogReleasesService, useValue: { fetchReleases } },
+      ],
+    });
+    const fixture = TestBed.createComponent(ChangelogPageComponent);
+    fixture.detectChanges();
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    const root = fixture.nativeElement as HTMLElement;
+    expect(root.querySelector('a.release__link')).not.toBeNull();
+  });
+
+  it('paginates releases at 8 per page and navigates to page 2', async () => {
+    const fetchReleases = vi.fn().mockResolvedValue(null);
+
+    TestBed.configureTestingModule({
+      imports: [ChangelogPageComponent],
+      providers: [
+        provideRouter([]),
+        { provide: ChangelogReleasesService, useValue: { fetchReleases } },
+      ],
+    });
+    const fixture = TestBed.createComponent(ChangelogPageComponent);
+    fixture.detectChanges();
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    const root = fixture.nativeElement as HTMLElement;
+    expect(root.querySelectorAll('.release').length).toBe(Math.min(8, CHANGELOG_RELEASES.length));
+
+    if (CHANGELOG_RELEASES.length > 8) {
+      const page2Btn = [...root.querySelectorAll('app-pagination button')].find(
+        (btn) => btn.textContent?.trim() === '2',
+      ) as HTMLButtonElement | undefined;
+      expect(page2Btn).toBeDefined();
+      page2Btn!.click();
+      await fixture.whenStable();
+      fixture.detectChanges();
+
+      const page2Versions = [...root.querySelectorAll('.release__version')].map((el) =>
+        el.textContent?.trim(),
+      );
+      expect(page2Versions[0]).toBe(CHANGELOG_RELEASES[8].version);
+    }
   });
 });

@@ -10,14 +10,14 @@
   "published": false,
   "atlasId": "atlas-stalinismo",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "marx",
-    "signature": "Síntese editorial assistida sobre o grafo",
+    "signature": "Síntese editorial sobre o grafo · [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -39,12 +39,16 @@
       ],
       "question": "O que caracteriza o stalinismo na história da União Soviética e do comunismo?",
       "bridge": "Para compreender como esse modelo se formou, o capítulo seguinte acompanha a sucessão pós-Lenin nos anos 1920.",
-      "sourceIds": ["src-wiki-topic-stalinismo"],
+      "sourceIds": [
+        "src-wiki-topic-stalinismo"
+      ],
       "review": {
         "question": "Quais elementos distinguem o stalinismo como sistema histórico específico na URSS?",
         "answer": "A combinação de planejamento econômico centralizado e industrialização forçada com concentração pessoal de poder, expurgos em massa e controle ideológico sobre partido e Estado.",
         "rationale": "Articule transformação econômica estatal e mecanismo político autocrático.",
-        "sourceIds": ["src-wiki-topic-stalinismo"]
+        "sourceIds": [
+          "src-wiki-topic-stalinismo"
+        ]
       },
       "gap": null,
       "coverage": "complete",
@@ -65,12 +69,16 @@
       ],
       "question": "Como Stalin consolidou o controle do partido após a Revolução Russa e a morte de Lenin?",
       "bridge": "Assumido o controle partidário, o regime definiu seus pilares econômicos e doutrinários.",
-      "sourceIds": ["src-wiki-topic-stalinismo"],
+      "sourceIds": [
+        "src-wiki-topic-stalinismo"
+      ],
       "review": {
         "question": "Por que a secretaria-geral do partido foi decisiva na vitória de Stalin na década de 1920?",
         "answer": "Porque permitiu nomear quadros regionais, controlar congressos partidários e isolar correntes rivais antes que o confronto chegasse às bases.",
         "rationale": "Observe o peso organizacional do controle administrativo sobre o partido.",
-        "sourceIds": ["src-wiki-topic-stalinismo"]
+        "sourceIds": [
+          "src-wiki-topic-stalinismo"
+        ]
       },
       "gap": "Usa fatos documentados da fonte principal porque não há seção separada de origens no grafo.",
       "coverage": "partial",
@@ -88,8 +96,12 @@
               "paragraphs": [
                 "Stalin passou a ocupar o cargo de secretário-geral do Comitê Central do Partido Comunista da União Soviética. (1922-04-03)."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo"],
-              "entityIds": ["wiki-topic-stalinismo"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "wiki-topic-stalinismo"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -100,8 +112,12 @@
               "paragraphs": [
                 "Morte de Stalin, que encerrou o período de sua liderança. (1953-03-05)."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo"],
-              "entityIds": ["wiki-topic-stalinismo"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "wiki-topic-stalinismo"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -112,8 +128,12 @@
               "paragraphs": [
                 "Khrushchov condenou o culto de personalidade de Stalin no Discurso Secreto."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo"],
-              "entityIds": ["wiki-topic-stalinismo"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "wiki-topic-stalinismo"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -134,12 +154,16 @@
       ],
       "question": "Quais formulações doutrinárias justificavam o planejamento central e a repressão estatal?",
       "bridge": "Esses eixos doutrinários apoiam-se no vocabulário técnico e político examinado a seguir.",
-      "sourceIds": ["src-wiki-topic-stalinismo"],
+      "sourceIds": [
+        "src-wiki-topic-stalinismo"
+      ],
       "review": {
         "question": "De que modo a tese da \"intensificação da luta de classes\" justificou os expurgos dos anos 1930?",
         "answer": "Ao sustentar que inimigos internos continuariam atuando mesmo após a abolição da propriedade privada, converteu divergências políticas e falhas econômicas em supostas conspirações contra-revolucionárias.",
         "rationale": "Ligue a tese doutrinária à criminalização da oposição interna.",
-        "sourceIds": ["src-wiki-topic-stalinismo"]
+        "sourceIds": [
+          "src-wiki-topic-stalinismo"
+        ]
       },
       "gap": "Reúne passagens descritivas registradas na fonte principal; síntese doutrinária estruturada ainda pendente.",
       "coverage": "partial",
@@ -157,8 +181,12 @@
               "paragraphs": [
                 "Stalin passou a ocupar o cargo de secretário-geral do Comitê Central do Partido Comunista da União Soviética. (1922-04-03)."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo"],
-              "entityIds": ["wiki-topic-stalinismo"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "wiki-topic-stalinismo"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -169,8 +197,12 @@
               "paragraphs": [
                 "Morte de Stalin, que encerrou o período de sua liderança. (1953-03-05)."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo"],
-              "entityIds": ["wiki-topic-stalinismo"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "wiki-topic-stalinismo"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -181,8 +213,12 @@
               "paragraphs": [
                 "Khrushchov condenou o culto de personalidade de Stalin no Discurso Secreto."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo"],
-              "entityIds": ["wiki-topic-stalinismo"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "wiki-topic-stalinismo"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -190,9 +226,15 @@
               "title": "Formulação registrada 4",
               "kicker": "Pilares e princípios",
               "summary": "Historiadores divergem quanto ao papel do stalinismo.",
-              "paragraphs": ["Historiadores divergem quanto ao papel do stalinismo."],
-              "sourceIds": ["src-wiki-topic-stalinismo"],
-              "entityIds": ["wiki-topic-stalinismo"],
+              "paragraphs": [
+                "Historiadores divergem quanto ao papel do stalinismo."
+              ],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "wiki-topic-stalinismo"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -227,7 +269,9 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-stalinismo"],
+          "entityIds": [
+            "wiki-topic-stalinismo"
+          ],
           "mode": "concepts",
           "notes": {
             "wiki-topic-stalinismo": "Nomes alternativos: Estalinismo, Stalinism."
@@ -261,12 +305,16 @@
       ],
       "question": "Que fases marcam a ascensão, apogeu e crítica oficial do stalinismo?",
       "bridge": "Através desses períodos enfrentaram-se lideranças políticas e figuras históricas analisadas adiante.",
-      "sourceIds": ["src-wiki-topic-stalinismo"],
+      "sourceIds": [
+        "src-wiki-topic-stalinismo"
+      ],
       "review": {
         "question": "Por que o XX Congresso do PCUS em 1956 representou uma inflexão crítica na história comunista?",
         "answer": "Porque o próprio comando soviético denunciou os expurgos e o culto à personalidade de Stalin, abalando a ortodoxia nos partidos comunistas dentro e fora da URSS.",
         "rationale": "Avalie o impacto interno na URSS e externo nos partidos alinhados.",
-        "sourceIds": ["src-wiki-topic-stalinismo"]
+        "sourceIds": [
+          "src-wiki-topic-stalinismo"
+        ]
       },
       "gap": null,
       "coverage": "complete",
@@ -284,8 +332,13 @@
               "paragraphs": [
                 "Após a morte de Lenin em 1924, Stalin utilizou o aparelho partidário para neutralizar Leon Trótski e reorientar o país da NEP para a industrialização acelerada sob comando central."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo"],
-              "entityIds": ["person-joseph-stalin", "person-leon-trotsky"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "person-joseph-stalin",
+                "person-leon-trotsky"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -296,8 +349,13 @@
               "paragraphs": [
                 "A resistência camponesa à coletivização e as metas inflexíveis de coleta estatal de grãos resultaram em milhões de mortos por inanição entre 1932 e 1933."
               ],
-              "sourceIds": ["src-wiki-topic-holodomor", "src-wiki-topic-stalinismo"],
-              "entityIds": ["wiki-topic-holodomor"],
+              "sourceIds": [
+                "src-wiki-topic-holodomor",
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "wiki-topic-holodomor"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -308,8 +366,14 @@
               "paragraphs": [
                 "Conduzido pela polícia política (NKVD), o Grande Expurgo eliminou a velha guarda bolchevique e enviou centenas de milhares de cidadãos e opositores reais ou supostos ao sistema Gulag."
               ],
-              "sourceIds": ["src-wiki-topic-grande-expurgo", "src-wiki-topic-gulag"],
-              "entityIds": ["wiki-topic-grande-expurgo", "wiki-topic-gulag"],
+              "sourceIds": [
+                "src-wiki-topic-grande-expurgo",
+                "src-wiki-topic-gulag"
+              ],
+              "entityIds": [
+                "wiki-topic-grande-expurgo",
+                "wiki-topic-gulag"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -320,8 +384,13 @@
               "paragraphs": [
                 "Em fevereiro de 1956, três anos após a morte de Stalin, Nikita Khruschov apresentou ao XX Congresso do Partido Comunista da União Soviética denúncias contra os expurgos e o culto ao líder, abrindo um ciclo parcial de revisões e crises no bloco socialista."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo"],
-              "entityIds": ["wiki-topic-stalinismo", "wiki-topic-desestalinizacao"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "wiki-topic-stalinismo",
+                "wiki-topic-desestalinizacao"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -350,7 +419,9 @@
               "end": 1956
             }
           ],
-          "entityIds": ["wiki-topic-stalinismo"],
+          "entityIds": [
+            "wiki-topic-stalinismo"
+          ],
           "markerIds": [],
           "markerNotes": {}
         }
@@ -369,7 +440,10 @@
       ],
       "question": "Quais dirigentes, críticos e opositores personificaram o ciclo stalinista?",
       "bridge": "As disputas entre esses atores desdobraram-se em correntes políticas divergentes.",
-      "sourceIds": ["src-wiki-topic-mikhail-gorbatchov", "src-wiki-topic-adolf-hitler"],
+      "sourceIds": [
+        "src-wiki-topic-mikhail-gorbatchov",
+        "src-wiki-topic-adolf-hitler"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -405,7 +479,9 @@
       ],
       "question": "Que correntes derivaram ou se opuseram ao stalinismo dentro do movimento comunista?",
       "bridge": "Dessas cisões passamos às experiências concretas soviéticas e internacionais.",
-      "sourceIds": ["src-wiki-topic-trotskismo"],
+      "sourceIds": [
+        "src-wiki-topic-trotskismo"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -413,7 +489,9 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["ideology-trotskyism"],
+          "entityIds": [
+            "ideology-trotskyism"
+          ],
           "mode": "concepts",
           "notes": {
             "ideology-trotskyism": "Os trotskistas são críticos do stalinismo, por se oporem à teoria de Stalin do socialismo em um só país."
@@ -508,12 +586,16 @@
       ],
       "question": "Como historiadores discutem a relação entre Lenin, Stalin e o conceito de totalitarismo?",
       "bridge": "Essas controvérsias definem a posição do stalinismo frente a outras ideologias modernas.",
-      "sourceIds": ["src-wiki-topic-stalinismo"],
+      "sourceIds": [
+        "src-wiki-topic-stalinismo"
+      ],
       "review": {
         "question": "Em que diverge a leitura da \"continuidade\" em relação à tese da ruptura em 1929?",
         "answer": "A primeira vê o stalinismo como desdobramento direto do monopólio bolchevique iniciado com Lenin; a segunda interpreta a guinada de 1928–1929 e os expurgos como mutação burocrática e policial qualitativa.",
         "rationale": "Contrastam determinismo institucional de 1917 e transformação estrutural dos anos 1930.",
-        "sourceIds": ["src-wiki-topic-stalinismo"]
+        "sourceIds": [
+          "src-wiki-topic-stalinismo"
+        ]
       },
       "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
       "coverage": "partial",
@@ -531,8 +613,12 @@
               "paragraphs": [
                 "Correntes liberais e conservadoras apontam o partido único de 1918–1921 como germe direto do stalinismo; historiadores sociais e críticos marxistas sustentam que a estatização total e o terror sistemático dos anos 1930 configuraram uma ruptura contrarrevolucionária com a década de 1920."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo"],
-              "entityIds": ["wiki-topic-stalinismo"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo"
+              ],
+              "entityIds": [
+                "wiki-topic-stalinismo"
+              ],
               "classification": "interpretação"
             },
             {
@@ -543,8 +629,14 @@
               "paragraphs": [
                 "Estudos econômicos comparam a coletivização forçada com alternativas propostas por Nikolai Bukharin dentro da NEP, avaliando o impacto estrutural da violência rural sobre a produtividade agrícola soviética nas décadas seguintes."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo", "src-wiki-topic-holodomor"],
-              "entityIds": ["wiki-topic-stalinismo", "wiki-topic-holodomor"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo",
+                "src-wiki-topic-holodomor"
+              ],
+              "entityIds": [
+                "wiki-topic-stalinismo",
+                "wiki-topic-holodomor"
+              ],
               "classification": "tese atribuída"
             },
             {
@@ -555,8 +647,14 @@
               "paragraphs": [
                 "A consulta parcial aos arquivos soviéticos confirmou a escala massiva do terror coordenado pelo topo político, mas também revelou improvisação, conflitos entre ministérios e denúncias locais que complicam modelos puramente mecânicos."
               ],
-              "sourceIds": ["src-wiki-topic-stalinismo", "src-wiki-topic-grande-expurgo"],
-              "entityIds": ["wiki-topic-grande-expurgo", "wiki-topic-gulag"],
+              "sourceIds": [
+                "src-wiki-topic-stalinismo",
+                "src-wiki-topic-grande-expurgo"
+              ],
+              "entityIds": [
+                "wiki-topic-grande-expurgo",
+                "wiki-topic-gulag"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -576,8 +674,13 @@
                 "paragraphs": [
                   "Analistas dessa corrente argumentam que a supressão da oposição partidária após 1917, a proibição de frações em 1921 e a centralização administrativa concentraram poderes sem contrapesos institucionais, favorecendo o desfecho autocrático."
                 ],
-                "sourceIds": ["src-wiki-topic-stalinismo"],
-                "entityIds": ["wiki-topic-stalinismo", "wiki-topic-uniao-sovietica"],
+                "sourceIds": [
+                  "src-wiki-topic-stalinismo"
+                ],
+                "entityIds": [
+                  "wiki-topic-stalinismo",
+                  "wiki-topic-uniao-sovietica"
+                ],
                 "classification": "interpretação"
               },
               "criticism": {
@@ -588,8 +691,13 @@
                 "paragraphs": [
                   "Autores como Moshe Lewin e Stephen Cohen destacam que a coletivização forçada, a liquidação da NEP e o terror de 1936–1938 destruíram quadros fundadores e criaram um sistema policial e burocrático distinto da década de 1920."
                 ],
-                "sourceIds": ["src-wiki-topic-stalinismo"],
-                "entityIds": ["person-joseph-stalin", "wiki-topic-totalitarismo"],
+                "sourceIds": [
+                  "src-wiki-topic-stalinismo"
+                ],
+                "entityIds": [
+                  "person-joseph-stalin",
+                  "wiki-topic-totalitarismo"
+                ],
                 "classification": "interpretação"
               },
               "response": {
@@ -600,8 +708,13 @@
                 "paragraphs": [
                   "Documentação divulgada desde a década de 1990 confirmou tanto o controle direto da cúpula sobre cotas de repressão quanto tensões regionais e reações sociais que tornam insuficiente uma explicação puramente linear."
                 ],
-                "sourceIds": ["src-wiki-topic-stalinismo"],
-                "entityIds": ["wiki-topic-stalinismo", "person-joseph-stalin"],
+                "sourceIds": [
+                  "src-wiki-topic-stalinismo"
+                ],
+                "entityIds": [
+                  "wiki-topic-stalinismo",
+                  "person-joseph-stalin"
+                ],
                 "classification": "interpretação"
               },
               "limits": {
@@ -612,7 +725,9 @@
                 "paragraphs": [
                   "A síntese aponta os termos gerais do debate e não substitui estudos especializados nem considera a restrição contínua a determinados fundos arquivísticos contemporâneos."
                 ],
-                "sourceIds": ["src-wiki-topic-stalinismo"],
+                "sourceIds": [
+                  "src-wiki-topic-stalinismo"
+                ],
                 "entityIds": [],
                 "classification": "limitação editorial"
               }

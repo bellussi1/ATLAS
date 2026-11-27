@@ -37,6 +37,20 @@ function cleanReleaseTitle(tag: string, rawName?: string | null): string {
   return withoutTag || `Versão ${tag}`;
 }
 
+const SCOPE_ROUTE_MAP: Readonly<Record<string, string>> = {
+  leituras: '/leituras',
+  leitura: '/leituras',
+  itinerários: '/itinerarios',
+  itinerarios: '/itinerarios',
+  grafo: '/grafos',
+  grafos: '/grafos',
+  mapa: '/mapa',
+  acervo: '/acervo',
+  busca: '/acervo',
+  'tema escuro': '/grafos',
+  'mobile e svg': '/grafos',
+};
+
 function parseBulletItem(rawBullet: string): ChangelogItem | null {
   let working = rawBullet.trim();
   if (!working) return null;
@@ -52,6 +66,8 @@ function parseBulletItem(rawBullet: string): ChangelogItem | null {
   const routeMatch = working.match(/\[[^\]]+\]\((\/[a-z0-9\-_/]*)\)/i);
   if (routeMatch && !routeMatch[1].startsWith('//')) {
     route = routeMatch[1];
+  } else if (scope) {
+    route = SCOPE_ROUTE_MAP[scope.toLowerCase()];
   }
 
   const text = stripMarkdown(working);

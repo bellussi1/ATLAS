@@ -33,6 +33,10 @@ export const ptBrCatalogue = {
   'header.locale.label': 'Idioma da interface',
   'header.locale.pt': 'Idioma: Português (Brasil). Alternar para inglês',
   'header.locale.en': 'Language: English. Switch to Portuguese (Brazil)',
+  'header.theme.toDark': 'Ativar modo escuro',
+  'header.theme.toLight': 'Ativar modo claro',
+  'header.theme.dark': 'Escuro',
+  'header.theme.light': 'Claro',
 
   // Featured readings (shared by header/footer/not-found)
   'reading.marxismo.title': 'Marxismo',
@@ -294,6 +298,7 @@ export const ptBrCatalogue = {
   'changelog.githubReleases': 'Releases no GitHub',
   'changelog.viewOnGithub': 'Ver no GitHub',
   'changelog.openRoute': 'Abrir',
+  'changelog.pagination.aria': 'Páginas de novidades',
 
   // Home hero
   'home.hero.topWord': 'TUDO',
@@ -962,6 +967,10 @@ export const enCatalogue: Partial<Record<UiTranslationKey, string>> = {
   'header.locale.label': 'Interface language',
   'header.locale.pt': 'Language: Portuguese (Brazil). Switch to English',
   'header.locale.en': 'Language: English. Switch to Portuguese (Brazil)',
+  'header.theme.toDark': 'Enable dark mode',
+  'header.theme.toLight': 'Enable light mode',
+  'header.theme.dark': 'Dark',
+  'header.theme.light': 'Light',
 
   // Featured readings
   'reading.marxismo.title': 'Marxism',
@@ -1223,6 +1232,7 @@ export const enCatalogue: Partial<Record<UiTranslationKey, string>> = {
   'changelog.githubReleases': 'Releases on GitHub',
   'changelog.viewOnGithub': 'View on GitHub',
   'changelog.openRoute': 'Open',
+  'changelog.pagination.aria': 'Changelog pages',
 
   // Home hero
   'home.hero.topWord': 'ALL',

@@ -24,11 +24,11 @@
   </header>
 
   <ol class="changelog__list">
-    @for (release of releases(); track release.version) {
+    @for (release of pagedReleases(); track release.version) {
       <li class="release" [attr.id]="release.version">
         <div class="release__meta">
           <a class="release__version" [href]="'#' + release.version">
-            <app-stamp [tone]="$first ? 'ocre' : 'cal'" shadow="sm">
+            <app-stamp [tone]="$first && currentPage() === 1 ? 'ocre' : 'cal'" shadow="sm">
               <span class="release__version-label">{{ release.version }}</span>
             </app-stamp>
           </a>
@@ -77,4 +77,11 @@
       </li>
     }
   </ol>
+
+  <app-pagination
+    [label]="'changelog.pagination.aria' | t"
+    [page]="currentPage()"
+    [pageCount]="pageCount()"
+    (pageChange)="goToPage($event)"
+  />
 </article>
