@@ -22,12 +22,15 @@
       "reason": "Nos séculos XVII e XVIII, a defesa da autonomia da razão ganhou espaços próprios de debate, como academias e cafés, onde leitores discutiam ciência, política e tolerância religiosa. A Enciclopédia organizou e difundiu esse programa intelectual por toda a Europa.",
       "question": "Como academias, cafés e a Enciclopédia transformaram o uso público da razão em crítica política e em defesa da tolerância religiosa?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "iluminismo"
       },
       "justification": "O verbete reúne o contexto intelectual e social do Iluminismo, ponto de partida do arco que desemboca nas revoluções atlânticas.",
       "contextEntityId": "wiki-topic-iluminismo",
-      "sourceIds": ["src-companhia-darnton", "src-sep-liberalism"]
+      "sourceIds": [
+        "src-companhia-darnton",
+        "src-sep-liberalism"
+      ]
     },
     {
       "id": "locke-contratualismo-consentimento",
@@ -40,7 +43,10 @@
       },
       "justification": "O verbete apresenta a obra de 1689 que deu ao contratualismo uma forma limitada e garantista, referência direta do constitucionalismo posterior.",
       "contextEntityId": "work-segundo-tratado-sobre-o-governo",
-      "sourceIds": ["src-lote2-12", "src-academic-sep-locke-political"]
+      "sourceIds": [
+        "src-lote2-12",
+        "src-academic-sep-locke-political"
+      ]
     },
     {
       "id": "montesquieu-separacao-poderes",
@@ -53,7 +59,10 @@
       },
       "justification": "O verbete examina a obra de 1748 que transformou a organização dos poderes em problema teórico contra o despotismo.",
       "contextEntityId": "work-o-espirito-das-leis",
-      "sourceIds": ["src-onda7b-sep-montesquieu", "src-martins-espirito-leis"]
+      "sourceIds": [
+        "src-onda7b-sep-montesquieu",
+        "src-martins-espirito-leis"
+      ]
     },
     {
       "id": "rousseau-soberania-popular",
@@ -66,7 +75,10 @@
       },
       "justification": "O verbete apresenta a obra de 1762 que radicalizou o contratualismo ao fundar a lei na vontade geral e a soberania no povo.",
       "contextEntityId": "work-do-contrato-social",
-      "sourceIds": ["src-lote2-13", "src-lote2-25"]
+      "sourceIds": [
+        "src-lote2-13",
+        "src-lote2-25"
+      ]
     },
     {
       "id": "declaracao-1789-cidadania",
@@ -79,7 +91,10 @@
       },
       "justification": "O verbete documenta o texto aprovado em 26 de agosto de 1789 e sua recepção imediata na Revolução Francesa.",
       "contextEntityId": "work-declaracao-dos-direitos-do-homem-e-do-cidadao",
-      "sourceIds": ["src-lote2-02", "src-avalon-1789"]
+      "sourceIds": [
+        "src-lote2-02",
+        "src-avalon-1789"
+      ]
     },
     {
       "id": "rede-iluminismo-atlantico-grafo",
@@ -92,7 +107,11 @@
       },
       "justification": "A visualização em grafo reúne em uma rede navegável as obras, os autores e os eventos do arco iluminista e das revoluções atlânticas.",
       "contextEntityId": "wiki-topic-iluminismo",
-      "sourceIds": ["src-sep-liberalism", "src-lote2-02", "src-onda1b-smith-wealth-of-nations"]
+      "sourceIds": [
+        "src-sep-liberalism",
+        "src-lote2-02",
+        "src-onda1b-smith-wealth-of-nations"
+      ]
     }
   ],
   "branches": [

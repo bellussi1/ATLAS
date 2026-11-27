@@ -24,7 +24,9 @@
         "slug": "sociedade-das-nacoes"
       },
       "justification": "Introduz o tema da busca por paz e segurança internacional após a Primeira Guerra Mundial.",
-      "sourceIds": ["src-avalon-league"]
+      "sourceIds": [
+        "src-avalon-league"
+      ]
     },
     {
       "id": "wiki-topic-segunda-guerra-mundial",
@@ -32,11 +34,14 @@
       "reason": "A Segunda Guerra Mundial foi um evento catastrófico que expôs as falhas da ordem internacional e impulsionou a criação da ONU.",
       "question": "Quais foram as causas e as consequências da Segunda Guerra Mundial para a ordem internacional?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "segunda-guerra-mundial"
       },
       "justification": "Apresenta o contexto histórico que levou à criação da ONU.",
-      "sourceIds": ["src-avalon-atlantic", "src-avalon-imt"]
+      "sourceIds": [
+        "src-avalon-atlantic",
+        "src-avalon-imt"
+      ]
     },
     {
       "id": "leitura-segunda-guerra",
@@ -49,7 +54,11 @@
         "anchor": "introducao"
       },
       "justification": "Aprofunda em leitura contínua o evento central que conecta o colapso de Versalhes à fundação da ONU.",
-      "sourceIds": ["src-avalon-atlantic", "src-avalon-imt", "src-avalon-un45"]
+      "sourceIds": [
+        "src-avalon-atlantic",
+        "src-avalon-imt",
+        "src-avalon-un45"
+      ]
     },
     {
       "id": "wiki-topic-organizacao-das-nacoes-unidas",
@@ -61,7 +70,10 @@
         "slug": "organizacao-das-nacoes-unidas"
       },
       "justification": "Explora a criação e o papel da ONU na manutenção da paz.",
-      "sourceIds": ["src-un-charter", "src-avalon-un45"]
+      "sourceIds": [
+        "src-un-charter",
+        "src-avalon-un45"
+      ]
     },
     {
       "id": "wiki-topic-conselho-de-seguranca-das-nacoes-unidas",
@@ -73,7 +85,10 @@
         "slug": "conselho-de-seguranca-das-nacoes-unidas"
       },
       "justification": "Aborda a complexidade da manutenção da paz e a influência dos grandes poderes.",
-      "sourceIds": ["src-un-charter", "src-avalon-un45"]
+      "sourceIds": [
+        "src-un-charter",
+        "src-avalon-un45"
+      ]
     },
     {
       "id": "wiki-topic-guerra-fria",
@@ -84,7 +99,10 @@
         "type": "grafo"
       },
       "justification": "Conclui o percurso analisando o legado da Guerra Fria e o surgimento de novos desafios para a ordem internacional.",
-      "sourceIds": ["src-un-charter", "src-wilson-sino-soviet"]
+      "sourceIds": [
+        "src-un-charter",
+        "src-wilson-sino-soviet"
+      ]
     }
   ],
   "branches": [

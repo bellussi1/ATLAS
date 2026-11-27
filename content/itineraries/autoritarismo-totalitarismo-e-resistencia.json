@@ -24,7 +24,9 @@
         "slug": "autoritarismo"
       },
       "justification": "Esta parada serve como introdução ao tema, estabelecendo o contexto para as discussões posteriores.",
-      "sourceIds": ["src-sep-arendt"]
+      "sourceIds": [
+        "src-sep-arendt"
+      ]
     },
     {
       "id": "nazismo-e-o-holocausto",
@@ -32,11 +34,15 @@
       "reason": "Esta parada analisa o nazismo como um exemplo extremo de totalitarismo, explorando suas ideologias, práticas e o genocídio contra os judeus.",
       "question": "Como o nazismo se manifestou na prática e quais foram as consequências do Holocausto?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "nazismo"
       },
       "justification": "Esta parada aprofunda a compreensão do totalitarismo através de um caso histórico emblemático.",
-      "sourceIds": ["src-avalon-weimar", "src-avalon-imt", "src-ohchr-dudh"]
+      "sourceIds": [
+        "src-avalon-weimar",
+        "src-avalon-imt",
+        "src-ohchr-dudh"
+      ]
     },
     {
       "id": "fascismo-e-a-italia-fascista",
@@ -48,7 +54,10 @@
         "slug": "italia-fascista"
       },
       "justification": "Esta parada oferece uma análise de outro regime autoritário, comparando-o com o nazismo.",
-      "sourceIds": ["src-treccani-fascismo", "src-sep-arendt"]
+      "sourceIds": [
+        "src-treccani-fascismo",
+        "src-sep-arendt"
+      ]
     },
     {
       "id": "ditaduras-militares-e-a-resistencia",
@@ -56,11 +65,14 @@
       "reason": "Esta parada analisa a ditadura militar brasileira como um exemplo de autoritarismo, explorando suas características, impactos sociais e as formas de resistência que se manifestaram durante o regime.",
       "question": "Como se manifestou a resistência contra a ditadura militar no Brasil e quais foram seus impactos?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "ditadura-militar-brasileira"
       },
       "justification": "Esta parada contextualiza o tema dentro da história brasileira, mostrando como a resistência se manifestou em diferentes formas.",
-      "sourceIds": ["src-planalto-ai5", "src-memorias-ditadura"]
+      "sourceIds": [
+        "src-planalto-ai5",
+        "src-memorias-ditadura"
+      ]
     },
     {
       "id": "ideologias-e-movimentos-de-resistencia",
@@ -71,7 +83,11 @@
         "type": "grafo"
       },
       "justification": "Esta parada amplia a discussão para um panorama global, mostrando a diversidade de formas de resistência.",
-      "sourceIds": ["src-sep-arendt", "src-ohchr-dudh", "src-memorias-ditadura"]
+      "sourceIds": [
+        "src-sep-arendt",
+        "src-ohchr-dudh",
+        "src-memorias-ditadura"
+      ]
     }
   ],
   "branches": [

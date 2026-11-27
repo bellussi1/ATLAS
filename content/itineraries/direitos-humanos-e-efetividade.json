@@ -20,12 +20,15 @@
       "reason": "Introduz o conceito de direitos humanos como normas morais e jurídicas voltadas à proteção contra abusos severos e à garantia de liberdades e condições básicas de existência.",
       "question": "Quais são os fundamentos conceituais e históricos dos direitos humanos?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "direitos-humanos"
       },
       "justification": "Ponto de partida filosófico e histórico antes da análise constitucional e internacional.",
       "contextEntityId": "wiki-topic-direitos-humanos",
-      "sourceIds": ["src-sep-rights-human", "src-un-human-rights"]
+      "sourceIds": [
+        "src-sep-rights-human",
+        "src-un-human-rights"
+      ]
     },
     {
       "id": "wiki-topic-constituicao",
@@ -38,7 +41,10 @@
       },
       "justification": "Analisa a mediação constitucional entre declarações normativas e proteção jurídica interna.",
       "contextEntityId": "wiki-topic-constituicao",
-      "sourceIds": ["src-sep-rights-human", "src-planalto-cf88"]
+      "sourceIds": [
+        "src-sep-rights-human",
+        "src-planalto-cf88"
+      ]
     },
     {
       "id": "wiki-topic-organizacao-das-nacoes-unidas",
@@ -51,7 +57,11 @@
       },
       "justification": "Amplia a análise para o plano multilateral pós-1945.",
       "contextEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
-      "sourceIds": ["src-un-charter", "src-un-human-rights", "src-decreto-19841-1945"]
+      "sourceIds": [
+        "src-un-charter",
+        "src-un-human-rights",
+        "src-decreto-19841-1945"
+      ]
     },
     {
       "id": "wiki-topic-direitos-politicos",
@@ -64,7 +74,10 @@
       },
       "justification": "Aborda a dimensão participativa dos direitos fundamentais.",
       "contextEntityId": "wiki-topic-direitos-politicos",
-      "sourceIds": ["src-sep-rights-human", "src-planalto-cf88"]
+      "sourceIds": [
+        "src-sep-rights-human",
+        "src-planalto-cf88"
+      ]
     },
     {
       "id": "wiki-topic-constituicao-brasileira-de-1988",
@@ -72,12 +85,14 @@
       "reason": "Analisa o catálogo de direitos individuais, coletivos e sociais da Constituição de 1988 e sua abertura expressa aos tratados internacionais de direitos humanos.",
       "question": "Como a Constituição de 1988 incorpora direitos fundamentais e tratados internacionais no ordenamento brasileiro?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "constituicao-brasileira-de-1988"
       },
       "justification": "Conecta o quadro conceitual e internacional à arquitetura constitucional brasileira.",
       "contextEntityId": "wiki-topic-constituicao-brasileira-de-1988",
-      "sourceIds": ["src-planalto-cf88"]
+      "sourceIds": [
+        "src-planalto-cf88"
+      ]
     },
     {
       "id": "grafo-direitos-humanos",
@@ -88,7 +103,10 @@
         "type": "grafo"
       },
       "justification": "Finaliza o percurso com uma leitura integrada da rede institucional.",
-      "sourceIds": ["src-un-charter", "src-planalto-cf88"]
+      "sourceIds": [
+        "src-un-charter",
+        "src-planalto-cf88"
+      ]
     }
   ],
   "branches": [
