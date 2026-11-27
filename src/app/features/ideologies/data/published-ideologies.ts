@@ -50,4 +50,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'getulio-vargas': readingSource('getulio-vargas'),
   'meio-ambiente-e-justica-climatica': readingSource('meio-ambiente-e-justica-climatica'),
   'tecnologia-e-poder': readingSource('tecnologia-e-poder'),
+  'revolucao-russa': readingSource('revolucao-russa'),
+  'revolucao-cubana': readingSource('revolucao-cubana'),
+  'guerra-do-paraguai': readingSource('guerra-do-paraguai'),
+  'independencia-do-brasil': readingSource('independencia-do-brasil'),
+  'revolucao-industrial': readingSource('revolucao-industrial'),
+  'primeira-guerra-mundial': readingSource('primeira-guerra-mundial'),
+  'uniao-sovietica': readingSource('uniao-sovietica'),
+  'uniao-europeia': readingSource('uniao-europeia'),
 };

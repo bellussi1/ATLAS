@@ -196,6 +196,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Informática, plataformas digitais, vigilância, automação do trabalho, soberania de dados e regulação algorítmica.',
   },
+  {
+    slug: 'revolucao-russa',
+    title: 'Revolução Russa',
+    summary:
+      'Queda do czarismo em 1917, sovietes, Outubro bolchevique, Guerra Civil, NEP e impactos internacionais.',
+  },
+  {
+    slug: 'revolucao-cubana',
+    title: 'Revolução Cubana',
+    summary:
+      'Derrubada de Fulgencio Batista em 1959, reformas agrárias, Crise dos Mísseis, bloqueio e repercussões na América Latina.',
+  },
+  {
+    slug: 'guerra-do-paraguai',
+    title: 'Guerra do Paraguai',
+    summary:
+      'Conflito da Tríplice Aliança (1864–1870): disputas no Prata, mobilização militar, devastação demográfica e debates historiográficos.',
+  },
+  {
+    slug: 'independencia-do-brasil',
+    title: 'Independência do Brasil',
+    summary:
+      'Crise do sistema colonial, vinda da corte em 1808, Cortes de Lisboa, 1822, guerras provinciais e preservação da escravidão.',
+  },
+  {
+    slug: 'revolucao-industrial',
+    title: 'Revolução Industrial',
+    summary:
+      'Mecanização têxtil e a vapor na Grã-Bretanha, sistema fabril, urbanização, movimento operário e ondas tecnológicas.',
+  },
+  {
+    slug: 'primeira-guerra-mundial',
+    title: 'Primeira Guerra Mundial',
+    summary:
+      'Alianças imperialistas, guerra de trincheiras (1914–1918), colapso de impérios, Tratado de Versalhes e Liga das Nações.',
+  },
+  {
+    slug: 'uniao-sovietica',
+    title: 'União Soviética',
+    summary:
+      'Formação da URSS (1922–1991), planejamento central, coletivização, superpotência na Guerra Fria, Perestroika e dissolução.',
+  },
+  {
+    slug: 'uniao-europeia',
+    title: 'União Europeia',
+    summary:
+      'Da CECA (1951) a Maastricht (1992): mercado único, zona do euro, instituições supranacionais, Brexit e debates sobre soberania.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

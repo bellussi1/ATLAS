@@ -1018,6 +1018,243 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'revolucao-russa',
+    label: 'Revolução Russa',
+    metaDescription:
+      'Revolução de 1917: queda da autocracia czarista, sovietes, Outubro bolchevique, Guerra Civil, NEP e repercussão global.',
+    palette: 'marx',
+    connections: [
+      {
+        slug: 'uniao-sovietica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a vitória bolchevique em 1917 levou à criação da União Soviética em 1922?',
+        reason: 'Acompanha a passagem da guerra civil e da NEP para o Estado soviético.',
+      },
+      {
+        slug: 'primeira-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Por que o desgaste militar na Primeira Guerra acelerou o colapso do czarismo?',
+        reason: 'Liga derrota no front, crise de abastecimento e Paz de Brest-Litovsk.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'aprofundamento',
+        question: 'Como Lênin e os bolcheviques adaptaram o marxismo a um império agrário?',
+        reason: 'Examina partido de vanguarda, sovietes e ruptura com a Segunda Internacional.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-cubana',
+    label: 'Revolução Cubana',
+    metaDescription:
+      'Revolução de 1959 em Cuba: guerrilha em Sierra Maestra, reformas sociais, Crise dos Mísseis e impacto na América Latina.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como Cuba se tornou epicentro da Crise dos Mísseis de 1962 na Guerra Fria?',
+        reason: 'Situa o embargo dos EUA e o alinhamento com a URSS na disputa bipolar.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        question:
+          'Como o exemplo cubano influenciou a esquerda armada e o anticomunismo no Brasil?',
+        reason:
+          'Conecta a doutrina de segurança nacional às disputas latino-americanas dos anos 1960.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'aprofundamento',
+        question: 'O que diferenciou a via guerrilheira cubana de outras revoluções do século XX?',
+        reason: 'Compara o foco rural com insurreições urbanas e lutas anticoloniais.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-do-paraguai',
+    label: 'Guerra do Paraguai',
+    metaDescription:
+      'Guerra da Tríplice Aliança (1864–1870): geopolítica platina, Exército Brasileiro, devastação do Paraguai e crise do Império.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        lead: true,
+        question:
+          'Por que o alistamento de negros libertos acelerou a crise da escravidão no Brasil?',
+        reason:
+          'Liga a volta dos Voluntários da Pátria à campanha abolicionista e à Lei do Ventre Livre.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'continuidade',
+        question: 'Como o fortalecimento político do Exército após 1870 preparou 1889?',
+        reason: 'Conecta a Questão Militar à queda da monarquia e à Proclamação da República.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'aprofundamento',
+        question:
+          'Como o conflito consolidou fronteiras e identidades nacionais na Bacia do Prata?',
+        reason: 'Examina a afirmação estatal de Brasil, Argentina, Uruguai e Paraguai.',
+      },
+    ],
+  },
+  {
+    slug: 'independencia-do-brasil',
+    label: 'Independência do Brasil',
+    metaDescription:
+      'Processo de 1808–1825: corte no Rio de Janeiro, Cortes de Lisboa, 7 de Setembro, guerras provinciais e unidade territorial.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Em que a emancipação brasileira divergiu das independências hispano-americanas?',
+        reason:
+          'Contrasta ruptura republicana fragmentada com continuidade monárquica e territorial.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        question:
+          'Por que a independência política de 1822 manteve intacto o trabalho escravizado?',
+        reason: 'Mostra o pacto das elites agrárias na preservação da escravidão sob o Império.',
+      },
+      {
+        slug: 'revolucao-francesa',
+        relation: 'aprofundamento',
+        question:
+          'Como as guerras napoleônicas forçaram a transferência da corte portuguesa em 1808?',
+        reason: 'Liga o bloqueio continental na Europa à abertura dos portos no Brasil.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-industrial',
+    label: 'Revolução Industrial',
+    metaDescription:
+      'Industrialização moderna: máquina a vapor, sistema fabril, urbanização, trabalho assalariado, crises e transformações globais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como a mecanização e a fábrica consolidaram o capitalismo industrial moderno?',
+        reason: 'Examina produtividade, capital fixo, divisão do trabalho e mercados globais.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question:
+          'Por que as condições fabris do século XIX fundamentaram a crítica de Marx e Engels?',
+        reason: 'Liga jornadas extensas, trabalho infantil e surgimento do proletariado urbano.',
+      },
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'continuidade',
+        question: 'Por que a queima em massa de carvão inaugura a curva moderna de emissões?',
+        reason: 'Conecta matriz fóssil industrial às mudanças climáticas contemporâneas.',
+      },
+    ],
+  },
+  {
+    slug: 'primeira-guerra-mundial',
+    label: 'Primeira Guerra Mundial',
+    metaDescription:
+      'Conflito de 1914–1918: imperialismo, alianças, trincheiras, queda de quatro impérios, Tratado de Versalhes e entre-guerras.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a paz instável de Versalhes alimentou o revisionismo que levou a 1939?',
+        reason: 'Examina reparações, crise econômica e ascensão de regimes autoritários na Europa.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'continuidade',
+        question: 'De que modo a guerra total precipitou a queda dos Romanov em 1917?',
+        reason: 'Conecta derrotas no front oriental às revoluções de Fevereiro e Outubro.',
+      },
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'aprofundamento',
+        question: 'Qual foi o peso da rivalidade imperialista na deflagração do conflito em 1914?',
+        reason: 'Mostra disputas coloniais, corrida armamentista e tropas coloniais no front.',
+      },
+    ],
+  },
+  {
+    slug: 'uniao-sovietica',
+    label: 'União Soviética',
+    metaDescription:
+      'URSS (1922–1991): partido único, planos quinquenais, Segunda Guerra, superpotência nuclear, Perestroika e dissolução.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        lead: true,
+        question:
+          'Como a URSS disputou hegemonia geopolítica, tecnológica e ideológica com os EUA?',
+        reason: 'Analisa Pacto de Varsóvia, corrida espacial, crises do bloco e distensão.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'continuidade',
+        question: 'Que instituições nascidas em 1917 moldaram a federação soviética de 1922?',
+        reason: 'Liga o partido bolchevique e os sovietes à estrutura estatal da URSS.',
+      },
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Por que a frente oriental foi decisiva para a derrota da Alemanha nazista?',
+        reason: 'Retoma Stalingrado, sacrifício demográfico e reorganização da Europa Oriental.',
+      },
+    ],
+  },
+  {
+    slug: 'uniao-europeia',
+    label: 'União Europeia',
+    metaDescription:
+      'Integração europeia pós-1945: CECA, Tratado de Roma, Maastricht, mercado único, euro, ampliação a leste e debates atuais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o trauma de 1939–1945 impulsionou a cooperação supranacional na Europa?',
+        reason:
+          'Mostra a busca por paz duradoura entre França e Alemanha via integração econômica.',
+      },
+      {
+        slug: 'estado',
+        relation: 'contraste',
+        question:
+          'Como a União Europeia compartilha soberania entre Estados-membros e instituições comuns?',
+        reason: 'Examina Parlamento Europeu, Comissão, Corte de Justiça e déficit democrático.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'contraste',
+        question:
+          'Por que o euroceticismo e o Brexit reacenderam o debate sobre soberania nacional?',
+        reason: 'Contrasta integração supranacional com pressões identitárias e fiscais.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));
