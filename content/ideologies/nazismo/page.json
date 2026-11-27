@@ -10,14 +10,14 @@
   "published": false,
   "atlasId": "atlas-nazismo",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-16"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "fascismo",
-    "signature": "Síntese editorial assistida sobre o grafo",
+    "signature": "Síntese editorial sobre o grafo · [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -39,12 +39,16 @@
       ],
       "question": "O que caracteriza o nazismo na história política do século XX?",
       "bridge": "Para explicar como esse movimento chegou ao poder, o próximo capítulo examina a Alemanha pós-1918.",
-      "sourceIds": ["src-wiki-topic-nazismo"],
+      "sourceIds": [
+        "src-wiki-topic-nazismo"
+      ],
       "review": {
         "question": "O que diferencia o nazismo de regimes autoritários tradicionais ou conservadores?",
         "answer": "A mobilização de massas sob partido único combinada ao determinismo racial biológico, à perseguição antissemita sistemática e ao projeto total de controle da sociedade e expansão territorial.",
         "rationale": "Observe a fusão entre mobilização totalitária e hierarquia racial estatal.",
-        "sourceIds": ["src-wiki-topic-nazismo"]
+        "sourceIds": [
+          "src-wiki-topic-nazismo"
+        ]
       },
       "gap": null,
       "coverage": "complete",
@@ -65,12 +69,16 @@
       ],
       "question": "Em que crise histórica e intelectual o movimento nazista se formou?",
       "bridge": "Conhecida a origem alemã do entreguerras, seguem os eixos ideológicos do partido.",
-      "sourceIds": ["src-wiki-topic-nazismo"],
+      "sourceIds": [
+        "src-wiki-topic-nazismo"
+      ],
       "review": {
         "question": "Por que a crise econômica de 1929 ampliou decisivamente o eleitorado do NSDAP?",
         "answer": "O colapso econômico agravou o desemprego e radicalizou setores médios, rurais e elites conservadoras descontentes com a paralisia parlamentar de Weimar.",
         "rationale": "Ligue a crise socioeconômica de Weimar à perda de apoio aos partidos republicanos.",
-        "sourceIds": ["src-wiki-topic-nazismo"]
+        "sourceIds": [
+          "src-wiki-topic-nazismo"
+        ]
       },
       "gap": null,
       "coverage": "complete",
@@ -88,8 +96,12 @@
               "paragraphs": [
                 "O nazismo é descrito como uma forma de fascismo que despreza a democracia liberal e o sistema parlamentar."
               ],
-              "sourceIds": ["src-wiki-topic-nazismo"],
-              "entityIds": ["wiki-topic-nazismo"],
+              "sourceIds": [
+                "src-wiki-topic-nazismo"
+              ],
+              "entityIds": [
+                "wiki-topic-nazismo"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -110,12 +122,16 @@
       ],
       "question": "Quais ideias estruturavam a propaganda e o Estado nacional-socialista?",
       "bridge": "A partir desses pilares, o capítulo seguinte organiza os conceitos centrais desse léxico.",
-      "sourceIds": ["src-wiki-topic-nazismo"],
+      "sourceIds": [
+        "src-wiki-topic-nazismo"
+      ],
       "review": {
         "question": "Qual o papel do conceito de Volksgemeinschaft no projeto político nazista?",
         "answer": "Prometer unidade nacional e integração social por critério racial, neutralizando divisões de classe e justificando a exclusão violenta de grupos definidos como estranhos.",
         "rationale": "Perceba a dupla face entre integração interna e exclusão violenta.",
-        "sourceIds": ["src-wiki-topic-nazismo"]
+        "sourceIds": [
+          "src-wiki-topic-nazismo"
+        ]
       },
       "gap": null,
       "coverage": "complete",
@@ -133,8 +149,12 @@
               "paragraphs": [
                 "O nazismo incorpora racismo científico, antissemitismo, anticomunismo e uso de eugenia em seu credo."
               ],
-              "sourceIds": ["src-wiki-topic-nazismo"],
-              "entityIds": ["wiki-topic-nazismo"],
+              "sourceIds": [
+                "src-wiki-topic-nazismo"
+              ],
+              "entityIds": [
+                "wiki-topic-nazismo"
+              ],
               "classification": "tese atribuída"
             },
             {
@@ -145,8 +165,12 @@
               "paragraphs": [
                 "O nazismo defendia a Volksgemeinschaft, comunidade do povo que uniria os alemães e excluiria os considerados estrangeiros."
               ],
-              "sourceIds": ["src-wiki-topic-nazismo"],
-              "entityIds": ["wiki-topic-nazismo"],
+              "sourceIds": [
+                "src-wiki-topic-nazismo"
+              ],
+              "entityIds": [
+                "wiki-topic-nazismo"
+              ],
               "classification": "tese atribuída"
             }
           ]
@@ -181,7 +205,9 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-nazismo"],
+          "entityIds": [
+            "wiki-topic-nazismo"
+          ],
           "mode": "concepts",
           "notes": {
             "wiki-topic-nazismo": "Nomes alternativos: nacional-socialismo, Nazism, National Socialism, nazifascismo, NSDAP, Partido Nacional-Socialista dos Trabalhadores Alemães, National Socialist German Workers' Party, Partido Nazista, Adolf Hitler, hitlerismo."
@@ -215,12 +241,16 @@
       ],
       "question": "Quais datas demarcam a ascensão, radicalização e queda do Terceiro Reich?",
       "bridge": "Ao longo dessa cronologia atuaram dirigentes e autores analisados no capítulo seguinte.",
-      "sourceIds": ["src-wiki-topic-nazismo"],
+      "sourceIds": [
+        "src-wiki-topic-nazismo"
+      ],
       "review": {
         "question": "Como a passagem entre 1933 e 1935 revela a consolidação do Estado racial nazista?",
         "answer": "Em 1933 ocorreu a destruição rápida do pluralismo político e jurídico de Weimar; em 1935, as Leis de Nuremberg converteram a perseguição ideológica em estatuto legal permanente.",
         "rationale": "Distinguir desmonte institucional e codificação racial estatal.",
-        "sourceIds": ["src-wiki-topic-nazismo"]
+        "sourceIds": [
+          "src-wiki-topic-nazismo"
+        ]
       },
       "gap": null,
       "coverage": "complete",
@@ -256,8 +286,14 @@
               "paragraphs": [
                 "Após a tentativa de golpe em Munique em novembro de 1923, a condenação na prisão de Landsberg deu origem a Mein Kampf, texto que sistematizou o racismo e a estratégia de conquista do Estado por dentro."
               ],
-              "sourceIds": ["src-wiki-topic-nazismo", "src-wiki-topic-mein-kampf"],
-              "entityIds": ["wiki-topic-mein-kampf", "wiki-topic-adolf-hitler"],
+              "sourceIds": [
+                "src-wiki-topic-nazismo",
+                "src-wiki-topic-mein-kampf"
+              ],
+              "entityIds": [
+                "wiki-topic-mein-kampf",
+                "wiki-topic-adolf-hitler"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -268,8 +304,14 @@
               "paragraphs": [
                 "Empossado em 30 de janeiro de 1933 sob apoio conservador, o gabinete nazista suspendeu direitos civis após o incêndio do Reichstag e aprovou poderes legislativos excepcionais que aboliram partidos opositores e sindicatos."
               ],
-              "sourceIds": ["src-wiki-topic-nazismo", "src-wiki-topic-paul-von-hindenburg"],
-              "entityIds": ["wiki-topic-adolf-hitler", "wiki-topic-paul-von-hindenburg"],
+              "sourceIds": [
+                "src-wiki-topic-nazismo",
+                "src-wiki-topic-paul-von-hindenburg"
+              ],
+              "entityIds": [
+                "wiki-topic-adolf-hitler",
+                "wiki-topic-paul-von-hindenburg"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -280,8 +322,13 @@
               "paragraphs": [
                 "As Leis de Nuremberg codificaram critérios raciais de cidadania no Terceiro Reich, retirando direitos políticos da população judaica e proibindo casamentos entre judeus e cidadãos definidos como germânicos."
               ],
-              "sourceIds": ["src-wiki-topic-nazismo"],
-              "entityIds": ["wiki-topic-nazismo", "wiki-topic-antissemitismo"],
+              "sourceIds": [
+                "src-wiki-topic-nazismo"
+              ],
+              "entityIds": [
+                "wiki-topic-nazismo",
+                "wiki-topic-antissemitismo"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -292,8 +339,14 @@
               "paragraphs": [
                 "A agressão militar iniciada em 1939 ampliou o domínio alemão pela Europa ocupada e estruturou o aparelho industrial de extermínio do Holocausto até a rendição incondicional em maio de 1945."
               ],
-              "sourceIds": ["src-wiki-topic-holocausto", "src-wiki-topic-segunda-guerra-mundial"],
-              "entityIds": ["wiki-topic-holocausto", "wiki-topic-segunda-guerra-mundial"],
+              "sourceIds": [
+                "src-wiki-topic-holocausto",
+                "src-wiki-topic-segunda-guerra-mundial"
+              ],
+              "entityIds": [
+                "wiki-topic-holocausto",
+                "wiki-topic-segunda-guerra-mundial"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -327,7 +380,9 @@
               "end": 1945
             }
           ],
-          "entityIds": ["wiki-topic-nazismo"],
+          "entityIds": [
+            "wiki-topic-nazismo"
+          ],
           "markerIds": [],
           "markerNotes": {}
         }
@@ -497,12 +552,16 @@
       ],
       "question": "Como os historiadores divergem na interpretação do regime nazista?",
       "bridge": "O exame dessas divergências situa o nazismo no mapa comparativo das tradições políticas.",
-      "sourceIds": ["src-wiki-topic-nazismo"],
+      "sourceIds": [
+        "src-wiki-topic-nazismo"
+      ],
       "review": {
         "question": "O que opõe as interpretações intencionalista e funcionalista sobre o Terceiro Reich?",
         "answer": "A primeira privilegia o planejamento ideológico prévio de Hitler, enquanto a segunda sublinha o papel da competição interna entre agências do Estado e do contexto da guerra na escalada radical.",
         "rationale": "Compare ênfase doutrinária versus dinâmica institucional e conjuntural.",
-        "sourceIds": ["src-wiki-topic-nazismo"]
+        "sourceIds": [
+          "src-wiki-topic-nazismo"
+        ]
       },
       "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
       "coverage": "partial",
@@ -520,8 +579,12 @@
               "paragraphs": [
                 "Interpretações intencionalistas atribuem o desfecho genocida a um projeto ideológico contínuo desde os anos 1920, enquanto análises funcionalistas enfatizam a radicalização progressiva resultante da guerra e da rivalidade entre órgãos do regime."
               ],
-              "sourceIds": ["src-wiki-topic-nazismo"],
-              "entityIds": ["wiki-topic-nazismo"],
+              "sourceIds": [
+                "src-wiki-topic-nazismo"
+              ],
+              "entityIds": [
+                "wiki-topic-nazismo"
+              ],
               "classification": "interpretação"
             },
             {
@@ -532,8 +595,14 @@
               "paragraphs": [
                 "Teóricos do totalitarismo destacam semelhanças no uso de polícia política, campos e partido único; historiadores críticos retrucam que objetivos sociais, bases de classe e projetos ideológicos tornam essa equiparação insuficiente."
               ],
-              "sourceIds": ["src-wiki-topic-nazismo", "src-wiki-topic-totalitarismo"],
-              "entityIds": ["wiki-topic-nazismo", "wiki-topic-totalitarismo"],
+              "sourceIds": [
+                "src-wiki-topic-nazismo",
+                "src-wiki-topic-totalitarismo"
+              ],
+              "entityIds": [
+                "wiki-topic-nazismo",
+                "wiki-topic-totalitarismo"
+              ],
               "classification": "tese atribuída"
             },
             {
@@ -544,8 +613,14 @@
               "paragraphs": [
                 "Estudos regionais e de arquivos da Gestapo mostram que a aceitação passiva ou ativa de parcela da população coexistiu com denúncias internas, vigilância constante e supressão impiedosa de dissidências."
               ],
-              "sourceIds": ["src-wiki-topic-nazismo", "src-wiki-topic-ditadura"],
-              "entityIds": ["wiki-topic-nazismo", "wiki-topic-ditadura"],
+              "sourceIds": [
+                "src-wiki-topic-nazismo",
+                "src-wiki-topic-ditadura"
+              ],
+              "entityIds": [
+                "wiki-topic-nazismo",
+                "wiki-topic-ditadura"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -565,8 +640,13 @@
                 "paragraphs": [
                   "Historiadores da linha intencionalista destacam a continuidade entre os objetivos formulados nos primeiros escritos partidários — expansão territorial e antissemitismo eliminacionista — e as decisões tomadas no vértice do Estado após a tomada do poder."
                 ],
-                "sourceIds": ["src-wiki-topic-nazismo"],
-                "entityIds": ["wiki-topic-nazismo", "wiki-topic-adolf-hitler"],
+                "sourceIds": [
+                  "src-wiki-topic-nazismo"
+                ],
+                "entityIds": [
+                  "wiki-topic-nazismo",
+                  "wiki-topic-adolf-hitler"
+                ],
                 "classification": "interpretação"
               },
               "criticism": {
@@ -577,8 +657,13 @@
                 "paragraphs": [
                   "Pesquisadores funcionalistas observam que a policracia de agências rivais do regime improvisou medidas sucessivamente mais extremas após 1939, tornando o processo de extermínio cumulativo sem um cronograma fixo desde o início."
                 ],
-                "sourceIds": ["src-wiki-topic-nazismo"],
-                "entityIds": ["wiki-topic-alemanha-nazista", "wiki-topic-holocausto"],
+                "sourceIds": [
+                  "src-wiki-topic-nazismo"
+                ],
+                "entityIds": [
+                  "wiki-topic-alemanha-nazista",
+                  "wiki-topic-holocausto"
+                ],
                 "classification": "interpretação"
               },
               "response": {
@@ -589,8 +674,13 @@
                 "paragraphs": [
                   "Estudos mais recentes integram ambos os eixos, mostrando como diretrizes ideológicas gerais da liderança legitimavam e premiavam propostas mais radicais vindas de escalões militares, policiais e civis em territórios ocupados."
                 ],
-                "sourceIds": ["src-wiki-topic-nazismo"],
-                "entityIds": ["wiki-topic-nazismo", "wiki-topic-holocausto"],
+                "sourceIds": [
+                  "src-wiki-topic-nazismo"
+                ],
+                "entityIds": [
+                  "wiki-topic-nazismo",
+                  "wiki-topic-holocausto"
+                ],
                 "classification": "interpretação"
               },
               "limits": {
@@ -601,7 +691,9 @@
                 "paragraphs": [
                   "Os argumentos resumem enquadramentos historiográficos amplos e não substituem a consulta direta a acervos judiciais, diplomáticos e memoriais produzidos após 1945."
                 ],
-                "sourceIds": ["src-wiki-topic-nazismo"],
+                "sourceIds": [
+                  "src-wiki-topic-nazismo"
+                ],
                 "entityIds": [],
                 "classification": "limitação editorial"
               }
@@ -691,7 +783,9 @@
       ],
       "question": "Que estudos históricos fundamentam a pesquisa sobre o Terceiro Reich e o Holocausto?",
       "bridge": "A bibliografia final lista as referências documentais vinculadas aos registros do acervo.",
-      "sourceIds": ["src-wiki-topic-mein-kampf"],
+      "sourceIds": [
+        "src-wiki-topic-mein-kampf"
+      ],
       "review": null,
       "gap": "Obras ligadas à tradição; edição e nível de leitura ainda pendentes.",
       "coverage": "partial",

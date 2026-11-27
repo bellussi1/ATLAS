@@ -21,9 +21,14 @@ describe('ReadingsIndexComponent', () => {
     expect(root.querySelectorAll('.reading-card').length).toBe(1);
 
     fixture.componentInstance.clearFilters();
+    fixture.componentInstance.setFilter('reviewed');
+    fixture.detectChanges();
+    expect(root.querySelectorAll('.reading-card').length).toBeGreaterThanOrEqual(4);
+
     fixture.componentInstance.setFilter('draft');
     fixture.detectChanges();
-    expect(root.querySelectorAll('.reading-card').length).toBeGreaterThanOrEqual(1);
+    expect(root.querySelectorAll('.reading-card').length).toBe(0);
+    expect(root.querySelector('.readings-index__empty')).not.toBeNull();
   });
 
   it('navigates to a matching reading via Surpreenda-me', () => {
