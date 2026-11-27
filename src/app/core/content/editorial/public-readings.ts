@@ -244,6 +244,48 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Da CECA (1951) a Maastricht (1992): mercado único, zona do euro, instituições supranacionais, Brexit e debates sobre soberania.',
   },
+  {
+    slug: 'imperio-do-brasil',
+    title: 'Império do Brasil',
+    summary:
+      'Monarquia constitucional (1822–1889): Poder Moderador, Regência, Segundo Reinado, economia cafeeira, escravidão e crise de 1889.',
+  },
+  {
+    slug: 'sindicalismo',
+    title: 'Sindicalismo',
+    summary:
+      'Organização coletiva do trabalho: greves, negociação coletiva, sindicalismo revolucionário e reformista, CLT e novo sindicalismo.',
+  },
+  {
+    slug: 'globalizacao',
+    title: 'Globalização',
+    summary:
+      'Integração econômica, financeira, informacional e cultural: cadeias globais, governança multilateral, desigualdades e reações.',
+  },
+  {
+    slug: 'neoliberalismo',
+    title: 'Neoliberalismo',
+    summary:
+      'De Mont Pèlerin e Hayek às reformas de Thatcher, Reagan, Chile e Consenso de Washington: privatizações, desregulação e críticas.',
+  },
+  {
+    slug: 'redemocratizacao-do-brasil',
+    title: 'Redemocratização do Brasil',
+    summary:
+      'Transição de 1974–1989: distensão, Lei da Anistia, novo sindicalismo, Diretas Já, Constituinte de 1988 e eleições diretas.',
+  },
+  {
+    slug: 'democracia-crista',
+    title: 'Democracia cristã',
+    summary:
+      'Doutrina social católica, economia social de mercado, partidos europeus do pós-guerra, América Latina e distinções frente ao conservadorismo.',
+  },
+  {
+    slug: 'federalismo',
+    title: 'Federalismo',
+    summary:
+      'Divisão territorial de poder: EUA (1787), federalismo dual e cooperativo, pacto federativo brasileiro de 1891 a 1988 e disputas fiscais.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

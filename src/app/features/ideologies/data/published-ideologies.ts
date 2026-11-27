@@ -58,4 +58,11 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'primeira-guerra-mundial': readingSource('primeira-guerra-mundial'),
   'uniao-sovietica': readingSource('uniao-sovietica'),
   'uniao-europeia': readingSource('uniao-europeia'),
+  'imperio-do-brasil': readingSource('imperio-do-brasil'),
+  sindicalismo: readingSource('sindicalismo'),
+  globalizacao: readingSource('globalizacao'),
+  neoliberalismo: readingSource('neoliberalismo'),
+  'redemocratizacao-do-brasil': readingSource('redemocratizacao-do-brasil'),
+  'democracia-crista': readingSource('democracia-crista'),
+  federalismo: readingSource('federalismo'),
 };

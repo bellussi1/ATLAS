@@ -1255,6 +1255,214 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'imperio-do-brasil',
+    label: 'Império do Brasil',
+    metaDescription:
+      'Monarquia brasileira (1822–1889): Constituição de 1824, Poder Moderador, Regência, Segundo Reinado, café, escravidão e queda.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'independencia-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a ruptura de 1822 estruturou a monarquia constitucional brasileira?',
+        reason: 'Liga a emancipação política à Constituição de 1824 e ao Estado unitário.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'aprofundamento',
+        question: 'Por que o fim da escravidão em 1888 abalou a base política da monarquia?',
+        reason:
+          'Examina a dependência escravista do Segundo Reinado e a ruptura com os fazendeiros.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'contraste',
+        question: 'O que mudou — e o que permaneceu — na passagem do Império para a República?',
+        reason: 'Contrasta centralização monárquica com o federalismo oligárquico pós-1889.',
+      },
+    ],
+  },
+  {
+    slug: 'sindicalismo',
+    label: 'Sindicalismo',
+    metaDescription:
+      'Movimento sindical: greves, negociação coletiva, anarcossindicalismo, corporativismo da CLT, novo sindicalismo e trabalho digital.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-industrial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o sistema fabril deu origem às primeiras associações operárias e greves?',
+        reason: 'Liga as condições industriais do século XIX à organização coletiva do trabalho.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'aprofundamento',
+        question: 'Qual foi o impacto da CLT e da estrutura sindical estatal no Brasil?',
+        reason: 'Examina unicidade sindical, direitos trabalhistas e disputas por autonomia.',
+      },
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        question: 'Qual foi o papel das greves do ABC na crise da ditadura militar?',
+        reason: 'Conecta o novo sindicalismo ao surgimento de centrais e partidos nos anos 1980.',
+      },
+    ],
+  },
+  {
+    slug: 'globalizacao',
+    label: 'Globalização',
+    metaDescription:
+      'Integração econômica, financeira e cultural em escala planetária: cadeias produtivas, OMC, desigualdade e soberania estatal.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question:
+          'Como a liberalização comercial e financeira dos anos 1980–1990 acelerou a globalização?',
+        reason: 'Relaciona desregulação de capitais, privatizações e cadeias globais de valor.',
+      },
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        question:
+          'A globalização contemporânea é uma fase inédita ou continuidade da expansão capitalista?',
+        reason: 'Compara a primeira onda global (1870–1914) com a financeirização pós-1970.',
+      },
+      {
+        slug: 'tecnologia-e-poder',
+        relation: 'continuidade',
+        question: 'Como internet, plataformas e logística digital redesenharam a economia global?',
+        reason: 'Mostra fluxos instantâneos de dados, trabalho remoto e concentração tecnológica.',
+      },
+    ],
+  },
+  {
+    slug: 'neoliberalismo',
+    label: 'Neoliberalismo',
+    metaDescription:
+      'Do Colóquio Walter Lippmann e Hayek às reformas de Thatcher, Reagan, Chile e anos 1990 na América Latina: Estado, mercado e críticas.',
+    palette: 'liberal',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'divergencia',
+        lead: true,
+        question: 'O que diferencia o neoliberalismo do século XX do liberalismo clássico?',
+        reason:
+          'Contrasta laissez-faire oitocentista com o papel ativo do Estado na ordem de mercado.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'Como o programa neoliberal contestou o Estado de bem-estar social pós-1945?',
+        reason: 'Analisa ajuste fiscal, privatizações e respostas da terceira via.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'continuidade',
+        question: 'Como o Consenso de Washington conectou reformas domésticas à abertura global?',
+        reason: 'Situa a abertura comercial e financeira na América Latina nos anos 1990.',
+      },
+    ],
+  },
+  {
+    slug: 'redemocratizacao-do-brasil',
+    label: 'Redemocratização do Brasil',
+    metaDescription:
+      'Transição política brasileira (1974–1989): abertura lenta, anistia, greves, Diretas Já, Constituinte e retorno do voto direto.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        lead: true,
+        question: 'Como o regime de 1964–1985 negociou a transição sob pressão social e econômica?',
+        reason: 'Recua às crises do milagre econômico, distensão e revogação do AI-5.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question:
+          'Por que a Constituinte de 1987–1988 foi o marco institucional da nova República?',
+        reason: 'Liga mobilização popular e Diretas Já às garantias da Carta de 1988.',
+      },
+      {
+        slug: 'sindicalismo',
+        relation: 'aprofundamento',
+        question:
+          'Como o movimento operário e movimentos sociais aceleraram o fim da tutela militar?',
+        reason: 'Mostra greves do ABC, anistia ampla e reorganização partidária.',
+      },
+    ],
+  },
+  {
+    slug: 'democracia-crista',
+    label: 'Democracia cristã',
+    metaDescription:
+      'Tradição política inspirada na doutrina social cristã: economia social de mercado, integração europeia e atuação na América Latina.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'uniao-europeia',
+        relation: 'continuidade',
+        lead: true,
+        question:
+          'Qual foi o papel de lideranças democrata-cristãs na fundação da integração europeia?',
+        reason: 'Liga Schuman, Adenauer e De Gasperi à CECA e ao Tratado de Roma.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question:
+          'Onde a economia social de mercado converge e diverge do bem-estar social-democrata?',
+        reason: 'Compara subsidiariedade, redes comunitárias e modelos de proteção social.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question:
+          'Como partidos confessionais se integraram ao pluralismo democrático no século XX?',
+        reason: 'Examina a conciliação entre valores religiosos, laicidade e Estado de direito.',
+      },
+    ],
+  },
+  {
+    slug: 'federalismo',
+    label: 'Federalismo',
+    metaDescription:
+      'Arquitetura federativa: autonomia regional e unidade nacional, EUA (1787), federalismo brasileiro (1891–1988) e partilha fiscal.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        lead: true,
+        question:
+          'Como o Estado federal reparte soberania e competências frente ao Estado unitário?',
+        reason:
+          'Analisa constituição escrita, Senado, cortes constitucionais e autonomia subnacional.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question:
+          'Por que a Constituição de 1988 inovou ao incluir os municípios como entes federativos?',
+        reason: 'Examina o federalismo cooperativo em saúde, educação e repartição tributária.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'contraste',
+        question: 'Como o federalismo oligárquico de 1891 diferiu do pacto federativo de 1988?',
+        reason: 'Contrasta autonomia estadual desigual com mecanismos modernos de equalização.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));
