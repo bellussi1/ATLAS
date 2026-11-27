@@ -7,9 +7,19 @@
     <header class="bar card" #bar>
       @if (!embedded()) {
         <a class="bar__home" routerLink="/" aria-label="ATLAS, voltar ao início">
-          <img src="/brand/atlas-logo.svg" alt="" width="105" height="30" />
+          <img [src]="theme.logoSrc()" alt="" width="105" height="30" />
         </a>
         <h1 class="bar__title">Grafo do acervo</h1>
+        <button
+          type="button"
+          class="chip chip--icon bar__theme"
+          [attr.aria-pressed]="theme.isDark()"
+          [attr.aria-label]="(theme.isDark() ? 'header.theme.toLight' : 'header.theme.toDark') | t"
+          [title]="(theme.isDark() ? 'header.theme.toLight' : 'header.theme.toDark') | t"
+          (click)="theme.toggle()"
+        >
+          <app-icon [name]="theme.isDark() ? 'sun' : 'moon'" />
+        </button>
         <app-section-switcher current="/grafos" />
       }
       <form class="search" role="search" (submit)="$event.preventDefault()">

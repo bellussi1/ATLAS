@@ -1387,6 +1387,13 @@ th[aria-sort='descending'] .sort-btn::after {
 }
 
 @media (max-width: 40rem) {
+  .floating {
+    inset: 8px;
+    gap: 8px;
+    > .stage {
+      inset: -8px;
+    }
+  }
   .bar {
     gap: 6px;
     padding: 6px 8px;
@@ -1400,11 +1407,12 @@ th[aria-sort='descending'] .sort-btn::after {
   }
   .bar__actions {
     width: 100%;
-    gap: 4px;
+    gap: 6px;
   }
   .search {
-    flex: 1 1 7rem;
+    flex: 1 1 6rem;
     order: 1;
+    min-width: 0;
   }
   /* The heading stays for screen readers and the page outline; the logo carries the name on screen. */
   .bar__title {
@@ -1423,17 +1431,19 @@ th[aria-sort='descending'] .sort-btn::after {
   .timeline-hotpoint__year {
     display: none;
   }
-  /* Logo, search and menu share the first row; the tools get the second. */
-  app-section-switcher {
+  /* Logo, search, theme and menu share the first row; the tools wrap cleanly below. */
+  .bar__theme {
     order: 2;
+  }
+  app-section-switcher {
+    order: 3;
   }
   .bar__actions {
     order: 4;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-    scrollbar-width: none;
-    margin-inline: -8px;
-    padding-inline: 8px;
+    flex-wrap: wrap;
+    overflow: visible;
+    margin-inline: 0;
+    padding-inline: 0;
   }
   .chip {
     flex: 0 0 auto;

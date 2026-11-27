@@ -42,6 +42,7 @@ import { ContentRepository } from '@core/content/repositories/content-repository
 import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
 import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
+import { ThemeService } from '@core/theme/theme.service';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 import { AtlasSectionSwitcherComponent } from '@shared/ui/section-switcher/section-switcher.component';
 import { TourService } from '@shared/ui/tour/tour.service';
@@ -179,6 +180,7 @@ export class WorldMapPageComponent {
   private readonly route = inject(ActivatedRoute);
   private readonly router = inject(Router);
   protected readonly tour = inject(TourService);
+  protected readonly theme = inject(ThemeService);
   private readonly repository = inject(ContentRepository);
   private readonly document = inject(DOCUMENT);
   private readonly hostRef = inject<ElementRef<HTMLElement>>(ElementRef);
@@ -809,6 +811,15 @@ export class WorldMapPageComponent {
     effect(() => {
       const params = this.queryParams();
       untracked(() => this.applyQueryParams(params));
+    });
+
+    effect(() => {
+      this.theme.theme();
+      if (!this.isBrowser) return;
+      untracked(() => {
+        this.resolveFamilyColors();
+        this.schedulePaint();
+      });
     });
 
     effect(() => {

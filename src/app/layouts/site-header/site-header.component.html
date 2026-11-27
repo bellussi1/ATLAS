@@ -7,7 +7,7 @@
       appHomeLink
       (click)="close()"
     >
-      <img class="brand__logo" src="/brand/atlas-logo.svg" alt="" width="140" height="40" />
+      <img class="brand__logo" [src]="theme.logoSrc()" alt="" width="140" height="40" />
     </a>
     <button
       #menuToggle
@@ -215,6 +215,19 @@
             </svg>
           </ng-template>
         </div>
+        <button
+          type="button"
+          class="theme-toggle"
+          [attr.aria-pressed]="theme.isDark()"
+          [attr.aria-label]="(theme.isDark() ? 'header.theme.toLight' : 'header.theme.toDark') | t"
+          [title]="(theme.isDark() ? 'header.theme.toLight' : 'header.theme.toDark') | t"
+          (click)="theme.toggle()"
+        >
+          <app-icon [name]="theme.isDark() ? 'sun' : 'moon'" />
+          <span class="theme-toggle__label">{{
+            (theme.isDark() ? 'header.theme.light' : 'header.theme.dark') | t
+          }}</span>
+        </button>
         <a
           class="changelog-link"
           routerLink="/changelog"

@@ -64,6 +64,8 @@ import {
 } from '@core/content/queries/network-labels';
 import { mapQueryParamsForEntity } from '@core/content/queries/world-map';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { TranslatePipe } from '@core/i18n/translate.pipe';
+import { ThemeService } from '@core/theme/theme.service';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 import { AtlasGeometricIllustrationComponent } from '@shared/ui/geometric-illustration/geometric-illustration.component';
 import { illustrationPalette } from '@shared/ui/geometric-illustration/illustration';
@@ -205,6 +207,7 @@ const classificationLabels: Record<string, string> = {
     AtlasNetworkStartComponent,
     AtlasIconComponent,
     ContentMediaPipe,
+    TranslatePipe,
   ],
   templateUrl: './knowledge-network.component.html',
   styleUrl: './knowledge-network.component.scss',
@@ -225,6 +228,7 @@ export class KnowledgeNetworkComponent {
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
   private readonly injector = inject(Injector);
   protected readonly tour = inject(TourService);
+  protected readonly theme = inject(ThemeService);
   private readonly stage = viewChild<ElementRef<HTMLElement>>('stage');
   private readonly bar = viewChild<ElementRef<HTMLElement>>('bar');
   private readonly runtime = runtimeForGraph(this.repository.knowledgeGraph);

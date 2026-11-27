@@ -31,6 +31,7 @@
       crossorigin
     />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
     <meta
       name="description"
       content="Enciclopédia gratuita de história, política, economia e sociedade: leituras, verbetes, grafo de conexões e mapa-múndi histórico com fontes verificáveis."
@@ -78,6 +79,18 @@
       // Local preview only: the static server exposes the local release at /content.
       try {
         if (location.port === '4305') window.__ATLAS_CONTENT_BASE__ = '/content';
+      } catch {}
+      // Apply saved or system colour scheme before first paint to prevent flash and browser force-dark.
+      try {
+        var stored = localStorage.getItem('atlas.theme');
+        var theme =
+          stored === 'light' || stored === 'dark'
+            ? stored
+            : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+              ? 'dark'
+              : 'light';
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
       } catch {}
     </script>
   </head>
