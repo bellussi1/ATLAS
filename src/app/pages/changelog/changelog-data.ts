@@ -23,6 +23,53 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.20.1',
+    date: '26/11/2026',
+    isoDate: '2026-11-26',
+    title: 'Contraste no modo escuro, rótulos no Samsung Internet e HUD compacto no mobile',
+    summary:
+      'Revisão de contraste no modo escuro em selos de leitura, cartões e botões de ação; substituição do contorno SVG por halo suave para manter rótulos legíveis sob modo escuro forçado; barra inferior do grafo com contador e zoom compacto lado a lado no mobile; e ajuste de espaçamento e alinhamento editorial no histórico.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.20.1',
+    sections: [
+      {
+        title: 'Correções de modo escuro e contraste',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Correção do contraste de textos e bordas nos selos perfurados e cartões de leitura no modo escuro.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Grafo',
+            text: 'Substituição do contorno SVG por halo suave nos rótulos do grafo para evitar blocos brancos no modo escuro forçado de navegadores móveis.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Mapa',
+            text: 'Correção do fundo dos rótulos e do gradiente oceânico do globo 3D no modo escuro para manter contraste e leitura dos territórios.',
+            route: '/mapa',
+          },
+        ],
+      },
+      {
+        title: 'Melhorias no mobile e histórico',
+        items: [
+          {
+            scope: 'Mobile',
+            text: 'Redução do controle de zoom no grafo para caber lado a lado com o contador de registros e ligações na barra inferior.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Changelog',
+            text: 'Ajuste de espaçamento entre o selo de versão e o link do GitHub e suporte ao formato resumido de notas para redes sociais.',
+            route: '/changelog',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.20.0',
     date: '26/11/2026',
     isoDate: '2026-11-26',

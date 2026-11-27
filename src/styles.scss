@@ -122,7 +122,7 @@ select {
 
 ::selection {
   background: var(--color-signal);
-  color: white;
+  color: var(--color-on-strong-surface);
 }
 
 @media (prefers-reduced-motion: reduce) {

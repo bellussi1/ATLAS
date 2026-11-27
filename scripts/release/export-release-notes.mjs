@@ -50,6 +50,24 @@ export function formatReleaseBody(entry, previousVersion) {
   return `${lines.join('\n')}\n`;
 }
 
+export function formatTwitterPost(entry) {
+  const version = entry.version.replace(/^v/, '');
+  const lines = [`${version} do ATLAS!`, ''];
+
+  for (const section of entry.sections ?? []) {
+    if (!section.items?.length) continue;
+    lines.push(`${section.title.trim()}:`);
+    for (const item of section.items) {
+      const label = item.scope ? `${item.scope.trim()}: ` : '';
+      lines.push(`- ${label}${item.text.trim()}`);
+    }
+    lines.push('');
+  }
+
+  lines.push('https://atlas.bellussi.dev/');
+  return `${lines.join('\n').trim()}\n`;
+}
+
 export async function loadChangelogReleases(
   filePath = resolve('src/app/pages/changelog/changelog-data.ts'),
 ) {
@@ -93,6 +111,8 @@ if (isMain) {
     process.stdout.write(title);
   } else if (field === 'body') {
     process.stdout.write(body);
+  } else if (field === 'twitter') {
+    process.stdout.write(formatTwitterPost(entry));
   } else {
     process.stdout.write(JSON.stringify({ tag, title, body, previousVersion }, null, 2));
   }

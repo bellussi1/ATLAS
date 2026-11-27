@@ -64,6 +64,7 @@
   --surface-stamp-vermelho: var(--pig-pau-brasil-500);
   --surface-stamp-jenipapo: var(--pig-jenipapo-700);
   --text-on-stamp: var(--pig-tinta-900);
+  --text-on-stamp-cal: var(--text-on-stamp);
   --text-on-stamp-vermelho: var(--pig-cal-50);
   --text-on-stamp-jenipapo: var(--pig-cal-50);
   /* Mosaic and illustration inks: saturated pigments, as printed on the reference stamps. */
@@ -229,6 +230,9 @@
   --seal-ink-accent: #f37c75;
   --seal-ink-mata: var(--pig-mata-300);
   --seal-ink-neutral: var(--pig-cal-50);
+
+  --surface-stamp-cal: #302b27;
+  --text-on-stamp-cal: var(--pig-cal-50);
 }
 
 html[data-theme='dark'] {

@@ -64,6 +64,7 @@ export interface GlobePalette {
   readonly info: string;
   readonly infoSurface: string;
   readonly dangerSurface: string;
+  readonly oceanStops: readonly [string, string, string, string];
 }
 
 export const DEFAULT_GLOBE_PALETTE: GlobePalette = {
@@ -80,6 +81,7 @@ export const DEFAULT_GLOBE_PALETTE: GlobePalette = {
   info: '#164F60',
   infoSurface: '#E1EDF0',
   dangerSurface: '#F5E4E1',
+  oceanStops: ['#F2F5F1', '#E4ECE8', '#D2DFDA', '#BBCBC5'],
 };
 
 export interface GlobeRenderState {
@@ -361,10 +363,10 @@ export function renderGlobeFrame(
     cy,
     radius,
   );
-  oceanGrad.addColorStop(0, '#F2F5F1');
-  oceanGrad.addColorStop(0.55, '#E4ECE8');
-  oceanGrad.addColorStop(0.86, '#D2DFDA');
-  oceanGrad.addColorStop(1, '#BBCBC5');
+  oceanGrad.addColorStop(0, palette.oceanStops[0]);
+  oceanGrad.addColorStop(0.55, palette.oceanStops[1]);
+  oceanGrad.addColorStop(0.86, palette.oceanStops[2]);
+  oceanGrad.addColorStop(1, palette.oceanStops[3]);
 
   ctx.save();
   ctx.beginPath();
