@@ -82,4 +82,33 @@ describe('ChangelogPageComponent', () => {
       'https://github.com/bellussi1/ATLAS/releases/tag/v0.6.0',
     );
   });
+
+  it('preserves curated item routes when GitHub Releases omit markdown links', async () => {
+    const latest = CHANGELOG_RELEASES[0];
+    const remoteWithoutRoutes: ChangelogRelease[] = [
+      {
+        ...latest,
+        sections: latest.sections.map((section) => ({
+          ...section,
+          items: section.items.map(({ scope, text }) => ({ scope, text })),
+        })),
+      },
+    ];
+    const fetchReleases = vi.fn().mockResolvedValue(remoteWithoutRoutes);
+
+    TestBed.configureTestingModule({
+      imports: [ChangelogPageComponent],
+      providers: [
+        provideRouter([]),
+        { provide: ChangelogReleasesService, useValue: { fetchReleases } },
+      ],
+    });
+    const fixture = TestBed.createComponent(ChangelogPageComponent);
+    fixture.detectChanges();
+    await fixture.whenStable();
+    fixture.detectChanges();
+
+    const root = fixture.nativeElement as HTMLElement;
+    expect(root.querySelector('a.release__link')).not.toBeNull();
+  });
 });

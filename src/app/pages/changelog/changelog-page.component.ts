@@ -42,8 +42,41 @@ export class ChangelogPageComponent {
   private async loadFromGitHub(): Promise<void> {
     const remote = await this.releasesService.fetchReleases();
     if (remote && remote.length > 0) {
-      this.releases.set(remote);
+      this.releases.set(this.mergeCuratedRoutes(remote));
       this.source.set('github');
     }
+  }
+
+  private mergeCuratedRoutes(remote: readonly ChangelogRelease[]): readonly ChangelogRelease[] {
+    const localByVersion = new Map(CHANGELOG_RELEASES.map((r) => [r.version, r]));
+    return remote.map((release) => {
+      const local = localByVersion.get(release.version);
+      if (!local) return release;
+
+      const localRoutes = new Map<string, string>();
+      for (const section of local.sections) {
+        for (const item of section.items) {
+          if (item.route) {
+            localRoutes.set(`${section.title}::${item.text}`, item.route);
+            if (item.scope) localRoutes.set(`${section.title}::${item.scope}`, item.route);
+          }
+        }
+      }
+      if (localRoutes.size === 0) return release;
+
+      return {
+        ...release,
+        sections: release.sections.map((section) => ({
+          ...section,
+          items: section.items.map((item) => {
+            if (item.route) return item;
+            const matched =
+              localRoutes.get(`${section.title}::${item.text}`) ??
+              (item.scope ? localRoutes.get(`${section.title}::${item.scope}`) : undefined);
+            return matched ? { ...item, route: matched } : item;
+          }),
+        })),
+      };
+    });
   }
 }
