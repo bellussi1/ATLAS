@@ -30,10 +30,12 @@ import {
 import {
   createHostScheduler,
   createRobotsGuard,
+  decodeHtmlEntities,
   detectLanguageMismatch,
   detectSoftErrorOrGate,
   extractWithLadder,
   fetchWithRetry,
+  htmlToSimpleMarkdown,
   parseRetryAfterMs,
   parseRobotsTxt,
   tryHtmlExtraction,
@@ -868,5 +870,21 @@ Crawl-delay: 2
 
     assert.deepEqual(cursorsSeen, [null, 'cursor-2']);
     assert.deepEqual(titles, ['Artigo A', 'Artigo B']);
+  });
+
+  it('decodifica entidades HTML em passo único e remove tags aninhadas sem resíduo', () => {
+    assert.equal(
+      decodeHtmlEntities('&amp;lt;script&amp;gt; &amp;amp; &#x41;&#66;'),
+      '&lt;script&gt; &amp; AB',
+    );
+    const parsed = htmlToSimpleMarkdown(
+      '<title>Artigo <<script>script>teste</<script>/script></title>' +
+        '<body><main><h1>Título</h1><blockquote>Citação verificada.</blockquote></main></body>',
+    );
+    assert.equal(parsed.title, 'Artigo scriptteste/script');
+    assert.ok(!parsed.title.includes('<'));
+    assert.ok(!htmlToSimpleMarkdown('<title>Avulso <script</title>').title.includes('<'));
+    assert.ok(parsed.markdown.includes('# Título'));
+    assert.ok(parsed.markdown.includes('> Citação verificada.'));
   });
 });

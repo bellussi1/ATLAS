@@ -146,31 +146,59 @@ export function detectSoftErrorOrGate(content, metadata = {}) {
   return { error: null, blocked: false, terminal: false, needsBrowser: false };
 }
 
+const NAMED_HTML_ENTITIES = {
+  nbsp: ' ',
+  amp: '&',
+  lt: '<',
+  gt: '>',
+  quot: '"',
+  apos: "'",
+};
+
 export function decodeHtmlEntities(input) {
-  return (input || '')
-    .replace(/&nbsp;/gi, ' ')
-    .replace(/&amp;/gi, '&')
-    .replace(/&lt;/gi, '<')
-    .replace(/&gt;/gi, '>')
-    .replace(/&quot;/gi, '"')
-    .replace(/&#39;|&apos;/gi, "'")
-    .replace(/&#(\d+);/g, (_, dec) => {
-      const code = Number.parseInt(dec, 10);
-      return Number.isFinite(code) ? String.fromCodePoint(code) : _;
-    })
-    .replace(/&#x([0-9a-f]+);/gi, (_, hex) => {
-      const code = Number.parseInt(hex, 16);
-      return Number.isFinite(code) ? String.fromCodePoint(code) : _;
-    });
+  return (input || '').replace(/&(#x[0-9a-f]+|#\d+|nbsp|amp|lt|gt|quot|apos);/gi, (match, body) => {
+    const lower = body.toLowerCase();
+    if (lower in NAMED_HTML_ENTITIES) return NAMED_HTML_ENTITIES[lower];
+    if (lower.startsWith('#x')) {
+      const code = Number.parseInt(lower.slice(2), 16);
+      return Number.isFinite(code) && code >= 0 && code <= 0x10ffff
+        ? String.fromCodePoint(code)
+        : match;
+    }
+    const code = Number.parseInt(lower.slice(1), 10);
+    return Number.isFinite(code) && code >= 0 && code <= 0x10ffff
+      ? String.fromCodePoint(code)
+      : match;
+  });
+}
+
+/**
+ * Strips complete HTML tags iteratively and removes leftover angle brackets so malformed or
+ * nested tag fragments (such as `<<script>script>`) cannot survive sanitization.
+ */
+function stripHtmlTags(input, replacement = ' ') {
+  let out = input || '';
+  let prev;
+  do {
+    prev = out;
+    out = out.replace(/<[^>]+>/g, replacement);
+  } while (out !== prev);
+  return out.replace(/[<>]/g, replacement);
 }
 
 function stripNoiseHtml(html) {
-  return (html || '')
-    .replace(/<!--[\s\S]*?-->/g, ' ')
-    .replace(
-      /<(script|style|noscript|template|svg|nav|header|footer|aside|form|iframe)\b[^>]*>[\s\S]*?<\/\1>/gi,
-      ' ',
-    );
+  let out = html || '';
+  let prev;
+  do {
+    prev = out;
+    out = out
+      .replace(/<!--[\s\S]*?-->/g, ' ')
+      .replace(
+        /<(script|style|noscript|template|svg|nav|header|footer|aside|form|iframe)\b[^>]*>[\s\S]*?<\/\1>/gi,
+        ' ',
+      );
+  } while (out !== prev);
+  return out;
 }
 
 function pickPrimaryHtmlRegion(cleanedHtml) {
@@ -183,7 +211,7 @@ function pickPrimaryHtmlRegion(cleanedHtml) {
   ];
   for (const re of patterns) {
     const m = re.exec(cleanedHtml);
-    if (m?.[1] && countTextWords(m[1].replace(/<[^>]+>/g, ' ')) >= 40) {
+    if (m?.[1] && countTextWords(stripHtmlTags(m[1])) >= 40) {
       return m[1];
     }
   }
@@ -192,24 +220,22 @@ function pickPrimaryHtmlRegion(cleanedHtml) {
 
 export function htmlToSimpleMarkdown(html) {
   const titleMatch = /<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(html || '');
-  const title = titleMatch
-    ? decodeHtmlEntities(titleMatch[1].replace(/<[^>]+>/g, '')).trim()
-    : null;
+  const title = titleMatch ? decodeHtmlEntities(stripHtmlTags(titleMatch[1], '')).trim() : null;
 
   const cleaned = stripNoiseHtml(html);
   const region = pickPrimaryHtmlRegion(cleaned);
+  const withStructure = region
+    .replace(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi, '\n\n# $1\n\n')
+    .replace(/<h2\b[^>]*>([\s\S]*?)<\/h2>/gi, '\n\n## $1\n\n')
+    .replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/gi, '\n\n### $1\n\n')
+    .replace(/<h4\b[^>]*>([\s\S]*?)<\/h4>/gi, '\n\n#### $1\n\n')
+    .replace(/<li\b[^>]*>([\s\S]*?)<\/li>/gi, '\n- $1')
+    .replace(/<blockquote\b[^>]*>([\s\S]*?)<\/blockquote>/gi, '\n\n\uE000BQ\uE000 $1\n\n')
+    .replace(/<(?:p|div|section|tr)\b[^>]*>/gi, '\n\n')
+    .replace(/<br\s*\/?>/gi, '\n');
 
   const markdown = decodeHtmlEntities(
-    region
-      .replace(/<h1\b[^>]*>([\s\S]*?)<\/h1>/gi, '\n\n# $1\n\n')
-      .replace(/<h2\b[^>]*>([\s\S]*?)<\/h2>/gi, '\n\n## $1\n\n')
-      .replace(/<h3\b[^>]*>([\s\S]*?)<\/h3>/gi, '\n\n### $1\n\n')
-      .replace(/<h4\b[^>]*>([\s\S]*?)<\/h4>/gi, '\n\n#### $1\n\n')
-      .replace(/<li\b[^>]*>([\s\S]*?)<\/li>/gi, '\n- $1')
-      .replace(/<blockquote\b[^>]*>([\s\S]*?)<\/blockquote>/gi, '\n\n> $1\n\n')
-      .replace(/<(?:p|div|section|tr)\b[^>]*>/gi, '\n\n')
-      .replace(/<br\s*\/?>/gi, '\n')
-      .replace(/<[^>]+>/g, ' '),
+    stripHtmlTags(withStructure).replace(/\uE000BQ\uE000 /g, '> '),
   )
     .replace(/[ \t]+\n/g, '\n')
     .replace(/\n[ \t]+/g, '\n')
@@ -240,7 +266,7 @@ function findRichTextInJson(node) {
             : null;
       return {
         title: headline ? decodeHtmlEntities(headline).trim() : null,
-        body: decodeHtmlEntities(node[field].replace(/<[^>]+>/g, ' ')).trim(),
+        body: decodeHtmlEntities(stripHtmlTags(node[field])).trim(),
       };
     }
   }
@@ -729,7 +755,7 @@ export async function tryHtmlExtraction(
   }
 
   const html = await res.text();
-  const rawGate = detectSoftErrorOrGate(html.replace(/<[^>]+>/g, ' '), {
+  const rawGate = detectSoftErrorOrGate(stripHtmlTags(html), {
     statusCode: res.status,
   });
   if (rawGate.blocked || rawGate.terminal) {
