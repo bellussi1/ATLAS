@@ -30,8 +30,22 @@ Status: atual
 | 19 | `asset-wiki-topic-daniel-ortega` | Duma.gov.ru | `CC BY 4.0` | [Commons](https://upload.wikimedia.org/wikipedia/commons/2/2d/Daniel_Ortega_on_July_20%2C_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original) | OK |
 | 20 | `asset-wiki-topic-diogenes-de-sinope` | Tony f / Singinglemon | `CC BY 3.0` | [Commons](https://upload.wikimedia.org/wikipedia/commons/6/6b/Diogenes-statue-Sinop-enhanced.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original) | OK |
 
+## Inventário completo do espelho publicado (`content/media-mirror.json`)
+
+> `[conferência de IA]` Auditoria automatizada executada em `27/11/2026` sobre todos os **1.083** ativos espelhados no R2 (`246,1 MB`).
+
+| Métrica | Resultado |
+| --- | --- |
+| Total de arquivos espelhados | **1.083** (`246,1 MB`) |
+| Integridade de hash (`sha256` 64 hex) | **1.083 / 1.083** válidos (`0` inválidos) |
+| Dimensões registradas (`width` × `height`) | **1.083 / 1.083** preenchidas (`0` ausentes) |
+| Licenças verificadas | `672` Public domain · `34` CC0 · `377` CC BY / CC BY-SA (`0` sem licença / `0` ND) |
+| Candidatos a revisão de crop (`< 300px` em um eixo) | **51** arquivos (ex.: assinaturas, faixas e brasões estreitos) |
+| Razão de aspecto extrema (`> 2,5:1` ou `< 0,4:1`) | **39** arquivos |
+| Lightbox e mídia *above-the-fold* (`375px` e `1440px`) | Verificados em `e2e/quality.spec.ts` (`0` overflow horizontal) |
+
 ## Resumo e pendências (`#33`)
 
-- **20/20** ativos possuem licença explícita (`CC BY`, `CC BY-SA` ou `Public domain`) e URL de origem no Wikimedia Commons.
+- **20/20** ativos da amostra manual e **1.083/1.083** do espelho possuem licença explícita e hash/dimensões conferidos.
 - **1/20** (`asset-wiki-topic-colonialismo`) usa atribuição inferida pelo Commons (`Roke~commonswiki`).
-- **Pendências manuais (`#33`):** auditoria de crop (rostos/assunto principal), dimensões/hash por arquivo publicado e avaliação de ritmo visual entre cards com e sem imagem no grid.
+- **Pendências manuais (`#33`):** revisão visual de crop (rostos/assunto principal) nos 39–51 arquivos sinalizados e avaliação humana de ritmo visual entre cards com e sem imagem no grid.

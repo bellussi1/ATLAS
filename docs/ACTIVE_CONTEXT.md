@@ -7,7 +7,7 @@ Handoff enxuto (≤ 5 KB). Histórico (18–22/11): [`archive/2026-11/active-con
 
 ## Estado atual
 
-- **Branch / deploy:** `develop` pós-`v0.20.1` (`master` em `v0.20.1` via PR `#154`, R2 `0056c697`, `1,252 GB` / `12,5%` de `10 GB`) · origem `https://atlas.bellussi.dev` (Pages `atlas-bellussi`) · Obsidian em `Obsidian Vault/Projetos/ATLAS`.
+- **Branch / deploy:** `develop` pós-`v0.21.0` (`master` em `v0.21.0` via PR `#157`, `deploy-pages` e `infra:doctor` 100% verdes, R2 `0056c697`, `1,252 GB` / `12,5%` de `10 GB`) · origem `https://atlas.bellussi.dev` (Pages `atlas-bellussi`) · Obsidian em `Obsidian Vault/Projetos/ATLAS`.
 - **Cloudflare & Workers Paid (26/11):** zona `bellussi.dev` endurecida (Smart Tiered Cache, Speed Brain, `browser_check: on`, Cache Rules HTML `5m` + `cdn.bellussi.dev` bypass `/pointer.json` e `1y` `/c/*`/`/m/*`, WAF sondas, `security_level: medium`, SPF `-all` / DMARC `reject`); redeploy de `atlas-content-delivery` (`caches.default` + `observability 0.25` + `cdn.bellussi.dev`) e `atlas-raw-delivery` (`observability 0.1`); `#116` e `#117` fechadas; `infra:backup-drafts` e `infra:mirror-media` (`1.083/1.083`, `0` falhas).
 - **Acervo em `develop` (`content:build`, `test:content` `264/264`, `test:ingestion` `99/99`, Vitest `93/93` / `616`):** `25` coleções, `1.337` entidades (`928` verbetes), `3.622` relações, `1.668+` fontes (`0` `deg0`), `153/153` coords, `14` países, `12` regimes, **`46` leituras listadas** (`552` caps., + `stalinismo` unlisted = `47`; todas `47/47` `com-fontes` acima de `1.000` palavras — Ondas 26–28: `+24` leituras!) e `37` itinerários (`54` paradas ligadas a leituras completas; `0/37` `wikiOnly`, `0` links Wikipédia).
 - **Fila em `develop`:**
