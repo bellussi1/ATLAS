@@ -5,9 +5,21 @@
 
   display: flex;
   flex-direction: column;
-  color: var(--text-on-stamp);
+  color: var(--text-on-stamp-cal, var(--text-on-stamp));
   filter: drop-shadow(var(--stamp-shadow) var(--stamp-shadow-color));
   transition: filter var(--motion-fast) var(--ease-out);
+}
+
+:host([data-tone='ocre']),
+:host([data-tone='mata']),
+:host([data-tone='rosa']),
+:host([data-tone='urucum']) {
+  --color-ink: var(--pig-tinta-900);
+  --color-ink-muted: #4a4640;
+  --color-accent: var(--pig-pau-brasil-700);
+  --color-accent-hover: var(--pig-pau-brasil-900);
+
+  color: var(--text-on-stamp);
 }
 
 :host([data-tone='ocre']) {
@@ -24,11 +36,15 @@
 }
 :host([data-tone='jenipapo']) {
   --stamp-paper: var(--surface-stamp-jenipapo);
+  --color-ink: var(--pig-cal-50);
+  --color-ink-muted: var(--pig-cal-200);
 
   color: var(--text-on-stamp-jenipapo);
 }
 :host([data-tone='vermelho']) {
   --stamp-paper: var(--surface-stamp-vermelho);
+  --color-ink: var(--pig-cal-50);
+  --color-ink-muted: var(--pig-cal-200);
 
   color: var(--text-on-stamp-vermelho);
 }

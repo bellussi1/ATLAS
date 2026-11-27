@@ -1412,6 +1412,9 @@ export class WorldMapPageComponent {
       info: resolve('--color-info', DEFAULT_GLOBE_PALETTE.info),
       infoSurface: resolve('--color-info-surface', DEFAULT_GLOBE_PALETTE.infoSurface),
       dangerSurface: resolve('--color-danger-surface', DEFAULT_GLOBE_PALETTE.dangerSurface),
+      oceanStops: this.theme.isDark()
+        ? ['#222B30', '#1B2328', '#141B20', '#0F1519']
+        : DEFAULT_GLOBE_PALETTE.oceanStops,
     };
   }
 

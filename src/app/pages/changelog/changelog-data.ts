@@ -23,12 +23,59 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.20.1',
+    date: '26/11/2026',
+    isoDate: '2026-11-26',
+    title: 'Contraste no modo escuro, rótulos no Samsung Internet e HUD compacto no mobile',
+    summary:
+      'Revisão de contraste no modo escuro em selos de leitura, cartões e botões de ação; substituição do contorno SVG por halo suave para manter rótulos legíveis sob modo escuro forçado; barra inferior do grafo com contador e zoom compacto lado a lado no mobile; e ajuste de espaçamento e alinhamento editorial no histórico.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.20.1',
+    sections: [
+      {
+        title: 'Correções de modo escuro e contraste',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Correção do contraste de textos e bordas nos selos perfurados e cartões de leitura no modo escuro.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Grafo',
+            text: 'Substituição do contorno SVG por halo suave nos rótulos do grafo para evitar blocos brancos no modo escuro forçado de navegadores móveis.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Mapa',
+            text: 'Correção do fundo dos rótulos e do gradiente oceânico do globo 3D no modo escuro para manter contraste e leitura dos territórios.',
+            route: '/mapa',
+          },
+        ],
+      },
+      {
+        title: 'Melhorias no mobile e histórico',
+        items: [
+          {
+            scope: 'Mobile',
+            text: 'Redução do controle de zoom no grafo para caber lado a lado com o contador de registros e ligações na barra inferior.',
+            route: '/grafos',
+          },
+          {
+            scope: 'Changelog',
+            text: 'Ajuste de espaçamento entre o selo de versão e o link do GitHub e suporte ao formato resumido de notas para redes sociais.',
+            route: '/changelog',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.20.0',
     date: '26/11/2026',
     isoDate: '2026-11-26',
-    title: 'Modo escuro nativo, melhorias mobile, +2 itinerários PT/EN e Onda 5 em inglês',
+    title: 'Modo escuro nativo, melhorias mobile, 37 itinerários PT/EN e Onda 5 em inglês',
     summary:
-      'Suporte nativo a modo claro e escuro com alternador no cabeçalho, grafo e mapa, correção da leitura de rótulos no Samsung Internet Browser e quebra limpa da barra de ações no mobile; adição de 2 novos itinerários em português e inglês (Iluminismo e revoluções atlânticas; ONU e ordem pós-1945, chegando a 37 percursos), +37 entidades em inglês na Onda 5 (Estado e Revolução), melhorias no extrator Firecrawl e suporte a multi-imagens na automação do LinkedIn.',
+      'Suporte nativo a modo claro e escuro com alternador no cabeçalho, no grafo e no mapa, correção de contraste dos rótulos no grafo em navegadores móveis e reorganização da barra de ações sem corte horizontal; paginação de 8 versões por página e restauração dos links Abrir no histórico; criação de 2 novos itinerários em português e inglês (37 percursos, 0 links da Wikipédia) e adição de 37 entidades em inglês na Onda 5 (Estado e Revolução).',
     curated: true,
     githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.20.0',
     sections: [
@@ -36,19 +83,24 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
         title: 'Interface e acessibilidade',
         items: [
           {
-            scope: 'Tema escuro',
-            text: 'Suporte nativo a modo claro e escuro na paleta terra, tinta e cal com color-scheme: light dark, script pré-pintura sem flash e alternador no cabeçalho, grafo e mapa, com verificação de pares de contraste claro e escuro em testes.',
+            scope: 'Tema',
+            text: 'Suporte nativo a modo claro e escuro na paleta de pigmentos com alternador no cabeçalho, no grafo e no mapa, troca automática da marca e verificação de pares de contraste claro e escuro em testes.',
             route: '/grafos',
           },
           {
-            scope: 'Mobile e SVG',
-            text: 'Correção da legibilidade dos rótulos SVG do grafo sob modo escuro forçado no Samsung Internet Browser e ajuste da barra de ações em telas estreitas para quebrar em linha sem corte horizontal.',
+            scope: 'Grafo',
+            text: 'Correção da legibilidade dos rótulos do grafo sob modo escuro automático em navegadores móveis e quebra em linha da barra de ações em telas estreitas sem corte horizontal.',
             route: '/grafos',
           },
           {
             scope: 'Mapa',
             text: 'Atualização reativa da paleta do globo 3D ao alternar o tema e ajuste dos botões de ação no mobile.',
             route: '/mapa',
+          },
+          {
+            scope: 'Changelog',
+            text: 'Paginação de 8 atualizações por página via URL, preservação dos links Abrir ao sincronizar releases do GitHub e ajuste de espaçamento do cabeçalho.',
+            route: '/changelog',
           },
         ],
       },
@@ -57,26 +109,22 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
         items: [
           {
             scope: 'Itinerários',
-            text: 'Criação de 2 novos itinerários em português e inglês com conferência de IA (Iluminismo e revoluções atlânticas e ONU e ordem pós-1945), alcançando 37 percursos.',
+            text: 'Criação de 2 novos itinerários em português e inglês com conferência de IA (Iluminismo, contratualismo e revoluções atlânticas; Organizações internacionais, ONU e ordem pós-1945), alcançando 37 percursos.',
             route: '/itinerarios',
           },
           {
             scope: 'i18n',
-            text: 'Adição da Onda 5 em inglês com +37 entidades nas coleções Estado (17/17) e Revolução (20/20).',
+            text: 'Adição da Onda 5 em inglês com 37 entidades nas coleções Estado (17/17) e Revolução (20/20).',
             route: '/acervo',
           },
         ],
       },
       {
-        title: 'Automação e ingestão',
+        title: 'Qualidade e ingestão',
         items: [
           {
-            scope: 'Extração',
-            text: 'Correção da sanitização e decodificação de entidades no extrator Firecrawl.',
-          },
-          {
-            scope: 'Divulgação',
-            text: 'Suporte a multi-imagens e perfil acervo-usp na automação do LinkedIn.',
+            scope: 'Qualidade',
+            text: 'Correção da sanitização e decodificação de entidades no pipeline de extração de fontes e suporte a multi-imagens na automação de publicação.',
           },
         ],
       },

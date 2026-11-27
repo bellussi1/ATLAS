@@ -5,19 +5,19 @@
   "kind": "ideologia",
   "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
   "title": "Estado",
-  "kicker": "Ideologia política",
+  "kicker": "Conceito e instituição política",
   "summary": "Estado é uma entidade política que regula a sociedade e a população dentro de um território definido, tendo o governo como aparelho fundamental. O verbete descreve sua origem, há cerca de 5,5 mil anos, em contextos de estratificação e competição territorial, e mostra que não há consenso acadêmico sobre sua definição. A definição mais usada é a de Max Weber, que o caracteriza pelo monopólio do uso legítimo da violência. Também trata de sua distinção em relação à nação, ao governo e à sociedade civil, e das disputas teóricas entre liberais, marxistas, anarquistas e pluralistas sobre sua função.",
   "published": false,
   "atlasId": "atlas-estado",
   "review": {
     "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-11-26"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura enriquecida · Onda 25 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -32,11 +32,14 @@
       "kicker": "O que é?",
       "minutes": 1,
       "narrative": [
-        "Estado é uma entidade política que regula a sociedade e a população dentro de um território definido, tendo o governo como aparelho fundamental. O verbete descreve sua origem, há cerca de 5,5 mil anos, em contextos de estratificação e competição territorial, e mostra que não há consenso acadêmico sobre sua definição. A definição mais usada é a de Max Weber, que o caracteriza pelo monopólio do uso legítimo da violência. Também trata de sua distinção em relação à nação, ao governo e à sociedade civil, e das disputas teóricas entre liberais, marxistas, anarquistas e pluralistas sobre sua função."
+        "Estado é uma entidade política que regula a sociedade e a população dentro de um território definido, tendo o governo como aparelho fundamental. O verbete descreve sua origem, há cerca de 5,5 mil anos, em contextos de estratificação e competição territorial, e mostra que não há consenso acadêmico sobre sua definição. A definição mais usada é a de Max Weber, que o caracteriza pelo monopólio do uso legítimo da violência. Também trata de sua distinção em relação à nação, ao governo e à sociedade civil, e das disputas teóricas entre liberais, marxistas, anarquistas e pluralistas sobre sua função.",
+        "Ao distinguir a autoridade institucional permanente dos governos passageiros e das comunidades culturais, a teoria política explica como leis, impostos e coerção organizada passam a operar de modo impessoal sobre fronteiras demarcadas e a mediar conflitos distributivos e de cidadania."
       ],
       "question": "O que define Estado?",
       "bridge": "Situado o tema, o capítulo seguinte acompanha suas origens históricas.",
-      "sourceIds": ["src-wiki-topic-estado"],
+      "sourceIds": [
+        "src-wiki-topic-estado"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -50,11 +53,14 @@
       "kicker": "Origens e formação",
       "minutes": 1,
       "narrative": [
-        "Segundo a Convenção de Montevidéu de 1933, o Estado como pessoa de direito internacional deve ter população permanente, território definido, governo e capacidade de relações com outros Estados."
+        "Segundo a Convenção de Montevidéu de 1933, o Estado como pessoa de direito internacional deve reunir população permanente, território definido, governo e capacidade de manter relações com outros Estados.",
+        "Do ponto de vista histórico-sociológico, formações estatais centralizadas emergiram há cerca de 5,5 mil anos em sociedades marcadas por agricultura excedente, tributação, escrita administrativa e competição territorial. Na Europa moderna, o tratado de Vestfália de 1648 e a consolidação de exércitos permanentes e burocracias fiscais distinguiram a soberania territorial impessoal da autoridade feudal fragmentada, enquanto o reconhecimento mútuo entre unidades soberanas estruturou a ordem interestatal."
       ],
       "question": "Como e em que contexto Estado surgiu?",
       "bridge": "Visto o contexto de formação, seguem os eixos e processos centrais.",
-      "sourceIds": ["src-wiki-topic-estado"],
+      "sourceIds": [
+        "src-wiki-topic-estado"
+      ],
       "review": null,
       "gap": "Usa passagens de contexto histórico porque a fonte principal não separa uma seção de origens.",
       "coverage": "partial",
@@ -72,8 +78,12 @@
               "paragraphs": [
                 "Segundo a Convenção de Montevidéu de 1933, o Estado como pessoa de direito internacional deve ter população permanente, território definido, governo e capacidade de relações com outros Estados."
               ],
-              "sourceIds": ["src-wiki-topic-estado"],
-              "entityIds": ["wiki-topic-estado"],
+              "sourceIds": [
+                "src-wiki-topic-estado"
+              ],
+              "entityIds": [
+                "wiki-topic-estado"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -87,11 +97,14 @@
       "kicker": "Definições e critérios",
       "minutes": 1,
       "narrative": [
-        "Segundo Max Weber, Estado é uma forma de governo que mantém o monopólio do uso legítimo da violência, embora outras definições sejam comuns."
+        "Segundo Max Weber, em formulação clássica de 1919, o Estado é a comunidade humana que reivindica com êxito o monopólio do uso legítimo da força física dentro de determinado território, embora critérios jurídicos, funcionais e normativos concorrentes também sejam amplamente adotados.",
+        "Três dimensões estruturam essa definição moderna: a autonomia impessoal do aparato administrativo frente aos governantes transitórios; a existência de um ordenamento jurídico que reivindica jurisdição exclusiva sobre todos os habitantes do território; e a capacidade tributária contínua para financiar segurança, infraestrutura, justiça e políticas sociais sem depender de lealdades pessoais."
       ],
       "question": "Quais ideias e práticas estruturam Estado?",
       "bridge": "Com os eixos principais definidos, o próximo capítulo organiza os conceitos-chave.",
-      "sourceIds": ["src-wiki-topic-estado"],
+      "sourceIds": [
+        "src-wiki-topic-estado"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -109,8 +122,12 @@
               "paragraphs": [
                 "Segundo Max Weber, Estado é uma forma de governo que mantém o monopólio do uso legítimo da violência, embora outras definições sejam comuns."
               ],
-              "sourceIds": ["src-wiki-topic-estado"],
-              "entityIds": ["wiki-topic-estado"],
+              "sourceIds": [
+                "src-wiki-topic-estado"
+              ],
+              "entityIds": [
+                "wiki-topic-estado"
+              ],
               "classification": "tese atribuída"
             }
           ]
@@ -124,8 +141,8 @@
       "kicker": "Conceitos e palavras-chave",
       "minutes": 1,
       "narrative": [
-        "Também chamada de State.",
-        "Conceitos ligados à tradição: Estado-nação, Empirismo, Revolução."
+        "Também referido em inglês como State, o termo designa simultaneamente uma ordem jurídica soberana e o conjunto permanente de instituições públicas que sobrevivem à troca de governos.",
+        "Conceitos ligados ao tema incluem Estado-nação, governo, soberania, cidadania, Estado de direito, empirismo e revolução: distinguir Estado e governo evita confundir o aparato permanente com a coalizão no poder, ao passo que diferenciar Estado e nação esclarece por que existem Estados plurinacionais e comunidades nacionais sem Estado próprio, além de situar como a legitimidade constitucional limita o exercício arbitrário da autoridade."
       ],
       "question": "Que termos e conceitos ajudam a compreender Estado?",
       "bridge": "Com o vocabulário em mãos, a leitura situa os marcos e épocas históricas.",
@@ -142,7 +159,9 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-estado"],
+          "entityIds": [
+            "wiki-topic-estado"
+          ],
           "mode": "concepts",
           "notes": {
             "wiki-topic-estado": "Nomes alternativos: State."
@@ -167,12 +186,15 @@
       "kicker": "História e épocas",
       "minutes": 1,
       "narrative": [
-        "Convenção de Montevidéu sobre os Direitos e Deveres dos Estados, que estabelece qualificações do Estado como pessoa de direito internacional.",
-        "Declaração sobre a Concessão da Independência aos Países e Povos Coloniais, que instituiu o contexto jurídico para a soberania popular segundo Adom Getachew."
+        "A consolidação da Convenção de Montevidéu sobre os Direitos e Deveres dos Estados, em 1933, codificou no direito internacional os critérios objetivos para o reconhecimento estatal.",
+        "Em 1960, a Declaração sobre a Concessão da Independência aos Países e Povos Coloniais ampliou o horizonte jurídico da autodeterminação e da soberania popular pós-imperial, conforme analisa Adom Getachew em estudos recentes.",
+        "Entre as cidades-estado da Antiguidade, o absolutismo fiscal moderno, o Estado liberal constitucional pós-1789 e a expansão do Estado de bem-estar social no século XX, a escala e as atribuições públicas mudaram profundamente: tributação progressiva, regulação trabalhista e sistemas universais de saúde redefiniram o alcance da cidadania."
       ],
       "question": "Em que períodos históricos Estado se formou e mudou?",
       "bridge": "Da cronologia, passamos aos atores, protagonistas e obras ligadas ao recorte.",
-      "sourceIds": ["src-wiki-topic-estado"],
+      "sourceIds": [
+        "src-wiki-topic-estado"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -190,8 +212,12 @@
               "paragraphs": [
                 "Convenção de Montevidéu sobre os Direitos e Deveres dos Estados, que estabelece qualificações do Estado como pessoa de direito internacional."
               ],
-              "sourceIds": ["src-wiki-topic-estado"],
-              "entityIds": ["wiki-topic-estado"],
+              "sourceIds": [
+                "src-wiki-topic-estado"
+              ],
+              "entityIds": [
+                "wiki-topic-estado"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -202,8 +228,12 @@
               "paragraphs": [
                 "Declaração sobre a Concessão da Independência aos Países e Povos Coloniais, que instituiu o contexto jurídico para a soberania popular segundo Adom Getachew."
               ],
-              "sourceIds": ["src-wiki-topic-estado"],
-              "entityIds": ["wiki-topic-estado"],
+              "sourceIds": [
+                "src-wiki-topic-estado"
+              ],
+              "entityIds": [
+                "wiki-topic-estado"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -222,7 +252,9 @@
               "end": 1960
             }
           ],
-          "entityIds": ["wiki-topic-estado"],
+          "entityIds": [
+            "wiki-topic-estado"
+          ],
           "markerIds": [],
           "markerNotes": {}
         },
@@ -246,7 +278,8 @@
       "kicker": "Formuladores e usos",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Emmanuel Joseph Sieyès, Ion C. Brătianu, Lorenz von Stein, Ferdinand Lassalle, Olof Palme, Otto von Bismarck, Raúl Castro, Ciência política, Evo Morales, Getúlio Vargas, Hugo Chávez, Rafael Correa, Paul von Hindenburg, Alberto Pasqualini, Júlio de Castilhos, Max Weber, Karl Marx, Nicolau Maquiavel, Cícero, Luís XIV de França, John Locke, Adam Smith, Hernán Cortés, Alejandro Jodorowsky, Dalmo Dallari, Sérgio Buarque de Holanda, Jessé Souza, Michel Temer."
+        "Registros ligados ao tema reúnem teóricos clássicos, juristas e chefes de governo de contextos variados: Nicolau Maquiavel, Cícero, John Locke, Adam Smith, Emmanuel Joseph Sieyès, Karl Marx, Max Weber, Lorenz von Stein, Ferdinand Lassalle, Otto von Bismarck, Olof Palme e Dalmo Dallari, além de intérpretes da formação institucional brasileira como Sérgio Buarque de Holanda, Raymundo Faoro, José Murilo de Carvalho e Jessé Souza.",
+        "A reflexão sobre o Estado também se expressou na prática política de governantes que alteraram fronteiras institucionais — como Luís XIV de França, Getúlio Vargas, Paul von Hindenburg, Alberto Pasqualini, Júlio de Castilhos, Ion C. Brătianu, Hugo Chávez, Evo Morales, Rafael Correa, Raúl Castro e Michel Temer — evidenciando o contraste entre projetos centralizadores, constitucionais e sociais."
       ],
       "question": "Quem formulou, liderou ou registrou Estado?",
       "bridge": "Dos atores e obras, seguimos para as correntes e desdobramentos relacionados.",
@@ -334,7 +367,9 @@
         },
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-ciencia-politica"],
+          "entityIds": [
+            "wiki-topic-ciencia-politica"
+          ],
           "mode": "documents",
           "notes": {
             "wiki-topic-ciencia-politica": "[conferência de IA] Há debate interno sobre o objeto de estudo: para alguns, o Estado; para outros, o poder."
@@ -349,7 +384,8 @@
       "kicker": "Usos disputados e historicidade",
       "minutes": 1,
       "narrative": [
-        "Correntes relacionadas: Neoliberalismo, Liberalismo clássico, Ordoliberalismo, Liberalismo, Individualismo, Tecnocracia, Capitalismo de Estado, Democracia, Trabalhismo brasileiro."
+        "Correntes relacionadas incluem liberalismo clássico, liberalismo, ordoliberalismo, neoliberalismo, individualismo, tecnocracia, capitalismo de Estado, democracia e trabalhismo brasileiro.",
+        "Cada tradição atribui fronteiras distintas à atuação estatal: enquanto o liberalismo clássico e o neoliberalismo defendem o Estado mínimo e limites estritos à intervenção econômica, o ordoliberalismo atribui ao poder público a garantia jurídica da concorrência; em sentido oposto, o trabalhismo e a social-democracia vinculam a legitimidade estatal à proteção social e aos direitos do trabalho, e o anarquismo contesta tanto o mercado desregulado quanto o capitalismo de Estado."
       ],
       "question": "Que correntes dialogam ou disputam espaço com Estado?",
       "bridge": "Vistos os desdobramentos, o capítulo seguinte examina experiências, partidos e instituições.",
@@ -404,7 +440,8 @@
       "kicker": "Experiências históricas",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Universidade Federal de Minas Gerais, Governo, Guerra, Congresso Nacional do Brasil, Gulag, Castilhismo, Golpe de Estado, Forma de governo, Ditadura, Estado unitário, Federação, Tribo, Cidade-estado, Teocracia, Instituição, Iluminismo, Poder judiciário, Idade Antiga, Revolução Americana, Poder executivo, Revolução Francesa, Huguenotes, República Romana, Pandemia de COVID-19, Tenochtitlán, Salvador, Judeus, Universidade Federal da Bahia, Grande Depressão, Organização das Nações Unidas para a Educação, a Ciência e a Cultura, Governador, Muçulmano, Fortaleza."
+        "Registros históricos abrangem formas variadas de organização política — cidade-estado, teocracia, Estado unitário, federação e ditadura — ao lado de instituições específicas como Poder executivo, Poder judiciário, Congresso Nacional do Brasil, universidades públicas e processos como Revolução Americana, Revolução Francesa, Grande Depressão e pandemia de COVID-19.",
+        "No Brasil, a formação estatal percorreu a criação do Conselho de Estado no Império em 1824, a adoção do federalismo na República em 1891, o transplante nacional do castilhismo durante o Estado Novo de 1937 e o arranjo federativo cooperativo consagrado pela Constituição de 1988. A passagem de Estados agrários centralizados para repúblicas federativas de massas ilustra como crises econômicas e mobilizações sociais redefinem continuamente as capacidades administrativas e o controle civil das forças de segurança."
       ],
       "question": "Em quais acontecimentos, partidos e instituições Estado se materializou?",
       "bridge": "Das experiências históricas, a leitura passa às controvérsias e debates.",
@@ -504,12 +541,16 @@
       "kicker": "Argumentos, críticas e respostas",
       "minutes": 1,
       "narrative": [
-        "A visão predatória, defendida por Charles Tilly, compara o Estado a uma forma de crime organizado.",
-        "A frase 'L'État, c'est moi' é atribuída a Luís XIV, mas provavelmente é apócrifa."
+        "A visão predatória formulada por Charles Tilly compara a formação dos Estados europeus a um esquema de proteção organizada em que guerra, extração fiscal e construção administrativa se reforçam mutuamente.",
+        "Outro foco de revisão crítica envolve fórmulas clássicas do absolutismo: a frase \"L'État, c'est moi\", tradicionalmente atribuída a Luís XIV, é apontada pela historiografia como provavelmente apócrifa, embora resuma a personalização do poder contra a qual o constitucionalismo moderno se ergueu.",
+        "Nos debates teóricos contemporâneos, perspectivas contratualistas, pluralistas e marxistas divergem sobre se o aparato estatal opera sobretudo como árbitro neutro do bem comum, arena de grupos de interesse ou instância estruturada por conflitos de classe e hegemonia.",
+        "Discute-se ainda se processos recentes de integração supranacional, circulação financeira global e desregulamentação econômica corroeram a soberania estatal clássica ou apenas reconfiguraram seus instrumentos de atuação fiscal, regulatória e fronteiriça em novas escalas institucionais."
       ],
       "question": "Quais críticas e controvérsias cercam Estado?",
       "bridge": "Mapeadas as disputas, o próximo capítulo abre as conexões no grafo.",
-      "sourceIds": ["src-wiki-topic-estado"],
+      "sourceIds": [
+        "src-wiki-topic-estado"
+      ],
       "review": null,
       "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
       "coverage": "partial",
@@ -527,8 +568,12 @@
               "paragraphs": [
                 "A visão predatória, defendida por Charles Tilly, compara o Estado a uma forma de crime organizado."
               ],
-              "sourceIds": ["src-wiki-topic-estado"],
-              "entityIds": ["wiki-topic-estado"],
+              "sourceIds": [
+                "src-wiki-topic-estado"
+              ],
+              "entityIds": [
+                "wiki-topic-estado"
+              ],
               "classification": "alegação empírica"
             },
             {
@@ -539,8 +584,12 @@
               "paragraphs": [
                 "A frase 'L'État, c'est moi' é atribuída a Luís XIV, mas provavelmente é apócrifa."
               ],
-              "sourceIds": ["src-wiki-topic-estado"],
-              "entityIds": ["wiki-topic-estado"],
+              "sourceIds": [
+                "src-wiki-topic-estado"
+              ],
+              "entityIds": [
+                "wiki-topic-estado"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -554,7 +603,8 @@
       "kicker": "Conexões com outras tradições",
       "minutes": 1,
       "narrative": [
-        "Registros ligados à ideologia: Ditadura do proletariado, Paraguai, Santos, Cultura política, Era Vargas, Monopólio, Violência, Direito internacional, Direito, Greve geral de 1917, Soberania, Democracia, Socialismo, Liberalismo, Marxismo, Anarquismo, Social-democracia, Federalismo, Religião, Judaísmo."
+        "Registros ligados ao tema incluem Soberania, Monopólio, Violência, Direito internacional, Direito, Cultura política, Ditadura do proletariado, Democracia, Socialismo, Liberalismo, Marxismo, Anarquismo, Social-democracia, Federalismo, Era Vargas e Greve geral de 1917.",
+        "Essas ligações mostram que a análise do Estado atravessa escalas distintas: do direito público e das relações internacionais à cultura política local, aos conflitos trabalhistas e às disputas sobre regimes autoritários ou democráticos na América Latina. Conectar soberania jurídica, organização federativa e conflitos sociais ajuda a explicar por que mudanças de regime raras vezes apagam a arquitetura administrativa construída em períodos anteriores."
       ],
       "question": "Como Estado se liga ao restante do grafo?",
       "bridge": "Para aprofundar além do mapa, seguem as referências de leitura.",
@@ -630,13 +680,16 @@
       "kicker": "Roteiro de leitura",
       "minutes": 1,
       "narrative": [
-        "Obras ligadas à tradição: O Príncipe, Bíblia.",
-        "O roteiro parte dos textos clássicos que fixaram o vocabulário do Estado moderno (Maquiavel, Hobbes, Locke), passa pela crítica marxista e pela definição de Weber e chega às leituras contemporâneas, do Estado mínimo de Nozick à tese de Tilly sobre a guerra e a formação estatal.",
-        "Para o caso brasileiro, Faoro e Carvalho oferecem interpretações distintas e concorrentes sobre a origem e a feição do Estado no país."
+        "Obras associadas ao acervo incluem referências inaugurais como O Príncipe, de Nicolau Maquiavel, e textos de ampla circulação histórica na legitimação do poder, como a Bíblia.",
+        "O roteiro acompanha a consolidação do vocabulário moderno do Estado em Maquiavel, Hobbes e Locke, atravessa a crítica marxista em Lênin e a formulação sociológica de Weber, e alcança interpretações contemporâneas como o Estado mínimo de Nozick e a sociologia histórica de Charles Tilly.",
+        "Para o caso brasileiro, as interpretações clássicas de Raymundo Faoro sobre o estamento patrimonial e de José Murilo de Carvalho sobre a elite imperial permanecem pontos de partida essenciais e contrastantes para compreender a persistência das burocracias públicas e suas relações com os direitos políticos e sociais."
       ],
       "question": "Que obras e documentos aprofundam o estudo de Estado?",
       "bridge": "Por fim, o inventário completo das fontes citadas nesta leitura.",
-      "sourceIds": ["src-wiki-topic-o-principe", "src-wiki-topic-biblia"],
+      "sourceIds": [
+        "src-wiki-topic-o-principe",
+        "src-wiki-topic-biblia"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -644,7 +697,10 @@
       "blocks": [
         {
           "type": "entities",
-          "entityIds": ["wiki-topic-o-principe", "wiki-topic-biblia"],
+          "entityIds": [
+            "wiki-topic-o-principe",
+            "wiki-topic-biblia"
+          ],
           "mode": "documents",
           "notes": {}
         },

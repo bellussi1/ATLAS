@@ -512,7 +512,7 @@ summary::-webkit-details-marker {
   stroke-dasharray: 4 4;
 }
 .map-label rect {
-  fill: rgb(251 248 241 / 0.94);
+  fill: color-mix(in srgb, var(--color-surface-raised) 94%, transparent);
   stroke: var(--color-border-strong);
   stroke-width: 0.8;
 }
@@ -523,7 +523,7 @@ summary::-webkit-details-marker {
   fill: var(--color-ink);
 }
 .map-label--polity rect {
-  fill: rgb(250 245 232 / 0.96);
+  fill: color-mix(in srgb, var(--color-desk-card) 96%, transparent);
   stroke: var(--color-accent-hover);
 }
 .map-label--polity text {

@@ -47,6 +47,8 @@ const SCOPE_ROUTE_MAP: Readonly<Record<string, string>> = {
   mapa: '/mapa',
   acervo: '/acervo',
   busca: '/acervo',
+  tema: '/grafos',
+  changelog: '/changelog',
   'tema escuro': '/grafos',
   'mobile e svg': '/grafos',
 };

@@ -103,7 +103,7 @@ describe('semantic design token contrast', () => {
     ['color-moss', 'color-canvas', 3],
     ['color-accent', 'color-canvas', 3],
     ['color-border-strong', 'color-canvas', 3],
-    ['text-on-stamp', 'surface-stamp-cal', 4.5],
+    ['text-on-stamp-cal', 'surface-stamp-cal', 4.5],
     ['text-on-stamp', 'surface-stamp-ocre', 4.5],
     ['text-on-stamp', 'surface-stamp-mata', 4.5],
     ['text-on-stamp', 'surface-stamp-rosa', 4.5],
