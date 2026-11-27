@@ -298,6 +298,7 @@ export const ptBrCatalogue = {
   'changelog.githubReleases': 'Releases no GitHub',
   'changelog.viewOnGithub': 'Ver no GitHub',
   'changelog.openRoute': 'Abrir',
+  'changelog.pagination.aria': 'Páginas de novidades',
 
   // Home hero
   'home.hero.topWord': 'TUDO',
@@ -1231,6 +1232,7 @@ export const enCatalogue: Partial<Record<UiTranslationKey, string>> = {
   'changelog.githubReleases': 'Releases on GitHub',
   'changelog.viewOnGithub': 'View on GitHub',
   'changelog.openRoute': 'Open',
+  'changelog.pagination.aria': 'Changelog pages',
 
   // Home hero
   'home.hero.topWord': 'ALL',
