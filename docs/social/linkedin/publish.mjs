@@ -281,8 +281,111 @@ export async function uploadVideo({ token, owner, version, videoPath, bytes }) {
   throw new Error('Vídeo ainda em processamento após 3 min; confira no LinkedIn e repita');
 }
 
+/** Validação do perfil Acervo USP: outro site, sem exigir GitHub. */
+export function validateAcervoText(text, hashtags) {
+  const issues = [];
+  const site = /https:\/\/acervousp\.bellussi\.dev\/\S*/.exec(text)?.[0] ?? '';
+  if (!site) issues.push('falta o link do Acervo USP');
+  else {
+    let url = null;
+    try {
+      url = new URL(site);
+    } catch {
+      issues.push('link do Acervo USP inválido');
+    }
+    if (url) {
+      if (url.origin !== 'https://acervousp.bellussi.dev') issues.push('origem do link inesperada');
+      if (!url.pathname.endsWith('/')) issues.push('o link precisa de barra final antes do UTM');
+      if (url.searchParams.get('utm_source') !== 'linkedin')
+        issues.push('falta utm_source=linkedin');
+    }
+  }
+  const atlas = /https:\/\/atlas\.bellussi\.dev\/\S*/.exec(text)?.[0] ?? '';
+  if (!atlas || atlas.includes('?')) issues.push('link do ATLAS ausente ou com parâmetros');
+  const portfolio = /https:\/\/bellussi\.dev\/\S*/.exec(text)?.[0] ?? '';
+  if (!portfolio || portfolio.includes('?')) issues.push('link do portfólio ausente ou com parâmetros');
+  if (/[—–]/.test(text)) issues.push('travessão no texto');
+  if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(text)) issues.push('emoji no texto');
+  if (/\bissues?\b/i.test(text)) issues.push('menção a issue');
+  const tags = hashtags.split(/\s+/).filter(Boolean);
+  if (tags.length < 3 || tags.length > 5) issues.push(`${tags.length} hashtags (precisa de 3 a 5)`);
+  return { issues, links: { site, atlas, portfolio } };
+}
+
+/** Confere os PNG/JPEG de um post com várias imagens. */
+export async function inspectImages(paths) {
+  const issues = [];
+  const files = [];
+  if (paths.length < 2 || paths.length > 20)
+    issues.push(`${paths.length} imagens (precisa de 2 a 20)`);
+  for (const raw of paths) {
+    const path = resolve(raw);
+    let info;
+    try {
+      info = await stat(path);
+    } catch {
+      issues.push(`imagem não encontrada: ${path}`);
+      continue;
+    }
+    const buf = await readFile(path);
+    const isPng = buf.subarray(0, 8).toString('hex') === '89504e470d0a1a0a';
+    const isJpg = buf[0] === 0xff && buf[1] === 0xd8;
+    if (!isPng && !isJpg) issues.push(`formato inválido (não é PNG/JPEG): ${path}`);
+    if (info.size > 8 * 1024 * 1024) issues.push(`imagem acima de 8 MB: ${path}`);
+    files.push({
+      path,
+      bytes: info.size,
+      width: isPng ? buf.readUInt32BE(16) : null,
+      height: isPng ? buf.readUInt32BE(20) : null,
+      type: isPng ? 'image/png' : 'image/jpeg',
+    });
+  }
+  return { files, issues };
+}
+
+/** Sobe uma imagem pela API de Imagens e devolve o URN pronto. */
+export async function uploadImage({ token, owner, version, file }) {
+  const init = await fetch(`${API}/images?action=initializeUpload`, {
+    method: 'POST',
+    headers: headers(token, version),
+    body: JSON.stringify({ initializeUploadRequest: { owner } }),
+  });
+  if (!init.ok) throw new Error(await linkedinError(init));
+  const value = (await init.json()).value ?? {};
+  if (!value.uploadUrl || !value.image) throw new Error('LinkedIn não devolveu uploadUrl/image');
+  const upload = await fetch(value.uploadUrl, {
+    method: 'PUT',
+    headers: { authorization: `Bearer ${token}`, 'content-type': file.type },
+    body: await readFile(file.path),
+  });
+  if (!upload.ok) throw new Error(await linkedinError(upload));
+  for (let attempt = 0; attempt < 20; attempt += 1) {
+    const check = await fetch(`${API}/images/${encodeURIComponent(value.image)}`, {
+      headers: headers(token, version),
+    });
+    if (check.ok) {
+      const status = (await check.json()).status;
+      if (status === 'AVAILABLE') return value.image;
+      if (status === 'PROCESSING_FAILED') throw new Error('LinkedIn recusou a imagem');
+    } else if (check.status === 403) {
+      await new Promise((r) => setTimeout(r, 4000)); // sem permissão de leitura: espera e segue
+      return value.image;
+    }
+    await new Promise((r) => setTimeout(r, 1500));
+  }
+  throw new Error('Imagem ainda em processamento após 30 s');
+}
+
 /** Cria o post; devolve o URN retornado em `x-restli-id`. */
-export async function createPost({ token, author, version, commentary, documentUrn, title }) {
+export async function createPost({
+  token,
+  author,
+  version,
+  commentary,
+  documentUrn,
+  title,
+  content,
+}) {
   const payload = {
     author,
     commentary,
@@ -294,7 +397,11 @@ export async function createPost({ token, author, version, commentary, documentU
     },
     lifecycleState: 'PUBLISHED',
     isReshareDisabledByAuthor: false,
-    ...(documentUrn ? { content: { media: { title: title.slice(0, 100), id: documentUrn } } } : {}),
+    ...(content
+      ? { content }
+      : documentUrn
+        ? { content: { media: { title: title.slice(0, 100), id: documentUrn } } }
+        : {}),
   };
   const response = await fetch(`${API}/posts`, {
     method: 'POST',
@@ -315,6 +422,8 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       publish: { type: 'boolean', default: false },
       'dry-run': { type: 'boolean', default: false },
       video: { type: 'string' },
+      images: { type: 'string' },
+      profile: { type: 'string' },
       'text-only': { type: 'boolean', default: false },
       'no-hashtags': { type: 'boolean', default: false },
       'fix-published': { type: 'boolean', default: false },
@@ -325,6 +434,13 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     if (!values.post) throw new Error('informe --post <pasta>, por exemplo 10-mapa');
     const { postDir, post, validation, pdf } = await readPost(values.post);
     const commentary = buildCommentary(post, !values['no-hashtags']);
+    if (values.profile === 'acervo-usp') {
+      const acervo = validateAcervoText(post.text, post.hashtags);
+      validation.issues = acervo.issues;
+      validation.links = acervo.links;
+    } else if (values.profile) {
+      throw new Error(`perfil desconhecido: ${values.profile}`);
+    }
 
     if (validation.issues.length > 0) {
       throw new Error(`post reprovado na checagem: ${validation.issues.join('; ')}`);
@@ -336,8 +452,18 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     if (values.video && values['text-only']) {
       throw new Error('--video e --text-only não combinam');
     }
+    let images = null;
+    if (values.images) {
+      if (values.video) throw new Error('--images e --video não combinam');
+      images = await inspectImages(values.images.split(',').map((x) => x.trim()));
+      if (images.issues.length > 0) {
+        throw new Error(`imagens reprovadas na checagem: ${images.issues.join('; ')}`);
+      }
+    }
     let video = null;
-    if (values.video) {
+    if (images) {
+      // post com imagens não usa PDF
+    } else if (values.video) {
       video = await inspectVideo(values.video);
       if (video.issues.length > 0) {
         throw new Error(`vídeo reprovado na checagem: ${video.issues.join('; ')}`);
@@ -354,7 +480,11 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
     console.log(`[linkedin] ${values.post} — ${post.title}`);
     console.log(`  texto: ${commentary.length}/${MAX_COMMENTARY} caracteres`);
     console.log(`  links: ${JSON.stringify(validation.links)}`);
-    if (video) {
+    if (images) {
+      for (const f of images.files) {
+        console.log(`  imagem: ${f.path} (${f.bytes} bytes, ${f.width}x${f.height}, ${f.type})`);
+      }
+    } else if (video) {
       const { probe } = video;
       console.log(
         `  vídeo: ${video.path} (${video.bytes} bytes${
@@ -382,6 +512,25 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       );
       console.log(`\n[linkedin] texto corrigido em ${record.postUrn}`);
     } else if (dryRun) {
+      if (images) {
+        console.log('\n  payload do post (POST /rest/posts), imagens vêm do upload (/rest/images):');
+        console.log(
+          JSON.stringify({
+            author: author ?? 'urn:li:person:<LINKEDIN_AUTHOR_URN>',
+            commentary: `${commentary.slice(0, 80)}... (${commentary.length} caracteres)`,
+            visibility: 'PUBLIC',
+            lifecycleState: 'PUBLISHED',
+            content: {
+              multiImage: {
+                images: images.files.map((_, i) => ({
+                  id: `urn:li:image:<upload ${i + 1}>`,
+                  altText: `Tela ${i + 1} de ${images.files.length}`,
+                })),
+              },
+            },
+          }),
+        );
+      }
       if (video) {
         const owner = author ?? 'urn:li:person:<LINKEDIN_AUTHOR_URN>';
         console.log('\n  payload initializeUpload (POST /rest/videos?action=initializeUpload):');
@@ -413,7 +562,22 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       }
       let documentUrn = null;
       let videoUrn = null;
-      if (video) {
+      let content;
+      const imageUrns = [];
+      if (images) {
+        for (const [i, file] of images.files.entries()) {
+          console.log(`[linkedin] enviando imagem ${i + 1}/${images.files.length}...`);
+          imageUrns.push(await uploadImage({ token, owner: author, version, file }));
+        }
+        content = {
+          multiImage: {
+            images: imageUrns.map((id, i) => ({
+              id,
+              altText: (post.meta['alt'] ?? `Tela ${i + 1} de ${imageUrns.length}`).slice(0, 4086),
+            })),
+          },
+        };
+      } else if (video) {
         console.log('[linkedin] enviando vídeo...');
         const uploaded = await uploadVideo({
           token,
@@ -442,6 +606,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
         commentary,
         documentUrn: videoUrn ?? documentUrn, // content.media.id serve para documento e vídeo
         title: post.title || values.post,
+        content,
       });
       const record = {
         folder: values.post,
@@ -449,6 +614,7 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
         postUrn: created.postUrn,
         documentUrn,
         ...(videoUrn ? { videoUrn } : {}),
+        ...(imageUrns.length ? { imageUrns } : {}),
         author,
         version,
         publishedAt: new Date().toISOString(),
