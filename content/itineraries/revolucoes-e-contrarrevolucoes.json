@@ -25,7 +25,10 @@
         "anchor": "introducao"
       },
       "justification": "Estabelece as categorias analíticas antes de percorrer os casos históricos de 1789 a 1959.",
-      "sourceIds": ["src-avalon-1789", "src-sep-burke"]
+      "sourceIds": [
+        "src-avalon-1789",
+        "src-sep-burke"
+      ]
     },
     {
       "id": "revolucao-francesa",
@@ -37,7 +40,10 @@
         "slug": "french-revolution"
       },
       "justification": "Começamos com a Revolução Francesa como ponto de partida para entender as dinâmicas de revoluções e suas consequências.",
-      "sourceIds": ["src-avalon-1789", "src-conseil-1789"]
+      "sourceIds": [
+        "src-avalon-1789",
+        "src-conseil-1789"
+      ]
     },
     {
       "id": "revolucao-russa",
@@ -49,7 +55,10 @@
         "slug": "russian-revolution"
       },
       "justification": "A Revolução Russa, como uma revolução socialista, é analisada em contraste com a Revolução Francesa, explorando suas diferenças e impactos.",
-      "sourceIds": ["src-lenin-april-1917", "src-lenin-state-rev"]
+      "sourceIds": [
+        "src-lenin-april-1917",
+        "src-lenin-state-rev"
+      ]
     },
     {
       "id": "china-1949",
@@ -61,7 +70,9 @@
         "slug": "revolucao-comunista-chinesa"
       },
       "justification": "A Revolução Chinesa é analisada como um caso de sucesso do comunismo em um contexto diferente da União Soviética.",
-      "sourceIds": ["src-mao-1949"]
+      "sourceIds": [
+        "src-mao-1949"
+      ]
     },
     {
       "id": "cuba-1959",
@@ -69,11 +80,13 @@
       "reason": "A Revolução Cubana de 1959, liderada por Fidel Castro, representou uma vitória do comunismo na América Latina e um desafio aos Estados Unidos.",
       "question": "Como a Revolução Cubana se encaixa no contexto da Guerra Fria e quais foram suas consequências para a região?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "revolucao-cubana"
       },
       "justification": "A Revolução Cubana é analisada como um caso de revolução comunista em um contexto geopolítico específico.",
-      "sourceIds": ["src-castro-1953"]
+      "sourceIds": [
+        "src-castro-1953"
+      ]
     },
     {
       "id": "contra-revol",
@@ -84,7 +97,10 @@
         "type": "grafo"
       },
       "justification": "Este ponto sintetiza as respostas conservadoras às revoluções, mostrando a complexidade das reações à mudança social.",
-      "sourceIds": ["src-sep-burke", "src-lenin-state-rev"]
+      "sourceIds": [
+        "src-sep-burke",
+        "src-lenin-state-rev"
+      ]
     }
   ],
   "branches": [
