@@ -23,6 +23,67 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.21.0',
+    date: '27/11/2026',
+    isoDate: '2026-11-27',
+    title: '46 leituras listadas, 54 paradas de leitura nos itinerários e CDN próprio',
+    summary:
+      'Expansão do catálogo de 22 para 46 leituras listadas (552 capítulos, todas com fontes acima de 1.000 palavras narrativas nas Ondas 26–28), superando os 37 itinerários; promoção de 34 paradas nos itinerários de verbete para leitura completa (20 para 54); migração para o domínio próprio cdn.bellussi.dev com cache de borda na Cloudflare; trava bilíngue PT/EN no enriquecimento local; e melhoria de rótulos SVG no grafo em navegadores móveis.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.21.0',
+    sections: [
+      {
+        title: 'Catálogo de leituras (22 → 46 listadas)',
+        items: [
+          {
+            scope: 'Onda 26',
+            text: 'Promoção de 9 leituras com fontes: Revolução Francesa, Direitos humanos, Nacionalismo, Colonialismo e imperialismo, Populismos, Primeira República, Getúlio Vargas, Meio ambiente e justiça climática e Tecnologia e poder.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Onda 27',
+            text: 'Aprofundamento para 1.210–1.296 palavras narrativas e promoção de 8 leituras: Revolução Russa, Revolução Cubana, Guerra do Paraguai, Independência do Brasil, Revolução Industrial, Primeira Guerra Mundial, União Soviética e União Europeia.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Onda 28',
+            text: 'Aprofundamento para 1.191–1.277 palavras narrativas e promoção de 7 leituras: Império do Brasil, Redemocratização do Brasil, Democracia cristã, Sindicalismo, Neoliberalismo, Globalização e Federalismo.',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Itinerários e enriquecimento do acervo',
+        items: [
+          {
+            scope: 'Itinerários',
+            text: 'Promoção de 34 paradas distribuídas nos 37 itinerários guiados de verbete para leitura completa (de 20 para 54 paradas de leitura), preservando integridade de traduções EN (294/294).',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Enriquecimento',
+            text: 'Expansão do corpus local para 200 fontes (2,03 milhões de palavras), trava bilíngue PT/EN com aliases no grounding literal e incorporação de 5 afirmações constitucionais brasileiras e 1 relação verificadas por dupla conferência.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Infraestrutura, cache e interface',
+        items: [
+          {
+            scope: 'CDN',
+            text: 'Migração zero-downtime da entrega de conteúdo R2 para cdn.bellussi.dev com cache de borda de 1 ano para artefatos imutáveis e bypass para pointer.json, além de espelhamento completo das 1.083 mídias reproduzíveis.',
+          },
+          {
+            scope: 'Grafo',
+            text: 'Uso de etiqueta SVG rect nos rótulos do grafo e detecção dedicada para manter contraste legível no Samsung Internet Browser.',
+            route: '/grafos',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.20.1',
     date: '26/11/2026',
     isoDate: '2026-11-26',
