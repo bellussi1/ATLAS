@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "readings",
+  "slug": "democracia",
+  "readingId": "ideology-page-democracia",
+  "sourceLocale": "pt-BR",
+  "sourceUpdatedAt": "2026-11-26",
+  "sourceDigest": "bd166f17a6aba9c8e848fd0c543fa97e65cbb69d157a3403a206e6743fd155c8",
+  "preparedBy": "Antigravity (IA)",
+  "preparedAt": "2026-11-27",
+  "text": {
+    "title": "Democracy",
+    "kicker": "Political concept and regime",
+    "summary": "From ancient direct democracy to modern representative democracy: universal suffrage, rule of law, parliamentarism and presidentialism, Brazil's 1988 redemocratization, and debates on democratic quality and erosion.",
+    "classificationNote": "Enriched draft from Wave 22 ([AI check]). Standalone reading on democracy, its institutions, variations, and contemporary debates, with no human review recorded.",
+    "identitySignature": "Enriched reading · Wave 22 [AI check]",
+    "chapters": [
+      {
+        "id": "introducao",
+        "title": "What is it?",
+        "kicker": "What is it?",
+        "narrative": [
+          "Democracy — literally 'rule of the people' (demos + kratos) — designates political regimes in which the legitimacy of collective decisions derives from the participation and consent of citizens under conditions of formal political equality.",
+          "In contemporary political science, modern democracy is not reduced to holding periodic elections: it requires an articulated set of institutional guarantees and fundamental rights, including free and fair electoral competition, universal suffrage, freedom of the press and association, rule of law, separation of powers, and protection of minorities against shifting majorities.",
+          "Because it brings together normative debates on equality and participation, varied institutional arrangements (such as parliamentarism and presidentialism), and historical trajectories marked by advances and setbacks — as in Brazil under the 1988 Constitution — democracy constitutes a central axis for understanding modern politics.",
+          "Studying it from a comparative and historical perspective avoids two recurring mistakes: on the one hand, reducing democracy to the mere act of voting without verifying press freedom, opposition rights, and the rule of law; on the other, ignoring that deepening democracy also depends on reducing social inequalities and ensuring effective access to the public sphere."
+        ],
+        "question": "What defines a democratic regime beyond holding elections?",
+        "bridge": "Having defined the concept, the next chapter compares the ancient origin and modern reinvention of democracy.",
+        "blocks": []
+      },
+      {
+        "id": "origens",
+        "title": "Origins and formation",
+        "kicker": "Origins and formation",
+        "narrative": [
+          "The first documented historical experience of democracy consolidated in Athens in the 5th and 4th centuries BCE, based on direct democracy: citizens gathered in person in the assembly (Ecclesia) to deliberate on laws and frequently held public office by lot. However, Athenian citizenship was restricted to free men born of Athenian fathers and mothers, excluding women, resident foreigners (metics), and enslaved people.",
+          "For nearly two millennia, the term 'democracy' was viewed with suspicion by philosophers and rulers as synonymous with instability or mob rule, and associated only with small city-states. Its modern reinvention in the 18th and 19th centuries transformed it into representative democracy applied to large territorial states, combining periodic elections with the institutions of liberal constitutionalism and republicanism.",
+          "Throughout the 19th and 20th centuries, labor, abolitionist, suffragist, and anticolonial movements gradually expanded the right to vote — previously restricted by income, sex, and race — until universal suffrage was consolidated as an international standard after 1945.",
+          "Each expansion of the electorate resulted from concrete social conflicts and transformed the nature of parliaments, giving rise to mass political parties and public policies of social protection."
+        ],
+        "question": "How did democracy move from the ancient direct assembly to the modern mass representative system?",
+        "bridge": "Having understood its historical genesis, the next chapter examines the principles and institutional rules of democracy.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "origem-direta-representativa",
+                "title": "From direct democracy to electoral representation",
+                "kicker": "Historical transformation",
+                "summary": "The shift from face-to-face participation in small poleis to elected mandates in large states required political parties, a free press, and electoral rules.",
+                "paragraphs": [
+                  "While the ancients associated elections with an aristocratic mechanism and sortition with democracy, moderns turned competitive elections into the central instrument of representation."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "principios",
+        "title": "Principles and institutions",
+        "kicker": "Principles and institutions",
+        "narrative": [
+          "The architecture of constitutional democracy rests on two complementary pillars: the majoritarian principle (governments formed by the will expressed at the ballot box, with peaceful alternation in power) and the constitutional principle (limitation of governmental power by a written constitution, independent courts, and inviolable fundamental rights).",
+          "For electoral competition to be effective, the system requires transparent vote counting, party pluralism, freedom to criticize public authority, and respect for transition rules even by those who lose the election.",
+          "In the design of powers, democracies are organized primarily as parliamentary regimes (in which the head of government depends on the confidence of a parliamentary majority) or presidential regimes (in which the Executive and Legislature are elected separately for fixed terms), alongside semi-presidential formats."
+        ],
+        "question": "How does democracy balance majority rule, fundamental rights, and the design of powers?",
+        "bridge": "Having examined the institutional principles, the following chapter organizes the central concepts.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "principio-estado-de-direito",
+                "title": "Constitutional democracy and minority rights",
+                "kicker": "Limits on power",
+                "summary": "An elected majority cannot suppress basic civil rights or abolish the conditions for political alternation by the opposition.",
+                "paragraphs": [
+                  "When rulers use temporary majorities to capture courts, intimidate the press, and alter electoral rules in their own favor, a process of democratic erosion takes shape."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conceitos",
+        "title": "Concepts and key terms",
+        "kicker": "Concepts and key terms",
+        "narrative": [
+          "Central categories include direct democracy, representative democracy, liberal democracy, polyarchy (Robert Dahl's concept designating regimes with high public contestation and broad inclusion), universal suffrage, rule of law, parliamentarism, referendum, and plebiscite.",
+          "It is also essential to distinguish electoral democracy (the presence of regular competitive elections) from substantive or social democracy, which assesses the reduction of material inequalities and citizens' real capacity to exercise their rights."
+        ],
+        "question": "Which categories help evaluate the institutions and quality of a democracy?",
+        "bridge": "With the vocabulary defined, the next chapter situates the major waves of democratization.",
+        "gap": "Dedicated entries for Polyarchy and Universal suffrage await creation in the graph.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "wiki-topic-democracia-liberal": "Model that combines free elections and broad suffrage with individual liberties, an autonomous press, and constitutional checks."
+            }
+          }
+        ]
+      },
+      {
+        "id": "epocas",
+        "title": "Historical milestones and waves",
+        "kicker": "Historical milestones and waves",
+        "narrative": [
+          "Political science commonly describes modern expansion in three major 'waves of democratization' (Samuel Huntington), interspersed with authoritarian reverse waves: the long first wave (1828–1926), followed by the rise of fascism and European dictatorships; the post-World War II second wave (1945–1962), followed by coups in Latin America, Africa, and Asia; and the third wave (beginning in Portugal in 1974), which reached Latin America in the 1980s and Eastern Europe after 1989.",
+          "In Brazil, the contemporary institutional milestone is the Federal Constitution of 1988, which ended the military dictatorship, restored direct elections at all levels, extended optional voting to illiterate citizens and 16–17-year-olds, and enshrined civil, political, and social rights."
+        ],
+        "question": "Which historical waves marked the expansion and setbacks of democracy worldwide and in Brazil?",
+        "bridge": "Having situated the historical milestones, the following chapter highlights theorists and traditions that examined democracy.",
+        "gap": "Provisional chronology supported by the entities available in the graph.",
+        "blocks": [
+          {
+            "index": 1,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "marco-democracia-1",
+                "title": "From constitutional revolutions to the 1988 Constitution",
+                "kicker": "Expansion of suffrage",
+                "summary": "A trajectory marked by the gradual achievement of universal suffrage, the emergence of mass parties, and 20th-century post-authoritarian transitions.",
+                "paragraphs": [
+                  "In Brazil, the 1988 Constitution consolidated truly universal suffrage for the first time by including illiterate citizens."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pensadores",
+        "title": "Theorists and traditions",
+        "kicker": "Theorists and traditions",
+        "narrative": [
+          "Among the authors who shaped democratic thought are Alexis de Tocqueville (who analyzed the tensions between equality of conditions and the risk of tyranny of the majority in Democracy in America), John Stuart Mill (an advocate of proportional representation and women's suffrage), and Hans Kelsen.",
+          "In the 20th century, Joseph Schumpeter proposed a minimalist definition focused on electoral competition among elites; Robert Dahl elaborated the procedural criterion of polyarchy; Norberto Bobbio defended the formal rules of the democratic game; and Carole Pateman and Jürgen Habermas highlighted the participatory and deliberative dimensions."
+        ],
+        "question": "Which thinkers formulated the competing theories of democracy?",
+        "bridge": "From theorists to institutional forms, the next chapter compares democratic currents.",
+        "gap": "Dedicated entries for Robert Dahl, Norberto Bobbio, and Alexis de Tocqueville are pending ingestion.",
+        "blocks": []
+      },
+      {
+        "id": "vertentes",
+        "title": "Currents and models",
+        "kicker": "Currents and models",
+        "narrative": [
+          "Different traditions combine the democratic method with distinct priorities: liberal democracy emphasizes individual civil rights, property, and limits on the state; social democracy links voting and parliament to building the welfare state and reducing economic inequalities; Christian democracy combines political pluralism, the social market economy, and principles of solidarity.",
+          "There are also proposals for participatory and deliberative democracy — such as participatory budgeting, public policy management councils, and national conferences — that seek to complement electoral representation."
+        ],
+        "question": "Which models of democracy contest the meaning and scope of political participation?",
+        "bridge": "From currents to concrete experiences, the next chapter examines Brazil and contemporary challenges.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "vertente-democracia-liberal",
+                "title": "Liberal and constitutional democracy",
+                "kicker": "Rights and checks",
+                "summary": "Prioritizes civil liberties, party pluralism, judicial independence, and constitutional limits on the state.",
+                "paragraphs": [
+                  "Forms the predominant institutional matrix in Western representative democracies after 1945."
+                ]
+              },
+              {
+                "id": "vertente-social-democracia",
+                "title": "Social and participatory democracy",
+                "kicker": "Material citizenship",
+                "summary": "Holds that formal political equality is insufficient without universal social rights and ongoing mechanisms of citizen participation.",
+                "paragraphs": [
+                  "Inspired public health and social security systems as well as municipal experiences of direct participation."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "experiencias",
+        "title": "Brazilian experience and current challenges",
+        "kicker": "Brazilian experience and current challenges",
+        "narrative": [
+          "In Brazil, electoral democracy followed an intermittent trajectory in the 20th century: restricted by open voting and illiteracy exclusions during the First Republic, interrupted by the Estado Novo (1937–1945) and the 1964 Coup, and rebuilt under the 1988 Constitution, inaugurating the longest democratic cycle in the country's history.",
+          "In the 21st century, both in Brazil and in other consolidated democracies, debate has focused on gradual 'democratic erosion' — when elected governments weaken oversight institutions, discredit the electoral system, and polarize the public sphere without necessarily resorting to classic military coups."
+        ],
+        "question": "How did Brazilian democracy consolidate after 1988, and what challenges does it face today?",
+        "bridge": "Having examined these experiences, the next chapter addresses the central debate in democratic theory.",
+        "gap": "Awaits direct linkage to the popular participation provisions of the 1988 Constitution.",
+        "blocks": []
+      },
+      {
+        "id": "debates",
+        "title": "Debates and controversies",
+        "kicker": "Debates and controversies",
+        "narrative": [
+          "One of the most enduring debates in political science pits minimalist or procedural conceptions — which define democracy by the competitive method of choosing rulers and the guarantee of basic political freedoms — against substantive or participatory conceptions, which consider democracy incomplete as long as extreme social inequalities and low participation outside elections persist.",
+          "Another contemporary debate involves the relationship between coalition presidentialism, party fragmentation, and governability, as well as the impact of digital platforms and disinformation on the public sphere."
+        ],
+        "question": "Should democracy be defined solely by the electoral method or also by social outcomes?",
+        "bridge": "From theoretical debates, the following chapter maps connections in the collection.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "debate",
+            "topics": [
+              {
+                "id": "debate-democracia-minimalista-substantiva",
+                "title": "Procedural definition versus substantive democracy",
+                "scope": "Normative and analytical debate in contemporary democratic theory.",
+                "defence": {
+                  "id": "debate-dem-defesa",
+                  "title": "Analytical value of the procedural criterion",
+                  "kicker": "Dahl and Bobbio",
+                  "summary": "Clear procedural criteria allow countries to be compared objectively, distinguish democracies from dictatorships, and protect stable rules against arbitrariness.",
+                  "paragraphs": [
+                    "Clear procedural criteria allow countries to be compared objectively, distinguish democracies from dictatorships, and protect stable rules against arbitrariness."
+                  ]
+                },
+                "criticism": {
+                  "id": "debate-dem-critica",
+                  "title": "Insufficiency of merely formal equality",
+                  "kicker": "Participatory and social critique",
+                  "summary": "Extreme income concentration, media capture, and unequal campaign financing distort political representation and hollow out popular sovereignty.",
+                  "paragraphs": [
+                    "Extreme income concentration, media capture, and unequal campaign financing distort political representation and hollow out popular sovereignty."
+                  ]
+                },
+                "response": {
+                  "id": "debate-dem-resposta",
+                  "title": "Minimal procedure as a condition for social contestation",
+                  "kicker": "Contemporary synthesis",
+                  "summary": "Procedural guarantees are a necessary — though not sufficient — condition for social movements and citizens to contest the expansion of rights.",
+                  "paragraphs": [
+                    "Procedural guarantees are a necessary — though not sufficient — condition for social movements and citizens to contest the expansion of rights."
+                  ]
+                },
+                "limits": {
+                  "id": "debate-dem-limites",
+                  "title": "Absence of comparative electoral index series in the collection",
+                  "kicker": "Editorial limitation",
+                  "summary": "This draft does not yet integrate comparative indicators of electoral participation or institutional quality.",
+                  "paragraphs": [
+                    "This draft does not yet integrate comparative indicators of electoral participation or institutional quality."
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conexoes",
+        "title": "Connections in the collection",
+        "kicker": "Connections in the collection",
+        "narrative": [
+          "This reading connects State, Liberalism, Social Democracy, Republicanism, First Republic, and Brazilian Military Dictatorship, as well as the itineraries State, democracy, and representation and Constitutions and republic in Brazil.",
+          "It allows readers to trace how disputes over suffrage, civil rights, and limits on executive power cut across different periods and political traditions in the collection."
+        ],
+        "question": "How does democracy relate to other traditions and itineraries in the collection?",
+        "bridge": "With the connections mapped, reading recommendations follow.",
+        "gap": "Local network supported by the entities published in the canonical graph.",
+        "blocks": []
+      },
+      {
+        "id": "leituras",
+        "title": "Further reading",
+        "kicker": "Further reading",
+        "narrative": [
+          "The reading path below brings together foundational works of classical and contemporary democratic theory to understand representative institutions, citizen participation, and risks of authoritarian regression."
+        ],
+        "question": "Which books introduce the theory and practice of modern democracy?",
+        "bridge": "With the recommended readings in place, the final chapter lists the recorded sources.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "reading-path",
+            "works": [
+              {
+                "title": "On Democracy",
+                "author": "Robert A. Dahl",
+                "edition": "Brasília, Editora UnB",
+                "theme": "Institutions of polyarchy",
+                "why": "Clearly presents the procedural criteria and historical conditions that sustain democratic regimes."
+              },
+              {
+                "title": "The Future of Democracy",
+                "author": "Norberto Bobbio",
+                "edition": "São Paulo, Paz e Terra",
+                "theme": "Rules of the game and broken promises",
+                "why": "Examines the contrast between democratic ideals and the actual practice of contemporary states."
+              },
+              {
+                "title": "How Democracies Die",
+                "author": "Steven Levitsky and Daniel Ziblatt",
+                "edition": "Rio de Janeiro, Zahar",
+                "theme": "Institutional erosion",
+                "why": "Analyzes how elected leaders can erode unwritten norms and democratic institutions from within."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fontes",
+        "title": "Sources and methodology",
+        "kicker": "Sources and methodology",
+        "narrative": [
+          "Initial draft from Wave 4B for the standalone reading on Democracy, supported by entities already published in the canonical graph on political representation, written constitution, and citizenship. No human review recorded."
+        ],
+        "question": "Which sources support this draft?",
+        "blocks": []
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Antigravity (IA)",
+    "reviewedAt": "2026-11-27",
+    "reference": "ATLAS-TR-2026-11-27-EN-LOTE1",
+    "note": "Tradução assistida por IA [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}
