@@ -33,9 +33,11 @@ export default {
       return failure(404);
 
     const cacheable = !pointer && request.method === 'GET';
-    const cacheKey = cacheable ? new Request(url.origin + path, { method: 'GET' }) : null;
-    if (cacheKey) {
-      const cached = await caches.default.match(cacheKey);
+    const edgeCache = typeof caches !== 'undefined' ? caches.default : null;
+    const cacheKey =
+      cacheable && edgeCache ? new Request(url.origin + path, { method: 'GET' }) : null;
+    if (cacheKey && edgeCache) {
+      const cached = await edgeCache.match(cacheKey);
       if (cached) return cached;
     }
 
@@ -70,8 +72,8 @@ export default {
     } else {
       response = new Response(request.method === 'HEAD' ? null : object.body, { headers });
     }
-    if (cacheKey) {
-      ctx.waitUntil(caches.default.put(cacheKey, response.clone()));
+    if (cacheKey && edgeCache) {
+      ctx?.waitUntil?.(edgeCache.put(cacheKey, response.clone()));
     }
     return response;
   },
