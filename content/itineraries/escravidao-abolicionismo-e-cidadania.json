@@ -25,7 +25,10 @@
       },
       "justification": "Define o conceito histórico e jurídico da escravidão a partir da legislação e da historiografia do trabalho compulsório.",
       "contextEntityId": "wiki-topic-escravatura",
-      "sourceIds": ["src-lei-581-1850", "src-lei-601-1850"]
+      "sourceIds": [
+        "src-lei-581-1850",
+        "src-lei-601-1850"
+      ]
     },
     {
       "id": "imperio-e-escravismo",
@@ -33,12 +36,15 @@
       "reason": "Mesmo após a Independência e a Constituição de 1824, o Estado imperial preservou o tráfico até 1850 e a escravidão até 1888.",
       "question": "Como a monarquia constitucional conviveu com a manutenção do trabalho escravizado?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "imperio-do-brasil"
       },
       "justification": "Situa a contradição institucional entre liberalismo censitário e escravismo.",
       "contextEntityId": "wiki-topic-imperio-do-brasil",
-      "sourceIds": ["src-const-1824", "src-lib-escravidao-ufrgs"]
+      "sourceIds": [
+        "src-const-1824",
+        "src-lib-escravidao-ufrgs"
+      ]
     },
     {
       "id": "resistencia-quilombismo",
@@ -51,7 +57,9 @@
       },
       "justification": "Destaca o protagonismo negro na resistência e na formulação política quilombista.",
       "contextEntityId": "wiki-topic-quilombismo",
-      "sourceIds": ["src-scielo-quilombismo"]
+      "sourceIds": [
+        "src-scielo-quilombismo"
+      ]
     },
     {
       "id": "crise-segundo-reinado",
@@ -82,7 +90,11 @@
       },
       "justification": "Conecta o fim formal da escravidão aos limites dos direitos civis e políticos no pós-abolição.",
       "contextEntityId": "wiki-topic-primeira-republica-brasileira",
-      "sourceIds": ["src-lei-601-1850", "src-scielo-pos-abolicao", "src-const-1891-esc"]
+      "sourceIds": [
+        "src-lei-601-1850",
+        "src-scielo-pos-abolicao",
+        "src-const-1891-esc"
+      ]
     },
     {
       "id": "rede-abolicao-republica",
@@ -93,7 +105,11 @@
         "type": "grafo"
       },
       "justification": "Abre a exploração visual das conexões históricas entre instituições e atores.",
-      "sourceIds": ["src-lei-3353-1888", "src-scielo-pos-abolicao", "src-const-1891-esc"]
+      "sourceIds": [
+        "src-lei-3353-1888",
+        "src-scielo-pos-abolicao",
+        "src-const-1891-esc"
+      ]
     }
   ],
   "branches": [

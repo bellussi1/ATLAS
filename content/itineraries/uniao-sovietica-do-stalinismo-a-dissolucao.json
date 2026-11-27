@@ -21,57 +21,92 @@
       "title": "Tratado da União de 1922 e partido-Estado soviético",
       "reason": "Examina como a vitória bolchevique na Guerra Civil Russa culminou no Tratado de dezembro de 1922, instituindo uma federação formal de repúblicas sob centralização real do Partido Comunista da União Soviética.",
       "question": "Como a arquitetura federativa de 1922 combinou autonomia formal das nacionalidades e direção centralizada do PCUS?",
-      "destination": { "type": "verbete", "slug": "uniao-sovietica" },
+      "destination": {
+        "type": "leitura",
+        "slug": "uniao-sovietica"
+      },
       "justification": "Estabelece a base institucional do Estado soviético antes dos planos quinquenais.",
       "contextEntityId": "wiki-topic-uniao-sovietica",
-      "sourceIds": ["src-encyclopedia-1917", "src-mia-lenin-staterev", "src-travessa-lewin"]
+      "sourceIds": [
+        "src-encyclopedia-1917",
+        "src-mia-lenin-staterev",
+        "src-travessa-lewin"
+      ]
     },
     {
       "id": "consolidacao-stalinismo",
       "title": "Planos quinquenais, coletivização e stalinismo",
       "reason": "Analisa a guinada de fins da década de 1920 sob Josef Stalin: industrialização pesada acelerada, coletivização agrária forçada, aparato policial político e o sistema do Gulag até 1953.",
       "question": "Por que a industrialização stalinista concentrou poder autocrático e desencadeou repressão em massa nos anos 1930?",
-      "destination": { "type": "verbete", "slug": "stalinismo" },
+      "destination": {
+        "type": "verbete",
+        "slug": "stalinismo"
+      },
       "justification": "Define o núcleo burocrático e coercitivo do período stalinista.",
       "contextEntityId": "wiki-topic-stalinismo",
-      "sourceIds": ["src-travessa-lewin", "src-travessa-trotsky"]
+      "sourceIds": [
+        "src-travessa-lewin",
+        "src-travessa-trotsky"
+      ]
     },
     {
       "id": "desestalinizacao-1956",
       "title": "XX Congresso de 1956 e limites da desestalinização",
       "reason": "Acompanha a denúncia do culto à personalidade por Nikita Khrushchov em 1956, a reabilitação parcial de vítimas e o fechamento em massa de campos sem abolir o monopólio político do PCUS.",
       "question": "Em que medida a desestalinização reformou a coerção policial preservando a estrutura de partido único?",
-      "destination": { "type": "verbete", "slug": "desestalinizacao" },
+      "destination": {
+        "type": "verbete",
+        "slug": "desestalinizacao"
+      },
       "justification": "Marca a transição política que redefiniu a União Soviética no pós-1953.",
       "contextEntityId": "wiki-topic-desestalinizacao",
-      "sourceIds": ["src-treccani-guerra-fredda", "src-travessa-lewin"]
+      "sourceIds": [
+        "src-treccani-guerra-fredda",
+        "src-travessa-lewin"
+      ]
     },
     {
       "id": "muro-berlim-e-bloco",
       "title": "Cortina de Ferro, Pacto de Varsóvia e Muro de Berlim",
       "reason": "Examina o controle estratégico soviético sobre o Leste Europeu — do Bloqueio de Berlim de 1948 ao Pacto de Varsóvia em 1955 e à construção do Muro de Berlim em 1961 — como pilar e limite do bloco.",
       "question": "Como a contenção militar na Europa Oriental estabilizou a esfera soviética e acumulou tensões sociais até 1989?",
-      "destination": { "type": "verbete", "slug": "muro-de-berlim" },
+      "destination": {
+        "type": "verbete",
+        "slug": "muro-de-berlim"
+      },
       "justification": "Situa o emblema físico e geopolítico da divisão europeia sustentada por Moscou.",
       "contextEntityId": "wiki-topic-muro-de-berlim",
-      "sourceIds": ["src-avalon-warsaw", "src-avalon-nato", "src-treccani-guerra-fredda"]
+      "sourceIds": [
+        "src-avalon-warsaw",
+        "src-avalon-nato",
+        "src-treccani-guerra-fredda"
+      ]
     },
     {
       "id": "perestroika-e-dissolucao-1991",
       "title": "Perestroika, Glasnost e dissolução de dezembro de 1991",
       "reason": "Avalia as reformas de Mikhail Gorbatchov entre 1985 e 1991 diante da estagnação econômica e da ascensão nacionalista nas repúblicas, culminando no fim da URSS em 1991.",
       "question": "Por que as tentativas de reformar o socialismo soviético aceleraram a desintegração da União entre 1989 e 1991?",
-      "destination": { "type": "verbete", "slug": "dissolucao-da-uniao-sovietica" },
+      "destination": {
+        "type": "verbete",
+        "slug": "dissolucao-da-uniao-sovietica"
+      },
       "justification": "Fecha o arco histórico explicando o encerramento formal do Estado soviético.",
       "contextEntityId": "wiki-topic-dissolucao-da-uniao-sovietica",
-      "sourceIds": ["src-travessa-lewin", "src-treccani-guerra-fredda"]
+      "sourceIds": [
+        "src-travessa-lewin",
+        "src-treccani-guerra-fredda"
+      ]
     },
     {
       "id": "rede-urss-no-grafo",
       "title": "Rede da União Soviética no grafo relacional",
       "reason": "Articula no grafo os vínculos entre URSS, PCUS, stalinismo, desestalinização, Pacto de Varsóvia, Muro de Berlim, ruptura sino-soviética, Crise dos Mísseis e dissolução de 1991.",
       "question": "Quais atores políticos, tratados e crises ligam a história interna da URSS à geopolítica da Guerra Fria?",
-      "destination": { "type": "grafo", "nodeId": "wiki-topic-uniao-sovietica" },
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-uniao-sovietica"
+      },
       "justification": "Permite explorar visualmente as conexões consolidadas em torno da URSS no grafo.",
       "contextEntityId": "wiki-topic-uniao-sovietica",
       "sourceIds": [
@@ -89,7 +124,10 @@
       "title": "O Pacto de Varsóvia e as intervenções no Leste Europeu",
       "reason": "Examina a aliança militar criada em 1955 como contraponto à OTAN e seu papel nas intervenções da Hungria (1956) e da Tchecoslováquia (1968).",
       "question": "Como o Pacto de Varsóvia operou tanto como aliança defensiva externa quanto como instrumento de tutela política?",
-      "destination": { "type": "verbete", "slug": "pacto-de-varsovia" },
+      "destination": {
+        "type": "verbete",
+        "slug": "pacto-de-varsovia"
+      },
       "justification": "Detalha o braço militar que sustentou os regimes aliados de Moscou até 1991.",
       "convergesAt": "muro-berlim-e-bloco"
     },
@@ -99,7 +137,10 @@
       "title": "A ruptura sino-soviética e a disputa no campo comunista",
       "reason": "Acompanha a cisão ideológica e estratégica entre Moscou e Pequim entre 1956 e os anos 1960 em torno do legado stalinista e da coexistência pacífica.",
       "question": "Por que o rompimento com a China redefiniu o equilíbrio asiático e dividiu partidos comunistas globais?",
-      "destination": { "type": "verbete", "slug": "ruptura-sino-sovietica" },
+      "destination": {
+        "type": "verbete",
+        "slug": "ruptura-sino-sovietica"
+      },
       "justification": "Evidencia o fim da unidade política do bloco comunista já na década de 1960.",
       "convergesAt": "perestroika-e-dissolucao-1991"
     },
@@ -109,22 +150,34 @@
       "title": "Projeção extracontinental: Crise dos Mísseis de 1962",
       "reason": "Analisa a decisão soviética de instalar armamentos nucleares em Cuba e o recuo negociado entre Khrushchov e Kennedy em outubro de 1962.",
       "question": "O que revelou a Crise dos Mísseis sobre a paridade estratégica e os riscos nucleares da era Khrushchov?",
-      "destination": { "type": "verbete", "slug": "crise-dos-misseis-de-cuba" },
+      "destination": {
+        "type": "verbete",
+        "slug": "crise-dos-misseis-de-cuba"
+      },
       "justification": "Liga a política externa de Moscou à crise nuclear mais aguda da Guerra Fria.",
       "exit": "Saída para o verbete sobre a Crise dos Mísseis de Cuba em 1962."
     }
   ],
   "connections": [
     {
-      "destination": { "type": "leitura", "slug": "revolucao" },
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao"
+      },
       "reason": "Relaciona a ruptura de 1917 e a construção do Estado soviético ao conceito moderno de revolução e à burocratização pós-revolucionária."
     },
     {
-      "destination": { "type": "leitura", "slug": "marxismo" },
+      "destination": {
+        "type": "leitura",
+        "slug": "marxismo"
+      },
       "reason": "Contextualiza as polêmicas entre leninismo, oposição trotskista e social-democracia sobre o Estado soviético."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Permite consultar cronologicamente tratados, crises de Berlim, descolonização e rupturas do século XX."
     }
   ],

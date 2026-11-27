@@ -83,10 +83,12 @@
       // Apply saved or system colour scheme before first paint to prevent flash and browser force-dark.
       try {
         var stored = localStorage.getItem('atlas.theme');
+        var isSamsung = /SamsungBrowser/i.test(navigator.userAgent || '');
         var theme =
           stored === 'light' || stored === 'dark'
             ? stored
-            : window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+            : isSamsung ||
+                (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches)
               ? 'dark'
               : 'light';
         document.documentElement.dataset.theme = theme;

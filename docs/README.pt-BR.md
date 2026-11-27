@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-demo-mobile.webp" alt="Demonstração animada do ATLAS: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-demo-mobile.webp" alt="Demonstração animada do ATLAS: Início, Mapa-múndi, Grafo do acervo e Leitura" width="50%" /></a>
   <br />
   <sub>Navegação em produção: Início → Mapa-múndi → Grafo → Leitura.</sub>
 </p>
@@ -60,7 +60,7 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 | **Interface bilíngue (PT-BR / EN)** | Seletor de idioma no cabeçalho preservando a rota; conteúdo editorial em português.                                          |
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.9.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.9.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="50%" /></a>
   <br />
   <sub>Navegação em produção: Início → Mapa-múndi → Grafo → Leitura.</sub>
 </p>
@@ -137,15 +137,28 @@ Abra `http://localhost:4200`. Para apenas inspecionar o ambiente sem alterar arq
 ## Como funciona
 
 ```mermaid
-flowchart LR
-  W[Wikipedia · Wikidata · Commons] -->|ingestão reproduzível| S[Snapshots versionados]
-  E[Curadoria editorial<br/>JSON + fontes] --> V
-  S --> V{Zod: IDs, slugs,<br/>referências, licenças}
-  V -->|content:build| G[Manifesto, busca,<br/>adjacência e layouts]
-  G -->|content:publish| R[(Cloudflare R2<br/>objetos por hash)]
-  R -->|content:fetch no build| C[Cache local]
-  C --> A[Angular 21<br/>Signals · standalone]
-  A -->|prerender| H[Site estático]
+flowchart TB
+  subgraph fontes["1 · Fontes e Curadoria"]
+    direction LR
+    W["Wikipedia · Wikidata · Commons"] -->|"ingestão reproduzível"| S["Snapshots versionados"]
+    E["Curadoria editorial<br/>JSON + fontes"]
+  end
+
+  subgraph pipeline["2 · Validação e Compilação"]
+    direction LR
+    V{"Validação Zod<br/>IDs, slugs, refs, licenças"} -->|"content:build"| G["Artefatos compilados<br/>manifesto, busca, grafo"]
+    G -->|"content:publish"| R[("Cloudflare R2<br/>objetos por hash")]
+  end
+
+  subgraph entrega["3 · Build Estático e Entrega"]
+    direction LR
+    C["Cache local<br/>validado por SHA-256"] --> A["Angular 21<br/>Signals · standalone"]
+    A -->|"prerender"| H["Site estático<br/>sem API na leitura"]
+  end
+
+  S --> V
+  E --> V
+  R -->|"content:fetch"| C
 ```
 
 - O conteúdo compilado é publicado no R2 como objetos imutáveis (`c/<sha256>.json`, `m/<sha256>.<ext>`), incluindo pacotes autocontidos por leitura (`readingPackages`) e `1.078` imagens Wikimedia espelhadas. Só `pointer.json` é mutável.

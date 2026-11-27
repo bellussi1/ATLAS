@@ -3,21 +3,21 @@
   "id": "ideology-page-tecnologia-e-poder",
   "slug": "tecnologia-e-poder",
   "kind": "ideologia",
-  "classificationNote": "Rascunho inicial da Onda 5. Recorte histórico e político sobre tecnologia, tecnocracia, plataformas digitais e regulação democrática, sem revisão humana registrada.",
+  "classificationNote": "Leitura preparada na Onda 26 ([conferência de IA]). Recorte histórico e político sobre tecnologia, tecnocracia, plataformas digitais e regulação democrática, sem revisão humana registrada.",
   "title": "Tecnologia e poder",
   "kicker": "Conceito e disputa contemporânea",
   "summary": "Da Revolução Industrial e da tecnocracia às plataformas digitais e à inteligência artificial: expertise, vigilância, automação do trabalho, soberania digital e o debate entre determinismo tecnológico e escolha política.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-11-27"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Rascunho inicial · Onda 5",
+    "signature": "Leitura preparada para publicação · Onda 26 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -88,8 +88,14 @@
               "paragraphs": [
                 "No Brasil, a tensão entre saber técnico e controle democrático atravessou desde a criação de órgãos planejadores na Era Vargas até a tecnocracia econômica da ditadura militar."
               ],
-              "sourceIds": ["src-wiki-topic-tecnocracia", "src-wiki-topic-ciencia-politica"],
-              "entityIds": ["wiki-topic-tecnocracia", "wiki-topic-ciencia-politica"],
+              "sourceIds": [
+                "src-wiki-topic-tecnocracia",
+                "src-wiki-topic-ciencia-politica"
+              ],
+              "entityIds": [
+                "wiki-topic-tecnocracia",
+                "wiki-topic-ciencia-politica"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -234,8 +240,14 @@
               "paragraphs": [
                 "O controle sobre energia, infraestrutura de comunicação e processamento de informação tornou-se fator decisivo da geopolítica contemporânea."
               ],
-              "sourceIds": ["src-wiki-topic-revolucao-industrial", "src-wiki-topic-tecnocracia"],
-              "entityIds": ["wiki-topic-revolucao-industrial", "wiki-topic-tecnocracia"],
+              "sourceIds": [
+                "src-wiki-topic-revolucao-industrial",
+                "src-wiki-topic-tecnocracia"
+              ],
+              "entityIds": [
+                "wiki-topic-revolucao-industrial",
+                "wiki-topic-tecnocracia"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -324,7 +336,10 @@
                 "src-wiki-topic-estados-unidos",
                 "src-wiki-topic-liberdade-de-expressao"
               ],
-              "entityIds": ["wiki-topic-estados-unidos", "wiki-topic-liberdade-de-expressao"],
+              "entityIds": [
+                "wiki-topic-estados-unidos",
+                "wiki-topic-liberdade-de-expressao"
+              ],
               "classification": "interpretação"
             },
             {
@@ -335,8 +350,14 @@
               "paragraphs": [
                 "Experiências como o Marco Civil da Internet (2014) e a Lei Geral de Proteção de Dados (LGPD) no Brasil exemplificam esforços de enquadramento constitucional da rede."
               ],
-              "sourceIds": ["src-wiki-topic-estado-de-direito", "src-wiki-topic-estado-nacao"],
-              "entityIds": ["wiki-topic-estado-de-direito", "wiki-topic-estado-nacao"],
+              "sourceIds": [
+                "src-wiki-topic-estado-de-direito",
+                "src-wiki-topic-estado-nacao"
+              ],
+              "entityIds": [
+                "wiki-topic-estado-de-direito",
+                "wiki-topic-estado-nacao"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -416,8 +437,14 @@
                 "paragraphs": [
                   "Economias e Estados que restringem rapidamente novas tecnologias correm o risco de perder produtividade, capacidade de defesa e competitividade global."
                 ],
-                "sourceIds": ["src-wiki-topic-aceleracionismo", "src-wiki-topic-estados-unidos"],
-                "entityIds": ["wiki-topic-aceleracionismo", "wiki-topic-estados-unidos"],
+                "sourceIds": [
+                  "src-wiki-topic-aceleracionismo",
+                  "src-wiki-topic-estados-unidos"
+                ],
+                "entityIds": [
+                  "wiki-topic-aceleracionismo",
+                  "wiki-topic-estados-unidos"
+                ],
                 "classification": "interpretação"
               },
               "criticism": {
@@ -432,7 +459,10 @@
                   "src-wiki-topic-ciencias-sociais",
                   "src-wiki-topic-estado-de-direito"
                 ],
-                "entityIds": ["wiki-topic-ciencias-sociais", "wiki-topic-estado-de-direito"],
+                "entityIds": [
+                  "wiki-topic-ciencias-sociais",
+                  "wiki-topic-estado-de-direito"
+                ],
                 "classification": "interpretação"
               },
               "response": {
@@ -447,7 +477,10 @@
                   "src-wiki-topic-tecnocracia",
                   "src-wiki-topic-democracia-representativa"
                 ],
-                "entityIds": ["wiki-topic-tecnocracia", "wiki-topic-democracia-representativa"],
+                "entityIds": [
+                  "wiki-topic-tecnocracia",
+                  "wiki-topic-democracia-representativa"
+                ],
                 "classification": "interpretação"
               },
               "limits": {
@@ -458,7 +491,9 @@
                 "paragraphs": [
                   "Este rascunho aguarda vinculação direta de trechos do Marco Civil da Internet, da LGPD e de relatórios sobre trabalho em plataformas."
                 ],
-                "sourceIds": ["src-wiki-topic-estado-de-direito"],
+                "sourceIds": [
+                  "src-wiki-topic-estado-de-direito"
+                ],
                 "entityIds": [],
                 "classification": "limitação editorial"
               }
@@ -506,7 +541,10 @@
       ],
       "question": "Quais obras oferecem base crítica sobre tecnologia, plataformas e poder?",
       "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
-      "sourceIds": ["src-wiki-topic-tecnocracia", "src-wiki-topic-ciencias-sociais"],
+      "sourceIds": [
+        "src-wiki-topic-tecnocracia",
+        "src-wiki-topic-ciencias-sociais"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -622,7 +660,8 @@
             "src-wiki-topic-estado-de-bem-estar-social",
             "src-wiki-topic-estados-unidos",
             "src-wiki-topic-liberdade-de-expressao",
-            "src-wiki-topic-liberdade-de-imprensa"
+            "src-wiki-topic-liberdade-de-imprensa",
+            "src-wiki-topic-democracia-representativa"
           ]
         }
       ]

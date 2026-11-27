@@ -142,6 +142,150 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Sistema escravista no Brasil, resistência negra, abolicionismo, Lei Áurea (1888) e pós-abolição.',
   },
+  {
+    slug: 'revolucao-francesa',
+    title: 'Revolução Francesa',
+    summary:
+      'Queda do Antigo Regime (1789–1799), soberania popular, direitos do cidadão, Haiti, Napoleão e repercussões nas Américas.',
+  },
+  {
+    slug: 'direitos-humanos',
+    title: 'Direitos humanos',
+    summary:
+      'Declarações de direitos, ONU e DUDH (1948), gerações de direitos, cortes internacionais e debates sobre universalismo.',
+  },
+  {
+    slug: 'nacionalismo',
+    title: 'Nacionalismo',
+    summary:
+      'Formação dos Estados-nação, identidade cívica e étnica, anticolonialismo, nacional-desenvolvimentismo e ultranacionalismo.',
+  },
+  {
+    slug: 'colonialismo-e-imperialismo',
+    title: 'Colonialismo e imperialismo',
+    summary:
+      'Expansão europeia, sistema colonial nas Américas, partilha da África e Ásia, descolonização e teorias da dependência.',
+  },
+  {
+    slug: 'populismos',
+    title: 'Populismos',
+    summary:
+      'Conceito disputado: mobilização popular, liderança carismática, críticas liberais e marxistas e usos na América Latina.',
+  },
+  {
+    slug: 'primeira-republica',
+    title: 'Primeira República',
+    summary:
+      'Brasil (1889–1930): Constituição de 1891, federalismo oligárquico, coronelismo, Canudos, tenentismo e crise de 1930.',
+  },
+  {
+    slug: 'getulio-vargas',
+    title: 'Getúlio Vargas',
+    summary:
+      'Trajetória política de 1930 a 1954: Revolução de 1930, Estado Novo, CLT, Petrobras, PTB e crise de agosto de 1954.',
+  },
+  {
+    slug: 'meio-ambiente-e-justica-climatica',
+    title: 'Meio ambiente e justiça climática',
+    summary:
+      'Ecologia política, mudanças climáticas, acordos internacionais, Amazônia, desigualdade ambiental e transição justa.',
+  },
+  {
+    slug: 'tecnologia-e-poder',
+    title: 'Tecnologia e poder',
+    summary:
+      'Informática, plataformas digitais, vigilância, automação do trabalho, soberania de dados e regulação algorítmica.',
+  },
+  {
+    slug: 'revolucao-russa',
+    title: 'Revolução Russa',
+    summary:
+      'Queda do czarismo em 1917, sovietes, Outubro bolchevique, Guerra Civil, NEP e impactos internacionais.',
+  },
+  {
+    slug: 'revolucao-cubana',
+    title: 'Revolução Cubana',
+    summary:
+      'Derrubada de Fulgencio Batista em 1959, reformas agrárias, Crise dos Mísseis, bloqueio e repercussões na América Latina.',
+  },
+  {
+    slug: 'guerra-do-paraguai',
+    title: 'Guerra do Paraguai',
+    summary:
+      'Conflito da Tríplice Aliança (1864–1870): disputas no Prata, mobilização militar, devastação demográfica e debates historiográficos.',
+  },
+  {
+    slug: 'independencia-do-brasil',
+    title: 'Independência do Brasil',
+    summary:
+      'Crise do sistema colonial, vinda da corte em 1808, Cortes de Lisboa, 1822, guerras provinciais e preservação da escravidão.',
+  },
+  {
+    slug: 'revolucao-industrial',
+    title: 'Revolução Industrial',
+    summary:
+      'Mecanização têxtil e a vapor na Grã-Bretanha, sistema fabril, urbanização, movimento operário e ondas tecnológicas.',
+  },
+  {
+    slug: 'primeira-guerra-mundial',
+    title: 'Primeira Guerra Mundial',
+    summary:
+      'Alianças imperialistas, guerra de trincheiras (1914–1918), colapso de impérios, Tratado de Versalhes e Liga das Nações.',
+  },
+  {
+    slug: 'uniao-sovietica',
+    title: 'União Soviética',
+    summary:
+      'Formação da URSS (1922–1991), planejamento central, coletivização, superpotência na Guerra Fria, Perestroika e dissolução.',
+  },
+  {
+    slug: 'uniao-europeia',
+    title: 'União Europeia',
+    summary:
+      'Da CECA (1951) a Maastricht (1992): mercado único, zona do euro, instituições supranacionais, Brexit e debates sobre soberania.',
+  },
+  {
+    slug: 'imperio-do-brasil',
+    title: 'Império do Brasil',
+    summary:
+      'Monarquia constitucional (1822–1889): Poder Moderador, Regência, Segundo Reinado, economia cafeeira, escravidão e crise de 1889.',
+  },
+  {
+    slug: 'sindicalismo',
+    title: 'Sindicalismo',
+    summary:
+      'Organização coletiva do trabalho: greves, negociação coletiva, sindicalismo revolucionário e reformista, CLT e novo sindicalismo.',
+  },
+  {
+    slug: 'globalizacao',
+    title: 'Globalização',
+    summary:
+      'Integração econômica, financeira, informacional e cultural: cadeias globais, governança multilateral, desigualdades e reações.',
+  },
+  {
+    slug: 'neoliberalismo',
+    title: 'Neoliberalismo',
+    summary:
+      'De Mont Pèlerin e Hayek às reformas de Thatcher, Reagan, Chile e Consenso de Washington: privatizações, desregulação e críticas.',
+  },
+  {
+    slug: 'redemocratizacao-do-brasil',
+    title: 'Redemocratização do Brasil',
+    summary:
+      'Transição de 1974–1989: distensão, Lei da Anistia, novo sindicalismo, Diretas Já, Constituinte de 1988 e eleições diretas.',
+  },
+  {
+    slug: 'democracia-crista',
+    title: 'Democracia cristã',
+    summary:
+      'Doutrina social católica, economia social de mercado, partidos europeus do pós-guerra, América Latina e distinções frente ao conservadorismo.',
+  },
+  {
+    slug: 'federalismo',
+    title: 'Federalismo',
+    summary:
+      'Divisão territorial de poder: EUA (1787), federalismo dual e cooperativo, pacto federativo brasileiro de 1891 a 1988 e disputas fiscais.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

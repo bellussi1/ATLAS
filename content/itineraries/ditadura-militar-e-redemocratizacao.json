@@ -21,57 +21,91 @@
       "title": "O golpe civil-militar de abril de 1964",
       "reason": "Examina a conspiração de setores militares, lideranças empresariais, imprensa e governadores conservadores — com respaldo diplomático norte-americano — que depôs João Goulart e abriu caminho à edição dos primeiros atos institucionais.",
       "question": "Quais fatores políticos internos e pressões internacionais da Guerra Fria convergiram para o golpe de 1964?",
-      "destination": { "type": "verbete", "slug": "golpe-de-estado-no-brasil-em-1964" },
+      "destination": {
+        "type": "verbete",
+        "slug": "golpe-de-estado-no-brasil-em-1964"
+      },
       "justification": "Situa a ruptura inaugural que interrompeu o ciclo constitucional de 1946 e deu origem ao regime de exceção.",
       "contextEntityId": "wiki-topic-golpe-de-estado-no-brasil-em-1964",
-      "sourceIds": ["src-memorias-origens-golpe", "src-ai-1-1964", "src-frus-1964-68-brasil"]
+      "sourceIds": [
+        "src-memorias-origens-golpe",
+        "src-ai-1-1964",
+        "src-frus-1964-68-brasil"
+      ]
     },
     {
       "id": "wiki-topic-ditadura-militar-brasileira",
       "title": "Anatomia do regime militar: atos institucionais e repressão",
       "reason": "Analisa o funcionamento do Estado autoritário entre 1964 e 1985: bipartidarismo compulsório (ARENA e MDB), eleições indiretas, censura à imprensa, cassações políticas e sistemática perseguição policial após o AI-5 de 1968.",
       "question": "Como o regime militar combinou fachada parlamentar controlada e mecanismos arbitrários de segurança nacional?",
-      "destination": { "type": "verbete", "slug": "ditadura-militar-brasileira" },
+      "destination": {
+        "type": "leitura",
+        "slug": "ditadura-militar-brasileira"
+      },
       "justification": "Apresenta a estrutura duradoura do regime antes de acompanhar os processos de resistência e abertura.",
       "contextEntityId": "wiki-topic-ditadura-militar-brasileira",
-      "sourceIds": ["src-ai-2-1965", "src-constituicao-1967", "src-ai-5-1968"]
+      "sourceIds": [
+        "src-ai-2-1965",
+        "src-constituicao-1967",
+        "src-ai-5-1968"
+      ]
     },
     {
       "id": "wiki-topic-diretas-ja",
       "title": "A campanha das Diretas Já e a mobilização cívica",
       "reason": "Retrata os grandes comícios de 1983–1984 pela aprovação da emenda Dante de Oliveira, reunindo partidos de oposição, sindicatos combativos, movimentos estudantis e sociedade civil pela restauração do voto direto presidencial.",
       "question": "De que modo a mobilização de massas nas Diretas Já acelerou o esgotamento político da transição controlada?",
-      "destination": { "type": "verbete", "slug": "diretas-ja" },
+      "destination": {
+        "type": "verbete",
+        "slug": "diretas-ja"
+      },
       "justification": "Evidencia a inflexão popular da abertura política mesmo após a derrota parlamentar da emenda em 1984.",
       "contextEntityId": "wiki-topic-diretas-ja",
-      "sourceIds": ["src-memorias-diretas-ja"]
+      "sourceIds": [
+        "src-memorias-diretas-ja"
+      ]
     },
     {
       "id": "wiki-topic-assembleia-nacional-constituinte-de-1987",
       "title": "A Assembleia Nacional Constituinte de 1987–1988",
       "reason": "Acompanha a instalação dos trabalhos constituintes após a posse civil em 1985, destacando o regimento aberto a emendas populares, o embate entre blocos progressistas e o Centrão parlamentar e a redefinição das competências públicas.",
       "question": "Como a sociedade civil organizada interferiu diretamente nos debates e textos das comissões da Constituinte?",
-      "destination": { "type": "verbete", "slug": "assembleia-nacional-constituinte-de-1987" },
+      "destination": {
+        "type": "verbete",
+        "slug": "assembleia-nacional-constituinte-de-1987"
+      },
       "justification": "Mostra a passagem da mobilização democrática de rua para a negociação institucional do novo pacto político.",
       "contextEntityId": "wiki-topic-assembleia-nacional-constituinte-de-1987",
-      "sourceIds": ["src-ec-26-1985", "src-camara-constituinte"]
+      "sourceIds": [
+        "src-ec-26-1985",
+        "src-camara-constituinte"
+      ]
     },
     {
       "id": "wiki-topic-constituicao-brasileira-de-1988",
       "title": "A Constituição de 1988 e a refundação democrática",
       "reason": "Examina o texto promulgado em 5 de outubro de 1988 que restabeleceu garantias individuais contra tortura e censura, consagrou o pluralismo partidário, ampliou o direito ao voto e criou o sistema integrado de seguridade social.",
       "question": "Que cláusulas jurídicas e direitos sociais consolidaram a ruptura formal com o aparato autoritário militar?",
-      "destination": { "type": "verbete", "slug": "constituicao-brasileira-de-1988" },
+      "destination": {
+        "type": "leitura",
+        "slug": "constituicao-brasileira-de-1988"
+      },
       "justification": "Consolida o desfecho institucional do processo de redemocratização examinado nas etapas anteriores.",
       "contextEntityId": "wiki-topic-constituicao-brasileira-de-1988",
-      "sourceIds": ["src-cf-1988", "src-camara-constituinte"]
+      "sourceIds": [
+        "src-cf-1988",
+        "src-camara-constituinte"
+      ]
     },
     {
       "id": "rede-ditadura-redemocratizacao",
       "title": "Atores, organizações e eventos no grafo relacional",
       "reason": "Integra no mapa de entidades os vínculos entre generais presidentes, organizações de resistência armada e sindical, campanhas pela anistia, lideranças trabalhistas exiladas e o texto constitucional da Nova República.",
       "question": "Quais relações entre elites militares, oposição partidária e movimentos sociais atravessam o ciclo 1964–1988?",
-      "destination": { "type": "grafo", "nodeId": "wiki-topic-ditadura-militar-brasileira" },
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-ditadura-militar-brasileira"
+      },
       "justification": "Sintetiza em rede o período autoritário e seus desdobramentos democráticos.",
       "contextEntityId": "wiki-topic-ditadura-militar-brasileira",
       "sourceIds": [
@@ -89,7 +123,10 @@
       "title": "Dissidência política, censura e exílio",
       "reason": "Examina os mecanismos de contestação cultural, estudantil e partidária à censura, às prisões políticas e ao exílio imposto a parlamentares e intelectuais.",
       "question": "Que formas de resistência civil e cultural enfrentaram o cerceamento das liberdades durante a ditadura?",
-      "destination": { "type": "verbete", "slug": "dissidencia" },
+      "destination": {
+        "type": "verbete",
+        "slug": "dissidencia"
+      },
       "justification": "Alarga a noção de resistência além das clivagens estritamente militares ou parlamentares.",
       "convergesAt": "wiki-topic-diretas-ja"
     },
@@ -99,7 +136,10 @@
       "title": "Luta armada e organizações clandestinas",
       "reason": "Acompanha o surgimento de grupos guerrilheiros urbanos e rurais após o AI-5, avaliando suas táticas, sua base estudantil e operária restrita e seu desmantelamento pelo aparato repressivo.",
       "question": "Por que parte da oposição rompeu com a via institucional após 1968 em busca da guerrilha clandestina?",
-      "destination": { "type": "verbete", "slug": "comando-de-libertacao-nacional" },
+      "destination": {
+        "type": "verbete",
+        "slug": "comando-de-libertacao-nacional"
+      },
       "justification": "Documenta a vertente clandestina que atuou paralelamente à oposição parlamentar tolerada.",
       "convergesAt": "wiki-topic-diretas-ja"
     },
@@ -109,22 +149,35 @@
       "title": "Reorganização do trabalhismo pós-1979",
       "reason": "Conecta a volta dos exilados políticos após a Lei de Anistia à disputa partidária que opôs PTB e PDT durante a abertura democrática.",
       "question": "Como o retorno de lideranças depostas em 1964 reconfigurou o campo trabalhista na transição democrática?",
-      "destination": { "type": "leitura", "slug": "trabalhismo", "anchor": "epocas" },
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo",
+        "anchor": "epocas"
+      },
       "justification": "Liga a redemocratização aos desdobramentos contemporâneos da tradição trabalhista brasileira.",
       "exit": "Saída para a leitura sobre o trabalhismo na transição pós-anistia."
     }
   ],
   "connections": [
     {
-      "destination": { "type": "leitura", "slug": "ditadura-militar-brasileira" },
+      "destination": {
+        "type": "leitura",
+        "slug": "ditadura-militar-brasileira"
+      },
       "reason": "Aprofunda em leitura contínua os Atos Institucionais, censura, repressão, economia e transição de 1964–1985."
     },
     {
-      "destination": { "type": "leitura", "slug": "golpe-de-1964" },
+      "destination": {
+        "type": "leitura",
+        "slug": "golpe-de-1964"
+      },
       "reason": "Detalha a crise política, os atores civis e militares e as justificativas da ruptura de abril de 1964."
     },
     {
-      "destination": { "type": "leitura", "slug": "trabalhismo" },
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
       "reason": "Contextualiza o projeto político deposto em abril de 1964 e o rearranjo das siglas trabalhistas após a anistia de 1979."
     }
   ],

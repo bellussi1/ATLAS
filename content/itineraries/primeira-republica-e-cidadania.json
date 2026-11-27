@@ -25,7 +25,10 @@
       },
       "justification": "Ponto de partida jurídico para entender o desenho institucional da Primeira República.",
       "contextEntityId": "wiki-topic-primeira-republica-brasileira",
-      "sourceIds": ["src-const-1891", "src-fgv-const-1891"]
+      "sourceIds": [
+        "src-const-1891",
+        "src-fgv-const-1891"
+      ]
     },
     {
       "id": "cidadania-limitada",
@@ -38,7 +41,10 @@
       },
       "justification": "Explora o contraste entre a formalidade republicana e a exclusão eleitoral efetiva.",
       "contextEntityId": "wiki-topic-primeira-republica-brasileira",
-      "sourceIds": ["src-const-1891", "src-fgv-primeira-rep"]
+      "sourceIds": [
+        "src-const-1891",
+        "src-fgv-primeira-rep"
+      ]
     },
     {
       "id": "coronelismo",
@@ -46,12 +52,15 @@
       "reason": "O coronelismo articulou o poder privado de chefes locais, o controle eleitoral a descoberto e as trocas fiscais e administrativas entre municípios, governadores e governo federal.",
       "question": "Como o coronelismo funcionou na prática federativa da Primeira República?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "federalismo"
       },
       "justification": "Aborda a engrenagem política entre federalismo estadual e mandonismo local.",
       "contextEntityId": "wiki-topic-primeira-republica-brasileira",
-      "sourceIds": ["src-fgv-carone-coronelismo", "src-fgv-primeira-rep"]
+      "sourceIds": [
+        "src-fgv-carone-coronelismo",
+        "src-fgv-primeira-rep"
+      ]
     },
     {
       "id": "influencia-internacional",
@@ -63,7 +72,10 @@
         "path": "ideologias"
       },
       "justification": "Conecta o contexto político brasileiro às tradições ideológicas em disputa no período.",
-      "sourceIds": ["src-cpdoc-greve-1917", "src-fgv-primeira-rep"]
+      "sourceIds": [
+        "src-cpdoc-greve-1917",
+        "src-fgv-primeira-rep"
+      ]
     },
     {
       "id": "repercussoes-sociais",
@@ -74,7 +86,10 @@
         "type": "grafo"
       },
       "justification": "Permite visualizar na rede de entidades os atores, greves e revoltas que marcaram o período.",
-      "sourceIds": ["src-fgv-primeira-rep", "src-cpdoc-greve-1917"]
+      "sourceIds": [
+        "src-fgv-primeira-rep",
+        "src-cpdoc-greve-1917"
+      ]
     },
     {
       "id": "crise-de-1930-e-fim-da-primeira-republica",
@@ -87,7 +102,11 @@
       },
       "justification": "Conecta os limites da cidadania na Primeira República à ruptura institucional de outubro de 1930.",
       "contextEntityId": "wiki-topic-revolucao-de-1930",
-      "sourceIds": ["src-cl-revolucao-1930", "src-fgv-era-vargas", "src-cl-coronelismo"]
+      "sourceIds": [
+        "src-cl-revolucao-1930",
+        "src-fgv-era-vargas",
+        "src-cl-coronelismo"
+      ]
     }
   ],
   "branches": [

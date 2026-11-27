@@ -358,6 +358,13 @@
       "url": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1988",
       "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
       "publicationDate": null
+    },
+    {
+      "id": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "title": "História da Constituição do Brasil",
+      "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_Constitui%C3%A7%C3%A3o_do_Brasil",
+      "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -437,6 +444,41 @@
       "locator": "S�o org�os da soberania nacional, dentro dos limites constitucionaes, os Poderes Legislativo, Executivo e Judiciario, independentes e coordenados entre si.",
       "accessedAt": "2026-11-19",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-5ff4e5a8",
+      "sourceId": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "locator": "Inspirada sobretudo na doutrina liberal-constitucional francesa, em especial nos escritos de Benjamin Constant, a Constituição de 1824 adotou formalmente a separação de poderes, mas inovou ao instituir o Poder Moderador como um quarto poder, atribuído exclusivamente ao Imperador.",
+      "accessedAt": "2026-11-27",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-ee745704",
+      "sourceId": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "locator": "A Constituição de 1891 foi promulgada em 24 de fevereiro de 1891 pelo Congresso Nacional Constituinte, marcando a institucionalização jurídica da República proclamada em 1889.",
+      "accessedAt": "2026-11-27",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-1c6f6b2f",
+      "sourceId": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "locator": "Inspirada principalmente na Constituição dos Estados Unidos da América, a Constituição de 1891 adotou o presidencialismo como sistema de governo, com separação formal entre os Poderes Executivo, Legislativo e Judiciário.",
+      "accessedAt": "2026-11-27",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-7c6f8aa2",
+      "sourceId": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "locator": "A Constituição de 1946 foi promulgada em 18 de setembro de 1946 pela Assembleia Nacional Constituinte, no contexto da redemocratização do país após o colapso do Estado Novo e a deposição de Getúlio Vargas em 1945.",
+      "accessedAt": "2026-11-27",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-1f0f07e0",
+      "sourceId": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "locator": "Do ponto de vista institucional, a Constituição de 1946 restabeleceu a separação e independência dos Poderes, reintroduziu garantias fundamentais suprimidas durante o Estado Novo e reafirmou o presidencialismo como sistema de governo.",
+      "accessedAt": "2026-11-27",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -445,7 +487,12 @@
     { "id": "cit-lote2-06", "evidenceId": "ev-lote2-06", "relation": "supports" },
     { "id": "cit-lote2-07", "evidenceId": "ev-lote2-07", "relation": "supports" },
     { "id": "cit-ev-fc-2e690c52", "evidenceId": "ev-fc-2e690c52", "relation": "supports" },
-    { "id": "cit-ev-fc-216dc36a", "evidenceId": "ev-fc-216dc36a", "relation": "supports" }
+    { "id": "cit-ev-fc-216dc36a", "evidenceId": "ev-fc-216dc36a", "relation": "supports" },
+    { "id": "cit-ev-fc-5ff4e5a8", "evidenceId": "ev-fc-5ff4e5a8", "relation": "supports" },
+    { "id": "cit-ev-fc-ee745704", "evidenceId": "ev-fc-ee745704", "relation": "supports" },
+    { "id": "cit-ev-fc-1c6f6b2f", "evidenceId": "ev-fc-1c6f6b2f", "relation": "supports" },
+    { "id": "cit-ev-fc-7c6f8aa2", "evidenceId": "ev-fc-7c6f8aa2", "relation": "supports" },
+    { "id": "cit-ev-fc-1f0f07e0", "evidenceId": "ev-fc-1f0f07e0", "relation": "supports" }
   ],
   "claims": [
     {
@@ -527,6 +574,46 @@
       "classification": "documented-fact",
       "editorialStatus": "pending",
       "citationIds": ["cit-ev-fc-216dc36a"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1824-1ff83f25",
+      "entityId": "work-constituicao-brasileira-de-1824",
+      "text": "A Constituição de 1824 foi inspirada na doutrina liberal-constitucional francesa, especialmente nos escritos de Benjamin Constant.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-5ff4e5a8"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1891-e735c61e",
+      "entityId": "work-constituicao-brasileira-de-1891",
+      "text": "A Constituição de 1891 foi promulgada em 24 de fevereiro de 1891 pelo Congresso Nacional Constituinte.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-ee745704"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1891-b205c044",
+      "entityId": "work-constituicao-brasileira-de-1891",
+      "text": "A Constituição de 1891 adotou o presidencialismo como sistema de governo, com separação formal entre os Poderes Executivo, Legislativo e Judiciário.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-1c6f6b2f"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1946-3040a044",
+      "entityId": "work-constituicao-brasileira-de-1946",
+      "text": "A Constituição de 1946 foi promulgada em 18 de setembro de 1946 pela Assembleia Nacional Constituinte.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-7c6f8aa2"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1946-f11c9ab6",
+      "entityId": "work-constituicao-brasileira-de-1946",
+      "text": "A Constituição de 1946 restabeleceu a separação e independência dos Poderes no Brasil.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-1f0f07e0"]
     }
   ],
   "reviews": [
@@ -605,6 +692,46 @@
     {
       "id": "rev-claim-fc-work-constituicao-brasileira-de-1934-a9be7b77",
       "claimId": "claim-fc-work-constituicao-brasileira-de-1934-a9be7b77",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1824-1ff83f25",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1824-1ff83f25",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1891-e735c61e",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1891-e735c61e",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1891-b205c044",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1891-b205c044",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1946-3040a044",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1946-3040a044",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1946-f11c9ab6",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1946-f11c9ab6",
       "status": "pending",
       "reviewer": null,
       "reviewedAt": null,

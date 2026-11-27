@@ -759,6 +759,710 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'revolucao-francesa',
+    label: 'Revolução Francesa',
+    metaDescription:
+      'Ruptura com o Antigo Regime (1789–1799): soberania popular, Declaração de 1789, jacobinismo, Haiti e impacto nas Américas.',
+    palette: 'liberal',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como as ideias das Luzes alimentaram a ruptura com o absolutismo em 1789?',
+        reason: 'Liga contratualismo, soberania popular e crítica aos privilégios estamentais.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'aprofundamento',
+        question: 'Por que 1789 moldou o conceito moderno de revolução política e social?',
+        reason: 'Situa a experiência francesa no ciclo comparado das revoluções modernas.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'continuidade',
+        question: 'O que a Declaração de 1789 inaugurou e quem ela deixou de fora?',
+        reason:
+          'Conecta os direitos do homem e do cidadão às disputas abolicionistas e feministas.',
+      },
+    ],
+  },
+  {
+    slug: 'direitos-humanos',
+    label: 'Direitos humanos',
+    metaDescription:
+      'História e disputas dos direitos humanos: declarações modernas, ONU e DUDH (1948), cortes internacionais e caso brasileiro.',
+    palette: 'social-democracia',
+    connections: [
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o pós-1945 e o Holocausto impulsionaram a Declaração Universal de 1948?',
+        reason: 'Relaciona o colapso dos regimes totalitários à arquitetura jurídica da ONU.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question: 'Como a Constituição de 1988 incorporou garantias fundamentais e tratados?',
+        reason: 'Mostra a recepção dos direitos civis, políticos e sociais na redemocratização.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'Por que direitos fundamentais limitam decisões majoritárias na democracia?',
+        reason:
+          'Examina a tensão entre soberania popular, Estado de direito e proteção de minorias.',
+      },
+    ],
+  },
+  {
+    slug: 'nacionalismo',
+    label: 'Nacionalismo',
+    metaDescription:
+      'Formação do Estado-nação, nacionalismo cívico e étnico, lutas anticoloniais, nacional-desenvolvimentismo e ultranacionalismo.',
+    palette: 'nacionalismo',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como o princípio nacional se fundiu ao Estado territorial moderno?',
+        reason: 'Analisa soberania, língua oficial, fronteiras e cidadania nacional.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'divergencia',
+        question: 'Onde o nacionalismo cívico se separa do ultranacionalismo autoritário?',
+        reason: 'Contrasta projetos de autodeterminação com mobilização excludente e militarista.',
+      },
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'contraste',
+        question: 'Como movimentos anticoloniais mobilizaram a ideia de nação na África e na Ásia?',
+        reason: 'Mostra o papel do nacionalismo nas independências do século XX.',
+      },
+    ],
+  },
+  {
+    slug: 'colonialismo-e-imperialismo',
+    label: 'Colonialismo e imperialismo',
+    metaDescription:
+      'Expansão colonial moderna, partilha imperialista no século XIX, descolonização, dependência e heranças no Brasil.',
+    palette: 'nacionalismo',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como a expansão colonial e imperial se ligou à acumulação capitalista global?',
+        reason: 'Conecta mercantilismo, divisão internacional do trabalho e capital financeiro.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        question: 'Qual foi o papel do tráfico atlântico na montagem do sistema colonial?',
+        reason: 'Liga a economia colonial brasileira à escravidão em larga escala.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        question: 'Como as lutas de descolonização se cruzaram com a disputa EUA–URSS?',
+        reason: 'Examina independências afro-asiáticas e o Movimento dos Não Alinhados.',
+      },
+    ],
+  },
+  {
+    slug: 'populismos',
+    label: 'Populismos',
+    metaDescription:
+      'Conceito disputado na ciência política: povo contra elites, liderança carismática, vertentes e debates na América Latina.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        lead: true,
+        question: 'O populismo ameaça a democracia liberal ou expõe crises de representação?',
+        reason: 'Contrasta interpretações sobre plebiscito, instituições e participação popular.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'aprofundamento',
+        question: 'Por que a historiografia brasileira revisou o rótulo de populismo para Vargas?',
+        reason: 'Discute a passagem do conceito clássico para os estudos sobre trabalhismo.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'divergencia',
+        question: 'O que distingue organização trabalhista autônoma de manipulação carismática?',
+        reason: 'Mostra sindicatos, direitos sociais e agência dos trabalhadores no Brasil.',
+      },
+    ],
+  },
+  {
+    slug: 'primeira-republica',
+    label: 'Primeira República',
+    metaDescription:
+      'Brasil (1889–1930): Proclamação da República, Constituição de 1891, oligarquias, coronelismo, revoltas e crise de 1930.',
+    palette: 'nacionalismo',
+    connections: [
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a crise das oligarquias em 1930 abriu caminho para o governo Vargas?',
+        reason: 'Conecta o colapso do pacto estadual à centralização estatal pós-1930.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        question: 'Que lugar a República recém-proclamada reservou aos libertos após 1888?',
+        reason: 'Examina exclusão do voto analfabeto, trabalho rural e mobilizações negras.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'aprofundamento',
+        question:
+          'Como Getúlio Vargas transitou da política gaúcha à chefia do Governo Provisório?',
+        reason: 'Acompanha a trajetória política forjada nos quadros da Primeira República.',
+      },
+    ],
+  },
+  {
+    slug: 'getulio-vargas',
+    label: 'Getúlio Vargas',
+    metaDescription:
+      'Trajetória política de Getúlio Vargas (1930–1954): centralização, Estado Novo, CLT, industrialização, PTB e crise de 1954.',
+    palette: 'nacionalismo',
+    connections: [
+      {
+        slug: 'era-vargas',
+        relation: 'aprofundamento',
+        lead: true,
+        question:
+          'Como o período 1930–1945 reorganizou o Estado, a economia e o trabalho no Brasil?',
+        reason: 'Amplia a biografia política para a estrutura institucional do ciclo varguista.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'continuidade',
+        question: 'Como o projeto trabalhista sobreviveu a 1954 e chegou ao governo João Goulart?',
+        reason: 'Liga a carta-testamento e o PTB às disputas pelas reformas de base.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'contraste',
+        question: 'Com quais estruturas da República oligárquica Vargas rompeu em 1930?',
+        reason: 'Contrasta federalismo oligárquico e centralização administrativa.',
+      },
+    ],
+  },
+  {
+    slug: 'meio-ambiente-e-justica-climatica',
+    label: 'Meio ambiente e justiça climática',
+    metaDescription:
+      'Crise climática, ecologia política, governança ambiental global, desigualdade socioambiental e debates sobre a Amazônia.',
+    palette: 'ecologismo',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Crescimento econômico contínuo é compatível com os limites planetários?',
+        reason: 'Confronta transição verde de mercado, ecossocialismo e decrescimento.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'Como o direito ao meio ambiente equilibrado entrou nas constituições e na ONU?',
+        reason: 'Conecta justiça climática, povos indígenas e proteção intergeracional.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question: 'O que estabelece o artigo 225 da Constituição de 1988 sobre o meio ambiente?',
+        reason: 'Situa o marco constitucional brasileiro na proteção da Amazônia e dos biomas.',
+      },
+    ],
+  },
+  {
+    slug: 'tecnologia-e-poder',
+    label: 'Tecnologia e poder',
+    metaDescription:
+      'Plataformas digitais, dados, vigilância, automação do trabalho, inteligência artificial, soberania digital e democracia.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como dados, plataformas e automação transformam a acumulação capitalista?',
+        reason:
+          'Examina capitalismo de vigilância, monopólios digitais e precarização do trabalho.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question:
+          'Como algoritmos, desinformação e concentração de plataformas afetam o debate público?',
+        reason: 'Analisa regulação digital, liberdade de expressão e integridade eleitoral.',
+      },
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        question:
+          'Que instrumentos o Estado tem para regular infraestruturas digitais transnacionais?',
+        reason: 'Discute soberania de dados, privacidade e governança de inteligência artificial.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-russa',
+    label: 'Revolução Russa',
+    metaDescription:
+      'Revolução de 1917: queda da autocracia czarista, sovietes, Outubro bolchevique, Guerra Civil, NEP e repercussão global.',
+    palette: 'marx',
+    connections: [
+      {
+        slug: 'uniao-sovietica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a vitória bolchevique em 1917 levou à criação da União Soviética em 1922?',
+        reason: 'Acompanha a passagem da guerra civil e da NEP para o Estado soviético.',
+      },
+      {
+        slug: 'primeira-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Por que o desgaste militar na Primeira Guerra acelerou o colapso do czarismo?',
+        reason: 'Liga derrota no front, crise de abastecimento e Paz de Brest-Litovsk.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'aprofundamento',
+        question: 'Como Lênin e os bolcheviques adaptaram o marxismo a um império agrário?',
+        reason: 'Examina partido de vanguarda, sovietes e ruptura com a Segunda Internacional.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-cubana',
+    label: 'Revolução Cubana',
+    metaDescription:
+      'Revolução de 1959 em Cuba: guerrilha em Sierra Maestra, reformas sociais, Crise dos Mísseis e impacto na América Latina.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como Cuba se tornou epicentro da Crise dos Mísseis de 1962 na Guerra Fria?',
+        reason: 'Situa o embargo dos EUA e o alinhamento com a URSS na disputa bipolar.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        question:
+          'Como o exemplo cubano influenciou a esquerda armada e o anticomunismo no Brasil?',
+        reason:
+          'Conecta a doutrina de segurança nacional às disputas latino-americanas dos anos 1960.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'aprofundamento',
+        question: 'O que diferenciou a via guerrilheira cubana de outras revoluções do século XX?',
+        reason: 'Compara o foco rural com insurreições urbanas e lutas anticoloniais.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-do-paraguai',
+    label: 'Guerra do Paraguai',
+    metaDescription:
+      'Guerra da Tríplice Aliança (1864–1870): geopolítica platina, Exército Brasileiro, devastação do Paraguai e crise do Império.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        lead: true,
+        question:
+          'Por que o alistamento de negros libertos acelerou a crise da escravidão no Brasil?',
+        reason:
+          'Liga a volta dos Voluntários da Pátria à campanha abolicionista e à Lei do Ventre Livre.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'continuidade',
+        question: 'Como o fortalecimento político do Exército após 1870 preparou 1889?',
+        reason: 'Conecta a Questão Militar à queda da monarquia e à Proclamação da República.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'aprofundamento',
+        question:
+          'Como o conflito consolidou fronteiras e identidades nacionais na Bacia do Prata?',
+        reason: 'Examina a afirmação estatal de Brasil, Argentina, Uruguai e Paraguai.',
+      },
+    ],
+  },
+  {
+    slug: 'independencia-do-brasil',
+    label: 'Independência do Brasil',
+    metaDescription:
+      'Processo de 1808–1825: corte no Rio de Janeiro, Cortes de Lisboa, 7 de Setembro, guerras provinciais e unidade territorial.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Em que a emancipação brasileira divergiu das independências hispano-americanas?',
+        reason:
+          'Contrasta ruptura republicana fragmentada com continuidade monárquica e territorial.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        question:
+          'Por que a independência política de 1822 manteve intacto o trabalho escravizado?',
+        reason: 'Mostra o pacto das elites agrárias na preservação da escravidão sob o Império.',
+      },
+      {
+        slug: 'revolucao-francesa',
+        relation: 'aprofundamento',
+        question:
+          'Como as guerras napoleônicas forçaram a transferência da corte portuguesa em 1808?',
+        reason: 'Liga o bloqueio continental na Europa à abertura dos portos no Brasil.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-industrial',
+    label: 'Revolução Industrial',
+    metaDescription:
+      'Industrialização moderna: máquina a vapor, sistema fabril, urbanização, trabalho assalariado, crises e transformações globais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como a mecanização e a fábrica consolidaram o capitalismo industrial moderno?',
+        reason: 'Examina produtividade, capital fixo, divisão do trabalho e mercados globais.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question:
+          'Por que as condições fabris do século XIX fundamentaram a crítica de Marx e Engels?',
+        reason: 'Liga jornadas extensas, trabalho infantil e surgimento do proletariado urbano.',
+      },
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'continuidade',
+        question: 'Por que a queima em massa de carvão inaugura a curva moderna de emissões?',
+        reason: 'Conecta matriz fóssil industrial às mudanças climáticas contemporâneas.',
+      },
+    ],
+  },
+  {
+    slug: 'primeira-guerra-mundial',
+    label: 'Primeira Guerra Mundial',
+    metaDescription:
+      'Conflito de 1914–1918: imperialismo, alianças, trincheiras, queda de quatro impérios, Tratado de Versalhes e entre-guerras.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a paz instável de Versalhes alimentou o revisionismo que levou a 1939?',
+        reason: 'Examina reparações, crise econômica e ascensão de regimes autoritários na Europa.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'continuidade',
+        question: 'De que modo a guerra total precipitou a queda dos Romanov em 1917?',
+        reason: 'Conecta derrotas no front oriental às revoluções de Fevereiro e Outubro.',
+      },
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'aprofundamento',
+        question: 'Qual foi o peso da rivalidade imperialista na deflagração do conflito em 1914?',
+        reason: 'Mostra disputas coloniais, corrida armamentista e tropas coloniais no front.',
+      },
+    ],
+  },
+  {
+    slug: 'uniao-sovietica',
+    label: 'União Soviética',
+    metaDescription:
+      'URSS (1922–1991): partido único, planos quinquenais, Segunda Guerra, superpotência nuclear, Perestroika e dissolução.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        lead: true,
+        question:
+          'Como a URSS disputou hegemonia geopolítica, tecnológica e ideológica com os EUA?',
+        reason: 'Analisa Pacto de Varsóvia, corrida espacial, crises do bloco e distensão.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'continuidade',
+        question: 'Que instituições nascidas em 1917 moldaram a federação soviética de 1922?',
+        reason: 'Liga o partido bolchevique e os sovietes à estrutura estatal da URSS.',
+      },
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Por que a frente oriental foi decisiva para a derrota da Alemanha nazista?',
+        reason: 'Retoma Stalingrado, sacrifício demográfico e reorganização da Europa Oriental.',
+      },
+    ],
+  },
+  {
+    slug: 'uniao-europeia',
+    label: 'União Europeia',
+    metaDescription:
+      'Integração europeia pós-1945: CECA, Tratado de Roma, Maastricht, mercado único, euro, ampliação a leste e debates atuais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o trauma de 1939–1945 impulsionou a cooperação supranacional na Europa?',
+        reason:
+          'Mostra a busca por paz duradoura entre França e Alemanha via integração econômica.',
+      },
+      {
+        slug: 'estado',
+        relation: 'contraste',
+        question:
+          'Como a União Europeia compartilha soberania entre Estados-membros e instituições comuns?',
+        reason: 'Examina Parlamento Europeu, Comissão, Corte de Justiça e déficit democrático.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'contraste',
+        question:
+          'Por que o euroceticismo e o Brexit reacenderam o debate sobre soberania nacional?',
+        reason: 'Contrasta integração supranacional com pressões identitárias e fiscais.',
+      },
+    ],
+  },
+  {
+    slug: 'imperio-do-brasil',
+    label: 'Império do Brasil',
+    metaDescription:
+      'Monarquia brasileira (1822–1889): Constituição de 1824, Poder Moderador, Regência, Segundo Reinado, café, escravidão e queda.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'independencia-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a ruptura de 1822 estruturou a monarquia constitucional brasileira?',
+        reason: 'Liga a emancipação política à Constituição de 1824 e ao Estado unitário.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'aprofundamento',
+        question: 'Por que o fim da escravidão em 1888 abalou a base política da monarquia?',
+        reason:
+          'Examina a dependência escravista do Segundo Reinado e a ruptura com os fazendeiros.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'contraste',
+        question: 'O que mudou — e o que permaneceu — na passagem do Império para a República?',
+        reason: 'Contrasta centralização monárquica com o federalismo oligárquico pós-1889.',
+      },
+    ],
+  },
+  {
+    slug: 'sindicalismo',
+    label: 'Sindicalismo',
+    metaDescription:
+      'Movimento sindical: greves, negociação coletiva, anarcossindicalismo, corporativismo da CLT, novo sindicalismo e trabalho digital.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-industrial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o sistema fabril deu origem às primeiras associações operárias e greves?',
+        reason: 'Liga as condições industriais do século XIX à organização coletiva do trabalho.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'aprofundamento',
+        question: 'Qual foi o impacto da CLT e da estrutura sindical estatal no Brasil?',
+        reason: 'Examina unicidade sindical, direitos trabalhistas e disputas por autonomia.',
+      },
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        question: 'Qual foi o papel das greves do ABC na crise da ditadura militar?',
+        reason: 'Conecta o novo sindicalismo ao surgimento de centrais e partidos nos anos 1980.',
+      },
+    ],
+  },
+  {
+    slug: 'globalizacao',
+    label: 'Globalização',
+    metaDescription:
+      'Integração econômica, financeira e cultural em escala planetária: cadeias produtivas, OMC, desigualdade e soberania estatal.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question:
+          'Como a liberalização comercial e financeira dos anos 1980–1990 acelerou a globalização?',
+        reason: 'Relaciona desregulação de capitais, privatizações e cadeias globais de valor.',
+      },
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        question:
+          'A globalização contemporânea é uma fase inédita ou continuidade da expansão capitalista?',
+        reason: 'Compara a primeira onda global (1870–1914) com a financeirização pós-1970.',
+      },
+      {
+        slug: 'tecnologia-e-poder',
+        relation: 'continuidade',
+        question: 'Como internet, plataformas e logística digital redesenharam a economia global?',
+        reason: 'Mostra fluxos instantâneos de dados, trabalho remoto e concentração tecnológica.',
+      },
+    ],
+  },
+  {
+    slug: 'neoliberalismo',
+    label: 'Neoliberalismo',
+    metaDescription:
+      'Do Colóquio Walter Lippmann e Hayek às reformas de Thatcher, Reagan, Chile e anos 1990 na América Latina: Estado, mercado e críticas.',
+    palette: 'liberal',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'divergencia',
+        lead: true,
+        question: 'O que diferencia o neoliberalismo do século XX do liberalismo clássico?',
+        reason:
+          'Contrasta laissez-faire oitocentista com o papel ativo do Estado na ordem de mercado.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'Como o programa neoliberal contestou o Estado de bem-estar social pós-1945?',
+        reason: 'Analisa ajuste fiscal, privatizações e respostas da terceira via.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'continuidade',
+        question: 'Como o Consenso de Washington conectou reformas domésticas à abertura global?',
+        reason: 'Situa a abertura comercial e financeira na América Latina nos anos 1990.',
+      },
+    ],
+  },
+  {
+    slug: 'redemocratizacao-do-brasil',
+    label: 'Redemocratização do Brasil',
+    metaDescription:
+      'Transição política brasileira (1974–1989): abertura lenta, anistia, greves, Diretas Já, Constituinte e retorno do voto direto.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        lead: true,
+        question: 'Como o regime de 1964–1985 negociou a transição sob pressão social e econômica?',
+        reason: 'Recua às crises do milagre econômico, distensão e revogação do AI-5.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question:
+          'Por que a Constituinte de 1987–1988 foi o marco institucional da nova República?',
+        reason: 'Liga mobilização popular e Diretas Já às garantias da Carta de 1988.',
+      },
+      {
+        slug: 'sindicalismo',
+        relation: 'aprofundamento',
+        question:
+          'Como o movimento operário e movimentos sociais aceleraram o fim da tutela militar?',
+        reason: 'Mostra greves do ABC, anistia ampla e reorganização partidária.',
+      },
+    ],
+  },
+  {
+    slug: 'democracia-crista',
+    label: 'Democracia cristã',
+    metaDescription:
+      'Tradição política inspirada na doutrina social cristã: economia social de mercado, integração europeia e atuação na América Latina.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'uniao-europeia',
+        relation: 'continuidade',
+        lead: true,
+        question:
+          'Qual foi o papel de lideranças democrata-cristãs na fundação da integração europeia?',
+        reason: 'Liga Schuman, Adenauer e De Gasperi à CECA e ao Tratado de Roma.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question:
+          'Onde a economia social de mercado converge e diverge do bem-estar social-democrata?',
+        reason: 'Compara subsidiariedade, redes comunitárias e modelos de proteção social.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question:
+          'Como partidos confessionais se integraram ao pluralismo democrático no século XX?',
+        reason: 'Examina a conciliação entre valores religiosos, laicidade e Estado de direito.',
+      },
+    ],
+  },
+  {
+    slug: 'federalismo',
+    label: 'Federalismo',
+    metaDescription:
+      'Arquitetura federativa: autonomia regional e unidade nacional, EUA (1787), federalismo brasileiro (1891–1988) e partilha fiscal.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        lead: true,
+        question:
+          'Como o Estado federal reparte soberania e competências frente ao Estado unitário?',
+        reason:
+          'Analisa constituição escrita, Senado, cortes constitucionais e autonomia subnacional.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question:
+          'Por que a Constituição de 1988 inovou ao incluir os municípios como entes federativos?',
+        reason: 'Examina o federalismo cooperativo em saúde, educação e repartição tributária.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'contraste',
+        question: 'Como o federalismo oligárquico de 1891 diferiu do pacto federativo de 1988?',
+        reason: 'Contrasta autonomia estadual desigual com mecanismos modernos de equalização.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

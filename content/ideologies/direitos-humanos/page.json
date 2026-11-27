@@ -3,21 +3,21 @@
   "id": "ideology-page-direitos-humanos",
   "slug": "direitos-humanos",
   "kind": "ideologia",
-  "classificationNote": "Rascunho inicial da Onda 5. Recorte histórico, jurídico e político sobre direitos humanos, declarações internacionais, Constituição de 1988 e efetividade, sem revisão humana registrada.",
+  "classificationNote": "Leitura preparada na Onda 26 ([conferência de IA]). Recorte histórico, jurídico e político sobre direitos humanos, declarações internacionais, Constituição de 1988 e efetividade, sem revisão humana registrada.",
   "title": "Direitos humanos",
   "kicker": "Conceito e proteção internacional",
   "summary": "Das declarações modernas de 1789 e à Declaração Universal de 1948: dimensões civis, políticas e sociais, sistemas da ONU e interamericano, Constituição brasileira de 1988 e os debates sobre universalismo e efetividade.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-11-27"
   },
   "identity": {
     "accent": "teal",
     "palette": "social-democracia",
-    "signature": "Rascunho inicial · Onda 5",
+    "signature": "Leitura preparada para publicação · Onda 26 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -141,7 +141,10 @@
                 "src-wiki-topic-direitos-humanos",
                 "src-wiki-topic-desigualdade-social"
               ],
-              "entityIds": ["wiki-topic-direitos-humanos", "wiki-topic-desigualdade-social"],
+              "entityIds": [
+                "wiki-topic-direitos-humanos",
+                "wiki-topic-desigualdade-social"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -272,7 +275,10 @@
       ],
       "question": "Quais pensadores fundamentaram e problematizaram a ideia de direitos humanos?",
       "bridge": "Dos formuladores às arquiteturas práticas, o capítulo seguinte distingue sistemas de proteção.",
-      "sourceIds": ["src-wiki-topic-direitos-humanos", "src-wiki-topic-cidadania"],
+      "sourceIds": [
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-cidadania"
+      ],
       "review": null,
       "gap": "Verbetes de Hannah Arendt, Eleanor Roosevelt e Flávia Piovesan pendentes de ingestão.",
       "coverage": "partial",
@@ -429,8 +435,14 @@
                 "paragraphs": [
                   "Nenhum Estado ou tradição cultural pode invocar relativismo para justificar tortura, escravidão ou silenciamento de dissidentes e minorias dentro de suas fronteiras."
                 ],
-                "sourceIds": ["src-wiki-topic-direitos-humanos", "src-wiki-topic-escravatura"],
-                "entityIds": ["wiki-topic-direitos-humanos", "wiki-topic-escravatura"],
+                "sourceIds": [
+                  "src-wiki-topic-direitos-humanos",
+                  "src-wiki-topic-escravatura"
+                ],
+                "entityIds": [
+                  "wiki-topic-direitos-humanos",
+                  "wiki-topic-escravatura"
+                ],
                 "classification": "interpretação"
               },
               "criticism": {
@@ -441,8 +453,12 @@
                 "paragraphs": [
                   "Potências ocidentais invocaram direitos humanos seletivamente para legitimar sanções ou intervenções militares, negligenciando direitos sociais e violações de aliados."
                 ],
-                "sourceIds": ["src-wiki-topic-organizacao-das-nacoes-unidas"],
-                "entityIds": ["wiki-topic-organizacao-das-nacoes-unidas"],
+                "sourceIds": [
+                  "src-wiki-topic-organizacao-das-nacoes-unidas"
+                ],
+                "entityIds": [
+                  "wiki-topic-organizacao-das-nacoes-unidas"
+                ],
                 "classification": "interpretação"
               },
               "response": {
@@ -453,8 +469,14 @@
                 "paragraphs": [
                   "A defesa coerente dos direitos humanos exige combater padrões duplos na política internacional e reconhecer formulações de dignidade vindas do Sul Global."
                 ],
-                "sourceIds": ["src-wiki-topic-direitos-humanos", "src-wiki-topic-cidadania"],
-                "entityIds": ["wiki-topic-direitos-humanos", "wiki-topic-cidadania"],
+                "sourceIds": [
+                  "src-wiki-topic-direitos-humanos",
+                  "src-wiki-topic-cidadania"
+                ],
+                "entityIds": [
+                  "wiki-topic-direitos-humanos",
+                  "wiki-topic-cidadania"
+                ],
                 "classification": "interpretação"
               },
               "limits": {
@@ -465,7 +487,9 @@
                 "paragraphs": [
                   "Este rascunho ainda aguarda vinculação direta dos 30 artigos da Declaração Universal de 1948."
                 ],
-                "sourceIds": ["src-wiki-topic-direitos-humanos"],
+                "sourceIds": [
+                  "src-wiki-topic-direitos-humanos"
+                ],
                 "entityIds": [],
                 "classification": "limitação editorial"
               }

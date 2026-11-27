@@ -24,7 +24,10 @@
         "type": "verbete",
         "slug": "igreja-catolica"
       },
-      "sourceIds": ["src-planalto-d119a", "src-sep-religion-politics"]
+      "sourceIds": [
+        "src-planalto-d119a",
+        "src-sep-religion-politics"
+      ]
     },
     {
       "id": "doutrina-social-da-igreja",
@@ -36,7 +39,9 @@
         "type": "verbete",
         "slug": "doutrina-social-da-igreja"
       },
-      "sourceIds": ["src-vatican-rerum-novarum"]
+      "sourceIds": [
+        "src-vatican-rerum-novarum"
+      ]
     },
     {
       "id": "democracia-crista",
@@ -45,10 +50,13 @@
       "question": "O que a democracia cristã acrescenta ao debate entre liberalismo e social-democracia?",
       "justification": "Conecta doutrina, partido e política de massas.",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "democracia-crista"
       },
-      "sourceIds": ["src-britannica-christian-democracy", "src-vatican-rerum-novarum"]
+      "sourceIds": [
+        "src-britannica-christian-democracy",
+        "src-vatican-rerum-novarum"
+      ]
     },
     {
       "id": "islamismo",
@@ -60,7 +68,10 @@
         "type": "verbete",
         "slug": "islamismo"
       },
-      "sourceIds": ["src-britannica-islamism", "src-acervo"]
+      "sourceIds": [
+        "src-britannica-islamism",
+        "src-acervo"
+      ]
     },
     {
       "id": "grafo-secularizacao",
@@ -71,7 +82,11 @@
       "destination": {
         "type": "grafo"
       },
-      "sourceIds": ["src-legifrance-loi-1905", "src-planalto-d119a", "src-sep-religion-politics"]
+      "sourceIds": [
+        "src-legifrance-loi-1905",
+        "src-planalto-d119a",
+        "src-sep-religion-politics"
+      ]
     }
   ],
   "branches": [

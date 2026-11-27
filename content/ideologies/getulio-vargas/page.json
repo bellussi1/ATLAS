@@ -3,21 +3,21 @@
   "id": "ideology-page-getulio-vargas",
   "slug": "getulio-vargas",
   "kind": "ideologia",
-  "classificationNote": "Rascunho inicial da Onda 3. Leitura centrada na trajetória política, decisões e legado de Getúlio Vargas (1882–1954), sem revisão humana registrada.",
+  "classificationNote": "Leitura preparada na Onda 26 ([conferência de IA]). Leitura centrada na trajetória política, decisões e legado de Getúlio Vargas (1882–1954), sem revisão humana registrada.",
   "title": "Getúlio Vargas",
   "kicker": "Trajetória e atuação política",
   "summary": "A trajetória política de Getúlio Vargas (1882–1954): da formação republicana gaúcha e da Revolução de 1930 ao Estado Novo, à construção do trabalhismo, ao retorno eleito em 1950 e à crise de agosto de 1954.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-11-27"
   },
   "identity": {
     "accent": "teal",
     "palette": "nacionalismo",
-    "signature": "Rascunho inicial · Onda 3",
+    "signature": "Leitura preparada para publicação · Onda 26 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -86,8 +86,14 @@
               "paragraphs": [
                 "Mesmo quando operou em regimes constitucionais, Vargas manteve a concepção de que o Executivo deveria tutelar a modernização econômica e enquadrar as disputas partidárias."
               ],
-              "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-estado"],
-              "entityIds": ["wiki-topic-getulio-vargas", "wiki-topic-estado"],
+              "sourceIds": [
+                "src-wiki-topic-getulio-vargas",
+                "src-wiki-topic-estado"
+              ],
+              "entityIds": [
+                "wiki-topic-getulio-vargas",
+                "wiki-topic-estado"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -130,8 +136,14 @@
               "paragraphs": [
                 "Ao converter demandas históricas do operariado em legislação estatal, Vargas construiu sólida base popular sem abrir mão do controle sobre greves e direções sindicais."
               ],
-              "sourceIds": ["src-wiki-topic-trabalhismo", "src-wiki-topic-justica-do-trabalho"],
-              "entityIds": ["wiki-topic-trabalhismo", "wiki-topic-justica-do-trabalho"],
+              "sourceIds": [
+                "src-wiki-topic-trabalhismo",
+                "src-wiki-topic-justica-do-trabalho"
+              ],
+              "entityIds": [
+                "wiki-topic-trabalhismo",
+                "wiki-topic-justica-do-trabalho"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -226,8 +238,14 @@
               "paragraphs": [
                 "Mesmo fora do poder entre 1945 e 1950, Vargas permaneceu como eixo organizador da disputa partidária entre trabalhistas, pessedistas e antigetulistas da UDN."
               ],
-              "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-era-vargas"],
-              "entityIds": ["wiki-topic-getulio-vargas", "wiki-topic-era-vargas"],
+              "sourceIds": [
+                "src-wiki-topic-getulio-vargas",
+                "src-wiki-topic-era-vargas"
+              ],
+              "entityIds": [
+                "wiki-topic-getulio-vargas",
+                "wiki-topic-era-vargas"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -331,8 +349,12 @@
               "paragraphs": [
                 "A criação da Fundação Getúlio Vargas em 1944 e das companhias estatais de base consolidou quadros técnicos duradouros no Estado brasileiro."
               ],
-              "sourceIds": ["src-wiki-topic-fundacao-getulio-vargas"],
-              "entityIds": ["wiki-topic-fundacao-getulio-vargas"],
+              "sourceIds": [
+                "src-wiki-topic-fundacao-getulio-vargas"
+              ],
+              "entityIds": [
+                "wiki-topic-fundacao-getulio-vargas"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -411,8 +433,14 @@
                 "paragraphs": [
                   "A estrutura sindical vinculada ao Ministério do Trabalho, a censura e a repressão a sindicatos independentes subordinaram o movimento operário ao Estado."
                 ],
-                "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-era-vargas"],
-                "entityIds": ["wiki-topic-getulio-vargas", "wiki-topic-era-vargas"],
+                "sourceIds": [
+                  "src-wiki-topic-getulio-vargas",
+                  "src-wiki-topic-era-vargas"
+                ],
+                "entityIds": [
+                  "wiki-topic-getulio-vargas",
+                  "wiki-topic-era-vargas"
+                ],
                 "classification": "interpretação"
               },
               "criticism": {
@@ -423,8 +451,14 @@
                 "paragraphs": [
                   "Trabalhadores utilizaram a Justiça do Trabalho, a CLT e o voto no PTB como instrumentos reais de proteção salarial, cidadania social e barganha política."
                 ],
-                "sourceIds": ["src-wiki-topic-trabalhismo", "src-wiki-topic-justica-do-trabalho"],
-                "entityIds": ["wiki-topic-trabalhismo", "wiki-topic-justica-do-trabalho"],
+                "sourceIds": [
+                  "src-wiki-topic-trabalhismo",
+                  "src-wiki-topic-justica-do-trabalho"
+                ],
+                "entityIds": [
+                  "wiki-topic-trabalhismo",
+                  "wiki-topic-justica-do-trabalho"
+                ],
                 "classification": "interpretação"
               },
               "response": {
@@ -435,8 +469,14 @@
                 "paragraphs": [
                   "Vargas combinou repressão política e controle sindical no Estado Novo com institucionalização de direitos materiais que redefiniram a cidadania urbana brasileira."
                 ],
-                "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-trabalhismo"],
-                "entityIds": ["wiki-topic-getulio-vargas", "wiki-topic-trabalhismo"],
+                "sourceIds": [
+                  "src-wiki-topic-getulio-vargas",
+                  "src-wiki-topic-trabalhismo"
+                ],
+                "entityIds": [
+                  "wiki-topic-getulio-vargas",
+                  "wiki-topic-trabalhismo"
+                ],
                 "classification": "interpretação"
               },
               "limits": {
@@ -447,7 +487,9 @@
                 "paragraphs": [
                   "Este rascunho ainda não incorpora citações literais dos diários de Vargas nem o texto integral da Carta-Testamento de 1954."
                 ],
-                "sourceIds": ["src-wiki-topic-brasil"],
+                "sourceIds": [
+                  "src-wiki-topic-brasil"
+                ],
                 "entityIds": [],
                 "classification": "limitação editorial"
               }
@@ -494,7 +536,10 @@
       ],
       "question": "Quais biografias e estudos fundamentam o conhecimento sobre Getúlio Vargas?",
       "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
-      "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-brasil"],
+      "sourceIds": [
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-brasil"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",

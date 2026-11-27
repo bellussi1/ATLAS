@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo-mobile.webp" alt="ATLAS animated walkthrough: Home, World Map, Knowledge Graph and Reading view" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo-mobile.webp" alt="ATLAS animated walkthrough: Home, World Map, Knowledge Graph and Reading view" width="50%" /></a>
   <br />
   <sub>Walkthrough in production: Home → World Map → Knowledge Graph → Reading view.</sub>
 </p>
@@ -65,7 +65,7 @@ From the published `v0.9.0` release ([changelog](https://atlas.bellussi.dev/chan
 ## Four views of the same graph
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Animated walkthrough of ATLAS v0.9.0: Home, World Map, Knowledge Graph, and Reading view" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="docs/readme/atlas-demo.webp?v=2" alt="Animated walkthrough of ATLAS v0.9.0: Home, World Map, Knowledge Graph, and Reading view" width="50%" /></a>
   <br />
   <sub>Walkthrough in production: Home → World Map → Knowledge Graph → Reading view.</sub>
 </p>
@@ -112,15 +112,28 @@ Open `http://localhost:4200`. `npm run setup` prepares everything in one go (dep
 ## How it works
 
 ```mermaid
-flowchart LR
-  W[Wikipedia · Wikidata · Commons] -->|reproducible ingestion| S[Versioned snapshots]
-  E[Editorial curation<br/>JSON + sources] --> V
-  S --> V{Zod: IDs, slugs,<br/>references, licenses}
-  V -->|content:build| G[Manifest, search,<br/>adjacency, layouts]
-  G -->|content:publish| R[(Cloudflare R2<br/>objects by hash)]
-  R -->|content:fetch at build| C[Local cache]
-  C --> A[Angular 21<br/>Signals · standalone]
-  A -->|prerender| H[Static site]
+flowchart TB
+  subgraph sources["1 · Sources & Curation"]
+    direction LR
+    W["Wikipedia · Wikidata · Commons"] -->|"reproducible ingestion"| S["Versioned snapshots"]
+    E["Editorial curation<br/>JSON + sources"]
+  end
+
+  subgraph pipeline["2 · Validation & Content Build"]
+    direction LR
+    V{"Zod validation<br/>IDs, slugs, refs, licenses"} -->|"content:build"| G["Compiled artifacts<br/>manifest, search, graph"]
+    G -->|"content:publish"| R[("Cloudflare R2<br/>immutable hash objects")]
+  end
+
+  subgraph delivery["3 · Static Build & Delivery"]
+    direction LR
+    C["Local content cache<br/>SHA-256 verified"] --> A["Angular 21<br/>Signals · standalone"]
+    A -->|"prerender"| H["Static site<br/>no API at read time"]
+  end
+
+  S --> V
+  E --> V
+  R -->|"content:fetch"| C
 ```
 
 - **Static-first and content-addressed.** Compiled content is published to R2 as immutable objects (`c/<sha256>.json`, `m/<sha256>.<ext>`), including self-contained per-reading packages (`readingPackages`) and `1,078` mirrored Wikimedia images. Only `pointer.json` is mutable. The build fetches the pinned release, checking size and SHA-256, and prerenders `1,413` published routes. There is no API at reading time.

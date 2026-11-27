@@ -3,21 +3,21 @@
   "id": "ideology-page-primeira-republica",
   "slug": "primeira-republica",
   "kind": "ideologia",
-  "classificationNote": "Rascunho inicial da Onda 3. Recorte histórico da Primeira República brasileira (1889–1930), integrando o eixo República e cidadania, sem revisão humana registrada.",
+  "classificationNote": "Leitura preparada na Onda 26 ([conferência de IA]). Recorte histórico da Primeira República brasileira (1889–1930), integrando o eixo República e cidadania, sem revisão humana registrada.",
   "title": "Primeira República",
   "kicker": "Período histórico",
   "summary": "O regime republicano instaurado em 1889 e encerrado pela Revolução de 1930: federalismo oligárquico, Constituição de 1891, coronelismo, exclusão eleitoral, conflitos sociais, tenentismo e crise da economia cafeeira.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-11-27"
   },
   "identity": {
     "accent": "teal",
     "palette": "nacionalismo",
-    "signature": "Rascunho inicial · Onda 3",
+    "signature": "Leitura preparada para publicação · Onda 26 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -90,7 +90,10 @@
                 "src-wiki-topic-primeira-republica-brasileira",
                 "src-wiki-topic-estado"
               ],
-              "entityIds": ["wiki-topic-primeira-republica-brasileira", "wiki-topic-estado"],
+              "entityIds": [
+                "wiki-topic-primeira-republica-brasileira",
+                "wiki-topic-estado"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -328,8 +331,12 @@
               "paragraphs": [
                 "Manteve estabilidade institucional para os grupos agrários dominantes ao preço da exclusão de oposições regionais e populares."
               ],
-              "sourceIds": ["src-wiki-topic-primeira-republica-brasileira"],
-              "entityIds": ["wiki-topic-primeira-republica-brasileira"],
+              "sourceIds": [
+                "src-wiki-topic-primeira-republica-brasileira"
+              ],
+              "entityIds": [
+                "wiki-topic-primeira-republica-brasileira"
+              ],
               "classification": "interpretação"
             },
             {
@@ -340,8 +347,12 @@
               "paragraphs": [
                 "Embora sem programa social uniforme, os levantes tenentistas de 1922 a 1927 desgastaram a legitimidade do regime oligárquico."
               ],
-              "sourceIds": ["src-wiki-topic-tenentismo"],
-              "entityIds": ["wiki-topic-tenentismo"],
+              "sourceIds": [
+                "src-wiki-topic-tenentismo"
+              ],
+              "entityIds": [
+                "wiki-topic-tenentismo"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -420,8 +431,14 @@
                 "paragraphs": [
                   "A ruptura de 1930 centralizou o Estado nacional, criou o Ministério do Trabalho, rompeu o monopólio político paulista e abriu espaço à industrialização."
                 ],
-                "sourceIds": ["src-wiki-topic-revolucao-de-1930", "src-wiki-topic-getulio-vargas"],
-                "entityIds": ["wiki-topic-revolucao-de-1930", "wiki-topic-getulio-vargas"],
+                "sourceIds": [
+                  "src-wiki-topic-revolucao-de-1930",
+                  "src-wiki-topic-getulio-vargas"
+                ],
+                "entityIds": [
+                  "wiki-topic-revolucao-de-1930",
+                  "wiki-topic-getulio-vargas"
+                ],
                 "classification": "interpretação"
               },
               "criticism": {
@@ -432,8 +449,12 @@
                 "paragraphs": [
                   "O novo governo preservou a propriedade fundiária, protegeu os estoques de café e manteve oligarquias regionais aliadas no controle dos estados."
                 ],
-                "sourceIds": ["src-wiki-topic-primeira-republica-brasileira"],
-                "entityIds": ["wiki-topic-primeira-republica-brasileira"],
+                "sourceIds": [
+                  "src-wiki-topic-primeira-republica-brasileira"
+                ],
+                "entityIds": [
+                  "wiki-topic-primeira-republica-brasileira"
+                ],
                 "classification": "interpretação"
               },
               "response": {
@@ -462,7 +483,9 @@
                 "paragraphs": [
                   "O acervo ainda não reúne séries estatísticas eleitorais estaduais nem o texto integral da Constituição de 1891 em bloco dedicado."
                 ],
-                "sourceIds": ["src-wiki-topic-brasil"],
+                "sourceIds": [
+                  "src-wiki-topic-brasil"
+                ],
                 "entityIds": [],
                 "classification": "limitação editorial"
               }
@@ -510,7 +533,10 @@
       ],
       "question": "Quais obras aprofundam o estudo da Primeira República?",
       "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
-      "sourceIds": ["src-wiki-topic-primeira-republica-brasileira", "src-wiki-topic-brasil"],
+      "sourceIds": [
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-wiki-topic-brasil"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -628,7 +654,8 @@
             "src-wiki-topic-imperio-do-brasil",
             "src-wiki-topic-estado",
             "src-wiki-topic-igreja-catolica",
-            "src-wiki-topic-brasil"
+            "src-wiki-topic-brasil",
+            "src-wiki-topic-era-vargas"
           ]
         }
       ]

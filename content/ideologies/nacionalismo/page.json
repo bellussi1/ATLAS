@@ -3,21 +3,21 @@
   "id": "ideology-page-nacionalismo",
   "slug": "nacionalismo",
   "kind": "ideologia",
-  "classificationNote": "Rascunho inicial da Onda 4A. Recorte histórico e conceitual do nacionalismo, distinguindo nação, Estado e etnia, sem revisão humana registrada.",
+  "classificationNote": "Leitura preparada na Onda 26 ([conferência de IA]). Recorte histórico e conceitual do nacionalismo, distinguindo nação, Estado e etnia, sem revisão humana registrada.",
   "title": "Nacionalismo",
   "kicker": "Conceito e fenômeno político",
   "summary": "Como o nacionalismo articulou nação, Estado e soberania desde as revoluções atlânticas: nacionalismo cívico e étnico, unificações e impérios, autodeterminação anticolonial e debates no Brasil.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-11-27"
   },
   "identity": {
     "accent": "teal",
     "palette": "nacionalismo",
-    "signature": "Rascunho inicial · Onda 4A",
+    "signature": "Leitura preparada para publicação · Onda 26 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -88,8 +88,14 @@
               "paragraphs": [
                 "Mesmo após a consolidação dos Estados-nação, muitos deles permaneceram internamente plurais ou mantiveram domínios coloniais ultramarinos sem cidadania plena."
               ],
-              "sourceIds": ["src-wiki-topic-estado-nacao", "src-wiki-topic-soberania"],
-              "entityIds": ["wiki-topic-estado-nacao", "wiki-topic-soberania"],
+              "sourceIds": [
+                "src-wiki-topic-estado-nacao",
+                "src-wiki-topic-soberania"
+              ],
+              "entityIds": [
+                "wiki-topic-estado-nacao",
+                "wiki-topic-soberania"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -137,7 +143,10 @@
                 "src-wiki-topic-autodeterminacao",
                 "src-wiki-topic-nacionalismo-etnico"
               ],
-              "entityIds": ["wiki-topic-autodeterminacao", "wiki-topic-nacionalismo-etnico"],
+              "entityIds": [
+                "wiki-topic-autodeterminacao",
+                "wiki-topic-nacionalismo-etnico"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -234,8 +243,14 @@
               "paragraphs": [
                 "A Carta da ONU em 1945 consagrou a igualdade soberana entre Estados nacionais como norma formal do sistema internacional."
               ],
-              "sourceIds": ["src-wiki-topic-estado-nacao", "src-wiki-topic-autodeterminacao"],
-              "entityIds": ["wiki-topic-estado-nacao", "wiki-topic-autodeterminacao"],
+              "sourceIds": [
+                "src-wiki-topic-estado-nacao",
+                "src-wiki-topic-autodeterminacao"
+              ],
+              "entityIds": [
+                "wiki-topic-estado-nacao",
+                "wiki-topic-autodeterminacao"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -264,7 +279,10 @@
       ],
       "question": "Quais autores formularam as principais interpretações do nacionalismo?",
       "bridge": "Dos intérpretes às modalidades práticas, o capítulo seguinte compara as vertentes nacionalistas.",
-      "sourceIds": ["src-wiki-topic-nacionalismo", "src-wiki-topic-nacao"],
+      "sourceIds": [
+        "src-wiki-topic-nacionalismo",
+        "src-wiki-topic-nacao"
+      ],
       "review": null,
       "gap": "Verbetes de Benedict Anderson, Ernest Gellner e Eric Hobsbawm pendentes de ingestão.",
       "coverage": "partial",
@@ -316,8 +334,14 @@
               "paragraphs": [
                 "Embora mais inclusivo em tese, frequentemente pressiona minorias culturais a assimilarem a língua e os códigos da maioria."
               ],
-              "sourceIds": ["src-wiki-topic-nacionalismo", "src-wiki-topic-soberania"],
-              "entityIds": ["wiki-topic-nacionalismo", "wiki-topic-soberania"],
+              "sourceIds": [
+                "src-wiki-topic-nacionalismo",
+                "src-wiki-topic-soberania"
+              ],
+              "entityIds": [
+                "wiki-topic-nacionalismo",
+                "wiki-topic-soberania"
+              ],
               "classification": "interpretação"
             },
             {
@@ -328,8 +352,12 @@
               "paragraphs": [
                 "Foi mobilizado em processos de limpeza étnica e regimes autoritários nos séculos XX e XXI."
               ],
-              "sourceIds": ["src-wiki-topic-nacionalismo-etnico"],
-              "entityIds": ["wiki-topic-nacionalismo-etnico"],
+              "sourceIds": [
+                "src-wiki-topic-nacionalismo-etnico"
+              ],
+              "entityIds": [
+                "wiki-topic-nacionalismo-etnico"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -409,8 +437,14 @@
                 "paragraphs": [
                   "Sem escolarização padronizada, língua impressa, administração centralizada e soberania popular, não existiam nações no sentido político moderno antes do século XVIII."
                 ],
-                "sourceIds": ["src-wiki-topic-estado-nacao", "src-wiki-topic-nacionalismo"],
-                "entityIds": ["wiki-topic-estado-nacao", "wiki-topic-nacionalismo"],
+                "sourceIds": [
+                  "src-wiki-topic-estado-nacao",
+                  "src-wiki-topic-nacionalismo"
+                ],
+                "entityIds": [
+                  "wiki-topic-estado-nacao",
+                  "wiki-topic-nacionalismo"
+                ],
                 "classification": "interpretação"
               },
               "criticism": {
@@ -421,8 +455,14 @@
                 "paragraphs": [
                   "O nacionalismo moderno não inventa identidades do nada: ele reelabora mitos de origem, memórias coletivas e tradições étnicas muito mais antigas."
                 ],
-                "sourceIds": ["src-wiki-topic-nacao", "src-wiki-topic-nacionalismo-etnico"],
-                "entityIds": ["wiki-topic-nacao", "wiki-topic-nacionalismo-etnico"],
+                "sourceIds": [
+                  "src-wiki-topic-nacao",
+                  "src-wiki-topic-nacionalismo-etnico"
+                ],
+                "entityIds": [
+                  "wiki-topic-nacao",
+                  "wiki-topic-nacionalismo-etnico"
+                ],
                 "classification": "interpretação"
               },
               "response": {
@@ -433,8 +473,14 @@
                 "paragraphs": [
                   "A forma política do Estado-nação é moderna, mas os movimentos nacionais selecionam e reinterpretam seletivamente memórias anteriores para gerar adesão."
                 ],
-                "sourceIds": ["src-wiki-topic-nacionalismo", "src-wiki-topic-soberania"],
-                "entityIds": ["wiki-topic-nacionalismo", "wiki-topic-soberania"],
+                "sourceIds": [
+                  "src-wiki-topic-nacionalismo",
+                  "src-wiki-topic-soberania"
+                ],
+                "entityIds": [
+                  "wiki-topic-nacionalismo",
+                  "wiki-topic-soberania"
+                ],
                 "classification": "interpretação"
               },
               "limits": {
@@ -445,7 +491,9 @@
                 "paragraphs": [
                   "Faltam verbetes dedicados aos principais teóricos do nacionalismo para vincular passagens diretas."
                 ],
-                "sourceIds": ["src-wiki-topic-nacionalismo"],
+                "sourceIds": [
+                  "src-wiki-topic-nacionalismo"
+                ],
                 "entityIds": [],
                 "classification": "limitação editorial"
               }
@@ -493,7 +541,10 @@
       ],
       "question": "Quais livros fundamentam o debate teórico sobre nação e nacionalismo?",
       "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
-      "sourceIds": ["src-wiki-topic-nacionalismo", "src-wiki-topic-nacao"],
+      "sourceIds": [
+        "src-wiki-topic-nacionalismo",
+        "src-wiki-topic-nacao"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -607,7 +658,8 @@
             "src-wiki-topic-imperio-alemao",
             "src-wiki-topic-imperio-britanico",
             "src-wiki-topic-imperio-otomano",
-            "src-wiki-topic-imperio-do-brasil"
+            "src-wiki-topic-imperio-do-brasil",
+            "src-wiki-topic-imperio-russo"
           ]
         }
       ]

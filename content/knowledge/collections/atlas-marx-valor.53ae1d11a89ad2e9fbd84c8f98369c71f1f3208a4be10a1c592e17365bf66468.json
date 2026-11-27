@@ -2831,6 +2831,13 @@
       "url": "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Internacional_dos_Trabalhadores",
       "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
       "publicationDate": null
+    },
+    {
+      "id": "src-fc-anti-stalinist-left-5085f591",
+      "title": "Anti-Stalinist left",
+      "url": "https://en.wikipedia.org/wiki/Anti-Stalinist_left",
+      "edition": "Wikipédia (en); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
     }
   ],
   "evidences": [
@@ -5269,6 +5276,13 @@
       "locator": "As suas obras inauguraram, no país, uma tradição historiográfica identificada com o marxismo",
       "accessedAt": "2026-11-19",
       "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-fad6cf63",
+      "sourceId": "src-fc-anti-stalinist-left-5085f591",
+      "locator": "The anti-Stalinist left encompasses various kinds of left-wing political movements that oppose Joseph Stalin, Stalinism, neo-Stalinism and the system of governance that Stalin implemented as leader of the Soviet Union between 1924 and 1953. This term also refers to those that opposed Joseph Stalin and his leadership from within the communist movement, such as Leon Trotsky and the party's Left Opposition.",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
     }
   ],
   "citations": [
@@ -6540,7 +6554,8 @@
     { "id": "cit-ev-fc-3637125a", "evidenceId": "ev-fc-3637125a", "relation": "supports" },
     { "id": "cit-ev-fc-215b89bc", "evidenceId": "ev-fc-215b89bc", "relation": "supports" },
     { "id": "cit-ev-fc-39426797", "evidenceId": "ev-fc-39426797", "relation": "supports" },
-    { "id": "cit-ev-fc-0913123b", "evidenceId": "ev-fc-0913123b", "relation": "supports" }
+    { "id": "cit-ev-fc-0913123b", "evidenceId": "ev-fc-0913123b", "relation": "supports" },
+    { "id": "cit-ev-fc-fad6cf63", "evidenceId": "ev-fc-fad6cf63", "relation": "supports" }
   ],
   "claims": [
     {
@@ -14804,6 +14819,24 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-lote2-22"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-fc-person-leon-trotsky-wiki-topic-stalinismo",
+      "fromEntityId": "person-leon-trotsky",
+      "toEntityId": "wiki-topic-stalinismo",
+      "type": "reacted_against",
+      "label": "opôs-se",
+      "reverseLabel": "foi oposto por",
+      "context": "[conferência de IA] Leon Trótski opôs-se ao Stalinismo, uma ideologia associada ao regime de Stalin na União Soviética.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-fad6cf63"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Anti-Stalinist_left",
+        "retrievedAt": "2026-11-24"
+      }
     }
   ],
   "learningPaths": []
