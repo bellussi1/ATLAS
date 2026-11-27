@@ -69,9 +69,9 @@ export class ThemeService {
   private prefersDark(): boolean {
     if (!isPlatformBrowser(this.platformId)) return false;
     try {
-      return (
-        this.document.defaultView?.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false
-      );
+      const win = this.document.defaultView;
+      const isSamsung = /SamsungBrowser/i.test(win?.navigator?.userAgent ?? '');
+      return isSamsung || (win?.matchMedia?.('(prefers-color-scheme: dark)').matches ?? false);
     } catch {
       return false;
     }

@@ -90,6 +90,7 @@ import {
 interface LabelView extends PlacedLabel {
   worldX: number;
   worldY: number;
+  boxWidth: number;
   neighbour: boolean;
   delay: number;
 }
@@ -973,6 +974,7 @@ export class KnowledgeNetworkComponent {
                 ...label,
                 worldX: item.x,
                 worldY: item.y,
+                boxWidth: Math.ceil(labelWidth(label.text)) + 10,
                 neighbour: neighbours.has(label.id) || selectedNeighbours.has(label.id),
                 delay: Math.min(order, 14) * 24,
               },
@@ -1006,7 +1008,14 @@ export class KnowledgeNetworkComponent {
         label.anchor === 'start' ? x : label.anchor === 'end' ? x - width : x - width / 2;
       return { left, right: left + width, top: y - LABEL_HEIGHT / 2, bottom: y + LABEL_HEIGHT / 2 };
     });
-    const placed: { id: string; text: string; x: number; y: number; delay: number }[] = [];
+    const placed: {
+      id: string;
+      text: string;
+      x: number;
+      y: number;
+      boxWidth: number;
+      delay: number;
+    }[] = [];
     for (const link of links.slice(0, limit)) {
       const from = positions.get(link.edge.source);
       const to = positions.get(link.edge.target);
@@ -1025,7 +1034,14 @@ export class KnowledgeNetworkComponent {
       );
       if (clash) continue;
       taken.push(box);
-      placed.push({ id: link.edge.id, text, x, y, delay: 120 + placed.length * 30 });
+      placed.push({
+        id: link.edge.id,
+        text,
+        x,
+        y,
+        boxWidth: Math.ceil(width) + 8,
+        delay: 120 + placed.length * 30,
+      });
     }
     return placed;
   });
