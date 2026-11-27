@@ -1,5 +1,5 @@
 Status: atual
-Última verificação: 26/11/2026
+Última verificação: 27/11/2026
 
 # Contexto vivo do ATLAS
 
@@ -7,9 +7,13 @@ Handoff enxuto (≤ 5 KB). Histórico (18–22/11): [`archive/2026-11/active-con
 
 ## Estado atual
 
+- **27/11 — publicação de conteúdo (aprovada pelo usuário):** `content:publish` do release `417b0000` (R2 `12,7%`): **`1.434` registros** no Acervo (`+97`: nazismo, ONU, Constituinte, Onda 8 Era Vargas/ditadura/revoluções/stalinismo/pós-guerra; commit `41204fae`), **`47/47` leituras com pacote** (antes `23`, as outras mostravam "não disponível") e **`32` leituras EN** (Lote 4 EN `724ed56c`). Todas as leituras ≥ `2.100` palavras PT. Conferido no navegador.
+- **Pendente de deploy de código (precisa de aprovação para `git push`/PR → `master`):** `13dd1567` — cards de `/leituras` em inglês via pacote sob demanda (hoje a listagem mostra título/resumo/selo em PT com UI em EN). Rótulos do Acervo em EN (tipos, "Revisão editorial pendente") ainda em PT: corrigir depois.
+- **Em andamento:** `atlas-i18n` traduz as `15` leituras sem EN (`Shared/atlas-i18n-fase3/en/readings/`); integrar com `translations:check` e novo `content:publish`. O merge `wiki-drafts-to-collections.mjs` grava reviews sem o marcador `[conferência de IA]` (corrigido só nos pacotes da Onda 8) e não gera arestas: as 97 fichas novas não têm relações no grafo.
+
 - **Branch / deploy:** `develop` pós-`v0.21.0` (`master` em `v0.21.0` via PR `#157`, `deploy-pages` e `infra:doctor` 100% verdes, R2 `0056c697`, `1,252 GB` / `12,5%` de `10 GB`) · origem `https://atlas.bellussi.dev` (Pages `atlas-bellussi`) · Obsidian em `Obsidian Vault/Projetos/ATLAS`.
 - **Cloudflare & Workers Paid (26/11):** zona `bellussi.dev` endurecida (Smart Tiered Cache, Speed Brain, `browser_check: on`, Cache Rules HTML `5m` + `cdn.bellussi.dev` bypass `/pointer.json` e `1y` `/c/*`/`/m/*`, WAF sondas, `security_level: medium`, SPF `-all` / DMARC `reject`); redeploy de `atlas-content-delivery` (`caches.default` + `observability 0.25` + `cdn.bellussi.dev`) e `atlas-raw-delivery` (`observability 0.1`); `#116` e `#117` fechadas; `infra:backup-drafts` e `infra:mirror-media` (`1.083/1.083`, `0` falhas).
-- **Acervo em `develop` (`content:build`, `test:content` `264/264`, `test:ingestion` `99/99`, Vitest `93/93` / `616`):** `25` coleções, `1.337` entidades (`928` verbetes), `3.622` relações, `1.668+` fontes (`0` `deg0`), `153/153` coords, `14` países, `12` regimes, **`46` leituras listadas** (`552` caps., + `stalinismo` unlisted = `47`; todas `47/47` `com-fontes` acima de `1.000` palavras — Ondas 26–28: `+24` leituras!) e `37` itinerários (`54` paradas ligadas a leituras completas; `0/37` `wikiOnly`, `0` links Wikipédia).
+- **Acervo em `develop` (`content:build`, `test:content` `264/264`, `test:ingestion` `99/99`, Vitest `93/93` / `616`):** `25` coleções, `1.434` entidades (`928` verbetes), `3.622` relações, `1.668+` fontes (`0` `deg0`), `153/153` coords, `14` países, `12` regimes, **`46` leituras listadas** (`552` caps., + `stalinismo` unlisted = `47`; todas `47/47` `com-fontes` acima de `1.000` palavras — Ondas 26–28: `+24` leituras!) e `37` itinerários (`54` paradas ligadas a leituras completas; `0/37` `wikiOnly`, `0` links Wikipédia).
 - **Fila em `develop`:**
   - **Infra & Fase 0 EN:** `a5ad7ff`..`3a8427c`, `16fe952`, `dfcb457` (`#116`/`#117`), `dfefc16`, `aba376d2` (CodeQL `ladder.mjs` `#17`/`#18`: entidades em passo único e remoção iterativa de tags) e `323f7629` (LinkedIn multi-imagens / perfil Acervo USP).
   - **Ondas 0–25 (`#6`, `#8`, `#9`, `#10`, `#32`, `#92`, `#119`, `#123`, `#132`–`#149`):** Ondas 0–21 (`7a5ad18`..`5a5a30c`); Onda 5 itinerários (`8b80534`, `85be3ab`, `614bf60`); Onda 22 (`1af8474`, `a75efff`, `eaaf8e7`); Onda 23 (`f0fee3c`, `9fbe693`); Onda 24 (`a727bac3`, `37` itins.); Onda 25 (`estado` `518→1.217` e `revolucao` `551→1.178` palavras + EN, zerando leituras <1.000 palavras).
