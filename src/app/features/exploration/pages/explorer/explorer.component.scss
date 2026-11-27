@@ -393,7 +393,7 @@ h1 {
 
 .search-clear-all {
   width: fit-content;
-  color: var(--color-canvas);
+  color: var(--text-on-poster);
   font: 650 var(--text-small) / 1.3 var(--font-sans);
   text-decoration: underline;
   text-underline-offset: 0.2em;
@@ -402,9 +402,9 @@ h1 {
 .search-surprise {
   min-block-size: 2.35rem;
   padding: 0.3rem 0.85rem;
-  border: 1.5px solid var(--color-canvas);
+  border: 1.5px solid var(--text-on-poster);
   background: transparent;
-  color: var(--color-canvas);
+  color: var(--text-on-poster);
   font: 650 var(--text-small) / 1 var(--font-mono);
   cursor: pointer;
 }
