@@ -7,8 +7,8 @@ Handoff enxuto (≤ 5 KB). Histórico (18–22/11): [`archive/2026-11/active-con
 
 ## Estado atual
 
-- **Branch / deploy:** `develop` sincronizada com `origin/develop` pós-`v0.19.0` (`master` `e1ad3d5`, R2 `22666338`, `1,242 GB`) · origem `https://atlas.bellussi.dev` (Pages `atlas-bellussi`) · Obsidian em `Obsidian Vault/Projetos/ATLAS`.
-- **Versão publicada (`v0.19.0`):** PR #152 em `master` (`e1ad3d5`), tag/Release `v0.19.0` (UTF-8), `deploy-pages` verde (`run 45888370270`).
+- **Branch / deploy:** `develop` pós-`v0.20.0` (`master` em `v0.20.0`, R2 `3648ec3c`, `1,252 GB` / `12,5%` de `10 GB`) · origem `https://atlas.bellussi.dev` (Pages `atlas-bellussi`) · Obsidian em `Obsidian Vault/Projetos/ATLAS`.
+- **Cloudflare & Workers Paid (26/11):** zona `bellussi.dev` endurecida (Smart Tiered Cache, Speed Brain, Cache Rule HTML `5m`, WAF sondas `.php`/`.env`/`.git`/`wp-*`, `security_level: medium`, `email_obfuscation: off`, SPF `-all` / DMARC `reject`); redeploy de `atlas-content-delivery` (`caches.default` + `observability 0.25`) e `atlas-raw-delivery` (`observability 0.1`); RUM `94fa753b...` já filtra `127.0.0.1` (`#117` concluída em prod); `infra:backup-drafts` concluído (`177` queues + `2` runs).
 - **Acervo em `develop` (`content:build`, `test:content`, `test:ingestion` `99/99`, Vitest `93/93` / `616`):** `24` coleções, `1.337` entidades (`928` verbetes), `3.621` relações, `1.668` fontes (`0` `deg0`), `153/153` coords, `14` países, `12` regimes, `22` leituras listadas (`264` caps., + `stalinismo` unlisted = `23`; todas `23/23` `com-fontes`, `0` em versão preliminar; pacotes `1,7%`–`7,2%` fatiando `atlas-verbetes-citados`) + `13` rascunhos (`205/205` `brazilianEdition`: `189` disp., `16` indisp.) e `37` itinerários (`0/37` `wikiOnly`, `0` links Wikipédia).
 - **Fila em `develop`:**
   - **Infra & Fase 0 EN:** `a5ad7ff`..`3a8427c`, `16fe952`, `dfcb457` (`#116`/`#117`), `dfefc16`, `aba376d2` (CodeQL `ladder.mjs` `#17`/`#18`: entidades em passo único e remoção iterativa de tags) e `323f7629` (LinkedIn multi-imagens / perfil Acervo USP).
@@ -20,7 +20,7 @@ Handoff enxuto (≤ 5 KB). Histórico (18–22/11): [`archive/2026-11/active-con
 
 ## Pendências abertas (`17` + `18` contínuas `#132`–`#149`)
 
-1. **Infra & aprovação humana (`#117`, `#83`):** redeploy Workers (`infra:content-worker` + `infra:raw-worker`) com `[observability]` e `1a83e0e`; revisão `#83` e liberação de release/publish após limpar WIP paralelo.
+1. **Infra & aprovação humana (`#83`, `#116`, `#117`):** `#117` resolvida em prod (fechar issue); `#116` sob cota (`1,252 GB` / `12,5%`); avaliar `cdn.bellussi.dev` (`infra:switch-cdn` + CSP + `content:publish`); revisão `#83` e aprovação para `content:publish`, `release --apply` e `git push`.
 2. **Revisão humana de entregas em `develop` (`#6`, `#8`, `#10`, `#32`, `#92`, `#119`, `#123`, `#9`, `#94`, `#95`):** validar conteúdo `[conferência de IA]`, testar `#123` em Android real (`#93`), triar filas RAG (`questions.jsonl` `#95`, imagens `#94`) e decidir promoção de `conservadorismo` (`#6`).
 3. **Produto & a11y (`#13`, `#31`, `#33`):** leitor de tela (`#13`), INP/zoom 200% (`#31`) e crop/lightbox mobile (`#33`).
 
