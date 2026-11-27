@@ -56,7 +56,7 @@ jobs:
       - run: npm ci
       - run: npm test
         env:
-          NODE_OPTIONS: --max-old-space-size=4096
+          NODE_OPTIONS: --max-old-space-size=6144
 
   ingestion:
     runs-on: ubuntu-latest
