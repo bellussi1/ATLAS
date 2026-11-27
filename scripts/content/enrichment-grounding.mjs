@@ -16,10 +16,17 @@ export function normalizeText(value) {
   );
 }
 
-/** A title counts when its full normalized form (minus a parenthetical) is in the quote. */
-export function namesEntity(quote, title) {
-  const bare = normalizeText(title.replace(/\s*\([^)]*\)\s*$/, ''));
-  if (bare.length < 3) return false;
-  const stem = bare.replace(/(s|es)$/, '');
-  return quote.includes(bare) || (stem.length >= 6 && quote.includes(stem));
+/**
+ * A title (or any verified alias / EN translation) counts when its full normalized form
+ * (minus a trailing parenthetical) appears in the quote.
+ */
+export function namesEntity(quote, title, aliases = []) {
+  for (const candidate of [title, ...aliases]) {
+    if (!candidate) continue;
+    const bare = normalizeText(String(candidate).replace(/\s*\([^)]*\)\s*$/, ''));
+    if (bare.length < 3) continue;
+    const stem = bare.replace(/(s|es)$/, '');
+    if (quote.includes(bare) || (stem.length >= 6 && quote.includes(stem))) return true;
+  }
+  return false;
 }

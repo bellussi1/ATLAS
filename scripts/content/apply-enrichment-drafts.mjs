@@ -98,6 +98,20 @@ async function documentFor(url) {
 const graph = await readSourceGraph();
 const entityById = new Map();
 const atlasByEntity = new Map();
+const enTitleByEntity = new Map();
+const enEntitiesDir = join(root, 'content/translations/en/entities');
+for (const file of (await readdir(enEntitiesDir).catch(() => [])).filter((f) =>
+  f.endsWith('.json'),
+)) {
+  const shard = JSON.parse(await readFile(join(enEntitiesDir, file), 'utf8'));
+  for (const entry of shard.entries ?? []) {
+    if (entry.entityId && entry.text?.title) enTitleByEntity.set(entry.entityId, entry.text.title);
+  }
+}
+const aliasesFor = (entity) => [
+  ...(Array.isArray(entity.aliases) ? entity.aliases : []),
+  ...(enTitleByEntity.has(entity.id) ? [enTitleByEntity.get(entity.id)] : []),
+];
 const pairs = new Set();
 const claimTexts = new Map();
 const usedIds = new Set();
@@ -261,7 +275,10 @@ for (const entry of (await readDrafts('relacoes-por-embedding-drafts')).filter(p
     reject(draft, 'citação não está no documento');
     continue;
   }
-  if (!namesEntity(normalizedQuote, from.title) || !namesEntity(normalizedQuote, to.title)) {
+  if (
+    !namesEntity(normalizedQuote, from.title, aliasesFor(from)) ||
+    !namesEntity(normalizedQuote, to.title, aliasesFor(to))
+  ) {
     reject(draft, 'citação não nomeia as duas pontas');
     continue;
   }
