@@ -142,6 +142,60 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Sistema escravista no Brasil, resistência negra, abolicionismo, Lei Áurea (1888) e pós-abolição.',
   },
+  {
+    slug: 'revolucao-francesa',
+    title: 'Revolução Francesa',
+    summary:
+      'Queda do Antigo Regime (1789–1799), soberania popular, direitos do cidadão, Haiti, Napoleão e repercussões nas Américas.',
+  },
+  {
+    slug: 'direitos-humanos',
+    title: 'Direitos humanos',
+    summary:
+      'Declarações de direitos, ONU e DUDH (1948), gerações de direitos, cortes internacionais e debates sobre universalismo.',
+  },
+  {
+    slug: 'nacionalismo',
+    title: 'Nacionalismo',
+    summary:
+      'Formação dos Estados-nação, identidade cívica e étnica, anticolonialismo, nacional-desenvolvimentismo e ultranacionalismo.',
+  },
+  {
+    slug: 'colonialismo-e-imperialismo',
+    title: 'Colonialismo e imperialismo',
+    summary:
+      'Expansão europeia, sistema colonial nas Américas, partilha da África e Ásia, descolonização e teorias da dependência.',
+  },
+  {
+    slug: 'populismos',
+    title: 'Populismos',
+    summary:
+      'Conceito disputado: mobilização popular, liderança carismática, críticas liberais e marxistas e usos na América Latina.',
+  },
+  {
+    slug: 'primeira-republica',
+    title: 'Primeira República',
+    summary:
+      'Brasil (1889–1930): Constituição de 1891, federalismo oligárquico, coronelismo, Canudos, tenentismo e crise de 1930.',
+  },
+  {
+    slug: 'getulio-vargas',
+    title: 'Getúlio Vargas',
+    summary:
+      'Trajetória política de 1930 a 1954: Revolução de 1930, Estado Novo, CLT, Petrobras, PTB e crise de agosto de 1954.',
+  },
+  {
+    slug: 'meio-ambiente-e-justica-climatica',
+    title: 'Meio ambiente e justiça climática',
+    summary:
+      'Ecologia política, mudanças climáticas, acordos internacionais, Amazônia, desigualdade ambiental e transição justa.',
+  },
+  {
+    slug: 'tecnologia-e-poder',
+    title: 'Tecnologia e poder',
+    summary:
+      'Informática, plataformas digitais, vigilância, automação do trabalho, soberania de dados e regulação algorítmica.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

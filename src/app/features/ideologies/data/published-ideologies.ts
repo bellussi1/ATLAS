@@ -41,4 +41,13 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'guerra-fria': readingSource('guerra-fria'),
   iluminismo: readingSource('iluminismo'),
   'escravidao-e-abolicao': readingSource('escravidao-e-abolicao'),
+  'revolucao-francesa': readingSource('revolucao-francesa'),
+  'direitos-humanos': readingSource('direitos-humanos'),
+  nacionalismo: readingSource('nacionalismo'),
+  'colonialismo-e-imperialismo': readingSource('colonialismo-e-imperialismo'),
+  populismos: readingSource('populismos'),
+  'primeira-republica': readingSource('primeira-republica'),
+  'getulio-vargas': readingSource('getulio-vargas'),
+  'meio-ambiente-e-justica-climatica': readingSource('meio-ambiente-e-justica-climatica'),
+  'tecnologia-e-poder': readingSource('tecnologia-e-poder'),
 };

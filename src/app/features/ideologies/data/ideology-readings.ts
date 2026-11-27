@@ -759,6 +759,265 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'revolucao-francesa',
+    label: 'Revolução Francesa',
+    metaDescription:
+      'Ruptura com o Antigo Regime (1789–1799): soberania popular, Declaração de 1789, jacobinismo, Haiti e impacto nas Américas.',
+    palette: 'liberal',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como as ideias das Luzes alimentaram a ruptura com o absolutismo em 1789?',
+        reason: 'Liga contratualismo, soberania popular e crítica aos privilégios estamentais.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'aprofundamento',
+        question: 'Por que 1789 moldou o conceito moderno de revolução política e social?',
+        reason: 'Situa a experiência francesa no ciclo comparado das revoluções modernas.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'continuidade',
+        question: 'O que a Declaração de 1789 inaugurou e quem ela deixou de fora?',
+        reason:
+          'Conecta os direitos do homem e do cidadão às disputas abolicionistas e feministas.',
+      },
+    ],
+  },
+  {
+    slug: 'direitos-humanos',
+    label: 'Direitos humanos',
+    metaDescription:
+      'História e disputas dos direitos humanos: declarações modernas, ONU e DUDH (1948), cortes internacionais e caso brasileiro.',
+    palette: 'social-democracia',
+    connections: [
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o pós-1945 e o Holocausto impulsionaram a Declaração Universal de 1948?',
+        reason: 'Relaciona o colapso dos regimes totalitários à arquitetura jurídica da ONU.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question: 'Como a Constituição de 1988 incorporou garantias fundamentais e tratados?',
+        reason: 'Mostra a recepção dos direitos civis, políticos e sociais na redemocratização.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'Por que direitos fundamentais limitam decisões majoritárias na democracia?',
+        reason:
+          'Examina a tensão entre soberania popular, Estado de direito e proteção de minorias.',
+      },
+    ],
+  },
+  {
+    slug: 'nacionalismo',
+    label: 'Nacionalismo',
+    metaDescription:
+      'Formação do Estado-nação, nacionalismo cívico e étnico, lutas anticoloniais, nacional-desenvolvimentismo e ultranacionalismo.',
+    palette: 'nacionalismo',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como o princípio nacional se fundiu ao Estado territorial moderno?',
+        reason: 'Analisa soberania, língua oficial, fronteiras e cidadania nacional.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'divergencia',
+        question: 'Onde o nacionalismo cívico se separa do ultranacionalismo autoritário?',
+        reason: 'Contrasta projetos de autodeterminação com mobilização excludente e militarista.',
+      },
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'contraste',
+        question: 'Como movimentos anticoloniais mobilizaram a ideia de nação na África e na Ásia?',
+        reason: 'Mostra o papel do nacionalismo nas independências do século XX.',
+      },
+    ],
+  },
+  {
+    slug: 'colonialismo-e-imperialismo',
+    label: 'Colonialismo e imperialismo',
+    metaDescription:
+      'Expansão colonial moderna, partilha imperialista no século XIX, descolonização, dependência e heranças no Brasil.',
+    palette: 'nacionalismo',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como a expansão colonial e imperial se ligou à acumulação capitalista global?',
+        reason: 'Conecta mercantilismo, divisão internacional do trabalho e capital financeiro.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        question: 'Qual foi o papel do tráfico atlântico na montagem do sistema colonial?',
+        reason: 'Liga a economia colonial brasileira à escravidão em larga escala.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        question: 'Como as lutas de descolonização se cruzaram com a disputa EUA–URSS?',
+        reason: 'Examina independências afro-asiáticas e o Movimento dos Não Alinhados.',
+      },
+    ],
+  },
+  {
+    slug: 'populismos',
+    label: 'Populismos',
+    metaDescription:
+      'Conceito disputado na ciência política: povo contra elites, liderança carismática, vertentes e debates na América Latina.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        lead: true,
+        question: 'O populismo ameaça a democracia liberal ou expõe crises de representação?',
+        reason: 'Contrasta interpretações sobre plebiscito, instituições e participação popular.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'aprofundamento',
+        question: 'Por que a historiografia brasileira revisou o rótulo de populismo para Vargas?',
+        reason: 'Discute a passagem do conceito clássico para os estudos sobre trabalhismo.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'divergencia',
+        question: 'O que distingue organização trabalhista autônoma de manipulação carismática?',
+        reason: 'Mostra sindicatos, direitos sociais e agência dos trabalhadores no Brasil.',
+      },
+    ],
+  },
+  {
+    slug: 'primeira-republica',
+    label: 'Primeira República',
+    metaDescription:
+      'Brasil (1889–1930): Proclamação da República, Constituição de 1891, oligarquias, coronelismo, revoltas e crise de 1930.',
+    palette: 'nacionalismo',
+    connections: [
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a crise das oligarquias em 1930 abriu caminho para o governo Vargas?',
+        reason: 'Conecta o colapso do pacto estadual à centralização estatal pós-1930.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        question: 'Que lugar a República recém-proclamada reservou aos libertos após 1888?',
+        reason: 'Examina exclusão do voto analfabeto, trabalho rural e mobilizações negras.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'aprofundamento',
+        question:
+          'Como Getúlio Vargas transitou da política gaúcha à chefia do Governo Provisório?',
+        reason: 'Acompanha a trajetória política forjada nos quadros da Primeira República.',
+      },
+    ],
+  },
+  {
+    slug: 'getulio-vargas',
+    label: 'Getúlio Vargas',
+    metaDescription:
+      'Trajetória política de Getúlio Vargas (1930–1954): centralização, Estado Novo, CLT, industrialização, PTB e crise de 1954.',
+    palette: 'nacionalismo',
+    connections: [
+      {
+        slug: 'era-vargas',
+        relation: 'aprofundamento',
+        lead: true,
+        question:
+          'Como o período 1930–1945 reorganizou o Estado, a economia e o trabalho no Brasil?',
+        reason: 'Amplia a biografia política para a estrutura institucional do ciclo varguista.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'continuidade',
+        question: 'Como o projeto trabalhista sobreviveu a 1954 e chegou ao governo João Goulart?',
+        reason: 'Liga a carta-testamento e o PTB às disputas pelas reformas de base.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'contraste',
+        question: 'Com quais estruturas da República oligárquica Vargas rompeu em 1930?',
+        reason: 'Contrasta federalismo oligárquico e centralização administrativa.',
+      },
+    ],
+  },
+  {
+    slug: 'meio-ambiente-e-justica-climatica',
+    label: 'Meio ambiente e justiça climática',
+    metaDescription:
+      'Crise climática, ecologia política, governança ambiental global, desigualdade socioambiental e debates sobre a Amazônia.',
+    palette: 'ecologismo',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Crescimento econômico contínuo é compatível com os limites planetários?',
+        reason: 'Confronta transição verde de mercado, ecossocialismo e decrescimento.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'Como o direito ao meio ambiente equilibrado entrou nas constituições e na ONU?',
+        reason: 'Conecta justiça climática, povos indígenas e proteção intergeracional.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question: 'O que estabelece o artigo 225 da Constituição de 1988 sobre o meio ambiente?',
+        reason: 'Situa o marco constitucional brasileiro na proteção da Amazônia e dos biomas.',
+      },
+    ],
+  },
+  {
+    slug: 'tecnologia-e-poder',
+    label: 'Tecnologia e poder',
+    metaDescription:
+      'Plataformas digitais, dados, vigilância, automação do trabalho, inteligência artificial, soberania digital e democracia.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como dados, plataformas e automação transformam a acumulação capitalista?',
+        reason:
+          'Examina capitalismo de vigilância, monopólios digitais e precarização do trabalho.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question:
+          'Como algoritmos, desinformação e concentração de plataformas afetam o debate público?',
+        reason: 'Analisa regulação digital, liberdade de expressão e integridade eleitoral.',
+      },
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        question:
+          'Que instrumentos o Estado tem para regular infraestruturas digitais transnacionais?',
+        reason: 'Discute soberania de dados, privacidade e governança de inteligência artificial.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

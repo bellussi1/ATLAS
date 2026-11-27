@@ -3,21 +3,21 @@
   "id": "ideology-page-colonialismo-e-imperialismo",
   "slug": "colonialismo-e-imperialismo",
   "kind": "ideologia",
-  "classificationNote": "Rascunho inicial da Onda 4A. Recorte histórico-conceitual do colonialismo moderno, do imperialismo dos séculos XIX–XX e dos processos de descolonização, sem revisão humana registrada.",
+  "classificationNote": "Leitura preparada na Onda 26 ([conferência de IA]). Recorte histórico-conceitual do colonialismo moderno, do imperialismo dos séculos XIX–XX e dos processos de descolonização, sem revisão humana registrada.",
   "title": "Colonialismo e imperialismo",
   "kicker": "Processos históricos e econômicos",
   "summary": "Da expansão mercantil nas Américas à Partilha da África e ao domínio britânico na Índia: teorias do imperialismo, lutas de descolonização afro-asiática, pan-africanismo e legados econômicos e políticos na América Latina.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-11-27"
   },
   "identity": {
     "accent": "teal",
     "palette": "nacionalismo",
-    "signature": "Rascunho inicial · Onda 4A",
+    "signature": "Leitura preparada para publicação · Onda 26 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -87,8 +87,14 @@
               "paragraphs": [
                 "A exigência de 'ocupação efetiva' acelerou campanhas militares, concessões a companhias privadas e regimes de trabalho forçado, cujas fronteiras sobrevivem nos Estados africanos contemporâneos."
               ],
-              "sourceIds": ["src-wiki-topic-africa", "src-wiki-topic-colonialismo"],
-              "entityIds": ["wiki-topic-africa", "wiki-topic-colonialismo"],
+              "sourceIds": [
+                "src-wiki-topic-africa",
+                "src-wiki-topic-colonialismo"
+              ],
+              "entityIds": [
+                "wiki-topic-africa",
+                "wiki-topic-colonialismo"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -130,8 +136,14 @@
               "paragraphs": [
                 "Mesmo pensadores liberais europeus do século XIX frequentemente defenderam o governo despótico nas colônias como etapa transitória indefinida."
               ],
-              "sourceIds": ["src-wiki-topic-colonialismo", "src-wiki-topic-imperialismo"],
-              "entityIds": ["wiki-topic-colonialismo", "wiki-topic-imperialismo"],
+              "sourceIds": [
+                "src-wiki-topic-colonialismo",
+                "src-wiki-topic-imperialismo"
+              ],
+              "entityIds": [
+                "wiki-topic-colonialismo",
+                "wiki-topic-imperialismo"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -228,8 +240,14 @@
               "paragraphs": [
                 "O enfraquecimento militar e financeiro das potências europeias após 1945 combinou-se à organização política e armada dos movimentos de libertação nacional."
               ],
-              "sourceIds": ["src-wiki-topic-descolonizacao", "src-wiki-topic-imperio-britanico"],
-              "entityIds": ["wiki-topic-descolonizacao", "wiki-topic-imperio-britanico"],
+              "sourceIds": [
+                "src-wiki-topic-descolonizacao",
+                "src-wiki-topic-imperio-britanico"
+              ],
+              "entityIds": [
+                "wiki-topic-descolonizacao",
+                "wiki-topic-imperio-britanico"
+              ],
               "classification": "alegação empírica"
             }
           ]
@@ -318,7 +336,10 @@
                 "src-wiki-topic-imperialismo-americano",
                 "src-wiki-topic-america-latina"
               ],
-              "entityIds": ["wiki-topic-imperialismo-americano", "wiki-topic-america-latina"],
+              "entityIds": [
+                "wiki-topic-imperialismo-americano",
+                "wiki-topic-america-latina"
+              ],
               "classification": "interpretação"
             },
             {
@@ -329,8 +350,14 @@
               "paragraphs": [
                 "Congressos pan-africanos no século XX conectaram lideranças africanas, caribenhas e afro-americanas na luta pela autodeterminação."
               ],
-              "sourceIds": ["src-wiki-topic-pan-africanismo", "src-wiki-topic-africa"],
-              "entityIds": ["wiki-topic-pan-africanismo", "wiki-topic-africa"],
+              "sourceIds": [
+                "src-wiki-topic-pan-africanismo",
+                "src-wiki-topic-africa"
+              ],
+              "entityIds": [
+                "wiki-topic-pan-africanismo",
+                "wiki-topic-africa"
+              ],
               "classification": "interpretação"
             }
           ]
@@ -410,7 +437,9 @@
                 "paragraphs": [
                   "A concentração de capitais monopolistas, a saturação dos mercados internos e a busca por matérias-primas e exportação de capitais impulsionaram a partilha do mundo."
                 ],
-                "sourceIds": ["src-wiki-topic-imperialismo"],
+                "sourceIds": [
+                  "src-wiki-topic-imperialismo"
+                ],
                 "entityIds": [
                   "wiki-topic-imperialismo",
                   "work-imperialism-the-highest-stage-of-capitalism"
@@ -425,8 +454,14 @@
                 "paragraphs": [
                   "Grande parte dos investimentos europeus seguiu indo para outros países ricos e para as Américas, enquanto colônias africanas economicamente modestas foram anexadas por rivalidade estratégica."
                 ],
-                "sourceIds": ["src-wiki-topic-imperio-britanico", "src-wiki-topic-africa"],
-                "entityIds": ["wiki-topic-imperio-britanico", "wiki-topic-africa"],
+                "sourceIds": [
+                  "src-wiki-topic-imperio-britanico",
+                  "src-wiki-topic-africa"
+                ],
+                "entityIds": [
+                  "wiki-topic-imperio-britanico",
+                  "wiki-topic-africa"
+                ],
                 "classification": "interpretação"
               },
               "response": {
@@ -437,8 +472,14 @@
                 "paragraphs": [
                   "Capitalismo industrial, finanças, tecnologia militar e competição entre Estados reforçaram-se mutuamente, variando conforme a região colonizada."
                 ],
-                "sourceIds": ["src-wiki-topic-imperialismo", "src-wiki-topic-colonialismo"],
-                "entityIds": ["wiki-topic-imperialismo", "wiki-topic-colonialismo"],
+                "sourceIds": [
+                  "src-wiki-topic-imperialismo",
+                  "src-wiki-topic-colonialismo"
+                ],
+                "entityIds": [
+                  "wiki-topic-imperialismo",
+                  "wiki-topic-colonialismo"
+                ],
                 "classification": "interpretação"
               },
               "limits": {
@@ -449,7 +490,9 @@
                 "paragraphs": [
                   "Este rascunho ainda não vincula séries estatísticas de comércio e exportação de capitais nem passagens literais de Hobson e Fanon."
                 ],
-                "sourceIds": ["src-wiki-topic-colonialismo"],
+                "sourceIds": [
+                  "src-wiki-topic-colonialismo"
+                ],
                 "entityIds": [],
                 "classification": "limitação editorial"
               }
@@ -497,7 +540,10 @@
       ],
       "question": "Quais obras fundamentais introduzem os debates sobre colonialismo e imperialismo?",
       "bridge": "Com as leituras indicadas, o capítulo final lista as fontes registradas.",
-      "sourceIds": ["src-wiki-topic-imperialismo", "src-wiki-topic-colonialismo"],
+      "sourceIds": [
+        "src-wiki-topic-imperialismo",
+        "src-wiki-topic-colonialismo"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -617,7 +663,8 @@
             "src-wiki-topic-india",
             "src-wiki-topic-america-latina",
             "src-wiki-topic-pan-africanismo",
-            "src-wiki-topic-congresso-nacional-africano"
+            "src-wiki-topic-congresso-nacional-africano",
+            "src-wiki-topic-comissao-economica-para-a-america-latina-e-o-caribe"
           ]
         }
       ]
