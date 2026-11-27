@@ -281,11 +281,7 @@ test('the reading ends with curated cards, one wide lead and no repeated next li
     await page.goto(`/leitura/${slug}/`);
     await expect(page.locator('.next-chapter')).toHaveCount(0);
     await expect(page.getByRole('link', { name: /^A seguir/ })).toHaveCount(0);
-    await expect(page.locator('.editorial-strip summary')).toContainText(
-      slug === 'social-democracia' || slug === 'anarquismo'
-        ? 'Versão preliminar'
-        : 'Conteúdo com fontes',
-    );
+    await expect(page.locator('.editorial-strip summary')).toContainText('Conteúdo com fontes');
 
     const connections = page.getByRole('navigation', { name: 'Conexões desta leitura' });
     await expect(connections).toBeVisible();
