@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-demo-mobile.webp" alt="Demonstração animada do ATLAS: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-demo-mobile.webp" alt="Demonstração animada do ATLAS: Início, Mapa-múndi, Grafo do acervo e Leitura" width="50%" /></a>
   <br />
   <sub>Navegação em produção: Início → Mapa-múndi → Grafo → Leitura.</sub>
 </p>
@@ -60,7 +60,7 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 | **Interface bilíngue (PT-BR / EN)** | Seletor de idioma no cabeçalho preservando a rota; conteúdo editorial em português.                                          |
 
 <p align="center">
-  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.9.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="100%" /></a>
+  <a href="https://atlas.bellussi.dev"><img src="readme/atlas-demo.webp?v=2" alt="Demonstração animada do ATLAS v0.9.0: Início, Mapa-múndi, Grafo do acervo e Leitura" width="50%" /></a>
   <br />
   <sub>Navegação em produção: Início → Mapa-múndi → Grafo → Leitura.</sub>
 </p>
