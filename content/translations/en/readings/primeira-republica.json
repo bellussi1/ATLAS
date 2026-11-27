@@ -1,0 +1,331 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "readings",
+  "slug": "primeira-republica",
+  "readingId": "ideology-page-primeira-republica",
+  "sourceLocale": "pt-BR",
+  "sourceUpdatedAt": "2026-11-27",
+  "sourceDigest": "acd64d1f7d97f8d45e859758fc5b695349375d6d045a25420605c23e7155d018",
+  "preparedBy": "Antigravity (IA)",
+  "preparedAt": "2026-11-27",
+  "text": {
+    "title": "First Republic",
+    "kicker": "Historical period",
+    "summary": "The republican regime established in 1889 and ended by the Revolution of 1930: oligarchic federalism, the Constitution of 1891, coronelismo, electoral exclusion, social conflicts, tenentismo, and the crisis of the coffee economy.",
+    "classificationNote": "Reading prepared in Wave 26 ([AI check]). Historical overview of Brazil's First Republic (1889–1930), integrating the Republic and citizenship axis; no human review recorded.",
+    "identitySignature": "Reading prepared for publication · Wave 26 [AI check]",
+    "chapters": [
+      {
+        "id": "introducao",
+        "title": "What is it?",
+        "kicker": "What is it?",
+        "narrative": [
+          "The First Republic—also called the Old Republic in historiography—designates the period in Brazilian history between the Proclamation of the Republic on November 15, 1889, and the Revolution of 1930, which deposed President Washington Luís and brought Getúlio Vargas to power.",
+          "Over these four decades, the country replaced the unitary monarchy with a federative and presidential republic, formally separated the Catholic Church from the State, and enshrined in the Constitution of 1891 a liberal model of separation of powers. In practice, however, the political system was structured around the predominance of state agrarian oligarchies, especially from São Paulo and Minas Gerais.",
+          "Studying the First Republic reveals how the formal expansion of republican institutions coexisted with the effective restriction of political citizenship, locally controlled open-ballot voting, and intense social disputes in both rural and urban areas."
+        ],
+        "question": "What characterized Brazil's First Republic between 1889 and 1930?",
+        "bridge": "Having defined the period, the next chapter traces the fall of the Empire and the construction of the new regime.",
+        "blocks": []
+      },
+      {
+        "id": "origens",
+        "title": "Origins and formation",
+        "kicker": "Origins and formation",
+        "narrative": [
+          "The transition from monarchy to republic resulted from a convergence of crises that eroded the foundations of the Empire of Brazil throughout the 1870s and 1880s. The military question drew positivist and republican officers together, dissatisfied with their lack of autonomy and corporate prestige; the religious question strained relations between the Crown and sectors of the Catholic Church; and the abolition of slavery in 1888 without compensation alienated Rio de Janeiro coffee planters from supporting the throne.",
+          "At the party level, the Republican Manifesto of 1870 and the founding of the Paulista Republican Party in 1873 articulated the federative project of Western São Paulo's coffee elites, who sought greater fiscal and political autonomy for the states. On November 15, 1889, a military movement led by Marshal Deodoro da Fonseca established the Provisional Government.",
+          "Between 1889 and 1894, the so-called Republic of the Sword—under the governments of Deodoro da Fonseca and Floriano Peixoto—faced the Encilhamento, financial crisis, the Naval Revolt, and the Federalist Revolution in Rio Grande do Sul, until power was transferred to civilian presidents linked to state oligarchies."
+        ],
+        "question": "How did the crisis of the Empire lead to the Proclamation of the Republic and the Republic of the Sword?",
+        "bridge": "With the civilian regime consolidated, the next chapter examines the principles of the 1891 Constitution and citizenship.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "origem-federalismo",
+                "title": "Federalism and state autonomy",
+                "kicker": "Institutional architecture",
+                "summary": "The Constitution of 1891 transformed the former provinces into states with broad fiscal autonomy, the ability to contract foreign loans, and their own police forces.",
+                "paragraphs": [
+                  "This institutional design met the demands of export elites, especially in São Paulo and Minas Gerais, but consolidated deep regional asymmetries among the states."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "principios",
+        "title": "Ideas and positions",
+        "kicker": "Ideas and positions",
+        "narrative": [
+          "The Constitution of 1891 adopted presidentialism, direct voting, and the federalist principle, while also instituting civil marriage, civil registration, and a secular State. Inspired by United States constitutionalism, it sought to balance the Executive, a bicameral Legislature, and an independent Judiciary.",
+          "However, political citizenship remained severely restricted. The constitutional charter maintained the ban on voting by illiterates—who made up the vast majority of the adult population in the post-abolition period—excluded women, beggars, enlisted soldiers, and clergy bound by vows of obedience, and preserved open (non-secret) ballots.",
+          "In practice, the pact known as the Politics of the Governors, formulated during the Campos Sales administration, linked the federal Executive, state delegations in Congress (through the Powers Verification Committee), and local political bosses, curbing effective electoral competition."
+        ],
+        "question": "How did the Constitution of 1891 define the republic and restrict citizenship?",
+        "bridge": "With the rules of the oligarchic pact described, the next chapter organizes the central concepts.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "principio-cidadania-excludente",
+                "title": "Republic and limited citizenship",
+                "kicker": "Republic and citizenship axis",
+                "summary": "Abolishing the imperial property-based vote did not universalize suffrage: the literacy barrier and open ballots kept electoral participation extremely low.",
+                "paragraphs": [
+                  "Throughout almost the entire First Republic, fewer than 5% of the total population took part in presidential elections, concentrating political representation in clientelist networks."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conceitos",
+        "title": "Concepts and keywords",
+        "kicker": "Concepts and keywords",
+        "narrative": [
+          "The analytical vocabulary of the First Republic includes coronelismo, voto de cabresto (controlled voting), Politics of the Governors, café com leite politics, state oligarchy, tenentismo, and limited citizenship.",
+          "As Victor Nunes Leal demonstrated, coronelismo was not a mere isolated rural survival, but a system of compromises between central public power and local bosses in decline or financially dependent on the State."
+        ],
+        "question": "Which concepts explain the political functioning of the First Republic?",
+        "bridge": "With the concepts defined, the next chapter traces the timeline of the period.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "wiki-topic-tenentismo": "Politico-military movement of junior officers in the 1920s critical of electoral fraud and state oligarchies."
+            }
+          }
+        ]
+      },
+      {
+        "id": "epocas",
+        "title": "Milestones and eras",
+        "kicker": "Milestones and eras",
+        "narrative": [
+          "Classical periodization divides the First Republic into three main phases: consolidation and initial military conflicts (1889–1894), the height of the oligarchic pact and coffee price-support policy (1894–1922), and the decade of political, social, and economic crisis culminating in the Revolution of 1930 (1922–1930).",
+          "In the 1920s, the combination of the 1922 presidential succession crisis, tenentista revolts (the 18 of the Fort, the 1924 São Paulo Revolt, and the Prestes Column), the founding of the Communist Party and the modernist movement, and the impact of the 1929 crash on coffee made the continuation of the oligarchic arrangement unviable."
+        ],
+        "question": "Which phases marked the rise and crisis of the First Republic?",
+        "bridge": "With the chronological milestones situated, the next chapter presents the political protagonists.",
+        "blocks": [
+          {
+            "index": 1,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "marco-primeira-republica-1",
+                "title": "From the Proclamation to the Revolution of 1930 (1889–1930)",
+                "kicker": "Republican arc",
+                "summary": "Four decades marked by the Constitution of 1891, the dominance of state republican parties, and the rupture of October 1930.",
+                "paragraphs": [
+                  "The breakdown of the succession agreement between São Paulo and Minas Gerais in 1929–1930 divided regional elites and paved the way for the Liberal Alliance and the armed movement of October 1930."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pensadores",
+        "title": "Actors and authors",
+        "kicker": "Actors and authors",
+        "narrative": [
+          "Prominent political and military leaders included Deodoro da Fonseca and Floriano Peixoto at the founding of the regime; oligarchic presidents and architects such as Prudente de Morais, Campos Sales, and Washington Luís; as well as Júlio Prestes, elected in 1930 but prevented from taking office by the Revolution of 1930.",
+          "In opposition and critique of the system stood figures such as Rui Barbosa, anarchist and communist labor leaders, tenentista officers, and Getúlio Vargas, defeated candidate of the Liberal Alliance in March 1930 and head of the Provisional Government from November onward."
+        ],
+        "question": "Who led oligarchic power and its oppositions?",
+        "bridge": "From actors to currents, the next chapter analyzes the political strands of the period.",
+        "blocks": []
+      },
+      {
+        "id": "vertentes",
+        "title": "Strands and movements",
+        "kicker": "Strands and movements",
+        "narrative": [
+          "The political field of the First Republic encompassed distinct projects: the oligarchic and conservative-liberal republicanism of the state republican parties (PRP and PRM); Castilhist positivism in Rio Grande do Sul, favoring a strong, centralized Executive; and urban and military oppositions.",
+          "In the major industrial centers of São Paulo and Rio de Janeiro, immigrants and Brazilian-born workers organized unions, labor newspapers, and strikes—most notably the 1917 General Strike—under strong anarcho-syndicalist and, after 1922, communist influence."
+        ],
+        "question": "Which political currents contested the meaning of the Republic?",
+        "bridge": "From strands to social experiences, the next chapter examines conflicts in the countryside and the cities.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "vertente-oligarquica",
+                "title": "Oligarchic republicanism",
+                "kicker": "State hegemony",
+                "summary": "Based on single state republican parties, the defense of coffee, and control over polling boards.",
+                "paragraphs": [
+                  "It maintained institutional stability for dominant agrarian groups at the cost of excluding regional and popular oppositions."
+                ]
+              },
+              {
+                "id": "vertente-tenentista",
+                "title": "Tenentismo",
+                "kicker": "Politico-military opposition",
+                "summary": "A movement of junior officers demanding secret ballots, electoral reform, and centralizing State reform.",
+                "paragraphs": [
+                  "Although lacking a uniform social program, the tenentista uprisings from 1922 to 1927 eroded the legitimacy of the oligarchic regime."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "experiencias",
+        "title": "Historical experiences",
+        "kicker": "Historical experiences",
+        "narrative": [
+          "The First Republic was marked by large-scale social conflicts in both the countryside and the cities. In the Bahian backlands and the south of the country, the War of Canudos (1896–1897) and the Contestado War (1912–1916) revealed the gulf between the republican State and displaced or neglected rural populations.",
+          "In the cities, hygienist urban reform in Rio de Janeiro sparked the Vaccine Revolt (1904), while Black sailors led by João Cândido staged the Revolt of the Lash (1910) against corporal punishment in the Navy."
+        ],
+        "question": "How did the population react to the economic and political exclusions of the period?",
+        "bridge": "Having examined social conflicts, the next chapter addresses historiographical debates.",
+        "blocks": []
+      },
+      {
+        "id": "debates",
+        "title": "Debates and controversies",
+        "kicker": "Debates and controversies",
+        "narrative": [
+          "Historiography has moved beyond a simplistic reading of the phrase 'café com leite', showing that the dominance of São Paulo and Minas Gerais was neither automatic nor free of friction with Rio Grande do Sul, Bahia, and the Federal District, requiring constant negotiations in Congress.",
+          "Another central debate concerns the meaning of the Revolution of 1930: while classical interpretations saw it as a bourgeois rupture or the rise of urban middle classes against the coffee oligarchy, later analyses emphasize agrarian continuities and an intra-oligarchic rearrangement under centralized direction."
+        ],
+        "question": "What divides historians regarding the oligarchic pact and the crisis of 1930?",
+        "bridge": "From historiographical debates, the next chapter maps connections in the collection.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "debate",
+            "topics": [
+              {
+                "id": "debate-1930-ruptura",
+                "title": "1930: structural rupture or elite rearrangement?",
+                "question": "Did the Revolution of 1930 represent a deep break with the oligarchic order of the First Republic or a realignment among regional factions?",
+                "scope": "Historiographical interpretations of the end of the First Republic (1930).",
+                "defence": {
+                  "id": "debate-1930-defesa",
+                  "title": "Emphasis on institutional and labor rupture",
+                  "kicker": "Transformation of the State",
+                  "summary": "The 1930 rupture centralized the national State, created the Ministry of Labor, broke São Paulo's political monopoly, and opened space for industrialization.",
+                  "paragraphs": [
+                    "The 1930 rupture centralized the national State, created the Ministry of Labor, broke São Paulo's political monopoly, and opened space for industrialization."
+                  ]
+                },
+                "criticism": {
+                  "id": "debate-1930-critica",
+                  "title": "Emphasis on agrarian continuities",
+                  "kicker": "Post-1930 compromise",
+                  "summary": "The new government preserved landed property, protected coffee stocks, and kept allied regional oligarchies in control of the states.",
+                  "paragraphs": [
+                    "The new government preserved landed property, protected coffee stocks, and kept allied regional oligarchies in control of the states."
+                  ]
+                },
+                "response": {
+                  "id": "debate-1930-resposta",
+                  "title": "Compromise State without single hegemony",
+                  "kicker": "Boris Fausto's synthesis",
+                  "summary": "No single class or faction took power in 1930; a compromise State emerged that redefined the role of central power without agrarian reform.",
+                  "paragraphs": [
+                    "No single class or faction took power in 1930; a compromise State emerged that redefined the role of central power without agrarian reform."
+                  ]
+                },
+                "limits": {
+                  "id": "debate-1930-limites",
+                  "title": "Lack of primary electoral data in the collection",
+                  "kicker": "Editorial limitation",
+                  "summary": "The collection does not yet gather state electoral statistical series or the full text of the 1891 Constitution in a dedicated block.",
+                  "paragraphs": [
+                    "The collection does not yet gather state electoral statistical series or the full text of the 1891 Constitution in a dedicated block."
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conexoes",
+        "title": "Connections in the collection",
+        "kicker": "Connections in the collection",
+        "narrative": [
+          "The First Republic directly links the post-abolition period of 1888 to the Vargas Era begun in 1930, also connecting to the itinerary on the 1891 Constitution and limited citizenship.",
+          "Across the collection's map, the period also engages with the trajectories of republicanism, positivism, urban labor unionism, and the administrative centralization that redefined Brazilian federalism from the 1930s onward."
+        ],
+        "question": "How does the First Republic connect to other readings and themes in the collection?",
+        "bridge": "With connections mapped, reading recommendations follow.",
+        "blocks": []
+      },
+      {
+        "id": "leituras",
+        "title": "Further reading",
+        "kicker": "Further reading",
+        "narrative": [
+          "The list below brings together classic works of Brazilian historiography and political science on coronelismo, republican citizenship, and the crisis of 1930."
+        ],
+        "question": "Which works deepen the study of the First Republic?",
+        "bridge": "With readings recommended, the final chapter lists the registered sources.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "reading-path",
+            "works": [
+              {
+                "title": "Coronelismo, Enxada e Voto",
+                "author": "Victor Nunes Leal",
+                "edition": "Rio de Janeiro, Forense, 1949",
+                "theme": "Political system and local power",
+                "why": "Formulates the classic interpretation of coronelismo as a compromise between public power and local bosses."
+              },
+              {
+                "title": "Os Bestializados: o Rio de Janeiro e a República que não foi",
+                "author": "José Murilo de Carvalho",
+                "edition": "São Paulo, Companhia das Letras, 1987",
+                "theme": "Citizenship and urban participation",
+                "why": "Analyzes the limits of political citizenship and popular forms of participation in the federal capital."
+              },
+              {
+                "title": "A Revolução de 1930: historiografia e história",
+                "author": "Boris Fausto",
+                "edition": "São Paulo, Brasiliense, 1970",
+                "theme": "Crisis of the First Republic",
+                "why": "Reassesses interpretations of the fall of the oligarchic pact and the formation of the compromise State."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fontes",
+        "title": "Sources and methodology",
+        "kicker": "Sources and methodology",
+        "narrative": [
+          "Initial Wave 3 draft supported by published entities in the canonical graph, integrating the Republic and citizenship axis. No human review recorded."
+        ],
+        "question": "Which sources underpin this draft?",
+        "blocks": []
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Antigravity (IA)",
+    "reviewedAt": "2026-11-27",
+    "reference": "ATLAS-TR-2026-11-27-EN-LOTE4A",
+    "note": "Tradução assistida por IA [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+  }
+}
