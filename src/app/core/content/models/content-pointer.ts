@@ -4,7 +4,7 @@ import * as z from 'zod';
 z.config({ jitless: true });
 
 /** Public, non-secret base URL of the atlas-public bucket; the only address the app reads from. */
-export const DEFAULT_CONTENT_BASE_URL = 'https://atlas-content-delivery.atlas-bellussi.workers.dev';
+export const DEFAULT_CONTENT_BASE_URL = 'https://cdn.bellussi.dev';
 
 const digest = z.string().regex(/^[a-f0-9]{64}$/);
 const artifact = z.object({ sha256: digest, bytes: z.number().int().nonnegative() });
