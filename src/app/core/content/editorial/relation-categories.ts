@@ -1,5 +1,5 @@
-// Gerado por scripts/content/classify-relations.mjs e expand-relations.mjs. Não editar à mão.
-// Revisão: conferência de IA (modelo local gemma2:9b-instruct-q4_K_M, 2026-11-24), sem revisão humana.
+// Gerado por scripts/content/classify-relations.mjs, expand-relations.mjs e apply-enrichment-drafts.mjs. Não editar à mão.
+// Revisão: conferência de IA (modelos locais, 2026-11-27), sem revisão humana.
 
 /** Decisão por relação: família (`creation`, `participation`…, `:reverse` inverte a seta) ou `omit`. */
 export const relationCategoryDecisions: Readonly<Record<string, string>> = {
@@ -911,6 +911,7 @@ export const relationCategoryDecisions: Readonly<Record<string, string>> = {
   'rel-exp-work-capital-volume-i-person-friedrich-engels': 'creation:reverse',
   'rel-exp-work-communist-manifesto-wiki-topic-europa': 'location',
   'rel-exp-work-constitution-portugal-1976-wiki-topic-assembleia-constituinte': 'creation:reverse',
+  'rel-fc-person-leon-trotsky-wiki-topic-stalinismo': 'rupture',
   'rel-fc-wiki-topic-revolucao-de-outubro-wiki-topic-russia': 'location',
   'rel-rag-cand-rel-049': 'omit',
 };
