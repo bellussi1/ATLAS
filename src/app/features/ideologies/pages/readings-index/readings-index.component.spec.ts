@@ -1,5 +1,7 @@
 import { TestBed } from '@angular/core/testing';
 import { provideRouter, Router } from '@angular/router';
+import { ContentRepository } from '@core/content/repositories/content-repository.service';
+import { I18nService } from '@core/i18n/i18n.service';
 
 import { ReadingsIndexComponent } from './readings-index.component';
 
@@ -50,5 +52,39 @@ describe('ReadingsIndexComponent', () => {
     expect(surprise?.textContent).toContain('Surpreenda-me');
     surprise?.click();
     expect(navSpy).toHaveBeenCalledWith('/leitura/anarquismo');
+  });
+
+  it('shows English card text from the on-demand pack and keeps pt-BR text marked', async () => {
+    const english = {
+      title: 'Anarchism',
+      kicker: 'Political tradition',
+      summary: 'Anarchism rejects coercive authority.',
+    };
+    const repository = {
+      readingTranslation: (slug: string, locale: string) =>
+        slug === 'anarquismo' && locale === 'en' ? { text: english } : null,
+      loadLocaleReading: vi.fn().mockResolvedValue(null),
+    };
+    TestBed.configureTestingModule({
+      imports: [ReadingsIndexComponent],
+      providers: [provideRouter([]), { provide: ContentRepository, useValue: repository }],
+    });
+    TestBed.inject(I18nService).setLocale('en');
+    const fixture = TestBed.createComponent(ReadingsIndexComponent);
+    fixture.componentInstance.query.set('anarquismo');
+    fixture.detectChanges();
+    await fixture.whenStable();
+
+    const root = fixture.nativeElement as HTMLElement;
+    const title = root.querySelector('.reading-card__title');
+    expect(title?.textContent).toContain('Anarchism');
+    expect(title?.getAttribute('lang')).toBeNull();
+    expect(root.querySelector('.reading-card__summary')?.textContent).toContain(english.summary);
+    expect(root.querySelector('.reading-card__status')?.textContent).toContain('review pending');
+    expect(repository.loadLocaleReading).toHaveBeenCalledWith('en', 'anarquismo');
+
+    fixture.componentInstance.query.set('marxismo');
+    fixture.detectChanges();
+    expect(root.querySelector('.reading-card__title')?.getAttribute('lang')).toBe('pt-BR');
   });
 });
