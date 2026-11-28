@@ -3,32 +3,42 @@
   "id": "ideology-page-islamismo",
   "slug": "islamismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Religião islâmica e suas relações com o Estado, o direito e os movimentos políticos; sem revisão humana.",
   "title": "Islamismo",
-  "kicker": "Ideologia política",
-  "summary": "Religião monoteísta centrada no Alcorão e nos ensinamentos de Maomé, cujos fiéis são chamados muçulmanos. Surgiu no século VII em Meca e expandiu-se por meio de califados e conversões. Reúne cerca de 1,9 bilhão de pessoas e divide-se principalmente entre sunitas e xiitas, cuja diferença inicial dizia respeito à sucessão de Maomé.",
+  "kicker": "Religião e política",
+  "summary": "Religião monoteísta surgida no século VII na Península Arábica, o islã reúne cerca de 1,9 bilhão de fiéis; esta leitura percorre suas crenças, a expansão dos califados, a divisão entre sunitas e xiitas e as relações entre religião e poder, do Império Otomano ao islã político contemporâneo.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-27"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Religião monoteísta centrada no Alcorão e nos ensinamentos de Maomé, cujos fiéis são chamados muçulmanos. Surgiu no século VII em Meca e expandiu-se por meio de califados e conversões. Reúne cerca de 1,9 bilhão de pessoas e divide-se principalmente entre sunitas e xiitas, cuja diferença inicial dizia respeito à sucessão de Maomé."
+        "O islã é uma religião monoteísta centrada no Alcorão, considerado pelos fiéis a palavra de Deus revelada ao profeta Maomé, e nos ensinamentos e práticas do profeta. Seus seguidores são chamados muçulmanos. Em português, a palavra islamismo designa tanto a religião quanto, em uso mais recente, o islã político, o que exige atenção ao contexto.",
+        "Surgido no século VII em Meca, na Península Arábica, o islã expandiu-se por meio de califados e conversões e hoje reúne cerca de 1,9 bilhão de pessoas, aproximadamente 24% da população mundial, sendo o grupo religioso que mais cresce segundo estimativas demográficas.",
+        "A comunidade muçulmana divide-se principalmente entre sunitas, majoritários, e xiitas, cuja diferença inicial dizia respeito à sucessão de Maomé.",
+        "Esta leitura trata da religião e, sobretudo, de suas relações com o poder político, o direito e os Estados, do período clássico aos debates contemporâneos."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-islamismo"],
+      "question": "Por que é importante distinguir o islã como religião do islã político?",
+      "bridge": "O capítulo seguinte recua às origens da religião.",
+      "sourceIds": ["src-wiki-topic-islamismo", "src-wiki-topic-religiao"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
@@ -39,25 +49,44 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo trata da origem desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Segundo a tradição islâmica, Maomé, nascido em Meca por volta de 570, recebeu as primeiras revelações em 610. Perseguido pelas elites da cidade, emigrou em 622 para Medina, episódio chamado Hégira, que marca o início do calendário islâmico. Em Medina, organizou uma comunidade que era ao mesmo tempo religiosa e política.",
+        "Quando morreu, em 632, grande parte da Arábia estava unificada. Seus sucessores, os califas, conduziram uma expansão rápida pelo Oriente Médio, pelo norte da África e pela Península Ibérica. Os califados omíada (661–750) e abássida (750–1258) construíram impérios com capitais em Damasco e Bagdá.",
+        "O islã compartilha com o judaísmo e o cristianismo a tradição abraâmica, reconhecendo profetas como Abraão, Moisés e Jesus."
+      ],
+      "question": "Por que a comunidade de Medina é central para o pensamento político islâmico?",
+      "bridge": "Das origens derivam as crenças e práticas fundamentais.",
+      "sourceIds": [
+        "src-wiki-topic-islamismo",
+        "src-wiki-topic-judaismo",
+        "src-wiki-topic-cristianismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-judaismo", "wiki-topic-cristianismo"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["A religião ensina que Deus é único e incomparável."],
-      "question": null,
-      "bridge": null,
+      "minutes": 2,
+      "narrative": [
+        "A religião ensina que Deus é único e incomparável, princípio chamado tawhid. Os cinco pilares do islã organizam a prática: a profissão de fé, as cinco orações diárias, a contribuição obrigatória aos necessitados, o jejum no mês do Ramadã e a peregrinação a Meca, ao menos uma vez na vida, para quem tem condições.",
+        "As fontes normativas são o Alcorão e a suna, conjunto de ditos e ações do profeta transmitidos pelos hadiths. Delas os juristas derivaram a sharia, o caminho que orienta a vida religiosa, moral e jurídica, interpretada pela jurisprudência, chamada fiqh.",
+        "Não há no islã sunita uma hierarquia clerical única; a autoridade religiosa é exercida por estudiosos e escolas jurídicas, o que produziu grande diversidade de interpretações."
+      ],
+      "question": "Como a ausência de uma igreja centralizada afeta a autoridade religiosa?",
+      "bridge": "As crenças se expressam em conceitos políticos e jurídicos próprios.",
       "sourceIds": ["src-wiki-topic-islamismo"],
       "gap": null,
       "coverage": "complete",
@@ -86,20 +115,26 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Islã."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-islamismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Califado designa a instituição de governo da comunidade muçulmana após Maomé, e califa, seu líder. Umma é a comunidade dos fiéis, para além de fronteiras étnicas e políticas. Sharia, frequentemente traduzida como lei islâmica, é na verdade um campo normativo amplo, interpretado de formas variadas.",
+        "Jihad significa esforço no caminho de Deus e pode designar tanto o esforço moral individual quanto, em certos contextos, a guerra; seu uso por grupos armados é contestado por muitos estudiosos muçulmanos. Teocracia é o governo exercido em nome da religião.",
+        "Islã político, ou islamismo em sentido político, refere-se a movimentos que defendem que o Estado e a lei se organizem segundo princípios islâmicos, com estratégias que vão da participação eleitoral à luta armada."
+      ],
+      "question": "Por que o conceito de jihad é tão disputado?",
+      "bridge": "O capítulo seguinte acompanha as épocas da relação entre islã e poder.",
+      "sourceIds": ["src-wiki-topic-islamismo", "src-wiki-topic-teocracia"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-islamismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-islamismo": "Nomes alternativos: Islã." }
+          "notes": {
+            "wiki-topic-islamismo": "Nomes alternativos: Islã."
+          }
         }
       ]
     },
@@ -108,14 +143,21 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Cerca de 24% da população global, ou cerca de 1,9 bilhão de pessoas, era muçulmana.",
-        "O islamismo é o principal grupo religioso que mais cresce no mundo, segundo o verbete."
+        "Entre os séculos VIII e XIII, o mundo islâmico viveu um período de grande produção científica, filosófica e literária, com centros em Bagdá, Córdoba e Cairo. A presença islâmica na Península Ibérica, iniciada em 711, terminou com a tomada de Granada em 1492.",
+        "O Império Otomano, que conquistou Constantinopla em 1453, tornou-se a principal potência muçulmana e reivindicou o califado. Após a Primeira Guerra Mundial, o império foi desmembrado, e a República da Turquia, sob o kemalismo, aboliu o califado em 1924 e adotou o laicismo.",
+        "No século XX, as independências criaram Estados de maioria muçulmana com projetos diversos: nacionalistas laicos, monarquias religiosas e repúblicas islâmicas. A Revolução Iraniana de 1979, os ataques de 11 de setembro de 2001 e a Primavera Árabe, a partir de 2010, marcaram a política internacional recente."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-islamismo"],
+      "question": "O que a abolição do califado em 1924 representou para o mundo muçulmano?",
+      "bridge": "Essas épocas foram pensadas por autores e lideranças diversas.",
+      "sourceIds": [
+        "src-wiki-topic-islamismo",
+        "src-wiki-topic-imperio-otomano",
+        "src-wiki-topic-kemalismo",
+        "src-wiki-topic-turquia",
+        "src-wiki-topic-ataques-de-11-de-setembro-de-2001"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -152,7 +194,13 @@
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 2020, "end": 2020 }],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 2020,
+              "end": 2020
+            }
+          ],
           "entityIds": ["wiki-topic-islamismo"],
           "markerIds": []
         }
@@ -163,60 +211,118 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "No período clássico, filósofos como Avicena e Averróis dialogaram com a herança grega, e Ibn Khaldun, no século XIV, analisou a ascensão e a queda das dinastias a partir da coesão social. Al-Ghazali buscou conciliar teologia, mística e direito.",
+        "No fim do século XIX, Jamal al-Din al-Afghani e Muhammad Abduh defenderam a renovação do islã e a unidade dos povos muçulmanos contra o domínio europeu, base do pan-islamismo. No século XX, Hassan al-Banna fundou a Irmandade Muçulmana no Egito, em 1928, e Sayyid Qutb radicalizou a crítica aos governos considerados não islâmicos.",
+        "No xiismo, o aiatolá Khomeini formulou a doutrina do governo do jurista, base da República Islâmica do Irã. Pensadores reformistas, como Ali Shariati e, mais tarde, autores liberais e feministas muçulmanos, propuseram leituras alternativas."
+      ],
+      "question": "Em que o pan-islamismo de al-Afghani difere do islã político de Qutb?",
+      "bridge": "Esses autores alimentam vertentes distintas.",
+      "sourceIds": [
+        "src-wiki-topic-pan-islamismo",
+        "src-wiki-topic-egito",
+        "src-wiki-topic-islamismo",
+        "src-wiki-pessoa-ruhollah-khomeini"
+      ],
+      "gap": "Verbetes dedicados de Ibn Khaldun, Muhammad Abduh, Hassan al-Banna e Sayyid Qutb aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-pan-islamismo",
+            "wiki-topic-egito",
+            "wiki-pessoa-ruhollah-khomeini"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "No plano religioso, o sunismo reúne a maioria dos fiéis e se organiza em escolas jurídicas; o xiismo, majoritário no Irã e no Iraque, reconhece uma linhagem de imãs descendentes de Ali, genro do profeta. O sufismo, presente em ambos, enfatiza a experiência mística.",
+        "No plano político, há correntes modernistas e reformistas, que conciliam islã, ciência e instituições representativas; correntes tradicionalistas e salafistas, que buscam retornar às práticas das primeiras gerações; e movimentos de islã político que participam de eleições, como partidos na Turquia, na Tunísia e na Indonésia.",
+        "Uma minoria jihadista armada, representada por grupos como a Al-Qaeda, rejeita os Estados existentes e recorre ao terrorismo, sendo condenada pela grande maioria das autoridades religiosas."
+      ],
+      "question": "Por que o islã político não pode ser reduzido a grupos armados?",
+      "bridge": "O capítulo seguinte examina experiências concretas.",
+      "sourceIds": [
+        "src-wiki-topic-islamismo",
+        "src-wiki-topic-indonesia",
+        "src-wiki-topic-ataques-de-11-de-setembro-de-2001"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-indonesia"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O Paquistão foi criado em 1947 como Estado para os muçulmanos da Índia britânica; a Arábia Saudita combina monarquia e aplicação oficial de uma interpretação rigorista da sharia; o Irã, desde 1979, é uma república islâmica com instituições eleitas subordinadas à autoridade religiosa; e o Afeganistão viveu dois governos do Talibã, a partir de 1996 e de 2021.",
+        "A Turquia passou do laicismo kemalista a governos de inspiração religiosa conservadora, e a Indonésia, país de maior população muçulmana, mantém uma democracia multipartidária com reconhecimento oficial de várias religiões.",
+        "No Brasil, a presença muçulmana remonta a africanos escravizados. Em 1835, a Revolta dos Malês, em Salvador, foi organizada principalmente por escravizados e libertos muçulmanos. Nos séculos XIX e XX, imigrantes sírios e libaneses formaram novas comunidades."
+      ],
+      "question": "O que a Revolta dos Malês revela sobre a diversidade religiosa do Brasil escravista?",
+      "bridge": "As experiências alimentam os debates contemporâneos.",
+      "sourceIds": [
+        "src-wiki-topic-paquistao",
+        "src-wiki-topic-arabia-saudita",
+        "src-wiki-topic-afeganistao",
+        "src-wiki-topic-turquia",
+        "src-wiki-topic-indonesia"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-paquistao",
+            "wiki-topic-arabia-saudita",
+            "wiki-topic-afeganistao"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "As diferenças entre sunitas e xiitas surgiram inicialmente de divergências sobre a sucessão de Maomé."
+        "Um debate central trata da compatibilidade entre islã e democracia. Alguns autores consideram que a soberania divina limita a soberania popular; outros apontam conceitos islâmicos de consulta e consenso e a existência de democracias em países de maioria muçulmana.",
+        "Outro debate envolve direitos das mulheres e das minorias religiosas, com interpretações que vão de leituras conservadoras a feminismos islâmicos que reivindicam igualdade a partir das próprias fontes religiosas.",
+        "Há ainda a crítica ao orientalismo, formulada por Edward Said em 1978, que denunciou representações ocidentais do mundo muçulmano como homogêneo e atrasado, e as discussões sobre islamofobia e sobre a associação indevida entre religião e terrorismo."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-islamismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Como evitar generalizações ao discutir o islã e a política?",
+      "bridge": "Os debates conectam o islã a outras tradições.",
+      "sourceIds": ["src-wiki-topic-islamismo", "src-wiki-topic-teocracia"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
@@ -244,39 +350,63 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O islã dialoga historicamente com o judaísmo e o cristianismo, com o Império Otomano e com o nacionalismo árabe e turco. Na política contemporânea, o islã político se relaciona com o anticolonialismo, o pan-islamismo e os debates sobre secularização e teocracia.",
+        "Também se conecta à história da Guerra Fria, do petróleo e das intervenções estrangeiras no Oriente Médio, e aos debates sobre liberdade religiosa e laicidade nas democracias.",
+        "No Brasil, a presença muçulmana se relaciona ainda à história da escravidão atlântica, às rotas comerciais com o mundo árabe e aos debates sobre liberdade religiosa garantida pela Constituição de 1988, que assegura o livre exercício dos cultos. Mesquitas e centros islâmicos existem hoje em várias capitais, com comunidades formadas por descendentes de imigrantes e por convertidos."
+      ],
+      "question": "Como o petróleo e a Guerra Fria influenciaram a política em países muçulmanos?",
+      "bridge": "O roteiro a seguir sugere caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-judaismo",
+        "src-wiki-topic-cristianismo",
+        "src-wiki-topic-pan-islamismo"
+      ],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-islamismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Traduções comentadas do Alcorão e histórias gerais do mundo islâmico são o ponto de partida. Orientalismo, de Edward Said, ajuda a examinar criticamente as representações ocidentais.",
+        "Para o Brasil, os estudos sobre a Revolta dos Malês e sobre as comunidades sírio-libanesas mostram a presença muçulmana na história nacional."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-islamismo"],
+      "gap": "Edições brasileiras do Alcorão, de Said e da historiografia sobre os malês aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-islamismo"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "fontes",
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 5 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura parte da síntese enciclopédica sobre o islã e a cruza com os verbetes do grafo sobre Império Otomano, kemalismo, Turquia, pan-islamismo, teocracia, os ataques de 11 de setembro e países de maioria muçulmana.",
+        "Dados demográficos e datas foram conferidos contra essas fontes; interpretações religiosas e políticas aparecem atribuídas a correntes e autores, sem tomar partido entre elas. A redação teve apoio de IA e aguarda revisão humana."
       ],
       "question": null,
       "bridge": null,
@@ -284,7 +414,29 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-islamismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-islamismo",
+            "src-wiki-topic-religiao",
+            "src-wiki-topic-judaismo",
+            "src-wiki-topic-cristianismo",
+            "src-wiki-topic-teocracia",
+            "src-wiki-topic-imperio-otomano",
+            "src-wiki-topic-kemalismo",
+            "src-wiki-topic-turquia",
+            "src-wiki-topic-ataques-de-11-de-setembro-de-2001",
+            "src-wiki-topic-pan-islamismo",
+            "src-wiki-topic-egito",
+            "src-wiki-topic-indonesia",
+            "src-wiki-topic-paquistao",
+            "src-wiki-topic-arabia-saudita",
+            "src-wiki-topic-afeganistao",
+            "src-wiki-pessoa-ruhollah-khomeini"
+          ]
+        }
+      ]
     }
   ]
 }

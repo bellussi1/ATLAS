@@ -32,6 +32,21 @@ npm run release -- --apply          # no develop: content:publish (só se o hash
 
 `--skip a,b` ignora verificações pelo nome (aparece como aviso). Os assuntos dos commits seguem o hook: `tipo(escopo): resumo`, minúsculo e sem ponto final.
 
+### Padrão único de Changelog (Portal `/changelog` + GitHub Releases)
+
+Toda release `vX.Y.Z` deve ser publicada de forma **espelhada e idêntica** no portal (`https://atlas.bellussi.dev/changelog`) e no GitHub Releases (`https://github.com/bellussi1/ATLAS/releases/tag/vX.Y.Z`), tendo `src/app/pages/changelog/changelog-data.ts` como **fonte única da verdade**:
+
+1. **Antes da tag (`develop`):** adicionar a entrada no topo de `CHANGELOG_RELEASES` em `src/app/pages/changelog/changelog-data.ts` com `curated: true`, `version: 'vX.Y.Z'`, `date` (`DD/MM/AAAA`), `isoDate` (`AAAA-MM-DD`), `title`, `summary`, `githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/vX.Y.Z'` e `sections[]` (`title` + `items[]` com `scope`, `text` e `route` opcional).
+2. **Portal (`https://atlas.bellussi.dev/changelog`):** entra no ar automaticamente após o merge `develop → master` e a conclusão do job `deploy-pages`.
+3. **GitHub Release (obrigatório após `git push origin vX.Y.Z`):** gerar o Markdown a partir da própria entrada curada e publicar em UTF-8:
+   ```powershell
+   [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
+   node scripts/release/export-release-notes.mjs vX.Y.Z | Set-Content -Encoding UTF8 release-notes.tmp.md
+   gh release create vX.Y.Z --title "vX.Y.Z — <título da entrada curada>" --notes-file release-notes.tmp.md
+   Remove-Item release-notes.tmp.md
+   ```
+4. **Checklist de paridade:** confirmar que `https://atlas.bellussi.dev/changelog` exibe a entrada nova com link funcional para o GitHub Release e que o GitHub Release exibe o mesmo resumo e seções em UTF-8 sem mojibake.
+
 Toda publicação em produção sobe a versão em `package.json` e `package-lock.json` (semver) e tem a tag `vX.Y.Z`; o rodapé mostra `v{{ version }}`. **A tag `v0.2.0` nunca foi criada**: o repositório tem `v0.1.0` e `v0.3.0`. Não crie `v0.2.0` retroativamente; o histórico só tem esse salto.
 
 Sem o comando, o equivalente manual é `npm version X.Y.Z --no-git-tag-version`, commit, PR, `git tag -a vX.Y.Z -m vX.Y.Z` na `master` e `git push origin vX.Y.Z`.

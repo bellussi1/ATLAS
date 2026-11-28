@@ -129,6 +129,19 @@ export function validatePostText(text) {
   return { issues, links: { site, github, portfolio, ...(tabnews ? { tabnews } : {}) } };
 }
 
+/** Perfil atlas-natural: post sem links no corpo e sem hashtags (links vão no primeiro comentário). */
+export function validateNaturalText(text, hashtags = '') {
+  const issues = [];
+  if (/https?:\/\//i.test(text)) issues.push('links no corpo (devem ir no primeiro comentário)');
+  if (hashtags.trim()) issues.push('hashtags neste perfil não são usadas');
+  if (/[—–]/.test(text)) issues.push('travessão no texto');
+  if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(text)) issues.push('emoji no texto');
+  if (/\bissues?\b/i.test(text)) issues.push('menção a issue');
+  if (text.length > 3000) issues.push('texto acima de 3.000 caracteres');
+  if (text.length < 200) issues.push('texto curto demais');
+  return { issues, links: {} };
+}
+
 export async function listPostFolders(dir = postsDir) {
   try {
     const entries = await readdir(dir, { withFileTypes: true });
@@ -202,7 +215,10 @@ export async function buildReadiness({ today = isoToday(), dir = linkedinDir } =
       continue;
     }
     const post = parsePostFile(await readFile(postPath, 'utf8'));
-    const validation = validatePostText(post.text);
+    const validation =
+      post.meta.perfil === 'atlas-natural'
+        ? validateNaturalText(post.text, post.hashtags)
+        : validatePostText(post.text);
     item.issues.push(...validation.issues);
     item.links = validation.links;
     item.chars = post.text.length;

@@ -1463,6 +1463,320 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'descolonizacao',
+    label: 'Descolonização',
+    metaDescription:
+      'Descolonização: das independências asiáticas e africanas ao Movimento Não Alinhado, à Resolução 1514 da ONU e ao debate sobre neocolonialismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que estruturas coloniais as independências do século XX precisaram desmontar?',
+        reason:
+          'Recua à partilha imperial e aos mecanismos de dominação que a descolonização enfrentou.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Como a rivalidade entre Washington e Moscou moldou as lutas de libertação?',
+        reason: 'Mostra a disputa das superpotências por aliados entre os novos Estados.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'contraste',
+        question: 'O nacionalismo anticolonial é o mesmo nacionalismo dos Estados europeus?',
+        reason: 'Compara a nação como projeto de libertação e como projeto de expansão.',
+      },
+    ],
+  },
+  {
+    slug: 'republicanismo',
+    label: 'Republicanismo',
+    metaDescription:
+      'Republicanismo: coisa pública, virtude cívica e liberdade como não-dominação, de Roma e Maquiavel às revoluções atlânticas e à República brasileira.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Montesquieu e Rousseau reelaboraram a ideia de república?',
+        reason:
+          'Liga a tradição clássica às teorias do século XVIII sobre soberania e separação de poderes.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'aprofundamento',
+        question: 'O que a República brasileira de 1889 realizou do ideário republicano?',
+        reason:
+          'Examina a experiência brasileira entre o federalismo de 1891 e o domínio oligárquico.',
+      },
+      {
+        slug: 'liberalismo',
+        relation: 'contraste',
+        question: 'Liberdade como não-interferência ou como não-dominação?',
+        reason: 'Confronta as duas concepções de liberdade que estruturam o debate contemporâneo.',
+      },
+    ],
+  },
+  {
+    slug: 'anarcossindicalismo',
+    label: 'Anarcossindicalismo',
+    metaDescription:
+      'Anarcossindicalismo: ação direta, greve geral e autogestão, da Primeira Internacional à CNT espanhola e à greve geral de 1917 em São Paulo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'anarquismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que ideias anarquistas o sindicalismo revolucionário levou para as fábricas?',
+        reason: 'Volta à tradição de Proudhon, Bakunin e Kropotkin que formou a corrente.',
+      },
+      {
+        slug: 'sindicalismo',
+        relation: 'aprofundamento',
+        question: 'Como o anarcossindicalismo se diferenciou do sindicalismo reformista?',
+        reason: 'Situa a corrente na história mais ampla da organização dos trabalhadores.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question: 'Por que o sindicato oficial da Era Vargas rompeu com a tradição anarquista?',
+        reason: 'Contrasta a autonomia operária com o sindicalismo tutelado pelo Estado.',
+      },
+    ],
+  },
+  {
+    slug: 'tecnocracia',
+    label: 'Tecnocracia',
+    metaDescription:
+      'Tecnocracia: governo por especialistas, de Saint-Simon e do movimento dos anos 1930 aos economistas da ditadura brasileira e aos gabinetes técnicos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a burocracia moderna abriu espaço para o governo de especialistas?',
+        reason: 'Liga a tecnocracia à formação do Estado administrativo e à burocracia weberiana.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Por que o regime de 1964 apostou em economistas e planejadores?',
+        reason: 'Examina a aliança entre militares e tecnocratas no planejamento econômico.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'Quem deve decidir: especialistas ou cidadãos?',
+        reason: 'Confronta competência técnica e soberania popular.',
+      },
+    ],
+  },
+  {
+    slug: 'escola-keynesiana',
+    label: 'Escola keynesiana',
+    metaDescription:
+      'Escola keynesiana: demanda efetiva, política anticíclica e pleno emprego, da Grande Depressão ao pós-guerra, à estagflação e à crise de 2008.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que Keynes quis salvar o capitalismo de suas próprias crises?',
+        reason: 'Situa a teoria keynesiana na história das crises e das reformas do capitalismo.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'aprofundamento',
+        question: 'Como a política keynesiana sustentou o Estado de bem-estar europeu?',
+        reason: 'Mostra a aliança entre gestão da demanda e proteção social no pós-guerra.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'O que monetaristas e neoliberais criticaram no keynesianismo?',
+        reason: 'Confronta intervenção anticíclica e prioridade à estabilidade de preços.',
+      },
+    ],
+  },
+  {
+    slug: 'quilombismo',
+    label: 'Quilombismo',
+    metaDescription:
+      'Quilombismo: a filosofia política de Abdias Nascimento, do quilombo de Palmares à crítica da democracia racial e aos direitos quilombolas de 1988.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que heranças da escravidão o quilombismo pretende enfrentar?',
+        reason: 'Recua à escravidão atlântica e aos quilombos como forma de resistência.',
+      },
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        question:
+          'Como o pan-africanismo e as independências africanas influenciaram Abdias Nascimento?',
+        reason: 'Liga o quilombismo às lutas anticoloniais e ao pan-africanismo.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question: 'Como a Constituição de 1988 reconheceu os territórios quilombolas?',
+        reason: 'Mostra a tradução jurídica de parte das reivindicações do movimento negro.',
+      },
+    ],
+  },
+  {
+    slug: 'socialismo-libertario',
+    label: 'Socialismo libertário',
+    metaDescription:
+      'Socialismo libertário: autogestão, conselhos e democracia direta, de Déjacque e Bakunin a Kronstadt, à Revolução Espanhola, a Chomsky e a Bookchin.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'anarquismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que o socialismo libertário herda do anarquismo social?',
+        reason: 'Volta à tradição anarquista que forma a maior parte dessa família.',
+      },
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'aprofundamento',
+        question: 'Como sindicatos e conselhos poderiam gerir a economia sem Estado?',
+        reason: 'Mostra uma das estratégias organizativas mais influentes da corrente.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'divergencia',
+        question:
+          'Por que libertários e marxistas-leninistas divergiram sobre o Estado na transição?',
+        reason: 'Confronta autogestão imediata e ditadura do proletariado.',
+      },
+    ],
+  },
+  {
+    slug: 'ambientalismo',
+    label: 'Ambientalismo',
+    metaDescription:
+      'Ambientalismo: de Thoreau e Rachel Carson a Estocolmo 1972, Rio-92, Chico Mendes e ao Acordo de Paris, com vertentes, conquistas e controvérsias.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-industrial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a industrialização criou os problemas que o ambientalismo enfrenta?',
+        reason:
+          'Recua à transformação energética e produtiva que alterou a relação com a natureza.',
+      },
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'aprofundamento',
+        question: 'Como a crise climática redefiniu a agenda ambiental?',
+        reason: 'Aprofunda o debate sobre clima, desigualdade e responsabilidades históricas.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'contraste',
+        question: 'Comércio global e proteção ambiental são compatíveis?',
+        reason: 'Confronta integração econômica e limites ecológicos.',
+      },
+    ],
+  },
+  {
+    slug: 'ecossocialismo',
+    label: 'Ecossocialismo',
+    metaDescription:
+      'Ecossocialismo: de Marx e William Morris a Löwy e Kovel, a crítica ecológica do capitalismo e do produtivismo soviético e o planejamento democrático.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Há uma ecologia em Marx?',
+        reason: 'Volta às análises de Marx sobre trabalho, natureza e metabolismo social.',
+      },
+      {
+        slug: 'ambientalismo',
+        relation: 'aprofundamento',
+        question: 'O que o ecossocialismo critica no ambientalismo reformista?',
+        reason: 'Situa a corrente no campo mais amplo dos movimentos ecológicos.',
+      },
+      {
+        slug: 'capitalismo',
+        relation: 'contraste',
+        question: 'A acumulação de capital é compatível com limites ecológicos?',
+        reason: 'Confronta a dinâmica capitalista com a crítica ecossocialista.',
+      },
+    ],
+  },
+  {
+    slug: 'ecologia-profunda',
+    label: 'Ecologia profunda',
+    metaDescription:
+      'Ecologia profunda: Arne Næss, valor intrínseco da natureza, igualitarismo biocêntrico e as críticas de Bookchin, ecofeministas e do Sul Global.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ambientalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que distingue a ecologia profunda do ambientalismo reformista?',
+        reason: 'Situa a corrente no campo dos movimentos ecológicos.',
+      },
+      {
+        slug: 'ecossocialismo',
+        relation: 'divergencia',
+        question: 'A crise ecológica é questão de valores ou de estruturas econômicas?',
+        reason: 'Confronta biocentrismo e crítica marxista do capitalismo.',
+      },
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'aprofundamento',
+        question: 'Como a justiça climática responde às críticas feitas ao biocentrismo?',
+        reason: 'Aprofunda o debate sobre natureza, desigualdade e responsabilidades.',
+      },
+    ],
+  },
+  {
+    slug: 'islamismo',
+    label: 'Islamismo',
+    metaDescription:
+      'Islã e política: crenças, califados, sunitas e xiitas, Império Otomano, pan-islamismo, islã político contemporâneo e presença muçulmana no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como o islã político se relacionou com as lutas anticoloniais?',
+        reason: 'Liga a religião às independências e aos nacionalismos do século XX.',
+      },
+      {
+        slug: 'estado',
+        relation: 'continuidade',
+        question: 'Que relação o Estado moderno estabelece com a religião?',
+        reason: 'Situa o debate sobre secularização, teocracia e laicidade.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'Religião e soberania popular podem conviver?',
+        reason: 'Confronta modelos de legitimidade religiosa e democrática.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

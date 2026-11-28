@@ -1,0 +1,1907 @@
+{
+  "id": "atlas-processo-constituinte",
+  "slug": "processo-constituinte",
+  "title": "Processo Constituinte de 1987–1988",
+  "description": "Pessoas, instituições, evento, obra e lugar documentados na promulgação da Constituição Federal.",
+  "version": "1.0.0",
+  "updatedAt": "2026-11-24",
+  "entityIds": [
+    "person-ulysses-guimaraes",
+    "institution-constituinte-1987",
+    "event-promulgacao-constituicao-1988",
+    "place-plenario-camara",
+    "work-constituicao-federal-1988",
+    "work-constituicao-brasileira-de-1824",
+    "work-constituicao-brasileira-de-1891",
+    "work-constituicao-brasileira-de-1934",
+    "work-constituicao-brasileira-de-1946",
+    "work-emenda-constitucional-26-de-1985",
+    "work-decreto-91450-de-1985",
+    "work-anteprojeto-afonso-arinos",
+    "work-regimento-interno-da-constituinte-de-1987",
+    "work-carta-das-mulheres-aos-constituintes",
+    "work-emenda-popular-020-de-1987",
+    "work-emenda-popular-021-de-1987",
+    "event-discurso-de-ailton-krenak-na-constituinte",
+    "person-bernardo-cabral",
+    "person-afonso-arinos-de-melo-franco"
+  ],
+  "entities": [
+    {
+      "id": "person-ulysses-guimaraes",
+      "slug": "ulysses-guimaraes",
+      "title": "Ulysses Guimarães",
+      "summary": "Deputado que presidiu a Assembleia Nacional Constituinte de 1987–1988 e declarou promulgada a Constituição em 5 de outubro de 1988.",
+      "aliases": ["Ulysses Silveira Guimarães"],
+      "context": "Atuação documentada em registros oficiais da Câmara dos Deputados; as relações registradas aqui descrevem funções e atos documentados, sem inferir influência por proximidade temporal.",
+      "temporalExtent": {
+        "startYear": 1916,
+        "endYear": 1992,
+        "precision": "year",
+        "label": "1916–1992"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Na Constituinte",
+          "paragraphs": [
+            "A Câmara dos Deputados registra que Ulysses Guimarães presidiu a Assembleia Nacional Constituinte de 1987–1988 e promulgou a Constituição Federal."
+          ]
+        }
+      ],
+      "scope": "nucleo",
+      "kind": "person"
+    },
+    {
+      "id": "institution-constituinte-1987",
+      "slug": "assembleia-nacional-constituinte-1987",
+      "title": "Assembleia Nacional Constituinte de 1987–1988",
+      "summary": "Assembleia responsável pelos trabalhos que resultaram na Constituição promulgada em 5 de outubro de 1988.",
+      "aliases": ["ANC de 1987–1988", "Assembleia Nacional Constituinte"],
+      "context": "Instituição legislativa constituinte situada no processo de elaboração da Constituição Federal de 1988.",
+      "temporalExtent": {
+        "startYear": 1987,
+        "endYear": 1988,
+        "precision": "range",
+        "label": "1987–1988"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Trabalhos constituintes",
+          "paragraphs": [
+            "Os registros da Câmara situam os trabalhos da Assembleia Nacional Constituinte entre 1987 e 1988."
+          ]
+        }
+      ],
+      "scope": "nucleo",
+      "kind": "institution"
+    },
+    {
+      "id": "event-promulgacao-constituicao-1988",
+      "slug": "promulgacao-constituicao-1988",
+      "title": "Promulgação da Constituição Federal de 1988",
+      "summary": "Sessão de promulgação realizada em 5 de outubro de 1988.",
+      "aliases": ["Promulgação da Constituição de 1988"],
+      "context": "Evento delimitado pelo registro oficial da sessão da Assembleia Nacional Constituinte.",
+      "temporalExtent": {
+        "startYear": 1988,
+        "endYear": 1988,
+        "precision": "year",
+        "label": "5 de outubro de 1988"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Sessão de promulgação",
+          "paragraphs": [
+            "O Diário da Assembleia Nacional Constituinte registra a sessão destinada à promulgação da Constituição em 5 de outubro de 1988."
+          ]
+        }
+      ],
+      "scope": "nucleo",
+      "kind": "event"
+    },
+    {
+      "id": "place-plenario-camara",
+      "slug": "plenario-camara-dos-deputados",
+      "title": "Plenário da Câmara dos Deputados",
+      "summary": "Local da sessão solene de promulgação da Constituição em 5 de outubro de 1988, conforme o registro histórico da Câmara.",
+      "aliases": ["Plenário da Câmara"],
+      "context": "Lugar histórico associado à sessão de promulgação; o registro não presume que a denominação atual do plenário fosse usada em 1988.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Sessão histórica",
+          "paragraphs": [
+            "A Câmara dos Deputados situa a sessão de promulgação no Plenário da Casa."
+          ]
+        }
+      ],
+      "scope": "nucleo",
+      "kind": "place",
+      "placeCategory": "site",
+      "coordinates": {
+        "lat": -15.7997,
+        "lon": -47.8642,
+        "source": "Wikidata (P625)",
+        "url": "https://www.wikidata.org/wiki/Q4155889",
+        "retrievedAt": "2026-11-23"
+      }
+    },
+    {
+      "id": "work-constituicao-federal-1988",
+      "slug": "constituicao-federal-1988",
+      "title": "Constituição da República Federativa do Brasil de 1988",
+      "summary": "Texto constitucional promulgado em 5 de outubro de 1988.",
+      "aliases": ["Constituição Federal de 1988", "CF/88"],
+      "context": "Obra normativa primária; o texto consolidado deve ser distinguido da publicação original e de suas emendas.",
+      "temporalExtent": {
+        "startYear": 1988,
+        "endYear": null,
+        "precision": "year",
+        "label": "Promulgada em 1988; texto consolidado atualizado"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Texto constitucional",
+          "paragraphs": [
+            "A Câmara dos Deputados disponibiliza o texto atualizado da Constituição Federal promulgada em 1988."
+          ]
+        }
+      ],
+      "scope": "nucleo",
+      "kind": "work"
+    },
+    {
+      "id": "work-constituicao-brasileira-de-1824",
+      "slug": "constituicao-brasileira-de-1824",
+      "title": "Constituição Política do Império do Brazil",
+      "summary": "Primeira constituição do Brasil independente, outorgada pelo imperador D. Pedro I em 25 de março de 1824 após a dissolução da Assembleia Constituinte de 1823. Instituiu a monarquia constitucional hereditária e organizou o Estado em quatro poderes.",
+      "aliases": [
+        "Constituição de 1824",
+        "Constituição Imperial de 1824",
+        "Constituição Brasileira de 1824"
+      ],
+      "context": "Texto constitucional do período imperial (1824–1889); combinou garantias individuais de matriz liberal com o Poder Moderador concentrado no monarca e o voto censitário.",
+      "temporalExtent": {
+        "startYear": 1824,
+        "endYear": 1824,
+        "precision": "year",
+        "label": "1824"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Outorga e estrutura de poderes",
+          "paragraphs": [
+            "Redigida pelo Conselho de Estado após a dissolução da Constituinte de 1823, a Carta de 1824 dividiu a autoridade política em Poder Legislativo, Poder Moderador, Poder Executivo e Poder Judicial, atribuindo ao imperador a chefia do Executivo e a exclusividade do Moderador."
+          ]
+        },
+        {
+          "heading": "Direitos e cidadania",
+          "paragraphs": [
+            "O artigo 179 elencou direitos civis e políticos, como igualdade formal perante a lei, inviolabilidade da propriedade e liberdade de expressão, mantendo contudo restrições censitárias ao sufrágio e a vigência da escravidão no país."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-constituicao-brasileira-de-1891",
+      "slug": "constituicao-brasileira-de-1891",
+      "title": "Constituição da República dos Estados Unidos do Brasil (1891)",
+      "summary": "Primeira constituição republicana do Brasil, promulgada em 24 de fevereiro de 1891 pelo Congresso Nacional Constituinte. Instituiu a república federativa presidencialista, a separação entre Igreja e Estado e os três poderes.",
+      "aliases": [
+        "Constituição de 1891",
+        "Primeira Constituição Republicana",
+        "Constituição Brasileira de 1891"
+      ],
+      "context": "Texto constitucional da Primeira República (1891–1930); adotou o modelo federalista norte-americano com revisão judicial por influência direta do projeto de Rui Barbosa.",
+      "temporalExtent": {
+        "startYear": 1891,
+        "endYear": 1891,
+        "precision": "year",
+        "label": "1891"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Forma de Estado e governo",
+          "paragraphs": [
+            "Adotou o regime representativo, a forma federativa sob a denominação de Estados Unidos do Brasil e o presidencialismo, substituindo a centralização monárquica e o Poder Moderador por três poderes independentes."
+          ]
+        },
+        {
+          "heading": "Direitos e laicidade",
+          "paragraphs": [
+            "Estabeleceu a separação entre Estado e Igreja, o casamento civil e o habeas corpus constitucional, mantendo a exclusão eleitoral de analfabetos, mulheres, mendigos e praças de pré."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-constituicao-brasileira-de-1934",
+      "slug": "constituicao-brasileira-de-1934",
+      "title": "Constituição da República dos Estados Unidos do Brasil (1934)",
+      "summary": "Segunda constituição republicana do Brasil, promulgada em 16 de julho de 1934 pela Assembleia Nacional Constituinte. Introduziu o voto secreto e o sufrágio feminino, a Justiça Eleitoral, a Justiça do Trabalho e um título dedicado à ordem econômica e social.",
+      "aliases": ["Constituição de 1934", "Constituição Brasileira de 1934"],
+      "context": "Promulgada após a Revolução de 1930 e a Revolução Constitucionalista de 1932; vigorou até o golpe do Estado Novo em novembro de 1937.",
+      "temporalExtent": {
+        "startYear": 1934,
+        "endYear": 1934,
+        "precision": "year",
+        "label": "1934"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Direitos políticos e sociais",
+          "paragraphs": [
+            "Consagrou o voto secreto, o direito de voto às mulheres e a representação classista na Câmara dos Deputados, além de incorporar princípios trabalhistas como salário mínimo, jornada de oito horas e descanso semanal."
+          ]
+        },
+        {
+          "heading": "Instituições e vigência",
+          "paragraphs": [
+            "Previu a Justiça do Trabalho no texto constitucional e instituiu o mandado de segurança e a ação popular, tendo sua vigência interrompida pela outorga da Carta de 1937."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-constituicao-brasileira-de-1946",
+      "slug": "constituicao-brasileira-de-1946",
+      "title": "Constituição dos Estados Unidos do Brasil (1946)",
+      "summary": "Quarta constituição republicana do Brasil, promulgada em 18 de setembro de 1946 com a redemocratização pós-Estado Novo. Restabeleceu as liberdades individuais, o equilíbrio entre os três poderes e o pluralismo partidário, mantendo direitos trabalhistas.",
+      "aliases": ["Constituição de 1946", "Constituição Brasileira de 1946"],
+      "context": "Texto constitucional do período democrático de 1946–1964; foi progressivamente alterado por atos institucionais a partir de 1964 e substituído pela Carta de 1967.",
+      "temporalExtent": {
+        "startYear": 1946,
+        "endYear": 1946,
+        "precision": "year",
+        "label": "1946"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Redemocratização institucional",
+          "paragraphs": [
+            "Restaurando garantias suspensas sob a Carta de 1937, o texto de 1946 restabeleceu eleições diretas, imunidades parlamentares, liberdade de imprensa e autonomia federativa dos estados e municípios."
+          ]
+        },
+        {
+          "heading": "Direitos sociais e legado",
+          "paragraphs": [
+            "Preservou a legislação trabalhista e o direito de greve em lei, incorporou a Justiça do Trabalho ao Poder Judiciário e serviu de referência para o retorno democrático consolidado em 1988."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "scope": "nucleo",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-emenda-constitucional-26-de-1985",
+      "slug": "emenda-constitucional-26-de-1985",
+      "title": "Emenda Constitucional nº 26 de 1985",
+      "summary": "Emenda que convocou a Assembleia Nacional Constituinte para 1º de fevereiro de 1987.",
+      "aliases": ["Emenda Constitucional nº 26/1985", "EC 26/1985", "Emenda da Constituinte"],
+      "context": "A convocação reuniu deputados e senadores em uma só assembleia, na sede do Congresso Nacional.",
+      "temporalExtent": { "startYear": 1985, "endYear": 1985, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "O texto atribuiu ao presidente do Supremo Tribunal Federal a instalação da Assembleia e a direção da sessão em que seria eleito seu presidente."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-decreto-91450-de-1985",
+      "slug": "decreto-91450-de-1985",
+      "title": "Decreto nº 91.450 de 1985",
+      "summary": "Decreto presidencial que instituiu a Comissão Provisória de Estudos Constitucionais.",
+      "aliases": ["Decreto de criação da Comissão Afonso Arinos", "Decreto nº 91.450/1985"],
+      "context": "O Executivo criou a comissão para preparar estudos que pudessem contribuir para os trabalhos constituintes.",
+      "temporalExtent": { "startYear": 1985, "endYear": 1985, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "O decreto previu 50 membros escolhidos pelo presidente da República. Um deles presidiria o colegiado por designação presidencial."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-anteprojeto-afonso-arinos",
+      "slug": "anteprojeto-afonso-arinos",
+      "title": "Anteprojeto constitucional da Comissão Afonso Arinos",
+      "summary": "Proposta de Constituição elaborada pela comissão presidida por Afonso Arinos e publicada em setembro de 1986.",
+      "aliases": [
+        "Anteprojeto Afonso Arinos",
+        "Anteprojeto da Comissão Provisória de Estudos Constitucionais"
+      ],
+      "context": "A proposta circulou antes da instalação da Constituinte e ficou sem encaminhamento oficial ao Congresso Nacional.",
+      "temporalExtent": { "startYear": 1986, "endYear": 1986, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "O Diário Oficial da União publicou o texto em suplemento especial de 26 de setembro de 1986. O documento integra os antecedentes do processo constituinte."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-regimento-interno-da-constituinte-de-1987",
+      "slug": "regimento-interno-da-constituinte-de-1987",
+      "title": "Regimento Interno da Assembleia Nacional Constituinte",
+      "summary": "Resolução que disciplinou os trabalhos da Constituinte e regulamentou a apresentação de emendas populares.",
+      "aliases": [
+        "Resolução da Assembleia Nacional Constituinte nº 2 de 1987",
+        "Regimento Interno da ANC de 1987"
+      ],
+      "context": "A Assembleia adotou regras para organizar os trabalhos das comissões e a apresentação de propostas ao projeto constitucional.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1987, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "O artigo 24 previa propostas apoiadas por pelo menos 30 mil eleitores, com listas organizadas por três ou mais entidades associativas legalmente constituídas."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-carta-das-mulheres-aos-constituintes",
+      "slug": "carta-das-mulheres-aos-constituintes",
+      "title": "Carta das Mulheres aos Constituintes",
+      "summary": "Documento da campanha coordenada pelo Conselho Nacional dos Direitos da Mulher, entregue à Constituinte em março de 1987.",
+      "aliases": [
+        "Carta das Mulheres à Constituinte",
+        "Carta das Mulheres Brasileiras aos Constituintes"
+      ],
+      "context": "A carta reuniu propostas de participação e de igualdade de direitos para o novo texto constitucional.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1987, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "O documento registra propostas gerais e reivindicações sobre família, trabalho, saúde, educação e violência. A entrega foi registrada na sessão de 26 de março de 1987."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-emenda-popular-020-de-1987",
+      "slug": "emenda-popular-020-de-1987",
+      "title": "Emenda Popular 020 — Direitos e garantias da mulher",
+      "summary": "Proposta de emenda ao projeto constitucional debatida na Comissão de Sistematização em 1987.",
+      "aliases": ["PE-020 de 1987", "PE 0020-2", "Emenda Popular dos Direitos da Mulher"],
+      "context": "A PE-020 integra a documentação das emendas populares sobre direitos das mulheres debatidas pela Constituinte.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1987, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "Moema Viezzer, coordenadora da Rede Mulher, apresentou a defesa da proposta. O parecer de Bernardo Cabral tratou do recebimento formal e reservou a discussão do mérito."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "work-emenda-popular-021-de-1987",
+      "slug": "emenda-popular-021-de-1987",
+      "title": "Emenda Popular 021 — Participação Popular",
+      "summary": "Proposta sobre participação popular entregue à Assembleia Nacional Constituinte de 1987–1988.",
+      "aliases": ["PE-021 de 1987", "PE 0021 de 1987"],
+      "context": "A proposta integra o conjunto de emendas populares apresentadas por organizações da sociedade civil.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1987, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "O Arquivo Histórico da Câmara registra 336.047 assinaturas e identifica a Comissão Brasileira Justiça e Paz, a Associação Brasileira de Imprensa e a Associação Brasileira de Apoio à Participação Popular na Constituinte como entidades responsáveis."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "kind": "work"
+    },
+    {
+      "id": "event-discurso-de-ailton-krenak-na-constituinte",
+      "slug": "discurso-de-ailton-krenak-na-constituinte",
+      "title": "Discurso de Ailton Krenak na Constituinte",
+      "summary": "Pronunciamento em defesa da Emenda Popular 040 e dos direitos dos povos indígenas.",
+      "aliases": ["Pronunciamento de Ailton Krenak de 4 de setembro de 1987"],
+      "context": "Ailton Krenak defendeu a proposta diante dos constituintes em 4 de setembro de 1987.",
+      "temporalExtent": {
+        "startYear": 1987,
+        "endYear": 1987,
+        "precision": "year",
+        "label": "4 de setembro de 1987"
+      },
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "Krenak reivindicou o reconhecimento dos direitos originários às terras ocupadas tradicionalmente. A ata registra que ele pintou o rosto durante o pronunciamento."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "kind": "event"
+    },
+    {
+      "id": "person-bernardo-cabral",
+      "slug": "bernardo-cabral",
+      "title": "Bernardo Cabral",
+      "summary": "Deputado pelo Amazonas e relator-geral da Assembleia Nacional Constituinte de 1987–1988.",
+      "aliases": ["José Bernardo Cabral"],
+      "context": "Como relator-geral, Cabral analisou propostas e emendas ao texto constitucional.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "No parecer sobre a Emenda Popular 020, Cabral opinou pelo recebimento da proposta. O documento tratou dos requisitos formais e reservou o mérito para outra etapa."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "externalIds": { "wikidata": "Q10308983", "wikipedia": "Bernardo Cabral" },
+      "discoveryMetadata": {
+        "description": null,
+        "wikipediaTitle": "Bernardo Cabral",
+        "wikipediaUrl": "https://pt.wikipedia.org/wiki/Bernardo_Cabral",
+        "wikipediaLanguage": "pt",
+        "categories": [],
+        "fetchedAt": "2026-11-27",
+        "contentLicense": "CC BY-SA 4.0",
+        "contentLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Texto da Wikipédia (pt), revisão 72617886, CC BY-SA 4.0"
+      },
+      "kind": "person"
+    },
+    {
+      "id": "person-afonso-arinos-de-melo-franco",
+      "slug": "afonso-arinos-de-melo-franco",
+      "title": "Afonso Arinos de Melo Franco (1905–1990)",
+      "summary": "Jurista que presidiu a Comissão Provisória de Estudos Constitucionais.",
+      "aliases": [
+        "Afonso Arinos de Melo Franco",
+        "Affonso Arinos de Mello Franco",
+        "Afonso Arinos de Melo Franco (sobrinho)"
+      ],
+      "context": "O colegiado ficou conhecido como Comissão Afonso Arinos e elaborou um anteprojeto publicado em setembro de 1986.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "revision": 1,
+      "sections": [
+        {
+          "heading": "Contexto histórico",
+          "paragraphs": [
+            "Afonso Arinos presidiu os trabalhos da comissão criada por decreto em 1985. A Câmara registra que o anteprojeto saiu no Diário Oficial da União, sem envio oficial ao Congresso."
+          ]
+        }
+      ],
+      "editorialStatus": "pending",
+      "textLocale": "pt-BR",
+      "externalIds": {
+        "wikidata": "Q199671",
+        "wikipedia": "Afonso Arinos de Melo Franco (sobrinho)"
+      },
+      "discoveryMetadata": {
+        "description": null,
+        "wikipediaTitle": "Afonso Arinos de Melo Franco (sobrinho)",
+        "wikipediaUrl": "https://pt.wikipedia.org/wiki/Afonso_Arinos_de_Melo_Franco_(sobrinho)",
+        "wikipediaLanguage": "pt",
+        "categories": [],
+        "fetchedAt": "2026-11-27",
+        "contentLicense": "CC BY-SA 4.0",
+        "contentLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "attribution": "Texto da Wikipédia (pt), revisão 73419241, CC BY-SA 4.0"
+      },
+      "kind": "person"
+    }
+  ],
+  "sources": [
+    {
+      "id": "source-camara-ulysses",
+      "title": "Ulysses Guimarães — Portal da Câmara dos Deputados",
+      "url": "https://www2.camara.leg.br/atividade-legislativa/plenario/discursos/escrevendohistoria/25-anos-da-constituicao-de-1988/ULYSSES-GUIMARAES-vinte-anos-do-seu-desaparecimento",
+      "edition": "Perfil institucional",
+      "publicationDate": null
+    },
+    {
+      "id": "source-camara-constituinte",
+      "title": "30 anos da Constituinte — Portal da Câmara dos Deputados",
+      "url": "https://www.camara.leg.br/internet/agencia/infograficos-html5/constituinte/index.html",
+      "edition": "Infográfico institucional sobre a Constituinte",
+      "publicationDate": null
+    },
+    {
+      "id": "source-diario-promulgacao",
+      "title": "Diário da Assembleia Nacional Constituinte — 5 de outubro de 1988",
+      "url": "https://www2.camara.leg.br/atividade-legislativa/plenario/discursos/escrevendohistoria/destaque-de-materias/o-discurso-parlamentar-e-a-constituicao-cidada/308anc05out1988.pdf",
+      "edition": "Diário da ANC, p. 14377",
+      "publicationDate": "1988-10-05"
+    },
+    {
+      "id": "src-lote2-04",
+      "title": "Constituição Política do Império do Brazil (de 25 de março de 1824)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao24.htm",
+      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
+      "publicationDate": "1824-03-25"
+    },
+    {
+      "id": "src-lote2-05",
+      "title": "Constituição da República dos Estados Unidos do Brasil (de 24 de fevereiro de 1891)",
+      "url": "https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao91.htm",
+      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
+      "publicationDate": "1891-02-24"
+    },
+    {
+      "id": "src-lote2-06",
+      "title": "Constituição da República dos Estados Unidos do Brasil (de 16 de julho de 1934)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao34.htm",
+      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
+      "publicationDate": "1934-07-16"
+    },
+    {
+      "id": "src-lote2-07",
+      "title": "Constituição dos Estados Unidos do Brasil (de 18 de setembro de 1946)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm",
+      "edition": "Portal da Legislação — Planalto, texto oficial histórico (ato oficial; Lei nº 9.610/1998, art. 8º, IV)",
+      "publicationDate": "1946-09-18"
+    },
+    {
+      "id": "src-lote2-26",
+      "title": "Constituições Brasileiras — Volume III: 1934 (Senado Federal / BDSF)",
+      "url": "https://www2.senado.leg.br/bdsf/bitstream/handle/id/137483/Constituicoes_Brasileiras_v3_1934.pdf",
+      "edition": "Senado Federal — Biblioteca Digital (BDSF), série Constituições Brasileiras (publicação institucional pública)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-fc-constituicao-brasileira-de-1988-3e8c4e5f",
+      "title": "Constituição brasileira de 1988",
+      "url": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1988",
+      "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "title": "História da Constituição do Brasil",
+      "url": "https://pt.wikipedia.org/wiki/Hist%C3%B3ria_da_Constitui%C3%A7%C3%A3o_do_Brasil",
+      "edition": "Wikipédia (pt); licença CC BY-SA 4.0; extração assistida por IA (qwen3:8b-q4_K_M)",
+      "publicationDate": null
+    },
+    {
+      "id": "src-acervo-br-ec26",
+      "title": "Emenda Constitucional nº 26, de 27 de novembro de 1985",
+      "url": "https://imagem.camara.leg.br/Imagem/d/pdf/DCD28NOV1985.pdf",
+      "edition": "Diário do Congresso Nacional, fac-símile preservado pela Câmara dos Deputados",
+      "publicationDate": "1985-11-28"
+    },
+    {
+      "id": "src-acervo-br-decreto",
+      "title": "Decreto nº 91.450, de 18 de julho de 1985",
+      "url": "https://www2.camara.leg.br/legin/fed/decret/1980-1987/decreto-91450-18-julho-1985-441585-publicacaooriginal-1-pe.html",
+      "edition": "Câmara dos Deputados, publicação original",
+      "publicationDate": "1985-07-22"
+    },
+    {
+      "id": "src-acervo-br-anteprojeto",
+      "title": "Anteprojeto constitucional da Comissão Provisória de Estudos Constitucionais",
+      "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/o-processo-constituinte/arquivos-1/AfonsoArinos.pdf",
+      "edition": "Diário Oficial da União, suplemento especial, fac-símile preservado pela Câmara dos Deputados",
+      "publicationDate": "1986-09-26"
+    },
+    {
+      "id": "src-acervo-br-antecedentes",
+      "title": "Antecedentes da Assembleia Nacional Constituinte",
+      "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/processo-constituinte/antecendentes",
+      "edition": "Câmara dos Deputados, portal do processo constituinte",
+      "publicationDate": null
+    },
+    {
+      "id": "src-acervo-br-regimento",
+      "title": "Resolução da Assembleia Nacional Constituinte nº 2, de 25 de março de 1987",
+      "url": "https://www2.camara.leg.br/legin/fed/resaco/1980-1987/resolucaodaassembleianacionalconstituinte-2-25-marco-1987-592261-publicacaooriginal-117307-asse.html",
+      "edition": "Câmara dos Deputados, publicação original",
+      "publicationDate": "1987-03-25"
+    },
+    {
+      "id": "src-acervo-br-carta",
+      "title": "Carta das Mulheres",
+      "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/o-processo-constituinte/sugestoes-dos-constituintes/arquivos/sgco10401-10500",
+      "edition": "Câmara dos Deputados, fac-símile da coleção de sugestões dos constituintes",
+      "publicationDate": null
+    },
+    {
+      "id": "src-acervo-br-entrega",
+      "title": "Diário da Assembleia Nacional Constituinte de 27 de março de 1987",
+      "url": "https://imagem.camara.gov.br/Imagem/d/pdf/035anc27mar1987.pdf",
+      "edition": "Câmara dos Deputados, ata da sessão de 26 de março de 1987",
+      "publicationDate": "1987-03-27"
+    },
+    {
+      "id": "src-acervo-br-pe020",
+      "title": "Diário da Assembleia Nacional Constituinte, suplemento B de 27 de janeiro de 1988",
+      "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/o-processo-constituinte/comissao-de-sistematizacao/COMSist20ext27011988.pdf",
+      "edition": "Câmara dos Deputados, ata da 20ª reunião extraordinária da Comissão de Sistematização",
+      "publicationDate": "1988-01-27"
+    },
+    {
+      "id": "src-acervo-br-avulsos",
+      "title": "Emendas populares da Assembleia Nacional Constituinte",
+      "url": "https://www.camara.leg.br/internet/constituicao20anos/DocumentosAvulsos/vol-258.pdf",
+      "edition": "Câmara dos Deputados, Documentos Avulsos, volume 258",
+      "publicationDate": null
+    },
+    {
+      "id": "src-acervo-br-pe021",
+      "title": "Emenda Popular 021 — Participação Popular",
+      "url": "https://arquivohistorico.camara.leg.br/index.php/emenda-popular-021-participacao-popular",
+      "edition": "Arquivo Histórico da Câmara dos Deputados, ficha do documento BR DFCD AC1988-IX-EP-EPE-021",
+      "publicationDate": null
+    },
+    {
+      "id": "src-acervo-br-krenak",
+      "title": "Diário da Assembleia Nacional Constituinte, suplemento B de 27 de janeiro de 1988",
+      "url": "https://www2.camara.leg.br/atividade-legislativa/legislacao/Constituicoes_Brasileiras/constituicao-cidada/o-processo-constituinte/comissao-de-sistematizacao/COMSist23ext27011988.pdf",
+      "edition": "Câmara dos Deputados, registro da defesa de emendas populares em 4 de setembro de 1987",
+      "publicationDate": "1988-01-27"
+    },
+    {
+      "id": "src-acervo-br-bernardo",
+      "title": "Depoimento de Bernardo Cabral sobre a Constituinte",
+      "url": "https://www12.senado.leg.br/institucional/institucional/entrevista?grupo=relatores&id=bernardo-cabral",
+      "edition": "Arquivo do Senado Federal, transcrição de entrevista de história oral",
+      "publicationDate": null
+    }
+  ],
+  "evidences": [
+    {
+      "id": "evidence-ulysses-presidency",
+      "sourceId": "source-camara-ulysses",
+      "locator": "Parágrafo que registra a presidência da Câmara e, cumulativamente, da Assembleia Nacional Constituinte em 1987–1988",
+      "accessedAt": "2026-10-31",
+      "note": "A mesma passagem registra que, nessa condição, promulgou a Constituição Federal."
+    },
+    {
+      "id": "evidence-anc-period",
+      "sourceId": "source-camara-constituinte",
+      "locator": "Cronologia e seção sobre os trabalhos da Assembleia Nacional Constituinte",
+      "accessedAt": "2026-10-31",
+      "note": "Registra o processo constituinte e a sessão de promulgação."
+    },
+    {
+      "id": "evidence-promulgation-diary",
+      "sourceId": "source-diario-promulgacao",
+      "locator": "Diário da ANC, 5 out. 1988, p. 14377, sessão solene de promulgação",
+      "accessedAt": "2026-10-31",
+      "note": "O registro identifica Ulysses Guimarães como presidente da sessão e contém a declaração de promulgação."
+    },
+    {
+      "id": "evidence-plenary-location",
+      "sourceId": "source-camara-constituinte",
+      "locator": "Seção sobre a sessão solene de 5 de outubro de 1988",
+      "accessedAt": "2026-10-31",
+      "note": "A página situa a sessão de promulgação no Plenário da Câmara dos Deputados."
+    },
+    {
+      "id": "ev-lote2-04",
+      "sourceId": "src-lote2-04",
+      "locator": "Preâmbulo, Arts. 10, 98 e 179 (texto outorgado em 25 de março de 1824)",
+      "accessedAt": "2026-11-23",
+      "note": "Texto oficial histórico publicado pelo Portal da Legislação da Presidência da República."
+    },
+    {
+      "id": "ev-lote2-05",
+      "sourceId": "src-lote2-05",
+      "locator": "Preâmbulo, Arts. 1º, 15, 70 e 72 (promulgação em 24 de fevereiro de 1891)",
+      "accessedAt": "2026-11-23",
+      "note": "Texto oficial histórico publicado pelo Portal da Legislação da Presidência da República."
+    },
+    {
+      "id": "ev-lote2-06",
+      "sourceId": "src-lote2-06",
+      "locator": "Arts. 108, 113, 121 e 122 (promulgação em 16 de julho de 1934)",
+      "accessedAt": "2026-11-23",
+      "note": "Texto oficial histórico publicado pelo Portal da Legislação da Presidência da República."
+    },
+    {
+      "id": "ev-lote2-07",
+      "sourceId": "src-lote2-07",
+      "locator": "Preâmbulo, Arts. 141 e 157 (promulgação em 18 de setembro de 1946)",
+      "accessedAt": "2026-11-23",
+      "note": "Texto oficial histórico publicado pelo Portal da Legislação da Presidência da República."
+    },
+    {
+      "id": "ev-lote2-26",
+      "sourceId": "src-lote2-26",
+      "locator": "Estudo histórico introdutório da série Constituições Brasileiras (Senado Federal / BDSF)",
+      "accessedAt": "2026-11-23",
+      "note": "Publicação institucional do Senado Federal sobre a história constitucional brasileira."
+    },
+    {
+      "id": "ev-fc-2e690c52",
+      "sourceId": "src-fc-constituicao-brasileira-de-1988-3e8c4e5f",
+      "locator": "A Assembleia Nacional Constituinte de 1987 foi instalada no Congresso Nacional, em Brasília, a 1.º de fevereiro de 1987",
+      "accessedAt": "2026-11-24",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-216dc36a",
+      "sourceId": "src-lote2-06",
+      "locator": "S�o org�os da soberania nacional, dentro dos limites constitucionaes, os Poderes Legislativo, Executivo e Judiciario, independentes e coordenados entre si.",
+      "accessedAt": "2026-11-19",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-5ff4e5a8",
+      "sourceId": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "locator": "Inspirada sobretudo na doutrina liberal-constitucional francesa, em especial nos escritos de Benjamin Constant, a Constituição de 1824 adotou formalmente a separação de poderes, mas inovou ao instituir o Poder Moderador como um quarto poder, atribuído exclusivamente ao Imperador.",
+      "accessedAt": "2026-11-27",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-ee745704",
+      "sourceId": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "locator": "A Constituição de 1891 foi promulgada em 24 de fevereiro de 1891 pelo Congresso Nacional Constituinte, marcando a institucionalização jurídica da República proclamada em 1889.",
+      "accessedAt": "2026-11-27",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-1c6f6b2f",
+      "sourceId": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "locator": "Inspirada principalmente na Constituição dos Estados Unidos da América, a Constituição de 1891 adotou o presidencialismo como sistema de governo, com separação formal entre os Poderes Executivo, Legislativo e Judiciário.",
+      "accessedAt": "2026-11-27",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-7c6f8aa2",
+      "sourceId": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "locator": "A Constituição de 1946 foi promulgada em 18 de setembro de 1946 pela Assembleia Nacional Constituinte, no contexto da redemocratização do país após o colapso do Estado Novo e a deposição de Getúlio Vargas em 1945.",
+      "accessedAt": "2026-11-27",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-fc-1f0f07e0",
+      "sourceId": "src-fc-historia-da-constituicao-do-brasil-bd17d192",
+      "locator": "Do ponto de vista institucional, a Constituição de 1946 restabeleceu a separação e independência dos Poderes, reintroduziu garantias fundamentais suprimidas durante o Estado Novo e reafirmou o presidencialismo como sistema de governo.",
+      "accessedAt": "2026-11-27",
+      "note": "[conferência de IA] Citação literal conferida no corpus local."
+    },
+    {
+      "id": "ev-acervo-br-work-emenda-constitucional-26-de-1985-1",
+      "sourceId": "src-acervo-br-ec26",
+      "locator": "Edição de 28 de novembro de 1985, primeira página, arts. 1º e 2º",
+      "accessedAt": "2026-11-27",
+      "note": "Registra a data da reunião e define quem instalaria a Assembleia."
+    },
+    {
+      "id": "ev-acervo-br-work-decreto-91450-de-1985-1",
+      "sourceId": "src-acervo-br-decreto",
+      "locator": "Arts. 1º e 2º",
+      "accessedAt": "2026-11-27",
+      "note": "Define composição, forma de escolha e mandato de estudos."
+    },
+    {
+      "id": "ev-acervo-br-work-anteprojeto-afonso-arinos-1",
+      "sourceId": "src-acervo-br-anteprojeto",
+      "locator": "Primeira página do suplemento especial de 26 de setembro de 1986",
+      "accessedAt": "2026-11-27",
+      "note": "Identifica a comissão e a publicação oficial do anteprojeto."
+    },
+    {
+      "id": "ev-acervo-br-work-anteprojeto-afonso-arinos-2",
+      "sourceId": "src-acervo-br-antecedentes",
+      "locator": "Parágrafos sobre a Comissão Provisória e a publicação do anteprojeto",
+      "accessedAt": "2026-11-27",
+      "note": "Informa a presidência de Afonso Arinos e a ausência de encaminhamento oficial ao Congresso."
+    },
+    {
+      "id": "ev-acervo-br-work-regimento-interno-da-constituinte-de-1987-1",
+      "sourceId": "src-acervo-br-regimento",
+      "locator": "Ementa e art. 24, caput",
+      "accessedAt": "2026-11-27",
+      "note": "Apresenta o Regimento Interno e fixa os requisitos mínimos das emendas populares."
+    },
+    {
+      "id": "ev-acervo-br-work-carta-das-mulheres-aos-constituintes-1",
+      "sourceId": "src-acervo-br-carta",
+      "locator": "Documento intitulado Carta das Mulheres",
+      "accessedAt": "2026-11-27",
+      "note": "Apresenta a campanha do Conselho e organiza as reivindicações por áreas."
+    },
+    {
+      "id": "ev-acervo-br-work-carta-das-mulheres-aos-constituintes-2",
+      "sourceId": "src-acervo-br-entrega",
+      "locator": "P. 972, sessão de 26 de março de 1987",
+      "accessedAt": "2026-11-27",
+      "note": "Registra a entrega da Carta das Mulheres aos constituintes."
+    },
+    {
+      "id": "ev-acervo-br-work-emenda-popular-020-de-1987-1",
+      "sourceId": "src-acervo-br-pe020",
+      "locator": "P. 355, ata da 20ª reunião extraordinária, item PE-020",
+      "accessedAt": "2026-11-27",
+      "note": "Identifica a emenda e Moema Viezzer como sua defensora."
+    },
+    {
+      "id": "ev-acervo-br-work-emenda-popular-020-de-1987-2",
+      "sourceId": "src-acervo-br-avulsos",
+      "locator": "Volume 258, peça PE 0020-2, parecer da Comissão de Sistematização",
+      "accessedAt": "2026-11-27",
+      "note": "O parecer registra a análise dos requisitos formais de recebimento."
+    },
+    {
+      "id": "ev-acervo-br-work-emenda-popular-021-de-1987-1",
+      "sourceId": "src-acervo-br-pe021",
+      "locator": "Seção Âmbito e conteúdo, item BR DFCD AC1988-IX-EP-EPE-021",
+      "accessedAt": "2026-11-27",
+      "note": "Identifica as três entidades responsáveis e o número de assinaturas registrado no acervo."
+    },
+    {
+      "id": "ev-acervo-br-event-discurso-de-ailton-krenak-na-constituinte-1",
+      "sourceId": "src-acervo-br-krenak",
+      "locator": "Pp. 572–573, defesa da Emenda Popular nº 40",
+      "accessedAt": "2026-11-27",
+      "note": "Registra o tema da emenda, a defesa do reconhecimento dos direitos às terras e o momento da pintura facial."
+    },
+    {
+      "id": "ev-acervo-br-person-bernardo-cabral-1",
+      "sourceId": "src-acervo-br-bernardo",
+      "locator": "Abertura da entrevista, apresentação da função do depoente",
+      "accessedAt": "2026-11-27",
+      "note": "O Arquivo do Senado identifica Cabral como relator-geral da Constituinte."
+    },
+    {
+      "id": "ev-acervo-br-person-bernardo-cabral-2",
+      "sourceId": "src-acervo-br-avulsos",
+      "locator": "Volume 258, peça PE 0020-2, assinatura do parecer",
+      "accessedAt": "2026-11-27",
+      "note": "O parecer leva a assinatura de Bernardo Cabral como relator."
+    },
+    {
+      "id": "ev-acervo-br-person-afonso-arinos-de-melo-franco-1",
+      "sourceId": "src-acervo-br-antecedentes",
+      "locator": "Parágrafos sobre o Decreto nº 91.450 e a publicação do anteprojeto",
+      "accessedAt": "2026-11-27",
+      "note": "Identifica Afonso Arinos como presidente da comissão e o colegiado como responsável pelo anteprojeto."
+    }
+  ],
+  "citations": [
+    { "id": "cit-lote2-04", "evidenceId": "ev-lote2-04", "relation": "supports" },
+    { "id": "cit-lote2-05", "evidenceId": "ev-lote2-05", "relation": "supports" },
+    { "id": "cit-lote2-06", "evidenceId": "ev-lote2-06", "relation": "supports" },
+    { "id": "cit-lote2-07", "evidenceId": "ev-lote2-07", "relation": "supports" },
+    { "id": "cit-ev-fc-2e690c52", "evidenceId": "ev-fc-2e690c52", "relation": "supports" },
+    { "id": "cit-ev-fc-216dc36a", "evidenceId": "ev-fc-216dc36a", "relation": "supports" },
+    { "id": "cit-ev-fc-5ff4e5a8", "evidenceId": "ev-fc-5ff4e5a8", "relation": "supports" },
+    { "id": "cit-ev-fc-ee745704", "evidenceId": "ev-fc-ee745704", "relation": "supports" },
+    { "id": "cit-ev-fc-1c6f6b2f", "evidenceId": "ev-fc-1c6f6b2f", "relation": "supports" },
+    { "id": "cit-ev-fc-7c6f8aa2", "evidenceId": "ev-fc-7c6f8aa2", "relation": "supports" },
+    { "id": "cit-ev-fc-1f0f07e0", "evidenceId": "ev-fc-1f0f07e0", "relation": "supports" },
+    {
+      "id": "cit-acervo-br-work-emenda-constitucional-26-de-1985-1",
+      "evidenceId": "ev-acervo-br-work-emenda-constitucional-26-de-1985-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-work-decreto-91450-de-1985-1",
+      "evidenceId": "ev-acervo-br-work-decreto-91450-de-1985-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-work-anteprojeto-afonso-arinos-1",
+      "evidenceId": "ev-acervo-br-work-anteprojeto-afonso-arinos-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-work-anteprojeto-afonso-arinos-2",
+      "evidenceId": "ev-acervo-br-work-anteprojeto-afonso-arinos-2",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-work-regimento-interno-da-constituinte-de-1987-1",
+      "evidenceId": "ev-acervo-br-work-regimento-interno-da-constituinte-de-1987-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-work-carta-das-mulheres-aos-constituintes-1",
+      "evidenceId": "ev-acervo-br-work-carta-das-mulheres-aos-constituintes-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-work-carta-das-mulheres-aos-constituintes-2",
+      "evidenceId": "ev-acervo-br-work-carta-das-mulheres-aos-constituintes-2",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-work-emenda-popular-020-de-1987-1",
+      "evidenceId": "ev-acervo-br-work-emenda-popular-020-de-1987-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-work-emenda-popular-020-de-1987-2",
+      "evidenceId": "ev-acervo-br-work-emenda-popular-020-de-1987-2",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-work-emenda-popular-021-de-1987-1",
+      "evidenceId": "ev-acervo-br-work-emenda-popular-021-de-1987-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-event-discurso-de-ailton-krenak-na-constituinte-1",
+      "evidenceId": "ev-acervo-br-event-discurso-de-ailton-krenak-na-constituinte-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-person-bernardo-cabral-1",
+      "evidenceId": "ev-acervo-br-person-bernardo-cabral-1",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-person-bernardo-cabral-2",
+      "evidenceId": "ev-acervo-br-person-bernardo-cabral-2",
+      "relation": "supports"
+    },
+    {
+      "id": "cit-acervo-br-person-afonso-arinos-de-melo-franco-1",
+      "evidenceId": "ev-acervo-br-person-afonso-arinos-de-melo-franco-1",
+      "relation": "supports"
+    }
+  ],
+  "claims": [
+    {
+      "id": "clm-lote2-04a",
+      "entityId": "work-constituicao-brasileira-de-1824",
+      "text": "A Constituição Política do Império do Brazil foi outorgada em 25 de março de 1824.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-04"]
+    },
+    {
+      "id": "clm-lote2-04b",
+      "entityId": "work-constituicao-brasileira-de-1824",
+      "text": "O artigo 10 da Constituição de 1824 reconhecia quatro poderes políticos: Legislativo, Moderador, Executivo e Judicial.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-04"]
+    },
+    {
+      "id": "clm-lote2-05a",
+      "entityId": "work-constituicao-brasileira-de-1891",
+      "text": "A Constituição da República dos Estados Unidos do Brasil foi promulgada em 24 de fevereiro de 1891 pelo Congresso Nacional Constituinte.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-05"]
+    },
+    {
+      "id": "clm-lote2-05b",
+      "entityId": "work-constituicao-brasileira-de-1891",
+      "text": "O artigo 1º da Constituição de 1891 instituiu a República federativa sob o regime representativo.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-05"]
+    },
+    {
+      "id": "clm-lote2-06a",
+      "entityId": "work-constituicao-brasileira-de-1934",
+      "text": "A Constituição de 1934 foi promulgada em 16 de julho de 1934 pela Assembleia Nacional Constituinte.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-06"]
+    },
+    {
+      "id": "clm-lote2-06b",
+      "entityId": "work-constituicao-brasileira-de-1934",
+      "text": "O artigo 122 da Constituição de 1934 instituiu a Justiça do Trabalho para dirimir questões entre empregadores e empregados.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-06"]
+    },
+    {
+      "id": "clm-lote2-07a",
+      "entityId": "work-constituicao-brasileira-de-1946",
+      "text": "A Constituição dos Estados Unidos do Brasil foi promulgada pela Assembleia Constituinte em 18 de setembro de 1946.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-07"]
+    },
+    {
+      "id": "clm-lote2-07b",
+      "entityId": "work-constituicao-brasileira-de-1946",
+      "text": "O artigo 141 da Constituição de 1946 restabeleceu a inviolabilidade dos direitos concernentes à vida, à liberdade, à segurança individual e à propriedade.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-lote2-07"]
+    },
+    {
+      "id": "claim-fc-institution-constituinte-1987-b663e91f",
+      "entityId": "institution-constituinte-1987",
+      "text": "A Assembleia Nacional Constituinte foi instalada no Congresso Nacional em Brasília no dia 1º de fevereiro de 1987.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-2e690c52"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1934-a9be7b77",
+      "entityId": "work-constituicao-brasileira-de-1934",
+      "text": "A Constituição de 1934 estabeleceu que a soberania nacional pertence aos Poderes Legislativo, Executivo e Judiciário, independentes e coordenados entre si.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-216dc36a"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1824-1ff83f25",
+      "entityId": "work-constituicao-brasileira-de-1824",
+      "text": "A Constituição de 1824 foi inspirada na doutrina liberal-constitucional francesa, especialmente nos escritos de Benjamin Constant.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-5ff4e5a8"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1891-e735c61e",
+      "entityId": "work-constituicao-brasileira-de-1891",
+      "text": "A Constituição de 1891 foi promulgada em 24 de fevereiro de 1891 pelo Congresso Nacional Constituinte.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-ee745704"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1891-b205c044",
+      "entityId": "work-constituicao-brasileira-de-1891",
+      "text": "A Constituição de 1891 adotou o presidencialismo como sistema de governo, com separação formal entre os Poderes Executivo, Legislativo e Judiciário.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-1c6f6b2f"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1946-3040a044",
+      "entityId": "work-constituicao-brasileira-de-1946",
+      "text": "A Constituição de 1946 foi promulgada em 18 de setembro de 1946 pela Assembleia Nacional Constituinte.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-7c6f8aa2"]
+    },
+    {
+      "id": "claim-fc-work-constituicao-brasileira-de-1946-f11c9ab6",
+      "entityId": "work-constituicao-brasileira-de-1946",
+      "text": "A Constituição de 1946 restabeleceu a separação e independência dos Poderes no Brasil.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-ev-fc-1f0f07e0"]
+    },
+    {
+      "id": "claim-acervo-br-work-emenda-constitucional-26-de-1985",
+      "entityId": "work-emenda-constitucional-26-de-1985",
+      "text": "A Emenda Constitucional nº 26 convocou os membros da Câmara e do Senado a se reunirem em Assembleia Nacional Constituinte em 1º de fevereiro de 1987.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-acervo-br-work-emenda-constitucional-26-de-1985-1"]
+    },
+    {
+      "id": "claim-acervo-br-work-decreto-91450-de-1985",
+      "entityId": "work-decreto-91450-de-1985",
+      "text": "O Decreto nº 91.450 instituiu junto à Presidência da República uma comissão de 50 membros encarregada de estudos para a futura Constituinte.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-acervo-br-work-decreto-91450-de-1985-1"]
+    },
+    {
+      "id": "claim-acervo-br-work-anteprojeto-afonso-arinos",
+      "entityId": "work-anteprojeto-afonso-arinos",
+      "text": "O anteprojeto da Comissão Provisória de Estudos Constitucionais saiu em suplemento do Diário Oficial da União de 26 de setembro de 1986, sem remessa oficial ao Congresso.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": [
+        "cit-acervo-br-work-anteprojeto-afonso-arinos-1",
+        "cit-acervo-br-work-anteprojeto-afonso-arinos-2"
+      ]
+    },
+    {
+      "id": "claim-acervo-br-work-regimento-interno-da-constituinte-de-1987",
+      "entityId": "work-regimento-interno-da-constituinte-de-1987",
+      "text": "O artigo 24 do Regimento Interno exigia pelo menos 30 mil assinaturas de eleitores em listas organizadas por três ou mais entidades associativas para a apresentação de emenda popular.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-acervo-br-work-regimento-interno-da-constituinte-de-1987-1"]
+    },
+    {
+      "id": "claim-acervo-br-work-carta-das-mulheres-aos-constituintes",
+      "entityId": "work-carta-das-mulheres-aos-constituintes",
+      "text": "A Carta das Mulheres, vinculada à campanha do Conselho Nacional dos Direitos da Mulher, foi entregue à Assembleia Constituinte na sessão de 26 de março de 1987.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": [
+        "cit-acervo-br-work-carta-das-mulheres-aos-constituintes-1",
+        "cit-acervo-br-work-carta-das-mulheres-aos-constituintes-2"
+      ]
+    },
+    {
+      "id": "claim-acervo-br-work-emenda-popular-020-de-1987",
+      "entityId": "work-emenda-popular-020-de-1987",
+      "text": "Moema Viezzer, coordenadora da Rede Mulher, defendeu a Emenda Popular 020 na Comissão de Sistematização.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": [
+        "cit-acervo-br-work-emenda-popular-020-de-1987-1",
+        "cit-acervo-br-work-emenda-popular-020-de-1987-2"
+      ]
+    },
+    {
+      "id": "claim-acervo-br-work-emenda-popular-021-de-1987",
+      "entityId": "work-emenda-popular-021-de-1987",
+      "text": "A ficha arquivística da Emenda Popular 021 registra 336.047 assinaturas e identifica três entidades responsáveis por sua apresentação.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-acervo-br-work-emenda-popular-021-de-1987-1"]
+    },
+    {
+      "id": "claim-acervo-br-event-discurso-de-ailton-krenak-na-constituinte",
+      "entityId": "event-discurso-de-ailton-krenak-na-constituinte",
+      "text": "Ailton Krenak defendeu a Emenda Popular 040 e pintou o rosto durante seu pronunciamento na Constituinte de 4 de setembro de 1987.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-acervo-br-event-discurso-de-ailton-krenak-na-constituinte-1"]
+    },
+    {
+      "id": "claim-acervo-br-person-bernardo-cabral",
+      "entityId": "person-bernardo-cabral",
+      "text": "Bernardo Cabral exerceu a relatoria-geral da Assembleia Nacional Constituinte.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": [
+        "cit-acervo-br-person-bernardo-cabral-1",
+        "cit-acervo-br-person-bernardo-cabral-2"
+      ]
+    },
+    {
+      "id": "claim-acervo-br-person-afonso-arinos-de-melo-franco",
+      "entityId": "person-afonso-arinos-de-melo-franco",
+      "text": "Afonso Arinos de Melo Franco presidiu a comissão responsável pelo anteprojeto constitucional publicado em 1986.",
+      "classification": "documented-fact",
+      "editorialStatus": "pending",
+      "citationIds": ["cit-acervo-br-person-afonso-arinos-de-melo-franco-1"]
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-lote2-04a",
+      "claimId": "clm-lote2-04a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-04b",
+      "claimId": "clm-lote2-04b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-05a",
+      "claimId": "clm-lote2-05a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-05b",
+      "claimId": "clm-lote2-05b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-06a",
+      "claimId": "clm-lote2-06a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-06b",
+      "claimId": "clm-lote2-06b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-07a",
+      "claimId": "clm-lote2-07a",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-lote2-07b",
+      "claimId": "clm-lote2-07b",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Fonte primária/pública verificada na Onda 1 Lote 2."
+    },
+    {
+      "id": "rev-claim-fc-institution-constituinte-1987-b663e91f",
+      "claimId": "claim-fc-institution-constituinte-1987-b663e91f",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1934-a9be7b77",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1934-a9be7b77",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1824-1ff83f25",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1824-1ff83f25",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1891-e735c61e",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1891-e735c61e",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1891-b205c044",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1891-b205c044",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1946-3040a044",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1946-3040a044",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "rev-claim-fc-work-constituicao-brasileira-de-1946-f11c9ab6",
+      "claimId": "claim-fc-work-constituicao-brasileira-de-1946-f11c9ab6",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Proposta por qwen3:8b-q4_K_M e confirmada por gemma2:9b-instruct-q4_K_M; revisão humana não registrada."
+    },
+    {
+      "id": "review-acervo-br-work-emenda-constitucional-26-de-1985",
+      "claimId": "claim-acervo-br-work-emenda-constitucional-26-de-1985",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-work-decreto-91450-de-1985",
+      "claimId": "claim-acervo-br-work-decreto-91450-de-1985",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-work-anteprojeto-afonso-arinos",
+      "claimId": "claim-acervo-br-work-anteprojeto-afonso-arinos",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-work-regimento-interno-da-constituinte-de-1987",
+      "claimId": "claim-acervo-br-work-regimento-interno-da-constituinte-de-1987",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-work-carta-das-mulheres-aos-constituintes",
+      "claimId": "claim-acervo-br-work-carta-das-mulheres-aos-constituintes",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-work-emenda-popular-020-de-1987",
+      "claimId": "claim-acervo-br-work-emenda-popular-020-de-1987",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-work-emenda-popular-021-de-1987",
+      "claimId": "claim-acervo-br-work-emenda-popular-021-de-1987",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-event-discurso-de-ailton-krenak-na-constituinte",
+      "claimId": "claim-acervo-br-event-discurso-de-ailton-krenak-na-constituinte",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-person-bernardo-cabral",
+      "claimId": "claim-acervo-br-person-bernardo-cabral",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    },
+    {
+      "id": "review-acervo-br-person-afonso-arinos-de-melo-franco",
+      "claimId": "claim-acervo-br-person-afonso-arinos-de-melo-franco",
+      "status": "pending",
+      "reviewer": null,
+      "reviewedAt": null,
+      "note": "[conferência de IA] Aguardando revisão humana."
+    }
+  ],
+  "assetLicenses": [],
+  "relations": [
+    {
+      "id": "relation-ulysses-presided-anc",
+      "fromEntityId": "person-ulysses-guimaraes",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "documented-association",
+      "label": "presidiu",
+      "reverseLabel": "foi presidida por",
+      "context": "A Câmara registra a presidência de Ulysses Guimarães na Assembleia Nacional Constituinte de 1987–1988.",
+      "temporalExtent": {
+        "startYear": 1987,
+        "endYear": 1988,
+        "precision": "range",
+        "label": "1987–1988"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["evidence-ulysses-presidency"]
+    },
+    {
+      "id": "relation-event-promulgated-work",
+      "fromEntityId": "event-promulgacao-constituicao-1988",
+      "toEntityId": "work-constituicao-federal-1988",
+      "type": "documented-association",
+      "label": "promulgou",
+      "reverseLabel": "foi promulgada no evento",
+      "context": "O Diário da ANC registra a sessão de promulgação e identifica o texto constitucional promulgado.",
+      "temporalExtent": {
+        "startYear": 1988,
+        "endYear": 1988,
+        "precision": "year",
+        "label": "5 de outubro de 1988"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["evidence-promulgation-diary"]
+    },
+    {
+      "id": "relation-event-took-place-at-plenary",
+      "fromEntityId": "event-promulgacao-constituicao-1988",
+      "toEntityId": "place-plenario-camara",
+      "type": "documented-association",
+      "label": "ocorreu em",
+      "reverseLabel": "sediou",
+      "context": "A Câmara dos Deputados situa a sessão solene no plenário da Casa.",
+      "temporalExtent": {
+        "startYear": 1988,
+        "endYear": 1988,
+        "precision": "year",
+        "label": "5 de outubro de 1988"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["evidence-plenary-location"]
+    },
+    {
+      "id": "rel-br-ulysses-camara",
+      "fromEntityId": "person-ulysses-guimaraes",
+      "toEntityId": "wiki-topic-camara-dos-deputados-do-brasil",
+      "type": "participated_in",
+      "label": "presidiu a",
+      "reverseLabel": "foi presidida por",
+      "context": "Presidiu a Câmara dos Deputados e, cumulativamente, a Assembleia Nacional Constituinte de 1987–1988.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["evidence-ulysses-presidency"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-br-ulysses-redemocratizacao",
+      "fromEntityId": "person-ulysses-guimaraes",
+      "toEntityId": "wiki-topic-redemocratizacao-do-brasil",
+      "type": "participated_in",
+      "label": "liderou o processo constituinte na",
+      "reverseLabel": "teve na Constituinte a liderança de",
+      "context": "Conduziu a Assembleia Nacional Constituinte e promulgou a Constituição de 1988 durante a redemocratização.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["evidence-ulysses-presidency"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-12",
+      "fromEntityId": "work-constituicao-brasileira-de-1824",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "organizou a ordem constitucional imperial do",
+      "reverseLabel": "teve como primeira constituição a",
+      "context": "[conferência de IA] Regeu o Estado brasileiro durante todo o período imperial (1824–1889).",
+      "temporalExtent": {
+        "startYear": 1824,
+        "endYear": 1889,
+        "precision": "range",
+        "label": "1824–1889"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-04"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-13",
+      "fromEntityId": "work-constituicao-brasileira-de-1824",
+      "toEntityId": "wiki-topic-independencia-do-brasil",
+      "type": "influenced_by",
+      "label": "decorreu da consolidação institucional após a",
+      "reverseLabel": "exigiu a organização constitucional concretizada na",
+      "context": "[conferência de IA] Estruturou juridicamente o Império recém-emancipado em 1822.",
+      "temporalExtent": {
+        "startYear": 1822,
+        "endYear": 1824,
+        "precision": "range",
+        "label": "1822–1824"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-04", "ev-lote2-26"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-14",
+      "fromEntityId": "work-constituicao-brasileira-de-1824",
+      "toEntityId": "ideology-liberalism",
+      "type": "influenced_by",
+      "label": "recepcionou garantias individuais do",
+      "reverseLabel": "informou o catálogo de direitos civis da",
+      "context": "[conferência de IA] O artigo 179 incorporou liberdades civis e garantias individuais de tradição liberal.",
+      "temporalExtent": {
+        "startYear": 1824,
+        "endYear": 1824,
+        "precision": "year",
+        "label": "1824"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-04", "ev-lote2-26"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-15",
+      "fromEntityId": "work-constituicao-brasileira-de-1824",
+      "toEntityId": "person-montesquieu",
+      "type": "related_to",
+      "label": "adaptou a divisão de poderes associada a",
+      "reverseLabel": "teve a separação de poderes adaptada na",
+      "context": "[conferência de IA] A Carta de 1824 articulou os três poderes clássicos ao acréscimo do Poder Moderador.",
+      "temporalExtent": {
+        "startYear": 1824,
+        "endYear": 1824,
+        "precision": "year",
+        "label": "1824"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-04", "ev-lote2-26"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-16",
+      "fromEntityId": "work-constituicao-brasileira-de-1891",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "instituiu a ordem republicana federativa no",
+      "reverseLabel": "adotou o regime republicano federativo na",
+      "context": "[conferência de IA] Inaugurou a ordem constitucional republicana e federalista brasileira em 1891.",
+      "temporalExtent": {
+        "startYear": 1891,
+        "endYear": 1930,
+        "precision": "range",
+        "label": "1891–1930"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-05"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-17",
+      "fromEntityId": "work-constituicao-brasileira-de-1891",
+      "toEntityId": "ideology-liberalism",
+      "type": "influenced_by",
+      "label": "estruturou-se sob princípios institucionais do",
+      "reverseLabel": "moldou o constitucionalismo republicano da",
+      "context": "[conferência de IA] Consagrou a laicidade estatal, o controle jurisdicional e as liberdades individuais de matriz liberal.",
+      "temporalExtent": {
+        "startYear": 1891,
+        "endYear": 1891,
+        "precision": "year",
+        "label": "1891"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-05", "ev-lote2-26"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-18",
+      "fromEntityId": "work-constituicao-brasileira-de-1891",
+      "toEntityId": "wiki-topic-liberdade-de-expressao",
+      "type": "related_to",
+      "label": "garantiu a livre manifestação do pensamento em defesa da",
+      "reverseLabel": "foi assegurada constitucionalmente na",
+      "context": "[conferência de IA] O artigo 72, § 12 assegurou a manifestação de pensamento pela imprensa ou tribuna sem censura prévia.",
+      "temporalExtent": {
+        "startYear": 1891,
+        "endYear": 1891,
+        "precision": "year",
+        "label": "1891"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-05"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-20",
+      "fromEntityId": "work-constituicao-brasileira-de-1934",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "reorganizou o regime constitucional do",
+      "reverseLabel": "teve o constitucionalismo social inaugurado pela",
+      "context": "[conferência de IA] Introduziu capítulos específicos sobre ordem econômica, social, educação e família no Brasil.",
+      "temporalExtent": {
+        "startYear": 1934,
+        "endYear": 1937,
+        "precision": "range",
+        "label": "1934–1937"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-06"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-21",
+      "fromEntityId": "work-constituicao-brasileira-de-1934",
+      "toEntityId": "wiki-topic-justica-do-trabalho",
+      "type": "influenced",
+      "label": "previu constitucionalmente a criação da",
+      "reverseLabel": "foi prevista no texto constitucional da",
+      "context": "[conferência de IA] O artigo 122 estabeleceu a Justiça do Trabalho no ordenamento constitucional.",
+      "temporalExtent": {
+        "startYear": 1934,
+        "endYear": 1934,
+        "precision": "year",
+        "label": "1934"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-06"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-22",
+      "fromEntityId": "work-constituicao-brasileira-de-1934",
+      "toEntityId": "wiki-topic-getulio-vargas",
+      "type": "associated_with",
+      "label": "foi elaborada sob o governo de",
+      "reverseLabel": "exerceu a presidência constitucional sob a",
+      "context": "[conferência de IA] Promulgada ao fim do Governo Provisório de Getúlio Vargas, que foi eleito presidente pela Constituinte.",
+      "temporalExtent": {
+        "startYear": 1934,
+        "endYear": 1937,
+        "precision": "range",
+        "label": "1934–1937"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-06", "ev-lote2-26"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-23",
+      "fromEntityId": "work-constituicao-brasileira-de-1946",
+      "toEntityId": "country-brazil",
+      "type": "associated_with",
+      "label": "restabeleceu a ordem democrática constitucional no",
+      "reverseLabel": "viveu o ciclo democrático regido pela",
+      "context": "[conferência de IA] Regeu o período democrático brasileiro entre 1946 e a crise institucional iniciada em 1964.",
+      "temporalExtent": {
+        "startYear": 1946,
+        "endYear": 1967,
+        "precision": "range",
+        "label": "1946–1967"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-07"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-24",
+      "fromEntityId": "work-constituicao-brasileira-de-1946",
+      "toEntityId": "ideology-liberalism",
+      "type": "influenced_by",
+      "label": "retomou garantias civis e partidárias do",
+      "reverseLabel": "orientou o capítulo de direitos individuais da",
+      "context": "[conferência de IA] Restaurou a separação de poderes, o pluralismo partidário e os direitos individuais do artigo 141.",
+      "temporalExtent": {
+        "startYear": 1946,
+        "endYear": 1946,
+        "precision": "year",
+        "label": "1946"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-07", "ev-lote2-26"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-25",
+      "fromEntityId": "work-constituicao-brasileira-de-1946",
+      "toEntityId": "wiki-topic-liberdade-de-expressao",
+      "type": "related_to",
+      "label": "restaurou garantias contra censura prévia em prol da",
+      "reverseLabel": "foi restabelecida como garantia individual na",
+      "context": "[conferência de IA] O artigo 141, § 5º garantiu a livre manifestação do pensamento sem dependência de censura, salvo em espetáculos públicos.",
+      "temporalExtent": {
+        "startYear": 1946,
+        "endYear": 1946,
+        "precision": "year",
+        "label": "1946"
+      },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-07"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-lote2-26",
+      "fromEntityId": "work-constituicao-brasileira-de-1946",
+      "toEntityId": "work-constituicao-federal-1988",
+      "type": "influenced",
+      "label": "constituiu precedente democrático para a",
+      "reverseLabel": "retomou a tradição constitucional democrática da",
+      "context": "[conferência de IA] Serviu de referência direta nos debates constituintes de 1987–1988 sobre liberdades públicas e equilíbrio federativo.",
+      "temporalExtent": null,
+      "uncertainty": "low",
+      "evidenceIds": ["ev-lote2-07", "ev-lote2-26", "evidence-anc-period"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-work-emenda-constitucional-26-de-1985",
+      "fromEntityId": "work-emenda-constitucional-26-de-1985",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "documented-association",
+      "label": "convocou",
+      "reverseLabel": "foi convocada por",
+      "context": "A convocação determinou data, local e composição da Assembleia.",
+      "temporalExtent": { "startYear": 1985, "endYear": 1985, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-work-emenda-constitucional-26-de-1985-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-work-decreto-91450-de-1985",
+      "fromEntityId": "work-decreto-91450-de-1985",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "documented-association",
+      "label": "previu estudos para",
+      "reverseLabel": "motivou os estudos previstos em",
+      "context": "O decreto atribuiu à comissão a preparação de estudos para futura colaboração.",
+      "temporalExtent": { "startYear": 1985, "endYear": 1985, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-work-decreto-91450-de-1985-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-work-anteprojeto-afonso-arinos",
+      "fromEntityId": "work-anteprojeto-afonso-arinos",
+      "toEntityId": "work-decreto-91450-de-1985",
+      "type": "documented-association",
+      "label": "foi elaborado pela comissão instituída por",
+      "reverseLabel": "instituiu a comissão que elaborou",
+      "context": "A comissão criada pelo decreto foi a responsável pelo anteprojeto de 1986.",
+      "temporalExtent": { "startYear": 1985, "endYear": 1986, "precision": "range", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-acervo-br-work-anteprojeto-afonso-arinos-1",
+        "ev-acervo-br-work-anteprojeto-afonso-arinos-2"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-work-regimento-interno-da-constituinte-de-1987",
+      "fromEntityId": "work-regimento-interno-da-constituinte-de-1987",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "documented-association",
+      "label": "organizou os trabalhos de",
+      "reverseLabel": "adotou",
+      "context": "A Assembleia aprovou o regimento que definiu suas regras de trabalho.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1987, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-work-regimento-interno-da-constituinte-de-1987-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-work-carta-das-mulheres-aos-constituintes",
+      "fromEntityId": "work-carta-das-mulheres-aos-constituintes",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "documented-association",
+      "label": "foi entregue a",
+      "reverseLabel": "recebeu",
+      "context": "A entrega ocorreu durante a sessão de 26 de março de 1987.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1987, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-work-carta-das-mulheres-aos-constituintes-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-work-emenda-popular-020-de-1987",
+      "fromEntityId": "work-emenda-popular-020-de-1987",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "documented-association",
+      "label": "foi defendida em",
+      "reverseLabel": "debateu",
+      "context": "A defesa foi registrada na Comissão de Sistematização da Constituinte.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1987, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-acervo-br-work-emenda-popular-020-de-1987-1",
+        "ev-acervo-br-work-emenda-popular-020-de-1987-2"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-work-emenda-popular-021-de-1987",
+      "fromEntityId": "work-emenda-popular-021-de-1987",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "documented-association",
+      "label": "foi apresentada a",
+      "reverseLabel": "recebeu",
+      "context": "O documento integra a série de emendas populares do fundo da Assembleia Constituinte.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1987, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-work-emenda-popular-021-de-1987-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-event-discurso-de-ailton-krenak-na-constituinte",
+      "fromEntityId": "event-discurso-de-ailton-krenak-na-constituinte",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "documented-association",
+      "label": "ocorreu durante os trabalhos de",
+      "reverseLabel": "foi palco de",
+      "context": "A Comissão de Sistematização registrou a defesa da emenda sobre populações indígenas.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1987, "precision": "year", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-event-discurso-de-ailton-krenak-na-constituinte-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-person-bernardo-cabral",
+      "fromEntityId": "person-bernardo-cabral",
+      "toEntityId": "institution-constituinte-1987",
+      "type": "participated_in",
+      "label": "foi relator-geral de",
+      "reverseLabel": "teve como relator-geral",
+      "context": "Cabral exerceu a relatoria-geral durante os trabalhos constituintes.",
+      "temporalExtent": { "startYear": 1987, "endYear": 1988, "precision": "range", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": [
+        "ev-acervo-br-person-bernardo-cabral-1",
+        "ev-acervo-br-person-bernardo-cabral-2"
+      ],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-acervo-br-person-afonso-arinos-de-melo-franco",
+      "fromEntityId": "person-afonso-arinos-de-melo-franco",
+      "toEntityId": "work-anteprojeto-afonso-arinos",
+      "type": "documented-association",
+      "label": "presidiu a comissão que elaborou",
+      "reverseLabel": "foi elaborado pela comissão presidida por",
+      "context": "A ligação é entre a presidência do colegiado e o documento coletivo que saiu em 1986.",
+      "temporalExtent": { "startYear": 1985, "endYear": 1986, "precision": "range", "label": null },
+      "uncertainty": "low",
+      "evidenceIds": ["ev-acervo-br-person-afonso-arinos-de-melo-franco-1"],
+      "editorialStatus": "pending"
+    }
+  ],
+  "learningPaths": []
+}

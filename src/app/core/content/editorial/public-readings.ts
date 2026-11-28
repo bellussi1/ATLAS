@@ -286,6 +286,72 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Divisão territorial de poder: EUA (1787), federalismo dual e cooperativo, pacto federativo brasileiro de 1891 a 1988 e disputas fiscais.',
   },
+  {
+    slug: 'descolonizacao',
+    title: 'Descolonização',
+    summary:
+      'Haiti (1804), Índia (1947), Bandung (1955), Argélia, ano africano de 1960, Resolução 1514 da ONU, colônias portuguesas e neocolonialismo.',
+  },
+  {
+    slug: 'republicanismo',
+    title: 'Republicanismo',
+    summary:
+      'Roma, Cícero, Maquiavel, revoluções atlânticas, Manifesto Republicano de 1870, Proclamação de 1889 e o neorrepublicanismo de Pettit.',
+  },
+  {
+    slug: 'anarcossindicalismo',
+    title: 'Anarcossindicalismo',
+    summary:
+      'Sindicatos como motor da revolução: ação direta, greve geral, CNT espanhola, FORA argentina, COB e a greve geral de 1917 no Brasil.',
+  },
+  {
+    slug: 'tecnocracia',
+    title: 'Tecnocracia',
+    summary:
+      'Saint-Simon, Comte, o movimento tecnocrático dos anos 1930, Burnham e Galbraith, DASP, PAEG e os governos técnicos contemporâneos.',
+  },
+  {
+    slug: 'escola-keynesiana',
+    title: 'Escola keynesiana',
+    summary:
+      'Teoria geral (1936), demanda efetiva, multiplicador, Bretton Woods, era de ouro do pós-guerra, estagflação, monetarismo e retorno em 2008.',
+  },
+  {
+    slug: 'quilombismo',
+    title: 'Quilombismo',
+    summary:
+      'Abdias Nascimento, Palmares, Teatro Experimental do Negro, crítica à democracia racial, pan-africanismo e direitos quilombolas na Constituição de 1988.',
+  },
+  {
+    slug: 'socialismo-libertario',
+    title: 'Socialismo libertário',
+    summary:
+      'Déjacque, Proudhon, Bakunin, Kropotkin, conselhos operários, Kronstadt, Revolução Espanhola, autonomismo, Chomsky e Bookchin.',
+  },
+  {
+    slug: 'ambientalismo',
+    title: 'Ambientalismo',
+    summary:
+      'Thoreau, Primavera silenciosa, Estocolmo 1972, relatório Brundtland, Rio-92, Chico Mendes, artigo 225 da Constituição e acordos climáticos.',
+  },
+  {
+    slug: 'ecossocialismo',
+    title: 'Ecossocialismo',
+    summary:
+      'Marx e a falha metabólica, William Morris, Commoner, Gorz, O’Connor, Manifesto Ecossocialista de 2001, Declaração de Belém e decrescimento.',
+  },
+  {
+    slug: 'ecologia-profunda',
+    title: 'Ecologia profunda',
+    summary:
+      'Arne Næss, ecologia rasa e profunda, programa de oito pontos, Aldo Leopold, Earth First!, críticas de Bookchin, ecofeministas e do Sul Global.',
+  },
+  {
+    slug: 'islamismo',
+    title: 'Islamismo',
+    summary:
+      'Maomé e o Alcorão, cinco pilares, califados, sunitas e xiitas, Império Otomano, pan-islamismo, islã político, Revolução Iraniana e Revolta dos Malês.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

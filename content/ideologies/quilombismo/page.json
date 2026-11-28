@@ -3,32 +3,42 @@
   "id": "ideology-page-quilombismo",
   "slug": "quilombismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Filosofia política de Abdias Nascimento que toma o quilombo como modelo de resistência e de sociedade; sem revisão humana.",
   "title": "Quilombismo",
-  "kicker": "Ideologia política",
-  "summary": "Quilombismo é uma filosofia política e social criada por Abdias Nascimento, associada ao quilombo, comunidade de pessoas fugidas da escravidão no Brasil. Segundo o verbete, afirma a importância da sabedoria negra e liga o racismo estrutural atual à história do colonialismo e da escravidão, com influência do pan-africanismo. Abdias começou a trabalhar nela na década de 1970. Importa por propor o quilombo como metáfora de resistência ao racismo estrutural.",
+  "kicker": "Filosofia política afro-brasileira",
+  "summary": "Formulado por Abdias Nascimento a partir dos anos 1970 e publicado em 1980, o quilombismo toma o quilombo como modelo histórico de resistência e de organização comunitária para propor um projeto político antirracista, pan-africanista e democrático para o Brasil.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-27"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Quilombismo é uma filosofia política e social criada por Abdias Nascimento, associada ao quilombo, comunidade de pessoas fugidas da escravidão no Brasil. Segundo o verbete, afirma a importância da sabedoria negra e liga o racismo estrutural atual à história do colonialismo e da escravidão, com influência do pan-africanismo. Abdias começou a trabalhar nela na década de 1970. Importa por propor o quilombo como metáfora de resistência ao racismo estrutural."
+        "Quilombismo é uma filosofia política e social formulada por Abdias Nascimento, intelectual, artista e político brasileiro. O nome vem de quilombo, designação das comunidades formadas por pessoas que fugiam da escravidão no Brasil e que, em muitos casos, construíram formas próprias de organização econômica, política e religiosa.",
+        "A proposta afirma a importância dos saberes e das experiências históricas da população negra e relaciona o racismo estrutural do presente à história do colonialismo e da escravidão. Abdias começou a elaborá-la na década de 1970 e a sistematizou no livro O quilombismo, de 1980.",
+        "Para seu autor, o quilombo não é apenas um episódio do passado colonial, mas um modelo de resistência e de sociedade igualitária que poderia orientar a reorganização do país em bases antirracistas.",
+        "O quilombismo dialoga com o pan-africanismo, com os movimentos de libertação africanos e com as lutas por direitos civis nas Américas, e influenciou o movimento negro brasileiro na redemocratização."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-quilombismo"],
+      "question": "O que significa tomar o quilombo como modelo político para o presente?",
+      "bridge": "O capítulo seguinte recua à história dos quilombos e à trajetória de Abdias Nascimento.",
+      "sourceIds": ["src-wiki-topic-quilombismo", "src-wiki-topic-pan-africanismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
@@ -39,13 +49,15 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O termo vem de quilombo, nome das comunidades formadas por pessoas que fugiam da escravidão no Brasil."
+        "Durante mais de três séculos de escravidão no Brasil, pessoas escravizadas resistiram de muitas formas, entre elas a fuga e a formação de quilombos. O maior e mais duradouro foi o de Palmares, na serra da Barriga, em território do atual estado de Alagoas, que resistiu a sucessivas expedições ao longo do século XVII. Zumbi, seu último líder, foi morto em 20 de novembro de 1695, data hoje lembrada como Dia da Consciência Negra.",
+        "Abdias Nascimento (1914–2011) fundou em 1944 o Teatro Experimental do Negro, que formou atores negros e denunciou a exclusão racial na cultura. Durante a ditadura militar, viveu exilado nos Estados Unidos e na Nigéria, onde lecionou e se aproximou das lutas pan-africanas.",
+        "Foi nesse contexto que apresentou a proposta do quilombismo, levada ao Segundo Congresso de Cultura Negra das Américas, no Panamá, em 1980, e publicada no mesmo ano."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-quilombismo"],
+      "question": "Por que Palmares se tornou símbolo central do movimento negro?",
+      "bridge": "Das origens derivam os princípios que o quilombismo propõe.",
+      "sourceIds": ["src-wiki-topic-quilombismo", "src-wiki-topic-escravatura"],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -75,13 +87,15 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Segundo o texto, o quilombismo sustenta que o quilombo sempre foi um lugar de resistência ao racismo estrutural."
+        "O quilombismo sustenta que o quilombo sempre foi um lugar de resistência ao racismo estrutural e que a experiência histórica negra oferece valores de comunidade, solidariedade e igualdade capazes de orientar uma nova sociedade.",
+        "Entre as propostas formuladas por Abdias estão a construção de um Estado democrático que assegure igualdade efetiva a negros e indígenas, a propriedade coletiva da terra e dos meios de produção em benefício de quem trabalha, a valorização das religiões e das línguas de matriz africana e a participação proporcional da população negra nas instituições.",
+        "O projeto é explicitamente antirracista e anticolonial e rejeita a ideia de que o Brasil já seria uma democracia racial."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-quilombismo"],
+      "question": "Que mudanças institucionais o quilombismo considera necessárias para a igualdade racial?",
+      "bridge": "Os princípios dependem de conceitos centrais do pensamento negro brasileiro.",
+      "sourceIds": ["src-wiki-topic-quilombismo", "src-wiki-topic-racismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
@@ -111,58 +125,104 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "O grafo não registra nomes alternativos nem termos-chave desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Racismo estrutural designa a discriminação incorporada às instituições, à economia e à cultura, que reproduz desigualdades mesmo sem intenção individual explícita. Democracia racial é a expressão usada para a tese de que as relações raciais no Brasil seriam harmoniosas, ideia que Abdias e outros intelectuais negros criticaram como mito.",
+        "Em O genocídio do negro brasileiro, de 1978, Abdias usou o termo genocídio para descrever o conjunto de mecanismos de exclusão, violência e apagamento cultural impostos à população negra após a abolição.",
+        "Aquilombamento, termo difundido por autoras como Beatriz Nascimento, refere-se à criação de espaços de autonomia e de cuidado coletivo pela população negra, ampliando o sentido do quilombo para o meio urbano contemporâneo."
+      ],
+      "question": "Por que a crítica ao mito da democracia racial foi tão importante?",
+      "bridge": "O capítulo seguinte acompanha a história do quilombismo e do movimento negro.",
+      "sourceIds": ["src-wiki-topic-racismo", "src-wiki-topic-quilombismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-racismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo traz datas ou contexto histórico.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A abolição formal da escravidão, pela Lei Áurea de 13 de maio de 1888, não veio acompanhada de terra, educação ou reparação. Nas décadas seguintes, organizações como a Frente Negra Brasileira, fundada em 1931, e o Teatro Experimental do Negro, de 1944, lutaram contra a discriminação.",
+        "Nos anos 1970, a criação do Movimento Negro Unificado, em 1978, e o retorno de Abdias do exílio no início dos anos 1980 marcaram uma nova fase. Ele foi deputado federal entre 1983 e 1987 e senador nos anos 1990, defendendo propostas de ação afirmativa.",
+        "A Constituição de 1988 tornou o racismo crime inafiançável e reconheceu, no artigo 68 do Ato das Disposições Constitucionais Transitórias, a propriedade definitiva das terras ocupadas por remanescentes das comunidades de quilombos. Leis posteriores tornaram obrigatório o ensino de história e cultura afro-brasileira (2003) e criaram o Estatuto da Igualdade Racial (2010)."
+      ],
+      "question": "O que a Constituição de 1988 incorporou das reivindicações quilombolas?",
+      "bridge": "A história do quilombismo é também a de seus autores.",
+      "sourceIds": ["src-lote2-08", "src-wiki-topic-quilombismo", "src-wiki-topic-escravatura"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["work-lei-aurea"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Abdias Nascimento é o formulador do quilombismo; além de O quilombismo (1980) e O genocídio do negro brasileiro (1978), deixou obra teatral, pictórica e política, e fundou em 1981 o Instituto de Pesquisas e Estudos Afro-Brasileiros.",
+        "Clóvis Moura, em Rebeliões da senzala (1959), reinterpretou os quilombos como luta social; Beatriz Nascimento estudou o quilombo como sistema social alternativo; Lélia Gonzalez propôs a categoria de amefricanidade para pensar a experiência negra nas Américas.",
+        "No plano internacional, o quilombismo dialoga com pensadores pan-africanistas e com a crítica anticolonial de autores como Frantz Fanon e Aimé Césaire. Florestan Fernandes, por sua vez, documentou a persistência da desigualdade racial após a abolição."
+      ],
+      "question": "Como Beatriz Nascimento e Lélia Gonzalez ampliaram o debate aberto por Abdias?",
+      "bridge": "Esses autores alimentam vertentes distintas do pensamento quilombola.",
+      "sourceIds": [
+        "src-wiki-topic-quilombismo",
+        "src-wiki-topic-pan-africanismo",
+        "src-wiki-pessoa-abdias-do-nascimento",
+        "src-wiki-pessoa-frantz-fanon"
+      ],
+      "gap": "Verbetes dedicados de Clóvis Moura, Beatriz Nascimento e Lélia Gonzalez aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "person-florestan-fernandes",
+            "wiki-pessoa-abdias-do-nascimento",
+            "wiki-pessoa-frantz-fanon"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Uma vertente propriamente política entende o quilombismo como programa de reorganização do Estado e da economia em bases antirracistas e socialistas, como na formulação original de Abdias.",
+        "Uma vertente cultural e comunitária enfatiza o aquilombamento como prática cotidiana de autonomia, presente em terreiros, coletivos culturais, escolas e periferias urbanas.",
+        "Há ainda uma vertente territorial e jurídica, ligada às comunidades remanescentes de quilombos e à luta pela titulação de suas terras, organizada nacionalmente a partir de 1996 na Coordenação Nacional de Articulação das Comunidades Negras Rurais Quilombolas."
+      ],
+      "question": "O quilombismo é programa de Estado ou prática comunitária?",
+      "bridge": "O capítulo seguinte examina experiências concretas.",
+      "sourceIds": ["src-wiki-topic-quilombismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -171,13 +231,17 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O Teatro Experimental do Negro levou ao palco atores negros em papéis protagonistas, promoveu concursos e congressos e organizou em 1950 o Primeiro Congresso do Negro Brasileiro, antecipando temas que o quilombismo sistematizaria.",
+        "As comunidades quilombolas contemporâneas, presentes em quase todos os estados, travam disputas fundiárias pela titulação prevista na Constituição. A regulamentação de 2003 adotou o critério da autoatribuição, que foi questionado judicialmente e confirmado pelo Supremo Tribunal Federal em 2018.",
+        "Políticas de ação afirmativa, como as cotas raciais em universidades federais, consolidadas pela Lei de Cotas de 2012, são frequentemente associadas à agenda que Abdias defendeu como parlamentar."
+      ],
+      "question": "Que obstáculos a titulação das terras quilombolas enfrenta?",
+      "bridge": "As experiências abrem debates sobre o alcance do quilombismo.",
+      "sourceIds": ["src-wiki-topic-quilombismo", "src-wiki-topic-racismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -186,13 +250,17 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma controvérsia ou crítica consta no grafo para esta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Defensores destacam a originalidade do quilombismo como teoria política formulada a partir da experiência afro-brasileira, e não importada da Europa, e sua capacidade de ligar memória histórica, cultura e projeto político.",
+        "Críticos questionam a idealização dos quilombos históricos, que também conheceram hierarquias internas, e discutem se um projeto centrado na identidade racial dialoga com a luta de classes ou com outras formas de desigualdade.",
+        "Outro debate opõe estratégias de integração, por meio de políticas públicas e cotas, a propostas de autonomia comunitária. Em todos os casos, a crítica ao mito da democracia racial permanece como contribuição amplamente reconhecida."
+      ],
+      "question": "Como evitar a idealização do passado ao usá-lo como modelo político?",
+      "bridge": "Os debates ligam o quilombismo a outras tradições.",
+      "sourceIds": ["src-wiki-topic-quilombismo", "src-wiki-topic-racismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": []
     },
@@ -201,39 +269,60 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O quilombismo conecta-se ao pan-africanismo, à descolonização africana, ao movimento pelos direitos civis nos Estados Unidos e à crítica anticolonial. No Brasil, dialoga com a história da escravidão e da abolição, com a Constituição de 1988 e com os debates sobre ação afirmativa.",
+        "Também conversa com o socialismo e com o feminismo negro, que ampliaram a análise das desigualdades cruzando raça, classe e gênero.",
+        "Por fim, aproxima-se da história do trabalho e da cidadania na Primeira República, quando a população negra recém-liberta foi deixada à margem das políticas de terra, de educação e de imigração subsidiada, e das lutas da redemocratização, em que o movimento negro levou suas reivindicações à Assembleia Nacional Constituinte de 1987 e 1988."
+      ],
+      "question": "O que o quilombismo e o pan-africanismo compartilham?",
+      "bridge": "O roteiro a seguir sugere caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-pan-africanismo", "src-wiki-topic-descolonizacao"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-quilombismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "O quilombismo, de Abdias Nascimento, tem reedições brasileiras e é a leitura de partida. O genocídio do negro brasileiro complementa a análise do racismo pós-abolição.",
+        "Rebeliões da senzala, de Clóvis Moura, e os textos de Beatriz Nascimento e Lélia Gonzalez ampliam o debate historiográfico e conceitual sobre quilombos e experiência negra.",
+        "Para situar o tema, convém combinar essas obras com estudos sobre Palmares e sobre as comunidades quilombolas atuais, observando como a memória do quilombo foi reinterpretada em cada época."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-quilombismo"],
+      "gap": "Edições brasileiras de Abdias, Clóvis Moura e Beatriz Nascimento aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-quilombismo"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "fontes",
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 4 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura parte da síntese enciclopédica sobre quilombismo e a cruza com os verbetes do grafo sobre escravatura, Lei Áurea, racismo, pan-africanismo e descolonização.",
+        "Datas e dispositivos legais foram conferidos contra fontes do acervo quando disponíveis; interpretações aparecem atribuídas a seus autores. A redação teve apoio de IA e aguarda revisão humana."
       ],
       "question": null,
       "bridge": null,
@@ -241,7 +330,21 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-quilombismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-quilombismo",
+            "src-wiki-topic-pan-africanismo",
+            "src-wiki-topic-escravatura",
+            "src-wiki-topic-racismo",
+            "src-lote2-08",
+            "src-wiki-topic-descolonizacao",
+            "src-wiki-pessoa-abdias-do-nascimento",
+            "src-wiki-pessoa-frantz-fanon"
+          ]
+        }
+      ]
     }
   ]
 }

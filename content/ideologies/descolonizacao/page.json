@@ -3,21 +3,21 @@
   "id": "ideology-page-descolonizacao",
   "slug": "descolonizacao",
   "kind": "conceito",
-  "classificationNote": "Processos políticos e anticoloniais de independência na Ásia e na África ao longo do século XX; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Fim dos impérios coloniais, autodeterminação e formação de novos Estados na Ásia, na África e no Caribe; sem revisão humana.",
   "title": "Descolonização",
-  "kicker": "Versão preliminar",
-  "summary": "Descolonização: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Processo histórico do século XX",
+  "summary": "Da Revolução Haitiana às independências da Ásia e da África após 1945, a descolonização desmontou os impérios europeus, multiplicou os Estados soberanos na ONU e abriu o debate sobre neocolonialismo, desenvolvimento e Sul Global.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-27"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,19 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Descolonização designa o processo pelo qual territórios submetidos a potências coloniais conquistaram soberania política, encerrando formalmente a dominação estrangeira sobre seus governos, fronteiras e recursos. Em regra, o desfecho foi a independência e a criação de um novo Estado reconhecido internacionalmente.",
+        "O fenômeno tem antecedentes nas independências das Américas entre o fim do século XVIII e o início do XIX, mas o termo se firmou depois da Segunda Guerra Mundial, quando dezenas de colônias da Ásia, da África, do Caribe e do Pacífico romperam com Londres, Paris, Haia, Bruxelas e Lisboa em poucas décadas.",
+        "Os caminhos variaram muito: houve negociações constitucionais pacíficas, campanhas de desobediência civil e guerras de libertação nacional longas e devastadoras, como as da Indochina, da Argélia, de Angola e de Moçambique.",
+        "Entender a descolonização ajuda a explicar a composição atual das Nações Unidas, as fronteiras herdadas da partilha imperial e as disputas contemporâneas sobre dívida, desenvolvimento e memória colonial."
+      ],
+      "question": "Por que a independência política nem sempre significou soberania econômica e social plena?",
+      "bridge": "Definido o processo, o capítulo seguinte rastreia suas origens desde as revoluções atlânticas.",
+      "sourceIds": ["src-wiki-topic-descolonizacao", "src-wiki-topic-colonialismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,126 +51,268 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A primeira grande ruptura anticolonial bem-sucedida do mundo moderno foi a independência das Treze Colônias em 1776. Pouco depois, a revolta de pessoas escravizadas em Saint-Domingue, iniciada em 1791, levou à fundação do Haiti em 1804, primeira república governada por antigos escravizados.",
+        "No século XIX, enquanto a América espanhola e o Brasil se separavam das metrópoles ibéricas, as potências europeias ampliavam seus impérios na Ásia e na África. A Conferência de Berlim (1884–1885) fixou regras para a partilha africana e acelerou a ocupação territorial do continente.",
+        "O desgaste das metrópoles nas duas guerras mundiais, a mobilização de soldados coloniais, a difusão do princípio de autodeterminação e a pressão de movimentos nacionalistas educados nas próprias instituições imperiais criaram, depois de 1945, as condições para a dissolução acelerada desses impérios."
+      ],
+      "question": "O que as revoluções do Haiti e das Américas anteciparam das lutas anticoloniais do século XX?",
+      "bridge": "O capítulo seguinte reúne os princípios que deram legitimidade às reivindicações de independência.",
+      "sourceIds": [
+        "src-wiki-topic-descolonizacao",
+        "src-wiki-topic-imperialismo",
+        "src-wiki-topic-colonialismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-colonialismo", "wiki-topic-imperialismo"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "O princípio central invocado pelos movimentos de independência foi a autodeterminação dos povos: cada comunidade política teria o direito de escolher seu governo e seu estatuto internacional sem tutela estrangeira. A Carta das Nações Unidas, de 1945, incorporou essa noção entre os propósitos da organização.",
+        "A Declaração sobre a Concessão da Independência aos Países e Povos Coloniais, aprovada pela Assembleia Geral em 1960 como Resolução 1514, afirmou que a sujeição de povos à dominação estrangeira constituía negação dos direitos humanos fundamentais e que a falta de preparo político, econômico ou educacional nunca deveria servir de pretexto para adiar a independência.",
+        "A esses princípios jurídicos somaram-se a igualdade racial, a soberania sobre recursos naturais e a recusa de alinhamento automático às superpotências, temas que ganhariam corpo nas conferências afro-asiáticas e no Movimento dos Países Não Alinhados."
+      ],
+      "question": "Como a autodeterminação passou de ideia política a norma do direito internacional?",
+      "bridge": "Os princípios ganham precisão nos conceitos que organizaram o debate.",
+      "sourceIds": [
+        "src-wiki-topic-descolonizacao",
+        "src-primary-acervo-1654",
+        "src-primary-acervo-bandung"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["institution-comite-especial-descolonizacao-onu"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "O vocabulário da descolonização distingue colonialismo, a dominação direta de um território por uma potência externa, de imperialismo, termo mais amplo para a expansão do poder político e econômico de um Estado sobre outros povos, com ou sem ocupação formal.",
+        "Neocolonialismo, expressão difundida por Kwame Nkrumah em 1965, descreve a persistência da dependência econômica, financeira e militar depois da independência formal. Já anti-imperialismo nomeia o conjunto de movimentos e doutrinas que combatem essas formas de dominação.",
+        "O pan-africanismo propôs a unidade política e cultural dos povos africanos e da diáspora, enquanto a noção de Terceiro Mundo, e mais tarde de Sul Global, passou a identificar os Estados que buscavam uma posição própria entre os blocos e uma ordem econômica internacional menos desigual."
+      ],
+      "question": "Por que o conceito de neocolonialismo se tornou central depois das independências?",
+      "bridge": "O capítulo seguinte organiza a cronologia das grandes ondas de independência.",
+      "sourceIds": [
+        "src-wiki-topic-imperialismo",
+        "src-wiki-topic-anti-imperialismo",
+        "src-wiki-topic-pan-africanismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Verbetes dedicados de Neocolonialismo e Terceiro Mundo aguardam criação no grafo.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-anti-imperialismo",
+            "wiki-topic-pan-africanismo",
+            "wiki-topic-imperialismo"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A primeira onda do pós-guerra concentrou-se na Ásia: Filipinas (1946), Índia e Paquistão (1947), Birmânia e Ceilão (1948) e Indonésia, cuja independência proclamada em 1945 foi reconhecida pelos Países Baixos em 1949. Na Indochina, a derrota francesa em Dien Bien Phu e os Acordos de Genebra de 1954 dividiram o Vietnã.",
+        "A segunda onda atingiu a África. Gana tornou-se independente em 1957, e em 1960, chamado ano da África, dezessete territórios africanos alcançaram a soberania. A guerra da Argélia (1954–1962) foi a mais violenta das descolonizações francesas.",
+        "A terceira etapa veio com a Revolução dos Cravos em Portugal, em 1974, que abriu caminho para as independências de Guiné-Bissau, Moçambique, Cabo Verde, São Tomé e Príncipe e Angola até 1975. O fim do domínio branco no Zimbábue (1980), a independência da Namíbia (1990) e o fim do apartheid sul-africano (1994) fecharam o ciclo no continente."
+      ],
+      "question": "O que explica que a descolonização africana tenha sido mais tardia que a asiática?",
+      "bridge": "As datas ganham rosto nos pensadores que formularam a crítica anticolonial.",
+      "sourceIds": [
+        "src-wiki-topic-descolonizacao",
+        "src-wiki-topic-india",
+        "src-wiki-topic-argelia",
+        "src-wiki-topic-primeira-guerra-da-indochina",
+        "src-wiki-topic-apartheid"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-india",
+            "wiki-topic-argelia",
+            "wiki-topic-primeira-guerra-da-indochina",
+            "wiki-topic-apartheid"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Mahatma Gandhi transformou a desobediência civil não violenta em instrumento de massa contra o domínio britânico na Índia, com campanhas como a Marcha do Sal, em 1930. Seu método inspirou movimentos de direitos civis e de independência em outros continentes.",
+        "Aimé Césaire, poeta martinicano, publicou o Discurso sobre o colonialismo em 1950, denunciando a violência da missão civilizadora europeia. Frantz Fanon, psiquiatra que atuou na Argélia, analisou em Os condenados da terra (1961) os efeitos psicológicos e políticos da dominação colonial.",
+        "Kwame Nkrumah, primeiro governante de Gana independente, defendeu a unidade africana e cunhou a crítica ao neocolonialismo. Amílcar Cabral, líder da luta na Guiné-Bissau e em Cabo Verde, pensou a libertação nacional como processo cultural e foi assassinado em 1973, meses antes da proclamação da independência."
+      ],
+      "question": "Em que a não violência de Gandhi e a análise de Fanon divergem sobre os meios da libertação?",
+      "bridge": "Das ideias passamos às correntes que disputaram o sentido das independências.",
+      "sourceIds": [
+        "src-wiki-topic-mahatma-gandhi",
+        "src-wiki-topic-pan-africanismo",
+        "src-wiki-topic-descolonizacao",
+        "src-wiki-pessoa-aime-cesaire",
+        "src-wiki-pessoa-frantz-fanon",
+        "src-wiki-pessoa-kwame-nkrumah",
+        "src-wiki-pessoa-amilcar-cabral"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": null,
+      "coverage": "complete",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-mahatma-gandhi",
+            "wiki-pessoa-aime-cesaire",
+            "wiki-pessoa-frantz-fanon",
+            "wiki-pessoa-kwame-nkrumah",
+            "wiki-pessoa-amilcar-cabral"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Uma vertente constitucionalista e negociada predominou em boa parte das colônias britânicas, com transferências graduais de poder a elites locais e permanência na Comunidade das Nações. Outra, revolucionária, combinou nacionalismo e marxismo em guerras de libertação, como no Vietnã, na Argélia e nas colônias portuguesas.",
+        "O pan-africanismo e o pan-arabismo projetaram a independência para além das fronteiras coloniais, propondo federações regionais, enquanto o neutralismo de Nehru, Nasser, Tito e Sukarno buscou um caminho fora dos blocos da Guerra Fria.",
+        "Houve ainda correntes culturais, como o movimento da negritude, que deslocaram o debate para a valorização das línguas, das religiões e das memórias apagadas pela colonização, preparando o terreno para os estudos pós-coloniais das décadas seguintes."
+      ],
+      "question": "Por que tantas independências africanas e asiáticas adotaram projetos socialistas ou neutralistas?",
+      "bridge": "O capítulo seguinte examina experiências concretas desse processo.",
+      "sourceIds": [
+        "src-wiki-topic-pan-africanismo",
+        "src-wiki-topic-movimento-dos-paises-nao-alinhados",
+        "src-wiki-topic-anti-imperialismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-movimento-dos-paises-nao-alinhados",
+            "wiki-topic-pan-africanismo"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A partição da Índia britânica em 1947 criou a Índia e o Paquistão e foi acompanhada de violência intercomunitária e do deslocamento de milhões de pessoas, mostrando como fronteiras traçadas às pressas podiam gerar conflitos duradouros.",
+        "Em abril de 1955, delegações de 29 países reuniram-se em Bandung, na Indonésia, para a Conferência Afro-Asiática. O comunicado final defendeu a autodeterminação, invocou a Carta da ONU e pediu o fim do colonialismo, inspirando a fundação do Movimento dos Países Não Alinhados em Belgrado, em 1961.",
+        "Na ONU, a Resolução 1654, de 1961, criou um Comitê Especial para acompanhar a aplicação da declaração de 1960. Do lado brasileiro, o país foi o primeiro a reconhecer o governo de Angola independente, em novembro de 1975, gesto que marcou a nova política externa para a África."
+      ],
+      "question": "Que papel as Nações Unidas tiveram na aceleração das independências?",
+      "bridge": "As experiências abrem os debates sobre os resultados da descolonização.",
+      "sourceIds": [
+        "src-primary-acervo-bandung",
+        "src-primary-acervo-1654",
+        "src-wiki-topic-india",
+        "src-wiki-topic-movimento-dos-paises-nao-alinhados"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "event-conferencia-de-bandung",
+            "institution-comite-especial-descolonizacao-onu",
+            "wiki-topic-movimento-dos-paises-nao-alinhados"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Um primeiro debate trata dos meios: defensores da não violência sustentaram sua superioridade moral e política, enquanto teóricos da luta armada argumentaram que regimes coloniais como o francês na Argélia e o português na África só cederam diante da guerra.",
+        "Um segundo debate opõe independência formal e soberania real. Críticos apontam a dependência de exportações primárias, a dívida externa, as bases militares estrangeiras e a influência de antigas metrópoles; outros autores destacam o peso de escolhas internas, como regimes de partido único, golpes militares e corrupção, nos resultados decepcionantes de muitos Estados.",
+        "Mais recentemente, a discussão deslocou-se para a reparação histórica, a devolução de acervos levados durante a colonização e a chamada descolonização do conhecimento, que questiona a centralidade europeia nas ciências humanas."
+      ],
+      "question": "Até que ponto os problemas dos novos Estados derivam da herança colonial?",
+      "bridge": "Os debates conectam a descolonização a outras tradições políticas.",
+      "sourceIds": [
+        "src-wiki-topic-descolonizacao",
+        "src-wiki-topic-anti-imperialismo",
+        "src-wiki-topic-argelia"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -174,51 +321,96 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A descolonização dialoga diretamente com o anti-imperialismo, o pan-africanismo e o nacionalismo, e foi atravessada pela Guerra Fria, que transformou conflitos locais, como o do Vietnã, em disputas entre blocos.",
+        "Ela também se liga à história dos direitos humanos, pois a igualdade racial e a autodeterminação foram incorporadas ao direito internacional pela pressão dos novos Estados, e à crítica do apartheid na África do Sul.",
+        "No Brasil, o tema conversa com a memória da escravidão atlântica e com as relações históricas com Angola, Moçambique e os demais países africanos de língua portuguesa."
+      ],
+      "question": "Como a descolonização mudou o equilíbrio de votos e de agendas nas Nações Unidas?",
+      "bridge": "O roteiro a seguir sugere por onde aprofundar o estudo.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-vietna",
+        "src-wiki-topic-apartheid",
+        "src-wiki-topic-pan-africanismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-descolonizacao"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
+      "minutes": 2,
+      "narrative": [
+        "Para começar, vale percorrer os textos fundadores da crítica anticolonial: o Discurso sobre o colonialismo, de Aimé Césaire, e Os condenados da terra, de Frantz Fanon, ambos com edições brasileiras.",
+        "Em seguida, a comparação entre a Índia de Gandhi, a Argélia em guerra e as colônias portuguesas mostra a diversidade de trajetórias, e o comunicado de Bandung permite ver como os novos Estados formularam uma agenda própria na política internacional."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": ["src-wiki-topic-descolonizacao", "src-primary-acervo-bandung"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Edições brasileiras de Césaire, Fanon e Nkrumah aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["event-conferencia-de-bandung", "wiki-topic-mahatma-gandhi"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "fontes",
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura combina a síntese enciclopédica sobre descolonização com documentos primários do acervo, como o comunicado da Conferência de Bandung e a resolução da ONU que criou o Comitê Especial de Descolonização.",
+        "Datas e números foram conferidos contra as afirmações registradas no grafo; trechos interpretativos estão marcados como tal. A redação foi preparada com apoio de IA e aguarda revisão humana."
+      ],
       "question": null,
       "bridge": null,
       "sourceIds": [],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-descolonizacao"]
+          "sourceIds": [
+            "src-wiki-topic-descolonizacao",
+            "src-wiki-topic-colonialismo",
+            "src-wiki-topic-imperialismo",
+            "src-primary-acervo-1654",
+            "src-primary-acervo-bandung",
+            "src-wiki-topic-anti-imperialismo",
+            "src-wiki-topic-pan-africanismo",
+            "src-wiki-topic-india",
+            "src-wiki-topic-argelia",
+            "src-wiki-topic-primeira-guerra-da-indochina",
+            "src-wiki-topic-apartheid",
+            "src-wiki-topic-mahatma-gandhi",
+            "src-wiki-topic-movimento-dos-paises-nao-alinhados",
+            "src-wiki-topic-guerra-do-vietna",
+            "src-wiki-pessoa-aime-cesaire",
+            "src-wiki-pessoa-frantz-fanon",
+            "src-wiki-pessoa-kwame-nkrumah",
+            "src-wiki-pessoa-amilcar-cabral"
+          ]
         }
       ]
     }

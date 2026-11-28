@@ -312,12 +312,22 @@ test('relatório conta capítulos por cobertura e lista os motivos', () => {
 
 test('gera uma leitura válida no schema do build para cada ideologia da coleção principal', async () => {
   const result = await generateReadings({ atlasId: defaultAtlasId, write: false });
-  assert.equal(result.written.length, 48);
+  assert.equal(result.written.length, 38);
   assert.deepEqual([...result.kept].sort(), [
+    'ambientalismo',
+    'anarcossindicalismo',
     'democracia-crista',
+    'ecologia-profunda',
+    'ecossocialismo',
+    'escola-keynesiana',
     'federalismo',
+    'islamismo',
     'nazismo',
+    'quilombismo',
+    'republicanismo',
+    'socialismo-libertario',
     'stalinismo',
+    'tecnocracia',
     'trabalhismo',
   ]);
   assert.ok(result.reports.every((r) => r.complete.length >= 1));

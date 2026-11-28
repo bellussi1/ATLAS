@@ -23,6 +23,62 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.22.0',
+    date: '28/11/2026',
+    isoDate: '2026-11-28',
+    title: '57 leituras com pelo menos 1.300 palavras, 1.449 registros e 47 leituras em inglês',
+    summary:
+      'Expansão do catálogo de 46 para 57 leituras listadas com a Onda 29, aprofundamento de todas as leituras anteriores para no mínimo 1.300 palavras narrativas, 112 registros novos no acervo (97 da Onda 8 e 15 pessoas e eventos citados pelas novas leituras), tradução para o inglês das 47 leituras anteriores e cards de /leituras em inglês a partir do pacote sob demanda.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.22.0',
+    sections: [
+      {
+        title: 'Catálogo de leituras (46 → 57 listadas)',
+        items: [
+          {
+            scope: 'Onda 29',
+            text: 'Promoção de 11 leituras com fontes: Descolonização, Republicanismo, Anarcossindicalismo, Tecnocracia, Escola keynesiana, Quilombismo, Socialismo libertário, Ambientalismo, Ecossocialismo, Ecologia profunda e Islamismo, que passam a ligar paradas de 12 itinerários.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Aprofundamento',
+            text: 'Ampliação de 42 leituras anteriores para no mínimo 1.300 palavras narrativas, com fatos ancorados em fontes do grafo e traduções em inglês regeneradas.',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Acervo e grafo',
+        items: [
+          {
+            scope: 'Onda 8',
+            text: 'Integração de 97 registros sobre nazismo, ONU, Constituinte, Era Vargas, ditadura militar, revoluções, stalinismo e Guerra Fria, com artigos de referência preenchidos em 18 registros.',
+            route: '/acervo',
+          },
+          {
+            scope: 'Grafo',
+            text: 'Inclusão de 15 pessoas e eventos citados pelas novas leituras, como Frantz Fanon, Aimé Césaire, Kwame Nkrumah, Abdias Nascimento, Zumbi dos Palmares, Rachel Carson, Chico Mendes e a Revolução Iraniana, com 30 relações de citação literal.',
+            route: '/grafos',
+          },
+        ],
+      },
+      {
+        title: 'Inglês e qualidade',
+        items: [
+          {
+            scope: 'i18n',
+            text: 'Tradução para o inglês das 47 leituras anteriores à Onda 29 e exibição dos cards de /leituras em inglês a partir do pacote sob demanda.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Testes',
+            text: 'Checagens de ponta a ponta para zoom de 200%, INP e mídia, e ampliação da memória dos testes unitários no CI.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.21.0',
     date: '27/11/2026',
     isoDate: '2026-11-27',

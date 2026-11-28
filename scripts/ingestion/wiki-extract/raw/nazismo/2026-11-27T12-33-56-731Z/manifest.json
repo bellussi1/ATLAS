@@ -1,0 +1,856 @@
+{
+  "schemaVersion": 1,
+  "kind": "wikipedia-capture",
+  "tradition": "nazismo",
+  "capturedAt": "2026-11-27T12:33:56.731Z",
+  "requests": [
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Adolf_Eichmann",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"72954533/4fa39b5c-e912-11f1-a49c-55774b0653e7/view\"",
+      "sha256": "05993d7c2523569f41ef7dc7a504cc444ecdb8f20c5ac1af8d6c1321a40a812a",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Confer%C3%AAncia_de_Wannsee",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"68850034/7d4a12c4-e92d-11f1-90bb-2918d16cdc4a/view\"",
+      "sha256": "61626e2f02f887728205452ffa7ea3c0627175c229327b1f3ff94e653cdaece1",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Julgamentos_de_Nuremberga",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"72071370/09990fbd-e90f-11f1-a2a6-c77f72653838/view\"",
+      "sha256": "adc9fc7e5ed1d07a202db98c60506b87b1d01c61f85452e448be741e57c18a8e",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Neonazismo",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"73173778/dbb9c64a-e91a-11f1-b6cb-b1e46caf7e47/view\"",
+      "sha256": "881b4cfce2851ba1eb0dc709a8ed3f32777dd5873a847f71161b24ac9486154f",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Rudolf_Hess",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"73159163/97c0c3bd-e90e-11f1-ae5e-b7eace6981ef/view\"",
+      "sha256": "ecc93a61137d39bbe2084e9f067ca8b8ecfd65da91e48fb4c4bb1f9f81255048",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Sturmabteilung",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"72550787/8951d55f-e9fe-11f1-97d8-4b487bebca13/view\"",
+      "sha256": "a01ec9cb871f0bf395a71597cbd754b153f54ce263af6e069d2061c5d6b6d1ed",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=7+de+novembro%7C2007%7CPortal%3AAlemanha+Nazista%7CPortal%3ADiscrimina%C3%A7%C3%A3o&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "389efa17bc7c9f9f2182b47ae99db845656910cfca68a9e57e141bfc1c86dddd",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Adolf+Eichmann&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "95ca3bf4025695fb883d578449a44e808ae44c7d00e6af0f665dc60d5aab3da1",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Alexandria%7C26+de+abril%7C1894%7CBerlim%7C17+de+agosto%7C1987%7CPol%C3%ADtico%7CAlemanha+Nazi%7CAdolf+Hitler%7CEsc%C3%B3cia%7CReino+Unido%7CSegunda+Guerra+Mundial%7CPrimeira+Guerra+Mundial%7CCruz+de+Ferro%7CUniversidade+de+Munique%7CGeopol%C3%ADtica%7CKarl+Haushofer%7CLebensraum%7CPartido+Nacional+Socialista+dos+Trabalhadores+Alem%C3%A3es%7CPutsch+da+Cervejaria%7CPris%C3%A3o+de+Landsberg%7CMein+Kampf%7CMachtergreifung%7CHermann+G%C3%B6ring%7CLeis+de+Nuremberg%7CHolocausto%7CDouglas+Douglas-Hamilton%2C+14.%C2%BA+Duque+de+Hamilton%7CJulgamentos+de+Nuremberg%7CPris%C3%A3o+de+Spandau%7CUni%C3%A3o+Sovi%C3%A9tica%7CNeonazismo%7CEgito%7CAlem%C3%A3es%7CBaviera%7CVilla%7CKirchenlamitz%7CMontanhas+Fichtel%7CProtestantismo%7CL%C3%ADngua+alem%C3%A3%7CBad+Godesberg%7CNeuch%C3%A2tel%7CSu%C3%AD%C3%A7a%7CHamburgo%7CSomme%7CPrimeira+Batalha+de+Ypres%7CArras+%28Fran%C3%A7a%29%7CGefreiter%7C%C3%81rea+de+Treino+de+Munster%7CVizefeldwebel%7CCruz+de+M%C3%A9rito+Militar+%28Baviera%29&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "75d4e03caa563fd29f314f17059bd52e97f01530d2655c701411160363ad63b1",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Artois%7CNeuville-Saint-Vaast%7CBatalha+de+Verdun%7CRom%C3%A9nia%7CHungria%7CMeissen%7CAlexandersbad%7COberschlei%C3%9Fheim%7CBase+A%C3%A9rea+de+Lechfeld%7CValenciennes%7CJagdstaffel+35%7CFokker+D.VII%7CEgipto%7CSociedade+Thule%7CMovimento+V%C3%B6lkisch%7CAntissemitismo%7CFreikorps%7CLeste+Europeu%7CAlbrecht+Haushofer%7CDolchsto%C3%9Flegende%7CBolchevismo%7CHofbr%C3%A4uhaus+am+Platzl%7CSturmabteilung%7CHiperinfla%C3%A7%C3%A3o+na+Rep%C3%BAblica+de+Weimar%7CVale+do+Ruhr%7CBenito+Mussolini%7CMarcha+sobre+Roma%7CGustav+von+Kahr%7CB%C3%BCrgerbr%C3%A4ukeller%7CErich+Ludendorff%7C%C3%81ustria%7CEmil+Maurice%7CMax+Amann%7CReichsmark%7C%C3%81s+da+avia%C3%A7%C3%A3o%7CTheodor+Croneiss%7CBFW+M.23%7CV%C3%B6lkischer+Beobachter%7CMesserschmitt%7CChanceler+da+Alemanha%7CCasa+Castanha+%28Munique%29%7CReuni%C3%B5es+de+Nuremberg%7CNSDAP%2FAO%7CObergruppenf%C3%BChrer%7CSchutzstaffel%7CArianismo%7CInvas%C3%A3o+da+Pol%C3%B3nia%7CMartin+Bormann%7CHipocondr%C3%ADaco%7CAstrologia&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f6a5dacf14734d748bbfaeb7594e7a5adda815652f3033b20a276c404fbb733c",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=BFW+M.35%7CZugspitze%7CLuftwaffe%7COpera%C3%A7%C3%A3o+Barbarossa%7CMI5%7CMesserschmitt+Bf+110%7CBimotor%7CWilhelm+St%C3%B6r%7CMar+do+Norte%7CAugsburg-Haunstetten%7CGlucose%7CHomeopatia%7CBona%7CIlhas+Fr%C3%ADsias%7CNordeste+da+Inglaterra%7CBamburgh%7CNorthumberland%7CChain+Home%7CNewcastle+upon+Tyne%7CFilter+Room%7CBentley+Priory%7CSupermarine+Spitfire%7CEsquadr%C3%A3o+n.%C2%BA+72+%28RAF%29%7CGrupo+n.%C2%BA+13+%28RAF%29%7CRAF%7CAcklington%7CRoyal+Observer+Corps%7CChatton%7CDungavel+House%7CBoulton+Paul+Defiant%7CEsquadr%C3%A3o+n.%C2%BA+141+%28RAF%29%7CAir+%28Ayrshire%29%7CKarlheinz+Pintsch%7CAlbert+Speer%7CJoseph+Goebbels%7CChancelaria+do+Partido%7CH.+R.+Knickerbocker%7CWinston+Churchill%7CJosef+Stalin%7CPeter+Padfield%7CEaglesham%7CHome+Guard%7CBusby+%28East+Renfrewshire%29%7CGiffnock%7CQuartel+de+Maryhill%7CWing+commander%7CAeroporto+de+Edimburgo%7CDitchley%7CIvone+Kirkpatrick%7CCastelo+de+Buchanan&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "77f2236ebccef7074dc869aae3ea1cd5cfec62b1a58b39772d0833466655d828",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Confer%C3%AAncia+de+Wannsee&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "56cb922712e1f9f3192c1ed2042475075ae97635aa79736e13c490a7ea7ed66e",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Crime+contra+a+paz%7CCrimes+de+Guerra+da+It%C3%A1lia%7CCrimes+de+guerra+da+Wehrmacht%7CCr%C3%ADticas+ao+Negacionismo+do+Holocausto%7CDemoc%C3%ADdio%7CDesnazifica%C3%A7%C3%A3o%7CDia+Internacional+da+Lembran%C3%A7a+do+Holocausto%7CGenoc%C3%ADdio%7CPortal%3AAlemanha%7CPortal%3AAlemanha+Nazista%7CPortal%3ADireito%7CPortal%3AGuerra%7CPortal%3AHist%C3%B3ria%7CPortal%3ASegunda+Guerra+Mundial&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "630fd989ab7b02a9ceccf9e25eac892c91fa8077eddc11d646c7e99d7656e3de",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Deborah+Lipstadt%7CYaacov+Lozowick%7CDavid+Cesarani%7CInstituto+Arqueol%C3%B3gico+Alem%C3%A3o%7C2020%7CLeo+Hurwitz%7CThe+Eichmann+Show%7CMartin+Freeman%7CAnthony+LaPaglia%7CCruz+de+M%C3%A9rito+de+Guerra%7CCruz+de+Ferro%7CMedalha+Anschluss%7CCrach%C3%A1+de+Desporto+da+SA%7CSS-Ehrenring%7CChevron+de+Honra+da+Velha+Guarda%7CJulleuchter%7CCrach%C3%A1+Civil+da+SS%7CCr%C3%ADticas+ao+negacionismo+do+Holocausto%7CMuseu+Memorial+do+Holocausto+dos+Estados+Unidos%7CPortal%3ABiografias%7CPortal%3AHist%C3%B3ria%7CPortal%3AAlemanha%7CPortal%3ASegunda+Guerra+Mundial&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "43226dd13f87bb61b43fd15bb530bea4ce7a7c27fb067dec172d7517e2f329a3",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Ian+Kershaw%7CEspecial%3AFontes+de+livros%2F978-0-393-06757-6%7CEspecial%3AFontes+de+livros%2F0-7864-0792-1%7CEspecial%3AFontes+de+livros%2F0-9516166-5-X%7CEspecial%3AFontes+de+livros%2F978-0-19-280436-5%7CEspecial%3AFontes+de+livros%2F978-0-19-959232-6%7CMichael+Marrus%7CRobert+Paxton%7CEspecial%3AFontes+de+livros%2F0-8047-2499-7%7CEspecial%3AFontes+de+livros%2F0-71-399570-X%7CTimothy+D.+Snyder%7CEspecial%3AFontes+de+livros%2F978-0-465-00239-9%7CAdam+Tooze%7CEspecial%3AFontes+de+livros%2F978-0-713-99566-4&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "81b7997bcc4f195e6a420c871655103cb84748a157f994bb89ce2ebb29add8c9",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Joachim+von+Ribbentrop%7COxford%7CRoyal+Air+Force+Museum%7CImperial+War+Museum%7CTorre+de+Londres%7CMytchett%7CSurrey%7CFrank+Foley%7CMI6%7CJohn+Rawlings+Rees%7CJohn+Simon%2C+1.%C2%BA+Viscode+Simon%7CLord+Chancellor%7CF%C3%A9mur%7CCorpo+M%C3%A9dico+do+Ex%C3%A9rcito+Real%7CConven%C3%A7%C3%B5es+de+Genebra%7CHospital+de+Maindiff+Court%7CNuremberga%7CAliados+da+Segunda+Guerra+Mundial%7CCrimes+de+guerra%7CCrimes+contra+a+humanidade%7CBurton+C.+Andrus%7CRobert+Ley%7CMervyn+Griffith-Jones%7CErnst+Wilhelm+Bohle%7CEstugarda%7CKarl+Str%C3%B6lin%7CIona+Nikitchenko%7CConselho+de+Controle+Aliado%7CBerlim+Ocidental%7C%C3%9Alcera%7CKonstantin+von+Neurath%7CWalther+Funk%7CErich+Raeder%7CKarl+D%C3%B6nitz%7CBaldur+von+Schirach%7CGeoffrey+Lawrence%2C+1.%C2%BA+Bar%C3%A3o+Oaksey%7CWilly+Brandt%7CWunsiedel%7CNicholas+Lyell%2C+Bar%C3%A3o+Lyell+de+Markyate%7CL%C3%ADngua+inglesa%7CPortal%3AAlemanha%7CPortal%3ABiografias%7CPortal%3APol%C3%ADtica%7CPortal%3AHist%C3%B3ria%7CPortal%3ASegunda+Guerra+Mundial&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f2053089bb6e77fa8ef361dcd61b3a28fb2d314f1f87763fefee1d4e5d49243e",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Josef+Altst%C3%B6tter%7CFranz+Schlegelberger%7CCarl+Westphal+%28jurista%29%7CSolu%C3%A7%C3%A3o+final%7COswald+Pohl%7CGeorg+L%C3%B6rner%7CFranz+Eirenschmalz%7CKarl+Mummenthey%7CBrigadef%C3%BChrer%7CIG+Farben%7CCorte+marcial%7CCarl+Krauch%7COtto+Ambros%7CErnst+B%C3%BCrgin%7CHeinrich+B%C3%BCtefisch%7CCarl+Wurster%7CRuSHA%7CSS%7CHerbert+H%C3%BCbner%7COtto+Hofmann%7COtto+Ohlendorf%7CHeinz+Jost%7COtto+Rasch%7CFranz+Six%7CPaul+Blobel%7CWalter+Blume%7CEmil+Haussmann%7CWaldemar+Klingelh%C3%B6fer%7CAlfried+Krupp+von+Bohlen+und+Halbach%7CWehrmacht%7CAlmirante%7COberkommando+der+Wehrmacht%7CKarl-Adolf+Hollidt%7CHermann+Hoth%7CWilhelm+Ritter+von+Leeb%7CGeorg+von+K%C3%BCchler%7CGeorg-Hans+Reinhardt%7CKarl+von+Roques%7CHans+von+Salmuth%7CHugo+Sperrle%7CWalter+Warlimont%7CIona+Nikitchenko%7CHenri+Donnedieu+de+Vabres%7CPa%C3%ADs+neutro%7CDireitos+fundamentais%7CAd+hoc%7CTribunal+de+exce%C3%A7%C3%A3o%7CAdvogado%7CR%C3%A9u%7CPena+capital&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "5e8d0986e653671f0f9de9c1ca69633d734e0fd9ba02e7baddfc7e20413aced0",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Ju%C3%ADzo+natural%7CMagna+Carta%7C1215%7CJusti%C3%A7a+dos+vencedores%7CBombardeamento+de+Dresden%7CBombardeio+de+Col%C3%B4nia%7CBombardeio+de+Darmstadt%7COpera%C3%A7%C3%A3o+Gomorra%7CBombardeio+de+Stuttgart%7CBombardeamento+de+K%C3%B6nigsberg%7CBombas+at%C3%B4micas%7CBombardeamentos+de+Hiroshima+e+Nagasaki%7CPat%C3%ADbulo%7CPres%C3%ADdio%7C16+de+outubro%7C1946%7CEnforcamento%7CEx%C3%A9rcito+dos+Estados+Unidos%7CEstrangulamento%7CHistoriador%7CMartin+Bormann%7CAjudante+de+ordens%7CAdolf+Hitler%7CHermann+G%C3%B6ring%7CSuic%C3%ADdio%7CHesperia+%28Calif%C3%B3rnia%29%7CLos+Angeles%7CJudgment+at+Nuremberg%7CAcademy+Awards%7C1961%7CO+Julgamento+de+Nuremberg+%282000%29%7C2000%7CAlec+Baldwin%7CNuremberg+%28filme%29%7C2025%7CRami+Malek%7CJulgamento+de+Belsen%7CLuneburgo%7CJulgamentos+de+Ravensbr%C3%BCck%7CHamburgo%7CImp%C3%A9rio+do+Jap%C3%A3o%7CTribunal+Militar+Internacional+para+o+Extremo+Oriente%7CT%C3%B3quio%7CJulgamento+de+Auschwitz%7CCrac%C3%B3via%7CJulgamentos+de+crimes+de+guerra+de+Khabarovsk%7CEx%C3%A9rcito+de+Guangdong%7CKhabarovsk%7CCulpa+coletiva+alem%C3%A3%7CConselho+de+Controle+Aliado&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "176d12fe4e664e69d4508ed16aa1846c1d78ad817a0b37c7b5295b636fe6de86",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Julgamentos+de+Nuremberga&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "9474c0b4b9305f6bd2f09cff3ba2a9dacc8055f4c754c86583027caaf3a6f33d",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Kapp+Putsch%7COrganiza%C3%A7%C3%A3o+C%C3%B4nsul%7CJugendbund%7CJuventude+Hitlerista%7CHermann+G%C3%B6ring%7CObergruppenf%C3%BChrer%7CFrontbann%7CBaviera%7CSturm+Cigarette+Company%7CRevolta+de+Stennes%7CGau%7CStabschef%7CStrasserismo%7CNazismo%7CReichswehr%7CHeinrich+Himmler%7CClasse+m%C3%A9dia%7CClasse+trabalhadora%7CRudolf+Diels%7CGestapo%7CWerner+von+Blomberg%7CWalter+von+Reichenau%7CReinhard+Heydrich%7CPaul+von+Hindenburg%7CLei+marcial%7CGregor+Strasser%7CBad+Wiessee%7CTheodor+Eicke%7CMichael+Lippert%7CEsc%C3%A2ndalo+de+R%C3%B6hm%7CViktor+Lutze%7CErnst+vom+Rath%7CHerschel+Grynszpan%7CKristallnacht%7CPogrom%7CSinagoga%7CWehrmacht%7CHoria+Sima%7CIon+Antonescu%7CJoachim+von+Ribbentrop%7CManfred+Freiherr+von+Killinger%7CSiegfried+Kasche%7CAdolf+Beckerle%7CDietrich+Wilhelm+Bernardt+von+Jagow%7CHanns+Ludin%7CB%C3%B3ris+III+da+Bulg%C3%A1ria%7CPal%C3%A1cio+de+Vrana%7CBratislava%7CGolpe+de+Estado+na+Rom%C3%AAnia+em+1944%7CMiguel+I+da+Rom%C3%AAnia&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f2eed03f430a5d4111188dcd2e2e60a12eb962eb81caba0c448b8a2fe1d0111d",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=L%C3%ADngua+alem%C3%A3%7CAlemanha+Nazi%7CSchutzstaffel%7CWannsee%7CBerlim%7CRSHA%7CObergruppenf%C3%BChrer%7CReinhard+Heydrich%7CSolu%C3%A7%C3%A3o+final%7CAlemanha%7CPol%C3%B3nia%7CCampo+de+exterm%C3%ADnio%7CGoverno+Geral%7CInvas%C3%A3o+da+Pol%C3%B4nia%7COpera%C3%A7%C3%A3o+Barbarossa%7CUni%C3%A3o+Sovi%C3%A9tica%7CHermann+G%C3%B6ring%7CProcessos+de+Guerra+de+Nuremberg%7CHolocausto%7CMachtergreifung%7CNazismo%7CAntissemitismo%7CHigiene+racial%7CEugenia%7CPangermanismo%7CLebensraum%7CJudeus%7CEslavos%7CRa%C3%A7a+superior%7CRa%C3%A7a+ariana%7CLeis+de+Nuremberga%7CSegunda+Guerra+Mundial%7CEstados+Unidos%7CMandato+Brit%C3%A2nico+da+Palestina%7CGr%C3%A3-Bretanha%7CIntelligentsia%7CEinsatzgruppen%7CWehrmacht%7COrdnungspolizei%7CCiganos%7CGeneralplan+Ost%7CSib%C3%A9ria%7CUcr%C3%A2nia%7CFrente+Oriental+%28Segunda+Guerra+Mundial%29%7CTimothy+Snyder%7CComintern%7CConselho+do+Comissariado+do+Povo%7CPogrom%7CPartisans%7CInterpol&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "7e48dcda11beaa1d518fa7fe0c5c3ce1e2273b389d149aebd9568edacc7a23a7",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=L%C3%ADngua+alem%C3%A3%7CFor%C3%A7a+paramilitar%7CAdolf+Hitler%7CPartido+Nacional-Socialista+dos+Trabalhadores+Alem%C3%A3es%7CAscens%C3%A3o+de+Hitler+ao+poder%7CRoter+Frontk%C3%A4mpferbund%7CPartido+Comunista+da+Alemanha%7CReichsbanner+Schwarz-Rot-Gold%7CPartido+Social-Democrata+da+Alemanha%7CCiganos%7CSindicato%7CJudeus%7CCamisas-negras%7CBenito+Mussolini%7CCamisa%7CPaul+von+Lettow-Vorbeck%7CSchutztruppe%7C%C3%81frica+Oriental+Alem%C3%A3%7CGerhard+Ro%C3%9Fbach%7CFreikorps%7CSchilljugend%7CSto%C3%9Ftrupp-Hitler%7CPutsch+da+Cervejaria%7CSchutzstaffel%7CNoite+das+Facas+Longas%7CErnst+R%C3%B6hm%7CFim+da+Segunda+Guerra+Mundial+na+Europa%7CAliados+da+Segunda+Guerra+Mundial%7CConselho+de+Controle+Aliado%7CImp%C3%A9rio+Alem%C3%A3o%7CPrimeira+Guerra+Mundial%7CInfiltra%C3%A7%C3%A3o+%28militar%29%7CStosstruppen%7CFrente+Ocidental+%28Primeira+Guerra+Mundial%29%7CGeneralquartiermeister%7CErich+Ludendorff%7COfensiva+de+Riga+%281917%29%7CRiga%7CBatalha+de+Caporetto%7COfensiva+da+Primavera%7CPartido+Alem%C3%A3o+dos+Trabalhadores%7CMunique%7CPropaganda%7CV%C3%B6lkischer+Beobachter%7CHofbr%C3%A4uhaus+am+Platzl%7CPrograma+do+Partido+Nazista%7CBast%C3%A3o+policial%7CEmil+Maurice%7CHans+Ulrich+Klintzsche%7CMarinebrigade+Ehrhardt&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "5b6e65cee47be65eb81ab42c074e73b90282a28aadc6be1e826b7ac24cc8a883",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Nazismo%7CAdolf+Hitler%7CRacismo%7CRa%C3%A7a+ariana%7CDiscrimina%C3%A7%C3%A3o%7CHomossexuais%7CNegros%7CEstrangeiros%7CPunks%7CNeuland+%28neonazismo%29%7CNega%C3%A7%C3%A3o+do+Holocausto%7CGenoc%C3%ADdio%7CC%C3%A2mara+de+g%C3%A1s%7CJudeu%7CHolocausto%7CExtrema+direita%7CCivismo%7CEstados+Unidos%7CRa%C3%A7a+branca%7CRadicalismo%7CWikip%C3%A9dia%3APor+favor%2C+seja+claro%7CRock%7CRock+Against+Communism%7CHatecore%7CBlack+Metal%7CBlack+metal+nacional+socialista%7CSegrega%C3%A7%C3%A3o+racial%7CAriano%7CL%C3%ADngua+francesa%7CSegunda+Guerra+Mundial%7CSupremacia+branca%7CAntissemitismo%7CCanad%C3%A1%7CExtrema-direita%7CNeonazismo+no+Brasil%7CSkinhead%7CDitadura+militar+brasileira%7CReino+Unido%7CBritish+National+Front%7CRegi%C3%A3o+Sul+do+Brasil%7CRegi%C3%A3o+Sudeste+do+Brasil%7CAdriana+Dias%7CPol%C3%ADcia+Federal+%28Brasil%29%7COrganiza%C3%A7%C3%A3o+das+Na%C3%A7%C3%B5es+Unidas%7CNeofascismo%7CFascismo%7CNova+Ordem+%28nazismo%29%7CQuarto+Reich%7CRep%C3%BAblica+de+Weimar%7CAntifascismo&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "fcf483cbd57eaf295fb8655ef4b8eb95aa14143b4b159eb7ba6502b549dd9f31",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Neonazismo&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "0130401dc68ff5e0d9b89d5694863d740a730d777a4c3d80ba99be7f07b614f7",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Plano+de+Quatro+Anos%7CHermann+G%C3%B6ring%7CPlano+Madag%C3%A1scar%7CMadag%C3%A1scar%7CFor%C3%A7a+A%C3%A9rea+Real%7CBatalha+da+Gr%C3%A3-Bretanha%7CEinsatzgruppen%7CComintern%7CGeneralplan+Ost%7CSib%C3%A9ria%7CBatalha+de+Moscovo%7CEstenografia%7CBe%C5%82%C5%BCec%7CSobibor%7CTreblinka%7COpera%C3%A7%C3%A3o+Reinhard%7CReichsf%C3%BChrer-SS%7CHeinrich+Himmler%7CGabinete+de+Rela%C3%A7%C3%B5es+Exteriores+do+NSDAP%7CJulgamentos+de+Nuremberg%7CRudolf+H%C3%B6ss%7CSolu%C3%A7%C3%A3o+Final%7CJoel+Brand%7CFrente+Oriental+%28Segunda+Guerra+Mundial%29%7CAliados+da+Segunda+Guerra+Mundial%7CRudolf+Kasztner%7CComboio+Kasztner%7CKurt+Becher%7CEx%C3%A9rcito+Vermelho%7CCruz+de+Guerra%7CCham+%28Alemanha%29%7CCharneca+de+L%C3%BCneburg%7CAltensalzkoth%7CJulgamento+de+Nuremberg%7CAlois+Hudal%7CComit%C3%AA+Internacional+da+Cruz+Vermelha%7CG%C3%A9nova%7CTucum%C3%A3+%28prov%C3%ADncia%29%7CMercedes-Benz%7CWillem+Sassen%7CLife+%28revista%29%7CStern+%28revista%29%7CSimon+Wiesenthal%7CFritz+Bauer%7CHesse%7CAlemanha+Ocidental%7CIsser+Harel%7CZvi+Aharoni%7CDavid+Ben-Gurion%7CRafi+Eitan&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "50e3fd68a49e6983255952cdef6ae2153b308a908009968e762923699ae559e0",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Portugu%C3%AAs+europeu%7CPortugu%C3%AAs+brasileiro%7CAliados+da+Segunda+Guerra+Mundial%7CAlemanha+Nazista%7CEuropa+ocupada+pela+Alemanha+Nazista%7CSegunda+Guerra+Mundial%7CUni%C3%A3o+Sovi%C3%A9tica%7CJulgamento+encenado%7CExecu%C3%A7%C3%A3o+sum%C3%A1ria%7CReino+Unido%7CFran%C3%A7a%7CEstados+Unidos%7CNuremberg%7CBaviera%7CZonas+ocupadas+pelos+Aliados+na+Alemanha%7CGuerra+de+agress%C3%A3o%7CCrimes+de+guerra%7CCrimes+contra+a+humanidade%7CHolocausto%7CProcessos+de+guerra+de+Nuremberg%7CLei+ex+post+facto%7CDireito+penal+internacional%7CPot%C3%AAncias+do+Eixo%7CZonas+ocupadas+pelos+Aliados+na+%C3%81ustria%7CQuatro+Policiais%7CCarta+de+Londres%7CTribunal%7CPena+de+morte%7CPris%C3%A3o+perp%C3%A9tua%7CCampos+de+concentra%C3%A7%C3%A3o%7CTrabalho+escravo%7CSchutzstaffel%7CExperimentos+humanos+nazistas%7CWilhelm+Beiglb%C3%B6ck%7CKurt+Blome%7CViktor+Brack%7CKarl+Brandt%7CRudolf+Brandt%7CFritz+Fischer+%28m%C3%A9dico%29%7CKarl+Gebhardt%7CWaldemar+Hoven%7CHerta+Oberheuser%7CAdolf+Pokorny%7CWolfram+Sievers%7CLuftwaffe%7CErhard+Milch%7CCrime+de+guerra%7CCrime+contra+a+humanidade%7CSondergerichte%7CVolksgerichtshof&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "4fb27dcc8d99e7deddd30800b9e7e4c6cf47154b25b699f384bc2f2c3de184e8",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Quest%C3%A3o+judaica%7CPlano+de+Quatro+Anos%7CAtaque+a+Pearl+Harbor%7CPearl+Harbor%7CDeclara%C3%A7%C3%A3o+de+guerra+da+Alemanha+Nazi+contra+os+Estados+Unidos%7CReuni%C3%A3o+da+Chancelaria+do+Reich+de+12+de+Dezembro+de+1941%7CWolfsschanze%7CVilla+Marlier%7CSicherheitsdienst%7CFran%C3%A7a+de+Vichy%7CEst%C3%B3nia%7COcupa%C3%A7%C3%A3o+da+Pol%C3%B3nia+%281939-1945%29%7CSegunda+Rep%C3%BAblica+Polonesa%7CTerrit%C3%B3rios+polacos+anexados+pela+Uni%C3%A3o+Sovi%C3%A9tica%7CPeter+Longerich%7CEufemismo%7CProtetorado+da+Bo%C3%A9mia+e+Mor%C3%A1via%7CGauleiter%7CPrimeira+Guerra+Mundial%7CCruz+de+Ferro%7CTheresienstadt%7CMischling%7CLeis+antimiscigena%C3%A7%C3%A3o%7CRom%C3%A9nia%7CHungria%7CMikl%C3%B3s+Horthy%7COtto+Hofmann%7CRuSHA%7CWilhelm+Stuckart%7CMinist%C3%A9rio+do+Interior+%28Alemanha%29%7CJosef+B%C3%BChler%7CCognac%7CRobert+Kempner%7CJulgamento+de+Nuremberga%7CBe%C5%82%C5%BCec%7CFatherland%7CArianiza%C3%A7%C3%A3o%7CDia+Internacional+da+Lembran%C3%A7a+do+Holocausto%7CGuetos+judeus+na+Europa%7CLista+de+sobreviventes+do+Holocausto%7CL%C3%ADngua+inglesa%7CChristopher+Browning%7CInternational+Standard+Book+Number%7CEspecial%3AFontes+de+livros%2F978-0-8032-0392-1%7CEspecial%3AFontes+de+livros%2F978-0-099-44844-0%7CEspecial%3AFontes+de+livros%2F9781935149125%7CRichard+J.+Evans%7CEspecial%3AFontes+de+livros%2F978-0-14-303790-3%7CEspecial%3AFontes+de+livros%2F978-0-14-311671-4%7CDigital+object+identifier&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f6573f5b9fb9292cf89125d9869614618b51fe7360f84fe4520b6a31d0d1994d",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Rudolf+Hess&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d11ac20949077dfb72f497baf24a6feda1df595a812cd5df6c52a647ce28e6ec",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=San+Fernando+%28Buenos+Aires%29%7CPeter+Malkin%7CJosef+Mengele%7CHaaretz%7CPessoal+navegante+comercial%7CEl+Al%7CBristol+Britannia%7CDakar%7CSenegal%7CKnesset%7CMovimento+Nacionalista+Tacuara%7CConselho+de+Seguran%C3%A7a+das+Na%C3%A7%C3%B5es+Unidas%7CGolda+Meir%7CResolu%C3%A7%C3%A3o+138+do+Conselho+de+Seguran%C3%A7a+das+Na%C3%A7%C3%B5es+Unidas%7CCentral+Intelligence+Agency%7CBundesnachrichtendienst%7CGuerra+Fria%7CHans+Globke%7CLeis+de+Nuremberg%7CYagur%7CAvner+Less%7CYad+Vashem%7CTuviah+Friedman%7CMoshe+Landau%7CBenjamin+Halevy%7CYitzhak+Raveh%7CGideon+Hausner%7CGabriel+Bach%7CJacob+Breuer%7CRobert+Servatius%7CCapital+Cities+Communications%7CGerard+Behar+Center%7CChe%C5%82mno%7CMinsk%7CNa%C3%A7%C3%B5es+Unidas%7CMoshe+Pearlman%7CJuramento+de+Hitler%7CActos+de+doutrina+do+Estado%7CYitzhak+Ben-Zvi%7CHugo+Bergmann%7CPearl+Buck%7CMartin+Buber%7CErnst+Simon%7CWilliam+Lovell+Hull%7CCrema%C3%A7%C3%A3o%7CMar+Mediterr%C3%A2neo%7CMarinha+de+Israel%7CThe+New+Yorker%7CEichmann+Before+Jerusalem%7CChristopher+Browning&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "111e71de868735ec6530f0eb1de36480eaba32afe69c8c44e84c051234d36133",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Sturmabteilung&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "73ccb33729146c036c158dfd354c828540d8c71dcef52a57cfec1e34e7d04aa8",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Sudetendeutsches+Freikorps%7CAlemanha+Nazista%7CPartido+Corporativo+Nacional%7CA%C3%A7%C3%A3o+Revolucion%C3%A1ria+Mexicanista%7CMovimento+Nacional+Socialista+Gentio+Sul-Africano%7CAfric%C3%A2nderes%7CHirden%7CNasjonal+Samling%7CA%C3%A7%C3%A3o+Integralista+Brasileira%7CGuarda+de+Ferro%7CMovimento+de+mil%C3%ADcias+nos+Estados+Unidos%7CNSKK%7CNationalsozialistisches+Fliegerkorps%7CPartido+da+Unidade+Nacional+do+Canad%C3%A1%7CLegi%C3%A3o+Portuguesa+%28Estado+Novo%29%7CCamisas+Vermelhas+%28Estados+Unidos%29%7CLegi%C3%A3o+de+Prata+da+Am%C3%A9rica%7CSquadrismo%7CTatenokai%7CGrupos+paramilitares+de+Weimar%7CYokusan+Sonendan%7CWeerbaarheidsafdeling%7CMovimento+Nacional+Socialista+nos+Pa%C3%ADses+Baixos%7CSturmabteilung%7CAnton+Drexler%7CWalther+Rathenau%7CLiga+Viking%7CRep%C3%BAblica+de+Weimar%7CVerbotzeit%7CRichard+Bessel%7CYale+University+Press%7CInternational+Standard+Book+Number%7CEspecial%3AFontes+de+livros%2F0-300-03171-8%7CRichard+J.+Evans%7CThe+Coming+of+the+Third+Reich%7CEspecial%3AFontes+de+livros%2F978-0-14-303469-8%7CEspecial%3AFontes+de+livros%2F978-0-14-303790-3%7CEspecial%3AFontes+de+livros%2F0-04-943028-9%7CEspecial%3AFontes+de+livros%2F0-934870-13-6%7CEspecial%3AFontes+de+livros%2F1-56311-595-6%7CPrinceton+University+Press%7CEspecial%3AFontes+de+livros%2F0-691-07620-0%7CMcFarland+%26+Company%7CEspecial%3AFontes+de+livros%2F9780786477296%7CCambridge+University+Press%7CEspecial%3AFontes+de+livros%2F9780521524315%7CEspecial%3AFontes+de+livros%2F9780300196818%7CHarrington+Park+Press%7CEspecial%3AFontes+de+livros%2F9781939594051&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "2229d881d0b8f0e90fb4db401c291ab77ed77ddf1fd5463ef971c4855c541df4",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Vacuum+Oil+Company%7CHermann+Hiltl%7CPartido+Nacional+Socialista+dos+Trabalhadores+Alem%C3%A3es%7CRep%C3%BAblica+de+Weimar%7CTratado+de+Versalhes%7CAntissemitismo%7CBolchevique%7CLebensraum%7CErnst+Kaltenbrunner%7CMachtergreifung%7CPassau%7CAndreas+Bolek%7CKlosterlechfeld%7CScharf%C3%BChrer%7CCabo+%28militar%29%7CCampo+de+concentra%C3%A7%C3%A3o+de+Dachau%7CMa%C3%A7onaria%7CLeopold+von+Mildenstein%7CSionismo%7CL%C3%ADngua+hebraica%7CL%C3%ADngua+i%C3%ADdiche%7CViena%7CPraga%7CBuenos+Aires%7CHauptscharf%C3%BChrer%7CSargento%7CUntersturmf%C3%BChrer%7CTenente%7CMandato+Brit%C3%A2nico+da+Palestina%7CHaifa%7CCairo%7CEgito%7CHaganah%7CAcordo+Haavara%7CAnschluss%7CObersturmf%C3%BChrer%7CAg%C3%AAncia+Central+para+a+Emigra%C3%A7%C3%A3o+Judaica+em+Viena%7CInvas%C3%A3o+da+Pol%C3%B3nia%7CGoverno+Geral%7CSicherheitspolizei%7CGestapo%7CKriminalpolizei%7CRSHA%7CHeinrich+M%C3%BCller%7COstrava%7CMor%C3%A1via%7CKatowice%7CNisko%7CHans+Frank%7CGermaniza%C3%A7%C3%A3o&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "7d6495d815a29c9701ae0556ff16bd1ea4959af29b4454fc6820357ac6fe7ba1",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Wikip%C3%A9dia%3AAFI+para+alem%C3%A3o%7CSolingen%7C19+de+mar%C3%A7o%7C1906%7CRamla%7C1+de+junho%7C1962%7CSchutzstaffel%7CObersturmbannf%C3%BChrer%7CTenente-coronel%7CAlemanha+Nazi%7CHolocausto%7CObergruppenf%C3%BChrer%7CGeneral%7CReinhard+Heydrich%7CDeporta%C3%A7%C3%A3o%7CJudeus%7CGueto%7CCampo+de+exterm%C3%ADnio%7CEuropa+de+Leste%7CSegunda+Guerra+Mundial%7CArgentina%7CMossad%7CIsrael%7C%C3%81ustria%7CPartido+Nazi%7CSicherheitsdienst%7CPlano+Nisko%7CPlano+Madagascar%7COpera%C3%A7%C3%A3o+Barbarossa%7CConfer%C3%AAncia+de+Wannsee%7COpera%C3%A7%C3%A3o+Margarethe%7CAuschwitz%7CRichard+J.+Evans%7CShabak%7CCrimes+de+guerra%7CCrimes+contra+a+humanidade%7CHannah+Arendt%7CEichmann+em+Jerusal%C3%A9m%7CBanalidade+do+mal%7CProtestantismo%7CCalvinista%7CAlemanha%7CLinz%7CRealschule%7CAdolf+Hitler%7CWandervogel%7CExtrema-direita%7CAlta+%C3%81ustria%7CSalzburg&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "bdc0f110bf4eebe6ec81359d15e6b14286c1b86a6110aa0f9dba7846ef988bab",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Wilhelm+Schepmann%7CPetr%C5%BEalka%7CEslov%C3%A1quia%7CBad+Deutsch-Altenburg%7CKrems+an+der+Donau%7CStandartenf%C3%BChrer%7CCoronel%7CVolkssturm%7CMassacre+da+Pris%C3%A3o+de+Stein%7CExecu%C3%A7%C3%A3o+sum%C3%A1ria%7CViena%7CJulgamentos+de+Nuremberga%7CNuremberga%7CCrime+organizado%7CFranz+Pfeffer+von+Salomon%7COtto+Wagener%7CMax+J%C3%BCttner%7CRegimento%7CEstugarda%7CKriegsmarine%7CBusca+e+salvamento%7CWaffen-SS%7CIV+Corpo+Panzer%7CInvas%C3%A3o+da+Pol%C3%B4nia%7CEstandarte%7CBatalh%C3%A3o%7CCompanhia+%28unidade+militar%29%7CTropa%7CPelot%C3%A3o%7CSec%C3%A7%C3%A3o+%28militar%29%7CGrupo+de+combate%7CSS-Mann%7CKonrad+Heiden%7CMarxismo%7CCores+do+corpo+da+Sturmabteilung%7CUniformes+e+ins%C3%ADgnias+da+Sturmabteilung%7CMil%C3%ADcia%7CCor+pol%C3%ADtica%7CSA-Feldj%C3%A4gerkorps%7CPartido+Fascista+Alban%C3%AAs%7CLiga+Chhatra+de+Bangladesh%7CLiga+Popular+de+Bangladesh%7CSheikh+Hasina%7CBrigadas+Negras%7CUni%C3%A3o+Brit%C3%A2nica+de+Fascistas%7CSociedade+dos+Camisas+Azuis%7CKuomintang%7CCamisas+Azuis+%28Irlanda%29%7CRoderick+Spode%7CP.+G.+Wodehouse&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "2c412edde36f605040d98d94d0fda7786f612ba650bb548342bac5e37f10070e",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q10264652%7CQ33829%7CQ231002%7CQ394067%7CQ22633%7CQ22947%7CQ101094841%7CQ1075929%7CQ235155%7CQ188497%7CQ63104715%7CQ1334738%7CQ2680559%7CQ6545185%7CQ36989556%7CQ521568%7CQ57446692%7CQ774901%7CQ61694%7CQ1773882%7CQ853614%7CQ105044823%7CQ783794%7CQ6881511&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ca1f679b2ad03bf0c4870c365db4e9f2600ab0b932325268d739acb7a189a154",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q10328060%7CQ257859%7CQ311124%7CQ94526%7CQ5987345%7CQ1449%7CQ44829%7CQ36008%7CQ463198%7CQ158322%7CQ49086%7CQ68604%7CQ1199%7CQ713750%7CQ350744%7CQ88933%7CQ37610%7CQ2241864%7CQ57109%7CQ216393%7CQ101539%7CQ208489%7CQ917907%7CQ3718%7CQ1041%7CQ133396%7CQ37470%7CQ42992%7CQ1764526%7CQ37230%7CQ272969%7CQ8683%7CQ77341%7CQ27906%7CQ156591%7CQ473763%7CQ2937389%7CQ161962%7CQ2280%7CQ1065%7CQ2898371%7CQ128894%7CQ80900%7CQ84423%7CQ207315%7CQ4918%7CQ510534%7CQ217305%7CQ59098%7CQ254798&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "61c3cd91ec75d0c50e51d5c4c33c367833f476026b604f805b6fc6e50449f7e2",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1184244%7CQ930933%7CQ137774087%7CQ1370598%7CQ24398318%7CQ2659904%7CQ131733833%7CQ811102%7CQ41176%7CQ3947%7CQ811979%7CQ137393561%7CQ22698%7CQ1107656%7CQ61055883%7CQ122754124%7CQ1030034%7CQ178706%7CQ17350442%7CQ1554231%7CQ137018865%7CQ124250988%7CQ7930989%7CQ243669%7CQ12357920%7CQ2183520%7CQ15284%7CQ180684%7CQ15642541%7CQ486972%7CQ183039%7CQ1307214%7CQ5589178%7CQ104481692%7CQ18511725%7CQ361733%7CQ11618417%7CQ264441%7CQ12357832%7CQ1221033%7CQ189290%7CQ844482%7CQ74948922%7CQ11268999%7CQ3966286%7CQ1763090%7CQ1931388%7CQ186361%7CQ855919%7CQ108178728&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d16aa5bc495a2d92b7e2f161dd689118848528a1fe260c094103f960213bc078",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q11999303%7CQ12897867%7CQ578241%7CQ66762677%7CQ127606978%7CQ381072%7CQ18515478%7CQ2000344%7CQ3249551%7CQ141745693%7CQ19868531%7CQ16889133%7CQ110403031%7CQ105948247%7CQ26256810%7CQ20203388%7CQ15275719%7CQ15900616%7CQ106518893%7CQ124711104%7CQ135524362%7CQ22676587%7CQ183366%7CQ17091170%7CQ2423459%7CQ450307%7CQ12812139%7CQ3241107%7CQ56314103%7CQ4120621%7CQ6857706%7CQ47064%7CQ937228%7CQ1807498%7CQ141250146%7CQ3268571%7CQ1799794%7CQ9332%7CQ110227435%7CQ123349660%7CQ71266556%7CQ141135112%7CQ123705%7CQ14757767%7CQ41773366%7CQ15631850%7CQ7188%7CQ4358176%7CQ699386%7CQ167037&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "95d6939f9409cffb27a67640221165ead83a7c444cd650fcee98f271eaba153a",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q12442971%7CQ337968%7CQ1322198%7CQ9080204%7CQ3026787%7CQ35102%7CQ740464%7CQ91615393%7CQ56557118%7CQ64728693%7CQ3918409%7CQ948571%7CQ28100974%7CQ268378%7CQ1424047%7CQ5780945%7CQ6229%7CQ1331083%7CQ4319062%7CQ6813432%7CQ19829125%7CQ1367590%7CQ217602%7CQ100529537%7CQ108289030%7CQ57735705%7CQ828962%7CQ140287352%7CQ4218455%7CQ427581%7CQ1622058%7CQ123241435%7CQ141214312%7CQ141890374%7CQ1686000%7CQ25499317%7CQ18593264%7CQ110304307%7CQ234460%7CQ11826511%7CQ110430875%7CQ1076579%7CQ846882%7CQ106706188%7CQ680655%7CQ1790144%7CQ21684377%7CQ82047057%7CQ2199864%7CQ37640&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "24fd21e259a175a16e134ecff83664491378d27fe32986388ff04d96afff51b6",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q12775893%7CQ37787614%7CQ61151961%7CQ135930417%7CQ134601727%7CQ131362181%7CQ28813620%7CQ115490628%7CQ23959932%7CQ24229398%7CQ24017465%7CQ141131708%7CQ844569%7CQ30103%7CQ1530022%7CQ51041800%7CQ33104279%7CQ131841%7CQ134261520%7CQ48937186%7CQ651943%7CQ141328123%7CQ33104129%7CQ5494543%7CQ19610271%7CQ178433%7CQ1047050%7CQ182545%7CQ16686448%7CQ488383%7CQ223557%7CQ136490012%7CQ141756646%7CQ123588392%7CQ123691918%7CQ1485500%7CQ3622002%7CQ98929991%7CQ124711484%7CQ27096213%7CQ53617407%7CQ211606%7CQ1896989%7CQ66747521%7CQ12046615%7CQ2221906%7CQ141104744%7CQ62079110%7CQ690109%7CQ1503443&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f68000e1717e79c10fe1874d808ec597d20de1620210a10e9e0e393bc441552c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1288568%7CQ106937689%7CQ26721%7CQ52040%7CQ1673189%7CQ5%7CQ15811108%7CQ2023214%7CQ40482169%7CQ1469680%7CQ20127274%7CQ30676252%7CQ41795348%7CQ233591%7CQ7210356%7CQ163740%7CQ7278%7CQ41710%7CQ17150753%7CQ1267849%7CQ268592%7CQ681615%7CQ130370871%7CQ11197007%7CQ6266%7CQ2472587%7CQ62928%7CQ1435365%7CQ11460%7CQ4228418%7CQ133156%7CQ161243%7CQ3024240%7CQ1620908%7CQ176799%7CQ1936177%7CQ25906438%7CQ24047813%7CQ15627509%7CQ1262732%7CQ17524420%7CQ11606284%7CQ1127126%7CQ19953632%7CQ100906234%7CQ109473326%7CQ484652%7CQ142086242%7CQ11514315%7CQ3624078&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "61bb7006ef32cd59fbe0b1ce2699c04e194218cbc59d1cfd3ff11f86ddd678bc",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q130384812%7CQ17884%7CQ154136%7CQ64737936%7CQ5891525%7CQ18754952%7CQ2826051%7CQ189970%7CQ11424100%7CQ8059289%7CQ107292093%7CQ574456%7CQ139322013%7CQ142277287%7CQ129510955%7CQ179805%7CQ11696608%7CQ115484611%7CQ3071%7CQ28146601%7CQ12326776%7CQ12142141%7CQ5886200%7CQ954321%7CQ2714388%7CQ33478%7CQ25047638%7CQ417175%7CQ1292119%7CQ1792644%7CQ1299906%7CQ10374536%7CQ3434769%7CQ7410456%7CQ66746920%7CQ28864185&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "3edef632ad38530d42114b5f30b0ca1b76faba666c52d464b8ed72ad7ca72a9c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q130583773%7CQ12754227%7CQ1920219%7CQ83267%7CQ21506450%7CQ66737643%7CQ2327515%7CQ253030%7CQ106517174%7CQ14784328%7CQ4508%7CQ7406919%7CQ1341429%7CQ96754350%7CQ1779157%7CQ48995579%7CQ831663%7CQ467011%7CQ806880%7CQ14660%7CQ2663712%7CQ62933756%7CQ14825551%7CQ2400699%7CQ66736191%7CQ1401304%7CQ3048444%7CQ7272%7CQ6186%7CQ1144991%7CQ7933191%7CQ1075%7CQ118146690%7CQ1393724%7CQ317%7CQ200569%7CQ2704511%7CQ2738074%7CQ24047495%7CQ859563%7CQ97220050%7CQ479716%7CQ1320047%7CQ15087423%7CQ36646373%7CQ357404%7CQ76497%7CQ83378208%7CQ420330%7CQ1661080&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "1ad8fef569b10eeba53c26f78e67b653d51b7f69ae69ce8c7ca3ee15e0afa649",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1307779%7CQ244793%7CQ717478%7CQ1763527%7CQ130388971%7CQ875538%7CQ15936437%7CQ4671277%7CQ3918%7CQ705657%7CQ137864285%7CQ96084375%7CQ117405807%7CQ13473501%7CQ1646605%7CQ61964031%7CQ13341593%7CQ134599141%7CQ11420631%7CQ21752084%7CQ5784806%7CQ4286337%7CQ7631075%7CQ22676603%7CQ1140229%7CQ20667921%7CQ583865%7CQ643589%7CQ3266850%7CQ34876%7CQ192498%7CQ2325086%7CQ29048322%7CQ68195812%7CQ70181377%7CQ18491037%7CQ127771%7CQ545779%7CQ7254446%7CQ17737%7CQ13579947%7CQ189656%7CQ108163%7CQ1318295%7CQ7958%7CQ35865%7CQ702492%7CQ175331%7CQ111448505%7CQ898830&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "fc3e3eb51931f9128e40a6ed09dacfcecfc1b5be374116426bbce7f500db11af",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q13226383%7CQ105889895%7CQ1549152%7CQ139243747%7CQ111972893%7CQ989946%7CQ11755880%7CQ11908691%7CQ811430%7CQ134301417%7CQ111415237%7CQ35145743%7CQ338112%7CQ107425%7CQ628858%7CQ27949697%7CQ16222597%7CQ101244%7CQ3958441%7CQ1200977%7CQ3152824%7CQ103940464%7CQ12774177%7CQ137015716%7CQ142282822%7CQ3257686%7CQ12076831%7CQ839578%7CQ86923152%7CQ123964505%7CQ18247357%7CQ2752458%7CQ45025415%7CQ106110771%7CQ3957%7CQ16003513%7CQ163359%7CQ36161%7CQ61022630%7CQ4%7CQ2995644%7CQ30904503%7CQ327000%7CQ3769186%7CQ2574811%7CQ5119%7CQ2920592%7CQ6087062%7CQ327197%7CQ2447975&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d4fc66d794e0edf9d6178ad7314857be37cb8fa2744f3bc7e2815e412e7c43d5",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q132967635%7CQ431289%7CQ11033%7CQ1306755%7CQ106632462%7CQ56148021%7CQ11998775%7CQ5184855%7CQ120706493%7CQ327055%7CQ703534%7CQ1875615%7CQ134161%7CQ22999537%7CQ22676004%7CQ210932%7CQ24139989%7CQ69130097%7CQ68390632%7CQ68388957%7CQ67542738%7CQ35749%7CQ15285626%7CQ895526%7CQ897395%7CQ1190392%7CQ1639780%7CQ1940786%7CQ181648%7CQ100348214%7CQ5791104%7CQ49848%7CQ141248195%7CQ136410232%7CQ1664720%7CQ25397890%7CQ7075%7CQ1354775%7CQ4989906%7CQ327245%7CQ63982911%7CQ1497649%7CQ7604698%7CQ15334%7CQ141922094%7CQ109810464%7CQ36192%7CQ1425577%7CQ201676%7CQ165&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "1a3335343fe822361935c89d069746617ae9becb26eb0e80a3e6f85d5b2bb48e",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q140451665%7CQ3505845%7CQ11105360%7CQ47574%7CQ1368%7CQ65240001%7CQ2095549%7CQ13235160%7CQ108300140%7CQ108289363%7CQ140059844%7CQ25713832%7CQ2462658%7CQ1752346%7CQ114834437%7CQ614593%7CQ2485448%7CQ48204%7CQ1255828%7CQ7311382%7CQ544006%7CQ1201835%7CQ55788492%7CQ200779%7CQ140421694%7CQ12136%7CQ140408816%7CQ141608034%7CQ3483689%7CQ1321906%7CQ175854%7CQ59284991%7CQ8027727%7CQ80837%7CQ178934%7CQ106589826%7CQ16686022%7CQ27096220%7CQ115385384%7CQ106428284%7CQ106429457%7CQ63974170%7CQ106428953%7CQ106429070%7CQ106430085%7CQ106430267%7CQ24239388%7CQ98119401%7CQ20026879%7CQ154503&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "c6f5ba4ffe9e0435224c35320c43cdce51747707b0b92f777b19a22bb4f672a8",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q141187155%7CQ142239726%7CQ56283016%7CQ66661745%7CQ99018632%7CQ17489659%7CQ63341786%7CQ123458523%7CQ567555%7CQ1717246%7CQ1437361%7CQ142208834%7CQ142208511%7CQ141756664%7CQ13414953%7CQ94670589%7CQ47280%7CQ19842652%7CQ251777%7CQ2434238%7CQ71966963%7CQ2063340%7CQ125598647%7CQ141537802%7CQ2385804%7CQ5341295%7CQ595523%7CQ2145290%7CQ1048607%7CQ96634632%7CQ2083958%7CQ2198779%7CQ111279923%7CQ7189713%7CQ112965645%7CQ9415%7CQ2393196%7CQ3968640%7CQ5303685%7CQ781413%7CQ1580166%7CQ41172303%7CQ12047513%7CQ855395%7CQ5720030%7CQ13631330%7CQ16334298%7CQ134602505%7CQ134601875%7CQ141594779&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "a698a2ead7c744a9a8420eee8bdd63dab877aa5b48f70c5bd52757a78ffe741f",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q141204674%7CQ141905635%7CQ205555%7CQ12578182%7CQ85900110%7CQ4184950%7CQ141461967%7CQ21484471%7CQ14946528%7CQ3043188%7CQ16358629%7CQ1195509%7CQ3239681%7CQ76449977%7CQ141744927%7CQ32090%7CQ1332286%7CQ10567262%7CQ25343590%7CQ22811234%7CQ138596068%7CQ5891%7CQ115211517%7CQ11461%7CQ193544%7CQ1049625%7CQ209642%7CQ35140%7CQ25554481%7CQ26897135%7CQ118984715%7CQ112608%7CQ131848%7CQ7887142%7CQ7239%7CQ451553%7CQ185451&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "934721167310c956862ffd73f718e448a599dd6bd7b76fd33d4735e97417d469",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q141444832%7CQ3769299%7CQ2141565%7CQ123928941%7CQ3537603%7CQ141647768%7CQ7048977%7CQ141756718%7CQ24249534%7CQ2976602%7CQ1643184%7CQ14869273%7CQ63074246%7CQ169534%7CQ1168287%7CQ3695082%7CQ1272626%7CQ112110%7CQ100792256%7CQ62933934%7CQ362165%7CQ336%7CQ5389993%7CQ1377163%7CQ3533467%7CQ2548752%7CQ1510761%7CQ20045456%7CQ468489%7CQ1293220%7CQ70691163%7CQ141214410%7CQ141222582%7CQ141469600%7CQ141750218%7CQ758243%7CQ142252828%7CQ141256637%7CQ20076236%7CQ2625603%7CQ6822251%7CQ3254959%7CQ6116269%7CQ63103633%7CQ138012087%7CQ317623%7CQ142065159%7CQ142090925%7CQ856%7CQ1752667&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f334cb806bfd22d6abc79722a00332eb406ca022248fe05333386db3c745c551",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q14204246%7CQ85635630%7CQ14795564%7CQ11186284%7CQ3186692%7CQ235687%7CQ11186375%7CQ41397%7CQ459409%7CQ857833%7CQ2245405%7CQ48136%7CQ837556%7CQ3610510%7CQ328468%7CQ152081%7CQ10551526%7CQ140892892%7CQ51576574%7CQ10711424%7CQ4209223%7CQ170584%7CQ625994%7CQ1497375%7CQ116250089%7CQ123177272%7CQ4817637%7CQ7725634%7CQ12302835%7CQ123129246%7CQ6957341%7CQ842798%7CQ9174%7CQ619610%7CQ63791824%7CQ112872396%7CQ130389104%7CQ149566%7CQ28819924%7CQ76074%7CQ4167410%7CQ943260%7CQ191320%7CQ159385%7CQ136659230%7CQ5379090%7CQ158950%7CQ996839%7CQ8425%7CQ4173144&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "eaa3c388671a33a086ca374135dced78cde0cf3fd5bca462d895a813a15de04d",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q148837%7CQ11187341%7CQ15974307%7CQ114401982%7CQ67123843%7CQ11185437%7CQ235690%7CQ702269%7CQ3336843%7CQ20181813%7CQ62078547%7CQ1767829%7CQ115427560%7CQ683992%7CQ113150763%7CQ512187%7CQ842112%7CQ849866%7CQ1335818%7CQ160016%7CQ6688521%7CQ113393649%7CQ17007978%7CQ3950%7CQ14752696%7CQ489357%7CQ2740635%7CQ70208%7CQ14770218%7CQ54935504%7CQ43702%7CQ85636199%7CQ6465%7CQ484170%7CQ209495%7CQ179671%7CQ448801%7CQ15056995%7CQ75124014%7CQ135214932%7CQ276548%7CQ370744%7CQ159535%7CQ185565%7CQ245260%7CQ1907114%7CQ3175539%7CQ15631336%7CQ657449%7CQ19860854&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "9c4d9dbf2a811dfb116a2ad29c3c48cc6e6b09ca3d6f9580f2f12f45ce047c31",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q154470%7CQ56022%7CQ160225%7CQ166269%7CQ83922%7CQ76367%7CQ105434%7CQ34362%7CQ3375%7CQ2564009%7CQ210175%7CQ155642%7CQ18500527%7CQ1693%7CQ37525%7CQ81058%7CQ586%7CQ76936%7CQ47983%7CQ805983%7CQ23079%7CQ1059083%7CQ1425428%7CQ29190%7CQ895128%7CQ60045%7CQ41749%7CQ1633373%7CQ8016%7CQ855%7CQ919431%7CQ8716%7CQ13581703%7CQ34217%7CQ1890450%7CQ749808%7CQ62378%7CQ6949111%7CQ23276%7CQ458178%7CQ184560%7CQ217217%7CQ176503%7CQ516446%7CQ133536%7CQ58645%7CQ649719%7CQ56036%7CQ6452285%7CQ153421&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "7b6fd4491ee3dea20ff83b44cd748896d6d7e3a246e32fa1edf6a517af25d820",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q166620%7CQ1684600%7CQ35127%7CQ314024%7CQ19828%7CQ217015%7CQ100324353%7CQ618779%7CQ1152354%7CQ26161202%7CQ107655869%7CQ193622%7CQ18328097%7CQ4240305%7CQ973011%7CQ1937663%7CQ46847%7CQ135401412%7CQ100216147%7CQ20857065%7CQ4663903&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "b3d2d4a214692c65b30ad839e8b01bf2b19e7360dd9b46d9454fac160fc68079",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q17378201%7CQ151198%7CQ41726%7CQ42388%7CQ9288%7CQ8641%7CQ1085%7CQ1486%7CQ696023%7CQ157696%7CQ310761%7CQ186024%7CQ193714%7CQ41621%7CQ85%7CQ79%7CQ252054%7CQ661547%7CQ154681%7CQ161112%7CQ156111%7CQ684065%7CQ684093%7CQ152698%7CQ58030%7CQ8385%7CQ43266%7CQ588%7CQ983983%7CQ60087%7CQ326128%7CQ704959%7CQ1019%7CQ165862%7CQ154720%7CQ152543%7CQ163931%7CQ156115%7CQ5428%7CQ151290%7CQ181066%7CQ160143%7CQ152658%7CQ152010%7CQ158044%7CQ162312%7CQ76975%7CQ127013%7CQ189266%7CQ251395&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "5238d5e5d4e645783f1d6bbd2b669d6bf93c55512ef10016539f0d572c8cc833",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q17379835%7CQ17442446%7CQ118555179%7CQ186408%7CQ116600668%7CQ205892%7CQ142194941%7CQ142195144%7CQ56290623%7CQ235729%7CQ17781833%7CQ20820018%7CQ301585%7CQ15589476%7CQ11376059%7CQ48907157%7CQ107%7CQ86098365%7CQ35120%7CQ1752649%7CQ137863866%7CQ3354725%7CQ15239622%7CQ1192543%7CQ2761147%7CQ12379553%7CQ11869657%7CQ123458532%7CQ116474095%7CQ838948%7CQ879146%7CQ110401222%7CQ5043%7CQ2711500%7CQ11042%7CQ82821%7CQ5390013%7CQ136485030%7CQ3914%7CQ159334%7CQ15633587%7CQ138717185%7CQ9208612%7CQ19935939%7CQ12831143%7CQ166542%7CQ177634%7CQ141642275%7CQ10372568%7CQ130293309&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ecd01fe00f6430f16dbcb7a4358672701d7bbd58db57fddf71673c64eeb2a7fa",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q17888%7CQ4688879%7CQ339014%7CQ1632385%7CQ129446352%7CQ2072081%7CQ123421186%7CQ2628882%7CQ264965%7CQ19116554%7CQ2198855%7CQ188976%7CQ3007447%7CQ339452%7CQ157811%7CQ97570923%7CQ56005592%7CQ188451%7CQ373342%7CQ274401%7CQ121411631%7CQ10922%7CQ465978%7CQ3182649%7CQ12332701%7CQ4204501%7CQ37351%7CQ85380120%7CQ500394%7CQ19814%7CQ278929%7CQ223832%7CQ202686%7CQ4442611%7CQ1197588%7CQ753113%7CQ20821044%7CQ3591867%7CQ11188306&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f9e54504c5df5a7587d7d9fd416d43469c7a77dbd79bbf233bc50c3a4ab18910",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q18033462%7CQ141666474%7CQ111931734%7CQ211364&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "fac421eb2ef3e731c9ecf72ff964fd8d6b03b4bf636e402409ead9c52ebf3084",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q18491097%7CQ135214873%7CQ644371%7CQ1248784%7CQ94993988%7CQ1802963%7CQ1357964%7CQ4828724%7CQ2772772%7CQ17431399%7CQ23413%7CQ115154402%7CQ2560047%7CQ21272231%7CQ216353%7CQ14214%7CQ1544356%7CQ1512017%7CQ112826975%7CQ25513701%7CQ123421325%7CQ66515741%7CQ381148%7CQ949302%7CQ1441305%7CQ3567921%7CQ102187434%7CQ66824578%7CQ1815926%7CQ399495%7CQ1097949%7CQ1346342%7CQ5329170&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "b274bf17a339c7a70974a26054369a1a7700c7b436fc526f03b6a67b686f4ba3",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q188%7CQ207320%7CQ352%7CQ7320%7CQ4684105%7CQ702302%7CQ153401%7CQ670703%7CQ49768%7CQ8060%7CQ178790%7CQ7325%7CQ846081%7CQ23559%7CQ76768%7CQ57203%7CQ513069%7CQ153963%7CQ67129%7CQ156611%7CQ16607081%7CQ36749%7CQ44687%7CQ130783%7CQ58583%7CQ700924%7CQ329888%7CQ698099%7CQ43287%7CQ361%7CQ460942%7CQ15304229%7CQ152989%7CQ13405450%7CQ58579%7CQ1773%7CQ242644%7CQ750567%7CQ631205%7CQ1726%7CQ7281%7CQ152564%7CQ152971%7CQ217334%7CQ121650%7CQ60742%7CQ72583%7CQ658327%7CQ161141%7CQ38791&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f98a3688fedca65f44d8175ab4995b521c5f2292ce9961851f891a1a522dae83",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q190429%7CQ271669%7CQ56611639%7CQ1209283%7CQ81941037%7CQ110854677%7CQ8963063%7CQ82042%7CQ503992%7CQ16861606%7CQ7302601%7CQ141125096%7CQ38033430%7CQ3320743%7CQ28886448%7CQ116035976%7CQ1065579%7CQ140167784%7CQ6149036%7CQ51728742&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "1beac1b919ef25b2ff902bc23e326c12e1a45452ad883c56e0b3038f429d4614",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1985%7CQ170572%7CQ124393313%7CQ49616%7CQ375590%7CQ662437%7CQ3920%7CQ315527%7CQ188712%7CQ133539310%7CQ1490%7CQ288565%7CQ31487%7CQ714688%7CQ646394%7CQ4454%7CQ22082166%7CQ1202214%7CQ474884%7CQ680121%7CQ1186609%7CQ27617%7CQ152960%7CQ6877252%7CQ8206283%7CQ10632410&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "05335d701098544ea678e37a9d99f67f66d6a3814d4f5c8bc24b4568c134eea9",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q20532%7CQ25312655%7CQ27554677%7CQ205895%7CQ1402592%7CQ25894868%7CQ171634%7CQ10354598%7CQ4976993%7CQ171809%7CQ6544379%7CQ110415260%7CQ349084%7CQ7245071%7CQ643815%7CQ47528%7CQ18643213%7CQ68053600%7CQ71371044%7CQ136312010%7CQ62447%7CQ12819564%7CQ2516121%7CQ31728%7CQ11900291%7CQ68773434%7CQ2516357%7CQ57821%7CQ28575%7CQ187931%7CQ736559%7CQ83307%7CQ265868%7CQ4406616%7CQ25449120%7CQ112826905%7CQ66515768%7CQ4394526%7CQ6406743%7CQ18554850%7CQ54943763%7CQ15623926%7CQ100751718%7CQ827023%7CQ67327903%7CQ3329375%7CQ1149626%7CQ30134&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "40d2ece6ddde4c506aa0a2cb08747903e83fe4b0ff7f4dc84589a53c648cd818",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q20719690%7CQ15621274%7CQ13218276%7CQ1063239%7CQ1789452%7CQ1301203%7CQ2334719%7CQ26830017%7CQ21146257%7CQ602884%7CQ600571%7CQ130286945%7CQ621184%7CQ1456832%7CQ62934160%7CQ151885%7CQ20724715%7CQ107104511%7CQ11271835%7CQ20749395%7CQ2897903%7CQ8187769%7CQ107280686%7CQ3032351%7CQ90122886%7CQ63074831%7CQ120435413%7CQ5919191%7CQ80071%7CQ1371499%7CQ17335294%7CQ62933848%7CQ62934264%7CQ1990987%7CQ130804054%7CQ1387659%7CQ273005%7CQ1641112%7CQ49773%7CQ389647%7CQ13440398%7CQ828787%7CQ7049045%7CQ421946%7CQ141496165%7CQ14506045%7CQ1207505%7CQ2643571%7CQ1277572%7CQ173424&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "4bdd48d63bd292be00a55e5cc83ea40e43699ae05635f3a6c547cd9a31e527f3",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q20829075%7CQ20162172%7CQ25295%7CQ21200%7CQ13137302%7CQ17149090%7CQ55983715%7CQ2250224%7CQ164509%7CQ154954%7CQ5891007%7CQ215627%7CQ55097243%7CQ59157079%7CQ1190554%7CQ21040055%7CQ483247%7CQ1673271%7CQ945895%7CQ5419137%7CQ17197366%7CQ43229%7CQ10541491%7CQ2135465%7CQ155076%7CQ5962346%7CQ3702971%7CQ851990%7CQ279007%7CQ475027%7CQ29028649%7CQ16887380%7CQ104086571%7CQ15911314%7CQ112807602%7CQ4392985%7CQ111252415%7CQ659390%7CQ33104069%7CQ16334295%7CQ82799%7CQ874405%7CQ719642%7CQ4533081%7CQ181970%7CQ63361041%7CQ386724%7CQ2424752%7CQ8205328%7CQ39546&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "fd0bf0b540af7ee34552417828cd07b735b9ad033e23ae81d6816f87a211d011",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2085381%7CQ45400320%7CQ96888669&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "52227670de3e39218a248a19add47e891745126c699d7f8ebd7339666923b7c0",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2100933%7CQ1826286%7CQ215844%7CQ162996%7CQ2092812%7CQ3507889%7CQ770948%7CQ11618279%7CQ67304002%7CQ691899%7CQ12055729%7CQ960648%7CQ17334923%7CQ3042547%7CQ5214867%7CQ788176%7CQ779824%7CQ12139612%7CQ15138389%7CQ123614767%7CQ164142%7CQ845436%7CQ2762194%7CQ1637706%7CQ22674925%7CQ839954%7CQ2006324%7CQ85249348%7CQ2366457%7CQ15092400%7CQ76401672%7CQ247073%7CQ11827304%7CQ192989%7CQ126083134%7CQ96251375%7CQ546113%7CQ111018943%7CQ47728%7CQ3622126%7CQ7512598%7CQ1151067%7CQ119520394%7CQ2065736%7CQ2319498%7CQ210272%7CQ178844%7CQ1788716%7CQ79913%7CQ2824645&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "e9afe4384fa898fa5ad9ff733abdf903655c0e9f68fc6c61a75e7fec93713702",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q210588%7CQ1377152%7CQ141159271%7CQ384876%7CQ12773435%7CQ63348589%7CQ96758092%7CQ51539995%7CQ109542218%7CQ21281405%7CQ1759104%7CQ141453644%7CQ22445448%7CQ2324993%7CQ3399774%7CQ1390935%7CQ13427241%7CQ6538366%7CQ23847174%7CQ282250%7CQ173253%7CQ104776490%7CQ1298668%7CQ2008856%7CQ106411346%7CQ130324710%7CQ21004260%7CQ110281945%7CQ5333554%7CQ863247%7CQ116460050%7CQ46737%7CQ6042535%7CQ3529618%7CQ3412758%7CQ123240632%7CQ6062223%7CQ142175156%7CQ714737%7CQ21550682%7CQ2342494%7CQ36808958%7CQ141182066%7CQ213051%7CQ10383930%7CQ7243147%7CQ112234259%7CQ3523102%7CQ2135536%7CQ4441297&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "0c90c9328da9fa748513353d229007e76345e04dfa4eb1b27d5e3e8bf024b977",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q222405%7CQ2668072%7CQ10273457%7CQ23905071%7CQ10408306%7CQ102356%7CQ97621424%7CQ1572070%7CQ15983795%7CQ28872924%7CQ387917%7CQ406957%7CQ104098715%7CQ117023459%7CQ141749534%7CQ141523012%7CQ110401282%7CQ7257%7CQ28108%7CQ38352698%7CQ180490%7CQ128135%7CQ2729863%7CQ859781%7CQ169207%7CQ7451247%7CQ8461%7CQ166005%7CQ1031455%7CQ189049%7CQ67518978%7CQ21157127%7CQ35535%7CQ47913%7CQ3238445%7CQ814441%7CQ628523%7CQ2135540%7CQ1856757%7CQ15621286%7CQ4946461%7CQ18343076%7CQ30111082%7CQ124490%7CQ3839081%7CQ124757%7CQ13634374%7CQ115431196%7CQ2672648%7CQ132821&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "03eb84a97ced397f1f4edd9d4f54a21b87cce3248a3c8a74c3b89505ae746b1b",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q22649%7CQ122167123%7CQ8473%7CQ187588%7CQ106471130%7CQ214183%7CQ2101516%7CQ7225113%7CQ1864008%7CQ6882870%7CQ116457956%7CQ934744%7CQ1520311%7CQ3588250%7CQ5153967%7CQ750215%7CQ2540524%7CQ2571535%7CQ831219%7CQ772547%7CQ16560%7CQ22746%7CQ33506%7CQ515%7CQ6784672%7CQ45382%7CQ2983893%7CQ902814%7CQ7270%7CQ123480%7CQ6256%7CQ127693126%7CQ562061%7CQ667509%7CQ262882%7CQ871419%7CQ1053745%7CQ781132%7CQ149086%7CQ2438541%7CQ8454%7CQ257391%7CQ261543%7CQ171441%7CQ133442%7CQ51929311%7CQ13539802%7CQ1265353%7CQ8016240%7CQ57318&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8bfc050cc93d7a4997035869e140763745707b05086e1ba1b37ec4180a12da47",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q23002037%7CQ133873855%7CQ133873821%7CQ38723%7CQ3457065%7CQ372353%7CQ15831440%7CQ7163%7CQ134496690%7CQ117405789%7CQ815823%7CQ142249515%7CQ98038492%7CQ8191099%7CQ140785204%7CQ4135718%7CQ769620%7CQ646293%7CQ5193493%7CQ1949963%7CQ322481%7CQ55610479%7CQ71550118%7CQ10480682%7CQ149621%7CQ56427813%7CQ2101564%7CQ10929058%7CQ22811462%7CQ68051354%7CQ223818%7CQ106429098%7CQ124315169%7CQ64225484%7CQ286576%7CQ135929641%7CQ183046%7CQ1412596%7CQ142226904%7CQ6423319%7CQ110314665%7CQ100151658%7CQ29485%7CQ105952144%7CQ5313720%7CQ170028%7CQ246672%7CQ139454452%7CQ130260549%7CQ203764&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "01ce0eddb4b51ad81020971d6ae518e40992374e553bfa93c53c32f355aa3289",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q23397%7CQ1140308%7CQ3115110%7CQ1428239%7CQ103817%7CQ2042898%7CQ1772910%7CQ7604529%7CQ211201%7CQ1414937%7CQ1397808%7CQ1255441%7CQ120442195%7CQ42264828%7CQ6982012%7CQ133868917%7CQ187223%7CQ283202%7CQ334516%7CQ575259%7CQ208164%7CQ558566%7CQ188686%7CQ2583015%7CQ106713%7CQ896375%7CQ6589202%7CQ811582%7CQ146470%7CQ2166541%7CQ328376%7CQ192581%7CQ9016264%7CQ1781028&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f7dd4fa578200fd0eb006cfef838960f3fcd1f5bff2a1d1c030be5c86d7039e0",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q23835475%7CQ4072473%7CQ1881552%7CQ1093829%7CQ13218391%7CQ131338872%7CQ11424%7CQ4220917%7CQ235670%7CQ3311614%7CQ217026%7CQ235676%7CQ1548525%7CQ133997300%7CQ1262438%7CQ124313007%7CQ1025961%7CQ50337%7CQ1961430%7CQ545861%7CQ28692623%7CQ56575365%7CQ1046415%7CQ1056451%7CQ715434%7CQ10843872%7CQ13453519%7CQ2352818%7CQ2558684&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "b1b83d02c27dd0d8b7d8e124da70acfe22d97b808385860d0bda8f550887d111",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q27096235%7CQ5127848%7CQ141506583%7CQ127421212%7CQ18340964%7CQ141187917%7CQ142238051%7CQ2267705%7CQ18603648%7CQ2015382%7CQ205961%7CQ527091%7CQ2996394%7CQ2990593%7CQ22294683%7CQ2305441%7CQ142077035%7CQ110402867%7CQ125506646%7CQ141641947%7CQ141336142%7CQ104637332%7CQ141751569%7CQ1656682%7CQ1799072%7CQ133449656%7CQ6671777%7CQ7725310%7CQ732577%7CQ141152439%7CQ141905832%7CQ62602544%7CQ112654507%7CQ187456%7CQ655686%7CQ12341378%7CQ140354262%7CQ109551565%7CQ1792379%7CQ141177811%7CQ141439861%7CQ107715%7CQ141445193%7CQ728%7CQ1128340%7CQ123035442%7CQ141445295%7CQ99527517%7CQ61961344%7CQ9392615&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "abdf1fd7eae3fff913dffb105a6f7df792a363e290024de3268da6c5b641ca13",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q28783456%7CQ4281830%7CQ66740447%7CQ618694%7CQ936518%7CQ786820%7CQ2285706%7CQ373085%7CQ139659516%7CQ2288051%7CQ27062253%7CQ113000770%7CQ2728698%7CQ160598%7CQ112193867%7CQ8778538%7CQ936549%7CQ3052614%7CQ133182%7CQ60031086%7CQ483677%7CQ1858206%7CQ8502%7CQ3393392%7CQ69129709%7CQ18491139%7CQ180087%7CQ197%7CQ67485920%7CQ15711994%7CQ136192523%7CQ1077067%7CQ31338769%7CQ1468920%7CQ1517851%7CQ188504%7CQ537250%7CQ129268952%7CQ33837%7CQ1664473%7CQ48091%7CQ6955655%7CQ532%7CQ1115575%7CQ180673%7CQ1136601%7CQ769603%7CQ113514674%7CQ133288692%7CQ7897276&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "10b9a1c2472b7cd35a0c0c967c460c6fc255c242aa86a2316a9516155d3dc8f0",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q28923954%7CQ34770%7CQ140353512%7CQ17376908%7CQ941501%7CQ140353528%7CQ19860%7CQ21871294%7CQ795052%7CQ141164427%7CQ72638%7CQ729%7CQ134601860%7CQ111360549%7CQ3778211%7CQ134264207%7CQ15978631%7CQ134602570%7CQ55597235%7CQ106559804%7CQ141148364%7CQ15893266%7CQ138303935%7CQ11028%7CQ108586636%7CQ141257229%7CQ141222791%7CQ141750035%7CQ141751599%7CQ4897819%7CQ12558574%7CQ30241068%7CQ1969448%7CQ22087155%7CQ23009439%7CQ1150070%7CQ94643648%7CQ111192524%7CQ141444839%7CQ96116695%7CQ106668099%7CQ1639378%7CQ854457%7CQ131085629%7CQ141403457%7CQ137429456%7CQ931483%7CQ1269299%7CQ61964280%7CQ23958852&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "84f3569e288a97eadff3bb78d434b5de983a77cdfc069105738ceedf4ab48b25",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2992500%7CQ334166%7CQ140424465%7CQ7194062%7CQ42889%7CQ15324%7CQ72070508%7CQ136908428%7CQ415812%7CQ64698788%7CQ133516%7CQ101497%7CQ55214844%7CQ796194%7CQ28813%7CQ5449702%7CQ2727213%7CQ838081%7CQ9471%7CQ627436%7CQ20719696%7CQ141737655%7CQ175185%7CQ17601336%7CQ121359%7CQ2041172%7CQ25447495%7CQ2359118%7CQ125802252%7CQ67903506%7CQ68053738%7CQ63974194%7CQ63973228%7CQ20977775%7CQ141162639%7CQ11771944%7CQ50412353%7CQ2398990%7CQ97095925%7CQ125598382%7CQ141158989%7CQ18635222%7CQ1786828%7CQ115786086%7CQ103914748%7CQ103812529%7CQ24060765%7CQ629103%7CQ142281080%7CQ28845870&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "0160a3160c5efb57ef75de9831575db24dfe06eb9ebb00b71a374f835e799230",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3303647%7CQ912887&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "64d200d8e8f9d43e9e52773bef5f8ee2490d53cad7a0a16376e236e7675ff8ce",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q33384%7CQ5146%7CQ7258032%7CQ224530%7CQ1489259%7CQ1520223%7CQ5035794%7CQ3062294%7CQ49371%7CQ146491%7CQ64728694%7CQ29428373%7CQ1412224%7CQ841236%7CQ859884%7CQ705818%7CQ19929707%7CQ702882%7CQ4226220%7CQ337902%7CQ495430%7CQ9049677%7CQ780687%7CQ185698%7CQ15987302%7CQ189533%7CQ185351%7CQ21657262%7CQ7315941%7CQ727002%7CQ93288%7CQ87167%7CQ18009587%7CQ7755%7CQ577%7CQ838364%7CQ4688003%7CQ3054261%7CQ348091%7CQ49394%7CQ3733190%7CQ29431432%7CQ2151479%7CQ11185405%7CQ235684%7CQ15169167%7CQ365680%7CQ16727193%7CQ80687%7CQ852661&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "75f7d3ebc093c247e91723b0bc6987caafbe8b6d79013d84a0da5ee37e88a277",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q337567%7CQ2479431%7CQ3391202%7CQ5504601%7CQ13582682%7CQ627093%7CQ214339%7CQ11499147%7CQ1125062%7CQ319608%7CQ189756%7CQ179875%7CQ135951980%7CQ39594%7CQ7540126%7CQ2918584%7CQ12720126%7CQ114046%7CQ1762471%7CQ38786485%7CQ124126697%7CQ1379243%7CQ1378555%7CQ99935030%7CQ1006365%7CQ192350%7CQ56139%7CQ50091090%7CQ110458263%7CQ857984%7CQ1756454%7CQ192623%7CQ114050910%7CQ114050918%7CQ5935476%7CQ2636673%7CQ66626342&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "c3607c4433b9c9092d4ffa4f2d55415b18fa6e6901fc35a7a96f470fca7be32b",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3908364%7CQ36%7CQ717939%7CQ170480%7CQ155812%7CQ40477%7CQ836329%7CQ718909%7CQ23666%7CQ381142%7CQ160552%7CQ212%7CQ747312%7CQ4426244%7CQ212948%7CQ8475%7CQ708764%7CQ52418%7CQ127091%7CQ18245647%7CQ2893461%7CQ157153%7CQ2800339%7CQ69808%7CQ191%7CQ700120%7CQ207272%7CQ1168846%7CQ89874%7CQ83464%7CQ152750%7CQ1451250%7CQ160175%7CQ671589%7CQ181589%7CQ117144%7CQ58009%7CQ502698%7CQ284%7CQ73106%7CQ845167%7CQ664017%7CQ2917049%7CQ3245241%7CQ25670%7CQ312532%7CQ10329459%7CQ1229212%7CQ351075&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ae6ef146d7d0ecce5602b4181aa7bb6cad52e47c2f57206d59a50dadc719a8d5",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4057633%7CQ15042037%7CQ125598210%7CQ141439664%7CQ141681465%7CQ49447%7CQ6235%7CQ466439%7CQ7225120%7CQ169872%7CQ60539481%7CQ31172650%7CQ734611%7CQ34394%7CQ3800752%7CQ115667577%7CQ160402%7CQ179742%7CQ5431887%7CQ11976924%7CQ100912473%7CQ742736%7CQ422933%7CQ136433660%7CQ732717%7CQ939616%7CQ121548474%7CQ25481968%7CQ141159005%7CQ37866906%7CQ451967%7CQ188572%7CQ570116%7CQ317548%7CQ192909%7CQ12761956%7CQ2515887%7CQ191797%7CQ140640277%7CQ1689296%7CQ1132455%7CQ813912%7CQ686984%7CQ273120%7CQ766875%7CQ133829011%7CQ16688120%7CQ96253971%7CQ141637443%7CQ12910132&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "38c1033e537e817e35d7e9a40d2cf464185a7da3932e93e1af4d13b78f07b9da",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q421829%7CQ216200%7CQ141631942%7CQ11471%7CQ110653654%7CQ30337748%7CQ181175%7CQ117865208%7CQ141188342%7CQ141256417%7CQ142203083%7CQ137963278%7CQ12330268%7CQ11613868%7CQ4698343%7CQ14904124%7CQ6857862%7CQ219087%7CQ113122303%7CQ3406743%7CQ34104%7CQ15710813%7CQ134301386%7CQ1650915%7CQ1474521%7CQ108305377%7CQ1162163%7CQ613354%7CQ141447513%7CQ852446%7CQ2097994%7CQ7604380%7CQ21074401%7CQ194980%7CQ106213450%7CQ110879282%7CQ110910970%7CQ20937557%7CQ476300%7CQ27116296%7CQ7551318%7CQ85776190%7CQ120147497%7CQ18398645%7CQ106389302%7CQ192287%7CQ28643%7CQ962139%7CQ999234%7CQ68614425&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "754812da191819d2d61abe5e1dc46b29a1b26888e8ca488a5301c8dad21f8026",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q424583%7CQ141445231%7CQ3409269%7CQ4830453&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "9b1f4a93d75209dfebe088a96e8810cc98c56026c4d2bfea72f9c27d87904a14",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q46865913%7CQ1071%7CQ33122512%7CQ4671286%7CQ36442%7CQ1762091%7CQ141594954%7CQ121144515%7CQ3433228%7CQ188889%7CQ15709883%7CQ115095765%7CQ4373292%7CQ141104747%7CQ94575845%7CQ2085518%7CQ138665581%7CQ191067%7CQ1151405%7CQ3150005%7CQ428148%7CQ1550119%7CQ115385481%7CQ1291195%7CQ202722%7CQ141444870%7CQ141182775%7CQ141439867%7CQ134602526%7CQ58778%7CQ679206%7CQ855451%7CQ15630906%7CQ1156854%7CQ23442%7CQ1347367%7CQ9081%7CQ184872%7CQ4895393%7CQ11796413%7CQ30504307%7CQ121182%7CQ7551287%7CQ99576475%7CQ12356615%7CQ2224904%7CQ345844%7CQ129586023%7CQ134480019%7CQ141695547&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f4cc48c481fb5f386edfb8be486d641780de3fb8430a1efdbb42395a7cf8ca23",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4788547%7CQ2380335%7CQ678146%7CQ841418%7CQ1183543%7CQ112057532%7CQ11016%7CQ24034552%7CQ140639962%7CQ2827132%7CQ20826540%7CQ901%7CQ255274%7CQ738142%7CQ16532929%7CQ1221126%7CQ56260328%7CQ16514889%7CQ60971579%7CQ2267623%7CQ3327870%7CQ5951278%7CQ13218357%7CQ604886%7CQ3559093%7CQ2431196%7CQ10301427%7CQ4502142%7CQ841654%7CQ15383322%7CQ2378962%7CQ135236669%7CQ1850442%7CQ515716%7CQ117351898%7CQ208109%7CQ66736167%7CQ5123997%7CQ1274115%7CQ4202184%7CQ188267%7CQ66747126%7CQ80006%7CQ1697305%7CQ422695&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "2bd28de02e18971660e417237878c63230184f51b15c3de5ec84f7b43efa5d66",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q47906%7CQ154633%7CQ980%7CQ3252884%7CQ3484212%7CQ701333%7CQ7310%7CQ157608%7CQ43067%7CQ241588%7CQ191159%7CQ60940%7CQ43250%7CQ70992%7CQ57144%7CQ60039%7CQ2667%7CQ715625%7CQ76638%7CQ502921%7CQ65098%7CQ110443235%7CQ57703%7CQ76883%7CQ313863%7CQ36756%7CQ177716%7CQ34627%7CQ128781%7CQ442004%7CQ152030%7CQ101886%7CQ159585%7CQ2465811%7CQ1780%7CQ575347%7CQ930013%7CQ61120%7CQ1013328%7CQ214%7CQ661194%7CQ131266%7CQ156395%7CQ104680%7CQ157912%7CQ1752350%7CQ1741%7CQ80130%7CQ2090%7CQ46952&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "0eacb636b279b1583ac7d6ed77a4f2c38dbc6597ef742e1a2ec043d8380ff4d2",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q48349%7CQ103495%7CQ645883%7CQ234497%7CQ842332%7CQ56019%7CQ975834%7CQ6491450%7CQ109329953%7CQ707813%7CQ1549591%7CQ15127838%7CQ178561%7CQ2001676%7CQ1187811%7CQ1180262%7CQ200250%7CQ1066984%7CQ42744322%7CQ85631896%7CQ1418640%7CQ134626%7CQ483394%7CQ106466760%7CQ24902509%7CQ905726%7CQ11024%7CQ4202233%7CQ121757905%7CQ1002697%7CQ11032%7CQ858012%7CQ1501855%7CQ135236649%7CQ124078422%7CQ339828%7CQ1480972%7CQ61415303%7CQ80466342%7CQ2493450%7CQ131383086%7CQ1221156%7CQ107390%7CQ836915%7CQ596321%7CQ15617994%7CQ4835091%7CQ4164871%7CQ12909644%7CQ6223&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d2277654f959f222969ddfc424594bf334bf420c8bded6c34ac17bf680447ec8",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q55553838%7CQ811463%7CQ8142%7CQ28607529%7CQ66664364%7CQ42298422%7CQ408832%7CQ11541386%7CQ136675338%7CQ136678590%7CQ136649946%7CQ108290289%7CQ978044%7CQ2495862%7CQ17195514%7CQ2100614%7CQ46748568%7CQ5410500%7CQ7311342%7CQ124457721%7CQ103994247%7CQ178190%7CQ7575316%7CQ12135%7CQ10267833%7CQ6806627%7CQ2015728%7CQ28954762%7CQ81741%7CQ106589819%7CQ35145263%7CQ61642443%7CQ106429691%7CQ68070225%7CQ106430076%7CQ63974036%7CQ67205788%7CQ22676022%7CQ2875704%7CQ11436%7CQ1949826%7CQ55640599%7CQ47154513%7CQ11358%7CQ409079%7CQ339725%7CQ130705900%7CQ179661%7CQ7023752%7CQ5690836&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "4a8cbe65e21e3d295ce30e51da9b679f03bad38b9a668ac05ec24302b75fca77",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q57237%7CQ57154%7CQ76437%7CQ76876%7CQ2514%7CQ495778%7CQ1860%7CQ8133239&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "763638cace82df28a046ad3c0bbc7c89bc7db9c02514df2a416ab5a6d7d4197a",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q58494026%7CQ15474042%7CQ123095572%7CQ141447415%7CQ135524358%7CQ138341612%7CQ573%7CQ138341156%7CQ1191925%7CQ1178984%7CQ118193027%7CQ536351%7CQ2352121%7CQ3308225%7CQ93121631%7CQ5438161%7CQ159904%7CQ11536499%7CQ5367036%7CQ119269474%7CQ851824%7CQ2029282%7CQ212238%7CQ1251441%7CQ141183644%7CQ141817795%7CQ134301389%7CQ141222783%7CQ141445204%7CQ6502323%7CQ141642415%7CQ177626%7CQ12890393%7CQ82344365%7CQ13196193%7CQ53617489%7CQ5196078%7CQ141498341%7CQ141182957%7CQ40357%7CQ1326028%7CQ141149247%7CQ124711467%7CQ141159298%7CQ141913309%7CQ137426749%7CQ15642566%7CQ382995%7CQ117850%7CQ141195637&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8a8391b8c712b7ab5a5b3cbf8af76ee9bb63713d61079096d9318bdff1376b83",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q62694%7CQ60987%7CQ130917%7CQ57984%7CQ65935%7CQ68793%7CQ66877%7CQ61430%7CQ132851%7CQ152412%7CQ62758%7CQ57150%7CQ70546%7CQ57172%7CQ60552%7CQ73640%7CQ62106%7CQ58651%7CQ77323%7CQ377099%7CQ185963%7CQ3237872%7CQ192683%7CQ12201088%7CQ40348%7CQ159394%7CQ3769143%7CQ12519%7CQ5366%7CQ2283083%7CQ152142%7CQ316868%7CQ671511%7CQ12802%7CQ488%7CQ687191%7CQ415813%7CQ2963%7CQ18610%7CQ175111%7CQ9212%7CQ1145328%7CQ201788%7CQ369894%7CQ10737%7CQ773516%7CQ65%7CQ309545%7CQ19020%7CQ3696&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "336893ff4371bfe269590cd01fabdbdd51188f49425f90ca6b8fb0d5c607c116",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q62748%7CQ52371%7CQ1022%7CQ151701%7CQ741964%7CQ153626%7CQ714473%7CQ150812%7CQ2912707%7CQ6382533%7CQ102538%7CQ1080137%7CQ304673%7CQ6497253%7CQ207063%7CQ575041%7CQ7264%7CQ153936%7CQ686487%7CQ1465719%7CQ1281480%7CQ52183%7CQ1811988%7CQ920343%7CQ702156%7CQ31113%7CQ689733%7CQ207515%7CQ7318%7CQ639548%7CQ385799%7CQ167189%7CQ4958743%7CQ153448%7CQ1631239%7CQ301856%7CQ704721%7CQ2405862%7CQ7305032%7CQ962756%7CQ781675%7CQ325186%7CQ150793%7CQ76989%7CQ135645%7CQ41304%7CQ255147%7CQ33057%7CQ607427%7CQ1708210&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d4a7e1b6f55f6c6c3757d0cd24d3b3169fb1aec4901395dcd3a4815346369bb5",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q637251%7CQ2019152%7CQ33742%7CQ747547%7CQ615948%7CQ152559%7CQ15978299%7CQ548611%7CQ192611%7CQ12031379%7CQ8452914%7CQ38911%7CQ7841907%7CQ7819319%7CQ76007695%7CQ76009696%7CQ1200957%7CQ5153359%7CQ5770918%7CQ475050%7CQ1094397%7CQ1422929%7CQ13406463%7CQ1156796%7CQ2577883%7CQ426759%7CQ3505887%7CQ174844%7CQ15661340%7CQ1323642%7CQ321839%7CQ194465%7CQ99541706%7CQ6081679%7CQ210815%7CQ257978%7CQ10860585%7CQ925381%7CQ193579%7CQ1371354%7CQ582577%7CQ112099%7CQ179164%7CQ61883%7CQ830494%7CQ2438715%7CQ2716508%7CQ37260%7CQ2001982%7CQ1191702&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "a885db0963cc59bac7887ff560c5539e364f9c7ad5f3843a2bf821c2c758c475",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q6636%7CQ817393%7CQ473741%7CQ153946%7CQ151296%7CQ205348%7CQ2974906%7CQ913401%7CQ14914776%7CQ11399%7CQ828181%7CQ1588913%7CQ132438%7CQ533914%7CQ59816%7CQ179733%7CQ150%7CQ698752%7CQ16%7CQ10336300%7CQ485417%7CQ1370527%7CQ158093%7CQ1060042%7CQ1088815%7CQ116513577%7CQ2289697%7CQ696116%7CQ649117%7CQ702157%7CQ210189%7CQ2989%7CQ2024%7CQ13107857&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "48dffe6835cf088785ca8ea3bc7c0b951381a3e33f650dc6532b55892a71deaf",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q66515593%7CQ1756157%7CQ18557436%7CQ130459448%7CQ140999715%7CQ130753312%7CQ131910570%7CQ66744609%7CQ1724915&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "6b3746e606bfa9d776b9df90a1147a2e444dde4d427ba96ba3b00213be2b9929",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q695302%7CQ25337%7CQ309486%7CQ308124%7CQ1788876%7CQ154554%7CQ383806%7CQ699538%7CQ13542666%7CQ238990%7CQ5364766%7CQ175361%7CQ3802786%7CQ3247957&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "fe36f9724a663d071c61a62a2858244a49acd211f4acb3fd7550eaeeaa3c1cb9",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q813672%7CQ55462971%7CQ21114848%7CQ1193236%7CQ1076968%7CQ1714118%7CQ107307154%7CQ108637623%7CQ119648796%7CQ3427877%7CQ17537576%7CQ20853538%7CQ107467117%7CQ133250%7CQ1084%7CQ24016972%7CQ3302125%7CQ5257307%7CQ139580058%7CQ1499804%7CQ131647%7CQ2142903%7CQ1005416%7CQ4656150&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "a40acaa198298a73067fa30e8b533df77e10430b416d1435e8c247bedf5f0c29",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q8192%7CQ811165%7CQ154278%7CQ114962596%7CQ37726%7CQ20857200%7CQ1194093%7CQ747074%7CQ2264924%7CQ44753%7CQ10429667%7CQ41298%7CQ12340140%7CQ1901835%7CQ1110794%7CQ28640%7CQ373021%7CQ95613235%7CQ57610536%7CQ46970%7CQ891723%7CQ15056993%7CQ19762458%7CQ83762511%7CQ15253706%7CQ37002670%7CQ15899789%7CQ877358%7CQ125577386%7CQ1752939%7CQ99934885%7CQ4176199%7CQ1469686%7CQ864113%7CQ369799%7CQ11422542%7CQ820655%7CQ31855%7CQ166118%7CQ2945282%7CQ5003624%7CQ7247847%7CQ16735822%7CQ2616791%7CQ14921981%7CQ245065%7CQ381045%7CQ5282671%7CQ134466357%7CQ1973404&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8781a12b0d5d2cb90a50f6d0761603e3ee304de3c3a456296ae02f8063de7502",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q82794%7CQ618123%7CQ1048835%7CQ96196009%7CQ19832712%7CQ7275%7CQ137022846%7CQ96088545%7CQ52551684%7CQ56061%7CQ9261468%7CQ29171%7CQ130583203%7CQ124734%7CQ930164%7CQ29142%7CQ3002772%7CQ679165%7CQ207645%7CQ23009442%7CQ19478619%7CQ1047113%7CQ12769393%7CQ878249%7CQ124964%7CQ61130878%7CQ12786121%7CQ74817647%7CQ327333%7CQ829460%7CQ186081%7CQ7269%7CQ1250464%7CQ124867660%7CQ198%7CQ15835236%7CQ23905069%7CQ90049510%7CQ66740226%7CQ133346%7CQ718893%7CQ24017414%7CQ4189293%7CQ16631188%7CQ4991371%7CQ12737077%7CQ294414%7CQ750277%7CQ10864048%7CQ109779065&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "fb9ad4edd1e4a027351daa9c1d20ccd6b9a6fb3584406845191bcdf395840246",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q852998%7CQ740752%7CQ18019760%7CQ33685%7CQ811701%7CQ140321286%7CQ1875621%7CQ20027951%7CQ20027953%7CQ126003589%7CQ20035789%7CQ15126142%7CQ63244789%7CQ67528757%7CQ67543045%7CQ22676255%7CQ22676035%7CQ75135823%7CQ2125613%7CQ627537%7CQ67222687%7CQ11204%7CQ280783%7CQ18810687%7CQ35798%7CQ2751586%7CQ108882066%7CQ29091078%7CQ44554%7CQ135412187%7CQ142298543%7CQ142298419%7CQ63718619%7CQ7748%7CQ58326331%7CQ2620826%7CQ141345765%7CQ141710437%7CQ628455%7CQ2627975%7CQ141818639%7CQ141818476%7CQ141818497%7CQ141818454%7CQ23894381%7CQ141818795%7CQ2507626%7CQ116126039%7CQ116126228%7CQ101072&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "6e98fd2d0f5d0eca191505acc22a38b1eb8295511a397fd9c96109eae3c490e2",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q8615142%7CQ2942%7CQ2424%7CQ2049%7CQ221447%7CQ2625%7CQ2764%7CQ161102%7CQ493898%7CQ2763%7CQ83460%7CQ379693%7CQ152018%7CQ153813%7CQ27468%7CQ362%7CQ414%7CQ34216%7CQ801%7CQ40%7CQ153559%7CQ445144%7CQ312490%7CQ83055%7CQ152120%7CQ1059658%7CQ7341%7CQ380238%7CQ135010%7CQ173462%7CQ60025%7CQ480743%7CQ573772%7CQ23540%7CQ101849%7CQ183%7CQ41329%7CQ667471%7CQ204481%7CQ41967%7CQ34713%7CQ3088656%7CQ234264%7CQ83372%7CQ157136%7CQ78473%7CQ328271%7CQ4190%7CQ506065%7CQ638249&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "b7e3f9dc2b0766e07551a3157b9b0c687f29a0cbad50811a1aeead6bcc51c53c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q863944%7CQ1389310%7CQ105760881%7CQ4115113%7CQ116732893%7CQ99194088%7CQ29182544%7CQ141756883%7CQ141493485%7CQ141740858%7CQ15253558%7CQ137042134%7CQ30322502%7CQ23312670%7CQ3030248%7CQ35116038%7CQ965415%7CQ2519340%7CQ467970%7CQ1021645%7CQ29017603%7CQ115095261%7CQ3686466%7CQ367293%7CQ76429716%7CQ2150504%7CQ142167700%7CQ141444735%7CQ484416%7CQ115156522%7CQ48783281%7CQ12673554%7CQ3604747%7CQ17768966%7CQ1400881%7CQ5574581%7CQ30634609%7CQ358&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "faf161f234033822d83a7423eabdfe0dc810c3f21088ec1c4ed93e81a85d48b7",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q87%7CQ2532%7CQ7843%7CQ64%7CQ2827%7CQ2429%7CQ82955%7CQ22%7CQ145%7CQ55044%7CQ76746%7CQ677676%7CQ48244%7CQ168700%7CQ15180%7CQ151250%7CQ42884%7CQ918230%7CQ507741%7CQ153260%7CQ69345%7CQ39%7CQ1055%7CQ12770%7CQ853976%7CQ131329%7CQ475482%7CQ429703%7CQ159987%7CQ1000009%7CQ130847%7CQ218%7CQ28%7CQ8738%7CQ253881%7CQ163795%7CQ6122415%7CQ165158%7CQ156652%7CQ589614%7CQ213799%7CQ160944%7CQ695052%7CQ151993%7CQ468823%7CQ58860%7CQ592281%7CQ60131%7CQ155009%7CQ222982&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "6cecf2712e5e87f44c112d1879ab2dba095e74db282a1858e6e88dc3a49d1214",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q922399%7CQ750553%7CQ1320053%7CQ177253%7CQ142%7CQ30%7CQ2415901%7CQ474138%7CQ2070370%7CQ328293%7CQ1055905%7CQ43056%7CQ596239%7CQ2945433%7CQ41487%7CQ68676%7CQ8463%7CQ31896%7CQ78809%7CQ63815%7CQ60459%7CQ77094%7CQ461423%7CQ61533%7CQ58626%7CQ61183%7CQ61527%7CQ78648%7CQ62509%7CQ57169%7CQ312506%7CQ111448%7CQ62084%7CQ1041030%7CQ57679%7CQ89598%7CQ1446648%7CQ1732414%7CQ155435%7CQ156152%7CQ752080%7CQ91024%7CQ96000%7CQ1357725%7CQ101180%7CQ98335%7CQ606806%7CQ101607%7CQ61554%7CQ57575&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "faaf41ff4c6cc5db23627565af97a867a619956d2ed94b4881f3aa259d02ef96",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q98966309%7CQ125092269%7CQ650711%7CQ13418847%7CQ123349687%7CQ350604%7CQ1174599%7CQ27702623%7CQ16562419%7CQ208511%7CQ262166%7CQ22865%7CQ6501447%7CQ15734684%7CQ837766%7CQ470540%7CQ121344523%7CQ64549097%7CQ4026292%7CQ25107%7CQ125542526%7CQ1914636%7CQ1307337%7CQ1413287%7CQ921513%7CQ116505632%7CQ123345464%7CQ11862829%7CQ6031064%7CQ52948%7CQ141344358%7CQ6056746%7CQ2695280%7CQ121132955%7CQ39725049%7CQ110452794%7CQ2217301%7CQ340169%7CQ63981612%7CQ28877%7CQ119648442%7CQ5307737%7CQ212198%7CQ132798322%7CQ223393%7CQ47461344%7CQ1371819%7CQ99469810%7CQ4025884%7CQ96251598&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "6c539ab1aa2bd97b8eb6728c9d2f73bac37093a0d6025cbc5318032b760482de",
+      "license": "CC0 1.0"
+    }
+  ]
+}

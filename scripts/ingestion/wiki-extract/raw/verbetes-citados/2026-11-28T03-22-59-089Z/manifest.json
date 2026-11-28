@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "kind": "wikipedia-capture",
+  "tradition": "verbetes-citados",
+  "capturedAt": "2026-11-28T03:22:59.089Z",
+  "requests": [
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Arne_N%C3%A6ss",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"63533361/ecffd755-e914-11f1-8dd1-7da70b74d2b0/view\"",
+      "sha256": "19c81c2f10098ceb9f115df28e98db6230f0c5f6ce087668f57e4e0632af42e0",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=27+de+janeiro%7C1912%7COslo%7C12+de+janeiro%7C2009%7CNoruega%7CEcologia+profunda%7CAmbientalismo%7CPrimavera+Silenciosa%7CRachel+Carson%7CN%C3%A3o-viol%C3%AAncia%7CP%C3%B3s-guerra%7CBiodiversidade%7CMundo+natural%7CFilosofia%7CUniversidade+de+Oslo%7CEcologia%7CD%C3%A9cada+de+1970%7C1973%7CBiosfera%7CErling+Naess%7CAlpinista%7CArne+Naess+Jr.%7CDiana+Ross%7CErkenntnis+und+wissenschaftliches+Verhalten%7COCLC%7CNorwegian+Research+Council+for+Science+and+the+Humanities%7CJournal+of+Conflict+Resolution%7CJSTOR%7CDigital+object+identifier%7CAlastair+Hannay%7CUniversity+of+Chicago+Press%7CHumanities+Press%7CInquiry%3A+An+Interdisciplinary+Journal+of+Philosophy%7CInternational+Standard+Book+Number%7CEspecial%3AFontes+de+livros%2F8200014592%7CEnvironmental+Ethics+%28journal%29%7CPhilosophical+Inquiry%7CThe+Trumpeter+%28magazine%29%7CDavid+Rothenberg%7CCambridge+University+Press%7CEspecial%3AFontes+de+livros%2F0521344069%7CUniversity+of+Minnesota+Press%7CEspecial%3AFontes+de+livros%2F0816621519%7CNina+Witoszek%7CRowman+%26+Littlefield%7CEspecial%3AFontes+de+livros%2F084768928X%7CRoland+Huntford%7CUniversity+of+Georgia+Press%7CEspecial%3AFontes+de+livros%2F0820324183&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "955599ed0137040023900c4dd1cedf613e870562a60b4ce5836962f6ba6ee4da",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Arne+N%C3%A6ss&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "dbfb419cfe5c89b0a2089a1c32aa90ec2a5fecf59436362bb6bd5532f4b8b86d",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Springer-Verlag%7CEspecial%3AFontes+de+livros%2F9781402037276%7CAlan+R.+Drengson%7CCounterpoint+%28publisher%29%7CEspecial%3AFontes+de+livros%2F9781582434018&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "521c47b5bcaf7fdfcc061bcf77d0e17bfb2b90a92394ff721d847169794e6e5e",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q108586636%7CQ141257229%7CQ141222791%7CQ141750035%7CQ141751599%7CQ123095572%7CQ141447415%7CQ135524358%7CQ138341612%7CQ573%7CQ138341156%7CQ5962346%7CQ137018865%7CQ124250988%7CQ7930989%7CQ56061%7CQ2221906%7CQ27096235%7CQ1207505%7CQ211606%7CQ155076%7CQ1896989%7CQ96196009%7CQ104098715%7CQ117023459%7CQ137022846%7CQ82794%7CQ116505632%7CQ3249551%7CQ921513%7CQ5193493%7CQ1914636%7CQ141131708%7CQ134601727%7CQ134261520%7CQ96251598%7CQ386724%7CQ21871294%7CQ795052%7CQ141164427%7CQ72638%7CQ729%7CQ134601860%7CQ111360549%7CQ3778211%7CQ134264207%7CQ15978631%7CQ55597235%7CQ141148364%7CQ130804054&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "e463ee17eeae7e5e942265e4265e8b113b086ba8dea166e1db0945f837570a85",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1190554%7CQ186408%7CQ116600668%7CQ205892%7CQ142194941%7CQ142195144%7CQ56290623%7CQ98966309%7CQ515%7CQ470540%7CQ1789452%7CQ5119%7CQ7275%7CQ15617994%7CQ4835091%7CQ1048835%7CQ110401282%7CQ2305441%7CQ2548752%7CQ1510761%7CQ24902509%7CQ16334295%7CQ133449656%7CQ15621286%7CQ55983715%7CQ2250224%7CQ164509%7CQ154954%7CQ5891007%7CQ215627%7CQ12765852%7CQ49447%7CQ769620%7CQ646293%7CQ264965%7CQ17524420%7CQ186081%7CQ137429456%7CQ151885%7CQ7991%7CQ864928%7CQ96253971%7CQ121770359%7CQ937228%7CQ21146257%7CQ30241068%7CQ1516917%7CQ110402867%7CQ19478619%7CQ451967&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "b04afcd4f644f8bcdac5b474b96b8eb1c11401bc804c5d861cd0bf5f5ed4f84d",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q121344523%7CQ64549097%7CQ96116695%7CQ3622126%7CQ130388971%7CQ3918%7CQ23002037%7CQ24017414%7CQ110403031%7CQ26256810%7CQ135268506%7CQ47495022%7CQ27096213%7CQ23956024%7CQ25404640%7CQ141149247%7CQ140458154%7CQ125542526%7CQ2312410%7CQ184872%7CQ349%7CQ140542324%7CQ484937%7CQ212434%7CQ2135465%7CQ1269299%7CQ295382%7CQ783794%7CQ1071015%7CQ3152824%7CQ58326331%7CQ1030034%7CQ10541491%7CQ17197366%7CQ134602570%7CQ106559804%7CQ106668099%7CQ1639378%7CQ854457%7CQ131085629%7CQ25397890%7CQ7094076%7CQ6545185%7CQ853614%7CQ1334738%7CQ2680559%7CQ36989556%7CQ521568%7CQ57446692%7CQ774901&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "4feaf8d733dedb1e509f54fc9b7248ac2c55fa205f3e75ea72c3b5050c6978bf",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1387659%7CQ12558574%7CQ71966963%7CQ141344358%7CQ11042%7CQ21040055%7CQ124711104%7CQ135524362%7CQ141445193%7CQ23958852%7CQ7048977%7CQ141756718%7CQ336%7CQ268592%7CQ142198235%7CQ141495974%7CQ714737%7CQ141444832%7CQ35120%7CQ33104279%7CQ141496165%7CQ141238145%7CQ19868531%7CQ115490628%7CQ16889133%7CQ5127848%7CQ58778%7CQ16686448%7CQ112872396%7CQ38723%7CQ123349660%7CQ2385804%7CQ294163%7CQ24017465%7CQ23959932%7CQ141439861%7CQ16514889%7CQ2360980%7CQ135268423%7CQ16887380%7CQ23497974%7CQ125588403%7CQ134301389%7CQ58415929%7CQ141439648%7CQ141865851%7CQ142174267%7CQ137015716%7CQ141439664%7CQ124711467&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "6757578ecc201b93125fc12121819324294b2a3cbdb6ba2472ebc1e51d2cf9ae",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q141250146%7CQ4406616%7CQ142200079%7CQ1744559%7CQ59284991%7CQ11410%7CQ12379553%7CQ4830453%7CQ815823%7CQ178706%7CQ141507421%7CQ29028649%7CQ13420330%7CQ2169973%7CQ101244%7CQ3958441%7CQ1200977%7CQ141403457%7CQ141444839%7CQ142310010%7CQ134602526%7CQ142282822%7CQ24229398%7CQ142238051%7CQ141523012%7CQ488383%7CQ99527517%7CQ8513%7CQ3427877%7CQ35127%7CQ142065159%7CQ141750218%7CQ142090925%7CQ138303935%7CQ11028%7CQ141445231%7CQ141152439%7CQ138012087%7CQ317623%7CQ856%7CQ1752667%7CQ80071%7CQ424583%7CQ133873855%7CQ133873821%7CQ33532284%7CQ3409269&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ba127aa68e9df6fea6eab707febb5adcdd68e2585b8d8d94dfc4cf3a36a559fa",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q14795564%7CQ11187356%7CQ3186692%7CQ19828%7CQ217024%7CQ1549591%7CQ1306755%7CQ51929311%7CQ108178728%7CQ11185262%7CQ235729%7CQ235690%7CQ3624078%7CQ6256%7CQ2738074%7CQ49773%7CQ47461344%7CQ5%7CQ2915955%7CQ3533467%7CQ188976%7CQ11514315%7CQ115949945%7CQ420%7CQ36793538%7CQ483247%7CQ1365054%7CQ11862829%7CQ4671286%7CQ2465832%7CQ627436%7CQ483394%7CQ105948247%7CQ875538%7CQ45400320%7CQ28598684%7CQ1047113%7CQ2267705%7CQ5333289%7CQ39911%7CQ235687%7CQ2627400%7CQ26713767%7CQ31629%7CQ125942822%7CQ47728%7CQ820236%7CQ968907%7CQ22857%7CQ4539&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f9affdef40035093fd98c00b126bba6691dfc627a778fb2b9091568d414022f0",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2284%7CQ2077%7CQ585%7CQ2248%7CQ1996%7CQ20%7CQ216279%7CQ8189417%7CQ591623%7CQ100948%7CQ76611%7CQ1201472%7CQ47041%7CQ7860%7CQ5891%7CQ486156%7CQ7150%7CQ35014%7CQ2477%7CQ42762%7CQ36908%7CQ36290%7CQ190593%7CQ1420342%7CQ25670%7CQ1814982%7CQ33057%7CQ912887%7CQ238101%7CQ7372254%7CQ2632551%7CQ7895456%7CQ176916&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "44cdd116299fce9415fb3a2ad3c95c403864c0e85a69ba23c427ad413fd8a2f9",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q335152&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "11480d3878d55353bb622107a6943b74312853e41bff752f6b369655eadc2074",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q61694%7CQ1773882%7CQ15936437%7CQ4671277%7CQ1849445%7CQ7257916%7CQ104086571%7CQ1331793%7CQ105044823%7CQ6881511&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "680a1ae620bfcca5cf1b9aebdff262d3ca024f6cfa6f4724cdeb329a118d184c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q7075%7CQ163740%7CQ43229%7CQ212805%7CQ36646373%7CQ420330%7CQ15087423%7CQ1781028%7CQ479716%7CQ1320047%7CQ357404%7CQ76497%7CQ83378208%7CQ96888669%7CQ62078547%7CQ615150%7CQ23002039%7CQ11396960%7CQ2085381&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "3ab4d3b77debe2382965a664031f42982e65b0b8db960738425f1f0e1690b18e",
+      "license": "CC0 1.0"
+    }
+  ]
+}

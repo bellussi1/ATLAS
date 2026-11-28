@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "knowledge-graph-atlas",
   "version": "1.1.0",
-  "updatedAt": "2026-11-26",
+  "updatedAt": "2026-11-28",
   "collections": [
     {
       "id": "atlas-methodology",
@@ -11,13 +11,13 @@
     },
     {
       "id": "atlas-processo-constituinte",
-      "file": "collections/atlas-processo-constituinte.5dfd6e4812855e30777d25454eccdce3a3bb8146d1c3ef364b25d812f4e6f67e.json",
-      "sha256": "5dfd6e4812855e30777d25454eccdce3a3bb8146d1c3ef364b25d812f4e6f67e"
+      "file": "collections/atlas-processo-constituinte.997b86c4907ecb84593562102fc2c2fbe2eec623c0831b97b82a66835a9fc594.json",
+      "sha256": "997b86c4907ecb84593562102fc2c2fbe2eec623c0831b97b82a66835a9fc594"
     },
     {
       "id": "atlas-direitos-constitucionais",
-      "file": "collections/atlas-direitos-constitucionais.1abc97755b7d91d804b7ff1682a5674c55bface56c0003c903339ac871e88004.json",
-      "sha256": "1abc97755b7d91d804b7ff1682a5674c55bface56c0003c903339ac871e88004"
+      "file": "collections/atlas-direitos-constitucionais.5715997b2495f2ccee86ef871d472fe97fe984b120cfde2a88fcb7a9e33b52b5.json",
+      "sha256": "5715997b2495f2ccee86ef871d472fe97fe984b120cfde2a88fcb7a9e33b52b5"
     },
     {
       "id": "atlas-liberalism",
@@ -66,18 +66,18 @@
     },
     {
       "id": "atlas-verbetes-citados",
-      "file": "collections/atlas-verbetes-citados.9e4db80aa0f44b59ae434492e36d25dc3b3b158a946960c18b9cfc71947813a7.json",
-      "sha256": "9e4db80aa0f44b59ae434492e36d25dc3b3b158a946960c18b9cfc71947813a7"
+      "file": "collections/atlas-verbetes-citados.9ad0f635e1bbfae54da8d0c3a4ff9696181251e3b9f9100926d4344ba1920b1f.json",
+      "sha256": "9ad0f635e1bbfae54da8d0c3a4ff9696181251e3b9f9100926d4344ba1920b1f"
     },
     {
       "id": "atlas-nazismo",
-      "file": "collections/atlas-nazismo.271430416072b6e5f4ce4ec96224ea0e3c68b1eaf7b1dd5689e938598cf46778.json",
-      "sha256": "271430416072b6e5f4ce4ec96224ea0e3c68b1eaf7b1dd5689e938598cf46778"
+      "file": "collections/atlas-nazismo.f83f3a1f45ef92840ebd8717474d5a5c2b278b502bdaa0669b719c6904727f5b.json",
+      "sha256": "f83f3a1f45ef92840ebd8717474d5a5c2b278b502bdaa0669b719c6904727f5b"
     },
     {
       "id": "atlas-stalinismo",
-      "file": "collections/atlas-stalinismo.7027eedfdbd53acedbf0962386ca2417a9524179c4d274c4f57f792dd3c49d98.json",
-      "sha256": "7027eedfdbd53acedbf0962386ca2417a9524179c4d274c4f57f792dd3c49d98"
+      "file": "collections/atlas-stalinismo.20f52d229c266f788896bf8a568d1a199eb5e15bbafcb5a53ac42c78705f99d2.json",
+      "sha256": "20f52d229c266f788896bf8a568d1a199eb5e15bbafcb5a53ac42c78705f99d2"
     },
     {
       "id": "atlas-trabalhismo",
@@ -86,18 +86,18 @@
     },
     {
       "id": "atlas-era-vargas",
-      "file": "collections/atlas-era-vargas.36ad790793cd44121eb6ea99f1943ec557ccdeaff5855272af815e03ed727ef5.json",
-      "sha256": "36ad790793cd44121eb6ea99f1943ec557ccdeaff5855272af815e03ed727ef5"
+      "file": "collections/atlas-era-vargas.ee9f0dee8ec426167d63299b0239627ddd6bbcaf93ec425cb44dd6bb95a628e6.json",
+      "sha256": "ee9f0dee8ec426167d63299b0239627ddd6bbcaf93ec425cb44dd6bb95a628e6"
     },
     {
       "id": "atlas-ditadura-militar-brasileira",
-      "file": "collections/atlas-ditadura-militar-brasileira.61e4df1bf132f7700ff81addfb97aaf182cd1e19ce01525f0c5d41c6b7bf087e.json",
-      "sha256": "61e4df1bf132f7700ff81addfb97aaf182cd1e19ce01525f0c5d41c6b7bf087e"
+      "file": "collections/atlas-ditadura-militar-brasileira.b02c8bec764e76297c8c66f328963a131e091060477bb9862c8240d2f0d26294.json",
+      "sha256": "b02c8bec764e76297c8c66f328963a131e091060477bb9862c8240d2f0d26294"
     },
     {
       "id": "atlas-revolucao",
-      "file": "collections/atlas-revolucao.9199f7e4ecd18ead0455c21226c0c2b883dc09c74a64c324010d83e4a67330e3.json",
-      "sha256": "9199f7e4ecd18ead0455c21226c0c2b883dc09c74a64c324010d83e4a67330e3"
+      "file": "collections/atlas-revolucao.c0797947ce00dcffd975977e5adb255fd9d5c80ebc847f0ba31a16347a82430b.json",
+      "sha256": "c0797947ce00dcffd975977e5adb255fd9d5c80ebc847f0ba31a16347a82430b"
     },
     {
       "id": "atlas-estado",
@@ -116,13 +116,18 @@
     },
     {
       "id": "atlas-segunda-guerra-mundial",
-      "file": "collections/atlas-segunda-guerra-mundial.3919005e8282988e24e66216cc4a19be76852ddc3068c4e0eea8b9d67a369ce2.json",
-      "sha256": "3919005e8282988e24e66216cc4a19be76852ddc3068c4e0eea8b9d67a369ce2"
+      "file": "collections/atlas-segunda-guerra-mundial.5724dc636e31245b5048ebc0011a16df0c40a6021a9dbbd58b492dd015d0b60e.json",
+      "sha256": "5724dc636e31245b5048ebc0011a16df0c40a6021a9dbbd58b492dd015d0b60e"
     },
     {
       "id": "atlas-golpe-de-1964",
-      "file": "collections/atlas-golpe-de-1964.0cc52efa70f6ad94aa6b12e0bb0b9cbc670463e99c2d5a105421692ea57a6a5d.json",
-      "sha256": "0cc52efa70f6ad94aa6b12e0bb0b9cbc670463e99c2d5a105421692ea57a6a5d"
+      "file": "collections/atlas-golpe-de-1964.6f87a03d53f5ea2a70ce63aa60d29d377a1045fa5fb50bb358314fcb325d0efc.json",
+      "sha256": "6f87a03d53f5ea2a70ce63aa60d29d377a1045fa5fb50bb358314fcb325d0efc"
+    },
+    {
+      "id": "atlas-organizacao-das-nacoes-unidas",
+      "file": "collections/atlas-organizacao-das-nacoes-unidas.fb526fe31aaf3d8b7d5a6456846c33d989a2ab0118b6a3c56783ada7d6d0625c.json",
+      "sha256": "fb526fe31aaf3d8b7d5a6456846c33d989a2ab0118b6a3c56783ada7d6d0625c"
     }
   ]
 }
