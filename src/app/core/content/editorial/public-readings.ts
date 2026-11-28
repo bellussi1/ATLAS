@@ -412,6 +412,66 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Emiliano Zapata e o Plano de Ayala, levante de 1º de janeiro de 1994, NAFTA, Subcomandante Marcos, Acordos de San Andrés, caracóis e Juntas de Bom Governo e o altermundialismo.',
   },
+  {
+    slug: 'corporativismo',
+    title: 'Corporativismo',
+    summary:
+      'Rerum Novarum, União de Friburgo, Carta del Lavoro de 1927, Salazar, Vargas e a CLT de 1943, unicidade sindical, Justiça do Trabalho, Schmitter e o neocorporativismo europeu.',
+  },
+  {
+    slug: 'progressismo',
+    title: 'Progressismo',
+    summary:
+      'Condorcet e o progresso, Era Progressiva, Theodore Roosevelt e Wilson, sufrágio feminino, New Deal, Nova Esquerda, progressismo fiscal e cultural e a crítica conservadora.',
+  },
+  {
+    slug: 'populismo-de-esquerda',
+    title: 'Populismo de esquerda',
+    summary:
+      'Partido do Povo americano, Laclau e Mouffe, Chávez e o socialismo do século XXI, Evo Morales, Podemos e Syriza, crise de 2008 e o debate sobre populismo e democracia.',
+  },
+  {
+    slug: 'populismo-de-direita',
+    title: 'Populismo de direita',
+    summary:
+      'Definição de Mudde, nativismo e autoritarismo, partidos europeus desde os anos 1990, imigração e euroceticismo, Trump, Bolsonaro e o debate sobre retrocesso democrático.',
+  },
+  {
+    slug: 'socialismo-utopico',
+    title: 'Socialismo utópico',
+    summary:
+      'Saint-Simon e a sociedade industrial, falanstérios de Fourier, New Lanark e New Harmony de Owen, Rochdale e o cooperativismo, Falanstério do Saí e a distinção de Engels entre socialismo utópico e científico.',
+  },
+  {
+    slug: 'luxemburguismo',
+    title: 'Luxemburguismo',
+    summary:
+      'Reforma ou revolução contra Bernstein, greve de massas de 1905, Acumulação do capital, oposição à guerra, Liga Espartaquista, Revolução Alemã de 1918-1919, crítica a Lênin e assassinato em 1919.',
+  },
+  {
+    slug: 'sindicalismo-revolucionario',
+    title: 'Sindicalismo revolucionário',
+    summary:
+      'Primeira Internacional, Bolsas do Trabalho e Pelloutier, CGT e Carta de Amiens de 1906, ação direta e greve geral, Sorel, IWW, Confederação Operária Brasileira e greve geral de 1917.',
+  },
+  {
+    slug: 'neoconservadorismo',
+    title: 'Neoconservadorismo',
+    summary:
+      'Ex-esquerdistas de Nova York, Irving Kristol e The Public Interest, crítica à Grande Sociedade, Kirkpatrick e Reagan, fim da Guerra Fria, 11 de setembro, Guerra do Iraque e o debate sobre intervencionismo.',
+  },
+  {
+    slug: 'falangismo',
+    title: 'Falangismo',
+    summary:
+      'José Antonio Primo de Rivera, Falange e JONS, Guerra Civil Espanhola, unificação de 1937, FET y de las JONS, sindicatos verticais, Divisão Azul, tecnocratas e o fim do Movimento Nacional.',
+  },
+  {
+    slug: 'juche',
+    title: 'Juche',
+    summary:
+      'Divisão da Coreia, Guerra da Coreia, discurso de 1955, autossuficiência e independência entre Moscou e Pequim, Constituição de 1972, culto à personalidade, fome dos anos 1990, Songun e armas nucleares.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

@@ -2073,6 +2073,298 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'corporativismo',
+    label: 'Corporativismo',
+    metaDescription:
+      'Corporativismo: da doutrina social católica à Itália fascista, ao Estado Novo de Vargas, à CLT e ao neocorporativismo das democracias europeias.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'era-vargas',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como o corporativismo moldou sindicatos e leis trabalhistas no Brasil?',
+        reason: 'Aprofunda a montagem do Estado corporativo brasileiro entre 1930 e 1945.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'continuidade',
+        question: 'Por que o fascismo italiano fez do corporativismo sua vitrine econômica?',
+        reason: 'Retoma o regime que transformou a doutrina em modelo de Estado.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'A concertação social nórdica é corporativismo democrático?',
+        reason:
+          'Contrasta o corporativismo autoritário com os pactos tripartites das democracias europeias.',
+      },
+    ],
+  },
+  {
+    slug: 'progressismo',
+    label: 'Progressismo',
+    metaDescription:
+      'Progressismo: da ideia iluminista de progresso à Era Progressiva, ao New Deal, à Nova Esquerda e às divisões entre progressismo econômico e cultural.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'De onde vem a crença de que a sociedade pode ser melhorada deliberadamente?',
+        reason: 'Volta à filosofia iluminista do progresso que dá nome à corrente.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'aprofundamento',
+        question: 'Qual a diferença entre ser progressista e ser social-democrata?',
+        reason: 'Aprofunda a relação entre progressismo econômico e a esquerda reformista.',
+      },
+      {
+        slug: 'liberalismo',
+        relation: 'contraste',
+        question: 'Por que nos Estados Unidos liberal virou sinônimo de progressista?',
+        reason:
+          'Contrasta o liberalismo clássico com o liberalismo social que os progressistas defenderam.',
+      },
+    ],
+  },
+  {
+    slug: 'populismo-de-esquerda',
+    label: 'Populismo de esquerda',
+    metaDescription:
+      'Populismo de esquerda: de Laclau e Mouffe a Chávez, Evo Morales, Podemos e Syriza, e o debate sobre igualdade, liderança e instituições.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'populismos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que o populismo de esquerda compartilha com outros populismos?',
+        reason: 'Retoma o conceito geral de populismo antes de sua variante de esquerda.',
+      },
+      {
+        slug: 'peronismo',
+        relation: 'aprofundamento',
+        question: 'O peronismo é o antepassado do populismo de esquerda latino-americano?',
+        reason: 'Aprofunda a matriz nacional-popular argentina que inspirou teóricos como Laclau.',
+      },
+      {
+        slug: 'populismo-de-direita',
+        relation: 'contraste',
+        question: 'Quem é o povo e quem é a elite para cada populismo?',
+        reason: 'Contrasta as definições de povo e de inimigo nas duas variantes.',
+      },
+    ],
+  },
+  {
+    slug: 'populismo-de-direita',
+    label: 'Populismo de direita',
+    metaDescription:
+      'Populismo de direita: definição, nativismo, partidos europeus, Trump, Bolsonaro e o debate acadêmico sobre democracia, imigração e retrocesso democrático.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'populismos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que o populismo de direita compartilha com outros populismos?',
+        reason: 'Retoma o conceito geral de populismo e suas definições concorrentes.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'aprofundamento',
+        question: 'Por que o nativismo é central na direita populista?',
+        reason:
+          'Aprofunda o nacionalismo étnico e cultural que alimenta o discurso sobre imigração.',
+      },
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'contraste',
+        question: 'Quem é o povo e quem é a elite para cada populismo?',
+        reason: 'Contrasta as definições de povo e de inimigo nas duas variantes.',
+      },
+    ],
+  },
+  {
+    slug: 'socialismo-utopico',
+    label: 'Socialismo utópico',
+    metaDescription:
+      'Socialismo utópico: Saint-Simon, Fourier e Robert Owen, falanstérios, New Lanark, cooperativismo e a crítica de Marx e Engels ao socialismo utópico.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-industrial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que problemas da fábrica e da cidade industrial os utópicos queriam resolver?',
+        reason: 'Volta à Revolução Industrial que motivou os primeiros projetos socialistas.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Por que Marx e Engels chamaram seus antecessores de utópicos?',
+        reason: 'Contrasta os projetos de sociedade ideal com a análise materialista da história.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'aprofundamento',
+        question: 'O que o anarquismo herdou das comunidades cooperativas do início do século XIX?',
+        reason:
+          'Aprofunda a linhagem de autogestão e associação livre que passa dos utópicos aos libertários.',
+      },
+    ],
+  },
+  {
+    slug: 'luxemburguismo',
+    label: 'Luxemburguismo',
+    metaDescription:
+      'Luxemburguismo: Rosa Luxemburgo, a crítica ao reformismo e ao centralismo leninista, a greve de massas, a Revolução Alemã e o socialismo democrático revolucionário.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que leitura de Marx sustenta a confiança de Luxemburgo nas massas?',
+        reason: 'Situa o luxemburguismo dentro da tradição marxista que ele reinterpreta.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'Por que Rosa Luxemburgo rompeu com o partido que ajudou a construir?',
+        reason: 'Contrasta a via revolucionária com o reformismo que dominou o SPD.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'aprofundamento',
+        question: 'O que Rosa Luxemburgo criticou nos bolcheviques já em 1918?',
+        reason:
+          'Aprofunda a crítica luxemburguista à supressão das liberdades na Rússia revolucionária.',
+      },
+    ],
+  },
+  {
+    slug: 'sindicalismo-revolucionario',
+    label: 'Sindicalismo revolucionário',
+    metaDescription:
+      'Sindicalismo revolucionário: da Carta de Amiens à ação direta, à greve geral, ao IWW e à greve geral de 1917 no Brasil da Primeira República.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Onde termina o sindicalismo revolucionário e começa o anarcossindicalismo?',
+        reason: 'Liga duas correntes vizinhas cuja fronteira é ambígua em muitos contextos.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'aprofundamento',
+        question:
+          'Como o sindicalismo revolucionário organizou os operários brasileiros antes de 1930?',
+        reason: 'Aprofunda o movimento operário da Primeira República e a greve geral de 1917.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question:
+          'Por que o sindicato tutelado de Vargas foi o oposto do sindicato revolucionário?',
+        reason:
+          'Contrasta a autonomia sindical com o modelo corporativo que a substituiu no Brasil.',
+      },
+    ],
+  },
+  {
+    slug: 'neoconservadorismo',
+    label: 'Neoconservadorismo',
+    metaDescription:
+      'Neoconservadorismo: de Irving Kristol e da crítica à Nova Esquerda ao governo Reagan, ao 11 de setembro, à invasão do Iraque e ao seu declínio no trumpismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o anticomunismo da Guerra Fria formou os neoconservadores?',
+        reason:
+          'Retoma o confronto com a União Soviética que deu sentido à política externa neoconservadora.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        question: 'Neoconservadorismo e neoliberalismo são a mesma coisa?',
+        reason:
+          'Distingue duas correntes que se aliaram no governo Reagan, mas têm origens e prioridades diferentes.',
+      },
+      {
+        slug: 'populismo-de-direita',
+        relation: 'contraste',
+        question: 'Por que o trumpismo rompeu com o intervencionismo neoconservador?',
+        reason:
+          'Contrasta a promoção da democracia no exterior com o nacionalismo isolacionista da nova direita.',
+      },
+    ],
+  },
+  {
+    slug: 'falangismo',
+    label: 'Falangismo',
+    metaDescription:
+      'Falangismo: da Falange de José Antonio Primo de Rivera à Guerra Civil Espanhola, ao partido único de Franco, aos sindicatos verticais e à memória do franquismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'fascismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O falangismo foi uma cópia do fascismo italiano?',
+        reason: 'Situa a Falange no conjunto dos fascismos europeus do entreguerras.',
+      },
+      {
+        slug: 'corporativismo',
+        relation: 'aprofundamento',
+        question: 'Como funcionavam os sindicatos verticais do franquismo?',
+        reason: 'Aprofunda o modelo corporativo que a Falange administrou sob Franco.',
+      },
+      {
+        slug: 'integralismo-brasileiro',
+        relation: 'contraste',
+        question: 'Por que a Falange chegou ao poder e o integralismo não?',
+        reason: 'Compara dois movimentos católicos de inspiração fascista com destinos opostos.',
+      },
+    ],
+  },
+  {
+    slug: 'juche',
+    label: 'Juche',
+    metaDescription:
+      'Juche: da divisão da Coreia e da Guerra da Coreia à ideologia de autossuficiência de Kim Il-sung, ao culto à personalidade e ao regime norte-coreano atual.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'stalinismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que o regime norte-coreano herdou do modelo stalinista?',
+        reason:
+          'Retoma o modelo soviético de partido único e culto à personalidade de onde o regime partiu.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Como a Guerra da Coreia moldou a ideologia do Norte?',
+        reason: 'Aprofunda a divisão da península e o conflito que definiram o regime.',
+      },
+      {
+        slug: 'titoismo',
+        relation: 'contraste',
+        question: 'Tito e Kim Il-sung buscaram independência de Moscou de formas diferentes?',
+        reason: 'Compara duas vias nacionais ao socialismo com resultados políticos opostos.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

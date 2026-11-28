@@ -3,16 +3,20 @@
   "id": "ideology-page-neoconservadorismo",
   "slug": "neoconservadorismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 31 ([conferência de IA]). Neoconservadorismo nos Estados Unidos, das revistas dos anos 1960 à Guerra do Iraque e ao seu declínio; sem revisão humana.",
   "title": "Neoconservadorismo",
-  "kicker": "Ideologia política",
-  "summary": "Corrente da filosofia política surgida nos Estados Unidos após a rejeição ao liberalismo social, ao pacifismo e à contracultura da Nova Esquerda. Defende a promoção da democracia e o intervencionismo internacional. O verbete a associa à influência sobre o governo George W. Bush e à invasão do Iraque em 2003, e a situa como parte de um realinhamento da política estadunidense nas décadas de 1960 e 1970.",
+  "kicker": "Corrente política norte-americana",
+  "summary": "Nascido entre intelectuais de Nova York desiludidos com a esquerda nos anos 1960 e 1970, o neoconservadorismo combinou crítica à engenharia social com defesa da promoção da democracia pela força, e atingiu o auge na invasão do Iraque em 2003.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 31 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Corrente da filosofia política surgida nos Estados Unidos após a rejeição ao liberalismo social, ao pacifismo e à contracultura da Nova Esquerda. Defende a promoção da democracia e o intervencionismo internacional. O verbete a associa à influência sobre o governo George W. Bush e à invasão do Iraque em 2003, e a situa como parte de um realinhamento da política estadunidense nas décadas de 1960 e 1970."
+        "Neoconservadorismo é a corrente política surgida nos Estados Unidos entre as décadas de 1960 e 1970, formada em boa parte por intelectuais antes ligados à esquerda ou ao liberalismo do Partido Democrata, que migraram para posições conservadoras.",
+        "Os neoconservadores normalmente defendem a promoção da democracia e o intervencionismo nos assuntos internacionais, inclusive a paz pela força. Na política interna, criticam programas sociais que consideram geradores de efeitos indesejados, mas sem rejeitar por completo o Estado de bem-estar.",
+        "O termo também foi usado por críticos para descrever uma política externa agressiva e os chamados falcões de guerra que apoiam o militarismo ou o neoimperialismo. Os neoconservadores tiveram papel importante na promoção e no planejamento da invasão do Iraque, em 2003."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "O que leva intelectuais de esquerda a se tornarem conservadores?",
+      "bridge": "O capítulo seguinte reconstitui o percurso desses intelectuais.",
       "sourceIds": ["src-wiki-topic-neoconservadorismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,25 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O primeiro neoconservador declarado foi Irving Kristol, que se identificou como tal em artigo de 1979."
+        "Muitos dos fundadores do neoconservadorismo eram filhos de imigrantes judeus que estudaram em Nova York nos anos 1930 e 1940 e passaram pela esquerda antistalinista. Tornaram-se liberais anticomunistas na Guerra Fria e, nos anos 1960, entraram em choque com a Nova Esquerda, o movimento contracultural e as políticas sociais da Grande Sociedade.",
+        "Segundo o historiador brasileiro Roberto Moll Neto, o neoconservadorismo surge como resposta à crise estrutural dos Estados Unidos entre as décadas de 1960 e 1970, marcada pela Guerra do Vietnã, pela crise econômica e pelo questionamento das instituições.",
+        "O socialista Michael Harrington usou o termo neoconservador nos anos 1970 de forma crítica, e Irving Kristol foi o primeiro a assumi-lo, em artigo de 1979.",
+        "Esses intelectuais acusavam a esquerda liberal de ter abandonado o anticomunismo depois do Vietnã, de tolerar a desordem urbana e de substituir a igualdade de oportunidades por cotas e políticas de resultado, temas que os aproximaram de eleitores operários e de classe média do Partido Democrata."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-neoconservadorismo"],
+      "question": "Por que a Nova Esquerda produziu, como reação, uma nova direita intelectual?",
+      "bridge": "Os princípios mostram o que unia esse grupo.",
+      "sourceIds": ["src-wiki-topic-neoconservadorismo", "src-wiki-topic-nova-esquerda"],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "O primeiro neoconservador declarado foi Irving Kristol, que se identificou como tal em artigo de 1979.",
-              "paragraphs": [
-                "O primeiro neoconservador declarado foi Irving Kristol, que se identificou como tal em artigo de 1979."
-              ],
-              "sourceIds": ["src-wiki-topic-neoconservadorismo"],
-              "entityIds": ["wiki-topic-neoconservadorismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-nova-esquerda"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,56 +72,50 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os neoconservadores normalmente defendem a promoção da democracia e do intervencionismo nos assuntos internacionais, incluindo a paz pela força."
+        "Na política interna, o princípio central é a cautela diante da engenharia social: programas bem-intencionados podem produzir consequências inesperadas, como dependência e desagregação familiar. Os neoconservadores defenderam valores tradicionais, a família e a religião como bases da ordem social.",
+        "Na política externa, os princípios são a defesa de um poder militar forte, o anticomunismo e, depois da Guerra Fria, a ideia de que os Estados Unidos deveriam usar sua supremacia para difundir a democracia liberal e impedir o surgimento de rivais.",
+        "Diferentemente dos conservadores tradicionais, os neoconservadores aceitavam parte do legado do New Deal e eram mais otimistas sobre a capacidade de transformar outros países.",
+        "Também divergiam dos libertários, defensores do Estado mínimo, por considerarem que o governo tem papel legítimo na formação moral dos cidadãos e na defesa de instituições como a família, a escola e as igrejas."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-neoconservadorismo"],
+      "question": "Por que a cautela com a engenharia social interna conviveu com o otimismo sobre transformar outros países?",
+      "bridge": "O capítulo seguinte esclarece os conceitos dessa tradição.",
+      "sourceIds": [
+        "src-wiki-topic-neoconservadorismo",
+        "src-wiki-topic-conservadorismo",
+        "src-wiki-topic-new-deal"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "Os neoconservadores normalmente defendem a promoção da democracia e do intervencionismo nos assuntos internacionais, incluindo a paz pela força.",
-              "paragraphs": [
-                "Os neoconservadores normalmente defendem a promoção da democracia e do intervencionismo nos assuntos internacionais, incluindo a paz pela força."
-              ],
-              "sourceIds": ["src-wiki-topic-neoconservadorismo"],
-              "entityIds": ["wiki-topic-neoconservadorismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de neocon."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-neoconservadorismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Paz pela força é a doutrina segundo a qual a superioridade militar dissuade inimigos e preserva a paz. Promoção da democracia é a política de apoiar, inclusive pela força, a instalação de regimes democráticos em outros países. Guerra preventiva é o ataque a uma ameaça antes que ela se concretize.",
+        "Lei das consequências não intencionais é a expressão usada para descrever efeitos inesperados de políticas públicas, central na crítica neoconservadora ao Estado de bem-estar. Realismo, por contraste, é a tradição de relações internacionais que prioriza o equilíbrio de poder e o interesse nacional sobre a difusão de valores.",
+        "Falcões e pombas são as designações jornalísticas para defensores de políticas militares duras e de soluções negociadas."
+      ],
+      "question": "Promover a democracia pela força é coerente com os valores democráticos?",
+      "bridge": "A cronologia acompanha a influência da corrente no governo.",
+      "sourceIds": ["src-wiki-topic-neoconservadorismo", "src-wiki-topic-realismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-neoconservadorismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-neoconservadorismo": "Nomes alternativos: neocon." }
+          "notes": {
+            "wiki-topic-neoconservadorismo": "Nomes alternativos: neocon."
+          }
         }
       ]
     },
@@ -133,14 +124,21 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Irving Kristol explicitou sua condição de neoconservador em artigo.",
-        "Neoconservadores tiveram papel importante na promoção e planejamento da invasão do Iraque."
+        "Nos anos 1960 e 1970, revistas como The Public Interest, fundada por Irving Kristol e Daniel Bell em 1965, e Commentary difundiram as ideias do grupo. Em 1980, a eleição de Ronald Reagan, defensor de livre mercado, cortes de impostos e enfrentamento da União Soviética, levou neoconservadores ao governo, como a embaixadora na ONU Jeane Kirkpatrick.",
+        "Depois do fim da Guerra Fria, a corrente defendeu que os Estados Unidos mantivessem a supremacia global. Os ataques de 11 de setembro de 2001 abriram espaço para essa agenda no governo de George W. Bush, e em 20 de março de 2003 começou a invasão do Iraque por uma coalizão liderada pelos Estados Unidos.",
+        "O governo justificou a guerra com a alegação de que o Iraque possuía armas de destruição em massa, mas nenhuma evidência substancial foi encontrada; em 2004, o relatório Duelfer concluiu que o país não tinha programa viável dessas armas. O desgaste da guerra, a crise de 2008 e, depois, a ascensão do trumpismo marginalizaram a corrente no Partido Republicano."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-neoconservadorismo"],
+      "question": "O que a Guerra do Iraque revelou sobre os limites da promoção da democracia?",
+      "bridge": "O capítulo seguinte apresenta os principais nomes.",
+      "sourceIds": [
+        "src-wiki-topic-neoconservadorismo",
+        "src-wiki-topic-ronald-reagan",
+        "src-wiki-topic-ataques-de-11-de-setembro-de-2001",
+        "src-wiki-topic-guerra-do-iraque",
+        "src-wiki-topic-george-w-bush"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -176,11 +174,30 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1979, "end": 1979 },
-            { "itemId": "marco-2", "start": 2003, "end": 2003 }
+            {
+              "itemId": "marco-1",
+              "start": 1979,
+              "end": 1979
+            },
+            {
+              "itemId": "marco-2",
+              "start": 2003,
+              "end": 2003
+            }
           ],
           "entityIds": ["wiki-topic-neoconservadorismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-ronald-reagan",
+            "wiki-topic-ataques-de-11-de-setembro-de-2001",
+            "wiki-topic-guerra-do-iraque",
+            "wiki-topic-george-w-bush"
+          ],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -189,28 +206,43 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Irving Kristol, chamado de padrinho do neoconservadorismo, definiu o neoconservador como um liberal que foi assaltado pela realidade. Norman Podhoretz, editor da revista Commentary, e o sociólogo Daniel Bell, que depois se afastou do grupo, estiveram entre os primeiros nomes.",
+        "Jeane Kirkpatrick, em artigo de 1979, distinguiu regimes autoritários aliados, que poderiam evoluir, de regimes totalitários comunistas, argumento que orientou a política de Reagan na América Latina. Paul Wolfowitz, subsecretário de Defesa de Bush, foi um dos formuladores da guerra de 2003.",
+        "A influência do filósofo Leo Strauss sobre o grupo é tema de debate. Francis Fukuyama, próximo da corrente nos anos 1990, rompeu com ela depois da Guerra do Iraque."
+      ],
+      "question": "A distinção entre regimes autoritários e totalitários justificava apoiar ditaduras?",
+      "bridge": "As vertentes mostram as divisões internas.",
+      "sourceIds": ["src-wiki-topic-neoconservadorismo", "src-wiki-topic-totalitarismo"],
+      "gap": "Verbetes dedicados de Irving Kristol, Norman Podhoretz, Jeane Kirkpatrick, Paul Wolfowitz, Leo Strauss e Francis Fukuyama aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-totalitarismo"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A primeira geração, das décadas de 1960 e 1970, era formada sobretudo por sociólogos e ensaístas preocupados com política doméstica, educação, criminalidade e cultura. A segunda geração, dos anos 1990 e 2000, concentrou-se em política externa e segurança nacional.",
+        "Há também diferenças entre neoconservadores mais idealistas, que acreditavam na exportação da democracia, e outros mais próximos do realismo, interessados sobretudo na hegemonia americana.",
+        "No século XXI, a corrente dividiu-se diante do trumpismo: parte de seus expoentes se opôs a Trump e chegou a apoiar candidatos democratas, enquanto outra parte se acomodou à nova direita nacionalista."
+      ],
+      "question": "O neoconservadorismo ainda existe como corrente organizada?",
+      "bridge": "As experiências mostram o impacto prático da corrente.",
+      "sourceIds": ["src-wiki-topic-neoconservadorismo", "src-wiki-topic-donald-trump"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -219,13 +251,17 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "No governo Reagan, a política externa neoconservadora apoiou movimentos armados anticomunistas, como os Contras na Nicarágua, o que levou muitos centro-americanos a criticar Reagan, e ampliou os gastos militares. Conservadores a defenderam como necessária à segurança; críticos a acusaram de agressiva e imperialista.",
+        "Na Guerra do Iraque, a derrubada de Saddam Hussein foi seguida de ocupação, insurgência, guerra civil sectária e de um número de mortos que, entre 2003 e 2011, as fontes estimam entre cem mil e mais de seiscentos mil. Saddam foi capturado em dezembro de 2003 e enforcado em 2006; as tropas americanas deixaram o país em dezembro de 2011.",
+        "Um estudo do Exército americano de 2019 afirmou que o Irã emergiu como o único vencedor da guerra, e a hipótese de laços entre Saddam e a Al-Qaeda se mostrou falsa."
+      ],
+      "question": "Como avaliar uma doutrina pelos resultados de uma guerra?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-ronald-reagan", "src-wiki-topic-guerra-do-iraque"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -234,64 +270,59 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Críticos usaram o termo para descrever a política externa e os falcões de guerra que apoiam o militarismo agressivo ou o neoimperialismo."
+        "Defensores argumentam que a firmeza diante da União Soviética contribuiu para o fim da Guerra Fria e que a promoção da democracia expressa os melhores valores americanos. Críticos de esquerda apontam o militarismo e o apoio a ditaduras aliadas; realistas apontam o excesso de ambição e o custo das guerras.",
+        "Críticos afirmaram que o governo Bush exagerou ou manipulou a ameaça das armas de destruição em massa, e a presidência de Bush tem sido classificada como uma das piores da história americana. Neoconservadores respondem que a falha foi de execução, e não de princípio.",
+        "Há ainda o debate conceitual sobre o uso do termo, muitas vezes aplicado de forma genérica a qualquer defensor de intervenção militar.",
+        "Em outros países, inclusive no Brasil, a palavra neoconservador passou a ser usada de forma ainda mais ampla, para designar qualquer combinação de conservadorismo moral e liberalismo econômico, o que dificulta comparações precisas com o caso norte-americano."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-neoconservadorismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "A falha no Iraque foi de execução ou de princípio?",
+      "bridge": "O capítulo seguinte liga o neoconservadorismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-neoconservadorismo", "src-wiki-topic-george-w-bush"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Críticos usaram o termo para descrever a política externa e os falcões de guerra que apoiam o militarismo agressivo ou o neoimperialismo.",
-              "paragraphs": [
-                "Críticos usaram o termo para descrever a política externa e os falcões de guerra que apoiam o militarismo agressivo ou o neoimperialismo."
-              ],
-              "sourceIds": ["src-wiki-topic-neoconservadorismo"],
-              "entityIds": ["wiki-topic-neoconservadorismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O neoconservadorismo dialoga com a Guerra Fria e o anticomunismo, com o neoliberalismo, com o qual se aliou no governo Reagan, com o conservadorismo tradicional, de que diverge em vários pontos, e com o populismo de direita, que o deslocou no Partido Republicano.",
+        "Liga-se também à história do Oriente Médio, ao islamismo político e ao debate sobre democracia e intervenção."
+      ],
+      "question": "Por que neoliberais e neoconservadores se aliaram nos anos 1980?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-guerra-fria", "src-wiki-topic-neoliberalismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-neoconservadorismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Os ensaios de Irving Kristol reunidos em Neoconservatism: The Autobiography of an Idea e o artigo de Jeane Kirkpatrick de 1979 mostram a corrente por dentro. America at the Crossroads, de Francis Fukuyama, é a crítica de um ex-simpatizante.",
+        "Para o leitor brasileiro, os estudos de Roberto Moll Neto oferecem uma interpretação histórica da corrente."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-neoconservadorismo"],
+      "gap": "Edições e traduções de Kristol, Kirkpatrick e Fukuyama aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -300,9 +331,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 8 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre neoconservadorismo, Nova Esquerda, Ronald Reagan, George W. Bush, os ataques de 11 de setembro, a Guerra do Iraque, totalitarismo e realismo.",
+        "Avaliações sobre a política externa e a Guerra do Iraque são atribuídas a críticos e defensores."
       ],
       "question": null,
       "bridge": null,
@@ -310,7 +342,29 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-neoconservadorismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-neoconservadorismo",
+            "src-wiki-topic-nova-esquerda",
+            "src-wiki-topic-conservadorismo",
+            "src-wiki-topic-new-deal",
+            "src-wiki-topic-realismo",
+            "src-wiki-topic-ronald-reagan",
+            "src-wiki-topic-ataques-de-11-de-setembro-de-2001",
+            "src-wiki-topic-guerra-do-iraque",
+            "src-wiki-topic-george-w-bush",
+            "src-wiki-topic-totalitarismo",
+            "src-wiki-topic-donald-trump",
+            "src-wiki-topic-guerra-fria",
+            "src-wiki-topic-neoliberalismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

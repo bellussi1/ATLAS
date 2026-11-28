@@ -3,16 +3,20 @@
   "id": "ideology-page-corporativismo",
   "slug": "corporativismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 31 ([conferência de IA]). Corporativismo católico, autoritário e liberal, com ênfase na experiência brasileira da Era Vargas; sem revisão humana.",
   "title": "Corporativismo",
-  "kicker": "Ideologia política",
-  "summary": "O corporativismo é uma ideologia que propõe organizar a sociedade por grupos corporativos, como sindicatos, associações profissionais e militares, a partir de interesses comuns. O verbete percorre sua origem antiga, o papel da Igreja Católica, as versões progressiva, fascista e neocorporativista, sua presença em regimes como Portugal e Brasil e controvérsias sobre o uso do conceito para analisar China e Rússia. Importa por relacionar teorias de organização social a regimes políticos diversos.",
+  "kicker": "Doutrina de organização social",
+  "summary": "Da analogia entre sociedade e corpo humano à Carta del Lavoro, ao Estado Novo de Vargas e à concertação social europeia, o corporativismo propôs organizar capital e trabalho em corporações reguladas pelo Estado, e deixou marcas duradouras na legislação trabalhista brasileira.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 31 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O corporativismo é uma ideologia que propõe organizar a sociedade por grupos corporativos, como sindicatos, associações profissionais e militares, a partir de interesses comuns. O verbete percorre sua origem antiga, o papel da Igreja Católica, as versões progressiva, fascista e neocorporativista, sua presença em regimes como Portugal e Brasil e controvérsias sobre o uso do conceito para analisar China e Rússia. Importa por relacionar teorias de organização social a regimes políticos diversos."
+        "Corporativismo é a doutrina segundo a qual a sociedade deve ser organizada em corporações que reúnem grupos de interesse, sobretudo empregadores e trabalhadores de cada ramo de atividade, e que essas corporações devem ser reconhecidas, reguladas e coordenadas pelo Estado. O termo deriva do latim corpus, corpo.",
+        "A teoria corporativista supõe que a harmonia social surge quando cada divisão da sociedade cumpre sua função, como os órgãos de um corpo. O conflito de classes, nessa visão, não seria inevitável, mas resultado de uma organização social defeituosa.",
+        "A doutrina teve versões muito diferentes: católica, autoritária e fascista no entreguerras, liberal e democrática na Europa do pós-guerra. No Brasil, sua influência sobre os sindicatos, a Justiça do Trabalho e a Consolidação das Leis do Trabalho atravessou quase todo o século XX."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "É possível conciliar interesses de patrões e empregados por meio de instituições permanentes?",
+      "bridge": "O capítulo seguinte rastreia as origens da ideia, da Antiguidade à questão social do século XIX.",
       "sourceIds": ["src-wiki-topic-corporativismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,24 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O verbete afirma que a Grécia antiga desenvolveu conceitos iniciais de corporativismo."
+        "Conceitos iniciais de corporativismo aparecem já no pensamento grego, na imagem da cidade como organismo. Na Idade Média, as guildas e corporações de ofício regulavam a produção, os preços e o acesso às profissões, e foram depois idealizadas por críticos da sociedade industrial.",
+        "Entre 1789 e 1850, a maioria dos defensores do corporativismo era reacionária: viam nas corporações abolidas pela Revolução Francesa uma ordem a restaurar. No fim do século XIX, a sociedade industrial tornou a relação entre capital e trabalho uma questão decisiva, e o catolicismo social passou a estudar o tema.",
+        "Em 1881, o papa Leão XIII encarregou teólogos e pensadores sociais de estudar o corporativismo, e em 1884 a União de Friburgo o declarou sistema de organização social. A encíclica Rerum Novarum, de 1891, que inaugura a Doutrina Social da Igreja em sentido estrito, defendeu associações profissionais e a cooperação entre classes contra o liberalismo econômico e o socialismo."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-corporativismo"],
+      "question": "Por que a Igreja Católica viu nas corporações uma resposta à questão operária?",
+      "bridge": "Os princípios mostram como essas ideias foram sistematizadas.",
+      "sourceIds": ["src-wiki-topic-corporativismo", "src-wiki-topic-doutrina-social-da-igreja"],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "O verbete afirma que a Grécia antiga desenvolveu conceitos iniciais de corporativismo.",
-              "paragraphs": [
-                "O verbete afirma que a Grécia antiga desenvolveu conceitos iniciais de corporativismo."
-              ],
-              "sourceIds": ["src-wiki-topic-corporativismo"],
-              "entityIds": ["wiki-topic-corporativismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-doutrina-social-da-igreja"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,56 +71,46 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A teoria corporativista supõe que a harmonia social surge quando cada divisão da sociedade cumpre sua função, como os órgãos de um corpo."
+        "O primeiro princípio é orgânico: indivíduos não se relacionam com o Estado isoladamente, mas por meio de corpos intermediários, como famílias, profissões e regiões. O segundo é a colaboração de classes, segundo a qual empregadores e trabalhadores de um mesmo setor compartilham interesses que devem prevalecer sobre os conflitos.",
+        "O terceiro é a representação funcional: em vez de, ou ao lado de, partidos eleitos por voto individual, as corporações profissionais teriam assento em órgãos de governo e de decisão econômica. O quarto é a arbitragem estatal dos conflitos de trabalho, por meio de tribunais e conselhos.",
+        "A Doutrina Social da Igreja acrescentou a subsidiariedade, pela qual instâncias superiores não devem fazer o que as inferiores podem fazer, e o bem comum. A própria Igreja, porém, afirma que sua doutrina não institui nem propõe modelos fechados de organização social."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-corporativismo"],
+      "question": "Representação por profissão é mais ou menos democrática que representação por voto?",
+      "bridge": "O capítulo seguinte distingue os conceitos que diferenciam as versões da doutrina.",
+      "sourceIds": ["src-wiki-topic-corporativismo", "src-wiki-topic-doutrina-social-da-igreja"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "A teoria corporativista supõe que a harmonia social surge quando cada divisão da sociedade cumpre sua função, como os órgãos de um corpo.",
-              "paragraphs": [
-                "A teoria corporativista supõe que a harmonia social surge quando cada divisão da sociedade cumpre sua função, como os órgãos de um corpo."
-              ],
-              "sourceIds": ["src-wiki-topic-corporativismo"],
-              "entityIds": ["wiki-topic-corporativismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de corporatism."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-corporativismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Corporativismo de Estado, ou autoritário, é aquele em que o governo cria, reconhece e controla as corporações de cima para baixo, eliminando a liberdade sindical. Corporativismo societal, ou liberal, é aquele em que associações autônomas negociam com o Estado sem perder independência e que não rejeita o capitalismo nem o individualismo.",
+        "Representação classista foi o nome dado, no Brasil dos anos 1930, à presença de deputados eleitos por sindicatos de empregados e empregadores na Assembleia Constituinte de 1933 e 1934 e na Câmara, ao lado dos deputados eleitos pelo voto popular.",
+        "Neocorporativismo designa os arranjos de negociação tripartite entre governo, centrais sindicais e confederações patronais nas democracias europeias do pós-guerra. Unicidade sindical é a regra que admite um só sindicato por categoria em cada base territorial.",
+        "O corporativismo autoritário tem sido descrito como uma cartelização da economia, porque protege setores organizados da concorrência e transforma o acesso ao Estado em vantagem."
+      ],
+      "question": "Onde passa a fronteira entre negociação tripartite e controle estatal dos sindicatos?",
+      "bridge": "A cronologia mostra como essas versões se sucederam.",
+      "sourceIds": ["src-wiki-topic-corporativismo", "src-wiki-topic-sindicato"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-corporativismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-corporativismo": "Nomes alternativos: corporatism." }
+          "notes": {
+            "wiki-topic-corporativismo": "Nomes alternativos: corporatism."
+          }
         }
       ]
     },
@@ -133,17 +119,20 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "De 1789 a 1850, a maioria dos defensores do corporativismo era reacionária, segundo o verbete.",
-        "O Papa Leão XIII encarregou teólogos e pensadores sociais de estudar o corporativismo.",
-        "Em Freiburg, a comissão declarou o corporativismo como sistema de organização social.",
-        "O corporativismo tornou-se influente entre os nacionalistas italianos liderados por Mussolini.",
-        "Implantou-se no Brasil um modelo corporativo de Estado sob Getúlio Vargas."
+        "Na Itália, o corporativismo tornou-se influente entre os nacionalistas liderados por Mussolini, que chegou ao poder em 1922. A Carta del Lavoro, de 1927, declarou o trabalho um dever social e subordinou sindicatos únicos ao Estado fascista. Em Portugal, o Estado Novo de Salazar se definiu como Estado corporativo na Constituição de 1933; Áustria e Espanha seguiram caminhos próximos.",
+        "No Brasil, a partir de 1930, implantou-se sob Getúlio Vargas um modelo corporativo de Estado: Ministério do Trabalho, sindicatos reconhecidos e controlados pelo governo, representação classista na Constituinte de 1934 e, no Estado Novo, uma Constituição de inspiração corporativa. Em 1º de maio de 1943, o Decreto-Lei 5.452 aprovou a Consolidação das Leis do Trabalho, inspirada na Carta del Lavoro.",
+        "Depois de 1945, o corporativismo autoritário perdeu prestígio com a derrota do fascismo, mas arranjos tripartites floresceram na Europa ocidental, e o Brasil manteve por décadas a estrutura sindical criada nos anos 1930."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-corporativismo"],
+      "question": "Por que a estrutura sindical de Vargas sobreviveu à queda do Estado Novo?",
+      "bridge": "O capítulo seguinte apresenta os principais formuladores.",
+      "sourceIds": [
+        "src-wiki-topic-corporativismo",
+        "src-wiki-topic-fascismo",
+        "src-wiki-topic-era-vargas",
+        "src-lote2-09"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -156,9 +145,9 @@
               "id": "marco-1",
               "title": "1789",
               "kicker": "Marco datado",
-              "summary": "De 1789 a 1850, a maioria dos defensores do corporativismo era reacionária, segundo o verbete.",
+              "summary": "De 1789 a 1850, a maioria dos defensores do corporativismo era reacionária.",
               "paragraphs": [
-                "De 1789 a 1850, a maioria dos defensores do corporativismo era reacionária, segundo o verbete."
+                "De 1789 a 1850, a maioria dos defensores do corporativismo era reacionária."
               ],
               "sourceIds": ["src-wiki-topic-corporativismo"],
               "entityIds": ["wiki-topic-corporativismo"],
@@ -217,14 +206,44 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1789, "end": 1789 },
-            { "itemId": "marco-2", "start": 1881, "end": 1881 },
-            { "itemId": "marco-3", "start": 1884, "end": 1884 },
-            { "itemId": "marco-4", "start": 1922, "end": 1922 },
-            { "itemId": "marco-5", "start": 1930, "end": 1930 }
+            {
+              "itemId": "marco-1",
+              "start": 1789,
+              "end": 1789
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1881,
+              "end": 1881
+            },
+            {
+              "itemId": "marco-3",
+              "start": 1884,
+              "end": 1884
+            },
+            {
+              "itemId": "marco-4",
+              "start": 1922,
+              "end": 1922
+            },
+            {
+              "itemId": "marco-5",
+              "start": 1930,
+              "end": 1930
+            }
           ],
           "entityIds": ["wiki-topic-corporativismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": [
+            "work-consolidacao-das-leis-do-trabalho",
+            "wiki-topic-benito-mussolini",
+            "wiki-topic-getulio-vargas"
+          ],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -233,13 +252,17 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Leão XIII e Pio XI, autor da encíclica Quadragesimo Anno, de 1931, formularam a versão católica. O economista romeno Mihail Manoilescu, autor de O século do corporativismo, de 1934, foi lido com atenção por intelectuais latino-americanos.",
+        "No Brasil, o jurista Oliveira Vianna, consultor do Ministério do Trabalho, foi o principal teórico da legislação sindical e trabalhista dos anos 1930, defendendo um Estado forte capaz de organizar uma sociedade que via como fragmentada.",
+        "No pós-guerra, o cientista político Philippe Schmitter, em texto de 1974, retomou o conceito para descrever a intermediação de interesses nas democracias, distinguindo corporativismo estatal e societal e reabrindo o debate acadêmico."
+      ],
+      "question": "Por que Oliveira Vianna via no corporativismo uma solução para o Brasil?",
+      "bridge": "As vertentes mostram como essas formulações se diferenciaram.",
+      "sourceIds": ["src-wiki-topic-corporativismo", "src-wiki-topic-doutrina-social-da-igreja"],
+      "gap": "Verbetes dedicados de Oliveira Vianna, Mihail Manoilescu e Philippe Schmitter aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -248,26 +271,46 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O corporativismo católico privilegiou associações livres, subsidiariedade e cooperação inspirada na moral cristã, e alimentou a democracia cristã depois de 1945. O corporativismo fascista transformou as corporações em instrumentos do partido único e do Estado totalitário.",
+        "O corporativismo ibérico, de Salazar e Franco, combinou catolicismo, autoritarismo e sindicatos verticais. O corporativismo latino-americano, de Vargas e Perón, associou controle sindical a direitos trabalhistas e à incorporação dos trabalhadores urbanos.",
+        "O corporativismo liberal ou societal, típico da Áustria, da Escandinávia e da Alemanha, organiza negociações entre parceiros sociais autônomos e está ligado ao Estado de bem-estar social."
+      ],
+      "question": "O que há em comum entre o pacto social sueco e o sindicato único do Estado Novo?",
+      "bridge": "As experiências mostram os efeitos práticos de cada modelo.",
+      "sourceIds": ["src-wiki-topic-corporativismo", "src-wiki-topic-estado-de-bem-estar-social"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-estado-de-bem-estar-social"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Registros ligados à ideologia: Partido Revolucionário Institucional."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No Brasil, a estrutura corporativa combinou ganhos e controle. Trabalhadores urbanos receberam salário mínimo, jornada regulada, férias e carteira de trabalho, enquanto os sindicatos dependiam de reconhecimento oficial, recebiam contribuição compulsória e tinham dirigentes sujeitos a intervenção.",
+        "O imposto sindical, criado em 1940, garantiu receita estável às entidades independentemente da filiação dos trabalhadores, o que favoreceu a multiplicação de sindicatos e a formação de uma burocracia sindical dependente do reconhecimento estatal.",
+        "A Justiça do Trabalho surgiu da intervenção estatal nos conflitos trabalhistas, com conciliadores e árbitros, e passou a integrar o Poder Judiciário com a Constituição de 1946. Hoje, 24 Tribunais Regionais e o Tribunal Superior do Trabalho formam essa estrutura.",
+        "A Constituição de 1988 ampliou a liberdade sindical, mas manteve a unicidade e, até a reforma trabalhista de 2017, a contribuição obrigatória. Na Europa, pactos tripartites ajudaram a combinar crescimento, inflação baixa e proteção social nas décadas do pós-guerra."
+      ],
+      "question": "Os direitos trabalhistas brasileiros dependeram do controle estatal dos sindicatos?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": [
+        "src-wiki-topic-justica-do-trabalho",
+        "src-lote2-09",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -287,78 +330,57 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Autores observaram que o corporativismo econômico também foi usado para reduzir a oposição e recompensar a lealdade política.",
-        "O uso do corporativismo para entender o Estado central chinês foi criticado por Bruce Gilley e William Hurst."
+        "Autores observaram que o corporativismo econômico também foi usado para reduzir a oposição e recompensar a lealdade política, ao distribuir acesso ao Estado entre grupos organizados. Para críticos liberais, ele engessa o mercado de trabalho e protege interesses estabelecidos; para críticos de esquerda, tutela os trabalhadores e esvazia a ação sindical autônoma.",
+        "Defensores do corporativismo democrático respondem que negociações tripartites reduzem greves, coordenam salários e produtividade e sustentam o Estado de bem-estar.",
+        "O conceito também é usado para analisar regimes atuais: em 2005, Andrei Illarionov afirmou que a Rússia havia se tornado um Estado corporativista, e o uso da categoria para entender o Estado chinês foi criticado por Bruce Gilley e William Hurst."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "O corporativismo é um modelo de Estado ou apenas uma forma de intermediar interesses?",
+      "bridge": "O capítulo seguinte liga o tema a outras leituras.",
       "sourceIds": ["src-wiki-topic-corporativismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia 1",
-              "kicker": "Argumentos e críticas",
-              "summary": "Autores observaram que o corporativismo econômico também foi usado para reduzir a oposição e recompensar a lealdade política.",
-              "paragraphs": [
-                "Autores observaram que o corporativismo econômico também foi usado para reduzir a oposição e recompensar a lealdade política."
-              ],
-              "sourceIds": ["src-wiki-topic-corporativismo"],
-              "entityIds": ["wiki-topic-corporativismo"],
-              "classification": "alegação empírica"
-            },
-            {
-              "id": "critica-2",
-              "title": "Crítica ou controvérsia 2",
-              "kicker": "Argumentos e críticas",
-              "summary": "O uso do corporativismo para entender o Estado central chinês foi criticado por Bruce Gilley e William Hurst.",
-              "paragraphs": [
-                "O uso do corporativismo para entender o Estado central chinês foi criticado por Bruce Gilley e William Hurst."
-              ],
-              "sourceIds": ["src-wiki-topic-corporativismo"],
-              "entityIds": ["wiki-topic-corporativismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O corporativismo dialoga com o fascismo, o integralismo brasileiro e o falangismo, que o adotaram em versão autoritária, com a democracia cristã, herdeira da doutrina social católica, e com a social-democracia, que praticou a concertação tripartite.",
+        "No Brasil, é inseparável da Era Vargas, do trabalhismo e do sindicalismo, e ajuda a entender o peronismo argentino."
+      ],
+      "question": "O que o trabalhismo herdou do corporativismo e o que rejeitou?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-trabalhismo", "src-wiki-topic-sindicalismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-corporativismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A bibliografia do verbete inclui o texto de Schmitter de 1974 sobre o corporativismo."
+        "A Rerum Novarum e a Quadragesimo Anno mostram a versão católica. O texto de Schmitter de 1974 é a referência para o debate sobre neocorporativismo.",
+        "Para o Brasil, ler a CLT ao lado da Carta del Lavoro permite comparar os textos diretamente, e estudos sobre Oliveira Vianna explicam a justificativa intelectual do modelo."
       ],
       "question": null,
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-corporativismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "sourceIds": ["src-wiki-topic-corporativismo", "src-lote2-09"],
+      "gap": "Edições de Manoilescu e Oliveira Vianna aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -370,9 +392,9 @@
               "id": "leitura-1",
               "title": "Leitura citada",
               "kicker": "Roteiro de leitura",
-              "summary": "A bibliografia do verbete inclui o texto de Schmitter de 1974 sobre o corporativismo.",
+              "summary": "Entre as referências está o texto de Schmitter de 1974 sobre o corporativismo.",
               "paragraphs": [
-                "A bibliografia do verbete inclui o texto de Schmitter de 1974 sobre o corporativismo."
+                "Entre as referências está o texto de Schmitter de 1974 sobre o corporativismo."
               ],
               "sourceIds": ["src-wiki-topic-corporativismo"],
               "entityIds": ["wiki-topic-corporativismo"],
@@ -387,9 +409,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 14 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre corporativismo, Doutrina Social da Igreja, Consolidação das Leis do Trabalho, Justiça do Trabalho, sindicatos, Estado de bem-estar social e Era Vargas.",
+        "A avaliação dos efeitos do modelo sobre direitos e autonomia sindical é apresentada como debate entre correntes."
       ],
       "question": null,
       "bridge": null,
@@ -397,7 +420,27 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-corporativismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-corporativismo",
+            "src-wiki-topic-doutrina-social-da-igreja",
+            "src-wiki-topic-sindicato",
+            "src-wiki-topic-fascismo",
+            "src-wiki-topic-era-vargas",
+            "src-lote2-09",
+            "src-wiki-topic-estado-de-bem-estar-social",
+            "src-wiki-topic-justica-do-trabalho",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-trabalhismo",
+            "src-wiki-topic-sindicalismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

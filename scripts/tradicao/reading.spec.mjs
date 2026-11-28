@@ -312,27 +312,37 @@ test('relatório conta capítulos por cobertura e lista os motivos', () => {
 
 test('gera uma leitura válida no schema do build para cada ideologia da coleção principal', async () => {
   const result = await generateReadings({ atlasId: defaultAtlasId, write: false });
-  assert.equal(result.written.length, 30);
+  assert.equal(result.written.length, 20);
   assert.deepEqual([...result.kept].sort(), [
     'ambientalismo',
     'anarcossindicalismo',
+    'corporativismo',
     'democracia-crista',
     'desenvolvimentismo',
     'ecologia-profunda',
     'ecossocialismo',
     'escola-keynesiana',
+    'falangismo',
     'federalismo',
     'integralismo-brasileiro',
     'islamismo',
+    'juche',
     'kemalismo',
+    'luxemburguismo',
     'movimento-zapatista',
     'nazismo',
+    'neoconservadorismo',
     'peronismo',
+    'populismo-de-direita',
+    'populismo-de-esquerda',
     'positivismo',
+    'progressismo',
     'quilombismo',
     'republicanismo',
+    'sindicalismo-revolucionario',
     'sionismo',
     'socialismo-libertario',
+    'socialismo-utopico',
     'stalinismo',
     'tecnocracia',
     'titoismo',
