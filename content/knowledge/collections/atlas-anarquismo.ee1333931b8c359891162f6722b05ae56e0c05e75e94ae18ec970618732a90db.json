@@ -4,7 +4,7 @@
   "title": "Anarquismo: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-28",
   "entityIds": [
     "wiki-topic-america-do-sul",
     "wiki-topic-anarquismo",
@@ -19396,19 +19396,6 @@
       "editorialStatus": "pending"
     },
     {
-      "id": "rel-ai-exp-wiki-topic-america-do-su-wiki-acontecimento-histo-24",
-      "fromEntityId": "wiki-topic-america-do-sul",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] Obra de referência sobre a história dos povos nativos das Américas, listada na bibliografia do artigo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-america-do-sul-003"],
-      "editorialStatus": "pending"
-    },
-    {
       "id": "rel-ai-exp-wiki-topic-anarquismo-wiki-topic-filosofo-25",
       "fromEntityId": "wiki-topic-anarquismo",
       "toEntityId": "wiki-topic-filosofo",
@@ -19458,19 +19445,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-argentina-002"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-argentina-wiki-topic-democracia-29",
-      "fromEntityId": "wiki-topic-argentina",
-      "toEntityId": "wiki-topic-democracia",
-      "type": "influenced",
-      "label": "influenciou",
-      "reverseLabel": "foi influenciado por",
-      "context": "[conferência de IA] Raúl Alfonsín tomou posse como presidente, assinalando o retorno da democracia. (1983-12-10).",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-argentina-006"],
       "editorialStatus": "pending"
     },
     {
@@ -20199,19 +20173,6 @@
       "temporalExtent": null,
       "uncertainty": "low",
       "evidenceIds": ["ev-wiki-topic-paraguai-006"],
-      "editorialStatus": "pending"
-    },
-    {
-      "id": "rel-ai-exp-wiki-topic-paraguai-wiki-acontecimento-histo-87",
-      "fromEntityId": "wiki-topic-paraguai",
-      "toEntityId": "wiki-acontecimento-historia",
-      "type": "associated_with",
-      "label": "associado a",
-      "reverseLabel": "associado a",
-      "context": "[conferência de IA] A Guerra do Paraguai é o conflito internacional mais sangrento da história das Américas, segundo o artigo.",
-      "temporalExtent": null,
-      "uncertainty": "low",
-      "evidenceIds": ["ev-wiki-topic-paraguai-008"],
       "editorialStatus": "pending"
     },
     {
