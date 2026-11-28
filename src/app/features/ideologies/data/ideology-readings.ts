@@ -3643,6 +3643,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'guerra-civil-chinesa',
+    label: 'Guerra Civil Chinesa',
+    metaDescription:
+      'Guerra Civil Chinesa: da ruptura entre comunistas e nacionalistas em 1927 à Longa Marcha, à guerra contra o Japão, à vitória de Mao em 1949 e à questão de Taiwan.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'maoismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a guerra moldou o maoísmo?',
+        reason: 'Liga a guerra à formação das ideias e da liderança de Mao.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Por que a vitória comunista na China assustou o Ocidente?',
+        reason: 'Aprofunda o impacto de 1949 sobre a Guerra Fria na Ásia.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'contraste',
+        question: 'Comunistas e nacionalistas disputavam a mesma nação?',
+        reason: 'Contrasta os projetos nacionais rivais do Kuomintang e do Partido Comunista.',
+      },
+    ],
+  },
+  {
+    slug: 'constituinte-de-1987',
+    label: 'Assembleia Nacional Constituinte de 1987',
+    metaDescription:
+      'Constituinte de 1987: da convocação às emendas populares, à Carta das Mulheres, ao discurso de Ailton Krenak, ao Centrão e à Constituição Cidadã de 1988.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Constituinte produziu a Constituição de 1988?',
+        reason: 'Liga a assembleia ao texto que ela elaborou.',
+      },
+      {
+        slug: 'diretas-ja',
+        relation: 'aprofundamento',
+        question: 'O que a mobilização das Diretas deixou para a Constituinte?',
+        reason: 'Aprofunda a participação popular que marcou a elaboração da Carta.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        question: 'O que a Constituinte quis desfazer da ditadura?',
+        reason: 'Contrasta a nova ordem democrática com o regime anterior.',
+      },
+    ],
+  },
+  {
+    slug: 'republica-de-weimar',
+    label: 'República de Weimar',
+    metaDescription:
+      'República de Weimar: da revolução de 1918 e da Constituição de 1919 à hiperinflação, aos anos dourados, à Grande Depressão e à chegada de Hitler ao poder.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que a democracia de Weimar não resistiu ao nazismo?',
+        reason: 'Contrasta a república com o regime que a destruiu.',
+      },
+      {
+        slug: 'luxemburguismo',
+        relation: 'continuidade',
+        question: 'Como a revolução de 1918 moldou a república?',
+        reason: 'Liga Weimar à revolução e à divisão da esquerda alemã.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'O que Weimar ensina sobre a fragilidade das democracias?',
+        reason: 'Aprofunda o debate sobre como democracias morrem.',
+      },
+    ],
+  },
+  {
+    slug: 'partido-comunista-brasileiro',
+    label: 'Partido Comunista Brasileiro',
+    metaDescription:
+      'Partido Comunista Brasileiro: da fundação em 1922 e de Prestes à Intentona, à legalidade de 1945, às cisões, à ditadura e à transformação de 1992.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'leninismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o modelo leninista de partido chegou ao Brasil?',
+        reason: 'Liga o PCB à matriz leninista e à Internacional Comunista.',
+      },
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'contraste',
+        question: 'Por que anarquistas fundaram um partido comunista?',
+        reason: 'Contrasta o sindicalismo libertário com o partido de vanguarda.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como a ditadura dividiu os comunistas?',
+        reason: 'Aprofunda a resistência e as cisões do partido depois de 1964.',
+      },
+    ],
+  },
+  {
+    slug: 'nao-alinhados',
+    label: 'Movimento dos Países Não Alinhados',
+    metaDescription:
+      'Movimento dos Países Não Alinhados: de Bandung e Brijuni a Nehru, Nasser e Tito, à nova ordem econômica internacional e aos dilemas do movimento depois da Guerra Fria.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'descolonizacao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como os novos Estados buscaram voz própria na política mundial?',
+        reason: 'Liga o movimento às independências que multiplicaram os Estados do Sul.',
+      },
+      {
+        slug: 'titoismo',
+        relation: 'aprofundamento',
+        question: 'Por que a Iugoslávia liderou um movimento de países pobres?',
+        reason: 'Aprofunda o papel de Tito na fundação do não alinhamento.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'contraste',
+        question: 'É possível ficar fora de uma guerra fria?',
+        reason: 'Contrasta o não alinhamento com a lógica dos blocos.',
+      },
+    ],
+  },
+  {
+    slug: 'imperio-otomano',
+    label: 'Império Otomano',
+    metaDescription:
+      'Império Otomano: de Osmã I e da conquista de Constantinopla a Solimão, às reformas do século XIX, aos Jovens Turcos, à Primeira Guerra Mundial e ao fim do império.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'kemalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Turquia republicana nasceu das ruínas otomanas?',
+        reason: 'Liga o fim do império à fundação da república de Atatürk.',
+      },
+      {
+        slug: 'pan-islamismo',
+        relation: 'aprofundamento',
+        question: 'Que papel o califado otomano teve no mundo muçulmano?',
+        reason: 'Aprofunda o vínculo entre o sultão-califa e o pan-islamismo.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'contraste',
+        question: 'Por que os nacionalismos dissolveram um império multiétnico?',
+        reason: 'Contrasta o império plural com os Estados-nação que o sucederam.',
+      },
+    ],
+  },
+  {
+    slug: 'ai-5',
+    label: 'Ato Institucional nº 5',
+    metaDescription:
+      'AI-5: do ano de 1968 ao decreto de 13 de dezembro, ao fechamento do Congresso, à censura, à tortura nos anos de chumbo e à revogação em 1978.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o AI-5 é chamado de golpe dentro do golpe?',
+        reason: 'Situa o ato na trajetória da ditadura iniciada em 1964.',
+      },
+      {
+        slug: 'lei-da-anistia',
+        relation: 'aprofundamento',
+        question: 'Como os crimes cometidos sob o AI-5 foram tratados depois?',
+        reason: 'Aprofunda a ligação entre a repressão e a anistia de 1979.',
+      },
+      {
+        slug: 'direitos-civis',
+        relation: 'contraste',
+        question: 'O que acontece quando o habeas corpus é suspenso?',
+        reason: 'Contrasta o regime de exceção com as garantias civis.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-do-iraque',
+    label: 'Guerra do Iraque',
+    metaDescription:
+      'Guerra do Iraque: da justificativa das armas de destruição em massa à invasão de 2003, à ocupação, à guerra civil, à retirada de 2011 e ao surgimento do Estado Islâmico.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoconservadorismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como as ideias neoconservadoras levaram à invasão?',
+        reason: 'Liga a guerra à corrente que a promoveu em Washington.',
+      },
+      {
+        slug: 'islamismo',
+        relation: 'aprofundamento',
+        question: 'Como a guerra alimentou o jihadismo?',
+        reason: 'Aprofunda o surgimento de grupos islamistas armados depois da invasão.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'contraste',
+        question: 'O Iraque foi o novo Vietnã?',
+        reason: 'Compara duas guerras americanas que dividiram o país e o mundo.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

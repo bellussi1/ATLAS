@@ -742,6 +742,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Devastação de 1945, discurso de Harvard, Doutrina Truman, Programa de Recuperação Europeia, recusa soviética, OECE, beneficiários, missões de produtividade, integração europeia e debate sobre a eficácia.',
   },
+  {
+    slug: 'guerra-civil-chinesa',
+    title: 'Guerra Civil Chinesa',
+    summary:
+      'Revolução de 1911, Primeira Frente Unida, massacre de Xangai e golpe de Wuhan, levante de Nanchang, Longa Marcha, guerra contra o Japão, retomada em 1946, campanhas decisivas, 1º de outubro de 1949 e Taiwan.',
+  },
+  {
+    slug: 'constituinte-de-1987',
+    title: 'Assembleia Nacional Constituinte de 1987',
+    summary:
+      'Emenda de 1985, Congresso Constituinte, 559 constituintes e 26 mulheres, subcomissões e emendas populares, Carta das Mulheres, discurso de Ailton Krenak, Centrão, mandato de Sarney e promulgação em 5 de outubro de 1988.',
+  },
+  {
+    slug: 'republica-de-weimar',
+    title: 'República de Weimar',
+    summary:
+      'Revolução de novembro, Constituição de 1919, Versalhes e mito da facada nas costas, golpe de Kapp, hiperinflação de 1923, anos dourados, cultura de Weimar, Grande Depressão, artigo 48 e ascensão nazista.',
+  },
+  {
+    slug: 'partido-comunista-brasileiro',
+    title: 'Partido Comunista Brasileiro',
+    summary:
+      'Fundação em 1922, Astrogildo Pereira, Internacional Comunista, Prestes e a Intentona de 1935, legalidade de 1945 a 1947, Declaração de Março de 1958, cisão de 1962, ditadura e luta armada, Marighella e a convenção de 1992.',
+  },
+  {
+    slug: 'nao-alinhados',
+    title: 'Movimento dos Países Não Alinhados',
+    summary:
+      'Índia e Iugoslávia na ONU em 1950, Conferência de Bandung, Declaração de Brijuni, cúpula de Belgrado de 1961, Nehru, Nasser, Tito, Sukarno e Nkrumah, Grupo dos 77, nova ordem econômica, Havana 1979 e o pós-1991.',
+  },
+  {
+    slug: 'imperio-otomano',
+    title: 'Império Otomano',
+    summary:
+      'Osmã I, conquista de Constantinopla, Solimão, sistema de millets, janízaros, debate sobre o declínio, Tanzimat, Jovens Turcos, Primeira Guerra Mundial, genocídio armênio, partilha do Oriente Médio e abolição da monarquia.',
+  },
+  {
+    slug: 'ai-5',
+    title: 'Ato Institucional nº 5',
+    summary:
+      'Protestos de 1968, Passeata dos Cem Mil, greves de Contagem e Osasco, discurso de Márcio Moreira Alves, decreto de 13 de dezembro, fechamento do Congresso, censura, suspensão do habeas corpus, anos de chumbo, DOI-CODI e revogação.',
+  },
+  {
+    slug: 'guerra-do-iraque',
+    title: 'Guerra do Iraque',
+    summary:
+      'Saddam Hussein, 11 de setembro e Guerra ao Terror, armas de destruição em massa, invasão de 20 de março de 2003, ocupação, insurgência, guerra sectária, Abu Ghraib, captura e execução de Saddam, retirada de 2011 e Estado Islâmico.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

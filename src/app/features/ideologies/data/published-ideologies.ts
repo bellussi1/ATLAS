@@ -141,4 +141,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'revolucao-hungara-de-1956': readingSource('revolucao-hungara-de-1956'),
   'bretton-woods': readingSource('bretton-woods'),
   'plano-marshall': readingSource('plano-marshall'),
+  'guerra-civil-chinesa': readingSource('guerra-civil-chinesa'),
+  'constituinte-de-1987': readingSource('constituinte-de-1987'),
+  'republica-de-weimar': readingSource('republica-de-weimar'),
+  'partido-comunista-brasileiro': readingSource('partido-comunista-brasileiro'),
+  'nao-alinhados': readingSource('nao-alinhados'),
+  'imperio-otomano': readingSource('imperio-otomano'),
+  'ai-5': readingSource('ai-5'),
+  'guerra-do-iraque': readingSource('guerra-do-iraque'),
 };

@@ -1,0 +1,338 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-guerra-do-iraque",
+  "slug": "guerra-do-iraque",
+  "kind": "acontecimento",
+  "classificationNote": "Leitura preparada na Onda 38 ([conferência de IA]). Guerra do Iraque, da invasão de 2003 à retirada americana de 2011 e suas consequências; sem revisão humana.",
+  "title": "Guerra do Iraque",
+  "kicker": "Invasão e ocupação, 2003–2011",
+  "summary": "Em março de 2003, uma coalizão liderada pelos Estados Unidos invadiu o Iraque alegando que Saddam Hussein possuía armas de destruição em massa, que nunca foram encontradas; a ocupação mergulhou o país em insurgência e guerra civil e marcou a política mundial do século XXI.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 38 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "A Guerra do Iraque começou com a invasão do país em 20 de março de 2003, por uma coalizão liderada pelos Estados Unidos, no contexto da chamada Guerra ao Terror. Derrubou o regime de Saddam Hussein em poucas semanas, mas foi seguida de ocupação, insurgência e guerra civil.",
+        "O governo de George W. Bush justificou a guerra com a alegação de que o Iraque possuía armas de destruição em massa, mas nenhuma evidência substancial foi encontrada depois da invasão. A hipótese de que Saddam tinha laços com a Al-Qaeda também se mostrou falsa.",
+        "A fase de ocupação terminou com a retirada das tropas americanas em 18 de dezembro de 2011. As estimativas de mortos entre 2003 e 2011 divergem muito entre as fontes, variando de cem mil a mais de seiscentos mil."
+      ],
+      "question": "Como uma guerra baseada em premissas falsas foi decidida?",
+      "bridge": "O capítulo seguinte volta ao Iraque de Saddam e ao 11 de setembro.",
+      "sourceIds": ["src-wiki-topic-guerra-do-iraque", "src-wiki-topic-george-w-bush"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-george-w-bush"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Saddam Hussein governava o Iraque desde 1979 como ditador, à frente do partido Baath. Travou uma guerra de oito anos contra o Irã, usou armas químicas contra curdos e iranianos e invadiu o Kuwait em 1990, sendo expulso por uma coalizão internacional na Guerra do Golfo de 1991.",
+        "O Iraque fora criado depois da Primeira Guerra Mundial a partir de três províncias otomanas, com maioria xiita no sul, curdos no norte e uma elite sunita no centro, divisões que o regime de Saddam reprimiu e que voltariam com força depois de 2003.",
+        "Depois de 1991, o Iraque ficou sob sanções da ONU e inspeções de armas. Nos Estados Unidos, neoconservadores defendiam a derrubada de Saddam como parte de uma política de promoção da democracia no Oriente Médio.",
+        "Os ataques de 11 de setembro de 2001, cometidos pela Al-Qaeda, mudaram a política americana. O governo Bush passou a defender a guerra preventiva contra Estados acusados de ter armas de destruição em massa e ligações com terroristas."
+      ],
+      "question": "Por que o 11 de setembro levou a uma guerra contra o Iraque?",
+      "bridge": "Os princípios mostram as justificativas.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-do-iraque",
+        "src-wiki-topic-ataques-de-11-de-setembro-de-2001",
+        "src-wiki-topic-neoconservadorismo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-ataques-de-11-de-setembro-de-2001",
+            "wiki-topic-neoconservadorismo"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O governo americano apresentou três justificativas: eliminar armas de destruição em massa, cortar supostos vínculos com o terrorismo e libertar o povo iraquiano de uma ditadura, criando uma democracia que serviria de modelo para a região.",
+        "Em fevereiro de 2003, o secretário de Estado Colin Powell apresentou ao Conselho de Segurança supostas provas de armas iraquianas, que depois se revelaram baseadas em informações falsas ou não confirmadas, episódio que ele próprio lamentaria anos mais tarde.",
+        "Críticos afirmaram que o governo Bush exagerou ou manipulou a ameaça das armas de destruição em massa. França, Alemanha, Rússia e China se opuseram à invasão no Conselho de Segurança, e a guerra foi feita sem autorização explícita da ONU.",
+        "Manifestações contra a guerra reuniram milhões de pessoas em todo o mundo em fevereiro de 2003, entre as maiores da história."
+      ],
+      "question": "Uma guerra sem autorização da ONU é legal?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-george-w-bush", "src-wiki-topic-organizacao-das-nacoes-unidas"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-organizacao-das-nacoes-unidas"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Guerra preventiva é o ataque a uma ameaça que ainda não se concretizou. Armas de destruição em massa são armas nucleares, químicas e biológicas. Desbaathificação foi a política de afastar membros do partido de Saddam do Estado e do Exército, que deixou centenas de milhares de pessoas sem trabalho.",
+        "Insurgência é a resistência armada contra a ocupação e o novo governo. Guerra sectária designa o conflito entre comunidades religiosas, como sunitas e xiitas. Surto foi o aumento de tropas americanas em 2007 para conter a violência.",
+        "Guerra ao Terror é a campanha militar e política lançada pelos Estados Unidos depois de 2001 contra grupos terroristas e governos acusados de apoiá-los."
+      ],
+      "question": "A desbaathificação alimentou a insurgência?",
+      "bridge": "A cronologia acompanha a guerra.",
+      "sourceIds": ["src-wiki-topic-guerra-do-iraque"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 20 de março de 2003, a invasão começou. Bagdá caiu em abril, e Bush declarou o fim das grandes operações de combate em maio. Saddam Hussein foi capturado perto de Tikrit em 13 de dezembro de 2003, na operação Red Dawn.",
+        "O saque de museus, ministérios e hospitais nos dias seguintes à queda de Bagdá, sem reação das tropas de ocupação, tornou-se símbolo da falta de planejamento para o pós-guerra.",
+        "A partir de 2004, a insurgência cresceu, e em 2006 a explosão de uma mesquita xiita em Samarra desencadeou uma guerra sectária. Fotografias de abusos contra presos na prisão de Abu Ghraib chocaram o mundo. Saddam foi enforcado em 30 de dezembro de 2006, depois de julgamento por um tribunal iraquiano.",
+        "Em 2004, o relatório Duelfer concluiu que o Iraque não tinha programa viável de armas de destruição em massa. O aumento de tropas de 2007 e acordos com líderes sunitas reduziram a violência, e as tropas americanas deixaram o país em dezembro de 2011."
+      ],
+      "question": "Por que a vitória rápida virou guerra longa?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": ["src-wiki-topic-guerra-do-iraque"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "George W. Bush decidiu a guerra, e o primeiro-ministro britânico Tony Blair foi seu principal aliado. O vice-presidente Dick Cheney, o secretário de Defesa Donald Rumsfeld e o subsecretário Paul Wolfowitz defenderam a invasão.",
+        "Saddam Hussein, ditador derrubado, foi julgado e executado. Líderes iraquianos xiitas, curdos e sunitas disputaram o poder no novo Estado, e grupos jihadistas, como a Al-Qaeda no Iraque, ganharam força.",
+        "Críticos como o inspetor de armas da ONU Hans Blix e diplomatas de vários países questionaram as evidências apresentadas para justificar a guerra."
+      ],
+      "question": "Por que Tony Blair apoiou a guerra apesar da oposição interna?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-george-w-bush",
+        "src-wiki-topic-tony-blair",
+        "src-wiki-topic-guerra-do-iraque"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Saddam Hussein, Dick Cheney, Donald Rumsfeld e Hans Blix aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-tony-blair"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para defensores, a guerra derrubou um ditador brutal e abriu caminho para eleições e uma constituição iraquianas. Para críticos, foi uma guerra ilegal, baseada em informações falsas, que matou centenas de milhares de pessoas e desestabilizou a região.",
+        "Os curdos do norte, que obtiveram uma região autônoma com governo próprio, estão entre os poucos grupos que avaliam majoritariamente de forma positiva a queda de Saddam.",
+        "Neoconservadores reconheceram falhas de execução, mas defenderam o princípio de promover a democracia. Realistas consideraram a guerra um erro estratégico que fortaleceu o Irã.",
+        "Na política americana, a guerra marcou a ascensão de críticos do intervencionismo, tanto à esquerda quanto, mais tarde, na direita nacionalista."
+      ],
+      "question": "A guerra foi erro de execução ou de princípio?",
+      "bridge": "As experiências mostram as consequências.",
+      "sourceIds": ["src-wiki-topic-guerra-do-iraque", "src-wiki-topic-neoconservadorismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A guerra provocou milhões de refugiados e deslocados internos, destruiu infraestrutura e serviços públicos e aprofundou divisões entre sunitas, xiitas e curdos. Minorias religiosas, como cristãos e yazidis, foram perseguidas.",
+        "Empresas privadas de segurança e reconstrução receberam contratos bilionários, e denúncias de corrupção, desperdício e abusos, como o massacre de civis cometido por seguranças privados na praça Nisour, em 2007, alimentaram críticas à ocupação.",
+        "Depois da retirada americana, a exclusão de sunitas e a guerra civil na Síria favoreceram o grupo Estado Islâmico, que em 2014 tomou grandes partes do Iraque e da Síria e proclamou um califado, derrotado depois por uma coalizão internacional.",
+        "Um estudo de 2019 do Exército dos Estados Unidos afirmou que o Irã emergiu como o único vencedor da guerra, por ter ampliado sua influência sobre o novo Iraque."
+      ],
+      "question": "Como a invasão de 2003 levou ao Estado Islâmico?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-guerra-do-iraque", "src-wiki-topic-ira"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-ira"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O principal debate é sobre a legitimidade da guerra, feita sem autorização clara do Conselho de Segurança e baseada em alegações falsas. Investigações no Reino Unido, como o relatório Chilcot, de 2016, criticaram a decisão de entrar na guerra.",
+        "Outro debate trata do número de vítimas, cujas estimativas variam muito conforme os métodos, e da responsabilidade pelas mortes de civis.",
+        "Organizações de jornalistas registraram também a morte de centenas de profissionais de imprensa, tornando o Iraque um dos conflitos mais letais para jornalistas.",
+        "Há ainda a discussão sobre as lições da guerra para a política internacional: limites da força militar, riscos da construção de Estados de fora para dentro e papel da opinião pública e da imprensa diante de justificativas oficiais."
+      ],
+      "question": "Que lições a Guerra do Iraque deixou para a política internacional?",
+      "bridge": "O capítulo seguinte liga a guerra a outras leituras.",
+      "sourceIds": ["src-wiki-topic-guerra-do-iraque"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "A Guerra do Iraque dialoga com o neoconservadorismo, com o islamismo e o pan-islamismo, com a Revolução Iraniana, com o Império Otomano e a formação do Oriente Médio e com a Guerra do Vietnã, comparação recorrente no debate americano.",
+        "Liga-se também à ONU e ao direito internacional sobre o uso da força."
+      ],
+      "question": "O que a Guerra do Iraque mudou na ONU?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-islamismo", "src-wiki-topic-guerra-do-vietna"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-guerra-do-iraque"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Fiasco, de Thomas Ricks, e A Zona Verde, de Rajiv Chandrasekaran, analisam a ocupação. O relatório Duelfer e o relatório Chilcot são documentos centrais sobre as armas e a decisão britânica.",
+        "Relatos de iraquianos sobre a guerra e a ocupação oferecem a perspectiva de quem a viveu."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-guerra-do-iraque"],
+      "review": null,
+      "gap": "Edições brasileiras de Ricks e Chandrasekaran aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre a Guerra do Iraque, George W. Bush, Tony Blair, os ataques de 11 de setembro, o neoconservadorismo, a ONU, o Irã, o islamismo e a Guerra do Vietnã.",
+        "As estimativas de vítimas e a avaliação da guerra são apresentadas com as divergências registradas nas fontes."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-guerra-do-iraque",
+            "src-wiki-topic-george-w-bush",
+            "src-wiki-topic-ataques-de-11-de-setembro-de-2001",
+            "src-wiki-topic-neoconservadorismo",
+            "src-wiki-topic-organizacao-das-nacoes-unidas",
+            "src-wiki-topic-tony-blair",
+            "src-wiki-topic-ira",
+            "src-wiki-topic-islamismo",
+            "src-wiki-topic-guerra-do-vietna"
+          ]
+        }
+      ]
+    }
+  ]
+}
