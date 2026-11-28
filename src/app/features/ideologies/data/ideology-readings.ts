@@ -1777,6 +1777,302 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'peronismo',
+    label: 'Peronismo',
+    metaDescription:
+      'Peronismo: do 17 de outubro de 1945 ao justicialismo, a Evita, ao golpe de 1955, ao retorno de 1973 e às disputas entre suas vertentes.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'populismos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O peronismo é o caso exemplar do populismo latino-americano?',
+        reason: 'Situa o movimento argentino no debate conceitual sobre populismo.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question: 'O que separa o trabalhismo varguista do justicialismo de Perón?',
+        reason:
+          'Compara duas experiências contemporâneas de incorporação dos trabalhadores pelo Estado.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'aprofundamento',
+        question: 'Por que Vargas e Perón costumam ser estudados juntos?',
+        reason:
+          'Aprofunda a comparação entre os dois líderes que redefiniram a política sul-americana em meados do século XX.',
+      },
+    ],
+  },
+  {
+    slug: 'desenvolvimentismo',
+    label: 'Desenvolvimentismo',
+    metaDescription:
+      'Desenvolvimentismo: da CEPAL e de Raúl Prebisch ao Plano de Metas, a Celso Furtado, ao milagre econômico e ao novo desenvolvimentismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Era Vargas lançou as bases do Estado desenvolvimentista brasileiro?',
+        reason: 'Volta às empresas estatais e à legislação que inauguraram o ciclo de 1930 a 1960.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'aprofundamento',
+        question: 'O que o desenvolvimentismo tomou de Keynes e o que acrescentou?',
+        reason: 'Aprofunda a raiz keynesiana da defesa da intervenção estatal.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'Por que o Consenso de Washington foi lido como o fim do desenvolvimentismo?',
+        reason:
+          'Contrasta a industrialização dirigida com a agenda de liberalização dos anos 1990.',
+      },
+    ],
+  },
+  {
+    slug: 'positivismo',
+    label: 'Positivismo',
+    metaDescription:
+      'Positivismo: de Auguste Comte à sociologia de Durkheim, ao Círculo de Viena e à influência positivista na República brasileira e no Rio Grande do Sul.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'republicanismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que república os positivistas brasileiros queriam?',
+        reason:
+          'Liga a doutrina de Comte ao ideário republicano que ajudou a consolidar a República de 1889.',
+      },
+      {
+        slug: 'tecnocracia',
+        relation: 'aprofundamento',
+        question: 'A tecnocracia é herdeira do governo dos sábios imaginado por Comte?',
+        reason: 'Aprofunda a ideia de que decisões públicas devem caber a especialistas.',
+      },
+      {
+        slug: 'iluminismo',
+        relation: 'contraste',
+        question: 'O positivismo prolonga ou corrige o Iluminismo?',
+        reason:
+          'Contrasta a confiança iluminista na razão com a ênfase positivista em ordem e hierarquia.',
+      },
+    ],
+  },
+  {
+    slug: 'integralismo-brasileiro',
+    label: 'Integralismo brasileiro',
+    metaDescription:
+      'Integralismo brasileiro: da Ação Integralista de Plínio Salgado à Batalha da Praça da Sé, ao levante de 1938 e ao debate sobre fascismo no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'fascismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O integralismo foi a versão brasileira do fascismo?',
+        reason: 'Retoma o modelo italiano que inspirou e financiou o movimento no início.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'aprofundamento',
+        question: 'Por que Vargas tolerou e depois dissolveu os integralistas?',
+        reason: 'Mostra a relação entre a AIB e o regime que a extinguiu em 1937.',
+      },
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'contraste',
+        question: 'Quem estava do outro lado da Praça da Sé em 1934?',
+        reason:
+          'Contrasta o integralismo com as tradições operárias e antifascistas que o enfrentaram nas ruas.',
+      },
+    ],
+  },
+  {
+    slug: 'sionismo',
+    label: 'Sionismo',
+    metaDescription:
+      'Sionismo: do Congresso de Basileia à Declaração Balfour, ao Holocausto, à partilha da ONU, à criação de Israel e à controvérsia sobre a questão palestina.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nacionalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O sionismo é um nacionalismo como os outros do século XIX?',
+        reason:
+          'Situa o movimento judaico na onda europeia de nacionalismos que buscavam Estado próprio.',
+      },
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        question: 'Como o Holocausto mudou o apoio internacional à criação de um Estado judeu?',
+        reason: 'Aprofunda o contexto do genocídio que precedeu a partilha de 1947.',
+      },
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'contraste',
+        question:
+          'Por que críticos descrevem o sionismo como colonialismo e defensores como libertação nacional?',
+        reason: 'Confronta a leitura anticolonial e a leitura nacional do mesmo movimento.',
+      },
+    ],
+  },
+  {
+    slug: 'kemalismo',
+    label: 'Kemalismo',
+    metaDescription:
+      'Kemalismo: das ruínas do Império Otomano à república laica de Atatürk, às seis flechas, às reformas por decreto e à tutela militar na Turquia.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nacionalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o nacionalismo transformou um império multiétnico em Estado-nação?',
+        reason: 'Retoma o nacionalismo como força que dissolveu os impérios depois de 1918.',
+      },
+      {
+        slug: 'primeira-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Que papel a derrota de 1918 teve na criação da república turca?',
+        reason: 'Aprofunda o colapso otomano que abriu caminho a Mustafa Kemal.',
+      },
+      {
+        slug: 'islamismo',
+        relation: 'contraste',
+        question: 'Por que o islamismo político cresceu justamente onde o laicismo foi imposto?',
+        reason: 'Contrasta o projeto laico kemalista com o retorno da religião à política.',
+      },
+    ],
+  },
+  {
+    slug: 'titoismo',
+    label: 'Titoísmo',
+    metaDescription:
+      'Titoísmo: da resistência partisan à ruptura com Stalin, à autogestão iugoslava, ao Movimento Não Alinhado e à dissolução da Iugoslávia.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'O que Tito recusou do modelo soviético?',
+        reason: 'Contrasta a via iugoslava com o modelo do qual rompeu em 1948.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        question: 'Como um país comunista ficou fora dos dois blocos?',
+        reason: 'Situa a Iugoslávia entre Moscou, Washington e o Terceiro Mundo.',
+      },
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        question: 'Por que os novos Estados da Ásia e da África se aproximaram de Belgrado?',
+        reason: 'Aprofunda o vínculo entre não alinhamento e independências do pós-guerra.',
+      },
+    ],
+  },
+  {
+    slug: 'apartheid',
+    label: 'Apartheid',
+    metaDescription:
+      'Apartheid: da segregação colonial à legislação de 1948, a Sharpeville, a Soweto, às sanções internacionais, a Mandela e às eleições multirraciais de 1994.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que heranças coloniais o apartheid transformou em lei?',
+        reason:
+          'Recua à colonização holandesa e britânica que produziu a segregação anterior a 1948.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'Como a ONU passou a tratar o apartheid como crime?',
+        reason:
+          'Aprofunda a resposta internacional ao regime e a afirmação da igualdade racial no direito.',
+      },
+      {
+        slug: 'quilombismo',
+        relation: 'contraste',
+        question:
+          'O que o Brasil da democracia racial tinha a ver com a África do Sul do apartheid?',
+        reason:
+          'Confronta segregação legal e racismo sem lei explícita, tema central do pensamento negro brasileiro.',
+      },
+    ],
+  },
+  {
+    slug: 'direitos-civis',
+    label: 'Direitos civis',
+    metaDescription:
+      'Direitos civis: de Locke ao Pacto Internacional de 1966, ao movimento negro nos Estados Unidos e à criminalização do racismo no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'direitos-humanos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Qual a diferença entre direitos civis e direitos humanos?',
+        reason: 'Situa os direitos do cidadão no quadro mais amplo dos direitos de toda pessoa.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'aprofundamento',
+        question: 'Por que a abolição não trouxe direitos civis plenos aos libertos?',
+        reason:
+          'Aprofunda a herança da escravidão nas Américas que os movimentos por direitos civis enfrentaram.',
+      },
+      {
+        slug: 'apartheid',
+        relation: 'contraste',
+        question:
+          'O que separava a segregação do Sul dos Estados Unidos do apartheid sul-africano?',
+        reason:
+          'Compara dois sistemas de segregação legal contemporâneos e as lutas que os derrubaram.',
+      },
+    ],
+  },
+  {
+    slug: 'movimento-zapatista',
+    label: 'Movimento zapatista',
+    metaDescription:
+      'Movimento zapatista: de Emiliano Zapata ao levante de Chiapas em 1994, aos Acordos de San Andrés, à autonomia indígena e ao movimento altermundialista.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que o levante coincidiu com a entrada em vigor do NAFTA?',
+        reason:
+          'Contrapõe a autonomia indígena à liberalização comercial que o movimento denunciou.',
+      },
+      {
+        slug: 'socialismo-libertario',
+        relation: 'continuidade',
+        question: 'O zapatismo é uma forma de socialismo libertário?',
+        reason: 'Liga a autonomia e a recusa do poder estatal às tradições libertárias.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'aprofundamento',
+        question: 'Como um movimento local se tornou referência global?',
+        reason: 'Aprofunda o papel do zapatismo no altermundialismo e no Fórum Social Mundial.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

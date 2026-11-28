@@ -352,6 +352,66 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Maomé e o Alcorão, cinco pilares, califados, sunitas e xiitas, Império Otomano, pan-islamismo, islã político, Revolução Iraniana e Revolta dos Malês.',
   },
+  {
+    slug: 'peronismo',
+    title: 'Peronismo',
+    summary:
+      '17 de outubro de 1945, justicialismo, Evita e o voto feminino de 1947, Constituição de 1949, golpe de 1955, exílio, retorno de 1973 e as muitas vertentes do Partido Justicialista.',
+  },
+  {
+    slug: 'desenvolvimentismo',
+    title: 'Desenvolvimentismo',
+    summary:
+      'Prebisch e a CEPAL, substituição de importações, Vargas, Plano de Metas e Brasília, Celso Furtado e a Sudene, milagre econômico, crise da dívida e novo desenvolvimentismo.',
+  },
+  {
+    slug: 'positivismo',
+    title: 'Positivismo',
+    summary:
+      'Comte e a lei dos três estados, sociologia, Igreja Positivista do Brasil, Benjamin Constant, Ordem e Progresso, castilhismo gaúcho, Durkheim e Círculo de Viena.',
+  },
+  {
+    slug: 'integralismo-brasileiro',
+    title: 'Integralismo brasileiro',
+    summary:
+      'Plínio Salgado, Manifesto de Outubro de 1932, camisas verdes, Batalha da Praça da Sé, Intentona e anticomunismo, Estado Novo, levante de 1938, PRP e o debate sobre fascismo.',
+  },
+  {
+    slug: 'sionismo',
+    title: 'Sionismo',
+    summary:
+      'Antissemitismo e pogroms, Herzl e o Congresso de Basileia de 1897, Declaração Balfour, Mandato Britânico, Holocausto, partilha da ONU de 1947, independência de Israel, Nakba e o debate sobre colonialismo.',
+  },
+  {
+    slug: 'kemalismo',
+    title: 'Kemalismo',
+    summary:
+      'Fim do Império Otomano, Movimento Nacional de 1919, república de 1923, abolição do califado, seis flechas, alfabeto latino, voto feminino, golpes militares e erosão sob o AKP.',
+  },
+  {
+    slug: 'titoismo',
+    title: 'Titoísmo',
+    summary:
+      'Partisans, ruptura Tito–Stalin de 1948, autogestão operária, socialismo de mercado, Movimento dos Não Alinhados, Constituição de 1974, morte de Tito e guerras dos anos 1990.',
+  },
+  {
+    slug: 'apartheid',
+    title: 'Apartheid',
+    summary:
+      'Lei das Terras de 1913, eleição de 1948, registro populacional, bantustões, Carta da Liberdade, Sharpeville, Mandela e Rivonia, Soweto, sanções, discurso de De Klerk em 1990 e eleições de 1994.',
+  },
+  {
+    slug: 'direitos-civis',
+    title: 'Direitos civis',
+    summary:
+      'Locke e o contrato social, Marshall e a cidadania, emendas da Reconstrução, Jim Crow, Brown v. Board, Montgomery, Lei dos Direitos Civis de 1964, Pacto de 1966, Lei Afonso Arinos e Constituição de 1988.',
+  },
+  {
+    slug: 'movimento-zapatista',
+    title: 'Movimento zapatista',
+    summary:
+      'Emiliano Zapata e o Plano de Ayala, levante de 1º de janeiro de 1994, NAFTA, Subcomandante Marcos, Acordos de San Andrés, caracóis e Juntas de Bom Governo e o altermundialismo.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

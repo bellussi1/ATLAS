@@ -3,16 +3,20 @@
   "id": "ideology-page-movimento-zapatista",
   "slug": "movimento-zapatista",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 30 ([conferência de IA]). Exército Zapatista de Libertação Nacional e as comunidades autônomas de Chiapas, de 1994 aos dias atuais; sem revisão humana.",
   "title": "Movimento zapatista",
-  "kicker": "Ideologia política",
-  "summary": "O Movimento Zapatista é uma organização político-militar de Chiapas, no México, composta sobretudo por povos de tronco maia, que defende autonomia política indígena e recusa o capitalismo e a institucionalidade do Estado. Ganhou visibilidade pública em 1º de janeiro de 1994, quando se opôs ao NAFTA e declarou guerra ao exército mexicano. Seu braço armado é o EZLN. O verbete o descreve como um movimento em transformação permanente, que a partir de 2003 iniciou a construção de uma autonomia apartada do Estado mexicano.",
+  "kicker": "Movimento indígena e anticapitalista",
+  "summary": "Surgido em Chiapas no dia em que o NAFTA entrou em vigor, em 1994, o zapatismo combinou levante armado indígena, comunicação global e construção de autonomia local, e tornou-se referência dos movimentos contra a globalização neoliberal.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 30 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O Movimento Zapatista é uma organização político-militar de Chiapas, no México, composta sobretudo por povos de tronco maia, que defende autonomia política indígena e recusa o capitalismo e a institucionalidade do Estado. Ganhou visibilidade pública em 1º de janeiro de 1994, quando se opôs ao NAFTA e declarou guerra ao exército mexicano. Seu braço armado é o EZLN. O verbete o descreve como um movimento em transformação permanente, que a partir de 2003 iniciou a construção de uma autonomia apartada do Estado mexicano."
+        "O Movimento Zapatista é uma organização político-militar do estado de Chiapas, no sul do México, formada majoritariamente por indígenas de povos maias. O Exército Zapatista de Libertação Nacional, o EZLN, é apenas seu braço armado; o movimento mais amplo inclui bases civis e comunidades autônomas.",
+        "Entre seus princípios fundamentais está a recusa, sem concessões, do capitalismo e das instituições do Estado. O movimento é uma das vanguardas globais da reivindicação por autonomia política indígena.",
+        "É extremamente difícil defini-lo de forma concreta, porque está em constante transformação: começou como guerrilha, converteu-se em movimento social e se dedica há décadas à construção de autogoverno nas comunidades."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Um movimento armado pode se tornar referência de política não violenta?",
+      "bridge": "O capítulo seguinte volta a Emiliano Zapata, de quem o movimento herdou o nome.",
       "sourceIds": ["src-wiki-topic-movimento-zapatista"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,25 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O Movimento Zapatista é descrito como uma organização político-militar do estado de Chiapas, no México."
+        "O nome homenageia Emiliano Zapata, líder camponês da Revolução Mexicana. Em novembro de 1911, Zapata promulgou o Plano de Ayala, que exigia reforma agrária e redistribuição de terras aos camponeses. Foi morto em uma emboscada em abril de 1919, e a reforma agrária tornou-se o eixo de sua memória política.",
+        "A Constituição de 1917 incorporou parte dessas demandas com o ejido, forma de propriedade coletiva da terra. Em 1992, uma reforma constitucional permitiu a privatização dessas terras, decisão vista por camponeses indígenas como ameaça direta.",
+        "Nos anos 1980, militantes de esquerda vindos das cidades instalaram-se na Selva Lacandona e, em convivência com as comunidades indígenas, transformaram seu projeto original, dando origem ao EZLN.",
+        "Chiapas era então um dos estados mais pobres do México, com grande população indígena, concentração de terras em mãos de fazendeiros e índices elevados de analfabetismo e mortalidade infantil, apesar da riqueza em recursos naturais."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-movimento-zapatista"],
+      "question": "Por que a figura de Zapata continuou viva na política mexicana oitenta anos depois?",
+      "bridge": "Os princípios mostram o que o movimento pretendia.",
+      "sourceIds": ["src-wiki-topic-movimento-zapatista", "src-wiki-topic-emiliano-zapata"],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "O Movimento Zapatista é descrito como uma organização político-militar do estado de Chiapas, no México.",
-              "paragraphs": [
-                "O Movimento Zapatista é descrito como uma organização político-militar do estado de Chiapas, no México."
-              ],
-              "sourceIds": ["src-wiki-topic-movimento-zapatista"],
-              "entityIds": ["wiki-topic-movimento-zapatista"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-emiliano-zapata"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,34 +72,25 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Entre seus princípios fundamentais está a recusa, sem concessões, do capitalismo e das instituições do Estado."
+        "O primeiro princípio é a autonomia: as comunidades devem governar a si mesmas segundo seus usos e costumes, sem depender de partidos ou do Estado. O segundo é mandar obedecendo, fórmula segundo a qual quem governa deve executar as decisões coletivas e pode ser substituído a qualquer momento.",
+        "O terceiro é a recusa da tomada do poder estatal: em vez de conquistar o governo, os zapatistas propõem construir relações sociais diferentes desde baixo. O quarto é a dignidade, palavra central em seus comunicados, associada ao reconhecimento dos povos indígenas.",
+        "O movimento combina essas ideias com a crítica ao capitalismo e ao neoliberalismo, apresentados como causas da expropriação das terras e das culturas indígenas.",
+        "Os comunicados zapatistas também afirmam a ideia de um mundo onde caibam muitos mundos, recusando a homogeneização cultural e defendendo a convivência de diferentes formas de vida, línguas e cosmovisões."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-movimento-zapatista"],
+      "question": "É possível mudar o mundo sem tomar o poder?",
+      "bridge": "O capítulo seguinte esclarece os conceitos do vocabulário zapatista.",
+      "sourceIds": ["src-wiki-topic-movimento-zapatista", "src-wiki-topic-neoliberalismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "Entre seus princípios fundamentais está a recusa, sem concessões, do capitalismo e das instituições do Estado.",
-              "paragraphs": [
-                "Entre seus princípios fundamentais está a recusa, sem concessões, do capitalismo e das instituições do Estado."
-              ],
-              "sourceIds": ["src-wiki-topic-movimento-zapatista"],
-              "entityIds": ["wiki-topic-movimento-zapatista"],
-              "classification": "tese atribuída"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["ideology-neoliberalism"],
+          "mode": "concepts",
+          "notes": {}
         }
       ]
     },
@@ -111,27 +99,40 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "O grafo não registra nomes alternativos nem termos-chave desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Caracóis são os centros regionais de organização das comunidades autônomas, criados em 2003. Juntas de Bom Governo foram os órgãos rotativos de autogoverno associados a eles. Municípios autônomos rebeldes são unidades territoriais zapatistas paralelas às oficiais.",
+        "A Outra Campanha, lançada em 2006, buscou articular movimentos de baixo e à esquerda fora do calendário eleitoral. Altermundialismo é o movimento internacional que, com o lema de que outro mundo é possível, criticou a globalização neoliberal e encontrou no zapatismo uma inspiração.",
+        "Subcomandante, no vocabulário zapatista, indica que o comando militar se subordina às comunidades, e não o contrário."
+      ],
+      "question": "Que diferença existe entre autonomia e independência?",
+      "bridge": "A cronologia mostra como o movimento chegou a esse vocabulário.",
+      "sourceIds": ["src-wiki-topic-movimento-zapatista", "src-wiki-topic-globalizacao"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-globalizacao"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O movimento iniciou a construção de uma autonomia política apartada do Estado mexicano."
+        "Em 1º de janeiro de 1994, dia em que entrou em vigor o Tratado Norte-Americano de Livre Comércio, o EZLN ocupou cidades de Chiapas, como San Cristóbal de las Casas, e divulgou a Declaração da Selva Lacandona. Após cerca de doze dias de combates, um cessar-fogo abriu negociações com o governo.",
+        "Em 1º de janeiro de 1996, os zapatistas anunciaram a criação da Frente Zapatista de Libertação Nacional, parte civil e pacífica do movimento. No mesmo ano foram assinados os Acordos de San Andrés sobre direitos e cultura indígenas, que o governo não cumpriu integralmente. Em 1997, o massacre de Acteal, cometido por paramilitares, matou dezenas de indígenas.",
+        "Em 2001, a Marcha da Cor da Terra levou a delegação zapatista à capital, mas a reforma constitucional aprovada foi considerada insuficiente. Em 2003, o movimento iniciou a construção de uma autonomia política apartada do Estado mexicano, que se reorganizou várias vezes desde então."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Por que os Acordos de San Andrés se tornaram o ponto de ruptura com o Estado?",
+      "bridge": "O capítulo seguinte apresenta as figuras mais conhecidas.",
       "sourceIds": ["src-wiki-topic-movimento-zapatista"],
       "gap": null,
       "coverage": "complete",
@@ -157,7 +158,13 @@
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 2003, "end": 2003 }],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 2003,
+              "end": 2003
+            }
+          ],
           "entityIds": ["wiki-topic-movimento-zapatista"],
           "markerIds": []
         }
@@ -168,13 +175,18 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O Subcomandante Marcos, porta-voz encapuzado, tornou-se a face pública do movimento por seus comunicados irônicos e literários, que circularam pelo mundo pela internet nascente. Em 2014, anunciou que o personagem deixava de existir e passou a assinar com outro nome.",
+        "O uso do passa-montanhas por todos os zapatistas foi explicado como forma de recusar o culto à personalidade e de tornar visíveis, paradoxalmente, os indígenas que a sociedade mexicana não via.",
+        "Entre os comandantes indígenas, a Comandanta Ramona e a Comandanta Esther tiveram papel destacado, a segunda discursando no Congresso mexicano em 2001. A Lei Revolucionária das Mulheres, divulgada em 1994, afirmou direitos das mulheres indígenas a escolher parceiros, estudar e participar da política.",
+        "Teóricos como John Holloway, em Mudar o mundo sem tomar o poder, interpretaram o zapatismo como renovação da tradição antiautoritária."
+      ],
+      "question": "Por que um movimento comunitário precisou de um porta-voz tão midiático?",
+      "bridge": "As vertentes mostram como o movimento foi lido de fora.",
+      "sourceIds": ["src-wiki-topic-movimento-zapatista"],
+      "gap": "Verbetes dedicados do Subcomandante Marcos, da Comandanta Ramona e de John Holloway aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -183,28 +195,49 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Leituras libertárias aproximam o zapatismo do anarquismo, pela recusa do Estado e pela autogestão comunitária. Leituras marxistas destacam a crítica ao capitalismo e a origem do EZLN em organizações guerrilheiras de esquerda.",
+        "Leituras indigenistas e decoloniais enfatizam a cosmovisão maia, a defesa do território e a crítica ao Estado nacional mestiço. O próprio movimento recusa encaixar-se em uma única tradição.",
+        "Na política mexicana, o zapatismo influenciou a criação do Congresso Nacional Indígena, em 1996, que reuniu povos de várias regiões do país em torno da defesa dos territórios e do cumprimento dos Acordos de San Andrés.",
+        "No campo internacional, o zapatismo inspirou o altermundialismo: em 1996, os zapatistas promoveram o Encontro Intercontinental pela Humanidade e contra o Neoliberalismo, e suas ideias circularam nos protestos de Seattle, em 1999, e no Fórum Social Mundial, realizado pela primeira vez em Porto Alegre, em 2001."
+      ],
+      "question": "O zapatismo é anarquista, marxista ou indígena?",
+      "bridge": "As experiências mostram o que a autonomia produziu.",
+      "sourceIds": [
+        "src-wiki-topic-movimento-zapatista",
+        "src-wiki-topic-anarquismo",
+        "src-wiki-topic-globalizacao"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-anarquismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Nas comunidades zapatistas foram criadas escolas autônomas, com professores escolhidos localmente e ensino em línguas indígenas, além de clínicas de saúde, cooperativas de café e artesanato e sistemas próprios de justiça.",
+        "A produção agrícola coletiva, em terras recuperadas de grandes propriedades depois de 1994, sustenta parte das atividades autônomas, e a proibição do consumo de álcool nas comunidades foi uma das primeiras regras adotadas, em parte por reivindicação das mulheres.",
+        "O autogoverno funciona com cargos rotativos e não remunerados, assembleias e prestação de contas. A participação das mulheres em cargos de responsabilidade cresceu, ainda que de modo desigual entre as comunidades.",
+        "As comunidades enfrentaram cercos militares, ataques paramilitares, disputas por terra com organizações rivais e dificuldades econômicas, e parte da população deixou as bases zapatistas ao longo dos anos."
+      ],
+      "question": "A autonomia pode garantir serviços públicos sem o Estado?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-movimento-zapatista"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -213,13 +246,18 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma controvérsia ou crítica consta no grafo para esta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Para admiradores, o zapatismo é um raro exemplo de democracia direta indígena duradoura e de crítica ao neoliberalismo que não se converteu em novo poder estatal. Para críticos, é um movimento isolado, que pouco alterou as condições de vida em Chiapas e se recusou a participar da política institucional.",
+        "Outro debate trata da violência: o levante armado de 1994 abriu espaço para negociação, mas a manutenção de uma estrutura militar, ainda que inativa, é questionada por quem defende vias exclusivamente civis.",
+        "A visibilidade internacional, alimentada por intelectuais, artistas e organizações de solidariedade, protegeu o movimento de uma repressão mais dura, mas também gerou acusações de romantização por observadores externos.",
+        "Há ainda a discussão sobre a relação com a esquerda partidária mexicana, marcada por desconfianças mútuas, e sobre o futuro do modelo diante de novas formas de violência no sul do México."
+      ],
+      "question": "Como medir o sucesso de um movimento que não quer chegar ao governo?",
+      "bridge": "O capítulo seguinte liga o zapatismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-movimento-zapatista"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": []
     },
@@ -228,28 +266,39 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O zapatismo dialoga com o anarquismo e o socialismo libertário, com o neoliberalismo e a globalização, que critica, com o ambientalismo, pela defesa do território, e com a descolonização, pela afirmação dos povos indígenas.",
+        "No Brasil, aproxima-se de movimentos camponeses e indígenas que defendem reforma agrária e demarcação de terras, e esteve presente nos debates do Fórum Social Mundial de Porto Alegre."
+      ],
+      "question": "O que o zapatismo e os movimentos camponeses brasileiros compartilham?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-anarquismo", "src-wiki-topic-neoliberalismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-movimento-zapatista"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "A Declaração da Selva Lacandona e os comunicados do Subcomandante Marcos são as fontes primárias mais acessíveis. Mudar o mundo sem tomar o poder, de John Holloway, oferece uma interpretação teórica influente.",
+        "A história da Revolução Mexicana e de Emiliano Zapata ajuda a entender a força simbólica do nome adotado pelo movimento."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-movimento-zapatista", "src-wiki-topic-emiliano-zapata"],
+      "gap": "Edições brasileiras dos comunicados zapatistas e de Holloway aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -258,9 +307,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 8 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre o Movimento Zapatista, Emiliano Zapata, neoliberalismo, globalização e anarquismo.",
+        "Avaliações sobre os resultados da autonomia e sobre o uso da violência são apresentadas como posições em debate."
       ],
       "question": null,
       "bridge": null,
@@ -268,7 +318,21 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-movimento-zapatista"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-movimento-zapatista",
+            "src-wiki-topic-emiliano-zapata",
+            "src-wiki-topic-neoliberalismo",
+            "src-wiki-topic-globalizacao",
+            "src-wiki-topic-anarquismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

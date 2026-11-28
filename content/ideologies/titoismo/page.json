@@ -3,16 +3,20 @@
   "id": "ideology-page-titoismo",
   "slug": "titoismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 30 ([conferência de IA]). Socialismo iugoslavo de Josip Broz Tito, da resistência partisan à dissolução da federação; sem revisão humana.",
   "title": "Titoísmo",
-  "kicker": "Ideologia política",
-  "summary": "O titoísmo é uma filosofia política socialista associada a Josip Broz Tito durante a Guerra Fria, com identidade iugoslava, autogestão dos trabalhadores, separação da União Soviética e liderança no Movimento Não Alinhado. Surgiu na Iugoslávia após a Segunda Guerra Mundial, durante a liderança de Tito, que governou até sua morte em 1980. Importa por marcar uma via independente do modelo soviético e por ser objeto de interpretações divergentes.",
+  "kicker": "Via iugoslava ao socialismo",
+  "summary": "Nascido da ruptura entre Tito e Stalin em 1948, o titoísmo combinou partido único, autogestão operária, federalismo entre nações e não alinhamento na Guerra Fria, e desapareceu com a dissolução violenta da Iugoslávia.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 30 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,122 +26,101 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O titoísmo é uma filosofia política socialista associada a Josip Broz Tito durante a Guerra Fria, com identidade iugoslava, autogestão dos trabalhadores, separação da União Soviética e liderança no Movimento Não Alinhado. Surgiu na Iugoslávia após a Segunda Guerra Mundial, durante a liderança de Tito, que governou até sua morte em 1980. Importa por marcar uma via independente do modelo soviético e por ser objeto de interpretações divergentes."
+        "Titoísmo é a designação dada à linha política de Josip Broz Tito, líder da Iugoslávia socialista de 1945 até sua morte, em 1980. O termo foi usado inicialmente pelos soviéticos como acusação de desvio, depois que Tito rompeu com Stalin em 1948.",
+        "O titoísmo caracteriza-se por uma identidade iugoslava ampla, pela autogestão dos trabalhadores nas empresas, pela separação política da União Soviética e pela liderança no Movimento dos Países Não Alinhados. Sua tese central é que cada país deveria definir os meios para atingir objetivos comunistas segundo suas próprias condições.",
+        "Historiadores críticos veem o regime como autoritário e caracterizam Tito como ditador; outros o descrevem como ditador benevolente, que manteve unida uma federação de povos com memórias de guerra muito diferentes."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-titoismo"],
+      "question": "Um socialismo independente de Moscou podia ser também democrático?",
+      "bridge": "O capítulo seguinte volta à Segunda Guerra Mundial, origem do poder de Tito.",
+      "sourceIds": ["src-wiki-topic-titoismo", "src-wiki-topic-josip-broz-tito"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-josip-broz-tito"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "origens",
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Tito liderou os partisans iugoslavos comunistas durante a Segunda Guerra Mundial na Iugoslávia."
+        "Tito nasceu em 1892 em Kumrovec, no Império Austro-Húngaro, filho de pai croata e mãe eslovena. Formou-se no movimento comunista do entreguerras e foi formalmente eleito secretário-geral do Partido Comunista da Iugoslávia em 1939.",
+        "Em 6 de abril de 1941, as potências do Eixo invadiram o Reino da Iugoslávia. Tito liderou os partisans comunistas, que combateram ocupantes alemães e italianos, o Estado fascista croata e outras forças, em uma guerra que foi ao mesmo tempo de libertação, civil e revolucionária.",
+        "A libertação, obtida em grande parte pelas próprias forças partisans, deu a Tito uma legitimidade que outros líderes comunistas do Leste Europeu, instalados com apoio do Exército Vermelho, não tinham. Antes da ruptura, porém, ele era um favorito pessoal da liderança soviética."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-titoismo"],
+      "question": "Por que a vitória partisan deu a Tito margem para desafiar Stalin?",
+      "bridge": "Os princípios mostram como essa autonomia virou doutrina.",
+      "sourceIds": [
+        "src-wiki-topic-titoismo",
+        "src-wiki-topic-josip-broz-tito",
+        "src-wiki-acontecimento-ruptura-tito-stalin",
+        "src-wiki-topic-segunda-guerra-mundial"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "Tito liderou os partisans iugoslavos comunistas durante a Segunda Guerra Mundial na Iugoslávia.",
-              "paragraphs": [
-                "Tito liderou os partisans iugoslavos comunistas durante a Segunda Guerra Mundial na Iugoslávia."
-              ],
-              "sourceIds": ["src-wiki-topic-titoismo"],
-              "entityIds": ["wiki-topic-titoismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O titoísmo caracteriza-se por identidade iugoslava ampla, autogestão dos trabalhadores, separação política da URSS e liderança no Movimento Não Alinhado.",
-        "Cada país deveria definir os meios para atingir objetivos comunistas conforme suas próprias condições, e não por padrão de outro país."
+        "O primeiro princípio é a via nacional ao socialismo: nenhum partido estrangeiro teria autoridade para impor modelo a outro. O segundo é a autogestão, segundo a qual conselhos de trabalhadores, e não apenas o Estado, dirigiriam as empresas.",
+        "O terceiro é o federalismo entre nações iguais: Tito imaginou a Iugoslávia como uma república federal de nações e nacionalidades iguais, sob o lema da fraternidade e unidade. O quarto é o não alinhamento, a recusa de pertencer ao bloco ocidental ou ao soviético.",
+        "Esses princípios conviviam com o monopólio político da Liga dos Comunistas, que não admitia partidos de oposição.",
+        "A Liga dos Comunistas, nome adotado pelo partido em 1952, pretendia guiar a sociedade sem administrar diretamente cada empresa, distinção que seus teóricos apresentavam como prova de que o socialismo iugoslavo era diferente do soviético."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-titoismo"],
+      "question": "Autogestão econômica e partido único são compatíveis?",
+      "bridge": "O capítulo seguinte define os conceitos do vocabulário iugoslavo.",
+      "sourceIds": ["src-wiki-topic-titoismo", "src-wiki-topic-josip-broz-tito"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central 1",
-              "kicker": "Pilares e princípios",
-              "summary": "O titoísmo caracteriza-se por identidade iugoslava ampla, autogestão dos trabalhadores, separação política da URSS e liderança no Movimento Não Alinhado.",
-              "paragraphs": [
-                "O titoísmo caracteriza-se por identidade iugoslava ampla, autogestão dos trabalhadores, separação política da URSS e liderança no Movimento Não Alinhado."
-              ],
-              "sourceIds": ["src-wiki-topic-titoismo"],
-              "entityIds": ["wiki-topic-titoismo"],
-              "classification": "tese atribuída"
-            },
-            {
-              "id": "ideia-2",
-              "title": "Ideia central 2",
-              "kicker": "Pilares e princípios",
-              "summary": "Cada país deveria definir os meios para atingir objetivos comunistas conforme suas próprias condições, e não por padrão de outro país.",
-              "paragraphs": [
-                "Cada país deveria definir os meios para atingir objetivos comunistas conforme suas próprias condições, e não por padrão de outro país."
-              ],
-              "sourceIds": ["src-wiki-topic-titoismo"],
-              "entityIds": ["wiki-topic-titoismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de titismo."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-titoismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Autogestão operária é o sistema em que conselhos eleitos pelos trabalhadores decidem sobre produção, investimento e distribuição nas empresas. Socialismo de mercado é a combinação de propriedade social com mercados e preços, adotada pela Iugoslávia a partir dos anos 1960.",
+        "Período Informbiro é o nome dado aos expurgos que se seguiram à ruptura de 1948, quando partidários de Moscou foram presos, muitos deles no campo da ilha de Goli Otok. Não alinhamento é a política externa de não aderir a nenhum dos blocos da Guerra Fria.",
+        "Revisionismo, termo usado pelos soviéticos e depois pelos chineses contra adversários, foi lançado contra a Iugoslávia, acusada de trotskismo e social-democracia."
+      ],
+      "question": "Por que a acusação de revisionismo se tornou arma nas disputas entre comunistas?",
+      "bridge": "A cronologia mostra a evolução do modelo.",
+      "sourceIds": [
+        "src-wiki-topic-titoismo",
+        "src-wiki-topic-socialismo-de-mercado",
+        "src-wiki-acontecimento-ruptura-tito-stalin",
+        "src-wiki-topic-revisionismo-marxismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-titoismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-titoismo": "Nomes alternativos: titismo." }
+          "notes": {
+            "wiki-topic-titoismo": "Nomes alternativos: titismo."
+          }
         }
       ]
     },
@@ -146,17 +129,20 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O governo central iugoslavo começou a ceder poder a governos locais comunais.",
-        "A Iugoslávia restaurou relações com a URSS com a declaração de Belgrado.",
-        "A Iugoslávia tornou-se membro associado do Comecon.",
-        "Morte de Tito, que liderou a Iugoslávia até então.",
-        "Antes da ruptura com Stalin, Tito era inicialmente um favorito pessoal da URSS."
+        "A ruptura com Stalin tornou-se pública em junho de 1948. Além de ideológica, foi uma disputa geopolítica nos Bálcãs, envolvendo a Albânia, que Belgrado esperava incorporar à federação, a Bulgária e a guerra civil grega. A Iugoslávia, cuja economia dependia do Bloco Oriental, buscou ajuda dos Estados Unidos.",
+        "A partir de 1949, o governo central começou a ceder poder a governos comunais, e em 1950 foi introduzida a autogestão nas empresas. Em julho de 1953 o país aderiu ao Pacto dos Balcãs com a Grécia e a Turquia; em 1956, a Declaração de Belgrado restabeleceu as relações com a União Soviética.",
+        "Na Declaração de Brijuni, de julho de 1956, Tito, Nehru e Nasser lançaram as bases do não alinhamento, e Belgrado sediou em 1961 a primeira conferência do movimento. A Iugoslávia tornou-se membro associado do Comecon em 1964. Tito morreu em maio de 1980; uma década depois, a federação se desfez em guerras."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-titoismo"],
+      "question": "A Iugoslávia se desfez apesar do titoísmo ou por causa de suas fragilidades?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": [
+        "src-wiki-topic-titoismo",
+        "src-wiki-acontecimento-ruptura-tito-stalin",
+        "src-wiki-topic-movimento-dos-paises-nao-alinhados",
+        "src-wiki-topic-josip-broz-tito"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -226,13 +212,38 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1949, "end": 1949 },
-            { "itemId": "marco-2", "start": 1956, "end": 1956 },
-            { "itemId": "marco-3", "start": 1964, "end": 1964 },
-            { "itemId": "marco-4", "start": 1980, "end": 1980 }
+            {
+              "itemId": "marco-1",
+              "start": 1949,
+              "end": 1949
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1956,
+              "end": 1956
+            },
+            {
+              "itemId": "marco-3",
+              "start": 1964,
+              "end": 1964
+            },
+            {
+              "itemId": "marco-4",
+              "start": 1980,
+              "end": 1980
+            }
           ],
           "entityIds": ["wiki-topic-titoismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-acontecimento-ruptura-tito-stalin",
+            "wiki-topic-movimento-dos-paises-nao-alinhados"
+          ],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -241,43 +252,81 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Josip Broz Tito foi o líder político e militar e a figura que manteve a coesão do sistema. Edvard Kardelj, esloveno, foi o principal teórico da autogestão e das constituições iugoslavas.",
+        "Milovan Djilas, antigo companheiro de Tito, tornou-se o crítico mais conhecido do regime: em A nova classe, de 1957, argumentou que a burocracia comunista se convertera em classe dominante, o que lhe valeu anos de prisão.",
+        "No plano internacional, Jawaharlal Nehru, da Índia, e Gamal Abdel Nasser, do Egito, foram os parceiros de Tito na fundação do não alinhamento. Entre trotskistas, Tony Cliff publicou em 1958 uma análise do confronto com Moscou."
+      ],
+      "question": "A crítica de Djilas vale para outros regimes de partido único?",
+      "bridge": "As vertentes mostram como o titoísmo foi classificado de fora.",
+      "sourceIds": [
+        "src-wiki-topic-josip-broz-tito",
+        "src-wiki-topic-titoismo",
+        "src-wiki-topic-jawaharlal-nehru"
+      ],
+      "gap": "Verbetes dedicados de Edvard Kardelj e Milovan Djilas aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-josip-broz-tito", "wiki-topic-jawaharlal-nehru"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A União Soviética e seus aliados acusaram a Iugoslávia de trotskismo e social-democracia. Alguns trotskistas, por outro lado, viram Tito como um trotskista inconsciente, por ter enfrentado Stalin.",
+        "Comentadores ocidentais agruparam o titoísmo com o eurocomunismo ou com o socialismo reformista, por sua abertura ao mercado e às relações com o Ocidente. Na Europa Oriental, o termo designou qualquer tentativa de autonomia nacional diante de Moscou, como as que levaram à Revolução Húngara de 1956 e à Primavera de Praga de 1968.",
+        "Para a nova esquerda ocidental dos anos 1960 e 1970, a autogestão iugoslava foi referência de um socialismo não burocrático.",
+        "Na América Latina e na África, partidos e governos de esquerda também estudaram a experiência iugoslava, interessados em um socialismo que não dependesse de nenhuma das superpotências."
+      ],
+      "question": "Por que Moscou reprimiu na Hungria e na Tchecoslováquia o que tolerou em Belgrado?",
+      "bridge": "As experiências mostram os resultados do modelo.",
+      "sourceIds": [
+        "src-wiki-topic-titoismo",
+        "src-wiki-topic-eurocomunismo",
+        "src-wiki-topic-revolucao-hungara-de-1956",
+        "src-wiki-topic-primavera-de-praga",
+        "src-wiki-topic-trotskismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-eurocomunismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A Iugoslávia cresceu rapidamente nos anos 1950 e 1960, urbanizou-se e abriu as fronteiras: cidadãos iugoslavos podiam viajar e trabalhar na Europa ocidental, e o turismo estrangeiro tornou-se fonte importante de divisas.",
+        "A autogestão deu aos conselhos operários poder real em algumas decisões, mas convivia com desigualdades regionais crescentes entre o norte industrializado, Eslovênia e Croácia, e o sul mais pobre, além de desemprego e endividamento externo.",
+        "Na cultura, o regime conviveu com cinema, música e literatura relativamente abertos, desde que não questionassem o papel do partido, a figura de Tito ou a unidade da federação. Crises como a Primavera Croata de 1971 foram reprimidas.",
+        "A Constituição de 1974 descentralizou ainda mais o poder entre as repúblicas. Depois da morte de Tito, a crise da dívida e os nacionalismos corroeram a federação, e as guerras dos anos 1990 produziram crimes de guerra e genocídio julgados por um tribunal internacional."
+      ],
+      "question": "A descentralização de 1974 preparou a dissolução ou tentou evitá-la?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-titoismo", "src-wiki-topic-josip-broz-tito"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -286,78 +335,72 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A União Soviética e seus estados satélites acusaram a Iugoslávia de trotskismo e social-democracia.",
-        "Alguns trotskistas viam Tito como um 'trotskista inconsciente' pela ruptura com Stalin."
+        "O primeiro debate é sobre o regime: autoritário para críticos, que lembram Goli Otok e a repressão a dissidentes; relativamente aberto para quem o compara com outros regimes comunistas.",
+        "O segundo é sobre a autogestão: experiência original de democracia econômica para uns, fachada que encobria o controle do partido e da tecnocracia para outros.",
+        "Economistas discutem se o modelo incentivava os conselhos a distribuir renda em vez de investir, o que teria contribuído para o endividamento externo e para a inflação dos anos 1980.",
+        "O terceiro é sobre a dissolução: parte dos historiadores vê no titoísmo um sistema que dependia da figura de Tito e adiou conflitos nacionais sem resolvê-los; outra parte atribui as guerras às escolhas de líderes nacionalistas dos anos 1980 e 1990. A coesão do Movimento Não Alinhado, que suspendeu a Iugoslávia em 1992, também é discutida diante da divergência de agendas entre seus membros."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-titoismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "O que o caso iugoslavo ensina sobre federalismo em sociedades multinacionais?",
+      "bridge": "O capítulo seguinte liga o titoísmo a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-titoismo",
+        "src-wiki-topic-josip-broz-tito",
+        "src-wiki-topic-movimento-dos-paises-nao-alinhados"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia 1",
-              "kicker": "Argumentos e críticas",
-              "summary": "A União Soviética e seus estados satélites acusaram a Iugoslávia de trotskismo e social-democracia.",
-              "paragraphs": [
-                "A União Soviética e seus estados satélites acusaram a Iugoslávia de trotskismo e social-democracia."
-              ],
-              "sourceIds": ["src-wiki-topic-titoismo"],
-              "entityIds": ["wiki-topic-titoismo"],
-              "classification": "alegação empírica"
-            },
-            {
-              "id": "critica-2",
-              "title": "Crítica ou controvérsia 2",
-              "kicker": "Argumentos e críticas",
-              "summary": "Alguns trotskistas viam Tito como um 'trotskista inconsciente' pela ruptura com Stalin.",
-              "paragraphs": [
-                "Alguns trotskistas viam Tito como um 'trotskista inconsciente' pela ruptura com Stalin."
-              ],
-              "sourceIds": ["src-wiki-topic-titoismo"],
-              "entityIds": ["wiki-topic-titoismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O titoísmo dialoga com o stalinismo, do qual rompeu, com o marxismo-leninismo, que reinterpretou, com a Guerra Fria, que lhe deu margem de manobra, e com a descolonização, pela aliança com os novos Estados no não alinhamento.",
+        "Também se conecta ao anarcossindicalismo e ao socialismo libertário, que defenderam a autogestão antes dele, e ao federalismo, pela tentativa de organizar várias nações em um só Estado."
+      ],
+      "question": "A autogestão iugoslava realizou algo do ideal libertário ou o desfigurou?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-marxismo-leninismo",
+        "src-wiki-topic-josef-stalin",
+        "src-primary-acervo-bandung"
+      ],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["event-conferencia-de-bandung"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-titoismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Tony Cliff, Background to Hungary (1958), listado como perspectiva trotskista contemporânea sobre o confronto de Tito com Moscou."
+        "A nova classe, de Milovan Djilas, é a crítica clássica escrita de dentro do regime. Histórias gerais da Iugoslávia permitem acompanhar da guerra partisan à dissolução.",
+        "Para o não alinhamento, os documentos de Brijuni e de Belgrado mostram como os novos Estados formularam uma agenda própria na Guerra Fria."
       ],
       "question": null,
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-titoismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "sourceIds": ["src-wiki-topic-titoismo", "src-wiki-topic-movimento-dos-paises-nao-alinhados"],
+      "gap": "Edições brasileiras de Djilas aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -386,9 +429,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 16 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre titoísmo, Josip Broz Tito, a ruptura Tito–Stalin, o Movimento dos Países Não Alinhados, o socialismo de mercado e o eurocomunismo.",
+        "Avaliações sobre autoritarismo, autogestão e dissolução são atribuídas às correntes historiográficas que as sustentam."
       ],
       "question": null,
       "bridge": null,
@@ -396,7 +440,31 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-titoismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-titoismo",
+            "src-wiki-topic-josip-broz-tito",
+            "src-wiki-acontecimento-ruptura-tito-stalin",
+            "src-wiki-topic-segunda-guerra-mundial",
+            "src-wiki-topic-socialismo-de-mercado",
+            "src-wiki-topic-revisionismo-marxismo",
+            "src-wiki-topic-movimento-dos-paises-nao-alinhados",
+            "src-wiki-topic-jawaharlal-nehru",
+            "src-wiki-topic-eurocomunismo",
+            "src-wiki-topic-revolucao-hungara-de-1956",
+            "src-wiki-topic-primavera-de-praga",
+            "src-wiki-topic-trotskismo",
+            "src-wiki-topic-marxismo-leninismo",
+            "src-wiki-topic-josef-stalin",
+            "src-primary-acervo-bandung"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }
