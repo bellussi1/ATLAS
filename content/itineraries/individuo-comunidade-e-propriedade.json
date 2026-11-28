@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-individuo-comunidade-e-propriedade",
+  "slug": "individuo-comunidade-e-propriedade",
+  "kind": "conceitual",
+  "title": "Indivíduo, comunidade e propriedade: alternativas ao Estado e ao grande capital",
+  "question": "A liberdade depende do indivíduo soberano, da comunidade que o forma ou da propriedade espalhada entre muitas famílias?",
+  "deck": "Do objetivismo de Ayn Rand ao comunitarismo, ao distributismo católico e ao mutualismo operário, quatro paradas comparam respostas sobre o lugar do indivíduo, da comunidade e da propriedade.",
+  "summary": "O percurso coloca em diálogo quatro correntes que recusam, por razões opostas, tanto o Estado centralizado quanto a concentração da propriedade: o individualismo radical do objetivismo, a crítica comunitarista ao liberalismo de Rawls, a defesa católica da pequena propriedade e as sociedades de socorro mútuo criadas por trabalhadores antes da previdência pública.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de objetivismo, comunitarismo, distributismo e mutualismo; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy, encíclica Rerum novarum no portal do Vaticano e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-objetivismo",
+      "title": "Objetivismo: o indivíduo soberano",
+      "reason": "Apresenta a filosofia da romancista russo-americana Ayn Rand, que defende a razão como único meio de conhecimento, o egoísmo racional como ética e o capitalismo laissez-faire como sistema social, e sua influência sobre o libertarianismo estadunidense.",
+      "question": "Por que o objetivismo trata o altruísmo como ameaça moral e política?",
+      "destination": {
+        "type": "leitura",
+        "slug": "objetivismo"
+      },
+      "justification": "Abre pelo polo individualista da comparação.",
+      "sourceIds": ["src-icp-britannica-objectivism"]
+    },
+    {
+      "id": "leitura-comunitarismo",
+      "title": "Comunitarismo: a pessoa formada pela comunidade",
+      "reason": "Examina a crítica de filósofos como MacIntyre, Sandel, Taylor e Walzer ao liberalismo de John Rawls nos anos 1980, segundo a qual identidades e valores nascem de comunidades concretas, e a versão responsiva de Amitai Etzioni.",
+      "question": "O que o comunitarismo acusa o liberalismo de esquecer sobre a formação das pessoas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "comunitarismo"
+      },
+      "justification": "Representa o polo oposto ao objetivismo no debate filosófico.",
+      "sourceIds": ["src-icp-sep-communitarianism"]
+    },
+    {
+      "id": "leitura-distributismo",
+      "title": "Distributismo: propriedade para muitas famílias",
+      "reason": "Acompanha a proposta nascida da doutrina social católica, com a encíclica Rerum novarum de 1891, e popularizada por Chesterton e Belloc, de espalhar a propriedade dos meios de produção em pequenas empresas, cooperativas e propriedades rurais.",
+      "question": "Por que os distributistas viam capitalismo e socialismo como formas diferentes de concentração da propriedade?",
+      "destination": {
+        "type": "leitura",
+        "slug": "distributismo"
+      },
+      "justification": "Traz uma resposta comunitária baseada na propriedade, e não no Estado.",
+      "sourceIds": ["src-icp-rerum-novarum"]
+    },
+    {
+      "id": "leitura-mutualismo",
+      "title": "Mutualismo: proteção entre iguais",
+      "reason": "Apresenta as sociedades de socorro mútuo criadas por trabalhadores, artesãos e imigrantes para enfrentar doença, invalidez e morte antes do seguro social, e seu diálogo com o mutualismo econômico de Proudhon.",
+      "question": "O que as sociedades mutualistas anteciparam da previdência pública e o que se perdeu quando o Estado assumiu essa função?",
+      "destination": {
+        "type": "leitura",
+        "slug": "mutualismo-movimento"
+      },
+      "justification": "Fecha com a experiência prática de autoproteção coletiva.",
+      "sourceIds": ["src-icp-britannica-friendly-society"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-proudhon",
+      "fromStop": "leitura-mutualismo",
+      "title": "Pierre-Joseph Proudhon",
+      "reason": "Acompanha o pensador francês que defendeu o crédito mútuo e a troca entre produtores associados como alternativa ao capital e ao Estado.",
+      "question": "Em que o mutualismo de Proudhon se distingue das sociedades de socorro mútuo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "pierre-joseph-proudhon"
+      },
+      "exit": "Saída biográfica para o mutualismo econômico."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite comparar essas correntes com o liberalismo, o socialismo e o conservadorismo."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne os filósofos e formuladores citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "conceitos" },
+      "reason": "Dá acesso a conceitos como propriedade, comunidade e bem comum."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-icp-britannica-objectivism",
+      "title": "Encyclopædia Britannica — Objectivism (philosophy)",
+      "url": "https://www.britannica.com/topic/Objectivism-philosophy"
+    },
+    {
+      "id": "src-icp-sep-communitarianism",
+      "title": "Daniel Bell — Communitarianism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/communitarianism/"
+    },
+    {
+      "id": "src-icp-rerum-novarum",
+      "title": "Leão XIII — Carta encíclica Rerum novarum (15 de maio de 1891), Santa Sé",
+      "url": "https://www.vatican.va/content/leo-xiii/pt/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html"
+    },
+    {
+      "id": "src-icp-britannica-friendly-society",
+      "title": "Encyclopædia Britannica — Friendly society",
+      "url": "https://www.britannica.com/topic/friendly-society"
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-democracia-da-revolucao-francesa-a-redemocratizacao",
+  "slug": "democracia-da-revolucao-francesa-a-redemocratizacao",
+  "kind": "historico",
+  "title": "Democracia: da Revolução Francesa à redemocratização brasileira",
+  "question": "Como a promessa de soberania popular de 1789 foi ampliada, disputada e reconquistada até a Constituição brasileira de 1988?",
+  "deck": "Da Revolução Francesa à teoria democrática, à luta feminista pelo voto, ao desafio populista e à redemocratização do Brasil, cinco paradas acompanham a construção e as ameaças da democracia moderna.",
+  "summary": "O percurso parte da ruptura com o Antigo Regime e da Declaração dos Direitos do Homem e do Cidadão, examina as formas de democracia representativa, a exclusão e a inclusão das mulheres na cidadania, a tensão entre populismo e instituições liberais e termina na transição brasileira dos anos 1970 e 1980.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Revolução Francesa, democracia, feminismo, populismos e redemocratização do Brasil; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy, Lei da Anistia e Constituição de 1988 no Planalto e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-revolucao-francesa",
+      "title": "Revolução Francesa: a soberania popular",
+      "reason": "Retoma a ruptura de 1789 a 1799 com o Antigo Regime, a Declaração dos Direitos do Homem e do Cidadão, o jacobinismo, a Revolução do Haiti e seu impacto nas Américas.",
+      "question": "Que limites a cidadania proclamada em 1789 tinha quanto a mulheres, escravizados e pobres?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-francesa"
+      },
+      "justification": "Abre pelo marco fundador da soberania popular moderna.",
+      "sourceIds": ["src-dem-britannica-french-revolution"]
+    },
+    {
+      "id": "leitura-democracia",
+      "title": "Democracia: formas e critérios",
+      "reason": "Examina a passagem da democracia direta antiga à representativa moderna, o sufrágio universal, o Estado de direito e os debates sobre qualidade e erosão democrática.",
+      "question": "O que distingue uma democracia de um regime que apenas realiza eleições?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia"
+      },
+      "justification": "Fornece os conceitos usados nas paradas seguintes.",
+      "sourceIds": ["src-dem-sep-democracy"]
+    },
+    {
+      "id": "leitura-feminismo",
+      "title": "Feminismo: a cidadania das mulheres",
+      "reason": "Acompanha a luta contra a exclusão das mulheres da cidadania desde o século XVIII, a conquista do sufrágio e as correntes liberais, socialistas e interseccionais que ampliaram a pauta.",
+      "question": "Por que a democracia moderna excluiu as mulheres por tanto tempo e como essa exclusão foi superada?",
+      "destination": {
+        "type": "leitura",
+        "slug": "feminismo"
+      },
+      "justification": "Mostra a ampliação da cidadania para além do sujeito masculino de 1789.",
+      "sourceIds": ["src-dem-sep-feminism", "src-dem-britannica-wollstonecraft"]
+    },
+    {
+      "id": "leitura-populismos",
+      "title": "Populismos: o povo contra as instituições?",
+      "reason": "Discute o populismo em perspectiva comparada, a oposição entre povo e elite e a tensão entre soberania popular e limites constitucionais.",
+      "question": "O populismo é uma correção ou uma ameaça à democracia representativa?",
+      "destination": {
+        "type": "leitura",
+        "slug": "populismos"
+      },
+      "justification": "Apresenta o principal desafio interno às democracias contemporâneas.",
+      "sourceIds": ["src-dem-britannica-populism"]
+    },
+    {
+      "id": "leitura-redemocratizacao",
+      "title": "Redemocratização do Brasil",
+      "reason": "Acompanha a transição brasileira entre o esgotamento da ditadura nos anos 1970 e a eleição direta de 1989, com a Lei da Anistia de 1979, as greves operárias, as Diretas Já e a Constituição de 1988.",
+      "question": "Que heranças da ditadura a transição pactuada brasileira preservou?",
+      "destination": {
+        "type": "leitura",
+        "slug": "redemocratizacao-do-brasil"
+      },
+      "justification": "Fecha com a reconquista da democracia no Brasil.",
+      "sourceIds": ["src-dem-lei-anistia", "src-dem-constituicao-1988"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-wollstonecraft",
+      "fromStop": "leitura-feminismo",
+      "title": "Mary Wollstonecraft",
+      "reason": "Acompanha a autora de Reivindicação dos direitos da mulher (1792), escrita em resposta aos debates da Revolução Francesa.",
+      "question": "Que argumento Wollstonecraft usou para reivindicar educação e cidadania para as mulheres?",
+      "destination": {
+        "type": "verbete",
+        "slug": "mary-wollstonecraft"
+      },
+      "convergesAt": "leitura-populismos"
+    },
+    {
+      "id": "ramo-diretas-ja",
+      "fromStop": "leitura-redemocratizacao",
+      "title": "Diretas Já",
+      "reason": "Apresenta a campanha de 1983 e 1984 pela eleição direta para presidente, que reuniu multidões, mas não aprovou a emenda constitucional.",
+      "question": "Por que a maior mobilização da transição não alcançou seu objetivo imediato?",
+      "destination": {
+        "type": "verbete",
+        "slug": "diretas-ja"
+      },
+      "exit": "Saída histórica para a campanha pelas eleições diretas."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1789, as conquistas do sufrágio e a Constituinte de 1987–1988."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "conceitos" },
+      "reason": "Dá acesso a conceitos como soberania popular, cidadania e Estado de direito."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne pensadores e personagens da história democrática."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-dem-britannica-french-revolution",
+      "title": "Encyclopædia Britannica — French Revolution",
+      "url": "https://www.britannica.com/event/French-Revolution"
+    },
+    {
+      "id": "src-dem-sep-democracy",
+      "title": "Tom Christiano e Sameer Bajaj — Democracy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/democracy/"
+    },
+    {
+      "id": "src-dem-sep-feminism",
+      "title": "Noëlle McAfee e Katie B. Howard — Feminist Political Philosophy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/feminism-political/"
+    },
+    {
+      "id": "src-dem-britannica-wollstonecraft",
+      "title": "Encyclopædia Britannica — Mary Wollstonecraft",
+      "url": "https://www.britannica.com/biography/Mary-Wollstonecraft"
+    },
+    {
+      "id": "src-dem-britannica-populism",
+      "title": "Encyclopædia Britannica — Populism",
+      "url": "https://www.britannica.com/topic/populism"
+    },
+    {
+      "id": "src-dem-lei-anistia",
+      "title": "Brasil — Lei nº 6.683, de 28 de agosto de 1979 (Lei da Anistia — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6683.htm"
+    },
+    {
+      "id": "src-dem-constituicao-1988",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+  ]
+}
