@@ -472,6 +472,60 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Divisão da Coreia, Guerra da Coreia, discurso de 1955, autossuficiência e independência entre Moscou e Pequim, Constituição de 1972, culto à personalidade, fome dos anos 1990, Songun e armas nucleares.',
   },
+  {
+    slug: 'guerra-civil-americana',
+    title: 'Guerra Civil Americana',
+    summary:
+      'Escravidão e expansão para o Oeste, eleição de Lincoln, secessão, Forte Sumter, Proclamação de Emancipação, Gettysburg, Appomattox, 13ª Emenda, Reconstrução, Causa Perdida e confederados no Brasil.',
+  },
+  {
+    slug: 'bonapartismo',
+    title: 'Bonapartismo',
+    summary:
+      'Napoleão, 18 Brumário, plebiscitos e Código Civil, Waterloo, Luís Napoleão e o golpe de 1851, Segundo Império, Sedan, O 18 de Brumário de Marx, cesarismo de Gramsci e bonapartismo em Trotsky.',
+  },
+  {
+    slug: 'militarismo',
+    title: 'Militarismo',
+    summary:
+      'Prússia e prussianismo, Bismarck e o Império Alemão, corrida armamentista e Primeira Guerra, Japão imperial, complexo industrial-militar, Questão Militar, tenentismo, golpe de 1964 e controle civil das Forças Armadas.',
+  },
+  {
+    slug: 'comunismo-de-conselhos',
+    title: 'Comunismo de conselhos',
+    summary:
+      'Conselhos de 1918, KAPD, Pannekoek e Gorter, Esquerdismo de Lênin, Kronstadt, capitalismo de Estado, Paul Mattick e o ressurgimento conselhista dos anos 1960.',
+  },
+  {
+    slug: 'anarcocomunismo',
+    title: 'Anarcocomunismo',
+    summary:
+      'De cada qual segundo sua capacidade, a cada qual segundo suas necessidades, Kropotkin e A conquista do pão, ajuda mútua, Malatesta, Makhnovtchina, Plataforma, Revolução Espanhola e Colônia Cecília.',
+  },
+  {
+    slug: 'anarcocapitalismo',
+    title: 'Anarcocapitalismo',
+    summary:
+      'Molinari e a produção da segurança, Escola Austríaca, Mises e o cálculo econômico, Rothbard e o princípio da não agressão, David Friedman, Nozick, Hoppe e o debate sobre ser ou não anarquismo.',
+  },
+  {
+    slug: 'pan-islamismo',
+    title: 'Pan-islamismo',
+    summary:
+      'Al-Afghani e Abduh, Abdul Hamid II e o califado, movimento Khilafat, abolição do califado em 1924, Paquistão, Organização para a Cooperação Islâmica, rivalidade com o pan-arabismo e islamismo político.',
+  },
+  {
+    slug: 'internacionalismo',
+    title: 'Internacionalismo',
+    summary:
+      'Kant e a paz perpétua, Manifesto Comunista, Primeira, Segunda e Terceira Internacionais, colapso de 1914, Wilson e a Liga das Nações, Internacional Comunista, ONU, não alinhamento e Intentona de 1935.',
+  },
+  {
+    slug: 'georgismo',
+    title: 'Georgismo',
+    summary:
+      'Henry George e Progresso e pobreza, renda da terra em Ricardo, imposto único, campanha de Nova York de 1886, Sun Yat-sen, Tolstói, imposto sobre o valor da terra, especulação urbana e o IPTU progressivo.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

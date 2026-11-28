@@ -3,16 +3,20 @@
   "id": "ideology-page-comunismo-de-conselhos",
   "slug": "comunismo-de-conselhos",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 32 ([conferência de IA]). Comunismo de conselhos na Alemanha, nos Países Baixos e em seus herdeiros do pós-guerra; sem revisão humana.",
   "title": "Comunismo de conselhos",
-  "kicker": "Ideologia política",
-  "summary": "O comunismo de conselhos é uma corrente do comunismo surgida após a Revolução de Novembro, nos anos 1920, com forte presença na Alemanha e Holanda. Defende os conselhos operários como base para o desmantelamento do Estado e se opõe ao socialismo de Estado e ao partido revolucionário. Entre seus teóricos estão Anton Pannekoek e Otto Rühle. O verbete a situa como oposição à socialdemocracia e ao leninismo e trata da sua leitura da Revolução Russa e dos sovietes.",
+  "kicker": "Corrente marxista antiautoritária",
+  "summary": "Surgido na Alemanha e nos Países Baixos depois de 1918, o comunismo de conselhos defendeu que os trabalhadores governassem por meio de conselhos eleitos nos locais de trabalho, rejeitou partidos de vanguarda, sindicatos e parlamentos e viu na União Soviética um capitalismo de Estado.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 32 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O comunismo de conselhos é uma corrente do comunismo surgida após a Revolução de Novembro, nos anos 1920, com forte presença na Alemanha e Holanda. Defende os conselhos operários como base para o desmantelamento do Estado e se opõe ao socialismo de Estado e ao partido revolucionário. Entre seus teóricos estão Anton Pannekoek e Otto Rühle. O verbete a situa como oposição à socialdemocracia e ao leninismo e trata da sua leitura da Revolução Russa e dos sovietes."
+        "Comunismo de conselhos é a corrente marxista que defende os conselhos operários, assembleias de trabalhadores eleitas nos locais de trabalho e revogáveis a qualquer momento, como base do poder revolucionário e da futura sociedade comunista. A corrente caracteriza-se pela oposição ao socialismo de Estado e pela defesa dos conselhos como base para desmontar o Estado.",
+        "Surgiu na Alemanha e nos Países Baixos durante e depois da Revolução Alemã de 1918 e 1919, entre marxistas que rejeitavam tanto a social-democracia reformista quanto o modelo bolchevique de partido de vanguarda.",
+        "Pequena em número, a corrente teve influência intelectual duradoura e ressurgiu nos anos 1960 entre grupos que buscavam um socialismo antiautoritário e antiburocrático."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Uma revolução pode ser dirigida sem partido?",
+      "bridge": "O capítulo seguinte volta às revoluções que criaram os conselhos.",
       "sourceIds": ["src-wiki-topic-comunismo-de-conselhos"],
       "gap": null,
       "coverage": "complete",
@@ -39,28 +45,52 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo trata da origem desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Conselhos de trabalhadores apareceram na Revolução Russa de 1905 e reapareceram em 1917, quando os sovietes de operários e soldados se espalharam pela Rússia. Os comunistas de conselhos sustentam que a Revolução de Fevereiro e os sovietes daquela época tinham natureza proletária.",
+        "Na Alemanha, em novembro de 1918, revoltas de marinheiros e soldados levaram à formação de conselhos em todo o país. A maioria desses conselhos apoiou a convocação de uma Assembleia Nacional, e a revolução terminou com a Constituição de Weimar, mas uma minoria radical defendeu que os conselhos fossem o próprio poder.",
+        "Em 1920, militantes expulsos do Partido Comunista da Alemanha fundaram o Partido Comunista Operário da Alemanha, o KAPD, que rejeitava a participação em parlamentos e nos sindicatos tradicionais e propunha uniões operárias organizadas por fábrica.",
+        "No auge, o KAPD e as uniões operárias ligadas a ele reuniram dezenas de milhares de membros, sobretudo em regiões industriais como o Ruhr e a Alemanha central, mas o refluxo revolucionário depois de 1921 e as divisões internas reduziram rapidamente sua influência."
+      ],
+      "question": "Por que os conselhos alemães de 1918 apoiaram uma assembleia parlamentar?",
+      "bridge": "Os princípios mostram o que distinguia essa corrente.",
+      "sourceIds": [
+        "src-wiki-topic-comunismo-de-conselhos",
+        "src-wiki-topic-revolucao-russa-de-1905",
+        "src-wiki-topic-revolucao-alema-de-1918-1919"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-revolucao-russa-de-1905",
+            "wiki-topic-revolucao-alema-de-1918-1919"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo descreve as ideias centrais desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é a autoemancipação: a classe trabalhadora deve libertar-se por si mesma, sem delegar a revolução a um partido. O segundo é o conselho como forma política: delegados eleitos, com mandato imperativo e revogáveis, substituiriam parlamentos e burocracias.",
+        "O terceiro é a recusa do parlamentarismo e do sindicalismo tradicional, vistos como instituições integradas ao capitalismo, que transformam trabalhadores em espectadores e dirigentes em burocratas.",
+        "O quarto é a crítica ao socialismo de Estado: nacionalizar a economia sob controle de um partido não abolia o trabalho assalariado, apenas trocava o patrão privado pelo Estado. Por isso, os conselhistas descreveram a União Soviética como capitalismo de Estado.",
+        "Os conselhistas também insistiam que a consciência revolucionária nasce da experiência coletiva de luta, e não de uma doutrina trazida de fora por intelectuais, o que os aproximava da confiança de Rosa Luxemburgo na espontaneidade das massas."
+      ],
+      "question": "Estatizar a economia é o mesmo que socializá-la?",
+      "bridge": "O capítulo seguinte esclarece os conceitos da corrente.",
+      "sourceIds": ["src-wiki-topic-comunismo-de-conselhos", "src-wiki-topic-leninismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": []
     },
@@ -69,13 +99,18 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Council communism, conselhismo."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-comunismo-de-conselhos"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Conselho operário é a assembleia de trabalhadores de uma empresa ou região que delibera e elege delegados. Mandato imperativo obriga o delegado a seguir as decisões da base. Capitalismo de Estado, na leitura conselhista, é o sistema em que o Estado assume o papel de capitalista coletivo e explora o trabalho assalariado.",
+        "União operária, no vocabulário do KAPD, era a organização de todos os trabalhadores de uma empresa, independentemente do ofício, destinada a substituir os sindicatos por categoria e a preparar os conselhos.",
+        "Partido de vanguarda é a concepção leninista de uma organização de revolucionários profissionais que leva consciência política à classe; os conselhistas a rejeitaram como fonte de uma nova dominação. Esquerdismo foi o rótulo usado por Lênin contra eles.",
+        "Antiparlamentarismo é a recusa de participar de eleições e parlamentos burgueses, posição que dividiu os comunistas europeus no início dos anos 1920."
+      ],
+      "question": "A recusa de eleições isola os revolucionários ou os protege?",
+      "bridge": "A cronologia acompanha a trajetória da corrente.",
+      "sourceIds": ["src-wiki-topic-comunismo-de-conselhos", "src-wiki-topic-leninismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -93,11 +128,19 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Ressurgimento de grupos conselhistas na década de 1960."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-comunismo-de-conselhos"],
+      "minutes": 2,
+      "narrative": [
+        "Em 1920, Lênin criticou duramente esses grupos no folheto Esquerdismo, doença infantil do comunismo, defendendo a participação em parlamentos e sindicatos. Herman Gorter respondeu com uma carta aberta ao camarada Lênin, defendendo as condições específicas da Europa ocidental.",
+        "Em 1921, a repressão bolchevique à Revolta de Kronstadt, em que marinheiros exigiam sovietes livres, confirmou para os conselhistas a ruptura entre o partido e os conselhos. Nos anos seguintes, os grupos conselhistas foram expulsos ou se afastaram da Internacional Comunista e permaneceram pequenos.",
+        "Nos anos 1930, militantes como Paul Mattick difundiram as ideias nos Estados Unidos. Com o nazismo e a guerra, a corrente quase desapareceu na Alemanha, mas houve ressurgimento de grupos conselhistas na década de 1960."
+      ],
+      "question": "Por que Kronstadt se tornou símbolo para os críticos de esquerda dos bolcheviques?",
+      "bridge": "O capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": [
+        "src-wiki-topic-comunismo-de-conselhos",
+        "src-wiki-acontecimento-revolta-de-kronstadt",
+        "src-wiki-topic-lenin"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -120,9 +163,21 @@
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 1960, "end": 1960 }],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 1960,
+              "end": 1960
+            }
+          ],
           "entityIds": ["wiki-topic-comunismo-de-conselhos"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-acontecimento-revolta-de-kronstadt", "person-vladimir-lenin"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -131,28 +186,44 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Anton Pannekoek, astrônomo holandês e teórico marxista, foi o principal nome da corrente; em Os conselhos operários, escrito durante a Segunda Guerra Mundial, sistematizou a ideia de autogoverno dos trabalhadores.",
+        "Herman Gorter, poeta e militante holandês, polemizou diretamente com Lênin. Otto Rühle, ex-deputado social-democrata alemão, aproximou o conselhismo da crítica à forma partido. Paul Mattick, alemão radicado nos Estados Unidos, escreveu sobre crise econômica e sobre Marx e Keynes.",
+        "O historiador Philippe Bourrinet escreveu sobre a esquerda comunista holandesa e alemã entre 1900 e 1968, principal estudo sobre a trajetória dessas organizações."
+      ],
+      "question": "Por que tantos conselhistas vieram dos Países Baixos?",
+      "bridge": "As vertentes mostram as diferentes heranças.",
+      "sourceIds": ["src-wiki-person-anton-pannekoek", "src-wiki-topic-comunismo-de-conselhos"],
+      "gap": "Verbetes dedicados de Herman Gorter, Otto Rühle e Paul Mattick aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-anton-pannekoek"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A vertente germano-holandesa, de Pannekoek e Gorter, enfatizou os conselhos e a crítica ao partido. A vertente italiana da esquerda comunista, ligada a Amadeo Bordiga, compartilhou a crítica ao parlamentarismo, mas manteve a defesa do partido, o que a separa do conselhismo.",
+        "Os conselhistas holandeses do Grupo de Comunistas Internacionais publicaram nos anos 1930 estudos sobre como uma economia de conselhos poderia calcular produção e consumo pelo tempo de trabalho social médio, tentativa de responder às críticas sobre a coordenação econômica.",
+        "No pós-guerra, grupos franceses como Socialismo ou Barbárie, de Cornelius Castoriadis, desenvolveram a crítica à burocracia e à autogestão, e os situacionistas reivindicaram os conselhos operários nos anos 1960.",
+        "O conselhismo também influenciou correntes autonomistas italianas dos anos 1970 e se aproximou do socialismo libertário e do anarcossindicalismo na defesa da autogestão."
+      ],
+      "question": "O que separa um conselhista de um anarquista?",
+      "bridge": "As experiências mostram onde os conselhos funcionaram.",
+      "sourceIds": ["src-wiki-topic-comunismo-de-conselhos", "src-wiki-topic-anarquismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -161,80 +232,95 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Os conselhos surgiram espontaneamente em várias crises revolucionárias: na Rússia de 1905 e 1917, na Alemanha e na Hungria em 1918 e 1919, nas ocupações de fábricas de Turim em 1920, na Revolução Espanhola de 1936 e na Revolução Húngara de 1956, quando conselhos operários enfrentaram o regime comunista e a intervenção soviética.",
+        "Na Itália de 1919 e 1920, o biênio vermelho, conselhos de fábrica defendidos pelo jornal L’Ordine Nuovo, de Antonio Gramsci, ocuparam empresas metalúrgicas de Turim, experiência que dialogou com as ideias conselhistas, embora Gramsci tenha permanecido no campo leninista.",
+        "Em quase todos esses casos, os conselhos foram de curta duração, absorvidos por partidos, reprimidos por exércitos ou substituídos por instituições parlamentares.",
+        "Para os conselhistas, essas experiências provam a capacidade de auto-organização dos trabalhadores; para críticos, mostram que os conselhos não conseguem, sozinhos, coordenar uma economia e um Estado por longos períodos."
+      ],
+      "question": "Por que os conselhos aparecem nas revoluções e desaparecem depois delas?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-hungara-de-1956",
+        "src-wiki-topic-revolucao-espanhola",
+        "src-wiki-topic-comunismo-de-conselhos"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-revolucao-espanhola"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os comunistas de conselhos sustentam que a Revolução de Fevereiro e os sovietes da época eram de natureza proletária."
+        "Leninistas acusaram os conselhistas de esquerdismo: ao recusar parlamentos e sindicatos, teriam se isolado das massas. Os conselhistas responderam que a estratégia leninista levara à ditadura de uma burocracia sobre os trabalhadores.",
+        "Historiadores observam que a força dos conselhistas estava na crítica, e não na construção de alternativas duradouras: suas organizações raramente sobreviveram às crises que as criaram, e muitos de seus autores escreveram em isolamento político.",
+        "Social-democratas criticaram a rejeição da democracia parlamentar e do pluralismo partidário. Anarquistas, por sua vez, apontaram que o conselhismo mantinha elementos de centralização econômica.",
+        "Há ainda o debate sobre a tese do capitalismo de Estado aplicada à União Soviética, compartilhada por várias correntes de esquerda, mas contestada por quem via no sistema soviético um modo de produção distinto."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-comunismo-de-conselhos"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "A União Soviética foi socialista, capitalista de Estado ou outra coisa?",
+      "bridge": "O capítulo seguinte liga o comunismo de conselhos a outras leituras.",
+      "sourceIds": ["src-wiki-topic-comunismo-de-conselhos", "src-wiki-topic-leninismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Os comunistas de conselhos sustentam que a Revolução de Fevereiro e os sovietes da época eram de natureza proletária.",
-              "paragraphs": [
-                "Os comunistas de conselhos sustentam que a Revolução de Fevereiro e os sovietes da época eram de natureza proletária."
-              ],
-              "sourceIds": ["src-wiki-topic-comunismo-de-conselhos"],
-              "entityIds": ["wiki-topic-comunismo-de-conselhos"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O comunismo de conselhos dialoga com o marxismo e o luxemburguismo, com a Revolução Russa e a Revolução Alemã, com o stalinismo, que criticou, e com o anarcossindicalismo e o socialismo libertário, com quem compartilha a defesa da autogestão.",
+        "Também se liga ao titoísmo, que adotou uma forma oficial de autogestão operária sob partido único."
+      ],
+      "question": "A autogestão iugoslava era o que os conselhistas queriam?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-luxemburguismo", "src-wiki-topic-revolucao-russa-de-1917"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["event-russian-revolution"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-comunismo-de-conselhos"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Philippe Bourrinet escreveu sobre a esquerda comunista holandesa e alemã entre 1900 e 1968."
+        "Os conselhos operários, de Anton Pannekoek, é a obra de referência. A carta aberta de Gorter a Lênin e o próprio Esquerdismo, de Lênin, permitem acompanhar a polêmica.",
+        "O estudo de Philippe Bourrinet reconstitui a história das organizações conselhistas."
       ],
       "question": null,
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-comunismo-de-conselhos"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "sourceIds": ["src-wiki-topic-comunismo-de-conselhos", "src-wiki-person-anton-pannekoek"],
+      "gap": "Edições brasileiras de Pannekoek e Gorter aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -263,9 +349,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 5 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre comunismo de conselhos, Anton Pannekoek, Lênin, leninismo, Revolução Russa de 1905 e de 1917, Revolução Alemã, Revolta de Kronstadt, Revolução Espanhola e Revolução Húngara de 1956.",
+        "A avaliação dos conselhos e da tese do capitalismo de Estado é apresentada como debate entre correntes."
       ],
       "question": null,
       "bridge": null,
@@ -273,7 +360,28 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-comunismo-de-conselhos"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-comunismo-de-conselhos",
+            "src-wiki-topic-revolucao-russa-de-1905",
+            "src-wiki-topic-revolucao-alema-de-1918-1919",
+            "src-wiki-topic-leninismo",
+            "src-wiki-acontecimento-revolta-de-kronstadt",
+            "src-wiki-topic-lenin",
+            "src-wiki-person-anton-pannekoek",
+            "src-wiki-topic-anarquismo",
+            "src-wiki-topic-revolucao-hungara-de-1956",
+            "src-wiki-topic-revolucao-espanhola",
+            "src-wiki-topic-luxemburguismo",
+            "src-wiki-topic-revolucao-russa-de-1917"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

@@ -2365,6 +2365,267 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'guerra-civil-americana',
+    label: 'Guerra Civil Americana',
+    metaDescription:
+      'Guerra Civil Americana: escravidão e secessão, Lincoln, Proclamação de Emancipação, Gettysburg, Appomattox, Reconstrução, Causa Perdida e os confederados no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a escravidão nos Estados Unidos só terminou com uma guerra?',
+        reason: 'Liga a guerra à história atlântica da escravidão e dos abolicionismos.',
+      },
+      {
+        slug: 'direitos-civis',
+        relation: 'aprofundamento',
+        question: 'Por que a vitória de 1865 não garantiu direitos iguais aos libertos?',
+        reason:
+          'Aprofunda o caminho que vai da Reconstrução à luta pelos direitos civis do século XX.',
+      },
+      {
+        slug: 'guerra-do-paraguai',
+        relation: 'contraste',
+        question: 'O que a guerra americana e a Guerra do Paraguai, contemporâneas, têm em comum?',
+        reason:
+          'Compara duas grandes guerras americanas dos anos 1860 e seus efeitos sobre a escravidão.',
+      },
+    ],
+  },
+  {
+    slug: 'bonapartismo',
+    label: 'Bonapartismo',
+    metaDescription:
+      'Bonapartismo: de Napoleão ao Segundo Império de Napoleão III e ao conceito de Marx, Gramsci e Trotsky sobre poder pessoal plebiscitário e autonomia do Estado.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-francesa',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Napoleão encerrou ou consolidou a Revolução Francesa?',
+        reason: 'Volta à revolução de que o bonapartismo nasceu.',
+      },
+      {
+        slug: 'populismos',
+        relation: 'aprofundamento',
+        question: 'O bonapartismo é um antepassado do populismo?',
+        reason: 'Aprofunda a relação entre liderança plebiscitária e apelo direto ao povo.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'O voto popular basta para tornar um regime democrático?',
+        reason: 'Contrasta plebiscitos controlados com democracia representativa e liberdades.',
+      },
+    ],
+  },
+  {
+    slug: 'militarismo',
+    label: 'Militarismo',
+    metaDescription:
+      'Militarismo: da Prússia e do Japão imperial à Primeira Guerra Mundial, ao tenentismo, ao golpe de 1964 e ao debate sobre controle civil das Forças Armadas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que papel a corrida armamentista teve na eclosão da Primeira Guerra?',
+        reason: 'Retoma o conflito em que o militarismo europeu levou à guerra total.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como a ideia de missão militar justificou a ditadura de 1964?',
+        reason: 'Aprofunda o militarismo brasileiro em sua forma mais duradoura de governo.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'O que significa controle civil das Forças Armadas numa democracia?',
+        reason: 'Contrasta a tutela militar com a subordinação das Forças Armadas ao poder civil.',
+      },
+    ],
+  },
+  {
+    slug: 'comunismo-de-conselhos',
+    label: 'Comunismo de conselhos',
+    metaDescription:
+      'Comunismo de conselhos: Pannekoek, Gorter, a crítica a Lênin, os conselhos operários da Revolução Alemã e a tese do capitalismo de Estado soviético.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'luxemburguismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O comunismo de conselhos levou adiante a herança de Rosa Luxemburgo?',
+        reason:
+          'Liga duas correntes que defenderam a auto-organização operária contra o centralismo.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'contraste',
+        question: 'Os sovietes de 1917 foram traídos pelos bolcheviques?',
+        reason: 'Contrasta a defesa dos conselhos com o Estado de partido único soviético.',
+      },
+      {
+        slug: 'socialismo-libertario',
+        relation: 'aprofundamento',
+        question: 'Onde marxistas antiautoritários e libertários se encontram?',
+        reason: 'Aprofunda o campo comum entre conselhismo e socialismo libertário.',
+      },
+    ],
+  },
+  {
+    slug: 'anarcocomunismo',
+    label: 'Anarcocomunismo',
+    metaDescription:
+      'Anarcocomunismo: de Kropotkin e da ajuda mútua a Malatesta, à Makhnovtchina, à Revolução Espanhola de 1936 e às experiências anarquistas no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'anarquismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que lugar o comunismo ocupa no conjunto das correntes anarquistas?',
+        reason: 'Situa o anarcocomunismo no campo anarquista mais amplo.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Se anarquistas e marxistas compartilham o comunismo, por que se separaram?',
+        reason: 'Contrasta o mesmo objetivo final com estratégias opostas sobre o Estado.',
+      },
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'aprofundamento',
+        question: 'Como o anarcocomunismo se organizou dentro dos sindicatos?',
+        reason:
+          'Aprofunda a relação entre comunismo libertário e sindicalismo na Espanha e no Brasil.',
+      },
+    ],
+  },
+  {
+    slug: 'anarcocapitalismo',
+    label: 'Anarcocapitalismo',
+    metaDescription:
+      'Anarcocapitalismo: de Molinari à Escola Austríaca, a Murray Rothbard, ao princípio da não agressão e ao debate sobre mercado, Estado e anarquismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O anarcocapitalismo é o liberalismo levado ao extremo?',
+        reason:
+          'Retoma o liberalismo clássico de onde vêm os direitos de propriedade defendidos pela corrente.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        question: 'O que separa um neoliberal de um anarcocapitalista?',
+        reason: 'Distingue a reforma do Estado pelo mercado da proposta de abolir o Estado.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'contraste',
+        question: 'Por que a maioria dos anarquistas não reconhece o anarcocapitalismo?',
+        reason:
+          'Contrasta duas tradições que usam a mesma palavra com sentidos opostos sobre a propriedade.',
+      },
+    ],
+  },
+  {
+    slug: 'pan-islamismo',
+    label: 'Pan-islamismo',
+    metaDescription:
+      'Pan-islamismo: de Jamal al-Din al-Afghani e do califado otomano ao movimento Khilafat, à abolição de 1924, à cooperação entre Estados muçulmanos e ao islamismo político.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'islamismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a ideia de unidade muçulmana alimentou o islamismo político?',
+        reason: 'Liga o pan-islamismo do século XIX ao islamismo político que o sucedeu.',
+      },
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'aprofundamento',
+        question: 'Por que o domínio europeu provocou um movimento de unidade religiosa?',
+        reason: 'Aprofunda o contexto imperial a que o pan-islamismo respondeu.',
+      },
+      {
+        slug: 'kemalismo',
+        relation: 'contraste',
+        question:
+          'Por que a Turquia republicana aboliu o califado que os pan-islamistas defendiam?',
+        reason: 'Contrasta a unidade religiosa transnacional com o Estado-nação laico.',
+      },
+    ],
+  },
+  {
+    slug: 'internacionalismo',
+    label: 'Internacionalismo',
+    metaDescription:
+      'Internacionalismo: de Kant e do Manifesto Comunista às Internacionais operárias, à Liga das Nações, à ONU, ao não alinhamento e à Intentona Comunista no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nacionalismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que o nacionalismo venceu o internacionalismo operário em 1914?',
+        reason:
+          'Contrasta a solidariedade de classe com a lealdade nacional que prevaleceu na guerra.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        question: 'O que significa proletários de todos os países, uni-vos?',
+        reason: 'Retoma a matriz marxista do internacionalismo socialista.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'aprofundamento',
+        question: 'A globalização é uma forma de internacionalismo?',
+        reason: 'Aprofunda a relação entre integração econômica mundial e cooperação política.',
+      },
+    ],
+  },
+  {
+    slug: 'georgismo',
+    label: 'Georgismo',
+    metaDescription:
+      'Georgismo: Henry George, Progresso e pobreza, o imposto sobre o valor da terra, sua influência de Sun Yat-sen ao urbanismo e o debate sobre especulação imobiliária.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O georgismo é liberal ou socialista?',
+        reason: 'Retoma a economia política clássica de onde vem a teoria da renda da terra.',
+      },
+      {
+        slug: 'progressismo',
+        relation: 'aprofundamento',
+        question: 'Qual foi o papel de Henry George na Era Progressiva?',
+        reason: 'Aprofunda a influência georgista sobre os reformadores norte-americanos.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Socializar a renda da terra é o mesmo que socializar os meios de produção?',
+        reason:
+          'Contrasta a reforma tributária georgista com a proposta socialista de propriedade coletiva.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

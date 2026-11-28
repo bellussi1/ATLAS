@@ -3,16 +3,20 @@
   "id": "ideology-page-bonapartismo",
   "slug": "bonapartismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 32 ([conferência de IA]). Bonapartismo como movimento político francês do século XIX e como conceito da teoria política; sem revisão humana.",
   "title": "Bonapartismo",
-  "kicker": "Ideologia política",
-  "summary": "Ideologia política e culto à personalidade de origem francesa, inspirada no modo como Napoleão Bonaparte e Napoleão III governaram. Hoje o termo designa governos em que o legislativo perde força para o executivo. O movimento foi essencial para a eleição de Luís Napoleão e para a proclamação do Segundo Império, em 1852. Importa como referência para o estudo de regimes autoritários de líder carismático e pelas disputas monarquistas francesas após 1870.",
+  "kicker": "Forma de poder pessoal plebiscitário",
+  "summary": "Inspirado em Napoleão e em seu sobrinho Napoleão III, o bonapartismo designa o governo de um líder forte que se apoia no voto popular e no Exército acima dos partidos, e virou conceito usado por Marx, Gramsci e Trotsky para analisar regimes autoritários modernos.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 32 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Ideologia política e culto à personalidade de origem francesa, inspirada no modo como Napoleão Bonaparte e Napoleão III governaram. Hoje o termo designa governos em que o legislativo perde força para o executivo. O movimento foi essencial para a eleição de Luís Napoleão e para a proclamação do Segundo Império, em 1852. Importa como referência para o estudo de regimes autoritários de líder carismático e pelas disputas monarquistas francesas após 1870."
+        "Bonapartismo designa, em sentido estrito, o movimento político francês que defendia o poder da família Bonaparte, de Napoleão I a seus herdeiros. Em sentido amplo, tornou-se nome de um tipo de regime: o governo de um líder forte, geralmente apoiado no Exército, que se legitima por plebiscitos e se apresenta acima dos partidos e das classes.",
+        "Originalmente, o bonapartismo combinava elementos do despotismo esclarecido e do pensamento de Rousseau: ordem e autoridade, por um lado, soberania popular e herança igualitária da Revolução, por outro.",
+        "Por essa combinação, o termo foi usado por pensadores muito diferentes, de Marx a Gramsci e Trotsky, para analisar regimes autoritários que dizem falar em nome do povo."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Um líder que governa por plebiscitos é democrata ou ditador?",
+      "bridge": "O capítulo seguinte volta à França revolucionária.",
       "sourceIds": ["src-wiki-topic-bonapartismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,47 +45,28 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Originalmente, o bonapartismo combinava elementos do despotismo ilustrado e do pensamento de Rousseau.",
-        "A partir de 1815, os principais seguidores do bonapartismo foram os que não aceitaram a derrota em Waterloo nem o Congresso de Viena."
+        "Napoleão Bonaparte nasceu na Córsega, em uma família de pequena nobreza de origem italiana, e fez carreira no exército da Revolução Francesa. Em novembro de 1799, no golpe do 18 Brumário, derrubou o Diretório e instaurou o Consulado, que concentrou o poder em suas mãos.",
+        "Ratificou seus poderes por plebiscitos, firmou uma concordata com a Igreja em 1801 e promulgou em 1804 o Código Civil, que influenciou os sistemas jurídicos de mais de setenta nações. No mesmo ano, coroou-se imperador.",
+        "Depois de dominar boa parte da Europa, Napoleão foi derrotado em Waterloo, em 1815. A partir daí, os principais seguidores do bonapartismo foram os que não aceitaram a derrota nem a ordem conservadora do Congresso de Viena."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-bonapartismo"],
+      "question": "O que Napoleão conservou da Revolução e o que suprimiu?",
+      "bridge": "Os princípios mostram o que caracterizava o bonapartismo.",
+      "sourceIds": [
+        "src-wiki-topic-bonapartismo",
+        "src-wiki-topic-napoleao-bonaparte",
+        "src-wiki-topic-revolucao-francesa"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem 1",
-              "kicker": "Origens e formação",
-              "summary": "Originalmente, o bonapartismo combinava elementos do despotismo ilustrado e do pensamento de Rousseau.",
-              "paragraphs": [
-                "Originalmente, o bonapartismo combinava elementos do despotismo ilustrado e do pensamento de Rousseau."
-              ],
-              "sourceIds": ["src-wiki-topic-bonapartismo"],
-              "entityIds": ["wiki-topic-bonapartismo"],
-              "classification": "alegação empírica"
-            },
-            {
-              "id": "origem-2",
-              "title": "Origem 2",
-              "kicker": "Origens e formação",
-              "summary": "A partir de 1815, os principais seguidores do bonapartismo foram os que não aceitaram a derrota em Waterloo nem o Congresso de Viena.",
-              "paragraphs": [
-                "A partir de 1815, os principais seguidores do bonapartismo foram os que não aceitaram a derrota em Waterloo nem o Congresso de Viena."
-              ],
-              "sourceIds": ["src-wiki-topic-bonapartismo"],
-              "entityIds": ["wiki-topic-bonapartismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-napoleao-bonaparte", "event-french-revolution"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -88,13 +75,19 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo descreve as ideias centrais desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é a soberania popular expressa diretamente: o líder recebe mandato do povo por plebiscito, sem depender de parlamentos ou partidos. O segundo é a ordem: depois de revoluções e guerras civis, o Estado forte garantiria paz, propriedade e unidade nacional.",
+        "O líder bonapartista se apresenta como representante da nação inteira, e não de uma facção: fala diretamente às massas, especialmente às camponesas, e trata os políticos profissionais e os parlamentos como obstáculos à vontade popular.",
+        "O terceiro é a centralização administrativa, com prefeitos nomeados, códigos uniformes e burocracia profissional. O quarto é a glória nacional, alimentada por vitórias militares, obras públicas e cerimônias.",
+        "A propaganda também era parte do método: imagens, festas, monumentos e uma imprensa controlada difundiam a figura do líder como salvador da pátria, herdeiro da Revolução e garantia contra a anarquia e contra a volta do Antigo Regime.",
+        "O bonapartismo preservou conquistas igualitárias da Revolução, como a igualdade civil e o fim dos privilégios feudais, ao mesmo tempo em que suprimiu liberdades políticas, controlou a imprensa e perseguiu opositores."
+      ],
+      "question": "Igualdade civil sem liberdade política é uma conquista ou uma armadilha?",
+      "bridge": "O capítulo seguinte esclarece os conceitos derivados do termo.",
+      "sourceIds": ["src-wiki-topic-bonapartismo", "src-wiki-topic-napoleao-bonaparte"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": []
     },
@@ -103,20 +96,30 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Bonapartism."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-bonapartismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Plebiscito é a consulta direta ao povo, que no bonapartismo servia sobretudo para ratificar decisões já tomadas pelo governante. Cesarismo, termo próximo, designa o poder pessoal de um líder que se impõe em momentos de crise, por referência a Júlio César.",
+        "Na teoria marxista, bonapartismo é a forma de Estado em que, diante do equilíbrio entre classes sociais rivais, o poder executivo ganha autonomia e se apresenta como árbitro acima delas. Antonio Gramsci desenvolveu a ideia de cesarismo progressista e regressivo, conforme o líder favoreça forças novas ou antigas.",
+        "Golpe de Estado é a tomada do poder por meios ilegais, frequentemente com participação militar, como nos dois 18 Brumário."
+      ],
+      "question": "O Estado pode de fato ficar acima das classes sociais?",
+      "bridge": "A cronologia acompanha o segundo bonapartismo.",
+      "sourceIds": [
+        "src-wiki-topic-bonapartismo",
+        "src-wiki-topic-antonio-gramsci",
+        "src-wiki-topic-golpe-de-estado"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-bonapartismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-bonapartismo": "Nomes alternativos: Bonapartism." }
+          "notes": {
+            "wiki-topic-bonapartismo": "Nomes alternativos: Bonapartism."
+          }
         }
       ]
     },
@@ -125,15 +128,15 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Luís Napoleão descartou a constituição e proclamou o Segundo Império, com apoio do bonapartismo.",
-        "Napoleão III levou a França a uma derrota desastrosa diante da Prússia na Guerra Franco-Prussiana.",
-        "O bonapartismo teve papel essencial na eleição de Luís Napoleão Bonaparte como Presidente da Segunda República."
+        "Depois da Revolução de 1848, o bonapartismo teve papel essencial na eleição de Luís Napoleão Bonaparte, sobrinho de Napoleão, como presidente da Segunda República, em dezembro daquele ano, com ampla votação camponesa.",
+        "Impedido pela Constituição de se reeleger, Luís Napoleão deu um golpe em 2 de dezembro de 1851, aniversário da coroação do tio, e ratificou-o por plebiscito. Um ano depois, proclamou-se imperador como Napoleão III, inaugurando o Segundo Império, período de modernização urbana, ferrovias e expansão colonial.",
+        "Na Guerra Franco-Prussiana, provocada em parte por Bismarck, Napoleão III caiu prisioneiro do rei da Prússia depois da Batalha de Sedan, em 2 de setembro de 1870, e o Império desabou. A morte de seu filho, Eugênio, em 1879, foi provavelmente o golpe final no bonapartismo como força política."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-bonapartismo"],
+      "question": "Por que os camponeses franceses votaram em massa em Luís Napoleão?",
+      "bridge": "O capítulo seguinte apresenta os principais nomes e intérpretes.",
+      "sourceIds": ["src-wiki-topic-bonapartismo", "src-wiki-topic-guerra-franco-prussiana"],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -183,11 +186,25 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1852, "end": 1852 },
-            { "itemId": "marco-2", "start": 1870, "end": 1870 }
+            {
+              "itemId": "marco-1",
+              "start": 1852,
+              "end": 1852
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1870,
+              "end": 1870
+            }
           ],
           "entityIds": ["wiki-topic-bonapartismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerra-franco-prussiana", "wiki-topic-otto-von-bismarck"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -196,43 +213,75 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Napoleão I e Napoleão III foram os protagonistas do bonapartismo histórico; o segundo também escreveu obras doutrinárias, como Ideias napoleônicas, publicadas no exílio, em que apresentava o império como síntese de ordem e progresso.",
+        "Karl Marx, em O 18 de Brumário de Luís Bonaparte, de 1852, analisou o golpe de 1851 e formulou a frase segundo a qual a história se repete, primeiro como tragédia, depois como farsa. Para ele, Luís Napoleão se apoiava nos camponeses parcelares e na autonomia do aparato estatal.",
+        "Antonio Gramsci, nos Cadernos do cárcere, e Leon Trotsky, que aplicou o termo a regimes como o de Stálin e ao México de Lázaro Cárdenas, que chamou de bonapartismo sui generis, levaram o conceito para o século XX. O historiador Frédéric Bluche escreveu estudo clássico sobre o tema."
+      ],
+      "question": "Por que Marx viu no golpe de 1851 uma farsa?",
+      "bridge": "As vertentes mostram como o conceito se expandiu.",
+      "sourceIds": [
+        "src-wiki-topic-karl-marx",
+        "src-wiki-topic-antonio-gramsci",
+        "src-wiki-topic-bonapartismo"
+      ],
+      "gap": "Verbetes dedicados de Napoleão III, Leon Trotsky e Frédéric Bluche aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-karl-marx"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O bonapartismo histórico francês dividiu-se, depois de 1870, entre partidários da restauração imperial e grupos que se aproximaram do nacionalismo autoritário e do boulangismo, movimento em torno do general Boulanger no fim dos anos 1880.",
+        "Ao longo do século XIX, os bonapartistas mantiveram jornais, comitês eleitorais e deputados, e disputaram com monarquistas e republicanos o voto camponês, explorando a lembrança das glórias militares e da estabilidade do primeiro império.",
+        "Como conceito, o bonapartismo foi usado para descrever lideranças militares e civis que se colocam acima dos partidos em momentos de crise, como Charles de Gaulle na fundação da Quinta República, segundo seus críticos.",
+        "Na América Latina, autores marxistas aplicaram a ideia a regimes de compromisso entre classes, como alguns governos nacional-populares, enquanto outros preferiram as categorias de populismo ou de caudilhismo."
+      ],
+      "question": "O conceito de bonapartismo ajuda a entender os populismos latino-americanos?",
+      "bridge": "As experiências mostram os resultados concretos.",
+      "sourceIds": ["src-wiki-topic-bonapartismo", "src-wiki-topic-populismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-populismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro império criou instituições duradouras na França: o Código Civil, os liceus, o Banco da França, a administração por prefeitos e a Legião de Honra. Também mergulhou a Europa em guerras que mataram centenas de milhares de pessoas.",
+        "O Segundo Império remodelou Paris com as reformas urbanas do barão Haussmann, expandiu ferrovias e bancos e realizou exposições universais. Liberalizou-se parcialmente nos anos 1860, mas terminou em derrota militar.",
+        "Na política externa, Napoleão III envolveu a França na Guerra da Crimeia, na unificação italiana e em aventuras coloniais, como a desastrosa intervenção no México, que tentou instalar no trono o arquiduque Maximiliano e terminou com seu fuzilamento em 1867.",
+        "A memória bonapartista permaneceu viva na cultura política francesa, associada ao gosto pela liderança forte, pela centralização e pela grandeza nacional."
+      ],
+      "question": "Por que tantas instituições napoleônicas sobreviveram à queda dos dois impérios?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-napoleao-bonaparte", "src-wiki-topic-bonapartismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -241,13 +290,18 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma controvérsia ou crítica consta no grafo para esta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Para admiradores, Napoleão consolidou as conquistas da Revolução e modernizou a Europa; para críticos, foi um conquistador que traiu a liberdade e mergulhou o continente em guerra. O mesmo contraste marca a avaliação de Napoleão III, ora modernizador, ora aventureiro autoritário.",
+        "Em 1802, Napoleão restabeleceu a escravidão em colônias francesas onde a Revolução a havia abolido e enviou a Saint-Domingue uma expedição militar derrotada pelos revolucionários que fundariam o Haiti, episódio que mostra os limites de sua herança igualitária.",
+        "No plano teórico, discute-se se o bonapartismo é uma forma específica de regime ou apenas um tipo de crise em que o Executivo se autonomiza. Críticos do uso marxista apontam que o conceito se estendeu tanto que perdeu precisão.",
+        "Há ainda o debate sobre a relação entre plebiscito e democracia: consultas diretas podem ampliar a participação, mas também servir para legitimar quem já controla o poder."
+      ],
+      "question": "Quando uma consulta popular fortalece a democracia e quando a enfraquece?",
+      "bridge": "O capítulo seguinte liga o bonapartismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-bonapartismo", "src-wiki-topic-napoleao-bonaparte"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": []
     },
@@ -256,29 +310,38 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O bonapartismo dialoga com a Revolução Francesa, de que nasceu, com o nacionalismo e o militarismo do século XIX, com o marxismo, que o transformou em conceito, e com os populismos e as ditaduras do século XX.",
+        "Liga-se também ao federalismo e ao liberalismo, pela oposição entre centralização e limitação do poder."
+      ],
+      "question": "O que distingue o bonapartismo do fascismo?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-revolucao-francesa", "src-wiki-topic-karl-marx"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-bonapartismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Obra de Frédéric Bluche sobre o bonapartismo, listada na bibliografia do verbete."
+        "O 18 de Brumário de Luís Bonaparte, de Marx, é a leitura obrigatória sobre o conceito. As biografias de Napoleão e os estudos de Frédéric Bluche sobre o bonapartismo ajudam a separar o movimento histórico do conceito.",
+        "Os trechos dos Cadernos do cárcere sobre o cesarismo mostram a reelaboração do tema no século XX."
       ],
       "question": null,
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-bonapartismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "sourceIds": ["src-wiki-topic-bonapartismo", "src-wiki-topic-karl-marx"],
+      "gap": "Edições brasileiras de Bluche aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -290,9 +353,9 @@
               "id": "leitura-1",
               "title": "Leitura citada",
               "kicker": "Roteiro de leitura",
-              "summary": "Obra de Frédéric Bluche sobre o bonapartismo, listada na bibliografia do verbete.",
+              "summary": "Obra de Frédéric Bluche sobre o bonapartismo, obra de referência sobre o tema.",
               "paragraphs": [
-                "Obra de Frédéric Bluche sobre o bonapartismo, listada na bibliografia do verbete."
+                "Obra de Frédéric Bluche sobre o bonapartismo, obra de referência sobre o tema."
               ],
               "sourceIds": ["src-wiki-topic-bonapartismo"],
               "entityIds": ["wiki-topic-bonapartismo"],
@@ -307,9 +370,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 9 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre bonapartismo, Napoleão Bonaparte, Revolução Francesa, Guerra Franco-Prussiana, Otto von Bismarck, Karl Marx, Antonio Gramsci, golpe de Estado e populismo.",
+        "O uso do conceito para regimes posteriores é atribuído aos autores que o propuseram."
       ],
       "question": null,
       "bridge": null,
@@ -317,7 +381,24 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-bonapartismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-bonapartismo",
+            "src-wiki-topic-napoleao-bonaparte",
+            "src-wiki-topic-revolucao-francesa",
+            "src-wiki-topic-antonio-gramsci",
+            "src-wiki-topic-golpe-de-estado",
+            "src-wiki-topic-guerra-franco-prussiana",
+            "src-wiki-topic-karl-marx",
+            "src-wiki-topic-populismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

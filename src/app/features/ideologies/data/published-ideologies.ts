@@ -96,4 +96,13 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   neoconservadorismo: readingSource('neoconservadorismo'),
   falangismo: readingSource('falangismo'),
   juche: readingSource('juche'),
+  'guerra-civil-americana': readingSource('guerra-civil-americana'),
+  bonapartismo: readingSource('bonapartismo'),
+  militarismo: readingSource('militarismo'),
+  'comunismo-de-conselhos': readingSource('comunismo-de-conselhos'),
+  anarcocomunismo: readingSource('anarcocomunismo'),
+  anarcocapitalismo: readingSource('anarcocapitalismo'),
+  'pan-islamismo': readingSource('pan-islamismo'),
+  internacionalismo: readingSource('internacionalismo'),
+  georgismo: readingSource('georgismo'),
 };

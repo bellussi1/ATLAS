@@ -3,16 +3,20 @@
   "id": "ideology-page-militarismo",
   "slug": "militarismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 32 ([conferência de IA]). Militarismo como ideologia e prática, na Europa, no Japão e no Brasil; sem revisão humana.",
   "title": "Militarismo",
-  "kicker": "Ideologia política",
-  "summary": "Militarismo, ou ideologia militarista, é a ideologia que sustenta que a sociedade é mais bem servida, ou servida de maneira mais eficiente, quando governada ou guiada por conceitos ou pessoas oriundos da cultura, doutrina e sistema militares. Seus defensores afirmam que a segurança é a prioridade social mais alta e que o desenvolvimento e a manutenção do aparato militar a asseguram. O verbete é conceitual e não traz datas nem casos históricos.",
+  "kicker": "Ideologia e cultura política",
+  "summary": "O militarismo sustenta que a segurança é a maior prioridade social e que valores, pessoas e instituições militares devem orientar o Estado; da Prússia ao Japão imperial e às ditaduras latino-americanas, marcou a história do século XX e a república brasileira.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 32 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Militarismo, ou ideologia militarista, é a ideologia que sustenta que a sociedade é mais bem servida, ou servida de maneira mais eficiente, quando governada ou guiada por conceitos ou pessoas oriundos da cultura, doutrina e sistema militares. Seus defensores afirmam que a segurança é a prioridade social mais alta e que o desenvolvimento e a manutenção do aparato militar a asseguram. O verbete é conceitual e não traz datas nem casos históricos."
+        "Militarismo é a ideologia segundo a qual a sociedade funciona melhor quando é conduzida por conceitos e pessoas vindos da cultura, da doutrina e do sistema militares. Os militaristas consideram a segurança a prioridade social mais alta e alegam que o desenvolvimento e a manutenção do aparato militar asseguram essa segurança.",
+        "O termo também descreve situações concretas: Estados que gastam grande parte de seus recursos com armas, sociedades que valorizam a guerra e a disciplina militar e regimes em que as Forças Armadas exercem poder político direto ou tutela sobre os civis.",
+        "O militarismo marcou profundamente o século XX, das guerras mundiais às ditaduras militares latino-americanas, e continua presente nos debates sobre o papel das Forças Armadas nas democracias."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Segurança e liberdade podem entrar em conflito?",
+      "bridge": "O capítulo seguinte rastreia as origens modernas do militarismo.",
       "sourceIds": ["src-wiki-topic-militarismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,84 +45,86 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo trata da origem desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Exércitos permanentes e culturas guerreiras existem desde a Antiguidade, mas o militarismo moderno nasceu com os Estados nacionais, o recrutamento em massa e a industrialização da guerra. A Prússia, reino desde 1701, tornou-se o exemplo clássico: os termos prussiano e prussianismo são usados, sobretudo fora da Alemanha, para designar militarismo e o conservadorismo da aristocracia rural Junker.",
+        "Otto von Bismarck, nomeado ministro-presidente da Prússia em 1862, unificou a Alemanha por meio de guerras contra a Dinamarca, a Áustria e a França. A vitória sobre a França, em 1871, coroou a unificação sob Guilherme I e consagrou o Exército como pilar do novo império.",
+        "A Prússia dominava o Império Alemão, apesar de ser formalmente uma liga de iguais, e o prestígio do oficialato se espalhou pela sociedade, do serviço militar obrigatório às escolas."
+      ],
+      "question": "Por que a unificação alemã reforçou o prestígio dos militares?",
+      "bridge": "Os princípios mostram como o militarismo justificava a si mesmo.",
+      "sourceIds": [
+        "src-wiki-topic-prussia",
+        "src-wiki-topic-otto-von-bismarck",
+        "src-wiki-topic-imperio-alemao",
+        "src-wiki-topic-guerra-franco-prussiana"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-prussia",
+            "wiki-topic-otto-von-bismarck",
+            "wiki-topic-imperio-alemao"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O militarismo defende que a sociedade funciona melhor quando é conduzida por conceitos e pessoas vindos da cultura, da doutrina e do sistema militares.",
-        "Os militaristas consideram a segurança a prioridade social mais alta."
+        "O primeiro princípio é a primazia da segurança: ameaças externas e internas justificariam prioridade orçamentária e política para as Forças Armadas. O segundo é a superioridade moral das virtudes militares, como disciplina, hierarquia, sacrifício e patriotismo, apresentadas como modelo para toda a sociedade.",
+        "O terceiro é a ideia de missão: os militares seriam guardiões da nação acima das divisões partidárias, com o dever de intervir quando os civis falhassem. O quarto é a guerra como instrumento legítimo e até regenerador da vida nacional.",
+        "Esses princípios se combinaram com nacionalismo, imperialismo e, no século XX, com o anticomunismo da Guerra Fria.",
+        "Na educação e na cultura, o militarismo se expressou em desfiles, uniformes escolares, treinamento militar de jovens e na celebração de heróis de guerra como modelos de cidadania."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-militarismo"],
+      "question": "Quem decide quando os civis falharam?",
+      "bridge": "O capítulo seguinte esclarece os conceitos do debate.",
+      "sourceIds": ["src-wiki-topic-militarismo", "src-wiki-topic-ditadura-militar"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central 1",
-              "kicker": "Pilares e princípios",
-              "summary": "O militarismo defende que a sociedade funciona melhor quando é conduzida por conceitos e pessoas vindos da cultura, da doutrina e do sistema militares.",
-              "paragraphs": [
-                "O militarismo defende que a sociedade funciona melhor quando é conduzida por conceitos e pessoas vindos da cultura, da doutrina e do sistema militares."
-              ],
-              "sourceIds": ["src-wiki-topic-militarismo"],
-              "entityIds": ["wiki-topic-militarismo"],
-              "classification": "tese atribuída"
-            },
-            {
-              "id": "ideia-2",
-              "title": "Ideia central 2",
-              "kicker": "Pilares e princípios",
-              "summary": "Os militaristas consideram a segurança a prioridade social mais alta.",
-              "paragraphs": [
-                "Os militaristas consideram a segurança a prioridade social mais alta."
-              ],
-              "sourceIds": ["src-wiki-topic-militarismo"],
-              "entityIds": ["wiki-topic-militarismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de ideologia militarista."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-militarismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Golpe militar é a tomada do poder pelas Forças Armadas, em geral seguida de uma junta e de estado de exceção regido por lei marcial. Ditadura militar é o regime resultante; a maioria nasce de golpes, e esses regimes tendem a se apresentar como apartidários.",
+        "Complexo industrial-militar é a expressão popularizada pelo presidente americano Dwight Eisenhower em 1961 para designar a aliança de interesses entre Forças Armadas, indústria de armamentos e políticos. Controle civil é o princípio democrático de subordinação das Forças Armadas a autoridades eleitas.",
+        "Força paramilitar é a organização armada que não pertence formalmente às Forças Armadas, mas atua com métodos militares."
+      ],
+      "question": "Por que um general alertou contra o complexo industrial-militar?",
+      "bridge": "A cronologia mostra os momentos de auge do militarismo.",
+      "sourceIds": [
+        "src-wiki-topic-militarismo",
+        "src-wiki-topic-golpe-militar",
+        "src-wiki-topic-ditadura-militar",
+        "src-wiki-topic-forca-paramilitar"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-militarismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-militarismo": "Nomes alternativos: ideologia militarista." }
+          "notes": {
+            "wiki-topic-militarismo": "Nomes alternativos: ideologia militarista."
+          }
         }
       ]
     },
@@ -125,28 +133,49 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo traz datas ou contexto histórico.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Antes de 1914, as potências europeias viveram uma corrida armamentista naval e terrestre. A política externa de Guilherme II é apontada como uma das causas da Primeira Guerra Mundial, e a expansão colonial alemã incluiu o genocídio dos hererós e namaquas.",
+        "No Japão, a Constituição de 1889 deu amplos poderes ao imperador e às Forças Armadas. Nos anos 1930, os militares ganharam controle crescente do governo; a conquista da Manchúria, em 1931, foi apresentada como libertação dos manchus, e o expansionismo levou o país à Segunda Guerra Mundial. Há debate sobre se o regime pode ser chamado de fascista.",
+        "Depois de 1945, a Alemanha e o Japão adotaram constituições que limitaram suas Forças Armadas. Na Guerra Fria, ditaduras militares se espalharam pela América Latina, África e Ásia; desde os anos 1980, dezenas de regimes militares foram substituídos por governos civis."
+      ],
+      "question": "Por que Alemanha e Japão renunciaram ao militarismo depois de 1945?",
+      "bridge": "O capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-alemao",
+        "src-wiki-topic-imperio-do-japao",
+        "src-wiki-topic-ditadura-militar",
+        "src-wiki-topic-primeira-guerra-mundial"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-imperio-do-japao"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Carl von Clausewitz, oficial prussiano, escreveu em Da guerra, publicado em 1832, que a guerra é a continuação da política por outros meios, fórmula que submetia a guerra a fins políticos. Militaristas posteriores inverteram essa lógica e subordinaram a política às necessidades militares.",
+        "No Japão, a ideologia oficial do período imperial reinterpretou o código guerreiro dos samurais, o bushido, como ética nacional de lealdade absoluta ao imperador e de sacrifício na guerra, ensinada nas escolas e nos quartéis.",
+        "Críticos do militarismo, como o socialista Karl Liebknecht, que escreveu Militarismo e antimilitarismo em 1907, denunciaram o Exército como instrumento de dominação interna e de guerra imperialista.",
+        "No Brasil, o cientista político Alfred Stepan analisou o papel das Forças Armadas como poder moderador da república, e historiadores estudaram a formação do pensamento militar desde a Questão Militar do fim do Império."
+      ],
+      "question": "A fórmula de Clausewitz protege ou ameaça o controle civil?",
+      "bridge": "As vertentes mostram formas diferentes de militarismo.",
+      "sourceIds": ["src-wiki-topic-militarismo", "src-wiki-topic-wilhelm-liebknecht"],
+      "gap": "Verbetes dedicados de Carl von Clausewitz, Karl Liebknecht e Alfred Stepan aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -155,13 +184,18 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O militarismo aristocrático prussiano era conservador e monárquico. O militarismo de massas do século XX, associado ao fascismo e ao nazismo, mobilizou toda a sociedade para a guerra. O militarismo japonês combinou culto ao imperador, tradição guerreira e expansionismo.",
+        "Na América Latina, o militarismo assumiu formas de tutela: as Forças Armadas se viram como reserva moral da nação e intervieram repetidamente, ora com programas modernizadores, ora conservadores e anticomunistas.",
+        "Doutrinas de segurança nacional difundidas durante a Guerra Fria, inclusive por escolas militares dos Estados Unidos e, no Brasil, pela Escola Superior de Guerra, fundada em 1949, definiram o inimigo interno comunista como principal ameaça e deram fundamento às ditaduras.",
+        "Há ainda o militarismo de Estados democráticos, que mantêm grandes orçamentos militares e intervenções externas sem que os militares governem diretamente."
+      ],
+      "question": "Um país democrático pode ser militarista?",
+      "bridge": "As experiências brasileiras mostram o militarismo em ação.",
+      "sourceIds": ["src-wiki-topic-militarismo", "src-wiki-topic-ditadura-militar"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -170,79 +204,103 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "No Brasil, militares positivistas como Benjamin Constant tiveram papel decisivo na Proclamação da República de 1889, depois de anos de conflito com o governo imperial conhecidos como Questão Militar. Os dois primeiros presidentes foram marechais.",
+        "Floriano Peixoto, segundo presidente, governou com mão de ferro diante da Revolta da Armada e da Revolução Federalista, e seus partidários, chamados florianistas ou jacobinos, cultivaram a imagem do militar como salvador da república.",
+        "Nos anos 1920, o tenentismo, série de rebeliões de jovens oficiais, contestou a república oligárquica; a Revolta dos 18 do Forte, de 1922, não tinha proposta definida e tinha conteúdo mais corporativista. Historiadores divergem sobre as ligações entre o tenentismo e o golpe de 1964.",
+        "O golpe de 1964 depôs o presidente João Goulart, eleito democraticamente, e instaurou uma ditadura de 21 anos, nacionalista, desenvolvimentista e anticomunista, com AI-5, censura e tortura. As Forças Armadas só admitiram oficialmente crimes de tortura e desaparecimentos em 2014."
+      ],
+      "question": "Por que os militares intervieram tantas vezes na república brasileira?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-benjamin-constant-militar",
+        "src-wiki-topic-tenentismo",
+        "src-wiki-topic-ditadura-militar-brasileira"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-benjamin-constant-militar",
+            "wiki-topic-tenentismo",
+            "wiki-topic-ditadura-militar-brasileira"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os militaristas alegam que o desenvolvimento e a manutenção do aparato militar asseguram essa segurança."
+        "Defensores de Forças Armadas fortes argumentam que a dissuasão evita guerras e que a disciplina militar é um valor social. Críticos respondem que o militarismo alimenta corridas armamentistas, desvia recursos de áreas sociais e ameaça a democracia quando os militares se veem como tutores da nação.",
+        "Experiências como a da Costa Rica, que aboliu o Exército em 1948, são citadas por antimilitaristas como prova de que países pequenos podem garantir estabilidade sem Forças Armadas, enquanto críticos lembram que o país depende de alianças e garantias internacionais.",
+        "Regimes militares são geralmente criticados pelo pouco zelo aos direitos humanos e pelo uso de todos os meios para silenciar adversários. Durante a Guerra Fria, justificaram-se como forma de trazer estabilidade ou de salvar a nação do comunismo.",
+        "No Brasil, o debate atual trata dos limites constitucionais das Forças Armadas, da presença de militares em cargos civis e da memória da ditadura."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-militarismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Que garantias impedem que Forças Armadas se tornem atores políticos?",
+      "bridge": "O capítulo seguinte liga o militarismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-militarismo", "src-wiki-topic-ditadura-militar"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Os militaristas alegam que o desenvolvimento e a manutenção do aparato militar asseguram essa segurança.",
-              "paragraphs": [
-                "Os militaristas alegam que o desenvolvimento e a manutenção do aparato militar asseguram essa segurança."
-              ],
-              "sourceIds": ["src-wiki-topic-militarismo"],
-              "entityIds": ["wiki-topic-militarismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O militarismo dialoga com o nacionalismo e o imperialismo, com as duas guerras mundiais, com o fascismo e o nazismo, com a Guerra Fria e com as ditaduras militares do Brasil e da América Latina.",
+        "Liga-se também ao bonapartismo, pela figura do líder militar acima dos partidos, e ao positivismo, que formou parte do oficialato brasileiro."
+      ],
+      "question": "O que o positivismo dos militares de 1889 tem a ver com a doutrina de 1964?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-primeira-guerra-mundial",
+        "src-wiki-topic-golpe-de-estado-no-brasil-em-1964"
+      ],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-golpe-de-estado-no-brasil-em-1964"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-militarismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Da guerra, de Clausewitz, é o clássico do pensamento militar. Os militares na política, de Alfred Stepan, analisa o caso brasileiro.",
+        "O relatório da Comissão Nacional da Verdade, de 2014, documenta as violações cometidas durante a ditadura militar brasileira."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-ditadura-militar-brasileira"],
+      "gap": "Edições brasileiras de Clausewitz e Stepan aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -251,9 +309,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 4 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre militarismo, Prússia, Otto von Bismarck, Império Alemão, Império do Japão, golpe militar, ditadura militar, tenentismo, Benjamin Constant e a ditadura militar brasileira.",
+        "Avaliações sobre o papel político das Forças Armadas são apresentadas como debate entre correntes."
       ],
       "question": null,
       "bridge": null,
@@ -261,7 +320,31 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-militarismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-militarismo",
+            "src-wiki-topic-prussia",
+            "src-wiki-topic-otto-von-bismarck",
+            "src-wiki-topic-imperio-alemao",
+            "src-wiki-topic-guerra-franco-prussiana",
+            "src-wiki-topic-ditadura-militar",
+            "src-wiki-topic-golpe-militar",
+            "src-wiki-topic-forca-paramilitar",
+            "src-wiki-topic-imperio-do-japao",
+            "src-wiki-topic-primeira-guerra-mundial",
+            "src-wiki-topic-wilhelm-liebknecht",
+            "src-wiki-topic-benjamin-constant-militar",
+            "src-wiki-topic-tenentismo",
+            "src-wiki-topic-ditadura-militar-brasileira",
+            "src-wiki-topic-golpe-de-estado-no-brasil-em-1964"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

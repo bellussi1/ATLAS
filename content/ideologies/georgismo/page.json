@@ -3,16 +3,20 @@
   "id": "ideology-page-georgismo",
   "slug": "georgismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 32 ([conferência de IA]). Georgismo, do imposto único sobre a terra às discussões contemporâneas sobre tributação e especulação imobiliária; sem revisão humana.",
   "title": "Georgismo",
-  "kicker": "Ideologia política",
-  "summary": "O georgismo é uma filosofia econômica que defende que as pessoas devem possuir o valor que produzem, mas que a renda derivada da terra e dos recursos naturais pertence igualmente a todos os membros da sociedade. Seu principal instrumento é um imposto sobre o valor da terra. Desenvolveu-se a partir dos escritos de Henry George, sobretudo de Progresso e Pobreza (1879), e foi popular e influente no final do século XIX e início do século XX. O verbete também trata de seus desdobramentos em políticas públicas, comunidades, organizações, recepção crítica e influência no Brasil.",
+  "kicker": "Doutrina econômica e reformista",
+  "summary": "Inspirado em Progresso e pobreza, de Henry George, o georgismo propõe que a terra e os recursos naturais pertencem a todos e que o Estado deve se financiar sobretudo com um imposto sobre o valor da terra, ideia que influenciou reformadores de Sun Yat-sen a urbanistas e segue presente no debate tributário.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 32 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O georgismo é uma filosofia econômica que defende que as pessoas devem possuir o valor que produzem, mas que a renda derivada da terra e dos recursos naturais pertence igualmente a todos os membros da sociedade. Seu principal instrumento é um imposto sobre o valor da terra. Desenvolveu-se a partir dos escritos de Henry George, sobretudo de Progresso e Pobreza (1879), e foi popular e influente no final do século XIX e início do século XX. O verbete também trata de seus desdobramentos em políticas públicas, comunidades, organizações, recepção crítica e influência no Brasil."
+        "Georgismo é a doutrina econômica e política inspirada no jornalista e economista norte-americano Henry George. Seu princípio central é que as pessoas devem ser donas do que produzem, mas que a terra e os recursos naturais, que ninguém produziu, pertencem igualmente a todos.",
+        "A principal recomendação política georgista é um imposto sobre o valor da terra, cobrado independentemente das construções e melhorias feitas pelo proprietário. Na versão original, esse imposto deveria substituir todos os outros, por isso foi chamado de imposto único.",
+        "As ideias georgistas foram populares e influentes no fim do século XIX e no início do século XX, inspiraram movimentos de reforma em vários países e continuam presentes no debate econômico sobre tributação, especulação imobiliária e cidades."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Por que a terra seria diferente dos outros bens?",
+      "bridge": "O capítulo seguinte volta à economia política clássica e à América do século XIX.",
       "sourceIds": ["src-wiki-topic-georgismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,28 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O conceito de obter receitas públicas principalmente de privilégios de terras e recursos naturais foi amplamente popularizado por Henry George em seu primeiro livro, Progresso e Pobreza."
+        "A ideia de que a renda da terra é diferente de salários e lucros vem da economia política clássica. David Ricardo explicou que a renda decorre da escassez e da diferença de fertilidade e localização das terras, e não do esforço do proprietário. Economistas desde Adam Smith observaram que um imposto sobre a terra não distorce a produção como outros tributos.",
+        "Henry George, nascido em 1839 na Filadélfia, viveu na Califórnia da corrida do ouro e da especulação fundiária e observou que o progresso econômico vinha acompanhado de pobreza crescente, enquanto proprietários de terra enriqueciam com a valorização causada pelo crescimento das cidades.",
+        "Em 1879 publicou Progresso e pobreza, que se tornou um dos livros de economia mais vendidos de seu tempo e popularizou a ideia de financiar o Estado principalmente com a renda da terra e dos recursos naturais."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-georgismo"],
+      "question": "Por que o progresso econômico produziria pobreza?",
+      "bridge": "Os princípios mostram a lógica do argumento georgista.",
+      "sourceIds": [
+        "src-wiki-topic-georgismo",
+        "src-wiki-topic-david-ricardo",
+        "src-wiki-topic-adam-smith"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "O conceito de obter receitas públicas principalmente de privilégios de terras e recursos naturais foi amplamente popularizado por Henry George em seu primeiro livro, Progresso e Pobreza.",
-              "paragraphs": [
-                "O conceito de obter receitas públicas principalmente de privilégios de terras e recursos naturais foi amplamente popularizado por Henry George em seu primeiro livro, Progresso e Pobreza."
-              ],
-              "sourceIds": ["src-wiki-topic-georgismo"],
-              "entityIds": ["wiki-topic-georgismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-david-ricardo", "person-adam-smith"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,49 +75,37 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A principal recomendação política georgista é um imposto avaliado sobre o valor da terra."
+        "O primeiro princípio é que o valor da terra é criado pela comunidade: a terra de uma cidade vale mais por causa da população, das ruas, das escolas e do comércio ao redor, e não pelo trabalho de seu dono. Por isso, esse valor deveria voltar à comunidade.",
+        "George dava exemplos concretos: um terreno no centro de uma grande cidade podia valer milhares de vezes mais que outro de mesmo tamanho no campo, sem que seu dono tivesse feito qualquer coisa além de esperar.",
+        "O segundo é que tributar a terra, ao contrário de tributar salários, vendas ou produção, não desestimula o trabalho nem o investimento, porque a quantidade de terra não aumenta nem diminui com o imposto. Ao contrário, o imposto desestimularia a especulação com terrenos vazios.",
+        "O terceiro é que, com a receita da terra, seria possível reduzir ou abolir outros impostos e financiar bens públicos, conciliando mercado livre e justiça social."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Tributar a terra estimula ou desestimula a especulação?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
       "sourceIds": ["src-wiki-topic-georgismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "A principal recomendação política georgista é um imposto avaliado sobre o valor da terra.",
-              "paragraphs": [
-                "A principal recomendação política georgista é um imposto avaliado sobre o valor da terra."
-              ],
-              "sourceIds": ["src-wiki-topic-georgismo"],
-              "entityIds": ["wiki-topic-georgismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de geoísmo, georgism, geoism, movimento do imposto único."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-georgismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Renda da terra é o rendimento obtido pela posse da terra, independente do trabalho. Imposto sobre o valor da terra é o tributo calculado sobre o valor do terreno sem as construções. Imposto único é a proposta original de George de substituir todos os tributos por esse imposto.",
+        "Especulação fundiária é a retenção de terrenos à espera de valorização, que, segundo os georgistas, encarece a moradia e espalha as cidades. Geolibertarianismo é a corrente contemporânea que combina georgismo com defesa de mercados livres.",
+        "Teorema de Henry George é o resultado de economia urbana, associado a Joseph Stiglitz, segundo o qual, em certas condições, a renda da terra pode financiar integralmente os bens públicos locais."
+      ],
+      "question": "Por que a especulação com terrenos vazios encarece a moradia?",
+      "bridge": "A cronologia acompanha a difusão do georgismo.",
+      "sourceIds": ["src-wiki-topic-georgismo", "src-wiki-topic-joseph-stiglitz"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -135,16 +123,15 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O conceito de obter receitas públicas principalmente de privilégios de terras e recursos naturais foi amplamente popularizado por Henry George em seu primeiro livro, Progresso e Pobreza.",
-        "Henry George publica Progresso e Pobreza, livro que popularizou o conceito de obter receitas públicas de privilégios de terras.",
-        "Joseph Jay Pastoriza promulga o Plano de Tributação de Houston.",
-        "As ideias georgistas foram populares e influentes durante o final do século XIX e início do século XX."
+        "Nos anos 1880, Henry George fez turnês pela Grã-Bretanha, pela Irlanda e pela Austrália, onde a questão da terra mobilizava camponeses e reformadores. Em 1886, candidatou-se a prefeito de Nova York com apoio sindical e ficou em segundo lugar, à frente de Theodore Roosevelt. Morreu em 1897, durante nova campanha.",
+        "Nas décadas seguintes, clubes georgistas se espalharam pelo mundo, e comunidades experimentais adotaram o imposto único. No Reino Unido, o orçamento de 1909, conhecido como orçamento do povo, incluiu impostos sobre a terra. Em 1904, a americana Elizabeth Magie criou um jogo de tabuleiro para ilustrar as ideias de George, precursor do Banco Imobiliário.",
+        "Na China, Sun Yat-sen incorporou a equalização dos direitos sobre a terra a seus Três Princípios do Povo, e Taiwan adotou depois um imposto sobre o valor da terra. Dinamarca, Austrália e Nova Zelândia também tributaram o valor da terra durante o século XX."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-georgismo"],
+      "question": "Por que um jogo de tabuleiro sobre os males do monopólio virou celebração da especulação?",
+      "bridge": "O capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": ["src-wiki-topic-georgismo", "src-wiki-topic-sun-yat-sen"],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -204,12 +191,30 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1879, "end": 1879 },
-            { "itemId": "marco-2", "start": 1879, "end": 1879 },
-            { "itemId": "marco-3", "start": 1912, "end": 1912 }
+            {
+              "itemId": "marco-1",
+              "start": 1879,
+              "end": 1879
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1879,
+              "end": 1879
+            },
+            {
+              "itemId": "marco-3",
+              "start": 1912,
+              "end": 1912
+            }
           ],
           "entityIds": ["wiki-topic-georgismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-sun-yat-sen"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -218,28 +223,48 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Henry George foi o formulador e principal propagandista da doutrina, autor também de Problemas sociais e Proteção ou livre-comércio, em que defendeu o livre-comércio. O escritor russo Liev Tolstói admirou suas ideias e as divulgou em seus romances e ensaios.",
+        "Sun Yat-sen, fundador da República da China, adaptou o georgismo a seu programa nacional. Entre economistas do século XX, Milton Friedman chamou o imposto sobre o valor da terra de o menos ruim dos impostos, e Joseph Stiglitz formalizou resultados associados ao nome de George.",
+        "O estudo de T. H. Bonaparte sobre o impacto de Henry George é uma das referências sobre a difusão de suas ideias."
+      ],
+      "question": "Por que liberais e socialistas encontraram algo a admirar em George?",
+      "bridge": "As vertentes mostram as diferentes apropriações.",
+      "sourceIds": [
+        "src-wiki-topic-georgismo",
+        "src-wiki-topic-sun-yat-sen",
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-joseph-stiglitz"
+      ],
+      "gap": "Verbetes dedicados de Henry George, Liev Tolstói e Elizabeth Magie aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-milton-friedman"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O georgismo clássico defende o imposto único e o livre-comércio. O georgismo moderado propõe apenas deslocar parte da tributação para a terra, sem abolir outros impostos.",
+        "O geolibertarianismo combina o imposto sobre a terra com a defesa de um Estado pequeno e de mercados livres. Correntes ambientalistas estenderam o princípio a recursos naturais, poluição e espectro eletromagnético, propondo tributar o uso de bens comuns.",
+        "O georgismo também dialogou com movimentos agrários e com propostas de reforma urbana, que veem na captura da valorização da terra um meio de financiar habitação e infraestrutura."
+      ],
+      "question": "Um imposto sobre carbono é uma ideia georgista?",
+      "bridge": "As experiências mostram onde as ideias foram aplicadas.",
+      "sourceIds": ["src-wiki-topic-georgismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -248,13 +273,18 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Cidades e países que tributaram o valor da terra, como partes da Austrália, da Dinamarca e de Taiwan, oferecem casos para avaliar os efeitos sobre preços de moradia e uso do solo, com resultados discutidos pelos economistas.",
+        "Em várias cidades da Pensilvânia, nos Estados Unidos, adotou-se um imposto em duas taxas, mais alto sobre a terra e mais baixo sobre as construções, experiência estudada para avaliar se o modelo estimula construções e reduz terrenos ociosos.",
+        "No Brasil, ideias próximas aparecem no debate sobre o IPTU progressivo e sobre a função social da propriedade, inscrita na Constituição de 1988. O Estatuto da Cidade, de 2001, previu o IPTU progressivo no tempo para terrenos ociosos, instrumento que muitos municípios pouco aplicaram.",
+        "Instrumentos de captura de valorização, como a contribuição de melhoria e a venda de potencial construtivo, também buscam devolver à coletividade parte do ganho imobiliário criado por obras públicas."
+      ],
+      "question": "Por que municípios brasileiros usam pouco o IPTU progressivo?",
+      "bridge": "O capítulo de debates organiza as críticas.",
+      "sourceIds": ["src-wiki-topic-georgismo", "src-wiki-topic-constituicao-brasileira-de-1988"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -263,65 +293,58 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Críticos iniciais argumentaram que o georgismo geraria receita pública demais, enquanto críticos posteriores argumentaram que não geraria receita suficiente para cobrir os gastos do governo."
+        "Críticos iniciais argumentaram que o georgismo geraria receita pública demais, enquanto críticos posteriores argumentaram que não geraria receita suficiente para cobrir as despesas de um Estado moderno.",
+        "Outros apontam dificuldades práticas: separar o valor da terra do valor das construções exige avaliações técnicas complexas, e a transição pode prejudicar proprietários que compraram terrenos pagando pela renda esperada.",
+        "Há ainda o problema político: proprietários de terra formam grupos influentes e organizados, e a promessa de benefícios difusos para toda a sociedade raramente mobiliza tanto quanto a ameaça de perdas concentradas.",
+        "Socialistas criticaram George por atacar apenas a renda da terra, deixando intocado o capital; liberais criticaram a ideia de que a terra pertenceria a todos. Defensores respondem que o imposto sobre a terra é eficiente, progressivo e difícil de sonegar, porque a terra não pode ser escondida."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Um imposto eficiente é necessariamente justo?",
+      "bridge": "O capítulo seguinte liga o georgismo a outras leituras.",
       "sourceIds": ["src-wiki-topic-georgismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Críticos iniciais argumentaram que o georgismo geraria receita pública demais, enquanto críticos posteriores argumentaram que não geraria receita suficiente para cobrir os gastos do governo.",
-              "paragraphs": [
-                "Críticos iniciais argumentaram que o georgismo geraria receita pública demais, enquanto críticos posteriores argumentaram que não geraria receita suficiente para cobrir os gastos do governo."
-              ],
-              "sourceIds": ["src-wiki-topic-georgismo"],
-              "entityIds": ["wiki-topic-georgismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O georgismo dialoga com o liberalismo clássico de Smith e Ricardo, com o progressismo norte-americano, com o socialismo, que criticou sua limitação à terra, com o ambientalismo, pela ideia de bens comuns, e com a questão agrária e urbana no Brasil.",
+        "Liga-se também ao distributismo e a outras propostas de terceira via entre capitalismo e socialismo."
+      ],
+      "question": "O que georgismo e distributismo têm em comum?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-progressismo", "src-wiki-topic-liberalismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-georgismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O verbete cita, entre suas obras, o estudo de T. H. Bonaparte sobre o impacto de Henry George."
+        "Progresso e pobreza, de Henry George, é a obra fundamental e ainda legível. Os capítulos de Ricardo sobre a renda, nos Princípios de economia política e tributação, mostram a teoria em que ele se apoiou.",
+        "Estudos recentes de economia urbana sobre tributação da terra e captura de valorização ajudam a ver o que sobrevive da proposta."
       ],
       "question": null,
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-georgismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "sourceIds": ["src-wiki-topic-georgismo", "src-wiki-topic-david-ricardo"],
+      "gap": "Edições brasileiras de Progresso e pobreza aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -333,9 +356,9 @@
               "id": "leitura-1",
               "title": "Leitura citada",
               "kicker": "Roteiro de leitura",
-              "summary": "O verbete cita, entre suas obras, o estudo de T. H. Bonaparte sobre o impacto de Henry George.",
+              "summary": "Entre as obras de referência está o estudo de T. H. Bonaparte sobre o impacto de Henry George.",
               "paragraphs": [
-                "O verbete cita, entre suas obras, o estudo de T. H. Bonaparte sobre o impacto de Henry George."
+                "Entre as obras de referência está o estudo de T. H. Bonaparte sobre o impacto de Henry George."
               ],
               "sourceIds": ["src-wiki-topic-georgismo"],
               "entityIds": ["wiki-topic-georgismo"],
@@ -350,9 +373,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 8 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre georgismo, David Ricardo, Adam Smith, Sun Yat-sen, Milton Friedman, Joseph Stiglitz e a Constituição de 1988.",
+        "Avaliações sobre eficiência e justiça do imposto sobre a terra são apresentadas como debate entre economistas."
       ],
       "question": null,
       "bridge": null,
@@ -360,7 +384,25 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-georgismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-georgismo",
+            "src-wiki-topic-david-ricardo",
+            "src-wiki-topic-adam-smith",
+            "src-wiki-topic-joseph-stiglitz",
+            "src-wiki-topic-sun-yat-sen",
+            "src-wiki-topic-milton-friedman",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-progressismo",
+            "src-wiki-topic-liberalismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }
