@@ -105,4 +105,10 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'pan-islamismo': readingSource('pan-islamismo'),
   internacionalismo: readingSource('internacionalismo'),
   georgismo: readingSource('georgismo'),
+  distributismo: readingSource('distributismo'),
+  comunitarismo: readingSource('comunitarismo'),
+  tradicionalismo: readingSource('tradicionalismo'),
+  paleoconservadorismo: readingSource('paleoconservadorismo'),
+  objetivismo: readingSource('objetivismo'),
+  'mutualismo-movimento': readingSource('mutualismo-movimento'),
 };

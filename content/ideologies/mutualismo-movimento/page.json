@@ -3,16 +3,20 @@
   "id": "ideology-page-mutualismo-movimento",
   "slug": "mutualismo-movimento",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 33 ([conferência de IA]). Sociedades de socorro mútuo e mutualismo econômico, na Europa e no Brasil; sem revisão humana.",
   "title": "Mutualismo (movimento)",
-  "kicker": "Ideologia política",
-  "summary": "O Mutualismo é um sistema privado de proteção social que busca criar e promover organizações de política mutualista, sociedades de seguros mutualistas e fundos de pensões mutualistas. Segundo o verbete, ele precedeu o moderno sistema de seguros e se apoia na reciprocidade dos serviços e na entreajuda, com um fundo comum alimentado por contribuições ou quotas. A bibliografia do verbete lista três obras.",
+  "kicker": "Movimento de ajuda mútua",
+  "summary": "Antes do seguro social, trabalhadores, artesãos e imigrantes criaram sociedades de socorro mútuo para se proteger da doença, da invalidez e da morte; o mutualismo foi precursor dos seguros e da previdência e dialogou com o mutualismo econômico de Proudhon.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 33 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,45 +26,71 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O Mutualismo é um sistema privado de proteção social que busca criar e promover organizações de política mutualista, sociedades de seguros mutualistas e fundos de pensões mutualistas. Segundo o verbete, ele precedeu o moderno sistema de seguros e se apoia na reciprocidade dos serviços e na entreajuda, com um fundo comum alimentado por contribuições ou quotas. A bibliografia do verbete lista três obras."
+        "Mutualismo designa, em primeiro lugar, o movimento de sociedades de socorro mútuo, associações em que membros contribuem regularmente para um fundo comum usado para socorrê-los em caso de doença, acidente, invalidez, desemprego ou morte. É um sistema privado de proteção social, precursor do moderno sistema de seguros.",
+        "O termo designa também uma doutrina econômica associada a Pierre-Joseph Proudhon, segundo a qual cada pessoa deve possuir seus meios de produção, individual ou coletivamente, e o comércio deve trocar quantidades equivalentes de trabalho num mercado livre, sem juros, lucros ou aluguéis.",
+        "As duas acepções têm raiz comum na ideia de reciprocidade: trabalhadores sem proteção do Estado ou dos patrões organizariam por si mesmos a segurança e a troca justa."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-mutualismo-movimento"],
+      "question": "Quem deve proteger os trabalhadores contra a doença e a velhice?",
+      "bridge": "O capítulo seguinte volta às origens das sociedades de ajuda mútua.",
+      "sourceIds": ["src-wiki-topic-mutualismo-movimento", "src-wiki-topic-mutualismo-economia"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-mutualismo-economia"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "origens",
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo trata da origem desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Confrarias religiosas e corporações de ofício já ofereciam assistência a membros na Idade Média. Com a industrialização e a proibição das corporações em vários países depois da Revolução Francesa, trabalhadores passaram a criar sociedades de socorro mútuo, muitas vezes as únicas associações operárias toleradas pela lei.",
+        "Na Grã-Bretanha, as sociedades amigáveis chegaram a reunir milhões de membros no fim do século XIX, tornando-se uma das maiores formas de associação popular do país, com rituais, festas anuais e sedes próprias.",
+        "Na França e na Grã-Bretanha do século XIX, milhares dessas sociedades reuniram artesãos, operários e empregados, oferecendo auxílio-doença, funeral e pensões. Em vários países, elas funcionaram também como escolas de organização e embriões de sindicatos.",
+        "No mesmo período, Proudhon, primeiro a se autoproclamar anarquista, formulou o mutualismo econômico. Defendia a propriedade dos trabalhadores em associações, opunha-se à propriedade estatal dos bens de capital e acreditava que a revolução social poderia ser alcançada por meios pacíficos."
+      ],
+      "question": "Por que associações de ajuda mútua eram toleradas quando sindicatos eram proibidos?",
+      "bridge": "Os princípios mostram o que unia as duas acepções.",
+      "sourceIds": ["src-wiki-topic-mutualismo-movimento", "src-wiki-topic-pierre-joseph-proudhon"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pierre-joseph-proudhon"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo descreve as ideias centrais desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é a reciprocidade: cada membro contribui e recebe segundo regras iguais para todos. O segundo é a autogestão: as sociedades são administradas pelos próprios associados, em assembleias, sem fins lucrativos.",
+        "Muitas sociedades exigiam exame médico na admissão, carência antes do primeiro benefício e comportamento considerado moral dos associados, regras que buscavam proteger os fundos, mas excluíam trabalhadores mais pobres ou doentes.",
+        "O terceiro, no mutualismo econômico, é a troca equivalente: o valor dos produtos deveria corresponder ao trabalho neles contido, e crédito gratuito, oferecido por bancos de trabalhadores, eliminaria a renda obtida por juros. Mutualistas se opõem a quem recebe renda por empréstimos, investimentos e aluguéis em relações sociais capitalistas.",
+        "O quarto é o federalismo: depois de 1848, Proudhon passou a se denominar federalista e, em 1863, resumiu suas ideias econômicas como uma federação agrícola-industrial e suas ideias políticas como federação política ou descentralização."
+      ],
+      "question": "Crédito sem juros é possível numa economia moderna?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-mutualismo-economia", "src-wiki-topic-pierre-joseph-proudhon"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": []
     },
@@ -69,20 +99,30 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Mutualismo."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-mutualismo-movimento"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Sociedade de socorro mútuo é a associação voluntária de proteção recíproca entre seus membros. Montepio é a instituição que acumula contribuições para pagar pensões a viúvas e órfãos. Seguro social é o sistema público e obrigatório que substituiu parte dessas funções.",
+        "Banco do Povo foi a tentativa de Proudhon, em 1849, de criar um banco de crédito mútuo sem juros, que não chegou a funcionar plenamente. Federalismo, no sentido proudhoniano, é a organização da sociedade por pactos entre grupos autônomos.",
+        "Cooperativa, forma próxima, é a empresa de propriedade de seus membros para produzir, comprar ou vender em comum, cujo marco moderno é a cooperativa de Rochdale, de 1844."
+      ],
+      "question": "Qual a diferença entre uma mútua, uma cooperativa e um sindicato?",
+      "bridge": "A cronologia acompanha a trajetória do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-mutualismo-movimento",
+        "src-wiki-topic-cooperativismo",
+        "src-wiki-topic-pierre-joseph-proudhon"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-mutualismo-movimento"],
           "mode": "concepts",
-          "notes": { "wiki-topic-mutualismo-movimento": "Nomes alternativos: Mutualismo." }
+          "notes": {
+            "wiki-topic-mutualismo-movimento": "Nomes alternativos: Mutualismo."
+          }
         }
       ]
     },
@@ -91,15 +131,21 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O verbete apresenta o Mutualismo como precursor do moderno sistema de seguros."
+        "Na Associação Internacional dos Trabalhadores, fundada em 1864, os delegados franceses mutualistas, herdeiros de Proudhon, defenderam crédito mútuo e cooperativas contra as propostas coletivistas e comunistas; a disputa com Marx é apontada como uma das origens da divisão entre marxistas e anarquistas.",
+        "No fim do século XIX, a Alemanha de Bismarck criou os primeiros seguros sociais obrigatórios, e outros países seguiram, incorporando ou substituindo as sociedades de socorro mútuo. Em vários lugares, as mútuas passaram a administrar parte dos seguros públicos.",
+        "No Brasil, sociedades de auxílio mútuo floresceram desde o século XIX entre artesãos, operários, imigrantes portugueses, italianos e espanhóis e trabalhadores negros, inclusive libertos. Em 1923, a Lei Eloy Chaves criou as caixas de aposentadoria e pensões dos ferroviários, marco inicial da previdência pública, que nas décadas seguintes absorveu boa parte dessas funções."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-mutualismo-movimento"],
-      "gap": "Há contexto histórico, mas nenhuma data verificada para montar a cronologia.",
-      "coverage": "partial",
+      "question": "Por que o Estado assumiu a proteção social que as mútuas ofereciam?",
+      "bridge": "O capítulo seguinte apresenta os principais nomes.",
+      "sourceIds": [
+        "src-wiki-topic-mutualismo-movimento",
+        "src-fc-associacao-internacional-dos-trabalhadores-1e21347e",
+        "src-wiki-topic-otto-von-bismarck"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
       "blocks": [
         {
@@ -110,15 +156,21 @@
               "id": "contexto-1",
               "title": "Contexto",
               "kicker": "Situação histórica",
-              "summary": "O verbete apresenta o Mutualismo como precursor do moderno sistema de seguros.",
+              "summary": "O Mutualismo é apontado como precursor do moderno sistema de seguros.",
               "paragraphs": [
-                "O verbete apresenta o Mutualismo como precursor do moderno sistema de seguros."
+                "O Mutualismo é apontado como precursor do moderno sistema de seguros."
               ],
               "sourceIds": ["src-wiki-topic-mutualismo-movimento"],
               "entityIds": ["wiki-topic-mutualismo-movimento"],
               "classification": "alegação empírica"
             }
           ]
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-otto-von-bismarck"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -127,13 +179,17 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Pierre-Joseph Proudhon foi o formulador do mutualismo econômico. O uso do termo propriedade em sua obra tem sentidos aparentemente contraditórios: ele afirmou que a propriedade é roubo, mas defendeu a posse dos meios de trabalho por quem os usa.",
+        "Proudhon também expressou opiniões fortemente patriarcais sobre as mulheres, e o comunista libertário Joseph Déjacque criticou esse antifeminismo como contradição dos princípios anarquistas. Alguns autores, como Edmund Wilson, argumentam que o ataque de Marx a Proudhon teve origem em disputas pessoais anteriores.",
+        "No século XIX americano, Benjamin Tucker e outros anarquistas individualistas retomaram ideias mutualistas sobre crédito e troca, e o estudo de Thomas B. Backer analisou os mutualistas como herdeiros de Proudhon na Primeira Internacional."
+      ],
+      "question": "Como um defensor da igualdade pôde ser antifeminista?",
+      "bridge": "As vertentes mostram as diferentes apropriações.",
+      "sourceIds": ["src-wiki-topic-pierre-joseph-proudhon", "src-wiki-topic-mutualismo-economia"],
+      "gap": "Verbetes dedicados de Joseph Déjacque, Benjamin Tucker e das sociedades de socorro mútuo brasileiras aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -142,13 +198,17 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O mutualismo de proteção social, das sociedades de socorro mútuo, foi em geral pragmático e moderado, voltado à segurança dos associados. O mutualismo econômico de Proudhon tinha ambição transformadora, propondo substituir o capitalismo por uma federação de produtores.",
+        "Alguns autores classificam o mutualismo econômico como parte do anarquismo de mercado, enquanto outros o consideram parte do anarquismo social. No século XXI, autores como Kevin Carson retomaram o mutualismo como alternativa tanto ao capitalismo corporativo quanto ao socialismo de Estado.",
+        "As mútuas de seguro e saúde que existem hoje em vários países, inclusive no Brasil, herdaram a forma jurídica do movimento, ainda que muitas tenham se aproximado de empresas comuns."
+      ],
+      "question": "O mutualismo é de mercado ou socialista?",
+      "bridge": "As experiências mostram o legado concreto.",
+      "sourceIds": ["src-wiki-topic-mutualismo-economia", "src-wiki-topic-anarquismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -157,13 +217,19 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "No Brasil, associações como sociedades beneficentes de caixeiros, de tipógrafos e de ferroviários, além de sociedades de imigrantes e irmandades de homens negros, garantiram auxílio a doentes, enterros dignos e apoio a viúvas, numa época sem previdência pública.",
+        "Pesquisas de história social mostram que, no Rio de Janeiro do Império e da Primeira República, centenas de sociedades de auxílio mútuo foram registradas junto às autoridades, muitas delas organizadas por ofício, nacionalidade ou cor.",
+        "Muitas dessas sociedades também ofereceram escolas, bibliotecas, festas e espaços de sociabilidade, e algumas se tornaram base de sindicatos e de movimentos por direitos.",
+        "Com a criação das caixas e institutos de aposentadoria e, depois, do sistema previdenciário nacional, a importância das mútuas declinou, mas formas de ajuda mútua continuaram em associações comunitárias, cooperativas de crédito e fundos de pensão.",
+        "Em outros países, como França e Bélgica, as mútuas sobreviveram integradas ao sistema público, administrando seguros de saúde complementares e mantendo milhões de associados até hoje."
+      ],
+      "question": "O que as mútuas ensinam sobre a origem dos direitos sociais?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-mutualismo-movimento", "src-wiki-topic-cooperativismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -172,13 +238,17 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma controvérsia ou crítica consta no grafo para esta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Para defensores, o mutualismo mostra que os trabalhadores são capazes de organizar sua própria proteção, com solidariedade e controle democrático, sem depender do Estado ou do mercado. Para críticos, sociedades voluntárias deixavam de fora os mais pobres e eram frágeis diante de crises.",
+        "Historiadores debatem se a previdência estatal foi conquista dos trabalhadores ou forma de controle, que esvaziou organizações autônomas. No Brasil, a previdência criada a partir de 1923 cobriu primeiro categorias organizadas, deixando por décadas fora trabalhadores rurais e domésticos.",
+        "O mutualismo econômico de Proudhon é criticado por marxistas como pequeno-burguês e por liberais como inviável, enquanto seus defensores destacam a crítica pioneira à concentração do capital e ao Estado."
+      ],
+      "question": "A previdência estatal fortaleceu ou enfraqueceu a organização dos trabalhadores?",
+      "bridge": "O capítulo seguinte liga o mutualismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-mutualismo-movimento", "src-wiki-topic-pierre-joseph-proudhon"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": []
     },
@@ -187,28 +257,45 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O mutualismo dialoga com o sindicalismo e o anarquismo, com o cooperativismo e o socialismo utópico, com o distributismo, pela defesa da propriedade difundida, e com o trabalhismo e o Estado de bem-estar social, que absorveram suas funções.",
+        "Liga-se também à história da Primeira República e da previdência no Brasil."
+      ],
+      "question": "O Estado de bem-estar é a mutualização em escala nacional?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-sindicalismo", "src-wiki-topic-estado-de-bem-estar-social"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-estado-de-bem-estar-social"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-mutualismo-movimento"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "O que é a propriedade?, de Proudhon, de 1840, e Sistema das contradições econômicas mostram a origem do mutualismo econômico. Estudos de história social sobre sociedades de socorro mútuo no Brasil, especialmente no Rio de Janeiro e em São Paulo, revelam a vida associativa de trabalhadores antes da CLT.",
+        "Pesquisas sobre a Lei Eloy Chaves e as caixas de aposentadoria explicam a transição para a previdência pública."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-pierre-joseph-proudhon", "src-wiki-topic-mutualismo-movimento"],
+      "gap": "Estudos brasileiros sobre sociedades de socorro mútuo aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -217,9 +304,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 3 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre mutualismo como movimento e como doutrina econômica, Pierre-Joseph Proudhon, cooperativismo, Associação Internacional dos Trabalhadores, Otto von Bismarck, sindicalismo e Estado de bem-estar social.",
+        "Avaliações sobre previdência estatal e autonomia operária são apresentadas como debate historiográfico."
       ],
       "question": null,
       "bridge": null,
@@ -227,7 +315,25 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-mutualismo-movimento"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-mutualismo-movimento",
+            "src-wiki-topic-mutualismo-economia",
+            "src-wiki-topic-pierre-joseph-proudhon",
+            "src-wiki-topic-cooperativismo",
+            "src-fc-associacao-internacional-dos-trabalhadores-1e21347e",
+            "src-wiki-topic-otto-von-bismarck",
+            "src-wiki-topic-anarquismo",
+            "src-wiki-topic-sindicalismo",
+            "src-wiki-topic-estado-de-bem-estar-social"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

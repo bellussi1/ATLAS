@@ -3,16 +3,20 @@
   "id": "ideology-page-tradicionalismo",
   "slug": "tradicionalismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 33 ([conferência de IA]). Tradicionalismo político, da contrarrevolução do século XVIII aos movimentos católicos do século XX; sem revisão humana.",
   "title": "Tradicionalismo",
-  "kicker": "Ideologia política",
-  "summary": "O tradicionalismo, também chamado conservadorismo clássico, é uma filosofia política e social que valoriza princípios morais transcendentes e a preservação de instituições ancestrais. Segundo o verbete, ganhou forma na Europa do século XVIII, como reação às Revoluções Inglesa e Francesa, e tem ramificações na literatura e em Portugal. Importa por relacionar moral, tradição e ordem social a debates sobre mudança política.",
+  "kicker": "Corrente contrarrevolucionária",
+  "summary": "Surgido como reação às revoluções Inglesa e Francesa, o tradicionalismo defendeu a autoridade da religião, da monarquia e das instituições herdadas contra o racionalismo e o individualismo, de Joseph de Maistre ao carlismo espanhol, ao integralismo lusitano e à TFP brasileira.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 33 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O tradicionalismo, também chamado conservadorismo clássico, é uma filosofia política e social que valoriza princípios morais transcendentes e a preservação de instituições ancestrais. Segundo o verbete, ganhou forma na Europa do século XVIII, como reação às Revoluções Inglesa e Francesa, e tem ramificações na literatura e em Portugal. Importa por relacionar moral, tradição e ordem social a debates sobre mudança política."
+        "Tradicionalismo é a corrente política e intelectual que coloca os laços sociais herdados, a religião e a preservação das instituições ancestrais acima do que considera individualismo excessivo. Surgiu na Europa ao longo do século XVIII e início do XIX, principalmente como reação às revoluções Inglesa e Francesa.",
+        "O tradicionalismo reage, normalmente, de forma negativa às revoluções, sobretudo às que pretendem fazer tábua rasa do passado. Contra o racionalismo iluminista, afirma que a sociedade não pode ser reconstruída por planos abstratos, porque é fruto de séculos de experiência, costumes e fé.",
+        "O termo também designa uma corrente distinta, a Escola Tradicionalista do século XX, de René Guénon, que buscava uma sabedoria espiritual primordial comum às grandes religiões. Esta leitura trata sobretudo do tradicionalismo político."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "A tradição é sabedoria acumulada ou preconceito herdado?",
+      "bridge": "O capítulo seguinte volta à reação contra a Revolução Francesa.",
       "sourceIds": ["src-wiki-topic-tradicionalismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,28 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O tradicionalismo surgiu na Europa ao longo do século XVIII, principalmente como reação aos acontecimentos das Revoluções Inglesa e Francesa."
+        "Em 1790, o irlandês Edmund Burke publicou Reflexões sobre a revolução na França, afirmando que a revolução destruía o tecido da boa sociedade e as instituições tradicionais. Burke é amplamente creditado como fundador do conservadorismo, numa versão que aceitava reformas graduais e o governo parlamentar.",
+        "Joseph de Maistre, cidadão do Reino da Sardenha, foi um dos mais influentes pensadores contrarrevolucionários. Considerava a Revolução Francesa um crime contra a ordem natural e defendia a restauração da monarquia francesa, vista como instituição de inspiração divina, e o retorno à monarquia absoluta.",
+        "Maistre argumentava também a favor da autoridade suprema do papa, em matérias religiosas e políticas, posição conhecida como ultramontanismo. Em Portugal, a gênese do tradicionalismo é atribuída à obra contrarrevolucionária do jurista Pascoal de Melo Freire."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-tradicionalismo"],
+      "question": "O que separa o conservadorismo de Burke do tradicionalismo de Maistre?",
+      "bridge": "Os princípios mostram o núcleo comum dessas reações.",
+      "sourceIds": [
+        "src-wiki-topic-tradicionalismo",
+        "src-wiki-topic-edmund-burke",
+        "src-wiki-topic-joseph-de-maistre"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "O tradicionalismo surgiu na Europa ao longo do século XVIII, principalmente como reação aos acontecimentos das Revoluções Inglesa e Francesa.",
-              "paragraphs": [
-                "O tradicionalismo surgiu na Europa ao longo do século XVIII, principalmente como reação aos acontecimentos das Revoluções Inglesa e Francesa."
-              ],
-              "sourceIds": ["src-wiki-topic-tradicionalismo"],
-              "entityIds": ["wiki-topic-tradicionalismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-edmund-burke", "wiki-topic-joseph-de-maistre"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,56 +75,50 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os tradicionalistas colocam os laços sociais e a preservação das instituições ancestrais acima do que consideram individualismo excessivo."
+        "O primeiro princípio é a primazia da tradição sobre a razão individual: instituições que sobreviveram por séculos conteriam uma sabedoria que nenhum indivíduo pode reproduzir. O segundo é a centralidade da religião como fundamento da ordem moral e política.",
+        "Maistre levou o argumento ao extremo ao afirmar que nenhuma constituição verdadeira é obra de uma assembleia, mas de Deus e do tempo, e que tentar escrever uma constituição a partir da razão era sinal de orgulho destinado ao fracasso.",
+        "O terceiro é a autoridade: monarquia, Igreja, família e hierarquias sociais seriam naturais e necessárias, e a soberania popular, uma ilusão perigosa. O quarto é o organicismo: a sociedade é um corpo de corpos intermediários, e não uma soma de indivíduos.",
+        "Burke defendeu a importância das instituições religiosas e das virtudes sociais para a estabilidade moral e o bem do Estado, ponto em que conservadores e tradicionalistas convergem."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-tradicionalismo"],
+      "question": "Se as instituições são naturais, como explicar que mudem ao longo da história?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-tradicionalismo", "src-wiki-topic-edmund-burke"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "Os tradicionalistas colocam os laços sociais e a preservação das instituições ancestrais acima do que consideram individualismo excessivo.",
-              "paragraphs": [
-                "Os tradicionalistas colocam os laços sociais e a preservação das instituições ancestrais acima do que consideram individualismo excessivo."
-              ],
-              "sourceIds": ["src-wiki-topic-tradicionalismo"],
-              "entityIds": ["wiki-topic-tradicionalismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de conservadorismo clássico."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-tradicionalismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Contrarrevolução é o projeto de desfazer as transformações revolucionárias e restaurar a ordem anterior. Ultramontanismo é a defesa da autoridade do papa sobre as igrejas nacionais e sobre questões políticas. Legitimismo é a defesa da dinastia considerada legítima por direito hereditário.",
+        "Tradicionalismo católico, no século XX, designa a recusa de reformas da Igreja, especialmente as do Concílio Vaticano II, e a defesa da liturgia e da doutrina anteriores. Escola Tradicionalista, ou perenialismo, é a corrente esotérica de Guénon e Julius Evola, que via no mundo moderno uma decadência espiritual.",
+        "Conservadorismo é a tradição mais ampla de cautela diante da mudança, da qual o tradicionalismo é a ala mais radical."
+      ],
+      "question": "Por que o mesmo nome designa monarquistas católicos e esoteristas?",
+      "bridge": "A cronologia acompanha os principais movimentos.",
+      "sourceIds": [
+        "src-wiki-topic-tradicionalismo",
+        "src-wiki-topic-conservadorismo",
+        "src-wiki-topic-joseph-de-maistre"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-tradicionalismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-tradicionalismo": "Nomes alternativos: conservadorismo clássico." }
+          "notes": {
+            "wiki-topic-tradicionalismo": "Nomes alternativos: conservadorismo clássico."
+          }
         }
       ]
     },
@@ -133,15 +127,23 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Em Portugal, a gênese do tradicionalismo é atribuída à obra contra-revolução de Pascoal de Meio Freire."
+        "No século XIX, o tradicionalismo inspirou a Restauração na França e os movimentos legitimistas. Na Espanha, o carlismo, surgido em 1833 em torno da sucessão dinástica, combinou defesa da monarquia tradicional, do catolicismo e dos foros regionais e travou várias guerras civis.",
+        "No início do século XX, a Action Française, de Charles Maurras, deu ao tradicionalismo um caráter nacionalista e monarquista; em Portugal, o integralismo lusitano, surgido em 1914, defendeu monarquia orgânica e corporativismo, e influenciou o Estado Novo de Salazar e o integralismo brasileiro.",
+        "No Brasil, Plinio Corrêa de Oliveira fundou em São Paulo, em 26 de julho de 1960, a Sociedade Brasileira de Defesa da Tradição, Família e Propriedade, a TFP, que presidiu até 1995 como expressão do tradicionalismo católico brasileiro e que se opôs à reforma agrária e ao comunismo."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-tradicionalismo"],
-      "gap": "Há contexto histórico, mas nenhuma data verificada para montar a cronologia.",
-      "coverage": "partial",
+      "question": "Por que o tradicionalismo teve tanta força na Península Ibérica?",
+      "bridge": "O capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": [
+        "src-wiki-topic-tradicionalismo",
+        "src-wiki-topic-carlismo",
+        "src-wiki-topic-plinio-correa-de-oliveira",
+        "src-onda1b-zanotto-tfp-2010",
+        "src-wiki-topic-integralismo-brasileiro"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
       "blocks": [
         {
@@ -161,6 +163,12 @@
               "classification": "alegação empírica"
             }
           ]
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-carlismo", "wiki-topic-plinio-correa-de-oliveira"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -169,28 +177,48 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Joseph de Maistre e Louis de Bonald foram os grandes nomes da contrarrevolução francesa. Juan Donoso Cortés, na Espanha, defendeu a ditadura como resposta às revoluções de 1848. A concepção autoritária de Maistre perdeu influência desde o século XIX, em comparação com o conservadorismo mais liberal de Burke.",
+        "Charles Maurras liderou a Action Française. René Guénon e Julius Evola formularam a Escola Tradicionalista; Evola aproximou-se do fascismo, e suas ideias são hoje lidas pela extrema-direita europeia e por teóricos do eurasianismo russo.",
+        "No Brasil, Plinio Corrêa de Oliveira, descrito por Roberto de Mattei como o cruzado do século XX, foi o principal líder tradicionalista católico."
+      ],
+      "question": "Por que Evola é lido hoje por movimentos de extrema-direita?",
+      "bridge": "As vertentes mostram as divisões internas.",
+      "sourceIds": [
+        "src-wiki-topic-joseph-de-maistre",
+        "src-wiki-topic-plinio-correa-de-oliveira",
+        "src-wiki-topic-eurasianismo"
+      ],
+      "gap": "Verbetes dedicados de Louis de Bonald, Donoso Cortés, Charles Maurras, René Guénon e Julius Evola aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-eurasianismo"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O tradicionalismo legitimista e monarquista defendeu dinastias específicas, como os Bourbons na França e os carlistas na Espanha. O tradicionalismo nacionalista, de Maurras, subordinou a religião ao projeto nacional.",
+        "Na América Latina do século XIX, conservadores católicos também se apoiaram em ideias tradicionalistas para defender os privilégios da Igreja contra reformas liberais, como no México e na Colômbia, onde guerras civis opuseram liberais e conservadores.",
+        "O tradicionalismo católico pós-conciliar rejeitou as reformas do Vaticano II, e parte dele rompeu com Roma. O perenialismo de Guénon buscou uma tradição espiritual universal, afastada da política partidária, embora alguns de seus leitores tenham atuado politicamente.",
+        "No Brasil, o tradicionalismo católico da TFP e de grupos afins conviveu com o integralismo, de que se distinguia por enfatizar a contrarrevolução religiosa mais que o nacionalismo de massas."
+      ],
+      "question": "Tradicionalismo e nacionalismo são aliados naturais?",
+      "bridge": "As experiências mostram a influência concreta.",
+      "sourceIds": ["src-wiki-topic-tradicionalismo", "src-wiki-topic-carlismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -199,13 +227,22 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Na Espanha, os carlistas lutaram em três guerras civis no século XIX e, em 1936, apoiaram o levante contra a República com suas milícias, os requetés, sendo depois fundidos à Falange no partido único de Franco.",
+        "Em Portugal, ideias do integralismo lusitano inspiraram o corporativismo do Estado Novo. Na França, a Action Française teve grande influência intelectual até ser condenada pelo Vaticano em 1926 e se comprometer com o regime de Vichy.",
+        "No Brasil, a TFP promoveu campanhas públicas contra a reforma agrária, o divórcio e o comunismo, apoiou o golpe de 1964 e organizou militantes uniformizados em manifestações de rua, antes de se dividir após a morte de seu fundador, em 1995.",
+        "A organização também se expandiu internacionalmente, com associações em vários países da América Latina, da Europa e dos Estados Unidos, que compartilhavam o vocabulário da contrarrevolução e campanhas contra o que chamavam de avanço do socialismo."
+      ],
+      "question": "Por que a Igreja chegou a condenar movimentos tradicionalistas?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": [
+        "src-wiki-topic-carlismo",
+        "src-wiki-topic-plinio-correa-de-oliveira",
+        "src-onda1b-zanotto-tfp-2010"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -214,13 +251,18 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma controvérsia ou crítica consta no grafo para esta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Para defensores, o tradicionalismo lembra que a sociedade depende de laços, crenças e instituições que não podem ser criados por decreto, e que revoluções que ignoram isso tendem ao terror. Para críticos liberais e de esquerda, ele justifica hierarquias injustas, privilégios e autoritarismo.",
+        "Alguns estudiosos destacam ainda a contribuição crítica do tradicionalismo, que antecipou temas como a alienação na sociedade industrial, a perda de sentido comunitário e os limites do progresso técnico, retomados mais tarde por autores de orientações muito diferentes.",
+        "Outro debate é sobre a relação com o fascismo: parte dos tradicionalistas apoiou regimes autoritários do entreguerras, enquanto outros desconfiaram do nacionalismo de massas e do culto ao Estado.",
+        "Há ainda a discussão sobre a própria noção de tradição: historiadores mostram que muitas tradições defendidas como antigas foram reinventadas recentemente, o que relativiza a oposição entre tradição e modernidade."
+      ],
+      "question": "Uma tradição inventada pode ter autoridade?",
+      "bridge": "O capítulo seguinte liga o tradicionalismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-tradicionalismo", "src-wiki-topic-conservadorismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": []
     },
@@ -229,28 +271,43 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O tradicionalismo dialoga com a Revolução Francesa, contra a qual nasceu, com o conservadorismo, de que é a ala radical, com o corporativismo e o integralismo, com o falangismo e o carlismo e com a democracia cristã, que trilhou caminho oposto ao aceitar a democracia.",
+        "Liga-se ainda ao eurasianismo contemporâneo e ao debate sobre religião e política."
+      ],
+      "question": "Por que a democracia cristã se separou do tradicionalismo?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-revolucao-francesa", "src-wiki-topic-democracia-crista"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-tradicionalismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Reflexões sobre a revolução na França, de Burke, e Considerações sobre a França, de Maistre, permitem comparar conservadorismo e contrarrevolução. Revolução e contrarrevolução, de Plinio Corrêa de Oliveira, mostra a versão brasileira.",
+        "O estudo de Gizele Zanotto sobre a TFP oferece uma análise histórica do movimento."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": [
+        "src-wiki-topic-edmund-burke",
+        "src-wiki-topic-joseph-de-maistre",
+        "src-onda1b-zanotto-tfp-2010"
+      ],
+      "gap": "Edições brasileiras de Maistre e de Bonald aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -259,9 +316,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 4 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre tradicionalismo, Edmund Burke, Joseph de Maistre, conservadorismo, carlismo, integralismo brasileiro, eurasianismo e Plinio Corrêa de Oliveira, além do estudo de Gizele Zanotto sobre a TFP.",
+        "Avaliações sobre autoritarismo e tradição são apresentadas como debate entre correntes."
       ],
       "question": null,
       "bridge": null,
@@ -269,7 +327,27 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-tradicionalismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-tradicionalismo",
+            "src-wiki-topic-edmund-burke",
+            "src-wiki-topic-joseph-de-maistre",
+            "src-wiki-topic-conservadorismo",
+            "src-wiki-topic-carlismo",
+            "src-wiki-topic-plinio-correa-de-oliveira",
+            "src-onda1b-zanotto-tfp-2010",
+            "src-wiki-topic-integralismo-brasileiro",
+            "src-wiki-topic-eurasianismo",
+            "src-wiki-topic-revolucao-francesa",
+            "src-wiki-topic-democracia-crista"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

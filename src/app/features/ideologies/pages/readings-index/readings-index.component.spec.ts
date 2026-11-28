@@ -21,7 +21,7 @@ describe('ReadingsIndexComponent', () => {
     expect(root.querySelector('h1')?.textContent).toContain('Leituras contínuas');
     expect(root.querySelectorAll('.reading-card').length).toBeGreaterThanOrEqual(4);
 
-    fixture.componentInstance.query.set('mutualismo');
+    fixture.componentInstance.query.set('autoridade coercitiva');
     fixture.detectChanges();
     expect(root.querySelectorAll('.reading-card').length).toBe(1);
 
@@ -46,7 +46,7 @@ describe('ReadingsIndexComponent', () => {
     const fixture = TestBed.createComponent(ReadingsIndexComponent);
     fixture.detectChanges();
 
-    fixture.componentInstance.query.set('mutualismo');
+    fixture.componentInstance.query.set('autoridade coercitiva');
     fixture.detectChanges();
 
     const surprise = (fixture.nativeElement as HTMLElement).querySelector<HTMLButtonElement>(

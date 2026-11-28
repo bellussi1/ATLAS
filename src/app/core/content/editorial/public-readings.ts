@@ -526,6 +526,42 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Henry George e Progresso e pobreza, renda da terra em Ricardo, imposto único, campanha de Nova York de 1886, Sun Yat-sen, Tolstói, imposto sobre o valor da terra, especulação urbana e o IPTU progressivo.',
   },
+  {
+    slug: 'distributismo',
+    title: 'Distributismo',
+    summary:
+      'Rerum Novarum e Quadragesimo Anno, subsidiariedade, Chesterton e Belloc, O Estado servil, Liga Distributista, cooperativas de Mondragón, Schumacher e o debate sobre terceira via.',
+  },
+  {
+    slug: 'comunitarismo',
+    title: 'Comunitarismo',
+    summary:
+      'Aristóteles e Hegel, Uma teoria da justiça de Rawls, MacIntyre, Sandel e o eu desvinculado, Taylor, Walzer, Etzioni e o comunitarismo responsivo, terceira via e críticas de relativismo.',
+  },
+  {
+    slug: 'tradicionalismo',
+    title: 'Tradicionalismo',
+    summary:
+      'Burke e Maistre diante da Revolução Francesa, ultramontanismo, carlismo, integralismo lusitano, Action Française, Escola Tradicionalista de Guénon, TFP de Plinio Corrêa de Oliveira e tradicionalismo católico.',
+  },
+  {
+    slug: 'paleoconservadorismo',
+    title: 'Paleoconservadorismo',
+    summary:
+      'Velha Direita contra o New Deal, America First de 1940, cisão com os neoconservadores, Kirk, Buchanan e Francis, aliança paleolibertária, imigração, protecionismo, localismo e trumpismo.',
+  },
+  {
+    slug: 'objetivismo',
+    title: 'Objetivismo',
+    summary:
+      'Ayn Rand e a fuga da União Soviética, A nascente e o romance da greve dos empreendedores, realidade objetiva, egoísmo racional, capitalismo laissez-faire, o círculo de Rand, Greenspan, libertários e críticas filosóficas.',
+  },
+  {
+    slug: 'mutualismo-movimento',
+    title: 'Mutualismo (movimento)',
+    summary:
+      'Sociedades de socorro mútuo, Proudhon e o mutualismo econômico, Banco do Povo, Primeira Internacional, cooperativismo, sociedades de imigrantes e de trabalhadores negros no Brasil e a previdência pública.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

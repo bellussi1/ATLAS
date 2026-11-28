@@ -2626,6 +2626,178 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'distributismo',
+    label: 'Distributismo',
+    metaDescription:
+      'Distributismo: da Rerum Novarum a Chesterton e Belloc, à propriedade amplamente distribuída, às cooperativas de Mondragón e ao debate sobre terceira via.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'democracia-crista',
+        relation: 'continuidade',
+        lead: true,
+        question:
+          'O que a democracia cristã herdou da doutrina social que inspirou o distributismo?',
+        reason: 'Retoma a matriz católica comum às duas correntes.',
+      },
+      {
+        slug: 'corporativismo',
+        relation: 'contraste',
+        question:
+          'Por que duas propostas nascidas da mesma encíclica chegaram a resultados tão diferentes?',
+        reason: 'Contrasta propriedade distribuída e corporações tuteladas pelo Estado.',
+      },
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        question: 'Concentração de propriedade é um problema do capitalismo ou de seu desvio?',
+        reason: 'Aprofunda a crítica distributista ao capitalismo concentrado.',
+      },
+    ],
+  },
+  {
+    slug: 'comunitarismo',
+    label: 'Comunitarismo',
+    metaDescription:
+      'Comunitarismo: a crítica de MacIntyre, Sandel, Taylor e Walzer ao liberalismo de Rawls, o comunitarismo responsivo de Etzioni e o debate sobre bem comum e direitos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'O indivíduo vem antes da comunidade ou é formado por ela?',
+        reason:
+          'Contrasta o individualismo liberal com a ênfase comunitarista nos vínculos sociais.',
+      },
+      {
+        slug: 'republicanismo',
+        relation: 'continuidade',
+        question: 'O que comunitarismo e republicanismo compartilham sobre a vida cívica?',
+        reason: 'Liga duas tradições que valorizam virtude cívica e participação.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'Democracia precisa de valores compartilhados?',
+        reason: 'Aprofunda o papel das comunidades e associações na vida democrática.',
+      },
+    ],
+  },
+  {
+    slug: 'tradicionalismo',
+    label: 'Tradicionalismo',
+    metaDescription:
+      'Tradicionalismo: de Joseph de Maistre e da contrarrevolução ao carlismo, ao integralismo lusitano, à Escola Tradicionalista e à TFP no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-francesa',
+        relation: 'contraste',
+        lead: true,
+        question: 'O que os tradicionalistas viam de criminoso na Revolução Francesa?',
+        reason: 'Contrasta a contrarrevolução com o projeto revolucionário que ela combateu.',
+      },
+      {
+        slug: 'integralismo-brasileiro',
+        relation: 'aprofundamento',
+        question: 'Como o tradicionalismo português e católico chegou ao Brasil?',
+        reason:
+          'Aprofunda a influência do integralismo lusitano e do catolicismo conservador no Brasil.',
+      },
+      {
+        slug: 'democracia-crista',
+        relation: 'continuidade',
+        question: 'Por que parte do catolicismo político abandonou a contrarrevolução?',
+        reason: 'Liga o tradicionalismo católico à corrente que aceitou a democracia.',
+      },
+    ],
+  },
+  {
+    slug: 'paleoconservadorismo',
+    label: 'Paleoconservadorismo',
+    metaDescription:
+      'Paleoconservadorismo: da Velha Direita isolacionista às campanhas de Pat Buchanan, à disputa com os neoconservadores e à influência no trumpismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoconservadorismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que paleo e neoconservadores disputaram a alma da direita americana?',
+        reason: 'Contrasta isolacionismo nacionalista e intervencionismo democrático.',
+      },
+      {
+        slug: 'populismo-de-direita',
+        relation: 'continuidade',
+        question: 'O trumpismo é uma reformulação do paleoconservadorismo?',
+        reason: 'Liga a corrente ao populismo de direita contemporâneo.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'aprofundamento',
+        question: 'Que tipo de nacionalismo os paleoconservadores defendem?',
+        reason: 'Aprofunda o nacionalismo econômico e cultural da corrente.',
+      },
+    ],
+  },
+  {
+    slug: 'objetivismo',
+    label: 'Objetivismo',
+    metaDescription:
+      'Objetivismo: a filosofia de Ayn Rand, de A nascente ao egoísmo racional, ao capitalismo laissez-faire e à influência no libertarianismo americano.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O objetivismo radicaliza o liberalismo clássico?',
+        reason: 'Retoma a defesa liberal dos direitos individuais e da propriedade.',
+      },
+      {
+        slug: 'anarcocapitalismo',
+        relation: 'contraste',
+        question: 'Por que Rand recusou a abolição do Estado defendida pelos anarcocapitalistas?',
+        reason: 'Contrasta governo limitado e ausência de Estado entre defensores do capitalismo.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'aprofundamento',
+        question: 'Como a experiência soviética marcou a filosofia de Rand?',
+        reason: 'Aprofunda o contexto da revolução e do regime soviético de que ela fugiu.',
+      },
+    ],
+  },
+  {
+    slug: 'mutualismo-movimento',
+    label: 'Mutualismo (movimento)',
+    metaDescription:
+      'Mutualismo: das sociedades de socorro mútuo de trabalhadores e imigrantes ao mutualismo econômico de Proudhon, às cooperativas e à origem da previdência social.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'sindicalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como sociedades de ajuda mútua deram origem a sindicatos?',
+        reason: 'Liga as associações de socorro mútuo às primeiras organizações operárias.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'aprofundamento',
+        question: 'O que o mutualismo econômico de Proudhon propunha?',
+        reason: 'Aprofunda a vertente econômica do mutualismo no anarquismo.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question: 'Por que a previdência estatal substituiu as sociedades de socorro mútuo?',
+        reason: 'Contrasta a proteção voluntária entre trabalhadores com a previdência pública.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));
