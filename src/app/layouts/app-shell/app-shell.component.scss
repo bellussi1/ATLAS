@@ -17,7 +17,7 @@
 }
 main {
   position: relative;
-  min-height: 50vh;
+  min-height: calc(100dvh - 5rem);
 }
 main:focus {
   outline: none;
