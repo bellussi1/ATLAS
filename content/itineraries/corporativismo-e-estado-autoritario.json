@@ -8,7 +8,7 @@
   "deck": "Da doutrina corporativa ao fascismo italiano, à Falange espanhola, ao integralismo e ao Estado Novo de Vargas, seis paradas comparam como o corporativismo virou instrumento de governo entre as duas guerras.",
   "summary": "O percurso parte da ideia de representação por categorias profissionais, presente no pensamento católico e no fascismo, e acompanha sua aplicação em regimes que suprimiram partidos e sindicatos livres, sem tratá-los como idênticos: compara Mussolini, Franco, o movimento integralista e a Constituição brasileira de 1937.",
   "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -27,7 +27,10 @@
       },
       "justification": "Abre pelo conceito que atravessa todas as experiências comparadas.",
       "contextEntityId": "wiki-topic-corporativismo",
-      "sourceIds": ["src-corp-britannica-corporatism", "src-corp-quadragesimo-anno"]
+      "sourceIds": [
+        "src-corp-britannica-corporatism",
+        "src-corp-quadragesimo-anno"
+      ]
     },
     {
       "id": "leitura-fascismo",
@@ -40,7 +43,9 @@
       },
       "justification": "Primeiro caso: o modelo que inspirou movimentos em outros países.",
       "contextEntityId": "wiki-topic-fascismo",
-      "sourceIds": ["src-corp-britannica-fascism"]
+      "sourceIds": [
+        "src-corp-britannica-fascism"
+      ]
     },
     {
       "id": "leitura-falangismo",
@@ -53,7 +58,10 @@
       },
       "justification": "Segundo caso: corporativismo associado a um regime nascido de guerra civil.",
       "contextEntityId": "wiki-topic-falangismo",
-      "sourceIds": ["src-corp-britannica-falange", "src-corp-britannica-franco"]
+      "sourceIds": [
+        "src-corp-britannica-falange",
+        "src-corp-britannica-franco"
+      ]
     },
     {
       "id": "leitura-integralismo",
@@ -66,7 +74,9 @@
       },
       "justification": "Terceiro caso: movimento de massas que não chegou ao poder.",
       "contextEntityId": "wiki-topic-integralismo-brasileiro",
-      "sourceIds": ["src-corp-cpdoc-vargas"]
+      "sourceIds": [
+        "src-corp-cpdoc-vargas"
+      ]
     },
     {
       "id": "leitura-era-vargas",
@@ -79,7 +89,10 @@
       },
       "justification": "Fecha os casos com um regime autoritário que institucionalizou parte do programa corporativo.",
       "contextEntityId": "wiki-topic-era-vargas",
-      "sourceIds": ["src-corp-constituicao-1937", "src-corp-cpdoc-vargas"]
+      "sourceIds": [
+        "src-corp-constituicao-1937",
+        "src-corp-cpdoc-vargas"
+      ]
     },
     {
       "id": "rede-corporativismo",
@@ -92,7 +105,9 @@
       },
       "justification": "Visão de conjunto das conexões documentadas.",
       "contextEntityId": "wiki-topic-corporativismo",
-      "sourceIds": ["src-corp-britannica-corporatism"]
+      "sourceIds": [
+        "src-corp-britannica-corporatism"
+      ]
     }
   ],
   "branches": [
@@ -115,7 +130,7 @@
       "reason": "Situa o conflito de 1936 a 1939 entre republicanos e nacionalistas, que levou Franco ao poder e mobilizou voluntários de muitos países.",
       "question": "Por que a guerra espanhola foi lida em toda a Europa como ensaio do confronto entre fascismo e antifascismo?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "guerra-civil-espanhola"
       },
       "exit": "Saída histórica para o conflito espanhol."
@@ -123,15 +138,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "regimes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
       "reason": "Reúne os registros de regimes e Estados autoritários do período."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Permite comparar o Partido Nacional Fascista, a Falange e a Ação Integralista."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo a Marcha sobre Roma, a Guerra Civil Espanhola e o golpe do Estado Novo."
     }
   ],

@@ -8,7 +8,7 @@
   "deck": "Da Revolução Russa à União Soviética de Stalin, à divisão da Coreia e à ideologia Juche, seis paradas acompanham a difusão e a adaptação do Estado de partido único.",
   "summary": "O percurso segue o modelo político criado pelos bolcheviques, sua consolidação sob Stalin e sua exportação para a Ásia no contexto da Guerra Fria, e termina na Coreia do Norte, onde o Juche substituiu progressivamente o marxismo-leninismo como doutrina oficial e associou o partido único a uma sucessão dinástica.",
   "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -26,7 +26,9 @@
         "slug": "revolucao-russa"
       },
       "justification": "Abre pelo acontecimento que criou o modelo estudado.",
-      "sourceIds": ["src-pu-britannica-russian-revolution"]
+      "sourceIds": [
+        "src-pu-britannica-russian-revolution"
+      ]
     },
     {
       "id": "verbete-stalinismo",
@@ -39,7 +41,9 @@
       },
       "justification": "Mostra a forma que o modelo tinha quando foi exportado.",
       "contextEntityId": "wiki-topic-stalinismo",
-      "sourceIds": ["src-pu-britannica-stalinism"]
+      "sourceIds": [
+        "src-pu-britannica-stalinism"
+      ]
     },
     {
       "id": "leitura-uniao-sovietica",
@@ -52,7 +56,9 @@
       },
       "justification": "Liga a experiência russa à sua difusão internacional.",
       "contextEntityId": "wiki-topic-uniao-sovietica",
-      "sourceIds": ["src-pu-britannica-cold-war"]
+      "sourceIds": [
+        "src-pu-britannica-cold-war"
+      ]
     },
     {
       "id": "leitura-guerra-fria",
@@ -65,7 +71,10 @@
       },
       "justification": "Fornece o contexto internacional da parada seguinte.",
       "contextEntityId": "wiki-topic-guerra-fria",
-      "sourceIds": ["src-pu-britannica-cold-war", "src-pu-britannica-korean-war"]
+      "sourceIds": [
+        "src-pu-britannica-cold-war",
+        "src-pu-britannica-korean-war"
+      ]
     },
     {
       "id": "verbete-guerra-da-coreia",
@@ -73,12 +82,14 @@
       "reason": "Apresenta o conflito iniciado com a invasão do Sul pelo Norte em junho de 1950, que envolveu tropas dos Estados Unidos sob comando da ONU e da China, e terminou em armistício sem tratado de paz.",
       "question": "Como a guerra consolidou a divisão da península e o regime do Norte?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "guerra-da-coreia"
       },
       "justification": "Marco que fixou as fronteiras e a militarização da Coreia do Norte.",
       "contextEntityId": "wiki-topic-guerra-da-coreia",
-      "sourceIds": ["src-pu-britannica-korean-war"]
+      "sourceIds": [
+        "src-pu-britannica-korean-war"
+      ]
     },
     {
       "id": "leitura-juche",
@@ -91,7 +102,10 @@
       },
       "justification": "Fecha o percurso no caso mais duradouro de adaptação nacional do modelo.",
       "contextEntityId": "wiki-topic-juche",
-      "sourceIds": ["src-pu-britannica-juche", "src-pu-britannica-kim-il-sung"]
+      "sourceIds": [
+        "src-pu-britannica-juche",
+        "src-pu-britannica-kim-il-sung"
+      ]
     }
   ],
   "branches": [
@@ -122,15 +136,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "regimes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
       "reason": "Reúne os regimes de partido único registrados no acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo a Revolução de Outubro, a vitória comunista na China e a Guerra da Coreia."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso a Lenin, Stalin, Mao e outras lideranças citadas."
     }
   ],

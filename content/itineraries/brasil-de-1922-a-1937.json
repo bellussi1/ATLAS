@@ -8,7 +8,7 @@
   "deck": "Do tenentismo à Revolução de 1930, à radicalização dos anos 1930 e ao Estado Novo, cinco paradas acompanham a crise da república oligárquica e as saídas autoritárias que a encerraram.",
   "summary": "O percurso segue o período em que militares rebeldes, oligarquias dissidentes, integralistas e comunistas disputaram o fim da Primeira República: as revoltas tenentistas de 1922 e 1924, a Revolução de 1930, a polarização entre integralismo e esquerda e o golpe de 1937, que adotou um modelo corporativo de Estado.",
   "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pelo movimento que abriu a crise militar da Primeira República.",
       "contextEntityId": "wiki-topic-tenentismo",
-      "sourceIds": ["src-br30-atlas-primeira-republica"]
+      "sourceIds": [
+        "src-br30-atlas-primeira-republica"
+      ]
     },
     {
       "id": "leitura-revolucao-de-1930",
@@ -40,7 +42,10 @@
       },
       "justification": "Marco que encerra a Primeira República.",
       "contextEntityId": "wiki-topic-revolucao-de-1930",
-      "sourceIds": ["src-br30-cpdoc-vargas", "src-br30-atlas-primeira-republica"]
+      "sourceIds": [
+        "src-br30-cpdoc-vargas",
+        "src-br30-atlas-primeira-republica"
+      ]
     },
     {
       "id": "leitura-integralismo",
@@ -53,7 +58,9 @@
       },
       "justification": "Mostra a radicalização política que antecedeu o golpe de 1937.",
       "contextEntityId": "wiki-topic-integralismo-brasileiro",
-      "sourceIds": ["src-br30-cpdoc-vargas"]
+      "sourceIds": [
+        "src-br30-cpdoc-vargas"
+      ]
     },
     {
       "id": "leitura-corporativismo",
@@ -66,7 +73,9 @@
       },
       "justification": "Liga o debate doutrinário ao desenho institucional do Estado Novo.",
       "contextEntityId": "wiki-topic-corporativismo",
-      "sourceIds": ["src-br30-constituicao-1937"]
+      "sourceIds": [
+        "src-br30-constituicao-1937"
+      ]
     },
     {
       "id": "leitura-era-vargas",
@@ -79,7 +88,10 @@
       },
       "justification": "Fecha com o regime em que desembocaram as disputas do período.",
       "contextEntityId": "wiki-topic-era-vargas",
-      "sourceIds": ["src-br30-cpdoc-vargas", "src-br30-constituicao-1937"]
+      "sourceIds": [
+        "src-br30-cpdoc-vargas",
+        "src-br30-constituicao-1937"
+      ]
     }
   ],
   "branches": [
@@ -90,7 +102,7 @@
       "reason": "Acompanha o levante paulista contra o governo provisório, que exigia uma nova Constituição.",
       "question": "O que São Paulo perdeu e o que obteve com a derrota militar de 1932?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "revolucao-constitucionalista-de-1932"
       },
       "convergesAt": "leitura-integralismo"
@@ -110,15 +122,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo as revoltas de 1922 e 1924, a Revolução de 1930 e o golpe de 1937."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne militares, políticos e intelectuais do período."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Permite consultar a Ação Integralista, a Aliança Nacional Libertadora e o Partido Comunista."
     }
   ],
