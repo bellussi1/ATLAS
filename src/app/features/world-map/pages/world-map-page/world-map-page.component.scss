@@ -52,10 +52,6 @@
   .floating {
     grid-template-columns: minmax(0, 18rem) minmax(0, 1fr) auto;
   }
-  /* A closed legend gives its column back to the timeline. */
-  .floating:not(.has-legend) > .hud {
-    grid-column: 1 / 3;
-  }
 }
 
 .card {
