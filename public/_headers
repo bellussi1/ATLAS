@@ -5,6 +5,9 @@
   X-Frame-Options: DENY
   Permissions-Policy: camera=(), microphone=(), geolocation=()
   Content-Security-Policy: default-src 'self'; script-src 'self' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://upload.wikimedia.org https://thumb.wikimedia.org https://cdn.bellussi.dev https://atlas-content-delivery.atlas-bellussi.workers.dev; font-src 'self'; connect-src 'self' https://cdn.bellussi.dev https://atlas-content-delivery.atlas-bellussi.workers.dev https://api.github.com https://cloudflareinsights.com; object-src 'none'; base-uri 'self'; frame-ancestors 'none'
+  Link: </fonts/ZillaSlab-Regular.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin
+  Link: </fonts/ZillaSlab-Bold.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin
+  Link: </fonts/Archivo-latin-wdth-wght.woff2>; rel=preload; as=font; type="font/woff2"; crossorigin
 
 # The build names scripts and styles by content hash, so they never change in place. Pages merges
 # the headers of every matching rule, so a broad `/*.js` would add "immutable" to
