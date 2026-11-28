@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-autonomia-e-movimentos-de-base",
+  "slug": "autonomia-e-movimentos-de-base",
+  "kind": "conceitual",
+  "title": "Autonomia e movimentos de base: do anarquismo ao zapatismo",
+  "question": "É possível transformar a sociedade sem tomar o poder do Estado, organizando-se a partir dos locais de trabalho e das comunidades?",
+  "deck": "Do anarquismo clássico ao sindicalismo revolucionário, ao socialismo libertário e ao levante zapatista de 1994, cinco paradas acompanham a tradição que aposta na auto-organização contra o Estado e o capital.",
+  "summary": "O percurso segue uma linhagem que recusa tanto o mercado sem controle quanto o socialismo de Estado: compara a greve geral sindicalista, as propostas de conselhos e municípios livres e a autonomia indígena em Chiapas, e examina os limites práticos dessas experiências.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de anarquismo, anarcossindicalismo, socialismo libertário e movimento zapatista; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy, textos de Rudolf Rocker e Noam Chomsky na The Anarchist Library, Primeira Declaração da Selva Lacandona no portal Enlace Zapatista e verbete da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-anarquismo",
+      "title": "Anarquismo: a crítica da autoridade",
+      "reason": "Apresenta a tradição que contesta a legitimidade do Estado e de outras formas de dominação, de Proudhon e Bakunin às correntes do século XX, e as divergências internas sobre propriedade, organização e uso da violência.",
+      "question": "Que argumentos sustentam a recusa anarquista do Estado e quais são suas principais objeções?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarquismo"
+      },
+      "justification": "Abre pela matriz doutrinária comum às paradas seguintes.",
+      "contextEntityId": "wiki-topic-anarquismo",
+      "sourceIds": ["src-aut-sep-anarchism"]
+    },
+    {
+      "id": "leitura-anarcossindicalismo",
+      "title": "Anarcossindicalismo: o sindicato como escola e arma",
+      "reason": "Examina a corrente que fez do sindicato o instrumento da revolução e o embrião da sociedade futura, com a ação direta e a greve geral, e que teve na CNT espanhola e no movimento operário brasileiro da Primeira República alguns de seus capítulos mais conhecidos.",
+      "question": "Por que o anarcossindicalismo apostou no local de trabalho, e não no parlamento, como espaço de transformação?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarcossindicalismo"
+      },
+      "justification": "Mostra a tradução da doutrina em organização operária de massa.",
+      "contextEntityId": "wiki-topic-anarcossindicalismo",
+      "sourceIds": ["src-aut-rocker"]
+    },
+    {
+      "id": "leitura-socialismo-libertario",
+      "title": "Socialismo libertário: entre conselhos e municípios",
+      "reason": "Acompanha o campo que recusa ao mesmo tempo o capitalismo e o socialismo de Estado, do anarquismo social ao comunismo de conselhos, ao autonomismo e ao municipalismo de Murray Bookchin.",
+      "question": "Que formas de organização o socialismo libertário propõe para substituir o Estado centralizado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "socialismo-libertario"
+      },
+      "justification": "Amplia a tradição para além do sindicato, em direção a conselhos e comunidades.",
+      "contextEntityId": "wiki-topic-socialismo-libertario",
+      "sourceIds": ["src-aut-chomsky", "src-aut-sep-anarchism"]
+    },
+    {
+      "id": "leitura-zapatismo",
+      "title": "Movimento zapatista: autonomia indígena em Chiapas",
+      "reason": "Analisa o Exército Zapatista de Libertação Nacional, que se levantou em Chiapas em 1º de janeiro de 1994, dia em que o NAFTA entrou em vigor, e passou da insurreição armada à construção de governos autônomos nas comunidades indígenas.",
+      "question": "Em que o zapatismo se aproxima da tradição libertária e em que dela se distingue?",
+      "destination": {
+        "type": "leitura",
+        "slug": "movimento-zapatista"
+      },
+      "justification": "Testa as ideias das paradas anteriores em uma experiência contemporânea e indígena.",
+      "contextEntityId": "wiki-topic-movimento-zapatista",
+      "sourceIds": ["src-aut-lacandona", "src-aut-britannica-ezln"]
+    },
+    {
+      "id": "rede-anarquismo",
+      "title": "Rede: pensadores, sindicatos e movimentos",
+      "reason": "Mostra no grafo as relações entre anarquismo, anarcossindicalismo, socialismo libertário, pensadores como Bakunin e Proudhon e organizações como a CNT.",
+      "question": "Como as correntes libertárias se ramificaram e se influenciaram ao longo de um século e meio?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-anarquismo"
+      },
+      "justification": "Fecha o percurso com a genealogia documentada da tradição.",
+      "contextEntityId": "wiki-topic-anarquismo",
+      "sourceIds": ["src-aut-sep-anarchism"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-bakunin",
+      "fromStop": "leitura-anarquismo",
+      "title": "Mikhail Bakunin e a ruptura na Primeira Internacional",
+      "reason": "Acompanha o revolucionário russo cuja disputa com Marx sobre o Estado e a organização política levou à sua expulsão da Associação Internacional dos Trabalhadores em 1872.",
+      "question": "O que estava em jogo na divergência entre Bakunin e Marx sobre o papel do Estado na revolução?",
+      "destination": {
+        "type": "verbete",
+        "slug": "mikhail-bakunin"
+      },
+      "convergesAt": "leitura-anarcossindicalismo"
+    },
+    {
+      "id": "ramo-cnt",
+      "fromStop": "leitura-anarcossindicalismo",
+      "title": "Confederação Nacional do Trabalho (CNT)",
+      "reason": "Apresenta a central sindical anarcossindicalista espanhola, fundada em 1910, que teve papel central nas coletivizações durante a Guerra Civil Espanhola.",
+      "question": "O que as coletivizações de 1936 mostraram sobre as possibilidades e os limites da autogestão?",
+      "destination": {
+        "type": "verbete",
+        "slug": "confederacao-nacional-do-trabalho"
+      },
+      "convergesAt": "leitura-socialismo-libertario"
+    },
+    {
+      "id": "ramo-emiliano-zapata",
+      "fromStop": "leitura-zapatismo",
+      "title": "Emiliano Zapata e a Revolução Mexicana",
+      "reason": "Retoma o líder agrarista da Revolução Mexicana cujo nome e cuja bandeira de terra e liberdade foram reivindicados pelos zapatistas de 1994.",
+      "question": "Que continuidades e diferenças há entre o zapatismo agrário de 1910 e o de Chiapas?",
+      "destination": {
+        "type": "verbete",
+        "slug": "emiliano-zapata"
+      },
+      "exit": "Saída histórica para a Revolução Mexicana."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite comparar as correntes libertárias com o marxismo e a social-democracia."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "reason": "Reúne sindicatos e organizações citados, como a CNT e a Primeira Internacional."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Dá acesso a pensadores e militantes da tradição libertária."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-aut-sep-anarchism",
+      "title": "Andrew Fiala — Anarchism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
+    },
+    {
+      "id": "src-aut-rocker",
+      "title": "Rudolf Rocker — Anarcho-Syndicalism (1938)",
+      "url": "https://theanarchistlibrary.org/library/rudolf-rocker-anarchosyndicalism"
+    },
+    {
+      "id": "src-aut-chomsky",
+      "title": "Noam Chomsky — Notes on Anarchism (1970)",
+      "url": "https://theanarchistlibrary.org/library/noam-chomsky-notes-on-anarchism"
+    },
+    {
+      "id": "src-aut-lacandona",
+      "title": "EZLN — Primera Declaración de la Selva Lacandona (1º de janeiro de 1994), Enlace Zapatista",
+      "url": "https://enlacezapatista.ezln.org.mx/1994/01/01/primera-declaracion-de-la-selva-lacandona/"
+    },
+    {
+      "id": "src-aut-britannica-ezln",
+      "title": "Encyclopædia Britannica — Zapatista National Liberation Army (EZLN)",
+      "url": "https://www.britannica.com/event/Zapatista-National-Liberation-Army"
+    }
+  ]
+}

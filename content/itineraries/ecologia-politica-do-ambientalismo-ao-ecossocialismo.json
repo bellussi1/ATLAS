@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-ecologia-politica-do-ambientalismo-ao-ecossocialismo",
+  "slug": "ecologia-politica-do-ambientalismo-ao-ecossocialismo",
+  "kind": "conceitual",
+  "title": "Ecologia política: do ambientalismo ao ecossocialismo",
+  "question": "A crise ambiental pede reformas dentro da economia de mercado, uma mudança de valores ou a superação do capitalismo?",
+  "deck": "Do ambientalismo dos anos 1960 à ecologia profunda, ao ecossocialismo e ao debate sobre justiça climática, seis paradas comparam como diferentes correntes explicam a degradação ambiental e o que propõem contra ela.",
+  "summary": "O percurso organiza as respostas políticas à questão ambiental em três famílias, a reformista, a ecocêntrica e a anticapitalista, e as confronta com o problema distributivo da mudança climática e com a experiência dos seringueiros da Amazônia.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de ambientalismo, ecologia profunda, ecossocialismo e meio ambiente e justiça climática; fontes verificadas por acesso direto em 28/11/2026 (portal da ONU sobre a Conferência de Estocolmo, página da UNFCCC sobre o Acordo de Paris, Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-ambientalismo",
+      "title": "Ambientalismo: a natureza entra na política",
+      "reason": "Apresenta o movimento ambiental moderno, que ganhou força nos anos 1960 e chegou à agenda internacional com a Conferência das Nações Unidas sobre o Meio Ambiente Humano, em Estocolmo, em 1972, e reúne correntes que vão da conservação a reformas regulatórias.",
+      "question": "Como a proteção ambiental passou de causa de associações civis a tema de governos e organismos internacionais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ambientalismo"
+      },
+      "justification": "Abre pelo tronco comum das correntes comparadas.",
+      "contextEntityId": "wiki-topic-ambientalismo",
+      "sourceIds": ["src-eco-britannica-environmentalism", "src-eco-estocolmo-1972"]
+    },
+    {
+      "id": "leitura-ecologia-profunda",
+      "title": "Ecologia profunda: valor próprio da natureza",
+      "reason": "Examina a corrente formulada pelo filósofo norueguês Arne Næss a partir de 1972, que opõe à ecologia rasa a defesa do valor intrínseco dos seres vivos e a crítica ao antropocentrismo.",
+      "question": "O que muda quando a natureza deixa de ser vista apenas como recurso para os seres humanos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ecologia-profunda"
+      },
+      "justification": "Representa a vertente que desloca o problema para os valores e a ética.",
+      "contextEntityId": "wiki-topic-ecologia-profunda",
+      "sourceIds": ["src-eco-britannica-deep-ecology", "src-eco-sep-environmental-ethics"]
+    },
+    {
+      "id": "leitura-ecossocialismo",
+      "title": "Ecossocialismo: crítica ecológica do capitalismo",
+      "reason": "Analisa a corrente que combina socialismo e ecologia e atribui a degradação ambiental à lógica de acumulação capitalista, propondo planejamento democrático e transformação das relações de produção.",
+      "question": "Por que os ecossocialistas consideram insuficientes as soluções de mercado para a crise ambiental?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ecossocialismo"
+      },
+      "justification": "Representa a vertente que desloca o problema para a economia política.",
+      "contextEntityId": "wiki-topic-ecossocialismo",
+      "sourceIds": ["src-eco-martinez-alier"]
+    },
+    {
+      "id": "leitura-justica-climatica",
+      "title": "Justiça climática: quem paga a conta",
+      "reason": "Discute a ciência da mudança climática, a responsabilidade histórica desigual entre países e o Acordo de Paris de 2015, que fixou a meta de limitar o aquecimento a bem menos de 2 °C.",
+      "question": "Como repartir os custos da redução de emissões entre quem mais emitiu e quem mais sofre os efeitos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "meio-ambiente-e-justica-climatica"
+      },
+      "justification": "Testa as três correntes diante do problema ambiental de maior escala.",
+      "sourceIds": ["src-eco-sep-climate-justice", "src-eco-paris"]
+    },
+    {
+      "id": "verbete-chico-mendes",
+      "title": "Chico Mendes e os povos da floresta",
+      "reason": "Apresenta o líder seringueiro de Xapuri, no Acre, que associou a defesa da floresta ao direito de quem vive dela e foi assassinado em 1988.",
+      "question": "O que a luta dos seringueiros acrescenta ao debate entre preservação e desenvolvimento?",
+      "destination": {
+        "type": "verbete",
+        "slug": "chico-mendes"
+      },
+      "justification": "Traz para o percurso um caso brasileiro de ecologia ligada ao trabalho e à terra.",
+      "contextEntityId": "wiki-pessoa-chico-mendes",
+      "sourceIds": ["src-eco-martinez-alier"]
+    },
+    {
+      "id": "rede-ecossocialismo",
+      "title": "Rede: correntes ecológicas e suas influências",
+      "reason": "Mostra no grafo as relações entre ecossocialismo, ambientalismo, ecologia profunda, marxismo e anarquismo, para identificar heranças e rupturas.",
+      "question": "De quais tradições políticas mais antigas as correntes ecológicas derivam?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-ecossocialismo"
+      },
+      "justification": "Fecha o percurso com a genealogia documentada das correntes.",
+      "contextEntityId": "wiki-topic-ecossocialismo",
+      "sourceIds": ["src-eco-sep-environmental-ethics"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rachel-carson",
+      "fromStop": "leitura-ambientalismo",
+      "title": "Rachel Carson e Primavera silenciosa",
+      "reason": "Acompanha a bióloga cujo livro de 1962 sobre os efeitos dos pesticidas ajudou a mobilizar a opinião pública estadunidense.",
+      "question": "Por que um livro sobre pesticidas se tornou marco do ambientalismo moderno?",
+      "destination": {
+        "type": "verbete",
+        "slug": "rachel-carson"
+      },
+      "convergesAt": "leitura-ecologia-profunda"
+    },
+    {
+      "id": "ramo-ecologia-de-mercado",
+      "fromStop": "leitura-justica-climatica",
+      "title": "Escola keynesiana e investimento público",
+      "reason": "Abre a comparação com propostas de transição baseadas em investimento estatal e política fiscal, sem ruptura com a economia de mercado.",
+      "question": "Investimento público em escala keynesiana basta para a transição energética?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escola-keynesiana"
+      },
+      "exit": "Saída para a leitura sobre a escola keynesiana e a política econômica."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite comparar as correntes ecológicas com as tradições socialistas e liberais do acervo."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne autores e ativistas ambientais citados no percurso."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "conceitos" },
+      "reason": "Dá acesso a conceitos como desenvolvimento sustentável e justiça climática."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-eco-britannica-environmentalism",
+      "title": "Encyclopædia Britannica — Environmentalism",
+      "url": "https://www.britannica.com/topic/environmentalism"
+    },
+    {
+      "id": "src-eco-estocolmo-1972",
+      "title": "Nações Unidas — Conferência sobre o Meio Ambiente Humano, Estocolmo, 1972",
+      "url": "https://www.un.org/en/conferences/environment/stockholm1972"
+    },
+    {
+      "id": "src-eco-britannica-deep-ecology",
+      "title": "Encyclopædia Britannica — Deep ecology",
+      "url": "https://www.britannica.com/topic/deep-ecology"
+    },
+    {
+      "id": "src-eco-sep-environmental-ethics",
+      "title": "Andrew Brennan e Norva Y. S. Lo — Environmental Ethics (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/ethics-environmental/"
+    },
+    {
+      "id": "src-eco-martinez-alier",
+      "title": "Joan Martínez Alier — O ecologismo dos pobres (Editora Contexto)",
+      "url": "https://www.editoracontexto.com.br/o-ecologismo-dos-pobres/p"
+    },
+    {
+      "id": "src-eco-sep-climate-justice",
+      "title": "Simon Caney — Climate Justice (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/justice-climate/"
+    },
+    {
+      "id": "src-eco-paris",
+      "title": "UNFCCC — The Paris Agreement (2015)",
+      "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+    }
+  ]
+}
