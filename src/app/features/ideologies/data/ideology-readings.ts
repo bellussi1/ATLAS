@@ -2798,6 +2798,178 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'carlismo',
+    label: 'Carlismo',
+    metaDescription:
+      'Carlismo: da disputa dinástica de 1833 às guerras carlistas, aos foros, aos requetés de 1936, à unificação com a Falange e ao Partido Carlista da transição.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'tradicionalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O carlismo é a forma espanhola do tradicionalismo contrarrevolucionário?',
+        reason: 'Situa o movimento na tradição contrarrevolucionária europeia.',
+      },
+      {
+        slug: 'falangismo',
+        relation: 'contraste',
+        question: 'Por que carlistas e falangistas conviveram mal no mesmo partido?',
+        reason: 'Contrasta monarquismo católico tradicional e fascismo modernizador.',
+      },
+      {
+        slug: 'federalismo',
+        relation: 'aprofundamento',
+        question: 'O que os foros regionais têm a ver com autonomia e federalismo?',
+        reason: 'Aprofunda a defesa carlista dos direitos históricos das regiões.',
+      },
+    ],
+  },
+  {
+    slug: 'austrofascismo',
+    label: 'Austrofascismo',
+    metaDescription:
+      'Austrofascismo: o regime católico e corporativo de Dollfuss e Schuschnigg, a guerra civil de 1934, o combate aos nazistas e o Anschluss de 1938.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'fascismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O regime de Dollfuss foi fascista?',
+        reason: 'Situa o regime austríaco no debate sobre os fascismos europeus.',
+      },
+      {
+        slug: 'corporativismo',
+        relation: 'aprofundamento',
+        question: 'Como a doutrina social católica inspirou o Estado corporativo austríaco?',
+        reason: 'Aprofunda o modelo corporativo católico aplicado na Áustria.',
+      },
+      {
+        slug: 'nazismo',
+        relation: 'contraste',
+        question: 'Por que um regime autoritário de direita combateu os nazistas?',
+        reason:
+          'Contrasta o autoritarismo católico austríaco com o nacional-socialismo pangermanista.',
+      },
+    ],
+  },
+  {
+    slug: 'eurasianismo',
+    label: 'Eurasianismo',
+    metaDescription:
+      'Eurasianismo: dos emigrados russos dos anos 1920 a Gumilyov e ao neoeurasianismo de Dugin, à multipolaridade e ao debate sobre o imperialismo russo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'uniao-sovietica',
+        relation: 'continuidade',
+        lead: true,
+        question:
+          'Por que emigrados antibolcheviques passaram a ver a União Soviética com simpatia?',
+        reason: 'Liga o eurasianismo à experiência soviética, que parte dos eurasianistas apoiou.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'aprofundamento',
+        question: 'Eurasianismo é nacionalismo russo ou projeto imperial multinacional?',
+        reason: 'Aprofunda a relação entre identidade civilizacional e nacionalismo.',
+      },
+      {
+        slug: 'liberalismo',
+        relation: 'contraste',
+        question: 'Por que o eurasianismo trata o liberalismo ocidental como inimigo?',
+        reason: 'Contrasta a ideia de civilizações próprias com o universalismo liberal.',
+      },
+    ],
+  },
+  {
+    slug: 'nacional-bolchevismo',
+    label: 'Nacional-bolchevismo',
+    metaDescription:
+      'Nacional-bolchevismo: da Alemanha de Weimar e de Ernst Niekisch ao Partido Nacional-Bolchevique de Limonov e Dugin na Rússia pós-soviética.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que os nazistas perseguiram os nacional-bolcheviques?',
+        reason: 'Contrasta a aproximação com Moscou e o anticomunismo radical do nazismo.',
+      },
+      {
+        slug: 'eurasianismo',
+        relation: 'continuidade',
+        question: 'Como o nacional-bolchevismo se uniu ao neoeurasianismo na Rússia?',
+        reason: 'Liga as duas correntes que convergiram no pós-soviético.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'aprofundamento',
+        question: 'O que os nacional-bolcheviques admiravam no Estado soviético de Stálin?',
+        reason:
+          'Aprofunda o modelo soviético de planejamento e mobilização que a corrente tomou como referência.',
+      },
+    ],
+  },
+  {
+    slug: 'aceleracionismo',
+    label: 'Aceleracionismo',
+    metaDescription:
+      'Aceleracionismo: de Deleuze e Guattari a Nick Land, ao aceleracionismo de esquerda de Srnicek e Williams, a Mark Fisher e às apropriações tecnológicas e extremistas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Marx foi o primeiro aceleracionista?',
+        reason: 'Retoma a análise marxista do dinamismo revolucionário do capitalismo.',
+      },
+      {
+        slug: 'tecnologia-e-poder',
+        relation: 'aprofundamento',
+        question: 'A automação pode libertar do trabalho ou apenas concentrar poder?',
+        reason: 'Aprofunda a relação entre tecnologia, trabalho e poder político.',
+      },
+      {
+        slug: 'ambientalismo',
+        relation: 'contraste',
+        question: 'Acelerar ou desacelerar diante da crise climática?',
+        reason:
+          'Contrasta a aposta na intensificação tecnológica com a crítica ecológica ao crescimento.',
+      },
+    ],
+  },
+  {
+    slug: 'anarcoprimitivismo',
+    label: 'Anarcoprimitivismo',
+    metaDescription:
+      'Anarcoprimitivismo: a crítica da civilização e da domesticação de John Zerzan, suas fontes antropológicas, sua relação com a ecologia profunda e as críticas de antropólogos e anarquistas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'anarquismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O anarcoprimitivismo é anarquismo?',
+        reason: 'Situa a corrente no campo anarquista, onde sua classificação é disputada.',
+      },
+      {
+        slug: 'ecologia-profunda',
+        relation: 'aprofundamento',
+        question: 'O que a ecologia profunda e o anarcoprimitivismo compartilham?',
+        reason: 'Aprofunda a crítica ecológica radical à civilização industrial.',
+      },
+      {
+        slug: 'revolucao-industrial',
+        relation: 'contraste',
+        question: 'A industrialização foi progresso ou catástrofe?',
+        reason: 'Contrasta a narrativa do progresso técnico com a crítica primitivista.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

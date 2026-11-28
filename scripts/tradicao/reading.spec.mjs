@@ -312,13 +312,17 @@ test('relatório conta capítulos por cobertura e lista os motivos', () => {
 
 test('gera uma leitura válida no schema do build para cada ideologia da coleção principal', async () => {
   const result = await generateReadings({ atlasId: defaultAtlasId, write: false });
-  assert.equal(result.written.length, 6);
+  assert.equal(result.written.length, 0);
   assert.deepEqual([...result.kept].sort(), [
+    'aceleracionismo',
     'ambientalismo',
     'anarcocapitalismo',
     'anarcocomunismo',
+    'anarcoprimitivismo',
     'anarcossindicalismo',
+    'austrofascismo',
     'bonapartismo',
+    'carlismo',
     'comunismo-de-conselhos',
     'comunitarismo',
     'corporativismo',
@@ -328,6 +332,7 @@ test('gera uma leitura válida no schema do build para cada ideologia da coleç�
     'ecologia-profunda',
     'ecossocialismo',
     'escola-keynesiana',
+    'eurasianismo',
     'falangismo',
     'federalismo',
     'georgismo',
@@ -340,6 +345,7 @@ test('gera uma leitura válida no schema do build para cada ideologia da coleç�
     'militarismo',
     'movimento-zapatista',
     'mutualismo-movimento',
+    'nacional-bolchevismo',
     'nazismo',
     'neoconservadorismo',
     'objetivismo',

@@ -562,6 +562,42 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Sociedades de socorro mútuo, Proudhon e o mutualismo econômico, Banco do Povo, Primeira Internacional, cooperativismo, sociedades de imigrantes e de trabalhadores negros no Brasil e a previdência pública.',
   },
+  {
+    slug: 'carlismo',
+    title: 'Carlismo',
+    summary:
+      'Pragmática Sanção e sucessão de Isabel II, Carlos V, Deus, Pátria, Foros e Rei, três guerras carlistas, foros bascos e navarros, requetés de 1936, unificação de 1937, Montejurra e o Partido Carlista.',
+  },
+  {
+    slug: 'austrofascismo',
+    title: 'Austrofascismo',
+    summary:
+      'Primeira República austríaca, Heimwehr, suspensão do parlamento em 1933, guerra civil de 1934, Constituição corporativa, Frente Patriótica, assassinato de Dollfuss, Schuschnigg e Anschluss.',
+  },
+  {
+    slug: 'eurasianismo',
+    title: 'Eurasianismo',
+    summary:
+      'Emigração russa, Trubetskoy e Savitsky, Êxodo para o Oriente de 1921, herança mongol, Gumilyov, neoeurasianismo de Dugin, multipolaridade, União Econômica Eurasiática e críticas ao imperialismo.',
+  },
+  {
+    slug: 'nacional-bolchevismo',
+    title: 'Nacional-bolchevismo',
+    summary:
+      'Weimar e o Tratado de Versalhes, comunistas de Hamburgo, Niekisch e a revista Resistência, irmãos Strasser, Rapallo e Molotov-Ribbentrop, Thiriart e o nacionalismo europeu, Limonov, Dugin e o Partido Nacional-Bolchevique.',
+  },
+  {
+    slug: 'aceleracionismo',
+    title: 'Aceleracionismo',
+    summary:
+      'Zelazny e o nome, Deleuze e Guattari, desterritorialização, Nick Land e o CCRU, manifesto aceleracionista de 2013, Mark Fisher e o realismo capitalista, pós-trabalho, neorreação e apropriação extremista.',
+  },
+  {
+    slug: 'anarcoprimitivismo',
+    title: 'Anarcoprimitivismo',
+    summary:
+      'Revolução Neolítica, domesticação, Sahlins e a sociedade da abundância original, Perlman, Zerzan, a revista Fifth Estate, Kaczynski, crítica de Bookchin, Keeley e a guerra antes da civilização.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

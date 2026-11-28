@@ -111,4 +111,10 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   paleoconservadorismo: readingSource('paleoconservadorismo'),
   objetivismo: readingSource('objetivismo'),
   'mutualismo-movimento': readingSource('mutualismo-movimento'),
+  carlismo: readingSource('carlismo'),
+  austrofascismo: readingSource('austrofascismo'),
+  eurasianismo: readingSource('eurasianismo'),
+  'nacional-bolchevismo': readingSource('nacional-bolchevismo'),
+  aceleracionismo: readingSource('aceleracionismo'),
+  anarcoprimitivismo: readingSource('anarcoprimitivismo'),
 };

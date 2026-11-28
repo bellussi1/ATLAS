@@ -3,16 +3,20 @@
   "id": "ideology-page-nacional-bolchevismo",
   "slug": "nacional-bolchevismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 34 ([conferência de IA]). Nacional-bolchevismo na República de Weimar e na Rússia pós-soviética; sem revisão humana.",
   "title": "Nacional-bolchevismo",
-  "kicker": "Ideologia política",
-  "summary": "Nacional-bolchevismo é um movimento político sincrético que reivindicava unir ultranacionalismo e bolchevismo. Surgiu na Alemanha na década de 1920, com os irmãos Gregor e Otto Strasser entre seus representantes, e foi eliminado no país após a repressão de 1933. Ressurgiu após a Guerra Fria, sobretudo na Rússia, ligado a Alexandr Dugin. O verbete o descreve como um paradoxo que reaproxima nacionalismo alemão e comunismo russo.",
+  "kicker": "Corrente política sincrética",
+  "summary": "Surgido na Alemanha de Weimar como tentativa de unir nacionalismo alemão e comunismo russo contra Versalhes e o Ocidente, o nacional-bolchevismo reapareceu na Rússia pós-soviética como ponte entre radicais de esquerda e de direita contra o liberalismo.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 34 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Nacional-bolchevismo é um movimento político sincrético que reivindicava unir ultranacionalismo e bolchevismo. Surgiu na Alemanha na década de 1920, com os irmãos Gregor e Otto Strasser entre seus representantes, e foi eliminado no país após a repressão de 1933. Ressurgiu após a Guerra Fria, sobretudo na Rússia, ligado a Alexandr Dugin. O verbete o descreve como um paradoxo que reaproxima nacionalismo alemão e comunismo russo."
+        "Nacional-bolchevismo é um movimento político sincrético surgido na Alemanha durante a década de 1920. O termo significa uma reaproximação entre o nacionalismo alemão e o comunismo russo, unidos pela hostilidade ao Tratado de Versalhes, ao capitalismo liberal e às potências ocidentais.",
+        "À primeira vista, o nacional-bolchevismo parece um paradoxo, porque sugere o encontro de extremos políticos. Seus defensores argumentavam que a luta entre fascismo e comunismo era uma batalha simulada, que só servia ao Ocidente liberal.",
+        "A corrente foi sempre minoritária na Alemanha, mas ressurgiu depois do fim da Guerra Fria, principalmente na Rússia, com o objetivo de unir radicais de esquerda e de direita contra o liberalismo ocidental."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Extremos políticos opostos podem ter inimigos em comum?",
+      "bridge": "O capítulo seguinte volta à Alemanha derrotada de 1919.",
       "sourceIds": ["src-wiki-topic-nacional-bolchevismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,29 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os principais representantes do movimento na Alemanha foram os irmãos Gregor Strasser e Otto Strasser."
+        "A derrota alemã na Primeira Guerra Mundial e o Tratado de Versalhes, que impôs perdas territoriais, desarmamento e reparações, provocaram ressentimento profundo. Ao mesmo tempo, a Rússia soviética, também excluída da ordem dos vencedores, aparecia para alguns como aliada potencial.",
+        "Em 1919, comunistas de Hamburgo, como Heinrich Laufenberg e Fritz Wolffheim, propuseram uma guerra revolucionária conjunta com a Rússia soviética contra os Aliados, e foram afastados do partido. Em 1923, o dirigente bolchevique Karl Radek fez um discurso elogiando um militante nacionalista executado pelos franceses, tentando atrair nacionalistas para o comunismo.",
+        "No plano diplomático, o Tratado de Rapallo, de 1922, aproximou a República de Weimar e a Rússia soviética, que restabeleceram relações e cooperaram econômica e militarmente.",
+        "A crise política e econômica de Weimar, com hiperinflação em 1923, tentativas de golpe da esquerda e da direita e instabilidade parlamentar, criou um ambiente em que fórmulas radicais e híbridas encontraram leitores entre jovens desiludidos com a república."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-nacional-bolchevismo"],
+      "question": "Por que Versalhes aproximou nacionalistas alemães de bolcheviques russos?",
+      "bridge": "Os princípios mostram o que o movimento propunha.",
+      "sourceIds": [
+        "src-wiki-topic-nacional-bolchevismo",
+        "src-wiki-topic-republica-de-weimar",
+        "src-wiki-topic-primeira-guerra-mundial"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "Os principais representantes do movimento na Alemanha foram os irmãos Gregor Strasser e Otto Strasser.",
-              "paragraphs": [
-                "Os principais representantes do movimento na Alemanha foram os irmãos Gregor Strasser e Otto Strasser."
-              ],
-              "sourceIds": ["src-wiki-topic-nacional-bolchevismo"],
-              "entityIds": ["wiki-topic-nacional-bolchevismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-republica-de-weimar"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,49 +76,37 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Thiriart rejeitava os nacionalismos particulares de cada país europeu e defendia um grande nacionalismo europeu."
+        "O primeiro princípio é a primazia da nação sobre as classes, combinada com a aceitação de uma economia planejada ou coletivizada, inspirada no modelo soviético. O segundo é a aliança geopolítica entre Alemanha e Rússia contra as potências ocidentais e contra o capitalismo financeiro anglo-saxão.",
+        "O terceiro é o antiliberalismo: democracia parlamentar, individualismo e mercado eram vistos como instrumentos da dominação ocidental. O quarto é a ideia de que nacionalistas e comunistas deveriam superar o antagonismo e lutar juntos.",
+        "Muitos nacional-bolcheviques alemães admiravam no Estado soviético não o internacionalismo proletário, mas a disciplina, o planejamento e a capacidade de mobilização, que viam como modelo para uma Alemanha forte e independente do Ocidente.",
+        "Na Alemanha, os principais representantes de tendências próximas foram os irmãos Gregor e Otto Strasser, da ala anticapitalista do partido nazista, e o publicista Ernst Niekisch, que defendeu abertamente a orientação para o Leste."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Uma economia planejada pode servir a qualquer ideologia?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
       "sourceIds": ["src-wiki-topic-nacional-bolchevismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "Thiriart rejeitava os nacionalismos particulares de cada país europeu e defendia um grande nacionalismo europeu.",
-              "paragraphs": [
-                "Thiriart rejeitava os nacionalismos particulares de cada país europeu e defendia um grande nacionalismo europeu."
-              ],
-              "sourceIds": ["src-wiki-topic-nacional-bolchevismo"],
-              "entityIds": ["wiki-topic-nacional-bolchevismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Nacional Bolchevismo, Nazbol, Strasserismo."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-nacional-bolchevismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Sincretismo político é a combinação de elementos de ideologias tradicionalmente opostas. Orientação para o Leste era a política de aliança com a Rússia defendida por nacionalistas alemães. Terceira posição é a expressão usada por grupos que se dizem além da esquerda e da direita, frequentemente associados à extrema-direita.",
+        "Strasserismo designa as ideias dos irmãos Strasser, que defendiam um nacional-socialismo mais anticapitalista e próximo dos trabalhadores, em oposição à linha de Hitler.",
+        "Totalitarismo é o conceito usado por autores como Hannah Arendt para aproximar regimes nazistas e comunistas, e é frequentemente invocado no debate sobre o nacional-bolchevismo."
+      ],
+      "question": "O conceito de terceira posição descreve uma ideologia ou uma estratégia?",
+      "bridge": "A cronologia acompanha as duas fases do movimento.",
+      "sourceIds": ["src-wiki-topic-nacional-bolchevismo", "src-wiki-topic-totalitarismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -135,15 +124,19 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Louis Dupeux publicou ensaio sobre os sentidos da expressão nacional-bolchevismo na República de Weimar.",
-        "José Quadrado Costa publicou um estudo sobre o pensamento de Jean Thiriart e as teses dos nacional-bolcheviques alemães.",
-        "O movimento ressurgiu após o fim da Guerra Fria, principalmente na Rússia, com o objetivo de unir radicais de esquerda e direita contra o liberalismo ocidental."
+        "Entre 1926 e 1934, Ernst Niekisch publicou a revista Resistência, principal veículo do nacional-bolchevismo alemão. Otto Strasser foi expulso do partido nazista em 1930 e fundou a Frente Negra; seu irmão Gregor foi assassinado na Noite dos Longos Punhais, em 1934. Niekisch foi preso pelos nazistas em 1937 e libertado ao fim da guerra.",
+        "Em agosto de 1939, o Pacto Molotov-Ribbentrop entre a Alemanha nazista e a União Soviética foi lido por alguns como confirmação das teses nacional-bolcheviques, até a invasão alemã da União Soviética em 1941.",
+        "No pós-guerra, o belga Jean Thiriart rejeitou os nacionalismos particulares e defendeu um grande nacionalismo europeu, aliado a Moscou contra os Estados Unidos. Em 1993, na Rússia, o escritor Eduard Limonov e o filósofo Aleksandr Dugin fundaram o Partido Nacional-Bolchevique, proibido pela justiça russa em 2007."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-nacional-bolchevismo"],
+      "question": "Por que o pacto de 1939 não durou?",
+      "bridge": "O capítulo seguinte apresenta os principais nomes.",
+      "sourceIds": [
+        "src-wiki-topic-nacional-bolchevismo",
+        "src-wiki-outro-pacto-molotov-ribbentrop",
+        "src-wiki-topic-nazismo"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -193,11 +186,25 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1974, "end": 1974 },
-            { "itemId": "marco-2", "start": 1982, "end": 1982 }
+            {
+              "itemId": "marco-1",
+              "start": 1974,
+              "end": 1974
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1982,
+              "end": 1982
+            }
           ],
           "entityIds": ["wiki-topic-nacional-bolchevismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-outro-pacto-molotov-ribbentrop", "wiki-topic-nazismo"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -206,43 +213,73 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Ernst Niekisch, ex-social-democrata, foi o principal teórico alemão da corrente, defendendo a aliança com a Rússia e a rejeição do Ocidente. Os irmãos Strasser representaram a ala anticapitalista do nazismo, frequentemente associada ao nacional-bolchevismo.",
+        "Depois da guerra, Niekisch viveu na Alemanha Oriental, onde lecionou e se decepcionou com o regime comunista, mudando-se em 1963 para a Alemanha Ocidental, trajetória que ilustra as contradições da corrente.",
+        "Jean Thiriart, ativista belga, formulou nos anos 1960 o projeto de uma Europa unificada de Dublin a Vladivostok. Eduard Limonov, escritor e dissidente, deu ao partido russo uma estética provocadora e atraiu jovens de diferentes origens.",
+        "Aleksandr Dugin, cofundador do partido russo, afastou-se depois de Limonov e desenvolveu o neoeurasianismo, que incorporou elementos nacional-bolcheviques."
+      ],
+      "question": "O que atraía jovens russos dos anos 1990 para um partido tão provocador?",
+      "bridge": "As vertentes mostram as diferenças entre as fases.",
+      "sourceIds": ["src-wiki-topic-nacional-bolchevismo", "src-wiki-topic-eurasianismo"],
+      "gap": "Verbetes dedicados de Ernst Niekisch, Otto e Gregor Strasser, Jean Thiriart, Eduard Limonov e Aleksandr Dugin aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-eurasianismo"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O nacional-bolchevismo alemão dos anos 1920 e 1930 combinava nacionalismo revolucionário, ressentimento contra Versalhes e admiração pelo Estado soviético. O nacional-bolchevismo russo dos anos 1990 combinava nostalgia da União Soviética, nacionalismo russo, estética de vanguarda e oposição ao governo de Boris Iéltsin.",
+        "Nos anos 1990, autores russos e europeus ligados à nova direita também buscaram reabilitar Niekisch e outros pensadores da Revolução Conservadora como precursores de uma política além da esquerda e da direita.",
+        "Depois da proibição do partido, uma parte de seus militantes, liderada por Limonov, aproximou-se de liberais e de outros opositores na coalizão Outra Rússia, contra o governo; outra parte, em torno de Dugin, apoiou a política externa do Kremlin.",
+        "Na Europa ocidental, pequenos grupos da chamada terceira posição reivindicaram ideias semelhantes, sobretudo a aliança com Moscou contra os Estados Unidos."
+      ],
+      "question": "Por que o mesmo movimento se dividiu entre oposição e apoio ao Kremlin?",
+      "bridge": "As experiências mostram o peso real da corrente.",
+      "sourceIds": ["src-wiki-topic-nacional-bolchevismo", "src-wiki-topic-uniao-sovietica"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-uniao-sovietica"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Na Alemanha de Weimar, o nacional-bolchevismo nunca teve organização de massas; seu peso foi intelectual, em círculos de jovens nacionalistas, veteranos e ex-comunistas. O nazismo, ao chegar ao poder, perseguiu tanto comunistas quanto nacional-bolcheviques.",
+        "A corrente fazia parte de um ambiente mais amplo, chamado por historiadores de Revolução Conservadora, que reunia escritores nacionalistas críticos da democracia de Weimar, como Ernst Jünger, alguns dos quais mantiveram contato com Niekisch.",
+        "Na Rússia, o Partido Nacional-Bolchevique realizou ações diretas espetaculares, como ocupações de prédios públicos, e muitos de seus militantes foram presos. Sua bandeira, que combinava símbolos comunistas e uma estética provocadora, causou polêmica.",
+        "O partido atraiu também artistas, músicos de rock e escritores, e sua imprensa, com linguagem agressiva e irônica, tornou-se parte da contracultura russa dos anos 1990, ainda que suas posições nacionalistas fossem duramente criticadas.",
+        "O legado mais duradouro foi a difusão da ideia de uma aliança entre radicais de esquerda e de direita contra o liberalismo ocidental, que reaparece em diferentes formas na política contemporânea."
+      ],
+      "question": "Alianças entre extremos são estratégia eficaz ou confusão ideológica?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-nacional-bolchevismo", "src-wiki-topic-nazismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -251,64 +288,59 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Parte-se da observação de que o bolchevismo nacional parece um paradoxo, pois sugere o encontro de extremos."
+        "Para alguns historiadores, o nacional-bolchevismo mostra que fronteiras entre extrema-esquerda e extrema-direita podem ser porosas, o que reforçaria a teoria do totalitarismo. Para outros, trata-se de fenômeno marginal, cujas contradições impediram qualquer influência duradoura.",
+        "Comunistas sempre rejeitaram a corrente como desvio nacionalista, e nazistas a viram como traição ao anticomunismo. Essa dupla rejeição explica sua posição isolada.",
+        "Historiadores também observam que a aproximação entre Berlim e Moscou nos anos 1920 e em 1939 foi guiada por interesses de Estado, e não pela ideologia nacional-bolchevique, que teve pouca influência sobre as decisões dos governos.",
+        "No caso russo, o debate trata da relação entre provocação estética, oposição política e nacionalismo imperial, e de como movimentos marginais podem fornecer vocabulário a políticas de Estado."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-nacional-bolchevismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "A teoria do totalitarismo explica bem o nacional-bolchevismo?",
+      "bridge": "O capítulo seguinte liga a corrente a outras leituras.",
+      "sourceIds": ["src-wiki-topic-nacional-bolchevismo", "src-wiki-topic-totalitarismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Parte-se da observação de que o bolchevismo nacional parece um paradoxo, pois sugere o encontro de extremos.",
-              "paragraphs": [
-                "Parte-se da observação de que o bolchevismo nacional parece um paradoxo, pois sugere o encontro de extremos."
-              ],
-              "sourceIds": ["src-wiki-topic-nacional-bolchevismo"],
-              "entityIds": ["wiki-topic-nacional-bolchevismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O nacional-bolchevismo dialoga com o nazismo e o fascismo, com o stalinismo e a União Soviética, com o eurasianismo, com que convergiu na Rússia, e com o debate sobre totalitarismo.",
+        "Liga-se também à República de Weimar, à Primeira e à Segunda Guerra Mundial e à crise do pós-soviético."
+      ],
+      "question": "O que a crise de Weimar e a crise russa dos anos 1990 tinham em comum?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-eurasianismo", "src-wiki-topic-fascismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-nacional-bolchevismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Estudos sobre a Revolução Conservadora alemã e sobre a República de Weimar situam Niekisch e os Strasser no ambiente intelectual da época. Pesquisas sobre a extrema-direita russa e o neoeurasianismo explicam a fase pós-soviética.",
+        "A biografia romanceada de Limonov, escrita por Emmanuel Carrère, oferece retrato literário de um personagem central do movimento russo."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-nacional-bolchevismo"],
+      "gap": "Edições brasileiras de estudos sobre o nacional-bolchevismo aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -317,9 +349,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 10 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre nacional-bolchevismo, República de Weimar, Primeira Guerra Mundial, totalitarismo, Pacto Molotov-Ribbentrop, nazismo, eurasianismo e União Soviética.",
+        "A interpretação do movimento como encontro de extremos é apresentada como debate entre historiadores."
       ],
       "question": null,
       "bridge": null,
@@ -327,7 +360,25 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-nacional-bolchevismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-nacional-bolchevismo",
+            "src-wiki-topic-republica-de-weimar",
+            "src-wiki-topic-primeira-guerra-mundial",
+            "src-wiki-topic-totalitarismo",
+            "src-wiki-outro-pacto-molotov-ribbentrop",
+            "src-wiki-topic-nazismo",
+            "src-wiki-topic-eurasianismo",
+            "src-wiki-topic-uniao-sovietica",
+            "src-wiki-topic-fascismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }
