@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-socialismos-antes-e-fora-de-moscou",
+  "slug": "socialismos-antes-e-fora-de-moscou",
+  "kind": "historico",
+  "title": "Socialismos antes e fora de Moscou",
+  "question": "Que caminhos o socialismo imaginou antes da Revolução de 1917 e quais correntes recusaram o modelo soviético depois dela?",
+  "deck": "Das comunidades de Owen e Fourier à crítica de Rosa Luxemburgo aos bolcheviques, à autogestão iugoslava e às tradições libertárias, cinco paradas acompanham socialismos que não seguiram o partido-Estado soviético.",
+  "summary": "O percurso mostra que o socialismo não se reduz ao modelo de Moscou: começa pelos reformadores do início do século XIX que Marx e Engels chamaram de utópicos, passa pela defesa da democracia operária por Rosa Luxemburgo, pela ruptura iugoslava de 1948 e pelas correntes anarquistas e libertárias, e compara suas respostas sobre Estado, mercado e democracia.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de socialismo utópico, luxemburguismo, titoísmo, anarquismo e socialismo libertário; fontes verificadas por acesso direto em 28/11/2026 (Manifesto do Partido Comunista no Marxists Internet Archive, Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-socialismo-utopico",
+      "title": "Socialismo utópico: comunidades e planos de reforma",
+      "reason": "Apresenta Saint-Simon, Fourier e Robert Owen, que no início do século XIX propuseram sociedades cooperativas e reformas industriais, e o rótulo de utópicos que lhes deram Marx e Engels no Manifesto de 1848.",
+      "question": "O que os primeiros socialistas propunham e por que Marx e Engels os julgaram utópicos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "socialismo-utopico"
+      },
+      "justification": "Abre pelo socialismo anterior ao marxismo.",
+      "contextEntityId": "wiki-topic-socialismo-utopico",
+      "sourceIds": ["src-soc-britannica-utopian", "src-soc-manifesto"]
+    },
+    {
+      "id": "leitura-luxemburguismo",
+      "title": "Luxemburguismo: revolução com democracia operária",
+      "reason": "Examina as ideias de Rosa Luxemburgo, que criticou o reformismo social-democrata e, em 1918, também a supressão das liberdades pelos bolcheviques, antes de ser assassinada em Berlim em janeiro de 1919.",
+      "question": "Como Luxemburgo conciliava a defesa da revolução com a crítica à ditadura de partido?",
+      "destination": {
+        "type": "leitura",
+        "slug": "luxemburguismo"
+      },
+      "justification": "Mostra uma crítica marxista ao modelo soviético feita no próprio momento revolucionário.",
+      "contextEntityId": "wiki-topic-luxemburguismo",
+      "sourceIds": ["src-soc-britannica-luxemburg", "src-soc-sep-socialism"]
+    },
+    {
+      "id": "leitura-titoismo",
+      "title": "Titoísmo: o socialismo que rompeu com Stalin",
+      "reason": "Acompanha a Iugoslávia expulsa do Cominform em 1948, que adotou a autogestão operária e o não alinhamento sem abandonar o partido único.",
+      "question": "A autogestão iugoslava foi uma alternativa real ao planejamento soviético?",
+      "destination": {
+        "type": "leitura",
+        "slug": "titoismo"
+      },
+      "justification": "Caso de Estado socialista que se afastou de Moscou durante a Guerra Fria.",
+      "contextEntityId": "wiki-topic-titoismo",
+      "sourceIds": ["src-soc-britannica-tito"]
+    },
+    {
+      "id": "leitura-anarquismo",
+      "title": "Anarquismo: socialismo sem Estado",
+      "reason": "Retoma a tradição que, desde a Primeira Internacional, rejeitou a conquista do Estado como meio de emancipação e previu que um poder revolucionário centralizado se voltaria contra os trabalhadores.",
+      "question": "Em que a crítica anarquista ao Estado antecipou debates sobre a experiência soviética?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarquismo"
+      },
+      "justification": "Representa a crítica mais radical ao socialismo de Estado.",
+      "contextEntityId": "wiki-topic-anarquismo",
+      "sourceIds": ["src-soc-sep-anarchism"]
+    },
+    {
+      "id": "leitura-socialismo-libertario",
+      "title": "Socialismo libertário: conselhos, autonomia e municípios",
+      "reason": "Reúne correntes do século XX, como o comunismo de conselhos, o autonomismo e o municipalismo, que buscaram formas de propriedade social sem planejamento centralizado.",
+      "question": "Que formas de democracia econômica essas correntes propuseram no lugar do partido-Estado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "socialismo-libertario"
+      },
+      "justification": "Fecha o percurso com as tradições que continuam a crítica libertária depois de 1917.",
+      "contextEntityId": "wiki-topic-socialismo-libertario",
+      "sourceIds": ["src-soc-sep-socialism"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-owen",
+      "fromStop": "leitura-socialismo-utopico",
+      "title": "Robert Owen",
+      "reason": "Acompanha o industrial galês que reformou as condições de trabalho em New Lanark e fundou a comunidade de New Harmony, nos Estados Unidos.",
+      "question": "O que as experiências de Owen ensinaram sobre os limites das comunidades cooperativas isoladas?",
+      "destination": {
+        "type": "verbete",
+        "slug": "robert-owen"
+      },
+      "convergesAt": "leitura-luxemburguismo"
+    },
+    {
+      "id": "ramo-rosa-luxemburg",
+      "fromStop": "leitura-luxemburguismo",
+      "title": "Rosa Luxemburgo",
+      "reason": "Reúne a trajetória da economista e militante nascida na Polônia, dirigente da esquerda social-democrata alemã e da Liga Espartaquista.",
+      "question": "Que papel teve Luxemburgo na formação do Partido Comunista da Alemanha?",
+      "destination": {
+        "type": "verbete",
+        "slug": "rosa-luxemburg"
+      },
+      "convergesAt": "leitura-titoismo"
+    },
+    {
+      "id": "ramo-liga-espartaquista",
+      "fromStop": "leitura-luxemburguismo",
+      "title": "Liga Espartaquista",
+      "reason": "Apresenta o grupo revolucionário alemão formado durante a Primeira Guerra Mundial, que deu origem ao Partido Comunista da Alemanha.",
+      "question": "Por que a revolta espartaquista de 1919 fracassou?",
+      "destination": {
+        "type": "verbete",
+        "slug": "liga-espartaquista"
+      },
+      "exit": "Saída histórica para a revolução alemã de 1918–1919."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite situar essas correntes ao lado do marxismo-leninismo e da social-democracia."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne os pensadores e militantes citados, de Owen a Luxemburgo e Tito."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo a Primeira Internacional, a revolução alemã e a ruptura Tito–Stalin."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-soc-britannica-utopian",
+      "title": "Encyclopædia Britannica — Utopian socialism",
+      "url": "https://www.britannica.com/topic/utopian-socialism"
+    },
+    {
+      "id": "src-soc-manifesto",
+      "title": "Karl Marx e Friedrich Engels — Manifesto do Partido Comunista (1848), Marxists Internet Archive",
+      "url": "https://www.marxists.org/portugues/marx/1848/ManifestoDoPartidoComunista/index.htm"
+    },
+    {
+      "id": "src-soc-britannica-luxemburg",
+      "title": "Encyclopædia Britannica — Rosa Luxemburg",
+      "url": "https://www.britannica.com/biography/Rosa-Luxemburg"
+    },
+    {
+      "id": "src-soc-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    {
+      "id": "src-soc-britannica-tito",
+      "title": "Encyclopædia Britannica — Josip Broz Tito",
+      "url": "https://www.britannica.com/biography/Josip-Broz-Tito"
+    },
+    {
+      "id": "src-soc-sep-anarchism",
+      "title": "Andrew Fiala — Anarchism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-partido-unico-e-guerra-fria-na-asia",
+  "slug": "partido-unico-e-guerra-fria-na-asia",
+  "kind": "historico",
+  "title": "Regimes de partido único: da Revolução Russa à Coreia do Norte",
+  "question": "Como o modelo de partido único nascido na Rússia de 1917 se transformou ao chegar à Ásia durante a Guerra Fria?",
+  "deck": "Da Revolução Russa à União Soviética de Stalin, à divisão da Coreia e à ideologia Juche, seis paradas acompanham a difusão e a adaptação do Estado de partido único.",
+  "summary": "O percurso segue o modelo político criado pelos bolcheviques, sua consolidação sob Stalin e sua exportação para a Ásia no contexto da Guerra Fria, e termina na Coreia do Norte, onde o Juche substituiu progressivamente o marxismo-leninismo como doutrina oficial e associou o partido único a uma sucessão dinástica.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico, o verbete de stalinismo e as leituras de Revolução Russa, União Soviética, Guerra Fria e Juche; fontes verificadas por acesso direto em 28/11/2026 (verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-revolucao-russa",
+      "title": "Revolução Russa: o partido de vanguarda no poder",
+      "reason": "Retoma a queda do czarismo em fevereiro de 1917, a tomada do poder pelos bolcheviques em outubro, a dissolução da Assembleia Constituinte e a guerra civil que consolidou o governo de um só partido.",
+      "question": "Em que momento o poder dos sovietes se tornou poder de um único partido?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-russa"
+      },
+      "justification": "Abre pelo acontecimento que criou o modelo estudado.",
+      "sourceIds": ["src-pu-britannica-russian-revolution"]
+    },
+    {
+      "id": "verbete-stalinismo",
+      "title": "Stalinismo: planificação, terror e culto à liderança",
+      "reason": "Apresenta o sistema consolidado por Stalin a partir do fim dos anos 1920, com coletivização forçada, industrialização planificada, expurgos e culto à personalidade.",
+      "question": "Que traços do stalinismo foram copiados pelos regimes de partido único que surgiram depois de 1945?",
+      "destination": {
+        "type": "verbete",
+        "slug": "stalinismo"
+      },
+      "justification": "Mostra a forma que o modelo tinha quando foi exportado.",
+      "contextEntityId": "wiki-topic-stalinismo",
+      "sourceIds": ["src-pu-britannica-stalinism"]
+    },
+    {
+      "id": "leitura-uniao-sovietica",
+      "title": "União Soviética: o Estado-modelo",
+      "reason": "Acompanha a URSS de 1922 a 1991, da federação de repúblicas à potência que patrocinou partidos e governos comunistas na Europa Oriental e na Ásia depois da Segunda Guerra Mundial.",
+      "question": "Como a União Soviética usou seu prestígio e seu poder militar para difundir o modelo de partido único?",
+      "destination": {
+        "type": "leitura",
+        "slug": "uniao-sovietica"
+      },
+      "justification": "Liga a experiência russa à sua difusão internacional.",
+      "contextEntityId": "wiki-topic-uniao-sovietica",
+      "sourceIds": ["src-pu-britannica-cold-war"]
+    },
+    {
+      "id": "leitura-guerra-fria",
+      "title": "Guerra Fria: blocos e guerras na Ásia",
+      "reason": "Situa a disputa entre Estados Unidos e União Soviética de 1947 a 1991, com a vitória comunista na China em 1949 e as guerras da Coreia e do Vietnã.",
+      "question": "Por que a Ásia foi o palco das guerras mais longas da Guerra Fria?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Fornece o contexto internacional da parada seguinte.",
+      "contextEntityId": "wiki-topic-guerra-fria",
+      "sourceIds": ["src-pu-britannica-cold-war", "src-pu-britannica-korean-war"]
+    },
+    {
+      "id": "verbete-guerra-da-coreia",
+      "title": "Guerra da Coreia (1950–1953)",
+      "reason": "Apresenta o conflito iniciado com a invasão do Sul pelo Norte em junho de 1950, que envolveu tropas dos Estados Unidos sob comando da ONU e da China, e terminou em armistício sem tratado de paz.",
+      "question": "Como a guerra consolidou a divisão da península e o regime do Norte?",
+      "destination": {
+        "type": "verbete",
+        "slug": "guerra-da-coreia"
+      },
+      "justification": "Marco que fixou as fronteiras e a militarização da Coreia do Norte.",
+      "contextEntityId": "wiki-topic-guerra-da-coreia",
+      "sourceIds": ["src-pu-britannica-korean-war"]
+    },
+    {
+      "id": "leitura-juche",
+      "title": "Juche: autossuficiência como doutrina de Estado",
+      "reason": "Analisa a ideologia oficial do Partido dos Trabalhadores da Coreia, atribuída a Kim Il-sung, que exalta a autossuficiência nacional, foi usada para marcar distância de Moscou e de Pequim e acompanhou a sucessão do poder dentro da mesma família.",
+      "question": "O Juche é uma variante do marxismo-leninismo ou uma ruptura com ele?",
+      "destination": {
+        "type": "leitura",
+        "slug": "juche"
+      },
+      "justification": "Fecha o percurso no caso mais duradouro de adaptação nacional do modelo.",
+      "contextEntityId": "wiki-topic-juche",
+      "sourceIds": ["src-pu-britannica-juche", "src-pu-britannica-kim-il-sung"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-mao",
+      "fromStop": "leitura-guerra-fria",
+      "title": "Mao Zedong e a revolução chinesa",
+      "reason": "Acompanha o dirigente do Partido Comunista Chinês que proclamou a República Popular em 1949 e rompeu com a União Soviética nos anos 1960.",
+      "question": "O que a experiência chinesa mudou no modelo herdado de Moscou?",
+      "destination": {
+        "type": "verbete",
+        "slug": "mao-zedong"
+      },
+      "convergesAt": "leitura-juche"
+    },
+    {
+      "id": "ramo-coreia-do-norte",
+      "fromStop": "leitura-juche",
+      "title": "Coreia do Norte",
+      "reason": "Abre o registro do país para acompanhar no mapa os acontecimentos e as relações documentadas.",
+      "question": "Que vínculos internacionais a Coreia do Norte manteve depois do fim da União Soviética?",
+      "destination": {
+        "type": "verbete",
+        "slug": "coreia-do-norte"
+      },
+      "exit": "Saída territorial para explorar o país no mapa e no acervo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "regimes" },
+      "reason": "Reúne os regimes de partido único registrados no acervo."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo a Revolução de Outubro, a vitória comunista na China e a Guerra da Coreia."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Dá acesso a Lenin, Stalin, Mao e outras lideranças citadas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pu-britannica-russian-revolution",
+      "title": "Encyclopædia Britannica — Russian Revolution",
+      "url": "https://www.britannica.com/event/Russian-Revolution"
+    },
+    {
+      "id": "src-pu-britannica-stalinism",
+      "title": "Encyclopædia Britannica — Stalinism",
+      "url": "https://www.britannica.com/topic/Stalinism"
+    },
+    {
+      "id": "src-pu-britannica-cold-war",
+      "title": "Encyclopædia Britannica — Cold War",
+      "url": "https://www.britannica.com/event/Cold-War"
+    },
+    {
+      "id": "src-pu-britannica-korean-war",
+      "title": "Encyclopædia Britannica — Korean War",
+      "url": "https://www.britannica.com/event/Korean-War"
+    },
+    {
+      "id": "src-pu-britannica-juche",
+      "title": "Encyclopædia Britannica — Juche",
+      "url": "https://www.britannica.com/topic/Juche"
+    },
+    {
+      "id": "src-pu-britannica-kim-il-sung",
+      "title": "Encyclopædia Britannica — Kim Il-Sung",
+      "url": "https://www.britannica.com/biography/Kim-Il-Sung"
+    }
+  ]
+}
