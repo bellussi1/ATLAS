@@ -125,4 +125,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'pan-africanismo': readingSource('pan-africanismo'),
   'revolucao-de-1930': readingSource('revolucao-de-1930'),
   'guerra-do-vietna': readingSource('guerra-do-vietna'),
+  'guerra-da-coreia': readingSource('guerra-da-coreia'),
+  'revolucao-iraniana': readingSource('revolucao-iraniana'),
+  'revolucao-constitucionalista-de-1932': readingSource('revolucao-constitucionalista-de-1932'),
+  'nova-esquerda': readingSource('nova-esquerda'),
+  'escola-austriaca': readingSource('escola-austriaca'),
+  'guerra-civil-espanhola': readingSource('guerra-civil-espanhola'),
+  'diretas-ja': readingSource('diretas-ja'),
+  'dissolucao-da-uniao-sovietica': readingSource('dissolucao-da-uniao-sovietica'),
 };

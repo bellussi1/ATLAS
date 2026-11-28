@@ -3194,6 +3194,231 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'guerra-da-coreia',
+    label: 'Guerra da Coreia',
+    metaDescription:
+      'Guerra da Coreia: da divisão da península à invasão de 1950, à intervenção da ONU e da China, ao armistício de 1953 e à divisão que dura até hoje.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a Coreia foi o primeiro campo de batalha da Guerra Fria?',
+        reason: 'Situa a guerra no confronto global entre os blocos.',
+      },
+      {
+        slug: 'juche',
+        relation: 'aprofundamento',
+        question: 'Como a guerra moldou o regime norte-coreano?',
+        reason: 'Aprofunda a origem do Estado e da ideologia do Norte.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'contraste',
+        question: 'Por que a Coreia terminou dividida e o Vietnã reunificado?',
+        reason: 'Compara as duas guerras quentes da Guerra Fria na Ásia.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-iraniana',
+    label: 'Revolução Iraniana',
+    metaDescription:
+      'Revolução Iraniana: do golpe de 1953 e do xá Pahlavi a Khomeini, à república islâmica, à crise dos reféns e aos protestos que desafiam o regime.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'islamismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a revolução de 1979 transformou o islamismo político?',
+        reason: 'Liga a revolução ao islamismo político que ela consagrou no poder.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'aprofundamento',
+        question: 'Uma revolução religiosa é uma revolução como as outras?',
+        reason: 'Aprofunda o conceito de revolução com um caso não ocidental e não marxista.',
+      },
+      {
+        slug: 'kemalismo',
+        relation: 'contraste',
+        question: 'Por que o Irã seguiu o caminho inverso da Turquia laica?',
+        reason: 'Contrasta modernização laica e revolução religiosa no mundo muçulmano.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-constitucionalista-de-1932',
+    label: 'Revolução Constitucionalista de 1932',
+    metaDescription:
+      'Revolução Constitucionalista de 1932: de São Paulo contra o Governo Provisório ao MMDC, aos 87 dias de combate e à Constituinte de 1934.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-de-1930',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que São Paulo se levantou contra a revolução de 1930?',
+        reason: 'Liga o movimento paulista aos desdobramentos da revolução anterior.',
+      },
+      {
+        slug: 'federalismo',
+        relation: 'aprofundamento',
+        question: 'O que a guerra de 1932 revela sobre o federalismo brasileiro?',
+        reason: 'Aprofunda a tensão entre autonomia estadual e centralização.',
+      },
+      {
+        slug: 'tenentismo',
+        relation: 'contraste',
+        question: 'Por que os paulistas rejeitavam os interventores tenentistas?',
+        reason:
+          'Contrasta o constitucionalismo liberal paulista com o reformismo autoritário dos tenentes.',
+      },
+    ],
+  },
+  {
+    slug: 'nova-esquerda',
+    label: 'Nova Esquerda',
+    metaDescription:
+      'Nova Esquerda: da crise de 1956 aos movimentos estudantis, a Marcuse, aos protestos contra a Guerra do Vietnã, ao maio de 1968 e aos novos movimentos sociais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'A Nova Esquerda rompeu com o marxismo ou o renovou?',
+        reason: 'Situa o movimento em relação à tradição marxista.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'aprofundamento',
+        question: 'Como a Guerra do Vietnã mobilizou os estudantes?',
+        reason: 'Aprofunda o conflito que deu unidade ao movimento nos Estados Unidos.',
+      },
+      {
+        slug: 'neoconservadorismo',
+        relation: 'contraste',
+        question: 'Por que a Nova Esquerda produziu, como reação, os neoconservadores?',
+        reason: 'Contrasta o movimento com a corrente que nasceu para combatê-lo.',
+      },
+    ],
+  },
+  {
+    slug: 'escola-austriaca',
+    label: 'Escola Austríaca',
+    metaDescription:
+      'Escola Austríaca: de Carl Menger a Mises e Hayek, o valor subjetivo, o debate do cálculo socialista, a disputa com Keynes e as críticas da economia dominante.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que liberalismo a Escola Austríaca defende?',
+        reason: 'Liga a escola à tradição liberal clássica que ela renovou.',
+      },
+      {
+        slug: 'anarcocapitalismo',
+        relation: 'aprofundamento',
+        question: 'Como a economia austríaca virou base do anarcocapitalismo?',
+        reason: 'Aprofunda a ponte entre a teoria econômica e a política libertária.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'contraste',
+        question: 'Por que Hayek e Keynes discordavam sobre as crises?',
+        reason: 'Contrasta duas explicações opostas dos ciclos econômicos.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-civil-espanhola',
+    label: 'Guerra Civil Espanhola',
+    metaDescription:
+      'Guerra Civil Espanhola: do golpe de 1936 à revolução anarquista, às Brigadas Internacionais, a Guernica, à vitória de Franco e à memória da guerra.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'falangismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a guerra levou a Falange ao poder?',
+        reason: 'Liga a guerra ao partido único do regime franquista.',
+      },
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'aprofundamento',
+        question: 'O que foi a revolução anarquista dentro da guerra?',
+        reason: 'Aprofunda a experiência revolucionária da CNT na Catalunha e em Aragão.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'Por que as democracias europeias não ajudaram a República?',
+        reason: 'Contrasta a política de não intervenção com a ajuda das ditaduras aos rebeldes.',
+      },
+    ],
+  },
+  {
+    slug: 'diretas-ja',
+    label: 'Diretas Já',
+    metaDescription:
+      'Diretas Já: da emenda Dante de Oliveira aos grandes comícios de 1984, à derrota no Congresso, à eleição de Tancredo e à redemocratização.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que papel as Diretas Já tiveram na redemocratização?',
+        reason: 'Liga a campanha ao processo de transição democrática.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        question: 'Por que o regime resistiu às eleições diretas?',
+        reason: 'Contrasta a mobilização popular com a transição controlada pelos militares.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'aprofundamento',
+        question: 'O que as Diretas Já deixaram para a Constituição de 1988?',
+        reason: 'Aprofunda o caminho da mobilização à nova ordem constitucional.',
+      },
+    ],
+  },
+  {
+    slug: 'dissolucao-da-uniao-sovietica',
+    label: 'Dissolução da União Soviética',
+    metaDescription:
+      'Dissolução da União Soviética: da perestroika de Gorbatchov à queda do Muro de Berlim, ao golpe de 1991 e ao fim do Estado soviético em dezembro de 1991.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'uniao-sovietica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o Estado soviético não sobreviveu às reformas?',
+        reason: 'Liga o colapso à história da União Soviética.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Quem venceu a Guerra Fria, e como?',
+        reason: 'Aprofunda o fim do confronto entre blocos.',
+      },
+      {
+        slug: 'eurasianismo',
+        relation: 'contraste',
+        question: 'Como o colapso alimentou ideologias de restauração imperial?',
+        reason: 'Contrasta a dissolução com as reações nacionalistas que ela provocou.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

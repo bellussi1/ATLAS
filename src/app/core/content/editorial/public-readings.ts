@@ -646,6 +646,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Viet Minh e Primeira Guerra da Indochina, partição de 1954, Frente de Libertação Nacional, Golfo de Tonkin, bombardeios, Ofensiva do Tet, movimento antiguerra, Acordos de Paris, queda de Saigon e Síndrome do Vietnã.',
   },
+  {
+    slug: 'guerra-da-coreia',
+    title: 'Guerra da Coreia',
+    summary:
+      'Ocupação japonesa, divisão no paralelo 38, invasão de 1950, Conselho de Segurança da ONU, Incheon, entrada da China, demissão de MacArthur, armistício de 1953, Zona Desmilitarizada e as duas Coreias.',
+  },
+  {
+    slug: 'revolucao-iraniana',
+    title: 'Revolução Iraniana',
+    summary:
+      'Golpe de 1953, xá Pahlavi e Revolução Branca, SAVAK, Khomeini e o governo do jurista, greves de 1978, queda do xá, referendo de 1979, crise dos reféns, guerra com o Iraque e protestos recentes.',
+  },
+  {
+    slug: 'revolucao-constitucionalista-de-1932',
+    title: 'Revolução Constitucionalista de 1932',
+    summary:
+      'Interventor tenentista em São Paulo, Frente Única Paulista, MMDC, 9 de julho, 87 dias de combate, Ouro para o bem de São Paulo, acusação de separatismo, derrota militar e Constituição de 1934.',
+  },
+  {
+    slug: 'nova-esquerda',
+    title: 'Nova Esquerda',
+    summary:
+      'Revolução Húngara de 1956, New Left Review, Port Huron, movimento estudantil, Marcuse, protestos contra a Guerra do Vietnã, maio de 1968, Primavera de Praga, 1968 no Brasil e o legado dos novos movimentos sociais.',
+  },
+  {
+    slug: 'escola-austriaca',
+    title: 'Escola Austríaca',
+    summary:
+      'Menger e a revolução marginalista, disputa do método, Böhm-Bawerk, cálculo econômico socialista, Hayek contra Keynes, O caminho da servidão, Sociedade Mont Pèlerin, Nobel de 1974 e críticas de falseabilidade.',
+  },
+  {
+    slug: 'guerra-civil-espanhola',
+    title: 'Guerra Civil Espanhola',
+    summary:
+      'Segunda República, Frente Popular, golpe de 17 de julho de 1936, revolução anarquista, intervenção nazista e fascista, Brigadas Internacionais, Guernica, conflitos de 1937, queda de Barcelona e Madri, exílio e repressão.',
+  },
+  {
+    slug: 'diretas-ja',
+    title: 'Diretas Já',
+    summary:
+      'Abertura política, crise econômica, Teotônio Vilela, emenda Dante de Oliveira, comícios da Sé, da Candelária e do Anhangabaú, votação de 25 de abril de 1984, Colégio Eleitoral, Tancredo Neves e José Sarney.',
+  },
+  {
+    slug: 'dissolucao-da-uniao-sovietica',
+    title: 'Dissolução da União Soviética',
+    summary:
+      'Estagnação, perestroika e glasnost, Chernobyl, retirada do Afeganistão, revoluções de 1989, queda do Muro de Berlim, independências bálticas, golpe de agosto de 1991, acordos de Belaveja e renúncia de Gorbatchov.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

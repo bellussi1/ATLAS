@@ -1,0 +1,354 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-guerra-da-coreia",
+  "slug": "guerra-da-coreia",
+  "kind": "acontecimento",
+  "classificationNote": "Leitura preparada na Onda 36 ([conferência de IA]). Guerra da Coreia, da divisão de 1945 ao armistício de 1953 e suas consequências; sem revisão humana.",
+  "title": "Guerra da Coreia",
+  "kicker": "Primeira guerra quente da Guerra Fria",
+  "summary": "Entre 1950 e 1953, a guerra entre as duas Coreias envolveu os Estados Unidos sob bandeira da ONU, a China e a União Soviética, deixou milhões de mortos, terminou num armistício sem tratado de paz e congelou a divisão da península até hoje.",
+  "published": false,
+  "atlasId": "atlas-anarquismo",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 36 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "A Guerra da Coreia foi o conflito travado entre 1950 e 1953 entre a Coreia do Norte, apoiada pela China e pela União Soviética, e a Coreia do Sul, apoiada pelos Estados Unidos e por uma coalizão autorizada pelas Nações Unidas.",
+        "Foi talvez o conflito mais mortal da Guerra Fria. Estimativas falam em cerca de três milhões de mortos, a maioria civis, embora outras fontes indiquem números menores, a partir de 1,2 milhão. Cidades inteiras foram destruídas e milhões de pessoas foram deslocadas.",
+        "O armistício de 27 de julho de 1953 criou a Zona Desmilitarizada, mas nenhum tratado de paz formal foi assinado. Por isso, as duas Coreias continuam tecnicamente em guerra, e a península é uma das fronteiras mais militarizadas do mundo."
+      ],
+      "question": "Como uma guerra pode terminar sem acabar?",
+      "bridge": "O capítulo seguinte volta à divisão da península em 1945.",
+      "sourceIds": ["src-wiki-topic-guerra-da-coreia"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "A Coreia foi anexada pelo Império do Japão em 1910 e governada como colônia até 1945. Ao fim da Segunda Guerra Mundial, a península foi dividida em duas zonas de ocupação no paralelo 38, com o norte sob controle soviético e o sul sob controle norte-americano.",
+        "As tentativas de criar um governo único fracassaram. Em 1948, formaram-se dois Estados: no sul, a República da Coreia, presidida por Syngman Rhee; no norte, a República Popular Democrática da Coreia, liderada por Kim Il-sung, proclamada em 9 de setembro.",
+        "Os dois governos reivindicavam toda a península, e confrontos na fronteira foram frequentes. A vitória comunista na China, em 1949, e o apoio de Stálin encorajaram Kim Il-sung a buscar a reunificação pela força.",
+        "No sul, revoltas de esquerda e guerrilhas foram reprimidas com violência pelo governo de Rhee, como no levante da ilha de Jeju, em 1948, que deixou milhares de mortos; no norte, a reforma agrária e a perseguição a proprietários e cristãos levaram centenas de milhares a fugir para o sul."
+      ],
+      "question": "Uma divisão provisória pode se tornar permanente?",
+      "bridge": "Os princípios mostram o que estava em jogo para cada lado.",
+      "sourceIds": [
+        "src-wiki-topic-coreia-do-norte",
+        "src-wiki-topic-imperio-do-japao",
+        "src-wiki-topic-guerra-da-coreia"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-coreia-do-norte", "wiki-topic-imperio-do-japao"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "Para os dois governos coreanos, a guerra era uma luta pela reunificação nacional sob seu próprio regime. Para o Norte, tratava-se também de completar a revolução e expulsar a influência americana; para o Sul, de defender um Estado anticomunista.",
+        "Para os Estados Unidos, a invasão foi interpretada como teste da política de contenção do comunismo, formulada na Doutrina Truman: permitir a queda da Coreia encorajaria novas agressões. Para a China, era preciso impedir tropas hostis na fronteira do rio Yalu.",
+        "Para a União Soviética, a guerra permitia desgastar os Estados Unidos sem envolvimento direto de tropas, embora pilotos soviéticos tenham combatido de forma secreta.",
+        "A guerra também acelerou decisões estratégicas americanas, como a aprovação de um grande aumento do orçamento militar e o fortalecimento da OTAN na Europa, transformando a contenção em política global e militarizada."
+      ],
+      "question": "A contenção do comunismo justificava a intervenção num conflito entre coreanos?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-da-coreia",
+        "src-wiki-ideologia-doutrina-truman",
+        "src-wiki-topic-guerra-fria"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-ideologia-doutrina-truman", "wiki-topic-guerra-fria"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Paralelo 38 é a linha que dividiu a península em 1945. Zona Desmilitarizada é a faixa de cerca de quatro quilômetros de largura criada pelo armistício ao longo da linha de frente. Armistício é o acordo que suspende os combates sem resolver o conflito político.",
+        "Contenção é a política americana de impedir a expansão comunista. Comando das Nações Unidas é a estrutura militar, liderada pelos Estados Unidos, que reuniu tropas de dezesseis países sob autorização do Conselho de Segurança.",
+        "Guerra limitada designa a decisão de não usar todo o poder militar disponível, inclusive armas nucleares, nem estender os combates ao território chinês, para evitar uma guerra mundial."
+      ],
+      "question": "Por que os Estados Unidos aceitaram uma guerra limitada?",
+      "bridge": "A cronologia acompanha os três anos de combates.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-da-coreia",
+        "src-wiki-topic-organizacao-das-nacoes-unidas"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-organizacao-das-nacoes-unidas"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 25 de junho de 1950, tropas norte-coreanas atravessaram o paralelo 38 e tomaram Seul em poucos dias. O Conselho de Segurança da ONU, aproveitando a ausência da União Soviética, que boicotava as reuniões, autorizou uma força internacional. Para alguns especialistas, porém, a responsabilidade pelo início do conflito é mais complexa do que a versão de agressão unilateral.",
+        "Encurralados no sudeste da península, os sul-coreanos e americanos contra-atacaram em setembro com um desembarque em Incheon, comandado pelo general Douglas MacArthur, e avançaram até perto da fronteira chinesa. Em outubro, Mao ordenou que centenas de milhares de soldados chineses entrassem na Coreia, empurrando as forças da ONU de volta ao sul.",
+        "A partir de 1951, a frente estabilizou-se perto do paralelo 38. MacArthur, que defendia atacar a China, foi demitido pelo presidente Harry Truman. As negociações se arrastaram por dois anos, sobretudo pela questão da repatriação de prisioneiros, até o armistício de julho de 1953."
+      ],
+      "question": "Por que a guerra durou mais dois anos depois que a frente se estabilizou?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-da-coreia",
+        "src-wiki-topic-harry-s-truman",
+        "src-wiki-topic-mao-tse-tung"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-harry-s-truman", "person-mao-zedong"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Kim Il-sung, líder do Norte, buscou a reunificação pela força e consolidou depois um regime de partido único e culto à personalidade. Syngman Rhee, presidente do Sul, governou de forma autoritária e resistiu ao armistício.",
+        "Harry Truman decidiu a intervenção americana e, depois, a demissão de MacArthur, afirmando o controle civil sobre os militares. Mao Tsé-tung decidiu a entrada da China, que custou dezenas de milhares de vidas chinesas, inclusive a de seu filho.",
+        "Josef Stálin autorizou a invasão e forneceu armas, mas evitou o envolvimento aberto. O historiador Bruce Cumings destacou as raízes coreanas do conflito, anteriores a 1950."
+      ],
+      "question": "A guerra foi decidida em Pyongyang, Moscou ou Pequim?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-da-coreia",
+        "src-wiki-topic-josef-stalin",
+        "src-wiki-topic-juche"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Kim Il-sung, Syngman Rhee e Douglas MacArthur aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-juche"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "A interpretação tradicional, ocidental, viu a guerra como agressão comunista planejada em Moscou. A interpretação revisionista, de autores como Cumings, destacou a guerra civil entre coreanos, as violências de ambos os lados antes de 1950 e o papel da ocupação americana no sul.",
+        "Historiadores chineses e russos, com acesso a arquivos recentes, também revisaram as versões oficiais de seus países, mostrando hesitações, desconfianças e negociações entre Mao, Stálin e Kim Il-sung.",
+        "A abertura de arquivos soviéticos e chineses depois da Guerra Fria mostrou que Kim Il-sung pediu repetidamente autorização a Stálin, que a concedeu em 1950, e que Mao relutou antes de intervir.",
+        "Na Coreia do Norte, a guerra é apresentada como agressão americana vencida pelo povo; na Coreia do Sul, como defesa contra a invasão do Norte."
+      ],
+      "question": "O que os arquivos soviéticos revelaram sobre a origem da guerra?",
+      "bridge": "As experiências mostram as consequências.",
+      "sourceIds": ["src-wiki-topic-guerra-da-coreia"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A guerra devastou a península. Bombardeios americanos destruíram a maior parte das cidades do Norte, e massacres de civis foram cometidos pelos dois lados. Milhões de famílias foram separadas pela nova fronteira, e muitas nunca se reencontraram.",
+        "Nos Estados Unidos, a guerra levou à ampliação permanente do orçamento militar e das bases no exterior. O Japão, base logística dos americanos, beneficiou-se economicamente das encomendas militares.",
+        "Depois da guerra, a Coreia do Sul viveu ditaduras e, a partir dos anos 1960, rápida industrialização, chegando à democracia em 1987. A Coreia do Norte seguiu um caminho de isolamento, juche e armamento nuclear. Em 2018, os líderes das duas Coreias se reuniram na Zona Desmilitarizada e prometeram trabalhar por um tratado de paz."
+      ],
+      "question": "Por que as duas Coreias seguiram caminhos tão diferentes?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-guerra-da-coreia", "src-wiki-topic-coreia-do-sul"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-coreia-do-sul"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é sobre a responsabilidade pelo início da guerra, que a historiografia atual atribui principalmente à decisão de Kim Il-sung com aval de Stálin, sem ignorar a violência anterior entre os dois regimes.",
+        "O segundo é sobre o número de vítimas, cujas estimativas variam muito, de 1,2 milhão a cerca de três milhões, conforme as fontes e os métodos.",
+        "O terceiro trata da guerra esquecida: nos Estados Unidos e em outros países, o conflito recebeu muito menos atenção pública que a Segunda Guerra Mundial e o Vietnã, apesar de seus efeitos duradouros sobre a política mundial.",
+        "Para os coreanos, ao contrário, a guerra é memória viva, presente em monumentos, famílias separadas e na própria fronteira que corta a península."
+      ],
+      "question": "Por que a Guerra da Coreia é chamada de guerra esquecida?",
+      "bridge": "O capítulo seguinte liga a guerra a outras leituras.",
+      "sourceIds": ["src-wiki-topic-guerra-da-coreia"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "A Guerra da Coreia dialoga com a Guerra Fria e a ONU, com o juche e o regime norte-coreano, com o maoísmo e a revolução chinesa, com o colonialismo japonês e com a Guerra do Vietnã, outro conflito quente da Guerra Fria na Ásia.",
+        "No Brasil, o governo Vargas recusou o envio de tropas, enquanto a Colômbia foi o único país latino-americano a mandar soldados."
+      ],
+      "question": "Por que o Brasil não enviou tropas à Coreia?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-guerra-fria", "src-wiki-topic-getulio-vargas"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-guerra-da-coreia"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "A Guerra da Coreia, de Bruce Cumings, oferece a interpretação revisionista. Histórias gerais da Guerra Fria, como as de John Lewis Gaddis e Odd Arne Westad, situam o conflito no quadro global.",
+        "Memórias de sobreviventes e de famílias separadas mostram o custo humano da divisão."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-guerra-da-coreia"],
+      "review": null,
+      "gap": "Edições brasileiras de Cumings e Westad aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre a Guerra da Coreia, as duas Coreias, o Império do Japão, a Doutrina Truman, Harry Truman, Mao, Stálin, o juche, a Guerra Fria e a ONU.",
+        "As estimativas de vítimas e a responsabilidade pelo início da guerra são apresentadas com as divergências registradas nas fontes."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-guerra-da-coreia",
+            "src-wiki-topic-coreia-do-norte",
+            "src-wiki-topic-imperio-do-japao",
+            "src-wiki-ideologia-doutrina-truman",
+            "src-wiki-topic-guerra-fria",
+            "src-wiki-topic-organizacao-das-nacoes-unidas",
+            "src-wiki-topic-harry-s-truman",
+            "src-wiki-topic-mao-tse-tung",
+            "src-wiki-topic-josef-stalin",
+            "src-wiki-topic-juche",
+            "src-wiki-topic-coreia-do-sul",
+            "src-wiki-topic-getulio-vargas"
+          ]
+        }
+      ]
+    }
+  ]
+}
