@@ -1,0 +1,435 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-escola-keynesiana",
+  "slug": "escola-keynesiana",
+  "kind": "ideologia",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Teoria da demanda efetiva, política fiscal e monetária anticíclica e suas vertentes; sem revisão humana.",
+  "title": "Escola keynesiana",
+  "kicker": "Escola de pensamento econômico",
+  "summary": "Formulada por John Maynard Keynes em 1936, em plena Grande Depressão, a teoria keynesiana sustenta que a economia pode permanecer presa ao desemprego e que o Estado deve sustentar a demanda; foi o padrão do pós-guerra, perdeu força com a estagflação e voltou ao centro em 2008.",
+  "published": false,
+  "atlasId": "atlas-ideologias-principais",
+  "review": { "status": "com-fontes", "reviewer": null, "updatedAt": "2026-11-27" },
+  "identity": {
+    "accent": "teal",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": { "figures": [] },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "A escola keynesiana, ou keynesianismo, é a corrente de teoria econômica derivada da obra de John Maynard Keynes, sobretudo de A teoria geral do emprego, do juro e da moeda, publicada em 1936, durante a Grande Depressão.",
+        "Sua tese central é que a economia de mercado não se autorregula necessariamente rumo ao pleno emprego: pode permanecer por longos períodos com desemprego elevado, porque o nível de produção depende da demanda agregada, isto é, do gasto total de famílias, empresas, governo e estrangeiros.",
+        "Daí decorre a recomendação de que o Estado atue, por meio de política fiscal e monetária, para estabilizar a demanda, ampliando gastos ou reduzindo juros nas recessões e contendo-os nos períodos de superaquecimento.",
+        "O keynesianismo tornou-se o modelo macroeconômico padrão das economias desenvolvidas entre 1945 e a década de 1970, perdeu prestígio com a estagflação e foi redesenhado por novas gerações de economistas, voltando ao centro do debate após a crise financeira de 2008."
+      ],
+      "question": "Por que o mercado pode não gerar, sozinho, emprego para todos?",
+      "bridge": "O capítulo seguinte volta ao contexto em que a teoria nasceu.",
+      "sourceIds": ["src-wiki-topic-escola-keynesiana", "src-wiki-topic-john-maynard-keynes"],
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "A economia clássica e neoclássica supunha, em linhas gerais, que a oferta criava sua própria demanda e que salários e juros flexíveis restabeleceriam o pleno emprego. A Grande Depressão, iniciada com a quebra da Bolsa de Nova York em 1929, abalou essa confiança, com desemprego massivo e persistente nos Estados Unidos e na Europa.",
+        "Keynes, economista britânico formado em Cambridge e crítico das reparações impostas à Alemanha em Versalhes, vinha questionando a ortodoxia desde os anos 1920. Seu colega Richard Kahn formulou em 1931 o conceito de multiplicador, que Keynes incorporou à Teoria geral.",
+        "Políticas de obras públicas e de expansão do gasto, como o New Deal de Franklin Roosevelt, foram adotadas antes da publicação do livro, mas a obra de 1936 ofereceu uma justificativa teórica sistemática para a intervenção."
+      ],
+      "question": "O New Deal foi keynesiano antes de Keynes?",
+      "bridge": "Das origens decorrem os princípios da escola.",
+      "sourceIds": [
+        "src-wiki-topic-grande-depressao",
+        "src-wiki-topic-new-deal",
+        "src-wiki-topic-john-maynard-keynes"
+      ],
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-grande-depressao",
+            "wiki-topic-new-deal",
+            "wiki-topic-john-maynard-keynes"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O ciclo econômico não é autorregulado: choques de expectativas podem reduzir o investimento e o consumo, e a queda de salários, em vez de corrigir o desemprego, pode deprimir ainda mais a demanda.",
+        "A política fiscal e a política monetária, coordenadas, podem estabilizar produção, inflação e desemprego ao longo do ciclo. Em recessões profundas, quando juros baixos não bastam, o gasto público ganha papel decisivo.",
+        "Por fim, a incerteza radical sobre o futuro, e não apenas o risco calculável, governa as decisões de investimento, o que Keynes associou aos espíritos animais dos empresários e à instabilidade dos mercados financeiros."
+      ],
+      "question": "Por que cortar salários pode agravar uma recessão?",
+      "bridge": "Os princípios dependem de conceitos que a escola tornou célebres.",
+      "sourceIds": ["src-wiki-topic-escola-keynesiana"],
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "ideia-1",
+              "title": "Ideia central 1",
+              "kicker": "Pilares e princípios",
+              "summary": "A escola sustenta que o ciclo econômico não é autorregulado e que a intervenção do Estado na economia é necessária.",
+              "paragraphs": [
+                "A escola sustenta que o ciclo econômico não é autorregulado e que a intervenção do Estado na economia é necessária."
+              ],
+              "sourceIds": ["src-wiki-topic-escola-keynesiana"],
+              "entityIds": ["wiki-topic-escola-keynesiana"],
+              "classification": "tese atribuída"
+            },
+            {
+              "id": "ideia-2",
+              "title": "Ideia central 2",
+              "kicker": "Pilares e princípios",
+              "summary": "Política fiscal e monetária coordenadas podem estabilizar a produção, a inflação e o desemprego ao longo do ciclo de negócios.",
+              "paragraphs": [
+                "Política fiscal e monetária coordenadas podem estabilizar a produção, a inflação e o desemprego ao longo do ciclo de negócios."
+              ],
+              "sourceIds": ["src-wiki-topic-escola-keynesiana"],
+              "entityIds": ["wiki-topic-escola-keynesiana"],
+              "classification": "tese atribuída"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Demanda efetiva é o nível de gasto esperado que determina quanto as empresas decidem produzir e empregar. O multiplicador mede quanto a renda total cresce a partir de um aumento inicial de gasto, já que a renda de uns se transforma em consumo de outros.",
+        "Preferência pela liquidez designa o desejo de manter riqueza em dinheiro diante da incerteza, o que influencia a taxa de juros. O paradoxo da poupança indica que, se todos tentam poupar mais ao mesmo tempo, a renda cai e a poupança total pode não aumentar.",
+        "Armadilha de liquidez é a situação em que juros muito baixos já não estimulam o investimento, tornando a política monetária pouco eficaz e reforçando o papel da política fiscal.",
+        "Política anticíclica designa a atuação do governo no sentido oposto ao do ciclo econômico, ampliando gastos ou reduzindo juros nas recessões e fazendo o inverso nos períodos de expansão. Estabilizadores automáticos, como o seguro-desemprego e a arrecadação progressiva, produzem esse efeito sem decisão discricionária, porque se expandem quando a economia desacelera."
+      ],
+      "question": "Como o paradoxo da poupança contraria a intuição individual?",
+      "bridge": "O capítulo seguinte acompanha a trajetória histórica da escola.",
+      "sourceIds": ["src-wiki-topic-escola-keynesiana", "src-wiki-topic-john-maynard-keynes"],
+      "gap": null,
+      "coverage": "complete",
+      "layout": "concepts",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-escola-keynesiana"],
+          "mode": "concepts",
+          "notes": {
+            "wiki-topic-escola-keynesiana": "Nomes alternativos: Keynesianismo, Economia keynesiana, Keynesian economics."
+          }
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 1944, Keynes chefiou a delegação britânica na conferência de Bretton Woods, que criou o Fundo Monetário Internacional e o Banco Mundial e fixou câmbio estável com controle de capitais. No pós-guerra, governos ocidentais adotaram metas de pleno emprego, e o período até o início dos anos 1970 ficou conhecido como era de ouro do capitalismo.",
+        "A influência keynesiana diminuiu após o choque do petróleo de 1973 e a estagflação, combinação de inflação alta e desemprego elevado que os modelos da época tinham dificuldade de explicar. O monetarismo de Milton Friedman e a teoria das expectativas racionais ganharam terreno, e governos como os de Margaret Thatcher e Ronald Reagan priorizaram o combate à inflação.",
+        "A partir dos anos 1980, os novos keynesianos incorporaram expectativas racionais e preços rígidos aos modelos. Depois da crise financeira de 2008 e na pandemia de 2020, pacotes de estímulo fiscal recolocaram ideias keynesianas no centro das políticas públicas."
+      ],
+      "question": "Por que a estagflação abalou o consenso keynesiano?",
+      "bridge": "Essa trajetória foi feita por economistas de várias gerações.",
+      "sourceIds": [
+        "src-wiki-topic-escola-keynesiana",
+        "src-wiki-topic-acordos-de-bretton-woods",
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-neoliberalismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
+      "layout": "timeline",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "marco-1",
+              "title": "1936",
+              "kicker": "Marco datado",
+              "summary": "Publicação da Teoria Geral do Emprego, do Juro e da Moeda, por Keynes.",
+              "paragraphs": [
+                "Publicação da Teoria Geral do Emprego, do Juro e da Moeda, por Keynes."
+              ],
+              "sourceIds": ["src-wiki-topic-escola-keynesiana"],
+              "entityIds": ["wiki-topic-escola-keynesiana"],
+              "classification": "alegação empírica"
+            },
+            {
+              "id": "contexto-1",
+              "title": "Contexto",
+              "kicker": "Situação histórica",
+              "summary": "A influência keynesiana diminuiu após o choque do petróleo e a estagflação da década de 1970.",
+              "paragraphs": [
+                "A influência keynesiana diminuiu após o choque do petróleo e a estagflação da década de 1970."
+              ],
+              "sourceIds": ["src-wiki-topic-escola-keynesiana"],
+              "entityIds": ["wiki-topic-escola-keynesiana"],
+              "classification": "alegação empírica"
+            }
+          ]
+        },
+        {
+          "type": "chronology",
+          "epochs": [{ "itemId": "marco-1", "start": 1936, "end": 1936 }],
+          "entityIds": ["wiki-topic-escola-keynesiana"],
+          "markerIds": []
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "John Maynard Keynes é o fundador da escola; além da Teoria geral, escreveu As consequências econômicas da paz (1919), crítica ao Tratado de Versalhes. Richard Kahn formulou o multiplicador, e John Hicks traduziu a teoria no modelo IS-LM em 1937, que se tornou ferramenta padrão dos manuais.",
+        "Paul Samuelson popularizou a síntese neoclássica, que combinava keynesianismo no curto prazo e equilíbrio neoclássico no longo prazo. Joan Robinson, Michał Kalecki e Hyman Minsky deram origem à corrente pós-keynesiana, enfatizando distribuição de renda e instabilidade financeira.",
+        "Entre os críticos, Friedrich Hayek debateu com Keynes nos anos 1930, e Milton Friedman liderou a reação monetarista. Na América Latina, Celso Furtado e a CEPAL dialogaram com a teoria keynesiana ao pensar o desenvolvimento.",
+        "Hicks propôs que renda e juros fossem determinados em conjunto. Em sua interpretação de 1937, a curva IS reúne as combinações de renda e juros compatíveis com a igualdade entre poupança e investimento. A curva LL indica as combinações compatíveis com a condição monetária descrita no artigo. O cruzamento reúne as duas condições. Seu diagrama permite perguntar como uma mudança em uma delas afeta a renda e os juros.",
+        "Minsky partiu dos compromissos assumidos ao longo do tempo. Uma empresa pode ter caixa para pagar juros e principal, pode conseguir pagar juros mas precisar refinanciar o principal, ou pode precisar captar recursos ou vender ativos até para cobrir juros. Na hipótese de 1992, um período prolongado de prosperidade pode aumentar a proporção de unidades nas duas últimas situações. A diferença entre os textos está na pergunta: Hicks calcula a combinação compatível com duas condições, enquanto Minsky investiga como a estrutura das dívidas pode mudar durante uma expansão."
+      ],
+      "question": "O que separa os pós-keynesianos dos novos keynesianos?",
+      "bridge": "Essas contribuições formam vertentes distintas.",
+      "sourceIds": [
+        "src-wiki-topic-john-maynard-keynes",
+        "src-wiki-topic-milton-friedman",
+        "liberalism-source-wikipedia-person-friedrich-hayek",
+        "src-lote2-18",
+        "src-integracao-hicks",
+        "src-integracao-minsky"
+      ],
+      "gap": "A cobertura de Paul Samuelson, Joan Robinson e Michał Kalecki permanece pendente.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-john-maynard-keynes",
+            "wiki-topic-milton-friedman",
+            "person-friedrich-hayek",
+            "person-celso-furtado",
+            "wiki-pessoa-john-richard-hicks",
+            "wiki-pessoa-hyman-minsky"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "A síntese neoclássica dominou os manuais entre os anos 1950 e 1970, integrando a análise keynesiana da demanda a modelos de equilíbrio. A curva de Phillips, de 1958, foi lida como um cardápio de escolha entre inflação e desemprego.",
+        "Os pós-keynesianos recusaram essa síntese, destacando incerteza radical, moeda endógena e o papel do conflito distributivo. Os novos keynesianos, a partir dos anos 1980, justificaram a rigidez de preços e salários com microfundamentos e influenciaram a política dos bancos centrais.",
+        "Na periferia, o keynesianismo inspirou o desenvolvimentismo, que somou à gestão da demanda o planejamento da industrialização e a proteção da indústria nascente."
+      ],
+      "question": "A curva de Phillips ainda descreve as economias atuais?",
+      "bridge": "O capítulo seguinte examina experiências concretas.",
+      "sourceIds": ["src-wiki-topic-escola-keynesiana", "src-wiki-topic-desenvolvimentismo"],
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-desenvolvimentismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "O Estado de bem-estar social europeu do pós-guerra combinou políticas keynesianas de demanda com seguros sociais universais. No Reino Unido, o relatório Beveridge (1942) e os governos trabalhistas a partir de 1945 associaram pleno emprego e proteção social.",
+        "Nos Estados Unidos, o corte de impostos de Kennedy e Johnson nos anos 1960 foi justificado em termos keynesianos. Em 2008 e 2009, governos e bancos centrais responderam à crise financeira com estímulos fiscais e juros próximos de zero, e na pandemia de 2020 programas de transferência sustentaram a renda.",
+        "No Brasil, a resposta à crise de 2008, com redução de impostos, expansão do crédito público e investimentos, foi apresentada como política anticíclica de inspiração keynesiana, e sua continuidade nos anos seguintes é objeto de controvérsia."
+      ],
+      "question": "Quando o estímulo fiscal deixa de ser anticíclico?",
+      "bridge": "As experiências abrem os debates sobre a escola.",
+      "sourceIds": [
+        "src-wiki-topic-estado-de-bem-estar-social",
+        "src-wiki-topic-escola-keynesiana"
+      ],
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-estado-de-bem-estar-social"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "Monetaristas e keynesianos divergiram sobre o papel do governo na estabilização: para Friedman, a política fiscal ativa gerava inflação e a política monetária deveria seguir regras estáveis; para os keynesianos, a discricionariedade era necessária diante de choques.",
+        "A escola das expectativas racionais argumentou que agentes antecipam os efeitos das políticas, reduzindo sua eficácia. Críticos liberais, como Hayek, viam na intervenção um risco à liberdade econômica e ao cálculo de preços.",
+        "Da esquerda, marxistas e pós-keynesianos apontaram que o keynesianismo administra crises sem mudar a distribuição de poder e renda. Hoje, o debate envolve sustentabilidade da dívida pública, limites da política monetária e investimentos para a transição climática."
+      ],
+      "question": "O endividamento público para sustentar a demanda tem limites?",
+      "bridge": "Os debates ligam a escola a outras tradições.",
+      "sourceIds": [
+        "src-wiki-topic-escola-keynesiana",
+        "src-wiki-topic-milton-friedman",
+        "liberalism-source-wikipedia-person-friedrich-hayek"
+      ],
+      "gap": null,
+      "coverage": "complete",
+      "layout": "debate",
+      "blocks": [
+        {
+          "type": "explorations",
+          "mode": "principles",
+          "items": [
+            {
+              "id": "critica-1",
+              "title": "Crítica ou controvérsia",
+              "kicker": "Argumentos e críticas",
+              "summary": "Monetaristas e keynesianos divergiram sobre o papel do governo na estabilização da economia.",
+              "paragraphs": [
+                "Monetaristas e keynesianos divergiram sobre o papel do governo na estabilização da economia."
+              ],
+              "sourceIds": ["src-wiki-topic-escola-keynesiana"],
+              "entityIds": ["wiki-topic-escola-keynesiana"],
+              "classification": "alegação empírica"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O keynesianismo foi o fundamento econômico da social-democracia do pós-guerra e do Estado de bem-estar, dialogou com o desenvolvimentismo latino-americano e com a tecnocracia, pela confiança na gestão macroeconômica.",
+        "Seu principal adversário intelectual foi o neoliberalismo, que reorganizou a política econômica a partir dos anos 1980; a disputa entre as duas tradições estrutura boa parte do debate econômico contemporâneo."
+      ],
+      "question": "O que o desenvolvimentismo acrescentou ao keynesianismo?",
+      "bridge": "O roteiro a seguir sugere caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-estado-de-bem-estar-social", "src-wiki-topic-neoliberalismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "graph",
+      "blocks": [{ "type": "atlas", "rootEntityId": "wiki-topic-escola-keynesiana" }]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "A teoria geral do emprego, do juro e da moeda tem tradução brasileira e é a referência obrigatória, embora densa. Para começar, biografias de Keynes e manuais de macroeconomia explicam o modelo IS-LM e a curva de Phillips.",
+        "Para o debate, vale ler Milton Friedman e Friedrich Hayek ao lado de Hyman Minsky e de Celso Furtado, que mostram leituras liberais, pós-keynesianas e desenvolvimentistas da mesma questão."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-john-maynard-keynes", "src-lote2-18"],
+      "gap": "Edições brasileiras de Keynes, Minsky e Hicks aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-john-maynard-keynes", "person-celso-furtado"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza a síntese enciclopédica sobre a escola keynesiana com os verbetes do grafo sobre Keynes, Grande Depressão, New Deal, Bretton Woods, Estado de bem-estar, Friedman, Hayek, neoliberalismo e desenvolvimentismo.",
+        "Afirmações factuais foram conferidas contra essas fontes; avaliações sobre políticas recentes aparecem como controvérsia. A redação teve apoio de IA e aguarda revisão humana."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-escola-keynesiana"],
+      "gap": null,
+      "coverage": "complete",
+      "layout": "sources",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-escola-keynesiana",
+            "src-wiki-topic-john-maynard-keynes",
+            "src-wiki-topic-grande-depressao",
+            "src-wiki-topic-new-deal",
+            "src-wiki-topic-acordos-de-bretton-woods",
+            "src-wiki-topic-milton-friedman",
+            "src-wiki-topic-neoliberalismo",
+            "liberalism-source-wikipedia-person-friedrich-hayek",
+            "src-lote2-18",
+            "src-wiki-topic-desenvolvimentismo",
+            "src-wiki-topic-estado-de-bem-estar-social",
+            "src-integracao-hicks",
+            "src-integracao-minsky"
+          ]
+        }
+      ]
+    }
+  ]
+}

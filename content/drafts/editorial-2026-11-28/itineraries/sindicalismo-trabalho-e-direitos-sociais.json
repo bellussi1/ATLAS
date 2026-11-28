@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-sindicalismo-trabalho-e-direitos-sociais",
+  "slug": "sindicalismo-trabalho-e-direitos-sociais",
+  "kind": "historico",
+  "title": "Sindicalismo, trabalho e direitos sociais",
+  "question": "Como a organização sindical dos trabalhadores transformou reivindicações fabris do século XIX em convenções internacionais de 1919 e direitos sociais inscritos em constituições de 1988?",
+  "deck": "Da Associação Internacional dos Trabalhadores em 1864 à OIT em 1919, à Greve Geral de 1917, à CLT de 1943 e à Constituição de 1988, seis estações reconstroem as disputas pela cidadania no trabalho.",
+  "summary": "O trajeto examina a formação histórica do sindicalismo moderno, a solidariedade internacional a partir de 1864, o reconhecimento multilateral pela OIT em 1919, a Greve Geral de 1917 na Primeira República brasileira, a Justiça do Trabalho institucionalizada em 1941 e consolidada na CLT de 1943 e as transformações garantidas em 1988.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Integração editorial pendente de revisão humana."
+  },
+  "stops": [
+    {
+      "id": "sindicalismo-origens",
+      "title": "Sindicalismo e organização coletiva do trabalho",
+      "reason": "Examina a emergência dos sindicatos modernos após as revogações das proibições britânicas de 1824 e francesas do século XIX, estruturando greves, fundos mútuos e contratação coletiva.",
+      "question": "Por que associações de ofício e sindicatos industriais converteram reivindicações salariais em sujeito político permanente?",
+      "destination": { "type": "leitura", "slug": "sindicalismo" },
+      "justification": "Define o conceito central e os repertórios de ação sindical.",
+      "contextEntityId": "wiki-topic-sindicalismo",
+      "sourceIds": ["src-contraponto-polanyi", "src-sep-socialism"]
+    },
+    {
+      "id": "primeira-internacional-1864",
+      "title": "A Primeira Internacional de 1864 e a solidariedade operária",
+      "reason": "Acompanha a fundação da Associação Internacional dos Trabalhadores em Londres em 1864, articulando delegações sindicais europeias e debates entre marxistas e libertários até 1876.",
+      "question": "De que modo a solidariedade transnacional de greve em 1864 impulsionou a campanha pela jornada de oito horas?",
+      "destination": { "type": "verbete", "slug": "associacao-internacional-dos-trabalhadores" },
+      "justification": "Conecta o sindicalismo nacional nascente às correntes socialistas e anarquistas internacionais.",
+      "contextEntityId": "wiki-topic-associacao-internacional-dos-trabalhadores",
+      "sourceIds": ["src-sep-socialism", "src-ilo-history"]
+    },
+    {
+      "id": "pelloutier-bolsas-do-trabalho",
+      "title": "Paris — Como as bolsas ajudavam quem procurava trabalho?",
+      "reason": "Pelloutier descreveu serviços partilhados por sindicatos de ramos diferentes.",
+      "question": "O que se ganhava ao organizar a colocação profissional na escala da cidade?",
+      "destination": { "type": "verbete", "slug": "histoire-des-bourses-du-travail" },
+      "contextEntityId": "work-histoire-des-bourses-du-travail",
+      "sourceIds": ["src-integracao-pell"]
+    },
+    {
+      "id": "amiens-autonomia-sindical",
+      "title": "Amiens, 1906 — O que cabia ao sindicato e ao sindicalizado?",
+      "reason": "A moção distinguiu autonomia sindical diante dos partidos e liberdade política individual.",
+      "question": "Como a Carta relaciona reivindicações imediatas, reorganização social e liberdade política individual?",
+      "destination": { "type": "verbete", "slug": "carta-de-amiens" },
+      "contextEntityId": "work-carta-de-amiens",
+      "sourceIds": ["src-integracao-amiens"]
+    },
+    {
+      "id": "oit-1919",
+      "title": "A Organização Internacional do Trabalho de 1919 e o tripartismo",
+      "reason": "Analisa a criação da OIT em 1919 no marco pós-Primeira Guerra Mundial, institucionalizando o diálogo tripartite entre governos, empregadores e trabalhadores e as convenções de 1948 e 1949.",
+      "question": "Como normas internacionais do trabalho passaram a reconhecer a liberdade sindical como direito humano e social após 1919?",
+      "destination": { "type": "verbete", "slug": "organizacao-internacional-do-trabalho" },
+      "justification": "Registra a virada jurídica multilateral que legitimou a negociação coletiva.",
+      "contextEntityId": "wiki-topic-organizacao-internacional-do-trabalho",
+      "sourceIds": ["src-ilo-history", "src-ohchr-icescr"]
+    },
+    {
+      "id": "greve-geral-1917",
+      "title": "Greve Geral de 1917 em São Paulo e a questão social",
+      "reason": "Reconstitui a paralisação operária de julho de 1917 na capital paulista, liderada por ligas operárias e militantes anarcossindicalistas contra a carestia e pela regulamentação do trabalho.",
+      "question": "Por que o ciclo de greves entre 1917 e 1920 expôs os limites da política trabalhista na Primeira República brasileira?",
+      "destination": { "type": "verbete", "slug": "greve-geral-de-1917" },
+      "justification": "Marca a entrada decisiva do movimento operário urbano na história republicana do Brasil.",
+      "contextEntityId": "wiki-topic-greve-geral-de-1917",
+      "sourceIds": ["src-cpdoc-greve-1917", "src-fgv-trabalhismo"]
+    },
+    {
+      "id": "justica-trabalho-clt",
+      "title": "Justiça do Trabalho de 1941, CLT de 1943 e Constituição de 1988",
+      "reason": "Examina a instalação da Justiça do Trabalho em 1941, a sistematização sindical na CLT de 1943 e a ampliação da autonomia sindical e dos direitos sociais na Constituição de 1988.",
+      "question": "Como a litigância operária e as disputas pela autonomia sindical conviveram dentro da estrutura legal desde 1943 até 1988?",
+      "destination": { "type": "verbete", "slug": "justica-do-trabalho" },
+      "justification": "Explica a arquitetura institucional singular das relações trabalhistas no Brasil.",
+      "contextEntityId": "wiki-topic-justica-do-trabalho",
+      "sourceIds": ["src-planalto-clt", "src-planalto-cf88", "src-fgv-trabalhismo"]
+    },
+    {
+      "id": "rede-sindicalismo-grafo",
+      "title": "Rede do sindicalismo e dos direitos sociais no grafo",
+      "reason": "Conecta na visualização relacional Sindicalismo, Classe trabalhadora, AIT, IWW, CNT, Anarcossindicalismo, Social-democracia, OIT, Greve Geral de 1917, CLT e Justiça do Trabalho.",
+      "question": "Quais laços entre tradições operárias europeias, instituições multilaterais e legislação brasileira aparecem ligados no grafo?",
+      "destination": { "type": "grafo", "nodeId": "wiki-topic-sindicalismo" },
+      "justification": "Permite explorar as pontes entre história internacional do trabalho e institucionalidade brasileira.",
+      "contextEntityId": "wiki-topic-sindicalismo",
+      "sourceIds": ["src-ohchr-icescr", "src-contraponto-polanyi", "src-planalto-cf88"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-anarcossindicalismo",
+      "fromStop": "sindicalismo-origens",
+      "title": "Anarcossindicalismo, ação direta e federações autônomas",
+      "reason": "Acompanha a vertente libertária consolidada entre 1895 e 1939 — da CGT francesa à CNT espanhola de 1910 — que recusava partidos políticos e defendia a greve geral revolucionária.",
+      "question": "Por que o anarcossindicalismo apostou no sindicato federado sem burocracia estatal como matriz de transformação social?",
+      "destination": { "type": "verbete", "slug": "anarcossindicalismo" },
+      "justification": "Contrasta a via autogestionária com os sindicatos parlamentares e corporativos.",
+      "convergesAt": "greve-geral-1917"
+    },
+    {
+      "id": "ramo-iww",
+      "fromStop": "primeira-internacional-1864",
+      "title": "Industrial Workers of the World e o sindicalismo industrial de 1905",
+      "reason": "Examina a organização fundada em Chicago em 1905 para reunir trabalhadores industriais, imigrantes e não qualificados em um único sindicato de ramo.",
+      "question": "Como a proposta de sindicato industrial inclusivo rompeu com as barreiras corporativas do sindicalismo de ofício?",
+      "destination": { "type": "verbete", "slug": "industrial-workers-of-the-world" },
+      "justification": "Ilustra a inovação organizativa norte-americana antes da Primeira Guerra.",
+      "convergesAt": "oit-1919"
+    },
+    {
+      "id": "ramo-estado-bem-estar",
+      "fromStop": "oit-1919",
+      "title": "Negociação coletiva e Estado de bem-estar social no pós-1945",
+      "reason": "Analisa como pactos capital-trabalho entre 1945 e 1973 converteram densidade sindical em seguridade social, saúde pública e previdência em economias industriais.",
+      "question": "Qual foi o papel das confederações sindicais na sustentação dos regimes de bem-estar social do pós-guerra?",
+      "destination": { "type": "verbete", "slug": "estado-de-bem-estar-social" },
+      "justification": "Fecha o percurso ligando direitos do trabalho à proteção social ampla.",
+      "exit": "Saída para o verbete sobre Estado de bem-estar social no acervo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "leitura", "slug": "trabalhismo" },
+      "reason": "Aprofunda a tradição trabalhista brasileira, a CLT e os vínculos entre sindicatos e Estado de 1930 a 1964."
+    },
+    {
+      "destination": { "type": "leitura", "slug": "social-democracia" },
+      "reason": "Compara a trajetória reformista europeia, os partidos operários e a construção do Estado de bem-estar social."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite navegar pelas correntes socialistas, libertárias e trabalhistas ligadas à história do trabalho."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ilo-history",
+      "title": "Organização Internacional do Trabalho (OIT/ILO) — History of the ILO",
+      "url": "https://www.ilo.org/global/about-the-ilo/history/lang--en/index.htm"
+    },
+    {
+      "id": "src-ohchr-icescr",
+      "title": "ONU / OHCHR — International Covenant on Economic, Social and Cultural Rights (1966)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-economic-social-and-cultural-rights"
+    },
+    {
+      "id": "src-cpdoc-greve-1917",
+      "title": "FGV CPDOC — Greve Geral de 1917 em São Paulo",
+      "url": "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/GREVE%20GERAL%20DE%201917%20EM%20S%C3%83O%20PAULO.pdf"
+    },
+    {
+      "id": "src-planalto-clt",
+      "title": "Brasil — Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452.htm"
+    },
+    {
+      "id": "src-planalto-cf88",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
+    },
+    {
+      "id": "src-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy, 2024)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    {
+      "id": "src-contraponto-polanyi",
+      "title": "Karl Polanyi — A grande transformação (Contraponto Editora, 2021)",
+      "url": "https://www.contrapontoeditora.com.br/produto.php?id=10032"
+    },
+    {
+      "id": "src-fgv-trabalhismo",
+      "title": "Angela de Castro Gomes — A invenção do trabalhismo (Editora FGV, 2005)",
+      "url": "https://editora.fgv.br/produto/a-invencao-do-trabalhismo"
+    },
+    {
+      "id": "src-integracao-pell",
+      "title": "Histoire des bourses du travail",
+      "url": "https://classiques.uqam.ca/classiques/pelloutier_fernand/Histoire_bourses_du_travail/Histoire_bourses.html"
+    },
+    {
+      "id": "src-integracao-amiens",
+      "title": "Carta de Amiens",
+      "url": "https://anarcho-syndicalisme.org/qui-sommes-nous/la-charte-damiens/"
+    }
+  ]
+}

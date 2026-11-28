@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "ecologia-politica-do-ambientalismo-ao-ecossocialismo",
+  "itineraryId": "itinerary-ecologia-politica-do-ambientalismo-ao-ecossocialismo",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.1",
+  "sourceDigest": "73cd9ad927b27e537b261ead81eacef61c356778768cdc1f8a5387fe737504b6",
+  "preparedBy": "Claude Sonnet 5.5 (IA)",
+  "preparedAt": "2026-11-28",
+  "text": {
+    "title": "Political ecology: from environmentalism to ecosocialism",
+    "question": "Does the environmental crisis call for reforms within the market economy, a change of values or the overcoming of capitalism?",
+    "deck": "From 1960s environmentalism to deep ecology, ecosocialism and the debate on climate justice, six stops compare how different currents explain environmental degradation and what they propose against it.",
+    "summary": "The route arranges political responses to the environmental question into three families, reformist, ecocentric and anticapitalist, and confronts them with the distributive problem of climate change and with the experience of the rubber tappers of the Amazon.",
+    "stops": [
+      {
+        "id": "leitura-ambientalismo",
+        "title": "Environmentalism: nature enters politics",
+        "reason": "Presents the modern environmental movement, which gained strength in the 1960s and reached the international agenda with the United Nations Conference on the Human Environment in Stockholm in 1972, and brings together currents ranging from conservation to regulatory reform.",
+        "question": "How did environmental protection move from a cause of civic associations to a matter for governments and international bodies?",
+        "justification": "Opens with the common trunk of the currents compared."
+      },
+      {
+        "id": "coon-valley-conservacao-cooperativa",
+        "title": "Coon Valley, 1935 — Who bore the cost of conservation?",
+        "reason": "The federal agency offered labour and materials. Farmers undertook to try a new cropping system.",
+        "question": "What did each party contribute to curbing erosion?"
+      },
+      {
+        "id": "leopold-etica-da-terra",
+        "title": "Land ethics, 1949 — Who belongs to the community?",
+        "reason": "Leopold proposed treating the elements of the land as members of an ethical community.",
+        "question": "What obligations arise when the community includes soils, waters, plants and animals?"
+      },
+      {
+        "id": "leitura-ecologia-profunda",
+        "title": "Deep ecology: the intrinsic value of nature",
+        "reason": "Examines the current formulated by the Norwegian philosopher Arne Næss from 1972, which sets against shallow ecology the defence of the intrinsic value of living beings and the criticism of anthropocentrism.",
+        "question": "What changes when nature is no longer seen only as a resource for human beings?",
+        "justification": "Represents the strand that shifts the problem to values and ethics."
+      },
+      {
+        "id": "leitura-ecossocialismo",
+        "title": "Ecosocialism: an ecological critique of capitalism",
+        "reason": "Analyses the current that combines socialism and ecology and attributes environmental degradation to the logic of capitalist accumulation, proposing democratic planning and a transformation of the relations of production.",
+        "question": "Why do ecosocialists consider market solutions insufficient for the environmental crisis?",
+        "justification": "Represents the strand that shifts the problem to political economy."
+      },
+      {
+        "id": "leitura-justica-climatica",
+        "title": "Climate justice: who pays the bill",
+        "reason": "Discusses climate science, the unequal historical responsibility between countries and the 2015 Paris Agreement, which set the goal of holding warming well below 2 °C.",
+        "question": "How should the costs of cutting emissions be shared between those who emitted most and those who suffer most from the effects?",
+        "justification": "Tests the three currents against the largest-scale environmental problem."
+      },
+      {
+        "id": "verbete-chico-mendes",
+        "title": "Chico Mendes and the forest peoples",
+        "reason": "Presents the rubber tappers' leader from Xapuri, in Acre, who tied the defence of the forest to the rights of those who live from it and was murdered in 1988.",
+        "question": "What does the rubber tappers' struggle add to the debate between preservation and development?",
+        "justification": "Brings into the route a Brazilian case of ecology linked to work and land."
+      },
+      {
+        "id": "rede-ecossocialismo",
+        "title": "Network: ecological currents and their influences",
+        "reason": "Shows in the graph the relations between ecosocialism, environmentalism, deep ecology, Marxism and anarchism, to identify inheritances and ruptures.",
+        "question": "From which older political traditions do the ecological currents derive?",
+        "justification": "Closes the route with the documented genealogy of the currents."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-rachel-carson",
+        "title": "Rachel Carson and Silent Spring",
+        "reason": "Follows the biologist whose 1962 book on the effects of pesticides helped mobilise American public opinion.",
+        "question": "Why did a book about pesticides become a landmark of modern environmentalism?"
+      },
+      {
+        "id": "ramo-ecologia-de-mercado",
+        "title": "The Keynesian school and public investment",
+        "reason": "Opens the comparison with transition proposals based on state investment and fiscal policy, without a break with the market economy.",
+        "question": "Is public investment on a Keynesian scale enough for the energy transition?",
+        "exit": "Exit to the reading on the Keynesian school and economic policy."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Compares the ecological currents with the socialist and liberal traditions in the archive."
+      },
+      { "reason": "Gathers the environmental authors and activists cited along the route." },
+      { "reason": "Gives access to concepts such as sustainable development and climate justice." }
+    ]
+  },
+  "review": {
+    "status": "pending",
+    "note": "[conferência de IA] Integração editorial pendente de revisão humana."
+  }
+}
