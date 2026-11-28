@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-vargas-em-tres-tempos",
+  "slug": "vargas-em-tres-tempos",
+  "kind": "historico",
+  "title": "Vargas em três tempos: revolução, ditadura e herança trabalhista",
+  "question": "Como Getúlio Vargas passou de chefe de uma revolução a ditador e depois a presidente eleito, e o que essa trajetória deixou ao país?",
+  "deck": "Da Revolução de 1930 ao Estado Novo e ao trabalhismo, quatro paradas acompanham os três momentos de Vargas no poder e a tradição política que nasceu deles.",
+  "summary": "O percurso segue Vargas no governo provisório aberto em 1930, na ditadura do Estado Novo, instaurada em 1937, com fechamento do Congresso e legislação trabalhista, e no segundo governo eleito, encerrado em 1954, e termina no trabalhismo que reivindicou essa herança.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Revolução de 1930, Estado Novo, Getúlio Vargas e trabalhismo; fontes verificadas por acesso direto em 28/11/2026 (exposição do FGV CPDOC e Constituição de 1937 e CLT no Planalto). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-revolucao-de-1930",
+      "title": "Revolução de 1930: a chegada ao poder",
+      "reason": "Retoma o movimento que depôs Washington Luís e levou Vargas ao governo provisório, com apoio de oligarquias dissidentes e de antigos tenentes.",
+      "question": "Que coalizão levou Vargas ao poder e por que ela não durou?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-de-1930"
+      },
+      "justification": "Primeiro tempo: o chefe revolucionário.",
+      "contextEntityId": "wiki-topic-revolucao-de-1930",
+      "sourceIds": ["src-v3-cpdoc-vargas"]
+    },
+    {
+      "id": "leitura-estado-novo",
+      "title": "Estado Novo (1937–1945): a ditadura",
+      "reason": "Examina o regime instaurado pelo golpe de novembro de 1937, que fechou o Congresso, extinguiu partidos e censurou a imprensa, ao mesmo tempo em que criou leis trabalhistas e empresas estatais, até a deposição de Vargas em 1945.",
+      "question": "Como o Estado Novo combinou repressão política e ampliação de direitos sociais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "estado-novo"
+      },
+      "justification": "Segundo tempo: o ditador.",
+      "sourceIds": ["src-v3-constituicao-1937", "src-v3-clt-1943"]
+    },
+    {
+      "id": "leitura-getulio-vargas",
+      "title": "Getúlio Vargas: o presidente eleito",
+      "reason": "Acompanha o retorno de Vargas pelas urnas em 1950, o segundo governo marcado pela criação da Petrobras e a crise política que terminou com seu suicídio em agosto de 1954.",
+      "question": "Por que o segundo governo Vargas enfrentou oposição tão intensa?",
+      "destination": {
+        "type": "leitura",
+        "slug": "getulio-vargas"
+      },
+      "justification": "Terceiro tempo: o presidente eleito.",
+      "contextEntityId": "wiki-topic-getulio-vargas",
+      "sourceIds": ["src-v3-cpdoc-vargas"]
+    },
+    {
+      "id": "leitura-trabalhismo",
+      "title": "Trabalhismo: a herança política",
+      "reason": "Situa a tradição partidária que reivindicou o legado de Vargas, do PTB de 1945 a seus herdeiros depois da redemocratização.",
+      "question": "O que o trabalhismo conservou e o que deixou para trás da experiência varguista?",
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
+      "justification": "Fecha com a herança política dos três tempos.",
+      "contextEntityId": "wiki-topic-trabalhismo",
+      "sourceIds": ["src-v3-cpdoc-vargas"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-petrobras",
+      "fromStop": "leitura-getulio-vargas",
+      "title": "Petrobras",
+      "reason": "Apresenta a empresa estatal de petróleo criada em 1953, depois da campanha O petróleo é nosso.",
+      "question": "Por que a criação da Petrobras se tornou símbolo do nacionalismo econômico?",
+      "destination": {
+        "type": "verbete",
+        "slug": "petrobras"
+      },
+      "exit": "Saída para a história da Petrobras."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1930, 1937, 1945, 1950 e 1954."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Reúne o PTB, o PSD e a UDN do período democrático de 1945 a 1964."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Dá acesso aos aliados e opositores de Vargas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-v3-cpdoc-vargas",
+      "title": "FGV CPDOC — Exposição Virtual: Governo Vargas",
+      "url": "https://expo-virtual-cpdoc.fgv.br/governo-vargas"
+    },
+    {
+      "id": "src-v3-constituicao-1937",
+      "title": "Brasil — Constituição dos Estados Unidos do Brasil de 10 de novembro de 1937 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao37.htm"
+    },
+    {
+      "id": "src-v3-clt-1943",
+      "title": "Brasil — Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del5452.htm"
+    }
+  ]
+}
