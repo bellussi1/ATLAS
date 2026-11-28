@@ -6,6 +6,7 @@ Construir plataforma educacional pública, gratuita, interativa e rigorosa sobre
 
 - Para métricas do release publicado, ler [`generated/release-summary.json`](generated/release-summary.json) antes de abrir arquivos grandes.
 - Em tarefas de desenvolvimento, ler [`docs/ACTIVE_CONTEXT.md`](docs/ACTIVE_CONTEXT.md) (≤ 5 KB) no início e atualizar no fim; relatos extensos vão para `docs/archive/<ano-mês>/`.
+- **Obsidian:** toda entrega (código, conteúdo, infra, release ou decisão) também é registrada em `~/Documents/Obsidian Vault/Projetos/ATLAS/` (`Histórico, Releases e Pendências.md` e, conforme o assunto, `00 - ATLAS (Index).md`, `Acervo, Grafo e Pipeline Editorial.md` ou `Arquitetura e Infraestrutura.md`), com data e hashes dos commits.
 - **Handoff por fase:** em tarefas longas com troca de fase (ex.: pesquisa/extração → redação → UI/QA), gravar handoff curto (objetivo, decisões verificadas e caminhos exatos) e abrir nova sessão em vez de compactar no meio do trabalho.
 - Mapa de camadas: [`docs/agents/PROMPT-SYSTEM.md`](docs/agents/PROMPT-SYSTEM.md) · Detalhes completos: [`docs/agents/REGRAS-DETALHADAS.md`](docs/agents/REGRAS-DETALHADAS.md).
 
