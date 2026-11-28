@@ -5,7 +5,7 @@
 Construir plataforma educacional pública, gratuita, interativa e rigorosa sobre história, política, economia e sociedade (mundial e brasileira), distinguindo fato, interpretação, hipótese e controvérsia, sem opinião apresentada como fato.
 
 - Para métricas do release publicado, ler [`generated/release-summary.json`](generated/release-summary.json) antes de abrir arquivos grandes.
-- Em tarefas de desenvolvimento, ler [`docs/ACTIVE_CONTEXT.md`](docs/ACTIVE_CONTEXT.md) (≤ 5 KB) no início e atualizar no fim; relatos extensos vão para `docs/archive/<ano-mês>/`.
+- Em tarefas de desenvolvimento, ler [`docs/ACTIVE_CONTEXT.md`](docs/ACTIVE_CONTEXT.md) (≤ 3 KB, estado e não histórico) no início e atualizar no fim; relatos extensos vão para `docs/archive/<ano-mês>/`.
 - **Obsidian:** toda entrega (código, conteúdo, infra, release ou decisão) também é registrada em `~/Documents/Obsidian Vault/Projetos/ATLAS/` (`Histórico, Releases e Pendências.md` e, conforme o assunto, `00 - ATLAS (Index).md`, `Acervo, Grafo e Pipeline Editorial.md` ou `Arquitetura e Infraestrutura.md`), com data e hashes dos commits.
 - **Handoff por fase:** em tarefas longas com troca de fase (ex.: pesquisa/extração → redação → UI/QA), gravar handoff curto (objetivo, decisões verificadas e caminhos exatos) e abrir nova sessão em vez de compactar no meio do trabalho.
 - Mapa de camadas: [`docs/agents/PROMPT-SYSTEM.md`](docs/agents/PROMPT-SYSTEM.md) · Detalhes completos: [`docs/agents/REGRAS-DETALHADAS.md`](docs/agents/REGRAS-DETALHADAS.md).
@@ -20,13 +20,20 @@ Construir plataforma educacional pública, gratuita, interativa e rigorosa sobre
 
 Use Node.js 24 e npm 11; rode as checagens pertinentes após mudanças e reporte resultados reais:
 
-| Comando | Finalidade |
-| --- | --- |
-| `npm start` | Servidor local Angular |
-| `npm run build` | Build de produção e prerender estático |
-| `npm test` | Testes unitários Vitest (`--run`) |
-| `npm run lint` | ESLint TS/templates + `architecture/boundaries` |
-| `npm run typecheck` | Checagem TypeScript do app e testes |
+| Comando                                                          | Finalidade                                                                        |
+| ---------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `npm start`                                                      | `ng serve`                                                                        |
+| `npm run build`                                                  | Build de produção, prerender e `scripts/security-headers.mjs`                     |
+| `npm test`                                                       | Vitest; um spec: `npm test -- --include src/caminho/arquivo.spec.ts`              |
+| `npm run test:e2e`                                               | Playwright (`e2e/`); um arquivo: `-- e2e/pages.spec.ts`                           |
+| `npm run test:content` / `test:ingestion`                        | `node --test` do build de conteúdo / ingestão Wikimedia                           |
+| `npm run lint`                                                   | ESLint + `architecture/boundaries` + Prettier check (rode `npm run format` antes) |
+| `npm run typecheck`                                              | `ngc` do app e `tsc` dos specs                                                    |
+| `npm run check:links` / `preview`                                | Links / servir o build                                                            |
+| `npm run ingest:marxism` / `ingest:liberalism` / `ingest:verify` | Snapshots Wikimedia                                                               |
+| `npm run editorial:apply`                                        | Aplicar edição editorial ao conteúdo                                              |
+
+`start`, `build`, `test`, `lint`, `typecheck` e `watch` rodam `content:build` antes (hooks `pre*`); fora deles, rode-o após editar `content`.
 
 - **Aceite e a11y:** testes acessíveis e sem execução contínua; funcionamento por teclado, foco visível, semântica HTML, contraste e estados vazios/erro (sem declarar WCAG integral sem auditoria completa).
 
