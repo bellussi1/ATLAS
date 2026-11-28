@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-reforma-ou-revolucao-fabianos-e-comintern",
+  "slug": "reforma-ou-revolucao-fabianos-e-comintern",
+  "kind": "comparativo",
+  "title": "Reforma ou revolução: dos fabianos à Internacional Comunista",
+  "question": "Por que o socialismo europeu se dividiu entre a via gradual das reformas e a via revolucionária comandada de Moscou?",
+  "deck": "Da Sociedade Fabiana à social-democracia, ao leninismo e à Internacional Comunista, quatro paradas comparam as duas grandes estratégias socialistas do século XX.",
+  "summary": "O percurso confronta a Sociedade Fabiana, fundada em Londres em 1884, que defendeu o socialismo por reformas graduais e ajudou a criar o Partido Trabalhista, e a social-democracia parlamentar, com o leninismo e a Internacional Comunista, fundada em 1919 para promover a revolução mundial e depois submetida à política externa soviética.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Sociedade Fabiana, social-democracia, leninismo e Internacional Comunista; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-sociedade-fabiana",
+      "title": "Sociedade Fabiana: socialismo por persuasão",
+      "reason": "Apresenta a associação fundada em Londres em 1884, que defendeu chegar ao socialismo por reformas graduais, pesquisa e persuasão, ajudou a criar o Partido Trabalhista e influenciou o Estado de bem-estar britânico.",
+      "question": "Por que os fabianos rejeitaram a revolução como caminho para o socialismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sociedade-fabiana"
+      },
+      "justification": "Abre pela formulação mais nítida da via gradual.",
+      "contextEntityId": "wiki-topic-sociedade-fabiana",
+      "sourceIds": ["src-rr-britannica-fabian"]
+    },
+    {
+      "id": "leitura-social-democracia",
+      "title": "Social-democracia: o socialismo pelo parlamento",
+      "reason": "Acompanha os partidos que, nascidos do movimento operário, passaram a buscar reformas pela via eleitoral e construíram o Estado de bem-estar na Europa do pós-guerra.",
+      "question": "O que a social-democracia conquistou e o que deixou de lado do programa socialista original?",
+      "destination": {
+        "type": "leitura",
+        "slug": "social-democracia"
+      },
+      "justification": "Mostra a via reformista em escala de massas.",
+      "contextEntityId": "wiki-topic-social-democracia",
+      "sourceIds": ["src-rr-sep-socialism"]
+    },
+    {
+      "id": "leitura-leninismo",
+      "title": "Leninismo: o partido de vanguarda",
+      "reason": "Examina a crítica de Lenin ao reformismo e sua defesa de um partido de revolucionários profissionais capaz de tomar o poder, posta em prática em 1917.",
+      "question": "Por que Lenin acusou os social-democratas de trair a revolução?",
+      "destination": {
+        "type": "leitura",
+        "slug": "leninismo"
+      },
+      "justification": "Representa a ruptura revolucionária com a social-democracia.",
+      "sourceIds": ["src-rr-britannica-leninism"]
+    },
+    {
+      "id": "leitura-internacional-comunista",
+      "title": "Internacional Comunista: a revolução dirigida de Moscou",
+      "reason": "Acompanha a organização fundada em 1919, que reuniu partidos comunistas do mundo inteiro para promover a revolução mundial e se tornou instrumento da política soviética até ser dissolvida em 1943.",
+      "question": "Como a Internacional Comunista aprofundou a divisão entre comunistas e social-democratas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacional-comunista"
+      },
+      "justification": "Fecha com a institucionalização internacional da via revolucionária.",
+      "contextEntityId": "wiki-topic-internacional-comunista",
+      "sourceIds": ["src-rr-britannica-third-international"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-trabalhismo",
+      "fromStop": "leitura-sociedade-fabiana",
+      "title": "Trabalhismo",
+      "reason": "Abre a comparação com a tradição trabalhista brasileira, que também buscou direitos sociais por meio do Estado, mas em outro contexto.",
+      "question": "O que o trabalhismo brasileiro tem em comum com o trabalhismo britânico?",
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
+      "exit": "Saída comparativa para o trabalhismo brasileiro."
+    },
+    {
+      "id": "ramo-pcb",
+      "fromStop": "leitura-internacional-comunista",
+      "title": "Partido Comunista Brasileiro",
+      "reason": "Mostra um dos partidos filiados à Internacional Comunista e a influência de suas diretrizes no Brasil.",
+      "question": "Como as orientações da Internacional Comunista chegaram ao Brasil?",
+      "destination": {
+        "type": "leitura",
+        "slug": "partido-comunista-brasileiro"
+      },
+      "exit": "Saída para o caso brasileiro."
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-social-democracia",
+      "title": "Rede: social-democracia e comunismo",
+      "reason": "Mostra no grafo as relações entre os partidos social-democratas, os comunistas e as Internacionais.",
+      "question": "Que conexões o grafo revela entre as duas vias?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-social-democracia"
+      },
+      "convergesAt": "leitura-internacional-comunista"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Reúne partidos social-democratas, trabalhistas e comunistas."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "reason": "Dá acesso às Internacionais e às associações socialistas."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne os dirigentes e teóricos citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-rr-britannica-fabian",
+      "title": "Encyclopædia Britannica — Fabian Society",
+      "url": "https://www.britannica.com/topic/Fabian-Society"
+    },
+    {
+      "id": "src-rr-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    {
+      "id": "src-rr-britannica-leninism",
+      "title": "Encyclopædia Britannica — Leninism",
+      "url": "https://www.britannica.com/topic/Leninism"
+    },
+    {
+      "id": "src-rr-britannica-third-international",
+      "title": "Encyclopædia Britannica — Third International",
+      "url": "https://www.britannica.com/topic/Third-International"
+    }
+  ]
+}
