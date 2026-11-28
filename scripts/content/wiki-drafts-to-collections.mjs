@@ -33,7 +33,7 @@ export const defaultDraftRoot = join(projectRoot, 'generated/wiki-extract');
 const GRAPH_VERSION = '1.1.0';
 const LICENSE = 'CC BY-SA 4.0';
 const LICENSE_URL = 'https://creativecommons.org/licenses/by-sa/4.0/';
-export const REVIEW_NOTE = 'Revisão humana não registrada';
+export const REVIEW_NOTE = '[conferência de IA] Revisão humana não registrada.';
 
 const BASE_TRADITIONS = [
   { key: 'marxismo', label: 'Marxismo' },
