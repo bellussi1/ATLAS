@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "kind": "wikipedia-capture",
+  "tradition": "verbetes-citados",
+  "capturedAt": "2026-11-28T15:31:30.955Z",
+  "requests": [
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Declara%C3%A7%C3%A3o_Balfour_(1917)",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"71339036/ce013bf9-e914-11f1-bc18-2bb34ede2adf/view\"",
+      "sha256": "600d6cfea4f1ae8241a373823a328fa951df5e2c711d37bfb4682c171683ac0f",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=2+de+novembro%7C1917%7CGr%C3%A3-Bretanha%7CArthur+James+Balfour%7CLionel+Walter+Rothschild%7CJudaica%7CReino+Unido%7CBritish+Zionist+Federation%7CPalestina+%28regi%C3%A3o%29%7CInglaterra%7CImp%C3%A9rio+Otomano%7CTratado+de+S%C3%A8vres%7CMandato+Brit%C3%A2nico+da+Palestina%7CBiblioteca+Brit%C3%A2nica%7CFran%C3%A7a%7CIt%C3%A1lia%7CLondres%7CPrimeira+Guerra+Mundial%7CImp%C3%A9rio+Brit%C3%A2nico%7CEstados+Unidos%7C1922%7CPortal%3AIsrael%7CPortal%3AReino+Unido%7CPortal%3AHist%C3%B3ria%7CPortal%3APrimeira+Guerra+Mundial&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "0f58f3a829920f60d618558f6dc531ccd3d1cb7fa6a0834e567b07d6fc28d5fc",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Declara%C3%A7%C3%A3o+Balfour&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "7d7650f856cde4cb2ab05589cae8747ac9869dce41b177265e153824cbd8b7b7",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1048835%7CQ103495%7CQ11514315%7CQ1790360%7CQ1489259%7CQ99541706%7CQ1520223%7CQ5035794%7CQ235670%7CQ4663903&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "058203ed1d1c7c95ff8a999ea23a6522e7a791c0a853245e99bb56f33f51599f",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q108586636%7CQ141257229%7CQ141222791%7CQ141750035%7CQ141751599%7CQ123095572%7CQ141447415%7CQ135524358%7CQ138341612%7CQ573%7CQ138341156%7CQ24017414%7CQ137015716%7CQ12046615%7CQ618123%7CQ141737655%7CQ20719696%7CQ96253971%7CQ27096213%7CQ141149247%7CQ142238051%7CQ115095765%7CQ4373292%7CQ19478619%7CQ21871294%7CQ795052%7CQ141164427%7CQ72638%7CQ729%7CQ2135465%7CQ134601860%7CQ111360549%7CQ3778211%7CQ134264207%7CQ15978631%7CQ55597235%7CQ141148364%7CQ125542526%7CQ3249551%7CQ141187917%7CQ110402867%7CQ110403031%7CQ105948247%7CQ26256810%7CQ2515887%7CQ251777%7CQ2434238%7CQ3622126%7CQ16889133%7CQ12558574&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "7c39b8f56f2b9254bf9067b5d8cb142877dc262e421073fb42cbb4bdb88ec43c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q11024%7CQ386724%7CQ141159005%7CQ38786485%7CQ161837%7CQ1066689%7CQ141445193%7CQ142298393%7CQ141905635%7CQ142174221%7CQ6502323&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8dc3e46617038a00b2595c7e8a23d98e315d3062db4318755076a09ccb4b002a",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q118555179%7CQ17379835&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "7017fcafe82ce5487a01def8853883d40fc2e637dbcb6c2e21c58fdedab70c3f",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1190554%7CQ186408%7CQ116600668%7CQ205892%7CQ142194941%7CQ142195144%7CQ56290623%7CQ235729%7CQ25894868%7CQ271669%7CQ205895%7CQ2221906%7CQ17334923%7CQ55983715%7CQ2250224%7CQ164509%7CQ154954%7CQ5891007%7CQ215627%7CQ110401282%7CQ1914636%7CQ11862829%7CQ1047113%7CQ11042%7CQ82821%7CQ5390013%7CQ49447%7CQ136485030%7CQ141152439%7CQ110401222%7CQ106727146%7CQ24034076%7CQ7275%7CQ15617994%7CQ111018943%7CQ134602570%7CQ151885%7CQ96116695%7CQ21146257%7CQ106559804%7CQ106668099%7CQ1639378%7CQ854457%7CQ131085629%7CQ137022846%7CQ3622002%7CQ98929991%7CQ124711484%7CQ96088545%7CQ52551684&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "9ada66a3af60f90fefa2a2167d3802612e1a929006f5bad422b76eab38fb9207",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q14795564%7CQ11187508%7CQ3186692%7CQ235687%7CQ23442%7CQ5%7CQ9174%7CQ1189816%7CQ32090%7CQ19842652%7CQ47280%7CQ3624078%7CQ6256%7CQ20181813%7CQ112099%7CQ43229%7CQ82794%7CQ1620908%7CQ5284036%7CQ3502482%7CQ2577883%7CQ1200957%7CQ3336843%7CQ518261%7CQ6266%7CQ48349%7CQ3024240%7CQ12759805%7CQ625298%7CQ6934728%7CQ4835091%7CQ426759%7CQ22806%7CQ1769139%7CQ1438040%7CQ2495568%7CQ3343298%7CQ856584%7CQ163740%7CQ51576574%7CQ7270%7CQ619610%7CQ179164%7CQ200250%7CQ1066984%7CQ515%7CQ208511%7CQ174844%7CQ51929311%7CQ108178728&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "1b2c6bb25de9ff90f3351bf2c9d4a13eb08a97b6b33f6630f8159c03036422ba",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q187152&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "bde3ab721a2469a7835dfe138499a50427d8da391b2b88da6ba1ee08e03006ff",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2996%7CQ2092%7CQ23666%7CQ19008%7CQ316669%7CQ9268%7CQ145%7CQ2047532%7CQ23792%7CQ21%7CQ12560%7CQ182515%7CQ193714%7CQ23308%7CQ142%7CQ38%7CQ84%7CQ361%7CQ8680%7CQ30%7CQ2165%7CQ8252866%7CQ8253451%7CQ175361%7CQ10651811&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "3f2b55dc269f7378b4777fff054b894b672130c62ce9d4b5f4907468fd5f4fee",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q49848%7CQ1151067%7CQ820655%7CQ68619446%7CQ1151405%7CQ3150005%7CQ428148%7CQ385994%7CQ2659904%7CQ3152824%7CQ58326331%7CQ1030034%7CQ141403457%7CQ5962346%7CQ131733833%7CQ111972893%7CQ811979%7CQ121359%7CQ8205328%7CQ27096235%7CQ15710813%7CQ141444839%7CQ28108%7CQ2752458%7CQ121344523%7CQ486972%7CQ3257686%7CQ1207505%7CQ1306755%7CQ125092269%7CQ350604%7CQ1920219%7CQ15835236%7CQ17091170%7CQ135524362%7CQ15239622%7CQ14204246%7CQ17442446%7CQ51728742%7CQ1156854%7CQ15474042%7CQ58494026&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "3f4e35c89a4da2ede8d39a05770be354ea4ed54f94024857ec00678421244990",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q52947181&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "03a552da9e7debbb09aaf232d3348782a59a0c4b84bdf05b88485a76ba8b9d46",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q56061%7CQ140466359%7CQ123614767%7CQ161243%7CQ29028649%7CQ960648%7CQ717478%7CQ1763527%7CQ10864048%7CQ659390%7CQ33104069%7CQ16334295%7CQ7269%7CQ1250464%7CQ19953632%7CQ96196009%7CQ19832712%7CQ4204060%7CQ131569%7CQ164142%7CQ845436%7CQ25397890%7CQ65768782%7CQ327333%7CQ7075%7CQ10541491%7CQ1940786%7CQ811102%7CQ41176%7CQ13226383%7CQ11908691%7CQ294422%7CQ17197366%7CQ183039%7CQ1307214%7CQ5589178%7CQ98966309%7CQ16562419%7CQ137018865%7CQ124250988%7CQ7930989%7CQ1637706%7CQ1789452%7CQ5119%7CQ124867660%7CQ198%7CQ17524420%7CQ186081%7CQ10711424%7CQ4656150&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "93ccd580414befa22e0d91fef76951a63da20c089e428657345f89c3cd69dd03",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q567303%7CQ628523%7CQ2989674%7CQ135412187%7CQ142298543%7CQ37866906%7CQ142298419&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "d4cae4e9efbd6778f5f4a78fa956b350670ac1bd25d71d3678c44fa2841aec14",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q71966963%7CQ2063340%7CQ7257%7CQ178706%7CQ96251598%7CQ125598647%7CQ488383%7CQ141537802%7CQ21040055%7CQ3769299%7CQ211606%7CQ155076%7CQ1896989%7CQ104098715%7CQ117023459%7CQ142310010%7CQ134602526%7CQ142282822%7CQ23958852%7CQ7048977%7CQ141756718%7CQ142320397%7CQ24229398%7CQ141523012%7CQ58778%7CQ99527517%7CQ66747521%7CQ124711104%7CQ125598382%7CQ124711467%7CQ141159298%7CQ141913309%7CQ15893266%7CQ141104744%7CQ137023128%7CQ137429456%7CQ131362181%7CQ3268571%7CQ1799794%7CQ33104279%7CQ131841%7CQ141131708%7CQ134601727%7CQ134261520%7CQ22676587%7CQ183366%7CQ1063239%7CQ10551526%7CQ2635077%7CQ321839&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "987bad224c5b2066075975db3348393484ef73dc97a87e98440ac558b4f399f9",
+      "license": "CC0 1.0"
+    }
+  ]
+}

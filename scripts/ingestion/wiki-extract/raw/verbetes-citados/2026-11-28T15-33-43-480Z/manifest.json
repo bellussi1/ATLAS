@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "kind": "wikipedia-capture",
+  "tradition": "verbetes-citados",
+  "capturedAt": "2026-11-28T15:33:43.480Z",
+  "requests": [
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Caso_Brown_contra_o_Conselho_de_Educa%C3%A7%C3%A3o_de_Topeka",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"73329510/ea18d867-e93c-11f1-9de4-7f8d2ca055a1/view\"",
+      "sha256": "bdf7f2a41611dd3321f8ae6c21af40c39d8e60fe61e082ac39b347b43aec5a58",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=1954%7CSuprema+Corte+dos+Estados+Unidos%7CInconstitucional%7CAmericanos+brancos%7CAfro-americanos%7CEnsino+p%C3%BAblico%7CPlessy+v.+Ferguson%7CSegrega%C3%A7%C3%A3o+racial+nos+Estados+Unidos%7CEstados+Unidos%7CRegi%C3%A3o+Sul+%28Estados+Unidos%29%7CEarl+Warren%7CDe+jure%7CDe+facto%7CD%C3%A9cima+Quarta+Emenda+%C3%A0+Constitui%C3%A7%C3%A3o+dos+Estados+Unidos%7CConstitui%C3%A7%C3%A3o+dos+Estados+Unidos%7CMovimento+dos+direitos+civis+dos+negros+nos+Estados+Unidos%7CFrancis+Thompson%7CCondado+de+Prince+Edward+%28Virg%C3%ADnia%29%7CVirg%C3%ADnia%7CSouthern+Manifesto%7CMotim+na+Universidade+do+Mississippi+em+1962%7COs+Nove+de+Little+Rock%7CPortal%3AEstados+Unidos%7CPortal%3ADireito&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "e56bd22d2e3ff04279d6b4798c8f2a4468e5c6c611c56689ebd99dadbb9dd41b",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Brown+v.+Board+of+Education&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "c3d46d197ff462721b9f8affda5bd6df3c16004d5c1e8195b028985ceec40787",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1048835%7CQ10711424%7CQ3024240%7CQ183039%7CQ1307214%7CQ7270%7CQ15642566%7CQ15042037%7CQ82794%7CQ137026855%7CQ55983715%7CQ2250224%7CQ164509%7CQ154954%7CQ5891007%7CQ215627%7CQ187931%7CQ3026787%7CQ35102%7CQ141496165%7CQ141445295%7CQ141214410%7CQ141222582%7CQ141469600%7CQ141750218%7CQ141751599%7CQ758243%7CQ142252828%7CQ214339%7CQ189970%7CQ11424100%7CQ21281405%7CQ2574811%7CQ7958%7CQ1759104%7CQ53463%7CQ680655%7CQ820655%7CQ846882%7CQ106706188%7CQ141594779%7CQ133449656%7CQ15621286%7CQ5938541%7CQ49773%7CQ110401282%7CQ47168%7CQ7225123%7CQ28872924%7CQ135236673&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "e98a8acffefc695194b23661e974e17d47c2c34eb63153704cdf55143bb4a1ed",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q116505632%7CQ123345464%7CQ839578%7CQ86923152%7CQ1799072%7CQ1864008%7CQ609298%7CQ286583%7CQ1991663%7CQ131362181&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "f626eb6223a668d957a6ecd28b737b8494d92ed75b6ac2d32464745ee077a21d",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q14204246&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "c08246584f0a4fc00df24c5fa99c70f1628157656d287e3f087b3b1c99bf75c7",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q142194941%7CQ142195144%7CQ56290623%7CQ235729%7CQ4959031%7CQ41487%7CQ4656150%7CQ118555179%7CQ17379835%7CQ11862829%7CQ1047113%7CQ2135465%7CQ5982983%7CQ63718619%7CQ7748%7CQ15831440%7CQ5962346%7CQ3702971%7CQ851990%7CQ33829%7CQ231002%7CQ42138%7CQ3254959%7CQ19478619%7CQ130479961%7CQ2072081%7CQ2384959%7CQ385967%7CQ1512368%7CQ130303173%7CQ141762747%7CQ327000%7CQ2334719%7CQ96116695%7CQ58778%7CQ151885%7CQ96251375%7CQ1156854%7CQ169207%7CQ12142141%7CQ21040055%7CQ173462%7CQ74817647%7CQ1996993%7CQ96442197%7CQ3182649%7CQ7275%7CQ6266%7CQ15617994%7CQ4835091&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "956bb89783f37fab535a827bdb7469b224cdf5659c42d4676f2873e50fa3ff9d",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q180684%7CQ327197%7CQ2447975%7CQ96251598%7CQ56369191%7CQ7048977%7CQ141756718%7CQ9332%7CQ1920219%7CQ115667577%7CQ451967%7CQ118984715%7CQ4897819%7CQ12558574%7CQ116250089%7CQ4817637%7CQ1184244%7CQ2927094%7CQ11632323%7CQ96441150%7CQ971119%7CQ2245405%7CQ3249551%7CQ211606%7CQ1896989%7CQ96196009%7CQ659390%7CQ104098715%7CQ10541491%7CQ117023459%7CQ137022846%7CQ56061%7CQ5589178%7CQ15239622%7CQ1063239%7CQ19953632%7CQ19832712%7CQ28108%7CQ2752458%7CQ43229%7CQ15709883%7CQ15642541%7CQ3622002%7CQ98929991%7CQ124711484%7CQ137023128%7CQ21871294%7CQ795052%7CQ141164427%7CQ72638&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "c6d8e9f43f96e308b977bd7ef2ccee0a5818efedf56e4e3fd4dbe2f598a5e090",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q18581%7CQ11201%7CQ764822%7CQ49078%7CQ49085%7CQ12182551%7CQ656660%7CQ2652357%7CQ30%7CQ49042%7CQ311197%7CQ132555%7CQ712144%7CQ188116%7CQ11698%7CQ48537%7CQ367745%7CQ505884%7CQ1370%7CQ1232625%7CQ7085899%7CQ1190828%7CQ5365167%7CQ8206283&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "a402a897019ad5bf9051de3d7b9fb3bd414d086e2a9a19f2ffe73ed6d15d376b",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q24017414%7CQ186081%7CQ11775750%7CQ1412224%7CQ327333%7CQ895526%7CQ1151067%7CQ51728742%7CQ15474042%7CQ58494026%7CQ110402867%7CQ110403031%7CQ105948247%7CQ26256810%7CQ137429456%7CQ112121531%7CQ141104747%7CQ109542218%7CQ21146257%7CQ627436%7CQ4671286%7CQ189533%7CQ34749%7CQ23958852%7CQ12775893%7CQ37787614%7CQ61151961%7CQ135930417%7CQ112807602%7CQ279007%7CQ2625603%7CQ930933%7CQ33104069%7CQ178706%7CQ60844538%7CQ844569%7CQ4115113%7CQ116732893%7CQ13582682%7CQ19868531%7CQ115490628%7CQ16889133%7CQ874405%7CQ719642%7CQ22947%7CQ117430963%7CQ1075929%7CQ29028649%7CQ7406919%7CQ13427241&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "1a0155929090a34fc2abd744c4b50c7d53ef428c41254825e21f82dbf3e8aeac",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3186692%7CQ235680%7CQ190752%7CQ119173073%7CQ4663903%7CQ1756157%7CQ15811980%7CQ207892%7CQ41710%7CQ846570%7CQ235155%7CQ108788952%7CQ25380035%7CQ817393%7CQ16242628%7CQ161837%7CQ19692072%7CQ1639378%7CQ546113%7CQ12332701%7CQ17524420%7CQ617800%7CQ17164849%7CQ59816%7CQ3624078%7CQ1489259%7CQ6256%7CQ99541706%7CQ1520223%7CQ5035794%7CQ518261%7CQ57766005%7CQ123615496%7CQ5%7CQ3062294%7CQ1207505%7CQ2628882%7CQ71533077%7CQ27949697%7CQ102410240%7CQ7755%7CQ47461344%7CQ13406660%7CQ123531451%7CQ2738074%7CQ13415368%7CQ35657%7CQ46337%7CQ124757%7CQ16334295&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "b6bfbed7cbabdef32e4df849c6fe0adf2f28c85f5aca86f29afed836a5290be4",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q4441297%7CQ33104279%7CQ3533467%7CQ2305441%7CQ2548752%7CQ1510761%7CQ24902509%7CQ17361443%7CQ28575%7CQ12357832%7CQ13360155%7CQ99469810%7CQ4025884%7CQ3268571%7CQ1799794%7CQ931483%7CQ1269299%7CQ61964280%7CQ140354262%7CQ109551565%7CQ1792379%7CQ25499317%7CQ24189077%7CQ16686448%7CQ100151658%7CQ7897387%7CQ108586636%7CQ140451665%7CQ1914636%7CQ130260549%7CQ16334298%7CQ134602505%7CQ134601875&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "e499abef83f8e42ddd68dd7d1fa72a748ac3c6cae3c7071a476390bb204ed23d",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q729%7CQ134601860%7CQ111360549%7CQ3778211%7CQ134264207%7CQ15978631%7CQ134602570%7CQ55597235%7CQ106559804%7CQ141148364%7CQ1786828%7CQ48937186%7CQ115786086%7CQ133250%7CQ384876%7CQ12773435%7CQ63348589%7CQ142320155%7CQ141700576%7CQ3551307%7CQ141205897%7CQ141485080%7CQ6058693%7CQ6502323%7CQ141642415%7CQ142198235%7CQ142197856%7CQ142168108%7CQ141439648%7CQ141183644%7CQ141740858%7CQ141744927%7CQ141818639%7CQ141818476%7CQ141818497%7CQ141818454%7CQ23894381%7CQ141818795%7CQ2267705%7CQ628523%7CQ2150504%7CQ7551287%7CQ1269627%7CQ421829%7CQ216200%7CQ49848%7CQ141248195%7CQ112234259%7CQ3523102%7CQ2135536&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "243cf43ae7ecc100f6e492bb5c1ce45b861a4fe348b480fc67dbc7799b52de47",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q852446%7CQ107390%7CQ106458883%7CQ192611%7CQ10864048%7CQ155076%7CQ223393%7CQ62662439%7CQ386724%7CQ686984%7CQ273120%7CQ141131708%7CQ134601727%7CQ134261520%7CQ17442446&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "cbb7c280b9aa34ffade01daaa3d248083288d46f2e5e79b012f0efa6235adf1b",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q875738&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "dec5b8aa6e0912e9ae3139969e1c005e8a6bbb921568bdcac9348cee9dd73f3f",
+      "license": "CC0 1.0"
+    }
+  ]
+}

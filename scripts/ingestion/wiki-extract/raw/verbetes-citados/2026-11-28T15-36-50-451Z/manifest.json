@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 1,
+  "kind": "wikipedia-capture",
+  "tradition": "verbetes-citados",
+  "capturedAt": "2026-11-28T15:36:50.451Z",
+  "requests": [
+    {
+      "url": "https://en.wikipedia.org/api/rest_v1/page/html/San_Andr%C3%A9s_Accords",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"1376132633/1be7ca05-e2bf-11f1-b5ea-3d08adc592cd/view\"",
+      "sha256": "035c8776f00aa397fe290f49e97be90987ae07ef8aa41c60bce2896133c34241",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&titles=San+Andr%C3%A9s+Accords&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ec5d6e2c5c4952bdfd40481a6ba3e2e230490516ede5f67762bd7392c9daf291",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&titles=Zapatista+Army+of+National+Liberation%7CMexico%7CErnesto+Zedillo%7CSan+Andr%C3%A9s+Larr%C3%A1inzar%7CChiapas%7CInstitutional+Revolutionary+Party%7CDemocratic+Revolution+Party%7CNational+Action+Party+%28Mexico%29%7CZapatista+National+Liberation+Army%7CEZLN%7CNational+Intermediation+Committee+-+Comisi%C3%B3n+Nacional+de+Intermediaci%C3%B3n%7CCommission+of+Concordia+and+Pacification%7CCOCOPA%7CJuan+Sabines+Guerrero%7CManuel+Camacho+Solis%7CVicente+Fox%7CSubcomandante+Marcos%7CManuel+Velasco+Coello%7CJan+de+Vos+%28historian%29%7CProdesis&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "7dfa7db49089c806bb0a3f196ba51768f54a03b4637a5f3e9c4f07a8f1341bea",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q131569&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "0e88ab0d41ae9a6619554990ee491b8fa13d8e27d92794321b5d8d78e82b82b7",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1673189%7CQ2738074%7CQ43229%7CQ16334295%7CQ7275%7CQ15617994%7CQ4835091%7CQ1048835%7CQ659390%7CQ33104069%7CQ55983715%7CQ2250224%7CQ164509%7CQ154954%7CQ5891007%7CQ215627%7CQ112865%7CQ15042037%7CQ486972%7CQ28872924%7CQ107390%7CQ20528428%7CQ10864048%7CQ106458883%7CQ2135465%7CQ10541491%7CQ155076%7CQ7210356&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "4bf5e9d923db6771da56267f9feca625928bbbe98f53fb2ef413053e5ebbf32a",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q176799%7CQ110401282%7CQ49773%7CQ134602570%7CQ151885%7CQ96116695%7CQ21146257%7CQ106559804%7CQ106668099%7CQ1639378%7CQ854457%7CQ131085629%7CQ141131708%7CQ134601727%7CQ134261520%7CQ211606%7CQ1896989%7CQ96196009%7CQ24017414%7CQ104098715%7CQ117023459%7CQ137022846%7CQ82794%7CQ56061%7CQ33104279%7CQ131841%7CQ137429456%7CQ131362181%7CQ19478619%7CQ21871294%7CQ795052%7CQ141164427%7CQ72638%7CQ729%7CQ134601860%7CQ111360549%7CQ3778211%7CQ134264207%7CQ15978631%7CQ55597235%7CQ141148364%7CQ3268571%7CQ15709883%7CQ15642541%7CQ137018865%7CQ123964505%7CQ2221906%7CQ18247357%7CQ1799794%7CQ141403457&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "b658841e176dbeaac23c6f96b7aabcb09c116e3aa5d9a78a85446f09dcad0b6b",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q188590%7CQ96%7CQ298149%7CQ1173637%7CQ60123%7CQ682969%7CQ767010%7CQ851087%7CQ3131104%7CQ2174052%7CQ190572%7CQ491635%7CQ5994523%7CQ3161795%7CQ17165505&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "e2e6f4f89197d67250e9dc679691a592f06076343e9bdee213350f511f9e3d9a",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1925123&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "a322db83700ad8e4c106db2f14ef2ad84c2ac9e80ee058b8b96fbde3004a988c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q20642011%7CQ17149090%7CQ3624078%7CQ6256%7CQ6266%7CQ5%7CQ20202352%7CQ15149663%7CQ7278&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "b69a0a698fadb08a440205268895dd10f265ff023db2d9362a0837b95ffd4e86",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2635077%7CQ321839%7CQ49848%7CQ1151067%7CQ820655%7CQ68619446&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ff12239b6c87affe97744391dce1c922180883fbf57f56cd8a50c6cef6875fac",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q846882%7CQ2006324%7CQ2141565%7CQ135412187%7CQ142298543%7CQ37866906%7CQ142238051%7CQ142298419%7CQ628523%7CQ16686448%7CQ47461344%7CQ141248195%7CQ223393%7CQ93288%7CQ3150005&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "e65caa3ab380d85219b849cc9b85a341e5733651cbd1488700cb70706c3c4a5c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q931483%7CQ1269299%7CQ61964280%7CQ17197366%7CQ268592&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "41e0294b9611f1fece8070a7dc399c766923e84b725cee3ab1182af0e1732051",
+      "license": "CC0 1.0"
+    }
+  ]
+}
