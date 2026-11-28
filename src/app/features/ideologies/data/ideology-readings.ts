@@ -2970,6 +2970,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'leninismo',
+    label: 'Leninismo',
+    metaDescription:
+      'Leninismo: de Que fazer? e do partido de vanguarda à Revolução de Outubro, à guerra civil, à NEP e à formação do marxismo-leninismo soviético.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que Lênin acrescentou ao marxismo?',
+        reason: 'Situa o leninismo como interpretação do marxismo para a Rússia czarista.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'aprofundamento',
+        question: 'Como o partido de vanguarda chegou ao poder em 1917?',
+        reason: 'Aprofunda a revolução em que o leninismo foi posto em prática.',
+      },
+      {
+        slug: 'luxemburguismo',
+        relation: 'contraste',
+        question: 'Por que Rosa Luxemburgo criticou o centralismo de Lênin?',
+        reason: 'Contrasta o partido de vanguarda com a confiança na espontaneidade das massas.',
+      },
+    ],
+  },
+  {
+    slug: 'trotskismo',
+    label: 'Trotskismo',
+    metaDescription:
+      'Trotskismo: da revolução permanente e da oposição a Stálin à Quarta Internacional, ao Estado operário degenerado e às correntes trotskistas no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que Trótski e Stálin se tornaram inimigos mortais?',
+        reason: 'Contrasta revolução permanente e socialismo em um só país.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'continuidade',
+        question: 'Que papel Trótski teve em 1905 e em 1917?',
+        reason: 'Volta à revolução em que Trótski foi protagonista.',
+      },
+      {
+        slug: 'internacionalismo',
+        relation: 'aprofundamento',
+        question: 'Por que Trótski fundou uma nova Internacional?',
+        reason: 'Aprofunda o internacionalismo revolucionário oposto à Internacional stalinista.',
+      },
+    ],
+  },
+  {
+    slug: 'maoismo',
+    label: 'Maoísmo',
+    metaDescription:
+      'Maoísmo: da revolução camponesa de Mao Tsé-tung ao Grande Salto, à Revolução Cultural, ao PCdoB e à Guerrilha do Araguaia e ao Sendero Luminoso.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'leninismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Mao adaptou ou transformou o leninismo?',
+        reason: 'Situa o maoísmo na herança leninista que ele reinterpretou.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        question: 'Por que a China rompeu com a União Soviética?',
+        reason: 'Contrasta o maoísmo com o modelo soviético depois de Stálin.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como o maoísmo chegou ao Araguaia?',
+        reason: 'Aprofunda a guerrilha maoísta enfrentada pela ditadura brasileira.',
+      },
+    ],
+  },
+  {
+    slug: 'tenentismo',
+    label: 'Tenentismo',
+    metaDescription:
+      'Tenentismo: dos 18 do Forte e da Coluna Prestes à Revolução de 1930, aos interventores tenentistas e ao debate sobre os militares na política brasileira.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-republica',
+        relation: 'contraste',
+        lead: true,
+        question: 'O que os tenentes criticavam na República oligárquica?',
+        reason: 'Contrasta o movimento com o regime que ele combateu.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        question: 'Que papel os tenentes tiveram no governo Vargas?',
+        reason: 'Liga o tenentismo à revolução e ao regime que ajudou a criar.',
+      },
+      {
+        slug: 'militarismo',
+        relation: 'aprofundamento',
+        question: 'O tenentismo foi uma forma de militarismo?',
+        reason: 'Aprofunda a tradição de intervenção militar na política brasileira.',
+      },
+    ],
+  },
+  {
+    slug: 'holocausto',
+    label: 'Holocausto',
+    metaDescription:
+      'Holocausto: das Leis de Nuremberg e da Noite dos Cristais à Conferência de Wannsee, aos campos de extermínio, aos julgamentos de Nuremberg e à Convenção sobre Genocídio.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a ideologia nazista conduziu ao extermínio?',
+        reason: 'Liga o genocídio à ideologia e ao regime que o planejaram.',
+      },
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Que relação há entre a guerra no Leste e a decisão de exterminar os judeus?',
+        reason: 'Aprofunda o contexto da guerra em que o genocídio foi executado.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'contraste',
+        question: 'Como o Holocausto mudou o direito internacional?',
+        reason: 'Contrasta a destruição da dignidade humana com a resposta jurídica do pós-guerra.',
+      },
+    ],
+  },
+  {
+    slug: 'pan-africanismo',
+    label: 'Pan-africanismo',
+    metaDescription:
+      'Pan-africanismo: dos congressos de Du Bois e de Garvey ao Congresso de Manchester, a Nkrumah, à Organização da Unidade Africana e ao pensamento negro no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'descolonizacao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o pan-africanismo inspirou as independências africanas?',
+        reason: 'Liga o movimento ao processo de libertação dos países africanos.',
+      },
+      {
+        slug: 'quilombismo',
+        relation: 'aprofundamento',
+        question: 'O que o quilombismo brasileiro herdou do pan-africanismo?',
+        reason: 'Aprofunda a conexão entre pan-africanismo e pensamento negro no Brasil.',
+      },
+      {
+        slug: 'pan-islamismo',
+        relation: 'contraste',
+        question: 'Unidade racial e unidade religiosa: que diferenças?',
+        reason: 'Compara dois movimentos transnacionais de resposta ao colonialismo.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-de-1930',
+    label: 'Revolução de 1930',
+    metaDescription:
+      'Revolução de 1930: da crise da Primeira República e da Aliança Liberal à deposição de Washington Luís, ao Governo Provisório de Vargas e ao debate historiográfico.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-republica',
+        relation: 'contraste',
+        lead: true,
+        question: 'O que a Revolução de 1930 encerrou?',
+        reason: 'Contrasta o novo regime com a república oligárquica que ele derrubou.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        question: 'Como a revolução abriu os quinze anos de Vargas no poder?',
+        reason: 'Liga o movimento de 1930 ao período que ele inaugurou.',
+      },
+      {
+        slug: 'tenentismo',
+        relation: 'aprofundamento',
+        question: 'Qual foi o peso dos tenentes na vitória de 1930?',
+        reason: 'Aprofunda o papel dos oficiais rebeldes no movimento.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-do-vietna',
+    label: 'Guerra do Vietnã',
+    metaDescription:
+      'Guerra do Vietnã: da Primeira Guerra da Indochina à intervenção americana, à Ofensiva do Tet, ao movimento antiguerra e à queda de Saigon em 1975.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que um país pequeno virou campo de batalha das superpotências?',
+        reason: 'Situa a guerra no confronto global entre os blocos.',
+      },
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        question: 'A guerra foi de independência ou ideológica?',
+        reason: 'Aprofunda a origem anticolonial do conflito.',
+      },
+      {
+        slug: 'neoconservadorismo',
+        relation: 'contraste',
+        question: 'Como a derrota no Vietnã dividiu a direita e a esquerda americanas?',
+        reason: 'Contrasta as lições que intervencionistas e críticos tiraram da guerra.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

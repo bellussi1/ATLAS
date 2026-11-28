@@ -598,6 +598,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Revolução Neolítica, domesticação, Sahlins e a sociedade da abundância original, Perlman, Zerzan, a revista Fifth Estate, Kaczynski, crítica de Bookchin, Keeley e a guerra antes da civilização.',
   },
+  {
+    slug: 'leninismo',
+    title: 'Leninismo',
+    summary:
+      'Que fazer? e o partido de vanguarda, bolcheviques e mencheviques, imperialismo, Teses de Abril, Revolução de Outubro, guerra civil, Terror Vermelho, NEP, Internacional Comunista e o surgimento do marxismo-leninismo.',
+  },
+  {
+    slug: 'trotskismo',
+    title: 'Trotskismo',
+    summary:
+      'Revolução permanente, soviete de 1905, Outubro e o Exército Vermelho, Oposição de Esquerda, exílio, A revolução traída, Estado operário degenerado, Quarta Internacional e Programa de Transição, assassinato em 1940.',
+  },
+  {
+    slug: 'maoismo',
+    title: 'Maoísmo',
+    summary:
+      'Campesinato revolucionário, Longa Marcha, Sobre a contradição, guerra popular, 1949, Grande Salto Adiante, ruptura sino-soviética, Revolução Cultural, PCdoB e Araguaia, Sendero Luminoso e o balanço do legado de Mao.',
+  },
+  {
+    slug: 'tenentismo',
+    title: 'Tenentismo',
+    summary:
+      'Revolta dos 18 do Forte, revolta paulista de 1924, Coluna Prestes, críticas às oligarquias, Revolução de 1930, interventores, Clube 3 de Outubro, Revolução Constitucionalista e o debate sobre 1964.',
+  },
+  {
+    slug: 'holocausto',
+    title: 'Holocausto',
+    summary:
+      'Antissemitismo völkisch, ascensão de Hitler, Leis de Nuremberg, Noite dos Cristais, fuzilamentos no Leste, Conferência de Wannsee, campos de extermínio, libertação de Auschwitz, Nuremberg e a Convenção sobre Genocídio.',
+  },
+  {
+    slug: 'pan-africanismo',
+    title: 'Pan-africanismo',
+    summary:
+      'Henry Sylvester Williams e Du Bois, congressos pan-africanos, Marcus Garvey, negritude, Congresso de Manchester de 1945, Nkrumah e Gana, Organização da Unidade Africana, Cabral, Fanon e o pensamento negro brasileiro.',
+  },
+  {
+    slug: 'revolucao-de-1930',
+    title: 'Revolução de 1930',
+    summary:
+      'Crise de 1929 e do café, ruptura do pacto entre São Paulo e Minas, Aliança Liberal, eleição de Júlio Prestes, assassinato de João Pessoa, levante de 3 de outubro, deposição de Washington Luís e Governo Provisório.',
+  },
+  {
+    slug: 'guerra-do-vietna',
+    title: 'Guerra do Vietnã',
+    summary:
+      'Viet Minh e Primeira Guerra da Indochina, partição de 1954, Frente de Libertação Nacional, Golfo de Tonkin, bombardeios, Ofensiva do Tet, movimento antiguerra, Acordos de Paris, queda de Saigon e Síndrome do Vietnã.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-holocausto",
+  "slug": "holocausto",
+  "kind": "acontecimento",
+  "classificationNote": "Leitura preparada na Onda 35 ([conferência de IA]). Holocausto, da perseguição legal de 1933 ao extermínio, aos julgamentos de Nuremberg e à memória; sem revisão humana.",
+  "title": "Holocausto",
+  "kicker": "Genocídio dos judeus europeus",
+  "summary": "Entre 1941 e 1945, a Alemanha nazista e seus colaboradores assassinaram cerca de seis milhões de judeus, depois de anos de perseguição legal e violência; o Holocausto levou à criação do crime de genocídio no direito internacional e permanece referência central da memória do século XX.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 35 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "O Holocausto foi o genocídio de cerca de seis milhões de judeus durante a Segunda Guerra Mundial, planejado e executado pela Alemanha nazista e por colaboradores em toda a Europa ocupada. Também é chamado de Shoá, catástrofe em hebraico.",
+        "O termo é aplicado por alguns estudiosos também a outras vítimas do assassinato em massa nazista, como ciganos roma e sinti, pessoas com deficiência, prisioneiros de guerra soviéticos e opositores políticos; essa inclusão é contestada por muitos, e os estudiosos estão divididos sobre o alcance do termo.",
+        "O Holocausto distinguiu-se pela intenção de eliminar um povo inteiro, pela burocracia e pela técnica industrial empregadas e pela participação de amplos setores do Estado e da sociedade. Desde 2005, a ONU homenageia anualmente suas vítimas."
+      ],
+      "question": "Como um Estado moderno organizou o assassinato de milhões de pessoas?",
+      "bridge": "O capítulo seguinte rastreia as raízes do antissemitismo moderno.",
+      "sourceIds": ["src-wiki-topic-holocausto", "src-wiki-topic-organizacao-das-nacoes-unidas"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "O antissemitismo cristão tradicional, que acusava os judeus de deicídio e os segregava, existia havia séculos na Europa. Na segunda metade do século XIX, surgiu na Alemanha e na Áustria-Hungria o movimento völkisch, que passou a tratar os judeus como uma raça, e não apenas como grupo religioso.",
+        "Depois da derrota alemã em 1918, teorias conspiratórias culparam os judeus pela derrota, pelo comunismo e pela crise. O Partido Nazista fez do antissemitismo racial o centro de sua ideologia, e Adolf Hitler chegou ao poder em janeiro de 1933.",
+        "Antes da guerra, leis para excluir judeus da sociedade civil foram decretadas, com destaque para as Leis de Nuremberg, de 1935: a Lei para a Proteção do Sangue Alemão e da Honra Alemã e a Lei da Cidadania do Reich, que privou os judeus de direitos de cidadania."
+      ],
+      "question": "Que diferença faz quando o preconceito religioso se torna racismo biológico?",
+      "bridge": "Os princípios mostram a lógica ideológica do genocídio.",
+      "sourceIds": [
+        "src-wiki-topic-holocausto",
+        "src-wiki-topic-antissemitismo",
+        "src-wiki-topic-leis-de-nuremberg",
+        "src-wiki-topic-adolf-hitler"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-antissemitismo",
+            "wiki-topic-leis-de-nuremberg",
+            "wiki-topic-adolf-hitler"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "A ideologia nazista dividia a humanidade em raças hierarquizadas e via os judeus não como minoria religiosa, mas como inimigo racial que ameaçaria a nação alemã por dentro e por fora, associado ao mesmo tempo ao capitalismo financeiro e ao comunismo.",
+        "O objetivo de uma comunidade nacional racialmente pura implicava excluir, expulsar e, finalmente, eliminar os considerados estranhos a ela. A guerra de conquista no Leste, em busca de espaço vital, combinou-se com o projeto de destruição dos judeus.",
+        "O historiador Detlev Peukert interpretou o Holocausto como produto da radicalização cumulativa do regime, e não apenas do antissemitismo, e Michael Berenbaum afirmou que a Alemanha se tornou um Estado genocida, mobilizando ministérios, ferrovias, polícia, exército e empresas."
+      ],
+      "question": "O genocídio foi planejado desde o início ou resultou de radicalização progressiva?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-holocausto", "src-wiki-topic-nazismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-nazismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Genocídio é o crime de destruir, no todo ou em parte, um grupo nacional, étnico, racial ou religioso; o termo foi criado em 1944 pelo jurista Raphael Lemkin e definido no artigo II da Convenção da ONU de 1948. Solução final foi o eufemismo nazista para o extermínio dos judeus europeus.",
+        "Campos de concentração eram locais de detenção, trabalho forçado e morte; campos de extermínio, como Treblinka, Sobibor e Belzec, existiam quase apenas para matar. Auschwitz-Birkenau combinou as duas funções.",
+        "Negacionismo é a negação ou minimização do Holocausto, proibida por lei em vários países e combatida por historiadores com base na documentação abundante dos crimes."
+      ],
+      "question": "Por que foi preciso criar uma palavra nova para nomear esse crime?",
+      "bridge": "A cronologia acompanha a escalada do extermínio.",
+      "sourceIds": ["src-primary-acervo-genocidio", "src-wiki-topic-holocausto"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["work-convencao-prevencao-repressao-genocidio"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Na Noite dos Cristais, em novembro de 1938, instigada por Joseph Goebbels e organizada com instruções de Reinhard Heydrich, mais de mil sinagogas foram incendiadas, sete mil negócios destruídos e cerca de 30 mil judeus enviados a campos de concentração; as estimativas de mortos variam de 36 a centenas.",
+        "Com a invasão da Polônia, em 1939, os judeus foram confinados em guetos. A partir da invasão da União Soviética, em 1941, unidades móveis da SS fuzilaram centenas de milhares de judeus. Em 20 de janeiro de 1942, a Conferência de Wannsee, convocada por Heydrich, coordenou entre ministérios e a SS a deportação dos judeus europeus para campos de extermínio na Polônia.",
+        "Entre 1942 e 1944, trens levaram judeus de toda a Europa para as câmaras de gás. Auschwitz foi libertado pelas tropas soviéticas em 27 de janeiro de 1945, data hoje lembrada como Dia Internacional em Memória das Vítimas do Holocausto."
+      ],
+      "question": "Por que tantas instituições comuns participaram de um crime extraordinário?",
+      "bridge": "O capítulo seguinte apresenta os responsáveis e as testemunhas.",
+      "sourceIds": [
+        "src-wiki-topic-noite-dos-cristais",
+        "src-wiki-topic-conferencia-de-wannsee",
+        "src-wiki-topic-holocausto"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-noite-dos-cristais",
+            "wiki-topic-conferencia-de-wannsee",
+            "wiki-topic-reinhard-heydrich"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Entre os responsáveis estiveram Adolf Hitler, Heinrich Himmler, chefe da SS, Reinhard Heydrich, que presidiu Wannsee, Hermann Göring, que autorizou o planejamento, e Adolf Eichmann, que organizou as deportações. A SS executou os extermínios, e a Gestapo prendeu os condenados por violar as leis raciais.",
+        "Entre as vítimas e testemunhas, o diário de Anne Frank, escrito no esconderijo em Amsterdã, e os livros do químico italiano Primo Levi, sobrevivente de Auschwitz, tornaram-se obras de referência.",
+        "Hannah Arendt, ao acompanhar o julgamento de Eichmann em Jerusalém, em 1961, formulou a ideia da banalidade do mal. O jurista Raphael Lemkin, que perdeu familiares no genocídio, dedicou-se à criação da convenção sobre genocídio."
+      ],
+      "question": "O que Arendt quis dizer com banalidade do mal?",
+      "bridge": "As vertentes mostram as principais interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-schutzstaffel",
+        "src-wiki-topic-gestapo",
+        "src-wiki-topic-hermann-goring",
+        "src-wiki-topic-reinhard-heydrich"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Heinrich Himmler, Adolf Eichmann, Anne Frank, Primo Levi, Hannah Arendt e Raphael Lemkin aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-schutzstaffel",
+            "wiki-topic-gestapo",
+            "wiki-topic-hermann-goring"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Na historiografia, os intencionalistas sustentaram que o extermínio decorreu de um plano antigo de Hitler; os funcionalistas destacaram a dinâmica caótica do regime, a competição entre agências e a radicalização gradual. A maioria dos historiadores hoje combina as duas perspectivas.",
+        "Estudos regionais mostraram ainda que a decisão de extermínio total amadureceu entre o verão e o fim de 1941, em meio à guerra contra a União Soviética, quando fuzilamentos em massa se estenderam de homens adultos a mulheres e crianças.",
+        "Outra discussão trata da responsabilidade da sociedade alemã: estudos mostraram a participação de policiais comuns, funcionários e empresas, e o grau de conhecimento da população sobre o extermínio.",
+        "Também se estudam a colaboração de governos e populações em países ocupados, a resistência judaica, como o levante do gueto de Varsóvia, em 1943, e a ação de quem salvou judeus arriscando a própria vida."
+      ],
+      "question": "Pessoas comuns se tornaram assassinas por ideologia, obediência ou conformismo?",
+      "bridge": "As experiências mostram as consequências.",
+      "sourceIds": ["src-wiki-topic-holocausto"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "Entre novembro de 1945 e outubro de 1946, o Tribunal Militar Internacional de Nuremberg julgou 22 dos principais líderes sobreviventes da Alemanha nazista e seis organizações; o protocolo de Wannsee foi usado como prova. Embora controversos por criminalizarem retroativamente a guerra de agressão, os julgamentos são considerados o marco inicial do direito penal internacional.",
+        "Em 9 de dezembro de 1948, a ONU aprovou a Convenção para a Prevenção e a Repressão do Crime de Genocídio, que obriga os Estados a prevenir e punir o genocídio e permite levar controvérsias à Corte Internacional de Justiça. No dia seguinte, aprovou a Declaração Universal dos Direitos Humanos.",
+        "No Brasil, o governo Vargas restringiu a entrada de refugiados judeus nos anos 1930 e 1940, enquanto diplomatas como Luiz Martins de Souza Dantas e a funcionária consular Aracy de Carvalho ajudaram judeus a escapar, sendo depois reconhecidos por Israel como Justos entre as Nações."
+      ],
+      "question": "O direito internacional criado depois de 1945 impediu novos genocídios?",
+      "bridge": "O capítulo de debates organiza as discussões atuais.",
+      "sourceIds": [
+        "src-wiki-topic-julgamentos-de-nuremberga",
+        "src-primary-acervo-genocidio",
+        "src-wiki-topic-conferencia-de-wannsee"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-julgamentos-de-nuremberga"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "Um debate trata da singularidade do Holocausto: para uns, sua combinação de intenção total, burocracia e técnica o torna único; para outros, deve ser comparado a outros genocídios, como o dos armênios, o dos tutsis em Ruanda e o de Srebrenica, para compreender mecanismos comuns.",
+        "Historiadores também estudam o papel das igrejas, das universidades, da medicina e da indústria alemãs, que participaram da perseguição, da esterilização forçada, dos experimentos médicos e da exploração do trabalho escravo nos campos.",
+        "Outro trata da memória e do ensino: como transmitir a história às novas gerações quando os últimos sobreviventes desaparecem, e como combater o negacionismo e o antissemitismo contemporâneo.",
+        "Há ainda a discussão sobre o uso político da memória do Holocausto em conflitos atuais, que divide historiadores, governos e organizações."
+      ],
+      "question": "Comparar genocídios relativiza ou ajuda a prevenir?",
+      "bridge": "O capítulo seguinte liga o Holocausto a outras leituras.",
+      "sourceIds": ["src-wiki-topic-holocausto", "src-wiki-topic-antissemitismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O Holocausto dialoga com o nazismo e o fascismo, com a Segunda Guerra Mundial, com a história do antissemitismo, com o sionismo e a criação de Israel e com os direitos humanos e a ONU, que surgiram como resposta aos crimes nazistas.",
+        "Liga-se também ao debate sobre totalitarismo e ao Estado Novo brasileiro, por sua política diante dos refugiados."
+      ],
+      "question": "Como o Holocausto pesou na decisão da ONU sobre a Palestina em 1947?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-nazismo", "src-wiki-topic-segunda-guerra-mundial"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-holocausto"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "O diário de Anne Frank e É isto um homem?, de Primo Levi, são as entradas mais conhecidas. Eichmann em Jerusalém, de Hannah Arendt, discute a responsabilidade dos executores.",
+        "Obras de síntese de historiadores como Raul Hilberg e Saul Friedländer reconstituem o genocídio em detalhe."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-holocausto"],
+      "review": null,
+      "gap": "Edições brasileiras de Hilberg e Friedländer aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Holocausto, antissemitismo, Leis de Nuremberg, Noite dos Cristais, Conferência de Wannsee, SS, Gestapo, Heydrich, Göring, Hitler, Julgamentos de Nuremberg e a Convenção sobre Genocídio.",
+        "As estimativas de vítimas e a delimitação do termo são apresentadas com as divergências registradas nas fontes."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-holocausto",
+            "src-wiki-topic-organizacao-das-nacoes-unidas",
+            "src-wiki-topic-antissemitismo",
+            "src-wiki-topic-leis-de-nuremberg",
+            "src-wiki-topic-adolf-hitler",
+            "src-wiki-topic-nazismo",
+            "src-primary-acervo-genocidio",
+            "src-wiki-topic-noite-dos-cristais",
+            "src-wiki-topic-conferencia-de-wannsee",
+            "src-wiki-topic-schutzstaffel",
+            "src-wiki-topic-gestapo",
+            "src-wiki-topic-hermann-goring",
+            "src-wiki-topic-reinhard-heydrich",
+            "src-wiki-topic-julgamentos-de-nuremberga",
+            "src-wiki-topic-segunda-guerra-mundial"
+          ]
+        }
+      ]
+    }
+  ]
+}

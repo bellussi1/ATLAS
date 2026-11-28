@@ -117,4 +117,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'nacional-bolchevismo': readingSource('nacional-bolchevismo'),
   aceleracionismo: readingSource('aceleracionismo'),
   anarcoprimitivismo: readingSource('anarcoprimitivismo'),
+  leninismo: readingSource('leninismo'),
+  trotskismo: readingSource('trotskismo'),
+  maoismo: readingSource('maoismo'),
+  tenentismo: readingSource('tenentismo'),
+  holocausto: readingSource('holocausto'),
+  'pan-africanismo': readingSource('pan-africanismo'),
+  'revolucao-de-1930': readingSource('revolucao-de-1930'),
+  'guerra-do-vietna': readingSource('guerra-do-vietna'),
 };
