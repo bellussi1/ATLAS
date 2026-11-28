@@ -18,9 +18,9 @@ import { TourLauncherComponent } from './tour-launcher.component';
 import { tourIdForUrl, TOURS } from './tours';
 
 /** Longest the first visit waits for the page to have something to point at. */
-const AUTO_WAIT_MS = 8000;
-/** Once the first target shows, the page gets a moment to settle before the tour opens. */
-const AUTO_SETTLE_MS = 700;
+const INVITE_WAIT_MS = 8000;
+/** How often the first visit looks for a target (and for the cookie banner to be answered). */
+const INVITE_POLL_MS = 200;
 /** Pages whose toolbar carries the Tour button; the others get the floating one. */
 const OWN_BUTTON: ReadonlySet<TourId> = new Set(['grafo', 'mapa']);
 /** Query keys that do not make a link "a shared view": any other key skips the automatic tour. */
@@ -48,8 +48,8 @@ export class TourService {
   private launcher: ComponentRef<TourLauncherComponent> | null = null;
   private styles: { destroy: () => void } | null = null;
   private active: ActiveTour | null = null;
-  private autoTimer: ReturnType<typeof setTimeout> | undefined;
-  private autoToken = 0;
+  private inviteTimer: ReturnType<typeof setTimeout> | undefined;
+  private inviteToken = 0;
 
   /** Starts following navigation; called once when the app boots. */
   init(): void {
@@ -60,13 +60,14 @@ export class TourService {
       hostElement: host,
     });
     launcher.instance.pressed.subscribe(() => void this.start());
+    launcher.instance.dismissed.subscribe(() => this.closeInvite());
     this.launcher = launcher;
     this.appRef.attachView(launcher.hostView);
     this.follow(this.router.url);
     this.router.events.subscribe((event) => {
       if (event instanceof NavigationStart) {
         this.active?.destroy();
-        this.cancelAuto();
+        this.cancelInvite();
         this.showLauncher(false);
       } else if (event instanceof NavigationEnd) {
         this.follow(event.urlAfterRedirects);
@@ -87,17 +88,21 @@ export class TourService {
     this.consent.clearSeenRoutes();
   }
 
-  /** Runs the tour of the page in view (or of `id`). Steps whose target is absent are skipped. */
+  /**
+   * Runs the tour of the page in view (or of `id`), always at the reader's request. Steps whose
+   * target is absent are skipped. When it ends the page goes back to where the reader was.
+   */
   async start(id: TourId | null = this.current()): Promise<void> {
     if (!this.browser || !id) return;
     this.active?.destroy();
-    this.cancelAuto();
+    this.cancelInvite();
     this.showLauncher(false);
     this.markSeen(id);
     this.ensureStyles();
     const opener = document.activeElement as HTMLElement | null;
+    const origin = window.scrollY;
     // The page returns to its top before the spotlight appears, so nothing blinks while it scrolls.
-    const [{ driver }] = await Promise.all([import('driver.js'), scrollToTop()]);
+    const [{ driver }] = await Promise.all([import('driver.js'), scrollTo(0)]);
     const opened = await this.revealFoldedTargets(TOURS[id].steps);
     const steps = TOURS[id].steps.flatMap((step) => {
       const element = visibleElement(step.selector);
@@ -117,6 +122,8 @@ export class TourService {
     });
     if (!steps.length) {
       this.fold(opened);
+      this.showLauncher(true);
+      void scrollTo(origin);
       return;
     }
     const calm = prefersCalm();
@@ -141,7 +148,7 @@ export class TourService {
         this.showLauncher(true);
         this.fold(opened);
         if (opener?.isConnected) opener.focus({ preventScroll: true });
-        void scrollToTop();
+        void scrollTo(origin);
       },
     });
     this.active = { destroy: () => tour.destroy() };
@@ -151,7 +158,7 @@ export class TourService {
   private follow(url: string): void {
     this.current.set(tourIdForUrl(url));
     this.showLauncher(true);
-    this.scheduleAuto(url);
+    this.scheduleInvite(url);
   }
 
   private showLauncher(visible: boolean): void {
@@ -160,41 +167,40 @@ export class TourService {
   }
 
   /**
-   * First visit to a page: the tour opens by itself once the page has something to point at. It
-   * stays quiet for shared views (a link that already picks a node or a territory), for pages the
-   * reader has seen, and in automated browsers.
+   * First visit to a page: a small card in the corner offers the tour as soon as the page has
+   * something to point at. The tour itself never opens on its own, so a reader who is already
+   * scrolling is never pulled back. The card waits for the cookie banner to be answered, and stays
+   * away from shared views (a link that already picks a node or a territory), from pages the
+   * reader has seen and from automated browsers. Showing it counts as having offered the tour.
    */
-  private scheduleAuto(url: string): void {
-    this.cancelAuto();
+  private scheduleInvite(url: string): void {
+    this.cancelInvite();
     const id = this.current();
-    if (
-      !id ||
-      this.seen(id) ||
-      this.consent.needsBanner() ||
-      navigator.webdriver ||
-      isSharedView(url)
-    ) {
-      return;
-    }
-    const token = ++this.autoToken;
+    if (!id || this.seen(id) || navigator.webdriver || isSharedView(url)) return;
+    const token = ++this.inviteToken;
     const first = Date.now();
     const poll = (): void => {
-      if (token !== this.autoToken) return;
+      if (token !== this.inviteToken || this.active) return;
       const ready = TOURS[id].steps.some((step) => visibleElement(step.selector));
-      if (ready) {
-        this.autoTimer = setTimeout(() => {
-          if (token === this.autoToken && !this.active) void this.start(id);
-        }, AUTO_SETTLE_MS);
-      } else if (Date.now() - first < AUTO_WAIT_MS) {
-        this.autoTimer = setTimeout(poll, 250);
+      if (ready && !this.consent.needsBanner()) {
+        this.markSeen(id);
+        this.launcher?.setInput('invite', TOURS[id].page);
+      } else if (ready || Date.now() - first < INVITE_WAIT_MS) {
+        this.inviteTimer = setTimeout(poll, INVITE_POLL_MS);
       }
     };
-    this.autoTimer = setTimeout(poll, 400);
+    poll();
   }
 
-  private cancelAuto(): void {
-    this.autoToken += 1;
-    clearTimeout(this.autoTimer);
+  private closeInvite(): void {
+    this.cancelInvite();
+    this.showLauncher(true);
+  }
+
+  private cancelInvite(): void {
+    this.inviteToken += 1;
+    clearTimeout(this.inviteTimer);
+    this.launcher?.setInput('invite', null);
   }
 
   private ensureStyles(): void {
@@ -239,14 +245,14 @@ function prefersCalm(): boolean {
 }
 
 /**
- * Takes the page back to the top, smoothly, and resolves when it gets there (`scrollend`, with a
- * poll and a cap as fallback). With reduced motion the jump is immediate. A page that does not
- * scroll (the graph, the map) resolves at once.
+ * Takes the page to `top`, smoothly, and resolves when it gets there (`scrollend`, with a poll and
+ * a cap as fallback). With reduced motion the jump is immediate. A page already there, or one that
+ * does not scroll (the graph, the map), resolves at once.
  */
-async function scrollToTop(): Promise<void> {
-  if (window.scrollY <= 1) return;
+async function scrollTo(top: number): Promise<void> {
+  if (Math.abs(window.scrollY - top) <= 1) return;
   const calm = prefersCalm();
-  window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+  window.scrollTo({ top, behavior: calm ? 'auto' : 'smooth' });
   if (calm) return;
   await new Promise<void>((resolve) => {
     let last = window.scrollY;
@@ -261,7 +267,7 @@ async function scrollToTop(): Promise<void> {
     const poll = setInterval(() => {
       still = window.scrollY === last ? still + 1 : 0;
       last = window.scrollY;
-      if (window.scrollY <= 1 || still >= 5) finish();
+      if (Math.abs(window.scrollY - top) <= 1 || still >= 5) finish();
     }, 60);
     document.addEventListener('scrollend', finish, { once: true });
   });

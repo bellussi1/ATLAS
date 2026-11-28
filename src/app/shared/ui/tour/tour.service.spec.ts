@@ -1,8 +1,13 @@
+import { ApplicationRef, Component } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
-import { provideRouter } from '@angular/router';
+import { provideRouter, Router } from '@angular/router';
+import { CookieConsentService } from '@core/privacy/cookie-consent.service';
 import { vi } from 'vitest';
 
 import { TourService } from './tour.service';
+
+@Component({ template: '' })
+class BlankPage {}
 
 const drive = vi.fn();
 const destroy = vi.fn();
@@ -35,7 +40,9 @@ describe('TourService', () => {
     ) {
       return (this.style.display === 'none' ? [] : [{}]) as unknown as DOMRectList;
     });
-    TestBed.configureTestingModule({ providers: [provideRouter([])] });
+    TestBed.configureTestingModule({
+      providers: [provideRouter([{ path: '**', component: BlankPage }])],
+    });
   });
 
   afterEach(() => {
@@ -117,14 +124,79 @@ describe('TourService', () => {
       expect(scrollTo).not.toHaveBeenCalled();
     });
 
-    it('goes back to the top when the tour ends', async () => {
+    it('takes the reader back to where they were when the tour ends', async () => {
+      const done = TestBed.inject(TourService).start('itinerarios');
+      document.dispatchEvent(new Event('scrollend'));
+      await done;
       Object.defineProperty(window, 'scrollY', { value: 0, configurable: true });
-      await TestBed.inject(TourService).start('itinerarios');
-      Object.defineProperty(window, 'scrollY', { value: 450, configurable: true });
 
       (config as unknown as { onDestroyed: () => void }).onDestroyed();
 
-      expect(scrollTo).toHaveBeenCalledWith({ top: 0, behavior: 'smooth' });
+      expect(scrollTo).toHaveBeenLastCalledWith({ top: 600, behavior: 'smooth' });
+    });
+  });
+
+  describe('first visit', () => {
+    const scrollTo = vi.fn();
+
+    async function visit(url: string): Promise<TourService> {
+      window.scrollTo = scrollTo as unknown as typeof window.scrollTo;
+      scrollTo.mockClear();
+      TestBed.inject(CookieConsentService).decision.set('essential');
+      const service = TestBed.inject(TourService);
+      service.init();
+      await TestBed.inject(Router).navigateByUrl(url);
+      TestBed.inject(ApplicationRef).tick();
+      return service;
+    }
+
+    it('offers the tour in a card without opening it or moving the page', async () => {
+      show('.itineraries__intro');
+      const service = await visit('/itinerarios');
+
+      expect(document.querySelector('.invite')?.textContent).toContain(
+        'Primeira vez nos itinerários?',
+      );
+      expect(drive).not.toHaveBeenCalled();
+      expect(scrollTo).not.toHaveBeenCalled();
+      expect(service.seen('itinerarios')).toBe(true);
+    });
+
+    it('starts the tour only when the reader accepts', async () => {
+      show('.itineraries__intro');
+      await visit('/itinerarios');
+
+      document.querySelector<HTMLButtonElement>('.invite__go')?.click();
+      await vi.waitFor(() => expect(drive).toHaveBeenCalledOnce());
+      TestBed.inject(ApplicationRef).tick();
+
+      expect(document.querySelector('.invite')).toBeNull();
+    });
+
+    it('turns back into the Tour button when the reader declines', async () => {
+      show('.itineraries__intro');
+      await visit('/itinerarios');
+
+      const decline = [...document.querySelectorAll<HTMLButtonElement>('.invite button')].at(-1);
+      decline?.click();
+      TestBed.inject(ApplicationRef).tick();
+
+      expect(document.querySelector('.invite')).toBeNull();
+      expect(document.querySelector('.launcher')).not.toBeNull();
+      expect(drive).not.toHaveBeenCalled();
+    });
+
+    it('stays quiet on a shared view and on a page already seen', async () => {
+      show('.itineraries__intro');
+      show('.itinerary__head-copy');
+      TestBed.inject(TourService).markSeen('itinerario');
+
+      await visit('/itinerarios?tipo=comparativo');
+      expect(document.querySelector('.invite')).toBeNull();
+
+      await TestBed.inject(Router).navigateByUrl('/itinerario/um-percurso');
+      TestBed.inject(ApplicationRef).tick();
+      expect(document.querySelector('.invite')).toBeNull();
     });
   });
 
