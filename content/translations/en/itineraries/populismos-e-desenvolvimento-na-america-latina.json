@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "populismos-e-desenvolvimento-na-america-latina",
+  "itineraryId": "itinerary-populismos-e-desenvolvimento-na-america-latina",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "115e6158d4a706916eea18ea16ee602fcdf196e0103be5a03c6c6d23861da27d",
+  "preparedBy": "Claude Sonnet 5.5 (IA)",
+  "preparedAt": "2026-11-28",
+  "text": {
+    "title": "Latin American populisms and the national development project",
+    "question": "Why did Brazil and Argentina combine, in the mid-twentieth century, charismatic leadership, labour legislation and state-led industrialisation, and what sets these experiences apart?",
+    "deck": "From Argentine Peronism to the Vargas Era, from trabalhismo to ECLAC thought, six stops compare how urban masses, official unions and economic planning entered South American politics.",
+    "summary": "The route sets side by side two national experiences that historians often group under the label of populism, examines the limits of that concept and follows the economic theory that shaped national developmentalism, from Raúl Prebisch to Celso Furtado.",
+    "stops": [
+      {
+        "id": "leitura-peronismo",
+        "title": "Peronism: workers, state and leadership",
+        "reason": "Presents the movement formed around Juan Domingo Perón from 1945 onwards, its urban union base, social justice as its banner and the expansion of political rights, such as women's suffrage established by Law 13,010 of 1947.",
+        "question": "How did Peronism transform the relationship between unions, the state and the electorate in Argentina?",
+        "justification": "Opens the route with the Argentine case to serve as a point of comparison with Brazil."
+      },
+      {
+        "id": "leitura-era-vargas",
+        "title": "The Vargas Era: centralisation and social legislation",
+        "reason": "Examines the period from 1930 to 1945, when the central government created the Ministry of Labour, brought unions into the official structure and consolidated labour law in the Consolidation of Labor Laws (CLT) of 1943, including under the Estado Novo dictatorship.",
+        "question": "What does the Vargas Era share with Peronism, and where does the Brazilian case depart from it?",
+        "justification": "Places the Brazilian case beside the Argentine one over the same decades."
+      },
+      {
+        "id": "leitura-trabalhismo",
+        "title": "Trabalhismo: the party tradition of getulismo",
+        "reason": "Follows the passage of the Vargas legacy into post-1945 electoral politics, with the Brazilian Labor Party (PTB), the defence of social legislation and the historiographical debate between the thesis of populist manipulation and that of rights won by workers.",
+        "question": "Does the concept of populism explain workers' support for trabalhismo, or does it hide those workers' agency?",
+        "justification": "Introduces the conceptual controversy over the populism label through the Brazilian case."
+      },
+      {
+        "id": "leitura-desenvolvimentismo",
+        "title": "Developmentalism: industrialising the periphery",
+        "reason": "Explains the economic programme that accompanied these experiences: import substitution, planning, state enterprises and public credit, applied in Brazil by both elected governments and authoritarian regimes.",
+        "question": "Why did industrialisation become, in the 1950s and 1960s, a synonym for national sovereignty in Latin America?",
+        "justification": "Links the political dimension of the previous stops to the economic project that gave them content."
+      },
+      {
+        "id": "verbete-prebisch",
+        "title": "Raúl Prebisch and the centre-periphery thesis",
+        "reason": "Presents the Argentine economist who, in the 1949 text published by ECLAC, argued that deteriorating terms of trade harmed exporters of primary products and justified industrialisation.",
+        "question": "What economic argument did ECLAC offer for state-led industrialisation?",
+        "justification": "Gives a name and an original text to the theory behind developmentalism in both countries."
+      },
+      {
+        "id": "rede-peronismo",
+        "title": "Network: Perón, Vargas and ECLAC thought",
+        "reason": "Shows in the graph the relations between Peronism, trabalhismo, Getúlio Vargas, Juan and Eva Perón, ECLAC and developmentalism, to see where the national paths meet.",
+        "question": "Which people, parties and institutions bring the Argentine and Brazilian experiences together?",
+        "justification": "Closes the route with an overview of the documented connections."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-eva-peron",
+        "title": "Eva Perón and women's suffrage",
+        "reason": "Follows Eva Perón's role in the campaign for women's political rights and in the Eva Perón Foundation.",
+        "question": "What was Eva Perón's role in expanding the Argentine electorate?"
+      },
+      {
+        "id": "ramo-furtado",
+        "title": "Celso Furtado and planning in Brazil",
+        "reason": "Examines the economist who brought the ECLAC perspective into the Brazilian debate, with Formação econômica do Brasil (1959) and the creation of SUDENE.",
+        "question": "How did Furtado adapt the centre-periphery thesis to Brazil's regional inequalities?"
+      },
+      {
+        "id": "ramo-populismo",
+        "title": "The concept of populism",
+        "reason": "Gathers the competing definitions of populism and the criticism of using the term to describe mid-twentieth-century Latin American governments.",
+        "question": "Is populism a precise analytical category or a polemical label?",
+        "exit": "Conceptual exit to compare uses of the term in other contexts."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Compares the Justicialist Party, the PTB and other parties tied to both traditions."
+      },
+      {
+        "reason": "Gathers the Latin American political leaders and economists cited along the route."
+      },
+      {
+        "reason": "Places the 1930 Revolution, 17 October 1945 and the coups that ended these experiences on the timeline."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Claude Sonnet 5.5 (IA)",
+    "reviewedAt": "2026-11-28",
+    "reference": "ATLAS-TR-2026-11-28-EN-populismos-e-desenvolvimento-na-america-latina",
+    "note": "Tradução assistida por IA (Claude Sonnet 5.5) [conferência de IA]: estrutura, datas, nomes próprios e vínculos conferidos contra o original em português. Sem revisão humana registrada."
+  }
+}

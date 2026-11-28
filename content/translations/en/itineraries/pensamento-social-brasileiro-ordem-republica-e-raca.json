@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "pensamento-social-brasileiro-ordem-republica-e-raca",
+  "itineraryId": "itinerary-pensamento-social-brasileiro-ordem-republica-e-raca",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "7a44d2520d380d8d01d649e0983f2c3f3b0d6aacbc3a7c3da45de75a93ccb562",
+  "preparedBy": "Claude Sonnet 5.5 (IA)",
+  "preparedAt": "2026-11-28",
+  "text": {
+    "title": "Brazilian social thought: order, republic and race",
+    "question": "Which national projects competed over Brazil between the proclamation of the Republic and redemocratization, and who was left out of each of them?",
+    "deck": "From the positivism of the 1889 officers to 1930s integralism and Abdias do Nascimento's quilombismo, six stops cover ideas that sought to define political order and the place of the Black population in the country.",
+    "summary": "The route starts from the doctrinal sources of the First Republic, moves through republican criticism and the authoritarian reaction of the interwar years, and ends with the formulation of an Afro-Brazilian political project, showing how each current responded to the legacy of slavery.",
+    "stops": [
+      {
+        "id": "leitura-positivismo",
+        "title": "Positivism: order as a programme",
+        "reason": "Presents Auguste Comte's doctrine and its reception among Brazilian officers and engineers at the end of the Empire, which left marks on the republican flag, the motto Ordem e Progresso and the separation of church and state decreed in 1890.",
+        "question": "Why did a French philosophy of science gain so much ground among the founders of the Brazilian Republic?",
+        "justification": "Opens with the doctrinal repertoire that accompanied the change of regime in 1889."
+      },
+      {
+        "id": "leitura-republicanismo",
+        "title": "Republicanism: freedom as non-domination",
+        "reason": "Examines the republican tradition, from the classical republic to the contemporary debate on liberty and civic virtue, and offers criteria to assess how far the Brazilian republic of 1889 met that ideal.",
+        "question": "What does republicanism demand of a regime that calls itself a republic?",
+        "justification": "Provides the conceptual yardstick used in the next stop to read the First Republic."
+      },
+      {
+        "id": "leitura-primeira-republica",
+        "title": "The First Republic: federalism and exclusion",
+        "reason": "Follows the regime from 1889 to 1930, with the 1891 Constitution, the federalism of state oligarchies, open voting restricted to the literate and the absence of policies for those freed in 1888.",
+        "question": "Why did abolition and the republic not translate into broad citizenship for the Black population?",
+        "justification": "Places the ideas of the previous stops in the institutional practice of the regime."
+      },
+      {
+        "id": "leitura-integralismo",
+        "title": "Integralism: the authoritarian answer of the 1930s",
+        "reason": "Analyses Brazilian Integralist Action, founded in 1932 by Plínio Salgado, with its spiritualist nationalism, mass aesthetics inspired by European fascism and the end of the movement after the Estado Novo coup and the 1938 uprising.",
+        "question": "What diagnosis of the Republic's crisis led part of the middle class to join integralism?",
+        "justification": "Shows the current that rejected liberal democracy during the crisis of the First Republic."
+      },
+      {
+        "id": "leitura-quilombismo",
+        "title": "Quilombismo: an Afro-Brazilian political project",
+        "reason": "Presents the proposal formulated by Abdias do Nascimento in 1980, which takes the quilombo as a model of collective organisation and resistance and answers the theses of racial democracy spread throughout the twentieth century.",
+        "question": "How does quilombismo reinterpret Brazilian history from the Black experience?",
+        "justification": "Closes the main axis with the current that took the legacy of slavery as its starting point."
+      },
+      {
+        "id": "verbete-abdias",
+        "title": "Abdias do Nascimento",
+        "reason": "Gathers the path of the intellectual, artist and legislator who founded the Teatro Experimental do Negro and wrote O quilombismo.",
+        "question": "What intellectual and political path led Abdias do Nascimento to formulate quilombismo?",
+        "justification": "Links the doctrine to its author and to other fronts of the Black movement."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-comte",
+        "title": "Auguste Comte and the law of three stages",
+        "reason": "Deepens Comte's philosophy, from the classification of the sciences to the religion of humanity that inspired the Positivist Church of Brazil.",
+        "question": "Which of Comte's ideas did Brazilian positivists adopt and which did they set aside?"
+      },
+      {
+        "id": "ramo-plinio",
+        "title": "Plínio Salgado",
+        "reason": "Follows the founder of the AIB, from literary modernism to integralist leadership and party activity after 1945.",
+        "question": "How did Plínio Salgado reorganise his political activity after the end of the Estado Novo?",
+        "exit": "Biographical exit to follow integralism after 1945."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Gathers the authors and leaders cited, from Comte to Abdias do Nascimento."
+      },
+      {
+        "reason": "Compares the currents of the route with other traditions in the archive."
+      },
+      {
+        "reason": "Places abolition, the proclamation of the Republic and the 1930 Revolution on the timeline."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Claude Sonnet 5.5 (IA)",
+    "reviewedAt": "2026-11-28",
+    "reference": "ATLAS-TR-2026-11-28-EN-pensamento-social-brasileiro-ordem-republica-e-raca",
+    "note": "Tradução assistida por IA (Claude Sonnet 5.5) [conferência de IA]: estrutura, datas, nomes próprios e vínculos conferidos contra o original em português. Sem revisão humana registrada."
+  }
+}
