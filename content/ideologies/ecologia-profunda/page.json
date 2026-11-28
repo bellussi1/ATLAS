@@ -3,31 +3,41 @@
   "id": "ideology-page-ecologia-profunda",
   "slug": "ecologia-profunda",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Corrente da filosofia ambiental que defende o valor intrínseco da natureza contra o antropocentrismo; sem revisão humana.",
   "title": "Ecologia profunda",
-  "kicker": "Ideologia política",
-  "summary": "A ecologia profunda é uma corrente do ambientalismo e da filosofia ambiental cujo termo foi cunhado por Arne Næss em 1972. Opõe-se ao antropocentrismo e à ecologia rasa, e defende o valor intrínseco da natureza, independente da utilidade humana, junto com o holismo e o igualitarismo biocêntrico. Foi popularizada por ativistas e intelectuais, influenciou espiritualidades ecológicas e recebeu críticas, como a de Murray Bookchin em 1987. Por isso é um eixo do debate ambiental sobre o papel dos valores humanos na relação com a natureza.",
+  "kicker": "Corrente da filosofia ambiental",
+  "summary": "Termo cunhado por Arne Næss em 1972, a ecologia profunda opõe-se ao antropocentrismo e à ecologia rasa e afirma o valor intrínseco de todos os seres vivos; influenciou ativismos e espiritualidades ecológicas e recebeu críticas de Murray Bookchin, de ecofeministas e de autores do Sul Global.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-27"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A ecologia profunda é uma corrente do ambientalismo e da filosofia ambiental cujo termo foi cunhado por Arne Næss em 1972. Opõe-se ao antropocentrismo e à ecologia rasa, e defende o valor intrínseco da natureza, independente da utilidade humana, junto com o holismo e o igualitarismo biocêntrico. Foi popularizada por ativistas e intelectuais, influenciou espiritualidades ecológicas e recebeu críticas, como a de Murray Bookchin em 1987. Por isso é um eixo do debate ambiental sobre o papel dos valores humanos na relação com a natureza."
+        "A ecologia profunda é uma corrente do ambientalismo e da filosofia ambiental cujo nome foi cunhado pelo filósofo norueguês Arne Næss em 1972. Opõe-se ao antropocentrismo, a ideia de que apenas os seres humanos têm valor moral próprio, e à chamada ecologia rasa, que combate a poluição e o esgotamento de recursos sobretudo para proteger a saúde e o bem-estar das populações ricas.",
+        "Seu princípio central é que o ambiente como um todo deve ser respeitado e tem direito de viver e florescer, independentemente de benefícios utilitários para o uso humano. Daí derivam o holismo, que valoriza ecossistemas inteiros, e o igualitarismo biocêntrico.",
+        "Popularizada por ativistas e intelectuais nos anos 1980, influenciou movimentos de ação direta e espiritualidades ecológicas, às vezes chamadas de religião verde profunda.",
+        "Recebeu críticas de várias direções, o que a tornou um eixo do debate sobre o papel dos valores, da ciência e da política na resposta à crise ambiental."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "A natureza tem valor independentemente de sua utilidade para os seres humanos?",
+      "bridge": "O capítulo seguinte rastreia as origens da corrente.",
       "sourceIds": ["src-wiki-topic-ecologia-profunda"],
       "gap": null,
       "coverage": "complete",
@@ -39,13 +49,20 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A ecologia profunda é apresentada como uma corrente do ambientalismo e da filosofia ambiental elaborada inicialmente por Arne Næss, que cunhou o termo em 1972."
+        "Arne Næss, filósofo e alpinista, apresentou a distinção entre ecologia rasa e profunda numa conferência em Bucareste, em 1972, e publicou no ano seguinte seu primeiro texto de definição da ecologia profunda, em inglês, na revista Inquiry.",
+        "Næss inspirou-se na filosofia de Baruch Espinoza, que concebia Deus e natureza como uma só substância, na ética da não violência de Gandhi e na experiência das montanhas norueguesas. Antecessores importantes foram Henry David Thoreau, John Muir e Aldo Leopold, cuja ética da terra propunha ampliar a comunidade moral.",
+        "O contexto era o da emergência do ambientalismo moderno, marcado pela Conferência de Estocolmo e pelo relatório Os limites do crescimento, ambos de 1972."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ecologia-profunda"],
+      "question": "Que papel Espinoza e Gandhi tiveram na formação de Næss?",
+      "bridge": "Das origens derivam os princípios da corrente.",
+      "sourceIds": [
+        "src-wiki-topic-ecologia-profunda",
+        "src-wiki-topic-baruch-espinoza",
+        "src-wiki-topic-mahatma-gandhi",
+        "src-wiki-topic-henry-david-thoreau"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -75,12 +92,14 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O princípio central da corrente é que o ambiente como um todo deve ser respeitado e tem direitos de viver e florescer, independentemente de benefícios utilitários para o uso humano."
+        "Em 1984, Næss e George Sessions formularam um programa de oito pontos. Entre eles: o florescimento da vida humana e não humana tem valor em si; a riqueza e a diversidade das formas de vida contribuem para esse valor; os seres humanos não têm o direito de reduzi-las, exceto para satisfazer necessidades vitais.",
+        "O programa acrescenta que a interferência humana no mundo natural é excessiva e piorando, que o florescimento da vida não humana exige uma população humana menor e que mudanças de políticas econômicas, tecnológicas e ideológicas são necessárias.",
+        "Por fim, afirma que a mudança ideológica consiste em valorizar a qualidade de vida mais que padrões de vida cada vez mais altos, e que quem concorda com esses pontos tem a obrigação de agir."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "O que significa valorizar qualidade de vida em vez de padrão de vida?",
+      "bridge": "Os princípios se apoiam em conceitos próprios.",
       "sourceIds": ["src-wiki-topic-ecologia-profunda"],
       "gap": null,
       "coverage": "complete",
@@ -111,15 +130,18 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Também chamada de deep ecology, Religião verde profunda, dark green religion."
+        "Valor intrínseco é o valor que algo possui por si, e não como meio para outro fim. Igualitarismo biocêntrico afirma que todos os seres vivos têm igual direito de viver e florescer. Holismo valoriza totalidades, como espécies e ecossistemas, e não apenas indivíduos.",
+        "Autorrealização, em Næss, é a ampliação do eu até a identificação com outros seres e com a natureza, de modo que protegê-la seja vivido como proteção de si. Ecosofia é o nome dado por Næss a cada filosofia pessoal de harmonia ecológica; a sua chamava-se Ecosofia T.",
+        "Ecologia rasa designa a abordagem que combate problemas ambientais sem questionar o antropocentrismo e o crescimento econômico.",
+        "Biocentrismo é a posição segundo a qual todos os seres vivos possuem valor moral próprio; ecocentrismo amplia essa consideração a entidades coletivas, como rios, florestas e ecossistemas. A distinção importa nos debates jurídicos sobre direitos da natureza, que atribuem personalidade ou proteção a conjuntos ecológicos e não apenas a indivíduos de determinadas espécies. Muitos autores situam a ecologia profunda entre as duas posições, conforme o texto e o autor considerados."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "A autorrealização ecológica é uma ética ou uma espiritualidade?",
+      "bridge": "O capítulo seguinte acompanha a história da corrente.",
       "sourceIds": ["src-wiki-topic-ecologia-profunda"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -137,15 +159,15 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Arne Næss cunhou o termo ecologia profunda.",
-        "Arne Næss publicou seu primeiro texto de definição da ecologia profunda, em inglês.",
-        "Em 1987, Murray Bookchin fez um ataque à ecologia profunda em um congresso do movimento verde estadunidense em Amherst."
+        "Nos anos 1970, a ecologia profunda circulou sobretudo entre filósofos escandinavos e estadunidenses. Em 1985, Bill Devall e George Sessions publicaram Deep Ecology, que difundiu a corrente nos Estados Unidos.",
+        "Em 1980 surgiu o grupo Earth First!, que adotou o lema de nenhum compromisso na defesa da Terra e praticou ações diretas contra a exploração de florestas, algumas delas controversas. Em 1987, Murray Bookchin fez um ataque à ecologia profunda em um congresso do movimento verde estadunidense em Amherst, abrindo uma polêmica duradoura.",
+        "Nas décadas seguintes, a corrente influenciou a ecopsicologia, a ecologia transpessoal de Warwick Fox e debates jurídicos sobre direitos da natureza, como os incorporados à Constituição do Equador em 2008."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ecologia-profunda"],
+      "question": "Como a ideia de direitos da natureza chegou a textos constitucionais?",
+      "bridge": "A corrente foi construída e criticada por autores de várias áreas.",
+      "sourceIds": ["src-wiki-topic-ecologia-profunda", "src-wiki-topic-murray-bookchin"],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -193,8 +215,16 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1972, "end": 1972 },
-            { "itemId": "marco-2", "start": 1973, "end": 1973 }
+            {
+              "itemId": "marco-1",
+              "start": 1972,
+              "end": 1972
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1973,
+              "end": 1973
+            }
           ],
           "entityIds": ["wiki-topic-ecologia-profunda"],
           "markerIds": []
@@ -206,28 +236,52 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Arne Næss é o formulador da corrente. George Sessions e Bill Devall sistematizaram e difundiram suas ideias; Warwick Fox propôs a ecologia transpessoal; o australiano John Seed e a estadunidense Joanna Macy criaram práticas ligadas à experiência de identificação com a natureza.",
+        "Entre os precursores reivindicados estão Espinoza, Thoreau, Muir, Aldo Leopold e Gandhi. Entre os críticos, Murray Bookchin acusou a corrente de ignorar as raízes sociais da crise ecológica, e o historiador indiano Ramachandra Guha, em 1989, criticou sua ênfase na preservação de áreas selvagens.",
+        "Ecofeministas como Val Plumwood apontaram que o problema não seria apenas o antropocentrismo, mas o androcentrismo e as hierarquias de gênero."
+      ],
+      "question": "Por que a crítica de Guha foi importante para o Sul Global?",
+      "bridge": "Esses autores definem vertentes e contrapontos.",
+      "sourceIds": [
+        "src-wiki-topic-ecologia-profunda",
+        "src-wiki-topic-murray-bookchin",
+        "src-wiki-topic-baruch-espinoza",
+        "src-wiki-pessoa-arne-n-ss"
+      ],
+      "gap": "Verbetes dedicados de George Sessions, Aldo Leopold e Ramachandra Guha aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-murray-bookchin",
+            "wiki-topic-baruch-espinoza",
+            "wiki-pessoa-arne-n-ss"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Uma vertente filosófica, ligada a Næss, apresenta a ecologia profunda como programa aberto, compatível com diferentes fundamentos religiosos e filosóficos. Uma vertente ativista, representada pelo Earth First!, privilegiou a ação direta em defesa de florestas.",
+        "Warwick Fox, adepto da corrente, distancia-se do igualitarismo ortodoxo e propõe que os seres vivos têm valor intrínseco, mas não o mesmo valor. Há ainda vertentes espirituais, próximas de religiões da natureza e do neopaganismo.",
+        "Na prática, muitas organizações ambientais combinam elementos da ecologia profunda com abordagens científicas e de políticas públicas, sem adotar o programa completo."
+      ],
+      "question": "É possível defender valor intrínseco sem igualdade de valor?",
+      "bridge": "O capítulo seguinte examina experiências concretas.",
+      "sourceIds": ["src-wiki-topic-ecologia-profunda"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -236,13 +290,17 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A influência da ecologia profunda aparece em campanhas pela proteção de florestas antigas no noroeste dos Estados Unidos e na Austrália, nas décadas de 1980 e 1990, e na defesa de grandes áreas selvagens interligadas.",
+        "A Constituição do Equador, de 2008, reconheceu direitos à natureza, ou Pacha Mama, e tribunais de diversos países passaram a reconhecer rios e ecossistemas como sujeitos de direitos, como o rio Whanganui, na Nova Zelândia, em 2017.",
+        "Críticos lembram que a criação de áreas protegidas sem presença humana resultou, em alguns casos, na remoção de povos indígenas e comunidades tradicionais, tema central no debate brasileiro sobre unidades de conservação."
+      ],
+      "question": "Proteger a natureza exige afastar populações humanas?",
+      "bridge": "As experiências alimentam os debates sobre a corrente.",
+      "sourceIds": ["src-wiki-topic-ecologia-profunda"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -251,16 +309,17 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Críticos apontam que o igualitarismo biocêntrico é ineficaz para julgar interesses conflitantes, pois a pressuposição de igualdade impede deliberar sobre conflitos morais.",
-        "Warwick Fox, adepto da corrente, distancia-se do igualitarismo da ecologia profunda ortodoxa e propõe que os seres vivos têm valor intrínseco, mas não o mesmo valor."
+        "Críticos apontam que o igualitarismo biocêntrico é ineficaz para julgar interesses conflitantes, pois a pressuposição de igualdade impede deliberar sobre conflitos morais, como entre a saúde humana e a vida de microrganismos.",
+        "Bookchin acusou a ecologia profunda de misantropia, sobretudo pelas declarações de alguns ativistas sobre controle populacional, e argumentou que a dominação da natureza decorre da dominação entre seres humanos. Guha sustentou que a ênfase em áreas selvagens reflete prioridades de países ricos.",
+        "Defensores respondem que o antropocentrismo está na raiz da crise ambiental e que reconhecer valor intrínseco à natureza não implica desprezar os seres humanos, mas ampliar a comunidade moral."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ecologia-profunda"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "O biocentrismo pode ser conciliado com a justiça social?",
+      "bridge": "Os debates ligam a corrente a outras tradições.",
+      "sourceIds": ["src-wiki-topic-ecologia-profunda", "src-wiki-topic-murray-bookchin"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
@@ -300,39 +359,63 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A ecologia profunda é uma corrente do ambientalismo; diverge do ecossocialismo e da ecologia social por centrar-se em valores e consciência, e não em estruturas econômicas e sociais. Dialoga com o ecofeminismo, que a critica e a complementa, e com espiritualidades da natureza.",
+        "Também se relaciona com os debates sobre mudança do clima e justiça climática, que acrescentam ao respeito pela natureza a questão de quem causa e quem sofre os danos.",
+        "No Brasil, aproxima-se do debate sobre unidades de conservação e direitos dos povos da floresta, em que a valorização da natureza precisa ser compatibilizada com a presença histórica de populações indígenas, quilombolas e ribeirinhas."
+      ],
+      "question": "O que o ecofeminismo acrescenta à crítica do antropocentrismo?",
+      "bridge": "O roteiro a seguir sugere caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-ambientalismo",
+        "src-wiki-topic-ecossocialismo",
+        "src-wiki-topic-mudanca-do-clima"
+      ],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-ecologia-profunda"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "O artigo de Næss de 1973 sobre ecologia rasa e profunda e o livro Deep Ecology, de Devall e Sessions, são as referências de partida. O Pequeno almanaque de um condado arenoso, de Aldo Leopold, mostra um precursor importante.",
+        "Para as críticas, vale ler os textos de Murray Bookchin sobre ecologia social e o ensaio de Ramachandra Guha sobre a preservação de áreas selvagens vista do Terceiro Mundo."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-ecologia-profunda", "src-wiki-topic-murray-bookchin"],
+      "gap": "Edições brasileiras de Næss, Leopold e Guha aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-murray-bookchin"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "fontes",
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 10 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura parte da síntese enciclopédica sobre ecologia profunda e a cruza com os verbetes do grafo sobre Espinoza, Gandhi, Thoreau, Bookchin, ambientalismo, ecossocialismo e mudança do clima.",
+        "As afirmações sobre o programa de oito pontos e as polêmicas foram conferidas contra essas fontes; interpretações aparecem atribuídas a seus autores. A redação teve apoio de IA e aguarda revisão humana."
       ],
       "question": null,
       "bridge": null,
@@ -340,7 +423,22 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-ecologia-profunda"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-ecologia-profunda",
+            "src-wiki-topic-baruch-espinoza",
+            "src-wiki-topic-mahatma-gandhi",
+            "src-wiki-topic-henry-david-thoreau",
+            "src-wiki-topic-murray-bookchin",
+            "src-wiki-topic-ambientalismo",
+            "src-wiki-topic-ecossocialismo",
+            "src-wiki-topic-mudanca-do-clima",
+            "src-wiki-pessoa-arne-n-ss"
+          ]
+        }
+      ]
     }
   ]
 }

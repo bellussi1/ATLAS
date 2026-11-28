@@ -3,31 +3,41 @@
   "id": "ideology-page-socialismo-libertario",
   "slug": "socialismo-libertario",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Correntes socialistas antiautoritárias que defendem autogestão, federalismo e democracia direta; sem revisão humana.",
   "title": "Socialismo libertário",
-  "kicker": "Ideologia política",
-  "summary": "O socialismo libertário é um conjunto de filosofias políticas que rejeitam o controle centralizado e propõem uma sociedade sem hierarquias coercitivas. Seus adeptos defendem a abolição de instituições autoritárias e modos descentralizados de democracia direta. Abrange a maior parte do anarquismo, além do autonomismo e do comunismo de conselhos. O verbete também relata a origem do termo libertário, criado em 1857 por Joseph Déjacque.",
+  "kicker": "Família de filosofias políticas",
+  "summary": "Do neologismo libertário de Joseph Déjacque (1857) ao anarquismo social, ao comunismo de conselhos, ao autonomismo e ao municipalismo de Bookchin, o socialismo libertário recusa tanto o capitalismo quanto o socialismo de Estado centralizado e propõe autogestão e democracia direta.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-27"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O socialismo libertário é um conjunto de filosofias políticas que rejeitam o controle centralizado e propõem uma sociedade sem hierarquias coercitivas. Seus adeptos defendem a abolição de instituições autoritárias e modos descentralizados de democracia direta. Abrange a maior parte do anarquismo, além do autonomismo e do comunismo de conselhos. O verbete também relata a origem do termo libertário, criado em 1857 por Joseph Déjacque."
+        "Socialismo libertário é o nome dado a um conjunto de filosofias políticas que rejeitam tanto o capitalismo quanto a concepção de socialismo como controle centralizado da economia pelo Estado. Seus adeptos propõem uma sociedade livre de hierarquias coercitivas, organizada por associações voluntárias.",
+        "A família abrange a maior parte do anarquismo social, o anarcossindicalismo, o comunismo de conselhos, o autonomismo e outras correntes que depositam esperanças em formas descentralizadas de democracia direta, como assembleias, municípios, sindicatos e conselhos operários.",
+        "O termo libertário foi criado em 1857 por Joseph Déjacque, militante e escritor comunista francês, para designar um comunismo antiautoritário. Fora dos Estados Unidos, a palavra conservou esse sentido socialista, distinto do libertarianismo de mercado.",
+        "A tradição tem peso histórico nas revoluções do século XX e influência contemporânea em movimentos de autogestão, cooperativismo e municipalismo."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "É possível socializar a economia sem concentrá-la nas mãos do Estado?",
+      "bridge": "O capítulo seguinte volta às origens dessa tradição no século XIX.",
       "sourceIds": ["src-wiki-topic-socialismo-libertario"],
       "gap": null,
       "coverage": "complete",
@@ -39,13 +49,20 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O termo libertário foi criado em 1857 por Joseph Déjacque, militante e escritor comunista."
+        "As origens estão no socialismo antiautoritário do século XIX. Pierre-Joseph Proudhon criticou a propriedade e o Estado e propôs o mutualismo e o federalismo; Mikhail Bakunin defendeu o coletivismo e a revolução feita pelas próprias massas.",
+        "Na Associação Internacional dos Trabalhadores, a disputa entre os partidários de Marx, favoráveis à ação política e à conquista do Estado, e os bakuninistas, que pregavam a abolição imediata do Estado, terminou com a cisão de 1872. A partir daí, os antiautoritários formaram uma corrente própria.",
+        "Piotr Kropotkin desenvolveu o comunismo anárquico, que propunha distribuição segundo as necessidades, e a ideia de apoio mútuo como fator da evolução social. Ao mesmo tempo, marxistas dissidentes começaram a criticar o centralismo dos partidos socialistas."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-socialismo-libertario"],
+      "question": "Por que a Primeira Internacional se dividiu sobre a questão do Estado?",
+      "bridge": "Das origens derivam os princípios comuns da família libertária.",
+      "sourceIds": [
+        "src-wiki-topic-socialismo-libertario",
+        "src-wiki-topic-pierre-joseph-proudhon",
+        "src-wiki-topic-mikhail-bakunin",
+        "src-wiki-topic-piotr-kropotkin"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -75,13 +92,15 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Rejeitam a noção de socialismo como controle centralizado e propõem uma sociedade livre de hierarquias coercitivas.",
-        "Socialistas libertários geralmente depositam esperanças em modos descentralizados de democracia direta, como municipalidades, assembleias, sindicatos e conselhos operários."
+        "Socialistas libertários rejeitam a noção de socialismo como controle centralizado e propõem uma sociedade livre de hierarquias coercitivas. A propriedade dos meios de produção deveria ser social, mas sua gestão caberia diretamente a trabalhadores e comunidades.",
+        "A democracia direta e o federalismo organizam a tomada de decisões: assembleias locais elegem delegados com mandato definido e revogável, e as unidades se coordenam de baixo para cima.",
+        "Coerência entre meios e fins é outro princípio: uma sociedade livre não poderia nascer de organizações autoritárias, de modo que a luta presente deveria já praticar as relações sociais desejadas.",
+        "A tradição também insiste na liberdade individual como parte do projeto socialista: a abolição da exploração econômica não justificaria a supressão da liberdade de expressão, de associação ou de crítica. Por isso, socialistas libertários costumam desconfiar de partidos de vanguarda, de líderes carismáticos e de qualquer instância que concentre a decisão sobre a vida coletiva sem controle direto dos interessados."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Os meios de uma revolução determinam seus resultados?",
+      "bridge": "Os princípios ganham precisão em conceitos próprios.",
       "sourceIds": ["src-wiki-topic-socialismo-libertario"],
       "gap": null,
       "coverage": "complete",
@@ -124,26 +143,51 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "O grafo não registra nomes alternativos nem termos-chave desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Autogestão designa a administração de empresas, serviços e comunidades por seus próprios integrantes. Conselhos operários são órgãos eleitos nos locais de trabalho, que surgiram nas revoluções russas e alemã como forma de poder alternativo.",
+        "Apoio mútuo, conceito de Kropotkin, sustenta que a cooperação é tão importante quanto a competição na evolução. Prefiguração indica a prática de antecipar, na organização presente, as relações da sociedade futura.",
+        "Municipalismo libertário, proposta de Murray Bookchin, propõe confederações de assembleias municipais como alternativa ao Estado-nação, articulando democracia direta e ecologia social."
+      ],
+      "question": "Qual a diferença entre conselhos operários e sindicatos?",
+      "bridge": "O capítulo seguinte acompanha a trajetória histórica da tradição.",
+      "sourceIds": [
+        "src-wiki-topic-conselhos-operarios",
+        "src-wiki-topic-piotr-kropotkin",
+        "src-wiki-topic-murray-bookchin"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-conselhos-operarios", "wiki-topic-murray-bookchin"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Joseph Déjacque criou o neologismo libertário."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-socialismo-libertario"],
+      "minutes": 2,
+      "narrative": [
+        "A Comuna de Paris, em 1871, com seus representantes revogáveis e sua descentralização, foi reivindicada por anarquistas e marxistas. Nas revoluções russas de 1905 e 1917, surgiram sovietes e comitês de fábrica; em 1921, a revolta dos marinheiros de Kronstadt, que exigia sovietes livres, foi reprimida pelo governo bolchevique.",
+        "Na Ucrânia, o movimento de Nestor Makhno organizou territórios sem Estado entre 1918 e 1921. Na Alemanha, conselhos operários surgiram na revolução de 1918 e 1919, inspirando o comunismo de conselhos de Anton Pannekoek. Na Espanha, a Revolução de 1936 levou a coletivizações em larga escala.",
+        "No pós-guerra, grupos como Socialismo ou Barbárie, na França, e o autonomismo italiano dos anos 1970 renovaram a crítica ao socialismo burocrático. A partir de 1994, o levante zapatista no México e, depois, experiências de confederalismo democrático foram associados à tradição."
+      ],
+      "question": "O que Kronstadt significou para a crítica libertária ao bolchevismo?",
+      "bridge": "A tradição foi pensada por autores de várias gerações.",
+      "sourceIds": [
+        "src-wiki-topic-socialismo-libertario",
+        "src-wiki-acontecimento-revolta-de-kronstadt",
+        "src-wiki-topic-revolucao-espanhola",
+        "src-wiki-topic-comunismo-de-conselhos",
+        "src-wiki-topic-autonomismo"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -166,7 +210,13 @@
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 1857, "end": 1857 }],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 1857,
+              "end": 1857
+            }
+          ],
           "entityIds": ["wiki-topic-socialismo-libertario"],
           "markerIds": []
         }
@@ -177,43 +227,91 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Joseph Déjacque cunhou o termo libertário; Proudhon, Bakunin, Kropotkin e Errico Malatesta formaram o núcleo clássico anarquista. Rosa Luxemburgo, embora marxista, criticou o centralismo de Lenin e defendeu a democracia operária, sendo referência para correntes de conselhos.",
+        "Anton Pannekoek e Herman Gorter formularam o comunismo de conselhos; Cornelius Castoriadis, no grupo Socialismo ou Barbárie, defendeu a autonomia e a autogestão generalizada. Emma Goldman narrou sua desilusão com a Rússia soviética.",
+        "No fim do século XX, Noam Chomsky popularizou o socialismo libertário como crítica tanto às corporações quanto ao Estado, e Murray Bookchin propôs a ecologia social e o municipalismo libertário."
+      ],
+      "question": "Por que Rosa Luxemburgo é lida por libertários, apesar de marxista?",
+      "bridge": "Esses autores alimentaram vertentes distintas.",
+      "sourceIds": [
+        "src-wiki-topic-errico-malatesta",
+        "src-wiki-person-anton-pannekoek",
+        "src-wiki-topic-noam-chomsky",
+        "src-wiki-topic-murray-bookchin",
+        "src-wiki-topic-emma-goldman",
+        "marxism-source-wikipedia-ideology-socialism",
+        "src-wiki-pessoa-joseph-dejacque",
+        "src-wiki-pessoa-cornelius-castoriadis"
+      ],
+      "gap": "Verbete dedicado de Nestor Makhno aguarda ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "person-anton-pannekoek",
+            "wiki-topic-noam-chomsky",
+            "wiki-topic-murray-bookchin",
+            "person-rosa-luxemburg",
+            "wiki-topic-errico-malatesta",
+            "wiki-pessoa-joseph-dejacque",
+            "wiki-pessoa-cornelius-castoriadis"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O anarquismo social, em suas formas coletivista, comunista e sindicalista, é a vertente mais numerosa. O comunismo de conselhos, de origem marxista, rejeitou partidos e sindicatos em favor de conselhos operários.",
+        "O autonomismo enfatizou a auto-organização dos trabalhadores e de novos sujeitos sociais fora de partidos e sindicatos tradicionais. O municipalismo libertário propôs a democracia direta em escala local como base de uma confederação.",
+        "Alguns autores tratam o termo socialismo libertário como sinônimo de anarquismo, em particular do anarquismo social; outros o usam de forma mais ampla, incluindo marxistas antiautoritários."
+      ],
+      "question": "O socialismo libertário é sinônimo de anarquismo?",
+      "bridge": "O capítulo seguinte examina experiências concretas.",
+      "sourceIds": [
+        "src-wiki-topic-anarquismo-social",
+        "src-wiki-topic-comunismo-de-conselhos",
+        "src-wiki-topic-autonomismo",
+        "src-wiki-topic-socialismo-libertario"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-anarquismo-social", "wiki-topic-anarquismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Na Revolução Espanhola de 1936, coletividades agrícolas e industriais organizadas por anarquistas e anarcossindicalistas funcionaram por meses na Catalunha e em Aragão, até serem desmanteladas pela guerra e pelas disputas internas do campo republicano.",
+        "A Iugoslávia de Tito adotou oficialmente a autogestão operária a partir de 1950, embora sob um partido único, o que levou socialistas libertários a debaterem se a experiência era autêntica. Na Argentina, depois da crise de 2001, trabalhadores recuperaram e passaram a gerir centenas de empresas falidas.",
+        "Cooperativas de grande porte, como a de Mondragón, no País Basco, e orçamentos participativos municipais, como o de Porto Alegre a partir de 1989, são citados como experiências parciais de democracia econômica e participativa."
+      ],
+      "question": "Uma autogestão sob partido único pode ser considerada libertária?",
+      "bridge": "As experiências abrem debates duradouros.",
+      "sourceIds": ["src-wiki-topic-revolucao-espanhola", "src-wiki-topic-socialismo-libertario"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -222,15 +320,20 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Alguns autores tratam o termo como sinônimo de anarquismo e, em particular, do anarquismo social."
+        "Marxistas-leninistas sustentam que, sem um Estado revolucionário centralizado, a revolução seria derrotada pela contrarrevolução; libertários respondem que o Estado de transição criou uma nova classe dominante burocrática, como mostrariam Kronstadt e a evolução da União Soviética.",
+        "Liberais questionam a viabilidade econômica de grandes economias sem mercado nem preços, e libertários divergem entre si sobre o papel do mercado, do planejamento democrático e da moeda.",
+        "Outra discussão trata da escala: assembleias funcionam bem em comunidades pequenas, mas a coordenação de sociedades complexas exige mecanismos que, segundo críticos, tendem a recriar hierarquias."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-socialismo-libertario"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "A democracia direta funciona em sociedades de milhões de pessoas?",
+      "bridge": "Os debates ligam a tradição a outras correntes.",
+      "sourceIds": [
+        "src-wiki-topic-socialismo-libertario",
+        "src-wiki-acontecimento-revolta-de-kronstadt"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
@@ -258,39 +361,61 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O socialismo libertário reúne o anarquismo, o anarcossindicalismo e o comunismo de conselhos e se opõe ao marxismo-leninismo e ao stalinismo na questão do Estado. Dialoga com o ecossocialismo e com a ecologia social e com movimentos como o zapatismo.",
+        "Diverge do libertarianismo de direita, que defende o mercado e a propriedade privada, apesar da origem comum da palavra libertário.",
+        "Com a social-democracia, a relação é de crítica: socialistas libertários consideram que a via parlamentar integra os trabalhadores ao Estado e às empresas sem alterar a hierarquia no local de trabalho. Ainda assim, cooperativismo, cogestão e orçamentos participativos criaram zonas de contato entre as duas tradições.",
+        "No Brasil, a tradição se ligou ao movimento operário anarquista da Primeira República, às greves de 1917 e 1919 e, mais tarde, a experiências de economia solidária, de autogestão em fábricas recuperadas e de coletivos autônomos urbanos."
+      ],
+      "question": "Por que a palavra libertário tem sentidos opostos em diferentes países?",
+      "bridge": "O roteiro a seguir sugere caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-anarquismo", "src-wiki-topic-comunismo-de-conselhos"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-socialismo-libertario"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "O apoio mútuo, de Kropotkin, e os escritos de Bakunin formam a base clássica. Para a crítica ao bolchevismo, os textos de Rosa Luxemburgo sobre a Revolução Russa e os relatos de Emma Goldman são referências.",
+        "Para o debate contemporâneo, Noam Chomsky e Murray Bookchin oferecem formulações acessíveis, e a historiografia sobre a Revolução Espanhola permite avaliar a experiência mais ampla da tradição.",
+        "Uma sequência possível começa pelos clássicos do século XIX, passa pelos debates das revoluções russa e alemã sobre conselhos e partidos e termina nas experiências de autogestão do fim do século XX, comparando sempre as propostas com seus resultados concretos e com as críticas de marxistas e liberais."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-piotr-kropotkin", "src-wiki-topic-noam-chomsky"],
+      "gap": "Edições brasileiras de Kropotkin, Castoriadis e Bookchin aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-piotr-kropotkin", "wiki-topic-noam-chomsky"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "fontes",
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 7 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza a síntese enciclopédica sobre socialismo libertário com os verbetes do grafo sobre Proudhon, Bakunin, Kropotkin, conselhos operários, comunismo de conselhos, Kronstadt, Revolução Espanhola, autonomismo, Chomsky e Bookchin.",
+        "Afirmações factuais foram conferidas contra essas fontes, e avaliações sobre experiências históricas aparecem como controvérsia. A redação teve apoio de IA e aguarda revisão humana."
       ],
       "question": null,
       "bridge": null,
@@ -298,7 +423,32 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-socialismo-libertario"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-socialismo-libertario",
+            "src-wiki-topic-pierre-joseph-proudhon",
+            "src-wiki-topic-mikhail-bakunin",
+            "src-wiki-topic-piotr-kropotkin",
+            "src-wiki-topic-conselhos-operarios",
+            "src-wiki-topic-murray-bookchin",
+            "src-wiki-acontecimento-revolta-de-kronstadt",
+            "src-wiki-topic-revolucao-espanhola",
+            "src-wiki-topic-comunismo-de-conselhos",
+            "src-wiki-topic-autonomismo",
+            "src-wiki-topic-errico-malatesta",
+            "src-wiki-person-anton-pannekoek",
+            "src-wiki-topic-noam-chomsky",
+            "src-wiki-topic-emma-goldman",
+            "marxism-source-wikipedia-ideology-socialism",
+            "src-wiki-topic-anarquismo-social",
+            "src-wiki-topic-anarquismo",
+            "src-wiki-pessoa-joseph-dejacque",
+            "src-wiki-pessoa-cornelius-castoriadis"
+          ]
+        }
+      ]
     }
   ]
 }

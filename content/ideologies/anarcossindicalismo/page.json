@@ -3,32 +3,45 @@
   "id": "ideology-page-anarcossindicalismo",
   "slug": "anarcossindicalismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Corrente que combina anarquismo e organização sindical, com ação direta, greve geral e autogestão; sem revisão humana.",
   "title": "Anarcossindicalismo",
-  "kicker": "Ideologia política",
-  "summary": "O anarcossindicalismo é uma corrente que o verbete descreve como autônoma, com doutrina própria, combinando elementos do anarquismo e do marxismo. Seus adeptos veem os sindicatos como instrumentos para substituir o capitalismo e o Estado por uma sociedade autogerida pelos trabalhadores. Entre seus princípios estão a solidariedade, a ação direta e a democracia direta. O verbete também registra debate no Brasil sobre a distinção em relação ao sindicalismo revolucionário.",
+  "kicker": "Corrente do movimento operário",
+  "summary": "Nascido do encontro entre anarquismo e sindicalismo no fim do século XIX, o anarcossindicalismo fez do sindicato e da greve geral os instrumentos para abolir o capitalismo e o Estado, com forte presença na Espanha, na Argentina e no Brasil da Primeira República.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-27"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O anarcossindicalismo é uma corrente que o verbete descreve como autônoma, com doutrina própria, combinando elementos do anarquismo e do marxismo. Seus adeptos veem os sindicatos como instrumentos para substituir o capitalismo e o Estado por uma sociedade autogerida pelos trabalhadores. Entre seus princípios estão a solidariedade, a ação direta e a democracia direta. O verbete também registra debate no Brasil sobre a distinção em relação ao sindicalismo revolucionário."
+        "O anarcossindicalismo é uma corrente do movimento operário que combina princípios do anarquismo com a organização sindical. Seus adeptos veem os sindicatos não apenas como instrumentos para melhorar salários e condições de trabalho, mas como as células da futura sociedade, que substituiriam o capitalismo e o Estado por uma economia autogerida pelos trabalhadores.",
+        "Seus métodos característicos são a ação direta, isto é, a luta sem intermediários parlamentares ou partidários, e a greve geral, vista como o instrumento capaz de paralisar a economia e abrir caminho para a transformação social.",
+        "A corrente teve seu auge entre o fim do século XIX e a década de 1930, com organizações de massa na Espanha, na França, na Itália, na Argentina, no Uruguai e no Brasil. A derrota na Guerra Civil Espanhola e a ascensão de regimes autoritários e de sindicatos oficiais reduziram drasticamente sua influência.",
+        "No Brasil, a historiografia discute a distinção entre anarcossindicalismo e sindicalismo revolucionário, termos usados de forma diferente por autores como Edgar Rodrigues."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcossindicalismo"],
+      "question": "O sindicato pode ser ao mesmo tempo instrumento de luta e embrião de uma nova sociedade?",
+      "bridge": "O capítulo seguinte volta às origens da corrente no movimento operário europeu.",
+      "sourceIds": [
+        "src-wiki-topic-anarcossindicalismo",
+        "src-wiki-topic-sindicalismo-revolucionario"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
@@ -39,13 +52,20 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Segundo Hubert Lagardelle, Pierre-Joseph Proudhon estabeleceu as teorias fundamentais do anarco-sindicalismo."
+        "As raízes intelectuais remontam a Pierre-Joseph Proudhon, cuja defesa do mutualismo e da organização federativa dos produtores influenciou os operários franceses, e a Mikhail Bakunin, que na Associação Internacional dos Trabalhadores defendeu a ação revolucionária autônoma das massas contra a conquista do Estado.",
+        "Depois da ruptura da Primeira Internacional entre marxistas e anarquistas, em 1872, parte dos anarquistas voltou-se para os sindicatos como espaço de inserção nas massas. Na França, Fernand Pelloutier organizou as bolsas do trabalho, e a Confederação Geral do Trabalho, fundada em 1895, aprovou em 1906 a Carta de Amiens, que afirmava a independência sindical diante dos partidos.",
+        "Em 1910 surgiu na Espanha a Confederação Nacional do Trabalho, e em 1922 e 1923 organizações de vários países fundaram em Berlim a Associação Internacional dos Trabalhadores de orientação anarcossindicalista."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcossindicalismo"],
+      "question": "Por que a cisão da Primeira Internacional levou anarquistas para os sindicatos?",
+      "bridge": "Das origens derivam os princípios que deram identidade à corrente.",
+      "sourceIds": [
+        "src-wiki-topic-anarcossindicalismo",
+        "src-wiki-topic-pierre-joseph-proudhon",
+        "src-wiki-topic-mikhail-bakunin",
+        "src-wiki-topic-confederacao-nacional-do-trabalho"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -75,12 +95,14 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O objetivo final é abolir o sistema de salários, relacionado à escravidão assalariada."
+        "O objetivo final é abolir o sistema de salários, que os anarcossindicalistas associam à escravidão assalariada, e substituir a propriedade capitalista pela gestão coletiva dos meios de produção pelos próprios trabalhadores.",
+        "A solidariedade de classe, a ação direta e a democracia direta organizam a prática: decisões em assembleias, delegados revogáveis, recusa de dirigentes profissionais e de financiamento estatal, e federação de baixo para cima entre sindicatos de ofício, de indústria e de região.",
+        "A corrente rejeita a participação eleitoral e a formação de partidos operários, considerando que a conquista do Estado reproduziria a dominação que se pretende eliminar."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Como a recusa da via eleitoral se combina com a luta por direitos imediatos?",
+      "bridge": "Os princípios se traduzem em um vocabulário próprio de luta.",
       "sourceIds": ["src-wiki-topic-anarcossindicalismo"],
       "gap": null,
       "coverage": "complete",
@@ -111,13 +133,20 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Anarco-sindicalismo, Sindicalismo revolucionário."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcossindicalismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Ação direta designa a pressão exercida pelos próprios trabalhadores, sem mediação de representantes, por meio de greves, boicotes, sabotagem e piquetes. Greve geral é a paralisação simultânea de vários setores, vista como ensaio e possível detonador da revolução social.",
+        "Autogestão nomeia a administração das unidades produtivas por seus trabalhadores, e federalismo, o princípio de associação voluntária entre unidades autônomas. Já o sindicato único por indústria buscava superar a divisão por ofícios.",
+        "Na literatura, os termos anarcossindicalismo e sindicalismo revolucionário às vezes são usados como sinônimos e às vezes distinguidos: o segundo enfatizaria a neutralidade ideológica do sindicato, enquanto o primeiro afirmaria abertamente a finalidade anarquista."
+      ],
+      "question": "Qual a diferença entre ação direta e violência política?",
+      "bridge": "O capítulo seguinte acompanha a trajetória histórica da corrente.",
+      "sourceIds": [
+        "src-wiki-topic-anarcossindicalismo",
+        "src-wiki-topic-sindicalismo-revolucionario"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -135,15 +164,23 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "No Brasil, a corrente não deve ser confundida com o sindicalismo revolucionário."
+        "Entre 1895 e a Primeira Guerra Mundial, o sindicalismo revolucionário francês serviu de modelo para movimentos de outros países. Nos Estados Unidos, a Industrial Workers of the World, fundada em 1905, adotou métodos semelhantes e organizou trabalhadores imigrantes e não qualificados.",
+        "Na Argentina, a Federação Operária Regional Argentina adotou em 1905 o comunismo anárquico como finalidade. No Brasil, o Primeiro Congresso Operário, de 1906, criou a Confederação Operária Brasileira, e a greve geral de 1917 em São Paulo mostrou a força da corrente entre operários imigrantes e nacionais.",
+        "O auge ocorreu na Espanha: na Guerra Civil, a partir de 1936, a CNT dirigiu coletivizações de fábricas e terras na Catalunha e em Aragão. A vitória de Franco em 1939 encerrou essa experiência, e no pós-guerra a corrente sobreviveu em organizações minoritárias."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcossindicalismo"],
-      "gap": "Há contexto histórico, mas nenhuma data verificada para montar a cronologia.",
-      "coverage": "partial",
+      "question": "O que explica a força do anarcossindicalismo entre imigrantes na América do Sul?",
+      "bridge": "A história da corrente é inseparável de seus militantes e teóricos.",
+      "sourceIds": [
+        "src-wiki-topic-anarcossindicalismo",
+        "src-wiki-topic-industrial-workers-of-the-world",
+        "src-wiki-topic-greve-geral-de-1917",
+        "src-wiki-topic-guerra-civil-espanhola",
+        "src-wiki-topic-confederacao-nacional-do-trabalho"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
       "blocks": [
         {
@@ -171,43 +208,89 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Fernand Pelloutier e Émile Pouget elaboraram, na França, a estratégia das bolsas do trabalho e da ação direta. Georges Sorel, em Reflexões sobre a violência (1908), interpretou a greve geral como mito mobilizador, embora sua relação com o movimento tenha sido distante.",
+        "Rudolf Rocker sistematizou a doutrina em Anarcossindicalismo (1938), e Piotr Kropotkin forneceu a base do comunismo anárquico adotada por muitas federações. Errico Malatesta, por outro lado, advertiu no Congresso de Amsterdã de 1907 que o sindicato era um meio e não um fim, temendo sua acomodação a reivindicações corporativas.",
+        "Emma Goldman divulgou a experiência espanhola nos Estados Unidos e na Europa. No Brasil, militantes como Neno Vasco e Edgard Leuenroth atuaram na imprensa operária e na organização da Confederação Operária Brasileira."
+      ],
+      "question": "Por que Malatesta desconfiava de um sindicalismo que bastasse a si mesmo?",
+      "bridge": "Esses autores alimentaram vertentes distintas.",
+      "sourceIds": [
+        "src-wiki-topic-piotr-kropotkin",
+        "src-wiki-topic-errico-malatesta",
+        "src-wiki-topic-emma-goldman",
+        "src-wiki-topic-anarcossindicalismo",
+        "src-wiki-pessoa-rudolf-rocker"
+      ],
+      "gap": "Verbetes dedicados de Fernand Pelloutier, Neno Vasco e Edgard Leuenroth aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-piotr-kropotkin",
+            "wiki-topic-errico-malatesta",
+            "wiki-topic-emma-goldman",
+            "wiki-pessoa-rudolf-rocker"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Uma vertente francesa, próxima do sindicalismo revolucionário, defendia a neutralidade ideológica do sindicato para unir trabalhadores de diferentes convicções. Uma vertente espanhola e argentina, mais doutrinária, vinculava explicitamente o sindicato à finalidade comunista anárquica.",
+        "Nos Estados Unidos, o sindicalismo industrial da IWW defendia o grande sindicato único de todos os trabalhadores, sem o mesmo compromisso filosófico. Na Itália e na França, uma minoria de sindicalistas aproximou-se do nacionalismo na Primeira Guerra Mundial, trajetória que alguns historiadores relacionam às origens do fascismo.",
+        "No pós-guerra, o anarcossindicalismo influenciou correntes autogestionárias e o sindicalismo de base, inclusive nos debates europeus de 1968.",
+        "Na América do Sul, a federação argentina e a confederação uruguaia mantiveram por décadas a orientação comunista anárquica, enquanto no Brasil conviveram, nos mesmos sindicatos e jornais, militantes que defendiam a finalidade anarquista explícita e outros que preferiam a neutralidade ideológica para atrair trabalhadores católicos, socialistas ou sem filiação política. Essa convivência explica parte das divergências de definição entre historiadores."
+      ],
+      "question": "O sindicato deve ser ideologicamente neutro ou declaradamente anarquista?",
+      "bridge": "O capítulo seguinte examina experiências concretas.",
+      "sourceIds": [
+        "src-wiki-topic-sindicalismo-revolucionario",
+        "src-wiki-topic-industrial-workers-of-the-world",
+        "src-wiki-topic-anarquismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-anarquismo", "wiki-topic-sindicalismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A experiência mais ampla foi a Revolução Espanhola de 1936. Em Barcelona e em amplas áreas de Aragão, comitês ligados à CNT assumiram fábricas, transportes e terras, organizando coletividades com diferentes graus de abolição do dinheiro e do salário.",
+        "No Brasil, a greve geral de julho de 1917 começou em fábricas têxteis de São Paulo, após a morte do sapateiro José Martinez em confronto com a polícia, e paralisou a cidade. O Comitê de Defesa Proletária obteve aumento salarial e compromisso de libertação de presos, mas a repressão posterior incluiu deportação de militantes estrangeiros.",
+        "A partir de 1930, a legislação sindical do governo Vargas, que exigia reconhecimento estatal e impunha a unicidade, deslocou os sindicatos autônomos e acelerou o declínio da corrente no país."
+      ],
+      "question": "Que conquistas e que limites a greve geral de 1917 revelou?",
+      "bridge": "As experiências abriram debates duradouros.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-civil-espanhola",
+        "src-wiki-topic-greve-geral-de-1917",
+        "src-wiki-topic-confederacao-nacional-do-trabalho"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -216,15 +299,21 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Autores brasileiros, como Edgar Rodrigues e Raymundo Primitivo Soares, dão definições diferentes e quase opostas para esses modos de luta."
+        "Marxistas criticaram o anarcossindicalismo por subestimar a questão do poder político: sem tomar o Estado, a revolução ficaria exposta à contrarrevolução, como teria mostrado a Espanha. Anarcossindicalistas responderam que a participação da CNT no governo republicano, em 1936, foi justamente o erro que comprometeu a revolução.",
+        "Outro debate trata da relação entre sindicato e ideologia: anarquistas como Malatesta temiam que a defesa de interesses imediatos tornasse o sindicato conservador, enquanto sindicalistas viam na luta cotidiana a escola da revolução.",
+        "No Brasil, autores como Edgar Rodrigues e Raymundo Primitivo Soares deram definições diferentes e quase opostas para anarcossindicalismo e sindicalismo revolucionário, e a historiografia recente segue discutindo o peso de cada corrente no movimento operário da Primeira República."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcossindicalismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "A entrada da CNT no governo em 1936 foi necessidade ou traição de princípios?",
+      "bridge": "Os debates ligam a corrente a outras tradições.",
+      "sourceIds": [
+        "src-wiki-topic-anarcossindicalismo",
+        "src-wiki-topic-guerra-civil-espanhola",
+        "src-wiki-topic-errico-malatesta"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
@@ -252,39 +341,58 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O anarcossindicalismo deriva do anarquismo social e do coletivismo bakuninista, dialoga com o comunismo de conselhos na defesa da autogestão e se opõe tanto ao sindicalismo reformista quanto ao sindicalismo corporativista tutelado pelo Estado.",
+        "Na história brasileira, conecta-se à Primeira República, à imigração europeia, às greves de 1917 a 1919 e, por contraste, ao trabalhismo e à CLT, que reorganizaram as relações de trabalho sob tutela estatal."
+      ],
+      "question": "O que o comunismo de conselhos e o anarcossindicalismo compartilham?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-anarquismo", "src-wiki-topic-conselhos-operarios"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-anarcossindicalismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "O livro Anarcossindicalismo, de Rudolf Rocker, é a síntese clássica da doutrina. Para a experiência espanhola, vale ler relatos de época ao lado da historiografia sobre as coletivizações de 1936.",
+        "Para o Brasil, os estudos sobre a greve geral de 1917 e a imprensa operária da Primeira República mostram como a corrente se enraizou entre trabalhadores imigrantes e nacionais."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-anarcossindicalismo", "src-wiki-topic-greve-geral-de-1917"],
+      "gap": "Edições brasileiras de Rocker e da historiografia operária aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-greve-geral-de-1917"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "fontes",
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 5 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza a síntese enciclopédica sobre anarcossindicalismo com os verbetes do grafo sobre sindicalismo revolucionário, CNT, IWW, Guerra Civil Espanhola, greve geral de 1917 e os principais teóricos anarquistas.",
+        "Afirmações factuais foram conferidas contra essas fontes, e interpretações aparecem atribuídas a seus autores. A redação teve apoio de IA e aguarda revisão humana."
       ],
       "question": null,
       "bridge": null,
@@ -292,7 +400,27 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-anarcossindicalismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-anarcossindicalismo",
+            "src-wiki-topic-sindicalismo-revolucionario",
+            "src-wiki-topic-pierre-joseph-proudhon",
+            "src-wiki-topic-mikhail-bakunin",
+            "src-wiki-topic-confederacao-nacional-do-trabalho",
+            "src-wiki-topic-industrial-workers-of-the-world",
+            "src-wiki-topic-greve-geral-de-1917",
+            "src-wiki-topic-guerra-civil-espanhola",
+            "src-wiki-topic-piotr-kropotkin",
+            "src-wiki-topic-errico-malatesta",
+            "src-wiki-topic-emma-goldman",
+            "src-wiki-topic-anarquismo",
+            "src-wiki-topic-conselhos-operarios",
+            "src-wiki-pessoa-rudolf-rocker"
+          ]
+        }
+      ]
     }
   ]
 }

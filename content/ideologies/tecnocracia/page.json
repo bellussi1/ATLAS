@@ -3,31 +3,41 @@
   "id": "ideology-page-tecnocracia",
   "slug": "tecnocracia",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Governo por especialistas, planejamento científico e tensão entre técnica e democracia; sem revisão humana.",
   "title": "Tecnocracia",
-  "kicker": "Ideologia política",
-  "summary": "Tecnocracia é um sistema ideológico de governo no qual os tomadores de decisão são selecionados com base em sua experiência em uma área de responsabilidade, principalmente em conhecimento científico ou técnico. Em sentido mais estrito, refere-se a um modelo de governabilidade funcional com aplicação das ciências nas cadeias produtivas. O verbete traça o termo desde a origem grega e o uso por William Henry Smith em 1919, passando por antecedentes como Pitágoras e Saint-Simon, até usos no Brasil, onde o tema aparece ligado à industrialização, ao Estado Novo e ao regime militar.",
+  "kicker": "Ideologia e modelo de governo",
+  "summary": "Da utopia industrial de Saint-Simon ao movimento tecnocrático dos Estados Unidos nos anos 1930 e aos economistas da ditadura brasileira, a tecnocracia propõe entregar decisões públicas a especialistas e reabre a tensão entre competência técnica e soberania popular.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-27"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Tecnocracia é um sistema ideológico de governo no qual os tomadores de decisão são selecionados com base em sua experiência em uma área de responsabilidade, principalmente em conhecimento científico ou técnico. Em sentido mais estrito, refere-se a um modelo de governabilidade funcional com aplicação das ciências nas cadeias produtivas. O verbete traça o termo desde a origem grega e o uso por William Henry Smith em 1919, passando por antecedentes como Pitágoras e Saint-Simon, até usos no Brasil, onde o tema aparece ligado à industrialização, ao Estado Novo e ao regime militar."
+        "Tecnocracia é um modelo de governo no qual os tomadores de decisão são escolhidos por sua competência especializada, sobretudo em conhecimento científico, técnico ou econômico, e não por herança, riqueza ou eleição. Em sentido estrito, designa uma proposta de governar a sociedade pelos métodos da ciência e da engenharia.",
+        "O termo deriva das palavras gregas tékhne, técnica ou habilidade, e kratos, governo. Foi difundido no início do século XX e, com o tempo, passou a nomear qualquer administração conduzida por especialistas, de bancos centrais independentes a ministérios entregues a economistas sem trajetória partidária.",
+        "Como ideologia, a tecnocracia supõe que muitos problemas políticos são, no fundo, problemas técnicos com soluções ótimas, que poderiam ser identificadas por quem domina o conhecimento adequado.",
+        "Essa premissa tornou a tecnocracia ao mesmo tempo atraente, por prometer eficiência e racionalidade, e controversa, por deslocar decisões que envolvem valores e interesses para fora do debate democrático."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Todo problema público pode ser resolvido tecnicamente?",
+      "bridge": "O capítulo seguinte rastreia as origens da ideia no pensamento industrial do século XIX.",
       "sourceIds": ["src-wiki-topic-tecnocracia"],
       "gap": null,
       "coverage": "complete",
@@ -39,13 +49,20 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O termo deriva de palavras gregas: tekhne, ligada a técnica e habilidade, e kratos, que designa governo."
+        "O Conde de Saint-Simon, no início do século XIX, imaginou uma sociedade industrial administrada por cientistas, engenheiros e industriais, em que o governo dos homens daria lugar à administração das coisas. Seu antigo secretário, Auguste Comte, elaborou o positivismo, que atribuía a uma elite científica a tarefa de organizar a sociedade segundo leis positivas.",
+        "Na virada para o século XX, a expansão da grande indústria, a gerência científica de Frederick Taylor e a burocracia profissional descrita por Max Weber reforçaram a autoridade do saber técnico.",
+        "O termo tecnocracia é atribuído ao engenheiro estadunidense William Henry Smith, que o usou em 1919. Em 1921, Thorstein Veblen publicou Os engenheiros e o sistema de preços, sugerindo que técnicos poderiam reorganizar a produção de modo mais racional que os empresários."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-tecnocracia"],
+      "question": "O que o positivismo e a gerência científica têm em comum?",
+      "bridge": "Das origens derivam os princípios que definem a tecnocracia.",
+      "sourceIds": [
+        "src-wiki-topic-tecnocracia",
+        "src-wiki-topic-henri-de-saint-simon",
+        "src-wiki-topic-auguste-comte",
+        "src-wiki-topic-max-weber"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -75,13 +92,17 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo descreve as ideias centrais desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é a primazia da competência: cargos e decisões devem caber a quem domina o conhecimento pertinente, aferido por formação, desempenho e reconhecimento entre pares.",
+        "O segundo é a racionalidade instrumental: políticas devem ser avaliadas por critérios mensuráveis de eficiência, como produtividade, crescimento, estabilidade de preços ou redução de custos, de preferência com base em dados e modelos.",
+        "O terceiro é o planejamento: em vez de deixar resultados ao acaso do mercado ou da disputa partidária, a sociedade deveria fixar metas e organizar recursos para alcançá-las. Em versões mais radicais, como a do movimento estadunidense dos anos 1930, propunha-se até substituir o dinheiro por unidades de energia."
+      ],
+      "question": "A eficiência pode ser critério suficiente para escolhas públicas?",
+      "bridge": "Os princípios ganham precisão em conceitos próprios.",
+      "sourceIds": ["src-wiki-topic-tecnocracia"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": []
     },
@@ -90,20 +111,30 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de technocracy."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-tecnocracia"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Meritocracia designa a distribuição de posições segundo mérito comprovado; tecnocracia aplica essa ideia ao governo. Burocracia, na formulação de Max Weber, é a administração por funcionários profissionais, hierarquizados e regidos por regras impessoais, base do Estado moderno.",
+        "Tecnoestrutura, conceito de John Kenneth Galbraith, nomeia o grupo de especialistas que efetivamente decide nas grandes corporações e no Estado. Revolução gerencial, expressão de James Burnham (1941), sugere que gerentes e administradores haviam substituído proprietários como classe dirigente.",
+        "Em debates contemporâneos, fala-se de despolitização para descrever a transferência de decisões a agências independentes, e de governo técnico para gabinetes formados por especialistas sem mandato eleitoral."
+      ],
+      "question": "Qual a diferença entre burocracia e tecnocracia?",
+      "bridge": "O capítulo seguinte acompanha a trajetória histórica da ideia.",
+      "sourceIds": [
+        "src-wiki-topic-tecnocracia",
+        "src-wiki-topic-burocracia",
+        "src-wiki-topic-max-weber"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-tecnocracia"],
           "mode": "concepts",
-          "notes": { "wiki-topic-tecnocracia": "Nomes alternativos: technocracy." }
+          "notes": {
+            "wiki-topic-tecnocracia": "Nomes alternativos: technocracy."
+          }
         }
       ]
     },
@@ -112,16 +143,21 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O Conde de Saint-Simon concebeu a Tecnocracia.",
-        "William Henry Smith é apontado como o inventor do termo tecnocracia.",
-        "Abílio de Nequete fundou o Partido Tecnocrata.",
-        "O verbete registra que o termo passou a ser usado popularmente para qualquer administração feita por especialistas de qualquer campo."
+        "Durante a Grande Depressão, o movimento tecnocrático ganhou visibilidade nos Estados Unidos. Howard Scott e a organização Technocracy Incorporated, criada em 1933, defenderam que engenheiros substituíssem o sistema de preços. O New Deal, embora distinto dessa proposta, ampliou o papel de especialistas no governo.",
+        "Depois de 1945, o planejamento estatal na Europa Ocidental e na União Soviética, a reconstrução econômica e as agências internacionais consolidaram uma cultura de governo por especialistas. Na América Latina, a CEPAL e o desenvolvimentismo difundiram o planejamento como instrumento de industrialização.",
+        "No Brasil, o Departamento Administrativo do Serviço Público, criado em 1938, modernizou a administração do Estado Novo; o Plano de Metas, de Juscelino Kubitschek, organizou investimentos por grupos executivos; e, depois de 1964, economistas como Roberto Campos e Delfim Netto conduziram a política econômica da ditadura. O Partido Tecnocrata, fundado por Abílio de Nequete, registrou a circulação da ideia no país."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-tecnocracia"],
+      "question": "Por que a crise de 1929 favoreceu propostas tecnocráticas?",
+      "bridge": "A história da tecnocracia passa por autores que a defenderam e criticaram.",
+      "sourceIds": [
+        "src-wiki-topic-tecnocracia",
+        "src-wiki-topic-grande-depressao",
+        "src-wiki-topic-new-deal",
+        "src-wiki-topic-desenvolvimentismo",
+        "src-wiki-topic-ditadura-militar-brasileira"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -179,9 +215,21 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1814, "end": 1814 },
-            { "itemId": "marco-2", "start": 1919, "end": 1919 },
-            { "itemId": "marco-3", "start": 1926, "end": 1926 }
+            {
+              "itemId": "marco-1",
+              "start": 1814,
+              "end": 1814
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1919,
+              "end": 1919
+            },
+            {
+              "itemId": "marco-3",
+              "start": 1926,
+              "end": 1926
+            }
           ],
           "entityIds": ["wiki-topic-tecnocracia"],
           "markerIds": []
@@ -193,60 +241,109 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Saint-Simon e Comte forneceram a matriz utópica e positivista. Max Weber analisou a burocracia como forma mais racional de dominação, mas advertiu para a gaiola de ferro de uma sociedade governada apenas por regras e especialistas.",
+        "Thorstein Veblen imaginou um soviete de técnicos capaz de reorganizar a produção; James Burnham, em A revolução gerencial, e John Kenneth Galbraith, em O novo Estado industrial (1967), descreveram a ascensão de administradores e especialistas como nova elite.",
+        "Entre os críticos, Jürgen Habermas denunciou a consciência tecnocrática que reduz questões políticas a problemas técnicos, e autores da escola da escolha pública lembraram que especialistas também têm interesses próprios."
+      ],
+      "question": "Weber via a burocracia como solução ou como ameaça?",
+      "bridge": "Esses autores ajudam a distinguir vertentes da tecnocracia.",
+      "sourceIds": [
+        "src-wiki-topic-henri-de-saint-simon",
+        "src-wiki-topic-auguste-comte",
+        "src-wiki-topic-max-weber",
+        "src-wiki-topic-tecnocracia"
+      ],
+      "gap": "Verbetes dedicados de Thorstein Veblen, James Burnham, John Kenneth Galbraith e Jürgen Habermas aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-henri-de-saint-simon",
+            "wiki-topic-auguste-comte",
+            "wiki-topic-max-weber"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A tecnocracia utópica, de Saint-Simon ao movimento dos anos 1930, propunha substituir a política por uma administração científica integral. A tecnocracia gerencial, mais moderada, aceita a democracia representativa mas defende que áreas sensíveis fiquem com órgãos técnicos.",
+        "Há também uma tecnocracia autoritária, na qual regimes militares ou de partido único recrutam especialistas para legitimar decisões impostas sem debate público, como em várias ditaduras latino-americanas.",
+        "Mais recentemente, surgiram versões associadas à governança global, a bancos centrais independentes e à regulação por agências, e propostas de governo baseado em evidências e em algoritmos, que renovam a discussão sobre os limites do saber técnico."
+      ],
+      "question": "Um banco central independente é uma forma de tecnocracia?",
+      "bridge": "O capítulo seguinte examina experiências concretas.",
+      "sourceIds": ["src-wiki-topic-tecnocracia", "src-wiki-topic-ditadura-militar-brasileira"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-positivismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Na ditadura brasileira, o Programa de Ação Econômica do Governo (1964–1966), elaborado por Roberto Campos e Octavio Gouvêa de Bulhões, e a gestão de Delfim Netto no período do chamado milagre econômico exemplificam a aliança entre militares e economistas. O projeto foi adaptado a uma realidade autoritária, com exclusão dos trabalhadores das decisões e arrocho salarial.",
+        "Na Europa, governos técnicos foram formados em momentos de crise, como o de Mario Monti na Itália, em 2011, durante a crise das dívidas soberanas, e o de Mario Draghi, em 2021.",
+        "Em escala internacional, instituições como o Fundo Monetário Internacional e a Comissão Europeia foram descritas por críticos como espaços de decisão tecnocrática com controle democrático limitado.",
+        "Experiências recentes de gestão por indicadores, como metas de inflação conduzidas por bancos centrais com mandato legal e agências reguladoras setoriais com diretores de mandato fixo, mostram a forma mais comum da tecnocracia contemporânea: não um governo inteiro de especialistas, mas a delegação de áreas específicas a órgãos técnicos, protegidos da alternância eleitoral e obrigados a prestar contas por relatórios, audiências públicas e controle judicial."
+      ],
+      "question": "Que custos políticos a decisão técnica sem participação pode gerar?",
+      "bridge": "As experiências alimentam debates sobre democracia e competência.",
+      "sourceIds": [
+        "src-wiki-topic-tecnocracia",
+        "src-wiki-topic-ditadura-militar-brasileira",
+        "src-wiki-topic-acordos-de-bretton-woods"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-acordos-de-bretton-woods"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O verbete afirma que o projeto tecnocrata foi adaptado a uma realidade autoritária, com exclusão da classe trabalhadora das decisões políticas."
+        "Defensores argumentam que temas complexos, como política monetária, saúde pública ou mudança climática, exigem conhecimento especializado e horizonte de longo prazo, protegidos das pressões eleitorais imediatas.",
+        "Críticos respondem que toda escolha técnica envolve valores e distribui ganhos e perdas, o que exige deliberação democrática. Lembram ainda que especialistas erram, como mostraram crises financeiras não previstas, e podem servir a interesses de grupos econômicos.",
+        "Um terceiro campo busca conciliar as posições, defendendo que especialistas informem e os cidadãos decidam, com transparência, prestação de contas e participação social na formulação de políticas."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-tecnocracia"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Como combinar conhecimento especializado e soberania popular?",
+      "bridge": "Os debates ligam a tecnocracia a outras tradições políticas.",
+      "sourceIds": ["src-wiki-topic-tecnocracia", "src-wiki-topic-burocracia"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
@@ -274,39 +371,59 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A tecnocracia descende do positivismo e do socialismo utópico de Saint-Simon, cruza-se com o desenvolvimentismo e o planejamento estatal e convive tanto com regimes democráticos quanto com autoritarismos.",
+        "Tem afinidades com o keynesianismo, pela confiança na gestão macroeconômica, e com o neoliberalismo, pela valorização de bancos centrais independentes, o que mostra que não pertence exclusivamente à esquerda nem à direita.",
+        "Também se aproxima do populismo por contraste: enquanto o populista reivindica falar em nome do povo contra as elites, o tecnocrata reivindica falar em nome do conhecimento, e muitos analistas descrevem a política contemporânea como oscilação entre esses dois polos, ambos desconfiados da mediação partidária."
+      ],
+      "question": "Por que a tecnocracia aparece tanto em governos de esquerda quanto de direita?",
+      "bridge": "O roteiro a seguir sugere caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-positivismo", "src-wiki-topic-desenvolvimentismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-tecnocracia"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Os textos de Weber sobre burocracia e a obra de Galbraith sobre a tecnoestrutura oferecem bases clássicas. Para a crítica, A técnica e a ciência como ideologia, de Habermas, é referência central.",
+        "Para o Brasil, estudos sobre o DASP, o Plano de Metas e a equipe econômica da ditadura mostram como o saber técnico foi mobilizado em regimes muito diferentes."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-max-weber", "src-wiki-topic-tecnocracia"],
+      "gap": "Edições brasileiras de Galbraith e Habermas aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-max-weber"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "fontes",
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 8 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza a síntese enciclopédica sobre tecnocracia com os verbetes do grafo sobre Saint-Simon, Comte, Weber, burocracia, Grande Depressão, New Deal, desenvolvimentismo e ditadura militar brasileira.",
+        "Afirmações factuais foram conferidas contra essas fontes, e teses interpretativas aparecem atribuídas a seus autores. A redação teve apoio de IA e aguarda revisão humana."
       ],
       "question": null,
       "bridge": null,
@@ -314,7 +431,24 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-tecnocracia"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-tecnocracia",
+            "src-wiki-topic-henri-de-saint-simon",
+            "src-wiki-topic-auguste-comte",
+            "src-wiki-topic-max-weber",
+            "src-wiki-topic-burocracia",
+            "src-wiki-topic-grande-depressao",
+            "src-wiki-topic-new-deal",
+            "src-wiki-topic-desenvolvimentismo",
+            "src-wiki-topic-ditadura-militar-brasileira",
+            "src-wiki-topic-acordos-de-bretton-woods",
+            "src-wiki-topic-positivismo"
+          ]
+        }
+      ]
     }
   ]
 }

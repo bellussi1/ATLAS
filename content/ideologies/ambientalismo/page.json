@@ -3,32 +3,42 @@
   "id": "ideology-page-ambientalismo",
   "slug": "ambientalismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Movimentos e correntes que fazem da proteção ambiental eixo da ação política e social; sem revisão humana.",
   "title": "Ambientalismo",
-  "kicker": "Ideologia política",
-  "summary": "O ambientalismo, também chamado movimento ecológico ou movimento verde, reúne correntes de pensamento e movimentos sociais que têm na defesa do meio ambiente sua principal preocupação, reivindicando medidas de proteção ambiental e uma ampla mudança nos hábitos e valores da sociedade. O verbete situa suas origens em preocupações da Antiguidade, na consolidação a partir de meados do século XVIII, na emergência após as guerras mundiais e na expansão nas décadas de 1960 e 1970, com a contracultura, a publicação de Primavera Silenciosa e a Conferência de Estocolmo.",
+  "kicker": "Movimento social e corrente de pensamento",
+  "summary": "Dos parques nacionais do século XIX à Primavera silenciosa de Rachel Carson, à Conferência de Estocolmo (1972), à Rio-92 e ao Acordo de Paris, o ambientalismo transformou a proteção da natureza em agenda política global, com forte dimensão brasileira na Amazônia e na Constituição de 1988.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-27"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O ambientalismo, também chamado movimento ecológico ou movimento verde, reúne correntes de pensamento e movimentos sociais que têm na defesa do meio ambiente sua principal preocupação, reivindicando medidas de proteção ambiental e uma ampla mudança nos hábitos e valores da sociedade. O verbete situa suas origens em preocupações da Antiguidade, na consolidação a partir de meados do século XVIII, na emergência após as guerras mundiais e na expansão nas décadas de 1960 e 1970, com a contracultura, a publicação de Primavera Silenciosa e a Conferência de Estocolmo."
+        "O ambientalismo, também chamado movimento ecológico ou movimento verde, reúne correntes de pensamento e movimentos sociais que têm na defesa do meio ambiente sua principal preocupação. Reivindica medidas de proteção ambiental e uma mudança ampla de hábitos, valores e modelos de produção.",
+        "Embora preocupações com florestas, rios e caça existam desde a Antiguidade, a consciência ecológica em larga escala é recente. Ela se consolidou a partir das transformações da Revolução Industrial e ganhou força política nas décadas de 1960 e 1970, com a contracultura, as denúncias de poluição e as primeiras conferências internacionais.",
+        "Hoje o ambientalismo abrange desde organizações conservacionistas e partidos verdes até movimentos de justiça climática, comunidades tradicionais e redes científicas, com propostas muito diferentes entre si.",
+        "No Brasil, o tema ocupa lugar central pela importância da Amazônia, do Cerrado e da Mata Atlântica e pelo papel do país nas negociações internacionais desde a Rio-92."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ambientalismo"],
+      "question": "Por que a proteção ambiental se tornou questão política e não apenas técnica?",
+      "bridge": "O capítulo seguinte rastreia as origens do movimento.",
+      "sourceIds": ["src-wiki-topic-ambientalismo", "src-wiki-topic-revolucao-industrial"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
@@ -39,13 +49,15 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O verbete descreve preocupações ambientais na Antiguidade, mas afirma que elas pouco contribuíram para uma consciência ecológica em larga escala."
+        "No século XIX, a expansão industrial, o desmatamento e a urbanização acelerada provocaram as primeiras reações organizadas. Henry David Thoreau, em Walden (1854), defendeu uma vida simples em contato com a natureza. Nos Estados Unidos, o Parque Nacional de Yellowstone, criado em 1872, inaugurou o modelo de áreas protegidas, e John Muir fundou o Sierra Club em 1892.",
+        "Na mesma época, surgiram leis contra a poluição do ar e da água em cidades industriais britânicas e debates sobre a conservação de recursos para uso futuro.",
+        "Depois das guerras mundiais, os testes nucleares, os pesticidas e os desastres industriais deram ao tema dimensão global. A publicação de Primavera silenciosa, de Rachel Carson, em 1962, que denunciou os efeitos do DDT, é considerada um marco da emergência do ambientalismo moderno."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ambientalismo"],
+      "question": "Que papel a ciência teve no nascimento do ambientalismo moderno?",
+      "bridge": "Das origens derivam os princípios comuns ao movimento.",
+      "sourceIds": ["src-wiki-topic-ambientalismo", "src-wiki-topic-henry-david-thoreau"],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -75,13 +87,17 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo descreve as ideias centrais desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é a interdependência: sociedades humanas dependem de ecossistemas saudáveis, e a degradação de um componente pode afetar o conjunto. Daí decorre o princípio da precaução, segundo o qual a falta de certeza científica completa não deve adiar medidas contra danos graves ou irreversíveis.",
+        "O segundo é a responsabilidade intergeracional: os recursos devem ser usados de modo a não comprometer as gerações futuras, ideia central do desenvolvimento sustentável.",
+        "O terceiro, mais recente, é a justiça ambiental, que chama atenção para a distribuição desigual dos danos ambientais, concentrados em populações pobres, periféricas, indígenas e negras, e para a responsabilidade diferenciada dos países que mais poluíram historicamente."
+      ],
+      "question": "O princípio da precaução protege ou paralisa o desenvolvimento?",
+      "bridge": "Os princípios ganham precisão em conceitos próprios.",
+      "sourceIds": ["src-wiki-topic-desenvolvimento-sustentavel", "src-wiki-topic-ambientalismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": []
     },
@@ -90,13 +106,22 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de movimento ecológico, movimento verde, environmentalism."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ambientalismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Desenvolvimento sustentável foi definido no relatório Nosso futuro comum, de 1987, conhecido como relatório Brundtland, como aquele que atende às necessidades do presente sem comprometer a capacidade das gerações futuras de atender às suas.",
+        "Conservacionismo designa o uso racional e controlado dos recursos naturais, enquanto preservacionismo defende proteger áreas da intervenção humana. Pegada ecológica mede a área necessária para sustentar o consumo de uma população, e serviços ecossistêmicos são os benefícios que a natureza presta, como água limpa e polinização.",
+        "Mudança do clima refere-se às alterações de longo prazo nos padrões climáticos, hoje associadas principalmente às emissões de gases de efeito estufa pela queima de combustíveis fósseis e pelo desmatamento."
+      ],
+      "question": "Conservar e preservar são a mesma coisa?",
+      "bridge": "O capítulo seguinte acompanha a trajetória histórica do ambientalismo.",
+      "sourceIds": [
+        "src-wiki-topic-ambientalismo",
+        "src-wiki-topic-desenvolvimento-sustentavel",
+        "src-wiki-topic-mudanca-do-clima",
+        "src-wiki-topic-aquecimento-global"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -114,15 +139,19 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Publicação do livro Silent Spring, de Rachel Carson, considerado um marco do movimento.",
-        "Realização da Conferência das Nações Unidas sobre o Meio Ambiente e o Desenvolvimento, Rio-92.",
-        "A Conferência de Estocolmo, em 1972, é descrita como a primeira reunião internacional a propor uma política ambientalista de aplicação global."
+        "Nos anos 1970, o primeiro Dia da Terra (1970), a fundação do Greenpeace (1971) e o relatório Os limites do crescimento, do Clube de Roma (1972), ampliaram o debate. A Conferência de Estocolmo, em 1972, foi a primeira reunião internacional a propor uma política ambiental de alcance global e criou o Programa das Nações Unidas para o Meio Ambiente.",
+        "Nos anos 1980, o acidente de Chernobyl (1986), o relatório Brundtland (1987) e a criação do Painel Intergovernamental sobre Mudanças Climáticas (1988) deslocaram a atenção para riscos globais. A Conferência das Nações Unidas sobre o Meio Ambiente e o Desenvolvimento, a Rio-92, aprovou a Agenda 21 e abriu a assinatura das convenções sobre clima e biodiversidade.",
+        "Desde então, o Protocolo de Quioto (1997) e o Acordo de Paris (2015) tentaram fixar metas de redução de emissões, e o ativismo climático juvenil ganhou projeção mundial a partir de 2018."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ambientalismo"],
+      "question": "O que mudou entre Estocolmo 1972 e a Rio-92?",
+      "bridge": "A história do movimento passa por figuras que o marcaram.",
+      "sourceIds": [
+        "src-wiki-topic-ambientalismo",
+        "src-wiki-topic-desenvolvimento-sustentavel",
+        "src-wiki-topic-mudanca-do-clima"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -172,8 +201,16 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1962, "end": 1962 },
-            { "itemId": "marco-2", "start": 1992, "end": 1992 }
+            {
+              "itemId": "marco-1",
+              "start": 1962,
+              "end": 1962
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1992,
+              "end": 1992
+            }
           ],
           "entityIds": ["wiki-topic-ambientalismo"],
           "markerIds": []
@@ -185,43 +222,85 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Henry David Thoreau e John Muir formularam a valorização da natureza selvagem; Aldo Leopold, em Pequeno almanaque de um condado arenoso (1949), propôs uma ética da terra que incluísse solos, águas, plantas e animais na comunidade moral.",
+        "Rachel Carson uniu rigor científico e escrita acessível para denunciar os pesticidas; Arne Næss formulou a ecologia profunda, e Murray Bookchin, a ecologia social. Gro Harlem Brundtland presidiu a comissão que consagrou o desenvolvimento sustentável.",
+        "No Brasil, José Lutzenberger publicou em 1976 o Manifesto ecológico brasileiro e foi secretário nacional do Meio Ambiente; Chico Mendes, líder dos seringueiros do Acre, defendeu reservas extrativistas que conciliassem floresta e sustento e foi assassinado em 1988."
+      ],
+      "question": "Como Chico Mendes uniu luta social e defesa da floresta?",
+      "bridge": "Esses autores e militantes alimentam vertentes distintas.",
+      "sourceIds": [
+        "src-wiki-topic-henry-david-thoreau",
+        "src-wiki-topic-ecologia-profunda",
+        "src-wiki-topic-murray-bookchin",
+        "src-wiki-topic-ambientalismo",
+        "src-wiki-pessoa-rachel-carson",
+        "src-wiki-pessoa-chico-mendes"
+      ],
+      "gap": "Verbetes dedicados de Aldo Leopold e José Lutzenberger aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-henry-david-thoreau",
+            "wiki-topic-murray-bookchin",
+            "wiki-pessoa-rachel-carson",
+            "wiki-pessoa-chico-mendes"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O ambientalismo moderado ou reformista aposta em leis, agências reguladoras, tecnologia limpa e instrumentos de mercado, como créditos de carbono, sem romper com o modelo econômico. A chamada modernização ecológica sustenta que crescimento e proteção ambiental podem ser compatibilizados.",
+        "Correntes mais radicais, como a ecologia profunda, a ecologia social e o ecossocialismo, consideram que a crise ambiental decorre de valores ou estruturas econômicas e exige transformações profundas. O ecofeminismo relaciona a dominação da natureza à dominação das mulheres.",
+        "O movimento por justiça ambiental, surgido nos Estados Unidos nos anos 1980, e o socioambientalismo brasileiro, que une direitos de povos indígenas e comunidades tradicionais à conservação, deslocaram o foco para quem sofre os danos."
+      ],
+      "question": "A crise ambiental pode ser resolvida com tecnologia e mercado?",
+      "bridge": "O capítulo seguinte examina experiências concretas.",
+      "sourceIds": [
+        "src-wiki-topic-ecologia-profunda",
+        "src-wiki-topic-ecossocialismo",
+        "src-wiki-topic-ambientalismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-ecologia-profunda", "wiki-topic-ecossocialismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "No Brasil, a Política Nacional do Meio Ambiente, de 1981, criou o licenciamento ambiental e o Sistema Nacional do Meio Ambiente. A Constituição de 1988 dedicou ao tema o artigo 225, que garante a todos o direito ao meio ambiente ecologicamente equilibrado, e em 1989 foi criado o Ibama.",
+        "As reservas extrativistas, defendidas pelos seringueiros, foram incorporadas à legislação em 1990, e o monitoramento do desmatamento por satélite permitiu reduzir fortemente a perda de floresta amazônica entre 2004 e 2012, antes de novas altas.",
+        "Na Europa, partidos verdes chegaram aos parlamentos a partir dos anos 1980 e participaram de governos, como na Alemanha. Em escala global, o Protocolo de Montreal (1987), que eliminou gradualmente substâncias que destroem a camada de ozônio, é citado como acordo ambiental bem-sucedido."
+      ],
+      "question": "O que explica o sucesso do Protocolo de Montreal diante das dificuldades dos acordos climáticos?",
+      "bridge": "As experiências alimentam os debates do campo.",
+      "sourceIds": ["src-wiki-topic-ambientalismo", "src-wiki-topic-desenvolvimento-sustentavel"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -230,15 +309,17 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Críticos sustentam que o ambientalismo seria uma máscara verde para um programa totalitário, segundo o verbete."
+        "Um primeiro debate opõe crescimento verde e decrescimento: para uns, inovação e investimento permitirão desacoplar crescimento e emissões; para outros, o consumo material dos países ricos precisa diminuir.",
+        "Um segundo envolve as responsabilidades entre Norte e Sul. Países em desenvolvimento argumentam que a maior parte das emissões históricas veio dos países industrializados e que restrições ambientais não podem bloquear a superação da pobreza.",
+        "Há também críticas ao próprio ambientalismo: setores empresariais e políticos o acusam de impor custos excessivos, e críticos mais radicais chegam a descrevê-lo como máscara verde para um programa autoritário. Do outro lado, ativistas denunciam o greenwashing, o uso de discurso ambiental para fins de propaganda."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ambientalismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Quem deve pagar a conta da transição ecológica?",
+      "bridge": "Os debates conectam o ambientalismo a outras tradições.",
+      "sourceIds": ["src-wiki-topic-ambientalismo", "src-wiki-topic-pais-em-desenvolvimento"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
@@ -266,39 +347,62 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O ambientalismo dialoga com o socialismo, no ecossocialismo; com o anarquismo, na ecologia social; com o liberalismo, nos instrumentos de mercado; e com o conservadorismo, na ideia de preservar heranças para as gerações futuras.",
+        "Conecta-se ainda às lutas indígenas, ao feminismo, aos direitos humanos e à crítica da globalização, e à história da industrialização e da energia, do carvão ao petróleo e às fontes renováveis.",
+        "Na política brasileira, o tema atravessa disputas sobre a fronteira agrícola, a mineração, as hidrelétricas da Amazônia e a demarcação de terras indígenas, e envolve atores muito diversos, de movimentos sociais e organizações não governamentais a setores empresariais, governos estaduais e acordos de cooperação internacional como o Fundo Amazônia, criado em 2008."
+      ],
+      "question": "Existe ambientalismo de direita e de esquerda?",
+      "bridge": "O roteiro a seguir sugere caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-ecossocialismo", "src-wiki-topic-capitalismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-ambientalismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Primavera silenciosa, de Rachel Carson, e Walden, de Thoreau, são portas de entrada clássicas. O relatório Nosso futuro comum ajuda a entender a noção de desenvolvimento sustentável, e os relatórios do Painel Intergovernamental sobre Mudanças Climáticas sintetizam o conhecimento científico atual.",
+        "Para o Brasil, a trajetória de Chico Mendes e os estudos sobre o socioambientalismo e a Constituição de 1988 mostram a especificidade do caso nacional."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": [
+        "src-wiki-topic-henry-david-thoreau",
+        "src-wiki-topic-desenvolvimento-sustentavel"
+      ],
+      "gap": "Edições brasileiras de Carson, Leopold e Lutzenberger aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-henry-david-thoreau"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "fontes",
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 7 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza a síntese enciclopédica sobre ambientalismo com os verbetes do grafo sobre desenvolvimento sustentável, mudança do clima, aquecimento global, Revolução Industrial, Thoreau, Bookchin, ecologia profunda e ecossocialismo.",
+        "Datas de conferências e leis foram conferidas quando havia fonte no acervo; avaliações de políticas aparecem como controvérsia. A redação teve apoio de IA e aguarda revisão humana."
       ],
       "question": null,
       "bridge": null,
@@ -306,7 +410,26 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-ambientalismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-ambientalismo",
+            "src-wiki-topic-revolucao-industrial",
+            "src-wiki-topic-henry-david-thoreau",
+            "src-wiki-topic-desenvolvimento-sustentavel",
+            "src-wiki-topic-mudanca-do-clima",
+            "src-wiki-topic-aquecimento-global",
+            "src-wiki-topic-ecologia-profunda",
+            "src-wiki-topic-murray-bookchin",
+            "src-wiki-topic-ecossocialismo",
+            "src-wiki-topic-pais-em-desenvolvimento",
+            "src-wiki-topic-capitalismo",
+            "src-wiki-pessoa-rachel-carson",
+            "src-wiki-pessoa-chico-mendes"
+          ]
+        }
+      ]
     }
   ]
 }
