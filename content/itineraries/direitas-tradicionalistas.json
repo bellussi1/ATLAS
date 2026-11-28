@@ -8,7 +8,7 @@
   "deck": "Do tradicionalismo contrarrevolucionário ao carlismo espanhol, ao austrofascismo, ao paleoconservadorismo e ao eurasianismo, cinco paradas comparam direitas que recusaram o liberalismo por motivos diferentes.",
   "summary": "O percurso distingue as direitas tradicionalistas das direitas liberais e populistas: parte da reação católica e monarquista à Revolução Francesa, passa pelo legitimismo carlista e pelo Estado corporativo católico da Áustria dos anos 1930 e chega a duas correntes contemporâneas, o paleoconservadorismo estadunidense e o eurasianismo russo.",
   "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -27,7 +27,10 @@
       },
       "justification": "Abre pela matriz contrarrevolucionária das correntes seguintes.",
       "contextEntityId": "wiki-topic-tradicionalismo",
-      "sourceIds": ["src-trad-britannica-maistre", "src-trad-sep-conservatism"]
+      "sourceIds": [
+        "src-trad-britannica-maistre",
+        "src-trad-sep-conservatism"
+      ]
     },
     {
       "id": "leitura-carlismo",
@@ -40,7 +43,9 @@
       },
       "justification": "Caso de tradicionalismo transformado em movimento armado e popular.",
       "contextEntityId": "wiki-topic-carlismo",
-      "sourceIds": ["src-trad-britannica-carlism"]
+      "sourceIds": [
+        "src-trad-britannica-carlism"
+      ]
     },
     {
       "id": "leitura-austrofascismo",
@@ -53,7 +58,9 @@
       },
       "justification": "Mostra o tradicionalismo católico no poder no entreguerras.",
       "contextEntityId": "wiki-topic-austrofascismo",
-      "sourceIds": ["src-trad-britannica-dollfuss"]
+      "sourceIds": [
+        "src-trad-britannica-dollfuss"
+      ]
     },
     {
       "id": "leitura-paleoconservadorismo",
@@ -66,7 +73,9 @@
       },
       "justification": "Primeira corrente contemporânea comparada.",
       "contextEntityId": "wiki-topic-paleoconservadorismo",
-      "sourceIds": ["src-trad-britannica-paleoconservatism"]
+      "sourceIds": [
+        "src-trad-britannica-paleoconservatism"
+      ]
     },
     {
       "id": "leitura-eurasianismo",
@@ -79,7 +88,9 @@
       },
       "justification": "Fecha com a corrente tradicionalista de maior alcance geopolítico atual.",
       "contextEntityId": "wiki-topic-eurasianismo",
-      "sourceIds": ["src-trad-sep-conservatism"]
+      "sourceIds": [
+        "src-trad-sep-conservatism"
+      ]
     }
   ],
   "branches": [
@@ -106,19 +117,40 @@
         "slug": "engelbert-dollfuss"
       },
       "exit": "Saída biográfica para a Áustria do entreguerras."
+    },
+    {
+      "id": "ramo-nacional-bolchevismo",
+      "fromStop": "leitura-eurasianismo",
+      "title": "Nacional-bolchevismo",
+      "reason": "Acompanha a corrente surgida na Alemanha de Weimar para unir nacionalismo e comunismo russo contra Versalhes e o Ocidente, retomada na Rússia pós-soviética como ponte entre radicais de esquerda e de direita.",
+      "question": "Que pontos de contato o nacional-bolchevismo russo dos anos 1990 teve com o eurasianismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nacional-bolchevismo"
+      },
+      "exit": "Saída para a leitura sobre o nacional-bolchevismo."
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar as direitas tradicionalistas com o conservadorismo liberal e o populismo de direita."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os pensadores e governantes citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "regimes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
       "reason": "Dá acesso aos regimes autoritários do entreguerras registrados no acervo."
     }
   ],
