@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-direitas-tradicionalistas",
+  "slug": "direitas-tradicionalistas",
+  "kind": "comparativo",
+  "title": "Direitas tradicionalistas: da contrarrevolução ao eurasianismo",
+  "question": "O que une as correntes que, desde a Revolução Francesa, rejeitaram a modernidade liberal em nome da religião, da monarquia, da nação ou da civilização?",
+  "deck": "Do tradicionalismo contrarrevolucionário ao carlismo espanhol, ao austrofascismo, ao paleoconservadorismo e ao eurasianismo, cinco paradas comparam direitas que recusaram o liberalismo por motivos diferentes.",
+  "summary": "O percurso distingue as direitas tradicionalistas das direitas liberais e populistas: parte da reação católica e monarquista à Revolução Francesa, passa pelo legitimismo carlista e pelo Estado corporativo católico da Áustria dos anos 1930 e chega a duas correntes contemporâneas, o paleoconservadorismo estadunidense e o eurasianismo russo.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de tradicionalismo, carlismo, austrofascismo, paleoconservadorismo e eurasianismo; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-tradicionalismo",
+      "title": "Tradicionalismo: a reação à Revolução Francesa",
+      "reason": "Apresenta a corrente que, com autores como Joseph de Maistre, rejeitou a soberania popular e os direitos do homem em nome da religião, da monarquia e da ordem herdada.",
+      "question": "Em que o tradicionalismo difere do conservadorismo reformista de Burke?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tradicionalismo"
+      },
+      "justification": "Abre pela matriz contrarrevolucionária das correntes seguintes.",
+      "contextEntityId": "wiki-topic-tradicionalismo",
+      "sourceIds": ["src-trad-britannica-maistre", "src-trad-sep-conservatism"]
+    },
+    {
+      "id": "leitura-carlismo",
+      "title": "Carlismo: legitimismo e catolicismo na Espanha",
+      "reason": "Examina o movimento que, desde as guerras carlistas do século XIX, defendeu um ramo dinástico rival, o catolicismo e os foros regionais, e que lutou ao lado de Franco na Guerra Civil.",
+      "question": "Por que o carlismo sobreviveu por mais de um século mesmo sem chegar ao trono?",
+      "destination": {
+        "type": "leitura",
+        "slug": "carlismo"
+      },
+      "justification": "Caso de tradicionalismo transformado em movimento armado e popular.",
+      "contextEntityId": "wiki-topic-carlismo",
+      "sourceIds": ["src-trad-britannica-carlism"]
+    },
+    {
+      "id": "leitura-austrofascismo",
+      "title": "Austrofascismo: o Estado corporativo católico",
+      "reason": "Acompanha o regime de Engelbert Dollfuss e de seu sucessor na Áustria de 1933 a 1938, que suprimiu o parlamento e os partidos, adotou uma Constituição corporativa inspirada no catolicismo social e se opôs ao nazismo até a anexação de 1938.",
+      "question": "O regime austríaco deve ser classificado como fascista ou como autoritarismo católico conservador?",
+      "destination": {
+        "type": "leitura",
+        "slug": "austrofascismo"
+      },
+      "justification": "Mostra o tradicionalismo católico no poder no entreguerras.",
+      "contextEntityId": "wiki-topic-austrofascismo",
+      "sourceIds": ["src-trad-britannica-dollfuss"]
+    },
+    {
+      "id": "leitura-paleoconservadorismo",
+      "title": "Paleoconservadorismo: tradição contra o neoconservadorismo",
+      "reason": "Analisa a corrente estadunidense que, a partir dos anos 1980, defendeu tradição cultural, nacionalismo econômico e não intervencionismo, em oposição aos neoconservadores.",
+      "question": "Que pontos separam paleoconservadores e neoconservadores dentro da direita estadunidense?",
+      "destination": {
+        "type": "leitura",
+        "slug": "paleoconservadorismo"
+      },
+      "justification": "Primeira corrente contemporânea comparada.",
+      "contextEntityId": "wiki-topic-paleoconservadorismo",
+      "sourceIds": ["src-trad-britannica-paleoconservatism"]
+    },
+    {
+      "id": "leitura-eurasianismo",
+      "title": "Eurasianismo: a Rússia como civilização à parte",
+      "reason": "Acompanha a corrente nascida entre emigrados russos nos anos 1920, que definiu a Rússia como civilização própria, distinta da Europa e da Ásia, e sua retomada depois de 1991 em versões nacionalistas e antiocidentais.",
+      "question": "Como o eurasianismo transformou a rejeição do liberalismo ocidental em projeto geopolítico?",
+      "destination": {
+        "type": "leitura",
+        "slug": "eurasianismo"
+      },
+      "justification": "Fecha com a corrente tradicionalista de maior alcance geopolítico atual.",
+      "contextEntityId": "wiki-topic-eurasianismo",
+      "sourceIds": ["src-trad-sep-conservatism"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-maistre",
+      "fromStop": "leitura-tradicionalismo",
+      "title": "Joseph de Maistre",
+      "reason": "Acompanha o pensador saboiano, autor de Considerações sobre a França (1796), um dos principais críticos da Revolução Francesa.",
+      "question": "Que papel Maistre atribuía à Providência e à autoridade na ordem política?",
+      "destination": {
+        "type": "verbete",
+        "slug": "joseph-de-maistre"
+      },
+      "convergesAt": "leitura-carlismo"
+    },
+    {
+      "id": "ramo-dollfuss",
+      "fromStop": "leitura-austrofascismo",
+      "title": "Engelbert Dollfuss",
+      "reason": "Apresenta o chanceler austríaco que instaurou o regime corporativo e foi assassinado por nazistas austríacos em 1934.",
+      "question": "Por que o regime de Dollfuss entrou em conflito com o nazismo, apesar de também ser autoritário?",
+      "destination": {
+        "type": "verbete",
+        "slug": "engelbert-dollfuss"
+      },
+      "exit": "Saída biográfica para a Áustria do entreguerras."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite comparar as direitas tradicionalistas com o conservadorismo liberal e o populismo de direita."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne os pensadores e governantes citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "regimes" },
+      "reason": "Dá acesso aos regimes autoritários do entreguerras registrados no acervo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-trad-britannica-maistre",
+      "title": "Encyclopædia Britannica — Joseph de Maistre",
+      "url": "https://www.britannica.com/biography/Joseph-de-Maistre"
+    },
+    {
+      "id": "src-trad-sep-conservatism",
+      "title": "Andy Hamilton — Conservatism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/conservatism/"
+    },
+    {
+      "id": "src-trad-britannica-carlism",
+      "title": "Encyclopædia Britannica — Carlism",
+      "url": "https://www.britannica.com/topic/Carlism"
+    },
+    {
+      "id": "src-trad-britannica-dollfuss",
+      "title": "Encyclopædia Britannica — Engelbert Dollfuss",
+      "url": "https://www.britannica.com/biography/Engelbert-Dollfuss"
+    },
+    {
+      "id": "src-trad-britannica-paleoconservatism",
+      "title": "Encyclopædia Britannica — Paleoconservatism",
+      "url": "https://www.britannica.com/topic/paleoconservatism"
+    }
+  ]
+}
