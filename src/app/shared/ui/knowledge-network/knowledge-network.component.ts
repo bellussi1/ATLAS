@@ -87,6 +87,8 @@ import {
   type NetworkStartRoute,
 } from './network-start/network-start.component';
 
+const ptBrCollator = new Intl.Collator('pt-BR');
+
 interface LabelView extends PlacedLabel {
   worldX: number;
   worldY: number;
@@ -927,7 +929,7 @@ export class KnowledgeNetworkComponent {
       .sort(
         (a, b) =>
           b.score - a.score ||
-          a.item.node.title.localeCompare(b.item.node.title, 'pt-BR') ||
+          ptBrCollator.compare(a.item.node.title, b.item.node.title) ||
           a.item.node.id.localeCompare(b.item.node.id),
       );
     const candidates: LabelCandidate[] = [];
@@ -1283,6 +1285,7 @@ export class KnowledgeNetworkComponent {
         if (this.slideFrame) cancelAnimationFrame(this.slideFrame);
         if (this.panFrame) cancelAnimationFrame(this.panFrame);
         if (this.pointerFrame) cancelAnimationFrame(this.pointerFrame);
+        clearTimeout(this.dragSettleTimer);
         observer.disconnect();
         media?.removeEventListener('change', onMedia);
         wideMedia?.removeEventListener('change', onWide);
@@ -1926,8 +1929,22 @@ export class KnowledgeNetworkComponent {
       if (around) this.zoomBy(factor, around);
     });
   }
+  private dragSettleTimer: ReturnType<typeof setTimeout> | undefined;
+
+  private settleDragEnd(): void {
+    clearTimeout(this.dragSettleTimer);
+    if (typeof requestAnimationFrame === 'function') {
+      requestAnimationFrame(() => {
+        this.dragSettleTimer = setTimeout(() => this.dragging.set(false), 60);
+      });
+    } else {
+      this.dragSettleTimer = setTimeout(() => this.dragging.set(false), 60);
+    }
+  }
+
   pointerDown(event: PointerEvent): void {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
+    clearTimeout(this.dragSettleTimer);
     this.clearHover();
     this.stageEnter();
     this.suppressClick = false;
@@ -1991,7 +2008,7 @@ export class KnowledgeNetworkComponent {
     if (this.pinch) {
       if (this.touches.size < 2) {
         this.pinch = null;
-        this.dragging.set(false);
+        this.settleDragEnd();
         this.suppressClick = true;
         setTimeout(() => (this.suppressClick = false));
       }
@@ -2003,9 +2020,11 @@ export class KnowledgeNetworkComponent {
       this.suppressClick = true;
       // A drag ends with a click on whatever is under the pointer; let it pass first.
       setTimeout(() => (this.suppressClick = false));
+      this.settleDragEnd();
+    } else {
+      this.dragging.set(false);
     }
     this.pointer = null;
-    this.dragging.set(false);
   }
   canvasKey(event: KeyboardEvent): void {
     const step = event.shiftKey ? 240 : 60;
