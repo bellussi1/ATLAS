@@ -220,6 +220,7 @@ kbd {
 
 .controls,
 .detail {
+  contain: layout style;
   grid-row: 2;
   align-content: start;
   gap: 12px;
