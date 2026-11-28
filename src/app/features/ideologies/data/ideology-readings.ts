@@ -3419,6 +3419,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'estado-novo',
+    label: 'Estado Novo',
+    metaDescription:
+      'Estado Novo: do golpe de 1937 e da Constituição Polaca ao DIP, à CLT, à entrada do Brasil na Segunda Guerra e à deposição de Getúlio Vargas em 1945.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o Estado Novo se encaixa nos quinze anos de Vargas?',
+        reason: 'Situa a ditadura no período mais amplo da Era Vargas.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'contraste',
+        question: 'O Estado Novo foi um regime fascista?',
+        reason: 'Contrasta o autoritarismo varguista com os fascismos europeus contemporâneos.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'aprofundamento',
+        question: 'Por que a legislação trabalhista nasceu numa ditadura?',
+        reason: 'Aprofunda a origem autoritária dos direitos trabalhistas brasileiros.',
+      },
+    ],
+  },
+  {
+    slug: 'plano-real',
+    label: 'Plano Real',
+    metaDescription:
+      'Plano Real: da hiperinflação e dos planos fracassados à URV, ao lançamento do real em 1994, às crises cambiais e ao tripé macroeconômico.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a inflação desafiou os primeiros governos democráticos?',
+        reason: 'Liga a estabilização à história da Nova República.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        question: 'O Plano Real foi neoliberal?',
+        reason: 'Aprofunda o debate sobre as reformas econômicas dos anos 1990.',
+      },
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'contraste',
+        question: 'Por que a estabilização substituiu o crescimento como prioridade?',
+        reason: 'Contrasta a agenda da estabilidade com o projeto desenvolvimentista anterior.',
+      },
+    ],
+  },
+  {
+    slug: 'lei-da-anistia',
+    label: 'Lei da Anistia',
+    metaDescription:
+      'Lei da Anistia: da campanha de 1978 à lei de 1979, à volta dos exilados, ao debate sobre punição de torturadores, ao STF e à Comissão Nacional da Verdade.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o regime concedeu anistia durante a abertura?',
+        reason: 'Liga a lei ao processo de abertura conduzido pelos militares.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'Graves violações de direitos humanos podem ser anistiadas?',
+        reason: 'Aprofunda o debate jurídico internacional sobre impunidade.',
+      },
+      {
+        slug: 'diretas-ja',
+        relation: 'contraste',
+        question: 'Anistia negociada e mobilização popular: dois caminhos da transição?',
+        reason: 'Contrasta a transição pelo alto com a pressão das ruas.',
+      },
+    ],
+  },
+  {
+    slug: 'golpe-no-chile-1973',
+    label: 'Golpe no Chile de 1973',
+    metaDescription:
+      'Golpe no Chile de 1973: do governo de Salvador Allende ao bombardeio do La Moneda, à ditadura de Pinochet, aos Chicago Boys e ao plebiscito de 1988.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Guerra Fria chegou ao Chile?',
+        reason: 'Situa o golpe no confronto entre blocos na América Latina.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        question: 'Por que o Chile de Pinochet foi laboratório do neoliberalismo?',
+        reason: 'Aprofunda as reformas de mercado aplicadas sob a ditadura.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        question: 'O que separa as ditaduras do Brasil e do Chile?',
+        reason: 'Compara duas ditaduras militares do Cone Sul.',
+      },
+    ],
+  },
+  {
+    slug: 'primavera-de-praga',
+    label: 'Primavera de Praga',
+    metaDescription:
+      'Primavera de Praga: das reformas de Dubček e do socialismo com rosto humano à invasão do Pacto de Varsóvia em 1968 e à normalização.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'uniao-sovietica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que Moscou não tolerou um socialismo reformado?',
+        reason: 'Liga a invasão à lógica de controle soviético sobre o bloco.',
+      },
+      {
+        slug: 'revolucao-hungara-de-1956',
+        relation: 'aprofundamento',
+        question: 'O que mudou entre Budapeste em 1956 e Praga em 1968?',
+        reason: 'Compara duas intervenções soviéticas contra reformas no Leste.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'O socialismo com rosto humano era uma social-democracia?',
+        reason: 'Contrasta as reformas tchecas com a social-democracia ocidental.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-hungara-de-1956',
+    label: 'Revolução Húngara de 1956',
+    metaDescription:
+      'Revolução Húngara de 1956: da manifestação estudantil aos conselhos operários, ao governo de Imre Nagy, à invasão soviética e ao impacto sobre a esquerda mundial.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Como a desestalinização provocou a revolta?',
+        reason: 'Contrasta a revolução com o regime stalinista que ela combateu.',
+      },
+      {
+        slug: 'comunismo-de-conselhos',
+        relation: 'aprofundamento',
+        question: 'Os conselhos operários húngaros realizaram o ideal conselhista?',
+        reason: 'Aprofunda a experiência dos conselhos durante a revolução.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        question: 'Por que o Ocidente não interveio?',
+        reason: 'Situa a revolução no equilíbrio entre os blocos.',
+      },
+    ],
+  },
+  {
+    slug: 'bretton-woods',
+    label: 'Bretton Woods',
+    metaDescription:
+      'Bretton Woods: a conferência de 1944, Keynes e White, o FMI e o Banco Mundial, o câmbio fixo ancorado no dólar e o fim do sistema em 1971.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escola-keynesiana',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que papel Keynes teve na ordem do pós-guerra?',
+        reason: 'Liga o sistema às ideias de Keynes, um de seus arquitetos.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'aprofundamento',
+        question: 'Como Bretton Woods preparou a globalização?',
+        reason: 'Aprofunda as instituições que organizaram a economia mundial.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'O fim de Bretton Woods abriu caminho ao neoliberalismo?',
+        reason: 'Contrasta a ordem regulada do pós-guerra com a liberalização posterior.',
+      },
+    ],
+  },
+  {
+    slug: 'plano-marshall',
+    label: 'Plano Marshall',
+    metaDescription:
+      'Plano Marshall: do discurso de George Marshall em 1947 à reconstrução da Europa, à recusa soviética, à integração europeia e ao debate sobre seus efeitos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O Plano Marshall foi ajuda econômica ou arma da Guerra Fria?',
+        reason: 'Situa o plano na divisão da Europa entre blocos.',
+      },
+      {
+        slug: 'uniao-europeia',
+        relation: 'aprofundamento',
+        question: 'Como o Plano Marshall preparou a integração europeia?',
+        reason: 'Aprofunda a cooperação econômica que antecedeu a Comunidade Europeia.',
+      },
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'contraste',
+        question: 'Por que a América Latina não teve um Plano Marshall?',
+        reason: 'Contrasta a ajuda à Europa com as demandas de desenvolvimento latino-americanas.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

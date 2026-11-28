@@ -133,4 +133,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'guerra-civil-espanhola': readingSource('guerra-civil-espanhola'),
   'diretas-ja': readingSource('diretas-ja'),
   'dissolucao-da-uniao-sovietica': readingSource('dissolucao-da-uniao-sovietica'),
+  'estado-novo': readingSource('estado-novo'),
+  'plano-real': readingSource('plano-real'),
+  'lei-da-anistia': readingSource('lei-da-anistia'),
+  'golpe-no-chile-1973': readingSource('golpe-no-chile-1973'),
+  'primavera-de-praga': readingSource('primavera-de-praga'),
+  'revolucao-hungara-de-1956': readingSource('revolucao-hungara-de-1956'),
+  'bretton-woods': readingSource('bretton-woods'),
+  'plano-marshall': readingSource('plano-marshall'),
 };

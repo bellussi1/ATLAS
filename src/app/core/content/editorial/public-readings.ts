@@ -694,6 +694,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Estagnação, perestroika e glasnost, Chernobyl, retirada do Afeganistão, revoluções de 1989, queda do Muro de Berlim, independências bálticas, golpe de agosto de 1991, acordos de Belaveja e renúncia de Gorbatchov.',
   },
+  {
+    slug: 'estado-novo',
+    title: 'Estado Novo',
+    summary:
+      'Plano Cohen, golpe de 10 de novembro de 1937, Constituição Polaca, fim dos partidos e do integralismo, DIP e censura, salário mínimo e CLT, CSN e Vale, entrada na guerra, FEB e queda de Vargas.',
+  },
+  {
+    slug: 'plano-real',
+    title: 'Plano Real',
+    summary:
+      'Hiperinflação, planos Cruzado, Bresser, Verão e Collor, impeachment e governo Itamar, equipe econômica, URV, lançamento do real em julho de 1994, âncora cambial, crises de 1998 e 1999, metas de inflação e responsabilidade fiscal.',
+  },
+  {
+    slug: 'lei-da-anistia',
+    title: 'Lei da Anistia',
+    summary:
+      'Campanha pela anistia ampla, geral e irrestrita, lei de agosto de 1979, volta dos exilados, crimes conexos, atentados da extrema-direita e Riocentro, decisão do STF de 2010, Corte Interamericana e Comissão Nacional da Verdade.',
+  },
+  {
+    slug: 'golpe-no-chile-1973',
+    title: 'Golpe no Chile de 1973',
+    summary:
+      'Eleição de Allende em 1970, Unidade Popular, nacionalização do cobre, crise econômica e polarização, intervenção dos Estados Unidos, bombardeio do La Moneda, morte de Allende, ditadura de Pinochet, Chicago Boys e plebiscito de 1988.',
+  },
+  {
+    slug: 'primavera-de-praga',
+    title: 'Primavera de Praga',
+    summary:
+      'Golpe comunista de 1948, Dubček, Programa de Ação, fim da censura, Manifesto das Duas Mil Palavras, invasão do Pacto de Varsóvia, Doutrina Brejnev, Jan Palach, normalização de Husák e herança em 1989.',
+  },
+  {
+    slug: 'revolucao-hungara-de-1956',
+    title: 'Revolução Húngara de 1956',
+    summary:
+      'Rákosi e o stalinismo húngaro, discurso secreto de Khruschov, outubro polonês, manifestação de 23 de outubro, conselhos operários, Imre Nagy, saída do Pacto de Varsóvia, invasão de 4 de novembro, Kádár e exílio.',
+  },
+  {
+    slug: 'bretton-woods',
+    title: 'Bretton Woods',
+    summary:
+      'Conferência de julho de 1944, Keynes e White, FMI e Banco Mundial, câmbio fixo e conversibilidade do dólar em ouro, controle de capitais, GATT, dilema de Triffin, fim do padrão em 1971 e câmbio flutuante.',
+  },
+  {
+    slug: 'plano-marshall',
+    title: 'Plano Marshall',
+    summary:
+      'Devastação de 1945, discurso de Harvard, Doutrina Truman, Programa de Recuperação Europeia, recusa soviética, OECE, beneficiários, missões de produtividade, integração europeia e debate sobre a eficácia.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(
