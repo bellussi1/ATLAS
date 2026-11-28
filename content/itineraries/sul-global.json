@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-sul-global",
+  "slug": "sul-global",
+  "kind": "comparativo",
+  "title": "Sul Global: revolução, independência e não alinhamento",
+  "question": "Como países da Ásia e da África construíram uma voz própria entre as superpotências depois de 1945?",
+  "deck": "Da Guerra Civil Chinesa à descolonização, ao pan-africanismo e ao Movimento dos Países Não Alinhados, quatro paradas acompanham a entrada do Sul Global na política mundial.",
+  "summary": "O percurso segue a vitória comunista na China em 1949, as independências afro-asiáticas, o projeto de unidade africana e a articulação de Estados recém-independentes que, a partir de Bandung e de Belgrado, recusaram a escolha automática entre Washington e Moscou.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Guerra Civil Chinesa, descolonização, pan-africanismo e Países Não Alinhados; fontes verificadas por acesso direto em 28/11/2026 (declaração de 1960 no portal do OHCHR e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-guerra-civil-chinesa",
+      "title": "Guerra Civil Chinesa: a revolução no país mais populoso",
+      "reason": "Apresenta a disputa de mais de duas décadas entre o Partido Comunista Chinês e o Kuomintang, a trégua contra a invasão japonesa e a vitória comunista em 1949, com o recuo do governo nacionalista para Taiwan.",
+      "question": "Por que a vitória comunista na China mudou o equilíbrio da Guerra Fria?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-civil-chinesa"
+      },
+      "justification": "Abre pela revolução que mais pesou fora da Europa.",
+      "sourceIds": ["src-sg-britannica-chinese-civil-war"]
+    },
+    {
+      "id": "leitura-descolonizacao",
+      "title": "Descolonização: novos Estados",
+      "reason": "Acompanha as independências na Ásia e na África depois de 1945 e a declaração da ONU de 1960 sobre o direito dos povos coloniais à independência.",
+      "question": "Que interesses comuns os novos Estados tinham diante das antigas metrópoles?",
+      "destination": {
+        "type": "leitura",
+        "slug": "descolonizacao"
+      },
+      "justification": "Mostra a origem da maioria dos Estados do Sul Global.",
+      "contextEntityId": "wiki-topic-descolonizacao",
+      "sourceIds": ["src-sg-ohchr-1514"]
+    },
+    {
+      "id": "leitura-pan-africanismo",
+      "title": "Pan-africanismo: unidade continental",
+      "reason": "Retoma o projeto de unidade africana defendido por líderes das independências, como Kwame Nkrumah, e a fundação da Organização da Unidade Africana em 1963.",
+      "question": "Por que a unidade política africana não se realizou?",
+      "destination": {
+        "type": "leitura",
+        "slug": "pan-africanismo"
+      },
+      "justification": "Mostra uma solidariedade regional dentro do Sul Global.",
+      "contextEntityId": "wiki-topic-pan-africanismo",
+      "sourceIds": ["src-sg-britannica-pan-africanism"]
+    },
+    {
+      "id": "leitura-nao-alinhados",
+      "title": "Países Não Alinhados",
+      "reason": "Examina o movimento criado por líderes da Índia, da Iugoslávia, do Egito, da Indonésia e de Gana, que reuniu dezenas de Estados recém-independentes e reivindicou uma ordem internacional mais justa.",
+      "question": "O não alinhamento foi uma política efetiva ou um discurso comum de Estados muito diferentes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nao-alinhados"
+      },
+      "justification": "Fecha com a principal articulação política do Sul Global na Guerra Fria.",
+      "sourceIds": ["src-sg-britannica-nam", "src-sg-britannica-bandung"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-bandung",
+      "fromStop": "leitura-descolonizacao",
+      "title": "Conferência de Bandung",
+      "reason": "Apresenta o encontro de 1955 entre Estados asiáticos e africanos, precursor do não alinhamento.",
+      "question": "Que princípios os Estados reunidos em Bandung afirmaram?",
+      "destination": {
+        "type": "verbete",
+        "slug": "conferencia-de-bandung"
+      },
+      "convergesAt": "leitura-nao-alinhados"
+    },
+    {
+      "id": "ramo-mao",
+      "fromStop": "leitura-guerra-civil-chinesa",
+      "title": "Mao Zedong",
+      "reason": "Acompanha o dirigente comunista que proclamou a República Popular da China em 1949.",
+      "question": "Como Mao se apresentou como referência para movimentos revolucionários do Terceiro Mundo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "mao-zedong"
+      },
+      "exit": "Saída biográfica para a China comunista."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "paises" },
+      "reason": "Reúne os países asiáticos e africanos citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1949, 1955, 1960, 1961 e 1963."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "reason": "Dá acesso ao Movimento dos Países Não Alinhados e a organizações regionais."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sg-britannica-chinese-civil-war",
+      "title": "Encyclopædia Britannica — Chinese Civil War",
+      "url": "https://www.britannica.com/event/Chinese-Civil-War"
+    },
+    {
+      "id": "src-sg-ohchr-1514",
+      "title": "Nações Unidas / OHCHR — Declaração sobre a Concessão de Independência aos Países e Povos Coloniais (Resolução 1514 (XV), 1960)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/declaration-granting-independence-colonial-countries-and-peoples"
+    },
+    {
+      "id": "src-sg-britannica-pan-africanism",
+      "title": "Encyclopædia Britannica — Pan-Africanism",
+      "url": "https://www.britannica.com/topic/Pan-Africanism"
+    },
+    {
+      "id": "src-sg-britannica-nam",
+      "title": "Encyclopædia Britannica — Non-Aligned Movement",
+      "url": "https://www.britannica.com/topic/Non-Aligned-Movement"
+    },
+    {
+      "id": "src-sg-britannica-bandung",
+      "title": "Encyclopædia Britannica — Bandung Conference",
+      "url": "https://www.britannica.com/event/Bandung-Conference"
+    }
+  ]
+}
