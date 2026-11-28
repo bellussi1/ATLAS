@@ -627,3 +627,13 @@ Amostra de 20 artigos de `marxismo` e `liberalismo`, com os artigos já contendo
 - Verificado: lint, typecheck, `npm test` 499/499, `test:content` 245/245, `test:ingestion` 85/85, build (1.401 rotas), `check:links`, E2E principais 80/81 na porta 4305. A falha restante (`pages.spec:530`, imagens repetidas) vem do `build:local` sem as 3 mídias no cache local (retratos com `src` vazio); o release publicado tem as mídias.
 - E2E local precisa da porta 4305: só nela `src/index.html` aponta o conteúdo para `/content`; em outra porta o app lê o release de produção e os testes de carregamento falham.
 - Pendências humanas: revisão de fontes, 30 perguntas do benchmark, Android/iOS, `AMAZON_ASSOCIATE_TAG`, token/PDF do LinkedIn, cópia segura de `~/.atlas/r2.env`. A pasta `referencias/` aparece apagada na árvore local sem commit; não foi tocada.
+
+
+## Fila em develop até a Onda 28 (movido de ACTIVE_CONTEXT em 28/11)
+
+- **Fila em `develop`:**
+  - **Infra & Fase 0 EN:** `a5ad7ff`..`3a8427c`, `16fe952`, `dfcb457` (`#116`/`#117`), `dfefc16`, `aba376d2` (CodeQL `ladder.mjs` `#17`/`#18`: entidades em passo único e remoção iterativa de tags) e `323f7629` (LinkedIn multi-imagens / perfil Acervo USP).
+  - **Ondas 0–25 (`#6`, `#8`, `#9`, `#10`, `#32`, `#92`, `#119`, `#123`, `#132`–`#149`):** Ondas 0–21 (`7a5ad18`..`5a5a30c`); Onda 5 itinerários (`8b80534`, `85be3ab`, `614bf60`); Onda 22 (`1af8474`, `a75efff`, `eaaf8e7`); Onda 23 (`f0fee3c`, `9fbe693`); Onda 24 (`a727bac3`, `37` itins.); Onda 25 (`estado` `518→1.217` e `revolucao` `551→1.178` palavras + EN, zerando leituras <1.000 palavras).
+  - **UX `/mapa` e `/grafos`:** `AtlasSectionSwitcherComponent`; picking em `/mapa` (`Só do foco`/`Todas`, _debounce_ `55ms`, timeline sem colisão); `106d3421` (`ThemeService` `atlas.theme`, toggle claro/escuro no header/`/grafos`/`/mapa` com `atlas-logo-inverse.svg`, `ui-contrast.spec.ts` light+dark e quebra mobile sem corte horizontal).
+  - **i18n EN (`5d19078`, `58273fc`, `85c2ffa7`):** Zod, `entityShards` (`0` bytes EN em `pt-BR`), Lotes 2A/2B + Ondas 1–5 EN (`242` entidades em `23` shards — `atlas-segunda-guerra-mundial` `7/7`, `atlas-karl-marx` `11/11`, `atlas-adam-smith` `14/14`, `atlas-estado` `17/17`, `atlas-revolucao` `20/20` — + `37` itinerários + `15` leituras, `0` erros, `1` aviso DAP/NSDAP).
+  - **Limpeza, visual e enriquecimento (25/11):** `.github/`, `content/metrics/`, skills em `.agents/skills/`, `telas-aprovadas/` (5 capturas), `enrich-dates-llm` (`109/155`), `firecrawl` (`182/182`), `expand-claims` + `enrich:apply` (`12.253` afirmações).
