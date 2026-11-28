@@ -692,6 +692,62 @@
       "locator": "No contexto da Guerra Fria e da polarização entre os Estados Unidos e a União Soviética, estas ideias foram vistas como um passo em direção à implementação de uma ditadura socialista.",
       "accessedAt": "2026-11-27",
       "note": null
+    },
+    {
+      "id": "ev-wiki-topic-ato-institucional-n-1-rel-onda30-01",
+      "sourceId": "src-wiki-topic-ato-institucional-n-1",
+      "locator": "a destituição de direitos políticos dos ex-presidentes João Goulart e Jânio Quadros",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-ato-institucional-n-1-rel-onda30-02",
+      "sourceId": "src-wiki-topic-ato-institucional-n-1",
+      "locator": "a destituição de direitos políticos dos ex-presidentes João Goulart e Jânio Quadros",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-ato-institucional-n-5-rel-onda30-01",
+      "sourceId": "src-wiki-topic-ato-institucional-n-5",
+      "locator": "Sua primeira medida foi o fechamento do Congresso Nacional por tempo indeterminado",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-comicio-da-central-rel-onda30-01",
+      "sourceId": "src-wiki-topic-comicio-da-central",
+      "locator": "para ouvir a palavra do Presidente da República, João Goulart",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-marcha-da-familia-com-deus-pela-liberdade-rel-onda30-01",
+      "sourceId": "src-wiki-topic-marcha-da-familia-com-deus-pela-liberdade",
+      "locator": "como uma espécie de resposta conservadora ao comício da Central",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-marcha-da-familia-com-deus-pela-liberdade-rel-onda30-02",
+      "sourceId": "src-wiki-topic-marcha-da-familia-com-deus-pela-liberdade",
+      "locator": "com o intuito de derrubar o governo Goulart",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-lei-da-anistia-rel-onda30-01",
+      "sourceId": "src-wiki-topic-lei-da-anistia",
+      "locator": "sancionada pelo presidente João Batista Figueiredo em 28 de agosto de 1979",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-lei-da-anistia-rel-onda30-02",
+      "sourceId": "src-wiki-topic-lei-da-anistia",
+      "locator": "após uma ampla mobilização social, ainda durante a ditadura militar",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
     }
   ],
   "citations": [
@@ -1807,6 +1863,150 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-latimes-eua"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda30-wiki-topic-ato-institucional-n-1-wiki-topic-joao-goulart",
+      "fromEntityId": "wiki-topic-ato-institucional-n-1",
+      "toEntityId": "wiki-topic-joao-goulart",
+      "type": "documented-association",
+      "label": "cassou os direitos políticos de",
+      "reverseLabel": "teve os direitos políticos cassados pelo",
+      "context": "[conferência de IA] Ato Institucional n.º 1 cassou os direitos políticos de João Goulart, segundo Ato Institucional n.º 1 (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-1-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_1",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-ato-institucional-n-1-wiki-topic-janio-quadros",
+      "fromEntityId": "wiki-topic-ato-institucional-n-1",
+      "toEntityId": "wiki-topic-janio-quadros",
+      "type": "documented-association",
+      "label": "cassou os direitos políticos de",
+      "reverseLabel": "teve os direitos políticos cassados pelo",
+      "context": "[conferência de IA] Ato Institucional n.º 1 cassou os direitos políticos de Jânio Quadros, segundo Ato Institucional n.º 1 (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-1-rel-onda30-02"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_1",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-ato-institucional-n-5-wiki-topic-congresso-nacional-do-brasil",
+      "fromEntityId": "wiki-topic-ato-institucional-n-5",
+      "toEntityId": "wiki-topic-congresso-nacional-do-brasil",
+      "type": "documented-association",
+      "label": "fechou por tempo indeterminado o",
+      "reverseLabel": "foi fechado pelo",
+      "context": "[conferência de IA] Ato Institucional n.º 5 fechou por tempo indeterminado o Congresso Nacional do Brasil, segundo Ato Institucional n.º 5 (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-5-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_5",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-joao-goulart-wiki-topic-comicio-da-central",
+      "fromEntityId": "wiki-topic-joao-goulart",
+      "toEntityId": "wiki-topic-comicio-da-central",
+      "type": "participated_in",
+      "label": "discursou no",
+      "reverseLabel": "teve o discurso de",
+      "context": "[conferência de IA] João Goulart discursou no Comício da Central, segundo Comício da Central (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-comicio-da-central-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Com%C3%ADcio_da_Central",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-marcha-da-familia-com-deus-pela-liberdade-wiki-topic-comicio-da-central",
+      "fromEntityId": "wiki-topic-marcha-da-familia-com-deus-pela-liberdade",
+      "toEntityId": "wiki-topic-comicio-da-central",
+      "type": "reacted_against",
+      "label": "respondeu ao",
+      "reverseLabel": "recebeu como resposta a",
+      "context": "[conferência de IA] Marcha da Família com Deus pela Liberdade respondeu ao Comício da Central, segundo Marcha da Família com Deus pela Liberdade (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-marcha-da-familia-com-deus-pela-liberdade-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Marcha_da_Fam%C3%ADlia_com_Deus_pela_Liberdade",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-marcha-da-familia-com-deus-pela-liberdade-wiki-topic-joao-goulart",
+      "fromEntityId": "wiki-topic-marcha-da-familia-com-deus-pela-liberdade",
+      "toEntityId": "wiki-topic-joao-goulart",
+      "type": "reacted_against",
+      "label": "buscou derrubar o governo de",
+      "reverseLabel": "teve o governo contestado pela",
+      "context": "[conferência de IA] Marcha da Família com Deus pela Liberdade buscou derrubar o governo de João Goulart, segundo Marcha da Família com Deus pela Liberdade (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-marcha-da-familia-com-deus-pela-liberdade-rel-onda30-02"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Marcha_da_Fam%C3%ADlia_com_Deus_pela_Liberdade",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-joao-figueiredo-wiki-topic-lei-da-anistia",
+      "fromEntityId": "wiki-topic-joao-figueiredo",
+      "toEntityId": "wiki-topic-lei-da-anistia",
+      "type": "documented-association",
+      "label": "sancionou a",
+      "reverseLabel": "foi sancionada por",
+      "context": "[conferência de IA] João Figueiredo sancionou a Lei da Anistia, segundo Lei da Anistia (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lei-da-anistia-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Lei_da_Anistia",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-lei-da-anistia-wiki-topic-ditadura-militar-brasileira",
+      "fromEntityId": "wiki-topic-lei-da-anistia",
+      "toEntityId": "wiki-topic-ditadura-militar-brasileira",
+      "type": "documented-association",
+      "label": "foi sancionada ainda durante a",
+      "reverseLabel": "teve sancionada em seu curso a",
+      "context": "[conferência de IA] Lei da Anistia foi sancionada ainda durante a Ditadura militar brasileira, segundo Lei da Anistia (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lei-da-anistia-rel-onda30-02"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Lei_da_Anistia",
+        "retrievedAt": "2026-11-28"
+      }
     }
   ],
   "learningPaths": []

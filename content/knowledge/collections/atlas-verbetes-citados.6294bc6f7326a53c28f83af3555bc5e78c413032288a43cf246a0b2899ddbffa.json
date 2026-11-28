@@ -134185,6 +134185,20 @@
       "locator": "e um proeminente anticapitalista e anti-neoliberal",
       "accessedAt": "2026-11-28",
       "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-ditadura-militar-brasileira-rel-onda30-01",
+      "sourceId": "src-wiki-topic-ditadura-militar-brasileira",
+      "locator": "o presidente Costa e Silva decretou, mandou publicar e cumprir o Ato Institucional Número 5",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-revolucao-de-outubro-rel-onda30-01",
+      "sourceId": "src-wiki-topic-revolucao-de-outubro",
+      "locator": "foi a segunda fase da Revolução Russa de 1917, após a Revolução de Fevereiro",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
     }
   ],
   "citations": [
@@ -375378,6 +375392,42 @@
       "provenance": {
         "source": "wikipedia",
         "url": "https://pt.wikipedia.org/wiki/Subcomandante_Marcos",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-costa-e-silva-wiki-topic-ato-institucional-n-5",
+      "fromEntityId": "wiki-topic-costa-e-silva",
+      "toEntityId": "wiki-topic-ato-institucional-n-5",
+      "type": "documented-association",
+      "label": "decretou o",
+      "reverseLabel": "foi decretado por",
+      "context": "[conferência de IA] Costa e Silva decretou o Ato Institucional n.º 5, segundo Ditadura militar brasileira (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ditadura-militar-brasileira-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ditadura_militar_brasileira",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-acontecimento-revolucao-de-fevereiro-wiki-topic-revolucao-de-outubro",
+      "fromEntityId": "wiki-acontecimento-revolucao-de-fevereiro",
+      "toEntityId": "wiki-topic-revolucao-de-outubro",
+      "type": "developed_into",
+      "label": "teve como segunda fase a",
+      "reverseLabel": "deu sequência à",
+      "context": "[conferência de IA] Revolução de Fevereiro teve como segunda fase a Revolução de Outubro, segundo Revolução de Outubro (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-de-outubro-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_de_Outubro",
         "retrievedAt": "2026-11-28"
       }
     }

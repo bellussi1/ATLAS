@@ -1054,6 +1054,34 @@
       "locator": "Folheto Ujamaa — The Basis of African Socialism, parágrafos sobre trabalho e acumulação",
       "accessedAt": "2026-11-27",
       "note": null
+    },
+    {
+      "id": "ev-wiki-topic-declaracao-universal-dos-direitos-humanos-rel-onda30-01",
+      "sourceId": "src-wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "locator": "adotada pela Organização das Nações Unidas em 10 de dezembro de 1948",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-declaracao-universal-dos-direitos-humanos-rel-onda30-02",
+      "sourceId": "src-wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "locator": "serviu como base para os dois tratados sobre direitos humanos da ONU de força legal: o Pacto Internacional dos Direitos Civis e Políticos",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-declaracao-universal-dos-direitos-humanos-rel-onda30-03",
+      "sourceId": "src-wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "locator": "o Pacto Internacional sobre os Direitos Econômicos, Sociais e Culturais",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-topic-tribunal-internacional-de-justica-rel-onda30-01",
+      "sourceId": "src-wiki-topic-tribunal-internacional-de-justica",
+      "locator": "Instituído em junho de 1945 pela Carta das Nações Unidas",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
     }
   ],
   "citations": [
@@ -2157,6 +2185,78 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-acervo-ideology-ujamaa-01"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda30-wiki-topic-organizacao-das-nacoes-unidas-wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "fromEntityId": "wiki-topic-organizacao-das-nacoes-unidas",
+      "toEntityId": "wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "type": "documented-association",
+      "label": "adotou a",
+      "reverseLabel": "foi adotada pela",
+      "context": "[conferência de IA] Organização das Nações Unidas adotou a Declaração Universal dos Direitos Humanos, segundo Declaração Universal dos Direitos Humanos (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-declaracao-universal-dos-direitos-humanos-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Declara%C3%A7%C3%A3o_Universal_dos_Direitos_Humanos",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-declaracao-universal-dos-direitos-humanos-work-pacto-internacional-direitos-civis-politicos",
+      "fromEntityId": "wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "toEntityId": "work-pacto-internacional-direitos-civis-politicos",
+      "type": "influenced",
+      "label": "serviu de base para o",
+      "reverseLabel": "teve como base a",
+      "context": "[conferência de IA] Declaração Universal dos Direitos Humanos serviu de base para o Pacto Internacional sobre Direitos Civis e Políticos, segundo Declaração Universal dos Direitos Humanos (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-declaracao-universal-dos-direitos-humanos-rel-onda30-02"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Declara%C3%A7%C3%A3o_Universal_dos_Direitos_Humanos",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-declaracao-universal-dos-direitos-humanos-work-pacto-internacional-direitos-economicos-sociais-culturais",
+      "fromEntityId": "wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "toEntityId": "work-pacto-internacional-direitos-economicos-sociais-culturais",
+      "type": "influenced",
+      "label": "serviu de base para o",
+      "reverseLabel": "teve como base a",
+      "context": "[conferência de IA] Declaração Universal dos Direitos Humanos serviu de base para o Pacto Internacional sobre Direitos Econômicos, Sociais e Culturais, segundo Declaração Universal dos Direitos Humanos (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-declaracao-universal-dos-direitos-humanos-rel-onda30-03"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Declara%C3%A7%C3%A3o_Universal_dos_Direitos_Humanos",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-carta-das-nacoes-unidas-wiki-topic-tribunal-internacional-de-justica",
+      "fromEntityId": "wiki-topic-carta-das-nacoes-unidas",
+      "toEntityId": "wiki-topic-tribunal-internacional-de-justica",
+      "type": "documented-association",
+      "label": "instituiu o",
+      "reverseLabel": "foi instituído pela",
+      "context": "[conferência de IA] Carta das Nações Unidas instituiu o Tribunal Internacional de Justiça, segundo Tribunal Internacional de Justiça (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-tribunal-internacional-de-justica-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Tribunal_Internacional_de_Justi%C3%A7a",
+        "retrievedAt": "2026-11-28"
+      }
     }
   ],
   "learningPaths": []

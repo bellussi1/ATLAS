@@ -2855,6 +2855,41 @@
       "locator": "As tropas estadunidenses se retiraram do país após controlarem a eleição e tomada de posse do presidente Juan Bautista Sacasa.",
       "accessedAt": "2026-11-27",
       "note": null
+    },
+    {
+      "id": "ev-wiki-pessoa-augusto-cesar-sandino-rel-onda30-01",
+      "sourceId": "src-wiki-pessoa-augusto-cesar-sandino",
+      "locator": "O legado de Sandino foi seguido pela Frente Sandinista de Libertação Nacional (FSLN)",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-rel-onda30-01",
+      "sourceId": "src-wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
+      "locator": "tendo sido encabeçado pelo general Augusto Pinochet",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-rel-onda30-02",
+      "sourceId": "src-wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
+      "locator": "derrubou o regime democrático constitucional do Chile e de seu presidente, Salvador Allende",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-acontecimento-revolta-de-kronstadt-rel-onda30-01",
+      "sourceId": "src-wiki-acontecimento-revolta-de-kronstadt",
+      "locator": "ela serviu para acelerar a implantação da Nova Política Econômica (NEP)",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
+    },
+    {
+      "id": "ev-wiki-acontecimento-revolta-de-kronstadt-rel-onda30-02",
+      "sourceId": "src-wiki-acontecimento-revolta-de-kronstadt",
+      "locator": "foi responsável pela desilusão de vários simpatizantes do regime estabelecido pelos bolcheviques, como Emma Goldman",
+      "accessedAt": "2026-11-28",
+      "note": "[conferência de IA] Citação literal conferida na fonte já registrada."
     }
   ],
   "citations": [
@@ -7687,6 +7722,96 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-amish-eua"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-onda30-wiki-pessoa-augusto-cesar-sandino-wiki-topic-frente-sandinista-de-libertacao-nacional",
+      "fromEntityId": "wiki-pessoa-augusto-cesar-sandino",
+      "toEntityId": "wiki-topic-frente-sandinista-de-libertacao-nacional",
+      "type": "influenced",
+      "label": "teve o legado seguido pela",
+      "reverseLabel": "seguiu o legado de",
+      "context": "[conferência de IA] Augusto César Sandino teve o legado seguido pela Frente Sandinista de Libertação Nacional, segundo Augusto César Sandino (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-augusto-cesar-sandino-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Augusto_C%C3%A9sar_Sandino",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-topic-augusto-pinochet-wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
+      "fromEntityId": "wiki-topic-augusto-pinochet",
+      "toEntityId": "wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
+      "type": "participated_in",
+      "label": "encabeçou o",
+      "reverseLabel": "foi encabeçado por",
+      "context": "[conferência de IA] Augusto Pinochet encabeçou o Golpe de Estado no Chile em 1973, segundo Golpe de Estado no Chile em 1973 (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Chile_em_1973",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-wiki-topic-salvador-allende",
+      "fromEntityId": "wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
+      "toEntityId": "wiki-topic-salvador-allende",
+      "type": "documented-association",
+      "label": "derrubou",
+      "reverseLabel": "foi derrubado pelo",
+      "context": "[conferência de IA] Golpe de Estado no Chile em 1973 derrubou Salvador Allende, segundo Golpe de Estado no Chile em 1973 (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-rel-onda30-02"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Chile_em_1973",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-acontecimento-revolta-de-kronstadt-wiki-topic-nova-politica-economica",
+      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
+      "toEntityId": "wiki-topic-nova-politica-economica",
+      "type": "documented-association",
+      "label": "acelerou a implantação da",
+      "reverseLabel": "teve a implantação acelerada pela",
+      "context": "[conferência de IA] Revolta de Kronstadt acelerou a implantação da Nova Política Econômica, segundo Revolta de Kronstadt (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-rel-onda30-01"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolta_de_Kronstadt",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-onda30-wiki-acontecimento-revolta-de-kronstadt-wiki-topic-emma-goldman",
+      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
+      "toEntityId": "wiki-topic-emma-goldman",
+      "type": "documented-association",
+      "label": "desiludiu",
+      "reverseLabel": "desiludiu-se com a repressão à",
+      "context": "[conferência de IA] Revolta de Kronstadt desiludiu Emma Goldman, segundo Revolta de Kronstadt (Wikipédia pt).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-rel-onda30-02"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolta_de_Kronstadt",
+        "retrievedAt": "2026-11-28"
+      }
     }
   ],
   "learningPaths": []
