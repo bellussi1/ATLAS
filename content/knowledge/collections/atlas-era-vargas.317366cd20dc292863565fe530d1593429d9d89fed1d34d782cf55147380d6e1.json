@@ -4,7 +4,7 @@
   "title": "Era Vargas: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-11-28",
   "entityIds": [
     "wiki-topic-bolsa-de-valores-de-nova-iorque",
     "wiki-topic-bolsa-de-valores",
@@ -925,7 +925,7 @@
       "summary": "Tentativa de golpe contra o governo de Getúlio Vargas realizada entre 23 e 27 de novembro de 1935 por militares, em nome da Aliança Nacional Libertadora, com levantes em Natal, Recife e Rio de Janeiro. Derrotada, serviu de pretexto para a repressão e para o endurecimento que desembocou no Estado Novo.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1935, "endYear": null, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -1027,7 +1027,7 @@
       "summary": "Movimento armado contra o governo provisório de Getúlio Vargas, travado de julho a outubro de 1932 com epicentro em São Paulo. Derrotado militarmente, é creditado como fator que levou à Assembleia Nacional Constituinte de 1934. A data de 9 de julho é feriado estadual paulista.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1932, "endYear": 1932, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [

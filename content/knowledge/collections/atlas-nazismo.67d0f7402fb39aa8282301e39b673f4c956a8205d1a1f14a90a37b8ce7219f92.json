@@ -4,7 +4,7 @@
   "title": "Nazismo: registros em revisão",
   "description": "Sínteses por IA de fontes enciclopédicas, CC BY-SA 4.0. Afirmações e resumos com revisão pendente; nenhuma revisão humana registrada.",
   "version": "1.0.0",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-11-28",
   "entityIds": [
     "wiki-topic-ditadura",
     "wiki-topic-eugenia",
@@ -846,7 +846,7 @@
       "summary": "Expurgo político realizado na Alemanha Nazista entre 30 de junho e 1º de julho de 1934, no qual a facção de Adolf Hitler, por meio da SS e da Gestapo, executou lideranças da Sturmabteilung (SA), como Ernst Röhm, além de opositores conservadores e ex-aliados, consolidando o apoio do exército e o poder absoluto de Hitler.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1934, "endYear": 1934, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -880,7 +880,7 @@
       "summary": "Pogrom antissemita promovido na Alemanha Nazista na noite de 9 para 10 de novembro de 1938, executado pelas SA e por civis sem intervenção das autoridades. Milhares de estabelecimentos e mais de mil sinagogas foram atacados, cerca de 30 mil judeus foram presos e enviados a campos de concentração, marcando a escalada rumo ao Holocausto.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1938, "endYear": null, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -914,7 +914,7 @@
       "summary": "Golpe de Estado fracassado conduzido em 8 e 9 de novembro de 1923, em Munique, por Adolf Hitler, Erich Ludendorff e lideranças do Partido Nazista (NSDAP) e da Kampfbund contra a República de Weimar. Reprimido pela polícia bávara, levou à condenação de Hitler à prisão de Landsberg, onde ditou Mein Kampf, e marcou a guinada tática do nazismo para a via eleitoral.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1923, "endYear": 1923, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -1050,7 +1050,7 @@
       "summary": "Reunião de altos funcionários do governo da Alemanha Nazista e líderes da SS realizada em 20 de janeiro de 1942, em Wannsee (Berlim), convocada por Reinhard Heydrich para coordenar a implementação da Solução Final: a deportação e o extermínio sistemático dos judeus da Europa ocupada.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1942, "endYear": null, "precision": "year", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
@@ -1084,7 +1084,7 @@
       "summary": "Série de julgamentos conduzidos pelos Aliados entre 1945 e 1946 pelo Tribunal Militar Internacional em Nuremberg contra 22 líderes sobreviventes e seis organizações da Alemanha Nazista por crimes contra a paz, crimes de guerra e crimes contra a humanidade, inaugurando o direito penal internacional moderno.",
       "aliases": [],
       "context": "Síntese de fonte enciclopédica com revisão editorial pendente.",
-      "temporalExtent": null,
+      "temporalExtent": { "startYear": 1945, "endYear": 1946, "precision": "range", "label": null },
       "uncertainty": "unknown",
       "revision": 1,
       "sections": [
