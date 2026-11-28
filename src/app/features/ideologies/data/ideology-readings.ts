@@ -3867,6 +3867,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'estado-de-direito',
+    label: 'Estado de direito',
+    metaDescription:
+      'Estado de direito: da contenção do poder absoluto à separação de poderes, ao rule of law de Dicey, ao Rechtsstaat e aos debates sobre democracia e legalidade.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o Estado de direito é central para o liberalismo?',
+        reason: 'Liga o conceito à tradição liberal de limitação do poder.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'Pode haver democracia sem Estado de direito?',
+        reason: 'Aprofunda a relação entre governo da maioria e limites legais ao poder.',
+      },
+      {
+        slug: 'ai-5',
+        relation: 'contraste',
+        question: 'O que acontece quando o governo se coloca acima da lei?',
+        reason: 'Contrasta o Estado de direito com o regime de exceção da ditadura.',
+      },
+    ],
+  },
+  {
+    slug: 'sociedade-das-nacoes',
+    label: 'Sociedade das Nações',
+    metaDescription:
+      'Sociedade das Nações: dos Quatorze Pontos de Wilson ao Pacto de 1919, à segurança coletiva, aos fracassos diante do Japão e da Itália, à saída do Brasil e à herança para a ONU.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Grande Guerra levou à primeira organização de paz?',
+        reason: 'Liga a criação da Sociedade ao trauma da guerra de 1914 a 1918.',
+      },
+      {
+        slug: 'internacionalismo',
+        relation: 'aprofundamento',
+        question: 'O que a Sociedade revela sobre os limites do internacionalismo liberal?',
+        reason: 'Aprofunda a ideia de cooperação entre nações que inspirou a organização.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'contraste',
+        question: 'Por que a Sociedade não deteve Mussolini?',
+        reason: 'Contrasta a segurança coletiva com as agressões fascistas dos anos 1930.',
+      },
+    ],
+  },
+  {
+    slug: 'otan',
+    label: 'OTAN',
+    metaDescription:
+      'OTAN: do Tratado de 1949 e do artigo 5º à Guerra Fria, à expansão para o leste depois de 1991, às intervenções fora da Europa e à guerra na Ucrânia.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a OTAN nasceu com a Guerra Fria?',
+        reason: 'Liga a aliança ao confronto entre blocos.',
+      },
+      {
+        slug: 'dissolucao-da-uniao-sovietica',
+        relation: 'aprofundamento',
+        question: 'Por que a OTAN sobreviveu ao fim do inimigo?',
+        reason: 'Aprofunda a transformação da aliança depois de 1991.',
+      },
+      {
+        slug: 'nao-alinhados',
+        relation: 'contraste',
+        question: 'Alianças ou não alinhamento: dois caminhos na Guerra Fria?',
+        reason: 'Contrasta a aliança militar com a recusa dos blocos.',
+      },
+    ],
+  },
+  {
+    slug: 'oea',
+    label: 'Organização dos Estados Americanos',
+    metaDescription:
+      'OEA: da Conferência de Bogotá de 1948 à Guerra Fria, à suspensão de Cuba, ao sistema interamericano de direitos humanos, à Carta Democrática e às crises recentes.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Guerra Fria moldou a OEA?',
+        reason: 'Situa a organização no confronto entre blocos nas Américas.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'Que papel o sistema interamericano teve contra as ditaduras?',
+        reason: 'Aprofunda a atuação da Comissão e da Corte Interamericana.',
+      },
+      {
+        slug: 'revolucao-cubana',
+        relation: 'contraste',
+        question: 'Por que Cuba foi suspensa da OEA?',
+        reason: 'Contrasta a organização com a revolução que ela excluiu.',
+      },
+    ],
+  },
+  {
+    slug: 'sociedade-fabiana',
+    label: 'Sociedade Fabiana',
+    metaDescription:
+      'Sociedade Fabiana: do socialismo gradual de 1884 ao Partido Trabalhista, à London School of Economics, ao Estado de bem-estar britânico e às críticas ao reformismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O fabianismo foi a versão britânica da social-democracia?',
+        reason: 'Liga o reformismo fabiano à tradição social-democrata europeia.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'aprofundamento',
+        question: 'Como o planejamento fabiano encontrou a economia de Keynes?',
+        reason: 'Aprofunda as bases econômicas do Estado de bem-estar britânico.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Reforma gradual ou revolução?',
+        reason: 'Contrasta o gradualismo fabiano com a teoria revolucionária marxista.',
+      },
+    ],
+  },
+  {
+    slug: 'reforma-protestante',
+    label: 'Reforma Protestante',
+    metaDescription:
+      'Reforma Protestante: das 95 teses de Lutero à divisão da cristandade, à Contrarreforma, às guerras de religião, à tese de Weber e ao protestantismo no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como as guerras de religião ajudaram a formar o Estado moderno?',
+        reason: 'Liga a Reforma à formação do sistema de Estados soberanos.',
+      },
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        question: 'A ética protestante ajudou a criar o capitalismo?',
+        reason: 'Aprofunda a tese de Weber sobre religião e economia.',
+      },
+      {
+        slug: 'iluminismo',
+        relation: 'contraste',
+        question: 'Da fé reformada à razão ilustrada: continuidade ou ruptura?',
+        reason: 'Contrasta a renovação religiosa com a crítica secular do século XVIII.',
+      },
+    ],
+  },
+  {
+    slug: 'colonizacao-espanhola-da-america',
+    label: 'Colonização espanhola da América',
+    metaDescription:
+      'Colonização espanhola da América: de Colombo à conquista dos astecas e incas, ao colapso demográfico, aos vice-reinos, à prata de Potosí e às independências.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que a colonização espanhola revela sobre o colonialismo europeu?',
+        reason: 'Liga a experiência espanhola ao colonialismo em escala mundial.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'aprofundamento',
+        question: 'Como o trabalho forçado sustentou a economia colonial?',
+        reason: 'Aprofunda as formas de trabalho forçado indígena e africano.',
+      },
+      {
+        slug: 'independencia-do-brasil',
+        relation: 'contraste',
+        question: 'Por que a América espanhola se fragmentou e o Brasil não?',
+        reason: 'Contrasta as independências hispânicas com a brasileira.',
+      },
+    ],
+  },
+  {
+    slug: 'internacional-comunista',
+    label: 'Internacional Comunista',
+    metaDescription:
+      'Internacional Comunista: da fundação em 1919 às 21 condições, às mudanças de linha, ao controle de Stalin, à Frente Popular, à Intentona de 1935 no Brasil e à dissolução em 1943.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'leninismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que Lenin quis uma nova Internacional?',
+        reason: 'Liga a organização ao projeto leninista de revolução mundial.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'aprofundamento',
+        question: 'Como Stalin transformou a Internacional?',
+        reason: 'Aprofunda a subordinação dos partidos comunistas à política soviética.',
+      },
+      {
+        slug: 'trotskismo',
+        relation: 'contraste',
+        question: 'Por que Trotsky fundou uma Quarta Internacional?',
+        reason: 'Contrasta o Comintern com a oposição de esquerda.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

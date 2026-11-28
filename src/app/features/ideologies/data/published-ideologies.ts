@@ -149,4 +149,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'imperio-otomano': readingSource('imperio-otomano'),
   'ai-5': readingSource('ai-5'),
   'guerra-do-iraque': readingSource('guerra-do-iraque'),
+  'estado-de-direito': readingSource('estado-de-direito'),
+  'sociedade-das-nacoes': readingSource('sociedade-das-nacoes'),
+  otan: readingSource('otan'),
+  oea: readingSource('oea'),
+  'sociedade-fabiana': readingSource('sociedade-fabiana'),
+  'reforma-protestante': readingSource('reforma-protestante'),
+  'colonizacao-espanhola-da-america': readingSource('colonizacao-espanhola-da-america'),
+  'internacional-comunista': readingSource('internacional-comunista'),
 };

@@ -790,6 +790,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Saddam Hussein, 11 de setembro e Guerra ao Terror, armas de destruição em massa, invasão de 20 de março de 2003, ocupação, insurgência, guerra sectária, Abu Ghraib, captura e execução de Saddam, retirada de 2011 e Estado Islâmico.',
   },
+  {
+    slug: 'estado-de-direito',
+    title: 'Estado de direito',
+    summary:
+      'Contenção do poder absoluto, Magna Carta, Locke e Montesquieu, separação de poderes, Dicey e o rule of law, Rechtsstaat, concepções formal e material, Raz e O’Donnell, legalismo autoritário e o caso brasileiro.',
+  },
+  {
+    slug: 'sociedade-das-nacoes',
+    title: 'Sociedade das Nações',
+    summary:
+      'Quatorze Pontos de Wilson, Pacto de 1919, segurança coletiva, ausência dos Estados Unidos, mandatos, sucessos dos anos 1920, Manchúria, Etiópia, Guerra do Chaco, saída do Brasil em 1926 e herança para a ONU.',
+  },
+  {
+    slug: 'otan',
+    title: 'OTAN',
+    summary:
+      'Tratado de Washington de 1949, artigo 5º, Guerra da Coreia e estrutura militar, saída da França do comando integrado em 1966, Pacto de Varsóvia, fim da Guerra Fria, expansão para o leste, Kosovo, Afeganistão e Ucrânia.',
+  },
+  {
+    slug: 'oea',
+    title: 'Organização dos Estados Americanos',
+    summary:
+      'Pan-americanismo, Conferência de Bogotá de 1948, Carta da OEA, Tratado do Rio, suspensão de Cuba em 1962, Sistema Interamericano de Direitos Humanos, Carta Democrática de 2001, Honduras 2009, Bolívia 2019 e saída da Nicarágua.',
+  },
+  {
+    slug: 'sociedade-fabiana',
+    title: 'Sociedade Fabiana',
+    summary:
+      'Fundação em 1884, Fábio Cunctator, gradualismo e permeação, Ensaios fabianos, Webb e Shaw, London School of Economics, Comitê de Representação Trabalhista, cláusula IV, Beveridge, governo Attlee, críticas de Trotsky e influência na Índia.',
+  },
+  {
+    slug: 'reforma-protestante',
+    title: 'Reforma Protestante',
+    summary:
+      'Noventa e cinco teses, Lutero, imprensa, Zuínglio e Calvino, anglicanismo, anabatistas, Guerra dos Camponeses, Paz de Augsburgo, Contrarreforma, Concílio de Trento, jesuítas, Guerra dos Trinta Anos, Weber e o protestantismo no Brasil.',
+  },
+  {
+    slug: 'colonizacao-espanhola-da-america',
+    title: 'Colonização espanhola da América',
+    summary:
+      'Colombo, Tordesilhas, conquista do México e do Peru, colapso demográfico, encomienda e Leis Novas, Las Casas e o debate de Valladolid, vice-reinos, prata de Potosí, sociedade de castas, revoltas indígenas e independências.',
+  },
+  {
+    slug: 'internacional-comunista',
+    title: 'Internacional Comunista',
+    summary:
+      'Fundação em 1919, ruptura com a Segunda Internacional, 21 condições, frente única, bolchevização, terceiro período e social-fascismo, Frente Popular, expulsão de Trotsky, Pacto Molotov-Ribbentrop, dissolução em 1943 e o PCB e a Intentona de 1935.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(
