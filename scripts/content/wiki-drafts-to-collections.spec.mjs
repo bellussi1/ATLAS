@@ -208,6 +208,8 @@ test('mantém toda afirmação, revisão e entidade pendentes sem revisor humano
     assert.equal(review.reviewer, null);
     assert.equal(review.reviewedAt, null);
     assert.equal(review.note, REVIEW_NOTE);
+    // bcd2cd56: revisão gerada por IA precisa carregar o marcador exigido pelo AGENTS.md.
+    assert.match(review.note, /^\[conferência de IA\]/);
   }
   for (const entity of atlases.flatMap((atlas) => atlas.entities)) {
     assert.equal(entity.editorialStatus, 'pending');
