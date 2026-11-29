@@ -7,8 +7,8 @@
   "question": "O que levou democracias constitucionais a desabar, por dentro ou por golpe, e o que veio depois?",
   "deck": "Da República de Weimar à ascensão do nazismo e ao golpe chileno de 1973, quatro paradas comparam duas democracias destruídas e os regimes que as substituíram.",
   "summary": "O percurso compara dois colapsos democráticos: o da República de Weimar, que viveu golpes, hiperinflação e a Grande Depressão até que o Partido Nazista chegasse ao poder pela via legal em 1933, e o do Chile, cuja democracia foi derrubada por um golpe militar em 1973. Termina na reflexão sobre a erosão democrática.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -26,7 +26,10 @@
         "slug": "republica-de-weimar"
       },
       "justification": "Primeiro caso de colapso democrático.",
-      "sourceIds": ["src-dq-ushmm-weimar", "src-dq-britannica-weimar"]
+      "sourceIds": [
+        "src-dq-ushmm-weimar",
+        "src-dq-britannica-weimar"
+      ]
     },
     {
       "id": "leitura-nazismo",
@@ -39,7 +42,9 @@
       },
       "justification": "Mostra o regime que substituiu Weimar.",
       "contextEntityId": "wiki-topic-nazismo",
-      "sourceIds": ["src-dq-ushmm-weimar"]
+      "sourceIds": [
+        "src-dq-ushmm-weimar"
+      ]
     },
     {
       "id": "leitura-golpe-chile",
@@ -51,7 +56,9 @@
         "slug": "golpe-no-chile-1973"
       },
       "justification": "Segundo caso: colapso por golpe militar.",
-      "sourceIds": ["src-dq-britannica-allende-government"]
+      "sourceIds": [
+        "src-dq-britannica-allende-government"
+      ]
     },
     {
       "id": "leitura-democracia",
@@ -63,7 +70,9 @@
         "slug": "democracia"
       },
       "justification": "Fecha com o quadro conceitual para comparar os casos.",
-      "sourceIds": ["src-dq-sep-democracy"]
+      "sourceIds": [
+        "src-dq-sep-democracy"
+      ]
     }
   ],
   "branches": [
@@ -78,19 +87,40 @@
         "slug": "adolf-hitler"
       },
       "convergesAt": "leitura-golpe-chile"
+    },
+    {
+      "id": "ramo-hindenburg",
+      "fromStop": "leitura-weimar",
+      "title": "Paul von Hindenburg",
+      "reason": "Acompanha o marechal eleito presidente da república em 1925, que governou por decretos de emergência a partir de 1930 e nomeou Hitler chanceler em janeiro de 1933.",
+      "question": "Que papel o presidente teve na entrega do poder aos nazistas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "paul-von-hindenburg"
+      },
+      "convergesAt": "leitura-nazismo"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "regimes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
       "reason": "Reúne os regimes democráticos e autoritários comparados."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1918, 1923, 1933 e 1973."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso aos governantes e militares citados."
     }
   ],
