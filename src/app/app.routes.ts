@@ -32,6 +32,16 @@ export const routes: Routes = [
       import('./features/world-map/routes/world-map.routes').then((m) => m.worldMapRoutes),
   },
   {
+    path: 'como-usar',
+    loadComponent: () =>
+      import('./pages/howto/howto-page.component').then((m) => m.HowtoPageComponent),
+    title: 'Como usar — ATLAS',
+    data: {
+      metaDescription:
+        'Guia do ATLAS: leituras contínuas, itinerários com progresso, acervo com busca e ordenação, grafo, mapa e selos de revisão.',
+    },
+  },
+  {
     path: 'privacidade',
     loadComponent: () =>
       import('./pages/privacy/privacy-page.component').then((m) => m.PrivacyPageComponent),

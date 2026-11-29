@@ -88,7 +88,12 @@
             >
           </li>
           <li>
-            <a class="nav__link" routerLink="/" fragment="como-usar" (click)="close()"
+            <a
+              class="nav__link"
+              routerLink="/como-usar"
+              [class.is-active]="section() === 'como-usar'"
+              [attr.aria-current]="section() === 'como-usar' ? 'page' : null"
+              (click)="close()"
               ><span class="nav__glyph nav__glyph--half" aria-hidden="true"></span
               >{{ 'header.nav.howto' | t }}</a
             >

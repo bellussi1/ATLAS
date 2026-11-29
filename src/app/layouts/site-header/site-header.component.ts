@@ -20,7 +20,8 @@ import { HomeLinkDirective } from '@layouts/home-link.directive';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
 import { filter, map } from 'rxjs';
 
-type Section = 'leituras' | 'itinerarios' | 'acervo' | 'grafos' | 'mapa' | 'changelog' | null;
+type Section =
+  'leituras' | 'itinerarios' | 'acervo' | 'grafos' | 'mapa' | 'como-usar' | 'changelog' | null;
 
 export interface HeaderReadingLink {
   readonly path: string;
@@ -70,6 +71,7 @@ const sectionOf = (url: string): Section => {
   if (path.startsWith('/itinerario')) return 'itinerarios';
   if (path === '/leituras' || path.startsWith('/leitura/')) return 'leituras';
   if (path === '/changelog') return 'changelog';
+  if (path === '/como-usar') return 'como-usar';
   return 'acervo';
 };
 

@@ -240,6 +240,7 @@ describe('Public pages', () => {
       'itinerarios',
       'itinerario/:slug',
       'mapa',
+      'como-usar',
       'privacidade',
       'cookies',
       'changelog',
