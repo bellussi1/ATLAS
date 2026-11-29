@@ -8,7 +8,7 @@
   "deck": "Das comunidades de Owen e Fourier à crítica de Rosa Luxemburgo aos bolcheviques, à autogestão iugoslava e às tradições libertárias, cinco paradas acompanham socialismos que não seguiram o partido-Estado soviético.",
   "summary": "O percurso mostra que o socialismo não se reduz ao modelo de Moscou: começa pelos reformadores do início do século XIX que Marx e Engels chamaram de utópicos, passa pela defesa da democracia operária por Rosa Luxemburgo, pela ruptura iugoslava de 1948 e pelas correntes anarquistas e libertárias, e compara suas respostas sobre Estado, mercado e democracia.",
   "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -27,7 +27,10 @@
       },
       "justification": "Abre pelo socialismo anterior ao marxismo.",
       "contextEntityId": "wiki-topic-socialismo-utopico",
-      "sourceIds": ["src-soc-britannica-utopian", "src-soc-manifesto"]
+      "sourceIds": [
+        "src-soc-britannica-utopian",
+        "src-soc-manifesto"
+      ]
     },
     {
       "id": "leitura-luxemburguismo",
@@ -40,7 +43,10 @@
       },
       "justification": "Mostra uma crítica marxista ao modelo soviético feita no próprio momento revolucionário.",
       "contextEntityId": "wiki-topic-luxemburguismo",
-      "sourceIds": ["src-soc-britannica-luxemburg", "src-soc-sep-socialism"]
+      "sourceIds": [
+        "src-soc-britannica-luxemburg",
+        "src-soc-sep-socialism"
+      ]
     },
     {
       "id": "leitura-titoismo",
@@ -53,7 +59,9 @@
       },
       "justification": "Caso de Estado socialista que se afastou de Moscou durante a Guerra Fria.",
       "contextEntityId": "wiki-topic-titoismo",
-      "sourceIds": ["src-soc-britannica-tito"]
+      "sourceIds": [
+        "src-soc-britannica-tito"
+      ]
     },
     {
       "id": "leitura-anarquismo",
@@ -66,7 +74,9 @@
       },
       "justification": "Representa a crítica mais radical ao socialismo de Estado.",
       "contextEntityId": "wiki-topic-anarquismo",
-      "sourceIds": ["src-soc-sep-anarchism"]
+      "sourceIds": [
+        "src-soc-sep-anarchism"
+      ]
     },
     {
       "id": "leitura-socialismo-libertario",
@@ -79,7 +89,9 @@
       },
       "justification": "Fecha o percurso com as tradições que continuam a crítica libertária depois de 1917.",
       "contextEntityId": "wiki-topic-socialismo-libertario",
-      "sourceIds": ["src-soc-sep-socialism"]
+      "sourceIds": [
+        "src-soc-sep-socialism"
+      ]
     }
   ],
   "branches": [
@@ -90,7 +102,7 @@
       "reason": "Acompanha o industrial galês que reformou as condições de trabalho em New Lanark e fundou a comunidade de New Harmony, nos Estados Unidos.",
       "question": "O que as experiências de Owen ensinaram sobre os limites das comunidades cooperativas isoladas?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "robert-owen"
       },
       "convergesAt": "leitura-luxemburguismo"
@@ -122,15 +134,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite situar essas correntes ao lado do marxismo-leninismo e da social-democracia."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os pensadores e militantes citados, de Owen a Luxemburgo e Tito."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo a Primeira Internacional, a revolução alemã e a ruptura Tito–Stalin."
     }
   ],
