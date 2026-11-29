@@ -1,0 +1,357 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-deodoro-da-fonseca",
+  "slug": "deodoro-da-fonseca",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 44 ([conferência de IA]). Deodoro da Fonseca, da Questão Militar à renúncia de 1891; sem revisão humana.",
+  "title": "Deodoro da Fonseca",
+  "kicker": "O marechal da República",
+  "summary": "Manuel Deodoro da Fonseca, militar alagoano veterano da Guerra do Paraguai e amigo do imperador, chefiou o movimento que derrubou a monarquia em 15 de novembro de 1889, presidiu o Governo Provisório, foi eleito primeiro presidente constitucional e renunciou em 1891, depois de fechar o Congresso.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-29"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 44 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Manuel Deodoro da Fonseca foi um militar brasileiro, marechal do Exército, que liderou a proclamação da República em 15 de novembro de 1889 e se tornou o primeiro presidente do Brasil, primeiro à frente do Governo Provisório e depois como presidente eleito pelo Congresso Constituinte.",
+        "Seu governo constitucional foi curto e marcado pela tensão entre tendências centralizadoras, ligadas ao próprio presidente, e inclinações federalistas, defendidas pelas oligarquias dos grandes estados que dominavam o Congresso.",
+        "Em novembro de 1891, Deodoro decretou a dissolução do Congresso Nacional e, menos de três semanas depois, renunciou sob a ameaça de bombardeio da capital pela Marinha, entregando o cargo ao vice-presidente Floriano Peixoto.",
+        "Historiadores afirmam que o Governo Provisório foi a primeira ditadura militar do Brasil, e estudos indicam que a mudança de regime teve participação popular limitada, conduzida por elites militares e civis."
+      ],
+      "question": "Como um monarquista acabou proclamando a República?",
+      "bridge": "O capítulo seguinte acompanha sua formação.",
+      "sourceIds": ["src-wiki-topic-deodoro-da-fonseca"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Deodoro nasceu em 5 de agosto de 1827, em Alagoas da Lagoa do Sul, antiga capital da província de Alagoas, cidade que hoje leva seu nome. Vinha de uma família de tradição militar: o pai era oficial do Exército, e vários irmãos seguiram a carreira das armas.",
+        "Formou-se na Escola Militar do Rio de Janeiro e participou, ainda jovem, da repressão à Revolução Praieira, em Pernambuco, em 1848, uma das últimas revoltas provinciais do período imperial.",
+        "Em 1860, casou-se com Mariana Cecília de Sousa Meireles. O casal não teve filhos, e a vida pessoal do marechal ficou sempre em segundo plano diante da carreira e das relações dentro da corporação.",
+        "A Guerra do Paraguai, entre 1864 e 1870, foi a grande experiência de sua geração. Deodoro combateu em várias batalhas, foi ferido e recebeu promoções por bravura, saindo do conflito como oficial respeitado pelos colegas.",
+        "A guerra também mudou o Exército: os oficiais voltaram com prestígio, consciência de corpo e ressentimento contra a elite política civil do Império, que consideravam ingrata e pouco atenta às necessidades da tropa."
+      ],
+      "question": "O que a Guerra do Paraguai mudou na relação entre o Exército e o Império?",
+      "bridge": "Os princípios mostram suas ideias políticas.",
+      "sourceIds": ["src-wiki-topic-deodoro-da-fonseca", "src-wiki-topic-guerra-do-paraguai"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerra-do-paraguai"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "Deodoro não era um teórico nem um republicano histórico. Durante quase toda a vida foi monarquista e manteve amizade e lealdade pessoal ao imperador Pedro II, a quem reconhecia como chefe legítimo do Estado.",
+        "Seu princípio mais firme era a honra militar: a ideia de que os oficiais tinham direito de se manifestar publicamente e de que o Exército não podia ser humilhado por ministros civis. Foi essa convicção que o colocou no centro da chamada Questão Militar.",
+        "Ao lado dele, jovens oficiais formados na Escola Militar da Praia Vermelha seguiam o positivismo ensinado por Benjamin Constant, que pregava uma república ordeira, governada por uma elite esclarecida e apoiada na ciência.",
+        "Deodoro aproximou-se da causa republicana tardiamente, nos últimos dias de 1889, convencido de que o gabinete do visconde de Ouro Preto pretendia enfraquecer o Exército e perseguir seus chefes.",
+        "Como governante, tendia a um estilo personalista e centralizador, pouco afeito às negociações parlamentares, o que explica boa parte de seus conflitos com o Congresso e com as lideranças civis do novo regime."
+      ],
+      "question": "A honra militar pode justificar a intervenção na política?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": [
+        "src-wiki-topic-deodoro-da-fonseca",
+        "src-wiki-topic-benjamin-constant-militar",
+        "src-wiki-topic-positivismo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-benjamin-constant-militar", "wiki-topic-positivismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Questão Militar é o nome dado à série de conflitos entre oficiais do Exército e o governo imperial nos anos 1880, provocados por punições a militares que se manifestaram pela imprensa. Em 1887, os oficiais fundaram o Clube Militar e escolheram Deodoro como presidente.",
+        "Governo Provisório designa o período entre novembro de 1889 e fevereiro de 1891, em que Deodoro governou por decretos, sem Constituição e sem Parlamento, até a reunião da Assembleia Constituinte.",
+        "Encilhamento é o nome da política monetária do ministro da Fazenda Rui Barbosa, que ampliou a emissão de moeda e o crédito para estimular a indústria. O resultado foi uma onda de especulação na bolsa, criação de empresas fantasmas e inflação.",
+        "Generalíssimo foi o título com que as tropas aclamaram Deodoro em janeiro de 1890, sinal do caráter militar do novo governo e da posição pessoal de seu chefe.",
+        "República da Espada é a expressão usada para os governos de Deodoro e de Floriano Peixoto, entre 1889 e 1894, quando militares ocuparam a presidência antes da chegada dos civis paulistas ao poder."
+      ],
+      "question": "O Encilhamento foi um projeto de industrialização ou um desastre especulativo?",
+      "bridge": "A cronologia acompanha sua trajetória.",
+      "sourceIds": [
+        "src-wiki-topic-deodoro-da-fonseca",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-primeira-republica-brasileira"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 15 de novembro de 1889, Deodoro, doente e convencido pelos conspiradores republicanos e por boatos de que seria preso, liderou as tropas que cercaram o Ministério da Guerra, no Rio de Janeiro, e depuseram o gabinete de Ouro Preto.",
+        "Naquela manhã, não está claro se pretendia derrubar a monarquia ou apenas o ministério. Ao longo do dia, pressionado por Benjamin Constant, Quintino Bocaiuva e outros republicanos, aceitou a proclamação da República, e a família imperial foi enviada para o exílio dois dias depois.",
+        "O Governo Provisório decretou a separação entre Igreja e Estado, o casamento civil, a grande naturalização dos estrangeiros residentes no país, o banimento da família imperial e a transformação das províncias em estados.",
+        "Em 15 de janeiro de 1890, foi aclamado Generalíssimo. Em 24 de fevereiro de 1891, a Constituinte promulgou a primeira Constituição republicana e, no dia seguinte, elegeu-o presidente por voto indireto, com Floriano Peixoto como vice, que obteve mais votos que ele.",
+        "A relação com o Congresso foi conflituosa desde o início. Em 3 de novembro de 1891, Deodoro decretou a dissolução do Congresso Nacional e o estado de sítio, alegando que os parlamentares conspiravam contra o governo.",
+        "A reação veio da Marinha: liderados pelo almirante Custódio de Melo, navios na baía de Guanabara ameaçaram bombardear a capital, episódio conhecido como Primeira Revolta da Armada. Em 23 de novembro, Deodoro renunciou.",
+        "Morreu no Rio de Janeiro em 23 de agosto de 1892, menos de um ano depois de deixar o poder, e foi sepultado em trajes civis, segundo seu próprio pedido."
+      ],
+      "question": "Por que Deodoro renunciou em vez de resistir?",
+      "bridge": "O capítulo seguinte apresenta aliados e adversários.",
+      "sourceIds": ["src-wiki-topic-deodoro-da-fonseca", "src-wiki-topic-imperio-do-brasil"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-imperio-do-brasil"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Benjamin Constant Botelho de Magalhães, professor da Escola Militar e divulgador do positivismo, foi o principal articulador entre os jovens oficiais republicanos e Deodoro, e tornou-se ministro do Governo Provisório.",
+        "Pedro II, imperador por quase meio século, era respeitado pelo marechal, que hesitou até o fim em romper com ele. O imperador aceitou a deposição sem resistência e partiu para a Europa, onde morreu em 1891.",
+        "Rui Barbosa, jurista baiano, foi ministro da Fazenda e principal redator do projeto de Constituição de 1891, inspirado no modelo norte-americano. Sua política do Encilhamento tornou-se um dos pontos mais criticados do governo.",
+        "Floriano Peixoto, vice-presidente e também marechal, assumiu o poder depois da renúncia e governou com mão de ferro, enfrentando a Segunda Revolta da Armada e a Revolução Federalista, o que lhe valeu o apelido de Marechal de Ferro.",
+        "Entre os historiadores, Celso Castro estudou os militares e a República, e José Murilo de Carvalho, em Os bestializados, discutiu a frase do republicano Aristides Lobo segundo a qual o povo assistira à proclamação bestializado, sem entender o que se passava."
+      ],
+      "question": "Benjamin Constant foi o verdadeiro autor da República?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-benjamin-constant-militar",
+        "src-wiki-topic-pedro-ii-do-brasil",
+        "src-wiki-topic-deodoro-da-fonseca"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Floriano Peixoto, Quintino Bocaiuva e Custódio de Melo aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pedro-ii-do-brasil"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Uma primeira interpretação, cultivada pela memória oficial da República, apresenta Deodoro como herói nacional e a proclamação como desfecho natural da decadência do Império, depois da abolição da escravidão em 1888.",
+        "Uma segunda leitura vê o 15 de novembro como golpe militar de cúpula, sem participação popular, que inaugurou a tradição de intervenção das Forças Armadas na política brasileira, repetida em 1930, 1937, 1945 e 1964.",
+        "Uma terceira interpretação destaca o papel dos fazendeiros paulistas e de outras elites regionais, insatisfeitas com a centralização imperial e com a abolição sem indenização, que se aproximaram do republicanismo e souberam ocupar o regime depois da saída dos militares.",
+        "Estudos sobre o Exército mostram também a divisão interna entre oficiais mais velhos, como Deodoro, movidos pela honra corporativa, e jovens oficiais positivistas, que tinham um projeto político mais definido.",
+        "Para a historiografia recente, essas explicações não se excluem: a República resultou do encontro entre o descontentamento militar, o federalismo das elites regionais e o enfraquecimento político da monarquia."
+      ],
+      "question": "A República foi obra dos militares ou dos fazendeiros?",
+      "bridge": "As experiências mostram o governo em ação.",
+      "sourceIds": ["src-wiki-topic-deodoro-da-fonseca", "src-wiki-topic-republicanismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A separação entre Igreja e Estado, decretada em janeiro de 1890, acabou com o regime do padroado, que submetia a Igreja Católica ao imperador, e instituiu a liberdade de culto, o casamento civil e a secularização dos cemitérios.",
+        "A grande naturalização tornou cidadãos brasileiros os estrangeiros residentes no país que não declarassem a vontade de manter a nacionalidade de origem, medida importante num momento de forte imigração europeia.",
+        "O Encilhamento produziu uma euforia de negócios seguida de crise: muitas empresas criadas na época eram apenas papel, e a desvalorização da moeda e a inflação atingiram trabalhadores e classes médias urbanas.",
+        "A Constituição de 1891 adotou o presidencialismo, o federalismo e o voto direto para homens alfabetizados, excluindo mulheres e analfabetos, o que deixou a maioria da população fora da participação eleitoral.",
+        "O fechamento do Congresso em 1891 revelou a fragilidade das instituições recém-criadas e antecipou um padrão de crises entre Executivo e Legislativo que se repetiria ao longo da história republicana."
+      ],
+      "question": "Quem passou a votar na República de 1891?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": [
+        "src-wiki-topic-deodoro-da-fonseca",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata da natureza do 15 de novembro: revolução, como afirmou a memória republicana, ou golpe militar, como sustentam muitos historiadores, que lembram a ausência de mobilização popular e o papel decisivo das tropas.",
+        "O segundo trata da intenção de Deodoro: as fontes da época divergem sobre se ele queria derrubar a monarquia desde o início ou apenas o gabinete de Ouro Preto, e sobre o momento exato em que aceitou a República.",
+        "O terceiro trata do Governo Provisório: para alguns, um regime de exceção necessário para organizar o novo Estado; para outros, a primeira ditadura militar do país, que governou por decreto e reprimiu a imprensa monarquista.",
+        "Também se discute o fechamento do Congresso em 1891: para defensores do marechal, reação a uma oposição que pretendia limitar seus poderes; para críticos, violação aberta da Constituição recém-promulgada.",
+        "Por fim, há o debate sobre a herança militar: a proclamação inaugurou a ideia de que o Exército seria tutor da nação, autorizado a intervir quando julgasse ameaçados os interesses nacionais, com consequências duradouras para a democracia brasileira."
+      ],
+      "question": "O 15 de novembro inaugurou a tutela militar sobre a República?",
+      "bridge": "O capítulo seguinte liga Deodoro a outras leituras.",
+      "sourceIds": ["src-wiki-topic-deodoro-da-fonseca"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "Deodoro dialoga com o Império do Brasil e a Primeira República, com o positivismo e o republicanismo, com o militarismo e com a Guerra do Paraguai.",
+        "Liga-se também à Era Vargas e à ditadura militar, outros momentos de intervenção das Forças Armadas na política."
+      ],
+      "question": "O que une 1889, 1930 e 1964?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-do-brasil",
+        "src-wiki-topic-ditadura-militar-brasileira"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-deodoro-da-fonseca"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Os militares e a República, de Celso Castro, e Os bestializados, de José Murilo de Carvalho, são referências sobre a proclamação e seus primeiros anos.",
+        "Estudos sobre a Questão Militar e sobre o Encilhamento permitem comparar perspectivas sobre o período."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-deodoro-da-fonseca"],
+      "review": null,
+      "gap": "Referências completas de Celso Castro e José Murilo de Carvalho aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Deodoro da Fonseca, a Guerra do Paraguai, Benjamin Constant, o positivismo, o Império do Brasil, Pedro II, a Primeira República, o republicanismo e a ditadura militar.",
+        "As interpretações sobre a proclamação e o Governo Provisório são atribuídas a historiadores e correntes identificados."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-deodoro-da-fonseca",
+            "src-wiki-topic-guerra-do-paraguai",
+            "src-wiki-topic-benjamin-constant-militar",
+            "src-wiki-topic-positivismo",
+            "src-wiki-topic-primeira-republica-brasileira",
+            "src-wiki-topic-imperio-do-brasil",
+            "src-wiki-topic-pedro-ii-do-brasil",
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-ditadura-militar-brasileira"
+          ]
+        }
+      ]
+    }
+  ]
+}

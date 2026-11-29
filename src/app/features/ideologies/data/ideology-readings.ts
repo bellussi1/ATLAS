@@ -4989,6 +4989,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'deodoro-da-fonseca',
+    label: 'Deodoro da Fonseca',
+    metaDescription:
+      'Deodoro da Fonseca: o militar que proclamou a República em 1889, chefiou o Governo Provisório, foi eleito pelo Congresso Constituinte, fechou o Congresso e renunciou em 1891.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-republica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que República nasceu do golpe de 1889?',
+        reason: 'Acompanha o regime inaugurado por Deodoro até 1930.',
+      },
+      {
+        slug: 'positivismo',
+        relation: 'aprofundamento',
+        question: 'Qual foi o peso do positivismo entre os militares republicanos?',
+        reason: 'Aprofunda a doutrina de Benjamin Constant e dos jovens oficiais.',
+      },
+      {
+        slug: 'imperio-do-brasil',
+        relation: 'contraste',
+        question: 'Por que a monarquia caiu sem resistência?',
+        reason: 'Contrasta o regime derrubado com a República proclamada.',
+      },
+    ],
+  },
+  {
+    slug: 'dilma-rousseff',
+    label: 'Dilma Rousseff',
+    metaDescription:
+      'Dilma Rousseff: militância contra a ditadura, prisão e tortura, ministérios no governo Lula, primeira presidenta do Brasil, crise econômica, impeachment de 2016 e o debate sobre golpe.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'luiz-inacio-lula-da-silva',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Dilma foi continuidade ou ruptura em relação a Lula?',
+        reason: 'Liga a presidenta ao líder que a escolheu como sucessora.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como a ditadura marcou a geração de Dilma?',
+        reason: 'Aprofunda o regime contra o qual ela militou e que a prendeu.',
+      },
+      {
+        slug: 'tortura',
+        relation: 'aprofundamento',
+        question: 'Como o Estado brasileiro reconheceu a tortura?',
+        reason: 'Aprofunda a experiência de presa política e a Comissão Nacional da Verdade.',
+      },
+    ],
+  },
+  {
+    slug: 'evo-morales',
+    label: 'Evo Morales',
+    metaDescription:
+      'Evo Morales: o líder cocalero que se tornou o primeiro presidente indígena da Bolívia, nacionalizou o gás, criou o Estado Plurinacional e renunciou em 2019 entre acusações de fraude e de golpe.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Evo fez parte da onda rosa latino-americana?',
+        reason: 'Situa seu governo entre as esquerdas sul-americanas dos anos 2000.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'Por que a Bolívia rejeitou as privatizações dos anos 1990?',
+        reason: 'Contrasta as nacionalizações com as reformas de mercado anteriores.',
+      },
+      {
+        slug: 'colonizacao-espanhola-da-america',
+        relation: 'aprofundamento',
+        question: 'Como a herança colonial marcou os povos indígenas andinos?',
+        reason: 'Aprofunda a exclusão histórica que seu governo pretendeu reparar.',
+      },
+    ],
+  },
+  {
+    slug: 'greve',
+    label: 'Greve',
+    metaDescription:
+      'Greve: a paralisação coletiva do trabalho, da criminalização à legalização, a greve geral, os grandes movimentos da história mundial e brasileira e o debate sobre serviços essenciais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'sindicalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a greve é a principal arma dos sindicatos?',
+        reason: 'Liga a greve à organização sindical que a convoca.',
+      },
+      {
+        slug: 'sindicalismo-revolucionario',
+        relation: 'aprofundamento',
+        question: 'A greve geral pode derrubar o capitalismo?',
+        reason: 'Aprofunda a teoria da greve geral revolucionária.',
+      },
+      {
+        slug: 'corporativismo',
+        relation: 'contraste',
+        question: 'Por que os regimes corporativos proibiram a greve?',
+        reason: 'Contrasta o conflito aberto com a conciliação imposta pelo Estado.',
+      },
+    ],
+  },
+  {
+    slug: 'jean-jaures',
+    label: 'Jean Jaurès',
+    metaDescription:
+      'Jean Jaurès: o filósofo que se tornou líder socialista francês, defendeu Dreyfus, fundou L’Humanité, unificou os socialistas e foi assassinado às vésperas da Primeira Guerra Mundial.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Jaurès antecipou a social-democracia do século XX?',
+        reason: 'Liga seu socialismo democrático às tradições reformistas.',
+      },
+      {
+        slug: 'primeira-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Por que o socialismo não conseguiu impedir a guerra?',
+        reason: 'Aprofunda o conflito que ele tentou evitar até a morte.',
+      },
+      {
+        slug: 'internacionalismo',
+        relation: 'aprofundamento',
+        question: 'O internacionalismo operário resistiu ao nacionalismo?',
+        reason: 'Aprofunda sua aposta na solidariedade entre os trabalhadores europeus.',
+      },
+    ],
+  },
+  {
+    slug: 'henri-de-saint-simon',
+    label: 'Henri de Saint-Simon',
+    metaDescription:
+      'Henri de Saint-Simon: o pensador francês da sociedade industrial, da meritocracia e do governo dos produtores, fundador do sansimonismo e precursor do socialismo e do positivismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'socialismo-utopico',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Saint-Simon foi mesmo um socialista utópico?',
+        reason: 'Situa-o entre os pioneiros do socialismo, ao lado de Fourier e Owen.',
+      },
+      {
+        slug: 'positivismo',
+        relation: 'aprofundamento',
+        question: 'Quanto Comte deve a Saint-Simon?',
+        reason: 'Aprofunda a parceria e a ruptura com seu antigo secretário.',
+      },
+      {
+        slug: 'tecnocracia',
+        relation: 'aprofundamento',
+        question: 'O governo dos especialistas começa com Saint-Simon?',
+        reason: 'Aprofunda a ideia de uma sociedade administrada por cientistas e industriais.',
+      },
+    ],
+  },
+  {
+    slug: 'paul-von-hindenburg',
+    label: 'Paul von Hindenburg',
+    metaDescription:
+      'Paul von Hindenburg: o marechal da Primeira Guerra Mundial que presidiu a República de Weimar, governou por decretos de emergência e nomeou Adolf Hitler chanceler em 1933.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'republica-de-weimar',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como um monarquista presidiu uma república?',
+        reason: 'Liga Hindenburg ao regime que presidiu de 1925 a 1934.',
+      },
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        question: 'Por que as elites conservadoras entregaram o poder a Hitler?',
+        reason: 'Aprofunda a decisão de 30 de janeiro de 1933.',
+      },
+      {
+        slug: 'militarismo',
+        relation: 'aprofundamento',
+        question: 'O Alto Comando governou a Alemanha durante a guerra?',
+        reason: 'Aprofunda o peso do Exército na política alemã.',
+      },
+    ],
+  },
+  {
+    slug: 'ferdinand-lassalle',
+    label: 'Ferdinand Lassalle',
+    metaDescription:
+      'Ferdinand Lassalle: o pensador e agitador que fundou o primeiro partido operário alemão, defendeu o sufrágio universal e cooperativas estatais, negociou com Bismarck e rivalizou com Marx.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Lassalle foi o pai da social-democracia alemã?',
+        reason: 'Liga a ADAV ao partido social-democrata nascido em Gotha.',
+      },
+      {
+        slug: 'karl-marx',
+        relation: 'divergencia',
+        question: 'Por que Marx desconfiava de Lassalle?',
+        reason: 'Contrapõe o socialismo de Estado lassalliano à crítica marxista.',
+      },
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        question: 'O Estado pode ser instrumento da emancipação operária?',
+        reason: 'Aprofunda sua visão do Estado como agente do progresso social.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

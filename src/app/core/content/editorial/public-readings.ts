@@ -1030,6 +1030,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Origem na Saboia, Senado da Saboia, invasão francesa e exílio, Cartas de um monarquista saboiano, Estudo sobre a soberania, Considerações sobre a França, embaixada em São Petersburgo, Do papa, Noites de São Petersburgo, ultramontanismo e comparação com Burke.',
   },
+  {
+    slug: 'deodoro-da-fonseca',
+    title: 'Deodoro da Fonseca',
+    summary:
+      'Família militar alagoana, Guerra do Paraguai, Questão Militar e Clube Militar, proclamação da República, Governo Provisório, separação entre Igreja e Estado, Encilhamento, Constituição de 1891, eleição indireta, dissolução do Congresso, Revolta da Armada, renúncia e o debate sobre a participação popular.',
+  },
+  {
+    slug: 'dilma-rousseff',
+    title: 'Dilma Rousseff',
+    summary:
+      'Juventude em Belo Horizonte, organizações armadas, prisão e tortura, carreira técnica no Rio Grande do Sul, Ministério de Minas e Energia, Casa Civil, eleição de 2010, Comissão Nacional da Verdade, jornadas de junho, reeleição de 2014, crise econômica, impeachment e presidência do Novo Banco de Desenvolvimento.',
+  },
+  {
+    slug: 'evo-morales',
+    title: 'Evo Morales',
+    summary:
+      'Infância aimará em Orinoca, migração para o Chapare, sindicato cocalero, Movimento ao Socialismo, guerra do gás, eleição de 2005, nacionalização dos hidrocarbonetos, Constituição plurinacional, referendos, redução da pobreza, eleição de 2019, renúncia, exílio e ruptura com Luis Arce.',
+  },
+  {
+    slug: 'greve',
+    title: 'Greve',
+    summary:
+      'Secessão da plebe romana, greves na Revolução Industrial, Marx contra Proudhon, legalização, greve geral e sindicalismo revolucionário, Flint e a onda de 1937, Gdańsk, greve geral de 1917, Estado Novo e ditadura, greves do ABC, Constituição de 1988, lei 7.783 e serviços essenciais.',
+  },
+  {
+    slug: 'jean-jaures',
+    title: 'Jean Jaurès',
+    summary:
+      'Formação na Escola Normal Superior, deputado republicano, greve de Carmaux e adesão ao socialismo, caso Dreyfus, debate com Jules Guesde, L’Humanité, unificação socialista de 1905, História socialista da Revolução Francesa, pacifismo na Segunda Internacional, assassinato e Panteão.',
+  },
+  {
+    slug: 'henri-de-saint-simon',
+    title: 'Henri de Saint-Simon',
+    summary:
+      'Origem aristocrática, guerra de independência americana, renúncia ao título e especulação na Revolução, Cartas de um habitante de Genebra, A Indústria, parceria com Auguste Comte, parábola dos ociosos, Novo Cristianismo, discípulos sansimonistas, ferrovias e bancos, e o debate sobre socialismo utópico e tecnocracia.',
+  },
+  {
+    slug: 'paul-von-hindenburg',
+    title: 'Paul von Hindenburg',
+    summary:
+      'Origem junker em Posen, guerras da unificação alemã, Tannenberg, Alto Comando com Ludendorff, guerra submarina, derrota de 1918, lenda da punhalada pelas costas, eleição de 1925, gabinetes presidenciais, reeleição de 1932 contra Hitler, nomeação de Hitler e morte em 1934.',
+  },
+  {
+    slug: 'ferdinand-lassalle',
+    title: 'Ferdinand Lassalle',
+    summary:
+      'Família judaica de Breslau, hegelianismo, caso Hatzfeldt, revolução de 1848, amizade e rivalidade com Marx, Heráclito e O sistema dos direitos adquiridos, A essência da Constituição, ADAV, lei de bronze dos salários, cooperativas estatais, conversas com Bismarck, duelo e morte, e a fusão de Gotha.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

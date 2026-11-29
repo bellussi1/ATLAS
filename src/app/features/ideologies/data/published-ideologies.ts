@@ -191,4 +191,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   tortura: readingSource('tortura'),
   'partido-comunista-da-uniao-sovietica': readingSource('partido-comunista-da-uniao-sovietica'),
   'joseph-de-maistre': readingSource('joseph-de-maistre'),
+  'deodoro-da-fonseca': readingSource('deodoro-da-fonseca'),
+  'dilma-rousseff': readingSource('dilma-rousseff'),
+  'evo-morales': readingSource('evo-morales'),
+  greve: readingSource('greve'),
+  'jean-jaures': readingSource('jean-jaures'),
+  'henri-de-saint-simon': readingSource('henri-de-saint-simon'),
+  'paul-von-hindenburg': readingSource('paul-von-hindenburg'),
+  'ferdinand-lassalle': readingSource('ferdinand-lassalle'),
 };
