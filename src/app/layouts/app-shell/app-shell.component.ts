@@ -27,6 +27,21 @@ import {
 
 const fullscreenPath = /^\/(grafos|grafo|rede|mapa|mapa-mundi)(?:\/|$)/;
 
+/** Keys that navigate or activate with the keyboard, as opposed to closing or typing. */
+const NAVIGATION_KEYS = new Set([
+  'Tab',
+  'Enter',
+  ' ',
+  'ArrowUp',
+  'ArrowDown',
+  'ArrowLeft',
+  'ArrowRight',
+  'Home',
+  'End',
+  'PageUp',
+  'PageDown',
+]);
+
 @Component({
   selector: 'app-root',
   imports: [
@@ -42,7 +57,7 @@ const fullscreenPath = /^\/(grafos|grafo|rede|mapa|mapa-mundi)(?:\/|$)/;
   templateUrl: './app-shell.component.html',
   styleUrl: './app-shell.component.scss',
   host: {
-    '(document:keydown)': 'setInputMode(true)',
+    '(document:keydown)': 'onKeydown($event)',
     '(document:pointerdown)': 'setInputMode(false)',
   },
 })
@@ -142,8 +157,19 @@ export class AppComponent {
     this.focusMainContent();
   }
 
+  /** Keys that move focus or act on it switch the page to keyboard mode; Escape and typing do not. */
+  onKeydown(event: KeyboardEvent): void {
+    if (NAVIGATION_KEYS.has(event.key)) this.setInputMode(true);
+  }
+
+  /**
+   * `data-input` on the root restyles the whole page (keyboard mode makes motion instant), so it
+   * is written only when the mode really changes, never on every key or click.
+   */
   setInputMode(keyboard: boolean): void {
-    this.document.documentElement.dataset['input'] = keyboard ? 'keyboard' : 'pointer';
+    const mode = keyboard ? 'keyboard' : 'pointer';
+    const root = this.document.documentElement;
+    if (root.dataset['input'] !== mode) root.dataset['input'] = mode;
   }
 
   focusMainContent(): void {
