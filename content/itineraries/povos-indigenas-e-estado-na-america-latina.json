@@ -5,17 +5,32 @@
   "kind": "historico",
   "title": "Povos indígenas e Estado na América Latina: da conquista a Evo Morales",
   "question": "Como povos indígenas submetidos desde a conquista passaram a reivindicar autonomia e poder político nos Estados latino-americanos?",
-  "deck": "Da colonização espanhola ao levante zapatista, a Evo Morales e ao populismo de esquerda, quatro paradas acompanham a relação entre povos indígenas e Estado.",
+  "deck": "Da colonização espanhola ao levante zapatista, a Evo Morales e ao populismo de esquerda, seis paradas acompanham a relação entre povos indígenas e Estado.",
   "summary": "O percurso parte da conquista espanhola, que destruiu impérios indígenas e impôs trabalho forçado, acompanha o levante zapatista de 1994 em Chiapas, que reivindicou autonomia comunitária, e a eleição de Evo Morales em 2006, o primeiro presidente de origem indígena da Bolívia, e discute seu lugar entre os governos de esquerda da região.",
   "updatedAt": "2026-11-29",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de colonização espanhola da América, movimento zapatista, Evo Morales e populismo de esquerda; fontes verificadas por acesso direto em 29/11/2026 (Primeira Declaração da Selva Lacandona no portal Enlace Zapatista e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
+    {
+      "id": "colonialismo-comparado",
+      "title": "Colonialismo: quem controla terra e trabalho?",
+      "reason": "Apresenta a relação entre domínio colonial e controle de territórios e populações.",
+      "question": "Como a ocupação territorial se transforma em governo das populações conquistadas?",
+      "destination": {
+        "type": "verbete",
+        "slug": "colonialismo"
+      },
+      "justification": "Formula a questão geral que a parada sobre colonização espanhola especifica.",
+      "sourceIds": [
+        "src-sep-colonialism",
+        "src-pi-britannica-encomienda"
+      ]
+    },
     {
       "id": "leitura-colonizacao-espanhola",
       "title": "Colonização espanhola: a conquista",
@@ -26,7 +41,9 @@
         "slug": "colonizacao-espanhola-da-america"
       },
       "justification": "Abre pela origem da subordinação indígena.",
-      "sourceIds": ["src-pi-britannica-encomienda"]
+      "sourceIds": [
+        "src-pi-britannica-encomienda"
+      ]
     },
     {
       "id": "leitura-zapatismo",
@@ -38,7 +55,9 @@
         "slug": "movimento-zapatista"
       },
       "justification": "Mostra uma via de autonomia fora do Estado.",
-      "sourceIds": ["src-pi-lacandona"]
+      "sourceIds": [
+        "src-pi-lacandona"
+      ]
     },
     {
       "id": "leitura-evo-morales",
@@ -50,7 +69,23 @@
         "slug": "evo-morales"
       },
       "justification": "Mostra uma via de conquista do Estado.",
-      "sourceIds": ["src-pi-britannica-evo"]
+      "sourceIds": [
+        "src-pi-britannica-evo"
+      ]
+    },
+    {
+      "id": "bolivia-plurinacional",
+      "title": "Bolívia: o problema da representação plurinacional",
+      "reason": "Retoma o caso boliviano pela relação entre participação indígena e desenho do Estado.",
+      "question": "O que pode mudar quando o Estado reconhece a existência de diferentes nações em seu território?",
+      "destination": {
+        "type": "verbete",
+        "slug": "bolivia"
+      },
+      "justification": "Distingue o debate institucional da trajetória individual de Evo Morales.",
+      "sourceIds": [
+        "src-pi-britannica-evo"
+      ]
     },
     {
       "id": "leitura-populismo-de-esquerda",
@@ -63,7 +98,9 @@
       },
       "justification": "Situa o caso boliviano no contexto regional.",
       "contextEntityId": "wiki-topic-populismo-de-esquerda",
-      "sourceIds": ["src-pi-britannica-populism"]
+      "sourceIds": [
+        "src-pi-britannica-populism"
+      ]
     }
   ],
   "branches": [
@@ -78,19 +115,40 @@
         "slug": "emiliano-zapata"
       },
       "convergesAt": "leitura-evo-morales"
+    },
+    {
+      "id": "ramo-constituicoes",
+      "fromStop": "leitura-evo-morales",
+      "convergesAt": "bolivia-plurinacional",
+      "title": "Constituições e a efetividade de direitos",
+      "reason": "Compara o debate boliviano com o reconhecimento constitucional de direitos indígenas no Brasil.",
+      "question": "Que instituições são necessárias para transformar um reconhecimento constitucional em participação efetiva?",
+      "destination": {
+        "type": "leitura",
+        "slug": "constituicao-brasileira-de-1988"
+      }
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Reúne os registros do México, da Bolívia e dos demais países citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1492, 1994, 2006 e 2019."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar autonomismo, socialismo e populismo na região."
     }
   ],
@@ -114,6 +172,11 @@
       "id": "src-pi-britannica-populism",
       "title": "Encyclopædia Britannica — Populism",
       "url": "https://www.britannica.com/topic/populism"
+    },
+    {
+      "id": "src-sep-colonialism",
+      "title": "Stanford Encyclopedia of Philosophy — Colonialism",
+      "url": "https://plato.stanford.edu/entries/colonialism/"
     }
   ]
 }

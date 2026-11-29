@@ -5,10 +5,10 @@
   "slug": "descolonizacao-e-sul-global",
   "itineraryId": "itinerary-descolonizacao-e-sul-global",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.1.0",
-  "sourceDigest": "9885497ea971f5286e0f057494e240a2f56d6a8b46ee8e2adeecb1099b2d71e7",
-  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
-  "preparedAt": "2026-11-25",
+  "sourceVersion": "1.1.2",
+  "sourceDigest": "939d2e853e50a106d6c3f115ee5511ac04c838d66a5ebc8f7574de7a8ff18e98",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
   "text": {
     "title": "Decolonization, anti-imperialism, and the formation of the Global South",
     "question": "How did anti-colonial criticism and independence struggles in Asia and Africa reconfigure the world order of the 20th century?",
@@ -37,11 +37,23 @@
         "justification": "It places the post-World War II era and the diplomatic emergence of the Third World."
       },
       {
+        "id": "leitura-nao-alinhados",
+        "title": "From Bandung to non-alignment",
+        "reason": "Examines a diplomatic development of Afro-Asian cooperation and ways of defending autonomy from Cold War blocs.",
+        "question": "What diplomatic autonomy did non-alignment seek for newly independent states?"
+      },
+      {
         "id": "revolucoes-e-libertacao-nacional",
         "title": "Anti-colonial revolutions and comparative sovereignty",
         "reason": "Experiences of national liberation in Lusophone Africa, Algeria, India, and the Caribbean raised questions about the relationship between political sovereignty, land reform, and the legacies of colonialism.",
         "question": "What connections and tensions brought the anti-colonial independence movements and the social revolutions of the 20th century closer together?",
         "justification": "Connects decolonization with structural changes in power structures."
+      },
+      {
+        "id": "palau-fim-da-tutela",
+        "title": "Palau, 1994 — Who declared trusteeship at an end?",
+        "reason": "The new status agreement took effect on 1 October. The Security Council addressed the trusteeship in November.",
+        "question": "Which documents record the choice made in the plebiscite, free association and the termination of trusteeship?"
       },
       {
         "id": "rede-descolonizacao-no-grafo",
@@ -80,9 +92,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-26",
-    "reference": "ATLAS-TR-2026-11-26-EN-ITIN-W5",
-    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+    "reviewer": "AI assistant",
+    "reviewedAt": "2026-11-29",
+    "reference": "itineraries-2026-11-29 batch",
+    "note": "[conferência de IA] Tradução assistida por IA, alinhada à estrutura; sem revisão humana."
   }
 }

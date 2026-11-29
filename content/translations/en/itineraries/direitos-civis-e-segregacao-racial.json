@@ -5,14 +5,14 @@
   "slug": "direitos-civis-e-segregacao-racial",
   "itineraryId": "itinerary-direitos-civis-e-segregacao-racial",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.0.0",
-  "sourceDigest": "bdddc737697a9734ba71a3ac1981df3158e94e5339b208403ed41c1c529be8c3",
-  "preparedBy": "Claude Sonnet 5.5 (IA)",
-  "preparedAt": "2026-11-28",
+  "sourceVersion": "1.0.1",
+  "sourceDigest": "5a1a11e6c0b2f85ac6b4d4b57f1f07412c0321fb784fdd02653a103b598ef5c5",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
   "text": {
     "title": "Racial segregation and the struggle for rights: Brazil, the United States and South Africa",
     "question": "How did societies marked by slavery and colonialism build racial hierarchies into law, and how did rights movements dismantle them?",
-    "deck": "From Brazilian abolition to the civil rights movement in the United States and the end of apartheid in South Africa, five stops compare regimes of segregation and the rights norms that confronted them.",
+    "deck": "From Brazilian abolition to the civil rights movement in the United States and the end of apartheid in South Africa, six stops compare regimes of segregation and the rights norms that confronted them.",
     "summary": "The route compares three paths: abolition without integration in Brazil, legal segregation in the American South dismantled between 1954 and 1965, and South African apartheid from 1948 to 1994, against the backdrop of the international affirmation of human rights after 1948.",
     "stops": [
       {
@@ -42,6 +42,12 @@
         "reason": "Places the three cases against the 1948 Universal Declaration of Human Rights, which affirms equality without distinction of race, and the international instruments that supported the campaigns against segregation.",
         "question": "What difference did the international language of human rights make to the movements against segregation?",
         "justification": "Provides the normative framework common to the three national cases."
+      },
+      {
+        "id": "leitura-abdias",
+        "title": "Black organising and citizenship in Brazil",
+        "reason": "Introduces Abdias do Nascimento's career before examining quilombismo as a political project.",
+        "question": "How does Abdias do Nascimento's cultural and political work help explain his conception of quilombismo?"
       },
       {
         "id": "leitura-quilombismo",
@@ -81,9 +87,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Claude Sonnet 5.5 (IA)",
-    "reviewedAt": "2026-11-28",
-    "reference": "ATLAS-TR-2026-11-28-EN-direitos-civis-e-segregacao-racial",
-    "note": "Tradução assistida por IA (Claude Sonnet 5.5) [conferência de IA]: estrutura, datas, nomes próprios e vínculos conferidos contra o original em português. Sem revisão humana registrada."
+    "reviewer": "AI assistant",
+    "reviewedAt": "2026-11-29",
+    "reference": "itineraries-2026-11-29 batch",
+    "note": "[conferência de IA] Tradução assistida por IA, alinhada à estrutura; sem revisão humana."
   }
 }

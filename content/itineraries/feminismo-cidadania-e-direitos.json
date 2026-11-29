@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Fontes Wikipédia substituídas em 26/11/2026 por fontes primárias e acadêmicas verificadas (Stanford Encyclopedia of Philosophy, Código Eleitoral de 1932 na Câmara dos Deputados, ONU — Declaração Universal de 1948 e Enciclopedia Treccani); aguarda revisão humana."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -28,6 +28,20 @@
       "sourceIds": [
         "src-sep-wollstonecraft",
         "src-sep-feminism-political"
+      ]
+    },
+    {
+      "id": "parada-feminismo",
+      "title": "Feminismo político: o que conta como igualdade?",
+      "reason": "Põe a reivindicação de direitos políticos ao lado da discussão sobre as condições materiais e sociais para exercê-los.",
+      "question": "Por que o acesso a um direito não encerra a disputa por igualdade?",
+      "destination": {
+        "type": "leitura",
+        "slug": "feminismo"
+      },
+      "sourceIds": [
+        "src-sep-feminism-political",
+        "src-sep-feminist-philosophy"
       ]
     },
     {
@@ -190,6 +204,6 @@
       "url": "https://www.treccani.it/enciclopedia/femminismo/"
     }
   ],
-  "updatedAt": "2026-11-26",
-  "version": "1.1.0"
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1"
 }

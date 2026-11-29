@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Democracia: da Revolução Francesa à redemocratização brasileira",
   "question": "Como a promessa de soberania popular de 1789 foi ampliada, disputada e reconquistada até a Constituição brasileira de 1988?",
-  "deck": "Da Revolução Francesa à teoria democrática, à luta feminista pelo voto, ao desafio populista e à redemocratização do Brasil, cinco paradas acompanham a construção e as ameaças da democracia moderna.",
+  "deck": "Da Revolução Francesa à teoria democrática, à luta feminista pelo voto, ao desafio populista e à redemocratização do Brasil, seis paradas acompanham a construção e as ameaças da democracia moderna.",
   "summary": "O percurso parte da ruptura com o Antigo Regime e da Declaração dos Direitos do Homem e do Cidadão, examina as formas de democracia representativa, a exclusão e a inclusão das mulheres na cidadania, a tensão entre populismo e instituições liberais e termina na transição brasileira dos anos 1970 e 1980.",
-  "updatedAt": "2026-11-28",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Revolução Francesa, democracia, feminismo, populismos e redemocratização do Brasil; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy, Lei da Anistia e Constituição de 1988 no Planalto e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -40,6 +40,19 @@
         "slug": "democracia"
       },
       "justification": "Fornece os conceitos usados nas paradas seguintes.",
+      "sourceIds": [
+        "src-dem-sep-democracy"
+      ]
+    },
+    {
+      "id": "leitura-democracia-direta",
+      "title": "Representação e decisão direta",
+      "reason": "Acrescenta a comparação entre representação eleitoral e mecanismos de participação direta antes da análise sobre o alcance da cidadania.",
+      "question": "Que decisões uma instituição pode entregar diretamente ao eleitorado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia-direta"
+      },
       "sourceIds": [
         "src-dem-sep-democracy"
       ]

@@ -5,17 +5,32 @@
   "kind": "comparativo",
   "title": "Nacionalismos latino-americanos: Martí, Cuba e Perón",
   "question": "Como a busca por independência política e econômica diante das potências estrangeiras moldou os nacionalismos latino-americanos?",
-  "deck": "De José Martí à Revolução Cubana, a Juan Domingo Perón e ao peronismo, quatro paradas comparam projetos nacionais que reivindicaram soberania frente aos Estados Unidos e à Europa.",
+  "deck": "De José Martí à Revolução Cubana, a Juan Domingo Perón e ao peronismo, seis paradas comparam projetos nacionais que reivindicaram soberania frente aos Estados Unidos e à Europa.",
   "summary": "O percurso compara o nacionalismo independentista de Martí, que dedicou a vida à libertação de Cuba da Espanha e alertou contra a influência dos Estados Unidos, a revolução de 1959 que reivindicou seu legado e o nacionalismo popular de Perón na Argentina, com sua terceira posição entre capitalismo e comunismo.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de José Martí, Revolução Cubana, Juan Domingo Perón e peronismo; fontes verificadas por acesso direto em 28/11/2026 (Constituição de Cuba na Gaceta Oficial, lei argentina 13.010 e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
+    {
+      "id": "colonialismo-e-soberania",
+      "title": "Soberania em questão: o problema colonial",
+      "reason": "Abre com as formas de domínio que tornam a autonomia política uma questão central no pensamento de Martí.",
+      "question": "Que dependências uma independência formal pode deixar de pé?",
+      "destination": {
+        "type": "verbete",
+        "slug": "colonialismo"
+      },
+      "justification": "Dá vocabulário para examinar o projeto independentista cubano.",
+      "sourceIds": [
+        "src-sep-colonialism",
+        "src-nl-britannica-marti"
+      ]
+    },
     {
       "id": "leitura-jose-marti",
       "title": "José Martí: a independência de Cuba e da América",
@@ -26,7 +41,9 @@
         "slug": "jose-marti"
       },
       "justification": "Abre pelo nacionalismo independentista do século XIX.",
-      "sourceIds": ["src-nl-britannica-marti"]
+      "sourceIds": [
+        "src-nl-britannica-marti"
+      ]
     },
     {
       "id": "leitura-revolucao-cubana",
@@ -38,7 +55,10 @@
         "slug": "revolucao-cubana"
       },
       "justification": "Mostra o uso do legado nacionalista por uma revolução socialista.",
-      "sourceIds": ["src-nl-britannica-cuban-revolution", "src-nl-constituicao-cuba"]
+      "sourceIds": [
+        "src-nl-britannica-cuban-revolution",
+        "src-nl-constituicao-cuba"
+      ]
     },
     {
       "id": "leitura-peron",
@@ -50,7 +70,9 @@
         "slug": "juan-domingo-peron"
       },
       "justification": "Mostra o nacionalismo popular do século XX.",
-      "sourceIds": ["src-nl-britannica-peron"]
+      "sourceIds": [
+        "src-nl-britannica-peron"
+      ]
     },
     {
       "id": "leitura-peronismo",
@@ -63,7 +85,23 @@
       },
       "justification": "Mostra a longevidade do nacionalismo popular.",
       "contextEntityId": "wiki-topic-peronismo",
-      "sourceIds": ["src-nl-ley-13010"]
+      "sourceIds": [
+        "src-nl-ley-13010"
+      ]
+    },
+    {
+      "id": "participacao-eva-peron",
+      "title": "Eva Perón e a participação política das mulheres",
+      "reason": "Aproxima a liderança de Eva Perón da ampliação legal dos direitos políticos das mulheres na Argentina.",
+      "question": "O que a conquista do voto permite observar sobre a mobilização popular no peronismo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "eva-peron"
+      },
+      "justification": "Fecha o percurso com uma mudança institucional concreta.",
+      "sourceIds": [
+        "src-nl-ley-13010"
+      ]
     }
   ],
   "branches": [
@@ -78,19 +116,40 @@
         "slug": "fidel-castro"
       },
       "convergesAt": "leitura-peron"
+    },
+    {
+      "id": "ramo-trabalhismo",
+      "fromStop": "leitura-peron",
+      "convergesAt": "leitura-peronismo",
+      "title": "Comparação: trabalhismo brasileiro",
+      "reason": "Abre o caso brasileiro para comparar os vínculos entre organização trabalhista e liderança política.",
+      "question": "Que aproximações cabem entre trabalhismo e peronismo quando se consideram suas instituições?",
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      }
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Reúne os registros de Cuba, Argentina e Estados Unidos."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1895, 1946, 1955 e 1959."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar nacionalismo, populismo e socialismo na América Latina."
     }
   ],
@@ -119,6 +178,11 @@
       "id": "src-nl-ley-13010",
       "title": "Argentina — Ley Nº 13.010, Derechos políticos de la mujer (9 de septiembre de 1947)",
       "url": "https://www.argentina.gob.ar/normativa/nacional/ley-13010-313264"
+    },
+    {
+      "id": "src-sep-colonialism",
+      "title": "Stanford Encyclopedia of Philosophy — Colonialism",
+      "url": "https://plato.stanford.edu/entries/colonialism/"
     }
   ]
 }

@@ -5,14 +5,14 @@
   "slug": "autonomia-e-movimentos-de-base",
   "itineraryId": "itinerary-autonomia-e-movimentos-de-base",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.0.0",
-  "sourceDigest": "db0a9379ea40dea0eedda53496c863b84351beeb942f35312eb1fbdeba5a9cba",
-  "preparedBy": "Claude Sonnet 5.5 (IA)",
-  "preparedAt": "2026-11-28",
+  "sourceVersion": "1.0.1",
+  "sourceDigest": "878d75fc525b07875116d7305d3a11da3cf9ef16779b4933bac478bb758b788d",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
   "text": {
     "title": "Autonomy and grassroots movements: from anarchism to Zapatismo",
     "question": "Is it possible to transform society without seizing state power, by organising from workplaces and communities?",
-    "deck": "From classical anarchism to revolutionary syndicalism, libertarian socialism and the 1994 Zapatista uprising, five stops follow the tradition that bets on self-organisation against the state and capital.",
+    "deck": "From classical anarchism to revolutionary syndicalism, libertarian socialism and the 1994 Zapatista uprising, six stops follow the tradition that bets on self-organisation against the state and capital.",
     "summary": "The route follows a lineage that rejects both the unchecked market and state socialism: it compares the syndicalist general strike, proposals for councils and free municipalities and Indigenous autonomy in Chiapas, and examines the practical limits of these experiences.",
     "stops": [
       {
@@ -28,6 +28,12 @@
         "reason": "Examines the current that made the trade union the instrument of revolution and the embryo of the future society, with direct action and the general strike, and whose best-known chapters include the Spanish CNT and the Brazilian labour movement of the First Republic.",
         "question": "Why did anarcho-syndicalism bet on the workplace, rather than parliament, as the arena of transformation?",
         "justification": "Shows the doctrine translated into mass workers' organisation."
+      },
+      {
+        "id": "leitura-greve",
+        "title": "Strikes as collective action",
+        "reason": "Examines work stoppages as a question of deliberation, coordination, and mutual support in grassroots organisations.",
+        "question": "How do workers decide to launch and sustain a strike?"
       },
       {
         "id": "leitura-socialismo-libertario",
@@ -87,9 +93,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Claude Sonnet 5.5 (IA)",
-    "reviewedAt": "2026-11-28",
-    "reference": "ATLAS-TR-2026-11-28-EN-autonomia-e-movimentos-de-base",
-    "note": "Tradução assistida por IA (Claude Sonnet 5.5) [conferência de IA]: estrutura, datas, nomes próprios e vínculos conferidos contra o original em português. Sem revisão humana registrada."
+    "reviewer": "AI assistant",
+    "reviewedAt": "2026-11-29",
+    "reference": "itineraries-2026-11-29 batch",
+    "note": "[conferência de IA] Tradução assistida por IA, alinhada à estrutura; sem revisão humana."
   }
 }

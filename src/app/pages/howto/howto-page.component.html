@@ -1,0 +1,105 @@
+@let g = guide();
+@let entry = g.sections[0];
+<article class="guide">
+  <header class="guide__head">
+    <div class="guide__intro">
+      <p class="guide__kicker">{{ g.kicker }}</p>
+      <h1>{{ g.title }}</h1>
+      <p class="guide__deck">{{ g.deck }}</p>
+    </div>
+    <app-geometric-mosaic
+      class="guide__mosaic"
+      [columns]="4"
+      [rows]="2"
+      palette="atlas"
+      [seed]="41"
+    />
+  </header>
+
+  <section class="guide-entry" [attr.aria-labelledby]="entry.id + '-title'" [id]="entry.id">
+    <h2 class="guide-entry__title" [id]="entry.id + '-title'">{{ entry.title }}</h2>
+    <p class="guide-entry__lead">{{ entry.lead }}</p>
+    <ul class="guide-entry__doors">
+      @for (step of entry.steps; track step.title; let i = $index) {
+        <li>
+          <a
+            class="guide-door atlas-press"
+            [attr.data-tone]="g.sections[i + 1]?.tone ?? entry.tone"
+            [routerLink]="step.path ?? '/'"
+          >
+            <span class="guide-door__swatch" aria-hidden="true">
+              <span
+                class="guide-glyph"
+                [attr.data-glyph]="g.sections[i + 1]?.glyph ?? entry.glyph"
+              ></span>
+            </span>
+            <span class="guide-door__body">
+              <strong>{{ step.title }}</strong>
+              <small>{{ step.text }}</small>
+            </span>
+            <app-icon class="guide-door__arrow" name="arrow-right" />
+          </a>
+        </li>
+      }
+    </ul>
+  </section>
+
+  <div class="guide__grid">
+    <nav class="guide__index" [attr.aria-label]="g.indexLabel">
+      <p class="guide__index-label">{{ g.indexLabel }}</p>
+      <ul>
+        @for (section of g.sections; track section.id) {
+          <li>
+            <a routerLink="/como-usar" [fragment]="section.id" [attr.data-tone]="section.tone"
+              ><span class="guide__index-swatch" aria-hidden="true"></span>{{ section.title }}</a
+            >
+          </li>
+        }
+      </ul>
+    </nav>
+
+    <div class="guide__sections">
+      @for (section of g.sections.slice(1); track section.id) {
+        <section
+          class="guide-section"
+          [id]="section.id"
+          [attr.data-tone]="section.tone"
+          [attr.aria-labelledby]="section.id + '-title'"
+        >
+          <header class="guide-section__head">
+            <span class="guide-section__swatch" aria-hidden="true">
+              <span class="guide-glyph" [attr.data-glyph]="section.glyph"></span>
+            </span>
+            <div>
+              <h2 [id]="section.id + '-title'">{{ section.title }}</h2>
+              <p class="guide-section__lead">{{ section.lead }}</p>
+            </div>
+          </header>
+          <dl class="guide-steps">
+            @for (step of section.steps; track step.title) {
+              <div class="guide-step">
+                <dt>
+                  @if (step.seal; as seal) {
+                    <app-seal [label]="seal.label" [tone]="seal.tone" />
+                  } @else {
+                    {{ step.title }}
+                  }
+                </dt>
+                <dd>{{ step.text }}</dd>
+              </div>
+            }
+          </dl>
+          @if (section.link; as link) {
+            <a class="guide-section__cta" [routerLink]="link.path"
+              >{{ link.label }} <app-icon name="arrow-right"
+            /></a>
+          }
+        </section>
+      }
+      <p class="guide__closing">
+        {{ g.closing }}
+        <a href="https://github.com/bellussi1/ATLAS/issues" rel="noopener">GitHub</a>.
+      </p>
+    </div>
+  </div>
+</article>

@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Brasil de 1922 a 1937: dos tenentes ao Estado Novo",
   "question": "Como a revolta dos jovens oficiais contra a Primeira República desembocou, em quinze anos, numa ditadura centralizadora?",
-  "deck": "Do tenentismo à Revolução de 1930, à radicalização dos anos 1930 e ao Estado Novo, cinco paradas acompanham a crise da república oligárquica e as saídas autoritárias que a encerraram.",
+  "deck": "Do tenentismo à Revolução de 1930, à radicalização dos anos 1930 e ao Estado Novo, seis paradas acompanham a crise da república oligárquica e as saídas autoritárias que a encerraram.",
   "summary": "O percurso segue o período em que militares rebeldes, oligarquias dissidentes, integralistas e comunistas disputaram o fim da Primeira República: as revoltas tenentistas de 1922 e 1924, a Revolução de 1930, a polarização entre integralismo e esquerda e o golpe de 1937, que adotou um modelo corporativo de Estado.",
-  "updatedAt": "2026-11-28",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de tenentismo, Revolução de 1930, integralismo brasileiro, corporativismo e Era Vargas; fontes verificadas por acesso direto em 28/11/2026 (Atlas Histórico do Brasil e exposição do FGV CPDOC e Constituição de 1937 no Planalto). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -90,6 +90,19 @@
       "contextEntityId": "wiki-topic-era-vargas",
       "sourceIds": [
         "src-br30-cpdoc-vargas",
+        "src-br30-constituicao-1937"
+      ]
+    },
+    {
+      "id": "leitura-estado-novo",
+      "title": "A ruptura constitucional de 1937",
+      "reason": "Fecha a sequência em novembro de 1937 e abre a própria Constituição outorgada como fonte para examinar a centralização de poder.",
+      "question": "Que mecanismos institucionais do texto de 1937 alteraram a distribuição do poder?",
+      "destination": {
+        "type": "leitura",
+        "slug": "estado-novo"
+      },
+      "sourceIds": [
         "src-br30-constituicao-1937"
       ]
     }

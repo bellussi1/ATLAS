@@ -384845,6 +384845,2847 @@
         "url": "https://pt.wikipedia.org/wiki/Massacre_de_Sharpeville",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-congresso-nacional-do-brasil-wiki-topic-ato-institucional-n-2",
+      "fromEntityId": "wiki-topic-congresso-nacional-do-brasil",
+      "toEntityId": "wiki-topic-ato-institucional-n-2",
+      "type": "reacted_against",
+      "label": "encerrou",
+      "reverseLabel": "encerrou",
+      "context": "[conferência de IA] Fechamento do Congresso com o Ato Institucional n.º 2 decretado pelo marechal Castelo Branco (1965-10-27).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-congresso-nacional-do-brasil-011"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Congresso_Nacional_do_Brasil",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-maria-da-conceicao-tavares-wiki-topic-caribe",
+      "fromEntityId": "wiki-pessoa-maria-da-conceicao-tavares",
+      "toEntityId": "wiki-topic-caribe",
+      "type": "participated_in",
+      "label": "dirigiu",
+      "reverseLabel": "sediou",
+      "context": "[conferência de IA] Relação com Comissão Econômica para a América Latina e o Caribe: dirigiu o escritório brasileiro da.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-maria-da-conceicao-tavares-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Maria_da_Concei%C3%A7%C3%A3o_Tavares",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-bras-cubas-country-brazil",
+      "fromEntityId": "wiki-topic-bras-cubas",
+      "toEntityId": "country-brazil",
+      "type": "documented-association",
+      "label": "chegou",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Era filho de João Pires Cubas e de Isabel Nunes e chegou ao Brasil em 1531.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bras-cubas-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Br%C3%A1s_Cubas",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-foro-de-sao-paulo-wiki-acontecimento-queda-do-muro-de-berlim",
+      "fromEntityId": "wiki-topic-foro-de-sao-paulo",
+      "toEntityId": "wiki-acontecimento-queda-do-muro-de-berlim",
+      "type": "participated_in",
+      "label": "reuniu-se",
+      "reverseLabel": "ocorreu",
+      "context": "[conferência de IA] As organizações reuniram-se para debater a nova conjuntura internacional após a queda do Muro de Berlim, em 1989.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-foro-de-sao-paulo-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Foro_de_S%C3%A3o_Paulo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-leste-europeu-wiki-topic-religiao",
+      "fromEntityId": "wiki-topic-leste-europeu",
+      "toEntityId": "wiki-topic-religiao",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendida por",
+      "context": "[conferência de IA] Os países da região apresentam similaridades, como a presença forte de idiomas eslavos e da religião cristã ortodoxa, sem que haja homogeneidade absoluta.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-leste-europeu-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Leste_Europeu",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-pandemia-de-covid-19-no-brasil-wiki-topic-sao-paulo",
+      "fromEntityId": "wiki-topic-pandemia-de-covid-19-no-brasil",
+      "toEntityId": "wiki-topic-sao-paulo",
+      "type": "documented-association",
+      "label": "ocorreu",
+      "reverseLabel": "foi local",
+      "context": "[conferência de IA] O primeiro caso no país foi confirmado em 26 de fevereiro de 2020 na cidade de São Paulo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-pandemia-de-covid-19-no-brasil-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Pandemia_de_COVID-19_no_Brasil",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-plinio-salgado-wiki-acontecimento-levante-integralista",
+      "fromEntityId": "wiki-topic-plinio-salgado",
+      "toEntityId": "wiki-acontecimento-levante-integralista",
+      "type": "participated_in",
+      "label": "participou",
+      "reverseLabel": "ocorreu",
+      "context": "[conferência de IA] Plínio Salgado foi preso após o levante integralista de maio.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-plinio-salgado-011"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Pl%C3%ADnio_Salgado",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-gustavo-barroso-wiki-topic-academia-brasileira-de-letras",
+      "fromEntityId": "wiki-pessoa-gustavo-barroso",
+      "toEntityId": "wiki-topic-academia-brasileira-de-letras",
+      "type": "participated_in",
+      "label": "foi eleito para",
+      "reverseLabel": "elegeu",
+      "context": "[conferência de IA] Eleição para a Academia Brasileira de Letras (1923-03-08).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-gustavo-barroso-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Gustavo_Barroso",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-maria-da-conceicao-tavares-wiki-topic-america",
+      "fromEntityId": "wiki-pessoa-maria-da-conceicao-tavares",
+      "toEntityId": "wiki-topic-america",
+      "type": "participated_in",
+      "label": "dirigiu",
+      "reverseLabel": "sediou",
+      "context": "[conferência de IA] Relação com Comissão Econômica para a América Latina e o Caribe: dirigiu o escritório brasileiro da.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-maria-da-conceicao-tavares-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Maria_da_Concei%C3%A7%C3%A3o_Tavares",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-maria-da-conceicao-tavares-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-pessoa-maria-da-conceicao-tavares",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "participated_in",
+      "label": "representou",
+      "reverseLabel": "foi representada por",
+      "context": "[conferência de IA] Foi deputada federal pelo Rio de Janeiro entre 1995 e 1999, pelo PT.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-maria-da-conceicao-tavares-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Maria_da_Concei%C3%A7%C3%A3o_Tavares",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-levante-integralista-wiki-topic-rio-de-janeiro",
+      "fromEntityId": "wiki-acontecimento-levante-integralista",
+      "toEntityId": "wiki-topic-rio-de-janeiro",
+      "type": "participated_in",
+      "label": "ocorreu em",
+      "reverseLabel": "foi palco de",
+      "context": "[conferência de IA] Ataque integralista no Rio de Janeiro (1938-05-11).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-levante-integralista-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Levante_Integralista",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-outro-estado-novo-brasil-wiki-topic-anticomunismo",
+      "fromEntityId": "wiki-outro-estado-novo-brasil",
+      "toEntityId": "wiki-topic-anticomunismo",
+      "type": "documented-association",
+      "label": "caracterizou-se por",
+      "reverseLabel": "foi caracterizado por",
+      "context": "[conferência de IA] O Estado Novo foi caracterizado pela centralização do poder, nacionalismo, anticomunismo e autoritarismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-outro-estado-novo-brasil-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Estado_Novo_(Brasil)",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-franca-wiki-topic-blanquismo",
+      "fromEntityId": "wiki-topic-franca",
+      "toEntityId": "wiki-topic-blanquismo",
+      "type": "documented-association",
+      "label": "foi palco de",
+      "reverseLabel": "ocorreu em",
+      "context": "[conferência de IA] O blanquismo é descrito como movimento doutrinário e ativista favorável, primeiro, à República e, depois de conquistada, ao comunismo na França.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-blanquismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Blanquismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-carlos-andres-perez-country-portugal",
+      "fromEntityId": "wiki-topic-carlos-andres-perez",
+      "toEntityId": "country-portugal",
+      "type": "participated_in",
+      "label": "recebeu",
+      "reverseLabel": "concedeu",
+      "context": "[conferência de IA] Foi agraciado com o Grande-Colar da Ordem Militar de Sant'Iago da Espada de Portugal. (1977-06-01).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-carlos-andres-perez-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Carlos_Andr%C3%A9s_P%C3%A9rez",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-carlos-iv-de-espanha-wiki-topic-franca",
+      "fromEntityId": "wiki-topic-carlos-iv-de-espanha",
+      "toEntityId": "wiki-topic-franca",
+      "type": "participated_in",
+      "label": "assinou",
+      "reverseLabel": "foi assinado por",
+      "context": "[conferência de IA] Assinatura do Tratado de San Ildefonso com a França. (1796-08-19).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-carlos-iv-de-espanha-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Carlos_IV_de_Espanha",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-chen-yun-wiki-topic-uniao-sovietica",
+      "fromEntityId": "wiki-topic-chen-yun",
+      "toEntityId": "wiki-topic-uniao-sovietica",
+      "type": "documented-association",
+      "label": "viveu",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Passa a viver na União Soviética, até 1937. (1935).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-chen-yun-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Chen_Yun",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-crise-financeira-de-2007-2008-wiki-topic-italia",
+      "fromEntityId": "wiki-topic-crise-financeira-de-2007-2008",
+      "toEntityId": "wiki-topic-italia",
+      "type": "participated_in",
+      "label": "auxiliou",
+      "reverseLabel": "recebeu auxílio",
+      "context": "[conferência de IA] Alemanha, França, Áustria, Países Baixos e Itália anunciam pacotes de ajuda aos seus sistemas financeiros (2008-10).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-crise-financeira-de-2007-2008-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Crise_financeira_de_2007%E2%80%932008",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-finlandia-wiki-topic-russia",
+      "fromEntityId": "wiki-topic-finlandia",
+      "toEntityId": "wiki-topic-russia",
+      "type": "documented-association",
+      "label": "faz fronteira com",
+      "reverseLabel": "é fronteiriça com",
+      "context": "[conferência de IA] A Finlândia faz fronteira com a Suécia a oeste, com a Rússia a leste e com a Noruega ao norte.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-finlandia-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Finl%C3%A2ndia",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-guerras-napoleonicas-event-french-revolution",
+      "fromEntityId": "wiki-topic-guerras-napoleonicas",
+      "toEntityId": "event-french-revolution",
+      "type": "developed_into",
+      "label": "foi uma continuação de",
+      "reverseLabel": "originou",
+      "context": "[conferência de IA] O conflito foi uma continuação direta das Guerras Revolucionárias, que começaram em 1792 durante a Revolução Francesa.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerras-napoleonicas-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Guerras_Napole%C3%B4nicas",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-invasao-da-polonia-wiki-outro-pacto-molotov-ribbentrop",
+      "fromEntityId": "wiki-topic-invasao-da-polonia",
+      "toEntityId": "wiki-outro-pacto-molotov-ribbentrop",
+      "type": "influenced",
+      "label": "precediu",
+      "reverseLabel": "foi precedido por",
+      "context": "[conferência de IA] A invasão alemã começou em 1 de setembro de 1939, sem declaração formal de guerra, uma semana após a assinatura do Pacto Molotov-Ribbentrop entre a Alemanha Nazista e a União Soviética.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-invasao-da-polonia-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Invas%C3%A3o_da_Pol%C3%B4nia",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-conceito-plano-marshall-wiki-topic-organizacao-para-a-cooperacao-e-desenvolvimento-economico",
+      "fromEntityId": "wiki-conceito-plano-marshall",
+      "toEntityId": "wiki-topic-organizacao-para-a-cooperacao-e-desenvolvimento-economico",
+      "type": "documented-association",
+      "label": "foi administrado por",
+      "reverseLabel": "administrou",
+      "context": "[conferência de IA] A OCDE se originou em 1948 como a Organização para a Cooperação Econômica Europeia (OCEE), liderada por Robert Marjolin, para ajudar a administrar o Plano Marshall.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": [
+        "ev-wiki-topic-organizacao-para-a-cooperacao-e-desenvolvimento-economico-001"
+      ],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Organiza%C3%A7%C3%A3o_para_a_Coopera%C3%A7%C3%A3o_e_Desenvolvimento_Econ%C3%B4mico",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-da-uniao-sovietica-wiki-topic-nova-politica-economica",
+      "fromEntityId": "wiki-topic-partido-comunista-da-uniao-sovietica",
+      "toEntityId": "wiki-topic-nova-politica-economica",
+      "type": "documented-association",
+      "label": "propôs",
+      "reverseLabel": "foi proposta por",
+      "context": "[conferência de IA] Lenin propôs a Nova Política Econômica. (1921).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-da-uniao-sovietica-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_da_Uni%C3%A3o_Sovi%C3%A9tica",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-raul-prebisch-wiki-pessoa-albert-hirschman",
+      "fromEntityId": "wiki-topic-raul-prebisch",
+      "toEntityId": "wiki-pessoa-albert-hirschman",
+      "type": "influenced",
+      "label": "considerou",
+      "reverseLabel": "foi considerado",
+      "context": "[conferência de IA] Albert Hirschman considerou o estudo de 1950 o Manifesto Latino-Americano.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-raul-prebisch-021"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ra%C3%BAl_Prebisch",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-ideologia-austromarxismo-ideology-marxism",
+      "fromEntityId": "wiki-ideologia-austromarxismo",
+      "toEntityId": "ideology-marxism",
+      "type": "documented-association",
+      "label": "pertence a",
+      "reverseLabel": "é um tipo de",
+      "context": "[conferência de IA] O austro-marxismo foi o primeiro movimento na Europa a montar uma resistência armada ao governo fascista.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideologia-austromarxismo-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Austromarxismo",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-centralismo-democratico-wiki-topic-partido-comunista-da-uniao-sovietica",
+      "fromEntityId": "wiki-topic-centralismo-democratico",
+      "toEntityId": "wiki-topic-partido-comunista-da-uniao-sovietica",
+      "type": "documented-association",
+      "label": "foi concebido por",
+      "reverseLabel": "concebeu",
+      "context": "[conferência de IA] O centralismo democrático é um princípio organizacional concebido por Lenin.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-da-uniao-sovietica-013"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_da_Uni%C3%A3o_Sovi%C3%A9tica",
+        "retrievedAt": "2026-11-09"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-kwame-nkrumah-wiki-topic-golpe-militar",
+      "fromEntityId": "wiki-pessoa-kwame-nkrumah",
+      "toEntityId": "wiki-topic-golpe-militar",
+      "type": "reacted_against",
+      "label": "foi deposto por",
+      "reverseLabel": "causou o golpe de estado",
+      "context": "[conferência de IA] Foi deposto em 1966 por um golpe militar apoiado pelo Reino Unido e viveu exilado na Guiné.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-kwame-nkrumah-011"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Kwame_Nkrumah",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-rudolf-rocker-wiki-topic-revolucao-espanhola",
+      "fromEntityId": "wiki-pessoa-rudolf-rocker",
+      "toEntityId": "wiki-topic-revolucao-espanhola",
+      "type": "documented-association",
+      "label": "foi solidário com",
+      "reverseLabel": "recebeu solidariedade de",
+      "context": "[conferência de IA] Relação com Revolução Espanhola: foi solidário com a.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-rudolf-rocker-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Rudolf_Rocker",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-esquerda-comunista-wiki-topic-nacionalismo",
+      "fromEntityId": "wiki-topic-esquerda-comunista",
+      "toEntityId": "wiki-topic-nacionalismo",
+      "type": "reacted_against",
+      "label": "opunham-se",
+      "reverseLabel": "foram opostos a",
+      "context": "[conferência de IA] As duas tradições principais, neerlandesa-alemã e italiana, opunham-se às coalizões com partidos socialistas, ao parlamentarismo, ao nacionalismo e aos movimentos de libertação nacional.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-esquerda-comunista-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Esquerda_comunista",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-esquerda-comunista-wiki-topic-capitalismo-de-estado",
+      "fromEntityId": "wiki-topic-esquerda-comunista",
+      "toEntityId": "wiki-topic-capitalismo-de-estado",
+      "type": "reacted_against",
+      "label": "criticaram",
+      "reverseLabel": "foram criticadas",
+      "context": "[conferência de IA] As correntes analisaram de modo diferente a Revolução Russa de 1917, mas foram críticas ao seu desenvolvimento posterior, considerando a URSS um capitalismo de Estado.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-esquerda-comunista-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Esquerda_comunista",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ira-wiki-topic-terrorismo",
+      "fromEntityId": "wiki-topic-ira",
+      "toEntityId": "wiki-topic-terrorismo",
+      "type": "documented-association",
+      "label": "foi listado como",
+      "reverseLabel": "listou",
+      "context": "[conferência de IA] O Irã foi colocado na lista norte-americana de países patrocinadores do terrorismo em janeiro de 1984.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ira-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ir%C3%A3",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-japao-place-sao-francisco-california",
+      "fromEntityId": "wiki-topic-japao",
+      "toEntityId": "place-sao-francisco-california",
+      "type": "documented-association",
+      "label": "terminou",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] A ocupação dos Aliados terminou pelo Tratado de São Francisco. (1952).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-japao-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Jap%C3%A3o",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-medio-oriente-wiki-topic-arabia-saudita",
+      "fromEntityId": "wiki-topic-medio-oriente",
+      "toEntityId": "wiki-topic-arabia-saudita",
+      "type": "documented-association",
+      "label": "estava",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] A produção em massa de petróleo começou por volta de 1945 em países como Arábia Saudita, Irã, Cuaite, Iraque e Emirados Árabes Unidos.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-medio-oriente-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/M%C3%A9dio_Oriente",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-pandemia-de-covid-19-wiki-topic-tailandia",
+      "fromEntityId": "wiki-topic-pandemia-de-covid-19",
+      "toEntityId": "wiki-topic-tailandia",
+      "type": "documented-association",
+      "label": "ocorreu",
+      "reverseLabel": "foi o local",
+      "context": "[conferência de IA] Primeiro caso confirmado fora da China, na Tailândia. (2020-01-13).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-pandemia-de-covid-19-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Pandemia_de_COVID-19",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-frances-wiki-topic-centralismo-democratico",
+      "fromEntityId": "wiki-topic-partido-comunista-frances",
+      "toEntityId": "wiki-topic-centralismo-democratico",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] Os fundadores seguiam uma linha comunista, marxista-leninista e de defesa do centralismo democrático.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-frances-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_Franc%C3%AAs",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-revolucao-comunista-chinesa-wiki-topic-pequim",
+      "fromEntityId": "wiki-topic-revolucao-comunista-chinesa",
+      "toEntityId": "wiki-topic-pequim",
+      "type": "documented-association",
+      "label": "ocorreu em",
+      "reverseLabel": "foi palco de",
+      "context": "[conferência de IA] Proclamação da República Popular da China, em Pequim, por Mao Zedong. (1949-10-01).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-comunista-chinesa-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Comunista_Chinesa",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-william-pitt-1-conde-de-chatham-wiki-topic-gra-bretanha",
+      "fromEntityId": "wiki-topic-william-pitt-1-conde-de-chatham",
+      "toEntityId": "wiki-topic-gra-bretanha",
+      "type": "documented-association",
+      "label": "defendeu",
+      "reverseLabel": "foi defendida por",
+      "context": "[conferência de IA] Pitt defendeu que o poderio marítimo e as possessões coloniais eram mais importantes para a Grã-Bretanha do que as conquistas europeias.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-william-pitt-1-conde-de-chatham-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/William_Pitt%2C_1.%C2%BA_Conde_de_Chatham",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-guerra-civil-chinesa-wiki-topic-taiwan",
+      "fromEntityId": "wiki-topic-guerra-civil-chinesa",
+      "toEntityId": "wiki-topic-taiwan",
+      "type": "participated_in",
+      "label": "sediou",
+      "reverseLabel": "foi sede",
+      "context": "[conferência de IA] O artigo qualifica como relativo o fim de jure da guerra, porque o governo nacionalista se moveu para Taiwan e deixou guerrilhas no continente até 1960.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerra-civil-chinesa-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Guerra_Civil_Chinesa",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-guerra-hispano-americana-wiki-topic-filipinas",
+      "fromEntityId": "wiki-topic-guerra-hispano-americana",
+      "toEntityId": "wiki-topic-filipinas",
+      "type": "participated_in",
+      "label": "controlou",
+      "reverseLabel": "foi controlada por",
+      "context": "[conferência de IA] O texto afirma que a guerra terminou com o Tratado de Paris, que permitiu o controle temporário americano sobre Cuba e cedeu a autoridade colonial sobre Porto Rico, Guam e as Filipinas.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerra-hispano-americana-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Guerra_Hispano-Americana",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-imperialismo-americano-ideology-marxism",
+      "fromEntityId": "wiki-topic-imperialismo-americano",
+      "toEntityId": "ideology-marxism",
+      "type": "documented-association",
+      "label": "pertencem",
+      "reverseLabel": "é mencionado por",
+      "context": "[conferência de IA] Os proponentes do conceito vão de teóricos clássicos do imperialismo no marxismo a teóricos liberais e conservadores contemporâneos.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-imperialismo-americano-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Imperialismo_americano",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-libertario-estados-unidos-wiki-lugar-westminster",
+      "fromEntityId": "wiki-topic-partido-libertario-estados-unidos",
+      "toEntityId": "wiki-lugar-westminster",
+      "type": "documented-association",
+      "label": "foi fundado em",
+      "reverseLabel": "hospedou a fundação de",
+      "context": "[conferência de IA] O partido foi concebido em reuniões na casa de David Nolan em Westminster, Colorado. (1971-08).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-libertario-estados-unidos-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Libert%C3%A1rio_(Estados_Unidos)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-woodrow-wilson-wiki-topic-sociedade-das-nacoes",
+      "fromEntityId": "wiki-topic-woodrow-wilson",
+      "toEntityId": "wiki-topic-sociedade-das-nacoes",
+      "type": "documented-association",
+      "label": "foi criado por",
+      "reverseLabel": "criou",
+      "context": "[conferência de IA] Os Estados Unidos nunca aderiram à organização, apesar do papel de Woodrow Wilson em sua criação.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sociedade-das-nacoes-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Sociedade_das_Na%C3%A7%C3%B5es",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-john-f-kennedy-wiki-topic-america-latina",
+      "fromEntityId": "wiki-topic-john-f-kennedy",
+      "toEntityId": "wiki-topic-america-latina",
+      "type": "participated_in",
+      "label": "foi lançado por",
+      "reverseLabel": "lançou",
+      "context": "[conferência de IA] O presidente John F. Kennedy lançou a ideia de um programa de cooperação multilateral para a América Latina. (1961-03-03).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-america-latina-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Am%C3%A9rica_Latina",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-assembleia-geral-das-nacoes-unidas-wiki-lugar-westminster",
+      "fromEntityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "toEntityId": "wiki-lugar-westminster",
+      "type": "documented-association",
+      "label": "aconteceu em",
+      "reverseLabel": "foi palco de",
+      "context": "[conferência de IA] Primeira sessão da Assembleia Geral convocada no Westminster Central Hall, em Londres. (1946-01-10).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-assembleia-geral-das-nacoes-unidas-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Assembleia_Geral_das_Na%C3%A7%C3%B5es_Unidas",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-assembleia-geral-das-nacoes-unidas-wiki-topic-nova-iorque",
+      "fromEntityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "toEntityId": "wiki-topic-nova-iorque",
+      "type": "documented-association",
+      "label": "sediou",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] A Assembleia passou a funcionar permanentemente na sede da ONU em Nova Iorque. (1952-10-14).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-assembleia-geral-das-nacoes-unidas-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Assembleia_Geral_das_Na%C3%A7%C3%B5es_Unidas",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-carta-das-nacoes-unidas-place-sao-francisco-california",
+      "fromEntityId": "wiki-topic-carta-das-nacoes-unidas",
+      "toEntityId": "place-sao-francisco-california",
+      "type": "documented-association",
+      "label": "foi palco de",
+      "reverseLabel": "abrigou",
+      "context": "[conferência de IA] Início da Conferência de São Francisco, na qual a Carta foi discutida. (1945-04-25).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-carta-das-nacoes-unidas-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Carta_das_Na%C3%A7%C3%B5es_Unidas",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-estado-socialista-wiki-topic-bloco-de-leste",
+      "fromEntityId": "wiki-topic-estado-socialista",
+      "toEntityId": "wiki-topic-bloco-de-leste",
+      "type": "developed_into",
+      "label": "tornaram-se",
+      "reverseLabel": "foram",
+      "context": "[conferência de IA] As repúblicas populares tornaram-se comuns após a Segunda Guerra Mundial, principalmente no Bloco de Leste.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-estado-socialista-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Estado_socialista",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-forum-economico-mundial-wiki-topic-pequim",
+      "fromEntityId": "wiki-topic-forum-economico-mundial",
+      "toEntityId": "wiki-topic-pequim",
+      "type": "documented-association",
+      "label": "abriu escritórios",
+      "reverseLabel": "hospedou escritórios",
+      "context": "[conferência de IA] O Fórum abriu escritórios regionais em Pequim e em Nova York. (2006).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-forum-economico-mundial-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/F%C3%B3rum_Econ%C3%B3mico_Mundial",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-grande-recessao-wiki-topic-comercio-internacional",
+      "fromEntityId": "wiki-topic-grande-recessao",
+      "toEntityId": "wiki-topic-comercio-internacional",
+      "type": "influenced",
+      "label": "provocou",
+      "reverseLabel": "foi afetado por",
+      "context": "[conferência de IA] A recessão global que se seguiu provocou queda acentuada no comércio internacional, aumento do desemprego e queda dos preços das mercadorias.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-grande-recessao-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Grande_Recess%C3%A3o",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-rafael-maria-de-mendive-wiki-topic-havana",
+      "fromEntityId": "wiki-topic-rafael-maria-de-mendive",
+      "toEntityId": "wiki-topic-havana",
+      "type": "documented-association",
+      "label": "nasceu",
+      "reverseLabel": "é o local de nascimento",
+      "context": "[conferência de IA] O artigo apresenta Rafael María de Mendive como poeta cubano, com nascimento em Havana e morte em Matanzas, em 1886.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-rafael-maria-de-mendive-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Rafael_Mar%C3%ADa_de_Mendive",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-chen-yun-wiki-topic-china",
+      "fromEntityId": "wiki-topic-chen-yun",
+      "toEntityId": "wiki-topic-china",
+      "type": "documented-association",
+      "label": "militou em",
+      "reverseLabel": "abrigou",
+      "context": "[conferência de IA] Ingresso no Partido Comunista da China. (1925).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-chen-yun-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Chen_Yun",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-john-lennon-wiki-topic-guerra-do-vietna",
+      "fromEntityId": "wiki-topic-john-lennon",
+      "toEntityId": "wiki-topic-guerra-do-vietna",
+      "type": "reacted_against",
+      "label": "opôs-se a",
+      "reverseLabel": "foi alvo de",
+      "context": "[conferência de IA] A tentativa do governo Richard Nixon de deportar Lennon foi uma resposta ao seu criticismo à Guerra do Vietnã.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-john-lennon-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/John_Lennon",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-john-lennon-wiki-topic-richard-nixon",
+      "fromEntityId": "wiki-topic-john-lennon",
+      "toEntityId": "wiki-topic-richard-nixon",
+      "type": "reacted_against",
+      "label": "persegui",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] A tentativa do governo Richard Nixon de deportar Lennon foi uma resposta ao seu criticismo à Guerra do Vietnã.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-john-lennon-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/John_Lennon",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-organizacao-internacional-do-trabalho-work-declaracao-universal-dos-direitos-humanos",
+      "fromEntityId": "wiki-topic-organizacao-internacional-do-trabalho",
+      "toEntityId": "work-declaracao-universal-dos-direitos-humanos",
+      "type": "influenced",
+      "label": "antecipou",
+      "reverseLabel": "serviu de modelo para",
+      "context": "[conferência de IA] A Declaração de Filadélfia antecipou e serviu de modelo para a Carta das Nações Unidas e para a Declaração Universal dos Direitos Humanos.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-organizacao-internacional-do-trabalho-012"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Organiza%C3%A7%C3%A3o_Internacional_do_Trabalho",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partido-comunista-da-china-wiki-topic-taiwan",
+      "fromEntityId": "wiki-topic-partido-comunista-da-china",
+      "toEntityId": "wiki-topic-taiwan",
+      "type": "participated_in",
+      "label": "levou",
+      "reverseLabel": "foi levado",
+      "context": "[conferência de IA] Em 1949 o partido levou o governo nacionalista do Kuomintang para Taiwan após a Guerra Civil Chinesa, o que levou ao estabelecimento da RPC.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-comunista-da-china-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_da_China",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-raoul-vaneigem-wiki-topic-movimento-politico",
+      "fromEntityId": "wiki-topic-raoul-vaneigem",
+      "toEntityId": "wiki-topic-movimento-politico",
+      "type": "documented-association",
+      "label": "pertenceu",
+      "reverseLabel": "incluiu",
+      "context": "[conferência de IA] Foi um dos principais articuladores do movimento político e artístico conhecido como Internacional Situacionista durante os anos 1960.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-raoul-vaneigem-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Raoul_Vaneigem",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-revolucao-comunista-chinesa-wiki-topic-imperialismo",
+      "fromEntityId": "wiki-topic-revolucao-comunista-chinesa",
+      "toEntityId": "wiki-topic-imperialismo",
+      "type": "influenced",
+      "label": "agravaram",
+      "reverseLabel": "causaram",
+      "context": "[conferência de IA] O declínio da dinastia Qing e o imperialismo estrangeiro agravaram os problemas da China no período anterior à revolução.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-comunista-chinesa-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Comunista_Chinesa",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-partido-partido-comunista-japones-wiki-topic-militarismo",
+      "fromEntityId": "wiki-partido-partido-comunista-japones",
+      "toEntityId": "wiki-topic-militarismo",
+      "type": "reacted_against",
+      "label": "opõe-se a",
+      "reverseLabel": "é oposto a",
+      "context": "[conferência de IA] O partido defende uma sociedade democrática e pacífica baseada no socialismo, em oposição ao militarismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-partido-partido-comunista-japones-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partido_Comunista_Japon%C3%AAs",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-abdias-do-nascimento-wiki-topic-nigeria",
+      "fromEntityId": "wiki-pessoa-abdias-do-nascimento",
+      "toEntityId": "wiki-topic-nigeria",
+      "type": "documented-association",
+      "label": "exilou-se",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Perseguido pela ditadura militar, exilou-se nos Estados Unidos e na Nigéria por 13 anos.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-abdias-do-nascimento-010"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Abdias_do_Nascimento",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-steve-biko-wiki-topic-congresso-nacional-africano",
+      "fromEntityId": "wiki-pessoa-steve-biko",
+      "toEntityId": "wiki-topic-congresso-nacional-africano",
+      "type": "reacted_against",
+      "label": "não foi membro",
+      "reverseLabel": "não teve membro",
+      "context": "[conferência de IA] Nunca foi membro do Congresso Nacional Africano.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-steve-biko-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Steve_Biko",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-anarquismo-coletivista-wiki-topic-meios-de-producao",
+      "fromEntityId": "wiki-topic-anarquismo-coletivista",
+      "toEntityId": "wiki-topic-meios-de-producao",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] O anarquismo coletivista defende a abolição do Estado e da propriedade privada dos meios de produção.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-anarquismo-coletivista-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Anarquismo_coletivista",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-aquecimento-global-wiki-topic-paris",
+      "fromEntityId": "wiki-topic-aquecimento-global",
+      "toEntityId": "wiki-topic-paris",
+      "type": "documented-association",
+      "label": "foi palco de",
+      "reverseLabel": "abrigou",
+      "context": "[conferência de IA] A meta de 1,5 °C é definida internacionalmente no Acordo de Paris. (2015).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-aquecimento-global-012"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Aquecimento_global",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-arthur-seldon-wiki-topic-ralph-harris",
+      "fromEntityId": "wiki-topic-arthur-seldon",
+      "toEntityId": "wiki-topic-ralph-harris",
+      "type": "documented-association",
+      "label": "cofundou",
+      "reverseLabel": "foi cofundado por",
+      "context": "[conferência de IA] Seldon foi presidente cofundador, com Ralph Harris, do Institute of Economic Affairs.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-arthur-seldon-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Arthur_Seldon",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-b-f-skinner-wiki-topic-universidade-harvard",
+      "fromEntityId": "wiki-topic-b-f-skinner",
+      "toEntityId": "wiki-topic-universidade-harvard",
+      "type": "participated_in",
+      "label": "foi professor em",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Início como professor de psicologia na Universidade Harvard (1958).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-b-f-skinner-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/B._F._Skinner",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-barack-obama-wiki-topic-donald-trump",
+      "fromEntityId": "wiki-topic-barack-obama",
+      "toEntityId": "wiki-topic-donald-trump",
+      "type": "developed_into",
+      "label": "sucedeu",
+      "reverseLabel": "foi sucedido por",
+      "context": "[conferência de IA] Encerramento formal da presidência de Obama com a posse de Donald Trump. (2017-01-20).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-barack-obama-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Barack_Obama",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-biz-stone-wiki-topic-jack-dorsey",
+      "fromEntityId": "wiki-topic-biz-stone",
+      "toEntityId": "wiki-topic-jack-dorsey",
+      "type": "documented-association",
+      "label": "cofundou",
+      "reverseLabel": "cofundou",
+      "context": "[conferência de IA] O artigo o apresenta como cofundador do Twitter, ao lado de Jack Dorsey, Evan Williams e Noah Glass.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-biz-stone-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Biz_Stone",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-california-wiki-topic-mexico",
+      "fromEntityId": "wiki-topic-california",
+      "toEntityId": "wiki-topic-mexico",
+      "type": "developed_into",
+      "label": "formou-se",
+      "reverseLabel": "recebeu",
+      "context": "[conferência de IA] A área se tornou parte do México (1821).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-california-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Calif%C3%B3rnia",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-crise-financeira-de-2007-2008-wiki-topic-londres",
+      "fromEntityId": "wiki-topic-crise-financeira-de-2007-2008",
+      "toEntityId": "wiki-topic-londres",
+      "type": "documented-association",
+      "label": "aconteceu em",
+      "reverseLabel": "foi palco de",
+      "context": "[conferência de IA] G-20, reunido em Londres, anuncia injeção de 1 trilhão de dólares na economia mundial (2009-04).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-crise-financeira-de-2007-2008-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Crise_financeira_de_2007%E2%80%932008",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-david-ricardo-place-oxford-inglaterra",
+      "fromEntityId": "wiki-topic-david-ricardo",
+      "toEntityId": "place-oxford-inglaterra",
+      "type": "documented-association",
+      "label": "foi publicado em",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Coletânea organizada por Giovanni A. Caravale sobre a herança de Ricardo, publicada em Oxford em 1985.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-david-ricardo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/David_Ricardo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-economia-planificada-wiki-topic-augusto-pinochet",
+      "fromEntityId": "wiki-topic-economia-planificada",
+      "toEntityId": "wiki-topic-augusto-pinochet",
+      "type": "reacted_against",
+      "label": "aboliu",
+      "reverseLabel": "foi abolido",
+      "context": "[conferência de IA] Golpe de Augusto Pinochet, após o qual o programa Cybersyn foi abolido. (1973).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-economia-planificada-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Economia_planificada",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-era-dos-extremos-wiki-topic-primeira-guerra-mundial",
+      "fromEntityId": "wiki-topic-era-dos-extremos",
+      "toEntityId": "wiki-topic-primeira-guerra-mundial",
+      "type": "developed_into",
+      "label": "marcou o início",
+      "reverseLabel": "foi o marco inicial",
+      "context": "[conferência de IA] Início da Primeira Guerra Mundial, ponto inicial do período tratado pelo livro. (1914).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-era-dos-extremos-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Era_dos_Extremos",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-evan-williams-wiki-topic-jack-dorsey",
+      "fromEntityId": "wiki-topic-evan-williams",
+      "toEntityId": "wiki-topic-jack-dorsey",
+      "type": "documented-association",
+      "label": "fundou",
+      "reverseLabel": "foi fundada por",
+      "context": "[conferência de IA] Williams fundou o Twitter em 2006, junto com Jack Dorsey, Biz Stone e Noah Glass.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-evan-williams-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Evan_Williams",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-guerra-hispano-americana-wiki-topic-havana",
+      "fromEntityId": "wiki-topic-guerra-hispano-americana",
+      "toEntityId": "wiki-topic-havana",
+      "type": "documented-association",
+      "label": "ocorreu em",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] O couraçado Maine afunda no porto de Havana. (1898-02-15).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerra-hispano-americana-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Guerra_Hispano-Americana",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-john-h-elliott-place-oxford-inglaterra",
+      "fromEntityId": "wiki-topic-john-h-elliott",
+      "toEntityId": "place-oxford-inglaterra",
+      "type": "participated_in",
+      "label": "iniciou",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Início como Regius Professor de História Moderna em Oxford. (1990).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-john-h-elliott-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/John_H._Elliott",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-joseph-de-maistre-wiki-topic-monarquia-absoluta",
+      "fromEntityId": "wiki-topic-joseph-de-maistre",
+      "toEntityId": "wiki-topic-monarquia-absoluta",
+      "type": "documented-association",
+      "label": "defendia",
+      "reverseLabel": "foi defendido por",
+      "context": "[conferência de IA] Maistre defendia o retorno a uma monarquia absoluta.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-joseph-de-maistre-012"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Joseph_de_Maistre",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-joseph-schumpeter-wiki-topic-sistema-economico",
+      "fromEntityId": "wiki-topic-joseph-schumpeter",
+      "toEntityId": "wiki-topic-sistema-economico",
+      "type": "documented-association",
+      "label": "denominou",
+      "reverseLabel": "foi denominado",
+      "context": "[conferência de IA] Schumpeter chamou de ato empreendedor a introdução de uma inovação no sistema econômico.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-joseph-schumpeter-018"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Joseph_Schumpeter",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-klaus-schwab-wiki-topic-genebra",
+      "fromEntityId": "wiki-topic-klaus-schwab",
+      "toEntityId": "wiki-topic-genebra",
+      "type": "participated_in",
+      "label": "lecionou",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Schwab lecionou administração industrial na Universidade de Genebra até 2002.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-klaus-schwab-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Klaus_Schwab",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-leandro-n-alem-wiki-topic-buenos-aires",
+      "fromEntityId": "wiki-topic-leandro-n-alem",
+      "toEntityId": "wiki-topic-buenos-aires",
+      "type": "documented-association",
+      "label": "nasceu",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Nasceu em Buenos Aires em 1842 e foi político argentino.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-leandro-n-alem-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Leandro_N._Alem",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-libertarianismo-de-direita-wiki-topic-robert-nozick",
+      "fromEntityId": "wiki-topic-libertarianismo-de-direita",
+      "toEntityId": "wiki-topic-robert-nozick",
+      "type": "documented-association",
+      "label": "publicou",
+      "reverseLabel": "foi publicado por",
+      "context": "[conferência de IA] Robert Nozick publicou Anarquia, Estado e Utopia. (1974).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-libertarianismo-de-direita-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Libertarianismo_de_direita",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-lyndon-b-johnson-wiki-conceito-lei-dos-direitos-civis-de-1964",
+      "fromEntityId": "wiki-topic-lyndon-b-johnson",
+      "toEntityId": "wiki-conceito-lei-dos-direitos-civis-de-1964",
+      "type": "participated_in",
+      "label": "assinou",
+      "reverseLabel": "foi assinado por",
+      "context": "[conferência de IA] Johnson assina a Lei dos Direitos Civis de 1964. (1964-07-02).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lyndon-b-johnson-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Lyndon_B._Johnson",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-michael-lewis-wiki-topic-the-new-york-times",
+      "fromEntityId": "wiki-topic-michael-lewis",
+      "toEntityId": "wiki-topic-the-new-york-times",
+      "type": "participated_in",
+      "label": "escreveu para",
+      "reverseLabel": "publicou",
+      "context": "[conferência de IA] Lewis escreve um artigo sobre obrigações catastróficas para o The New York Times Magazine. (2007-08).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-michael-lewis-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Michael_Lewis",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-nacionalismo-etnico-wiki-topic-racismo",
+      "fromEntityId": "wiki-topic-nacionalismo-etnico",
+      "toEntityId": "wiki-topic-racismo",
+      "type": "influenced",
+      "label": "está ligado a",
+      "reverseLabel": "está ligado a",
+      "context": "[conferência de IA] Tendayi Achiume, relatora da ONU para o racismo, publica relatório sobre o nacionalismo étnico e a privação de cidadania. (2018).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacionalismo-etnico-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Nacionalismo_%C3%A9tnico",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-norte-de-africa-wiki-topic-egito",
+      "fromEntityId": "wiki-topic-norte-de-africa",
+      "toEntityId": "wiki-topic-egito",
+      "type": "documented-association",
+      "label": "envolve",
+      "reverseLabel": "é parte de",
+      "context": "[conferência de IA] O Egito é descrito como país transcontinental, pois parte do Sinai se encontra na placa tectónica árabe.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-norte-de-africa-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Norte_de_%C3%81frica",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-oposicao-de-esquerda-internacional-wiki-topic-quarta-internacional",
+      "fromEntityId": "wiki-topic-oposicao-de-esquerda-internacional",
+      "toEntityId": "wiki-topic-quarta-internacional",
+      "type": "developed_into",
+      "label": "é sucessora de",
+      "reverseLabel": "foi precursora de",
+      "context": "[conferência de IA] A organização é apresentada como sucessora da Oposição de Esquerda e precursora da Quarta Internacional.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-oposicao-de-esquerda-internacional-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Oposi%C3%A7%C3%A3o_de_Esquerda_Internacional",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-pandemia-de-covid-19-wiki-topic-grande-depressao",
+      "fromEntityId": "wiki-topic-pandemia-de-covid-19",
+      "toEntityId": "wiki-topic-grande-depressao",
+      "type": "influenced",
+      "label": "provocou",
+      "reverseLabel": "foi antecedida por",
+      "context": "[conferência de IA] A pandemia provocou instabilidade social e econômica global significativa, incluindo a maior recessão global desde a Grande Depressão.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-pandemia-de-covid-19-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Pandemia_de_COVID-19",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-politica-verde-wiki-topic-mundo-ocidental",
+      "fromEntityId": "wiki-topic-politica-verde",
+      "toEntityId": "wiki-topic-mundo-ocidental",
+      "type": "documented-association",
+      "label": "surgiu em",
+      "reverseLabel": "abrigou",
+      "context": "[conferência de IA] A ideologia começou a tomar forma no mundo ocidental na década de 1970.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-politica-verde-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Pol%C3%ADtica_verde",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-raul-prebisch-wiki-topic-buenos-aires",
+      "fromEntityId": "wiki-topic-raul-prebisch",
+      "toEntityId": "wiki-topic-buenos-aires",
+      "type": "participated_in",
+      "label": "estudou",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Ingressou na Faculdade de Ciências Econômicas de Buenos Aires aos dezessete anos.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-raul-prebisch-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ra%C3%BAl_Prebisch",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-raul-prebisch-wiki-topic-argentina",
+      "fromEntityId": "wiki-topic-raul-prebisch",
+      "toEntityId": "wiki-topic-argentina",
+      "type": "participated_in",
+      "label": "liderou",
+      "reverseLabel": "houve",
+      "context": "[conferência de IA] Elaborou o projeto do banco central, e o Banco Central da Argentina começou a operar em 1935 com Prebisch como gerente-geral.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-raul-prebisch-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ra%C3%BAl_Prebisch",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-revolucao-de-25-de-abril-de-1974-wiki-topic-forcas-armadas",
+      "fromEntityId": "wiki-topic-revolucao-de-25-de-abril-de-1974",
+      "toEntityId": "wiki-topic-forcas-armadas",
+      "type": "participated_in",
+      "label": "liderou",
+      "reverseLabel": "foi liderado por",
+      "context": "[conferência de IA] A ação foi liderada pelo Movimento das Forças Armadas, composto sobretudo por capitães que tinham participado na Guerra Colonial.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-de-25-de-abril-de-1974-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_de_25_de_Abril_de_1974",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-indice-de-desenvolvimento-humano-wiki-topic-romenia",
+      "fromEntityId": "wiki-topic-indice-de-desenvolvimento-humano",
+      "toEntityId": "wiki-topic-romenia",
+      "type": "documented-association",
+      "label": "é caracterizado por",
+      "reverseLabel": "possui",
+      "context": "[conferência de IA] A Romênia é um país de renda média-alta com Índice de Desenvolvimento Humano muito elevado.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-romenia-010"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Rom%C3%AAnia",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-republica-romana-wiki-topic-vaticano",
+      "fromEntityId": "wiki-topic-republica-romana",
+      "toEntityId": "wiki-topic-vaticano",
+      "type": "documented-association",
+      "label": "abrigava",
+      "reverseLabel": "estava",
+      "context": "[conferência de IA] O nome Vaticano já era usado na época da República Romana para uma área pantanosa na margem oeste do Tibre.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-vaticano-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Vaticano",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-violeta-parra-wiki-topic-chile",
+      "fromEntityId": "wiki-topic-violeta-parra",
+      "toEntityId": "wiki-topic-chile",
+      "type": "documented-association",
+      "label": "nasceu em",
+      "reverseLabel": "é o local de nascimento de",
+      "context": "[conferência de IA] Nascimento em San Carlos, Chile. (1917-10-04).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-violeta-parra-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Violeta_Parra",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-obra-teoria-dos-sentimentos-morais-wiki-topic-universidade-de-glasgow",
+      "fromEntityId": "wiki-obra-teoria-dos-sentimentos-morais",
+      "toEntityId": "wiki-topic-universidade-de-glasgow",
+      "type": "participated_in",
+      "label": "ministrou",
+      "reverseLabel": "foi ministrado em",
+      "context": "[conferência de IA] O conteúdo do livro corresponde em boa medida à segunda parte do curso de filosofia moral que Smith ministrou na Universidade de Glasgow a partir de 1752.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-teoria-dos-sentimentos-morais-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Teoria_dos_Sentimentos_Morais",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-immanuel-wallerstein-wiki-topic-nova-iorque",
+      "fromEntityId": "wiki-pessoa-immanuel-wallerstein",
+      "toEntityId": "wiki-topic-nova-iorque",
+      "type": "documented-association",
+      "label": "nasceu",
+      "reverseLabel": "foi o local de nascimento",
+      "context": "[conferência de IA] Nascimento de Immanuel Wallerstein em Nova Iorque. (1930-09-28).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-immanuel-wallerstein-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Immanuel_Wallerstein",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-amilcar-cabral-event-conferencia-de-bandung",
+      "fromEntityId": "wiki-pessoa-amilcar-cabral",
+      "toEntityId": "event-conferencia-de-bandung",
+      "type": "participated_in",
+      "label": "participou",
+      "reverseLabel": "incluiu",
+      "context": "[conferência de IA] Participou da Conferência de Bandung em 1955.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-amilcar-cabral-010"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Am%C3%ADlcar_Cabral",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-rudolf-rocker-wiki-topic-associacao-internacional-dos-trabalhadores",
+      "fromEntityId": "wiki-pessoa-rudolf-rocker",
+      "toEntityId": "wiki-topic-associacao-internacional-dos-trabalhadores",
+      "type": "documented-association",
+      "label": "fundou",
+      "reverseLabel": "foi fundada por",
+      "context": "[conferência de IA] Na década de 1920 foi um dos arquitetos da FAUD e um dos fundadores da Associação Internacional dos Trabalhadores.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-rudolf-rocker-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Rudolf_Rocker",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-john-william-cooke-wiki-topic-argentina",
+      "fromEntityId": "wiki-pessoa-john-william-cooke",
+      "toEntityId": "wiki-topic-argentina",
+      "type": "participated_in",
+      "label": "representou",
+      "reverseLabel": "foi representado por",
+      "context": "[conferência de IA] Depois do golpe de 1955, Perón, exilado, nomeou-o seu representante na Argentina.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-john-william-cooke-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/John_William_Cooke",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-ziya-gokalp-wiki-topic-islamismo",
+      "fromEntityId": "wiki-pessoa-ziya-gokalp",
+      "toEntityId": "wiki-topic-islamismo",
+      "type": "reacted_against",
+      "label": "rejeitou",
+      "reverseLabel": "foi rejeitado por",
+      "context": "[conferência de IA] Influenciado por Durkheim, rejeitou o otomanismo e o islamismo em favor do nacionalismo turco.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-ziya-gokalp-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://en.wikipedia.org/wiki/Ziya_G%C3%B6kalp",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-aldo-leopold-place-coon-valley-wisconsin",
+      "fromEntityId": "wiki-pessoa-aldo-leopold",
+      "toEntityId": "place-coon-valley-wisconsin",
+      "type": "participated_in",
+      "label": "descreveu",
+      "reverseLabel": "foi descrito por",
+      "context": "[conferência de IA] Em 1935, Leopold descreveu a cooperação entre agricultores e o serviço de controle da erosão em Coon Valley. No ensaio póstumo The Land Ethic, propôs ampliar as obrigações éticas para incluir solos, águas, plantas e animais.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-ficha-8-1", "ev-integracao-ficha-8-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-wiki-topic-anarquismo-coletivista-wiki-topic-individualismo",
+      "fromEntityId": "wiki-topic-anarquismo-coletivista",
+      "toEntityId": "wiki-topic-individualismo",
+      "type": "documented-association",
+      "label": "pertence",
+      "reverseLabel": "é visto como",
+      "context": "[conferência de IA] A caracterização do anarquismo coletivista de Bakunin como mistura de individualismo e coletivismo é apresentada no artigo como visão de terceiros.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-anarquismo-coletivista-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Anarquismo_coletivista",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-antiautoritarismo-concept-igualdade-perante-lei",
+      "fromEntityId": "wiki-topic-antiautoritarismo",
+      "toEntityId": "concept-igualdade-perante-lei",
+      "type": "documented-association",
+      "label": "defendem",
+      "reverseLabel": "é defendida por",
+      "context": "[conferência de IA] Antiautoritários geralmente acreditam em plena igualdade perante a lei e fortes liberdades civis.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-antiautoritarismo-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Antiautoritarismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-anticapitalismo-wiki-topic-sistema-economico",
+      "fromEntityId": "wiki-topic-anticapitalismo",
+      "toEntityId": "wiki-topic-sistema-economico",
+      "type": "reacted_against",
+      "label": "opõe-se a",
+      "reverseLabel": "é alvo de",
+      "context": "[conferência de IA] Em sentido estrito, anticapitalistas são os que querem substituir totalmente o capitalismo por outro sistema econômico.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-anticapitalismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Anticapitalismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ato-de-kansas-nebraska-wiki-topic-guerra-civil-americana",
+      "fromEntityId": "wiki-topic-ato-de-kansas-nebraska",
+      "toEntityId": "wiki-topic-guerra-civil-americana",
+      "type": "influenced",
+      "label": "conduziu",
+      "reverseLabel": "foi resultado de",
+      "context": "[conferência de IA] A lei foi considerada uma etapa-chave no percurso que conduziria à Guerra Civil Americana.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ato-de-kansas-nebraska-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ato_de_Kansas-Nebraska",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-conspiracao-dos-iguais-wiki-topic-socialismo-utopico",
+      "fromEntityId": "wiki-topic-conspiracao-dos-iguais",
+      "toEntityId": "wiki-topic-socialismo-utopico",
+      "type": "documented-association",
+      "label": "foi classificado como",
+      "reverseLabel": "classificou como",
+      "context": "[conferência de IA] O artigo registra que Marx e Engels classificaram o movimento como socialismo utópico, por considerarem suas propostas irrealizáveis e meramente teóricas.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conspiracao-dos-iguais-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Conspira%C3%A7%C3%A3o_dos_Iguais",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-costa-rica-wiki-topic-democracia",
+      "fromEntityId": "wiki-topic-costa-rica",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "documented-association",
+      "label": "é caracterizado por",
+      "reverseLabel": "caracteriza",
+      "context": "[conferência de IA] O país é descrito como o que tem a democracia mais sólida da América Latina.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-costa-rica-015"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Costa_Rica",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ensino-primario-wiki-topic-ciencias-sociais",
+      "fromEntityId": "wiki-topic-ensino-primario",
+      "toEntityId": "wiki-topic-ciencias-sociais",
+      "type": "developed_into",
+      "label": "contém",
+      "reverseLabel": "é parte de",
+      "context": "[conferência de IA] Os principais objetivos do ensino primário são a literacia e a numeracia básicas, além de conhecimentos elementares de ciências, geografia, história, matemática e outras ciências sociais.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ensino-primario-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ensino_prim%C3%A1rio",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-extrema-esquerda-wiki-topic-revolucao-proletaria",
+      "fromEntityId": "wiki-topic-extrema-esquerda",
+      "toEntityId": "wiki-topic-revolucao-proletaria",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é objetivo",
+      "context": "[conferência de IA] O objetivo comum apontado pelo artigo é a superação do capitalismo por meio de revolução proletária e cultural.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-extrema-esquerda-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Extrema-esquerda",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-herbert-spencer-wiki-topic-darwinismo-social",
+      "fromEntityId": "wiki-topic-herbert-spencer",
+      "toEntityId": "wiki-topic-darwinismo-social",
+      "type": "influenced",
+      "label": "influenciou",
+      "reverseLabel": "foi influenciado por",
+      "context": "[conferência de IA] Spencer é considerado 'Pai do Darwinismo Social'.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-herbert-spencer-010"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Herbert_Spencer",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-honore-de-balzac-wiki-topic-casa-de-bourbon",
+      "fromEntityId": "wiki-topic-honore-de-balzac",
+      "toEntityId": "wiki-topic-casa-de-bourbon",
+      "type": "documented-association",
+      "label": "apoiou",
+      "reverseLabel": "foi apoiado por",
+      "context": "[conferência de IA] Balzac declarou-se legitimista após a Revolução de Julho, apoiando a Casa de Bourbon, mas com qualificações.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-honore-de-balzac-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Honor%C3%A9_de_Balzac",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-laissez-faire-wiki-topic-direito-natural",
+      "fromEntityId": "wiki-topic-laissez-faire",
+      "toEntityId": "wiki-topic-direito-natural",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] Entre os ensinamentos da doutrina está o de que o indivíduo tem direito natural à liberdade.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-laissez-faire-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Laissez-faire",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-operacao-condor-wiki-topic-terrorismo",
+      "fromEntityId": "wiki-topic-operacao-condor",
+      "toEntityId": "wiki-topic-terrorismo",
+      "type": "reacted_against",
+      "label": "combateu",
+      "reverseLabel": "foi combatido por",
+      "context": "[conferência de IA] A CIA descreveu a operação como um esforço cooperativo de serviços de inteligência para combater o terrorismo e a subversão, enquanto o texto questiona essa justificativa ao afirmar que os guerrilheiros não eram substanciais o bastante para ameaçar a segurança nacional.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-operacao-condor-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Opera%C3%A7%C3%A3o_Condor",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-oposicao-de-esquerda-internacional-wiki-topic-bolchevique",
+      "fromEntityId": "wiki-topic-oposicao-de-esquerda-internacional",
+      "toEntityId": "wiki-topic-bolchevique",
+      "type": "participated_in",
+      "label": "atuou dentro de",
+      "reverseLabel": "recebeu atuação",
+      "context": "[conferência de IA] A organização buscou atuar como oposição dentro do Partido Bolchevique, sem adotar uma linha sectária.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-oposicao-de-esquerda-internacional-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Oposi%C3%A7%C3%A3o_de_Esquerda_Internacional",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-organizacao-latino-americana-de-solidariedade-wiki-topic-che-guevara",
+      "fromEntityId": "wiki-topic-organizacao-latino-americana-de-solidariedade",
+      "toEntityId": "wiki-topic-che-guevara",
+      "type": "influenced",
+      "label": "frustrou",
+      "reverseLabel": "foi frustrado por",
+      "context": "[conferência de IA] A morte de Che Guevara na Bolívia, poucas semanas após a conferência, frustrou o projeto da OLAS de coordenar movimentos guerrilheiros andinos.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-organizacao-latino-americana-de-solidariedade-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Organiza%C3%A7%C3%A3o_Latino-Americana_de_Solidariedade",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-tao-te-ching-wiki-ideologia-taoismo",
+      "fromEntityId": "wiki-topic-tao-te-ching",
+      "toEntityId": "wiki-ideologia-taoismo",
+      "type": "influenced",
+      "label": "inspirou",
+      "reverseLabel": "foi inspirado por",
+      "context": "[conferência de IA] O artigo afirma que a obra inspirou diversas religiões e filosofias, em especial o taoismo e o budismo chan.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-tao-te-ching-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Tao_Te_Ching",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-immanuel-wallerstein-wiki-topic-africa",
+      "fromEntityId": "wiki-pessoa-immanuel-wallerstein",
+      "toEntityId": "wiki-topic-africa",
+      "type": "participated_in",
+      "label": "especializou-se",
+      "reverseLabel": "foi objeto de especialização",
+      "context": "[conferência de IA] Antes de se dedicar à teoria do sistema-mundo, Wallerstein se especializou na África pós-colonial, tema que dominou sua produção até o início dos anos 1970.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-immanuel-wallerstein-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Immanuel_Wallerstein",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-absolutismo-wiki-topic-guerra-civil-inglesa",
+      "fromEntityId": "wiki-topic-absolutismo",
+      "toEntityId": "wiki-topic-guerra-civil-inglesa",
+      "type": "reacted_against",
+      "label": "opôs-se a",
+      "reverseLabel": "foi combatida por",
+      "context": "[conferência de IA] A Guerra Civil Inglesa terminou com a vitória parlamentar, seguida da deposição e execução de Carlos I. (1649).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-absolutismo-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Absolutismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-agencia-central-de-inteligencia-wiki-topic-ataques-de-11-de-setembro-de-2001",
+      "fromEntityId": "wiki-topic-agencia-central-de-inteligencia",
+      "toEntityId": "wiki-topic-ataques-de-11-de-setembro-de-2001",
+      "type": "influenced",
+      "label": "cresceu",
+      "reverseLabel": "causou",
+      "context": "[conferência de IA] Após os ataques de 11 de setembro de 2001, a agência cresceu em tamanho, segundo o artigo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-agencia-central-de-inteligencia-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ag%C3%AAncia_Central_de_Intelig%C3%AAncia",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-fidel-castro-wiki-topic-alianca-bolivariana-para-os-povos-da-nossa-america",
+      "fromEntityId": "wiki-topic-fidel-castro",
+      "toEntityId": "wiki-topic-alianca-bolivariana-para-os-povos-da-nossa-america",
+      "type": "documented-association",
+      "label": "foi fundada por",
+      "reverseLabel": "fundou",
+      "context": "[conferência de IA] Hugo Chávez e Fidel Castro assinaram o acordo que constituiu a organização.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alianca-bolivariana-para-os-povos-da-nossa-america-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Alian%C3%A7a_Bolivariana_para_os_Povos_da_Nossa_Am%C3%A9rica",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-casamento-entre-pessoas-do-mesmo-sexo-wiki-topic-paises-baixos",
+      "fromEntityId": "wiki-topic-casamento-entre-pessoas-do-mesmo-sexo",
+      "toEntityId": "wiki-topic-paises-baixos",
+      "type": "documented-association",
+      "label": "permitiu",
+      "reverseLabel": "foi palco",
+      "context": "[conferência de IA] Os Países Baixos concederam pela primeira vez a igualdade no casamento a casais do mesmo sexo. (2001-04-01).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-casamento-entre-pessoas-do-mesmo-sexo-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Casamento_entre_pessoas_do_mesmo_sexo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-conselhos-operarios-wiki-topic-revolucao-russa-de-1905",
+      "fromEntityId": "wiki-topic-conselhos-operarios",
+      "toEntityId": "wiki-topic-revolucao-russa-de-1905",
+      "type": "participated_in",
+      "label": "surgiram",
+      "reverseLabel": "originou",
+      "context": "[conferência de IA] Os conselhos surgiram pela primeira vez na Revolução Russa de 1905, embora já houvesse esboços dessa forma de organização durante a Comuna de Paris.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conselhos-operarios-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Conselhos_oper%C3%A1rios",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-culto-de-personalidade-wiki-topic-nikita-khrushchov",
+      "fromEntityId": "wiki-topic-culto-de-personalidade",
+      "toEntityId": "wiki-topic-nikita-khrushchov",
+      "type": "influenced",
+      "label": "introduziu",
+      "reverseLabel": "foi introduzido por",
+      "context": "[conferência de IA] O termo foi utilizado pela primeira vez em 1956 por Nikita Khrushchov no Discurso secreto, para denunciar Josef Stalin.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-culto-de-personalidade-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Culto_de_personalidade",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-culto-de-personalidade-person-joseph-stalin",
+      "fromEntityId": "wiki-topic-culto-de-personalidade",
+      "toEntityId": "person-joseph-stalin",
+      "type": "reacted_against",
+      "label": "denunciou",
+      "reverseLabel": "foi denunciado por",
+      "context": "[conferência de IA] O termo foi utilizado pela primeira vez em 1956 por Nikita Khrushchov no Discurso secreto, para denunciar Josef Stalin.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-culto-de-personalidade-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Culto_de_personalidade",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-person-john-locke-wiki-topic-direito-de-propriedade",
+      "fromEntityId": "person-john-locke",
+      "toEntityId": "wiki-topic-direito-de-propriedade",
+      "type": "documented-association",
+      "label": "foi definido por",
+      "reverseLabel": "definiu",
+      "context": "[conferência de IA] John Locke é citado como formulador de uma das definições mais reconhecidas do direito de propriedade, na obra Dois Tratados sobre o Governo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-direito-de-propriedade-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Direito_de_propriedade",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-honore-de-balzac-wiki-topic-paris",
+      "fromEntityId": "wiki-topic-honore-de-balzac",
+      "toEntityId": "wiki-topic-paris",
+      "type": "documented-association",
+      "label": "morreu",
+      "reverseLabel": "foi o local de morte",
+      "context": "[conferência de IA] Morte de Honoré de Balzac em Paris. (1850-08-18).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-honore-de-balzac-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Honor%C3%A9_de_Balzac",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-joao-figueiredo-wiki-topic-revolucao-constitucionalista-de-1932",
+      "fromEntityId": "wiki-topic-joao-figueiredo",
+      "toEntityId": "wiki-topic-revolucao-constitucionalista-de-1932",
+      "type": "documented-association",
+      "label": "foi filho de",
+      "reverseLabel": "teve como filho",
+      "context": "[conferência de IA] Era filho do general Euclides Figueiredo, que comandou a Revolução Constitucionalista de 1932.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-joao-figueiredo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Jo%C3%A3o_Figueiredo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-myanmar-wiki-topic-referendo",
+      "fromEntityId": "wiki-topic-myanmar",
+      "toEntityId": "wiki-topic-referendo",
+      "type": "documented-association",
+      "label": "aprovou",
+      "reverseLabel": "foi aprovado por",
+      "context": "[conferência de IA] Referendo aprovou uma constituição escrita pelos militares. (2008-05-10).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-myanmar-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Myanmar",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-nicolas-maduro-wiki-topic-hugo-chavez",
+      "fromEntityId": "wiki-topic-nicolas-maduro",
+      "toEntityId": "wiki-topic-hugo-chavez",
+      "type": "participated_in",
+      "label": "foi Ministro",
+      "reverseLabel": "nomeou",
+      "context": "[conferência de IA] Foi Ministro dos Negócios Estrangeiros do governo Hugo Chávez. (2006).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nicolas-maduro-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Nicol%C3%A1s_Maduro",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-nikolai-trubetzkoy-wiki-topic-lituania",
+      "fromEntityId": "wiki-topic-nikolai-trubetzkoy",
+      "toEntityId": "wiki-topic-lituania",
+      "type": "documented-association",
+      "label": "pertenceu",
+      "reverseLabel": "possui",
+      "context": "[conferência de IA] Nasceu em meio familiar refinado; seu pai era filósofo, de linhagem ligada aos governantes medievais da Lituânia.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nikolai-trubetzkoy-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Nikolai_Trubetzkoy",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-nova-politica-economica-ideology-communism",
+      "fromEntityId": "wiki-topic-nova-politica-economica",
+      "toEntityId": "ideology-communism",
+      "type": "reacted_against",
+      "label": "rompeu",
+      "reverseLabel": "foi rompido por",
+      "context": "[conferência de IA] Abandono do Comunismo de Guerra e início da NEP. (1921).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nova-politica-economica-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Nova_Pol%C3%ADtica_Econ%C3%B4mica",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-novo-trabalhismo-wiki-topic-trabalhismo",
+      "fromEntityId": "wiki-topic-novo-trabalhismo",
+      "toEntityId": "wiki-topic-trabalhismo",
+      "type": "developed_into",
+      "label": "desdobramento",
+      "reverseLabel": "foi desdobramento de",
+      "context": "[conferência de IA] Slogan de conferência Novo Trabalhismo usado pela primeira vez pelo partido. (1994).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-novo-trabalhismo-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Novo_Trabalhismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-richard-nixon-wiki-topic-california",
+      "fromEntityId": "wiki-topic-richard-nixon",
+      "toEntityId": "wiki-topic-california",
+      "type": "documented-association",
+      "label": "nasceu em",
+      "reverseLabel": "é o local de nascimento de",
+      "context": "[conferência de IA] Nascimento em Yorba Linda, Califórnia. (1913-01-09).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-richard-nixon-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Richard_Nixon",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-event-glorious-revolution-wiki-topic-tory",
+      "fromEntityId": "event-glorious-revolution",
+      "toEntityId": "wiki-topic-tory",
+      "type": "documented-association",
+      "label": "foi apoiada por",
+      "reverseLabel": "apoiaram",
+      "context": "[conferência de IA] Alguns tories apoiaram a Revolução Gloriosa. (1688).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-tory-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Tory",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-vanguardismo-leninismo-person-karl-kautsky",
+      "fromEntityId": "wiki-topic-vanguardismo-leninismo",
+      "toEntityId": "person-karl-kautsky",
+      "type": "influenced",
+      "label": "popularizou",
+      "reverseLabel": "foi formulado por",
+      "context": "[conferência de IA] Lenin popularizou o vanguardismo político, conceito formulado por Karl Kautsky, e o detalhou na obra Que Fazer?.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-vanguardismo-leninismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Vanguardismo_(leninismo)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-event-russian-revolution-wiki-topic-vanguardismo-leninismo",
+      "fromEntityId": "event-russian-revolution",
+      "toEntityId": "wiki-topic-vanguardismo-leninismo",
+      "type": "documented-association",
+      "label": "foi realizado por",
+      "reverseLabel": "realizou",
+      "context": "[conferência de IA] Na prática política, o conceito de partido de vanguarda foi realizado pela primeira vez pelo Partido Bolchevique na Revolução Russa de 1917.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-vanguardismo-leninismo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Vanguardismo_(leninismo)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-vanguardismo-leninismo-wiki-topic-bolchevique",
+      "fromEntityId": "wiki-topic-vanguardismo-leninismo",
+      "toEntityId": "wiki-topic-bolchevique",
+      "type": "documented-association",
+      "label": "realizou",
+      "reverseLabel": "foi realizado por",
+      "context": "[conferência de IA] Na prática política, o conceito de partido de vanguarda foi realizado pela primeira vez pelo Partido Bolchevique na Revolução Russa de 1917.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-vanguardismo-leninismo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Vanguardismo_(leninismo)",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-wang-ming-wiki-topic-sun-yat-sen",
+      "fromEntityId": "wiki-pessoa-wang-ming",
+      "toEntityId": "wiki-topic-sun-yat-sen",
+      "type": "participated_in",
+      "label": "foi enviado para",
+      "reverseLabel": "recebeu",
+      "context": "[conferência de IA] Wang foi enviado pelo PCC para a Universidade Sun Yat-sen de Moscou. (1925-11).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-wang-ming-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Wang_Ming",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-fernand-pelloutier-wiki-topic-sindicalismo",
+      "fromEntityId": "wiki-pessoa-fernand-pelloutier",
+      "toEntityId": "wiki-topic-sindicalismo",
+      "type": "influenced",
+      "label": "contribuiu para o desenvolvimento",
+      "reverseLabel": "foi desenvolvido por",
+      "context": "[conferência de IA] Relação com Sindicalismo revolucionário: contribuiu para o desenvolvimento do.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-fernand-pelloutier-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Fernand_Pelloutier",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-nestor-makhno-wiki-topic-federalismo",
+      "fromEntityId": "wiki-pessoa-nestor-makhno",
+      "toEntityId": "wiki-topic-federalismo",
+      "type": "documented-association",
+      "label": "defendeu",
+      "reverseLabel": "foi defendido por",
+      "context": "[conferência de IA] A Plataforma propunha uma União Geral dos Anarquistas com unidade teórica, unidade tática, responsabilidade coletiva e federalismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-nestor-makhno-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Nestor_Makhno",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-subcomandante-marcos-wiki-topic-anticapitalismo",
+      "fromEntityId": "wiki-pessoa-subcomandante-marcos",
+      "toEntityId": "wiki-topic-anticapitalismo",
+      "type": "documented-association",
+      "label": "foi expoente de",
+      "reverseLabel": "recebeu expoentes",
+      "context": "[conferência de IA] Relação com Anticapitalismo: foi expoente do.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-subcomandante-marcos-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Subcomandante_Marcos",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-andres-manuel-lopez-obrador-wiki-topic-pandemia-de-covid-19",
+      "fromEntityId": "wiki-topic-andres-manuel-lopez-obrador",
+      "toEntityId": "wiki-topic-pandemia-de-covid-19",
+      "type": "participated_in",
+      "label": "governou",
+      "reverseLabel": "afetou",
+      "context": "[conferência de IA] Foi criticado por contribuir para um retrocesso democrático, por não responder adequadamente à pandemia de COVID-19 e por tentar apaziguar os cartéis de drogas.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-andres-manuel-lopez-obrador-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Andr%C3%A9s_Manuel_L%C3%B3pez_Obrador",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-autonomismo-ideology-post-marxism",
+      "fromEntityId": "wiki-topic-autonomismo",
+      "toEntityId": "ideology-post-marxism",
+      "type": "documented-association",
+      "label": "pertence a",
+      "reverseLabel": "inclui",
+      "context": "[conferência de IA] Os autonomistas se descrevem de formas variadas, indo do marxismo ao anarquismo e ao pós-marxismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-autonomismo-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Autonomismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-bloco-de-leste-ideology-marxism-leninism",
+      "fromEntityId": "wiki-topic-bloco-de-leste",
+      "toEntityId": "ideology-marxism-leninism",
+      "type": "documented-association",
+      "label": "adotaram",
+      "reverseLabel": "foi adotado por",
+      "context": "[conferência de IA] Os estados do bloco seguiram a ideologia do marxismo-leninismo e se opunham ao Bloco Ocidental capitalista.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bloco-de-leste-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Bloco_de_Leste",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-conspiracao-dos-iguais-ideology-communism",
+      "fromEntityId": "wiki-topic-conspiracao-dos-iguais",
+      "toEntityId": "ideology-communism",
+      "type": "influenced",
+      "label": "foi precursor de",
+      "reverseLabel": "influenciou",
+      "context": "[conferência de IA] O movimento foi precursor do anarquismo e do comunismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conspiracao-dos-iguais-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Conspira%C3%A7%C3%A3o_dos_Iguais",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-direito-natural-wiki-topic-positivismo",
+      "fromEntityId": "wiki-topic-direito-natural",
+      "toEntityId": "wiki-topic-positivismo",
+      "type": "reacted_against",
+      "label": "criticou",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] Para o artigo, a crítica ao direito natural foi realizada de forma sistemática pelos adeptos do positivismo jurídico a partir de Hobbes.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-direito-natural-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Direito_natural",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ernst-friedrich-schumacher-wiki-topic-descentralizacao",
+      "fromEntityId": "wiki-topic-ernst-friedrich-schumacher",
+      "toEntityId": "wiki-topic-descentralizacao",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendida por",
+      "context": "[conferência de IA] Schumacher defende o separatismo e a descentralização da humanidade em nações e comunidades menores.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ernst-friedrich-schumacher-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ernst_Friedrich_Schumacher",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-estado-socialista-wiki-topic-aneurin-bevan",
+      "fromEntityId": "wiki-topic-estado-socialista",
+      "toEntityId": "wiki-topic-aneurin-bevan",
+      "type": "reacted_against",
+      "label": "opôs-se a",
+      "reverseLabel": "foi contestado por",
+      "context": "[conferência de IA] Aneurin Bevan contestou a afirmação de que a Grã-Bretanha era um Estado socialista.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-estado-socialista-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Estado_socialista",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-extrema-esquerda-wiki-topic-social-democracia",
+      "fromEntityId": "wiki-topic-extrema-esquerda",
+      "toEntityId": "wiki-topic-social-democracia",
+      "type": "documented-association",
+      "label": "pertence",
+      "reverseLabel": "inclui",
+      "context": "[conferência de IA] Há divergência sobre os limites do termo: alguns o associam à ala mais à esquerda da social-democracia, outros à esquerda dos partidos comunistas.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-extrema-esquerda-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Extrema-esquerda",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-francois-noel-babeuf-person-karl-marx",
+      "fromEntityId": "wiki-topic-francois-noel-babeuf",
+      "toEntityId": "person-karl-marx",
+      "type": "documented-association",
+      "label": "foram influenciados por",
+      "reverseLabel": "influenciaram",
+      "context": "[conferência de IA] Friedrich Engels e Karl Marx reconhecem em Babeuf um precursor do comunismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-francois-noel-babeuf-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Fran%C3%A7ois_No%C3%ABl_Babeuf",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-free-state-project-wiki-topic-federalismo",
+      "fromEntityId": "wiki-topic-free-state-project",
+      "toEntityId": "wiki-topic-federalismo",
+      "type": "documented-association",
+      "label": "identifica-se com",
+      "reverseLabel": "é identificado por",
+      "context": "[conferência de IA] O movimento se identifica com o livre mercado e com o federalismo constitucional.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-free-state-project-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Free_State_Project",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-jose-antonio-flores-da-cunha-wiki-topic-federalismo",
+      "fromEntityId": "wiki-topic-jose-antonio-flores-da-cunha",
+      "toEntityId": "wiki-topic-federalismo",
+      "type": "documented-association",
+      "label": "defendeu",
+      "reverseLabel": "foi defendido por",
+      "context": "[conferência de IA] Defensor do federalismo, entrou em atrito com setores militares que defendiam a centralização do poder no governo federal.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jose-antonio-flores-da-cunha-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Jos%C3%A9_Ant%C3%B4nio_Flores_da_Cunha",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-jovens-hegelianos-wiki-topic-cristianismo",
+      "fromEntityId": "wiki-topic-jovens-hegelianos",
+      "toEntityId": "wiki-topic-cristianismo",
+      "type": "influenced",
+      "label": "criticou",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] Feuerbach, na obra A Essência do Cristianismo (1841), argumentou que Deus era uma projeção da essência humana alienada.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jovens-hegelianos-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Jovens_hegelianos",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-movimento-v-republica-wiki-topic-simon-bolivar",
+      "fromEntityId": "wiki-topic-movimento-v-republica",
+      "toEntityId": "wiki-topic-simon-bolivar",
+      "type": "influenced",
+      "label": "baseou-se",
+      "reverseLabel": "inspirou",
+      "context": "[conferência de IA] A ideologia do partido baseava-se nos ideais de Simón Bolívar, o bolivarianismo, com elementos humanistas, socialistas e nacionalistas em favor da democracia participativa.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-v-republica-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Movimento_V_Rep%C3%BAblica",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-partito-d-azione-ideology-liberal-socialism",
+      "fromEntityId": "wiki-topic-partito-d-azione",
+      "toEntityId": "ideology-liberal-socialism",
+      "type": "documented-association",
+      "label": "se considerava herdeiro de",
+      "reverseLabel": "foi considerado herdeiro por",
+      "context": "[conferência de IA] O partido se considerava herdeiro do socialismo liberal de Carlo Rosselli e da Revolução Liberal de Piero Gobetti.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partito-d-azione-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Partito_d'Azione",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-primavera-de-praga-wiki-topic-autoritarismo",
+      "fromEntityId": "wiki-topic-primavera-de-praga",
+      "toEntityId": "wiki-topic-autoritarismo",
+      "type": "reacted_against",
+      "label": "opôs-se a",
+      "reverseLabel": "foi alvo de",
+      "context": "[conferência de IA] O objetivo de Dubček era retirar os vestígios de despotismo e autoritarismo, que considerava aberrações no sistema socialista.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-primavera-de-praga-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Primavera_de_Praga",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-redistribuicao-de-riqueza-e-renda-wiki-topic-social-democracia",
+      "fromEntityId": "wiki-topic-redistribuicao-de-riqueza-e-renda",
+      "toEntityId": "wiki-topic-social-democracia",
+      "type": "reacted_against",
+      "label": "criticam",
+      "reverseLabel": "são criticadas por",
+      "context": "[conferência de IA] Os economistas socialistas John Roemer e Pranab Bardhan criticam a redistribuição via taxação no contexto da social-democracia no modelo nórdico.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-redistribuicao-de-riqueza-e-renda-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Redistribui%C3%A7%C3%A3o_de_riqueza_e_renda",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-conceito-colaboracao-de-classes-wiki-topic-fascismo",
+      "fromEntityId": "wiki-conceito-colaboracao-de-classes",
+      "toEntityId": "wiki-topic-fascismo",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] Para o fascismo, a empresa é a organização em que as classes sociais superam seus conflitos e entram em conciliação.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-conceito-colaboracao-de-classes-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Colabora%C3%A7%C3%A3o_de_classes",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-primavera-de-praga-wiki-topic-social-democracia",
+      "fromEntityId": "wiki-topic-primavera-de-praga",
+      "toEntityId": "wiki-topic-social-democracia",
+      "type": "documented-association",
+      "label": "tentou criar",
+      "reverseLabel": "foi tentada",
+      "context": "[conferência de IA] As reformas ficaram conhecidas como a tentativa de criar uma social-democracia.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-primavera-de-praga-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Primavera_de_Praga",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-subcomandante-marcos-wiki-topic-movimento-social",
+      "fromEntityId": "wiki-pessoa-subcomandante-marcos",
+      "toEntityId": "wiki-topic-movimento-social",
+      "type": "developed_into",
+      "label": "se transformou em",
+      "reverseLabel": "originou",
+      "context": "[conferência de IA] Após o cessar-fogo, os zapatistas passaram de guerrilheiros a movimento social armado.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-subcomandante-marcos-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Subcomandante_Marcos",
+        "retrievedAt": "2026-11-28"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-gustavo-barroso-wiki-topic-racismo",
+      "fromEntityId": "wiki-pessoa-gustavo-barroso",
+      "toEntityId": "wiki-topic-racismo",
+      "type": "reacted_against",
+      "label": "combatou",
+      "reverseLabel": "foi combatido por",
+      "context": "[conferência de IA] Disse discordar do antissemitismo de Hitler e justificou seus ataques aos judeus como combate ao racismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-gustavo-barroso-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Gustavo_Barroso",
+        "retrievedAt": "2026-11-28"
+      }
     }
   ],
   "learningPaths": []

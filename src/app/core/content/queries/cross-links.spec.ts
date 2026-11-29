@@ -19,21 +19,30 @@ describe('cross-links', () => {
   });
 
   it('resolves continuous readings by entity id, slug, or collection id', () => {
-    expect(readingsForEntity('person-karl-marx')).toEqual([
-      { slug: 'marxismo', title: 'Marxismo', path: '/leitura/marxismo' },
-    ]);
-    expect(readingsForEntity('wiki-topic-getulio-vargas', 'getulio-vargas')).toEqual([
-      { slug: 'trabalhismo', title: 'Trabalhismo', path: '/leitura/trabalhismo' },
-    ]);
+    expect(readingsForEntity('person-karl-marx')).toContainEqual({
+      slug: 'marxismo',
+      title: 'Marxismo',
+      path: '/leitura/marxismo',
+    });
+    const vargas = readingsForEntity('wiki-topic-getulio-vargas', 'getulio-vargas');
+    expect(vargas[0]?.slug).toBe('getulio-vargas');
+    expect(vargas).toContainEqual({
+      slug: 'trabalhismo',
+      title: 'Trabalhismo',
+      path: '/leitura/trabalhismo',
+    });
+    expect(vargas.length).toBeLessThanOrEqual(6);
     expect(readingsForEntity('wiki-topic-outro', undefined, 'atlas-liberalismo')).toEqual([
       { slug: 'liberalismo', title: 'Liberalismo', path: '/leitura/liberalismo' },
     ]);
-    expect(readingsForEntity('wiki-topic-stalinismo', 'stalinismo', 'atlas-stalinismo')).toEqual(
-      [],
-    );
+    expect(
+      readingsForEntity('wiki-topic-stalinismo', 'stalinismo', 'atlas-stalinismo').map(
+        (r) => r.slug,
+      ),
+    ).not.toContain('stalinismo');
     expect(
       readingsForEntity('wiki-topic-stalinismo', 'stalinismo', 'atlas-stalinismo', () => false),
-    ).toEqual([{ slug: 'stalinismo', title: 'Stalinismo', path: '/leitura/stalinismo' }]);
+    ).toContainEqual({ slug: 'stalinismo', title: 'Stalinismo', path: '/leitura/stalinismo' });
   });
 
   it('resolves itineraries for entities statically and complements from bundled data', () => {

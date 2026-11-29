@@ -1,0 +1,3345 @@
+// Gerado por scripts/content/build-reading-links.mjs. Não editar à mão: rode `npm run content:links`.
+
+export interface DerivedReadingConnection {
+  readonly slug: string;
+  readonly relation: 'contraste' | 'continuidade' | 'divergencia' | 'aprofundamento';
+  readonly question: string;
+  /** Documented relation of the graph, or the chapter where one reading treats the other. */
+  readonly reason: string;
+}
+
+/** Connections derived from the graph and the chapters, added after the curated ones. */
+export const DERIVED_READING_CONNECTIONS: Readonly<
+  Record<string, readonly DerivedReadingConnection[]>
+> = {
+  'abdias-do-nascimento': [
+    {
+      slug: 'ditadura-militar-brasileira',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Ditadura militar brasileira acrescenta ao que se leu em Abdias do Nascimento?',
+      reason:
+        'A leitura de Abdias do Nascimento trata de Ditadura militar brasileira no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'apartheid',
+      relation: 'aprofundamento',
+      question: 'Que contexto Apartheid acrescenta ao que se leu em Abdias do Nascimento?',
+      reason:
+        'A leitura de Apartheid retoma Abdias do Nascimento no capítulo “Conexões com outras tradições”.',
+    },
+  ],
+  aceleracionismo: [
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Aceleracionismo?',
+      reason: 'No acervo, Karl Marx é citado como precursor pelo Aceleracionismo.',
+    },
+  ],
+  'adam-smith': [
+    {
+      slug: 'georgismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Georgismo acrescenta ao que se leu em Adam Smith?',
+      reason: 'No acervo, Georgismo associado a Adam Smith.',
+    },
+    {
+      slug: 'henri-de-saint-simon',
+      relation: 'continuidade',
+      question: 'O que passa de Adam Smith para Henri de Saint-Simon, e o que muda no caminho?',
+      reason: 'No acervo, Adam Smith influenciou Henri de Saint-Simon.',
+    },
+    {
+      slug: 'revolucao-industrial',
+      relation: 'aprofundamento',
+      question: 'Que contexto Revolução Industrial acrescenta ao que se leu em Adam Smith?',
+      reason:
+        'No acervo, Revolução Industrial ofereceu o cenário inicial da divisão manufatureira do trabalho analisada por Adam Smith.',
+    },
+  ],
+  'ai-5': [
+    {
+      slug: 'congresso-nacional-do-brasil',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Congresso Nacional do Brasil acrescenta ao que se leu em Ato Institucional nº 5?',
+      reason:
+        'No acervo, Ato Institucional n.º 5 fechou por tempo indeterminado o Congresso Nacional do Brasil.',
+    },
+    {
+      slug: 'golpe-de-1964',
+      relation: 'continuidade',
+      question:
+        'O que passa de Ato Institucional nº 5 para Golpe de 1964, e o que muda no caminho?',
+      reason: 'No acervo, Ato Institucional n.º 5 endureceu Golpe de Estado no Brasil em 1964.',
+    },
+    {
+      slug: 'estado-de-direito',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Estado de direito acrescenta ao que se leu em Ato Institucional nº 5?',
+      reason:
+        'A leitura de Estado de direito retoma Ato Institucional nº 5 no capítulo “Experiências históricas”.',
+    },
+  ],
+  ambientalismo: [
+    {
+      slug: 'ecologia-profunda',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ecologia profunda acrescenta ao que se leu em Ambientalismo?',
+      reason: 'No acervo, Ecologia profunda pertence ao Ambientalismo.',
+    },
+    {
+      slug: 'chico-mendes',
+      relation: 'aprofundamento',
+      question: 'Que contexto Chico Mendes acrescenta ao que se leu em Ambientalismo?',
+      reason: 'A leitura de Ambientalismo trata de Chico Mendes no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'ecossocialismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ecossocialismo acrescenta ao que se leu em Ambientalismo?',
+      reason:
+        'A leitura de Ambientalismo trata de Ecossocialismo no capítulo “Correntes e vertentes”.',
+    },
+  ],
+  anarcocapitalismo: [
+    {
+      slug: 'escola-austriaca',
+      relation: 'continuidade',
+      question: 'O que passa de Anarcocapitalismo para Escola Austríaca, e o que muda no caminho?',
+      reason: 'No acervo, Escola Austríaca influenciou Anarcocapitalismo.',
+    },
+    {
+      slug: 'objetivismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Objetivismo acrescenta ao que se leu em Anarcocapitalismo?',
+      reason:
+        'A leitura de Anarcocapitalismo trata de Objetivismo no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'paleoconservadorismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Paleoconservadorismo acrescenta ao que se leu em Anarcocapitalismo?',
+      reason:
+        'A leitura de Anarcocapitalismo trata de Paleoconservadorismo no capítulo “História e épocas”.',
+    },
+  ],
+  anarcossindicalismo: [
+    {
+      slug: 'noam-chomsky',
+      relation: 'aprofundamento',
+      question: 'Que contexto Noam Chomsky acrescenta ao que se leu em Anarcossindicalismo?',
+      reason: 'No acervo, Noam Chomsky é associado ao movimento Anarcossindicalismo.',
+    },
+    {
+      slug: 'sindicalismo-revolucionario',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Sindicalismo revolucionário acrescenta ao que se leu em Anarcossindicalismo?',
+      reason:
+        'No acervo, Anarcossindicalismo associação documentada com Sindicalismo revolucionário.',
+    },
+  ],
+  anarquismo: [
+    {
+      slug: 'anarcocomunismo',
+      relation: 'continuidade',
+      question: 'O que passa de Anarquismo para Anarcocomunismo, e o que muda no caminho?',
+      reason: 'No acervo, Anarquismo influenciou Anarcocomunismo.',
+    },
+    {
+      slug: 'socialismo-libertario',
+      relation: 'continuidade',
+      question: 'O que passa de Anarquismo para Socialismo libertário, e o que muda no caminho?',
+      reason: 'No acervo, Anarquismo influenciou Socialismo libertário.',
+    },
+    {
+      slug: 'anarcossindicalismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Anarcossindicalismo acrescenta ao que se leu em Anarquismo?',
+      reason:
+        'A leitura de Anarquismo trata de Anarcossindicalismo no capítulo “Palavras que dividem a tradição”.',
+    },
+  ],
+  antissemitismo: [
+    {
+      slug: 'reforma-protestante',
+      relation: 'aprofundamento',
+      question: 'Que contexto Reforma Protestante acrescenta ao que se leu em Antissemitismo?',
+      reason:
+        'A leitura de Antissemitismo trata de Reforma Protestante no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'estado-novo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Estado Novo acrescenta ao que se leu em Antissemitismo?',
+      reason:
+        'A leitura de Antissemitismo trata de Estado Novo no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'integralismo-brasileiro',
+      relation: 'aprofundamento',
+      question: 'Que contexto Integralismo brasileiro acrescenta ao que se leu em Antissemitismo?',
+      reason:
+        'A leitura de Antissemitismo trata de Integralismo brasileiro no capítulo “Experiências históricas”.',
+    },
+  ],
+  apartheid: [
+    {
+      slug: 'abdias-do-nascimento',
+      relation: 'aprofundamento',
+      question: 'Que contexto Abdias do Nascimento acrescenta ao que se leu em Apartheid?',
+      reason:
+        'A leitura de Apartheid trata de Abdias do Nascimento no capítulo “Conexões com outras tradições”.',
+    },
+    {
+      slug: 'pan-africanismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Pan-africanismo acrescenta ao que se leu em Apartheid?',
+      reason:
+        'A leitura de Apartheid trata de Pan-africanismo no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'mahatma-gandhi',
+      relation: 'aprofundamento',
+      question: 'Que contexto Mahatma Gandhi acrescenta ao que se leu em Apartheid?',
+      reason: 'A leitura de Mahatma Gandhi retoma Apartheid no capítulo “Experiências históricas”.',
+    },
+  ],
+  'aquecimento-global': [
+    {
+      slug: 'ecossocialismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ecossocialismo acrescenta ao que se leu em Aquecimento global?',
+      reason:
+        'A leitura de Aquecimento global trata de Ecossocialismo no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'papa-francisco',
+      relation: 'aprofundamento',
+      question: 'Que contexto Papa Francisco acrescenta ao que se leu em Aquecimento global?',
+      reason:
+        'A leitura de Papa Francisco retoma Aquecimento global no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'guerra-fria',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Fria acrescenta ao que se leu em Aquecimento global?',
+      reason:
+        'A leitura de Aquecimento global trata de Guerra Fria no capítulo “História e épocas”.',
+    },
+  ],
+  bonapartismo: [
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Bonapartismo?',
+      reason: 'A leitura de Bonapartismo trata de Karl Marx no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'bretton-woods': [
+    {
+      slug: 'milton-friedman',
+      relation: 'aprofundamento',
+      question: 'Que contexto Milton Friedman acrescenta ao que se leu em Bretton Woods?',
+      reason:
+        'A leitura de Bretton Woods trata de Milton Friedman no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'capitalismo',
+      relation: 'continuidade',
+      question: 'O que passa de Bretton Woods para Capitalismo, e o que muda no caminho?',
+      reason:
+        'No acervo, Acordos de Bretton Woods estabilizou os fluxos de comércio e investimento da expansão do pós-1945 do Capitalismo.',
+    },
+    {
+      slug: 'tecnocracia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Tecnocracia acrescenta ao que se leu em Bretton Woods?',
+      reason:
+        'A leitura de Tecnocracia retoma Bretton Woods no capítulo “Experiências históricas”.',
+    },
+  ],
+  capitalismo: [
+    {
+      slug: 'globalizacao',
+      relation: 'aprofundamento',
+      question: 'Que contexto Globalização acrescenta ao que se leu em Capitalismo?',
+      reason:
+        'No acervo, Globalização integrou cadeias produtivas, finanças e comércio transnacional na fase contemporânea do Capitalismo.',
+    },
+    {
+      slug: 'bretton-woods',
+      relation: 'continuidade',
+      question: 'O que passa de Capitalismo para Bretton Woods, e o que muda no caminho?',
+      reason:
+        'No acervo, Acordos de Bretton Woods estabilizou os fluxos de comércio e investimento da expansão do pós-1945 do Capitalismo.',
+    },
+    {
+      slug: 'greve',
+      relation: 'aprofundamento',
+      question: 'Que contexto Greve acrescenta ao que se leu em Capitalismo?',
+      reason:
+        'A leitura de Capitalismo trata de Greve no capítulo “Experiências históricas e caso brasileiro”.',
+    },
+  ],
+  carlismo: [
+    {
+      slug: 'guerra-civil-espanhola',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Civil Espanhola acrescenta ao que se leu em Carlismo?',
+      reason:
+        'A leitura de Carlismo trata de Guerra Civil Espanhola no capítulo “História e épocas”.',
+    },
+  ],
+  'charles-fourier': [
+    {
+      slug: 'robert-owen',
+      relation: 'aprofundamento',
+      question: 'Que contexto Robert Owen acrescenta ao que se leu em Charles Fourier?',
+      reason: 'A leitura de Robert Owen retoma Charles Fourier no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Charles Fourier?',
+      reason: 'A leitura de Charles Fourier trata de Karl Marx no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'henri-de-saint-simon',
+      relation: 'aprofundamento',
+      question: 'Que contexto Henri de Saint-Simon acrescenta ao que se leu em Charles Fourier?',
+      reason:
+        'A leitura de Henri de Saint-Simon retoma Charles Fourier no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'chico-mendes': [
+    {
+      slug: 'luiz-inacio-lula-da-silva',
+      relation: 'aprofundamento',
+      question: 'Que contexto Luiz Inácio Lula da Silva acrescenta ao que se leu em Chico Mendes?',
+      reason:
+        'A leitura de Chico Mendes trata de Luiz Inácio Lula da Silva no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'ditadura-militar-brasileira',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Ditadura militar brasileira acrescenta ao que se leu em Chico Mendes?',
+      reason:
+        'A leitura de Chico Mendes trata de Ditadura militar brasileira no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'guerra-fria',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Fria acrescenta ao que se leu em Chico Mendes?',
+      reason: 'A leitura de Chico Mendes trata de Guerra Fria no capítulo “História e épocas”.',
+    },
+  ],
+  'colonialismo-e-imperialismo': [
+    {
+      slug: 'descolonizacao',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Descolonização acrescenta ao que se leu em Colonialismo e imperialismo?',
+      reason:
+        'A leitura de Colonialismo e imperialismo trata de Descolonização no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'pan-africanismo',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Pan-africanismo acrescenta ao que se leu em Colonialismo e imperialismo?',
+      reason:
+        'A leitura de Colonialismo e imperialismo trata de Pan-africanismo no capítulo “Teóricos e lideranças anticoloniais”.',
+    },
+    {
+      slug: 'ditadura-militar-brasileira',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Ditadura militar brasileira acrescenta ao que se leu em Colonialismo e imperialismo?',
+      reason:
+        'A leitura de Ditadura militar brasileira retoma Colonialismo e imperialismo no capítulo “Conexões com outras tradições”.',
+    },
+  ],
+  'comunismo-de-conselhos': [
+    {
+      slug: 'revolucao-hungara-de-1956',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Revolução Húngara de 1956 acrescenta ao que se leu em Comunismo de conselhos?',
+      reason:
+        'A leitura de Revolução Húngara de 1956 retoma Comunismo de conselhos no capítulo “Pilares e princípios”.',
+    },
+  ],
+  'congresso-nacional-do-brasil': [
+    {
+      slug: 'estado',
+      relation: 'aprofundamento',
+      question: 'Que contexto Estado acrescenta ao que se leu em Congresso Nacional do Brasil?',
+      reason: 'No acervo, Congresso Nacional do Brasil associado a Estado.',
+    },
+    {
+      slug: 'deodoro-da-fonseca',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Deodoro da Fonseca acrescenta ao que se leu em Congresso Nacional do Brasil?',
+      reason:
+        'A leitura de Congresso Nacional do Brasil trata de Deodoro da Fonseca no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'fernando-collor',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Fernando Collor acrescenta ao que se leu em Congresso Nacional do Brasil?',
+      reason:
+        'A leitura de Congresso Nacional do Brasil trata de Fernando Collor no capítulo “História e épocas”.',
+    },
+  ],
+  'constituicao-brasileira-de-1988': [
+    {
+      slug: 'redemocratizacao-do-brasil',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Redemocratização do Brasil acrescenta ao que se leu em Constituição Brasileira de 1988?',
+      reason:
+        'A leitura de Constituição Brasileira de 1988 trata de Redemocratização do Brasil no capítulo “Experiências institucionais”.',
+    },
+    {
+      slug: 'estado-de-direito',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Estado de direito acrescenta ao que se leu em Constituição Brasileira de 1988?',
+      reason:
+        'A leitura de Constituição Brasileira de 1988 trata de Estado de direito no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'federalismo',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Federalismo acrescenta ao que se leu em Constituição Brasileira de 1988?',
+      reason:
+        'A leitura de Constituição Brasileira de 1988 trata de Federalismo no capítulo “Conceitos e palavras-chave”.',
+    },
+  ],
+  'constituinte-de-1987': [
+    {
+      slug: 'luiz-inacio-lula-da-silva',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Luiz Inácio Lula da Silva acrescenta ao que se leu em Assembleia Nacional Constituinte de 1987?',
+      reason:
+        'A leitura de Assembleia Nacional Constituinte de 1987 trata de Luiz Inácio Lula da Silva no capítulo “Pensadores e obras”.',
+    },
+  ],
+  corporativismo: [
+    {
+      slug: 'getulio-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em Corporativismo?',
+      reason: 'No acervo, Getúlio Vargas foi palco Corporativismo.',
+    },
+    {
+      slug: 'austrofascismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Austrofascismo acrescenta ao que se leu em Corporativismo?',
+      reason:
+        'A leitura de Austrofascismo retoma Corporativismo no capítulo “Pilares e princípios”.',
+    },
+    {
+      slug: 'estado-novo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Estado Novo acrescenta ao que se leu em Corporativismo?',
+      reason: 'A leitura de Estado Novo retoma Corporativismo no capítulo “Pilares e princípios”.',
+    },
+  ],
+  'daniel-ortega': [
+    {
+      slug: 'revolucao',
+      relation: 'continuidade',
+      question: 'O que passa de Daniel Ortega para Revolução, e o que muda no caminho?',
+      reason: 'No acervo, Daniel Ortega influenciou Revolução.',
+    },
+    {
+      slug: 'ronald-reagan',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ronald Reagan acrescenta ao que se leu em Daniel Ortega?',
+      reason: 'A leitura de Daniel Ortega trata de Ronald Reagan no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'uniao-europeia',
+      relation: 'divergencia',
+      question: 'Em que ponto União Europeia e Daniel Ortega se separam?',
+      reason: 'No acervo, Daniel Ortega sancionou União Europeia.',
+    },
+  ],
+  democracia: [
+    {
+      slug: 'democracia-direta',
+      relation: 'continuidade',
+      question: 'O que passa de Democracia para Democracia direta, e o que muda no caminho?',
+      reason: 'No acervo, Democracia representativa influenciou Democracia direta.',
+    },
+    {
+      slug: 'social-democracia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Social-democracia acrescenta ao que se leu em Democracia?',
+      reason:
+        'A leitura de Democracia trata de Social-democracia no capítulo “Marcos e ondas históricas”.',
+    },
+    {
+      slug: 'democracia-crista',
+      relation: 'aprofundamento',
+      question: 'Que contexto Democracia cristã acrescenta ao que se leu em Democracia?',
+      reason:
+        'A leitura de Democracia trata de Democracia cristã no capítulo “Teóricos e tradições”.',
+    },
+  ],
+  'democracia-direta': [
+    {
+      slug: 'socialismo-libertario',
+      relation: 'continuidade',
+      question:
+        'O que passa de Democracia direta para Socialismo libertário, e o que muda no caminho?',
+      reason: 'No acervo, Socialismo libertário influenciou Democracia direta.',
+    },
+  ],
+  'deodoro-da-fonseca': [
+    {
+      slug: 'guerra-do-paraguai',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra do Paraguai acrescenta ao que se leu em Deodoro da Fonseca?',
+      reason: 'No acervo, Deodoro da Fonseca participou de Guerra do Paraguai.',
+    },
+    {
+      slug: 'escravidao-e-abolicao',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Escravidão e abolição acrescenta ao que se leu em Deodoro da Fonseca?',
+      reason:
+        'A leitura de Deodoro da Fonseca trata de Escravidão e abolição no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'congresso-nacional-do-brasil',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Congresso Nacional do Brasil acrescenta ao que se leu em Deodoro da Fonseca?',
+      reason:
+        'A leitura de Congresso Nacional do Brasil retoma Deodoro da Fonseca no capítulo “História e épocas”.',
+    },
+  ],
+  descolonizacao: [
+    {
+      slug: 'nao-alinhados',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Movimento dos Países Não Alinhados acrescenta ao que se leu em Descolonização?',
+      reason:
+        'A leitura de Descolonização trata de Movimento dos Países Não Alinhados no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'pan-africanismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Pan-africanismo acrescenta ao que se leu em Descolonização?',
+      reason:
+        'A leitura de Descolonização trata de Pan-africanismo no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'apartheid',
+      relation: 'aprofundamento',
+      question: 'Que contexto Apartheid acrescenta ao que se leu em Descolonização?',
+      reason: 'A leitura de Descolonização trata de Apartheid no capítulo “História e épocas”.',
+    },
+  ],
+  desenvolvimentismo: [
+    {
+      slug: 'juscelino-kubitschek',
+      relation: 'aprofundamento',
+      question: 'Que contexto Juscelino Kubitschek acrescenta ao que se leu em Desenvolvimentismo?',
+      reason:
+        'A leitura de Desenvolvimentismo trata de Juscelino Kubitschek no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'raul-prebisch',
+      relation: 'aprofundamento',
+      question: 'Que contexto Raúl Prebisch acrescenta ao que se leu em Desenvolvimentismo?',
+      reason:
+        'A leitura de Desenvolvimentismo trata de Raúl Prebisch no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'fernando-henrique-cardoso',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Fernando Henrique Cardoso acrescenta ao que se leu em Desenvolvimentismo?',
+      reason:
+        'A leitura de Fernando Henrique Cardoso retoma Desenvolvimentismo no capítulo “Pilares e princípios”.',
+    },
+  ],
+  'dilma-rousseff': [
+    {
+      slug: 'era-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Era Vargas acrescenta ao que se leu em Dilma Rousseff?',
+      reason: 'A leitura de Era Vargas retoma Dilma Rousseff no capítulo “Intérpretes e obras”.',
+    },
+  ],
+  'direitos-civis': [
+    {
+      slug: 'guerra-civil-americana',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Civil Americana acrescenta ao que se leu em Direitos civis?',
+      reason:
+        'A leitura de Direitos civis trata de Guerra Civil Americana no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'mahatma-gandhi',
+      relation: 'aprofundamento',
+      question: 'Que contexto Mahatma Gandhi acrescenta ao que se leu em Direitos civis?',
+      reason:
+        'A leitura de Direitos civis trata de Mahatma Gandhi no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'nova-esquerda',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nova Esquerda acrescenta ao que se leu em Direitos civis?',
+      reason:
+        'A leitura de Nova Esquerda retoma Direitos civis no capítulo “Conceitos e palavras-chave”.',
+    },
+  ],
+  'direitos-humanos': [
+    {
+      slug: 'daniel-ortega',
+      relation: 'continuidade',
+      question: 'O que passa de Direitos humanos para Daniel Ortega, e o que muda no caminho?',
+      reason: 'No acervo, Daniel Ortega influenciou Direitos humanos.',
+    },
+    {
+      slug: 'norberto-bobbio',
+      relation: 'aprofundamento',
+      question: 'Que contexto Norberto Bobbio acrescenta ao que se leu em Direitos humanos?',
+      reason:
+        'A leitura de Norberto Bobbio retoma Direitos humanos no capítulo “Argumentos, críticas e respostas”.',
+    },
+    {
+      slug: 'guerra-fria',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Fria acrescenta ao que se leu em Direitos humanos?',
+      reason: 'A leitura de Direitos humanos trata de Guerra Fria no capítulo “Marcos e épocas”.',
+    },
+  ],
+  'diretas-ja': [
+    {
+      slug: 'luiz-inacio-lula-da-silva',
+      relation: 'aprofundamento',
+      question: 'Que contexto Luiz Inácio Lula da Silva acrescenta ao que se leu em Diretas Já?',
+      reason: 'No acervo, Luiz Inácio Lula da Silva participou de Diretas Já.',
+    },
+    {
+      slug: 'fernando-henrique-cardoso',
+      relation: 'aprofundamento',
+      question: 'Que contexto Fernando Henrique Cardoso acrescenta ao que se leu em Diretas Já?',
+      reason: 'No acervo, Fernando Henrique Cardoso participou de Diretas Já.',
+    },
+    {
+      slug: 'lei-da-anistia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Lei da Anistia acrescenta ao que se leu em Diretas Já?',
+      reason: 'A leitura de Diretas Já trata de Lei da Anistia no capítulo “Origens e formação”.',
+    },
+  ],
+  'dissolucao-da-uniao-sovietica': [
+    {
+      slug: 'otan',
+      relation: 'aprofundamento',
+      question: 'Que contexto OTAN acrescenta ao que se leu em Dissolução da União Soviética?',
+      reason:
+        'A leitura de OTAN retoma Dissolução da União Soviética no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'partido-comunista-da-uniao-sovietica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido Comunista da União Soviética acrescenta ao que se leu em Dissolução da União Soviética?',
+      reason:
+        'A leitura de Partido Comunista da União Soviética retoma Dissolução da União Soviética no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'primavera-de-praga',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Primavera de Praga acrescenta ao que se leu em Dissolução da União Soviética?',
+      reason:
+        'A leitura de Primavera de Praga retoma Dissolução da União Soviética no capítulo “Experiências históricas”.',
+    },
+  ],
+  'ditadura-militar-brasileira': [
+    {
+      slug: 'joao-goulart',
+      relation: 'divergencia',
+      question: 'Em que ponto João Goulart e Ditadura militar brasileira se separam?',
+      reason: 'No acervo, Ditadura militar brasileira depôs João Goulart.',
+    },
+    {
+      slug: 'juscelino-kubitschek',
+      relation: 'divergencia',
+      question: 'Em que ponto Juscelino Kubitschek e Ditadura militar brasileira se separam?',
+      reason:
+        'No acervo, Juscelino Kubitschek sofreu perseguição e teve morte apurada sob a Ditadura militar brasileira.',
+    },
+    {
+      slug: 'lei-da-anistia',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Lei da Anistia acrescenta ao que se leu em Ditadura militar brasileira?',
+      reason:
+        'No acervo, Lei da Anistia foi sancionada ainda durante a Ditadura militar brasileira.',
+    },
+  ],
+  ecossocialismo: [
+    {
+      slug: 'revolucao',
+      relation: 'continuidade',
+      question: 'O que passa de Ecossocialismo para Revolução, e o que muda no caminho?',
+      reason: 'No acervo, Ecossocialismo influenciou Revolução.',
+    },
+    {
+      slug: 'aquecimento-global',
+      relation: 'aprofundamento',
+      question: 'Que contexto Aquecimento global acrescenta ao que se leu em Ecossocialismo?',
+      reason:
+        'A leitura de Aquecimento global retoma Ecossocialismo no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Ecossocialismo?',
+      reason: 'A leitura de Ecossocialismo trata de Karl Marx no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'era-vargas': [
+    {
+      slug: 'estado',
+      relation: 'continuidade',
+      question: 'O que passa de Era Vargas para Estado, e o que muda no caminho?',
+      reason: 'No acervo, Era Vargas influenciou Estado.',
+    },
+    {
+      slug: 'getulio-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em Era Vargas?',
+      reason: 'No acervo, Era Vargas associado a Getúlio Vargas.',
+    },
+    {
+      slug: 'revolucao',
+      relation: 'continuidade',
+      question: 'O que passa de Era Vargas para Revolução, e o que muda no caminho?',
+      reason: 'No acervo, Era Vargas influenciou Revolução.',
+    },
+  ],
+  'escandalo-do-mensalao': [
+    {
+      slug: 'partido-da-social-democracia-brasileira',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido da Social Democracia Brasileira acrescenta ao que se leu em Escândalo do mensalão?',
+      reason:
+        'A leitura de Escândalo do mensalão trata de Partido da Social Democracia Brasileira no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'luiz-inacio-lula-da-silva',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Luiz Inácio Lula da Silva acrescenta ao que se leu em Escândalo do mensalão?',
+      reason:
+        'A leitura de Escândalo do mensalão trata de Luiz Inácio Lula da Silva no capítulo “O que é?”.',
+    },
+  ],
+  'escola-austriaca': [
+    {
+      slug: 'ronald-reagan',
+      relation: 'continuidade',
+      question: 'O que passa de Escola Austríaca para Ronald Reagan, e o que muda no caminho?',
+      reason: 'No acervo, Escola Austríaca influenciou Ronald Reagan.',
+    },
+    {
+      slug: 'joseph-schumpeter',
+      relation: 'aprofundamento',
+      question: 'Que contexto Joseph Schumpeter acrescenta ao que se leu em Escola Austríaca?',
+      reason:
+        'A leitura de Joseph Schumpeter retoma Escola Austríaca no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'milton-friedman',
+      relation: 'aprofundamento',
+      question: 'Que contexto Milton Friedman acrescenta ao que se leu em Escola Austríaca?',
+      reason:
+        'A leitura de Escola Austríaca trata de Milton Friedman no capítulo “Correntes e vertentes”.',
+    },
+  ],
+  'escola-keynesiana': [
+    {
+      slug: 'milton-friedman',
+      relation: 'divergencia',
+      question: 'Em que ponto Milton Friedman e Escola keynesiana se separam?',
+      reason:
+        'No acervo, Milton Friedman formulou a contrarrevolução monetarista em crítica à Escola keynesiana.',
+    },
+    {
+      slug: 'bretton-woods',
+      relation: 'aprofundamento',
+      question: 'Que contexto Bretton Woods acrescenta ao que se leu em Escola keynesiana?',
+      reason:
+        'No acervo, Acordos de Bretton Woods institucionalizou a coordenação monetária internacional sob influência da Escola keynesiana.',
+    },
+    {
+      slug: 'salario-minimo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Salário mínimo acrescenta ao que se leu em Escola keynesiana?',
+      reason:
+        'A leitura de Salário mínimo retoma Escola keynesiana no capítulo “Pilares e princípios”.',
+    },
+  ],
+  'escravidao-e-abolicao': [
+    {
+      slug: 'independencia-do-brasil',
+      relation: 'continuidade',
+      question:
+        'O que passa de Escravidão e abolição para Independência do Brasil, e o que muda no caminho?',
+      reason:
+        'No acervo, Independência do Brasil instaurou a organização constitucional do Império do Brasil.',
+    },
+    {
+      slug: 'primeira-republica',
+      relation: 'continuidade',
+      question:
+        'O que passa de Escravidão e abolição para Primeira República, e o que muda no caminho?',
+      reason:
+        'No acervo, Império do Brasil foi deposto pelo golpe de 15 de novembro de 1889 que inaugurou a Primeira República Brasileira.',
+    },
+    {
+      slug: 'guerra-do-paraguai',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Guerra do Paraguai acrescenta ao que se leu em Escravidão e abolição?',
+      reason: 'No acervo, Império do Brasil participou de Guerra do Paraguai.',
+    },
+  ],
+  estado: [
+    {
+      slug: 'evo-morales',
+      relation: 'continuidade',
+      question: 'O que passa de Estado para Evo Morales, e o que muda no caminho?',
+      reason: 'No acervo, Evo Morales influenciou Estado.',
+    },
+    {
+      slug: 'ferdinand-lassalle',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ferdinand Lassalle acrescenta ao que se leu em Estado?',
+      reason: 'No acervo, Ferdinand Lassalle associado a Estado.',
+    },
+    {
+      slug: 'paul-von-hindenburg',
+      relation: 'aprofundamento',
+      question: 'Que contexto Paul von Hindenburg acrescenta ao que se leu em Estado?',
+      reason: 'No acervo, Paul von Hindenburg associado a Estado.',
+    },
+  ],
+  'estado-de-direito': [
+    {
+      slug: 'estado',
+      relation: 'continuidade',
+      question: 'O que passa de Estado de direito para Estado, e o que muda no caminho?',
+      reason: 'No acervo, Estado de direito influenciou Estado.',
+    },
+    {
+      slug: 'sociedade-das-nacoes',
+      relation: 'aprofundamento',
+      question: 'Que contexto Sociedade das Nações acrescenta ao que se leu em Estado de direito?',
+      reason:
+        'A leitura de Sociedade das Nações retoma Estado de direito no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'tecnologia-e-poder',
+      relation: 'aprofundamento',
+      question: 'Que contexto Tecnologia e poder acrescenta ao que se leu em Estado de direito?',
+      reason:
+        'A leitura de Tecnologia e poder retoma Estado de direito no capítulo “Brasil, trabalho em plataformas e soberania”.',
+    },
+  ],
+  'estado-novo': [
+    {
+      slug: 'getulio-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em Estado Novo?',
+      reason: 'No acervo, Getúlio Vargas instaurou o Estado Novo (Brasil).',
+    },
+    {
+      slug: 'eurico-gaspar-dutra',
+      relation: 'aprofundamento',
+      question: 'Que contexto Eurico Gaspar Dutra acrescenta ao que se leu em Estado Novo?',
+      reason:
+        'A leitura de Eurico Gaspar Dutra retoma Estado Novo no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'corporativismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Corporativismo acrescenta ao que se leu em Estado Novo?',
+      reason:
+        'A leitura de Estado Novo trata de Corporativismo no capítulo “Pilares e princípios”.',
+    },
+  ],
+  eurasianismo: [
+    {
+      slug: 'nacional-bolchevismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nacional-bolchevismo acrescenta ao que se leu em Eurasianismo?',
+      reason:
+        'A leitura de Eurasianismo trata de Nacional-bolchevismo no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'dissolucao-da-uniao-sovietica',
+      relation: 'continuidade',
+      question:
+        'O que passa de Eurasianismo para Dissolução da União Soviética, e o que muda no caminho?',
+      reason: 'No acervo, Eurasianismo foi incorporada a Dissolução da União Soviética.',
+    },
+    {
+      slug: 'tradicionalismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Tradicionalismo acrescenta ao que se leu em Eurasianismo?',
+      reason:
+        'A leitura de Eurasianismo trata de Tradicionalismo no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'eurico-gaspar-dutra': [
+    {
+      slug: 'segunda-guerra-mundial',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Segunda Guerra Mundial acrescenta ao que se leu em Eurico Gaspar Dutra?',
+      reason: 'No acervo, Eurico Gaspar Dutra participou de Segunda Guerra Mundial.',
+    },
+    {
+      slug: 'partido-comunista-brasileiro',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido Comunista Brasileiro acrescenta ao que se leu em Eurico Gaspar Dutra?',
+      reason:
+        'A leitura de Eurico Gaspar Dutra trata de Partido Comunista Brasileiro no capítulo “História e épocas”.',
+    },
+  ],
+  'evo-morales': [
+    {
+      slug: 'estado',
+      relation: 'continuidade',
+      question: 'O que passa de Evo Morales para Estado, e o que muda no caminho?',
+      reason: 'No acervo, Evo Morales influenciou Estado.',
+    },
+    {
+      slug: 'oea',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Organização dos Estados Americanos acrescenta ao que se leu em Evo Morales?',
+      reason:
+        'A leitura de Organização dos Estados Americanos retoma Evo Morales no capítulo “História e épocas”.',
+    },
+  ],
+  falangismo: [
+    {
+      slug: 'carlismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Carlismo acrescenta ao que se leu em Falangismo?',
+      reason: 'A leitura de Falangismo trata de Carlismo no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'guerra-civil-espanhola',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Civil Espanhola acrescenta ao que se leu em Falangismo?',
+      reason:
+        'A leitura de Falangismo trata de Guerra Civil Espanhola no capítulo “História e épocas”.',
+    },
+  ],
+  fascismo: [
+    {
+      slug: 'austrofascismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Austrofascismo acrescenta ao que se leu em Fascismo?',
+      reason:
+        'No acervo, Austrofascismo adaptou o corporativismo católico e autoritário da década de 1930 ao modelo do Fascismo.',
+    },
+    {
+      slug: 'integralismo-brasileiro',
+      relation: 'aprofundamento',
+      question: 'Que contexto Integralismo brasileiro acrescenta ao que se leu em Fascismo?',
+      reason: 'No acervo, Integralismo brasileiro é comparado por historiadores ao Fascismo.',
+    },
+    {
+      slug: 'falangismo',
+      relation: 'continuidade',
+      question: 'O que passa de Fascismo para Falangismo, e o que muda no caminho?',
+      reason: 'No acervo, Fascismo influenciou Falangismo.',
+    },
+  ],
+  federalismo: [
+    {
+      slug: 'imperio-do-brasil',
+      relation: 'divergencia',
+      question: 'Em que ponto Império do Brasil e Federalismo se separam?',
+      reason:
+        'No acervo, Império do Brasil conteve aspirações provinciais descentralizadoras ao rejeitar o Federalismo.',
+    },
+    {
+      slug: 'sindicalismo-revolucionario',
+      relation: 'aprofundamento',
+      question: 'Que contexto Sindicalismo revolucionário acrescenta ao que se leu em Federalismo?',
+      reason: 'No acervo, Sindicalismo revolucionário associado a Federalismo.',
+    },
+    {
+      slug: 'escravidao-e-abolicao',
+      relation: 'divergencia',
+      question: 'Em que ponto Escravidão e abolição e Federalismo se separam?',
+      reason:
+        'No acervo, Império do Brasil conteve aspirações provinciais descentralizadoras ao rejeitar o Federalismo.',
+    },
+  ],
+  feminismo: [
+    {
+      slug: 'charles-fourier',
+      relation: 'aprofundamento',
+      question: 'Que contexto Charles Fourier acrescenta ao que se leu em Feminismo?',
+      reason: 'No acervo, Feminismo teve o termo cunhado por Charles Fourier.',
+    },
+    {
+      slug: 'progressismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Progressismo acrescenta ao que se leu em Feminismo?',
+      reason: 'No acervo, Progressismo defende Feminismo.',
+    },
+    {
+      slug: 'direitos-humanos',
+      relation: 'aprofundamento',
+      question: 'Que contexto Direitos humanos acrescenta ao que se leu em Feminismo?',
+      reason:
+        'A leitura de Feminismo trata de Direitos humanos no capítulo “Conceitos e palavras-chave”.',
+    },
+  ],
+  'fernando-collor': [
+    {
+      slug: 'movimento-democratico-brasileiro',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Movimento Democrático Brasileiro acrescenta ao que se leu em Fernando Collor?',
+      reason: 'No acervo, Fernando Collor foi filiado a Movimento Democrático Brasileiro (1980).',
+    },
+    {
+      slug: 'fernando-henrique-cardoso',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Fernando Henrique Cardoso acrescenta ao que se leu em Fernando Collor?',
+      reason:
+        'A leitura de Fernando Collor trata de Fernando Henrique Cardoso no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'luiz-inacio-lula-da-silva',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Luiz Inácio Lula da Silva acrescenta ao que se leu em Fernando Collor?',
+      reason:
+        'A leitura de Fernando Collor trata de Luiz Inácio Lula da Silva no capítulo “História e épocas”.',
+    },
+  ],
+  'fernando-henrique-cardoso': [
+    {
+      slug: 'luiz-inacio-lula-da-silva',
+      relation: 'continuidade',
+      question:
+        'O que passa de Fernando Henrique Cardoso para Luiz Inácio Lula da Silva, e o que muda no caminho?',
+      reason: 'No acervo, Fernando Henrique Cardoso influenciou Luiz Inácio Lula da Silva.',
+    },
+    {
+      slug: 'diretas-ja',
+      relation: 'aprofundamento',
+      question: 'Que contexto Diretas Já acrescenta ao que se leu em Fernando Henrique Cardoso?',
+      reason: 'No acervo, Fernando Henrique Cardoso participou de Diretas Já.',
+    },
+    {
+      slug: 'fernando-collor',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Fernando Collor acrescenta ao que se leu em Fernando Henrique Cardoso?',
+      reason:
+        'A leitura de Fernando Collor retoma Fernando Henrique Cardoso no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'george-washington': [
+    {
+      slug: 'thomas-paine',
+      relation: 'aprofundamento',
+      question: 'Que contexto Thomas Paine acrescenta ao que se leu em George Washington?',
+      reason:
+        'A leitura de George Washington trata de Thomas Paine no capítulo “Pensadores e obras”.',
+    },
+  ],
+  georgismo: [
+    {
+      slug: 'adam-smith',
+      relation: 'aprofundamento',
+      question: 'Que contexto Adam Smith acrescenta ao que se leu em Georgismo?',
+      reason: 'No acervo, Georgismo associado a Adam Smith.',
+    },
+    {
+      slug: 'milton-friedman',
+      relation: 'aprofundamento',
+      question: 'Que contexto Milton Friedman acrescenta ao que se leu em Georgismo?',
+      reason: 'A leitura de Georgismo trata de Milton Friedman no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'getulio-vargas': [
+    {
+      slug: 'revolucao-de-1930',
+      relation: 'aprofundamento',
+      question: 'Que contexto Revolução de 1930 acrescenta ao que se leu em Getúlio Vargas?',
+      reason: 'No acervo, Getúlio Vargas chefiou o governo provisório da Revolução de 1930.',
+    },
+    {
+      slug: 'revolucao-constitucionalista-de-1932',
+      relation: 'divergencia',
+      question: 'Em que ponto Revolução Constitucionalista de 1932 e Getúlio Vargas se separam?',
+      reason:
+        'No acervo, Revolução Constitucionalista de 1932 tentou derrubar o governo provisório de Getúlio Vargas.',
+    },
+    {
+      slug: 'eurico-gaspar-dutra',
+      relation: 'aprofundamento',
+      question: 'Que contexto Eurico Gaspar Dutra acrescenta ao que se leu em Getúlio Vargas?',
+      reason: 'No acervo, Getúlio Vargas sucedeu Eurico Gaspar Dutra.',
+    },
+  ],
+  globalizacao: [
+    {
+      slug: 'bretton-woods',
+      relation: 'continuidade',
+      question: 'O que passa de Globalização para Bretton Woods, e o que muda no caminho?',
+      reason:
+        'No acervo, Acordos de Bretton Woods criou o FMI, o Banco Mundial e o quadro institucional antecedente da Globalização.',
+    },
+    {
+      slug: 'uniao-europeia',
+      relation: 'aprofundamento',
+      question: 'Que contexto União Europeia acrescenta ao que se leu em Globalização?',
+      reason:
+        'No acervo, Globalização acelerou a formação de mercados comuns e blocos regionais como a União Europeia.',
+    },
+    {
+      slug: 'movimento-zapatista',
+      relation: 'aprofundamento',
+      question: 'Que contexto Movimento zapatista acrescenta ao que se leu em Globalização?',
+      reason:
+        'A leitura de Movimento zapatista retoma Globalização no capítulo “Conceitos e palavras-chave”.',
+    },
+  ],
+  'golpe-de-1964': [
+    {
+      slug: 'joao-goulart',
+      relation: 'divergencia',
+      question: 'Em que ponto João Goulart e Golpe de 1964 se separam?',
+      reason: 'No acervo, Golpe de Estado no Brasil em 1964 depôs João Goulart.',
+    },
+    {
+      slug: 'ai-5',
+      relation: 'continuidade',
+      question:
+        'O que passa de Golpe de 1964 para Ato Institucional nº 5, e o que muda no caminho?',
+      reason: 'No acervo, Ato Institucional n.º 5 endureceu Golpe de Estado no Brasil em 1964.',
+    },
+    {
+      slug: 'guerra-da-coreia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra da Coreia acrescenta ao que se leu em Golpe de 1964?',
+      reason:
+        'A leitura de Golpe de 1964 trata de Guerra da Coreia no capítulo “Experiências históricas”.',
+    },
+  ],
+  'golpe-no-chile-1973': [
+    {
+      slug: 'milton-friedman',
+      relation: 'aprofundamento',
+      question: 'Que contexto Milton Friedman acrescenta ao que se leu em Golpe no Chile de 1973?',
+      reason:
+        'A leitura de Golpe no Chile de 1973 trata de Milton Friedman no capítulo “Pensadores e obras”.',
+    },
+  ],
+  greve: [
+    {
+      slug: 'republica-de-weimar',
+      relation: 'aprofundamento',
+      question: 'Que contexto República de Weimar acrescenta ao que se leu em Greve?',
+      reason: 'A leitura de Greve trata de República de Weimar no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'anarquismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Anarquismo acrescenta ao que se leu em Greve?',
+      reason: 'A leitura de Greve trata de Anarquismo no capítulo “Pilares e princípios”.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Greve?',
+      reason: 'A leitura de Greve trata de Karl Marx no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'guerra-civil-americana': [
+    {
+      slug: 'paleoconservadorismo',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Paleoconservadorismo acrescenta ao que se leu em Guerra Civil Americana?',
+      reason:
+        'A leitura de Paleoconservadorismo retoma Guerra Civil Americana no capítulo “Conexões com outras tradições”.',
+    },
+  ],
+  'guerra-civil-chinesa': [
+    {
+      slug: 'partido-comunista-da-china',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido Comunista da China acrescenta ao que se leu em Guerra Civil Chinesa?',
+      reason: 'No acervo, Partido Comunista da China participou de Guerra Civil Chinesa.',
+    },
+    {
+      slug: 'guerra-da-coreia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra da Coreia acrescenta ao que se leu em Guerra Civil Chinesa?',
+      reason:
+        'A leitura de Guerra Civil Chinesa trata de Guerra da Coreia no capítulo “Conexões com outras tradições”.',
+    },
+  ],
+  'guerra-civil-espanhola': [
+    {
+      slug: 'carlismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Carlismo acrescenta ao que se leu em Guerra Civil Espanhola?',
+      reason:
+        'A leitura de Guerra Civil Espanhola trata de Carlismo no capítulo “Pilares e princípios”.',
+    },
+    {
+      slug: 'uniao-sovietica',
+      relation: 'aprofundamento',
+      question: 'Que contexto União Soviética acrescenta ao que se leu em Guerra Civil Espanhola?',
+      reason: 'No acervo, União Soviética participou de Guerra Civil Espanhola.',
+    },
+    {
+      slug: 'internacional-comunista',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Internacional Comunista acrescenta ao que se leu em Guerra Civil Espanhola?',
+      reason:
+        'A leitura de Internacional Comunista retoma Guerra Civil Espanhola no capítulo “História e épocas”.',
+    },
+  ],
+  'guerra-da-coreia': [
+    {
+      slug: 'guerra-civil-chinesa',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Civil Chinesa acrescenta ao que se leu em Guerra da Coreia?',
+      reason:
+        'A leitura de Guerra Civil Chinesa retoma Guerra da Coreia no capítulo “Conexões com outras tradições”.',
+    },
+    {
+      slug: 'otan',
+      relation: 'aprofundamento',
+      question: 'Que contexto OTAN acrescenta ao que se leu em Guerra da Coreia?',
+      reason: 'A leitura de OTAN retoma Guerra da Coreia no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'ditadura-militar-brasileira',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Ditadura militar brasileira acrescenta ao que se leu em Guerra da Coreia?',
+      reason:
+        'A leitura de Ditadura militar brasileira retoma Guerra da Coreia no capítulo “Experiências históricas”.',
+    },
+  ],
+  'guerra-do-iraque': [
+    {
+      slug: 'guerra-fria',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Fria acrescenta ao que se leu em Guerra do Iraque?',
+      reason:
+        'A leitura de Guerra do Iraque trata de Guerra Fria no capítulo “Pilares e princípios”.',
+    },
+    {
+      slug: 'paleoconservadorismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Paleoconservadorismo acrescenta ao que se leu em Guerra do Iraque?',
+      reason:
+        'A leitura de Paleoconservadorismo retoma Guerra do Iraque no capítulo “História e épocas”.',
+    },
+  ],
+  'guerra-do-paraguai': [
+    {
+      slug: 'imperio-do-brasil',
+      relation: 'aprofundamento',
+      question: 'Que contexto Império do Brasil acrescenta ao que se leu em Guerra do Paraguai?',
+      reason: 'No acervo, Império do Brasil participou de Guerra do Paraguai.',
+    },
+    {
+      slug: 'deodoro-da-fonseca',
+      relation: 'aprofundamento',
+      question: 'Que contexto Deodoro da Fonseca acrescenta ao que se leu em Guerra do Paraguai?',
+      reason: 'No acervo, Deodoro da Fonseca participou de Guerra do Paraguai.',
+    },
+    {
+      slug: 'independencia-do-brasil',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Independência do Brasil acrescenta ao que se leu em Guerra do Paraguai?',
+      reason:
+        'A leitura de Independência do Brasil retoma Guerra do Paraguai no capítulo “Impactos sociais e herança republicana”.',
+    },
+  ],
+  'guerra-do-vietna': [
+    {
+      slug: 'nova-esquerda',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nova Esquerda acrescenta ao que se leu em Guerra do Vietnã?',
+      reason:
+        'A leitura de Guerra do Vietnã trata de Nova Esquerda no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'paleoconservadorismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Paleoconservadorismo acrescenta ao que se leu em Guerra do Vietnã?',
+      reason: 'No acervo, Guerra do Vietnã foi contexto para Paleoconservadorismo.',
+    },
+    {
+      slug: 'noam-chomsky',
+      relation: 'aprofundamento',
+      question: 'Que contexto Noam Chomsky acrescenta ao que se leu em Guerra do Vietnã?',
+      reason: 'A leitura de Noam Chomsky retoma Guerra do Vietnã no capítulo “História e épocas”.',
+    },
+  ],
+  'guerra-fria': [
+    {
+      slug: 'sociedade-das-nacoes',
+      relation: 'aprofundamento',
+      question: 'Que contexto Sociedade das Nações acrescenta ao que se leu em Guerra Fria?',
+      reason: 'No acervo, Organização das Nações Unidas sucedeu Sociedade das Nações.',
+    },
+    {
+      slug: 'internacionalismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Internacionalismo acrescenta ao que se leu em Guerra Fria?',
+      reason:
+        'No acervo, Organização das Nações Unidas é classificado com a ideologia Internacionalismo.',
+    },
+    {
+      slug: 'guerra-da-coreia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra da Coreia acrescenta ao que se leu em Guerra Fria?',
+      reason: 'A leitura de Guerra Fria trata de Guerra da Coreia no capítulo “Marcos e épocas”.',
+    },
+  ],
+  'henri-de-saint-simon': [
+    {
+      slug: 'adam-smith',
+      relation: 'continuidade',
+      question: 'O que passa de Henri de Saint-Simon para Adam Smith, e o que muda no caminho?',
+      reason: 'No acervo, Adam Smith influenciou Henri de Saint-Simon.',
+    },
+    {
+      slug: 'robert-owen',
+      relation: 'aprofundamento',
+      question: 'Que contexto Robert Owen acrescenta ao que se leu em Henri de Saint-Simon?',
+      reason:
+        'A leitura de Henri de Saint-Simon trata de Robert Owen no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'charles-fourier',
+      relation: 'aprofundamento',
+      question: 'Que contexto Charles Fourier acrescenta ao que se leu em Henri de Saint-Simon?',
+      reason:
+        'A leitura de Henri de Saint-Simon trata de Charles Fourier no capítulo “Pensadores e obras”.',
+    },
+  ],
+  holocausto: [
+    {
+      slug: 'antissemitismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Antissemitismo acrescenta ao que se leu em Holocausto?',
+      reason: 'A leitura de Holocausto trata de Antissemitismo no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'sionismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Sionismo acrescenta ao que se leu em Holocausto?',
+      reason: 'A leitura de Sionismo retoma Holocausto no capítulo “História e épocas”.',
+    },
+  ],
+  iluminismo: [
+    {
+      slug: 'imperio-otomano',
+      relation: 'continuidade',
+      question: 'O que passa de Iluminismo para Império Otomano, e o que muda no caminho?',
+      reason: 'No acervo, Iluminismo influenciou Império Otomano.',
+    },
+    {
+      slug: 'progressismo',
+      relation: 'continuidade',
+      question: 'O que passa de Iluminismo para Progressismo, e o que muda no caminho?',
+      reason: 'No acervo, Iluminismo influenciou Progressismo.',
+    },
+    {
+      slug: 'revolucao',
+      relation: 'continuidade',
+      question: 'O que passa de Iluminismo para Revolução, e o que muda no caminho?',
+      reason: 'No acervo, Iluminismo influenciou Revolução.',
+    },
+  ],
+  'imperio-do-brasil': [
+    {
+      slug: 'guerra-do-paraguai',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra do Paraguai acrescenta ao que se leu em Império do Brasil?',
+      reason: 'No acervo, Império do Brasil participou de Guerra do Paraguai.',
+    },
+    {
+      slug: 'federalismo',
+      relation: 'divergencia',
+      question: 'Em que ponto Federalismo e Império do Brasil se separam?',
+      reason:
+        'No acervo, Império do Brasil conteve aspirações provinciais descentralizadoras ao rejeitar o Federalismo.',
+    },
+    {
+      slug: 'congresso-nacional-do-brasil',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Congresso Nacional do Brasil acrescenta ao que se leu em Império do Brasil?',
+      reason:
+        'A leitura de Congresso Nacional do Brasil retoma Império do Brasil no capítulo “Origens e formação”.',
+    },
+  ],
+  'imperio-otomano': [
+    {
+      slug: 'primeira-guerra-mundial',
+      relation: 'aprofundamento',
+      question: 'Que contexto Primeira Guerra Mundial acrescenta ao que se leu em Império Otomano?',
+      reason:
+        'No acervo, Primeira Guerra Mundial culminou na partilha territorial do Oriente Médio e dissolução do Império Otomano.',
+    },
+    {
+      slug: 'iluminismo',
+      relation: 'continuidade',
+      question: 'O que passa de Império Otomano para Iluminismo, e o que muda no caminho?',
+      reason: 'No acervo, Iluminismo influenciou Império Otomano.',
+    },
+    {
+      slug: 'sionismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Sionismo acrescenta ao que se leu em Império Otomano?',
+      reason: 'A leitura de Sionismo retoma Império Otomano no capítulo “História e épocas”.',
+    },
+  ],
+  'independencia-do-brasil': [
+    {
+      slug: 'imperio-do-brasil',
+      relation: 'continuidade',
+      question:
+        'O que passa de Independência do Brasil para Império do Brasil, e o que muda no caminho?',
+      reason:
+        'No acervo, Independência do Brasil instaurou a organização constitucional do Império do Brasil.',
+    },
+    {
+      slug: 'guerra-do-paraguai',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Guerra do Paraguai acrescenta ao que se leu em Independência do Brasil?',
+      reason:
+        'A leitura de Independência do Brasil trata de Guerra do Paraguai no capítulo “Impactos sociais e herança republicana”.',
+    },
+    {
+      slug: 'primeira-republica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Primeira República acrescenta ao que se leu em Independência do Brasil?',
+      reason:
+        'A leitura de Independência do Brasil trata de Primeira República no capítulo “História e épocas”.',
+    },
+  ],
+  'integralismo-brasileiro': [
+    {
+      slug: 'nacionalismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nacionalismo acrescenta ao que se leu em Integralismo brasileiro?',
+      reason: 'No acervo, Integralismo brasileiro defendia Nacionalismo.',
+    },
+    {
+      slug: 'corporativismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Corporativismo acrescenta ao que se leu em Integralismo brasileiro?',
+      reason:
+        'A leitura de Integralismo brasileiro trata de Corporativismo no capítulo “Pilares e princípios”.',
+    },
+    {
+      slug: 'getulio-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em Integralismo brasileiro?',
+      reason:
+        'A leitura de Integralismo brasileiro trata de Getúlio Vargas no capítulo “História e épocas”.',
+    },
+  ],
+  'internacional-comunista': [
+    {
+      slug: 'partido-comunista-da-uniao-sovietica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido Comunista da União Soviética acrescenta ao que se leu em Internacional Comunista?',
+      reason: 'No acervo, Internacional Comunista liderou Partido Comunista da União Soviética.',
+    },
+    {
+      slug: 'guerra-civil-espanhola',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Guerra Civil Espanhola acrescenta ao que se leu em Internacional Comunista?',
+      reason:
+        'A leitura de Internacional Comunista trata de Guerra Civil Espanhola no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'partido-comunista-brasileiro',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido Comunista Brasileiro acrescenta ao que se leu em Internacional Comunista?',
+      reason:
+        'A leitura de Partido Comunista Brasileiro retoma Internacional Comunista no capítulo “Conexões com outras tradições”.',
+    },
+  ],
+  internacionalismo: [
+    {
+      slug: 'guerra-fria',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Fria acrescenta ao que se leu em Internacionalismo?',
+      reason:
+        'No acervo, Organização das Nações Unidas é classificado com a ideologia Internacionalismo.',
+    },
+    {
+      slug: 'partido-comunista-da-uniao-sovietica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido Comunista da União Soviética acrescenta ao que se leu em Internacionalismo?',
+      reason:
+        'No acervo, Partido Comunista da União Soviética é classificado com a ideologia Internacionalismo.',
+    },
+    {
+      slug: 'sociedade-das-nacoes',
+      relation: 'aprofundamento',
+      question: 'Que contexto Sociedade das Nações acrescenta ao que se leu em Internacionalismo?',
+      reason: 'No acervo, Sociedade das Nações é classificado com a ideologia Internacionalismo.',
+    },
+  ],
+  islamismo: [
+    {
+      slug: 'pan-islamismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Pan-islamismo acrescenta ao que se leu em Islamismo?',
+      reason: 'No acervo, Pan-islamismo esteve associado a Islamismo.',
+    },
+    {
+      slug: 'revolucao-iraniana',
+      relation: 'aprofundamento',
+      question: 'Que contexto Revolução Iraniana acrescenta ao que se leu em Islamismo?',
+      reason:
+        'A leitura de Revolução Iraniana retoma Islamismo no capítulo “Conceitos e palavras-chave”.',
+    },
+  ],
+  'janio-quadros': [
+    {
+      slug: 'joao-goulart',
+      relation: 'aprofundamento',
+      question: 'Que contexto João Goulart acrescenta ao que se leu em Jânio Quadros?',
+      reason: 'No acervo, Jânio Quadros renunciou e foi sucedido por João Goulart.',
+    },
+    {
+      slug: 'juscelino-kubitschek',
+      relation: 'aprofundamento',
+      question: 'Que contexto Juscelino Kubitschek acrescenta ao que se leu em Jânio Quadros?',
+      reason: 'No acervo, Jânio Quadros sucedeu Juscelino Kubitschek.',
+    },
+  ],
+  'jean-jaures': [
+    {
+      slug: 'revolucao',
+      relation: 'continuidade',
+      question: 'O que passa de Jean Jaurès para Revolução, e o que muda no caminho?',
+      reason: 'No acervo, Jean Jaurès influenciou Revolução.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Jean Jaurès?',
+      reason: 'A leitura de Jean Jaurès trata de Karl Marx no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'joao-goulart': [
+    {
+      slug: 'ditadura-militar-brasileira',
+      relation: 'divergencia',
+      question: 'Em que ponto Ditadura militar brasileira e João Goulart se separam?',
+      reason: 'No acervo, Ditadura militar brasileira depôs João Goulart.',
+    },
+    {
+      slug: 'juscelino-kubitschek',
+      relation: 'aprofundamento',
+      question: 'Que contexto Juscelino Kubitschek acrescenta ao que se leu em João Goulart?',
+      reason:
+        'No acervo, João Goulart exerceu a vice-presidência da República (1956–1961) na chapa de Juscelino Kubitschek.',
+    },
+    {
+      slug: 'getulio-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em João Goulart?',
+      reason: 'A leitura de João Goulart trata de Getúlio Vargas no capítulo “Origens e formação”.',
+    },
+  ],
+  'jose-marti': [
+    {
+      slug: 'revolucao',
+      relation: 'continuidade',
+      question: 'O que passa de José Martí para Revolução, e o que muda no caminho?',
+      reason: 'No acervo, José Martí influenciou Revolução.',
+    },
+    {
+      slug: 'ditadura-militar-brasileira',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ditadura militar brasileira acrescenta ao que se leu em José Martí?',
+      reason:
+        'A leitura de Ditadura militar brasileira retoma José Martí no capítulo “Intérpretes e obras”.',
+    },
+    {
+      slug: 'era-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Era Vargas acrescenta ao que se leu em José Martí?',
+      reason: 'A leitura de Era Vargas retoma José Martí no capítulo “Intérpretes e obras”.',
+    },
+  ],
+  'joseph-schumpeter': [
+    {
+      slug: 'escola-austriaca',
+      relation: 'aprofundamento',
+      question: 'Que contexto Escola Austríaca acrescenta ao que se leu em Joseph Schumpeter?',
+      reason:
+        'A leitura de Joseph Schumpeter trata de Escola Austríaca no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Joseph Schumpeter?',
+      reason: 'A leitura de Joseph Schumpeter trata de Karl Marx no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'juan-domingo-peron': [
+    {
+      slug: 'raul-prebisch',
+      relation: 'aprofundamento',
+      question: 'Que contexto Raúl Prebisch acrescenta ao que se leu em Juan Domingo Perón?',
+      reason:
+        'A leitura de Raúl Prebisch retoma Juan Domingo Perón no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'ditadura-militar-brasileira',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Ditadura militar brasileira acrescenta ao que se leu em Juan Domingo Perón?',
+      reason:
+        'A leitura de Ditadura militar brasileira retoma Juan Domingo Perón no capítulo “Intérpretes e obras”.',
+    },
+    {
+      slug: 'era-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Era Vargas acrescenta ao que se leu em Juan Domingo Perón?',
+      reason:
+        'A leitura de Era Vargas retoma Juan Domingo Perón no capítulo “Intérpretes e obras”.',
+    },
+  ],
+  juche: [
+    {
+      slug: 'guerra-da-coreia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra da Coreia acrescenta ao que se leu em Juche?',
+      reason: 'A leitura de Juche trata de Guerra da Coreia no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'leninismo',
+      relation: 'divergencia',
+      question: 'Em que ponto Leninismo e Juche se separam?',
+      reason: 'No acervo, Juche substituiu Leninismo.',
+    },
+    {
+      slug: 'marxismo',
+      relation: 'divergencia',
+      question: 'Em que ponto Marxismo e Juche se separam?',
+      reason: 'No acervo, Juche substituiu Marxismo.',
+    },
+  ],
+  'juscelino-kubitschek': [
+    {
+      slug: 'joao-goulart',
+      relation: 'aprofundamento',
+      question: 'Que contexto João Goulart acrescenta ao que se leu em Juscelino Kubitschek?',
+      reason:
+        'No acervo, João Goulart exerceu a vice-presidência da República (1956–1961) na chapa de Juscelino Kubitschek.',
+    },
+    {
+      slug: 'ditadura-militar-brasileira',
+      relation: 'divergencia',
+      question: 'Em que ponto Ditadura militar brasileira e Juscelino Kubitschek se separam?',
+      reason:
+        'No acervo, Juscelino Kubitschek sofreu perseguição e teve morte apurada sob a Ditadura militar brasileira.',
+    },
+    {
+      slug: 'raul-prebisch',
+      relation: 'aprofundamento',
+      question: 'Que contexto Raúl Prebisch acrescenta ao que se leu em Juscelino Kubitschek?',
+      reason:
+        'A leitura de Raúl Prebisch retoma Juscelino Kubitschek no capítulo “Experiências históricas”.',
+    },
+  ],
+  'karl-marx': [
+    {
+      slug: 'ferdinand-lassalle',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ferdinand Lassalle acrescenta ao que se leu em Karl Marx?',
+      reason: 'No acervo, Ferdinand Lassalle é classificado em associação com Karl Marx.',
+    },
+    {
+      slug: 'luxemburguismo',
+      relation: 'continuidade',
+      question: 'O que passa de Karl Marx para Luxemburguismo, e o que muda no caminho?',
+      reason: 'No acervo, Karl Marx influenciou Luxemburguismo.',
+    },
+    {
+      slug: 'aceleracionismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Aceleracionismo acrescenta ao que se leu em Karl Marx?',
+      reason: 'No acervo, Karl Marx é citado como precursor pelo Aceleracionismo.',
+    },
+  ],
+  kemalismo: [
+    {
+      slug: 'imperio-otomano',
+      relation: 'aprofundamento',
+      question: 'Que contexto Império Otomano acrescenta ao que se leu em Kemalismo?',
+      reason: 'A leitura de Kemalismo trata de Império Otomano no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'pan-islamismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Pan-islamismo acrescenta ao que se leu em Kemalismo?',
+      reason: 'A leitura de Pan-islamismo retoma Kemalismo no capítulo “História e épocas”.',
+    },
+  ],
+  'lei-da-anistia': [
+    {
+      slug: 'ai-5',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ato Institucional nº 5 acrescenta ao que se leu em Lei da Anistia?',
+      reason: 'A leitura de Lei da Anistia trata de Ato Institucional nº 5 no capítulo “O que é?”.',
+    },
+    {
+      slug: 'tortura',
+      relation: 'aprofundamento',
+      question: 'Que contexto Tortura acrescenta ao que se leu em Lei da Anistia?',
+      reason: 'A leitura de Tortura retoma Lei da Anistia no capítulo “Experiências históricas”.',
+    },
+  ],
+  leninismo: [
+    {
+      slug: 'partido-comunista-brasileiro',
+      relation: 'aprofundamento',
+      question: 'Que contexto Partido Comunista Brasileiro acrescenta ao que se leu em Leninismo?',
+      reason: 'No acervo, Partido Comunista Brasileiro baseia-se Leninismo.',
+    },
+    {
+      slug: 'internacional-comunista',
+      relation: 'aprofundamento',
+      question: 'Que contexto Internacional Comunista acrescenta ao que se leu em Leninismo?',
+      reason: 'No acervo, Internacional Comunista é classificado com a ideologia Leninismo.',
+    },
+    {
+      slug: 'juche',
+      relation: 'divergencia',
+      question: 'Em que ponto Juche e Leninismo se separam?',
+      reason: 'No acervo, Juche substituiu Leninismo.',
+    },
+  ],
+  liberalismo: [
+    {
+      slug: 'comunitarismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Comunitarismo acrescenta ao que se leu em Liberalismo?',
+      reason: 'No acervo, Comunitarismo discorda Liberalismo.',
+    },
+    {
+      slug: 'estado',
+      relation: 'continuidade',
+      question: 'O que passa de Liberalismo para Estado, e o que muda no caminho?',
+      reason: 'No acervo, Liberalismo influenciou Estado.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'divergencia',
+      question: 'Em que ponto Karl Marx e Liberalismo se separam?',
+      reason: 'No acervo, Karl Marx criticou Liberalismo.',
+    },
+  ],
+  'luiz-inacio-lula-da-silva': [
+    {
+      slug: 'dilma-rousseff',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Dilma Rousseff acrescenta ao que se leu em Luiz Inácio Lula da Silva?',
+      reason: 'No acervo, Dilma Rousseff sucedeu Luiz Inácio Lula da Silva.',
+    },
+    {
+      slug: 'diretas-ja',
+      relation: 'aprofundamento',
+      question: 'Que contexto Diretas Já acrescenta ao que se leu em Luiz Inácio Lula da Silva?',
+      reason: 'No acervo, Luiz Inácio Lula da Silva participou de Diretas Já.',
+    },
+    {
+      slug: 'fernando-henrique-cardoso',
+      relation: 'continuidade',
+      question:
+        'O que passa de Luiz Inácio Lula da Silva para Fernando Henrique Cardoso, e o que muda no caminho?',
+      reason: 'No acervo, Fernando Henrique Cardoso influenciou Luiz Inácio Lula da Silva.',
+    },
+  ],
+  luxemburguismo: [
+    {
+      slug: 'karl-marx',
+      relation: 'continuidade',
+      question: 'O que passa de Luxemburguismo para Karl Marx, e o que muda no caminho?',
+      reason: 'No acervo, Karl Marx influenciou Luxemburguismo.',
+    },
+    {
+      slug: 'republica-de-weimar',
+      relation: 'aprofundamento',
+      question: 'Que contexto República de Weimar acrescenta ao que se leu em Luxemburguismo?',
+      reason:
+        'A leitura de Luxemburguismo trata de República de Weimar no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'leninismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Leninismo acrescenta ao que se leu em Luxemburguismo?',
+      reason: 'A leitura de Luxemburguismo trata de Leninismo no capítulo “Correntes e vertentes”.',
+    },
+  ],
+  'mahatma-gandhi': [
+    {
+      slug: 'apartheid',
+      relation: 'aprofundamento',
+      question: 'Que contexto Apartheid acrescenta ao que se leu em Mahatma Gandhi?',
+      reason:
+        'A leitura de Mahatma Gandhi trata de Apartheid no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'pan-islamismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Pan-islamismo acrescenta ao que se leu em Mahatma Gandhi?',
+      reason: 'A leitura de Pan-islamismo retoma Mahatma Gandhi no capítulo “História e épocas”.',
+    },
+  ],
+  maoismo: [
+    {
+      slug: 'guerra-civil-chinesa',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Civil Chinesa acrescenta ao que se leu em Maoísmo?',
+      reason:
+        'A leitura de Guerra Civil Chinesa retoma Maoísmo no capítulo “Pilares e princípios”.',
+    },
+    {
+      slug: 'juche',
+      relation: 'aprofundamento',
+      question: 'Que contexto Juche acrescenta ao que se leu em Maoísmo?',
+      reason: 'A leitura de Juche retoma Maoísmo no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'partido-comunista-da-china',
+      relation: 'aprofundamento',
+      question: 'Que contexto Partido Comunista da China acrescenta ao que se leu em Maoísmo?',
+      reason:
+        'A leitura de Partido Comunista da China retoma Maoísmo no capítulo “Pilares e princípios”.',
+    },
+  ],
+  'margaret-thatcher': [
+    {
+      slug: 'ronald-reagan',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ronald Reagan acrescenta ao que se leu em Margaret Thatcher?',
+      reason:
+        'No acervo, Margaret Thatcher conduziu nos anos 1980 convergência atlântica liberal-conservadora e estratégica com Ronald Reagan.',
+    },
+    {
+      slug: 'milton-friedman',
+      relation: 'continuidade',
+      question: 'O que passa de Margaret Thatcher para Milton Friedman, e o que muda no caminho?',
+      reason: 'No acervo, Milton Friedman influenciou Margaret Thatcher.',
+    },
+    {
+      slug: 'sindicalismo',
+      relation: 'divergencia',
+      question: 'Em que ponto Sindicalismo e Margaret Thatcher se separam?',
+      reason:
+        'No acervo, Margaret Thatcher restringiu greves e reduziu o poder de barganha dos sindicatos na greve de 1984–1985 contra o Sindicalismo.',
+    },
+  ],
+  marxismo: [
+    {
+      slug: 'aceleracionismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Aceleracionismo acrescenta ao que se leu em Marxismo?',
+      reason: 'No acervo, Marxismo é associado por Mark Fisher ao Aceleracionismo.',
+    },
+    {
+      slug: 'juche',
+      relation: 'divergencia',
+      question: 'Em que ponto Juche e Marxismo se separam?',
+      reason: 'No acervo, Juche substituiu Marxismo.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Marxismo?',
+      reason: 'A leitura de Marxismo trata de Karl Marx no capítulo “Épocas de uma tradição”.',
+    },
+  ],
+  'meio-ambiente-e-justica-climatica': [
+    {
+      slug: 'ecologia-profunda',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Ecologia profunda acrescenta ao que se leu em Meio ambiente e justiça climática?',
+      reason: 'No acervo, Ecologia profunda pertence ao Ambientalismo.',
+    },
+    {
+      slug: 'ambientalismo',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Ambientalismo acrescenta ao que se leu em Meio ambiente e justiça climática?',
+      reason:
+        'A leitura de Meio ambiente e justiça climática trata de Ambientalismo no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'revolucao-industrial',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Revolução Industrial acrescenta ao que se leu em Meio ambiente e justiça climática?',
+      reason:
+        'A leitura de Meio ambiente e justiça climática trata de Revolução Industrial no capítulo “Marcos e épocas”.',
+    },
+  ],
+  militarismo: [
+    {
+      slug: 'tenentismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Tenentismo acrescenta ao que se leu em Militarismo?',
+      reason: 'A leitura de Militarismo trata de Tenentismo no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'golpe-de-1964',
+      relation: 'aprofundamento',
+      question: 'Que contexto Golpe de 1964 acrescenta ao que se leu em Militarismo?',
+      reason:
+        'A leitura de Militarismo trata de Golpe de 1964 no capítulo “Conexões com outras tradições”.',
+    },
+  ],
+  'milton-friedman': [
+    {
+      slug: 'ronald-reagan',
+      relation: 'continuidade',
+      question: 'O que passa de Milton Friedman para Ronald Reagan, e o que muda no caminho?',
+      reason:
+        'No acervo, Milton Friedman atuou como assessor econômico e referência intelectual do governo Ronald Reagan.',
+    },
+    {
+      slug: 'margaret-thatcher',
+      relation: 'continuidade',
+      question: 'O que passa de Milton Friedman para Margaret Thatcher, e o que muda no caminho?',
+      reason: 'No acervo, Milton Friedman influenciou Margaret Thatcher.',
+    },
+    {
+      slug: 'bretton-woods',
+      relation: 'aprofundamento',
+      question: 'Que contexto Bretton Woods acrescenta ao que se leu em Milton Friedman?',
+      reason:
+        'A leitura de Milton Friedman trata de Bretton Woods no capítulo “Experiências históricas”.',
+    },
+  ],
+  'movimento-democratico-brasileiro': [
+    {
+      slug: 'fernando-collor',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Fernando Collor acrescenta ao que se leu em Movimento Democrático Brasileiro?',
+      reason: 'No acervo, Fernando Collor foi filiado a Movimento Democrático Brasileiro (1980).',
+    },
+  ],
+  'movimento-zapatista': [
+    {
+      slug: 'anarquismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Anarquismo acrescenta ao que se leu em Movimento zapatista?',
+      reason:
+        'A leitura de Movimento zapatista trata de Anarquismo no capítulo “Correntes e vertentes”.',
+    },
+  ],
+  'nacional-bolchevismo': [
+    {
+      slug: 'republica-de-weimar',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto República de Weimar acrescenta ao que se leu em Nacional-bolchevismo?',
+      reason: 'No acervo, República de Weimar abrigou debates sobre Nacional-bolchevismo.',
+    },
+    {
+      slug: 'liberalismo',
+      relation: 'divergencia',
+      question: 'Em que ponto Liberalismo e Nacional-bolchevismo se separam?',
+      reason: 'No acervo, Nacional-bolchevismo opôs-se a Liberalismo.',
+    },
+    {
+      slug: 'nacionalismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nacionalismo acrescenta ao que se leu em Nacional-bolchevismo?',
+      reason: 'No acervo, Nacional-bolchevismo defendia Nacionalismo.',
+    },
+  ],
+  nacionalismo: [
+    {
+      slug: 'imperio-otomano',
+      relation: 'aprofundamento',
+      question: 'Que contexto Império Otomano acrescenta ao que se leu em Nacionalismo?',
+      reason: 'A leitura de Nacionalismo trata de Império Otomano no capítulo “Marcos e épocas”.',
+    },
+    {
+      slug: 'nacional-bolchevismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nacional-bolchevismo acrescenta ao que se leu em Nacionalismo?',
+      reason: 'No acervo, Nacional-bolchevismo defendia Nacionalismo.',
+    },
+    {
+      slug: 'integralismo-brasileiro',
+      relation: 'aprofundamento',
+      question: 'Que contexto Integralismo brasileiro acrescenta ao que se leu em Nacionalismo?',
+      reason: 'No acervo, Integralismo brasileiro defendia Nacionalismo.',
+    },
+  ],
+  'nao-alinhados': [
+    {
+      slug: 'raul-prebisch',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Raúl Prebisch acrescenta ao que se leu em Movimento dos Países Não Alinhados?',
+      reason:
+        'A leitura de Movimento dos Países Não Alinhados trata de Raúl Prebisch no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'golpe-de-1964',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Golpe de 1964 acrescenta ao que se leu em Movimento dos Países Não Alinhados?',
+      reason:
+        'A leitura de Golpe de 1964 retoma Movimento dos Países Não Alinhados no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'internacionalismo',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Internacionalismo acrescenta ao que se leu em Movimento dos Países Não Alinhados?',
+      reason:
+        'A leitura de Internacionalismo retoma Movimento dos Países Não Alinhados no capítulo “Conexões com outras tradições”.',
+    },
+  ],
+  nazismo: [
+    {
+      slug: 'holocausto',
+      relation: 'aprofundamento',
+      question: 'Que contexto Holocausto acrescenta ao que se leu em Nazismo?',
+      reason:
+        'No acervo, Holocausto foi o genocídio sistemático perpetrado pelo regime do Nazismo.',
+    },
+    {
+      slug: 'fascismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Fascismo acrescenta ao que se leu em Nazismo?',
+      reason:
+        'No acervo, Fascismo compartilha matriz ultranacionalista e antidemocrática entre guerras com o Nazismo.',
+    },
+    {
+      slug: 'antissemitismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Antissemitismo acrescenta ao que se leu em Nazismo?',
+      reason: 'A leitura de Nazismo trata de Antissemitismo no capítulo “Correntes e vertentes”.',
+    },
+  ],
+  neoconservadorismo: [
+    {
+      slug: 'guerra-do-iraque',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra do Iraque acrescenta ao que se leu em Neoconservadorismo?',
+      reason:
+        'A leitura de Neoconservadorismo trata de Guerra do Iraque no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'nova-esquerda',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nova Esquerda acrescenta ao que se leu em Neoconservadorismo?',
+      reason:
+        'A leitura de Neoconservadorismo trata de Nova Esquerda no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'ronald-reagan',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ronald Reagan acrescenta ao que se leu em Neoconservadorismo?',
+      reason:
+        'A leitura de Neoconservadorismo trata de Ronald Reagan no capítulo “História e épocas”.',
+    },
+  ],
+  neoliberalismo: [
+    {
+      slug: 'margaret-thatcher',
+      relation: 'aprofundamento',
+      question: 'Que contexto Margaret Thatcher acrescenta ao que se leu em Neoliberalismo?',
+      reason:
+        'No acervo, Margaret Thatcher implementou privatizações, corte de gastos e enfraquecimento sindical inspirados no Neoliberalismo.',
+    },
+    {
+      slug: 'escola-keynesiana',
+      relation: 'divergencia',
+      question: 'Em que ponto Escola keynesiana e Neoliberalismo se separam?',
+      reason:
+        'No acervo, Escola keynesiana foi alvo da ofensiva monetarista e desregulamentadora nos anos 1970 do Neoliberalismo.',
+    },
+    {
+      slug: 'milton-friedman',
+      relation: 'continuidade',
+      question: 'O que passa de Neoliberalismo para Milton Friedman, e o que muda no caminho?',
+      reason:
+        'No acervo, Milton Friedman forneceu fundamentos monetaristas e defesa da livre iniciativa ao Neoliberalismo.',
+    },
+  ],
+  'nikita-khrushchov': [
+    {
+      slug: 'partido-comunista-da-uniao-sovietica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido Comunista da União Soviética acrescenta ao que se leu em Nikita Khrushchov?',
+      reason: 'No acervo, Nikita Khrushchov foi filiado a Partido Comunista da União Soviética.',
+    },
+    {
+      slug: 'uniao-sovietica',
+      relation: 'aprofundamento',
+      question: 'Que contexto União Soviética acrescenta ao que se leu em Nikita Khrushchov?',
+      reason:
+        'No acervo, União Soviética passou pelo ciclo de desestalinização e coexistência pacífica sob Nikita Khrushchov.',
+    },
+    {
+      slug: 'segunda-guerra-mundial',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Segunda Guerra Mundial acrescenta ao que se leu em Nikita Khrushchov?',
+      reason: 'No acervo, Nikita Khrushchov participou de Segunda Guerra Mundial.',
+    },
+  ],
+  'noam-chomsky': [
+    {
+      slug: 'anarcossindicalismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Anarcossindicalismo acrescenta ao que se leu em Noam Chomsky?',
+      reason: 'No acervo, Noam Chomsky é associado ao movimento Anarcossindicalismo.',
+    },
+    {
+      slug: 'nova-esquerda',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nova Esquerda acrescenta ao que se leu em Noam Chomsky?',
+      reason: 'No acervo, Noam Chomsky é associado ao movimento Nova Esquerda.',
+    },
+  ],
+  'nova-esquerda': [
+    {
+      slug: 'noam-chomsky',
+      relation: 'aprofundamento',
+      question: 'Que contexto Noam Chomsky acrescenta ao que se leu em Nova Esquerda?',
+      reason: 'No acervo, Noam Chomsky é associado ao movimento Nova Esquerda.',
+    },
+    {
+      slug: 'primavera-de-praga',
+      relation: 'aprofundamento',
+      question: 'Que contexto Primavera de Praga acrescenta ao que se leu em Nova Esquerda?',
+      reason:
+        'A leitura de Nova Esquerda trata de Primavera de Praga no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'revolucao-hungara-de-1956',
+      relation: 'aprofundamento',
+      question: 'Que contexto Revolução Húngara de 1956 acrescenta ao que se leu em Nova Esquerda?',
+      reason:
+        'A leitura de Nova Esquerda trata de Revolução Húngara de 1956 no capítulo “Origens e formação”.',
+    },
+  ],
+  oea: [
+    {
+      slug: 'evo-morales',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Evo Morales acrescenta ao que se leu em Organização dos Estados Americanos?',
+      reason:
+        'A leitura de Organização dos Estados Americanos trata de Evo Morales no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'segunda-guerra-mundial',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Segunda Guerra Mundial acrescenta ao que se leu em Organização dos Estados Americanos?',
+      reason:
+        'A leitura de Segunda Guerra Mundial retoma Organização dos Estados Americanos no capítulo “Experiências históricas”.',
+    },
+  ],
+  'oswald-mosley': [
+    {
+      slug: 'sociedade-fabiana',
+      relation: 'aprofundamento',
+      question: 'Que contexto Sociedade Fabiana acrescenta ao que se leu em Oswald Mosley?',
+      reason: 'No acervo, Oswald Mosley foi membro de Sociedade Fabiana.',
+    },
+    {
+      slug: 'primeira-guerra-mundial',
+      relation: 'aprofundamento',
+      question: 'Que contexto Primeira Guerra Mundial acrescenta ao que se leu em Oswald Mosley?',
+      reason: 'No acervo, Oswald Mosley participou de Primeira Guerra Mundial.',
+    },
+  ],
+  otan: [
+    {
+      slug: 'plano-marshall',
+      relation: 'aprofundamento',
+      question: 'Que contexto Plano Marshall acrescenta ao que se leu em OTAN?',
+      reason: 'A leitura de OTAN trata de Plano Marshall no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'revolucao-francesa',
+      relation: 'aprofundamento',
+      question: 'Que contexto Revolução Francesa acrescenta ao que se leu em OTAN?',
+      reason: 'No acervo, França fundou Organização do Tratado do Atlântico Norte.',
+    },
+    {
+      slug: 'guerra-da-coreia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra da Coreia acrescenta ao que se leu em OTAN?',
+      reason: 'A leitura de OTAN trata de Guerra da Coreia no capítulo “História e épocas”.',
+    },
+  ],
+  paleoconservadorismo: [
+    {
+      slug: 'guerra-do-vietna',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra do Vietnã acrescenta ao que se leu em Paleoconservadorismo?',
+      reason: 'No acervo, Guerra do Vietnã foi contexto para Paleoconservadorismo.',
+    },
+    {
+      slug: 'guerra-civil-americana',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Guerra Civil Americana acrescenta ao que se leu em Paleoconservadorismo?',
+      reason:
+        'A leitura de Paleoconservadorismo trata de Guerra Civil Americana no capítulo “Conexões com outras tradições”.',
+    },
+    {
+      slug: 'guerra-do-iraque',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra do Iraque acrescenta ao que se leu em Paleoconservadorismo?',
+      reason:
+        'A leitura de Paleoconservadorismo trata de Guerra do Iraque no capítulo “História e épocas”.',
+    },
+  ],
+  'pan-africanismo': [
+    {
+      slug: 'abdias-do-nascimento',
+      relation: 'aprofundamento',
+      question: 'Que contexto Abdias do Nascimento acrescenta ao que se leu em Pan-africanismo?',
+      reason: 'No acervo, Abdias do Nascimento atuou no Pan-africanismo.',
+    },
+    {
+      slug: 'apartheid',
+      relation: 'aprofundamento',
+      question: 'Que contexto Apartheid acrescenta ao que se leu em Pan-africanismo?',
+      reason:
+        'A leitura de Pan-africanismo trata de Apartheid no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'colonialismo-e-imperialismo',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Colonialismo e imperialismo acrescenta ao que se leu em Pan-africanismo?',
+      reason:
+        'A leitura de Colonialismo e imperialismo retoma Pan-africanismo no capítulo “Teóricos e lideranças anticoloniais”.',
+    },
+  ],
+  'pan-islamismo': [
+    {
+      slug: 'imperio-otomano',
+      relation: 'aprofundamento',
+      question: 'Que contexto Império Otomano acrescenta ao que se leu em Pan-islamismo?',
+      reason:
+        'A leitura de Pan-islamismo trata de Império Otomano no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'mahatma-gandhi',
+      relation: 'aprofundamento',
+      question: 'Que contexto Mahatma Gandhi acrescenta ao que se leu em Pan-islamismo?',
+      reason: 'A leitura de Pan-islamismo trata de Mahatma Gandhi no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'pan-africanismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Pan-africanismo acrescenta ao que se leu em Pan-islamismo?',
+      reason:
+        'A leitura de Pan-islamismo trata de Pan-africanismo no capítulo “Conexões com outras tradições”.',
+    },
+  ],
+  'pandemia-de-covid-19': [
+    {
+      slug: 'adam-smith',
+      relation: 'aprofundamento',
+      question: 'Que contexto Adam Smith acrescenta ao que se leu em Pandemia de covid-19?',
+      reason:
+        'A leitura de Adam Smith retoma Pandemia de covid-19 no capítulo “Atuação pública e legados”.',
+    },
+    {
+      slug: 'segunda-guerra-mundial',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Segunda Guerra Mundial acrescenta ao que se leu em Pandemia de covid-19?',
+      reason:
+        'A leitura de Segunda Guerra Mundial retoma Pandemia de covid-19 no capítulo “Experiências históricas”.',
+    },
+  ],
+  'papa-francisco': [
+    {
+      slug: 'aquecimento-global',
+      relation: 'aprofundamento',
+      question: 'Que contexto Aquecimento global acrescenta ao que se leu em Papa Francisco?',
+      reason:
+        'A leitura de Papa Francisco trata de Aquecimento global no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'revolucao',
+      relation: 'aprofundamento',
+      question: 'Que contexto Revolução acrescenta ao que se leu em Papa Francisco?',
+      reason: 'A leitura de Revolução retoma Papa Francisco no capítulo “Formuladores e usos”.',
+    },
+  ],
+  'partido-comunista-brasileiro': [
+    {
+      slug: 'marxismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Marxismo acrescenta ao que se leu em Partido Comunista Brasileiro?',
+      reason: 'No acervo, Partido Comunista Brasileiro baseia-se Marxismo.',
+    },
+    {
+      slug: 'internacional-comunista',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Internacional Comunista acrescenta ao que se leu em Partido Comunista Brasileiro?',
+      reason:
+        'A leitura de Partido Comunista Brasileiro trata de Internacional Comunista no capítulo “Conexões com outras tradições”.',
+    },
+    {
+      slug: 'eurico-gaspar-dutra',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Eurico Gaspar Dutra acrescenta ao que se leu em Partido Comunista Brasileiro?',
+      reason:
+        'A leitura de Eurico Gaspar Dutra retoma Partido Comunista Brasileiro no capítulo “História e épocas”.',
+    },
+  ],
+  'partido-comunista-da-china': [
+    {
+      slug: 'internacional-comunista',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Internacional Comunista acrescenta ao que se leu em Partido Comunista da China?',
+      reason:
+        'A leitura de Partido Comunista da China trata de Internacional Comunista no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'partido-comunista-da-uniao-sovietica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido Comunista da União Soviética acrescenta ao que se leu em Partido Comunista da China?',
+      reason:
+        'A leitura de Partido Comunista da União Soviética retoma Partido Comunista da China no capítulo “Argumentos, críticas e respostas”.',
+    },
+  ],
+  'partido-comunista-da-uniao-sovietica': [
+    {
+      slug: 'internacional-comunista',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Internacional Comunista acrescenta ao que se leu em Partido Comunista da União Soviética?',
+      reason: 'No acervo, Internacional Comunista liderou Partido Comunista da União Soviética.',
+    },
+    {
+      slug: 'uniao-sovietica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto União Soviética acrescenta ao que se leu em Partido Comunista da União Soviética?',
+      reason: 'No acervo, Partido Comunista da União Soviética governou União Soviética.',
+    },
+    {
+      slug: 'revolucao-russa',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Revolução Russa acrescenta ao que se leu em Partido Comunista da União Soviética?',
+      reason: 'No acervo, Partido Comunista da União Soviética participou de Revolução de Outubro.',
+    },
+  ],
+  'partido-da-social-democracia-brasileira': [
+    {
+      slug: 'fernando-henrique-cardoso',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Fernando Henrique Cardoso acrescenta ao que se leu em Partido da Social Democracia Brasileira?',
+      reason:
+        'No acervo, Fernando Henrique Cardoso foi membro de Partido da Social Democracia Brasileira.',
+    },
+    {
+      slug: 'escandalo-do-mensalao',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Escândalo do mensalão acrescenta ao que se leu em Partido da Social Democracia Brasileira?',
+      reason:
+        'A leitura de Partido da Social Democracia Brasileira trata de Escândalo do mensalão no capítulo “Experiências históricas”.',
+    },
+  ],
+  'paul-von-hindenburg': [
+    {
+      slug: 'estado',
+      relation: 'aprofundamento',
+      question: 'Que contexto Estado acrescenta ao que se leu em Paul von Hindenburg?',
+      reason: 'No acervo, Paul von Hindenburg associado a Estado.',
+    },
+    {
+      slug: 'primeira-guerra-mundial',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Primeira Guerra Mundial acrescenta ao que se leu em Paul von Hindenburg?',
+      reason:
+        'A leitura de Paul von Hindenburg trata de Primeira Guerra Mundial no capítulo “História e épocas”.',
+    },
+  ],
+  peronismo: [
+    {
+      slug: 'juan-domingo-peron',
+      relation: 'aprofundamento',
+      question: 'Que contexto Juan Domingo Perón acrescenta ao que se leu em Peronismo?',
+      reason: 'No acervo, Juan Domingo Perón fundou Peronismo.',
+    },
+    {
+      slug: 'fascismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Fascismo acrescenta ao que se leu em Peronismo?',
+      reason:
+        'A leitura de Peronismo trata de Fascismo no capítulo “Argumentos, críticas e respostas”.',
+    },
+    {
+      slug: 'raul-prebisch',
+      relation: 'aprofundamento',
+      question: 'Que contexto Raúl Prebisch acrescenta ao que se leu em Peronismo?',
+      reason: 'A leitura de Peronismo trata de Raúl Prebisch no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'plano-marshall': [
+    {
+      slug: 'uniao-sovietica',
+      relation: 'aprofundamento',
+      question: 'Que contexto União Soviética acrescenta ao que se leu em Plano Marshall?',
+      reason:
+        'A leitura de Plano Marshall trata de União Soviética no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'otan',
+      relation: 'aprofundamento',
+      question: 'Que contexto OTAN acrescenta ao que se leu em Plano Marshall?',
+      reason: 'A leitura de OTAN retoma Plano Marshall no capítulo “Origens e formação”.',
+    },
+  ],
+  'plano-real': [
+    {
+      slug: 'fernando-henrique-cardoso',
+      relation: 'continuidade',
+      question:
+        'O que passa de Plano Real para Fernando Henrique Cardoso, e o que muda no caminho?',
+      reason: 'No acervo, Fernando Henrique Cardoso influenciou Plano Real.',
+    },
+    {
+      slug: 'partido-da-social-democracia-brasileira',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido da Social Democracia Brasileira acrescenta ao que se leu em Plano Real?',
+      reason: 'No acervo, Partido da Social Democracia Brasileira esteve associado Plano Real.',
+    },
+  ],
+  'populismo-de-esquerda': [
+    {
+      slug: 'evo-morales',
+      relation: 'aprofundamento',
+      question: 'Que contexto Evo Morales acrescenta ao que se leu em Populismo de esquerda?',
+      reason:
+        'A leitura de Populismo de esquerda trata de Evo Morales no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'luiz-inacio-lula-da-silva',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Luiz Inácio Lula da Silva acrescenta ao que se leu em Populismo de esquerda?',
+      reason:
+        'A leitura de Populismo de esquerda trata de Luiz Inácio Lula da Silva no capítulo “Pensadores e obras”.',
+    },
+  ],
+  populismos: [
+    {
+      slug: 'populismo-de-direita',
+      relation: 'continuidade',
+      question: 'O que passa de Populismos para Populismo de direita, e o que muda no caminho?',
+      reason: 'No acervo, Populismo influenciou Populismo de direita.',
+    },
+    {
+      slug: 'populismo-de-esquerda',
+      relation: 'aprofundamento',
+      question: 'Que contexto Populismo de esquerda acrescenta ao que se leu em Populismos?',
+      reason:
+        'A leitura de Populismos trata de Populismo de esquerda no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'bonapartismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Bonapartismo acrescenta ao que se leu em Populismos?',
+      reason: 'A leitura de Bonapartismo retoma Populismos no capítulo “Correntes e vertentes”.',
+    },
+  ],
+  positivismo: [
+    {
+      slug: 'trabalhismo',
+      relation: 'continuidade',
+      question: 'O que passa de Positivismo para Trabalhismo, e o que muda no caminho?',
+      reason: 'No acervo, Positivismo influenciou Trabalhismo brasileiro.',
+    },
+    {
+      slug: 'getulio-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em Positivismo?',
+      reason:
+        'A leitura de Positivismo trata de Getúlio Vargas no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'deodoro-da-fonseca',
+      relation: 'aprofundamento',
+      question: 'Que contexto Deodoro da Fonseca acrescenta ao que se leu em Positivismo?',
+      reason:
+        'A leitura de Deodoro da Fonseca retoma Positivismo no capítulo “Pilares e princípios”.',
+    },
+  ],
+  'primavera-de-praga': [
+    {
+      slug: 'nova-esquerda',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nova Esquerda acrescenta ao que se leu em Primavera de Praga?',
+      reason:
+        'A leitura de Primavera de Praga trata de Nova Esquerda no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'dissolucao-da-uniao-sovietica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Dissolução da União Soviética acrescenta ao que se leu em Primavera de Praga?',
+      reason:
+        'A leitura de Primavera de Praga trata de Dissolução da União Soviética no capítulo “Experiências históricas”.',
+    },
+  ],
+  'primeira-guerra-mundial': [
+    {
+      slug: 'imperio-otomano',
+      relation: 'aprofundamento',
+      question: 'Que contexto Império Otomano acrescenta ao que se leu em Primeira Guerra Mundial?',
+      reason:
+        'No acervo, Primeira Guerra Mundial culminou na partilha territorial do Oriente Médio e dissolução do Império Otomano.',
+    },
+    {
+      slug: 'oswald-mosley',
+      relation: 'aprofundamento',
+      question: 'Que contexto Oswald Mosley acrescenta ao que se leu em Primeira Guerra Mundial?',
+      reason: 'No acervo, Oswald Mosley participou de Primeira Guerra Mundial.',
+    },
+    {
+      slug: 'nikita-khrushchov',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Nikita Khrushchov acrescenta ao que se leu em Primeira Guerra Mundial?',
+      reason: 'No acervo, Nikita Khrushchov participou de Primeira Guerra Mundial.',
+    },
+  ],
+  'primeira-republica': [
+    {
+      slug: 'deodoro-da-fonseca',
+      relation: 'aprofundamento',
+      question: 'Que contexto Deodoro da Fonseca acrescenta ao que se leu em Primeira República?',
+      reason:
+        'No acervo, Deodoro da Fonseca proclamou e presidiu o início da Primeira República Brasileira.',
+    },
+    {
+      slug: 'revolucao-de-1930',
+      relation: 'continuidade',
+      question:
+        'O que passa de Primeira República para Revolução de 1930, e o que muda no caminho?',
+      reason: 'No acervo, Primeira República Brasileira influenciou Revolução de 1930.',
+    },
+    {
+      slug: 'republicanismo',
+      relation: 'continuidade',
+      question: 'O que passa de Primeira República para Republicanismo, e o que muda no caminho?',
+      reason:
+        'No acervo, Republicanismo inspirou a campanha pós-1870 e o regime inaugurado em 1889 da Primeira República Brasileira.',
+    },
+  ],
+  progressismo: [
+    {
+      slug: 'feminismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Feminismo acrescenta ao que se leu em Progressismo?',
+      reason: 'No acervo, Progressismo defende Feminismo.',
+    },
+    {
+      slug: 'luiz-inacio-lula-da-silva',
+      relation: 'aprofundamento',
+      question: 'Que contexto Luiz Inácio Lula da Silva acrescenta ao que se leu em Progressismo?',
+      reason:
+        'A leitura de Progressismo trata de Luiz Inácio Lula da Silva no capítulo “Pensadores e obras”.',
+    },
+  ],
+  quilombismo: [
+    {
+      slug: 'abdias-do-nascimento',
+      relation: 'aprofundamento',
+      question: 'Que contexto Abdias do Nascimento acrescenta ao que se leu em Quilombismo?',
+      reason: 'No acervo, Abdias do Nascimento publicou a obra que nomeia o Quilombismo.',
+    },
+    {
+      slug: 'pan-africanismo',
+      relation: 'continuidade',
+      question: 'O que passa de Quilombismo para Pan-africanismo, e o que muda no caminho?',
+      reason: 'No acervo, Pan-africanismo influenciou Quilombismo.',
+    },
+    {
+      slug: 'independencia-do-brasil',
+      relation: 'aprofundamento',
+      question: 'Que contexto Independência do Brasil acrescenta ao que se leu em Quilombismo?',
+      reason:
+        'A leitura de Independência do Brasil retoma Quilombismo no capítulo “Impactos sociais e herança republicana”.',
+    },
+  ],
+  'raul-prebisch': [
+    {
+      slug: 'juan-domingo-peron',
+      relation: 'aprofundamento',
+      question: 'Que contexto Juan Domingo Perón acrescenta ao que se leu em Raúl Prebisch?',
+      reason:
+        'A leitura de Raúl Prebisch trata de Juan Domingo Perón no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'guerra-fria',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Fria acrescenta ao que se leu em Raúl Prebisch?',
+      reason: 'A leitura de Raúl Prebisch trata de Guerra Fria no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'juscelino-kubitschek',
+      relation: 'aprofundamento',
+      question: 'Que contexto Juscelino Kubitschek acrescenta ao que se leu em Raúl Prebisch?',
+      reason:
+        'A leitura de Raúl Prebisch trata de Juscelino Kubitschek no capítulo “Experiências históricas”.',
+    },
+  ],
+  'redemocratizacao-do-brasil': [
+    {
+      slug: 'diretas-ja',
+      relation: 'continuidade',
+      question:
+        'O que passa de Redemocratização do Brasil para Diretas Já, e o que muda no caminho?',
+      reason: 'No acervo, Diretas Já impulsionou Redemocratização do Brasil.',
+    },
+    {
+      slug: 'luiz-inacio-lula-da-silva',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Luiz Inácio Lula da Silva acrescenta ao que se leu em Redemocratização do Brasil?',
+      reason:
+        'A leitura de Redemocratização do Brasil trata de Luiz Inácio Lula da Silva no capítulo “Protagonistas e relatos”.',
+    },
+  ],
+  'reforma-protestante': [
+    {
+      slug: 'adam-smith',
+      relation: 'aprofundamento',
+      question: 'Que contexto Adam Smith acrescenta ao que se leu em Reforma Protestante?',
+      reason:
+        'A leitura de Adam Smith retoma Reforma Protestante no capítulo “Atuação pública e legados”.',
+    },
+    {
+      slug: 'antissemitismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Antissemitismo acrescenta ao que se leu em Reforma Protestante?',
+      reason:
+        'A leitura de Antissemitismo retoma Reforma Protestante no capítulo “Origens e formação”.',
+    },
+  ],
+  'republica-de-weimar': [
+    {
+      slug: 'nacional-bolchevismo',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Nacional-bolchevismo acrescenta ao que se leu em República de Weimar?',
+      reason: 'No acervo, República de Weimar abrigou debates sobre Nacional-bolchevismo.',
+    },
+    {
+      slug: 'paul-von-hindenburg',
+      relation: 'aprofundamento',
+      question: 'Que contexto Paul von Hindenburg acrescenta ao que se leu em República de Weimar?',
+      reason:
+        'No acervo, Paul von Hindenburg exerceu a presidência do Reich de 1925 a 1934 na República de Weimar.',
+    },
+    {
+      slug: 'greve',
+      relation: 'aprofundamento',
+      question: 'Que contexto Greve acrescenta ao que se leu em República de Weimar?',
+      reason: 'A leitura de Greve retoma República de Weimar no capítulo “História e épocas”.',
+    },
+  ],
+  republicanismo: [
+    {
+      slug: 'federalismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Federalismo acrescenta ao que se leu em Republicanismo?',
+      reason:
+        'No acervo, Federalismo articulou-se no pensamento constitucional moderno à divisão territorial do poder do Republicanismo.',
+    },
+    {
+      slug: 'george-washington',
+      relation: 'aprofundamento',
+      question: 'Que contexto George Washington acrescenta ao que se leu em Republicanismo?',
+      reason:
+        'A leitura de George Washington retoma Republicanismo no capítulo “Pilares e princípios”.',
+    },
+    {
+      slug: 'democracia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Democracia acrescenta ao que se leu em Republicanismo?',
+      reason:
+        'A leitura de Democracia retoma Republicanismo no capítulo “Conceitos e palavras-chave”.',
+    },
+  ],
+  revolucao: [
+    {
+      slug: 'jean-jaures',
+      relation: 'continuidade',
+      question: 'O que passa de Revolução para Jean Jaurès, e o que muda no caminho?',
+      reason: 'No acervo, Jean Jaurès influenciou Revolução.',
+    },
+    {
+      slug: 'jose-marti',
+      relation: 'continuidade',
+      question: 'O que passa de Revolução para José Martí, e o que muda no caminho?',
+      reason: 'No acervo, José Martí influenciou Revolução.',
+    },
+    {
+      slug: 'era-vargas',
+      relation: 'continuidade',
+      question: 'O que passa de Revolução para Era Vargas, e o que muda no caminho?',
+      reason: 'No acervo, Era Vargas influenciou Revolução.',
+    },
+  ],
+  'revolucao-constitucionalista-de-1932': [
+    {
+      slug: 'getulio-vargas',
+      relation: 'divergencia',
+      question: 'Em que ponto Getúlio Vargas e Revolução Constitucionalista de 1932 se separam?',
+      reason:
+        'No acervo, Revolução Constitucionalista de 1932 tentou derrubar o governo provisório de Getúlio Vargas.',
+    },
+  ],
+  'revolucao-cubana': [
+    {
+      slug: 'uniao-sovietica',
+      relation: 'aprofundamento',
+      question: 'Que contexto União Soviética acrescenta ao que se leu em Revolução Cubana?',
+      reason:
+        'A leitura de Revolução Cubana trata de União Soviética no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'jose-marti',
+      relation: 'aprofundamento',
+      question: 'Que contexto José Martí acrescenta ao que se leu em Revolução Cubana?',
+      reason:
+        'A leitura de José Martí retoma Revolução Cubana no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'oea',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Organização dos Estados Americanos acrescenta ao que se leu em Revolução Cubana?',
+      reason:
+        'A leitura de Organização dos Estados Americanos retoma Revolução Cubana no capítulo “História e épocas”.',
+    },
+  ],
+  'revolucao-de-1930': [
+    {
+      slug: 'getulio-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em Revolução de 1930?',
+      reason: 'No acervo, Getúlio Vargas chefiou o governo provisório da Revolução de 1930.',
+    },
+    {
+      slug: 'revolucao-constitucionalista-de-1932',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Revolução Constitucionalista de 1932 acrescenta ao que se leu em Revolução de 1930?',
+      reason:
+        'A leitura de Revolução de 1930 trata de Revolução Constitucionalista de 1932 no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'revolucao',
+      relation: 'aprofundamento',
+      question: 'Que contexto Revolução acrescenta ao que se leu em Revolução de 1930?',
+      reason:
+        'A leitura de Revolução retoma Revolução de 1930 no capítulo “Experiências históricas”.',
+    },
+  ],
+  'revolucao-francesa': [
+    {
+      slug: 'uniao-europeia',
+      relation: 'aprofundamento',
+      question: 'Que contexto União Europeia acrescenta ao que se leu em Revolução Francesa?',
+      reason: 'No acervo, França é membro de União Europeia.',
+    },
+    {
+      slug: 'bonapartismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Bonapartismo acrescenta ao que se leu em Revolução Francesa?',
+      reason: 'No acervo, Bonapartismo associado ao país França.',
+    },
+    {
+      slug: 'guerra-fria',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Fria acrescenta ao que se leu em Revolução Francesa?',
+      reason: 'No acervo, França foi membro fundador de Organização das Nações Unidas.',
+    },
+  ],
+  'revolucao-hungara-de-1956': [
+    {
+      slug: 'revolucao',
+      relation: 'continuidade',
+      question: 'O que passa de Revolução Húngara de 1956 para Revolução, e o que muda no caminho?',
+      reason: 'No acervo, Revolução Húngara de 1956 influenciou Revolução.',
+    },
+    {
+      slug: 'nova-esquerda',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nova Esquerda acrescenta ao que se leu em Revolução Húngara de 1956?',
+      reason:
+        'A leitura de Revolução Húngara de 1956 trata de Nova Esquerda no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'uniao-sovietica',
+      relation: 'divergencia',
+      question: 'Em que ponto União Soviética e Revolução Húngara de 1956 se separam?',
+      reason: 'No acervo, Revolução Húngara de 1956 reagiu contra União Soviética.',
+    },
+  ],
+  'revolucao-industrial': [
+    {
+      slug: 'adam-smith',
+      relation: 'aprofundamento',
+      question: 'Que contexto Adam Smith acrescenta ao que se leu em Revolução Industrial?',
+      reason:
+        'No acervo, Revolução Industrial ofereceu o cenário inicial da divisão manufatureira do trabalho analisada por Adam Smith.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'continuidade',
+      question: 'O que passa de Revolução Industrial para Karl Marx, e o que muda no caminho?',
+      reason:
+        'No acervo, Revolução Industrial forneceu o caso empírico central da crítica à grande indústria formulada por Karl Marx.',
+    },
+    {
+      slug: 'sindicalismo',
+      relation: 'continuidade',
+      question: 'O que passa de Revolução Industrial para Sindicalismo, e o que muda no caminho?',
+      reason:
+        'No acervo, Revolução Industrial gerou conflitos sobre salários, jornada e segurança que impulsionaram o Sindicalismo.',
+    },
+  ],
+  'revolucao-russa': [
+    {
+      slug: 'partido-comunista-da-uniao-sovietica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido Comunista da União Soviética acrescenta ao que se leu em Revolução Russa?',
+      reason: 'No acervo, Partido Comunista da União Soviética participou de Revolução de Outubro.',
+    },
+    {
+      slug: 'leninismo',
+      relation: 'continuidade',
+      question: 'O que passa de Revolução Russa para Leninismo, e o que muda no caminho?',
+      reason: 'No acervo, Leninismo tornou-se Revolução de Outubro.',
+    },
+    {
+      slug: 'fascismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Fascismo acrescenta ao que se leu em Revolução Russa?',
+      reason: 'No acervo, Fascismo é classificado em associação com Revolução de Outubro.',
+    },
+  ],
+  'robert-owen': [
+    {
+      slug: 'henri-de-saint-simon',
+      relation: 'aprofundamento',
+      question: 'Que contexto Henri de Saint-Simon acrescenta ao que se leu em Robert Owen?',
+      reason:
+        'A leitura de Robert Owen trata de Henri de Saint-Simon no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'charles-fourier',
+      relation: 'aprofundamento',
+      question: 'Que contexto Charles Fourier acrescenta ao que se leu em Robert Owen?',
+      reason: 'A leitura de Robert Owen trata de Charles Fourier no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'ronald-reagan': [
+    {
+      slug: 'milton-friedman',
+      relation: 'continuidade',
+      question: 'O que passa de Ronald Reagan para Milton Friedman, e o que muda no caminho?',
+      reason:
+        'No acervo, Milton Friedman atuou como assessor econômico e referência intelectual do governo Ronald Reagan.',
+    },
+    {
+      slug: 'neoliberalismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Neoliberalismo acrescenta ao que se leu em Ronald Reagan?',
+      reason:
+        'No acervo, Ronald Reagan conduziu redução tributária e desregulamentação econômica associadas ao Neoliberalismo.',
+    },
+    {
+      slug: 'segunda-guerra-mundial',
+      relation: 'aprofundamento',
+      question: 'Que contexto Segunda Guerra Mundial acrescenta ao que se leu em Ronald Reagan?',
+      reason: 'No acervo, Ronald Reagan participou de Segunda Guerra Mundial.',
+    },
+  ],
+  'salario-minimo': [
+    {
+      slug: 'getulio-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em Salário mínimo?',
+      reason: 'No acervo, Getúlio Vargas foi instituído por Salário mínimo.',
+    },
+    {
+      slug: 'milton-friedman',
+      relation: 'aprofundamento',
+      question: 'Que contexto Milton Friedman acrescenta ao que se leu em Salário mínimo?',
+      reason:
+        'A leitura de Salário mínimo trata de Milton Friedman no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'segunda-guerra-mundial': [
+    {
+      slug: 'primeira-guerra-mundial',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Primeira Guerra Mundial acrescenta ao que se leu em Segunda Guerra Mundial?',
+      reason: 'No acervo, Segunda Guerra Mundial sucedeu Primeira Guerra Mundial.',
+    },
+    {
+      slug: 'holocausto',
+      relation: 'aprofundamento',
+      question: 'Que contexto Holocausto acrescenta ao que se leu em Segunda Guerra Mundial?',
+      reason:
+        'No acervo, Holocausto foi perpetrado pelos regimes do Eixo sob ocupação militar durante a Segunda Guerra Mundial.',
+    },
+    {
+      slug: 'nikita-khrushchov',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Nikita Khrushchov acrescenta ao que se leu em Segunda Guerra Mundial?',
+      reason: 'No acervo, Nikita Khrushchov participou de Segunda Guerra Mundial.',
+    },
+  ],
+  sindicalismo: [
+    {
+      slug: 'greve',
+      relation: 'aprofundamento',
+      question: 'Que contexto Greve acrescenta ao que se leu em Sindicalismo?',
+      reason:
+        'No acervo, Sindicalismo emprega como instrumento clássico de pressão e negociação a Greve.',
+    },
+    {
+      slug: 'getulio-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em Sindicalismo?',
+      reason: 'No acervo, Getúlio Vargas foi controlado por Sindicalismo.',
+    },
+    {
+      slug: 'margaret-thatcher',
+      relation: 'divergencia',
+      question: 'Em que ponto Margaret Thatcher e Sindicalismo se separam?',
+      reason:
+        'No acervo, Margaret Thatcher restringiu greves e reduziu o poder de barganha dos sindicatos na greve de 1984–1985 contra o Sindicalismo.',
+    },
+  ],
+  'sindicalismo-revolucionario': [
+    {
+      slug: 'federalismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Federalismo acrescenta ao que se leu em Sindicalismo revolucionário?',
+      reason: 'No acervo, Sindicalismo revolucionário associado a Federalismo.',
+    },
+  ],
+  sionismo: [
+    {
+      slug: 'antissemitismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Antissemitismo acrescenta ao que se leu em Sionismo?',
+      reason: 'A leitura de Sionismo trata de Antissemitismo no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'guerra-fria',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Fria acrescenta ao que se leu em Sionismo?',
+      reason: 'A leitura de Sionismo trata de Guerra Fria no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'holocausto',
+      relation: 'aprofundamento',
+      question: 'Que contexto Holocausto acrescenta ao que se leu em Sionismo?',
+      reason: 'A leitura de Sionismo trata de Holocausto no capítulo “História e épocas”.',
+    },
+  ],
+  'social-democracia': [
+    {
+      slug: 'ferdinand-lassalle',
+      relation: 'continuidade',
+      question:
+        'O que passa de Social-democracia para Ferdinand Lassalle, e o que muda no caminho?',
+      reason: 'No acervo, Ferdinand Lassalle influenciou Social-democracia.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'continuidade',
+      question: 'O que passa de Social-democracia para Karl Marx, e o que muda no caminho?',
+      reason: 'No acervo, Karl Marx influenciou Social-democracia.',
+    },
+    {
+      slug: 'nazismo',
+      relation: 'continuidade',
+      question: 'O que passa de Social-democracia para Nazismo, e o que muda no caminho?',
+      reason: 'No acervo, Social-democracia considerou culpada Nazismo.',
+    },
+  ],
+  'socialismo-libertario': [
+    {
+      slug: 'democracia-direta',
+      relation: 'continuidade',
+      question:
+        'O que passa de Socialismo libertário para Democracia direta, e o que muda no caminho?',
+      reason: 'No acervo, Socialismo libertário influenciou Democracia direta.',
+    },
+    {
+      slug: 'noam-chomsky',
+      relation: 'aprofundamento',
+      question: 'Que contexto Noam Chomsky acrescenta ao que se leu em Socialismo libertário?',
+      reason:
+        'A leitura de Socialismo libertário trata de Noam Chomsky no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'socialismo-utopico': [
+    {
+      slug: 'charles-fourier',
+      relation: 'aprofundamento',
+      question: 'Que contexto Charles Fourier acrescenta ao que se leu em Socialismo utópico?',
+      reason: 'No acervo, Charles Fourier é associado ao movimento Socialismo utópico.',
+    },
+    {
+      slug: 'henri-de-saint-simon',
+      relation: 'aprofundamento',
+      question: 'Que contexto Henri de Saint-Simon acrescenta ao que se leu em Socialismo utópico?',
+      reason: 'No acervo, Henri de Saint-Simon é associado ao movimento Socialismo utópico.',
+    },
+    {
+      slug: 'robert-owen',
+      relation: 'aprofundamento',
+      question: 'Que contexto Robert Owen acrescenta ao que se leu em Socialismo utópico?',
+      reason:
+        'A leitura de Socialismo utópico trata de Robert Owen no capítulo “Origens e formação”.',
+    },
+  ],
+  'sociedade-das-nacoes': [
+    {
+      slug: 'guerra-fria',
+      relation: 'aprofundamento',
+      question: 'Que contexto Guerra Fria acrescenta ao que se leu em Sociedade das Nações?',
+      reason: 'No acervo, Organização das Nações Unidas sucedeu Sociedade das Nações.',
+    },
+    {
+      slug: 'revolucao-francesa',
+      relation: 'aprofundamento',
+      question: 'Que contexto Revolução Francesa acrescenta ao que se leu em Sociedade das Nações?',
+      reason: 'No acervo, França é membro de Sociedade das Nações.',
+    },
+    {
+      slug: 'estado-de-direito',
+      relation: 'aprofundamento',
+      question: 'Que contexto Estado de direito acrescenta ao que se leu em Sociedade das Nações?',
+      reason:
+        'A leitura de Sociedade das Nações trata de Estado de direito no capítulo “Correntes e vertentes”.',
+    },
+  ],
+  'sociedade-fabiana': [
+    {
+      slug: 'oswald-mosley',
+      relation: 'aprofundamento',
+      question: 'Que contexto Oswald Mosley acrescenta ao que se leu em Sociedade Fabiana?',
+      reason: 'No acervo, Oswald Mosley foi membro de Sociedade Fabiana.',
+    },
+  ],
+  tecnocracia: [
+    {
+      slug: 'tecnologia-e-poder',
+      relation: 'aprofundamento',
+      question: 'Que contexto Tecnologia e poder acrescenta ao que se leu em Tecnocracia?',
+      reason:
+        'A leitura de Tecnocracia trata de Tecnologia e poder no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'positivismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Positivismo acrescenta ao que se leu em Tecnocracia?',
+      reason: 'A leitura de Tecnocracia trata de Positivismo no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'bretton-woods',
+      relation: 'aprofundamento',
+      question: 'Que contexto Bretton Woods acrescenta ao que se leu em Tecnocracia?',
+      reason:
+        'A leitura de Tecnocracia trata de Bretton Woods no capítulo “Experiências históricas”.',
+    },
+  ],
+  'tecnologia-e-poder': [
+    {
+      slug: 'tecnocracia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Tecnocracia acrescenta ao que se leu em Tecnologia e poder?',
+      reason:
+        'A leitura de Tecnologia e poder trata de Tecnocracia no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'aceleracionismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Aceleracionismo acrescenta ao que se leu em Tecnologia e poder?',
+      reason:
+        'A leitura de Tecnologia e poder trata de Aceleracionismo no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'estado-de-direito',
+      relation: 'aprofundamento',
+      question: 'Que contexto Estado de direito acrescenta ao que se leu em Tecnologia e poder?',
+      reason:
+        'A leitura de Tecnologia e poder trata de Estado de direito no capítulo “Brasil, trabalho em plataformas e soberania”.',
+    },
+  ],
+  tenentismo: [
+    {
+      slug: 'revolucao-de-1930',
+      relation: 'continuidade',
+      question: 'O que passa de Tenentismo para Revolução de 1930, e o que muda no caminho?',
+      reason: 'No acervo, Tenentismo influenciou Revolução de 1930.',
+    },
+    {
+      slug: 'getulio-vargas',
+      relation: 'continuidade',
+      question: 'O que passa de Tenentismo para Getúlio Vargas, e o que muda no caminho?',
+      reason: 'No acervo, Tenentismo influenciou Getúlio Vargas.',
+    },
+    {
+      slug: 'revolucao',
+      relation: 'continuidade',
+      question: 'O que passa de Tenentismo para Revolução, e o que muda no caminho?',
+      reason: 'No acervo, Tenentismo influenciou Revolução.',
+    },
+  ],
+  'thomas-paine': [
+    {
+      slug: 'george-washington',
+      relation: 'aprofundamento',
+      question: 'Que contexto George Washington acrescenta ao que se leu em Thomas Paine?',
+      reason:
+        'A leitura de George Washington retoma Thomas Paine no capítulo “Pensadores e obras”.',
+    },
+  ],
+  titoismo: [
+    {
+      slug: 'trotskismo',
+      relation: 'divergencia',
+      question: 'Em que ponto Trotskismo e Titoísmo se separam?',
+      reason: 'No acervo, Titoísmo acusou Trotskismo.',
+    },
+    {
+      slug: 'social-democracia',
+      relation: 'divergencia',
+      question: 'Em que ponto Social-democracia e Titoísmo se separam?',
+      reason: 'No acervo, Titoísmo acusou Social-democracia.',
+    },
+    {
+      slug: 'nao-alinhados',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Movimento dos Países Não Alinhados acrescenta ao que se leu em Titoísmo?',
+      reason:
+        'A leitura de Titoísmo trata de Movimento dos Países Não Alinhados no capítulo “História e épocas”.',
+    },
+  ],
+  tortura: [
+    {
+      slug: 'iluminismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Iluminismo acrescenta ao que se leu em Tortura?',
+      reason: 'A leitura de Tortura trata de Iluminismo no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'lei-da-anistia',
+      relation: 'aprofundamento',
+      question: 'Que contexto Lei da Anistia acrescenta ao que se leu em Tortura?',
+      reason: 'A leitura de Tortura trata de Lei da Anistia no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'golpe-de-1964',
+      relation: 'aprofundamento',
+      question: 'Que contexto Golpe de 1964 acrescenta ao que se leu em Tortura?',
+      reason: 'A leitura de Golpe de 1964 retoma Tortura no capítulo “Conceitos e palavras-chave”.',
+    },
+  ],
+  trabalhismo: [
+    {
+      slug: 'era-vargas',
+      relation: 'continuidade',
+      question: 'O que passa de Trabalhismo para Era Vargas, e o que muda no caminho?',
+      reason: 'No acervo, Trabalhismo brasileiro influenciou Era Vargas.',
+    },
+    {
+      slug: 'estado',
+      relation: 'aprofundamento',
+      question: 'Que contexto Estado acrescenta ao que se leu em Trabalhismo?',
+      reason: 'No acervo, Trabalhismo brasileiro associado a Estado.',
+    },
+    {
+      slug: 'joao-goulart',
+      relation: 'continuidade',
+      question: 'O que passa de Trabalhismo para João Goulart, e o que muda no caminho?',
+      reason: 'No acervo, Trabalhismo brasileiro influenciou João Goulart.',
+    },
+  ],
+  tradicionalismo: [
+    {
+      slug: 'carlismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Carlismo acrescenta ao que se leu em Tradicionalismo?',
+      reason: 'A leitura de Tradicionalismo trata de Carlismo no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'eurasianismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Eurasianismo acrescenta ao que se leu em Tradicionalismo?',
+      reason:
+        'A leitura de Tradicionalismo trata de Eurasianismo no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'joseph-de-maistre',
+      relation: 'aprofundamento',
+      question: 'Que contexto Joseph de Maistre acrescenta ao que se leu em Tradicionalismo?',
+      reason:
+        'A leitura de Tradicionalismo trata de Joseph de Maistre no capítulo “Origens e formação”.',
+    },
+  ],
+  trotskismo: [
+    {
+      slug: 'titoismo',
+      relation: 'divergencia',
+      question: 'Em que ponto Titoísmo e Trotskismo se separam?',
+      reason: 'No acervo, Titoísmo acusou Trotskismo.',
+    },
+    {
+      slug: 'marxismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Marxismo acrescenta ao que se leu em Trotskismo?',
+      reason:
+        'A leitura de Marxismo retoma Trotskismo no capítulo “Concordar com Marx não encerra o debate”.',
+    },
+  ],
+  'uniao-europeia': [
+    {
+      slug: 'revolucao-francesa',
+      relation: 'aprofundamento',
+      question: 'Que contexto Revolução Francesa acrescenta ao que se leu em União Europeia?',
+      reason: 'No acervo, França é membro de União Europeia.',
+    },
+    {
+      slug: 'democracia-crista',
+      relation: 'aprofundamento',
+      question: 'Que contexto Democracia cristã acrescenta ao que se leu em União Europeia?',
+      reason:
+        'No acervo, Democracia cristã forneceu lideranças fundadoras e matriz doutrinária para a União Europeia.',
+    },
+    {
+      slug: 'globalizacao',
+      relation: 'aprofundamento',
+      question: 'Que contexto Globalização acrescenta ao que se leu em União Europeia?',
+      reason:
+        'No acervo, Globalização acelerou a formação de mercados comuns e blocos regionais como a União Europeia.',
+    },
+  ],
+  'uniao-sovietica': [
+    {
+      slug: 'nikita-khrushchov',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nikita Khrushchov acrescenta ao que se leu em União Soviética?',
+      reason:
+        'No acervo, União Soviética passou pelo ciclo de desestalinização e coexistência pacífica sob Nikita Khrushchov.',
+    },
+    {
+      slug: 'dissolucao-da-uniao-sovietica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Dissolução da União Soviética acrescenta ao que se leu em União Soviética?',
+      reason: 'No acervo, Dissolução da União Soviética ocorreu em União Soviética.',
+    },
+    {
+      slug: 'partido-comunista-da-uniao-sovietica',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Partido Comunista da União Soviética acrescenta ao que se leu em União Soviética?',
+      reason: 'No acervo, Partido Comunista da União Soviética governou União Soviética.',
+    },
+  ],
+};

@@ -5,6 +5,7 @@ import { provideHttpClient } from '@angular/common/http';
 import { TestBed } from '@angular/core/testing';
 import { ActivatedRoute, convertToParamMap, provideRouter } from '@angular/router';
 import type { Itinerary } from '@itineraries/models/itinerary.schema';
+import { toItinerarySummary } from '@itineraries/models/itinerary-summary';
 import { ItineraryRepository } from '@itineraries/services/itinerary-repository.service';
 import { provideContentFixture } from '@testing/content-fixture';
 import { of } from 'rxjs';
@@ -32,7 +33,10 @@ describe('ItineraryPageComponent', () => {
         },
         {
           provide: ItineraryRepository,
-          useValue: { bySlug: async () => fixtureItinerary, list: async () => [fixtureItinerary] },
+          useValue: {
+            bySlug: async () => fixtureItinerary,
+            summaries: async () => [toItinerarySummary(fixtureItinerary)],
+          },
         },
       ],
     }).compileComponents();
@@ -81,7 +85,7 @@ describe('ItineraryPageComponent', () => {
         },
         {
           provide: ItineraryRepository,
-          useValue: { bySlug: async () => null, list: async () => [] },
+          useValue: { bySlug: async () => null, summaries: async () => [] },
         },
       ],
     }).compileComponents();

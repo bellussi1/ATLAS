@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Fontes substituídas por documentação legislativa imperial (Planalto), obras clássicas abolicionistas em domínio público e literatura acadêmica aberta (SciELO/UFRGS); aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -125,6 +125,18 @@
       },
       "justification": "Aprofunda a passagem institucional de 1888 para 1889.",
       "convergesAt": "rede-abolicao-republica"
+    },
+    {
+      "id": "ramo-escravidao-e-abolicao",
+      "fromStop": "crise-segundo-reinado",
+      "title": "A legislação da emancipação em sequência",
+      "reason": "Retoma as medidas que antecederam a Lei Áurea para distinguir a abolição do tráfico, a emancipação gradual e o fim jurídico da escravidão.",
+      "question": "O que cada medida alterou e o que permaneceu em disputa depois de 1888?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escravidao-e-abolicao"
+      },
+      "convergesAt": "cidadania-pos-abolicao"
     }
   ],
   "connections": [
@@ -188,6 +200,6 @@
       "url": "https://www.scielo.br/j/topoi/a/FRCsRSBMxZHwc7mD63wSQcM/?lang=pt"
     }
   ],
-  "updatedAt": "2026-11-24",
-  "version": "1.1.0"
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1"
 }

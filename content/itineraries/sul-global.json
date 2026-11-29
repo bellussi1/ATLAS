@@ -5,17 +5,27 @@
   "kind": "comparativo",
   "title": "Sul Global: revolução, independência e não alinhamento",
   "question": "Como países da Ásia e da África construíram uma voz própria entre as superpotências depois de 1945?",
-  "deck": "Da Guerra Civil Chinesa à descolonização, ao pan-africanismo e ao Movimento dos Países Não Alinhados, quatro paradas acompanham a entrada do Sul Global na política mundial.",
+  "deck": "Da Guerra Civil Chinesa à descolonização, ao pan-africanismo e ao Movimento dos Países Não Alinhados, seis paradas acompanham a entrada do Sul Global na política mundial.",
   "summary": "O percurso segue a vitória comunista na China em 1949, as independências afro-asiáticas, o projeto de unidade africana e a articulação de Estados recém-independentes que, a partir de Bandung e de Belgrado, recusaram a escolha automática entre Washington e Moscou.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Guerra Civil Chinesa, descolonização, pan-africanismo e Países Não Alinhados; fontes verificadas por acesso direto em 28/11/2026 (declaração de 1960 no portal do OHCHR e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
+    {
+      "id": "aprofundar-colonialismo",
+      "title": "A ordem colonial e seus efeitos",
+      "reason": "A leitura de Colonialismo fornece um ponto de partida para interpretar as reivindicações de soberania nas etapas seguintes.",
+      "question": "Que vínculos econômicos e administrativos podiam sobreviver à independência?",
+      "destination": {
+        "type": "leitura",
+        "slug": "colonialismo-e-imperialismo"
+      }
+    },
     {
       "id": "leitura-guerra-civil-chinesa",
       "title": "Guerra Civil Chinesa: a revolução no país mais populoso",
@@ -26,7 +36,9 @@
         "slug": "guerra-civil-chinesa"
       },
       "justification": "Abre pela revolução que mais pesou fora da Europa.",
-      "sourceIds": ["src-sg-britannica-chinese-civil-war"]
+      "sourceIds": [
+        "src-sg-britannica-chinese-civil-war"
+      ]
     },
     {
       "id": "leitura-descolonizacao",
@@ -39,7 +51,9 @@
       },
       "justification": "Mostra a origem da maioria dos Estados do Sul Global.",
       "contextEntityId": "wiki-topic-descolonizacao",
-      "sourceIds": ["src-sg-ohchr-1514"]
+      "sourceIds": [
+        "src-sg-ohchr-1514"
+      ]
     },
     {
       "id": "leitura-pan-africanismo",
@@ -52,7 +66,9 @@
       },
       "justification": "Mostra uma solidariedade regional dentro do Sul Global.",
       "contextEntityId": "wiki-topic-pan-africanismo",
-      "sourceIds": ["src-sg-britannica-pan-africanism"]
+      "sourceIds": [
+        "src-sg-britannica-pan-africanism"
+      ]
     },
     {
       "id": "leitura-nao-alinhados",
@@ -64,7 +80,23 @@
         "slug": "nao-alinhados"
       },
       "justification": "Fecha com a principal articulação política do Sul Global na Guerra Fria.",
-      "sourceIds": ["src-sg-britannica-nam", "src-sg-britannica-bandung"]
+      "sourceIds": [
+        "src-sg-britannica-nam",
+        "src-sg-britannica-bandung"
+      ]
+    },
+    {
+      "id": "aprofundar-guerra-fria",
+      "title": "As pressões dos blocos sobre o não alinhamento",
+      "reason": "A Guerra Fria situa a margem de decisão que os participantes do Movimento dos Não Alinhados buscavam preservar.",
+      "question": "Como obter apoio externo sem alinhar toda a política externa a uma potência?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "sourceIds": [
+        "src-sg-britannica-nam"
+      ]
     }
   ],
   "branches": [
@@ -95,15 +127,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Reúne os países asiáticos e africanos citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1949, 1955, 1960, 1961 e 1963."
     },
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Dá acesso ao Movimento dos Países Não Alinhados e a organizações regionais."
     }
   ],

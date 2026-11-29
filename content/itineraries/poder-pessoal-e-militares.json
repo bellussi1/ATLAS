@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Poder pessoal e militares: do bonapartismo às ditaduras latino-americanas",
   "question": "Por que líderes fortes e Forças Armadas se apresentaram tantas vezes como árbitros acima dos partidos e das classes sociais?",
-  "deck": "Do bonapartismo francês ao militarismo, ao peronismo e à ditadura militar brasileira, quatro paradas comparam regimes que justificaram o poder pessoal ou militar em nome da ordem e da nação.",
+  "deck": "Do bonapartismo francês ao militarismo, ao peronismo e à ditadura militar brasileira, seis paradas comparam regimes que justificaram o poder pessoal ou militar em nome da ordem e da nação.",
   "summary": "O percurso parte do conceito de bonapartismo, usado por Marx para analisar o golpe de Luís Bonaparte em 1851, passa pela ideologia que coloca valores e instituições militares no centro do Estado e compara duas experiências sul-americanas: a liderança carismática de origem militar de Perón e o regime das Forças Armadas no Brasil de 1964 a 1985.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de bonapartismo, militarismo, peronismo e ditadura militar brasileira; fontes verificadas por acesso direto em 28/11/2026 (O 18 Brumário no Marxists Internet Archive, Ato Institucional nº 5 no Planalto e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,10 @@
       },
       "justification": "Abre pelo conceito que a historiografia aplicou a muitos regimes posteriores.",
       "contextEntityId": "wiki-topic-bonapartismo",
-      "sourceIds": ["src-pp-brumario", "src-pp-britannica-napoleon-iii"]
+      "sourceIds": [
+        "src-pp-brumario",
+        "src-pp-britannica-napoleon-iii"
+      ]
     },
     {
       "id": "leitura-militarismo",
@@ -40,7 +43,9 @@
       },
       "justification": "Liga o poder pessoal ao poder das Forças Armadas como instituição.",
       "contextEntityId": "wiki-topic-militarismo",
-      "sourceIds": ["src-pp-britannica-militarism"]
+      "sourceIds": [
+        "src-pp-britannica-militarism"
+      ]
     },
     {
       "id": "leitura-peronismo",
@@ -53,7 +58,37 @@
       },
       "justification": "Caso em que o poder pessoal de origem militar buscou legitimidade nas urnas e nos sindicatos.",
       "contextEntityId": "wiki-topic-peronismo",
-      "sourceIds": ["src-pp-britannica-peron"]
+      "sourceIds": [
+        "src-pp-britannica-peron"
+      ]
+    },
+    {
+      "id": "trajetoria-vargas",
+      "title": "Getúlio Vargas: revolução, ditadura e eleição",
+      "reason": "Contrasta as distintas vias de entrada e permanência de Vargas no governo.",
+      "question": "Como as bases de legitimidade mudam entre o governo saído de 1930, o Estado Novo e o mandato eleito?",
+      "destination": {
+        "type": "leitura",
+        "slug": "getulio-vargas"
+      },
+      "justification": "Distingue liderança pessoal, ruptura autoritária e competição eleitoral.",
+      "sourceIds": [
+        "src-v3-cpdoc-vargas"
+      ]
+    },
+    {
+      "id": "institucionalizacao-do-golpe",
+      "title": "Golpe de 1964: da coalizão de ruptura ao regime",
+      "reason": "Diferencia a derrubada do governo da montagem posterior das regras de exceção.",
+      "question": "Como os apoiadores da ruptura e os militares que passaram a governar se relacionaram?",
+      "destination": {
+        "type": "leitura",
+        "slug": "golpe-de-1964"
+      },
+      "justification": "Prepara a leitura dos instrumentos usados para consolidar a ditadura.",
+      "sourceIds": [
+        "src-memorias-origens-golpe"
+      ]
     },
     {
       "id": "leitura-ditadura-militar",
@@ -66,7 +101,9 @@
       },
       "justification": "Fecha com o caso de poder militar institucional, contraposto ao poder pessoal das paradas anteriores.",
       "contextEntityId": "wiki-topic-ditadura-militar-brasileira",
-      "sourceIds": ["src-pp-ai5"]
+      "sourceIds": [
+        "src-pp-ai5"
+      ]
     }
   ],
   "branches": [
@@ -81,19 +118,40 @@
         "slug": "napoleao-bonaparte"
       },
       "convergesAt": "leitura-militarismo"
+    },
+    {
+      "id": "ramo-governo-e-coercao",
+      "fromStop": "institucionalizacao-do-golpe",
+      "convergesAt": "leitura-ditadura-militar",
+      "title": "Direitos e regras de exceção",
+      "reason": "Compara padrões de proteção de direitos às regras de exceção que restringiam a participação.",
+      "question": "Como as regras de exceção limitaram a participação política mesmo com instituições formais em funcionamento?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-humanos"
+      }
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "regimes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
       "reason": "Reúne os regimes autoritários e militares registrados no acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo os golpes de 1851, 1943, 1955 e 1964."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso aos governantes e teóricos citados."
     }
   ],
@@ -122,6 +180,16 @@
       "id": "src-pp-ai5",
       "title": "Brasil — Ato Institucional nº 5, de 13 de dezembro de 1968 (Planalto)",
       "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm"
+    },
+    {
+      "id": "src-v3-cpdoc-vargas",
+      "title": "FGV CPDOC — Exposição Virtual: Governo Vargas",
+      "url": "https://expo-virtual-cpdoc.fgv.br/governo-vargas"
+    },
+    {
+      "id": "src-memorias-origens-golpe",
+      "title": "Memórias da Ditadura (Instituto Vladimir Herzog) — Origens do golpe de 1964",
+      "url": "https://memoriasdaditadura.org.br/origens-do-golpe/"
     }
   ]
 }

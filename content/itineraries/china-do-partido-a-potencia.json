@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "China: do partido revolucionário à potência global",
   "question": "Como um partido fundado por poucas dezenas de militantes em 1921 passou a governar sozinho a segunda maior economia do mundo?",
-  "deck": "Do Partido Comunista da China à guerra civil, ao maoismo, à abertura econômica e à pandemia de covid-19, cinco paradas acompanham um século de história chinesa.",
+  "deck": "Do Partido Comunista da China à guerra civil, ao maoismo, à abertura econômica e à pandemia de covid-19, seis paradas acompanham um século de história chinesa.",
   "summary": "O percurso segue o Partido Comunista da China desde a fundação em 1921, passa pela vitória na guerra civil em 1949, pelo maoismo do Grande Salto Adiante e da Revolução Cultural, pelas reformas de mercado iniciadas no fim dos anos 1970 e pela integração do país à globalização, e termina na pandemia identificada em Wuhan no fim de 2019.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Partido Comunista da China, Guerra Civil Chinesa, maoismo, globalização e pandemia de covid-19; fontes verificadas por acesso direto em 28/11/2026 (portal da Organização Mundial da Saúde e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,9 @@
         "slug": "partido-comunista-da-china"
       },
       "justification": "Abre pela organização que atravessa todo o percurso.",
-      "sourceIds": ["src-ch-britannica-ccp"]
+      "sourceIds": [
+        "src-ch-britannica-ccp"
+      ]
     },
     {
       "id": "leitura-guerra-civil-chinesa",
@@ -38,7 +40,9 @@
         "slug": "guerra-civil-chinesa"
       },
       "justification": "Mostra como o partido chegou ao poder.",
-      "sourceIds": ["src-ch-britannica-chinese-civil-war"]
+      "sourceIds": [
+        "src-ch-britannica-chinese-civil-war"
+      ]
     },
     {
       "id": "leitura-maoismo",
@@ -51,7 +55,23 @@
       },
       "justification": "Mostra o primeiro modelo de governo do partido.",
       "contextEntityId": "wiki-topic-maoismo",
-      "sourceIds": ["src-ch-britannica-great-leap"]
+      "sourceIds": [
+        "src-ch-britannica-great-leap"
+      ]
+    },
+    {
+      "id": "leitura-economia-global",
+      "title": "A abertura chinesa em perspectiva",
+      "reason": "Oferece um contraponto teórico para comparar o papel dos mercados na abertura chinesa com programas de liberalização econômica em outros países.",
+      "question": "Que diferenças aparecem quando se compara a abertura chinesa com políticas de privatização e desregulamentação?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      },
+      "sourceIds": [
+        "src-ch-britannica-deng",
+        "src-dir-britannica-neoliberalism"
+      ]
     },
     {
       "id": "leitura-globalizacao",
@@ -63,7 +83,9 @@
         "slug": "globalizacao"
       },
       "justification": "Mostra a virada econômica que tornou o país uma potência.",
-      "sourceIds": ["src-ch-britannica-deng"]
+      "sourceIds": [
+        "src-ch-britannica-deng"
+      ]
     },
     {
       "id": "leitura-covid",
@@ -75,7 +97,10 @@
         "slug": "pandemia-de-covid-19"
       },
       "justification": "Mostra um teste global recente com origem na China.",
-      "sourceIds": ["src-ch-who-covid", "src-ch-britannica-covid"]
+      "sourceIds": [
+        "src-ch-who-covid",
+        "src-ch-britannica-covid"
+      ]
     }
   ],
   "branches": [
@@ -106,15 +131,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1921, 1949, 1958, 1966, 1978 e 2020."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os dirigentes chineses citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Dá acesso ao Partido Comunista da China e ao Kuomintang."
     }
   ],
@@ -148,6 +182,11 @@
       "id": "src-ch-britannica-covid",
       "title": "Encyclopædia Britannica — COVID-19 pandemic",
       "url": "https://www.britannica.com/event/COVID-19-pandemic"
+    },
+    {
+      "id": "src-dir-britannica-neoliberalism",
+      "title": "Encyclopædia Britannica — Neoliberalism",
+      "url": "https://www.britannica.com/topic/neoliberalism"
     }
   ]
 }

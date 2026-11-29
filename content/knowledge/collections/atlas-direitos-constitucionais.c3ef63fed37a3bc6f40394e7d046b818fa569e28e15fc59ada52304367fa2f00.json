@@ -1123,6 +1123,19 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-acervo-br-person-carlos-alberto-cao-1"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-work-declaracao-universal-dos-direitos-humanos-wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "fromEntityId": "work-declaracao-universal-dos-direitos-humanos",
+      "toEntityId": "wiki-topic-assembleia-geral-das-nacoes-unidas",
+      "type": "participated_in",
+      "label": "adotou",
+      "reverseLabel": "proclama",
+      "context": "[conferência de IA] A Declaração Universal dos Direitos Humanos foi adotada e proclamada pela Resolução 217 A (III) da Assembleia Geral das Nações Unidas em 10 de dezembro de 1948.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-01"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

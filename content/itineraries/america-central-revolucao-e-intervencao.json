@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "América Central: revolução, intervenção e seus críticos",
   "question": "Como a Revolução Cubana e a Revolução Sandinista se tornaram frentes da Guerra Fria, e como a política dos Estados Unidos na região foi criticada?",
-  "deck": "Da Revolução Cubana a Daniel Ortega, à Guerra Fria e à crítica de Noam Chomsky, quatro paradas acompanham revoluções e intervenções no Caribe e na América Central.",
+  "deck": "Da Revolução Cubana a Daniel Ortega, à Guerra Fria e à crítica de Noam Chomsky, seis paradas acompanham revoluções e intervenções no Caribe e na América Central.",
   "summary": "O percurso parte da revolução de 1959 em Cuba, acompanha a Frente Sandinista, que derrubou Somoza em 1979 na Nicarágua e enfrentou nos anos 1980 a guerra dos Contras, apoiados pelos Estados Unidos, situa esses conflitos na Guerra Fria e termina na crítica de Chomsky à política externa estadunidense, além do retorno de Ortega ao poder e de seu governo cada vez mais autoritário.",
   "updatedAt": "2026-11-29",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Revolução Cubana, Daniel Ortega, Guerra Fria e Noam Chomsky; fontes verificadas por acesso direto em 29/11/2026 (verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,22 @@
         "slug": "revolucao-cubana"
       },
       "justification": "Abre pela revolução que serviu de modelo.",
-      "sourceIds": ["src-ac-britannica-cuban-revolution"]
+      "sourceIds": [
+        "src-ac-britannica-cuban-revolution"
+      ]
+    },
+    {
+      "id": "leitura-oea",
+      "title": "A revolução no sistema interamericano",
+      "reason": "Situa o caso cubano nas disputas diplomáticas entre governos das Américas.",
+      "question": "Como a organização regional lidou com a divisão política aberta pela Revolução Cubana?",
+      "destination": {
+        "type": "leitura",
+        "slug": "oea"
+      },
+      "sourceIds": [
+        "src-ac-britannica-cuban-revolution"
+      ]
     },
     {
       "id": "leitura-daniel-ortega",
@@ -38,7 +53,10 @@
         "slug": "daniel-ortega"
       },
       "justification": "Núcleo do percurso.",
-      "sourceIds": ["src-ac-britannica-ortega", "src-ac-britannica-sandinista"]
+      "sourceIds": [
+        "src-ac-britannica-ortega",
+        "src-ac-britannica-sandinista"
+      ]
     },
     {
       "id": "leitura-guerra-fria",
@@ -51,7 +69,22 @@
       },
       "justification": "Mostra o contexto internacional dos conflitos.",
       "contextEntityId": "wiki-topic-guerra-fria",
-      "sourceIds": ["src-ac-britannica-cold-war"]
+      "sourceIds": [
+        "src-ac-britannica-cold-war"
+      ]
+    },
+    {
+      "id": "leitura-nao-alinhados",
+      "title": "As alternativas ao alinhamento bipolar",
+      "reason": "Introduz o não alinhamento como estratégia que pode ser comparada às escolhas de governos latino-americanos durante a Guerra Fria.",
+      "question": "Que margem de ação um governo buscava ao defender o não alinhamento?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nao-alinhados"
+      },
+      "sourceIds": [
+        "src-ac-britannica-cold-war"
+      ]
     },
     {
       "id": "leitura-chomsky",
@@ -63,7 +96,9 @@
         "slug": "noam-chomsky"
       },
       "justification": "Mostra uma das críticas mais influentes às intervenções.",
-      "sourceIds": ["src-ac-britannica-chomsky"]
+      "sourceIds": [
+        "src-ac-britannica-chomsky"
+      ]
     }
   ],
   "branches": [
@@ -78,19 +113,40 @@
         "slug": "fidel-castro"
       },
       "convergesAt": "leitura-daniel-ortega"
+    },
+    {
+      "id": "ramo-vietna",
+      "fromStop": "leitura-guerra-fria",
+      "title": "Intervenção em perspectiva comparada",
+      "reason": "Leva o leitor a outro conflito no qual se entrelaçaram disputas locais e intervenção externa.",
+      "question": "Que limites a comparação com o Vietnã revela para uma explicação pela rivalidade entre superpotências?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-do-vietna"
+      },
+      "convergesAt": "leitura-chomsky"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Reúne os registros de Cuba, da Nicarágua e dos Estados Unidos."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1959, 1979, 1990 e 2007."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Dá acesso à Frente Sandinista e aos partidos comunistas da região."
     }
   ],

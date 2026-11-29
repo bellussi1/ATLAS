@@ -23,6 +23,82 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.24.0',
+    date: '29/11/2026',
+    isoDate: '2026-11-29',
+    title: 'Guia de uso, progresso nos itinerários, acervo reorganizado e páginas mais leves',
+    summary:
+      'Fichas e itinerários passam a apontar para as leituras que os citam, e leituras com poucas conexões ganham conexões derivadas do próprio conteúdo; o acervo ganha 275 relações ancoradas em afirmações com fonte; os itinerários guardam as paradas lidas durante a sessão e ganham cartões compactos; o acervo tem grade fixa e ordenações; um guia de uso passa a ter página própria; a paginação aparece no topo e no fim das listas; e as páginas de itinerários ficam até três vezes mais leves.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.24.0',
+    sections: [
+      {
+        title: 'Conexões e acervo',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Ligação de 813 fichas às leituras que as citam e de 107 itinerários às suas leituras; leituras com menos de três conexões curadas são completadas por conexões derivadas de relações documentadas.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Acervo',
+            text: 'Inclusão de 275 relações entre fichas, cada uma ancorada em afirmação com fonte e marcada para conferência.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Itinerários e navegação',
+        items: [
+          {
+            scope: 'Revisão',
+            text: 'Ampliação de 76 itinerários com novas paradas, ramos e complementos em inglês, após revisão editorial com conferência de IA.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Progresso',
+            text: 'As paradas visitadas ficam marcadas como lidas durante a sessão, no itinerário e no cartão da listagem.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Paginação',
+            text: 'Paginador repetido no topo das listas, com transições e rolagem suave, grade de duas por duas ajustada à altura da tela e cartões de itinerário com trilha de paradas e rodapé de bilhete.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Guia e acervo',
+        items: [
+          {
+            scope: 'Como usar',
+            text: 'Guia detalhado em página própria, ligado no menu, e chamada curta na página inicial no lugar da antiga seção de ligações.',
+            route: '/como-usar',
+          },
+          {
+            scope: 'Acervo',
+            text: 'Grade fixa, paginador no topo e no fim, ordenações úteis e posição de rolagem preservada na troca de página.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e qualidade',
+        items: [
+          {
+            scope: 'Desempenho',
+            text: 'As páginas de itinerários deixam de embutir os 110 percursos completos: a listagem cai de 978 KB para 309 KB e a maior página de itinerário de 1,24 MB para 391 KB.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Testes',
+            text: 'Testes de ponta a ponta ajustados ao catálogo maior e testes unitários do CI com número de processos limitado à memória disponível.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.23.0',
     date: '29/11/2026',
     isoDate: '2026-11-29',

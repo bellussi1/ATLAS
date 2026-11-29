@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Antissemitismo: do preconceito religioso ao genocídio",
   "question": "Como a hostilidade aos judeus mudou de forma ao longo dos séculos até se tornar política de extermínio, e por que persiste?",
-  "deck": "Do antissemitismo religioso ao racial, à República de Weimar, ao nazismo e ao Holocausto, cinco paradas acompanham a transformação de um preconceito antigo em genocídio.",
+  "deck": "Do antissemitismo religioso ao racial, à República de Weimar, ao nazismo e ao Holocausto, seis paradas acompanham a transformação de um preconceito antigo em genocídio.",
   "summary": "O percurso segue as formas do antissemitismo, do antijudaísmo religioso medieval ao antissemitismo racial moderno, e mostra como, na crise da República de Weimar, ele se tornou eixo da ideologia nazista e da política de Estado que levou ao assassinato de cerca de seis milhões de judeus. Termina nas respostas jurídicas e na persistência do preconceito.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de antissemitismo, República de Weimar, nazismo, Holocausto e direitos humanos; fontes verificadas por acesso direto em 28/11/2026 (Holocaust Encyclopedia do United States Holocaust Memorial Museum, Convenção sobre o Genocídio no portal do OHCHR e verbete da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,10 @@
         "slug": "antissemitismo"
       },
       "justification": "Abre pelo conceito que atravessa o percurso.",
-      "sourceIds": ["src-as-ushmm-antisemitism", "src-as-britannica-antisemitism"]
+      "sourceIds": [
+        "src-as-ushmm-antisemitism",
+        "src-as-britannica-antisemitism"
+      ]
     },
     {
       "id": "leitura-weimar",
@@ -38,7 +41,9 @@
         "slug": "republica-de-weimar"
       },
       "justification": "Mostra o contexto em que o preconceito ganhou força eleitoral.",
-      "sourceIds": ["src-as-ushmm-weimar"]
+      "sourceIds": [
+        "src-as-ushmm-weimar"
+      ]
     },
     {
       "id": "leitura-nazismo",
@@ -51,7 +56,22 @@
       },
       "justification": "Mostra o antissemitismo tornado política de Estado.",
       "contextEntityId": "wiki-topic-nazismo",
-      "sourceIds": ["src-as-ushmm-antisemitism"]
+      "sourceIds": [
+        "src-as-ushmm-antisemitism"
+      ]
+    },
+    {
+      "id": "leitura-segunda-guerra",
+      "title": "Guerra e ocupação",
+      "reason": "Examina a ocupação de territórios europeus como contexto para entender a ampliação da perseguição e do assassinato de judeus.",
+      "question": "Como a expansão territorial do regime nazista alterou o alcance da perseguição?",
+      "destination": {
+        "type": "leitura",
+        "slug": "segunda-guerra-mundial"
+      },
+      "sourceIds": [
+        "src-as-ushmm-intro"
+      ]
     },
     {
       "id": "leitura-holocausto",
@@ -64,7 +84,9 @@
       },
       "justification": "Mostra o desfecho extremo do percurso.",
       "contextEntityId": "wiki-topic-holocausto",
-      "sourceIds": ["src-as-ushmm-intro"]
+      "sourceIds": [
+        "src-as-ushmm-intro"
+      ]
     },
     {
       "id": "leitura-direitos-humanos",
@@ -77,7 +99,9 @@
       },
       "justification": "Mostra as respostas normativas ao genocídio.",
       "contextEntityId": "wiki-topic-direitos-humanos",
-      "sourceIds": ["src-as-convencao-genocidio"]
+      "sourceIds": [
+        "src-as-convencao-genocidio"
+      ]
     }
   ],
   "branches": [
@@ -92,19 +116,40 @@
         "nodeId": "wiki-topic-nazismo"
       },
       "convergesAt": "leitura-holocausto"
+    },
+    {
+      "id": "ramo-sionismo",
+      "fromStop": "leitura-antissemitismo",
+      "title": "Sionismo e respostas políticas à perseguição",
+      "reason": "Apresenta o sionismo como uma das respostas políticas judaicas ao antissemitismo europeu, com origens anteriores ao nazismo.",
+      "question": "Que alternativas à situação das comunidades judaicas europeias o sionismo formulou?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sionismo"
+      },
+      "convergesAt": "leitura-weimar"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo as Leis de Nuremberg, o pogrom de 1938 e a Conferência de Wannsee."
     },
     {
-      "destination": { "type": "catalogo", "path": "conceitos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
       "reason": "Dá acesso a conceitos como racismo, genocídio e direitos humanos."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne perpetradores, vítimas e testemunhas registrados."
     }
   ],

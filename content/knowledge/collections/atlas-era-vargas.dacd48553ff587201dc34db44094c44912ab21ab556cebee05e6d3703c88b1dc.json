@@ -7922,6 +7922,222 @@
         "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Constitucionalista_de_1932",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-exp-person-luiz-carlos-prestes-wiki-topic-alianca-nacional-libertadora",
+      "fromEntityId": "person-luiz-carlos-prestes",
+      "toEntityId": "wiki-topic-alianca-nacional-libertadora",
+      "type": "participated_in",
+      "label": "foi presidente de honra de",
+      "reverseLabel": "teve como presidente de honra",
+      "context": "[conferência de IA] Relação com Luís Carlos Prestes: teve como presidente de honra.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alianca-nacional-libertadora-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Alian%C3%A7a_Nacional_Libertadora",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-constituicao-brasileira-de-1937-wiki-acontecimento-levante-integralista",
+      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
+      "toEntityId": "wiki-acontecimento-levante-integralista",
+      "type": "reacted_against",
+      "label": "foi reação a",
+      "reverseLabel": "causou",
+      "context": "[conferência de IA] Levante Integralista, reação ao fechamento da Ação Integralista Brasileira, logo desbaratado (1938-05).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1937",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-constituicao-brasileira-de-1937-wiki-topic-departamento-de-imprensa-e-propaganda",
+      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
+      "toEntityId": "wiki-topic-departamento-de-imprensa-e-propaganda",
+      "type": "participated_in",
+      "label": "foi subordinado a",
+      "reverseLabel": "supervisou",
+      "context": "[conferência de IA] Relação com Departamento de Imprensa e Propaganda: regime representado pela propaganda e censura do.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1937",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-constituicao-brasileira-de-1937-wiki-topic-pena-de-morte",
+      "fromEntityId": "wiki-topic-constituicao-brasileira-de-1937",
+      "toEntityId": "wiki-topic-pena-de-morte",
+      "type": "influenced",
+      "label": "incluiu",
+      "reverseLabel": "foi incluída",
+      "context": "[conferência de IA] Entre suas disposições estavam a concentração dos poderes executivo e legislativo no presidente, eleições indiretas com mandato de seis anos, a pena de morte e a retirada do direito de greve; o plebiscito previsto para referendá-la nunca ocorreu.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Constitui%C3%A7%C3%A3o_brasileira_de_1937",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-filinto-muller-wiki-topic-intentona-comunista",
+      "fromEntityId": "wiki-topic-filinto-muller",
+      "toEntityId": "wiki-topic-intentona-comunista",
+      "type": "participated_in",
+      "label": "foi preso após",
+      "reverseLabel": "causou a prisão de",
+      "context": "[conferência de IA] Prisão de Luís Carlos Prestes após a caça aos revolucionários da Intentona Comunista (1936-03).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-filinto-muller-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Filinto_M%C3%BCller",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-plano-cohen-wiki-topic-forcas-armadas",
+      "fromEntityId": "wiki-topic-plano-cohen",
+      "toEntityId": "wiki-topic-forcas-armadas",
+      "type": "documented-association",
+      "label": "forjou",
+      "reverseLabel": "foi forjado por",
+      "context": "[conferência de IA] O Plano Cohen foi um documento forjado por militares para instaurar a ditadura do Estado Novo, apresentado falsamente como apreendido pelas Forças Armadas.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-plano-cohen-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Plano_Cohen",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-alianca-nacional-libertadora-wiki-topic-acao-integralista-brasileira",
+      "fromEntityId": "wiki-topic-alianca-nacional-libertadora",
+      "toEntityId": "wiki-topic-acao-integralista-brasileira",
+      "type": "reacted_against",
+      "label": "formou-se em reação a",
+      "reverseLabel": "foi reação a",
+      "context": "[conferência de IA] Relação com Ação Integralista Brasileira: formou-se em reação ao crescimento da.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alianca-nacional-libertadora-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Alian%C3%A7a_Nacional_Libertadora",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-getulio-vargas-wiki-topic-o-petroleo-e-nosso",
+      "fromEntityId": "wiki-topic-getulio-vargas",
+      "toEntityId": "wiki-topic-o-petroleo-e-nosso",
+      "type": "participated_in",
+      "label": "foi apoiado por",
+      "reverseLabel": "apoiou",
+      "context": "[conferência de IA] Relação com Getúlio Vargas: contou com o apoio de.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-o-petroleo-e-nosso-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/O_petr%C3%B3leo_%C3%A9_nosso",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-o-petroleo-e-nosso-wiki-topic-partido-comunista",
+      "fromEntityId": "wiki-topic-o-petroleo-e-nosso",
+      "toEntityId": "wiki-topic-partido-comunista",
+      "type": "participated_in",
+      "label": "lideraram",
+      "reverseLabel": "foi liderado por",
+      "context": "[conferência de IA] Militantes do Partido Comunista Brasileiro lideraram a campanha e protagonizaram as mobilizações populares.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-o-petroleo-e-nosso-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/O_petr%C3%B3leo_%C3%A9_nosso",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-plano-cohen-wiki-topic-acao-integralista-brasileira",
+      "fromEntityId": "wiki-topic-plano-cohen",
+      "toEntityId": "wiki-topic-acao-integralista-brasileira",
+      "type": "participated_in",
+      "label": "teve como suposto autor",
+      "reverseLabel": "foi suposto autor de",
+      "context": "[conferência de IA] Relação com Ação Integralista Brasileira: teve como suposto autor o chefe do serviço secreto da.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-plano-cohen-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Plano_Cohen",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-intentona-comunista-wiki-topic-anticomunismo",
+      "fromEntityId": "wiki-topic-intentona-comunista",
+      "toEntityId": "wiki-topic-anticomunismo",
+      "type": "influenced",
+      "label": "gerou",
+      "reverseLabel": "foi alvo de",
+      "context": "[conferência de IA] O episódio gerou forte anticomunismo nos meios militares e foi um dos fatores que contribuíram para a implantação do Estado Novo em 1937.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-intentona-comunista-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Intentona_Comunista",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-plano-cohen-wiki-topic-anticomunismo",
+      "fromEntityId": "wiki-topic-plano-cohen",
+      "toEntityId": "wiki-topic-anticomunismo",
+      "type": "influenced",
+      "label": "institucionalizou",
+      "reverseLabel": "foi institucionalizado por",
+      "context": "[conferência de IA] Entre os legados apontados está a institucionalização do anticomunismo como parte central da identidade dos militares brasileiros.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-plano-cohen-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Plano_Cohen",
+        "retrievedAt": "2026-11-27"
+      }
     }
   ],
   "learningPaths": []

@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Norberto Bobbio: democracia, direitos e a distinção entre direita e esquerda",
   "question": "O que é preciso para que uma democracia funcione, e o que ainda separa direita e esquerda?",
-  "deck": "De Norberto Bobbio à democracia, ao Estado de direito, aos direitos humanos e ao debate sobre direita e esquerda, quatro paradas percorrem os temas de um dos principais teóricos da democracia do século XX.",
+  "deck": "De Norberto Bobbio à democracia, ao Estado de direito, aos direitos humanos e ao debate sobre direita e esquerda, seis paradas percorrem os temas de um dos principais teóricos da democracia do século XX.",
   "summary": "O percurso parte da obra do filósofo italiano, que definiu a democracia como um conjunto de regras sobre quem decide e como, defendeu a proteção dos direitos humanos como condição da paz e da democracia e sustentou que a igualdade continua sendo o critério que distingue a esquerda da direita.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Norberto Bobbio, democracia, Estado de direito e direitos humanos; fontes verificadas por acesso direto em 28/11/2026 (Enciclopédia Treccani, Stanford Encyclopedia of Philosophy e Declaração Universal no portal da ONU). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,9 @@
         "slug": "norberto-bobbio"
       },
       "justification": "Abre pelo autor que organiza o percurso.",
-      "sourceIds": ["src-bb-treccani"]
+      "sourceIds": [
+        "src-bb-treccani"
+      ]
     },
     {
       "id": "leitura-democracia",
@@ -38,7 +40,22 @@
         "slug": "democracia"
       },
       "justification": "Aplica a definição de Bobbio às democracias reais.",
-      "sourceIds": ["src-bb-sep-democracy"]
+      "sourceIds": [
+        "src-bb-sep-democracy"
+      ]
+    },
+    {
+      "id": "leitura-democracia-direta",
+      "title": "Participação direta e representação",
+      "reason": "Compara a eleição de representantes com os mecanismos em que cidadãos decidem questões específicas.",
+      "question": "Que decisão cabe ao eleitor num referendo e que decisão cabe a um representante eleito?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia-direta"
+      },
+      "sourceIds": [
+        "src-bb-sep-democracy"
+      ]
     },
     {
       "id": "leitura-estado-de-direito",
@@ -50,7 +67,22 @@
         "slug": "estado-de-direito"
       },
       "justification": "Mostra a base jurídica da democracia.",
-      "sourceIds": ["src-bb-sep-rule-of-law"]
+      "sourceIds": [
+        "src-bb-sep-rule-of-law"
+      ]
+    },
+    {
+      "id": "leitura-direitos-civis",
+      "title": "O exercício dos direitos na prática",
+      "reason": "Leva a discussão sobre garantias democráticas à aplicação de direitos civis e à contestação de regras discriminatórias.",
+      "question": "Como decisões judiciais e mobilização pública podem tornar exigível um direito?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-civis"
+      },
+      "sourceIds": [
+        "src-dcs-brown"
+      ]
     },
     {
       "id": "leitura-direitos-humanos",
@@ -63,7 +95,9 @@
       },
       "justification": "Mostra a dimensão internacional da obra.",
       "contextEntityId": "wiki-topic-direitos-humanos",
-      "sourceIds": ["src-bb-dudh"]
+      "sourceIds": [
+        "src-bb-dudh"
+      ]
     }
   ],
   "branches": [
@@ -94,15 +128,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "conceitos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
       "reason": "Dá acesso a conceitos como igualdade, pluralismo e Estado de direito."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne filósofos e juristas citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite situar as correntes de direita e de esquerda discutidas por Bobbio."
     }
   ],
@@ -126,6 +169,11 @@
       "id": "src-bb-dudh",
       "title": "Nações Unidas — Declaração Universal dos Direitos Humanos (1948)",
       "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "src-dcs-brown",
+      "title": "National Archives (EUA) — Brown v. Board of Education (1954)",
+      "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education"
     }
   ]
 }

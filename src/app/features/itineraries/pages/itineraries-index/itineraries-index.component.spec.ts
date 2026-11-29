@@ -7,6 +7,7 @@ import { provideRouter, Router } from '@angular/router';
 import { provideContentFixture } from '@testing/content-fixture';
 import { vi } from 'vitest';
 
+import { toItinerarySummary } from '../../models/itinerary-summary';
 import { ItineraryRepository } from '../../services/itinerary-repository.service';
 import { ItinerariesIndexComponent } from './itineraries-index.component';
 
@@ -41,7 +42,7 @@ describe('ItinerariesIndexComponent', () => {
 
   it('navigates to an itinerary via Surpreenda-me when published items exist', async () => {
     TestBed.overrideProvider(ItineraryRepository, {
-      useValue: { list: async () => [sampleItinerary] },
+      useValue: { summaries: async () => [toItinerarySummary(sampleItinerary)] },
     });
     const router = TestBed.inject(Router);
     const navSpy = vi.spyOn(router, 'navigate').mockResolvedValue(true);

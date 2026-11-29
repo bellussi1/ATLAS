@@ -2007,6 +2007,78 @@
         "url": "https://pt.wikipedia.org/wiki/Lei_da_Anistia",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ato-institucional-n-1-wiki-topic-golpe-de-estado-no-brasil-em-1964",
+      "fromEntityId": "wiki-topic-ato-institucional-n-1",
+      "toEntityId": "wiki-topic-golpe-de-estado-no-brasil-em-1964",
+      "type": "developed_into",
+      "label": "seguiu",
+      "reverseLabel": "precediu",
+      "context": "[conferência de IA] Relação com Golpe de Estado no Brasil em 1964: decretado poucos dias após o.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-1-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_1",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ato-institucional-n-1-wiki-topic-golpe-de-estado",
+      "fromEntityId": "wiki-topic-ato-institucional-n-1",
+      "toEntityId": "wiki-topic-golpe-de-estado",
+      "type": "influenced",
+      "label": "foi decretado após",
+      "reverseLabel": "causou",
+      "context": "[conferência de IA] Relação com Golpe de Estado no Brasil em 1964: decretado poucos dias após o.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-1-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_1",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ato-institucional-n-5-wiki-topic-golpe-de-estado-no-brasil-em-1964",
+      "fromEntityId": "wiki-topic-ato-institucional-n-5",
+      "toEntityId": "wiki-topic-golpe-de-estado-no-brasil-em-1964",
+      "type": "influenced",
+      "label": "endureceu",
+      "reverseLabel": "foi endurecido por",
+      "context": "[conferência de IA] Relação com Golpe de Estado no Brasil em 1964: endurecimento institucional posterior ao.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-5-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_5",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ato-institucional-n-5-wiki-topic-golpe-de-estado",
+      "fromEntityId": "wiki-topic-ato-institucional-n-5",
+      "toEntityId": "wiki-topic-golpe-de-estado",
+      "type": "influenced",
+      "label": "endureceu",
+      "reverseLabel": "foi endurecido por",
+      "context": "[conferência de IA] Relação com Golpe de Estado no Brasil em 1964: endurecimento institucional posterior ao.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-5-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_5",
+        "retrievedAt": "2026-11-27"
+      }
     }
   ],
   "learningPaths": []

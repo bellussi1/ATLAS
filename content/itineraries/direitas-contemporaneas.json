@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Direitas contemporâneas: conservadorismo, neoliberalismo e populismo",
   "question": "O que une e o que separa as correntes que, desde os anos 1970, disputam o campo da direita política?",
-  "deck": "Do conservadorismo clássico ao neoconservadorismo estadunidense, à economia neoliberal e ao populismo de direita, cinco paradas comparam diagnósticos, alianças e tensões internas da direita contemporânea.",
+  "deck": "Do conservadorismo clássico ao neoconservadorismo estadunidense, à economia neoliberal e ao populismo de direita, seis paradas comparam diagnósticos, alianças e tensões internas da direita contemporânea.",
   "summary": "O percurso distingue quatro famílias que costumam ser reunidas sob o mesmo rótulo: a defesa conservadora da tradição e das instituições, o neoconservadorismo com sua política externa intervencionista, o neoliberalismo centrado no mercado e o populismo de direita que opõe o povo às elites, e mostra onde essas correntes se aliaram e onde entraram em conflito.",
-  "updatedAt": "2026-11-28",
-  "version": "1.2.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.2.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico, o verbete de conservadorismo e as leituras de neoconservadorismo, neoliberalismo, populismo de direita e progressismo; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -44,6 +44,19 @@
       "contextEntityId": "wiki-topic-neoconservadorismo",
       "sourceIds": [
         "src-dir-britannica-neoconservatism"
+      ]
+    },
+    {
+      "id": "leitura-milton-friedman",
+      "title": "A defesa econômica dos mercados",
+      "reason": "Individualiza a defesa da coordenação por mercados e das restrições ao papel econômico do Estado antes da comparação com outras direitas.",
+      "question": "Em que medida uma agenda econômica explica as coalizões políticas da direita contemporânea?",
+      "destination": {
+        "type": "leitura",
+        "slug": "milton-friedman"
+      },
+      "sourceIds": [
+        "src-dir-britannica-neoliberalism"
       ]
     },
     {

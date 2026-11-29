@@ -9,6 +9,12 @@
   gap: 0.5rem 0.75rem;
   padding-block: 1.5rem 0.5rem;
 }
+.pager[data-position='top'] {
+  padding-block: 0 1rem;
+}
+.pager[data-position='bottom'] {
+  padding-block: 1rem 0.5rem;
+}
 .pager__pages {
   display: flex;
   flex-wrap: wrap;
@@ -37,7 +43,9 @@
   transition:
     transform var(--motion-fast) var(--ease-out),
     box-shadow var(--motion-fast) var(--ease-out),
-    background-color var(--motion-fast);
+    background-color var(--motion-base, 220ms) var(--ease-out),
+    border-color var(--motion-base, 220ms) var(--ease-out),
+    color var(--motion-base, 220ms) var(--ease-out);
   &:hover:not(:disabled, .is-current) {
     transform: translate(-1px, -1px);
     box-shadow: var(--shadow-offset-sm) var(--color-ink);
@@ -55,6 +63,23 @@
     color: var(--color-surface-raised);
     box-shadow: var(--shadow-offset-sm) var(--color-accent);
     cursor: default;
+    animation: pager-current 320ms var(--ease-out);
+  }
+}
+/* The window of numbers shifts as the page moves; new numbers fade in instead of popping. */
+.pager__pages li {
+  animation: pager-number 220ms var(--ease-out) both;
+}
+@keyframes pager-current {
+  from {
+    transform: scale(0.82);
+    box-shadow: 0 0 0 var(--color-accent);
+  }
+}
+@keyframes pager-number {
+  from {
+    opacity: 0;
+    transform: translateY(0.25rem);
   }
 }
 .pager__gap {
@@ -63,14 +88,33 @@
   color: var(--color-ink-muted);
   text-align: center;
 }
+/* Phones: arrows only, so the pager stays on one line; the buttons keep their accessible names. */
 @media (max-width: 30rem) {
+  .pager {
+    flex-wrap: nowrap;
+    gap: 0.35rem;
+  }
+  .pager__pages {
+    flex-wrap: nowrap;
+    gap: 0.25rem;
+  }
   .pager__step {
-    padding: 0 0.6rem;
+    padding: 0 0.5rem;
+  }
+  .pager__step-text {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
 @media (prefers-reduced-motion: reduce) {
   .pager__step,
-  .pager__page {
+  .pager__page,
+  .pager__pages li {
     transition: none;
+    animation: none;
   }
 }

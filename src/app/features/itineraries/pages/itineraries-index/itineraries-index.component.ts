@@ -1,5 +1,6 @@
 import { DOCUMENT } from '@angular/common';
 import {
+  afterNextRender,
   ChangeDetectionStrategy,
   Component,
   computed,
@@ -17,20 +18,27 @@ import { ContentRepository } from '@core/content/repositories/content-repository
 import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
 import {
-  type Itinerary,
   type ItineraryDestination,
   type ItineraryKind,
   itineraryKindLabels,
   itineraryKinds,
 } from '@itineraries/models/itinerary.schema';
+import type { ItinerarySummary } from '@itineraries/models/itinerary-summary';
+import { ItineraryProgressService } from '@itineraries/services/itinerary-progress.service';
 import { ItineraryRepository } from '@itineraries/services/itinerary-repository.service';
 import { resolveItineraryDestination } from '@itineraries/utils/itinerary-destination';
-import { ITINERARY_KIND_UI_KEYS, localizeItinerary } from '@itineraries/utils/localized-itinerary';
+import {
+  ITINERARY_KIND_UI_KEYS,
+  localizeItinerarySummary,
+} from '@itineraries/utils/localized-itinerary';
 import popularity from '@metrics/popularity.json';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
-import { AtlasPaginationComponent } from '@shared/ui/pagination/pagination.component';
+import {
+  AtlasPaginationComponent,
+  scrollToListTop,
+} from '@shared/ui/pagination/pagination.component';
 import { AtlasSealComponent } from '@shared/ui/seal/seal.component';
 import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
 import { from } from 'rxjs';
@@ -67,16 +75,18 @@ export class ItinerariesIndexComponent {
   private readonly injector = inject(Injector);
   private readonly document = inject(DOCUMENT);
   private readonly i18n = inject(I18nService);
+  private readonly progress = inject(ItineraryProgressService);
+
   readonly kindLabels = itineraryKindLabels;
   readonly kindUiKeys = ITINERARY_KIND_UI_KEYS;
   readonly kinds = itineraryKinds;
   readonly loading = signal(true);
-  private readonly rawItems = signal<readonly Itinerary[]>([]);
+  private readonly rawItems = signal<readonly ItinerarySummary[]>([]);
   readonly items = computed(() => {
     const list = this.rawItems();
     if (this.i18n.locale() !== 'en') return list;
     return list.map((item) =>
-      localizeItinerary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
+      localizeItinerarySummary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
     );
   });
   readonly selectedKind = signal<ItineraryKind | 'all'>('all');
@@ -86,6 +96,8 @@ export class ItinerariesIndexComponent {
     return kind === 'all' ? all : all.filter((item) => item.kind === kind);
   });
   readonly page = signal(1);
+  /** Side the new page enters from, so the cards follow the reader's direction. */
+  readonly pageDirection = signal<'next' | 'prev'>('next');
   readonly paged = computed(() =>
     explorerPage(this.filteredItems(), this.page(), ITINERARIES_PAGE_SIZE),
   );
@@ -101,7 +113,7 @@ export class ItinerariesIndexComponent {
       this.selectedKind();
       untracked(() => this.page.set(1));
     });
-    from(this.repository.list())
+    from(this.repository.summaries())
       .pipe(pendingUntilEvent(this.injector), takeUntilDestroyed())
       .subscribe({
         next: (items) => {
@@ -132,7 +144,23 @@ export class ItinerariesIndexComponent {
     return hash;
   }
 
-  statusLabel(status: Itinerary['status']): string {
+  /** Stops of this itinerary marked as read in the current browser session. */
+  readCount(item: Pick<ItinerarySummary, 'slug' | 'stops'>): number {
+    const read = this.progress.readStops(item.slug);
+    return item.stops.filter((stop) => read.has(stop.id)).length;
+  }
+
+  /** First stop not marked as read, or null when the whole path is done. */
+  nextStop<T extends { id: string }>(item: { slug: string; stops: readonly T[] }): T | null {
+    const read = this.progress.readStops(item.slug);
+    return item.stops.find((stop) => !read.has(stop.id)) ?? null;
+  }
+
+  isStopRead(slug: string, stopId: string): boolean {
+    return this.progress.isRead(slug, stopId);
+  }
+
+  statusLabel(status: ItinerarySummary['status']): string {
     return this.i18n.t(
       status === 'verified' ? 'itineraries.status.verified' : 'itineraries.status.aiReviewed',
     );
@@ -150,9 +178,10 @@ export class ItinerariesIndexComponent {
   }
 
   goToPage(page: number): void {
+    this.pageDirection.set(page < this.paged().page ? 'prev' : 'next');
     this.page.set(page);
-    this.document
-      .getElementById('itineraries-results')
-      ?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    afterNextRender(() => scrollToListTop(this.document.getElementById('itineraries-results')), {
+      injector: this.injector,
+    });
   }
 }

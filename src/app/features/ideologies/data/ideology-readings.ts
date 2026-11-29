@@ -1,4 +1,5 @@
 import { isUnlistedReading } from '@core/content/editorial/public-readings';
+import { DERIVED_READING_CONNECTIONS } from '@ideologies/data/reading-connections.generated';
 import type { IdeologyPage } from '@ideologies/models/ideology-page.schema';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
 
@@ -39,7 +40,16 @@ export interface IdeologyReading {
 
 export interface ResolvedReadingConnection extends ReadingConnection {
   label: string;
+  /** Derived from a documented graph relation or a chapter, not from curation. */
+  derived?: boolean;
 }
+
+/**
+ * PAGE_STANDARD: a reading closes with 3 to 5 curated connections. Derived paths only top up a
+ * reading that has fewer than MIN_READING_CONNECTIONS curated ones; they never push past it.
+ */
+export const MIN_READING_CONNECTIONS = 3;
+export const MAX_READING_CONNECTIONS = 5;
 
 /**
  * Public readings. Publishing a reading adds one entry here and one in `published-ideologies.ts`;
@@ -5450,20 +5460,38 @@ export function readingPalette(slug: string): MosaicPalette {
   return readingBySlug.get(slug)?.palette ?? 'atlas';
 }
 
-/** Resolves only listed published targets, keeps the curated order and caps the list at five. */
+/**
+ * Resolves only listed published targets: the curated paths in their order (at most five), then
+ * derived paths from the graph and chapters only while the reading has fewer than three.
+ */
 export function connectionsOf(
   slug: string,
   isUnlisted: (targetSlug: string) => boolean = isUnlistedReading,
 ): ResolvedReadingConnection[] {
   const reading = readingBySlug.get(slug);
   if (!reading) return [];
-  return reading.connections
-    .flatMap((connection) => {
-      if (isUnlisted(connection.slug)) return [];
-      const target = readingBySlug.get(connection.slug);
-      return target && target.slug !== slug ? [{ ...connection, label: target.label }] : [];
-    })
-    .slice(0, 5);
+  const seen = new Set<string>([slug]);
+  const derived: ReadingConnection[] = (DERIVED_READING_CONNECTIONS[slug] ?? []).map((c) => ({
+    ...c,
+  }));
+  const resolve = (connection: ReadingConnection): ResolvedReadingConnection | null => {
+    if (seen.has(connection.slug) || isUnlisted(connection.slug)) return null;
+    const target = readingBySlug.get(connection.slug);
+    if (!target) return null;
+    seen.add(connection.slug);
+    return { ...connection, label: target.label };
+  };
+  const curated = reading.connections
+    .map(resolve)
+    .filter((c): c is ResolvedReadingConnection => c !== null)
+    .slice(0, MAX_READING_CONNECTIONS);
+  const topUp: ResolvedReadingConnection[] = [];
+  for (const connection of derived) {
+    if (curated.length + topUp.length >= MIN_READING_CONNECTIONS) break;
+    const resolved = resolve(connection);
+    if (resolved) topUp.push({ ...resolved, derived: true });
+  }
+  return [...curated, ...topUp];
 }
 
 /** Palette of snapshots released before `identity.palette` existed. */

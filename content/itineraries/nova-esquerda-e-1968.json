@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Nova Esquerda e os anos 1960: estudantes, direitos e guerra",
   "question": "Por que, nos anos 1960, a esquerda deslocou sua agenda da fábrica para a universidade, a cultura, o gênero e a raça?",
-  "deck": "Da Nova Esquerda aos movimentos por direitos civis, contra a Guerra do Vietnã e pelo feminismo, quatro paradas acompanham a geração que contestou tanto o capitalismo quanto o comunismo oficial.",
+  "deck": "Da Nova Esquerda aos movimentos por direitos civis, contra a Guerra do Vietnã e pelo feminismo, seis paradas acompanham a geração que contestou tanto o capitalismo quanto o comunismo oficial.",
   "summary": "O percurso parte da crise do comunismo oficial em 1956 e da formação de uma esquerda que valorizava a liberdade individual e a democracia participativa, e acompanha os movimentos que lhe deram corpo: as lutas por direitos civis nos Estados Unidos, a oposição à Guerra do Vietnã e a segunda onda feminista.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Nova Esquerda, direitos civis, Guerra do Vietnã e feminismo; fontes verificadas por acesso direto em 28/11/2026 (Civil Rights Act nos National Archives dos Estados Unidos, Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,10 @@
         "slug": "nova-esquerda"
       },
       "justification": "Abre pelo conceito que reúne os movimentos seguintes.",
-      "sourceIds": ["src-ne-britannica-new-left", "src-ne-britannica-marcuse"]
+      "sourceIds": [
+        "src-ne-britannica-new-left",
+        "src-ne-britannica-marcuse"
+      ]
     },
     {
       "id": "leitura-direitos-civis",
@@ -39,7 +42,24 @@
       },
       "justification": "Mostra a mobilização que serviu de escola à geração de 1960.",
       "contextEntityId": "wiki-topic-direitos-civis",
-      "sourceIds": ["src-ne-civil-rights-act"]
+      "sourceIds": [
+        "src-ne-civil-rights-act"
+      ]
+    },
+    {
+      "id": "contexto-guerra-fria",
+      "title": "Guerra Fria e a contestação da política externa",
+      "reason": "Situa o Vietnã entre os conflitos em que a rivalidade internacional e as lutas locais se cruzaram.",
+      "question": "Por que a oposição à guerra pôs em questão a política externa das grandes potências?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Dá escala internacional ao protesto contra a intervenção no Vietnã.",
+      "sourceIds": [
+        "src-gf-britannica-cold-war",
+        "src-ne-britannica-vietnam-war"
+      ]
     },
     {
       "id": "leitura-guerra-do-vietna",
@@ -52,7 +72,9 @@
       },
       "justification": "Causa comum dos movimentos de 1968.",
       "contextEntityId": "wiki-topic-guerra-do-vietna",
-      "sourceIds": ["src-ne-britannica-vietnam-war"]
+      "sourceIds": [
+        "src-ne-britannica-vietnam-war"
+      ]
     },
     {
       "id": "leitura-feminismo",
@@ -64,7 +86,9 @@
         "slug": "feminismo"
       },
       "justification": "Fecha com o movimento mais duradouro surgido daquele ciclo.",
-      "sourceIds": ["src-ne-sep-feminism"]
+      "sourceIds": [
+        "src-ne-sep-feminism"
+      ]
     },
     {
       "id": "rede-guerra-do-vietna",
@@ -77,7 +101,9 @@
       },
       "justification": "Visão de conjunto das conexões documentadas.",
       "contextEntityId": "wiki-topic-guerra-do-vietna",
-      "sourceIds": ["src-ne-britannica-vietnam-war"]
+      "sourceIds": [
+        "src-ne-britannica-vietnam-war"
+      ]
     }
   ],
   "branches": [
@@ -92,19 +118,40 @@
         "slug": "socialismo-libertario"
       },
       "exit": "Saída para a leitura sobre o socialismo libertário."
+    },
+    {
+      "id": "ramo-igualdade-juridica",
+      "fromStop": "leitura-direitos-civis",
+      "convergesAt": "leitura-feminismo",
+      "title": "Igualdade jurídica e participação",
+      "reason": "Consulta o vocabulário dos direitos humanos para comparar igualdade jurídica e participação pública.",
+      "question": "Que demandas feministas expuseram limites da igualdade formal?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-humanos"
+      }
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1956, a Lei dos Direitos Civis, 1968 e o fim da Guerra do Vietnã."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne intelectuais e militantes do período."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar a Nova Esquerda com a esquerda comunista e a social-democrata."
     }
   ],
@@ -133,6 +180,11 @@
       "id": "src-ne-sep-feminism",
       "title": "Noëlle McAfee e Katie B. Howard — Feminist Political Philosophy (Stanford Encyclopedia of Philosophy)",
       "url": "https://plato.stanford.edu/entries/feminism-political/"
+    },
+    {
+      "id": "src-gf-britannica-cold-war",
+      "title": "Encyclopædia Britannica — Cold War",
+      "url": "https://www.britannica.com/event/Cold-War"
     }
   ]
 }

@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Liberdade econômica e Estado: do liberalismo ao anarcocapitalismo",
   "question": "Até onde o Estado deve recuar para garantir a liberdade econômica, e quem deve ficar com a renda da terra e dos recursos naturais?",
-  "deck": "Do liberalismo clássico ao neoliberalismo, ao anarcocapitalismo e ao georgismo, quatro paradas comparam respostas sobre o tamanho do Estado, a propriedade e a tributação.",
+  "deck": "Do liberalismo clássico ao neoliberalismo, ao anarcocapitalismo e ao georgismo, seis paradas comparam respostas sobre o tamanho do Estado, a propriedade e a tributação.",
   "summary": "O percurso organiza um debate interno às tradições favoráveis ao mercado: o liberalismo que limita o poder do Estado, o neoliberalismo que reconstrói o Estado para garantir a concorrência, o anarcocapitalismo que propõe aboli-lo e o georgismo, que aceita o mercado mas quer tributar a terra como bem comum.",
-  "updatedAt": "2026-11-28",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de liberalismo, neoliberalismo, anarcocapitalismo e georgismo; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -28,6 +28,19 @@
       "justification": "Abre pelo tronco comum das demais posições.",
       "sourceIds": [
         "src-lib-sep-liberalism"
+      ]
+    },
+    {
+      "id": "parada-escola-austriaca",
+      "title": "Escola Austríaca: coordenação sem direção central",
+      "reason": "Separa a discussão a respeito dos processos de mercado do debate posterior sobre programas de política econômica.",
+      "question": "Por que explicar a coordenação por preços não resolve por si só a questão dos limites do Estado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escola-austriaca"
+      },
+      "sourceIds": [
+        "src-aus-britannica-austrian-school"
       ]
     },
     {
@@ -58,6 +71,19 @@
       "sourceIds": [
         "src-lib-britannica-anarcho-capitalism",
         "src-lib-sep-libertarianism"
+      ]
+    },
+    {
+      "id": "parada-escola-keynesiana",
+      "title": "Estabilização econômica e ação pública",
+      "reason": "Introduz uma defesa de intervenção para estabilizar a economia antes de examinar a proposta georgista para a renda da terra.",
+      "question": "Em que uma política voltada ao nível de emprego difere de uma reforma tributária sobre a renda fundiária?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escola-keynesiana"
+      },
+      "sourceIds": [
+        "src-ed-britannica-keynes"
       ]
     },
     {
@@ -156,6 +182,16 @@
       "id": "src-lib-britannica-single-tax",
       "title": "Encyclopædia Britannica — Single tax",
       "url": "https://www.britannica.com/topic/single-tax"
+    },
+    {
+      "id": "src-aus-britannica-austrian-school",
+      "title": "Encyclopædia Britannica — Austrian school of economics",
+      "url": "https://www.britannica.com/topic/Austrian-school-of-economics"
+    },
+    {
+      "id": "src-ed-britannica-keynes",
+      "title": "Encyclopædia Britannica — John Maynard Keynes",
+      "url": "https://www.britannica.com/biography/John-Maynard-Keynes"
     }
   ]
 }

@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "República da Espada: os militares e o nascimento da República",
   "question": "Por que a República brasileira nasceu de um movimento militar e como os primeiros governos fardados moldaram o novo regime?",
-  "deck": "De Deodoro da Fonseca ao positivismo, ao republicanismo e à Primeira República, quatro paradas acompanham a proclamação de 1889 e os primeiros anos do regime.",
+  "deck": "De Deodoro da Fonseca ao positivismo, ao republicanismo e à Primeira República, seis paradas acompanham a proclamação de 1889 e os primeiros anos do regime.",
   "summary": "O percurso parte do marechal que chefiou o movimento de 15 de novembro de 1889 e se tornou o primeiro presidente, passa pela influência positivista entre os militares, pelas ideias republicanas que circulavam desde os anos 1870 e chega à Constituição de 1891 e à república oligárquica que sucedeu os governos militares.",
   "updatedAt": "2026-11-29",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Deodoro da Fonseca, positivismo, republicanismo e Primeira República; fontes verificadas por acesso direto em 29/11/2026 (Decreto nº 1 de 15 de novembro de 1889 e Constituição de 1891 no Planalto, Atlas Histórico do Brasil do FGV CPDOC, Stanford Encyclopedia of Philosophy e verbete da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,24 @@
         "slug": "deodoro-da-fonseca"
       },
       "justification": "Abre pelo chefe do movimento de 1889.",
-      "sourceIds": ["src-re-britannica-deodoro", "src-re-decreto-1"]
+      "sourceIds": [
+        "src-re-britannica-deodoro",
+        "src-re-decreto-1"
+      ]
+    },
+    {
+      "id": "aprofundar-proclamacao-da-republica",
+      "title": "A ruptura de 1889",
+      "reason": "A proclamação situa o governo de Deodoro na queda da monarquia e na formação do regime republicano.",
+      "question": "Quem participou da ruptura e que espaço houve para a participação popular?",
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos",
+        "query": "Proclamação da República"
+      },
+      "sourceIds": [
+        "src-re-decreto-1"
+      ]
     },
     {
       "id": "leitura-positivismo",
@@ -39,7 +56,9 @@
       },
       "justification": "Mostra a doutrina que circulava no Exército.",
       "contextEntityId": "wiki-topic-positivismo",
-      "sourceIds": ["src-re-sep-comte"]
+      "sourceIds": [
+        "src-re-sep-comte"
+      ]
     },
     {
       "id": "leitura-republicanismo",
@@ -52,7 +71,22 @@
       },
       "justification": "Mostra a outra força do movimento de 1889.",
       "contextEntityId": "wiki-topic-republicanismo",
-      "sourceIds": ["src-re-sep-republicanism"]
+      "sourceIds": [
+        "src-re-sep-republicanism"
+      ]
+    },
+    {
+      "id": "aprofundar-constituicao-de-1891",
+      "title": "A organização constitucional da República",
+      "reason": "A Constituição de 1891 permite examinar a distribuição de competências entre União e estados.",
+      "question": "Como o federalismo alterou a distribuição territorial do poder?",
+      "destination": {
+        "type": "verbete",
+        "slug": "constituicao-brasileira-de-1891"
+      },
+      "sourceIds": [
+        "src-re-constituicao-1891"
+      ]
     },
     {
       "id": "leitura-primeira-republica",
@@ -64,7 +98,10 @@
         "slug": "primeira-republica"
       },
       "justification": "Mostra o regime que sucedeu a República da Espada.",
-      "sourceIds": ["src-re-constituicao-1891", "src-re-atlas-primeira-republica"]
+      "sourceIds": [
+        "src-re-constituicao-1891",
+        "src-re-atlas-primeira-republica"
+      ]
     }
   ],
   "branches": [
@@ -95,15 +132,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1870, 1889, 1891 e 1894."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne militares e políticos republicanos."
     },
     {
-      "destination": { "type": "catalogo", "path": "regimes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
       "reason": "Dá acesso aos registros da monarquia e da república."
     }
   ],

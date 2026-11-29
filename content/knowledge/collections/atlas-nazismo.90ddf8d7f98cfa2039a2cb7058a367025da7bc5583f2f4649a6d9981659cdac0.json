@@ -9983,6 +9983,240 @@
         "url": "https://pt.wikipedia.org/wiki/Neonazismo",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-rudolf-hess-wiki-topic-escocia",
+      "fromEntityId": "wiki-topic-rudolf-hess",
+      "toEntityId": "wiki-topic-escocia",
+      "type": "documented-association",
+      "label": "visitou",
+      "reverseLabel": "foi visitado",
+      "context": "[conferência de IA] Voo solitário de Hess para a Escócia em tentativa de negociar a paz com o Reino Unido (1941-05-10).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-rudolf-hess-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Rudolf_Hess",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-noite-dos-cristais-wiki-topic-paris",
+      "fromEntityId": "wiki-topic-noite-dos-cristais",
+      "toEntityId": "wiki-topic-paris",
+      "type": "documented-association",
+      "label": "ocorreu em",
+      "reverseLabel": "foi palco de",
+      "context": "[conferência de IA] Atentado de Herschel Grynszpan contra o diplomata alemão Ernst vom Rath em Paris (1938-11-07).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-noite-dos-cristais-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Noite_dos_Cristais",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-conferencia-de-wannsee-wiki-topic-polonia",
+      "fromEntityId": "wiki-topic-conferencia-de-wannsee",
+      "toEntityId": "wiki-topic-polonia",
+      "type": "documented-association",
+      "label": "ocorreu em",
+      "reverseLabel": "foi palco de",
+      "context": "[conferência de IA] A conferência reuniu representantes de ministérios do governo alemão e da SS para coordenar a deportação dos judeus europeus para campos de extermínio na Polônia ocupada.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conferencia-de-wannsee-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Confer%C3%AAncia_de_Wannsee",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-hermann-goring-wiki-topic-julgamentos-de-nuremberga",
+      "fromEntityId": "wiki-topic-hermann-goring",
+      "toEntityId": "wiki-topic-julgamentos-de-nuremberga",
+      "type": "participated_in",
+      "label": "foi condenado em",
+      "reverseLabel": "condenou",
+      "context": "[conferência de IA] Göring foi condenado à morte por enforcamento nos Julgamentos de Nuremberga.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hermann-goring-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Hermann_G%C3%B6ring",
+        "retrievedAt": "2026-11-09"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-noite-das-facas-longas-wiki-topic-paul-von-hindenburg",
+      "fromEntityId": "wiki-topic-noite-das-facas-longas",
+      "toEntityId": "wiki-topic-paul-von-hindenburg",
+      "type": "influenced",
+      "label": "pressionou",
+      "reverseLabel": "foi pressionado por",
+      "context": "[conferência de IA] Relação com Paul von Hindenburg: pressionou Hitler contra a SA antes do expurgo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-noite-das-facas-longas-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Noite_das_Facas_Longas",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-adolf-eichmann-wiki-topic-conferencia-de-wannsee",
+      "fromEntityId": "wiki-topic-adolf-eichmann",
+      "toEntityId": "wiki-topic-conferencia-de-wannsee",
+      "type": "participated_in",
+      "label": "participou",
+      "reverseLabel": "teve_participacao",
+      "context": "[conferência de IA] Relação com Conferência de Wannsee: participou e redigiu as minutas da.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adolf-eichmann-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Adolf_Eichmann",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-hermann-goring-wiki-topic-conferencia-de-wannsee",
+      "fromEntityId": "wiki-topic-hermann-goring",
+      "toEntityId": "wiki-topic-conferencia-de-wannsee",
+      "type": "participated_in",
+      "label": "autorizou",
+      "reverseLabel": "autorizou",
+      "context": "[conferência de IA] Autorização escrita de Hermann Göring a Heydrich para planejar a Solução Final (1941-07-31).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conferencia-de-wannsee-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Confer%C3%AAncia_de_Wannsee",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-julgamentos-de-nuremberga-wiki-topic-londres",
+      "fromEntityId": "wiki-topic-julgamentos-de-nuremberga",
+      "toEntityId": "wiki-topic-londres",
+      "type": "documented-association",
+      "label": "sedeou",
+      "reverseLabel": "foi sede",
+      "context": "[conferência de IA] Assinatura da Carta de Londres instituindo o Tribunal Militar Internacional (1945-08-08).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-julgamentos-de-nuremberga-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Julgamentos_de_Nuremberga",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-marcha-sobre-roma-wiki-topic-fascismo",
+      "fromEntityId": "wiki-topic-marcha-sobre-roma",
+      "toEntityId": "wiki-topic-fascismo",
+      "type": "influenced",
+      "label": "foi marco da ascensão",
+      "reverseLabel": "influenciou",
+      "context": "[conferência de IA] Relação com Fascismo: marco da ascensão ao poder do.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-marcha-sobre-roma-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Marcha_sobre_Roma",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-leis-de-nuremberg-wiki-topic-antissemitismo",
+      "fromEntityId": "wiki-topic-leis-de-nuremberg",
+      "toEntityId": "wiki-topic-antissemitismo",
+      "type": "influenced",
+      "label": "institucionalizou",
+      "reverseLabel": "foi institucionalizado por",
+      "context": "[conferência de IA] Relação com Antissemitismo: institucionalizou o.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-leis-de-nuremberg-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Leis_de_Nuremberg",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-noite-dos-cristais-wiki-topic-joseph-goebbels",
+      "fromEntityId": "wiki-topic-noite-dos-cristais",
+      "toEntityId": "wiki-topic-joseph-goebbels",
+      "type": "influenced",
+      "label": "instigou",
+      "reverseLabel": "foi instigado por",
+      "context": "[conferência de IA] Relação com Joseph Goebbels: instigado em discurso por.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-noite-dos-cristais-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Noite_dos_Cristais",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-reinhard-heydrich-wiki-topic-heinrich-himmler",
+      "fromEntityId": "wiki-topic-reinhard-heydrich",
+      "toEntityId": "wiki-topic-heinrich-himmler",
+      "type": "participated_in",
+      "label": "subordinou",
+      "reverseLabel": "foi superior a",
+      "context": "[conferência de IA] Relação com Heinrich Himmler: subordinado direto de.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Reinhard_Heydrich",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-neonazismo-wiki-topic-extrema-direita",
+      "fromEntityId": "wiki-topic-neonazismo",
+      "toEntityId": "wiki-topic-extrema-direita",
+      "type": "developed_into",
+      "label": "é uma ramificação de",
+      "reverseLabel": "foi ramificada em",
+      "context": "[conferência de IA] Relação com Extrema-direita: ramificação da.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-neonazismo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Neonazismo",
+        "retrievedAt": "2026-11-27"
+      }
     }
   ],
   "learningPaths": []

@@ -88,8 +88,43 @@ export interface ExplorerFilter {
   state?: string;
   layer?: string;
   scope?: string;
-  /** `relevance` keeps names first on a query; `title` always reads alphabetically. */
-  sort?: 'relevance' | 'title';
+  sort?: ExplorerSort;
+}
+
+/**
+ * `relevance`: on a query, names first; without one, core records before context, then the most
+ * cited. `title`/`title-desc`: alphabetical. `cited`: most cited first. `kind`: grouped by type.
+ */
+export type ExplorerSort = 'relevance' | 'title' | 'title-desc' | 'cited' | 'kind';
+export const explorerSorts: readonly ExplorerSort[] = [
+  'relevance',
+  'title',
+  'title-desc',
+  'cited',
+  'kind',
+];
+
+const SCOPE_RANK: Record<string, number> = { nucleo: 0, contexto: 1, fora: 2 };
+type Entry = DiscoveryIndexEntry;
+const byTitle = (a: Entry, b: Entry) =>
+  a.title.localeCompare(b.title, 'pt-BR') || a.id.localeCompare(b.id);
+const byCitations = (a: Entry, b: Entry) => b.backlinks.length - a.backlinks.length;
+const byScope = (a: Entry, b: Entry) => (SCOPE_RANK[a.scope] ?? 3) - (SCOPE_RANK[b.scope] ?? 3);
+
+/** Comparator for an explicit order; `relevance` without a query ranks scope, then citations. */
+function explorerComparator(sort: ExplorerSort | undefined): (a: Entry, b: Entry) => number {
+  switch (sort) {
+    case 'title':
+      return byTitle;
+    case 'title-desc':
+      return (a, b) => byTitle(b, a);
+    case 'cited':
+      return (a, b) => byCitations(a, b) || byTitle(a, b);
+    case 'kind':
+      return (a, b) => a.kindLabel.localeCompare(b.kindLabel, 'pt-BR') || byTitle(a, b);
+    default:
+      return (a, b) => byScope(a, b) || byCitations(a, b) || byTitle(a, b);
+  }
 }
 
 export function explorerEntries(
@@ -99,28 +134,26 @@ export function explorerEntries(
   const query = filter.query?.trim() ?? '';
   const terms = normalizeExplorerQuery(query).split(/\s+/).filter(Boolean);
   const base = explorerBase(index, filter);
-  const alphabetical = (a: DiscoveryIndexEntry, b: DiscoveryIndexEntry) =>
-    a.title.localeCompare(b.title, 'pt-BR') || a.id.localeCompare(b.id);
-  if (!terms.length) return base.sort(alphabetical);
+  const explicit = filter.sort && filter.sort !== 'relevance';
+  const order = explorerComparator(filter.sort);
+  if (!terms.length) return base.sort(order);
   // Names first: a record that mentions the term in its text is not a search result while some
   // record carries the term as a title, alias or translated title.
   const named = base
     .map((entry) => ({ entry, score: nameMatchScore(entry, query) }))
     .filter((match): match is { entry: DiscoveryIndexEntry; score: number } => match.score !== null)
     .sort((a, b) =>
-      filter.sort === 'title'
-        ? alphabetical(a.entry, b.entry)
-        : a.score - b.score ||
-          a.entry.title.localeCompare(b.entry.title, 'pt-BR') ||
-          a.entry.id.localeCompare(b.entry.id),
+      explicit
+        ? order(a.entry, b.entry)
+        : a.score - b.score || byCitations(a.entry, b.entry) || byTitle(a.entry, b.entry),
     );
   if (named.length) return named.map((match) => match.entry);
   // A query that names no record still finds relevant passages via stop-word-free BM25 or exact terms.
   const fallback = lexicalFallbackMatches(base, query);
-  if (fallback.length) return filter.sort === 'title' ? fallback.sort(alphabetical) : fallback;
+  if (fallback.length) return explicit ? fallback.sort(order) : fallback;
   return base
     .filter((entry) => terms.every((term) => entry.searchText.includes(term)))
-    .sort(alphabetical);
+    .sort(explicit ? order : byTitle);
 }
 
 function explorerBase(

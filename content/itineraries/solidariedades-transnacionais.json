@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Solidariedades transnacionais: classe, fé e anticolonialismo",
   "question": "Que lealdades acima das fronteiras nacionais mobilizaram movimentos políticos nos séculos XIX e XX, e por que entraram em choque com os Estados?",
-  "deck": "Do internacionalismo operário ao pan-islamismo, à descolonização e à Guerra Fria, cinco paradas comparam projetos que uniram povos por classe, religião ou condição colonial.",
+  "deck": "Do internacionalismo operário ao pan-islamismo, à descolonização e à Guerra Fria, seis paradas comparam projetos que uniram povos por classe, religião ou condição colonial.",
   "summary": "O percurso compara três fundamentos de solidariedade além da nação: a classe, nas Internacionais operárias; a fé, no pan-islamismo nascido como resposta ao avanço colonial europeu; e a experiência colonial comum, nos movimentos de independência. Mostra como essas solidariedades foram disputadas pelos blocos da Guerra Fria.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de internacionalismo, pan-islamismo, descolonização e Guerra Fria; fontes verificadas por acesso direto em 28/11/2026 (Mensagem Inaugural da AIT no Marxists Internet Archive, Carta das Nações Unidas, declaração de 1960 no portal do OHCHR e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,10 @@
       },
       "justification": "Abre pelo conceito que organiza as comparações seguintes.",
       "contextEntityId": "wiki-topic-internacionalismo",
-      "sourceIds": ["src-sol-ait-mensagem", "src-sol-carta-onu"]
+      "sourceIds": [
+        "src-sol-ait-mensagem",
+        "src-sol-carta-onu"
+      ]
     },
     {
       "id": "verbete-ait",
@@ -40,7 +43,10 @@
       },
       "justification": "Caso fundador da solidariedade de classe organizada.",
       "contextEntityId": "wiki-topic-associacao-internacional-dos-trabalhadores",
-      "sourceIds": ["src-sol-ait-mensagem", "src-sol-britannica-first-international"]
+      "sourceIds": [
+        "src-sol-ait-mensagem",
+        "src-sol-britannica-first-international"
+      ]
     },
     {
       "id": "leitura-pan-islamismo",
@@ -53,7 +59,9 @@
       },
       "justification": "Mostra uma solidariedade fundada na fé, e não na classe.",
       "contextEntityId": "wiki-topic-pan-islamismo",
-      "sourceIds": ["src-sol-britannica-pan-islamism"]
+      "sourceIds": [
+        "src-sol-britannica-pan-islamism"
+      ]
     },
     {
       "id": "leitura-descolonizacao",
@@ -66,7 +74,22 @@
       },
       "justification": "Terceiro fundamento de solidariedade: a condição colonial compartilhada.",
       "contextEntityId": "wiki-topic-descolonizacao",
-      "sourceIds": ["src-sol-ohchr-1514"]
+      "sourceIds": [
+        "src-sol-ohchr-1514"
+      ]
+    },
+    {
+      "id": "aprofundar-organizacao-das-nacoes-unidas",
+      "title": "A solidariedade no plano multilateral",
+      "reason": "A Carta da ONU permite comparar associações transnacionais e compromissos formais entre Estados.",
+      "question": "Quais obrigações podem surgir quando a cooperação passa por uma organização de Estados?",
+      "destination": {
+        "type": "verbete",
+        "slug": "organizacao-das-nacoes-unidas"
+      },
+      "sourceIds": [
+        "src-sol-carta-onu"
+      ]
     },
     {
       "id": "leitura-guerra-fria",
@@ -79,7 +102,9 @@
       },
       "justification": "Fecha com o contexto em que as três solidariedades foram disputadas pelas superpotências.",
       "contextEntityId": "wiki-topic-guerra-fria",
-      "sourceIds": ["src-sol-britannica-cold-war"]
+      "sourceIds": [
+        "src-sol-britannica-cold-war"
+      ]
     }
   ],
   "branches": [
@@ -110,15 +135,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Reúne as Internacionais, a ONU e as organizações transnacionais registradas."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo a fundação da AIT, a abolição do califado e a Conferência de Bandung."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar as solidariedades transnacionais com os nacionalismos do mesmo período."
     }
   ],

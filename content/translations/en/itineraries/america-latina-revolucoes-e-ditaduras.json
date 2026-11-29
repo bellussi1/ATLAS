@@ -5,10 +5,10 @@
   "slug": "america-latina-revolucoes-e-ditaduras",
   "itineraryId": "itinerary-america-latina-revolucoes-e-ditaduras",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.1.0",
-  "sourceDigest": "4274244c6fcb06003869e5a01cc210edcb2cb0b392604db502a10e70fb336b2b",
-  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
-  "preparedAt": "2026-11-23",
+  "sourceVersion": "1.1.1",
+  "sourceDigest": "b35a1a6e3b142f93dad184a4a94af12ae185ed65fe61669b5f80d781beef12aa",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
   "text": {
     "title": "Revolutions, Reforms, and Dictatorships in Latin America in the 20th Century",
     "question": "How did revolutions, reforms, and dictatorships shape Latin America in the 20th century?",
@@ -35,6 +35,12 @@
         "reason": "The Cuban Revolution (1959) marked a turning point in Latin American history by establishing a socialist regime and influencing revolutionary movements in the region.",
         "question": "What were the causes and consequences of the Cuban Revolution?",
         "justification": "It addresses the Cuban Revolution as an important milestone in Latin American history."
+      },
+      {
+        "id": "leitura-sandinismo",
+        "title": "The Sandinista Revolution in Nicaragua",
+        "reason": "Adds a Central American case to compare the overthrow of a dictatorship with the formation of a revolutionary government.",
+        "question": "What problems arise when an opposition coalition takes office?"
       },
       {
         "id": "venezuela-1999",
@@ -77,9 +83,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-23",
-    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
-    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+    "reviewer": "AI assistant",
+    "reviewedAt": "2026-11-29",
+    "reference": "itineraries-2026-11-29 batch",
+    "note": "[conferência de IA] Tradução assistida por IA, alinhada à estrutura; sem revisão humana."
   }
 }

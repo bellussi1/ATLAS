@@ -10,10 +10,10 @@ Estado da frente atual, não histórico (≤ 3 KB). Histórico: [`archive/2026-1
 - **Branch:** `develop` à frente de `master` (`v0.22.0`, `c09e1f7`), enviado ao GitHub até `9c3f6fcb`; itinerários da onda 44 (`c9a33195`) e onda 45 (`95dc5cb3`) só locais. Site público ainda em `v0.21.0`.
 - **GitHub:** `git push` de `develop` voltou a funcionar em 28/11 (`4ff8950b`); workflows e `gh` não reconferidos. Próximo: conferir a Verificação no CI e só então `content:publish` (atualiza `baseUrl` para `cdn.bellussi.dev`), com aprovação.
 - **Acervo em `develop`:** 25 coleções, 1.469 entidades, 3.968 relações, 1.937 fontes, 186 leituras listadas (+ `stalinismo` unlisted; Ondas 30–45), 104 itinerários (onda 45 pendente na sessão do mapa). Leituras novas só em PT-BR (EN suspenso pelo Enzo).
-- **Performance local:** hospedagem (`61e5b568`), home, mapa e grafo (`a4634b7b`).
 - **Não commitado:** coleção `atlas-verbetes-citados` regenerada e raws em `scripts/ingestion/wiki-extract/raw/`.
 - **Conteúdo IA:** tudo `pending` / `ok: null` com `[conferência de IA]`; publicação é decisão humana.
 - **Itinerários:** ampliação de 76 dos 110 em [revisão editorial](../content/drafts/itineraries-2026-11-29/manifest.json), com 109 paradas, 31 ramos e 11 complementos em inglês. Cobertura validada: 6–7 paradas e 2–3 ramos em todos. Descolonização e Sul Global conciliado com o dossiê da ONU.
+- **Conexões e roadmap (29/11, local):** `75910ba2`…`4e6d6c63`. `npm run content:links` regenera conexões derivadas de leituras, ficha→leituras e leitura→itinerários; rode após mudar grafo, leituras ou itinerários. Itinerário marca paradas lidas (`sessionStorage`); paginador duplo e grade 2x2 em altura de tela. `ng` exige Node ≥ 24.15: use o nvm (24.21), config `atlas-node24` em `.claude/launch.json`.
 
 ## Pendências
 

@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Nova República: de Collor a Dilma",
   "question": "Como os presidentes eleitos depois de 1989 enfrentaram inflação, crises políticas e dois processos de impeachment?",
-  "deck": "De Fernando Collor ao Plano Real, a Fernando Henrique Cardoso, a Lula e a Dilma Rousseff, cinco paradas acompanham os governos da Nova República até 2016.",
+  "deck": "De Fernando Collor ao Plano Real, a Fernando Henrique Cardoso, a Lula e a Dilma Rousseff, seis paradas acompanham os governos da Nova República até 2016.",
   "summary": "O percurso segue o primeiro presidente eleito pelo voto direto depois da ditadura, que confiscou a poupança e deixou o cargo em 1992 durante o processo de impeachment, a estabilização do Plano Real, os governos de FHC e de Lula e o afastamento de Dilma Rousseff em 2016.",
   "updatedAt": "2026-11-29",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Fernando Collor, Plano Real, Fernando Henrique Cardoso, Luiz Inácio Lula da Silva e Dilma Rousseff; fontes verificadas por acesso direto em 29/11/2026 (Lei 8.024/1990 e Lei 9.069/1995 no Planalto e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -86,6 +86,20 @@
       "sourceIds": [
         "src-nrc-britannica-dilma"
       ]
+    },
+    {
+      "id": "impeachment-dilma",
+      "title": "Impeachment de Dilma Rousseff: a ruptura de 2016",
+      "reason": "Distingue o desfecho jurídico-político da trajetória de governo examinada na parada anterior.",
+      "question": "Que decisões institucionais transformaram a crise do governo em perda do mandato?",
+      "destination": {
+        "type": "verbete",
+        "slug": "impeachment-de-dilma-rousseff"
+      },
+      "justification": "Fecha a sequência presidencial com o procedimento que encerrou o mandato.",
+      "sourceIds": [
+        "src-nrc-britannica-dilma"
+      ]
     }
   ],
   "branches": [
@@ -100,6 +114,18 @@
         "nodeId": "wiki-topic-congresso-nacional-do-brasil"
       },
       "convergesAt": "leitura-dilma"
+    },
+    {
+      "id": "ramo-estabilizacao",
+      "fromStop": "leitura-plano-real",
+      "convergesAt": "leitura-fhc",
+      "title": "Estabilização e reformas de mercado",
+      "reason": "Abre o debate sobre reformas de mercado para distinguir estabilização da moeda de outras escolhas econômicas.",
+      "question": "Quais medidas do período dizem respeito à moeda e quais mudam o papel do Estado na economia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      }
     }
   ],
   "connections": [

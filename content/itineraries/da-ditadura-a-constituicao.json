@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Da ditadura à Constituição: do AI-5 à Constituinte de 1987",
   "question": "Como o Brasil passou do regime de exceção de 1968 à Constituição mais participativa de sua história, vinte anos depois?",
-  "deck": "Do AI-5 à Lei da Anistia, às Diretas Já e à Assembleia Nacional Constituinte, quatro paradas acompanham o fechamento e a reabertura da vida política brasileira.",
+  "deck": "Do AI-5 à Lei da Anistia, às Diretas Já e à Assembleia Nacional Constituinte, seis paradas acompanham o fechamento e a reabertura da vida política brasileira.",
   "summary": "O percurso segue o endurecimento do regime militar com o Ato Institucional nº 5, a abertura e a anistia de 1979, a campanha pelas eleições diretas de 1983 e 1984 e a Constituinte instalada em fevereiro de 1987, que recebeu emendas populares e produziu a Constituição de 1988.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de AI-5, Lei da Anistia, Diretas Já e Constituinte de 1987; fontes verificadas por acesso direto em 28/11/2026 (AI-5, Lei da Anistia, Emenda Constitucional nº 26/1985 e Constituição de 1988 no Planalto). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,22 @@
         "slug": "ai-5"
       },
       "justification": "Abre pelo ponto mais fechado do regime.",
-      "sourceIds": ["src-dc-ai5"]
+      "sourceIds": [
+        "src-dc-ai5"
+      ]
+    },
+    {
+      "id": "leitura-oposicao-institucional",
+      "title": "A oposição permitida pelo regime",
+      "reason": "Examina a atuação do MDB para entender o espaço de disputa eleitoral que subsistiu sob a ditadura.",
+      "question": "Que possibilidades e limites uma oposição legal encontrava sob um regime autoritário?",
+      "destination": {
+        "type": "leitura",
+        "slug": "movimento-democratico-brasileiro"
+      },
+      "sourceIds": [
+        "src-dc-ai5"
+      ]
     },
     {
       "id": "leitura-lei-da-anistia",
@@ -38,7 +53,9 @@
         "slug": "lei-da-anistia"
       },
       "justification": "Primeiro passo institucional da abertura.",
-      "sourceIds": ["src-dc-lei-anistia"]
+      "sourceIds": [
+        "src-dc-lei-anistia"
+      ]
     },
     {
       "id": "leitura-diretas-ja",
@@ -50,7 +67,22 @@
         "slug": "diretas-ja"
       },
       "justification": "Mostra a mobilização popular que pressionou a transição.",
-      "sourceIds": ["src-dc-ec26"]
+      "sourceIds": [
+        "src-dc-ec26"
+      ]
+    },
+    {
+      "id": "leitura-redemocratizacao",
+      "title": "Da campanha eleitoral à transição institucional",
+      "reason": "Distingue a mobilização pelas eleições diretas dos mecanismos institucionais pelos quais foi convocada a Constituinte.",
+      "question": "Como a demanda por eleição direta se relaciona com a mudança constitucional posterior?",
+      "destination": {
+        "type": "leitura",
+        "slug": "redemocratizacao-do-brasil"
+      },
+      "sourceIds": [
+        "src-dc-ec26"
+      ]
     },
     {
       "id": "leitura-constituinte",
@@ -62,7 +94,10 @@
         "slug": "constituinte-de-1987"
       },
       "justification": "Fecha com a refundação constitucional.",
-      "sourceIds": ["src-dc-ec26", "src-dc-constituicao-1988"]
+      "sourceIds": [
+        "src-dc-ec26",
+        "src-dc-constituicao-1988"
+      ]
     }
   ],
   "branches": [
@@ -93,15 +128,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1968, 1979, 1984 e 1987–1988."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne militares, políticos e lideranças civis da transição."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Dá acesso à ARENA, ao MDB e aos partidos criados depois de 1979."
     }
   ],

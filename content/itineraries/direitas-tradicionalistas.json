@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Direitas tradicionalistas: da contrarrevolução ao eurasianismo",
   "question": "O que une as correntes que, desde a Revolução Francesa, rejeitaram a modernidade liberal em nome da religião, da monarquia, da nação ou da civilização?",
-  "deck": "Do tradicionalismo contrarrevolucionário ao carlismo espanhol, ao austrofascismo, ao paleoconservadorismo e ao eurasianismo, cinco paradas comparam direitas que recusaram o liberalismo por motivos diferentes.",
+  "deck": "Do tradicionalismo contrarrevolucionário ao carlismo espanhol, ao austrofascismo, ao paleoconservadorismo e ao eurasianismo, seis paradas comparam direitas que recusaram o liberalismo por motivos diferentes.",
   "summary": "O percurso distingue as direitas tradicionalistas das direitas liberais e populistas: parte da reação católica e monarquista à Revolução Francesa, passa pelo legitimismo carlista e pelo Estado corporativo católico da Áustria dos anos 1930 e chega a duas correntes contemporâneas, o paleoconservadorismo estadunidense e o eurasianismo russo.",
-  "updatedAt": "2026-11-28",
-  "version": "1.2.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.2.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de tradicionalismo, carlismo, austrofascismo, paleoconservadorismo e eurasianismo; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -29,6 +29,19 @@
       "contextEntityId": "wiki-topic-tradicionalismo",
       "sourceIds": [
         "src-trad-britannica-maistre",
+        "src-trad-sep-conservatism"
+      ]
+    },
+    {
+      "id": "leitura-tradicao-e-mudanca",
+      "title": "Tradição, reforma e reação",
+      "reason": "Estabelece o contraste entre a prudência reformista de certas correntes conservadoras e os projetos de restauração apresentados no itinerário.",
+      "question": "Preservar instituições existentes e restaurar uma ordem perdida são o mesmo projeto político?",
+      "destination": {
+        "type": "verbete",
+        "slug": "conservadorismo"
+      },
+      "sourceIds": [
         "src-trad-sep-conservatism"
       ]
     },

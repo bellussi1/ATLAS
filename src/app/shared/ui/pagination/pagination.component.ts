@@ -20,6 +20,22 @@ export function pageWindow(page: number, pageCount: number): (number | null)[] {
 }
 
 /**
+ * Smoothly brings the top of a paged list into view after a page change. `scrollIntoView` gets
+ * cancelled while the new cards mount and animate, so this scrolls the window itself, honouring
+ * the page's `scroll-padding-top` and the reader's reduced-motion preference.
+ */
+export function scrollToListTop(element: HTMLElement | null): void {
+  const view = element?.ownerDocument.defaultView;
+  if (!element || !view) return;
+  const padding =
+    parseFloat(view.getComputedStyle(element.ownerDocument.documentElement).scrollPaddingTop) || 0;
+  const top = element.getBoundingClientRect().top + view.scrollY - padding;
+  if (Math.abs(top - view.scrollY) < 2) return;
+  const reduced = view.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  view.scrollTo({ top, behavior: reduced ? 'auto' : 'smooth' });
+}
+
+/**
  * Pager for lists split into pages. Presentational: the parent owns the page (URL or signal)
  * and decides where focus and scroll go after a change.
  */
@@ -36,9 +52,17 @@ export class AtlasPaginationComponent {
   readonly pageCount = input.required<number>();
   /** Accessible name of the navigation landmark, e.g. "Páginas de leituras". */
   readonly label = input<string | null>(null);
+  /** Where this pager sits when a list repeats it above and below; names the two landmarks apart. */
+  readonly position = input<'top' | 'bottom' | null>(null);
   readonly pageChange = output<number>();
 
-  readonly effectiveLabel = computed(() => this.label() ?? this.i18n.t('pagination.label'));
+  readonly effectiveLabel = computed(() => {
+    const base = this.label() ?? this.i18n.t('pagination.label');
+    const position = this.position();
+    return position
+      ? `${base} (${this.i18n.t(position === 'top' ? 'pagination.top' : 'pagination.bottom')})`
+      : base;
+  });
   readonly pages = computed(() => pageWindow(this.page(), this.pageCount()));
 
   go(target: number): void {

@@ -80,9 +80,21 @@
   </p>
 
   @if (filtered().length) {
-    <ol class="readings-index__grid">
-      @for (item of visibleCards(); track item.slug) {
-        <li class="reading-card" [attr.data-palette]="item.palette">
+    <app-pagination
+      position="top"
+      [label]="'readingsIndex.pagination.aria' | t"
+      [page]="paged().page"
+      [pageCount]="paged().pageCount"
+      (pageChange)="goToPage($event)"
+    />
+    <ol class="readings-index__grid" [attr.data-direction]="pageDirection()">
+      @for (item of visibleCards(); track item.slug; let i = $index) {
+        <li
+          class="reading-card"
+          [attr.data-palette]="item.palette"
+          animate.enter="atlas-page-enter"
+          [style.--i]="i"
+        >
           <app-stamp class="reading-card__stamp" tone="cal">
             <div class="reading-card__stripe" aria-hidden="true">
               <app-geometric-mosaic
@@ -127,6 +139,7 @@
       }
     </ol>
     <app-pagination
+      position="bottom"
       [label]="'readingsIndex.pagination.aria' | t"
       [page]="paged().page"
       [pageCount]="paged().pageCount"

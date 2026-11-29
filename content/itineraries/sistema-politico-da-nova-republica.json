@@ -5,15 +5,15 @@
   "kind": "institucional",
   "title": "O sistema político da Nova República: Congresso, MDB e PSDB",
   "question": "Que instituições e partidos organizaram a política brasileira depois da ditadura?",
-  "deck": "Do MDB de oposição ao regime militar à Constituinte, ao Congresso Nacional, ao PSDB e ao Plano Real, cinco paradas acompanham a formação do sistema político da Nova República.",
+  "deck": "Do MDB de oposição ao regime militar à Constituinte, ao Congresso Nacional, ao PSDB e ao Plano Real, seis paradas acompanham a formação do sistema político da Nova República.",
   "summary": "O percurso segue o MDB, criado em 1966 como oposição legal à ditadura e protagonista das Diretas e da Constituinte, o Congresso Nacional que redigiu a Constituição de 1988 e passou a dividir o poder com o Executivo, e o PSDB, fundado em 1988 por dissidentes do PMDB, que governou o país entre 1995 e 2003 depois do Plano Real.",
-  "updatedAt": "2026-11-28",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de MDB, Constituinte de 1987, Congresso Nacional, PSDB e Plano Real; fontes verificadas por acesso direto em 28/11/2026 (Emenda Constitucional nº 26/1985, Constituição de 1988 e Lei 9.069/1995 no Planalto, portais da Câmara dos Deputados e do Senado Federal e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -42,6 +42,19 @@
       "justification": "Mostra a origem das regras do sistema.",
       "sourceIds": [
         "src-npr-ec26"
+      ]
+    },
+    {
+      "id": "aprofundar-constituicao-de-1988",
+      "title": "A Constituição e os poderes da República",
+      "reason": "O texto constitucional permite examinar o resultado da Constituinte e a distribuição de competências entre os poderes.",
+      "question": "Que decisões dependem da atuação conjunta do Executivo e do Legislativo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "constituicao-federal-1988"
+      },
+      "sourceIds": [
+        "src-npr-constituicao-1988"
       ]
     },
     {

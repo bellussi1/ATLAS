@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Segregação racial e luta por direitos: Brasil, Estados Unidos e África do Sul",
   "question": "Como sociedades marcadas pela escravidão e pelo colonialismo construíram hierarquias raciais na lei, e como movimentos de direitos as desmontaram?",
-  "deck": "Da abolição brasileira ao movimento pelos direitos civis nos Estados Unidos e ao fim do apartheid na África do Sul, cinco paradas comparam regimes de segregação e as normas de direitos que os confrontaram.",
+  "deck": "Da abolição brasileira ao movimento pelos direitos civis nos Estados Unidos e ao fim do apartheid na África do Sul, seis paradas comparam regimes de segregação e as normas de direitos que os confrontaram.",
   "summary": "O percurso compara três trajetórias: a abolição sem integração no Brasil, a segregação legal no sul dos Estados Unidos desmontada entre 1954 e 1965, e o apartheid sul-africano de 1948 a 1994, tendo como pano de fundo a afirmação internacional dos direitos humanos depois de 1948.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de escravidão e abolição, direitos civis, apartheid, direitos humanos e quilombismo; fontes verificadas por acesso direto em 28/11/2026 (Lei Áurea no Planalto, O Abolicionismo no Wikisource, documentos dos National Archives dos Estados Unidos, Constituição sul-africana de 1996 no portal do governo, verbete da Britannica e Declaração Universal dos Direitos Humanos no portal da ONU). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,10 @@
         "slug": "escravidao-e-abolicao"
       },
       "justification": "Abre pelo caso brasileiro, último das Américas a abolir a escravidão.",
-      "sourceIds": ["src-dcs-lei-aurea", "src-dcs-nabuco"]
+      "sourceIds": [
+        "src-dcs-lei-aurea",
+        "src-dcs-nabuco"
+      ]
     },
     {
       "id": "leitura-direitos-civis",
@@ -39,7 +42,10 @@
       },
       "justification": "Segundo caso: segregação imposta por lei e desmontada por decisões judiciais e legislação federal.",
       "contextEntityId": "wiki-topic-direitos-civis",
-      "sourceIds": ["src-dcs-brown", "src-dcs-civil-rights-act"]
+      "sourceIds": [
+        "src-dcs-brown",
+        "src-dcs-civil-rights-act"
+      ]
     },
     {
       "id": "leitura-apartheid",
@@ -52,7 +58,10 @@
       },
       "justification": "Terceiro caso: segregação levada ao estatuto de projeto de Estado.",
       "contextEntityId": "wiki-topic-apartheid",
-      "sourceIds": ["src-dcs-britannica-apartheid", "src-dcs-constituicao-africa-do-sul"]
+      "sourceIds": [
+        "src-dcs-britannica-apartheid",
+        "src-dcs-constituicao-africa-do-sul"
+      ]
     },
     {
       "id": "leitura-direitos-humanos",
@@ -65,7 +74,22 @@
       },
       "justification": "Oferece o referencial normativo comum aos três casos nacionais.",
       "contextEntityId": "wiki-topic-direitos-humanos",
-      "sourceIds": ["src-dcs-dudh"]
+      "sourceIds": [
+        "src-dcs-dudh"
+      ]
+    },
+    {
+      "id": "leitura-abdias",
+      "title": "Organização negra e cidadania no Brasil",
+      "reason": "Apresenta a trajetória de Abdias do Nascimento antes de examinar o quilombismo como formulação política.",
+      "question": "Como a atuação cultural e política de Abdias do Nascimento ajuda a entender sua formulação do quilombismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "abdias-do-nascimento"
+      },
+      "sourceIds": [
+        "src-dcs-quilombismo-regepe"
+      ]
     },
     {
       "id": "leitura-quilombismo",
@@ -78,7 +102,9 @@
       },
       "justification": "Fecha a comparação devolvendo a pergunta ao caso brasileiro.",
       "contextEntityId": "wiki-topic-quilombismo",
-      "sourceIds": ["src-dcs-quilombismo-regepe"]
+      "sourceIds": [
+        "src-dcs-quilombismo-regepe"
+      ]
     }
   ],
   "branches": [
@@ -109,15 +135,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Situa na linha do tempo a abolição de 1888, as leis de 1964 e 1965 e as eleições sul-africanas de 1994."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne abolicionistas, juristas e lideranças dos movimentos citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "conceitos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
       "reason": "Permite consultar conceitos como cidadania, igualdade e direitos civis."
     }
   ],

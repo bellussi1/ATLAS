@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Gerado automaticamente com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -71,6 +71,20 @@
       "sourceIds": [
         "src-britannica-islamism",
         "src-acervo"
+      ]
+    },
+    {
+      "id": "aprofundar-laicidade",
+      "title": "Laicidade: regras para a convivência religiosa",
+      "reason": "A leitura permite comparar a separação institucional entre Estado e igrejas com as garantias de liberdade religiosa.",
+      "question": "Como a separação institucional pode proteger tanto a crença quanto a descrença?",
+      "destination": {
+        "type": "verbete",
+        "slug": "secularismo"
+      },
+      "sourceIds": [
+        "src-planalto-d119a",
+        "src-legifrance-loi-1905"
       ]
     },
     {
@@ -162,6 +176,6 @@
       "url": "https://plato.stanford.edu/entries/religion-politics/"
     }
   ],
-  "updatedAt": "2026-11-24",
-  "version": "1.1.0"
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1"
 }

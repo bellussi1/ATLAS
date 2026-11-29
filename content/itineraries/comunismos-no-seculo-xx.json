@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Comunismos no século XX: Lenin, Trotsky, Stalin e Mao",
   "question": "Como uma mesma tradição revolucionária se dividiu em correntes rivais sobre o partido, a revolução mundial e o papel dos camponeses?",
-  "deck": "Da Revolução Russa ao leninismo, ao trotskismo, ao stalinismo e ao maoismo, cinco paradas comparam as principais variantes do comunismo no poder e na oposição.",
+  "deck": "Da Revolução Russa ao leninismo, ao trotskismo, ao stalinismo e ao maoismo, seis paradas comparam as principais variantes do comunismo no poder e na oposição.",
   "summary": "O percurso parte da tomada do poder pelos bolcheviques em 1917 e acompanha as divergências que se seguiram: o partido de vanguarda de Lenin, a revolução permanente de Trotsky, o socialismo em um só país de Stalin e a revolução camponesa de Mao, com atenção às consequências políticas e humanas de cada experiência.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico, o verbete de stalinismo e as leituras de Revolução Russa, leninismo, trotskismo e maoismo; fontes verificadas por acesso direto em 28/11/2026 (verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,9 @@
         "slug": "revolucao-russa"
       },
       "justification": "Abre pelo acontecimento comum a todas as correntes comparadas.",
-      "sourceIds": ["src-com-britannica-russian-revolution"]
+      "sourceIds": [
+        "src-com-britannica-russian-revolution"
+      ]
     },
     {
       "id": "leitura-leninismo",
@@ -38,7 +40,23 @@
         "slug": "leninismo"
       },
       "justification": "Apresenta a matriz organizativa das correntes seguintes.",
-      "sourceIds": ["src-com-britannica-leninism", "src-com-britannica-lenin"]
+      "sourceIds": [
+        "src-com-britannica-leninism",
+        "src-com-britannica-lenin"
+      ]
+    },
+    {
+      "id": "leitura-internacional-comunista",
+      "title": "Organização internacional dos partidos",
+      "reason": "Mostra o meio institucional pelo qual a experiência soviética entrou no debate estratégico de partidos de diferentes países.",
+      "question": "Como um programa internacional convivia com as condições políticas de cada país?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacional-comunista"
+      },
+      "sourceIds": [
+        "src-com-britannica-leninism"
+      ]
     },
     {
       "id": "leitura-trotskismo",
@@ -50,7 +68,10 @@
         "slug": "trotskismo"
       },
       "justification": "Mostra a principal oposição comunista ao regime soviético.",
-      "sourceIds": ["src-com-britannica-trotskyism", "src-com-britannica-trotsky"]
+      "sourceIds": [
+        "src-com-britannica-trotskyism",
+        "src-com-britannica-trotsky"
+      ]
     },
     {
       "id": "verbete-stalinismo",
@@ -63,7 +84,9 @@
       },
       "justification": "Representa a corrente que venceu a disputa pelo poder na União Soviética.",
       "contextEntityId": "wiki-topic-stalinismo",
-      "sourceIds": ["src-com-britannica-stalinism"]
+      "sourceIds": [
+        "src-com-britannica-stalinism"
+      ]
     },
     {
       "id": "leitura-maoismo",
@@ -76,7 +99,10 @@
       },
       "justification": "Fecha com a variante que disputou com Moscou a liderança do comunismo mundial.",
       "contextEntityId": "wiki-topic-maoismo",
-      "sourceIds": ["src-com-britannica-maoism", "src-com-britannica-mao"]
+      "sourceIds": [
+        "src-com-britannica-maoism",
+        "src-com-britannica-mao"
+      ]
     }
   ],
   "branches": [
@@ -119,15 +145,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os dirigentes e teóricos comunistas citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Permite comparar partidos comunistas de diferentes correntes registrados no acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo a Revolução de Outubro, a vitória comunista na China e a ruptura sino-soviética."
     }
   ],

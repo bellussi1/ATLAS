@@ -37,6 +37,7 @@ describe('ATLAS navigation', () => {
       '/leitura/anarquismo',
       '/grafos',
       '/mapa',
+      '/como-usar',
       '/privacidade',
       '/cookies',
       '/changelog',

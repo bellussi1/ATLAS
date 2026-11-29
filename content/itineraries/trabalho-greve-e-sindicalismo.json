@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Trabalho e greve: do sindicalismo revolucionário ao trabalhismo",
   "question": "A organização dos trabalhadores deveria derrubar o Estado pela greve geral ou conquistar direitos por meio dele?",
-  "deck": "Do sindicalismo da Primeira Internacional à Carta de Amiens, ao anarcossindicalismo, à greve geral de 1917 em São Paulo e ao trabalhismo varguista, cinco paradas comparam estratégias do movimento operário.",
+  "deck": "Do sindicalismo da Primeira Internacional à Carta de Amiens, ao anarcossindicalismo, à greve geral de 1917 em São Paulo e ao trabalhismo varguista, seis paradas comparam estratégias do movimento operário.",
   "summary": "O percurso acompanha duas respostas à questão social: a ação direta dos sindicatos autônomos, que fez da greve geral seu instrumento, e a incorporação dos trabalhadores ao Estado por meio da legislação trabalhista e do sindicato oficial, que no Brasil marcou a passagem da Primeira República à Era Vargas.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de sindicalismo, sindicalismo revolucionário, anarcossindicalismo e trabalhismo; fontes verificadas por acesso direto em 28/11/2026 (verbete do FGV CPDOC sobre a greve de 1917, CLT no Planalto, texto de Rudolf Rocker na The Anarchist Library e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pelo tronco comum das estratégias comparadas.",
       "contextEntityId": "wiki-topic-sindicalismo",
-      "sourceIds": ["src-trab-britannica-syndicalism"]
+      "sourceIds": [
+        "src-trab-britannica-syndicalism"
+      ]
     },
     {
       "id": "leitura-sindicalismo-revolucionario",
@@ -40,7 +42,9 @@
       },
       "justification": "Mostra a vertente que fez do sindicato o próprio sujeito da revolução.",
       "contextEntityId": "wiki-topic-sindicalismo-revolucionario",
-      "sourceIds": ["src-trab-britannica-syndicalism"]
+      "sourceIds": [
+        "src-trab-britannica-syndicalism"
+      ]
     },
     {
       "id": "leitura-anarcossindicalismo",
@@ -53,7 +57,9 @@
       },
       "justification": "Liga a estratégia sindical a um projeto de sociedade.",
       "contextEntityId": "wiki-topic-anarcossindicalismo",
-      "sourceIds": ["src-trab-rocker"]
+      "sourceIds": [
+        "src-trab-rocker"
+      ]
     },
     {
       "id": "verbete-greve-1917",
@@ -66,7 +72,19 @@
       },
       "justification": "Caso brasileiro da estratégia de ação direta.",
       "contextEntityId": "wiki-topic-greve-geral-de-1917",
-      "sourceIds": ["src-trab-cpdoc-greve-1917"]
+      "sourceIds": [
+        "src-trab-cpdoc-greve-1917"
+      ]
+    },
+    {
+      "id": "aprofundar-greve",
+      "title": "A paralisação como instrumento de negociação",
+      "reason": "A leitura de Greve permite separar o ato coletivo de suspender o trabalho das diferentes doutrinas sindicais.",
+      "question": "O que faz uma greve funcionar como instrumento de negociação?",
+      "destination": {
+        "type": "leitura",
+        "slug": "greve"
+      }
     },
     {
       "id": "leitura-trabalhismo",
@@ -79,7 +97,9 @@
       },
       "justification": "Fecha com a estratégia oposta à ação direta, no mesmo país.",
       "contextEntityId": "wiki-topic-trabalhismo",
-      "sourceIds": ["src-trab-clt-1943"]
+      "sourceIds": [
+        "src-trab-clt-1943"
+      ]
     }
   ],
   "branches": [
@@ -110,15 +130,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Reúne sindicatos, confederações e organizações operárias citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo a Primeira Internacional, a greve de 1917 e a CLT."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso a militantes e formuladores do movimento operário."
     }
   ],

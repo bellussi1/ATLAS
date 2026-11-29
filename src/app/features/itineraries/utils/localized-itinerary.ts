@@ -1,5 +1,6 @@
 import type { ItineraryTranslation } from '@core/content/models/content-translation';
 import type { Itinerary, ItineraryKind } from '@itineraries/models/itinerary.schema';
+import type { ItinerarySummary } from '@itineraries/models/itinerary-summary';
 
 export const ITINERARY_KIND_UI_KEYS = {
   historico: 'itinerary.kind.historico',
@@ -54,6 +55,26 @@ export function localizeItinerary(
     connections: itinerary.connections.map((connection, index) => {
       const tr = translation.text.connections[index];
       return tr ? { ...connection, reason: tr.reason } : connection;
+    }),
+  };
+}
+
+/** The same overlay for catalogue summaries: title, question, summary, note and stop titles. */
+export function localizeItinerarySummary(
+  summary: ItinerarySummary,
+  translation: ItineraryTranslation | null | undefined,
+): ItinerarySummary {
+  if (!translation || translation.slug !== summary.slug) return summary;
+  const stopsById = new Map(translation.text.stops.map((stop) => [stop.id, stop]));
+  return {
+    ...summary,
+    title: translation.text.title,
+    question: translation.text.question,
+    summary: translation.text.summary,
+    ...(translation.text.coverageNote ? { coverageNote: translation.text.coverageNote } : {}),
+    stops: summary.stops.map((stop) => {
+      const tr = stopsById.get(stop.id);
+      return tr ? { ...stop, title: tr.title } : stop;
     }),
   };
 }

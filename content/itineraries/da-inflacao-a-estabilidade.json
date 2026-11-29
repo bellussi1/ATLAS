@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Da inflação à estabilidade: desenvolvimentismo, crise e Plano Real",
   "question": "Como o Brasil passou de décadas de crescimento com inflação à hiperinflação dos anos 1980 e à estabilização de 1994?",
-  "deck": "Do desenvolvimentismo ao neoliberalismo e ao Plano Real, quatro paradas acompanham as escolhas de política econômica que marcaram o Brasil da segunda metade do século XX.",
+  "deck": "Do desenvolvimentismo ao neoliberalismo e ao Plano Real, seis paradas acompanham as escolhas de política econômica que marcaram o Brasil da segunda metade do século XX.",
   "summary": "O percurso segue o modelo de industrialização dirigida pelo Estado, financiado em parte por endividamento externo, a crise da dívida e a hiperinflação dos anos 1980, o debate sobre reformas de mercado e o Plano Real, lançado em 1994, que criou nova moeda e acabou com a inflação descontrolada.",
-  "updatedAt": "2026-11-28",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de desenvolvimentismo, ditadura militar brasileira, neoliberalismo e Plano Real; fontes verificadas por acesso direto em 28/11/2026 (Lei 9.069/1995 no Planalto, documento de 1949 no repositório da CEPAL e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -29,6 +29,19 @@
       "contextEntityId": "wiki-topic-desenvolvimentismo",
       "sourceIds": [
         "src-inf-cepal-1949"
+      ]
+    },
+    {
+      "id": "leitura-bretton-woods",
+      "title": "Moeda e ordem internacional",
+      "reason": "Oferece contexto para comparar o espaço de decisão brasileiro com as regras monetárias e financeiras do pós-guerra.",
+      "question": "Como a relação entre moeda nacional e financiamento externo afeta as escolhas de política econômica?",
+      "destination": {
+        "type": "leitura",
+        "slug": "bretton-woods"
+      },
+      "sourceIds": [
+        "src-inf-britannica-brazil-economy"
       ]
     },
     {
@@ -58,6 +71,19 @@
       "justification": "Fornece o contexto de ideias da virada dos anos 1990.",
       "sourceIds": [
         "src-inf-britannica-neoliberalism"
+      ]
+    },
+    {
+      "id": "leitura-collor",
+      "title": "A estabilização tentada antes do Real",
+      "reason": "Traz a experiência dos planos do governo Collor à comparação de estratégias para frear a inflação.",
+      "question": "Que diferenças se observam entre conter a liquidez por bloqueio e introduzir uma nova unidade monetária?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fernando-collor"
+      },
+      "sourceIds": [
+        "src-inf-britannica-brazil-economy"
       ]
     },
     {

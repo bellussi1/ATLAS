@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Representação em crise: democracia direta, escândalos e populismo",
   "question": "Quando os cidadãos desconfiam dos representantes, a saída é decidir diretamente, punir os desvios ou confiar num líder que fale pelo povo?",
-  "deck": "Da democracia representativa à democracia direta, ao escândalo do mensalão e aos populismos, quatro paradas examinam respostas à crise de confiança nas instituições representativas.",
+  "deck": "Da democracia representativa à democracia direta, ao escândalo do mensalão e aos populismos, seis paradas examinam respostas à crise de confiança nas instituições representativas.",
   "summary": "O percurso compara três respostas à desconfiança nos representantes: ampliar a decisão direta dos cidadãos, como em referendos e plebiscitos; investigar e punir a corrupção, como no julgamento do mensalão pelo Supremo Tribunal Federal em 2012; e apostar em lideranças que se apresentam como voz do povo contra as elites.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de democracia, democracia direta, escândalo do mensalão e populismos; fontes verificadas por acesso direto em 28/11/2026 (página da AP 470 no portal do Supremo Tribunal Federal, Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,22 @@
         "slug": "democracia"
       },
       "justification": "Abre pelo modelo cuja crise o percurso examina.",
-      "sourceIds": ["src-rc-sep-democracy"]
+      "sourceIds": [
+        "src-rc-sep-democracy"
+      ]
+    },
+    {
+      "id": "aprofundar-liberalismo",
+      "title": "Limites do poder da maioria",
+      "reason": "A tradição liberal oferece critérios para discutir representação e proteção de direitos individuais.",
+      "question": "Quais decisões devem ficar fora do alcance de uma maioria circunstancial?",
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo"
+      },
+      "sourceIds": [
+        "src-rc-sep-democracy"
+      ]
     },
     {
       "id": "leitura-democracia-direta",
@@ -38,7 +53,10 @@
         "slug": "democracia-direta"
       },
       "justification": "Primeira resposta: decidir diretamente.",
-      "sourceIds": ["src-rc-britannica-direct-democracy", "src-rc-britannica-referendum"]
+      "sourceIds": [
+        "src-rc-britannica-direct-democracy",
+        "src-rc-britannica-referendum"
+      ]
     },
     {
       "id": "leitura-mensalao",
@@ -50,7 +68,19 @@
         "slug": "escandalo-do-mensalao"
       },
       "justification": "Segunda resposta: investigar e punir desvios dos representantes.",
-      "sourceIds": ["src-rc-stf-ap470"]
+      "sourceIds": [
+        "src-rc-stf-ap470"
+      ]
+    },
+    {
+      "id": "aprofundar-impeachment-de-dilma-rousseff",
+      "title": "Mandatos, conflitos e responsabilização",
+      "reason": "O impeachment permite discutir como um mandato representativo pode terminar antes da eleição seguinte.",
+      "question": "Como distinguir perda de apoio parlamentar de responsabilidade jurídica?",
+      "destination": {
+        "type": "verbete",
+        "slug": "impeachment-de-dilma-rousseff"
+      }
     },
     {
       "id": "leitura-populismos",
@@ -62,7 +92,9 @@
         "slug": "populismos"
       },
       "justification": "Terceira resposta: substituir mediações por lideranças.",
-      "sourceIds": ["src-rc-britannica-populism"]
+      "sourceIds": [
+        "src-rc-britannica-populism"
+      ]
     }
   ],
   "branches": [
@@ -77,19 +109,40 @@
         "slug": "supremo-tribunal-federal"
       },
       "exit": "Saída institucional para o Supremo Tribunal Federal."
+    },
+    {
+      "id": "ramo-congresso-nacional-do-brasil-comparacao",
+      "fromStop": "leitura-democracia-direta",
+      "title": "Onde a representação toma decisões",
+      "reason": "O Congresso oferece um caso para comparar deliberação representativa e decisão popular direta.",
+      "question": "Que decisões o eleitor delega ao Congresso?",
+      "destination": {
+        "type": "leitura",
+        "slug": "congresso-nacional-do-brasil"
+      },
+      "convergesAt": "leitura-populismos"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "conceitos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
       "reason": "Dá acesso a conceitos como representação, referendo e accountability."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo o mensalão, o julgamento de 2012 e as consultas populares."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Reúne os partidos envolvidos no escândalo e no debate sobre representação."
     }
   ],

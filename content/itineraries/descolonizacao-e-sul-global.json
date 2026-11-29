@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Fonte Wikipédia substituída em 26/11/2026 por fontes acadêmicas e diplomáticas verificadas (SEP Colonialism e Africana Philosophy, IEP Fanon, US Office of the Historian — Bandung 1955 e Descolonização 1945–1960, Enciclopedia Treccani — Colonialismo, Imperialismo e Panafricanismo, e Marxists Internet Archive — Cabral); aguarda revisão humana."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -25,7 +25,10 @@
       },
       "justification": "Estabelece a base histórica dos sistemas de dominação territorial e econômica.",
       "contextEntityId": "wiki-topic-colonialismo",
-      "sourceIds": ["src-sep-colonialism", "src-treccani-colonialismo"]
+      "sourceIds": [
+        "src-sep-colonialism",
+        "src-treccani-colonialismo"
+      ]
     },
     {
       "id": "imperialismo-e-teoria-critica",
@@ -38,7 +41,10 @@
       },
       "justification": "Distingue ocupação colonial formal de mecanismos financeiros e geopolíticos.",
       "contextEntityId": "wiki-topic-imperialismo",
-      "sourceIds": ["src-sep-colonialism", "src-treccani-imperialismo"]
+      "sourceIds": [
+        "src-sep-colonialism",
+        "src-treccani-imperialismo"
+      ]
     },
     {
       "id": "bandung-e-descolonizacao-afro-asiatica",
@@ -51,7 +57,23 @@
       },
       "justification": "Situa o ciclo pós-Segunda Guerra e a emergência diplomática do Terceiro Mundo.",
       "contextEntityId": "wiki-topic-descolonizacao",
-      "sourceIds": ["src-statedept-bandung", "src-statedept-decolonization"]
+      "sourceIds": [
+        "src-statedept-bandung",
+        "src-statedept-decolonization"
+      ]
+    },
+    {
+      "id": "leitura-nao-alinhados",
+      "title": "De Bandung ao não alinhamento",
+      "reason": "Examina um desdobramento diplomático da cooperação afro-asiática e as formas de defender autonomia diante dos blocos da Guerra Fria.",
+      "question": "Que autonomia diplomática o não alinhamento pretendia assegurar a países recém-independentes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nao-alinhados"
+      },
+      "sourceIds": [
+        "src-statedept-bandung"
+      ]
     },
     {
       "id": "revolucoes-e-libertacao-nacional",
@@ -64,7 +86,25 @@
         "anchor": "experiencias"
       },
       "justification": "Relaciona descolonização e mudanças estruturais nas estruturas de poder.",
-      "sourceIds": ["src-mia-cabral", "src-iep-fanon"]
+      "sourceIds": [
+        "src-mia-cabral",
+        "src-iep-fanon"
+      ]
+    },
+    {
+      "id": "palau-fim-da-tutela",
+      "title": "Palau, 1994 — Quem declarou encerrada a tutela?",
+      "reason": "O novo acordo de estatuto entrou em vigor em 1º de outubro. O Conselho de Segurança pronunciou-se sobre a tutela em novembro.",
+      "question": "Quais documentos registram a escolha em plebiscito, a livre associação e o encerramento da tutela?",
+      "destination": {
+        "type": "verbete",
+        "slug": "resolucao-956-conselho-seguranca-onu"
+      },
+      "contextEntityId": "work-resolucao-956-conselho-seguranca-onu",
+      "sourceIds": [
+        "src-integracao-956",
+        "src-leitura-onu-palau"
+      ]
     },
     {
       "id": "rede-descolonizacao-no-grafo",
@@ -76,7 +116,11 @@
         "nodeId": "wiki-topic-descolonizacao"
       },
       "justification": "Integra os atores históricos, países e correntes do percurso em rede.",
-      "sourceIds": ["src-treccani-panafricanismo", "src-sep-africana", "src-statedept-bandung"]
+      "sourceIds": [
+        "src-treccani-panafricanismo",
+        "src-sep-africana",
+        "src-statedept-bandung"
+      ]
     }
   ],
   "branches": [
@@ -168,8 +212,18 @@
       "id": "src-statedept-decolonization",
       "title": "Office of the Historian (U.S. Department of State) — Decolonization of Asia and Africa, 1945–1960",
       "url": "https://history.state.gov/milestones/1945-1952/asia-and-africa"
+    },
+    {
+      "id": "src-integracao-956",
+      "title": "Resolução 956",
+      "url": "https://digitallibrary.un.org/record/163867"
+    },
+    {
+      "id": "src-leitura-onu-palau",
+      "title": "Exercício da autodeterminação em Palau",
+      "url": "https://digitallibrary.un.org/record/171191"
     }
   ],
-  "updatedAt": "2026-11-26",
-  "version": "1.1.0"
+  "updatedAt": "2026-11-29",
+  "version": "1.1.2"
 }

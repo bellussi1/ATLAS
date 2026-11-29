@@ -71,7 +71,17 @@
           <p class="itinerary__coverage" role="note">{{ item.coverageNote }}</p>
         }
 
-        @if (item.stops[0]; as firstStop) {
+        <app-itinerary-progress [marks]="stopMarks()" (resetProgress)="resetProgress()" />
+
+        @if (readCount() && nextUnreadStop(); as resume) {
+          <a
+            class="itinerary__start atlas-press"
+            [href]="pagePath() + '#parada-' + resume.id"
+            (click)="$event.preventDefault(); selectStop(resume.id, true)"
+          >
+            {{ 'itinerary.progress.continue' | t }} <app-icon name="chevron-down" />
+          </a>
+        } @else if (item.stops[0]; as firstStop) {
           <a
             class="itinerary__start atlas-press"
             [href]="pagePath() + '#parada-' + firstStop.id"
@@ -104,6 +114,7 @@
             <li
               class="itinerary-index__item"
               [attr.data-type]="stop.destination.type"
+              [class.is-read]="isStopRead(stop.id)"
               [class.is-past]="i < activeStopIndex()"
               [class.is-active]="i === activeStopIndex()"
             >
@@ -120,7 +131,12 @@
                 >
                 <span class="itinerary-index__text">
                   <span class="itinerary-index__name">{{ stop.title }}</span>
-                  <small>{{ destinationOf(stop.destination).kindLabel }}</small>
+                  <small
+                    >{{ destinationOf(stop.destination).kindLabel }}
+                    @if (isStopRead(stop.id)) {
+                      · {{ 'itinerary.stop.readState' | t }}
+                    }
+                  </small>
                 </span>
               </a>
               @if (branchesByStop().get(stop.id); as branches) {
@@ -159,6 +175,7 @@
               <li
                 class="roadmap-overview__node"
                 [attr.data-type]="stop.destination.type"
+                [class.is-read]="isStopRead(stop.id)"
                 [class.is-past]="i < activeStopIndex()"
                 [class.is-active]="i === activeStopIndex()"
                 [class.has-branch]="!!branchesByStop().get(stop.id)?.length"
@@ -167,7 +184,13 @@
                   class="roadmap-overview__link"
                   [href]="pagePath() + '#parada-' + stop.id"
                   [attr.title]="stop.title"
-                  [attr.aria-label]="'Parada ' + (i + 1) + ': ' + stop.title"
+                  [attr.aria-label]="
+                    'Parada ' +
+                    (i + 1) +
+                    ': ' +
+                    stop.title +
+                    (isStopRead(stop.id) ? ' (' + ('itinerary.stop.readState' | t) + ')' : '')
+                  "
                   (click)="$event.preventDefault(); selectStop(stop.id, true)"
                 >
                   <span
@@ -193,6 +216,7 @@
               [id]="'parada-' + stop.id"
               class="roadmap-item"
               [attr.data-type]="stop.destination.type"
+              [class.is-read]="isStopRead(stop.id)"
               [class.is-past]="i < activeStopIndex()"
               [class.is-active]="i === activeStopIndex()"
               [class.is-last]="last"
@@ -235,6 +259,10 @@
                     }
 
                     <div class="stop__actions">
+                      <app-stop-mark
+                        [read]="isStopRead(stop.id)"
+                        (toggled)="toggleStopRead(stop.id)"
+                      />
                       <a
                         class="stop__link atlas-press"
                         [routerLink]="dest.commands"

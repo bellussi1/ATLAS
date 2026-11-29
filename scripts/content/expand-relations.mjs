@@ -233,6 +233,18 @@ if (flag('--isolated')) {
   }
 }
 
+// `--sparse <n>` keeps only candidates that reach a record with at most n relations.
+const sparse = option('--sparse', null);
+if (sparse !== null) {
+  const ceiling = Number(sparse);
+  for (const [key, candidate] of candidates) {
+    const thin =
+      (degree.get(candidate.from.id) ?? 0) <= ceiling ||
+      (degree.get(candidate.to.id) ?? 0) <= ceiling;
+    if (!thin) candidates.delete(key);
+  }
+}
+
 const ranked = [...candidates.values()].sort((a, b) => b.score - a.score);
 const perEntityCount = new Map();
 const selected = [];

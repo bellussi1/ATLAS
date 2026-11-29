@@ -5,10 +5,10 @@
   "slug": "feminismo-cidadania-e-direitos",
   "itineraryId": "itinerary-feminismo-cidadania-e-direitos",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.1.0",
-  "sourceDigest": "84db14d2610958d4818df11c153696f4fcf5979dcf2c8cce569fd53e50a6e684",
-  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
-  "preparedAt": "2026-11-25",
+  "sourceVersion": "1.1.1",
+  "sourceDigest": "3081b273bad5ab6f6a76fbee02f12fd22af8f3794dd7527f8f63ddb35d02b75a",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
   "text": {
     "title": "Feminism, suffrage, and citizenship: struggles for civil and political rights",
     "question": "How did feminist and suffragist movements transform the modern concept of citizenship and human rights?",
@@ -21,6 +21,12 @@
         "reason": "In 1792, Mary Wollstonecraft criticized the exclusion of women from Enlightenment and revolutionary movements, advocating for rational education and legal citizenship for women.",
         "question": "How did Mary Wollstonecraft strain the universal promises of the Enlightenment and early liberalism?",
         "justification": "Initial philosophical foundation of feminist critique of restricted citizenship."
+      },
+      {
+        "id": "parada-feminismo",
+        "title": "Political feminism: what counts as equality?",
+        "reason": "Sets demands for political rights alongside debates over the material and social conditions needed to exercise those rights.",
+        "question": "Why does gaining a right not settle the struggle for equality?"
       },
       {
         "id": "sufragio-e-voto-feminino",
@@ -80,9 +86,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-26",
-    "reference": "ATLAS-TR-2026-11-26-EN-ITIN-W5",
-    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+    "reviewer": "AI assistant",
+    "reviewedAt": "2026-11-29",
+    "reference": "itineraries-2026-11-29 batch",
+    "note": "[conferência de IA] Tradução assistida por IA, alinhada à estrutura; sem revisão humana."
   }
 }

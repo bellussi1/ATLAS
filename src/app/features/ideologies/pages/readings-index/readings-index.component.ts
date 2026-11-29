@@ -1,10 +1,12 @@
 import { DOCUMENT } from '@angular/common';
 import {
+  afterNextRender,
   ChangeDetectionStrategy,
   Component,
   computed,
   effect,
   inject,
+  Injector,
   signal,
   untracked,
 } from '@angular/core';
@@ -21,7 +23,10 @@ import { AtlasHeadingDirective } from '@shared/directives/heading/heading.direct
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
-import { AtlasPaginationComponent } from '@shared/ui/pagination/pagination.component';
+import {
+  AtlasPaginationComponent,
+  scrollToListTop,
+} from '@shared/ui/pagination/pagination.component';
 import { AtlasSealComponent } from '@shared/ui/seal/seal.component';
 import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
 import { AtlasTextFieldComponent } from '@shared/ui/text-field/text-field.component';
@@ -78,6 +83,7 @@ const compiledStats = homeStats as { readings: ReadingCard[] };
 export class ReadingsIndexComponent {
   private readonly router = inject(Router);
   private readonly document = inject(DOCUMENT);
+  private readonly injector = inject(Injector);
   private readonly repository = inject(ContentRepository);
   private readonly i18n = inject(I18nService);
   readonly readings = rankByPopularity(
@@ -114,6 +120,8 @@ export class ReadingsIndexComponent {
   });
 
   readonly page = signal(1);
+  /** Side the new page enters from, so the cards follow the reader's direction. */
+  readonly pageDirection = signal<'next' | 'prev'>('next');
   readonly paged = computed(() => explorerPage(this.filtered(), this.page(), READINGS_PAGE_SIZE));
 
   /**
@@ -171,10 +179,11 @@ export class ReadingsIndexComponent {
   }
 
   goToPage(page: number): void {
+    this.pageDirection.set(page < this.paged().page ? 'prev' : 'next');
     this.page.set(page);
-    this.document
-      .getElementById('readings-results')
-      ?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    afterNextRender(() => scrollToListTop(this.document.getElementById('readings-results')), {
+      injector: this.injector,
+    });
   }
 
   entryPath(slug: string): string {

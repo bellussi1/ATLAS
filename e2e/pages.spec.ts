@@ -26,6 +26,7 @@ const declaredDestinations = [
   '/itinerarios',
   '/grafos',
   '/mapa',
+  '/como-usar',
   '/privacidade',
   '/cookies',
   '/changelog',
@@ -314,9 +315,10 @@ test('a verbete with a continuous reading offers the contextual path', async ({ 
   await expect(
     page.getByRole('heading', { name: 'Este verbete tem contexto maior' }),
   ).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Continuar em Marxismo' })).toHaveAttribute(
+  // The reading rooted at the record itself comes first; Marxismo still appears among the links.
+  await expect(page.getByRole('link', { name: 'Continuar em Karl Marx' })).toHaveAttribute(
     'href',
-    '/leitura/marxismo',
+    '/leitura/karl-marx',
   );
   await expect(page.getByRole('link', { name: 'Voltar ao topo' })).toBeVisible();
 });
@@ -732,8 +734,14 @@ test('home keeps the poster colour and tints each later section as it scrolls', 
   await page.goto('/');
   const home = page.locator('app-home-page');
   await expect(home).toHaveAttribute('data-tone', '0');
+  // The tone follows the section's position, so the guide call or other sections can come first.
+  const readingsTone = await page
+    .locator('[data-tone-section]')
+    .evaluateAll((sections) =>
+      String(sections.findIndex((section) => section.classList.contains('readings')) % 6),
+    );
   await page.locator('.readings').scrollIntoViewIfNeeded();
-  await expect(home).toHaveAttribute('data-tone', '2');
+  await expect(home).toHaveAttribute('data-tone', readingsTone);
   await expect(home).not.toHaveAttribute('data-tone', '0');
 });
 
@@ -781,7 +789,8 @@ test('/acervo/fontes paginates and a source anchor opens the page that holds it'
   await page.goto('/acervo/fontes');
   const rows = page.locator('.source-row');
   await expect(rows).toHaveCount(18);
-  const pager = page.getByRole('navigation', { name: 'Páginas de resultados' });
+  // Lists repeat the pager above and below the results; the top one is used here.
+  const pager = page.getByRole('navigation', { name: 'Páginas de resultados' }).first();
   await pager.getByRole('button', { name: /^Página 2 de/ }).click();
   await expect(page).toHaveURL(/pagina=2/);
   await expect(rows).toHaveCount(18);
@@ -826,6 +835,7 @@ test('paging brings the results into view and filtering keeps the place', async 
   await recordFrames(() =>
     page
       .getByRole('navigation', { name: 'Páginas de resultados' })
+      .first()
       .getByRole('button', { name: 'Próxima' })
       .click(),
   );

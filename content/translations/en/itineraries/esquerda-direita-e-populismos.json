@@ -5,10 +5,10 @@
   "slug": "esquerda-direita-e-populismos",
   "itineraryId": "itinerary-esquerda-direita-e-populismos",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.1.0",
-  "sourceDigest": "c901214ea0c4d896e1342930c873349fec6ebf4b3441d8a57c8a5eaa806df852",
-  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
-  "preparedAt": "2026-11-23",
+  "sourceVersion": "1.1.1",
+  "sourceDigest": "f37474f21b4334b6b31457fa370fcaf4e5ee6d03d65856660ad60e3dc119d866",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
   "text": {
     "title": "Left, Right, and Populism: A Historical Overview",
     "question": "How did the ideologies of left, right, and populism develop and manifest in Brazil?",
@@ -44,6 +44,12 @@
         "justification": "Understanding the role of political parties and movements is essential for grasping Brazil’s political dynamics."
       },
       {
+        "id": "parada-populismos",
+        "title": "Populism: how the divide between the people and the elite is drawn",
+        "reason": "Returns to the concept to compare forms of representation and mobilization before moving beyond Brazil.",
+        "question": "When does the opposition between the people and the elite cut across the left–right divide?"
+      },
+      {
         "id": "stop-contexto-internacional",
         "title": "International Context",
         "reason": "This section places Brazilian political ideologies in relation to global movements and trends.",
@@ -77,9 +83,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-23",
-    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
-    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+    "reviewer": "AI assistant",
+    "reviewedAt": "2026-11-29",
+    "reference": "itineraries-2026-11-29 batch",
+    "note": "[conferência de IA] Tradução assistida por IA, alinhada à estrutura; sem revisão humana."
   }
 }

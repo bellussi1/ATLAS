@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Cristandade dividida e conquista da América",
   "question": "Como a ruptura religiosa da Europa e a conquista das Américas, no mesmo século XVI, moldaram o mundo moderno?",
-  "deck": "Da Reforma Protestante à colonização espanhola da América, ao colonialismo europeu e à escravidão, quatro paradas acompanham religião, império e exploração no início da era moderna.",
+  "deck": "Da Reforma Protestante à colonização espanhola da América, ao colonialismo europeu e à escravidão, seis paradas acompanham religião, império e exploração no início da era moderna.",
   "summary": "O percurso põe lado a lado dois processos simultâneos: a Reforma iniciada em 1517, que rompeu a unidade da cristandade ocidental e provocou a Contrarreforma, e a conquista espanhola iniciada em 1492, que destruiu impérios indígenas, provocou um colapso demográfico e extraiu prata em escala mundial. Termina na expansão colonial europeia e no tráfico de africanos escravizados.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Reforma Protestante, colonização espanhola da América, colonialismo e imperialismo e escravidão e abolição; fontes verificadas por acesso direto em 28/11/2026 (verbetes da Britannica e Lei Áurea no Planalto). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,24 @@
         "slug": "reforma-protestante"
       },
       "justification": "Abre pela transformação religiosa da Europa no século XVI.",
-      "sourceIds": ["src-cd-britannica-reformation", "src-cd-britannica-luther"]
+      "sourceIds": [
+        "src-cd-britannica-reformation",
+        "src-cd-britannica-luther"
+      ]
+    },
+    {
+      "id": "leitura-reforma-catolica",
+      "title": "A Reforma Católica fora da Europa",
+      "reason": "Acompanha as missões religiosas para conectar a reorganização da Igreja católica à presença de suas ordens na América colonial.",
+      "question": "Como o trabalho missionário levou a disputa religiosa europeia a outros territórios?",
+      "destination": {
+        "type": "leitura",
+        "slug": "reforma-protestante",
+        "anchor": "experiencias"
+      },
+      "sourceIds": [
+        "src-cd-britannica-reformation"
+      ]
     },
     {
       "id": "leitura-colonizacao-espanhola",
@@ -38,7 +55,24 @@
         "slug": "colonizacao-espanhola-da-america"
       },
       "justification": "Mostra o império católico que se expandiu enquanto a Europa se dividia.",
-      "sourceIds": ["src-cd-britannica-latin-america-colonial", "src-cd-britannica-encomienda"]
+      "sourceIds": [
+        "src-cd-britannica-latin-america-colonial",
+        "src-cd-britannica-encomienda"
+      ]
+    },
+    {
+      "id": "leitura-encomienda",
+      "title": "A encomienda e a extração do trabalho",
+      "reason": "Isola a encomienda no interior da experiência espanhola para examinar a relação entre autoridade colonial, tributo e trabalho indígena.",
+      "question": "Que obrigações a encomienda impunha às comunidades indígenas e a quem beneficiava?",
+      "destination": {
+        "type": "leitura",
+        "slug": "colonizacao-espanhola-da-america",
+        "anchor": "conceitos"
+      },
+      "sourceIds": [
+        "src-cd-britannica-encomienda"
+      ]
     },
     {
       "id": "leitura-colonialismo",
@@ -50,7 +84,9 @@
         "slug": "colonialismo-e-imperialismo"
       },
       "justification": "Mostra o quadro geral da expansão europeia.",
-      "sourceIds": ["src-cd-britannica-colonialism"]
+      "sourceIds": [
+        "src-cd-britannica-colonialism"
+      ]
     },
     {
       "id": "leitura-escravidao",
@@ -62,7 +98,9 @@
         "slug": "escravidao-e-abolicao"
       },
       "justification": "Liga a conquista à escravidão atlântica.",
-      "sourceIds": ["src-cd-lei-aurea"]
+      "sourceIds": [
+        "src-cd-lei-aurea"
+      ]
     }
   ],
   "branches": [
@@ -93,15 +131,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1492, 1517 e as guerras religiosas."
     },
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Reúne os impérios e países europeus e americanos citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Dá acesso a igrejas e instituições coloniais registradas."
     }
   ],

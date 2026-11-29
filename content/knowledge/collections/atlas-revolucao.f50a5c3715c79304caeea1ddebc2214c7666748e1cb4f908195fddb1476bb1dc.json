@@ -7812,6 +7812,204 @@
         "url": "https://pt.wikipedia.org/wiki/Revolta_de_Kronstadt",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-wiki-topic-governo-dos-estados-unidos",
+      "fromEntityId": "wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
+      "toEntityId": "wiki-topic-governo-dos-estados-unidos",
+      "type": "influenced",
+      "label": "apoiou",
+      "reverseLabel": "foi apoiado por",
+      "context": "[conferência de IA] O artigo atribui ao golpe apoio militar e financeiro do governo dos Estados Unidos e da CIA, além do envolvimento do grupo Patria y Libertad.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Chile_em_1973",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-revolucao-de-fevereiro-person-vladimir-lenin",
+      "fromEntityId": "wiki-acontecimento-revolucao-de-fevereiro",
+      "toEntityId": "person-vladimir-lenin",
+      "type": "influenced",
+      "label": "gerou",
+      "reverseLabel": "foi gerado por",
+      "context": "[conferência de IA] Relação com Vladimir Lenin: gerou o contexto do retorno à Rússia de.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-revolucao-de-fevereiro-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_de_Fevereiro",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-guerras-civis-afegas-wiki-topic-arabia-saudita",
+      "fromEntityId": "wiki-topic-guerras-civis-afegas",
+      "toEntityId": "wiki-topic-arabia-saudita",
+      "type": "participated_in",
+      "label": "apoiou",
+      "reverseLabel": "recebeu apoio",
+      "context": "[conferência de IA] A rebelião que combatia o governo recebia apoio de Paquistão, Estados Unidos e Arábia Saudita.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerras-civis-afegas-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Guerras_Civis_Afeg%C3%A3s",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-revolucao-sandinista-wiki-lugar-managua",
+      "fromEntityId": "wiki-topic-revolucao-sandinista",
+      "toEntityId": "wiki-lugar-managua",
+      "type": "documented-association",
+      "label": "ocorreu em",
+      "reverseLabel": "foi palco de",
+      "context": "[conferência de IA] Segundo o artigo, a queda de Somoza ocorreu em 19 de julho de 1979, quando a FSLN entrou em Manágua.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-revolucao-sandinista-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_Sandinista",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-samuel-p-huntington-wiki-topic-casa-branca",
+      "fromEntityId": "wiki-topic-samuel-p-huntington",
+      "toEntityId": "wiki-topic-casa-branca",
+      "type": "participated_in",
+      "label": "ocupou",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Foi Coordenador do Planejamento de Segurança da Casa Branca para o National Security Council, entre 1977 e 1978. (1977).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-samuel-p-huntington-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Samuel_P._Huntington",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-wiki-topic-guerra-fria",
+      "fromEntityId": "wiki-acontecimento-golpe-de-estado-no-chile-em-1973",
+      "toEntityId": "wiki-topic-guerra-fria",
+      "type": "influenced",
+      "label": "ocorreu no contexto de",
+      "reverseLabel": "envolveu",
+      "context": "[conferência de IA] Relação com Guerra Fria: ocorreu no contexto da.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-golpe-de-estado-no-chile-em-1973-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Golpe_de_Estado_no_Chile_em_1973",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-revolucao-de-fevereiro-wiki-topic-classe-media",
+      "fromEntityId": "wiki-acontecimento-revolucao-de-fevereiro",
+      "toEntityId": "wiki-topic-classe-media",
+      "type": "documented-association",
+      "label": "compôs",
+      "reverseLabel": "foi composta por",
+      "context": "[conferência de IA] Após a queda do czar, Petrogrado passou a ter dois poderes paralelos: o Governo Provisório, de maioria de classe média e favorável à continuação da guerra, e o Soviete de Deputados dos Trabalhadores e Soldados.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-revolucao-de-fevereiro-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolu%C3%A7%C3%A3o_de_Fevereiro",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-augusto-cesar-sandino-wiki-lugar-managua",
+      "fromEntityId": "wiki-pessoa-augusto-cesar-sandino",
+      "toEntityId": "wiki-lugar-managua",
+      "type": "documented-association",
+      "label": "ocorreu",
+      "reverseLabel": "foi local",
+      "context": "[conferência de IA] Morte de Sandino em Manágua (1934-02-21).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-augusto-cesar-sandino-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Augusto_C%C3%A9sar_Sandino",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-revolta-de-kronstadt-wiki-topic-contrarrevolucao",
+      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
+      "toEntityId": "wiki-topic-contrarrevolucao",
+      "type": "reacted_against",
+      "label": "foi rotulado como",
+      "reverseLabel": "rotulou",
+      "context": "[conferência de IA] Os rebeldes foram vistos como mártires revolucionários por seus partidários e rotulados pelas autoridades como agentes da Entente e da contrarrevolução.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolta_de_Kronstadt",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-revolta-de-kronstadt-wiki-topic-guerra-civil-russa",
+      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
+      "toEntityId": "wiki-topic-guerra-civil-russa",
+      "type": "reacted_against",
+      "label": "opôs-se",
+      "reverseLabel": "foi alvo de",
+      "context": "[conferência de IA] Relação com Guerra Civil Russa: foi a última grande revolta contra os bolcheviques durante a.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolta_de_Kronstadt",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-revolta-de-kronstadt-wiki-topic-bolchevique",
+      "fromEntityId": "wiki-acontecimento-revolta-de-kronstadt",
+      "toEntityId": "wiki-topic-bolchevique",
+      "type": "reacted_against",
+      "label": "opôs-se a",
+      "reverseLabel": "foi opositor de",
+      "context": "[conferência de IA] Os rebeldes exigiam eleição de novos sovietes, inclusão de partidos socialistas e anarquistas, fim do monopólio bolchevique, liberdade econômica para camponeses e operários e restauração de direitos civis.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-revolta-de-kronstadt-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Revolta_de_Kronstadt",
+        "retrievedAt": "2026-11-27"
+      }
     }
   ],
   "learningPaths": []

@@ -5,17 +5,31 @@
   "kind": "comparativo",
   "title": "FHC e Lula: dois projetos para o Brasil democrático",
   "question": "O que mudou e o que permaneceu entre os governos de Fernando Henrique Cardoso e de Luiz Inácio Lula da Silva?",
-  "deck": "Do Plano Real a FHC, ao PSDB, a Lula e ao escândalo do mensalão, cinco paradas comparam os dois presidentes que dominaram a política brasileira de 1995 a 2010.",
+  "deck": "Do Plano Real a FHC, ao PSDB, a Lula e ao escândalo do mensalão, seis paradas comparam os dois presidentes que dominaram a política brasileira de 1995 a 2010.",
   "summary": "O percurso compara o sociólogo da teoria da dependência que coordenou o Plano Real e governou de 1995 a 2002 com o metalúrgico que liderou as greves do ABC, fundou o PT e governou de 2003 a 2010, discutindo continuidades na política econômica, diferenças nas políticas sociais e a crise do mensalão.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Plano Real, Fernando Henrique Cardoso, PSDB, Luiz Inácio Lula da Silva e escândalo do mensalão; fontes verificadas por acesso direto em 28/11/2026 (Lei 9.069/1995 no Planalto, página da AP 470 no portal do Supremo Tribunal Federal e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
+    {
+      "id": "parada-redemocratizacao-do-brasil",
+      "title": "A Nova República antes da comparação",
+      "reason": "Recoloca a estabilização monetária e a disputa entre partidos na sequência de mudanças institucionais aberta pela redemocratização.",
+      "question": "Como distinguir o contexto herdado por cada governo das escolhas que ele fez?",
+      "destination": {
+        "type": "leitura",
+        "slug": "redemocratizacao-do-brasil"
+      },
+      "sourceIds": [
+        "src-fl-lei-9069",
+        "src-fl-britannica-pt"
+      ]
+    },
     {
       "id": "leitura-plano-real",
       "title": "Plano Real: o ponto de partida",
@@ -26,7 +40,9 @@
         "slug": "plano-real"
       },
       "justification": "Abre pela política que os dois governos herdaram ou mantiveram.",
-      "sourceIds": ["src-fl-lei-9069"]
+      "sourceIds": [
+        "src-fl-lei-9069"
+      ]
     },
     {
       "id": "leitura-fhc",
@@ -38,7 +54,9 @@
         "slug": "fernando-henrique-cardoso"
       },
       "justification": "Primeiro presidente comparado.",
-      "sourceIds": ["src-fl-britannica-fhc"]
+      "sourceIds": [
+        "src-fl-britannica-fhc"
+      ]
     },
     {
       "id": "leitura-psdb",
@@ -50,7 +68,9 @@
         "slug": "partido-da-social-democracia-brasileira"
       },
       "justification": "Mostra a força partidária do primeiro governo.",
-      "sourceIds": ["src-fl-britannica-fhc"]
+      "sourceIds": [
+        "src-fl-britannica-fhc"
+      ]
     },
     {
       "id": "leitura-lula",
@@ -62,7 +82,10 @@
         "slug": "luiz-inacio-lula-da-silva"
       },
       "justification": "Segundo presidente comparado.",
-      "sourceIds": ["src-fl-britannica-lula", "src-fl-britannica-pt"]
+      "sourceIds": [
+        "src-fl-britannica-lula",
+        "src-fl-britannica-pt"
+      ]
     },
     {
       "id": "leitura-mensalao",
@@ -74,7 +97,9 @@
         "slug": "escandalo-do-mensalao"
       },
       "justification": "Mostra a principal crise política do período.",
-      "sourceIds": ["src-fl-stf-ap470"]
+      "sourceIds": [
+        "src-fl-stf-ap470"
+      ]
     }
   ],
   "branches": [
@@ -89,19 +114,40 @@
         "slug": "partido-dos-trabalhadores"
       },
       "convergesAt": "leitura-mensalao"
+    },
+    {
+      "id": "ramo-congresso-nacional-do-brasil",
+      "fromStop": "leitura-psdb",
+      "title": "Coalizões e governabilidade",
+      "reason": "Abre um desvio institucional para examinar a articulação entre o Executivo e o Congresso nos governos comparados.",
+      "question": "Por que a composição do Congresso importa para entender as diferenças entre programas e governos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "congresso-nacional-do-brasil"
+      },
+      "convergesAt": "leitura-lula"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Reúne o PSDB, o PT e os partidos das coalizões do período."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1994, 2002, 2005 e 2012."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso aos presidentes e ministros citados."
     }
   ],

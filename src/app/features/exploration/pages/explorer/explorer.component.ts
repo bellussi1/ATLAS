@@ -38,17 +38,19 @@ import {
   explorerLayers,
   explorerMatchKind,
   explorerPage,
+  type ExplorerSort,
   parseExplorerPage,
 } from '@core/content/queries/knowledge-explorer';
 import { contentLanguageLabels } from '@core/content/queries/localized-content';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
 import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
+import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 import { readingPath } from '@core/routing/reading-routes';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
-import { AtlasKindIconComponent, iconKind } from '@shared/ui/kind-icon/kind-icon.component';
+import { iconKind } from '@shared/ui/kind-icon/kind-icon.component';
 import { AtlasPaginationComponent } from '@shared/ui/pagination/pagination.component';
 import { RecordCardComponent } from '@shared/ui/record-card/record-card.component';
 import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
@@ -60,7 +62,6 @@ import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
     RouterLink,
     AtlasChevronComponent,
     AtlasGeometricMosaicComponent,
-    AtlasKindIconComponent,
     AtlasPaginationComponent,
     RecordCardComponent,
     AtlasStampComponent,
@@ -83,8 +84,6 @@ export class ExplorerComponent {
   private searchTimer?: ReturnType<typeof setTimeout>;
   // Pager links keep the reader's place: the router would otherwise scroll to the top of the page.
   private keptScrollY: number | null = null;
-  // A page change brings the first result of the new page into view instead.
-  private scrollToResults = false;
   // A #source-… link may point to another page; the scroll restoration must not undo it.
   private resolvingFragment = false;
   private resolvedFragment: string | null = null;
@@ -117,7 +116,6 @@ export class ExplorerComponent {
   /** The input keeps the reader's text while the debounced query settles in the URL. */
   readonly queryDraft = signal(this.params().get('q') ?? '');
   readonly filtersOpen = signal(false);
-  readonly phone = signal(false);
   /** Universal archive only: records, sources and readings are different layers. */
   readonly showLayers = this.catalogue.path === 'acervo';
   readonly layer = computed(() => {
@@ -141,32 +139,22 @@ export class ExplorerComponent {
     const value = this.params().get('escopo') ?? '';
     return ['nucleo', 'contexto', 'fora'].includes(value) ? value : '';
   });
-  readonly sort = computed(() => (this.params().get('ordem') === 'titulo' ? 'title' : 'relevance'));
-  readonly view = computed<'grade' | 'list'>(() => {
-    const value = this.params().get('vista');
-    if (value === 'grade') return 'grade';
-    if (value === 'lista') return 'list';
-    return this.defaultView();
+  /** URL value (`ordem`) of each order; relevance is the default and leaves the URL clean. */
+  readonly sortOptions: readonly {
+    value: ExplorerSort;
+    param: string | null;
+    key: UiTranslationKey;
+  }[] = [
+    { value: 'relevance', param: null, key: 'explorer.sort.relevance' },
+    { value: 'title', param: 'titulo', key: 'explorer.sort.title' },
+    { value: 'title-desc', param: 'titulo-desc', key: 'explorer.sort.titleDesc' },
+    { value: 'cited', param: 'citados', key: 'explorer.sort.cited' },
+    { value: 'kind', param: 'tipo', key: 'explorer.sort.kind' },
+  ];
+  readonly sort = computed<ExplorerSort>(() => {
+    const param = this.params().get('ordem');
+    return this.sortOptions.find((option) => option.param === param)?.value ?? 'relevance';
   });
-  /** Tudo mixes records, sources and readings; a single grid would flatten their difference. */
-  private readonly defaultView = computed<'grade' | 'list'>(() => {
-    if (this.phone()) return 'list';
-    if (this.showLayers && !this.layer()) return 'list';
-    return this.sourceList() || this.editorialList() ? 'list' : 'grade';
-  });
-  readonly recordGrid = computed(
-    () =>
-      this.view() === 'grade' &&
-      !this.sourceList() &&
-      !this.editorialList() &&
-      (!this.showLayers || this.layer() === 'registros'),
-  );
-  readonly viewToggleShown = computed(
-    () =>
-      !this.sourceList() &&
-      !this.editorialList() &&
-      (!this.showLayers || this.layer() === 'registros'),
-  );
   readonly requestedLocale = computed(
     () =>
       this.params().get('idioma') ?? (this.i18n.locale() === 'pt-BR' ? null : this.i18n.locale()),
@@ -318,9 +306,6 @@ export class ExplorerComponent {
     });
     // Hydration can start the router without the initial query string; the real URL settles it.
     afterNextRender(() => {
-      this.phone.set(
-        this.document.defaultView?.matchMedia('(max-width: 47.99rem)').matches ?? false,
-      );
       this.syncFromLocation();
       this.ensureDefaultLayer();
       setTimeout(() => this.syncFromLocation(), 0);
@@ -336,12 +321,11 @@ export class ExplorerComponent {
       // Filters, search and pager only change the query string: the reader stays where they are.
       if (event instanceof NavigationStart) {
         const samePage = event.url.split('?')[0] === this.router.url.split('?')[0];
-        this.keptScrollY =
-          this.resolvingFragment || this.scrollToResults
-            ? null
-            : samePage
-              ? this.viewport.getScrollPosition()[1]
-              : null;
+        this.keptScrollY = this.resolvingFragment
+          ? null
+          : samePage
+            ? this.viewport.getScrollPosition()[1]
+            : null;
         this.navigating.set(samePage);
       }
       if (event instanceof NavigationEnd) {
@@ -355,15 +339,6 @@ export class ExplorerComponent {
           this.ensureDefaultLayer();
           setTimeout(() => this.syncFromLocation(), 0);
         }
-      }
-      if (event instanceof Scroll && this.scrollToResults) {
-        this.scrollToResults = false;
-        // After the router's own scroll to the top and the new page's render.
-        requestAnimationFrame(() =>
-          this.document
-            .getElementById('explorer-results')
-            ?.scrollIntoView({ block: 'start', behavior: 'instant' }),
-        );
       }
       if (event instanceof Scroll && this.keptScrollY !== null) {
         const y = this.keptScrollY;
@@ -442,24 +417,17 @@ export class ExplorerComponent {
     this.applyQuery('', true);
     queueMicrotask(() => this.document.getElementById('explorer-query')?.focus());
   }
-  applySort(event: Event): void {
-    const value = (event.target as HTMLSelectElement).value;
+  applySort(sort: ExplorerSort): void {
+    if (sort === this.sort()) return;
+    const param = this.sortOptions.find((option) => option.value === sort)?.param ?? null;
     void this.router.navigate([], {
       relativeTo: this.route,
-      queryParams: { ordem: value === 'titulo' ? 'titulo' : null, pagina: null },
+      queryParams: { ordem: param, vista: null, pagina: null },
       queryParamsHandling: 'merge',
     });
   }
-  applyView(view: 'grade' | 'list'): void {
-    if (view === this.view()) return;
-    void this.router.navigate([], {
-      relativeTo: this.route,
-      queryParams: { vista: view === 'grade' ? 'grade' : 'lista', pagina: null },
-      queryParamsHandling: 'merge',
-    });
-  }
+  /** Pagers sit above and below the grid, so the page keeps its scroll position. */
   goToPage(page: number): void {
-    this.scrollToResults = true;
     void this.router.navigate([], {
       relativeTo: this.route,
       queryParams: { pagina: page === 1 ? null : page },
@@ -529,7 +497,10 @@ export class ExplorerComponent {
   }
   /** The browser URL is the source of truth after hydration and trailing-slash redirects. */
   private syncFromLocation(): void {
-    const params = Object.fromEntries(new URLSearchParams(this.document.location.search));
+    // The address bar wins (hydration may start the router without it); the router fills in when
+    // there is no real location, as in tests.
+    const search = this.document.location.search || this.router.url.split('?')[1] || '';
+    const params = Object.fromEntries(new URLSearchParams(search));
     this.params.set(convertToParamMap(params));
   }
   /** Opening /acervo without a layer lands on ?camada=registros unless a search query is active. */
@@ -545,17 +516,7 @@ export class ExplorerComponent {
   }
   private queryString(): string {
     const params = new URLSearchParams();
-    for (const key of [
-      'q',
-      'tipo',
-      'estado',
-      'escopo',
-      'pagina',
-      'idioma',
-      'camada',
-      'ordem',
-      'vista',
-    ]) {
+    for (const key of ['q', 'tipo', 'estado', 'escopo', 'pagina', 'idioma', 'camada', 'ordem']) {
       const value = this.params().get(key);
       if (value) params.set(key, value);
     }

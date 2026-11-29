@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Economistas em disputa: Keynes, Prebisch e Friedman",
   "question": "Por que a América Latina oscilou entre industrialização dirigida pelo Estado e reformas de mercado, e que ideias econômicas estavam por trás de cada fase?",
-  "deck": "Da escola keynesiana a Raúl Prebisch e ao desenvolvimentismo, e de Milton Friedman ao neoliberalismo, cinco paradas comparam teorias econômicas que orientaram governos no século XX.",
+  "deck": "Da escola keynesiana a Raúl Prebisch e ao desenvolvimentismo, e de Milton Friedman ao neoliberalismo, seis paradas comparam teorias econômicas que orientaram governos no século XX.",
   "summary": "O percurso compara três referências do debate econômico: Keynes, que justificou a intervenção do Estado contra o desemprego; Prebisch, que formulou na CEPAL a tese centro-periferia e a defesa da industrialização; e Friedman, líder da escola de Chicago, que defendeu o monetarismo e a redução do papel do Estado.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de escola keynesiana, Raúl Prebisch, desenvolvimentismo, Milton Friedman e neoliberalismo; fontes verificadas por acesso direto em 28/11/2026 (documento de 1949 no repositório da CEPAL e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pela referência comum das décadas centrais do século.",
       "contextEntityId": "wiki-topic-escola-keynesiana",
-      "sourceIds": ["src-ed-britannica-keynes"]
+      "sourceIds": [
+        "src-ed-britannica-keynes"
+      ]
     },
     {
       "id": "leitura-prebisch",
@@ -39,7 +41,10 @@
         "slug": "raul-prebisch"
       },
       "justification": "Mostra a teoria econômica latino-americana do período.",
-      "sourceIds": ["src-ed-cepal-1949", "src-ed-britannica-prebisch"]
+      "sourceIds": [
+        "src-ed-cepal-1949",
+        "src-ed-britannica-prebisch"
+      ]
     },
     {
       "id": "leitura-desenvolvimentismo",
@@ -52,7 +57,22 @@
       },
       "justification": "Mostra a política que traduziu as ideias de Prebisch.",
       "contextEntityId": "wiki-topic-desenvolvimentismo",
-      "sourceIds": ["src-ed-cepal-1949"]
+      "sourceIds": [
+        "src-ed-cepal-1949"
+      ]
+    },
+    {
+      "id": "parada-bretton-woods",
+      "title": "Bretton Woods: o câmbio como questão institucional",
+      "reason": "Introduz as regras monetárias do pós-guerra entre o diagnóstico latino-americano e a discussão sobre moeda e inflação.",
+      "question": "Que margem de ação um regime cambial internacional deixa às políticas econômicas nacionais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "bretton-woods"
+      },
+      "sourceIds": [
+        "src-oe-britannica-bretton-woods"
+      ]
     },
     {
       "id": "leitura-friedman",
@@ -64,7 +84,9 @@
         "slug": "milton-friedman"
       },
       "justification": "Representa a reação liberal ao consenso keynesiano.",
-      "sourceIds": ["src-ed-britannica-friedman"]
+      "sourceIds": [
+        "src-ed-britannica-friedman"
+      ]
     },
     {
       "id": "leitura-neoliberalismo",
@@ -76,7 +98,9 @@
         "slug": "neoliberalismo"
       },
       "justification": "Mostra a política que traduziu as ideias de Friedman e de outros liberais.",
-      "sourceIds": ["src-ed-britannica-neoliberalism"]
+      "sourceIds": [
+        "src-ed-britannica-neoliberalism"
+      ]
     }
   ],
   "branches": [
@@ -91,19 +115,40 @@
         "slug": "celso-furtado"
       },
       "convergesAt": "leitura-desenvolvimentismo"
+    },
+    {
+      "id": "ramo-escola-austriaca",
+      "fromStop": "leitura-friedman",
+      "title": "Outra defesa da coordenação pelo mercado",
+      "reason": "Compara o lugar da moeda na abordagem monetarista com o papel do processo de mercado na tradição austríaca.",
+      "question": "O que se perde ao tratar monetarismo e escola austríaca como a mesma posição?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escola-austriaca"
+      },
+      "convergesAt": "leitura-neoliberalismo"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os economistas citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar keynesianismo, desenvolvimentismo e neoliberalismo."
     },
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Dá acesso à CEPAL e às instituições econômicas internacionais."
     }
   ],
@@ -132,6 +177,11 @@
       "id": "src-ed-britannica-neoliberalism",
       "title": "Encyclopædia Britannica — Neoliberalism",
       "url": "https://www.britannica.com/topic/neoliberalism"
+    },
+    {
+      "id": "src-oe-britannica-bretton-woods",
+      "title": "Encyclopædia Britannica — Bretton Woods Conference",
+      "url": "https://www.britannica.com/event/Bretton-Woods-Conference"
     }
   ]
 }

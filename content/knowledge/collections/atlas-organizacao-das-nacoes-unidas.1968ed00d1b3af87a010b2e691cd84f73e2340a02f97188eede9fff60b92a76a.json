@@ -2380,6 +2380,94 @@
         "url": "https://pt.wikipedia.org/wiki/Tribunal_Internacional_de_Justi%C3%A7a",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-declaracao-universal-dos-direitos-humanos-wiki-topic-carta-das-nacoes-unidas",
+      "fromEntityId": "wiki-topic-declaracao-universal-dos-direitos-humanos",
+      "toEntityId": "wiki-topic-carta-das-nacoes-unidas",
+      "type": "influenced",
+      "label": "especificou",
+      "reverseLabel": "foi especificada por",
+      "context": "[conferência de IA] Relação com Carta das Nações Unidas: especificou os direitos previstos na.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-declaracao-universal-dos-direitos-humanos-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Declara%C3%A7%C3%A3o_Universal_dos_Direitos_Humanos",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-tribunal-internacional-de-justica-wiki-topic-nova-iorque",
+      "fromEntityId": "wiki-topic-tribunal-internacional-de-justica",
+      "toEntityId": "wiki-topic-nova-iorque",
+      "type": "documented-association",
+      "label": "sedenta",
+      "reverseLabel": "hospeda",
+      "context": "[conferência de IA] O Tribunal é composto por 15 juízes eleitos pela Assembleia Geral e pelo Conselho de Segurança para mandatos de nove anos, sendo o único órgão principal da ONU sediado fora de Nova Iorque.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-tribunal-internacional-de-justica-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Tribunal_Internacional_de_Justi%C3%A7a",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-work-pacto-internacional-direitos-civis-politicos-wiki-topic-religiao",
+      "fromEntityId": "work-pacto-internacional-direitos-civis-politicos",
+      "toEntityId": "wiki-topic-religiao",
+      "type": "influenced",
+      "label": "protege",
+      "reverseLabel": "é protegida por",
+      "context": "[conferência de IA] O pacto protege a liberdade de consciência, religião e expressão, além da participação de cidadãos na condução dos assuntos públicos.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-work-pacto-internacional-direitos-civis-politicos-02"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-person-hansa-mehta-wiki-topic-direitos-humanos",
+      "fromEntityId": "person-hansa-mehta",
+      "toEntityId": "wiki-topic-direitos-humanos",
+      "type": "participated_in",
+      "label": "participou",
+      "reverseLabel": "foi discutido por",
+      "context": "[conferência de IA] Em maio de 1948, Hansa Mehta representou a Índia na Comissão de Direitos Humanos da ONU e interveio na discussão sobre o primeiro artigo da futura declaração.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-person-hansa-mehta-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-work-convencao-estatuto-refugiados-1951-wiki-topic-genebra",
+      "fromEntityId": "work-convencao-estatuto-refugiados-1951",
+      "toEntityId": "wiki-topic-genebra",
+      "type": "documented-association",
+      "label": "foi assinada em",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Concluída em Genebra em julho de 1951, a convenção definiu quem pode ser reconhecido como refugiado para fins do tratado.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-work-convencao-estatuto-refugiados-1951-01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-person-julius-nyerere-ideology-socialism",
+      "fromEntityId": "person-julius-nyerere",
+      "toEntityId": "ideology-socialism",
+      "type": "documented-association",
+      "label": "defendeu",
+      "reverseLabel": "foi baseada em",
+      "context": "[conferência de IA] Em 1962, Nyerere apresentou o Ujamaa como uma formulação de socialismo africano baseada na ideia de família extensa.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-person-julius-nyerere-01"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

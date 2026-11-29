@@ -9349,6 +9349,217 @@
         "url": "https://pt.wikipedia.org/wiki/Pacote_de_Abril",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-carlos-marighella-wiki-topic-partido-comunista-brasileiro",
+      "fromEntityId": "wiki-topic-carlos-marighella",
+      "toEntityId": "wiki-topic-partido-comunista-brasileiro",
+      "type": "reacted_against",
+      "label": "foi expulso de",
+      "reverseLabel": "expulsou",
+      "context": "[conferência de IA] Relação com Partido Comunista Brasileiro: foi expulso do.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-carlos-marighella-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Carlos_Marighella",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-carlos-marighella-wiki-topic-partido-comunista",
+      "fromEntityId": "wiki-topic-carlos-marighella",
+      "toEntityId": "wiki-topic-partido-comunista",
+      "type": "reacted_against",
+      "label": "foi expulso de",
+      "reverseLabel": "expulsou",
+      "context": "[conferência de IA] Relação com Partido Comunista Brasileiro: foi expulso do.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-carlos-marighella-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Carlos_Marighella",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-milagre-economico-brasileiro-wiki-topic-ditadura-militar",
+      "fromEntityId": "wiki-topic-milagre-economico-brasileiro",
+      "toEntityId": "wiki-topic-ditadura-militar",
+      "type": "documented-association",
+      "label": "ocorreu durante",
+      "reverseLabel": "abrangeu",
+      "context": "[conferência de IA] Relação com Ditadura militar brasileira: ocorreu durante a.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-milagre-economico-brasileiro-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Milagre_econ%C3%B4mico_brasileiro",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-vladimir-herzog-wiki-topic-direitos-humanos",
+      "fromEntityId": "wiki-topic-vladimir-herzog",
+      "toEntityId": "wiki-topic-direitos-humanos",
+      "type": "participated_in",
+      "label": "foi vítima de",
+      "reverseLabel": "condenou por",
+      "context": "[conferência de IA] Em 1978 um juiz federal responsabilizou a União pela morte de Herzog, e em 2018 a Corte Interamericana de Direitos Humanos condenou o Brasil por negligência na investigação.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-vladimir-herzog-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Vladimir_Herzog",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-emilio-garrastazu-medici-wiki-topic-richard-nixon",
+      "fromEntityId": "wiki-topic-emilio-garrastazu-medici",
+      "toEntityId": "wiki-topic-richard-nixon",
+      "type": "participated_in",
+      "label": "encontrou",
+      "reverseLabel": "foi encontrado por",
+      "context": "[conferência de IA] Visita oficial aos Estados Unidos e encontros com Richard Nixon (1971-12).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-emilio-garrastazu-medici-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Em%C3%ADlio_Garrastazu_M%C3%A9dici",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-work-ato-institucional-numero-cinco-wiki-topic-direitos-politicos",
+      "fromEntityId": "work-ato-institucional-numero-cinco",
+      "toEntityId": "wiki-topic-direitos-politicos",
+      "type": "influenced",
+      "label": "suspendeu",
+      "reverseLabel": "foi suspenso por",
+      "context": "[conferência de IA] O Ato Institucional nº 5, baixado em 13 de dezembro de 1968, autorizou o presidente da República a decretar o recesso do Congresso Nacional e suspender direitos políticos.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-10"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-wiki-topic-ato-institucional-n-2-wiki-topic-direitos-politicos",
+      "fromEntityId": "wiki-topic-ato-institucional-n-2",
+      "toEntityId": "wiki-topic-direitos-politicos",
+      "type": "influenced",
+      "label": "suspendeu",
+      "reverseLabel": "foi suspenso",
+      "context": "[conferência de IA] O ato permitia ao presidente suspender direitos políticos de qualquer cidadão por 10 anos e decretar estado de sítio por até 180 dias sem consultar o Congresso.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-2-009"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_2",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-fidel-castro-wiki-topic-universidade-de-havana",
+      "fromEntityId": "wiki-topic-fidel-castro",
+      "toEntityId": "wiki-topic-universidade-de-havana",
+      "type": "participated_in",
+      "label": "foi reaberto por",
+      "reverseLabel": "reabriu",
+      "context": "[conferência de IA] Batista fechou a universidade em 1956, que foi reaberta em 1959 com o triunfo da revolução liderada por Fidel Castro e Che Guevara.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-universidade-de-havana-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Universidade_de_Havana",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-che-guevara-wiki-topic-universidade-de-havana",
+      "fromEntityId": "wiki-topic-che-guevara",
+      "toEntityId": "wiki-topic-universidade-de-havana",
+      "type": "participated_in",
+      "label": "foi parte",
+      "reverseLabel": "participou",
+      "context": "[conferência de IA] Batista fechou a universidade em 1956, que foi reaberta em 1959 com o triunfo da revolução liderada por Fidel Castro e Che Guevara.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-universidade-de-havana-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Universidade_de_Havana",
+        "retrievedAt": "2026-11-17"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ato-institucional-n-2-wiki-topic-costa-e-silva",
+      "fromEntityId": "wiki-topic-ato-institucional-n-2",
+      "toEntityId": "wiki-topic-costa-e-silva",
+      "type": "developed_into",
+      "label": "encerrou",
+      "reverseLabel": "foi sucedido por",
+      "context": "[conferência de IA] Fim da vigência do AI-2 com a posse de Costa e Silva e a entrada em vigor da Constituição de 1967 (1967-03-15).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ato-institucional-n-2-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ato_Institucional_n.%C2%BA_2",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-emilio-garrastazu-medici-wiki-topic-costa-e-silva",
+      "fromEntityId": "wiki-topic-emilio-garrastazu-medici",
+      "toEntityId": "wiki-topic-costa-e-silva",
+      "type": "developed_into",
+      "label": "sucedeu",
+      "reverseLabel": "foi sucedido por",
+      "context": "[conferência de IA] Posse na Presidência da República após a junta militar que substituiu Costa e Silva (1969-10-30).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-emilio-garrastazu-medici-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Em%C3%ADlio_Garrastazu_M%C3%A9dici",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-emilio-garrastazu-medici-wiki-topic-ernesto-geisel",
+      "fromEntityId": "wiki-topic-emilio-garrastazu-medici",
+      "toEntityId": "wiki-topic-ernesto-geisel",
+      "type": "developed_into",
+      "label": "sucedeu",
+      "reverseLabel": "foi sucedido por",
+      "context": "[conferência de IA] Fim do mandato, sucedido por Ernesto Geisel (1974-03-15).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-emilio-garrastazu-medici-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Em%C3%ADlio_Garrastazu_M%C3%A9dici",
+        "retrievedAt": "2026-11-27"
+      }
     }
   ],
   "learningPaths": []

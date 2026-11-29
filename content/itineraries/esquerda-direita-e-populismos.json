@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Gerado automaticamente com aterramento no grafo canônico; aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -75,6 +75,19 @@
       "sourceIds": [
         "src-planalto-cf88",
         "src-fgv-ptb"
+      ]
+    },
+    {
+      "id": "parada-populismos",
+      "title": "Populismo: como se constrói a oposição entre povo e elite",
+      "reason": "Volta ao conceito para comparar formas de representação e de mobilização antes de sair do caso brasileiro.",
+      "question": "Em que circunstâncias a oposição entre povo e elite atravessa a divisão entre esquerda e direita?",
+      "destination": {
+        "type": "leitura",
+        "slug": "populismos"
+      },
+      "sourceIds": [
+        "src-britannica-populism"
       ]
     },
     {
@@ -165,6 +178,6 @@
       "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm"
     }
   ],
-  "updatedAt": "2026-11-24",
-  "version": "1.1.0"
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1"
 }
