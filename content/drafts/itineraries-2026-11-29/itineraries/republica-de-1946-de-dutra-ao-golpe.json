@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-republica-de-1946-de-dutra-ao-golpe",
+  "slug": "republica-de-1946-de-dutra-ao-golpe",
+  "kind": "historico",
+  "title": "A República de 1946: de Dutra ao golpe de 1964",
+  "question": "Como a primeira experiência democrática de massas do Brasil durou dezoito anos e terminou num golpe militar?",
+  "deck": "De Eurico Gaspar Dutra a Getúlio Vargas eleito, à renúncia de Jânio Quadros e ao golpe de 1964, seis paradas acompanham a democracia instituída pela Constituição de 1946.",
+  "summary": "O percurso segue os presidentes e as crises do período democrático aberto em 1945: o governo Dutra, que promulgou a Constituição de 1946 e alinhou o Brasil aos Estados Unidos, a volta de Vargas pelas urnas e seu suicídio em 1954, a renúncia de Jânio Quadros em 1961, que abriu a crise da posse de João Goulart, e o golpe de 1964.",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-dutra",
+      "title": "Eurico Gaspar Dutra: a democracia sob um general",
+      "reason": "Apresenta o general que ajudou a instaurar o Estado Novo e depois a derrubar Vargas, foi eleito em 1945, promulgou a Constituição de 1946, alinhou o Brasil aos Estados Unidos e pôs o Partido Comunista na ilegalidade.",
+      "question": "Que limites a democracia de 1946 tinha desde o seu início?",
+      "destination": {
+        "type": "leitura",
+        "slug": "eurico-gaspar-dutra"
+      },
+      "justification": "Abre pelo primeiro governo do período.",
+      "sourceIds": ["src-r46-constituicao-1946", "src-r46-britannica-dutra"]
+    },
+    {
+      "id": "leitura-getulio-vargas",
+      "title": "Getúlio Vargas: a volta pelas urnas",
+      "reason": "Retoma o segundo governo de Vargas, eleito em 1950, com a criação da Petrobras e a crise política que terminou com seu suicídio em agosto de 1954.",
+      "question": "Por que o segundo governo Vargas terminou em tragédia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "getulio-vargas"
+      },
+      "justification": "Mostra a principal liderança do período e sua crise.",
+      "contextEntityId": "wiki-topic-getulio-vargas",
+      "sourceIds": ["src-r46-britannica-second-republic"]
+    },
+    {
+      "id": "leitura-janio",
+      "title": "Jânio Quadros: a renúncia",
+      "reason": "Acompanha a carreira do político da vassoura, eleito em 1960, que renunciou em agosto de 1961 depois de sete meses de governo e abriu a crise da posse do vice João Goulart.",
+      "question": "Que crise a renúncia de Jânio Quadros provocou e como ela foi contornada?",
+      "destination": {
+        "type": "leitura",
+        "slug": "janio-quadros"
+      },
+      "justification": "Mostra o ponto de ruptura que antecedeu o fim do regime.",
+      "sourceIds": ["src-r46-britannica-quadros"]
+    },
+    {
+      "id": "leitura-trabalhismo",
+      "title": "Trabalhismo: o PTB e as reformas de base",
+      "reason": "Situa o partido de Vargas e Goulart, sua base sindical e o programa de reformas de base que polarizou o país no início dos anos 1960.",
+      "question": "Por que as reformas de base se tornaram o centro da crise política?",
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
+      "justification": "Mostra a força política que dominou a reta final do período.",
+      "contextEntityId": "wiki-topic-trabalhismo",
+      "sourceIds": ["src-r46-atlas-goulart"]
+    },
+    {
+      "id": "aprofundar-joao-goulart",
+      "title": "Goulart: da sucessão à crise",
+      "reason": "A leitura acompanha a posse de Goulart após a renúncia de Jânio e o conflito em torno de seu governo.",
+      "question": "Que impasses sobreviveram à solução negociada para a posse?",
+      "destination": {
+        "type": "verbete",
+        "slug": "joao-goulart"
+      },
+      "sourceIds": ["src-r46-atlas-goulart"]
+    },
+    {
+      "id": "leitura-golpe-1964",
+      "title": "Golpe de 1964: o fim da República de 1946",
+      "reason": "Fecha com a deposição de João Goulart por militares com apoio civil, que encerrou a experiência democrática e iniciou a ditadura.",
+      "question": "Que forças sociais e políticas apoiaram o golpe e por quê?",
+      "destination": {
+        "type": "leitura",
+        "slug": "golpe-de-1964"
+      },
+      "justification": "Desfecho do período.",
+      "sourceIds": ["src-r46-atlas-goulart"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-goulart",
+      "fromStop": "leitura-janio",
+      "title": "João Goulart",
+      "reason": "Acompanha o vice que assumiu depois da renúncia de Jânio sob um parlamentarismo improvisado e recuperou os poderes presidenciais no plebiscito de 1963.",
+      "question": "Como Goulart governou entre o parlamentarismo e o presidencialismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "joao-goulart"
+      },
+      "convergesAt": "leitura-trabalhismo"
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-trabalhismo",
+      "title": "Rede: trabalhismo e República de 1946",
+      "reason": "Mostra no grafo as relações entre Vargas, Goulart, o PTB e as demais forças do período.",
+      "question": "Que alianças e rivalidades o grafo revela no período democrático de 1946 a 1964?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-trabalhismo"
+      },
+      "convergesAt": "leitura-golpe-1964"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Reúne o PSD, a UDN e o PTB do período."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1945, 1946, 1954, 1961 e 1964."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso aos presidentes e lideranças citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-r46-constituicao-1946",
+      "title": "Brasil — Constituição dos Estados Unidos do Brasil de 18 de setembro de 1946 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao46.htm"
+    },
+    {
+      "id": "src-r46-britannica-dutra",
+      "title": "Encyclopædia Britannica — Eurico Gaspar Dutra",
+      "url": "https://www.britannica.com/biography/Eurico-Gaspar-Dutra"
+    },
+    {
+      "id": "src-r46-britannica-second-republic",
+      "title": "Encyclopædia Britannica — Brazil: The Second Republic",
+      "url": "https://www.britannica.com/place/Brazil/The-Second-Republic"
+    },
+    {
+      "id": "src-r46-britannica-quadros",
+      "title": "Encyclopædia Britannica — Jânio da Silva Quadros",
+      "url": "https://www.britannica.com/biography/Janio-da-Silva-Quadros"
+    },
+    {
+      "id": "src-r46-atlas-goulart",
+      "title": "FGV CPDOC / Atlas Histórico do Brasil — Governo João Goulart (1961–1964)",
+      "url": "https://atlas.fgv.br/marcos/governo-joao-goulart-1961-1964"
+    }
+  ]
+}

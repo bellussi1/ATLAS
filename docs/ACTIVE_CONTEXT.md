@@ -1,5 +1,5 @@
 Status: atual
-Última verificação: 28/11/2026
+Última verificação: 29/11/2026
 
 # Contexto vivo do ATLAS
 
@@ -13,6 +13,7 @@ Estado da frente atual, não histórico (≤ 3 KB). Histórico: [`archive/2026-1
 - **Performance local:** hospedagem (`61e5b568`), home, mapa e grafo (`a4634b7b`).
 - **Não commitado:** coleção `atlas-verbetes-citados` regenerada e raws em `scripts/ingestion/wiki-extract/raw/`.
 - **Conteúdo IA:** tudo `pending` / `ok: null` com `[conferência de IA]`; publicação é decisão humana.
+- **Itinerários:** ampliação de 76 dos 110 em [revisão editorial](../content/drafts/itineraries-2026-11-29/manifest.json), com 109 paradas, 31 ramos e 11 complementos em inglês. Cobertura validada: 6–7 paradas e 2–3 ramos em todos. Descolonização e Sul Global conciliado com o dossiê da ONU.
 
 ## Pendências
 

@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "revolucao-russa-e-estado-sovietico",
+  "itineraryId": "itinerary-revolucao-russa-e-estado-sovietico",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.1",
+  "sourceDigest": "b46918d326be032e2f7ac212be5fc776794b51c0cc3157677222343d9585949e",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
+  "text": {
+    "title": "From the Tsarist autocracy to the Soviet state: 1917 and its interpretations",
+    "question": "How did the collapse of the Russian Empire in 1917 lead to the Soviets, the Bolshevik seizure of power, and the formation of the Soviet Union?",
+    "deck": "From the 1905 trial to the dual power between the Provisional Government and soviets, to the Russian Civil War and the Marxist and historiographical debates over October.",
+    "summary": "This itinerary explores the social and military causes of the collapse of the Tsarist monarchy, the institutional dynamics of workers' councils in 1917, the Bolshevik strategy outlined in the April Theses and State and Revolution, the Russian Civil War, and contemporary debates regarding continuity or rupture leading to Stalinism.",
+    "stops": [
+      {
+        "id": "crise-imperio-e-ensaio-1905",
+        "title": "Imperial autocracy, 1905 and collapse during World War I",
+        "reason": "The combination of autocracy without a sovereign parliament, unresolved agrarian issues, worker radicalization since 1905, and catastrophic losses in World War I paved the way for the February 1917 revolution.",
+        "question": "Why did the Russian Empire collapse before the other European belligerent powers in 1917?",
+        "justification": "It establishes the structural background and institutional framework of the earliest soviets."
+      },
+      {
+        "id": "duplo-poder-e-sovietes",
+        "title": "February 1917 and the dual power in the Soviets",
+        "reason": "Between March and November 1917, the Provisional Government shared real power with elected councils of workers, soldiers, and peasants who controlled railways, factories, and military garrisons.",
+        "question": "What was the dual power, and why did the Soviets gain support from workers and the military?",
+        "justification": "Explores the specific institutional mechanism of the people's councils during the 1917 crisis."
+      },
+      {
+        "id": "outubro-bolchevique-e-guerra-civil",
+        "title": "The October Uprising and the Russian Civil War",
+        "reason": "Under the slogan of \"Peace, Bread, and Land,\" the Bolsheviks seized power in Petrograd in October, dissolved the Constituent Assembly in January 1918, and faced a devastating Civil War until 1922.",
+        "question": "How did the military defense of the new regime under war communism redefine the Soviet State?",
+        "justification": "It focuses on the transition from the revolutionary insurrection to civil war and the formation of the USSR."
+      },
+      {
+        "id": "teoria-revolucionaria-comparada",
+        "title": "Revolution in comparative perspective and Marxist tradition",
+        "reason": "The 1917 events shed light on the classic debate between orthodox Marxism, anarchism, and social democracy regarding state power seizure, council democracy, and economic transition.",
+        "question": "What historical lessons did October leave for modern theories of revolution and the state?",
+        "justification": "It connects the Russian process to other modern revolutions in the comparative reading of ATLAS."
+      },
+      {
+        "id": "aprofundar-leninismo",
+        "title": "Party and power after the revolution",
+        "reason": "The reading on Leninism compares proposals for revolutionary organization with the formation of the new state.",
+        "question": "What roles did the party and the councils play in Lenin's proposals?"
+      },
+      {
+        "id": "grafo-revolucao-russa",
+        "title": "Historical network from 1917 in the collection graph",
+        "reason": "In the diagram, the node representing the October Revolution connects the Bolsheviks, Mensheviks, Vladimir Lenin, Leon Trotsky, the Russian Civil War, the Communist International, and Stalinism.",
+        "question": "Which organizations, leaders, and conflicts converge around October on the relational map?",
+        "justification": "Allows navigation through the direct connections between actors, factions, and countries in the revolutionary cycle."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-critica-rosa-luxemburgo",
+        "title": "Rosa Luxemburg’s socialist critique in 1918",
+        "reason": "Even while supporting the courage of October against German imperialism, Rosa Luxemburg warned in 1918 that suppressing free elections, the press, and pluralism in the soviets would atrophy socialist democracy.",
+        "question": "What political risks did Rosa Luxemburg identify during the first year of the revolution?",
+        "justification": "It presents the internal controversy within European socialism already in the heat of 1918."
+      },
+      {
+        "id": "ramo-burocratizacao-stalinismo",
+        "title": "From the 1920s to the consolidation of Stalinism",
+        "reason": "After the end of the Civil War and Lenin’s death in 1924, the victory of the party bureaucracy under Stalin brought about forced collectivization, five-year plans, and political purges.",
+        "question": "How did the USSR transition from the NEP in the 1920s to the Stalinist state model of the 1930s?",
+        "justification": "It concludes the institutional development of the revolution in Soviet consolidation.",
+        "exit": "Link to the entry on the Soviet Union and its post-revolutionary trajectory."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "It connects the Bolshevik strategy and the debates of 1917 to Marxist theoretical tradition."
+      },
+      {
+        "reason": "It allows exploring the Leninist, Trotskyist, Stalinist, and social-democratic traditions derived from these splits."
+      }
+    ]
+  },
+  "review": {
+    "status": "pending",
+    "note": "[conferência de IA] Acréscimos em inglês pendentes de revisão editorial."
+  }
+}

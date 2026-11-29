@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-salario-minimo-e-estado-social",
+  "slug": "salario-minimo-e-estado-social",
+  "kind": "conceitual",
+  "title": "Salário mínimo e Estado social: quem define o piso",
+  "question": "Por que governos passaram a fixar por lei a menor remuneração permitida e que efeitos isso tem sobre emprego e desigualdade?",
+  "deck": "Do salário mínimo ao sindicalismo, ao trabalhismo e à social-democracia, seis paradas acompanham a construção de um piso legal para o trabalho e o debate sobre seus efeitos.",
+  "summary": "O percurso parte do salário mínimo, criado no fim do século XIX na Oceania e hoje adotado em quase todos os países, examina a pressão sindical que o tornou pauta política, sua incorporação à legislação brasileira na Era Vargas e seu lugar no Estado de bem-estar social-democrata, sem ignorar o debate econômico sobre seus efeitos no emprego.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-salario-minimo",
+      "title": "Salário mínimo: o piso legal",
+      "reason": "Apresenta a menor remuneração que a lei permite pagar, criada no fim do século XIX na Oceania, defendida como instrumento contra a pobreza e criticada por possíveis efeitos sobre o emprego.",
+      "question": "O que a pesquisa econômica diz sobre os efeitos do salário mínimo no emprego?",
+      "destination": {
+        "type": "leitura",
+        "slug": "salario-minimo"
+      },
+      "justification": "Abre pelo instrumento que organiza o percurso.",
+      "sourceIds": ["src-sm-ilo", "src-sm-britannica"]
+    },
+    {
+      "id": "aprofundar-capitalismo",
+      "title": "O salário nas relações de trabalho",
+      "reason": "A leitura de Capitalismo situa o piso salarial na relação entre contratação de trabalho e remuneração.",
+      "question": "Em que condições a negociação individual pode produzir salários muito diferentes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "capitalismo"
+      }
+    },
+    {
+      "id": "leitura-sindicalismo",
+      "title": "Sindicalismo: a pressão por um piso",
+      "reason": "Retoma a organização dos trabalhadores, que transformou salário e jornada em pauta de negociação coletiva e de legislação.",
+      "question": "Por que os sindicatos passaram a pedir ao Estado aquilo que antes buscavam negociar diretamente?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sindicalismo"
+      },
+      "justification": "Mostra a força social por trás da regulação.",
+      "contextEntityId": "wiki-topic-sindicalismo",
+      "sourceIds": ["src-sm-britannica"]
+    },
+    {
+      "id": "leitura-trabalhismo",
+      "title": "Trabalhismo: o salário mínimo no Brasil",
+      "reason": "Situa a criação do salário mínimo e sua incorporação à Consolidação das Leis do Trabalho de 1943, no contexto da legislação social da Era Vargas.",
+      "question": "Que papel o salário mínimo teve na relação entre Vargas e os trabalhadores urbanos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
+      "justification": "Caso brasileiro de criação do piso legal.",
+      "contextEntityId": "wiki-topic-trabalhismo",
+      "sourceIds": ["src-sm-clt"]
+    },
+    {
+      "id": "aprofundar-estado-de-bem-estar-social",
+      "title": "Salário e proteção social",
+      "reason": "A proteção social permite comparar o efeito de um piso salarial com o de serviços e benefícios públicos.",
+      "question": "Quais riscos permanecem mesmo quando há um piso para o salário?",
+      "destination": {
+        "type": "verbete",
+        "slug": "estado-de-bem-estar-social"
+      }
+    },
+    {
+      "id": "leitura-social-democracia",
+      "title": "Social-democracia: o piso dentro do Estado de bem-estar",
+      "reason": "Fecha com a tradição que combinou salário mínimo, negociação coletiva e proteção social, e com os países europeus que dispensam o mínimo legal por terem negociação coletiva ampla.",
+      "question": "Por que alguns países social-democratas não têm salário mínimo legal?",
+      "destination": {
+        "type": "leitura",
+        "slug": "social-democracia"
+      },
+      "justification": "Mostra o lugar do piso legal no Estado de bem-estar.",
+      "contextEntityId": "wiki-topic-social-democracia",
+      "sourceIds": ["src-sm-sep-socialism"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-trabalhismo",
+      "title": "Rede: trabalhismo e legislação social",
+      "reason": "Mostra no grafo as relações entre Vargas, a CLT, os sindicatos e o trabalhismo.",
+      "question": "Que instituições o grafo liga à legislação trabalhista brasileira?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-trabalhismo"
+      },
+      "convergesAt": "leitura-social-democracia"
+    },
+    {
+      "id": "ramo-greve-comparacao",
+      "fromStop": "leitura-sindicalismo",
+      "title": "O poder de barganha no trabalho",
+      "reason": "A greve permite examinar como trabalhadores agem coletivamente para reivindicar remuneração.",
+      "question": "Que diferença há entre reivindicar reajuste coletivo e fazer valer um piso legal?",
+      "destination": {
+        "type": "leitura",
+        "slug": "greve"
+      },
+      "convergesAt": "leitura-trabalhismo"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
+      "reason": "Dá acesso a conceitos como desigualdade, emprego e negociação coletiva."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
+      "reason": "Reúne sindicatos e organizações internacionais do trabalho."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo a CLT e as reformas trabalhistas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sm-ilo",
+      "title": "Organização Internacional do Trabalho — Minimum wages",
+      "url": "https://www.ilo.org/topics/wages/minimum-wages"
+    },
+    {
+      "id": "src-sm-britannica",
+      "title": "Encyclopædia Britannica — Minimum wage",
+      "url": "https://www.britannica.com/topic/minimum-wage"
+    },
+    {
+      "id": "src-sm-clt",
+      "title": "Brasil — Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del5452.htm"
+    },
+    {
+      "id": "src-sm-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    }
+  ]
+}

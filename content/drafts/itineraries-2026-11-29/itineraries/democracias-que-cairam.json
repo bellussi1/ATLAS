@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-democracias-que-cairam",
+  "slug": "democracias-que-cairam",
+  "kind": "comparativo",
+  "title": "Democracias que caíram: Weimar e o Chile de 1973",
+  "question": "O que levou democracias constitucionais a desabar, por dentro ou por golpe, e o que veio depois?",
+  "deck": "Da República de Weimar à ascensão do nazismo e ao golpe chileno de 1973, seis paradas comparam duas democracias destruídas e os regimes que as substituíram.",
+  "summary": "O percurso compara dois colapsos democráticos: o da República de Weimar, que viveu golpes, hiperinflação e a Grande Depressão até que o Partido Nazista chegasse ao poder pela via legal em 1933, e o do Chile, cuja democracia foi derrubada por um golpe militar em 1973. Termina na reflexão sobre a erosão democrática.",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-weimar",
+      "title": "República de Weimar: a primeira democracia alemã",
+      "reason": "Apresenta a república nascida da derrota de 1918, que enfrentou golpes, a hiperinflação de 1923, um curto florescimento cultural e a Grande Depressão.",
+      "question": "Que fragilidades institucionais e econômicas tornaram Weimar vulnerável?",
+      "destination": {
+        "type": "leitura",
+        "slug": "republica-de-weimar"
+      },
+      "justification": "Primeiro caso de colapso democrático.",
+      "sourceIds": ["src-dq-ushmm-weimar", "src-dq-britannica-weimar"]
+    },
+    {
+      "id": "leitura-nazismo",
+      "title": "Nazismo: a destruição da democracia por dentro",
+      "reason": "Acompanha a chegada de Hitler à chancelaria em janeiro de 1933, os poderes de emergência e a supressão de partidos, sindicatos e imprensa livre nos meses seguintes.",
+      "question": "Como um partido que chegou ao poder por vias legais desmontou a democracia em poucos meses?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nazismo"
+      },
+      "justification": "Mostra o regime que substituiu Weimar.",
+      "contextEntityId": "wiki-topic-nazismo",
+      "sourceIds": ["src-dq-ushmm-weimar"]
+    },
+    {
+      "id": "leitura-golpe-no-brasil",
+      "title": "A ruptura brasileira de 1964",
+      "reason": "Acrescenta um caso latino-americano anterior ao chileno para comparar o papel dos militares e das instituições civis em rupturas democráticas.",
+      "question": "Que decisões de atores civis contribuíram para a mudança de regime no Brasil?",
+      "destination": {
+        "type": "leitura",
+        "slug": "golpe-de-1964"
+      },
+      "sourceIds": ["src-memorias-ditadura"]
+    },
+    {
+      "id": "leitura-golpe-chile",
+      "title": "Golpe no Chile (1973): a democracia derrubada pela força",
+      "reason": "Examina a derrubada do governo eleito de Salvador Allende pelas Forças Armadas em 11 de setembro de 1973, com apoio dos Estados Unidos, e a ditadura de Pinochet.",
+      "question": "Em que o colapso chileno difere do alemão?",
+      "destination": {
+        "type": "leitura",
+        "slug": "golpe-no-chile-1973"
+      },
+      "justification": "Segundo caso: colapso por golpe militar.",
+      "sourceIds": ["src-dq-britannica-allende-government"]
+    },
+    {
+      "id": "leitura-estado-de-direito",
+      "title": "Garantias diante de uma crise política",
+      "reason": "Permite examinar as rupturas do percurso à luz de limites jurídicos ao exercício do poder.",
+      "question": "Que garantias podem ser enfraquecidas antes da supressão das eleições competitivas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "estado-de-direito"
+      },
+      "sourceIds": ["src-bb-sep-rule-of-law"]
+    },
+    {
+      "id": "leitura-democracia",
+      "title": "Democracia e sua erosão",
+      "reason": "Reúne os critérios de qualidade democrática e o debate contemporâneo sobre erosão gradual das instituições por governos eleitos.",
+      "question": "Que sinais de alerta os dois casos oferecem às democracias atuais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia"
+      },
+      "justification": "Fecha com o quadro conceitual para comparar os casos.",
+      "sourceIds": ["src-dq-sep-democracy"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-hitler",
+      "fromStop": "leitura-nazismo",
+      "title": "Adolf Hitler",
+      "reason": "Acompanha o líder do Partido Nazista, nomeado chanceler em 1933.",
+      "question": "Que alianças conservadoras levaram Hitler à chancelaria?",
+      "destination": {
+        "type": "verbete",
+        "slug": "adolf-hitler"
+      },
+      "convergesAt": "leitura-golpe-chile"
+    },
+    {
+      "id": "ramo-hindenburg",
+      "fromStop": "leitura-weimar",
+      "title": "Paul von Hindenburg",
+      "reason": "Acompanha o marechal eleito presidente da república em 1925, que governou por decretos de emergência a partir de 1930 e nomeou Hitler chanceler em janeiro de 1933.",
+      "question": "Que papel o presidente teve na entrega do poder aos nazistas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "paul-von-hindenburg"
+      },
+      "convergesAt": "leitura-nazismo"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
+      "reason": "Reúne os regimes democráticos e autoritários comparados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1918, 1923, 1933 e 1973."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso aos governantes e militares citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-dq-ushmm-weimar",
+      "title": "United States Holocaust Memorial Museum — The Weimar Republic (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-weimar-republic"
+    },
+    {
+      "id": "src-dq-britannica-weimar",
+      "title": "Encyclopædia Britannica — Weimar Republic",
+      "url": "https://www.britannica.com/place/Weimar-Republic"
+    },
+    {
+      "id": "src-dq-britannica-allende-government",
+      "title": "Encyclopædia Britannica — Chile: The Allende government",
+      "url": "https://www.britannica.com/place/Chile/The-Allende-government"
+    },
+    {
+      "id": "src-dq-sep-democracy",
+      "title": "Tom Christiano e Sameer Bajaj — Democracy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/democracy/"
+    },
+    {
+      "id": "src-memorias-ditadura",
+      "title": "Memórias da Ditadura — Repressão, censura e resistência no Brasil",
+      "url": "https://memoriasdaditadura.org.br"
+    },
+    {
+      "id": "src-bb-sep-rule-of-law",
+      "title": "Jeremy Waldron e Kristen Rundle — The Rule of Law (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/rule-of-law/"
+    }
+  ]
+}

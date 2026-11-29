@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-amazonia-floresta-e-clima",
+  "slug": "amazonia-floresta-e-clima",
+  "kind": "conceitual",
+  "title": "Amazônia, floresta e clima: de Chico Mendes à Laudato si'",
+  "question": "Como a defesa da floresta passou de luta de seringueiros a tema central do debate climático mundial?",
+  "deck": "De Chico Mendes ao ambientalismo, ao aquecimento global, à justiça climática e à encíclica do papa Francisco, seis paradas acompanham a Amazônia no debate ambiental.",
+  "summary": "O percurso parte do seringueiro e sindicalista do Acre que organizou os empates contra o desmatamento e defendeu as reservas extrativistas, acompanha a projeção internacional da Amazônia no movimento ambiental e na ciência do clima e termina na encíclica Laudato si', de 2015, que uniu crise ecológica e justiça social.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-chico-mendes",
+      "title": "Chico Mendes: o seringueiro e a floresta",
+      "reason": "Apresenta o seringueiro e sindicalista do Acre que organizou os empates contra o desmatamento, defendeu as reservas extrativistas e foi assassinado em 1988.",
+      "question": "Por que Chico Mendes associou a defesa da floresta ao direito de quem vive dela?",
+      "destination": {
+        "type": "leitura",
+        "slug": "chico-mendes"
+      },
+      "justification": "Abre pela luta local que ganhou projeção mundial.",
+      "sourceIds": ["src-am-britannica-mendes"]
+    },
+    {
+      "id": "leitura-ambientalismo",
+      "title": "Ambientalismo: a floresta na agenda global",
+      "reason": "Retoma o movimento ambiental que levou a proteção das florestas tropicais à agenda internacional nos anos 1980 e 1990.",
+      "question": "Como a Amazônia se tornou símbolo do movimento ambiental internacional?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ambientalismo"
+      },
+      "justification": "Mostra a passagem da luta local ao debate global.",
+      "contextEntityId": "wiki-topic-ambientalismo",
+      "sourceIds": ["src-am-britannica-mendes"]
+    },
+    {
+      "id": "leitura-aquecimento-global",
+      "title": "Aquecimento global: a floresta e o clima",
+      "reason": "Examina a ciência do aquecimento causado pelas emissões humanas, entre elas as do desmatamento, sintetizada nos relatórios do IPCC.",
+      "question": "Que papel o desmatamento tem nas emissões de gases de efeito estufa?",
+      "destination": {
+        "type": "leitura",
+        "slug": "aquecimento-global"
+      },
+      "justification": "Liga a floresta à ciência do clima.",
+      "sourceIds": ["src-am-ipcc-ar6"]
+    },
+    {
+      "id": "leitura-ecossocialismo",
+      "title": "Produção e preservação da floresta",
+      "reason": "Introduz a crítica ecossocialista à organização da produção, preparando a passagem do diagnóstico climático à discussão distributiva.",
+      "question": "Como a organização da produção entra no debate sobre a preservação da floresta?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ecossocialismo"
+      },
+      "sourceIds": ["src-cl-sep-climate-justice"]
+    },
+    {
+      "id": "leitura-justica-climatica",
+      "title": "Justiça climática: quem preserva e quem paga",
+      "reason": "Situa o debate sobre a responsabilidade desigual pelas emissões e sobre o financiamento da preservação das florestas tropicais.",
+      "question": "Quem deve pagar pela preservação da Amazônia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "meio-ambiente-e-justica-climatica"
+      },
+      "justification": "Mostra a dimensão distributiva do problema.",
+      "sourceIds": ["src-am-ipcc-ar6"]
+    },
+    {
+      "id": "leitura-papa-francisco",
+      "title": "Papa Francisco e a Laudato si'",
+      "reason": "Fecha com o primeiro papa das Américas, cuja encíclica de 2015 tratou a crise ecológica e a pobreza como um mesmo problema, e que convocou em 2019 um sínodo sobre a Amazônia.",
+      "question": "O que a Igreja católica acrescentou ao debate ambiental?",
+      "destination": {
+        "type": "leitura",
+        "slug": "papa-francisco"
+      },
+      "justification": "Mostra a entrada de uma instituição religiosa global no debate.",
+      "sourceIds": ["src-am-laudato-si"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-ambientalismo",
+      "title": "Rede: ambientalismo e seus atores",
+      "reason": "Mostra no grafo as relações entre o ambientalismo, seus autores e os movimentos ligados à floresta.",
+      "question": "Que atores o grafo liga ao ambientalismo?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-ambientalismo"
+      },
+      "convergesAt": "leitura-papa-francisco"
+    },
+    {
+      "id": "ramo-movimento-zapatista",
+      "fromStop": "leitura-chico-mendes",
+      "title": "Organização de base em outra floresta",
+      "reason": "Compara a organização dos seringueiros na Amazônia com as reivindicações de comunidades indígenas no sul do México.",
+      "question": "Como o acesso à terra aparece em cada mobilização?",
+      "destination": {
+        "type": "leitura",
+        "slug": "movimento-zapatista"
+      },
+      "convergesAt": "leitura-ambientalismo"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1988, 1992, 2015 e 2019."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne militantes, cientistas e líderes religiosos citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
+      "reason": "Dá acesso a conceitos como desmatamento, reserva extrativista e justiça climática."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-am-britannica-mendes",
+      "title": "Encyclopædia Britannica — Chico Mendes",
+      "url": "https://www.britannica.com/biography/Chico-Mendes"
+    },
+    {
+      "id": "src-am-ipcc-ar6",
+      "title": "IPCC — AR6 Synthesis Report: Climate Change 2023",
+      "url": "https://www.ipcc.ch/report/ar6/syr/"
+    },
+    {
+      "id": "src-am-laudato-si",
+      "title": "Papa Francisco — Carta encíclica Laudato si' (24 de maio de 2015), Santa Sé",
+      "url": "https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html"
+    },
+    {
+      "id": "src-cl-sep-climate-justice",
+      "title": "Simon Caney — Climate Justice (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/justice-climate/"
+    }
+  ]
+}

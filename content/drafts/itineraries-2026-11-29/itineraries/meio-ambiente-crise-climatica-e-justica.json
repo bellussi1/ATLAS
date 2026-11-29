@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-meio-ambiente-crise-climatica-e-justica",
+  "slug": "meio-ambiente-crise-climatica-e-justica",
+  "kind": "conceitual",
+  "title": "Meio ambiente, crise climática e justiça socioambiental",
+  "question": "Como o pensamento político moderno reage aos limites ecológicos do crescimento e às desigualdades da crise climática global?",
+  "deck": "Do surgimento do ambientalismo e do desenvolvimento sustentável aos conflitos ecológicos distributivos, ecossocialismo e vozes indígenas do Sul Global.",
+  "summary": "Este percurso examina a entrada da natureza e dos limites biofísicos na teoria política contemporânea: o debate sobre mudança climática e acordos multilaterais, a contraposição entre ecologismo de mercado, ecologia profunda e ecossocialismo e as críticas latino-americanas baseadas no ecologismo dos pobres e nos direitos territoriais.",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "crise-climatica-e-governanca-global",
+      "title": "Mudança do clima e governança ambiental global",
+      "reason": "A intensificação das emissões de gases de efeito estufa desde a industrialização transformou a estabilidade climática em problema político central de coordenação internacional, responsabilidades históricas e transição energética.",
+      "question": "Por que a crise climática desafia as fronteiras tradicionais de soberania estatal e justiça internacional?",
+      "destination": {
+        "type": "verbete",
+        "slug": "mudanca-do-clima"
+      },
+      "justification": "Apresenta a base material e científica da questão climática no debate político.",
+      "contextEntityId": "wiki-topic-mudanca-do-clima",
+      "sourceIds": ["src-un-climate", "src-unfccc-paris", "src-sep-climate-justice"]
+    },
+    {
+      "id": "ambientalismo-e-etica-ecologica",
+      "title": "Ambientalismo, ética ecológica e limites do crescimento",
+      "reason": "Desde os anos 1960–1970, movimentos e filósofos passaram a contestar o antropocentrismo produtivista, questionando se o valor dos ecossistemas reside apenas na utilidade econômica imediata.",
+      "question": "O que distingue abordagens preservacionistas, reformas de gestão ambiental e ética ecocêntrica?",
+      "destination": {
+        "type": "verbete",
+        "slug": "ambientalismo"
+      },
+      "justification": "Mapeia o surgimento das correntes verdes e da ética ambiental contemporânea.",
+      "contextEntityId": "wiki-topic-ambientalismo",
+      "sourceIds": ["src-sep-env-ethics", "src-un-climate"]
+    },
+    {
+      "id": "ecossocialismo-e-critica-do-capital",
+      "title": "Ecossocialismo e ruptura metabólica",
+      "reason": "Correntes ecossocialistas sustentam que a expansão incessante da acumulação capitalista é estruturalmente incompatível com os limites da biosfera, propondo planejamento democrático voltado ao valor de uso.",
+      "question": "A crise ecológica pode ser resolvida dentro dos mecanismos de mercado ou exige transformar o regime de acumulação?",
+      "destination": {
+        "type": "verbete",
+        "slug": "ecossocialismo"
+      },
+      "justification": "Confronta a economia política da crise ambiental e as propostas de transição pós-capitalista.",
+      "contextEntityId": "wiki-topic-ecossocialismo",
+      "sourceIds": ["src-sep-climate-justice", "src-contexto-alier"]
+    },
+    {
+      "id": "desenvolvimento-e-justica-socioambiental",
+      "title": "Desenvolvimento sustentável, Sul Global e vozes indígenas",
+      "reason": "No Sul Global e na América Latina, pensadores como Joan Martínez Alier e Ailton Krenak mostram que populações rurais, ribeirinhas e povos indígenas defendem seus territórios contra o extrativismo e carregam os custos desiguais da degradação ambiental.",
+      "question": "Quem arca com os custos imediatos da crise ecológica e quais saberes oferecem alternativas ao desenvolvimentismo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "desenvolvimento-sustentavel"
+      },
+      "justification": "Integra justiça distributiva, conflitos territoriais brasileiros e crítica ao desenvolvimento convencional.",
+      "contextEntityId": "wiki-topic-desenvolvimento-sustentavel",
+      "sourceIds": ["src-contexto-alier", "src-companhia-krenak", "src-unfccc-paris"]
+    },
+    {
+      "id": "justica-do-acordo-de-paris",
+      "title": "Acordo de Paris: quem pode fazer mais?",
+      "reason": "Retoma a governança climática pela diferença entre responsabilidades, capacidades nacionais e recursos para lidar com os impactos.",
+      "question": "Como distribuir os custos da mitigação e da adaptação entre países com capacidades diferentes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "aquecimento-global"
+      },
+      "justification": "Aplica os debates sobre justiça ambiental ao desenho de um acordo internacional.",
+      "sourceIds": ["src-unfccc-paris", "src-sep-climate-justice"]
+    },
+    {
+      "id": "grafo-ecologia-politica",
+      "title": "Ecologia e crise climática na rede de conceitos",
+      "reason": "No grafo, ambientalismo, ecossocialismo, ecologia profunda, meio ambiente e desenvolvimento sustentável articulam tradições políticas e tratados globais.",
+      "question": "Quais conceitos, acordos e tradições conectam a questão ambiental aos debates sobre economia e Estado?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-ambientalismo"
+      },
+      "justification": "Visualiza as ligações entre correntes ecológicas e tradições clássicas no acervo.",
+      "sourceIds": ["src-sep-env-ethics", "src-sep-climate-justice"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-ecologia-profunda",
+      "fromStop": "ambientalismo-e-etica-ecologica",
+      "title": "Ecologia profunda e crítica ao antropocentrismo",
+      "reason": "A corrente formulada a partir de Arne Næss defende o valor intrínseco de todas as formas de vida não humanas independentemente de sua serventia econômica.",
+      "question": "Que implicações éticas decorrem de atribuir valor intrínseco à biosfera e não apenas aos seres humanos?",
+      "destination": {
+        "type": "verbete",
+        "slug": "ecologia-profunda"
+      },
+      "justification": "Aprofunda a vertente filosófica não antropocêntrica dentro do espectro ambiental.",
+      "convergesAt": "grafo-ecologia-politica"
+    },
+    {
+      "id": "ramo-critica-marxista-trabalho",
+      "fromStop": "ecossocialismo-e-critica-do-capital",
+      "title": "Crítica marxista da natureza e do metabolismo social",
+      "reason": "Retomar o capítulo de conceitos e críticas do marxismo no acervo ajuda a entender a noção de fratura metabólica entre sociedade industrial e solo.",
+      "question": "Como o debate marxista contemporâneo reinterpreta a relação entre trabalho, tecnologia e natureza?",
+      "destination": {
+        "type": "leitura",
+        "slug": "marxismo",
+        "anchor": "conceitos"
+      },
+      "justification": "Liga a agenda ecológica contemporânea às categorias fundamentais da crítica da economia política.",
+      "exit": "Saída para o capítulo conceitual da leitura sobre Marxismo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "leitura",
+        "slug": "estado"
+      },
+      "reason": "Amplia a reflexão sobre soberania estatal, regulação ambiental e bens comuns transnacionais."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
+      "reason": "Permite situar as assimetrias históricas de emissões e territórios entre Norte e Sul Global."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sep-env-ethics",
+      "title": "Andrew Brennan e Norva Y. S. Lo — Environmental Ethics (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/ethics-environmental/"
+    },
+    {
+      "id": "src-sep-climate-justice",
+      "title": "Simon Caney — Climate Justice (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/justice-climate/"
+    },
+    {
+      "id": "src-unfccc-paris",
+      "title": "UNFCCC — The Paris Agreement",
+      "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+    },
+    {
+      "id": "src-un-climate",
+      "title": "Nações Unidas (UN Climate Action) — What Is Climate Change?",
+      "url": "https://www.un.org/en/climatechange/what-is-climate-change"
+    },
+    {
+      "id": "src-contexto-alier",
+      "title": "Joan Martínez Alier — O ecologismo dos pobres (Editora Contexto)",
+      "url": "https://www.editoracontexto.com.br/o-ecologismo-dos-pobres/p"
+    },
+    {
+      "id": "src-companhia-krenak",
+      "title": "Ailton Krenak — Ideias para adiar o fim do mundo (Companhia das Letras)",
+      "url": "https://www.companhiadasletras.com.br/9788535933581-ideias-para-adiar-o-fim-do-mundo--nova-edicao--4056/p"
+    }
+  ],
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1"
+}

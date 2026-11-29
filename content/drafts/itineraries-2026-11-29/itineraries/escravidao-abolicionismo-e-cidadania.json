@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-escravidao-abolicionismo-e-cidadania",
+  "slug": "escravidao-abolicionismo-e-cidadania",
+  "kind": "historico",
+  "title": "Escravidão, abolicionismo e cidadania no Brasil",
+  "question": "Como o sistema escravista estruturou o Império e por que a abolição de 1888 deixou impasses profundos na cidadania republicana?",
+  "deck": "Este itinerário percorre a montagem da escravidão moderna, a resistência negra nos quilombos, a crise do Segundo Reinado e os limites da inclusão política e social no pós-abolição.",
+  "summary": "Percurso temático que articula o escravismo atlântico no Império do Brasil, a resistência quilombola, o processo legislativo e popular da abolição e a restrição da cidadania na Primeira República.",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "escravatura-estrutura",
+      "title": "O sistema escravista",
+      "reason": "A escravidão de africanos e afrodescendentes constituiu a base do trabalho colonial e imperial no Brasil por mais de três séculos.",
+      "question": "Como o cativeiro estruturou a economia e as hierarquias sociais brasileiras?",
+      "destination": {
+        "type": "verbete",
+        "slug": "escravatura"
+      },
+      "justification": "Define o conceito histórico e jurídico da escravidão a partir da legislação e da historiografia do trabalho compulsório.",
+      "contextEntityId": "wiki-topic-escravatura",
+      "sourceIds": ["src-lei-581-1850", "src-lei-601-1850"]
+    },
+    {
+      "id": "imperio-e-escravismo",
+      "title": "Império do Brasil e propriedade servil",
+      "reason": "Mesmo após a Independência e a Constituição de 1824, o Estado imperial preservou o tráfico até 1850 e a escravidão até 1888.",
+      "question": "Como a monarquia constitucional conviveu com a manutenção do trabalho escravizado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "imperio-do-brasil"
+      },
+      "justification": "Situa a contradição institucional entre liberalismo censitário e escravismo.",
+      "contextEntityId": "wiki-topic-imperio-do-brasil",
+      "sourceIds": ["src-const-1824", "src-lib-escravidao-ufrgs"]
+    },
+    {
+      "id": "resistencia-quilombismo",
+      "title": "Resistência negra e quilombismo",
+      "reason": "Fugas, quilombos, irmandades e levantes urbanos desafiaram continuamente a ordem escravista muito antes da campanha abolicionista parlamentar.",
+      "question": "De que formas a população escravizada resistiu e construiu alternativas de liberdade?",
+      "destination": {
+        "type": "verbete",
+        "slug": "quilombismo"
+      },
+      "justification": "Destaca o protagonismo negro na resistência e na formulação política quilombista.",
+      "contextEntityId": "wiki-topic-quilombismo",
+      "sourceIds": ["src-scielo-quilombismo"]
+    },
+    {
+      "id": "crise-segundo-reinado",
+      "title": "O Segundo Reinado e as leis graduais",
+      "reason": "Entre a Lei Eusébio de Queirós (1850) e a Lei Áurea (1888), a pressão britânica, os tribunais e as fugas em massa corroeram a aliança entre a Coroa e os fazendeiros.",
+      "question": "Por que o gradualismo parlamentar perdeu controle sobre o ritmo da abolição na década de 1880?",
+      "destination": {
+        "type": "verbete",
+        "slug": "pedro-ii-do-brasil"
+      },
+      "justification": "Contextualiza o papel da Coroa e da política imperial na transição tardia.",
+      "contextEntityId": "wiki-topic-pedro-ii-do-brasil",
+      "sourceIds": [
+        "src-lei-581-1850",
+        "src-lei-2040-1871",
+        "src-lei-3353-1888",
+        "src-nabuco-abolicionismo"
+      ]
+    },
+    {
+      "id": "cidadania-pos-abolicao",
+      "title": "Abolição sem cidadania plena",
+      "reason": "A extinção legal do cativeiro em 1888 não foi acompanhada de reforma agrária, acesso à terra ou inclusão eleitoral dos analfabetos na República.",
+      "question": "Quais barreiras limitaram o exercício da cidadania pelos libertos após 1888?",
+      "destination": {
+        "type": "verbete",
+        "slug": "cidadania"
+      },
+      "justification": "Conecta o fim formal da escravidão aos limites dos direitos civis e políticos no pós-abolição.",
+      "contextEntityId": "wiki-topic-primeira-republica-brasileira",
+      "sourceIds": ["src-lei-601-1850", "src-scielo-pos-abolicao", "src-const-1891-esc"]
+    },
+    {
+      "id": "rede-abolicao-republica",
+      "title": "Rede de relações no pós-abolição",
+      "reason": "O grafo relacional permite acompanhar as ligações entre o Império, a crise da monarquia, a Primeira República e o debate sobre trabalho e direitos.",
+      "question": "Como a transição de 1888–1889 se conecta a outros processos políticos e jurídicos?",
+      "destination": {
+        "type": "grafo"
+      },
+      "justification": "Abre a exploração visual das conexões históricas entre instituições e atores.",
+      "sourceIds": ["src-lei-3353-1888", "src-scielo-pos-abolicao", "src-const-1891-esc"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "transicao-republicana",
+      "fromStop": "cidadania-pos-abolicao",
+      "title": "Da abolição à Primeira República",
+      "reason": "Aprovar a Lei Áurea sem indenização acelerou o afastamento de setores agrários em relação à monarquia e antecedeu a Proclamação da República.",
+      "question": "Como a crise do escravismo se ligou à queda do Império em 1889?",
+      "destination": {
+        "type": "verbete",
+        "slug": "primeira-republica-brasileira"
+      },
+      "justification": "Aprofunda a passagem institucional de 1888 para 1889.",
+      "convergesAt": "rede-abolicao-republica"
+    },
+    {
+      "id": "ramo-escravidao-e-abolicao",
+      "fromStop": "crise-segundo-reinado",
+      "title": "A legislação da emancipação em sequência",
+      "reason": "Retoma as medidas que antecederam a Lei Áurea para distinguir a abolição do tráfico, a emancipação gradual e o fim jurídico da escravidão.",
+      "question": "O que cada medida alterou e o que permaneceu em disputa depois de 1888?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escravidao-e-abolicao"
+      },
+      "convergesAt": "cidadania-pos-abolicao"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Permite situar a abolição ao lado de outros marcos de ruptura política no Brasil e nas Américas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-const-1824",
+      "title": "Constituição Política do Império do Brazil (25 de março de 1824)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao24.htm"
+    },
+    {
+      "id": "src-lei-581-1850",
+      "title": "Império do Brasil — Lei nº 581, de 4 de setembro de 1850 (Lei Eusébio de Queirós)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim581.htm"
+    },
+    {
+      "id": "src-lei-601-1850",
+      "title": "Império do Brasil — Lei nº 601, de 18 de setembro de 1850 (Lei de Terras)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l0601-1850.htm"
+    },
+    {
+      "id": "src-lei-2040-1871",
+      "title": "Império do Brasil — Lei nº 2.040, de 28 de setembro de 1871 (Lei do Ventre Livre)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim2040.htm"
+    },
+    {
+      "id": "src-lei-3353-1888",
+      "title": "Império do Brasil — Lei nº 3.353, de 13 de maio de 1888 (Lei Áurea)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm"
+    },
+    {
+      "id": "src-const-1891-esc",
+      "title": "Constituição da República dos Estados Unidos do Brasil (24 de fevereiro de 1891)",
+      "url": "https://www.planalto.gov.br/ccivil_03/Constituicao/Constituicao91.htm"
+    },
+    {
+      "id": "src-nabuco-abolicionismo",
+      "title": "Joaquim Nabuco — O Abolicionismo (1883)",
+      "url": "https://pt.wikisource.org/wiki/O_Abolicionismo"
+    },
+    {
+      "id": "src-lib-escravidao-ufrgs",
+      "title": "O liberalismo e a escravidão no Brasil do século XIX (Revista Aedos, UFRGS)",
+      "url": "https://www.seer.ufrgs.br/aedos/article/download/123261/88501"
+    },
+    {
+      "id": "src-scielo-quilombismo",
+      "title": "Fabrício Batista de Oliveira et al. — Quilombismo como base teórico-prática de emancipação negra no Brasil (REGEPE / SciELO, 2025)",
+      "url": "https://www.scielo.br/j/regepe/a/VgppHR9JFzCPPgCbnCYQbbN/"
+    },
+    {
+      "id": "src-scielo-pos-abolicao",
+      "title": "Ana Maria Rios e Hebe Maria Mattos — O pós-abolição como problema histórico: balanços e perspectivas (Topoi / SciELO, 2004)",
+      "url": "https://www.scielo.br/j/topoi/a/FRCsRSBMxZHwc7mD63wSQcM/?lang=pt"
+    }
+  ],
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1"
+}

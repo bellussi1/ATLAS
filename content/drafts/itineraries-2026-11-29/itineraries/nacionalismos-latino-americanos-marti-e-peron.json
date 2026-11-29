@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-nacionalismos-latino-americanos-marti-e-peron",
+  "slug": "nacionalismos-latino-americanos-marti-e-peron",
+  "kind": "comparativo",
+  "title": "Nacionalismos latino-americanos: Martí, Cuba e Perón",
+  "question": "Como a busca por independência política e econômica diante das potências estrangeiras moldou os nacionalismos latino-americanos?",
+  "deck": "De José Martí à Revolução Cubana, a Juan Domingo Perón e ao peronismo, seis paradas comparam projetos nacionais que reivindicaram soberania frente aos Estados Unidos e à Europa.",
+  "summary": "O percurso compara o nacionalismo independentista de Martí, que dedicou a vida à libertação de Cuba da Espanha e alertou contra a influência dos Estados Unidos, a revolução de 1959 que reivindicou seu legado e o nacionalismo popular de Perón na Argentina, com sua terceira posição entre capitalismo e comunismo.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "colonialismo-e-soberania",
+      "title": "Soberania em questão: o problema colonial",
+      "reason": "Abre com as formas de domínio que tornam a autonomia política uma questão central no pensamento de Martí.",
+      "question": "Que dependências uma independência formal pode deixar de pé?",
+      "destination": {
+        "type": "verbete",
+        "slug": "colonialismo"
+      },
+      "justification": "Dá vocabulário para examinar o projeto independentista cubano.",
+      "sourceIds": ["src-sep-colonialism", "src-nl-britannica-marti"]
+    },
+    {
+      "id": "leitura-jose-marti",
+      "title": "José Martí: a independência de Cuba e da América",
+      "reason": "Apresenta o poeta, jornalista e revolucionário que fundou o Partido Revolucionário Cubano, morreu em combate em 1895 na guerra de independência contra a Espanha e defendeu a independência intelectual da América Latina.",
+      "question": "Que perigos Martí via na relação da América Latina com os Estados Unidos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "jose-marti"
+      },
+      "justification": "Abre pelo nacionalismo independentista do século XIX.",
+      "sourceIds": ["src-nl-britannica-marti"]
+    },
+    {
+      "id": "leitura-revolucao-cubana",
+      "title": "Revolução Cubana: o legado reivindicado",
+      "reason": "Acompanha a revolução de 1959, que derrubou Fulgencio Batista, reivindicou Martí como precursor e depois se aproximou da União Soviética.",
+      "question": "Por que os revolucionários de 1959 se apresentaram como herdeiros de Martí?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-cubana"
+      },
+      "justification": "Mostra o uso do legado nacionalista por uma revolução socialista.",
+      "sourceIds": ["src-nl-britannica-cuban-revolution", "src-nl-constituicao-cuba"]
+    },
+    {
+      "id": "leitura-peron",
+      "title": "Juan Domingo Perón: soberania e justiça social",
+      "reason": "Examina o militar que ascendeu pela Secretaria do Trabalho, governou a Argentina de 1946 a 1955 e de 1973 a 1974 e defendeu uma terceira posição entre capitalismo e comunismo.",
+      "question": "Como Perón combinou nacionalismo econômico e base operária?",
+      "destination": {
+        "type": "leitura",
+        "slug": "juan-domingo-peron"
+      },
+      "justification": "Mostra o nacionalismo popular do século XX.",
+      "sourceIds": ["src-nl-britannica-peron"]
+    },
+    {
+      "id": "leitura-peronismo",
+      "title": "Peronismo: o movimento depois do líder",
+      "reason": "Fecha com o movimento que sobreviveu ao exílio de Perón, dividiu-se entre alas de esquerda e de direita e continua central na política argentina.",
+      "question": "Por que o peronismo sobreviveu tanto tempo depois de seu fundador?",
+      "destination": {
+        "type": "leitura",
+        "slug": "peronismo"
+      },
+      "justification": "Mostra a longevidade do nacionalismo popular.",
+      "contextEntityId": "wiki-topic-peronismo",
+      "sourceIds": ["src-nl-ley-13010"]
+    },
+    {
+      "id": "participacao-eva-peron",
+      "title": "Eva Perón e a participação política das mulheres",
+      "reason": "Aproxima a liderança de Eva Perón da ampliação legal dos direitos políticos das mulheres na Argentina.",
+      "question": "O que a conquista do voto permite observar sobre a mobilização popular no peronismo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "eva-peron"
+      },
+      "justification": "Fecha o percurso com uma mudança institucional concreta.",
+      "sourceIds": ["src-nl-ley-13010"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-castro",
+      "fromStop": "leitura-revolucao-cubana",
+      "title": "Fidel Castro",
+      "reason": "Acompanha o líder da revolução, que governou Cuba de 1959 a 2008.",
+      "question": "Como Castro manteve o regime depois do fim da União Soviética?",
+      "destination": {
+        "type": "verbete",
+        "slug": "fidel-castro"
+      },
+      "convergesAt": "leitura-peron"
+    },
+    {
+      "id": "ramo-trabalhismo",
+      "fromStop": "leitura-peron",
+      "convergesAt": "leitura-peronismo",
+      "title": "Comparação: trabalhismo brasileiro",
+      "reason": "Abre o caso brasileiro para comparar os vínculos entre organização trabalhista e liderança política.",
+      "question": "Que aproximações cabem entre trabalhismo e peronismo quando se consideram suas instituições?",
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
+      "reason": "Reúne os registros de Cuba, Argentina e Estados Unidos."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1895, 1946, 1955 e 1959."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar nacionalismo, populismo e socialismo na América Latina."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nl-britannica-marti",
+      "title": "Encyclopædia Britannica — José Martí",
+      "url": "https://www.britannica.com/biography/Jose-Marti"
+    },
+    {
+      "id": "src-nl-britannica-cuban-revolution",
+      "title": "Encyclopædia Britannica — Cuban Revolution",
+      "url": "https://www.britannica.com/event/Cuban-Revolution"
+    },
+    {
+      "id": "src-nl-constituicao-cuba",
+      "title": "Gaceta Oficial — Constitución de la República de Cuba",
+      "url": "https://www.gacetaoficial.gob.cu/es/constitucion-de-la-republica-de-cuba"
+    },
+    {
+      "id": "src-nl-britannica-peron",
+      "title": "Encyclopædia Britannica — Juan Perón",
+      "url": "https://www.britannica.com/biography/Juan-Peron"
+    },
+    {
+      "id": "src-nl-ley-13010",
+      "title": "Argentina — Ley Nº 13.010, Derechos políticos de la mujer (9 de septiembre de 1947)",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/ley-13010-313264"
+    },
+    {
+      "id": "src-sep-colonialism",
+      "title": "Stanford Encyclopedia of Philosophy — Colonialism",
+      "url": "https://plato.stanford.edu/entries/colonialism/"
+    }
+  ]
+}
