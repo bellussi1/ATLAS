@@ -4,8 +4,24 @@
     {
       "name": "atlas",
       "runtimeExecutable": "npm",
-      "runtimeArgs": ["start", "--", "--port", "4300"],
+      "runtimeArgs": [
+        "start",
+        "--",
+        "--port",
+        "4300"
+      ],
       "port": 4300
+    },
+    {
+      "name": "atlas-node24",
+      "runtimeExecutable": "C:/Users/Bellussi/AppData/Local/Author Software/nvm/.nodejs/node.exe",
+      "runtimeArgs": [
+        "node_modules/@angular/cli/bin/ng.js",
+        "serve",
+        "--port",
+        "4301"
+      ],
+      "port": 4301
     }
   ]
 }
