@@ -76,9 +76,14 @@
       [pageCount]="paged().pageCount"
       (pageChange)="goToPage($event)"
     />
-    <ul class="itineraries__grid">
-      @for (item of paged().items; track item.id) {
-        <li class="itinerary-card" [attr.data-kind]="item.kind">
+    <ul class="itineraries__grid" [attr.data-direction]="pageDirection()">
+      @for (item of paged().items; track item.id; let i = $index) {
+        <li
+          class="itinerary-card"
+          [attr.data-kind]="item.kind"
+          animate.enter="atlas-page-enter"
+          [style.--i]="i"
+        >
           <app-stamp class="itinerary-card__stamp" tone="cal">
             <div class="itinerary-card__face">
               <div class="itinerary-card__rail">

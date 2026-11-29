@@ -372,3 +372,32 @@ html.atlas-reveal .atlas-reveal-item:focus-within > [data-stagger] {
   display: inline-block;
   transform: scaleX(-1);
 }
+
+/*
+ * Paged lists: cards of the new page enter from the side the reader moved to (`data-direction`
+ * on the list), staggered by `--i`. Used with Angular `animate.enter`.
+ */
+.atlas-page-enter {
+  animation: atlas-page-enter 420ms var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 55ms);
+}
+[data-direction='prev'] > .atlas-page-enter {
+  --page-shift: -1.5rem;
+}
+@keyframes atlas-page-enter {
+  from {
+    opacity: 0;
+    translate: var(--page-shift, 1.5rem) 0.35rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .atlas-page-enter {
+    animation: atlas-page-fade 160ms linear both;
+    animation-delay: 0ms;
+  }
+}
+@keyframes atlas-page-fade {
+  from {
+    opacity: 0;
+  }
+}

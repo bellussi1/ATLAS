@@ -118,7 +118,6 @@
   display: flex;
   cursor: pointer;
   transition: transform var(--motion-fast) var(--ease-out);
-  animation: card-enter 360ms var(--ease-out) both;
   &:hover,
   &:focus-within {
     transform: translate(-3px, -3px);
@@ -515,16 +514,8 @@
   }
 }
 
-@keyframes card-enter {
-  from {
-    opacity: 0;
-    translate: 0 10px;
-  }
-}
-
 @media (prefers-reduced-motion: reduce) {
   .itinerary-card {
-    animation: none;
     transition: none;
   }
   .itinerary-card__cta {

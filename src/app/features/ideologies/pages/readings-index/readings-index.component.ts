@@ -114,6 +114,8 @@ export class ReadingsIndexComponent {
   });
 
   readonly page = signal(1);
+  /** Side the new page enters from, so the cards follow the reader's direction. */
+  readonly pageDirection = signal<'next' | 'prev'>('next');
   readonly paged = computed(() => explorerPage(this.filtered(), this.page(), READINGS_PAGE_SIZE));
 
   /**
@@ -171,6 +173,7 @@ export class ReadingsIndexComponent {
   }
 
   goToPage(page: number): void {
+    this.pageDirection.set(page < this.paged().page ? 'prev' : 'next');
     this.page.set(page);
     this.document
       .getElementById('readings-results')

@@ -10,7 +10,7 @@
       {{ 'pagination.previous' | t }}
     </button>
     <ol class="pager__pages">
-      @for (item of pages(); track $index) {
+      @for (item of pages(); track item ?? 'gap-' + $index) {
         <li>
           @if (item === null) {
             <span class="pager__gap" aria-hidden="true">…</span>

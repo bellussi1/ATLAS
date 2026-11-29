@@ -43,7 +43,9 @@
   transition:
     transform var(--motion-fast) var(--ease-out),
     box-shadow var(--motion-fast) var(--ease-out),
-    background-color var(--motion-fast);
+    background-color var(--motion-base, 220ms) var(--ease-out),
+    border-color var(--motion-base, 220ms) var(--ease-out),
+    color var(--motion-base, 220ms) var(--ease-out);
   &:hover:not(:disabled, .is-current) {
     transform: translate(-1px, -1px);
     box-shadow: var(--shadow-offset-sm) var(--color-ink);
@@ -61,6 +63,23 @@
     color: var(--color-surface-raised);
     box-shadow: var(--shadow-offset-sm) var(--color-accent);
     cursor: default;
+    animation: pager-current 320ms var(--ease-out);
+  }
+}
+/* The window of numbers shifts as the page moves; new numbers fade in instead of popping. */
+.pager__pages li {
+  animation: pager-number 220ms var(--ease-out) both;
+}
+@keyframes pager-current {
+  from {
+    transform: scale(0.82);
+    box-shadow: 0 0 0 var(--color-accent);
+  }
+}
+@keyframes pager-number {
+  from {
+    opacity: 0;
+    transform: translateY(0.25rem);
   }
 }
 .pager__gap {
@@ -76,7 +95,9 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .pager__step,
-  .pager__page {
+  .pager__page,
+  .pager__pages li {
     transition: none;
+    animation: none;
   }
 }
