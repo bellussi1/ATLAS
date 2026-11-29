@@ -23,6 +23,62 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.24.0',
+    date: '29/11/2026',
+    isoDate: '2026-11-29',
+    title: 'Conexões derivadas do conteúdo, progresso nos itinerários e páginas mais leves',
+    summary:
+      'Leituras, fichas e itinerários passam a se ligar por conexões derivadas do próprio conteúdo; o acervo ganha 275 relações ancoradas em afirmações com fonte; os itinerários guardam as paradas lidas durante a sessão; a paginação aparece no topo e no fim das listas; e as páginas de itinerários ficam até três vezes mais leves.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.24.0',
+    sections: [
+      {
+        title: 'Conexões e acervo',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Conexões extras entre leituras derivadas de relações documentadas ou de capítulos, ligação de 813 fichas às leituras que as citam e de 107 itinerários às suas leituras.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Acervo',
+            text: 'Inclusão de 275 relações entre fichas, cada uma ancorada em afirmação com fonte e marcada para conferência.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Itinerários e navegação',
+        items: [
+          {
+            scope: 'Progresso',
+            text: 'As paradas visitadas ficam marcadas como lidas durante a sessão, no itinerário e no cartão da listagem.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Paginação',
+            text: 'Paginador repetido no topo das listas de leituras e itinerários e grade de duas por duas ajustada à altura da tela.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e qualidade',
+        items: [
+          {
+            scope: 'Desempenho',
+            text: 'As páginas de itinerários deixam de embutir os 110 percursos completos: a listagem cai de 978 KB para 309 KB e a maior página de itinerário de 1,24 MB para 391 KB.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Testes',
+            text: 'Testes de ponta a ponta ajustados ao catálogo maior e testes unitários do CI com número de processos limitado à memória disponível.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.23.0',
     date: '29/11/2026',
     isoDate: '2026-11-29',
