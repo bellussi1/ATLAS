@@ -108,11 +108,6 @@
                   @if (item.branchCount > 0) {
                     <span>{{ 'itineraries.meta.branches' | t: { count: item.branchCount } }}</span>
                   }
-                  @if (readCount(item); as read) {
-                    <span class="itinerary-card__progress">{{
-                      'itinerary.progress.count' | t: { read: read, total: item.stops.length }
-                    }}</span>
-                  }
                 </p>
                 <h2>
                   <a [routerLink]="['/itinerario', item.slug]">{{ item.title }}</a>
@@ -120,35 +115,53 @@
                 <p class="itinerary-card__question">{{ item.question }}</p>
                 <p class="itinerary-card__summary">{{ item.summary }}</p>
 
-                <ol class="itinerary-card__trail" [attr.aria-label]="'itineraries.trail.aria' | t">
-                  @for (stop of item.stops; track stop.id; let i = $index) {
-                    <li class="trail-step" [class.is-read]="isStopRead(item.slug, stop.id)">
-                      <span
-                        class="trail-step__node"
-                        [attr.data-type]="stop.destination.type"
-                        aria-hidden="true"
-                        >{{ i + 1 }}</span
-                      >
-                      <span class="trail-step__text">
-                        <span class="trail-step__kind">{{
-                          destinationLabel(stop.destination)
-                        }}</span>
-                        <strong>{{ stop.title }}</strong>
-                      </span>
-                    </li>
-                  }
-                </ol>
-
                 @if (item.coverage !== 'complete' && item.coverageNote) {
                   <p class="itinerary-card__coverage">{{ item.coverageNote }}</p>
                 }
 
-                <p class="itinerary-card__cta-row">
+                <div class="itinerary-card__foot">
+                  <ol
+                    class="itinerary-card__route"
+                    [attr.aria-label]="'itineraries.trail.aria' | t"
+                  >
+                    @for (stop of item.stops; track stop.id) {
+                      <li
+                        class="route-stop"
+                        [class.is-read]="isStopRead(item.slug, stop.id)"
+                        [class.is-next]="nextStop(item)?.id === stop.id"
+                      >
+                        <span class="sr-only"
+                          >{{ destinationLabel(stop.destination) }}: {{ stop.title }}</span
+                        >
+                      </li>
+                    }
+                  </ol>
+                  <p class="itinerary-card__next">
+                    @if (readCount(item); as read) {
+                      <span
+                        class="itinerary-card__count"
+                        [attr.aria-label]="
+                          'itinerary.progress.count' | t: { read: read, total: item.stops.length }
+                        "
+                        >{{ read }}/{{ item.stops.length }}</span
+                      >
+                    }
+                    @if (nextStop(item); as next) {
+                      <span class="itinerary-card__next-label">{{
+                        (readCount(item) ? 'itineraries.card.next' : 'itineraries.card.start') | t
+                      }}</span>
+                      <span class="itinerary-card__next-title">{{ next.title }}</span>
+                    } @else {
+                      <span class="itinerary-card__next-label">{{
+                        'itineraries.card.done' | t
+                      }}</span>
+                    }
+                  </p>
                   <span class="itinerary-card__cta" aria-hidden="true">
                     {{ 'itineraries.card.cta' | t }}
                     <app-icon class="itinerary-card__arrow" name="arrow-right" />
                   </span>
-                </p>
+                </div>
               </div>
             </div>
           </app-stamp>

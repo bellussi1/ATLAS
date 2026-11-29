@@ -4,10 +4,11 @@
       type="button"
       class="pager__step atlas-press"
       [disabled]="page() === 1"
+      [attr.aria-label]="'pagination.previous' | t"
       (click)="go(page() - 1)"
     >
       <span class="atlas-arrow atlas-arrow--left" aria-hidden="true"><app-chevron /></span>
-      {{ 'pagination.previous' | t }}
+      <span class="pager__step-text">{{ 'pagination.previous' | t }}</span>
     </button>
     <ol class="pager__pages">
       @for (item of pages(); track item ?? 'gap-' + $index) {
@@ -33,9 +34,10 @@
       type="button"
       class="pager__step atlas-press"
       [disabled]="page() === pageCount()"
+      [attr.aria-label]="'pagination.next' | t"
       (click)="go(page() + 1)"
     >
-      {{ 'pagination.next' | t }}
+      <span class="pager__step-text">{{ 'pagination.next' | t }}</span>
       <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
     </button>
   </nav>

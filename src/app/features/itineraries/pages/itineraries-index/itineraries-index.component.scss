@@ -131,11 +131,6 @@
     outline: 3px solid var(--color-accent);
     outline-offset: 3px;
   }
-  &:hover .itinerary-card__cta,
-  &:focus-within .itinerary-card__cta {
-    background: var(--color-accent);
-    border-color: var(--color-accent);
-  }
   &:hover .itinerary-card__arrow,
   &:focus-within .itinerary-card__arrow {
     translate: 4px 0;
@@ -181,6 +176,7 @@
 
 .itinerary-card__seal {
   justify-self: start;
+  white-space: nowrap;
 }
 
 .itinerary-card__body {
@@ -245,70 +241,6 @@
   font: var(--text-body) / 1.55 var(--font-serif);
 }
 
-.itinerary-card__trail {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.65rem 1.25rem;
-  margin: 1.15rem 0 0;
-  padding: 0.9rem 1rem;
-  border: 1.5px solid var(--color-ink);
-  background: var(--color-canvas);
-  list-style: none;
-}
-
-.trail-step {
-  position: relative;
-  display: flex;
-  align-items: flex-start;
-  gap: 0.5rem;
-  flex: 1 1 11rem;
-  min-inline-size: 0;
-}
-
-.trail-step__node {
-  display: grid;
-  place-items: center;
-  flex: none;
-  inline-size: 1.65rem;
-  block-size: 1.65rem;
-  border: 1.5px solid var(--color-ink);
-  background: var(--color-indigo);
-  color: var(--color-on-strong-surface);
-  font: 750 var(--text-caption) / 1 var(--font-mono);
-  &[data-type='grafo'] {
-    border-radius: var(--radius-circle);
-    background: var(--color-teal-paper);
-    color: var(--color-ink);
-  }
-  &[data-type='verbete'] {
-    border-radius: 1rem 1rem 0 0;
-    background: var(--color-ochre-paper);
-    color: var(--color-ink);
-  }
-  &[data-type='catalogo'] {
-    border-start-end-radius: 100%;
-    background: var(--color-rose-paper);
-    color: var(--color-ink);
-  }
-}
-
-.trail-step__text {
-  display: grid;
-  gap: 0.1rem;
-  min-inline-size: 0;
-}
-
-.trail-step__kind {
-  color: var(--color-ink-muted);
-  font: 650 0.7rem / 1.1 var(--font-mono);
-  text-transform: uppercase;
-}
-
-.trail-step__text strong {
-  font: 650 var(--text-small) / 1.25 var(--font-sans);
-  overflow-wrap: anywhere;
-}
-
 .itinerary-card__coverage {
   margin: 0.85rem 0 0;
   padding: 0.55rem 0.75rem;
@@ -317,34 +249,108 @@
   font: var(--text-small) / 1.4 var(--font-sans);
 }
 
-.itinerary-card__cta-row {
-  margin: 1.1rem 0 0;
+/*
+ * Ticket foot: a dashed tear line, the route as a row of equal dots (read stops filled, the next
+ * one ringed in the accent), the stop to read next and the call to open the path.
+ */
+.itinerary-card__foot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    'route cta'
+    'next next';
+  align-items: center;
+  gap: 0.4rem 0.9rem;
+  margin-block-start: 0.6rem;
+  padding-block-start: 0.5rem;
+  border-block-start: 2px dashed var(--color-ink);
 }
-
+.itinerary-card__route {
+  grid-area: route;
+  display: flex;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.route-stop {
+  display: flex;
+  align-items: center;
+  &::before {
+    content: '';
+    inline-size: 0.75rem;
+    block-size: 0.75rem;
+    border: 2px solid var(--color-ink);
+    border-radius: var(--radius-circle);
+    background: var(--color-canvas);
+    transition:
+      background-color var(--motion-base, 220ms) var(--ease-out),
+      border-color var(--motion-base, 220ms) var(--ease-out);
+  }
+  & + &::after {
+    content: '';
+    order: -1;
+    inline-size: clamp(0.9rem, 2.2vw, 1.6rem);
+    block-size: 2px;
+    background: var(--color-ink);
+  }
+  &.is-read::before {
+    border-color: var(--color-moss);
+    background: var(--color-moss);
+  }
+  &.is-read + .is-read::after {
+    background: var(--color-moss);
+  }
+  &.is-next::before {
+    border-color: var(--color-accent);
+    box-shadow: 0 0 0 3px color-mix(in srgb, var(--color-accent) 25%, transparent);
+  }
+}
+.itinerary-card__next {
+  grid-area: next;
+  display: flex;
+  gap: 0.45rem;
+  min-inline-size: 0;
+  margin: 0;
+  font: var(--text-small) / 1.3 var(--font-sans);
+}
+.itinerary-card__next-label {
+  flex: none;
+  color: var(--color-ink-muted);
+  font: 650 var(--text-caption) / 1.6 var(--font-mono);
+  text-transform: uppercase;
+}
+.itinerary-card__count {
+  flex: none;
+  padding: 0 0.35rem;
+  background: var(--color-moss);
+  color: var(--color-on-strong-surface);
+  font: 750 var(--text-caption) / 1.6 var(--font-mono);
+}
+.itinerary-card__next-title {
+  overflow: hidden;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
 .itinerary-card__cta {
+  grid-area: cta;
   display: inline-flex;
   align-items: center;
   gap: 0.4rem;
   min-block-size: 2.75rem;
-  padding: 0.5rem 1rem;
-  border: 2px solid var(--color-ink);
-  background: var(--color-ink);
-  color: var(--color-canvas);
-  font: 700 var(--text-small) / 1 var(--font-sans);
-  text-decoration: none;
+  padding: 0 0.2rem;
+  border-block-end: 3px solid var(--color-accent);
+  color: var(--color-ink);
+  font: 750 var(--text-small) / 1 var(--font-sans);
+  white-space: nowrap;
   transition:
-    background-color var(--motion-fast),
-    border-color var(--motion-fast),
-    transform var(--motion-fast) var(--ease-out);
-  &:hover,
-  &:focus-visible {
-    background: var(--color-accent);
-    border-color: var(--color-accent);
-    color: var(--color-on-strong-surface);
-  }
-  &:active {
-    transform: translateY(2px);
-  }
+    color var(--motion-fast) var(--ease-out),
+    border-color var(--motion-fast) var(--ease-out);
+}
+.itinerary-card:hover .itinerary-card__cta,
+.itinerary-card:focus-within .itinerary-card__cta {
+  color: var(--color-accent-hover);
 }
 
 .itineraries__empty {
@@ -377,18 +383,6 @@
   font: 650 var(--text-small) / 1.3 var(--font-sans);
   text-decoration: underline;
   text-underline-offset: 0.2em;
-}
-
-.trail-step.is-read .trail-step__node {
-  border-color: var(--color-moss);
-  background: var(--color-moss);
-  color: var(--color-on-strong-surface);
-}
-.itinerary-card__progress {
-  padding: 0.1rem 0.45rem;
-  border: 1.5px solid var(--color-moss);
-  color: var(--color-ink);
-  font-weight: 700;
 }
 
 /*
@@ -446,49 +440,41 @@
     -webkit-line-clamp: 2;
     line-clamp: 2;
   }
-  /* Compact roadmap: numbered nodes on one line; stop titles stay for assistive tech. */
-  .itineraries__grid .itinerary-card__trail {
-    flex-wrap: nowrap;
-    align-items: center;
-    gap: 0;
-    margin-block-start: 0.85rem;
-    padding: 0;
-    border: 0;
-    background: none;
-  }
-  .itineraries__grid .trail-step {
-    flex: 0 0 auto;
-    align-items: center;
-  }
-  .itineraries__grid .trail-step + .trail-step::before {
-    content: '';
-    inline-size: clamp(1rem, 2.5vw, 2.25rem);
-    block-size: 2px;
-    background: var(--color-ink);
-  }
-  .itineraries__grid .trail-step.is-read + .trail-step.is-read::before {
-    background: var(--color-moss);
-  }
-  .itineraries__grid .trail-step + .trail-step {
-    gap: 0;
-  }
-  .itineraries__grid .trail-step__node {
-    inline-size: 1.9rem;
-    block-size: 1.9rem;
-  }
-  .itineraries__grid .trail-step__text {
-    position: absolute;
-    inline-size: 1px;
-    block-size: 1px;
-    overflow: hidden;
-    clip-path: inset(50%);
-    white-space: nowrap;
-  }
   .itineraries__grid .itinerary-card__coverage {
     display: none;
   }
-  .itineraries__grid .itinerary-card__cta-row {
+  .itineraries__grid .itinerary-card__foot {
     margin-block-start: auto;
+  }
+  /* Tall monitors: room for two lines of summary under the question. */
+  @media (min-height: 62rem) {
+    .itineraries__grid .itinerary-card__summary {
+      display: -webkit-box;
+      margin-block-start: 0.4rem;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      line-clamp: 2;
+    }
+  }
+  /* Laptop screens: the question gives way so the ticket foot is never cut. */
+  @media (max-height: 52rem) {
+    .itineraries__grid .itinerary-card__question {
+      display: none;
+    }
+  }
+  .itineraries__grid .itinerary-card h2 {
+    margin-block-end: 0.3rem;
+  }
+  .itineraries__grid .itinerary-card__meta {
+    margin-block-end: 0.4rem;
+  }
+  .itineraries__grid .itinerary-card h2 a {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
   }
 }
 
@@ -507,10 +493,31 @@
   }
 }
 
+@media (max-width: 59.99rem) {
+  .itinerary-card__summary {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+  }
+}
+/* Phones: route, next stop and call each take a line. */
 @media (max-width: 39.99rem) {
-  .itinerary-card {
-    padding: 1rem;
-    box-shadow: 4px 4px 0 var(--color-ink);
+  .itinerary-card__foot {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      'route route'
+      'next next'
+      'cta cta';
+  }
+}
+@media (max-width: 39.99rem) {
+  .itineraries__grid {
+    gap: 1.5rem;
+  }
+  .itinerary-card__cta {
+    justify-self: start;
   }
 }
 
@@ -518,7 +525,8 @@
   .itinerary-card {
     transition: none;
   }
-  .itinerary-card__cta {
+  .itinerary-card__cta,
+  .route-stop::before {
     transition: none;
   }
 }

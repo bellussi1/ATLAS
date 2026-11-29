@@ -88,9 +88,26 @@
   color: var(--color-ink-muted);
   text-align: center;
 }
+/* Phones: arrows only, so the pager stays on one line; the buttons keep their accessible names. */
 @media (max-width: 30rem) {
+  .pager {
+    flex-wrap: nowrap;
+    gap: 0.35rem;
+  }
+  .pager__pages {
+    flex-wrap: nowrap;
+    gap: 0.25rem;
+  }
   .pager__step {
-    padding: 0 0.6rem;
+    padding: 0 0.5rem;
+  }
+  .pager__step-text {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
 }
 @media (prefers-reduced-motion: reduce) {

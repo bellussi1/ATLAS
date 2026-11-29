@@ -601,7 +601,10 @@ export const ptBrCatalogue = {
   'itineraries.meta.stops': '{{count}} paradas',
   'itineraries.meta.branches': '{{count}} ramos',
   'itineraries.trail.aria': 'Prévia do percurso',
-  'itineraries.card.cta': 'Abrir mapa do percurso',
+  'itineraries.card.cta': 'Abrir percurso',
+  'itineraries.card.start': 'Começa em',
+  'itineraries.card.next': 'Próxima parada',
+  'itineraries.card.done': 'Percurso concluído',
   'itineraries.pagination.aria': 'Páginas de itinerários',
   'itineraries.empty.title': 'Não há itinerários publicados neste recorte.',
   'itineraries.empty.body':
@@ -1549,7 +1552,10 @@ export const enCatalogue: Partial<Record<UiTranslationKey, string>> = {
   'itineraries.meta.stops': '{{count}} stops',
   'itineraries.meta.branches': '{{count}} branches',
   'itineraries.trail.aria': 'Path preview',
-  'itineraries.card.cta': 'Open path map',
+  'itineraries.card.cta': 'Open path',
+  'itineraries.card.start': 'Starts at',
+  'itineraries.card.next': 'Next stop',
+  'itineraries.card.done': 'Path complete',
   'itineraries.pagination.aria': 'Itinerary pages',
   'itineraries.empty.title': 'No published itineraries in this slice.',
   'itineraries.empty.body':

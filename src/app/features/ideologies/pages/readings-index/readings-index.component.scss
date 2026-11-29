@@ -127,6 +127,14 @@
   .readings-index__grid .reading-card__cta {
     margin-block-start: auto;
   }
+  /* Laptop screens: one line of summary keeps the call to open in view. */
+  @media (max-height: 52rem) {
+    .readings-index__grid .reading-card__summary {
+      flex: none;
+      -webkit-line-clamp: 1;
+      line-clamp: 1;
+    }
+  }
 }
 
 .reading-card {
@@ -229,9 +237,14 @@
 }
 
 .reading-card__summary {
+  display: -webkit-box;
   margin: 0;
+  overflow: hidden;
   color: var(--color-ink-muted);
   font: var(--text-body) / 1.5 var(--font-serif);
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4;
+  line-clamp: 4;
 }
 
 .reading-card__cta {

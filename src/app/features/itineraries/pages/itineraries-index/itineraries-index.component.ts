@@ -146,6 +146,12 @@ export class ItinerariesIndexComponent {
     return item.stops.filter((stop) => read.has(stop.id)).length;
   }
 
+  /** First stop not marked as read, or null when the whole path is done. */
+  nextStop<T extends { id: string }>(item: { slug: string; stops: readonly T[] }): T | null {
+    const read = this.progress.readStops(item.slug);
+    return item.stops.find((stop) => !read.has(stop.id)) ?? null;
+  }
+
   isStopRead(slug: string, stopId: string): boolean {
     return this.progress.isRead(slug, stopId);
   }
