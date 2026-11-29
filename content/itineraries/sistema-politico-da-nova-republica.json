@@ -101,6 +101,18 @@
         "slug": "fernando-henrique-cardoso"
       },
       "convergesAt": "leitura-plano-real"
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-congresso",
+      "title": "Rede: partidos e instituições",
+      "reason": "Mostra no grafo as relações entre os partidos, o Congresso e os governos da Nova República.",
+      "question": "Que relações entre partidos e governos o grafo registra?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-congresso-nacional-do-brasil"
+      },
+      "convergesAt": "leitura-plano-real"
     }
   ],
   "connections": [

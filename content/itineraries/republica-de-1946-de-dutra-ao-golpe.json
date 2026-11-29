@@ -102,6 +102,18 @@
         "slug": "joao-goulart"
       },
       "convergesAt": "leitura-trabalhismo"
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-trabalhismo",
+      "title": "Rede: trabalhismo e República de 1946",
+      "reason": "Mostra no grafo as relações entre Vargas, Goulart, o PTB e as demais forças do período.",
+      "question": "Que alianças e rivalidades o grafo revela no período democrático de 1946 a 1964?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-trabalhismo"
+      },
+      "convergesAt": "leitura-golpe-1964"
     }
   ],
   "connections": [

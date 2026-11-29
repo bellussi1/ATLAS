@@ -87,6 +87,18 @@
         "slug": "fernando-henrique-cardoso"
       },
       "exit": "Saída biográfica para os governos de FHC."
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-desenvolvimentismo",
+      "title": "Rede: desenvolvimentismo e seus economistas",
+      "reason": "Mostra no grafo as relações entre o desenvolvimentismo, a CEPAL e os economistas e governos que o aplicaram.",
+      "question": "Que economistas e governos o grafo liga ao desenvolvimentismo?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-desenvolvimentismo"
+      },
+      "convergesAt": "leitura-neoliberalismo"
     }
   ],
   "connections": [
