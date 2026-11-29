@@ -497,7 +497,10 @@ export class ExplorerComponent {
   }
   /** The browser URL is the source of truth after hydration and trailing-slash redirects. */
   private syncFromLocation(): void {
-    const params = Object.fromEntries(new URLSearchParams(this.document.location.search));
+    // The address bar wins (hydration may start the router without it); the router fills in when
+    // there is no real location, as in tests.
+    const search = this.document.location.search || this.router.url.split('?')[1] || '';
+    const params = Object.fromEntries(new URLSearchParams(search));
     this.params.set(convertToParamMap(params));
   }
   /** Opening /acervo without a layer lands on ?camada=registros unless a search query is active. */
