@@ -71,7 +71,39 @@
           <p class="itinerary__coverage" role="note">{{ item.coverageNote }}</p>
         }
 
-        @if (item.stops[0]; as firstStop) {
+        <div
+          class="itinerary__progress"
+          role="group"
+          [attr.aria-label]="'itinerary.progress.aria' | t"
+          [attr.data-complete]="readCount() === item.stops.length ? 'true' : null"
+        >
+          <p class="itinerary__progress-text" aria-live="polite">
+            <strong>{{
+              'itinerary.progress.count' | t: { read: readCount(), total: item.stops.length }
+            }}</strong>
+            <small>{{ 'itinerary.progress.note' | t }}</small>
+          </p>
+          <span class="itinerary__progress-bar" aria-hidden="true">
+            @for (stop of item.stops; track stop.id) {
+              <span [class.is-read]="isStopRead(stop.id)"></span>
+            }
+          </span>
+          @if (readCount()) {
+            <button type="button" class="itinerary__progress-reset" (click)="resetProgress()">
+              {{ 'itinerary.progress.reset' | t }}
+            </button>
+          }
+        </div>
+
+        @if (readCount() && nextUnreadStop(); as resume) {
+          <a
+            class="itinerary__start atlas-press"
+            [href]="pagePath() + '#parada-' + resume.id"
+            (click)="$event.preventDefault(); selectStop(resume.id, true)"
+          >
+            {{ 'itinerary.progress.continue' | t }} <app-icon name="chevron-down" />
+          </a>
+        } @else if (item.stops[0]; as firstStop) {
           <a
             class="itinerary__start atlas-press"
             [href]="pagePath() + '#parada-' + firstStop.id"
@@ -104,6 +136,7 @@
             <li
               class="itinerary-index__item"
               [attr.data-type]="stop.destination.type"
+              [class.is-read]="isStopRead(stop.id)"
               [class.is-past]="i < activeStopIndex()"
               [class.is-active]="i === activeStopIndex()"
             >
@@ -120,7 +153,12 @@
                 >
                 <span class="itinerary-index__text">
                   <span class="itinerary-index__name">{{ stop.title }}</span>
-                  <small>{{ destinationOf(stop.destination).kindLabel }}</small>
+                  <small
+                    >{{ destinationOf(stop.destination).kindLabel }}
+                    @if (isStopRead(stop.id)) {
+                      · {{ 'itinerary.stop.readState' | t }}
+                    }
+                  </small>
                 </span>
               </a>
               @if (branchesByStop().get(stop.id); as branches) {
@@ -159,6 +197,7 @@
               <li
                 class="roadmap-overview__node"
                 [attr.data-type]="stop.destination.type"
+                [class.is-read]="isStopRead(stop.id)"
                 [class.is-past]="i < activeStopIndex()"
                 [class.is-active]="i === activeStopIndex()"
                 [class.has-branch]="!!branchesByStop().get(stop.id)?.length"
@@ -167,7 +206,13 @@
                   class="roadmap-overview__link"
                   [href]="pagePath() + '#parada-' + stop.id"
                   [attr.title]="stop.title"
-                  [attr.aria-label]="'Parada ' + (i + 1) + ': ' + stop.title"
+                  [attr.aria-label]="
+                    'Parada ' +
+                    (i + 1) +
+                    ': ' +
+                    stop.title +
+                    (isStopRead(stop.id) ? ' (' + ('itinerary.stop.readState' | t) + ')' : '')
+                  "
                   (click)="$event.preventDefault(); selectStop(stop.id, true)"
                 >
                   <span
@@ -193,6 +238,7 @@
               [id]="'parada-' + stop.id"
               class="roadmap-item"
               [attr.data-type]="stop.destination.type"
+              [class.is-read]="isStopRead(stop.id)"
               [class.is-past]="i < activeStopIndex()"
               [class.is-active]="i === activeStopIndex()"
               [class.is-last]="last"
@@ -235,6 +281,24 @@
                     }
 
                     <div class="stop__actions">
+                      <button
+                        type="button"
+                        class="stop__mark atlas-press"
+                        [attr.aria-pressed]="isStopRead(stop.id)"
+                        (click)="toggleStopRead(stop.id)"
+                      >
+                        <span class="stop__mark-box" aria-hidden="true">
+                          @if (isStopRead(stop.id)) {
+                            <app-icon name="check" />
+                          }
+                        </span>
+                        {{
+                          (isStopRead(stop.id)
+                            ? 'itinerary.stop.markedRead'
+                            : 'itinerary.stop.markRead'
+                          ) | t
+                        }}
+                      </button>
                       <a
                         class="stop__link atlas-press"
                         [routerLink]="dest.commands"

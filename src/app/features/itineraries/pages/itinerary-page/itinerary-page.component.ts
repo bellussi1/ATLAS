@@ -37,6 +37,7 @@ import {
   summaryKeys,
   toItinerarySummary,
 } from '@itineraries/models/itinerary-summary';
+import { ItineraryProgressService } from '@itineraries/services/itinerary-progress.service';
 import { ItineraryRepository } from '@itineraries/services/itinerary-repository.service';
 import {
   itineraryDestinationTitle,
@@ -126,6 +127,7 @@ export class ItineraryPageComponent {
   private readonly meta = inject(Meta);
   private readonly location = inject(Location);
   private readonly injector = inject(Injector);
+  private readonly progress = inject(ItineraryProgressService);
 
   readonly kindLabels = itineraryKindLabels;
   readonly kindUiKeys = ITINERARY_KIND_UI_KEYS;
@@ -365,6 +367,19 @@ export class ItineraryPageComponent {
     });
   });
 
+  /** Stops the reader marked as read in this itinerary, kept for the browser session. */
+  readonly readStops = computed(() => {
+    const item = this.itinerary();
+    if (!item) return new Set<string>();
+    const known = new Set(item.stops.map((stop) => stop.id));
+    return new Set([...this.progress.readStops(item.slug)].filter((id) => known.has(id)));
+  });
+  readonly readCount = computed(() => this.readStops().size);
+  /** First stop not yet marked: where the roadmap resumes. */
+  readonly nextUnreadStop = computed(
+    () => this.itinerary()?.stops.find((stop) => !this.readStops().has(stop.id)) ?? null,
+  );
+
   constructor() {
     effect(() => {
       if (this.i18n.locale() === 'en') {
@@ -474,6 +489,20 @@ export class ItineraryPageComponent {
    * Marks a stop as the one being read. With `scrollIntoView`, brings it to the top and moves
    * focus to its heading so keyboard and screen-reader users land where the eye goes.
    */
+  isStopRead(stopId: string): boolean {
+    return this.readStops().has(stopId);
+  }
+
+  toggleStopRead(stopId: string): void {
+    const item = this.itinerary();
+    if (item) this.progress.toggle(item.slug, stopId);
+  }
+
+  resetProgress(): void {
+    const item = this.itinerary();
+    if (item) this.progress.reset(item.slug);
+  }
+
   selectStop(stopId: string, scrollIntoView = false): void {
     this.activeStopId.set(stopId);
     if (!scrollIntoView) return;

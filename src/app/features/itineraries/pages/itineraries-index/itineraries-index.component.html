@@ -69,6 +69,13 @@
       }
       .
     </p>
+    <app-pagination
+      position="top"
+      [label]="'itineraries.pagination.aria' | t"
+      [page]="paged().page"
+      [pageCount]="paged().pageCount"
+      (pageChange)="goToPage($event)"
+    />
     <ul class="itineraries__grid">
       @for (item of paged().items; track item.id) {
         <li class="itinerary-card" [attr.data-kind]="item.kind">
@@ -96,6 +103,11 @@
                   @if (item.branchCount > 0) {
                     <span>{{ 'itineraries.meta.branches' | t: { count: item.branchCount } }}</span>
                   }
+                  @if (readCount(item); as read) {
+                    <span class="itinerary-card__progress">{{
+                      'itinerary.progress.count' | t: { read: read, total: item.stops.length }
+                    }}</span>
+                  }
                 </p>
                 <h2>
                   <a [routerLink]="['/itinerario', item.slug]">{{ item.title }}</a>
@@ -105,7 +117,7 @@
 
                 <ol class="itinerary-card__trail" [attr.aria-label]="'itineraries.trail.aria' | t">
                   @for (stop of item.stops; track stop.id; let i = $index) {
-                    <li class="trail-step">
+                    <li class="trail-step" [class.is-read]="isStopRead(item.slug, stop.id)">
                       <span
                         class="trail-step__node"
                         [attr.data-type]="stop.destination.type"
@@ -139,6 +151,7 @@
       }
     </ul>
     <app-pagination
+      position="bottom"
       [label]="'itineraries.pagination.aria' | t"
       [page]="paged().page"
       [pageCount]="paged().pageCount"

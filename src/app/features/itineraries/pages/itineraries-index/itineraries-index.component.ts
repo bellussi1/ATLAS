@@ -23,6 +23,7 @@ import {
   itineraryKinds,
 } from '@itineraries/models/itinerary.schema';
 import type { ItinerarySummary } from '@itineraries/models/itinerary-summary';
+import { ItineraryProgressService } from '@itineraries/services/itinerary-progress.service';
 import { ItineraryRepository } from '@itineraries/services/itinerary-repository.service';
 import { resolveItineraryDestination } from '@itineraries/utils/itinerary-destination';
 import {
@@ -70,6 +71,8 @@ export class ItinerariesIndexComponent {
   private readonly injector = inject(Injector);
   private readonly document = inject(DOCUMENT);
   private readonly i18n = inject(I18nService);
+  private readonly progress = inject(ItineraryProgressService);
+
   readonly kindLabels = itineraryKindLabels;
   readonly kindUiKeys = ITINERARY_KIND_UI_KEYS;
   readonly kinds = itineraryKinds;
@@ -133,6 +136,16 @@ export class ItinerariesIndexComponent {
       hash = (hash * 31 + slug.charCodeAt(i)) % 997;
     }
     return hash;
+  }
+
+  /** Stops of this itinerary marked as read in the current browser session. */
+  readCount(item: Pick<ItinerarySummary, 'slug' | 'stops'>): number {
+    const read = this.progress.readStops(item.slug);
+    return item.stops.filter((stop) => read.has(stop.id)).length;
+  }
+
+  isStopRead(slug: string, stopId: string): boolean {
+    return this.progress.isRead(slug, stopId);
   }
 
   statusLabel(status: ItinerarySummary['status']): string {
