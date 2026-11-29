@@ -280,9 +280,9 @@ test('on-demand EN itinerary translation adds zero requests in PT-BR and renders
 
   await expect(page.locator('a[href^="/itinerario/"]').first()).toBeVisible();
 
-  // Paginate until trabalismo itinerary card is visible
+  // Paginate until trabalismo itinerary card is visible (the catalog spans many pages)
   const targetLink = page.locator('a[href="/itinerario/trabalhismo-e-estado-social"]').first();
-  for (let i = 0; i < 8 && !(await targetLink.isVisible()); i++) {
+  for (let i = 0; i < 40 && !(await targetLink.isVisible()); i++) {
     const nextBtn = page.locator('nav.pager button.pager__step').last();
     if ((await nextBtn.count()) > 0 && (await nextBtn.isEnabled())) {
       const prevFirstHref = await page
