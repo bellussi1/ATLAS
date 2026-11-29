@@ -15,6 +15,8 @@ Estado da frente atual, não histórico (≤ 3 KB). Histórico: [`archive/2026-1
 - **Itinerários:** ampliação de 76 dos 110 em [revisão editorial](../content/drafts/itineraries-2026-11-29/manifest.json), com 109 paradas, 31 ramos e 11 complementos em inglês. Cobertura validada: 6–7 paradas e 2–3 ramos em todos. Descolonização e Sul Global conciliado com o dossiê da ONU.
 - **Conexões e roadmap (29/11, local):** `75910ba2`…`4e6d6c63`. `npm run content:links` regenera conexões derivadas de leituras, ficha→leituras e leitura→itinerários; rode após mudar grafo, leituras ou itinerários. Itinerário marca paradas lidas (`sessionStorage`); paginador duplo e grade 2x2 em altura de tela. `ng` exige Node ≥ 24.15: use o nvm (24.21), config `atlas-node24` em `.claude/launch.json`.
 
+- **Perf (29/11, local):** `c7e9f989` põe cache sha256 no `content:build` (entrada `build-content-cli.mjs`): 35 s → 1,3 s quando nada mudou; `ATLAS_CONTENT_FORCE=1` força. Detalhes e piso em [`archive/2026-11/perf-baseline.md`](archive/2026-11/perf-baseline.md). `npm test` precisa de `NODE_OPTIONS=--max-old-space-size=8192` (heap de 4 GB estoura); `generated/content/` acumula 15 GB sem poda.
+
 ## Pendências
 
 1. Infra (`#83`): deploy de `v0.22.0`, `content:publish`, revisar `#83`.
