@@ -28,7 +28,7 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
     isoDate: '2026-11-29',
     title: 'Conexões derivadas do conteúdo, progresso nos itinerários e páginas mais leves',
     summary:
-      'Leituras, fichas e itinerários passam a se ligar por conexões derivadas do próprio conteúdo; o acervo ganha 275 relações ancoradas em afirmações com fonte; os itinerários guardam as paradas lidas durante a sessão; a paginação aparece no topo e no fim das listas; e as páginas de itinerários ficam até três vezes mais leves.',
+      'Fichas e itinerários passam a apontar para as leituras que os citam, e leituras com poucas conexões ganham conexões derivadas do próprio conteúdo; o acervo ganha 275 relações ancoradas em afirmações com fonte; os itinerários guardam as paradas lidas durante a sessão; a paginação aparece no topo e no fim das listas; e as páginas de itinerários ficam até três vezes mais leves.',
     curated: true,
     githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.24.0',
     sections: [
@@ -37,7 +37,7 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
         items: [
           {
             scope: 'Leituras',
-            text: 'Conexões extras entre leituras derivadas de relações documentadas ou de capítulos, ligação de 813 fichas às leituras que as citam e de 107 itinerários às suas leituras.',
+            text: 'Ligação de 813 fichas às leituras que as citam e de 107 itinerários às suas leituras; leituras com menos de três conexões curadas são completadas por conexões derivadas de relações documentadas.',
             route: '/leituras',
           },
           {
