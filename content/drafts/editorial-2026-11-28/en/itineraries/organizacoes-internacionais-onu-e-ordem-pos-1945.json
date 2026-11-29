@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "organizacoes-internacionais-onu-e-ordem-pos-1945",
+  "itineraryId": "itinerary-organizacoes-internacionais-onu-e-ordem-pos-1945",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.1",
+  "sourceDigest": "9c896f0bceed5ac9a0a30b6b328f6199c1caa6ea16b0140aa45eef5305a2637e",
+  "preparedBy": "Revisão assistida por IA (atlas-dev)",
+  "preparedAt": "2026-11-26",
+  "text": {
+    "title": "International organizations, the UN, and the post-1945 order",
+    "question": "How did the multilateral architecture established by the Charter of the United Nations in 1945 organize cooperation among states, and which of its limits persist?",
+    "deck": "The international order built after World War II institutionalized cooperation among states through intergovernmental organizations created by treaty, with the United Nations at its center. Political organs with binding decisions, specialized agencies, and regional bodies compose a system whose power imbalances remain contested.",
+    "summary": "The itinerary defines the legal concept of an international organization, examines the 1945 Charter and the principal organs of the United Nations, takes the International Labour Organization (ILO) as a case study of a specialized agency, and ends at the graph of the multilateral system, with branches to the League of Nations, the World Health Organization (WHO), and the Non-Aligned Movement.",
+    "stops": [
+      {
+        "id": "conceito-organizacao-internacional",
+        "title": "The concept of international organization",
+        "reason": "International organizations are associations of states created by treaty and endowed with permanent organs and a legal will distinct from that of their members, a formulation consolidated in 1935 that systematized cooperation practices underway since the nineteenth century. The stop sets the legal and institutional vocabulary that structures later multilateralism.",
+        "question": "What legally distinguishes an international organization from a mere coalition of states?",
+        "justification": "Establishes the base concept on which the remaining stops rest."
+      },
+      {
+        "id": "carta-nacoes-unidas-1945",
+        "title": "The United Nations Charter of 1945",
+        "reason": "Negotiated at the San Francisco Conference and signed on June 26, 1945, the Charter entered into force on October 24, 1945, and defined purposes of peace, economic and social cooperation, and the sovereign equality of states. Brazil promulgated it through Decree No. 19,841 of October 22, 1945, joining the new order from its founding.",
+        "question": "How did the 1945 Charter balance the sovereignty of states against the requirement of collective security?",
+        "justification": "Provides the founding text of the multilateral order examined in the itinerary."
+      },
+      {
+        "id": "assembleia-geral-onu",
+        "title": "The General Assembly as a universal forum",
+        "reason": "First convened in London in 1946 and headquartered in New York since 1952, the General Assembly gives every member an equal vote and debates peace, decolonization, and development. Its resolutions do not legally bind states, but they made the organ the stage of North-South dialogue, with the 1948 Universal Declaration of Human Rights as a landmark.",
+        "question": "What political weight does a universal forum have when its resolutions are not binding?",
+        "justification": "Shows the deliberative functioning of multilateralism in practice."
+      },
+      {
+        "id": "paris-declaracao-universal-1948",
+        "title": "Paris, 1948 — Who does Article 1 include?",
+        "reason": "The General Assembly adopted the Universal Declaration in Paris. Hansa Mehta took part in the negotiations over the inclusive wording of Article 1.",
+        "question": "How does the choice of subject in the first sentence affect the way the declaration reads?"
+      },
+      {
+        "id": "declaracao-independencia-colonial-1960",
+        "title": "General Assembly, 1960 — What role does self-determination play?",
+        "reason": "Resolution 1514 addressed the transfer of powers in accordance with the freely expressed wishes of peoples.",
+        "question": "How does the 1960 declaration’s treatment of self-determination relate to the 1945 Charter?"
+      },
+      {
+        "id": "conselho-seguranca-veto",
+        "title": "The Security Council and the veto power",
+        "reason": "The Security Council brings together 15 members, five of them permanent with the right of veto, and it is the only organ whose decisions bind all members of the organization. The design inherited from 1945 blocks reforms of composition and explains the deadlocks it faces in conflicts where the permanent powers have direct interests.",
+        "question": "How did the veto shape the Council's behavior in the conflicts of the Cold War?",
+        "justification": "Explains the core of authority and the principal limit of the 1945 order."
+      },
+      {
+        "id": "agencias-especializadas-oit",
+        "title": "Specialized agencies and the case of the ILO",
+        "reason": "The International Labour Organization, created in 1919 by the Treaty of Versailles, was incorporated into the United Nations architecture in 1946 as a specialized agency, retaining tripartite representation of governments, employers, and workers. Awarded the Nobel Peace Prize in 1969, it adopted the Declaration on Fundamental Principles and Rights at Work in 1998.",
+        "question": "How does the ILO's tripartite governance distinguish the agency from the political organs of the United Nations?",
+        "justification": "Takes the system's oldest agency as a concrete case of functional cooperation."
+      },
+      {
+        "id": "rede-sistema-onu-grafo",
+        "title": "The UN system as a network",
+        "reason": "The United Nations node in the graph connects 51 founding members, expanded to 193 as of 2011, to the League of Nations, to specialized agencies such as the ILO, the WHO, the IMF, and the World Bank, to the instruments of international law, and to the regional blocs. The topology reveals a decentralized system articulated through cooperation agreements among autonomous bodies.",
+        "question": "How are the links distributed between the political core of the United Nations and the specialized bodies of the system?",
+        "justification": "Translates the itinerary into a relational visualization of post-1945 multilateralism."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-sociedade-das-nacoes",
+        "title": "League of Nations",
+        "reason": "The Covenant approved in 1919 as part of the Treaty of Versailles established in 1920 the first universal body for collective security, dissolved in 1946 with the transfer of its functions to the United Nations. The Geneva experience, marked by the absence of the great powers and by executive fragility, formed the immediate precedent for the San Francisco Conference.",
+        "question": "What lessons from the 1919 Covenant were incorporated into the 1945 Charter?",
+        "justification": "Links the concept of international organization to its direct historical precedent."
+      },
+      {
+        "id": "ramo-oms-saude-global",
+        "title": "World Health Organization",
+        "reason": "The WHO constitution was signed in 1946, and the agency was formally established on April 7, 1948, with a mandate to coordinate international health cooperation. It led the smallpox eradication campaign, certified in 1980, a reference case of multilateral technical cooperation.",
+        "question": "Why does global public health demand a specialized agency with its own mandate?",
+        "justification": "Illustrates the functional specialization that completes the UN system."
+      },
+      {
+        "id": "ramo-nao-alinhados-sul-global",
+        "title": "Non-Aligned Movement",
+        "reason": "The Bandung Conference of 1955 brought together newly independent Asian and African states and prepared the Belgrade Conference of 1961, which founded the Non-Aligned Movement. The grouping articulated the Global South's position in the face of the Cold War and the power asymmetry inherited in the Security Council.",
+        "question": "How did the non-aligned countries convert their exclusion from the Council into an autonomous political agenda?",
+        "justification": "Opens the postcolonial challenge to the institutional order of 1945.",
+        "exit": "Exit to the entry on the Non-Aligned Movement in the archive."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "The institutional order of 1945 was born of the outcome of World War II, which forged the founding coalition and the minimum consensus on collective security."
+      },
+      {
+        "reason": "The recurrent use of the veto and the deadlocks of the Security Council can only be explained by the bipolar rivalry between the United States and the Soviet Union."
+      },
+      {
+        "reason": "Broadens the consultation with entries on the political and legal institutions related to the stops of this itinerary."
+      }
+    ]
+  },
+  "review": {
+    "status": "pending",
+    "note": "[conferência de IA] Integração editorial pendente de revisão humana."
+  }
+}

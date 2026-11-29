@@ -97,13 +97,7 @@ export const TOURS: Readonly<Record<TourId, TourDefinition>> = {
       {
         selector: '.chapter-sources',
         title: 'Fontes do capítulo',
-        body: 'Abra para ver de onde vem cada afirmação. Fato documentado, interpretação e hipótese aparecem separados.',
-        side: 'top',
-      },
-      {
-        selector: 'app-ideology-reading-end',
-        title: 'Para seguir',
-        body: 'Ao final, a leitura sugere outras leituras e itinerários ligados ao tema.',
+        body: 'Abra para ver de onde vem cada afirmação. Fato documentado, interpretação e hipótese aparecem separados. No fim da leitura há sugestões de outras leituras e itinerários sobre o tema.',
         side: 'top',
       },
     ],
@@ -197,6 +191,12 @@ export const TOURS: Readonly<Record<TourId, TourDefinition>> = {
         side: 'bottom',
       },
       {
+        selector: '.search-band',
+        title: 'Busca',
+        body: 'Busque pelo nome. Um registro cadastrado não equivale a conteúdo verificado: o selo de cada ficha diz em que estado ela está.',
+        side: 'bottom',
+      },
+      {
         selector: '.catalogue-nav',
         title: 'Catálogos',
         body: 'Escolha um tipo de ficha para ver só ele. "Registros" reúne tudo; os outros separam por pessoas, obras, países, lugares e assim por diante.',
@@ -207,12 +207,6 @@ export const TOURS: Readonly<Record<TourId, TourDefinition>> = {
         title: 'Filtros',
         body: 'Refinam o que está na lista: por escopo e pela situação de revisão do texto. Cada número é quantas fichas há com aquela opção.',
         side: 'right',
-      },
-      {
-        selector: '.search-band',
-        title: 'Busca',
-        body: 'Busque pelo nome. Um registro cadastrado não equivale a conteúdo verificado: o selo de cada ficha diz em que estado ela está.',
-        side: 'bottom',
       },
       {
         selector: '.results-toolbar',
@@ -246,6 +240,18 @@ export const TOURS: Readonly<Record<TourId, TourDefinition>> = {
         side: 'bottom',
       },
       {
+        selector: '.bar__actions .chip--surprise',
+        title: 'Surpreenda-me',
+        body: 'Abre um território e um recorte histórico ao acaso. Bom para descobrir o que ainda não conhece.',
+        side: 'bottom',
+      },
+      {
+        selector: '.bar__actions [aria-controls="lista-acessivel"]',
+        title: 'Ver como lista',
+        body: 'Os mesmos territórios e conexões em tabela, com busca e ordenação. Também é a forma mais fácil de ler com leitor de tela.',
+        side: 'bottom',
+      },
+      {
         selector: '.timeline-presets',
         title: 'Períodos',
         body: 'Um período deixa no globo só o que vigorava nele: países, regimes e conexões datadas. "Todo o acervo" mostra tudo.',
@@ -262,18 +268,6 @@ export const TOURS: Readonly<Record<TourId, TourDefinition>> = {
         title: 'Marcos',
         body: 'Use as setas para passar de um marco ao seguinte. Cada marco abre o acontecimento, o lugar e o período dele.',
         side: 'top',
-      },
-      {
-        selector: '.bar__actions .chip--surprise',
-        title: 'Surpreenda-me',
-        body: 'Abre um território e um recorte histórico ao acaso. Bom para descobrir o que ainda não conhece.',
-        side: 'bottom',
-      },
-      {
-        selector: '.bar__actions [aria-controls="lista-acessivel"]',
-        title: 'Ver como lista',
-        body: 'Os mesmos territórios e conexões em tabela, com busca e ordenação. Também é a forma mais fácil de ler com leitor de tela.',
-        side: 'bottom',
       },
       {
         selector: '#map-legend',
@@ -302,9 +296,21 @@ export const TOURS: Readonly<Record<TourId, TourDefinition>> = {
         side: 'bottom',
       },
       {
-        selector: '.search',
+        selector: '.bar .search',
         title: 'Buscar',
         body: 'Procure pelo nome. Enter abre o primeiro resultado, e a tecla barra leva o foco até aqui.',
+        side: 'bottom',
+      },
+      {
+        selector: '.bar__actions .chip--surprise',
+        title: 'Surpreenda-me',
+        body: 'Seleciona um verbete ao acaso, de preferência bem ligado.',
+        side: 'bottom',
+      },
+      {
+        selector: '.bar__list',
+        title: 'Ver como lista',
+        body: 'Abre os mesmos verbetes no acervo, em lista, para quem prefere ler a navegar na rede.',
         side: 'bottom',
       },
       {
@@ -320,12 +326,6 @@ export const TOURS: Readonly<Record<TourId, TourDefinition>> = {
         side: 'left',
       },
       {
-        selector: '.bar__actions .chip--surprise',
-        title: 'Surpreenda-me',
-        body: 'Seleciona um verbete ao acaso, de preferência bem ligado.',
-        side: 'bottom',
-      },
-      {
         selector: '#graph-controls .path-slots',
         title: 'Caminho entre dois verbetes',
         body: 'Escolha uma origem e um destino, pela busca ou clicando na rede, e o grafo mostra como os dois se ligam, passo a passo. O link da página guarda o caminho para compartilhar.',
@@ -338,12 +338,6 @@ export const TOURS: Readonly<Record<TourId, TourDefinition>> = {
         body: 'Explica cada tipo de ponto e cada família de linha. Clique em um item para mostrar ou esconder; clique duas vezes para ver só aquele. Também filtra por coleção.',
         side: 'right',
         reveal: '.bar__actions [aria-controls="graph-controls"]',
-      },
-      {
-        selector: '.bar__list',
-        title: 'Ver como lista',
-        body: 'Os mesmos verbetes no acervo, em lista, para quem prefere ler a navegar na rede.',
-        side: 'bottom',
       },
     ],
   },

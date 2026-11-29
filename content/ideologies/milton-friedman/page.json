@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-milton-friedman",
+  "slug": "milton-friedman",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 41 ([conferência de IA]). Milton Friedman, da escola de Chicago à influência sobre governos e ao debate público; sem revisão humana.",
+  "title": "Milton Friedman",
+  "kicker": "Economista do monetarismo",
+  "summary": "Milton Friedman, líder da escola de Chicago e Nobel de Economia de 1976, defendeu o monetarismo, o livre mercado e a redução do papel do Estado; descrito como o economista mais influente da segunda metade do século XX, foi também alvo de críticas, sobretudo por sua associação com a ditadura de Pinochet.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 41 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Milton Friedman foi um economista norte-americano, professor da Universidade de Chicago e um dos líderes intelectuais da escola de Chicago, ao lado de George Stigler. Recebeu o Prêmio Nobel de Ciências Econômicas em 1976.",
+        "Defendeu o monetarismo, segundo o qual a inflação está associada de forma estreita e estável à oferta de moeda, e foi um dos principais defensores do livre mercado e da limitação do papel do Estado na economia.",
+        "A revista The Economist descreveu-o como o economista mais influente da segunda metade do século XX. Sua obra combinou pesquisa acadêmica rigorosa e intensa atuação como divulgador e conselheiro de governos.",
+        "Sua trajetória acompanha a grande mudança do pensamento econômico no século XX: da hegemonia keynesiana do pós-guerra, quando suas posições eram minoritárias, à virada liberal dos anos 1970 e 1980, quando suas ideias passaram a orientar bancos centrais e governos."
+      ],
+      "question": "Como um professor de economia influenciou governos do mundo inteiro?",
+      "bridge": "O capítulo seguinte acompanha sua formação.",
+      "sourceIds": ["src-wiki-topic-milton-friedman"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Friedman nasceu em 31 de julho de 1912, em Nova York, filho de imigrantes judeus vindos da Europa central. Estudou na Universidade Rutgers e obteve o título de mestre pela Universidade de Chicago em 1933, em plena Grande Depressão.",
+        "Durante a Segunda Guerra Mundial, trabalhou para o governo americano em questões de tributação e estatística. Em 1946, aceitou a oferta para ensinar teoria econômica na Universidade de Chicago, onde permaneceu por três décadas.",
+        "Em 1947, participou com Friedrich Hayek da fundação da Sociedade Mont Pèlerin, rede de intelectuais liberais que procurava renovar o liberalismo num período dominado pelo keynesianismo e pelo planejamento."
+      ],
+      "question": "Por que a Grande Depressão marcou toda a sua geração de economistas?",
+      "bridge": "Os princípios mostram suas teses centrais.",
+      "sourceIds": [
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-grande-depressao",
+        "liberalism-source-wikipedia-person-friedrich-hayek"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-grande-depressao", "person-friedrich-hayek"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é monetário: a inflação é sempre e em toda parte um fenômeno monetário. Para controlá-la, o banco central deveria seguir uma regra estável de crescimento da oferta de moeda, em vez de intervenções discricionárias.",
+        "O segundo é a defesa do mercado como mecanismo de coordenação e de liberdade. Em Capitalismo e liberdade, de 1962, Friedman argumentou que a liberdade econômica é condição necessária da liberdade política.",
+        "O terceiro é a crítica à intervenção estatal: controles de preços, salários mínimos, licenças profissionais e muitos programas sociais produziriam efeitos contrários aos pretendidos.",
+        "Friedman defendia também posições que surpreendiam conservadores, como a legalização das drogas, o fim do serviço militar obrigatório e a garantia de uma renda mínima por meio do sistema tributário.",
+        "Friedman também defendia uma metodologia econômica baseada na capacidade de previsão das teorias, mais do que no realismo de suas hipóteses, exposta em ensaio de 1953."
+      ],
+      "question": "A liberdade econômica é condição da liberdade política?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-milton-friedman", "src-wiki-topic-libertarianismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-libertarianismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Monetarismo é a corrente que atribui à oferta de moeda o papel principal na determinação da inflação e das flutuações econômicas. Hipótese da renda permanente, exposta em A Theory of the Consumption Function, de 1957, sustenta que o consumo depende da renda esperada no longo prazo, e não apenas da renda corrente.",
+        "Taxa natural de desemprego é o nível de desemprego compatível com inflação estável. Friedman argumentou que, por causa dela, a curva de Phillips, que relacionava menos desemprego a mais inflação, seria vertical no longo prazo, e previu o que viria a ser chamado de estagflação.",
+        "Imposto de renda negativo é sua proposta de substituir programas sociais por uma transferência em dinheiro às famílias abaixo de certa renda. Vouchers escolares são cupons públicos que as famílias usariam para pagar escolas de sua escolha."
+      ],
+      "question": "O imposto de renda negativo é uma ideia liberal ou social?",
+      "bridge": "A cronologia acompanha sua obra e influência.",
+      "sourceIds": ["src-wiki-topic-milton-friedman"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 1963, Friedman publicou com Anna Schwartz Uma história monetária dos Estados Unidos, que atribuiu ao banco central americano a culpa pela gravidade da Grande Depressão, por ter permitido a contração da oferta de moeda. A tese foi influente e também criticada.",
+        "Em 1968, em seu discurso como presidente da Associação Americana de Economia, expôs a tese da taxa natural de desemprego e argumentou que a política monetária não poderia manter o desemprego abaixo desse nível de forma permanente sem acelerar a inflação.",
+        "Nos anos 1970, a combinação de inflação alta e desemprego, a estagflação, pareceu confirmar suas críticas ao keynesianismo. Em 1976, recebeu o Nobel, numa premiação controversa por sua associação com o regime de Augusto Pinochet. Aposentou-se de Chicago em 1977 e foi para a Instituição Hoover.",
+        "Em 1980, com sua esposa, a economista Rose Friedman, apresentou a série de televisão Livre para escolher, que popularizou suas ideias. Foi conselheiro informal de Ronald Reagan e influenciou governos como o de Margaret Thatcher. Morreu em 16 de novembro de 2006, em São Francisco."
+      ],
+      "question": "Por que a estagflação abalou o consenso keynesiano?",
+      "bridge": "O capítulo seguinte apresenta aliados e críticos.",
+      "sourceIds": [
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-augusto-pinochet",
+        "src-wiki-topic-ronald-reagan"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-augusto-pinochet", "wiki-topic-ronald-reagan"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "George Stigler, colega em Chicago, desenvolveu a teoria da captura regulatória. Friedrich Hayek, da escola austríaca, partilhava sua defesa do mercado, mas divergia em questões de método e de política monetária.",
+        "Entre os críticos, economistas keynesianos como Paul Samuelson e James Tobin debateram com Friedman durante décadas. Alguns economistas criticaram sua análise da Grande Depressão e questionaram se a oferta de moeda era de fato exógena, determinada pelo banco central.",
+        "A historiadora Jennifer Burns publicou em 2023 uma biografia que situa Friedman na história intelectual do conservadorismo e do liberalismo americanos."
+      ],
+      "question": "O que separava Friedman de Hayek?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": ["src-wiki-topic-milton-friedman", "src-wiki-topic-escola-keynesiana"],
+      "review": null,
+      "gap": "Verbetes dedicados de George Stigler, Anna Schwartz, Rose Friedman, Paul Samuelson e James Tobin aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-escola-keynesiana"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para admiradores, Friedman mostrou a importância da política monetária, ajudou a vencer a inflação dos anos 1970 e 1980 e defendeu a liberdade individual contra o Estado excessivo.",
+        "Mesmo economistas que discordavam de suas posições políticas reconheceram a qualidade de seus trabalhos empíricos sobre consumo, moeda e inflação, que mudaram a forma de fazer pesquisa em macroeconomia.",
+        "Para críticos, suas ideias legitimaram a desregulamentação, o enfraquecimento do Estado de bem-estar e o aumento da desigualdade, e o monetarismo estrito fracassou na prática, quando bancos centrais tentaram segui-lo nos anos 1980.",
+        "Libertários valorizaram suas propostas de reduzir o Estado, enquanto alguns progressistas viram no imposto de renda negativo um precursor de programas de renda básica."
+      ],
+      "question": "O monetarismo funcionou na prática?",
+      "bridge": "As experiências mostram a influência na América Latina.",
+      "sourceIds": ["src-wiki-topic-milton-friedman", "src-wiki-topic-neoliberalismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "No Chile, economistas formados em Chicago por convênio com a Universidade Católica, conhecidos como Chicago Boys, conduziram a política econômica da ditadura de Pinochet depois de 1975. Friedman visitou o país e encontrou-se com o ditador, o que gerou protestos, embora ele afirmasse ter dado apenas conselhos técnicos.",
+        "Nos Estados Unidos, sua campanha contribuiu para o fim do serviço militar obrigatório, em 1973, e para o debate sobre vouchers escolares. Sua defesa de câmbios flutuantes antecipou o fim do sistema de Bretton Woods.",
+        "No Brasil, o debate entre monetaristas e estruturalistas sobre as causas da inflação marcou a economia desde os anos 1950, e o fracasso dos planos ortodoxos e heterodoxos dos anos 1980 levou a novas teorias, como a da inflação inercial, que influenciaram o Plano Real."
+      ],
+      "question": "O Chile foi um laboratório do monetarismo?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": [
+        "src-wiki-topic-augusto-pinochet",
+        "src-wiki-topic-acordos-de-bretton-woods",
+        "src-wiki-topic-plano-real"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-acordos-de-bretton-woods"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é ético e político: a associação de Friedman com a ditadura chilena contradiz sua defesa da liberdade? Ele respondia que a liberdade econômica levaria à liberdade política, como teria ocorrido com a redemocratização chilena; críticos lembram a repressão que acompanhou as reformas.",
+        "O segundo é teórico: a ideia de que bancos centrais devem seguir regras e de que as expectativas importam foi incorporada à macroeconomia, mas o monetarismo estrito perdeu força com a instabilidade da demanda por moeda.",
+        "Há ainda a discussão sobre a responsabilidade social das empresas: em artigo de 1970, Friedman afirmou que a única responsabilidade social de uma empresa é aumentar seus lucros dentro das regras do jogo, tese que continua dividindo economistas, administradores e movimentos sociais.",
+        "O terceiro trata da Grande Depressão e da crise de 2008: a lição friedmaniana de evitar a contração monetária influenciou a reação dos bancos centrais, ironicamente com políticas de expansão maciça."
+      ],
+      "question": "A defesa da liberdade econômica justifica apoiar uma ditadura?",
+      "bridge": "O capítulo seguinte liga Friedman a outras leituras.",
+      "sourceIds": ["src-wiki-topic-milton-friedman"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "Milton Friedman dialoga com o neoliberalismo e a escola austríaca, com a escola keynesiana que criticou, com o golpe no Chile e a ditadura de Pinochet, com Ronald Reagan e Margaret Thatcher, com Bretton Woods e com o libertarianismo.",
+        "Liga-se também ao Plano Real e ao debate sobre inflação no Brasil."
+      ],
+      "question": "O Plano Real foi monetarista?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-neoliberalismo", "src-wiki-topic-margaret-thatcher"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-milton-friedman"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Capitalismo e liberdade, de 1962, e Livre para escolher, de 1980, são suas obras de divulgação mais lidas. Uma história monetária dos Estados Unidos, com Anna Schwartz, é sua principal obra acadêmica.",
+        "A biografia de Jennifer Burns, de 2023, e críticas keynesianas como as de James Tobin oferecem perspectivas complementares."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-milton-friedman"],
+      "review": null,
+      "gap": "Edições brasileiras de Friedman e da biografia de Burns aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Milton Friedman, a Grande Depressão, Hayek, o libertarianismo, Pinochet, Reagan, a escola keynesiana, o neoliberalismo, Bretton Woods, o Plano Real e Margaret Thatcher.",
+        "As avaliações de sua obra são atribuídas a admiradores e críticos."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-milton-friedman",
+            "src-wiki-topic-grande-depressao",
+            "liberalism-source-wikipedia-person-friedrich-hayek",
+            "src-wiki-topic-libertarianismo",
+            "src-wiki-topic-augusto-pinochet",
+            "src-wiki-topic-ronald-reagan",
+            "src-wiki-topic-escola-keynesiana",
+            "src-wiki-topic-neoliberalismo",
+            "src-wiki-topic-acordos-de-bretton-woods",
+            "src-wiki-topic-plano-real",
+            "src-wiki-topic-margaret-thatcher"
+          ]
+        }
+      ]
+    }
+  ]
+}

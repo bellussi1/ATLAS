@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-anos-jk-desenvolvimento-e-democracia",
+  "slug": "anos-jk-desenvolvimento-e-democracia",
+  "kind": "historico",
+  "title": "Anos JK: desenvolvimento e democracia",
+  "question": "Como o governo de Juscelino Kubitschek combinou crescimento acelerado e estabilidade democrática entre duas crises?",
+  "deck": "De Getúlio Vargas a Juscelino Kubitschek, ao desenvolvimentismo e a Jânio Quadros, quatro paradas acompanham o período de maior otimismo da República de 1946.",
+  "summary": "O percurso parte da crise de 1954, acompanha o governo de 1956 a 1961, com o Plano de Metas, a indústria automobilística e a construção de Brasília, discute o modelo desenvolvimentista e seus custos, como a inflação e o endividamento, e termina na eleição de Jânio Quadros e em sua renúncia.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Getúlio Vargas, Juscelino Kubitschek, desenvolvimentismo e Jânio Quadros; fontes verificadas por acesso direto em 29/11/2026 (documento de 1949 no repositório da CEPAL e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-getulio-vargas",
+      "title": "Getúlio Vargas: a crise de 1954",
+      "reason": "Retoma o segundo governo Vargas e seu suicídio em agosto de 1954, que abriu uma crise política resolvida com a eleição e a posse de JK.",
+      "question": "Que tensões da crise de 1954 continuavam presentes na posse de JK?",
+      "destination": {
+        "type": "leitura",
+        "slug": "getulio-vargas"
+      },
+      "justification": "Abre pelo contexto que antecede o governo JK.",
+      "contextEntityId": "wiki-topic-getulio-vargas",
+      "sourceIds": ["src-jk-britannica-second-republic"]
+    },
+    {
+      "id": "leitura-jk",
+      "title": "Juscelino Kubitschek: cinquenta anos em cinco",
+      "reason": "Apresenta o médico mineiro que presidiu o país de 1956 a 1961 com o Plano de Metas, a indústria automobilística e a construção de Brasília, inaugurada em 1960.",
+      "question": "Como JK conseguiu governar sem as crises que marcaram seus antecessores e sucessores?",
+      "destination": {
+        "type": "leitura",
+        "slug": "juscelino-kubitschek"
+      },
+      "justification": "Núcleo do percurso.",
+      "sourceIds": ["src-jk-britannica-kubitschek"]
+    },
+    {
+      "id": "leitura-desenvolvimentismo",
+      "title": "Desenvolvimentismo: o modelo e seus custos",
+      "reason": "Examina a política de industrialização com planejamento e investimento estatal, seus resultados e os custos que deixou, como inflação e dívida externa.",
+      "question": "O crescimento dos anos JK foi sustentável?",
+      "destination": {
+        "type": "leitura",
+        "slug": "desenvolvimentismo"
+      },
+      "justification": "Mostra a política econômica do período.",
+      "contextEntityId": "wiki-topic-desenvolvimentismo",
+      "sourceIds": ["src-jk-cepal-1949"]
+    },
+    {
+      "id": "leitura-janio",
+      "title": "Jânio Quadros: a sucessão",
+      "reason": "Fecha com a eleição de 1960, vencida por Jânio Quadros com a promessa de combater a corrupção e a inflação, e com sua renúncia sete meses depois.",
+      "question": "Por que o eleitor escolheu, depois de JK, um candidato de oposição?",
+      "destination": {
+        "type": "leitura",
+        "slug": "janio-quadros"
+      },
+      "justification": "Mostra o fim do período de estabilidade.",
+      "sourceIds": ["src-jk-britannica-quadros"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-jk",
+      "title": "Rede: JK e o Plano de Metas",
+      "reason": "Mostra no grafo as relações entre o governo JK, o Plano de Metas, Brasília e as instituições do período.",
+      "question": "Que obras e instituições o grafo liga ao governo JK?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-sem-classe-plano-de-metas"
+      },
+      "convergesAt": "leitura-desenvolvimentismo"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1954, 1956, 1960 e 1961."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne presidentes e lideranças do período."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "cidades" },
+      "reason": "Dá acesso ao registro de Brasília e de outras cidades citadas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-jk-britannica-second-republic",
+      "title": "Encyclopædia Britannica — Brazil: The Second Republic",
+      "url": "https://www.britannica.com/place/Brazil/The-Second-Republic"
+    },
+    {
+      "id": "src-jk-britannica-kubitschek",
+      "title": "Encyclopædia Britannica — Juscelino Kubitschek",
+      "url": "https://www.britannica.com/biography/Juscelino-Kubitschek"
+    },
+    {
+      "id": "src-jk-cepal-1949",
+      "title": "Raúl Prebisch — El desarrollo económico de la América Latina y algunos de sus principales problemas (CEPAL, 1949)",
+      "url": "https://repositorio.cepal.org/handle/11362/40010"
+    },
+    {
+      "id": "src-jk-britannica-quadros",
+      "title": "Encyclopædia Britannica — Jânio da Silva Quadros",
+      "url": "https://www.britannica.com/biography/Janio-da-Silva-Quadros"
+    }
+  ]
+}

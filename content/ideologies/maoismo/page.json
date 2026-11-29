@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-maoismo",
+  "slug": "maoismo",
+  "kind": "ideologia",
+  "classificationNote": "Leitura preparada na Onda 35 ([conferência de IA]). Maoísmo na China e no mundo, da revolução camponesa à Revolução Cultural e aos movimentos maoístas; sem revisão humana.",
+  "title": "Maoísmo",
+  "kicker": "Marxismo chinês",
+  "summary": "Formulado por Mao Tsé-tung na revolução chinesa, o maoísmo fez do campesinato a força revolucionária central, fundou a República Popular da China em 1949 e inspirou guerrilhas no mundo todo, inclusive no Brasil, enquanto o Grande Salto e a Revolução Cultural deixaram milhões de vítimas.",
+  "published": false,
+  "atlasId": "atlas-marxismo",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 35 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Maoísmo é o nome dado às contribuições teóricas de Mao Tsé-tung ao marxismo-leninismo, às estratégias militares e às políticas comunistas que conduziu na China. Mao defendia que o campesinato era uma força revolucionária que podia ser mobilizada pelo Partido Comunista sob sua liderança.",
+        "Há divergência sobre até que ponto Mao modificou o marxismo-leninismo: uns veem apenas uma adaptação às especificidades chinesas, outros um desenvolvimento substancial e original. Há também quem considere que o maoísmo se opunha à estratégia socialista seguida na União Soviética.",
+        "Mao é figura profundamente controversa. Muitos o veem como poeta, filósofo e visionário que unificou e libertou a China; outros destacam as dezenas de milhões de mortes associadas a suas políticas, em estimativas contestadas."
+      ],
+      "question": "Como avaliar um líder que fundou um Estado e provocou catástrofes nele?",
+      "bridge": "O capítulo seguinte volta à China dividida do início do século XX.",
+      "sourceIds": ["src-wiki-topic-maoismo", "src-wiki-topic-mao-tse-tung"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-mao-zedong"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Mao nasceu em 1893 na aldeia de Shaoshan, na província de Hunan, numa família camponesa. Em 1911, a revolução derrubou a dinastia imperial, mas a China fragmentou-se entre senhores da guerra e potências estrangeiras. O Kuomintang, partido nacionalista fundado por Sun Yat-sen, era então descrito como defensor da redistribuição de terras e do anti-imperialismo.",
+        "Mao participou da fundação do Partido Comunista Chinês em 1921. Depois que o Kuomintang rompeu violentamente a aliança com os comunistas, em 1927, Mao concluiu que a revolução na China dependeria dos camponeses e das bases rurais, e não dos operários urbanos, como no modelo russo.",
+        "Na Longa Marcha de 1934 e 1935, os comunistas recuaram milhares de quilômetros para o noroeste, e Mao consolidou sua liderança no partido e no exército."
+      ],
+      "question": "Por que a revolução chinesa partiu do campo e não das cidades?",
+      "bridge": "Os princípios mostram as teses maoístas.",
+      "sourceIds": [
+        "src-wiki-topic-mao-tse-tung",
+        "src-wiki-topic-kuomintang",
+        "src-wiki-topic-sun-yat-sen"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-kuomintang", "wiki-topic-sun-yat-sen"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é o papel revolucionário do campesinato, organizado pelo partido. O segundo é a guerra popular prolongada: forças guerrilheiras baseadas no campo cercariam progressivamente as cidades até tomar o poder.",
+        "Mao afirmava que o partido deveria comandar o fuzil, e não o contrário, e que o poder político nasce do cano da arma, fórmulas que resumiam a fusão entre partido e exército na revolução chinesa.",
+        "O terceiro é a dialética da contradição: em Sobre a contradição, de 1937, Mao definiu a lei da contradição nas coisas como lei fundamental da dialética materialista e distinguiu contradições principais e secundárias, antagônicas e não antagônicas.",
+        "O quarto é a linha de massas: o partido deveria partir das ideias das massas, sistematizá-las e devolvê-las como política. O quinto é a revolução contínua: mesmo depois da tomada do poder, a luta de classes continuaria, inclusive dentro do partido."
+      ],
+      "question": "A ideia de revolução contínua justifica expurgos permanentes?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-maoismo", "src-onda1b-mao-on-contradiction"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-marxismo-leninismo-maoismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Guerra popular é a estratégia de guerrilha camponesa prolongada. Linha de massas é o método de direção política formulado por Mao. Nova democracia é a etapa revolucionária, anterior ao socialismo, em que operários, camponeses e burguesia nacional governariam juntos sob a direção do partido.",
+        "Revisionismo foi o termo que Mao e o Partido Comunista da China reviveram por volta de 1960 para atacar a União Soviética depois da desestalinização. Marxismo-leninismo-maoísmo é a codificação adotada por grupos como o Sendero Luminoso, no Peru.",
+        "Revolução Cultural designa a campanha de 1966 a 1976 contra supostos inimigos de classe dentro do partido e da sociedade, com a mobilização dos Guardas Vermelhos."
+      ],
+      "question": "Por que a China acusou a União Soviética de revisionismo?",
+      "bridge": "A cronologia acompanha o maoísmo no poder.",
+      "sourceIds": [
+        "src-wiki-topic-maoismo",
+        "src-wiki-topic-revisionismo-marxismo",
+        "src-onda1b-cvr-peru-ifinal"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["ideology-revisionism"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Depois da guerra contra o Japão e da guerra civil, os comunistas venceram, e em 1º de outubro de 1949 Mao proclamou a República Popular da China; o governo nacionalista transferiu-se para Taiwan. A reforma agrária e a coletivização transformaram o campo, com violência contra proprietários.",
+        "Entre 1958 e 1962, o Grande Salto Adiante tentou industrializar o país por mobilização de massas e comunas populares; metas irreais e requisições provocaram uma das maiores fomes da história, com dezenas de milhões de mortos. No início dos anos 1960, a China rompeu com a União Soviética.",
+        "Em 1966, Mao lançou a Revolução Cultural, que perseguiu intelectuais, dirigentes e minorias e mergulhou o país em violência até sua morte, em 1976. A partir de 1978, Deng Xiaoping abriu a economia ao mercado, e o partido declarou em 1981 que Mao acertara mais do que errara, mas cometera graves erros."
+      ],
+      "question": "Por que o partido chinês não renegou Mao depois de 1976?",
+      "bridge": "O capítulo seguinte apresenta os principais nomes.",
+      "sourceIds": [
+        "src-wiki-topic-mao-tse-tung",
+        "src-wiki-topic-kuomintang",
+        "src-wiki-topic-taiwan",
+        "src-wiki-topic-maoismo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-taiwan", "wiki-topic-deng-xiaoping"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Mao Tsé-tung foi o formulador e líder; a revista Time o incluiu entre as cem personalidades mais influentes do século XX. Zhou Enlai, primeiro-ministro, foi o principal administrador e diplomata do regime.",
+        "Lin Biao, ministro da Defesa, compilou o Livro Vermelho de citações de Mao, e a esposa de Mao, Jiang Qing, liderou o grupo radical da Revolução Cultural, depois condenado como Bando dos Quatro.",
+        "Fora da China, o maoísmo inspirou intelectuais ocidentais nos anos 1960 e líderes guerrilheiros na Ásia, na África e na América Latina, entre eles Abimael Guzmán, fundador do Sendero Luminoso."
+      ],
+      "question": "Por que o maoísmo fascinou intelectuais ocidentais nos anos 1960?",
+      "bridge": "As vertentes mostram a difusão internacional.",
+      "sourceIds": ["src-wiki-topic-mao-tse-tung", "src-onda1b-cvr-peru-ifinal"],
+      "review": null,
+      "gap": "Verbetes dedicados de Zhou Enlai, Lin Biao, Jiang Qing e Abimael Guzmán aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-mao-zedong"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Depois da ruptura sino-soviética, partidos comunistas de vários países dividiram-se entre linhas pró-Moscou e pró-Pequim. Movimentos maoístas armados surgiram na Índia, com os naxalitas, nas Filipinas, no Nepal, onde a insurgência maoísta terminou com a chegada de seus líderes ao governo, e no Peru.",
+        "No Camboja, o regime do Khmer Vermelho, entre 1975 e 1979, inspirado em parte no maoísmo radical, esvaziou as cidades e provocou a morte de cerca de um quarto da população, um dos maiores crimes do século XX.",
+        "No Peru, segundo a Comissão da Verdade e Reconciliação, o Sendero Luminoso codificou o marxismo-leninismo-maoísmo combinando vanguardismo, guerra popular e culto ao líder, numa guerra interna com dezenas de milhares de mortos.",
+        "No Brasil, o Partido Comunista do Brasil adotou o maoísmo como orientação entre 1962 e 1976, depois de se separar do Partido Comunista Brasileiro."
+      ],
+      "question": "O maoísmo armado foi coerente com as ideias de Mao?",
+      "bridge": "As experiências mostram os resultados.",
+      "sourceIds": [
+        "src-wiki-topic-maoismo",
+        "src-onda1b-cvr-peru-ifinal",
+        "src-wiki-topic-partido-comunista-do-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-partido-comunista-do-brasil"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "Na China, o maoísmo unificou o país, expulsou potências estrangeiras, ampliou alfabetização e saúde básica e elevou a expectativa de vida, ao mesmo tempo em que produziu fome em massa, perseguições políticas e a destruição de patrimônio cultural.",
+        "A campanha das Cem Flores, de 1956 e 1957, convidou intelectuais a criticar o partido e terminou com a perseguição de centenas de milhares de críticos classificados como direitistas, episódio que marcou a relação entre o regime e os intelectuais.",
+        "No Brasil, o PCdoB organizou a Guerrilha do Araguaia, inspirada também na experiência da Revolução Cubana. Estima-se que a guerrilha tinha cerca de oitenta integrantes, dos quais menos de vinte sobreviveram; mais de cinquenta são considerados desaparecidos políticos até hoje.",
+        "A guerrilha ficou desconhecida do país por censura e silêncio, e seus detalhes só apareceram cerca de vinte anos depois, durante a redemocratização."
+      ],
+      "question": "Por que a Guerrilha do Araguaia ficou tanto tempo em silêncio?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-guerrilha-do-araguaia", "src-wiki-topic-maoismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerrilha-do-araguaia"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é sobre o número de vítimas: estimativas para as mortes causadas pelas políticas e expurgos de Mao variam de dezenas de milhões a 50 a 80 milhões, cifras contestadas por parte dos pesquisadores.",
+        "O segundo é sobre a originalidade teórica: o maoísmo é uma adaptação do leninismo à China ou uma nova teoria? O terceiro é sobre o legado: a China contemporânea combina retórica maoísta, partido único e economia de mercado, o que leva uns a falar em traição e outros em continuidade pragmática.",
+        "Também se discute a imagem do maoísmo no Ocidente dos anos 1960 e 1970, quando estudantes e intelectuais o idealizaram como alternativa ao modelo soviético, muitas vezes sem informação sobre a fome e a violência que ocorriam na China.",
+        "Há ainda o debate sobre a responsabilidade de movimentos maoístas armados, como o Sendero Luminoso, por violências contra camponeses que diziam defender."
+      ],
+      "question": "A China de hoje é maoísta?",
+      "bridge": "O capítulo seguinte liga o maoísmo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-mao-tse-tung", "src-wiki-topic-maoismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O maoísmo dialoga com o leninismo e o stalinismo, com a Guerra Fria e a descolonização, com a Revolução Cubana e o foquismo, outra estratégia de guerrilha, e com a ditadura militar brasileira e a luta armada.",
+        "Liga-se ainda ao juche norte-coreano e ao titoísmo, outras vias nacionais ao socialismo."
+      ],
+      "question": "O que separava o foquismo cubano da guerra popular maoísta?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-guerra-fria", "src-wiki-topic-guerrilha-do-araguaia"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-maoismo"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Sobre a contradição e Sobre a prática, de Mao, mostram a filosofia maoísta. Biografias críticas de Mao e estudos sobre o Grande Salto e a Revolução Cultural oferecem o balanço histórico.",
+        "Para o Brasil, os relatórios da Comissão Nacional da Verdade e estudos sobre o Araguaia documentam a guerrilha e sua repressão."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-onda1b-mao-on-contradiction", "src-wiki-topic-guerrilha-do-araguaia"],
+      "review": null,
+      "gap": "Edições brasileiras de Mao e biografias aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre maoísmo, Mao Tsé-tung, Sobre a contradição, Kuomintang, Sun Yat-sen, Taiwan, revisionismo, Partido Comunista do Brasil, Guerrilha do Araguaia e o relatório da Comissão da Verdade do Peru.",
+        "As estimativas de vítimas são apresentadas com a contestação registrada nas fontes."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-maoismo",
+            "src-wiki-topic-mao-tse-tung",
+            "src-wiki-topic-kuomintang",
+            "src-wiki-topic-sun-yat-sen",
+            "src-onda1b-mao-on-contradiction",
+            "src-wiki-topic-revisionismo-marxismo",
+            "src-onda1b-cvr-peru-ifinal",
+            "src-wiki-topic-taiwan",
+            "src-wiki-topic-partido-comunista-do-brasil",
+            "src-wiki-topic-guerrilha-do-araguaia",
+            "src-wiki-topic-guerra-fria"
+          ]
+        }
+      ]
+    }
+  ]
+}

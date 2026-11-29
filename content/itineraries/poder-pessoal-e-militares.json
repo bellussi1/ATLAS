@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-poder-pessoal-e-militares",
+  "slug": "poder-pessoal-e-militares",
+  "kind": "comparativo",
+  "title": "Poder pessoal e militares: do bonapartismo às ditaduras latino-americanas",
+  "question": "Por que líderes fortes e Forças Armadas se apresentaram tantas vezes como árbitros acima dos partidos e das classes sociais?",
+  "deck": "Do bonapartismo francês ao militarismo, ao peronismo e à ditadura militar brasileira, quatro paradas comparam regimes que justificaram o poder pessoal ou militar em nome da ordem e da nação.",
+  "summary": "O percurso parte do conceito de bonapartismo, usado por Marx para analisar o golpe de Luís Bonaparte em 1851, passa pela ideologia que coloca valores e instituições militares no centro do Estado e compara duas experiências sul-americanas: a liderança carismática de origem militar de Perón e o regime das Forças Armadas no Brasil de 1964 a 1985.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de bonapartismo, militarismo, peronismo e ditadura militar brasileira; fontes verificadas por acesso direto em 28/11/2026 (O 18 Brumário no Marxists Internet Archive, Ato Institucional nº 5 no Planalto e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-bonapartismo",
+      "title": "Bonapartismo: o líder acima dos partidos",
+      "reason": "Apresenta o governo de um líder forte que se apoia no voto popular e no Exército, inspirado em Napoleão e em Luís Bonaparte, eleito presidente em 1848, autor do golpe de 1851 e imperador como Napoleão III, e o uso do termo por Marx, Gramsci e Trotsky.",
+      "question": "Por que Marx explicou o golpe de 1851 pelo equilíbrio entre classes que nenhuma conseguia governar sozinha?",
+      "destination": {
+        "type": "leitura",
+        "slug": "bonapartismo"
+      },
+      "justification": "Abre pelo conceito que a historiografia aplicou a muitos regimes posteriores.",
+      "contextEntityId": "wiki-topic-bonapartismo",
+      "sourceIds": ["src-pp-brumario", "src-pp-britannica-napoleon-iii"]
+    },
+    {
+      "id": "leitura-militarismo",
+      "title": "Militarismo: a segurança como prioridade do Estado",
+      "reason": "Examina a ideologia que faz da segurança a maior prioridade social e põe valores e instituições militares no comando do Estado, da Prússia ao Japão imperial e às ditaduras latino-americanas.",
+      "question": "O que distingue o militarismo de uma simples política de defesa?",
+      "destination": {
+        "type": "leitura",
+        "slug": "militarismo"
+      },
+      "justification": "Liga o poder pessoal ao poder das Forças Armadas como instituição.",
+      "contextEntityId": "wiki-topic-militarismo",
+      "sourceIds": ["src-pp-britannica-militarism"]
+    },
+    {
+      "id": "leitura-peronismo",
+      "title": "Peronismo: o coronel que virou líder de massas",
+      "reason": "Retoma a trajetória de Juan Perón, oficial do Exército que participou do golpe de 1943, construiu base sindical no governo militar e venceu as eleições de 1946, até ser deposto por outro golpe militar em 1955.",
+      "question": "O peronismo pode ser descrito como uma forma de bonapartismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "peronismo"
+      },
+      "justification": "Caso em que o poder pessoal de origem militar buscou legitimidade nas urnas e nos sindicatos.",
+      "contextEntityId": "wiki-topic-peronismo",
+      "sourceIds": ["src-pp-britannica-peron"]
+    },
+    {
+      "id": "leitura-ditadura-militar",
+      "title": "Ditadura militar brasileira: o governo da instituição",
+      "reason": "Analisa o regime de 1964 a 1985, em que as Forças Armadas governaram como instituição, com generais-presidentes que se sucediam, atos institucionais como o AI-5 de 1968 e eleições controladas.",
+      "question": "Em que o regime brasileiro de 1964 difere de um governo de poder pessoal?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ditadura-militar-brasileira"
+      },
+      "justification": "Fecha com o caso de poder militar institucional, contraposto ao poder pessoal das paradas anteriores.",
+      "contextEntityId": "wiki-topic-ditadura-militar-brasileira",
+      "sourceIds": ["src-pp-ai5"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-napoleao",
+      "fromStop": "leitura-bonapartismo",
+      "title": "Napoleão Bonaparte",
+      "reason": "Acompanha o general que tomou o poder em 1799, fez-se imperador em 1804 e usou plebiscitos para legitimar seu governo.",
+      "question": "Que elementos do governo de Napoleão serviram de modelo ao bonapartismo posterior?",
+      "destination": {
+        "type": "verbete",
+        "slug": "napoleao-bonaparte"
+      },
+      "convergesAt": "leitura-militarismo"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "regimes" },
+      "reason": "Reúne os regimes autoritários e militares registrados no acervo."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo os golpes de 1851, 1943, 1955 e 1964."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Dá acesso aos governantes e teóricos citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pp-brumario",
+      "title": "Karl Marx — O 18 Brumário de Luís Bonaparte (1852), Marxists Internet Archive",
+      "url": "https://www.marxists.org/portugues/marx/1852/brumario/index.htm"
+    },
+    {
+      "id": "src-pp-britannica-napoleon-iii",
+      "title": "Encyclopædia Britannica — Napoleon III",
+      "url": "https://www.britannica.com/biography/Napoleon-III-emperor-of-France"
+    },
+    {
+      "id": "src-pp-britannica-militarism",
+      "title": "Encyclopædia Britannica — Militarism",
+      "url": "https://www.britannica.com/topic/militarism"
+    },
+    {
+      "id": "src-pp-britannica-peron",
+      "title": "Encyclopædia Britannica — Juan Perón",
+      "url": "https://www.britannica.com/biography/Juan-Peron"
+    },
+    {
+      "id": "src-pp-ai5",
+      "title": "Brasil — Ato Institucional nº 5, de 13 de dezembro de 1968 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm"
+    }
+  ]
+}

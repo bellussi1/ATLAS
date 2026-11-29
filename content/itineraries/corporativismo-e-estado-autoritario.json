@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-corporativismo-e-estado-autoritario",
+  "slug": "corporativismo-e-estado-autoritario",
+  "kind": "comparativo",
+  "title": "Corporativismo e Estado autoritário no século XX",
+  "question": "Por que regimes autoritários da Itália, da Espanha e do Brasil prometeram substituir o conflito de classes pela organização da sociedade em corporações?",
+  "deck": "Da doutrina corporativa ao fascismo italiano, à Falange espanhola, ao integralismo e ao Estado Novo de Vargas, seis paradas comparam como o corporativismo virou instrumento de governo entre as duas guerras.",
+  "summary": "O percurso parte da ideia de representação por categorias profissionais, presente no pensamento católico e no fascismo, e acompanha sua aplicação em regimes que suprimiram partidos e sindicatos livres, sem tratá-los como idênticos: compara Mussolini, Franco, o movimento integralista e a Constituição brasileira de 1937.",
+  "updatedAt": "2026-11-28",
+  "version": "1.1.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de corporativismo, fascismo, falangismo, integralismo brasileiro e Era Vargas; fontes verificadas por acesso direto em 28/11/2026 (encíclica Quadragesimo anno no portal do Vaticano, Constituição de 1937 no Planalto, exposição do FGV CPDOC e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-corporativismo",
+      "title": "Corporativismo: a sociedade organizada por categorias",
+      "reason": "Apresenta a doutrina que propõe organizar a vida econômica e política por corporações de empregadores e trabalhadores, com raízes no pensamento social católico, como a encíclica Quadragesimo anno de 1931, e versões autoritárias que a subordinaram ao Estado.",
+      "question": "O que separa o corporativismo associativo do corporativismo imposto pelo Estado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "corporativismo"
+      },
+      "justification": "Abre pelo conceito que atravessa todas as experiências comparadas.",
+      "contextEntityId": "wiki-topic-corporativismo",
+      "sourceIds": [
+        "src-corp-britannica-corporatism",
+        "src-corp-quadragesimo-anno"
+      ]
+    },
+    {
+      "id": "leitura-fascismo",
+      "title": "Fascismo: o Estado corporativo de Mussolini",
+      "reason": "Examina o regime italiano, que dissolveu os partidos de oposição, enquadrou sindicatos em corporações controladas pelo Estado e fez do corporativismo uma peça central de sua propaganda.",
+      "question": "O corporativismo fascista organizou de fato a economia italiana ou funcionou sobretudo como controle político do trabalho?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fascismo"
+      },
+      "justification": "Primeiro caso: o modelo que inspirou movimentos em outros países.",
+      "contextEntityId": "wiki-topic-fascismo",
+      "sourceIds": [
+        "src-corp-britannica-fascism"
+      ]
+    },
+    {
+      "id": "leitura-falangismo",
+      "title": "Falangismo: nacional-sindicalismo na Espanha",
+      "reason": "Analisa a Falange fundada em 1933 por José Antonio Primo de Rivera, sua doutrina nacional-sindicalista e sua fusão, em 1937, no partido único do regime de Francisco Franco durante a Guerra Civil.",
+      "question": "Que papel restou à Falange depois de incorporada ao partido único do franquismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "falangismo"
+      },
+      "justification": "Segundo caso: corporativismo associado a um regime nascido de guerra civil.",
+      "contextEntityId": "wiki-topic-falangismo",
+      "sourceIds": [
+        "src-corp-britannica-falange",
+        "src-corp-britannica-franco"
+      ]
+    },
+    {
+      "id": "leitura-integralismo",
+      "title": "Integralismo: o projeto corporativo brasileiro de massas",
+      "reason": "Retoma a Ação Integralista Brasileira, que defendia um Estado integral organizado por corporações e mobilizou milhares de militantes nos anos 1930 antes de ser posta na ilegalidade pelo Estado Novo.",
+      "question": "Por que o Estado Novo, que adotou elementos corporativos, reprimiu o movimento que mais os defendia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "integralismo-brasileiro"
+      },
+      "justification": "Terceiro caso: movimento de massas que não chegou ao poder.",
+      "contextEntityId": "wiki-topic-integralismo-brasileiro",
+      "sourceIds": [
+        "src-corp-cpdoc-vargas"
+      ]
+    },
+    {
+      "id": "leitura-era-vargas",
+      "title": "Era Vargas: corporativismo sem partido",
+      "reason": "Mostra como a Constituição de 1937 previu a organização da economia em corporações e o Conselho da Economia Nacional, e como o sindicato oficial único e a legislação trabalhista vincularam trabalhadores ao Estado.",
+      "question": "Até que ponto o corporativismo brasileiro do Estado Novo saiu do papel?",
+      "destination": {
+        "type": "leitura",
+        "slug": "era-vargas"
+      },
+      "justification": "Fecha os casos com um regime autoritário que institucionalizou parte do programa corporativo.",
+      "contextEntityId": "wiki-topic-era-vargas",
+      "sourceIds": [
+        "src-corp-constituicao-1937",
+        "src-corp-cpdoc-vargas"
+      ]
+    },
+    {
+      "id": "rede-corporativismo",
+      "title": "Rede: corporativismo, fascismos e regimes autoritários",
+      "reason": "Mostra no grafo as relações entre corporativismo, fascismo, falangismo, integralismo, Mussolini, Franco e Vargas.",
+      "question": "Que influências e diferenças o grafo revela entre esses projetos?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-corporativismo"
+      },
+      "justification": "Visão de conjunto das conexões documentadas.",
+      "contextEntityId": "wiki-topic-corporativismo",
+      "sourceIds": [
+        "src-corp-britannica-corporatism"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-mussolini",
+      "fromStop": "leitura-fascismo",
+      "title": "Benito Mussolini",
+      "reason": "Acompanha o ex-socialista que fundou o movimento fascista em 1919 e governou a Itália de 1922 a 1943.",
+      "question": "Como a trajetória de Mussolini explica a mistura de temas de esquerda e de direita no fascismo inicial?",
+      "destination": {
+        "type": "verbete",
+        "slug": "benito-mussolini"
+      },
+      "convergesAt": "leitura-falangismo"
+    },
+    {
+      "id": "ramo-guerra-civil",
+      "fromStop": "leitura-falangismo",
+      "title": "Guerra Civil Espanhola",
+      "reason": "Situa o conflito de 1936 a 1939 entre republicanos e nacionalistas, que levou Franco ao poder e mobilizou voluntários de muitos países.",
+      "question": "Por que a guerra espanhola foi lida em toda a Europa como ensaio do confronto entre fascismo e antifascismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-civil-espanhola"
+      },
+      "exit": "Saída histórica para o conflito espanhol."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
+      "reason": "Reúne os registros de regimes e Estados autoritários do período."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Permite comparar o Partido Nacional Fascista, a Falange e a Ação Integralista."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo a Marcha sobre Roma, a Guerra Civil Espanhola e o golpe do Estado Novo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-corp-britannica-corporatism",
+      "title": "Encyclopædia Britannica — Corporatism",
+      "url": "https://www.britannica.com/topic/corporatism"
+    },
+    {
+      "id": "src-corp-quadragesimo-anno",
+      "title": "Pio XI — Carta encíclica Quadragesimo anno (15 de maio de 1931), Santa Sé",
+      "url": "https://www.vatican.va/content/pius-xi/pt/encyclicals/documents/hf_p-xi_enc_19310515_quadragesimo-anno.html"
+    },
+    {
+      "id": "src-corp-britannica-fascism",
+      "title": "Encyclopædia Britannica — Fascism",
+      "url": "https://www.britannica.com/topic/fascism"
+    },
+    {
+      "id": "src-corp-britannica-falange",
+      "title": "Encyclopædia Britannica — Falange",
+      "url": "https://www.britannica.com/topic/Falange"
+    },
+    {
+      "id": "src-corp-britannica-franco",
+      "title": "Encyclopædia Britannica — Francisco Franco",
+      "url": "https://www.britannica.com/biography/Francisco-Franco"
+    },
+    {
+      "id": "src-corp-cpdoc-vargas",
+      "title": "FGV CPDOC — Exposição Virtual: Governo Vargas",
+      "url": "https://expo-virtual-cpdoc.fgv.br/governo-vargas"
+    },
+    {
+      "id": "src-corp-constituicao-1937",
+      "title": "Brasil — Constituição dos Estados Unidos do Brasil de 10 de novembro de 1937 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao37.htm"
+    }
+  ]
+}

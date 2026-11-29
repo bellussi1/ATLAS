@@ -352,6 +352,780 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Maomé e o Alcorão, cinco pilares, califados, sunitas e xiitas, Império Otomano, pan-islamismo, islã político, Revolução Iraniana e Revolta dos Malês.',
   },
+  {
+    slug: 'peronismo',
+    title: 'Peronismo',
+    summary:
+      '17 de outubro de 1945, justicialismo, Evita e o voto feminino de 1947, Constituição de 1949, golpe de 1955, exílio, retorno de 1973 e as muitas vertentes do Partido Justicialista.',
+  },
+  {
+    slug: 'desenvolvimentismo',
+    title: 'Desenvolvimentismo',
+    summary:
+      'Prebisch e a CEPAL, substituição de importações, Vargas, Plano de Metas e Brasília, Celso Furtado e a Sudene, milagre econômico, crise da dívida e novo desenvolvimentismo.',
+  },
+  {
+    slug: 'positivismo',
+    title: 'Positivismo',
+    summary:
+      'Comte e a lei dos três estados, sociologia, Igreja Positivista do Brasil, Benjamin Constant, Ordem e Progresso, castilhismo gaúcho, Durkheim e Círculo de Viena.',
+  },
+  {
+    slug: 'integralismo-brasileiro',
+    title: 'Integralismo brasileiro',
+    summary:
+      'Plínio Salgado, Manifesto de Outubro de 1932, camisas verdes, Batalha da Praça da Sé, Intentona e anticomunismo, Estado Novo, levante de 1938, PRP e o debate sobre fascismo.',
+  },
+  {
+    slug: 'sionismo',
+    title: 'Sionismo',
+    summary:
+      'Antissemitismo e pogroms, Herzl e o Congresso de Basileia de 1897, Declaração Balfour, Mandato Britânico, Holocausto, partilha da ONU de 1947, independência de Israel, Nakba e o debate sobre colonialismo.',
+  },
+  {
+    slug: 'kemalismo',
+    title: 'Kemalismo',
+    summary:
+      'Fim do Império Otomano, Movimento Nacional de 1919, república de 1923, abolição do califado, seis flechas, alfabeto latino, voto feminino, golpes militares e erosão sob o AKP.',
+  },
+  {
+    slug: 'titoismo',
+    title: 'Titoísmo',
+    summary:
+      'Partisans, ruptura Tito–Stalin de 1948, autogestão operária, socialismo de mercado, Movimento dos Não Alinhados, Constituição de 1974, morte de Tito e guerras dos anos 1990.',
+  },
+  {
+    slug: 'apartheid',
+    title: 'Apartheid',
+    summary:
+      'Lei das Terras de 1913, eleição de 1948, registro populacional, bantustões, Carta da Liberdade, Sharpeville, Mandela e Rivonia, Soweto, sanções, discurso de De Klerk em 1990 e eleições de 1994.',
+  },
+  {
+    slug: 'direitos-civis',
+    title: 'Direitos civis',
+    summary:
+      'Locke e o contrato social, Marshall e a cidadania, emendas da Reconstrução, Jim Crow, Brown v. Board, Montgomery, Lei dos Direitos Civis de 1964, Pacto de 1966, Lei Afonso Arinos e Constituição de 1988.',
+  },
+  {
+    slug: 'movimento-zapatista',
+    title: 'Movimento zapatista',
+    summary:
+      'Emiliano Zapata e o Plano de Ayala, levante de 1º de janeiro de 1994, NAFTA, Subcomandante Marcos, Acordos de San Andrés, caracóis e Juntas de Bom Governo e o altermundialismo.',
+  },
+  {
+    slug: 'corporativismo',
+    title: 'Corporativismo',
+    summary:
+      'Rerum Novarum, União de Friburgo, Carta del Lavoro de 1927, Salazar, Vargas e a CLT de 1943, unicidade sindical, Justiça do Trabalho, Schmitter e o neocorporativismo europeu.',
+  },
+  {
+    slug: 'progressismo',
+    title: 'Progressismo',
+    summary:
+      'Condorcet e o progresso, Era Progressiva, Theodore Roosevelt e Wilson, sufrágio feminino, New Deal, Nova Esquerda, progressismo fiscal e cultural e a crítica conservadora.',
+  },
+  {
+    slug: 'populismo-de-esquerda',
+    title: 'Populismo de esquerda',
+    summary:
+      'Partido do Povo americano, Laclau e Mouffe, Chávez e o socialismo do século XXI, Evo Morales, Podemos e Syriza, crise de 2008 e o debate sobre populismo e democracia.',
+  },
+  {
+    slug: 'populismo-de-direita',
+    title: 'Populismo de direita',
+    summary:
+      'Definição de Mudde, nativismo e autoritarismo, partidos europeus desde os anos 1990, imigração e euroceticismo, Trump, Bolsonaro e o debate sobre retrocesso democrático.',
+  },
+  {
+    slug: 'socialismo-utopico',
+    title: 'Socialismo utópico',
+    summary:
+      'Saint-Simon e a sociedade industrial, falanstérios de Fourier, New Lanark e New Harmony de Owen, Rochdale e o cooperativismo, Falanstério do Saí e a distinção de Engels entre socialismo utópico e científico.',
+  },
+  {
+    slug: 'luxemburguismo',
+    title: 'Luxemburguismo',
+    summary:
+      'Reforma ou revolução contra Bernstein, greve de massas de 1905, Acumulação do capital, oposição à guerra, Liga Espartaquista, Revolução Alemã de 1918-1919, crítica a Lênin e assassinato em 1919.',
+  },
+  {
+    slug: 'sindicalismo-revolucionario',
+    title: 'Sindicalismo revolucionário',
+    summary:
+      'Primeira Internacional, Bolsas do Trabalho e Pelloutier, CGT e Carta de Amiens de 1906, ação direta e greve geral, Sorel, IWW, Confederação Operária Brasileira e greve geral de 1917.',
+  },
+  {
+    slug: 'neoconservadorismo',
+    title: 'Neoconservadorismo',
+    summary:
+      'Ex-esquerdistas de Nova York, Irving Kristol e The Public Interest, crítica à Grande Sociedade, Kirkpatrick e Reagan, fim da Guerra Fria, 11 de setembro, Guerra do Iraque e o debate sobre intervencionismo.',
+  },
+  {
+    slug: 'falangismo',
+    title: 'Falangismo',
+    summary:
+      'José Antonio Primo de Rivera, Falange e JONS, Guerra Civil Espanhola, unificação de 1937, FET y de las JONS, sindicatos verticais, Divisão Azul, tecnocratas e o fim do Movimento Nacional.',
+  },
+  {
+    slug: 'juche',
+    title: 'Juche',
+    summary:
+      'Divisão da Coreia, Guerra da Coreia, discurso de 1955, autossuficiência e independência entre Moscou e Pequim, Constituição de 1972, culto à personalidade, fome dos anos 1990, Songun e armas nucleares.',
+  },
+  {
+    slug: 'guerra-civil-americana',
+    title: 'Guerra Civil Americana',
+    summary:
+      'Escravidão e expansão para o Oeste, eleição de Lincoln, secessão, Forte Sumter, Proclamação de Emancipação, Gettysburg, Appomattox, 13ª Emenda, Reconstrução, Causa Perdida e confederados no Brasil.',
+  },
+  {
+    slug: 'bonapartismo',
+    title: 'Bonapartismo',
+    summary:
+      'Napoleão, 18 Brumário, plebiscitos e Código Civil, Waterloo, Luís Napoleão e o golpe de 1851, Segundo Império, Sedan, O 18 de Brumário de Marx, cesarismo de Gramsci e bonapartismo em Trotsky.',
+  },
+  {
+    slug: 'militarismo',
+    title: 'Militarismo',
+    summary:
+      'Prússia e prussianismo, Bismarck e o Império Alemão, corrida armamentista e Primeira Guerra, Japão imperial, complexo industrial-militar, Questão Militar, tenentismo, golpe de 1964 e controle civil das Forças Armadas.',
+  },
+  {
+    slug: 'comunismo-de-conselhos',
+    title: 'Comunismo de conselhos',
+    summary:
+      'Conselhos de 1918, KAPD, Pannekoek e Gorter, Esquerdismo de Lênin, Kronstadt, capitalismo de Estado, Paul Mattick e o ressurgimento conselhista dos anos 1960.',
+  },
+  {
+    slug: 'anarcocomunismo',
+    title: 'Anarcocomunismo',
+    summary:
+      'De cada qual segundo sua capacidade, a cada qual segundo suas necessidades, Kropotkin e A conquista do pão, ajuda mútua, Malatesta, Makhnovtchina, Plataforma, Revolução Espanhola e Colônia Cecília.',
+  },
+  {
+    slug: 'anarcocapitalismo',
+    title: 'Anarcocapitalismo',
+    summary:
+      'Molinari e a produção da segurança, Escola Austríaca, Mises e o cálculo econômico, Rothbard e o princípio da não agressão, David Friedman, Nozick, Hoppe e o debate sobre ser ou não anarquismo.',
+  },
+  {
+    slug: 'pan-islamismo',
+    title: 'Pan-islamismo',
+    summary:
+      'Al-Afghani e Abduh, Abdul Hamid II e o califado, movimento Khilafat, abolição do califado em 1924, Paquistão, Organização para a Cooperação Islâmica, rivalidade com o pan-arabismo e islamismo político.',
+  },
+  {
+    slug: 'internacionalismo',
+    title: 'Internacionalismo',
+    summary:
+      'Kant e a paz perpétua, Manifesto Comunista, Primeira, Segunda e Terceira Internacionais, colapso de 1914, Wilson e a Liga das Nações, Internacional Comunista, ONU, não alinhamento e Intentona de 1935.',
+  },
+  {
+    slug: 'georgismo',
+    title: 'Georgismo',
+    summary:
+      'Henry George e Progresso e pobreza, renda da terra em Ricardo, imposto único, campanha de Nova York de 1886, Sun Yat-sen, Tolstói, imposto sobre o valor da terra, especulação urbana e o IPTU progressivo.',
+  },
+  {
+    slug: 'distributismo',
+    title: 'Distributismo',
+    summary:
+      'Rerum Novarum e Quadragesimo Anno, subsidiariedade, Chesterton e Belloc, O Estado servil, Liga Distributista, cooperativas de Mondragón, Schumacher e o debate sobre terceira via.',
+  },
+  {
+    slug: 'comunitarismo',
+    title: 'Comunitarismo',
+    summary:
+      'Aristóteles e Hegel, Uma teoria da justiça de Rawls, MacIntyre, Sandel e o eu desvinculado, Taylor, Walzer, Etzioni e o comunitarismo responsivo, terceira via e críticas de relativismo.',
+  },
+  {
+    slug: 'tradicionalismo',
+    title: 'Tradicionalismo',
+    summary:
+      'Burke e Maistre diante da Revolução Francesa, ultramontanismo, carlismo, integralismo lusitano, Action Française, Escola Tradicionalista de Guénon, TFP de Plinio Corrêa de Oliveira e tradicionalismo católico.',
+  },
+  {
+    slug: 'paleoconservadorismo',
+    title: 'Paleoconservadorismo',
+    summary:
+      'Velha Direita contra o New Deal, America First de 1940, cisão com os neoconservadores, Kirk, Buchanan e Francis, aliança paleolibertária, imigração, protecionismo, localismo e trumpismo.',
+  },
+  {
+    slug: 'objetivismo',
+    title: 'Objetivismo',
+    summary:
+      'Ayn Rand e a fuga da União Soviética, A nascente e o romance da greve dos empreendedores, realidade objetiva, egoísmo racional, capitalismo laissez-faire, o círculo de Rand, Greenspan, libertários e críticas filosóficas.',
+  },
+  {
+    slug: 'mutualismo-movimento',
+    title: 'Mutualismo (movimento)',
+    summary:
+      'Sociedades de socorro mútuo, Proudhon e o mutualismo econômico, Banco do Povo, Primeira Internacional, cooperativismo, sociedades de imigrantes e de trabalhadores negros no Brasil e a previdência pública.',
+  },
+  {
+    slug: 'carlismo',
+    title: 'Carlismo',
+    summary:
+      'Pragmática Sanção e sucessão de Isabel II, Carlos V, Deus, Pátria, Foros e Rei, três guerras carlistas, foros bascos e navarros, requetés de 1936, unificação de 1937, Montejurra e o Partido Carlista.',
+  },
+  {
+    slug: 'austrofascismo',
+    title: 'Austrofascismo',
+    summary:
+      'Primeira República austríaca, Heimwehr, suspensão do parlamento em 1933, guerra civil de 1934, Constituição corporativa, Frente Patriótica, assassinato de Dollfuss, Schuschnigg e Anschluss.',
+  },
+  {
+    slug: 'eurasianismo',
+    title: 'Eurasianismo',
+    summary:
+      'Emigração russa, Trubetskoy e Savitsky, Êxodo para o Oriente de 1921, herança mongol, Gumilyov, neoeurasianismo de Dugin, multipolaridade, União Econômica Eurasiática e críticas ao imperialismo.',
+  },
+  {
+    slug: 'nacional-bolchevismo',
+    title: 'Nacional-bolchevismo',
+    summary:
+      'Weimar e o Tratado de Versalhes, comunistas de Hamburgo, Niekisch e a revista Resistência, irmãos Strasser, Rapallo e Molotov-Ribbentrop, Thiriart e o nacionalismo europeu, Limonov, Dugin e o Partido Nacional-Bolchevique.',
+  },
+  {
+    slug: 'aceleracionismo',
+    title: 'Aceleracionismo',
+    summary:
+      'Zelazny e o nome, Deleuze e Guattari, desterritorialização, Nick Land e o CCRU, manifesto aceleracionista de 2013, Mark Fisher e o realismo capitalista, pós-trabalho, neorreação e apropriação extremista.',
+  },
+  {
+    slug: 'anarcoprimitivismo',
+    title: 'Anarcoprimitivismo',
+    summary:
+      'Revolução Neolítica, domesticação, Sahlins e a sociedade da abundância original, Perlman, Zerzan, a revista Fifth Estate, Kaczynski, crítica de Bookchin, Keeley e a guerra antes da civilização.',
+  },
+  {
+    slug: 'leninismo',
+    title: 'Leninismo',
+    summary:
+      'Que fazer? e o partido de vanguarda, bolcheviques e mencheviques, imperialismo, Teses de Abril, Revolução de Outubro, guerra civil, Terror Vermelho, NEP, Internacional Comunista e o surgimento do marxismo-leninismo.',
+  },
+  {
+    slug: 'trotskismo',
+    title: 'Trotskismo',
+    summary:
+      'Revolução permanente, soviete de 1905, Outubro e o Exército Vermelho, Oposição de Esquerda, exílio, A revolução traída, Estado operário degenerado, Quarta Internacional e Programa de Transição, assassinato em 1940.',
+  },
+  {
+    slug: 'maoismo',
+    title: 'Maoísmo',
+    summary:
+      'Campesinato revolucionário, Longa Marcha, Sobre a contradição, guerra popular, 1949, Grande Salto Adiante, ruptura sino-soviética, Revolução Cultural, PCdoB e Araguaia, Sendero Luminoso e o balanço do legado de Mao.',
+  },
+  {
+    slug: 'tenentismo',
+    title: 'Tenentismo',
+    summary:
+      'Revolta dos 18 do Forte, revolta paulista de 1924, Coluna Prestes, críticas às oligarquias, Revolução de 1930, interventores, Clube 3 de Outubro, Revolução Constitucionalista e o debate sobre 1964.',
+  },
+  {
+    slug: 'holocausto',
+    title: 'Holocausto',
+    summary:
+      'Antissemitismo völkisch, ascensão de Hitler, Leis de Nuremberg, Noite dos Cristais, fuzilamentos no Leste, Conferência de Wannsee, campos de extermínio, libertação de Auschwitz, Nuremberg e a Convenção sobre Genocídio.',
+  },
+  {
+    slug: 'pan-africanismo',
+    title: 'Pan-africanismo',
+    summary:
+      'Henry Sylvester Williams e Du Bois, congressos pan-africanos, Marcus Garvey, negritude, Congresso de Manchester de 1945, Nkrumah e Gana, Organização da Unidade Africana, Cabral, Fanon e o pensamento negro brasileiro.',
+  },
+  {
+    slug: 'revolucao-de-1930',
+    title: 'Revolução de 1930',
+    summary:
+      'Crise de 1929 e do café, ruptura do pacto entre São Paulo e Minas, Aliança Liberal, eleição de Júlio Prestes, assassinato de João Pessoa, levante de 3 de outubro, deposição de Washington Luís e Governo Provisório.',
+  },
+  {
+    slug: 'guerra-do-vietna',
+    title: 'Guerra do Vietnã',
+    summary:
+      'Viet Minh e Primeira Guerra da Indochina, partição de 1954, Frente de Libertação Nacional, Golfo de Tonkin, bombardeios, Ofensiva do Tet, movimento antiguerra, Acordos de Paris, queda de Saigon e Síndrome do Vietnã.',
+  },
+  {
+    slug: 'guerra-da-coreia',
+    title: 'Guerra da Coreia',
+    summary:
+      'Ocupação japonesa, divisão no paralelo 38, invasão de 1950, Conselho de Segurança da ONU, Incheon, entrada da China, demissão de MacArthur, armistício de 1953, Zona Desmilitarizada e as duas Coreias.',
+  },
+  {
+    slug: 'revolucao-iraniana',
+    title: 'Revolução Iraniana',
+    summary:
+      'Golpe de 1953, xá Pahlavi e Revolução Branca, SAVAK, Khomeini e o governo do jurista, greves de 1978, queda do xá, referendo de 1979, crise dos reféns, guerra com o Iraque e protestos recentes.',
+  },
+  {
+    slug: 'revolucao-constitucionalista-de-1932',
+    title: 'Revolução Constitucionalista de 1932',
+    summary:
+      'Interventor tenentista em São Paulo, Frente Única Paulista, MMDC, 9 de julho, 87 dias de combate, Ouro para o bem de São Paulo, acusação de separatismo, derrota militar e Constituição de 1934.',
+  },
+  {
+    slug: 'nova-esquerda',
+    title: 'Nova Esquerda',
+    summary:
+      'Revolução Húngara de 1956, New Left Review, Port Huron, movimento estudantil, Marcuse, protestos contra a Guerra do Vietnã, maio de 1968, Primavera de Praga, 1968 no Brasil e o legado dos novos movimentos sociais.',
+  },
+  {
+    slug: 'escola-austriaca',
+    title: 'Escola Austríaca',
+    summary:
+      'Menger e a revolução marginalista, disputa do método, Böhm-Bawerk, cálculo econômico socialista, Hayek contra Keynes, O caminho da servidão, Sociedade Mont Pèlerin, Nobel de 1974 e críticas de falseabilidade.',
+  },
+  {
+    slug: 'guerra-civil-espanhola',
+    title: 'Guerra Civil Espanhola',
+    summary:
+      'Segunda República, Frente Popular, golpe de 17 de julho de 1936, revolução anarquista, intervenção nazista e fascista, Brigadas Internacionais, Guernica, conflitos de 1937, queda de Barcelona e Madri, exílio e repressão.',
+  },
+  {
+    slug: 'diretas-ja',
+    title: 'Diretas Já',
+    summary:
+      'Abertura política, crise econômica, Teotônio Vilela, emenda Dante de Oliveira, comícios da Sé, da Candelária e do Anhangabaú, votação de 25 de abril de 1984, Colégio Eleitoral, Tancredo Neves e José Sarney.',
+  },
+  {
+    slug: 'dissolucao-da-uniao-sovietica',
+    title: 'Dissolução da União Soviética',
+    summary:
+      'Estagnação, perestroika e glasnost, Chernobyl, retirada do Afeganistão, revoluções de 1989, queda do Muro de Berlim, independências bálticas, golpe de agosto de 1991, acordos de Belaveja e renúncia de Gorbatchov.',
+  },
+  {
+    slug: 'estado-novo',
+    title: 'Estado Novo',
+    summary:
+      'Plano Cohen, golpe de 10 de novembro de 1937, Constituição Polaca, fim dos partidos e do integralismo, DIP e censura, salário mínimo e CLT, CSN e Vale, entrada na guerra, FEB e queda de Vargas.',
+  },
+  {
+    slug: 'plano-real',
+    title: 'Plano Real',
+    summary:
+      'Hiperinflação, planos Cruzado, Bresser, Verão e Collor, impeachment e governo Itamar, equipe econômica, URV, lançamento do real em julho de 1994, âncora cambial, crises de 1998 e 1999, metas de inflação e responsabilidade fiscal.',
+  },
+  {
+    slug: 'lei-da-anistia',
+    title: 'Lei da Anistia',
+    summary:
+      'Campanha pela anistia ampla, geral e irrestrita, lei de agosto de 1979, volta dos exilados, crimes conexos, atentados da extrema-direita e Riocentro, decisão do STF de 2010, Corte Interamericana e Comissão Nacional da Verdade.',
+  },
+  {
+    slug: 'golpe-no-chile-1973',
+    title: 'Golpe no Chile de 1973',
+    summary:
+      'Eleição de Allende em 1970, Unidade Popular, nacionalização do cobre, crise econômica e polarização, intervenção dos Estados Unidos, bombardeio do La Moneda, morte de Allende, ditadura de Pinochet, Chicago Boys e plebiscito de 1988.',
+  },
+  {
+    slug: 'primavera-de-praga',
+    title: 'Primavera de Praga',
+    summary:
+      'Golpe comunista de 1948, Dubček, Programa de Ação, fim da censura, Manifesto das Duas Mil Palavras, invasão do Pacto de Varsóvia, Doutrina Brejnev, Jan Palach, normalização de Husák e herança em 1989.',
+  },
+  {
+    slug: 'revolucao-hungara-de-1956',
+    title: 'Revolução Húngara de 1956',
+    summary:
+      'Rákosi e o stalinismo húngaro, discurso secreto de Khruschov, outubro polonês, manifestação de 23 de outubro, conselhos operários, Imre Nagy, saída do Pacto de Varsóvia, invasão de 4 de novembro, Kádár e exílio.',
+  },
+  {
+    slug: 'bretton-woods',
+    title: 'Bretton Woods',
+    summary:
+      'Conferência de julho de 1944, Keynes e White, FMI e Banco Mundial, câmbio fixo e conversibilidade do dólar em ouro, controle de capitais, GATT, dilema de Triffin, fim do padrão em 1971 e câmbio flutuante.',
+  },
+  {
+    slug: 'plano-marshall',
+    title: 'Plano Marshall',
+    summary:
+      'Devastação de 1945, discurso de Harvard, Doutrina Truman, Programa de Recuperação Europeia, recusa soviética, OECE, beneficiários, missões de produtividade, integração europeia e debate sobre a eficácia.',
+  },
+  {
+    slug: 'guerra-civil-chinesa',
+    title: 'Guerra Civil Chinesa',
+    summary:
+      'Revolução de 1911, Primeira Frente Unida, massacre de Xangai e golpe de Wuhan, levante de Nanchang, Longa Marcha, guerra contra o Japão, retomada em 1946, campanhas decisivas, 1º de outubro de 1949 e Taiwan.',
+  },
+  {
+    slug: 'constituinte-de-1987',
+    title: 'Assembleia Nacional Constituinte de 1987',
+    summary:
+      'Emenda de 1985, Congresso Constituinte, 559 constituintes e 26 mulheres, subcomissões e emendas populares, Carta das Mulheres, discurso de Ailton Krenak, Centrão, mandato de Sarney e promulgação em 5 de outubro de 1988.',
+  },
+  {
+    slug: 'republica-de-weimar',
+    title: 'República de Weimar',
+    summary:
+      'Revolução de novembro, Constituição de 1919, Versalhes e mito da facada nas costas, golpe de Kapp, hiperinflação de 1923, anos dourados, cultura de Weimar, Grande Depressão, artigo 48 e ascensão nazista.',
+  },
+  {
+    slug: 'partido-comunista-brasileiro',
+    title: 'Partido Comunista Brasileiro',
+    summary:
+      'Fundação em 1922, Astrogildo Pereira, Internacional Comunista, Prestes e a Intentona de 1935, legalidade de 1945 a 1947, Declaração de Março de 1958, cisão de 1962, ditadura e luta armada, Marighella e a convenção de 1992.',
+  },
+  {
+    slug: 'nao-alinhados',
+    title: 'Movimento dos Países Não Alinhados',
+    summary:
+      'Índia e Iugoslávia na ONU em 1950, Conferência de Bandung, Declaração de Brijuni, cúpula de Belgrado de 1961, Nehru, Nasser, Tito, Sukarno e Nkrumah, Grupo dos 77, nova ordem econômica, Havana 1979 e o pós-1991.',
+  },
+  {
+    slug: 'imperio-otomano',
+    title: 'Império Otomano',
+    summary:
+      'Osmã I, conquista de Constantinopla, Solimão, sistema de millets, janízaros, debate sobre o declínio, Tanzimat, Jovens Turcos, Primeira Guerra Mundial, genocídio armênio, partilha do Oriente Médio e abolição da monarquia.',
+  },
+  {
+    slug: 'ai-5',
+    title: 'Ato Institucional nº 5',
+    summary:
+      'Protestos de 1968, Passeata dos Cem Mil, greves de Contagem e Osasco, discurso de Márcio Moreira Alves, decreto de 13 de dezembro, fechamento do Congresso, censura, suspensão do habeas corpus, anos de chumbo, DOI-CODI e revogação.',
+  },
+  {
+    slug: 'guerra-do-iraque',
+    title: 'Guerra do Iraque',
+    summary:
+      'Saddam Hussein, 11 de setembro e Guerra ao Terror, armas de destruição em massa, invasão de 20 de março de 2003, ocupação, insurgência, guerra sectária, Abu Ghraib, captura e execução de Saddam, retirada de 2011 e Estado Islâmico.',
+  },
+  {
+    slug: 'estado-de-direito',
+    title: 'Estado de direito',
+    summary:
+      'Contenção do poder absoluto, Magna Carta, Locke e Montesquieu, separação de poderes, Dicey e o rule of law, Rechtsstaat, concepções formal e material, Raz e O’Donnell, legalismo autoritário e o caso brasileiro.',
+  },
+  {
+    slug: 'sociedade-das-nacoes',
+    title: 'Sociedade das Nações',
+    summary:
+      'Quatorze Pontos de Wilson, Pacto de 1919, segurança coletiva, ausência dos Estados Unidos, mandatos, sucessos dos anos 1920, Manchúria, Etiópia, Guerra do Chaco, saída do Brasil em 1926 e herança para a ONU.',
+  },
+  {
+    slug: 'otan',
+    title: 'OTAN',
+    summary:
+      'Tratado de Washington de 1949, artigo 5º, Guerra da Coreia e estrutura militar, saída da França do comando integrado em 1966, Pacto de Varsóvia, fim da Guerra Fria, expansão para o leste, Kosovo, Afeganistão e Ucrânia.',
+  },
+  {
+    slug: 'oea',
+    title: 'Organização dos Estados Americanos',
+    summary:
+      'Pan-americanismo, Conferência de Bogotá de 1948, Carta da OEA, Tratado do Rio, suspensão de Cuba em 1962, Sistema Interamericano de Direitos Humanos, Carta Democrática de 2001, Honduras 2009, Bolívia 2019 e saída da Nicarágua.',
+  },
+  {
+    slug: 'sociedade-fabiana',
+    title: 'Sociedade Fabiana',
+    summary:
+      'Fundação em 1884, Fábio Cunctator, gradualismo e permeação, Ensaios fabianos, Webb e Shaw, London School of Economics, Comitê de Representação Trabalhista, cláusula IV, Beveridge, governo Attlee, críticas de Trotsky e influência na Índia.',
+  },
+  {
+    slug: 'reforma-protestante',
+    title: 'Reforma Protestante',
+    summary:
+      'Noventa e cinco teses, Lutero, imprensa, Zuínglio e Calvino, anglicanismo, anabatistas, Guerra dos Camponeses, Paz de Augsburgo, Contrarreforma, Concílio de Trento, jesuítas, Guerra dos Trinta Anos, Weber e o protestantismo no Brasil.',
+  },
+  {
+    slug: 'colonizacao-espanhola-da-america',
+    title: 'Colonização espanhola da América',
+    summary:
+      'Colombo, Tordesilhas, conquista do México e do Peru, colapso demográfico, encomienda e Leis Novas, Las Casas e o debate de Valladolid, vice-reinos, prata de Potosí, sociedade de castas, revoltas indígenas e independências.',
+  },
+  {
+    slug: 'internacional-comunista',
+    title: 'Internacional Comunista',
+    summary:
+      'Fundação em 1919, ruptura com a Segunda Internacional, 21 condições, frente única, bolchevização, terceiro período e social-fascismo, Frente Popular, expulsão de Trotsky, Pacto Molotov-Ribbentrop, dissolução em 1943 e o PCB e a Intentona de 1935.',
+  },
+  {
+    slug: 'antissemitismo',
+    title: 'Antissemitismo',
+    summary:
+      'Antijudaísmo cristão, Cruzadas, expulsões, Lutero, criação do termo em 1880, pogroms, caso Dreyfus, Protocolos, antissemitismo nazista e Holocausto, Estado Novo e integralismo no Brasil e definições contemporâneas.',
+  },
+  {
+    slug: 'pandemia-de-covid-19',
+    title: 'Pandemia de covid-19',
+    summary:
+      'Surto em Wuhan, emergência internacional e pandemia, quarentenas, recessão global, vacinas, origem do vírus, fim da emergência em 2023, primeiro caso no Brasil, crise de Manaus, vacinação, CPI da covid e debates sobre a resposta do governo.',
+  },
+  {
+    slug: 'escandalo-do-mensalao',
+    title: 'Escândalo do mensalão',
+    summary:
+      'Entrevista de Roberto Jefferson em 2005, acusações de pagamentos a parlamentares, Marcos Valério, cassação de Jefferson e Dirceu, denúncia de 40 nomes, julgamento da Ação Penal 470 em 2012, mensalão mineiro, teoria do domínio do fato e efeitos políticos.',
+  },
+  {
+    slug: 'partido-comunista-da-china',
+    title: 'Partido Comunista da China',
+    summary:
+      'Fundação em 1921 com apoio da Internacional Comunista, frentes únicas com o Kuomintang, Longa Marcha, vitória em 1949, Grande Salto Adiante, Revolução Cultural, reformas de Deng, Tiananmen, socialismo com características chinesas e Xi Jinping.',
+  },
+  {
+    slug: 'salario-minimo',
+    title: 'Salário mínimo',
+    summary:
+      'Leis da Nova Zelândia e de Victoria, sentença Harvester, Reino Unido em 1909, New Deal, Organização Internacional do Trabalho, Vargas e o decreto de 1940, CLT, Constituição de 1988, política de valorização e o debate entre economistas sobre emprego e pobreza.',
+  },
+  {
+    slug: 'mahatma-gandhi',
+    title: 'Mahatma Gandhi',
+    summary:
+      'Formação em Londres, África do Sul e primeira desobediência civil em 1906, retorno à Índia em 1915, liderança do Congresso, Marcha do Sal, Deixem a Índia, partilha de 1947, assassinato em 1948, satyagraha, swaraj e a influência sobre King e Mandela.',
+  },
+  {
+    slug: 'margaret-thatcher',
+    title: 'Margaret Thatcher',
+    summary:
+      'Origem em Grantham, Finchley, Ministério da Educação, liderança conservadora em 1975, eleição de 1979, monetarismo, privatizações, greve dos mineiros, Guerra das Malvinas, aliança com Reagan, imposto comunitário, queda em 1990 e debates sobre o thatcherismo.',
+  },
+  {
+    slug: 'democracia-direta',
+    title: 'Democracia direta',
+    summary:
+      'Assembleia ateniense, Rousseau e a soberania inalienável, Comuna e conselhos, democracia semidireta suíça, referendo, plebiscito e iniciativa popular, Uruguai e Bolívia, Constituição de 1988, orçamento participativo e a crítica da tirania da maioria.',
+  },
+  {
+    slug: 'nikita-khrushchov',
+    title: 'Nikita Khrushchov',
+    summary:
+      'Origem camponesa e operária, carreira sob Stalin, luta pela sucessão em 1953, Discurso Secreto de 1956, degelo, Hungria, grupo antipartido, Sputnik, coexistência pacífica, ruptura sino-soviética, Muro de Berlim, crise dos mísseis e deposição em 1964.',
+  },
+  {
+    slug: 'ronald-reagan',
+    title: 'Ronald Reagan',
+    summary:
+      'Carreira em Hollywood, discurso de 1964, governo da Califórnia, eleição de 1980, economia pelo lado da oferta, déficits, greve dos controladores, Iniciativa de Defesa Estratégica, Contras e Irã-Contras, cúpulas com Gorbachev e herança no Partido Republicano.',
+  },
+  {
+    slug: 'janio-quadros',
+    title: 'Jânio Quadros',
+    summary:
+      'Ascensão em São Paulo, vassoura e moralismo, eleição de 1960 com apoio da UDN, João Goulart vice, política externa independente, condecoração de Che Guevara, renúncia em 1961, crise da legalidade, parlamentarismo, cassação em 1964 e segunda prefeitura.',
+  },
+  {
+    slug: 'raul-prebisch',
+    title: 'Raúl Prebisch',
+    summary:
+      'Formação em Buenos Aires, Banco Central da Argentina, saída sob pressão de Perón, CEPAL e o estudo de 1949, centro e periferia, termos de troca, substituição de importações, UNCTAD, influência sobre Furtado e o desenvolvimentismo e críticas liberais e dependentistas.',
+  },
+  {
+    slug: 'milton-friedman',
+    title: 'Milton Friedman',
+    summary:
+      'Formação em Chicago, função consumo e renda permanente, Capitalismo e liberdade, história monetária e Grande Depressão, curva de Phillips e estagflação, Nobel de 1976, Chile de Pinochet, Livre para escolher, propostas de imposto de renda negativo e vouchers e críticas keynesianas.',
+  },
+  {
+    slug: 'aquecimento-global',
+    title: 'Aquecimento global',
+    summary:
+      'Efeito estufa, Arrhenius, Callendar, Broecker, relatório Charney, Hansen em 1988, IPCC, Rio 92, Quioto, Acordo de Paris e meta de 1,5 °C, aumento de 1,09 °C, impactos, negacionismo, justiça climática e desmatamento no Brasil.',
+  },
+  {
+    slug: 'eurico-gaspar-dutra',
+    title: 'Eurico Gaspar Dutra',
+    summary:
+      'Carreira militar, Ministério da Guerra em 1936, participação no Estado Novo, Força Expedicionária Brasileira, deposição de Vargas, eleição de 1945, Constituição de 1946, proibição dos jogos de azar, cassação do PCB, rompimento com a União Soviética, Plano SALTE e fundação da Arena.',
+  },
+  {
+    slug: 'norberto-bobbio',
+    title: 'Norberto Bobbio',
+    summary:
+      'Formação em Turim, filiação ao Partido Fascista, Justiça e Liberdade, carta de Siena, Resistência e Partido de Ação, positivismo jurídico, democracia como regras do jogo, socialismo liberal, A era dos direitos, Direita e esquerda, senador vitalício e recepção no Brasil.',
+  },
+  {
+    slug: 'thomas-paine',
+    title: 'Thomas Paine',
+    summary:
+      'Origem em Thetford, chegada à América com carta de Franklin, Senso comum em 1776, A crise americana, Os direitos do homem contra Burke, Convenção Nacional francesa, prisão em Paris, A idade da razão, Justiça agrária e a ideia de renda mínima, volta aos Estados Unidos e herança.',
+  },
+  {
+    slug: 'joseph-schumpeter',
+    title: 'Joseph Schumpeter',
+    summary:
+      'Formação em Viena, Teoria do desenvolvimento econômico, ministro das Finanças da Áustria, falência bancária, Bonn e Harvard, Econometric Society, Ciclos econômicos, Capitalismo, socialismo e democracia, destruição criadora, teoria elitista da democracia e os neoschumpeterianos.',
+  },
+  {
+    slug: 'robert-owen',
+    title: 'Robert Owen',
+    summary:
+      'Origem em Newtown, gerência de fábricas em Manchester, New Lanark, jornada de 10,5 horas, escolas infantis, Uma nova visão da sociedade, adesão ao socialismo em 1817, New Harmony, sindicato nacional, bolsas de trabalho, cooperativismo, espiritualismo e crítica de Marx e Engels.',
+  },
+  {
+    slug: 'charles-fourier',
+    title: 'Charles Fourier',
+    summary:
+      'Origem em Besançon, comércio em Lyon, primeiro livro em 1808, teoria das paixões, falanstérios de 400 famílias, quatro fases da história, crítica do comércio, igualdade de gênero, Index, influência em 1848, falanstério do Saí no Brasil e crítica de Marx e Engels.',
+  },
+  {
+    slug: 'george-washington',
+    title: 'George Washington',
+    summary:
+      'Família de proprietários da Virgínia, Regimento da Virgínia, casamento com Martha Custis, Exército Continental, Vale Forge, Yorktown, renúncia ao comando em 1783, Convenção Constitucional, presidência entre 1789 e 1797, discurso de despedida e escravidão em Mount Vernon.',
+  },
+  {
+    slug: 'partido-da-social-democracia-brasileira',
+    title: 'Partido da Social Democracia Brasileira',
+    summary:
+      'Dissidência do PMDB na Constituinte, Covas, Montoro e Fernando Henrique, social-democracia e parlamentarismo, Plano Real, governos FHC, reeleição, privatizações, polarização com o PT de 2003 a 2016, impeachment de Dilma, governo Temer e declínio eleitoral.',
+  },
+  {
+    slug: 'movimento-democratico-brasileiro',
+    title: 'Movimento Democrático Brasileiro',
+    summary:
+      'Bipartidarismo e criação em 1966, oposição consentida, autênticos, eleições de 1974, Pacote de Abril, refundação como PMDB em 1980, governadores de 1982, Diretas Já, Tancredo e Sarney, Constituinte e Ulysses Guimarães, partido guarda-chuva, governo Temer e volta ao nome MDB.',
+  },
+  {
+    slug: 'congresso-nacional-do-brasil',
+    title: 'Congresso Nacional do Brasil',
+    summary:
+      'Assembleia Geral do Império criada em 1824, Senado vitalício, Poder Moderador, bicameralismo republicano de 1891, fechamentos e dissoluções, AI-2, AI-5 e Pacote de Abril, Constituinte de 1987, Constituição de 1988, impeachments, CPIs, foro privilegiado e prédio de Niemeyer.',
+  },
+  {
+    slug: 'luiz-inacio-lula-da-silva',
+    title: 'Luiz Inácio Lula da Silva',
+    summary:
+      'Infância em Garanhuns e migração para São Paulo, sindicato de São Bernardo, greves de 1978 a 1980, fundação do PT, Diretas Já, Constituinte, derrotas de 1989 a 1998, eleição de 2002, Fome Zero e Bolsa Família, mensalão, Lava Jato, prisão e anulação das condenações e volta ao poder em 2023.',
+  },
+  {
+    slug: 'joao-goulart',
+    title: 'João Goulart',
+    summary:
+      'Origem em São Borja, ligação com Vargas, Ministério do Trabalho e salário mínimo, vice-presidente de JK e Jânio, crise da legalidade, parlamentarismo, plebiscito de 1963, Reformas de Base, Comício da Central, golpe de 1964, exílio, Frente Ampla e suspeitas sobre sua morte.',
+  },
+  {
+    slug: 'fernando-henrique-cardoso',
+    title: 'Fernando Henrique Cardoso',
+    summary:
+      'Origem militar, sociologia na USP, Dependência e desenvolvimento na América Latina, exílio no Chile, aposentadoria compulsória, Cebrap, MDB e Senado, fundação do PSDB, Ministério da Fazenda e Plano Real, eleição de 1994, reeleição, privatizações, Lei de Responsabilidade Fiscal e transição para Lula.',
+  },
+  {
+    slug: 'jose-marti',
+    title: 'José Martí',
+    summary:
+      'Nascimento em Havana, prisão e deportação, estudos na Espanha, exílio no México, na Guatemala e em Nova York, jornalismo e poesia modernista, Nossa América, crítica ao expansionismo americano, Partido Revolucionário Cubano, morte em Dos Ríos e apropriações de sua memória.',
+  },
+  {
+    slug: 'juan-domingo-peron',
+    title: 'Juan Domingo Perón',
+    summary:
+      'Carreira militar, golpe de 1943, Secretaria do Trabalho, 17 de outubro de 1945, eleição de 1946, Eva Perón, justicialismo e terceira posição, voto feminino, reeleição de 1951, conflito com a Igreja, queda em 1955, exílio, proscrição, volta em 1973 e morte em 1974.',
+  },
+  {
+    slug: 'tortura',
+    title: 'Tortura',
+    summary:
+      'Tortura judicial e penas cruéis, Declaração de Direitos inglesa de 1689, crítica iluminista, regimes totalitários e guerras coloniais, Convenção de Genebra, Declaração Universal, Convenção da ONU de 1984, ditadura brasileira e DOI-Codi, Brasil: nunca mais, Comissão Nacional da Verdade e debates contemporâneos.',
+  },
+  {
+    slug: 'partido-comunista-da-uniao-sovietica',
+    title: 'Partido Comunista da União Soviética',
+    summary:
+      'Partido Operário Social-Democrata Russo, bolcheviques e mencheviques, tomada do poder em 1917, Nova Política Econômica, Stalin e o marxismo-leninismo, expurgos, Congresso, Comitê Central e Politburo, Khrushchov, estagnação, Gorbachev, glasnost e perestroika e suspensão em 1991.',
+  },
+  {
+    slug: 'joseph-de-maistre',
+    title: 'Joseph de Maistre',
+    summary:
+      'Origem na Saboia, Senado da Saboia, invasão francesa e exílio, Cartas de um monarquista saboiano, Estudo sobre a soberania, Considerações sobre a França, embaixada em São Petersburgo, Do papa, Noites de São Petersburgo, ultramontanismo e comparação com Burke.',
+  },
+  {
+    slug: 'deodoro-da-fonseca',
+    title: 'Deodoro da Fonseca',
+    summary:
+      'Família militar alagoana, Guerra do Paraguai, Questão Militar e Clube Militar, proclamação da República, Governo Provisório, separação entre Igreja e Estado, Encilhamento, Constituição de 1891, eleição indireta, dissolução do Congresso, Revolta da Armada, renúncia e o debate sobre a participação popular.',
+  },
+  {
+    slug: 'dilma-rousseff',
+    title: 'Dilma Rousseff',
+    summary:
+      'Juventude em Belo Horizonte, organizações armadas, prisão e tortura, carreira técnica no Rio Grande do Sul, Ministério de Minas e Energia, Casa Civil, eleição de 2010, Comissão Nacional da Verdade, jornadas de junho, reeleição de 2014, crise econômica, impeachment e presidência do Novo Banco de Desenvolvimento.',
+  },
+  {
+    slug: 'evo-morales',
+    title: 'Evo Morales',
+    summary:
+      'Infância aimará em Orinoca, migração para o Chapare, sindicato cocalero, Movimento ao Socialismo, guerra do gás, eleição de 2005, nacionalização dos hidrocarbonetos, Constituição plurinacional, referendos, redução da pobreza, eleição de 2019, renúncia, exílio e ruptura com Luis Arce.',
+  },
+  {
+    slug: 'greve',
+    title: 'Greve',
+    summary:
+      'Secessão da plebe romana, greves na Revolução Industrial, Marx contra Proudhon, legalização, greve geral e sindicalismo revolucionário, Flint e a onda de 1937, Gdańsk, greve geral de 1917, Estado Novo e ditadura, greves do ABC, Constituição de 1988, lei 7.783 e serviços essenciais.',
+  },
+  {
+    slug: 'jean-jaures',
+    title: 'Jean Jaurès',
+    summary:
+      'Formação na Escola Normal Superior, deputado republicano, greve de Carmaux e adesão ao socialismo, caso Dreyfus, debate com Jules Guesde, L’Humanité, unificação socialista de 1905, História socialista da Revolução Francesa, pacifismo na Segunda Internacional, assassinato e Panteão.',
+  },
+  {
+    slug: 'henri-de-saint-simon',
+    title: 'Henri de Saint-Simon',
+    summary:
+      'Origem aristocrática, guerra de independência americana, renúncia ao título e especulação na Revolução, Cartas de um habitante de Genebra, A Indústria, parceria com Auguste Comte, parábola dos ociosos, Novo Cristianismo, discípulos sansimonistas, ferrovias e bancos, e o debate sobre socialismo utópico e tecnocracia.',
+  },
+  {
+    slug: 'paul-von-hindenburg',
+    title: 'Paul von Hindenburg',
+    summary:
+      'Origem junker em Posen, guerras da unificação alemã, Tannenberg, Alto Comando com Ludendorff, guerra submarina, derrota de 1918, lenda da punhalada pelas costas, eleição de 1925, gabinetes presidenciais, reeleição de 1932 contra Hitler, nomeação de Hitler e morte em 1934.',
+  },
+  {
+    slug: 'ferdinand-lassalle',
+    title: 'Ferdinand Lassalle',
+    summary:
+      'Família judaica de Breslau, hegelianismo, caso Hatzfeldt, revolução de 1848, amizade e rivalidade com Marx, Heráclito e O sistema dos direitos adquiridos, A essência da Constituição, ADAV, lei de bronze dos salários, cooperativas estatais, conversas com Bismarck, duelo e morte, e a fusão de Gotha.',
+  },
+  {
+    slug: 'juscelino-kubitschek',
+    title: 'Juscelino Kubitschek',
+    summary:
+      'Infância em Diamantina, medicina, prefeitura de Belo Horizonte e Pampulha, governo de Minas e Cemig, eleição de 1955 e golpe preventivo de Lott, Plano de Metas, indústria automobilística, Brasília, Sudene, Operação Pan-Americana, ruptura com o FMI, cassação, Frente Ampla e morte em 1976.',
+  },
+  {
+    slug: 'fernando-collor',
+    title: 'Fernando Collor',
+    summary:
+      'Família política alagoana, prefeitura de Maceió pela Arena, governo de Alagoas, eleição de 1989 contra Lula, Plano Collor e bloqueio da poupança, abertura comercial, privatizações, Mercosul, denúncias de Pedro Collor e PC Farias, caras-pintadas, impeachment e renúncia, mandato de senador e condenação de 2023.',
+  },
+  {
+    slug: 'chico-mendes',
+    title: 'Chico Mendes',
+    summary:
+      'Infância no seringal, alfabetização tardia, sindicatos de Brasiléia e Xapuri, empates, política da ditadura para a Amazônia, fundação do PT, Conselho Nacional dos Seringueiros, Aliança dos Povos da Floresta, prêmio Global 500, reservas extrativistas, assassinato e legado internacional.',
+  },
+  {
+    slug: 'abdias-do-nascimento',
+    title: 'Abdias do Nascimento',
+    summary:
+      'Infância em Franca, Frente Negra Brasileira, passagem e ruptura com o integralismo, prisão e Teatro do Sentenciado, Teatro Experimental do Negro, jornal Quilombo, Museu de Arte Negra, exílio nos Estados Unidos e na Nigéria, O genocídio do negro brasileiro, O quilombismo, MNU, PDT, mandatos de deputado e senador e Ipeafro.',
+  },
+  {
+    slug: 'daniel-ortega',
+    title: 'Daniel Ortega',
+    summary:
+      'Juventude em Manágua, Frente Sandinista, prisão e libertação, insurreição de 1979, junta de governo, guerra dos Contras, eleição de 1984, derrota para Violeta Chamorro, acusação de Zoilamérica, pacto com Arnoldo Alemán, volta ao poder em 2007, reeleição indefinida, protestos de 2018, prisões de 2021 e sanções.',
+  },
+  {
+    slug: 'noam-chomsky',
+    title: 'Noam Chomsky',
+    summary:
+      'Família judaica na Filadélfia, Universidade da Pensilvânia e Zellig Harris, MIT, Estruturas sintáticas, crítica a Skinner, gramática universal, oposição à Guerra do Vietnã, A responsabilidade dos intelectuais, modelo de propaganda, controvérsias sobre o Camboja e o caso Faurisson, Fórum Social Mundial e relação com o Brasil.',
+  },
+  {
+    slug: 'oswald-mosley',
+    title: 'Oswald Mosley',
+    summary:
+      'Família de baronetes, Primeira Guerra Mundial, deputado conservador, independente e trabalhista, memorando de 1930, Partido Novo, União Britânica de Fascistas, camisas negras, comício de Olympia, batalha de Cable Street, lei de ordem pública de 1936, casamento com Diana Mitford, internação em 1940, Movimento da União e exílio.',
+  },
+  {
+    slug: 'papa-francisco',
+    title: 'Papa Francisco',
+    summary:
+      'Família de imigrantes italianos, Companhia de Jesus, provincial durante a ditadura argentina, arcebispo de Buenos Aires, cardeal, eleição de 2013, Evangelii gaudium, Laudato si’, Amoris laetitia, Fratelli tutti, sínodo da Amazônia, abusos sexuais, acordo com a China, bênçãos a casais do mesmo sexo e morte em 2025.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

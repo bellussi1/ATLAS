@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-pensamento-social-brasileiro-ordem-republica-e-raca",
+  "slug": "pensamento-social-brasileiro-ordem-republica-e-raca",
+  "kind": "historico",
+  "title": "Pensamento social brasileiro: ordem, república e raça",
+  "question": "Que projetos de nação disputaram o Brasil entre a proclamação da República e a redemocratização, e quem ficou de fora de cada um deles?",
+  "deck": "Do positivismo dos militares de 1889 ao integralismo dos anos 1930 e ao quilombismo de Abdias do Nascimento, seis paradas percorrem ideias que tentaram definir a ordem política e o lugar da população negra no país.",
+  "summary": "O trajeto parte das matrizes doutrinárias da Primeira República, passa pela crítica republicana e pela reação autoritária do entreguerras e termina na formulação de um projeto político afro-brasileiro, mostrando como cada corrente respondeu à herança da escravidão.",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de positivismo, republicanismo, Primeira República, integralismo brasileiro e quilombismo; fontes verificadas por acesso direto em 28/11/2026 (Constituição de 1891, Decreto 119-A e Lei Áurea no Planalto, Atlas Histórico do Brasil e exposição do FGV CPDOC, Stanford Encyclopedia of Philosophy e artigo da REGEPE no SciELO). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-positivismo",
+      "title": "Positivismo: a ordem como programa",
+      "reason": "Apresenta a doutrina de Auguste Comte e sua recepção entre militares e engenheiros brasileiros do fim do Império, que deixou marcas na bandeira republicana, no lema Ordem e Progresso e na separação entre Igreja e Estado decretada em 1890.",
+      "question": "Por que uma filosofia da ciência francesa ganhou tanta força entre os fundadores da República brasileira?",
+      "destination": {
+        "type": "leitura",
+        "slug": "positivismo"
+      },
+      "justification": "Abre pelo repertório doutrinário que acompanhou a mudança de regime em 1889.",
+      "contextEntityId": "wiki-topic-positivismo",
+      "sourceIds": [
+        "src-psb-sep-comte",
+        "src-psb-decreto-119a"
+      ]
+    },
+    {
+      "id": "leitura-republicanismo",
+      "title": "Republicanismo: liberdade como não dominação",
+      "reason": "Examina a tradição republicana, da república clássica ao debate contemporâneo sobre liberdade e virtude cívica, e oferece critérios para avaliar o quanto a república brasileira de 1889 cumpriu esse ideal.",
+      "question": "Que exigências o republicanismo impõe a um regime que se declara república?",
+      "destination": {
+        "type": "leitura",
+        "slug": "republicanismo"
+      },
+      "justification": "Fornece a régua conceitual usada na parada seguinte para ler a Primeira República.",
+      "contextEntityId": "wiki-topic-republicanismo",
+      "sourceIds": [
+        "src-psb-sep-republicanism"
+      ]
+    },
+    {
+      "id": "leitura-primeira-republica",
+      "title": "Primeira República: federalismo e exclusão",
+      "reason": "Acompanha o regime de 1889 a 1930, com a Constituição de 1891, o federalismo das oligarquias estaduais, o voto aberto restrito aos alfabetizados e a ausência de políticas para os libertos de 1888.",
+      "question": "Por que a abolição e a república não se traduziram em cidadania ampla para a população negra?",
+      "destination": {
+        "type": "leitura",
+        "slug": "primeira-republica"
+      },
+      "justification": "Situa as ideias das paradas anteriores na prática institucional do regime.",
+      "sourceIds": [
+        "src-psb-constituicao-1891",
+        "src-psb-atlas-primeira-republica",
+        "src-psb-lei-aurea"
+      ]
+    },
+    {
+      "id": "leitura-integralismo",
+      "title": "Integralismo: a resposta autoritária dos anos 1930",
+      "reason": "Analisa a Ação Integralista Brasileira, fundada em 1932 por Plínio Salgado, com seu nacionalismo espiritualista, a estética de massas inspirada no fascismo europeu e o fim do movimento após o golpe do Estado Novo e o levante de 1938.",
+      "question": "Que diagnóstico da crise da República levou parte da classe média a aderir ao integralismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "integralismo-brasileiro"
+      },
+      "justification": "Mostra a vertente que rejeitou a democracia liberal na crise da Primeira República.",
+      "contextEntityId": "wiki-topic-integralismo-brasileiro",
+      "sourceIds": [
+        "src-psb-cpdoc-vargas"
+      ]
+    },
+    {
+      "id": "leitura-quilombismo",
+      "title": "Quilombismo: um projeto político afro-brasileiro",
+      "reason": "Apresenta a proposta formulada por Abdias do Nascimento em 1980, que toma o quilombo como modelo de organização coletiva e de resistência e responde às teses de democracia racial difundidas ao longo do século XX.",
+      "question": "Como o quilombismo reinterpreta a história brasileira a partir da experiência negra?",
+      "destination": {
+        "type": "leitura",
+        "slug": "quilombismo"
+      },
+      "justification": "Fecha o eixo central com a corrente que tomou a herança da escravidão como ponto de partida.",
+      "contextEntityId": "wiki-topic-quilombismo",
+      "sourceIds": [
+        "src-psb-quilombismo-regepe",
+        "src-psb-lei-aurea"
+      ]
+    },
+    {
+      "id": "verbete-abdias",
+      "title": "Abdias do Nascimento",
+      "reason": "Reúne a trajetória do intelectual, artista e parlamentar fundador do Teatro Experimental do Negro, autor de O quilombismo.",
+      "question": "Que percurso intelectual e político conduziu Abdias do Nascimento à formulação do quilombismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "abdias-do-nascimento"
+      },
+      "justification": "Liga a doutrina a seu autor e a outras frentes de atuação do movimento negro.",
+      "contextEntityId": "wiki-pessoa-abdias-do-nascimento",
+      "sourceIds": [
+        "src-psb-quilombismo-regepe"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-comte",
+      "fromStop": "leitura-positivismo",
+      "title": "Auguste Comte e a lei dos três estados",
+      "reason": "Aprofunda a filosofia de Comte, da classificação das ciências à religião da humanidade que inspirou a Igreja Positivista do Brasil.",
+      "question": "Que ideias de Comte os positivistas brasileiros adotaram e quais deixaram de lado?",
+      "destination": {
+        "type": "verbete",
+        "slug": "auguste-comte"
+      },
+      "convergesAt": "leitura-primeira-republica"
+    },
+    {
+      "id": "ramo-plinio",
+      "fromStop": "leitura-integralismo",
+      "title": "Plínio Salgado",
+      "reason": "Acompanha o fundador da AIB, do modernismo literário à liderança integralista e à atuação partidária depois de 1945.",
+      "question": "Como Plínio Salgado reorganizou sua atuação política depois do fim do Estado Novo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "plinio-salgado"
+      },
+      "exit": "Saída biográfica para acompanhar o integralismo depois de 1945."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne os autores e dirigentes citados, de Comte a Abdias do Nascimento."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar as correntes do percurso com outras tradições do acervo."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Situa a abolição, a proclamação da República e a Revolução de 1930 na linha do tempo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-psb-sep-comte",
+      "title": "Michel Bourdeau — Auguste Comte (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/comte/"
+    },
+    {
+      "id": "src-psb-decreto-119a",
+      "title": "Brasil — Decreto nº 119-A, de 7 de janeiro de 1890 (Separação entre Igreja e Estado)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/1851-1899/d119-a.htm"
+    },
+    {
+      "id": "src-psb-sep-republicanism",
+      "title": "Frank Lovett — Republicanism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/republicanism/"
+    },
+    {
+      "id": "src-psb-constituicao-1891",
+      "title": "Brasil — Constituição da República dos Estados Unidos do Brasil (24 de fevereiro de 1891)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm"
+    },
+    {
+      "id": "src-psb-atlas-primeira-republica",
+      "title": "FGV CPDOC — Atlas Histórico do Brasil: Primeira República (1889–1930)",
+      "url": "https://atlas.fgv.br/capitulos/primeira-republica-1889-1930"
+    },
+    {
+      "id": "src-psb-lei-aurea",
+      "title": "Império do Brasil — Lei nº 3.353, de 13 de maio de 1888 (Lei Áurea)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm"
+    },
+    {
+      "id": "src-psb-cpdoc-vargas",
+      "title": "FGV CPDOC — Exposição Virtual: Governo Vargas",
+      "url": "https://expo-virtual-cpdoc.fgv.br/governo-vargas"
+    },
+    {
+      "id": "src-psb-quilombismo-regepe",
+      "title": "Fabrício Batista de Oliveira et al. — Quilombismo como base teórico-prática de emancipação negra no Brasil (REGEPE, SciELO)",
+      "url": "https://www.scielo.br/j/regepe/a/VgppHR9JFzCPPgCbnCYQbbN/"
+    }
+  ]
+}

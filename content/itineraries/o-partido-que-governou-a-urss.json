@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-o-partido-que-governou-a-urss",
+  "slug": "o-partido-que-governou-a-urss",
+  "kind": "institucional",
+  "title": "O partido que governou a União Soviética",
+  "question": "Como um partido revolucionário se tornou o centro de um Estado por mais de setenta anos, e por que perdeu o poder?",
+  "deck": "Do leninismo ao Partido Comunista da União Soviética, ao stalinismo, a Khrushchov e à dissolução de 1991, cinco paradas acompanham a instituição que governou a URSS.",
+  "summary": "O percurso segue o partido nascido da facção bolchevique do Partido Operário Social-Democrata Russo, que governou como partido único de 1917 a 1991: a doutrina leninista da vanguarda, a concentração de poder sob Stalin, a desestalinização de Khrushchov e as reformas de Gorbatchov que levaram ao fim do monopólio do partido e da própria União Soviética.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico, o verbete de stalinismo e as leituras de leninismo, Partido Comunista da União Soviética, Nikita Khrushchov e dissolução da União Soviética; fontes verificadas por acesso direto em 28/11/2026 (verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-leninismo",
+      "title": "Leninismo: o partido de vanguarda",
+      "reason": "Retoma a doutrina de Lenin sobre o partido de revolucionários profissionais e o centralismo democrático, base da organização do partido soviético.",
+      "question": "Por que o modelo leninista de partido favoreceu a concentração de poder?",
+      "destination": {
+        "type": "leitura",
+        "slug": "leninismo"
+      },
+      "justification": "Abre pela doutrina organizativa do partido.",
+      "sourceIds": ["src-pcus-britannica-leninism"]
+    },
+    {
+      "id": "leitura-pcus",
+      "title": "Partido Comunista da União Soviética",
+      "reason": "Apresenta o partido que governou o país como partido único de 1917 a 1991, controlando o Estado, a economia, a imprensa e as organizações sociais.",
+      "question": "Como o partido se confundiu com o Estado soviético?",
+      "destination": {
+        "type": "leitura",
+        "slug": "partido-comunista-da-uniao-sovietica"
+      },
+      "justification": "Núcleo do percurso.",
+      "sourceIds": ["src-pcus-britannica-cpsu"]
+    },
+    {
+      "id": "verbete-stalinismo",
+      "title": "Stalinismo: o partido sob um só homem",
+      "reason": "Mostra como Stalin, a partir do posto de secretário-geral, eliminou rivais, promoveu expurgos que atingiram o próprio partido e impôs o culto à personalidade.",
+      "question": "Como o cargo de secretário-geral se tornou o centro do poder soviético?",
+      "destination": {
+        "type": "verbete",
+        "slug": "stalinismo"
+      },
+      "justification": "Mostra o auge da concentração de poder.",
+      "contextEntityId": "wiki-topic-stalinismo",
+      "sourceIds": ["src-pcus-britannica-stalinism"]
+    },
+    {
+      "id": "leitura-khrushchov",
+      "title": "Nikita Khrushchov: a desestalinização",
+      "reason": "Acompanha o dirigente que denunciou Stalin no XX Congresso do partido em 1956 e foi afastado pelo próprio partido em 1964.",
+      "question": "O afastamento de Khrushchov sem violência mostrou uma mudança no funcionamento do partido?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nikita-khrushchov"
+      },
+      "justification": "Mostra a tentativa de reforma interna.",
+      "sourceIds": ["src-pcus-britannica-khrushchev"]
+    },
+    {
+      "id": "leitura-dissolucao-urss",
+      "title": "Dissolução da União Soviética",
+      "reason": "Fecha com as reformas de Gorbatchov, o fim do monopólio político do partido em 1990, a tentativa de golpe de agosto de 1991 e a dissolução do país em dezembro.",
+      "question": "Por que as reformas destinadas a salvar o sistema aceleraram seu fim?",
+      "destination": {
+        "type": "leitura",
+        "slug": "dissolucao-da-uniao-sovietica"
+      },
+      "justification": "Desfecho do percurso.",
+      "sourceIds": ["src-pcus-britannica-gorbachev"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-desestalinizacao",
+      "fromStop": "leitura-khrushchov",
+      "title": "Desestalinização",
+      "reason": "Apresenta o processo aberto em 1956 de revisão dos crimes e do culto a Stalin.",
+      "question": "Até onde foi a desestalinização dentro do partido?",
+      "destination": {
+        "type": "verbete",
+        "slug": "desestalinizacao"
+      },
+      "convergesAt": "leitura-dissolucao-urss"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Reúne os partidos comunistas registrados no acervo."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Dá acesso aos dirigentes soviéticos citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1917, 1924, 1956, 1964 e 1991."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pcus-britannica-leninism",
+      "title": "Encyclopædia Britannica — Leninism",
+      "url": "https://www.britannica.com/topic/Leninism"
+    },
+    {
+      "id": "src-pcus-britannica-cpsu",
+      "title": "Encyclopædia Britannica — Communist Party of the Soviet Union",
+      "url": "https://www.britannica.com/topic/Communist-Party-of-the-Soviet-Union"
+    },
+    {
+      "id": "src-pcus-britannica-stalinism",
+      "title": "Encyclopædia Britannica — Stalinism",
+      "url": "https://www.britannica.com/topic/Stalinism"
+    },
+    {
+      "id": "src-pcus-britannica-khrushchev",
+      "title": "Encyclopædia Britannica — Nikita Khrushchev",
+      "url": "https://www.britannica.com/biography/Nikita-Sergeyevich-Khrushchev"
+    },
+    {
+      "id": "src-pcus-britannica-gorbachev",
+      "title": "Encyclopædia Britannica — Mikhail Gorbachev",
+      "url": "https://www.britannica.com/biography/Mikhail-Gorbachev"
+    }
+  ]
+}

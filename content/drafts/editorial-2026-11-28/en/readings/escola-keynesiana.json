@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "readings",
+  "slug": "escola-keynesiana",
+  "readingId": "ideology-page-escola-keynesiana",
+  "sourceLocale": "pt-BR",
+  "sourceUpdatedAt": "2026-11-27",
+  "sourceDigest": "8d2b75af3a9afddb05a17b70fe0196b5fe24be774751619c6f265ba2fe26a10f",
+  "preparedBy": "Ollama Qwen3 e revisão editorial assistida",
+  "preparedAt": "2026-11-28",
+  "text": {
+    "title": "Keynesian School",
+    "kicker": "School of Economic Thought",
+    "summary": "Formulated by John Maynard Keynes in 1936, during the Great Depression, the Keynesian theory maintains that the economy can remain stuck in unemployment and that the State must sustain effective demand; it became the standard post-war paradigm, lost influence with the stagflation, and returned to the center in 2008.",
+    "classificationNote": "Prepared reading for Wave 29 ([conferência de IA]). Effective demand theory, countercyclical fiscal and monetary policy, and its branches; no human review.",
+    "identitySignature": "Prepared reading for publication · Wave 29 [conferência de IA]",
+    "chapters": [
+      {
+        "id": "introducao",
+        "title": "What is it?",
+        "kicker": "What is it?",
+        "narrative": [
+          "The Keynesian school, or Keynesianism, is the economic theory stream derived from the work of John Maynard Keynes, particularly from The General Theory of Employment, Interest and Money, published in 1936 during the Great Depression.",
+          "Its central thesis is that the market economy does not necessarily self-regulate toward full employment: it may remain in periods of high unemployment for long times, because the level of production depends on aggregate demand, that is, the total spending of families, firms, government, and foreigners.",
+          "From this follows the recommendation that the State act through fiscal and monetary policy to stabilize demand, increasing spending or reducing interest rates during recessions and containing them during periods of overheating.",
+          "Keynesianism became the standard macroeconomic model of developed economies between 1945 and the 1970s, lost prestige with the stagflation, and was redesigned by new generations of economists, returning to the center of the debate after the 2008 financial crisis."
+        ],
+        "question": "Why can the market alone fail to generate employment for all?",
+        "bridge": "The following chapter returns to the context in which the theory was born.",
+        "blocks": []
+      },
+      {
+        "id": "origens",
+        "title": "Origins and formation",
+        "kicker": "Origins and formation",
+        "narrative": [
+          "Classical and neoclassical economics, in general terms, assumed that supply created its own demand and that flexible wages and interest rates would restore full employment. The Great Depression, initiated with the stock market crash in New York in 1929, shook this confidence, with massive and persistent unemployment in the United States and Europe.",
+          "Keynes, a British economist trained at Cambridge and a critic of the reparations imposed on Germany at Versailles, had been questioning the orthodoxy since the 1920s. His colleague Richard Kahn formulated the concept of the multiplier in 1931, which Keynes incorporated into the General Theory of Employment, Interest and Money.",
+          "Public works policies and expansion of government spending, such as the New Deal of Franklin Roosevelt, were adopted before the publication of the book, but the 1936 work provided a systematic theoretical justification for intervention."
+        ],
+        "question": "Was the New Deal Keynesian before Keynes?",
+        "bridge": "From its origins derive the principles of the school.",
+        "blocks": []
+      },
+      {
+        "id": "principios",
+        "title": "Foundations and Principles",
+        "kicker": "Foundations and Principles",
+        "narrative": [
+          "The economic cycle is not self-regulating: shocks to expectations can reduce investment and consumption, and a decline in wages, rather than correcting unemployment, may further depress demand.",
+          "Fiscal and monetary policies, when coordinated, can stabilize production, inflation, and unemployment throughout the cycle. In deep recessions, when low interest rates are insufficient, public spending assumes a decisive role.",
+          "Finally, radical uncertainty about the future, and not merely calculable risk, governs investment decisions, which Keynes associated with the animal spirits of entrepreneurs and the instability of financial markets."
+        ],
+        "question": "Why cutting wages may worsen a recession?",
+        "bridge": "The principles depend on concepts that the school has made famous.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "ideia-1",
+                "title": "Central Idea 1",
+                "kicker": "Foundations and Principles",
+                "summary": "The school maintains that the economic cycle is not self-regulating and that state intervention in the economy is necessary.",
+                "paragraphs": [
+                  "The school maintains that the economic cycle is not self-regulating and that state intervention in the economy is necessary."
+                ]
+              },
+              {
+                "id": "ideia-2",
+                "title": "Central Idea 2",
+                "kicker": "Foundations and Principles",
+                "summary": "Coordinated fiscal and monetary policies can stabilize production, inflation, and unemployment throughout the business cycle.",
+                "paragraphs": [
+                  "Coordinated fiscal and monetary policies can stabilize production, inflation, and unemployment throughout the business cycle."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conceitos",
+        "title": "Concepts and Key Terms",
+        "kicker": "Concepts and Key Terms",
+        "narrative": [
+          "Effective demand is the level of expected expenditure that determines how much firms decide to produce and employ. The multiplier measures how much total income grows from an initial increase in spending, as income of one becomes consumption of another.",
+          "Preference for liquidity refers to the desire to hold wealth in cash in the face of uncertainty, which influences the interest rate. The paradox of thrift indicates that, if everyone tries to save more at the same time, income falls and total saving may not increase.",
+          "Liquidity trap is the situation in which very low interest rates no longer stimulate investment, making monetary policy largely ineffective and reinforcing the role of fiscal policy.",
+          "Countercyclical policy refers to the government's action in the opposite direction of the economic cycle, increasing spending or lowering interest rates during recessions and doing the opposite during periods of expansion. Automatic stabilizers, such as unemployment insurance and progressive taxation, produce this effect without discretionary decision-making, because they expand when the economy slows down."
+        ],
+        "question": "How does the paradox of thrift contradict individual intuition?",
+        "bridge": "The following chapter traces the historical trajectory of the school.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "wiki-topic-escola-keynesiana": "Alternative names: Keynesianism, Keynesian Economics, Keynesian economics."
+            }
+          }
+        ]
+      },
+      {
+        "id": "epocas",
+        "title": "History and Eras",
+        "kicker": "History and Eras",
+        "narrative": [
+          "In 1944, Keynes led the British delegation at the Bretton Woods Conference, which created the International Monetary Fund and the World Bank and established stable exchange rates with capital controls. In the post-war period, Western governments adopted full employment as a goal, and the period until the early 1970s became known as the golden age of capitalism.",
+          "The Keynesian influence declined after the 1973 oil shock and stagflation, a combination of high inflation and high unemployment that the models of the time had difficulty explaining. The monetarism of Milton Friedman and the theory of rational expectations gained ground, and governments such as those of Margaret Thatcher and Ronald Reagan prioritized the fight against inflation.",
+          "Starting in the 1980s, the new Keynesians incorporated rational expectations and rigid prices into their models. After the 2008 financial crisis and the 2020 pandemic, fiscal stimulus packages brought Keynesian ideas back to the center of public policy."
+        ],
+        "question": "Why did stagflation shake the Keynesian consensus?",
+        "bridge": "This trajectory was shaped by economists of several generations.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "marco-1",
+                "title": "1936",
+                "kicker": "Dated marker",
+                "summary": "Publication of the General Theory of Employment, Interest and Money by Keynes.",
+                "paragraphs": [
+                  "Publication of the General Theory of Employment, Interest and Money by Keynes."
+                ]
+              },
+              {
+                "id": "contexto-1",
+                "title": "Context",
+                "kicker": "Historical situation",
+                "summary": "The Keynesian influence declined after the oil shock and the stagflation of the 1970s.",
+                "paragraphs": [
+                  "The Keynesian influence declined after the oil shock and the stagflation of the 1970s."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "pensadores",
+        "title": "Thinkers and Works",
+        "kicker": "Thinkers and Works",
+        "narrative": [
+          "John Maynard Keynes is the founder of the school; in addition to the General Theory of Employment, Interest and Money, he wrote The Economic Consequences of the Peace (1919), a critique of the Treaty of Versailles. Richard Kahn formulated the multiplier, and John Hicks translated the theory into the IS-LM model in 1937, which became a standard tool in textbooks.",
+          "Paul Samuelson popularized the neoclassical synthesis, which combined Keynesianism in the short run and neoclassical equilibrium in the long run. Joan Robinson, Michał Kalecki, and Hyman Minsky gave rise to the post-Keynesian school, emphasizing income distribution and financial instability.",
+          "Among the critics, Friedrich Hayek debated with Keynes in the 1930s, and Milton Friedman led the monetarist reaction. In Latin America, Celso Furtado and the CEPAL (Comisión Económica para América Latina) engaged with Keynesian theory when thinking about development.",
+          "Hicks proposed determining income and interest rates together. In his 1937 interpretation, the IS curve shows the combinations of income and interest rates at which saving equals investment. The LL curve shows the combinations consistent with the monetary condition described in the paper. Both conditions hold at the intersection. The diagram provides a way to ask how a change in either condition affects income and interest rates.",
+          "Minsky began with payment obligations that fall due over time. A firm might have enough cash to pay both interest and principal, enough to pay interest while refinancing the principal, or so little that it must borrow or sell assets even to cover interest. Under his 1992 hypothesis, a prolonged period of prosperity can increase the share of firms in the latter two positions. The papers ask different questions. Hicks calculates the combination that satisfies two conditions. Minsky examines how the structure of debt can change during an expansion."
+        ],
+        "question": "What distinguishes post-Keynesians from new Keynesians?",
+        "bridge": "These contributions form distinct branches.",
+        "gap": "Coverage of Paul Samuelson, Joan Robinson and Michał Kalecki remains pending.",
+        "blocks": []
+      },
+      {
+        "id": "vertentes",
+        "title": "Currents and branches",
+        "kicker": "Currents and branches",
+        "narrative": [
+          "The neoclassical synthesis dominated textbooks between the years 1950 and 1970, integrating the Keynesian analysis of demand into equilibrium models. The Phillips curve, from 1958, was read as a menu of choices between inflation and unemployment.",
+          "Post-Keynesians rejected this synthesis, emphasizing radical uncertainty, endogenous money, and the role of distributive conflict. New Keynesians, starting from the 1980s, justified the rigidity of prices and wages with microfoundations and influenced the policies of central banks.",
+          "In the periphery, Keynesianism inspired developmentalism, which combined demand management with industrialization planning and the protection of nascent industries."
+        ],
+        "question": "Does the Phillips curve still describe current economies?",
+        "bridge": "The following chapter examines concrete experiences.",
+        "blocks": []
+      },
+      {
+        "id": "experiencias",
+        "title": "Historical experiences",
+        "kicker": "Historical experiences",
+        "narrative": [
+          "The post-war European welfare state combined Keynesian demand policies with universal social insurance. In the United Kingdom, the Beveridge Report (1942) and Labour governments from 1945 associated full employment and social protection with the General Theory of Employment, Interest and Money, and the concept of effective demand.",
+          "In the United States, the tax cuts of Kennedy and Johnson in the 1960s were justified in Keynesian terms. In 2008 and 2009, governments and central banks responded to the financial crisis with fiscal stimulus and near-zero interest rates, and during the 2020 pandemic, transfer programs sustained income.",
+          "In Brazil, the response to the 2008 crisis, with tax cuts, expansion of public credit and investments, was presented as a Keynesian countercyclical policy, and its continuation in the following years is the subject of controversy."
+        ],
+        "question": "When does fiscal stimulus cease to be countercyclical?",
+        "bridge": "These experiences open debates about the school of thought.",
+        "blocks": []
+      },
+      {
+        "id": "debates",
+        "title": "Arguments, criticisms, and responses",
+        "kicker": "Arguments, criticisms, and responses",
+        "narrative": [
+          "Monetarists and Keynesians diverged on the role of government in stabilization: for Friedman, active fiscal policy generated inflation and monetary policy should follow stable rules; for Keynesians, discretion was necessary in the face of shocks.",
+          "The school of rational expectations argued that agents anticipate the effects of policies, reducing their efficacy. Liberal critics, such as Hayek, saw intervention as a risk to economic freedom and price calculation.",
+          "From the left, Marxists and post-Keynesians pointed out that Keynesianism manages crises without changing the distribution of power and income. Today, the debate involves the sustainability of public debt, limits of monetary policy, and investments for the climate transition."
+        ],
+        "question": "Does public debt to sustain demand have limits?",
+        "bridge": "The debates link the school to other traditions.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "critica-1",
+                "title": "Criticism or controversy",
+                "kicker": "Arguments and criticisms",
+                "summary": "Monetarists and Keynesians diverged on the role of government in stabilizing the economy.",
+                "paragraphs": [
+                  "Monetarists and Keynesians diverged on the role of government in stabilizing the economy."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conexoes",
+        "title": "Connections with other traditions",
+        "kicker": "Connections with other traditions",
+        "narrative": [
+          "Keynesianism was the economic foundation of the post-war social democracy and the welfare state, engaged with Latin American developmentalism and technocracy, through confidence in macroeconomic management.",
+          "Its main intellectual adversary was neoliberalism, which reorganized economic policy from the 1980s onwards; the debate between the two traditions structures much of contemporary economic discourse."
+        ],
+        "question": "What did developmentalism add to Keynesianism?",
+        "bridge": "The following roadmap suggests reading paths.",
+        "gap": "Local network supported by entities already published in the canonical graph.",
+        "blocks": []
+      },
+      {
+        "id": "leituras",
+        "title": "Reading Guide",
+        "kicker": "Reading Guide",
+        "narrative": [
+          "The General Theory of Employment, Interest and Money has a Brazilian Portuguese translation and is the obligatory reference, although dense. To begin with, biographies of Keynes and macroeconomics textbooks explain the IS-LM model and the Phillips curve.",
+          "For the discussion, it is worth reading Milton Friedman and Friedrich Hayek alongside Hyman Minsky and Celso Furtado, who present liberal, post-Keynesian, and developmentalist readings of the same issue."
+        ],
+        "gap": "Brazilian editions of Keynes, Minsky and Hicks await bibliographic verification.",
+        "blocks": []
+      },
+      {
+        "id": "fontes",
+        "title": "Sources and methodology",
+        "kicker": "Sources and methodology",
+        "narrative": [
+          "This reading combines the encyclopedic synthesis on the Keynesian school with entries from the graph on Keynes, the Great Depression, New Deal, Bretton Woods, Welfare State, Friedman, Hayek, neoliberalism, and developmentalism.",
+          "Factual statements were verified against these sources; assessments on recent policies appear as controversy. The writing received support from AI and awaits human review."
+        ],
+        "blocks": []
+      }
+    ]
+  },
+  "review": { "status": "pending", "note": "[conferência de IA] Aguarda revisão editorial." }
+}

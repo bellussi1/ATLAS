@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-guerra-civil-chinesa",
+  "slug": "guerra-civil-chinesa",
+  "kind": "acontecimento",
+  "classificationNote": "Leitura preparada na Onda 38 ([conferência de IA]). Guerra Civil Chinesa, da ruptura de 1927 à fundação da República Popular e à questão de Taiwan; sem revisão humana.",
+  "title": "Guerra Civil Chinesa",
+  "kicker": "Comunistas contra nacionalistas, 1927–1949",
+  "summary": "Por mais de duas décadas, o Partido Comunista Chinês e o Kuomintang disputaram o controle da China, com uma trégua para enfrentar a invasão japonesa; a vitória comunista em 1949 fundou a República Popular, e o governo nacionalista refugiou-se em Taiwan.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 38 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "A Guerra Civil Chinesa foi o conflito entre o Partido Comunista Chinês e o Kuomintang, o partido nacionalista que governava a República da China. Começou em 1927 e teve uma pausa parcial durante a guerra contra o Japão, entre 1937 e 1945, retomando-se em seguida.",
+        "A República Popular da China foi proclamada em 1º de outubro de 1949, o que se considera, de direito, o fim da guerra civil. O fim é relativo, porém: o governo nacionalista transferiu-se para Taiwan, deixou guerrilhas no continente até 1960, e nenhum tratado de paz foi assinado.",
+        "A guerra decidiu o destino do país mais populoso do mundo, levou ao poder o regime de Mao Tsé-tung e criou a questão de Taiwan, que permanece uma das principais tensões internacionais."
+      ],
+      "question": "Uma guerra civil sem tratado de paz terminou de fato?",
+      "bridge": "O capítulo seguinte volta à China depois do império.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-chinesa"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Em 1911, a revolução derrubou a dinastia Qing, mas a república fragmentou-se entre senhores da guerra regionais e potências estrangeiras. O Kuomintang, fundado por Sun Yat-sen, era em sua origem um partido de esquerda nacionalista, defensor da redistribuição de terras, do anti-imperialismo e do bem-estar social.",
+        "Em 1921 foi fundado o Partido Comunista Chinês. Com apoio soviético, os dois partidos formaram a Primeira Frente Unida para unificar o país. Depois da morte de Sun, em 1925, Chiang Kai-shek assumiu o comando militar nacionalista e lançou a Expedição ao Norte contra os senhores da guerra.",
+        "A Internacional Comunista orientou os comunistas chineses a ingressar no Kuomintang como indivíduos, mantendo seu partido, e assessores soviéticos ajudaram a organizar a academia militar de Whampoa, onde se formaram oficiais dos dois lados que depois se enfrentariam.",
+        "Em abril de 1927, Chiang ordenou o massacre de comunistas e sindicalistas em Xangai, e o golpe de Wuhan expurgou o governo nacional que abrigava comunistas, rompendo a aliança. A guerra começou com a Revolta de Nanchang, em agosto de 1927, quando os comunistas pegaram em armas."
+      ],
+      "question": "Por que a aliança entre comunistas e nacionalistas se desfez em violência?",
+      "bridge": "Os princípios mostram o que cada lado defendia.",
+      "sourceIds": [
+        "src-wiki-topic-kuomintang",
+        "src-wiki-topic-sun-yat-sen",
+        "src-wiki-topic-guerra-civil-chinesa"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-kuomintang", "wiki-topic-sun-yat-sen"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O Kuomintang defendia a unificação nacional sob um governo forte, inspirado nos Três Princípios do Povo de Sun Yat-sen: nacionalismo, democracia e bem-estar do povo, a serem alcançados depois de um período de tutela do partido. Com Chiang, tornou-se cada vez mais conservador e anticomunista.",
+        "Os comunistas defendiam a revolução social, a reforma agrária e a libertação do domínio estrangeiro. Depois das derrotas nas cidades, Mao defendeu que o campesinato era a força revolucionária central e que a revolução viria do campo.",
+        "Nas áreas que controlavam, os comunistas reduziram aluguéis e juros cobrados aos camponeses, organizaram associações de camponeses e mulheres e combinaram propaganda, alfabetização e recrutamento militar.",
+        "Os dois lados disputavam a liderança do nacionalismo chinês contra o Japão e as potências ocidentais."
+      ],
+      "question": "Quem representava melhor a nação chinesa?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-kuomintang", "src-wiki-topic-maoismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-maoismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Frente Unida é a aliança entre comunistas e nacionalistas, formada em 1923 e de novo em 1937 contra o Japão. Senhores da guerra eram chefes militares regionais que controlavam partes do país depois de 1911.",
+        "Longa Marcha é a retirada do Exército Vermelho entre 1934 e 1935, por milhares de quilômetros, até o noroeste. Áreas libertadas eram as bases rurais controladas pelos comunistas, onde aplicavam reforma agrária e recrutavam camponeses.",
+        "Questão de Taiwan designa a disputa sobre o estatuto da ilha governada pela República da China desde 1949, que Pequim considera parte de seu território."
+      ],
+      "question": "Por que Taiwan continua no centro da política internacional?",
+      "bridge": "A cronologia acompanha a guerra.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-chinesa", "src-wiki-topic-taiwan"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-taiwan"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Nos anos 1930, os nacionalistas lançaram campanhas de cerco contra as bases comunistas no sul. Em 1934, os comunistas iniciaram a Longa Marcha, da qual saíram dizimados, mas com Mao fortalecido na liderança. O Japão ocupou a Manchúria em 1931 e invadiu o restante da China em 1937.",
+        "Em dezembro de 1936, Chiang foi detido por generais aliados em Xi’an e forçado a aceitar uma segunda Frente Unida contra o Japão. Durante a guerra, os comunistas expandiram suas bases e seu exército na retaguarda japonesa, enquanto os nacionalistas suportaram as grandes batalhas convencionais.",
+        "Depois da rendição japonesa, em 1945, a mediação americana fracassou, e a guerra recomeçou em 1946. Em 1948 e 1949, grandes campanhas na Manchúria, no centro e no norte destruíram os exércitos nacionalistas. Em 1º de outubro de 1949, Mao proclamou a República Popular da China em Pequim.",
+        "A União Soviética, que ocupara a Manchúria no fim da guerra, entregou armas japonesas aos comunistas, enquanto os Estados Unidos transportaram tropas nacionalistas e forneceram ajuda militar e econômica ao governo de Chiang."
+      ],
+      "question": "Como a guerra contra o Japão fortaleceu os comunistas?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-civil-chinesa",
+        "src-wiki-topic-imperio-do-japao",
+        "src-wiki-topic-mao-tse-tung"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-imperio-do-japao", "person-mao-zedong"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Mao Tsé-tung liderou os comunistas e formulou a estratégia de guerra popular baseada no campo. Zhou Enlai foi o principal negociador e diplomata comunista. Zhu De e Lin Biao comandaram os exércitos.",
+        "Chiang Kai-shek liderou o Kuomintang e o governo nacionalista, e depois governou Taiwan até sua morte, em 1975. Sun Yat-sen, fundador do Kuomintang, é reverenciado pelos dois lados como pai da China moderna.",
+        "O general americano George Marshall tentou mediar um acordo em 1946, sem sucesso, antes de se tornar secretário de Estado e lançar o plano de reconstrução europeia que leva seu nome."
+      ],
+      "question": "Por que Sun Yat-sen é reverenciado pelos dois lados?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-mao-tse-tung",
+        "src-wiki-topic-sun-yat-sen",
+        "src-wiki-conceito-plano-marshall"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Chiang Kai-shek, Zhou Enlai, Zhu De e Lin Biao aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Na historiografia oficial da República Popular, a guerra é a libertação do povo chinês do feudalismo e do imperialismo, conduzida pelo Partido Comunista. Na historiografia nacionalista de Taiwan, foi a perda do continente para uma rebelião apoiada pela União Soviética.",
+        "Historiadores ocidentais destacaram fatores como a corrupção e a inflação do governo nacionalista, o desgaste da guerra contra o Japão, a reforma agrária comunista, que conquistou camponeses, e a disciplina do Exército Vermelho.",
+        "Nos Estados Unidos, a vitória comunista provocou o debate sobre quem perdeu a China, que alimentou o anticomunismo dos anos 1950."
+      ],
+      "question": "Os nacionalistas perderam a guerra ou os comunistas a ganharam?",
+      "bridge": "As experiências mostram as consequências.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-chinesa", "src-wiki-topic-guerra-fria"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerra-fria"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A guerra civil e a guerra contra o Japão causaram milhões de mortos, fome, deslocamentos e destruição. A reforma agrária nas áreas comunistas, antes e depois de 1949, redistribuiu terras e envolveu a execução de muitos proprietários.",
+        "O cerco de Changchun, em 1948, em que as forças comunistas bloquearam a cidade defendida pelos nacionalistas, provocou a morte de dezenas de milhares de civis por fome, um dos episódios mais trágicos do conflito.",
+        "Em Taiwan, o Kuomintang governou sob lei marcial até 1987, mas promoveu rápida industrialização; nos anos 1990, a ilha tornou-se uma democracia. O partido escreveu a Constituição da República da China, ainda em vigor na ilha, e hoje se situa entre o centro e a direita.",
+        "No continente, o novo regime unificou o país, mas passou depois pelo Grande Salto Adiante e pela Revolução Cultural. Em 1971, a República Popular ocupou o assento chinês na ONU, antes pertencente a Taiwan."
+      ],
+      "question": "Como Taiwan passou de ditadura a democracia?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": [
+        "src-wiki-topic-kuomintang",
+        "src-wiki-topic-taiwan",
+        "src-wiki-topic-organizacao-das-nacoes-unidas"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "Um debate trata das causas da vitória comunista: estratégia de Mao, fraquezas do Kuomintang, efeito da invasão japonesa ou apoio soviético. A maioria dos historiadores combina esses fatores.",
+        "Alguns autores destacam o papel da inflação descontrolada nas áreas nacionalistas no fim dos anos 1940, que arruinou funcionários, militares e classes médias urbanas e corroeu o apoio ao governo de Chiang.",
+        "Outro trata da violência: as duas partes cometeram massacres e repressões, e o custo humano da revolução e da reforma agrária é objeto de estimativas divergentes.",
+        "Há ainda a questão de Taiwan: para Pequim, a guerra só terminará com a reunificação; para muitos taiwaneses, a ilha tem identidade própria e não deve ser incorporada."
+      ],
+      "question": "A guerra civil chinesa ainda não terminou?",
+      "bridge": "O capítulo seguinte liga a guerra a outras leituras.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-chinesa"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "A Guerra Civil Chinesa dialoga com o maoísmo e o leninismo, com o nacionalismo e o anticolonialismo, com a Segunda Guerra Mundial e a ocupação japonesa, com a Guerra Fria e a Guerra da Coreia, que estourou meses depois da vitória comunista.",
+        "Liga-se também ao juche norte-coreano e à história dos movimentos revolucionários camponeses."
+      ],
+      "question": "Como a vitória de 1949 influenciou a Guerra da Coreia?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-guerra-da-coreia", "src-wiki-topic-segunda-guerra-mundial"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerra-da-coreia"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-guerra-civil-chinesa"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Estrela vermelha sobre a China, de Edgar Snow, reportagem de 1937 sobre os comunistas, foi decisiva para a imagem de Mao no Ocidente. Histórias da China moderna, como as de Jonathan Spence, oferecem síntese equilibrada.",
+        "Estudos sobre Taiwan ajudam a entender a outra metade da história."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-guerra-civil-chinesa"],
+      "review": null,
+      "gap": "Edições brasileiras de Snow e Spence aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre a Guerra Civil Chinesa, o Kuomintang, Sun Yat-sen, Mao, o maoísmo, Taiwan, o Império do Japão, a ONU, a Guerra Fria e a Guerra da Coreia.",
+        "As interpretações sobre as causas da vitória comunista são apresentadas como debate historiográfico."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-guerra-civil-chinesa",
+            "src-wiki-topic-kuomintang",
+            "src-wiki-topic-sun-yat-sen",
+            "src-wiki-topic-maoismo",
+            "src-wiki-topic-taiwan",
+            "src-wiki-topic-imperio-do-japao",
+            "src-wiki-topic-mao-tse-tung",
+            "src-wiki-conceito-plano-marshall",
+            "src-wiki-topic-guerra-fria",
+            "src-wiki-topic-organizacao-das-nacoes-unidas",
+            "src-wiki-topic-guerra-da-coreia",
+            "src-wiki-topic-segunda-guerra-mundial"
+          ]
+        }
+      ]
+    }
+  ]
+}

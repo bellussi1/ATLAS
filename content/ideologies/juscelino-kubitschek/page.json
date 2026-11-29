@@ -1,0 +1,358 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-juscelino-kubitschek",
+  "slug": "juscelino-kubitschek",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 45 ([conferência de IA]). Juscelino Kubitschek, de Diamantina a Brasília e à cassação; sem revisão humana.",
+  "title": "Juscelino Kubitschek",
+  "kicker": "Cinquenta anos em cinco",
+  "summary": "Juscelino Kubitschek, médico mineiro, prefeito de Belo Horizonte e governador de Minas, presidiu o Brasil de 1956 a 1961 com o Plano de Metas, a indústria automobilística e a construção de Brasília; deixou também inflação e dívida, foi cassado pela ditadura em 1964 e morreu num acidente de carro em 1976.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-29"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 45 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Juscelino Kubitschek de Oliveira foi um médico e político brasileiro, o 21º presidente do Brasil, governando entre 1956 e 1961. Seu governo ficou associado ao Plano de Metas, ao lema cinquenta anos em cinco e à construção de Brasília.",
+        "Antes da presidência, foi prefeito de Belo Horizonte e governador de Minas Gerais, cargo em que criou a Companhia Energética de Minas Gerais, em 1952, e começou a formular a política de energia e transportes que levaria ao plano nacional.",
+        "Seu governo combinou crescimento industrial acelerado e estabilidade democrática, mas críticos afirmam que o mandato terminou com crescimento da inflação, aumento da concentração de renda e arrocho salarial.",
+        "Cassado pela ditadura militar em 1964, morreu num acidente de carro em 1976. A morte foi classificada como acidental pela Comissão Nacional da Verdade em 2014, conclusão contestada por outros investigadores."
+      ],
+      "question": "Como JK se tornou símbolo de otimismo nacional?",
+      "bridge": "O capítulo seguinte acompanha sua origem.",
+      "sourceIds": ["src-wiki-topic-juscelino-kubitschek"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Juscelino nasceu em Diamantina, em Minas Gerais, em 12 de setembro de 1902. O pai, caixeiro-viajante, morreu quando ele tinha dois anos, e a mãe, Júlia Kubitschek, professora de origem tcheca, criou os filhos com dificuldade.",
+        "Estudou no seminário de Diamantina e, depois, trabalhou como telegrafista para pagar os estudos. Formou-se em medicina em Belo Horizonte, em 17 de dezembro de 1927, e fez estágios em hospitais da Europa.",
+        "Em 1932, atuou como médico das forças legalistas na Revolução Constitucionalista, onde conheceu Benedito Valadares, que se tornaria governador de Minas e seu protetor político.",
+        "Elegeu-se deputado federal em 1934, mas perdeu o mandato quando Getúlio Vargas fechou o Congresso com o golpe do Estado Novo, em 1937, e voltou à medicina por alguns anos.",
+        "Em 1940, foi nomeado prefeito de Belo Horizonte. Encomendou ao arquiteto Oscar Niemeyer o conjunto da Pampulha, com a igreja de São Francisco de Assis, obra que antecipou a parceria que resultaria em Brasília."
+      ],
+      "question": "Como a Pampulha antecipou Brasília?",
+      "bridge": "Os princípios mostram suas ideias.",
+      "sourceIds": ["src-wiki-topic-juscelino-kubitschek", "src-wiki-topic-getulio-vargas"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-getulio-vargas"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O projeto de JK era desenvolvimentista: acreditava que o Estado devia planejar e financiar a industrialização, eliminando pontos de estrangulamento em energia, transportes e indústria de base.",
+        "Diferentemente do nacionalismo econômico de Vargas, abriu as portas ao capital estrangeiro, sobretudo na indústria automobilística, oferecendo incentivos cambiais e fiscais para que empresas multinacionais se instalassem no país.",
+        "Defendia a interiorização do desenvolvimento, com a transferência da capital para o Planalto Central e a construção de rodovias que ligassem o centro do país às diversas regiões.",
+        "Politicamente, apoiava-se na aliança entre o Partido Social Democrático, de chefes políticos do interior, e o Partido Trabalhista Brasileiro, de base sindical urbana, herança da era Vargas.",
+        "Seu estilo era conciliador e otimista: procurava acomodar militares, empresários, trabalhadores e oposição, e projetava a imagem de um Brasil moderno, associado à bossa nova, ao cinema novo e à arquitetura modernista."
+      ],
+      "question": "Desenvolvimento com capital estrangeiro é nacionalismo?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-juscelino-kubitschek", "src-wiki-topic-desenvolvimentismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-desenvolvimentismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Plano de Metas foi o programa de governo de JK, com 31 objetivos distribuídos entre energia, transportes, alimentação, indústria de base e educação, mais a construção de Brasília, chamada de meta-síntese.",
+        "Cinquenta anos em cinco foi o lema de campanha que prometia, em um mandato, o progresso de meio século. Tornou-se símbolo do otimismo dos chamados anos dourados.",
+        "Binômio energia e transportes foi a fórmula que JK usou como governador de Minas e levou ao plano nacional: sem eletricidade e estradas, não haveria industrialização.",
+        "Golpe preventivo é o nome dado à intervenção do general Henrique Lott, em 11 de novembro de 1955, que depôs o presidente interino para garantir a posse de JK, ameaçada por setores militares e pela União Democrática Nacional.",
+        "Operação Pan-Americana foi a proposta de JK, de 1958, de um programa de cooperação entre os Estados Unidos e a América Latina para combater o subdesenvolvimento, que antecipou a Aliança para o Progresso."
+      ],
+      "question": "Um golpe pode garantir a posse de um presidente eleito?",
+      "bridge": "A cronologia acompanha sua trajetória.",
+      "sourceIds": ["src-wiki-topic-juscelino-kubitschek", "src-wiki-sem-classe-plano-de-metas"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-sem-classe-plano-de-metas"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Depois do Estado Novo, JK ajudou a fundar o PSD, elegeu-se deputado constituinte em 1945 e governador de Minas em 1950. No governo estadual, criou a Cemig e construiu estradas e usinas.",
+        "Em 1955, foi eleito presidente com cerca de 36% dos votos, tendo João Goulart como vice. Opositores questionaram a legitimidade da vitória sem maioria absoluta, e a posse só foi garantida pela intervenção do general Lott.",
+        "Tomou posse em 31 de janeiro de 1956. Enfrentou revoltas de oficiais da Aeronáutica em Jacareacanga, em 1956, e em Aragarças, em 1959, e anistiou os envolvidos, em gesto de conciliação.",
+        "O governo implantou a indústria automobilística no ABC paulista, ampliou a produção de aço, petróleo e energia, com usinas como Furnas e Três Marias, e abriu rodovias como a Belém-Brasília.",
+        "Em 1959, rompeu com o Fundo Monetário Internacional, que exigia um programa de estabilização, e criou a Sudene, dirigida por Celso Furtado, para enfrentar as desigualdades do Nordeste.",
+        "Em 21 de abril de 1960, inaugurou Brasília, projetada por Lúcio Costa e Oscar Niemeyer e construída em pouco mais de três anos por milhares de operários vindos de todo o país. Em 31 de janeiro de 1961, passou a faixa presidencial para Jânio Quadros.",
+        "Eleito senador por Goiás, preparava-se para voltar à presidência em 1965, mas teve o mandato cassado e os direitos políticos suspensos pela ditadura em junho de 1964. Morreu em 22 de agosto de 1976, num acidente na Via Dutra."
+      ],
+      "question": "Por que a ditadura cassou um ex-presidente conciliador?",
+      "bridge": "O capítulo seguinte apresenta aliados e adversários.",
+      "sourceIds": [
+        "src-wiki-topic-juscelino-kubitschek",
+        "src-wiki-topic-brasilia",
+        "src-wiki-topic-janio-quadros"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-brasilia", "wiki-topic-janio-quadros"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Oscar Niemeyer, arquiteto comunista, e Lúcio Costa, urbanista, foram os criadores de Brasília. Niemeyer acompanhou JK desde a Pampulha e projetou os palácios e a catedral da nova capital.",
+        "João Goulart, do PTB, foi seu vice-presidente e representou a ala trabalhista da aliança governista. Depois da renúncia de Jânio, assumiu a presidência e foi deposto em 1964.",
+        "Henrique Teixeira Lott, ministro da Guerra, garantiu sua posse em 1955 e foi o candidato governista derrotado por Jânio em 1960. Carlos Lacerda, da UDN, foi seu maior adversário, até se aliar a ele contra a ditadura.",
+        "Celso Furtado, economista da Cepal, dirigiu a Sudene e formulou propostas para o Nordeste. Roberto Campos, então no BNDE, participou da elaboração do Plano de Metas.",
+        "Na Frente Ampla, criada em 1966, JK uniu-se a Lacerda e a Goulart para pedir a redemocratização. O movimento foi proibido pelo governo militar em 1968."
+      ],
+      "question": "Por que antigos inimigos se uniram na Frente Ampla?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-joao-goulart",
+        "src-wiki-topic-carlos-lacerda",
+        "src-wiki-topic-juscelino-kubitschek"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Oscar Niemeyer, Henrique Lott e Lúcio Costa aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-joao-goulart", "wiki-topic-carlos-lacerda"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para a memória popular e boa parte da historiografia, JK é o presidente dos anos dourados, que combinou crescimento econômico, democracia e otimismo cultural, e aparece em pesquisas como um dos presidentes mais admirados do país.",
+        "Para críticos de esquerda, seu desenvolvimentismo associado ao capital estrangeiro aprofundou a dependência, concentrou renda e deixou intocadas a estrutura agrária e a pobreza do campo.",
+        "Para economistas liberais e ortodoxos, o financiamento das metas por emissão de moeda e endividamento externo gerou a inflação e a crise que desestabilizaram os governos seguintes.",
+        "Outra leitura destaca sua habilidade política: num período de golpes e tentativas de golpe, foi o único presidente civil eleito entre 1945 e 1964 a completar o mandato com normalidade.",
+        "Sobre Brasília, há quem a veja como afirmação de soberania e integração nacional, e quem a critique como obra cara, feita às pressas, que afastou o poder da população e expulsou operários para cidades-satélites."
+      ],
+      "question": "Os anos dourados foram dourados para quem?",
+      "bridge": "As experiências mostram o governo em ação.",
+      "sourceIds": ["src-wiki-topic-juscelino-kubitschek", "src-wiki-topic-desenvolvimentismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A indústria automobilística chegou ao país com montadoras estrangeiras instaladas no ABC paulista, e em poucos anos os carros nacionais passaram a circular, marcando a imagem de modernidade do período.",
+        "A produção de energia elétrica e de aço cresceu fortemente, e a malha rodoviária se expandiu, consolidando a opção pelo transporte por caminhões e automóveis em detrimento das ferrovias.",
+        "A construção de Brasília mobilizou dezenas de milhares de trabalhadores, os candangos, muitos vindos do Nordeste e de Minas, que viveram em acampamentos e depois em cidades-satélites, longe do plano-piloto.",
+        "A Sudene, criada em 1959, propôs a industrialização do Nordeste e a reforma das estruturas agrárias da região, numa tentativa de enfrentar as secas e a desigualdade regional.",
+        "O custo do programa foi alto: a inflação subiu, a dívida externa cresceu e os salários reais caíram no fim do governo, problemas que pesaram sobre Jânio Quadros e João Goulart."
+      ],
+      "question": "Quem pagou a conta do Plano de Metas?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-juscelino-kubitschek", "src-wiki-topic-brasilia"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata do balanço econômico: crescimento e industrialização inegáveis, mas com inflação, endividamento e concentração de renda, que críticos consideram a herança negativa do período.",
+        "O segundo trata da relação com o capital estrangeiro: estratégia pragmática para acelerar a indústria ou abertura que limitou a autonomia tecnológica e econômica do país.",
+        "O terceiro trata de Brasília: ato visionário de integração nacional ou obra de prestígio, cara e mal planejada em termos sociais, cuja conta teria sido paga com inflação.",
+        "O quarto trata de sua morte: a Comissão Nacional da Verdade classificou-a como acidental em 2014, mas uma comissão municipal de São Paulo e familiares sustentaram a hipótese de assassinato no contexto da Operação Condor.",
+        "Há também o debate sobre a cassação: para a ditadura, JK seria corrupto e aliado da esquerda; para historiadores, a medida visou afastar o candidato favorito à eleição de 1965 e encerrar a competição democrática."
+      ],
+      "question": "A morte de JK foi acidente ou crime político?",
+      "bridge": "O capítulo seguinte liga JK a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-juscelino-kubitschek",
+        "src-wiki-topic-comissao-nacional-da-verdade"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-comissao-nacional-da-verdade"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "JK dialoga com o desenvolvimentismo e Getúlio Vargas, com Jânio Quadros e João Goulart, com a era Vargas e o trabalhismo e com o golpe de 1964 e a ditadura militar.",
+        "Liga-se também a Raúl Prebisch e à Cepal, inspiradores da política de industrialização."
+      ],
+      "question": "O que o desenvolvimentismo de JK deixou para a ditadura?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-desenvolvimentismo", "src-wiki-topic-joao-goulart"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-juscelino-kubitschek"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Biografias de JK, como as de Claudio Bojunga e Ronaldo Costa Couto, e estudos sobre o Plano de Metas, como o de Celso Lafer, apresentam sua trajetória e seu governo.",
+        "Obras sobre Brasília e sobre a economia dos anos 1950 permitem comparar perspectivas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-juscelino-kubitschek"],
+      "review": null,
+      "gap": "Referências completas das biografias e de Lafer aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Juscelino Kubitschek, Getúlio Vargas, o desenvolvimentismo, o Plano de Metas, Brasília, Jânio Quadros, João Goulart, Carlos Lacerda e a Comissão Nacional da Verdade.",
+        "As avaliações de seu governo são atribuídas a historiadores, economistas e correntes identificados."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-juscelino-kubitschek",
+            "src-wiki-topic-getulio-vargas",
+            "src-wiki-topic-desenvolvimentismo",
+            "src-wiki-sem-classe-plano-de-metas",
+            "src-wiki-topic-brasilia",
+            "src-wiki-topic-janio-quadros",
+            "src-wiki-topic-joao-goulart",
+            "src-wiki-topic-carlos-lacerda",
+            "src-wiki-topic-comissao-nacional-da-verdade"
+          ]
+        }
+      ]
+    }
+  ]
+}

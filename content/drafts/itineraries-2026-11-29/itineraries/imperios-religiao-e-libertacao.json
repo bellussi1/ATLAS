@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-imperios-religiao-e-libertacao",
+  "slug": "imperios-religiao-e-libertacao",
+  "kind": "historico",
+  "title": "Impérios, religião e libertação: do domínio colonial ao Vietnã",
+  "question": "Como o domínio colonial europeu foi justificado, contestado em nome da religião e da nação e derrotado em guerras de libertação?",
+  "deck": "Do colonialismo e do imperialismo ao islã diante da expansão europeia, ao pan-islamismo, à descolonização e à Guerra do Vietnã, seis paradas acompanham impérios e resistências.",
+  "summary": "O percurso começa pelas teorias e práticas do colonialismo moderno, examina como sociedades muçulmanas responderam ao avanço europeu com projetos de unidade religiosa, acompanha as independências afro-asiáticas e termina na Guerra do Vietnã, em que a luta anticolonial contra a França se converteu num dos maiores conflitos da Guerra Fria.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-colonialismo",
+      "title": "Colonialismo e imperialismo",
+      "reason": "Retoma a expansão europeia da conquista das Américas à Partilha da África e ao domínio britânico na Índia, as teorias que tentaram explicar o imperialismo e seus legados econômicos e políticos.",
+      "question": "Que interesses e ideias sustentaram a expansão imperial europeia no século XIX?",
+      "destination": {
+        "type": "leitura",
+        "slug": "colonialismo-e-imperialismo"
+      },
+      "justification": "Abre pelo sistema contra o qual as paradas seguintes reagiram.",
+      "sourceIds": ["src-imp-britannica-colonialism", "src-imp-britannica-imperialism"]
+    },
+    {
+      "id": "leitura-islamismo",
+      "title": "Islã: religião, califados e poder",
+      "reason": "Apresenta a religião surgida no século VII na Península Arábica, a expansão dos califados, a divisão entre sunitas e xiitas e as relações entre religião e poder até o período de domínio europeu sobre grande parte do mundo muçulmano.",
+      "question": "Como a experiência histórica dos califados pesou nas respostas muçulmanas ao domínio colonial?",
+      "destination": {
+        "type": "leitura",
+        "slug": "islamismo"
+      },
+      "justification": "Fornece o contexto religioso e histórico da parada seguinte.",
+      "sourceIds": ["src-imp-britannica-islam"]
+    },
+    {
+      "id": "parada-imperio-otomano",
+      "title": "Império Otomano e solidariedade política",
+      "reason": "Situa o pan-islamismo diante do problema de articular vínculos religiosos num mundo marcado por impérios e pressão colonial.",
+      "question": "Que diferença existe entre solidariedade religiosa e lealdade a uma estrutura imperial?",
+      "destination": {
+        "type": "leitura",
+        "slug": "imperio-otomano"
+      },
+      "sourceIds": ["src-imp-britannica-pan-islamism", "src-imp-britannica-imperialism"]
+    },
+    {
+      "id": "leitura-pan-islamismo",
+      "title": "Pan-islamismo: unidade contra o avanço europeu",
+      "reason": "Acompanha o movimento do século XIX que defendeu a unidade política dos muçulmanos como resposta ao colonialismo e apoiou o califado otomano até sua abolição em 1924.",
+      "question": "Por que a solidariedade religiosa perdeu espaço para os nacionalismos no século XX?",
+      "destination": {
+        "type": "leitura",
+        "slug": "pan-islamismo"
+      },
+      "justification": "Mostra uma resposta religiosa e transnacional ao imperialismo.",
+      "contextEntityId": "wiki-topic-pan-islamismo",
+      "sourceIds": ["src-imp-britannica-pan-islamism"]
+    },
+    {
+      "id": "leitura-descolonizacao",
+      "title": "Descolonização: o fim dos impérios",
+      "reason": "Situa as independências na Ásia e na África depois de 1945, a Conferência de Bandung e a declaração da ONU de 1960 sobre o direito dos povos coloniais à independência.",
+      "question": "Por que alguns impérios se retiraram por negociação e outros só depois de guerras longas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "descolonizacao"
+      },
+      "justification": "Mostra o desmonte dos impérios coloniais.",
+      "contextEntityId": "wiki-topic-descolonizacao",
+      "sourceIds": ["src-imp-ohchr-1514"]
+    },
+    {
+      "id": "leitura-guerra-do-vietna",
+      "title": "Guerra do Vietnã: da luta anticolonial à Guerra Fria",
+      "reason": "Analisa a guerra herdeira da luta de independência contra a França, que opôs o Norte comunista e a guerrilha do Sul ao governo sul-vietnamita e aos Estados Unidos e terminou em 1975 com a reunificação do país.",
+      "question": "A Guerra do Vietnã foi sobretudo uma guerra de independência ou um confronto da Guerra Fria?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-do-vietna"
+      },
+      "justification": "Fecha com o caso em que descolonização e Guerra Fria se fundiram.",
+      "contextEntityId": "wiki-topic-guerra-do-vietna",
+      "sourceIds": ["src-imp-britannica-vietnam-war"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-bandung",
+      "fromStop": "leitura-descolonizacao",
+      "title": "Conferência de Bandung",
+      "reason": "Apresenta o encontro de 1955 entre Estados asiáticos e africanos, marco da articulação do chamado Terceiro Mundo.",
+      "question": "Que princípios comuns os Estados reunidos em Bandung afirmaram?",
+      "destination": {
+        "type": "verbete",
+        "slug": "conferencia-de-bandung"
+      },
+      "convergesAt": "leitura-guerra-do-vietna"
+    },
+    {
+      "id": "ramo-nao-alinhados",
+      "fromStop": "leitura-descolonizacao",
+      "title": "Independência e ação internacional",
+      "reason": "Acompanha o problema de preservar autonomia diplomática depois da independência antes de voltar ao caso vietnamita.",
+      "question": "Por que obter soberania jurídica e conquistar margem diplomática são desafios distintos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nao-alinhados"
+      },
+      "convergesAt": "leitura-guerra-do-vietna"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
+      "reason": "Reúne os países colonizadores e colonizados citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo a Partilha da África, a abolição do califado e a queda de Saigon."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar as respostas religiosas, nacionalistas e socialistas ao imperialismo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-imp-britannica-colonialism",
+      "title": "Encyclopædia Britannica — Colonialism",
+      "url": "https://www.britannica.com/topic/colonialism"
+    },
+    {
+      "id": "src-imp-britannica-imperialism",
+      "title": "Encyclopædia Britannica — Imperialism",
+      "url": "https://www.britannica.com/topic/imperialism"
+    },
+    {
+      "id": "src-imp-britannica-islam",
+      "title": "Encyclopædia Britannica — Islam",
+      "url": "https://www.britannica.com/topic/Islam"
+    },
+    {
+      "id": "src-imp-britannica-pan-islamism",
+      "title": "Encyclopædia Britannica — Pan-Islamism",
+      "url": "https://www.britannica.com/topic/Pan-Islamism"
+    },
+    {
+      "id": "src-imp-ohchr-1514",
+      "title": "Nações Unidas / OHCHR — Declaração sobre a Concessão de Independência aos Países e Povos Coloniais (Resolução 1514 (XV), 1960)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/declaration-granting-independence-colonial-countries-and-peoples"
+    },
+    {
+      "id": "src-imp-britannica-vietnam-war",
+      "title": "Encyclopædia Britannica — Vietnam War",
+      "url": "https://www.britannica.com/event/Vietnam-War"
+    }
+  ]
+}

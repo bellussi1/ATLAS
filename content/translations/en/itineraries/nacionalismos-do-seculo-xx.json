@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "nacionalismos-do-seculo-xx",
+  "itineraryId": "itinerary-nacionalismos-do-seculo-xx",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "1f592b33b49fdc2d67b4ba2ed8895b58df8c466aca0af73a8e40bd4f683b6a48",
+  "preparedBy": "Claude Sonnet 5.5 (IA)",
+  "preparedAt": "2026-11-28",
+  "text": {
+    "title": "Twentieth-century nationalisms: state, territory and sovereignty",
+    "question": "How did national movements as different as Zionism, Kemalism, Titoism and anticolonial struggles turn the idea of the nation into sovereign states?",
+    "deck": "From the theory of nationalism to four concrete experiences, six stops compare how national projects built states, redrew borders and positioned themselves between empires and blocs.",
+    "summary": "The route starts with the concepts of nation and self-determination, compares the founding of the State of Israel, Mustafa Kemal's Turkish republic and Tito's Yugoslavia, and ends with the decolonisation recognised by the UN in 1960, highlighting the territorial conflicts and minorities each project produced.",
+    "stops": [
+      {
+        "id": "leitura-nacionalismo",
+        "title": "Nationalism: what makes a nation",
+        "reason": "Presents the competing definitions of the nation, civic or ethnic, and the principle that each nation would be entitled to its own state, which guides the experiences studied in the following stops.",
+        "question": "What criteria define a nation, and who decides on them?",
+        "justification": "Sets the concepts before comparing the cases."
+      },
+      {
+        "id": "leitura-sionismo",
+        "title": "Zionism: from the Basel Congress to the State of Israel",
+        "reason": "Follows the movement organised by Theodor Herzl at the end of the nineteenth century, the partition plan for Palestine approved by the UN General Assembly in 1947 and the founding of Israel in 1948, followed by the displacement of hundreds of thousands of Palestinians during the war.",
+        "question": "How did Zionism move from a diaspora movement to a state, and what territorial conflict did that passage produce?",
+        "justification": "First case: nationalism of a dispersed population seeking territory."
+      },
+      {
+        "id": "leitura-kemalismo",
+        "title": "Kemalism: the Turkish republic against the empire",
+        "reason": "Examines Mustafa Kemal Atatürk's programme after the fall of the Ottoman Empire, with the 1923 republic, the abolition of the caliphate in 1924, state secularism and the six principles that guided the republican party.",
+        "question": "Why did Kemalism tie the building of the Turkish nation to secularisation and Westernisation?",
+        "justification": "Second case: nationalism born from the dissolution of a multinational empire."
+      },
+      {
+        "id": "leitura-titoismo",
+        "title": "Titoism: federation, self-management and non-alignment",
+        "reason": "Analyses Josip Broz Tito's Yugoslavia after the 1948 break with Stalin, workers' self-management and its role in founding the Non-Aligned Movement in 1961, as well as the federation that contained, without resolving, tensions between nationalities.",
+        "question": "How did a multinational socialist state try to reconcile federal unity and autonomy between the two Cold War blocs?",
+        "justification": "Third case: a state that tried to accommodate several nations under one project."
+      },
+      {
+        "id": "leitura-descolonizacao",
+        "title": "Decolonisation: self-determination as a right",
+        "reason": "Follows the wave of independence in Asia and Africa after 1945, the 1955 Bandung Conference and the Declaration on the Granting of Independence to Colonial Countries and Peoples, adopted by the UN in 1960.",
+        "question": "How did the self-determination of peoples become an international norm, and what limits did it meet?",
+        "justification": "Widens the comparison to the movement that created the most states in the twentieth century."
+      },
+      {
+        "id": "rede-nacionalismo",
+        "title": "Network: nations, states and alignments",
+        "reason": "Shows in the graph the connections between nationalism, the movements studied, the Non-Aligned Movement and the territories where these currents took hold.",
+        "question": "What bridges link national projects so distant geographically and ideologically?",
+        "justification": "Closes the route with an overview of the documented relations."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-tito",
+        "title": "Josip Broz Tito",
+        "reason": "Follows the leader of the Yugoslav Partisans, head of government and of state until his death in 1980.",
+        "question": "What role did Tito's personal leadership play in holding the Yugoslav federation together?"
+      },
+      {
+        "id": "ramo-nao-alinhados",
+        "title": "Non-Aligned Movement",
+        "reason": "Presents the grouping of newly independent states and countries that refused automatic membership in the Cold War blocs.",
+        "question": "Was non-alignment a common policy or a label for very different interests?"
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Gathers the country and state records cited along the route."
+      },
+      {
+        "reason": "Places the partition of Palestine, the founding of republican Turkey and the Bandung Conference on the timeline."
+      },
+      {
+        "reason": "Compares nationalism with the other currents that competed over the same states."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Claude Sonnet 5.5 (IA)",
+    "reviewedAt": "2026-11-28",
+    "reference": "ATLAS-TR-2026-11-28-EN-nacionalismos-do-seculo-xx",
+    "note": "Tradução assistida por IA (Claude Sonnet 5.5) [conferência de IA]: estrutura, datas, nomes próprios e vínculos conferidos contra o original em português. Sem revisão humana registrada."
+  }
+}

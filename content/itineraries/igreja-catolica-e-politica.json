@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-igreja-catolica-e-politica",
+  "slug": "igreja-catolica-e-politica",
+  "kind": "historico",
+  "title": "Igreja católica e política: da Reforma ao papa Francisco",
+  "question": "Como a Igreja católica respondeu à Reforma, às revoluções modernas e à questão social, e que correntes políticas nasceram dessas respostas?",
+  "deck": "Da Reforma Protestante ao tradicionalismo, à democracia cristã e ao papa Francisco, quatro paradas acompanham a relação entre a Igreja e a política moderna.",
+  "summary": "O percurso parte da ruptura de 1517, acompanha a reação tradicionalista às revoluções liberais, a doutrina social inaugurada pela encíclica Rerum novarum, de 1891, que inspirou os partidos democrata-cristãos, e termina no primeiro papa das Américas, que pôs a pobreza e a crise ecológica no centro de seu pontificado.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Reforma Protestante, tradicionalismo, democracia cristã e papa Francisco; fontes verificadas por acesso direto em 29/11/2026 (encíclicas Rerum novarum e Laudato si' no portal do Vaticano e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-reforma-protestante",
+      "title": "Reforma Protestante: a unidade perdida",
+      "reason": "Retoma a ruptura iniciada em 1517, que dividiu a cristandade ocidental e levou à Contrarreforma católica.",
+      "question": "Como a perda da unidade religiosa mudou a relação entre Igreja e Estado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "reforma-protestante"
+      },
+      "justification": "Abre pela primeira grande crise moderna da Igreja.",
+      "sourceIds": ["src-ic-britannica-reformation"]
+    },
+    {
+      "id": "leitura-tradicionalismo",
+      "title": "Tradicionalismo: a reação às revoluções",
+      "reason": "Apresenta a corrente que, depois de 1789, defendeu a religião e a monarquia contra a soberania popular e os direitos do homem.",
+      "question": "Por que o catolicismo do século XIX se associou à contrarrevolução?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tradicionalismo"
+      },
+      "justification": "Mostra a resposta conservadora da Igreja às revoluções.",
+      "contextEntityId": "wiki-topic-tradicionalismo",
+      "sourceIds": ["src-ic-britannica-maistre"]
+    },
+    {
+      "id": "leitura-democracia-crista",
+      "title": "Democracia cristã: a Igreja e a questão social",
+      "reason": "Examina a doutrina social inaugurada pela Rerum novarum, de 1891, e os partidos democrata-cristãos que governaram países europeus e latino-americanos no século XX.",
+      "question": "Como os católicos passaram da rejeição à aceitação da democracia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia-crista"
+      },
+      "justification": "Mostra a reconciliação entre catolicismo e democracia.",
+      "sourceIds": ["src-ic-rerum-novarum", "src-ic-britannica-christian-democracy"]
+    },
+    {
+      "id": "leitura-papa-francisco",
+      "title": "Papa Francisco: a Igreja dos pobres",
+      "reason": "Fecha com o jesuíta argentino eleito em 2013, primeiro papa das Américas, que defendeu uma Igreja voltada aos excluídos e publicou a encíclica Laudato si' sobre a crise ecológica.",
+      "question": "Que continuidades e rupturas o pontificado de Francisco trouxe para a doutrina social?",
+      "destination": {
+        "type": "leitura",
+        "slug": "papa-francisco"
+      },
+      "justification": "Mostra a posição recente da Igreja no debate político.",
+      "sourceIds": ["src-ic-laudato-si"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-democracia-crista",
+      "title": "Rede: Igreja católica",
+      "reason": "Mostra no grafo as relações documentadas em torno da Igreja católica, de partidos e de movimentos religiosos.",
+      "question": "Que movimentos e partidos o grafo liga à Igreja católica?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-igreja-catolica"
+      },
+      "convergesAt": "leitura-papa-francisco"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "reason": "Reúne a Igreja católica e as instituições religiosas registradas."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Dá acesso aos partidos democrata-cristãos."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "obras" },
+      "reason": "Reúne encíclicas e documentos citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ic-britannica-reformation",
+      "title": "Encyclopædia Britannica — Reformation",
+      "url": "https://www.britannica.com/event/Reformation"
+    },
+    {
+      "id": "src-ic-britannica-maistre",
+      "title": "Encyclopædia Britannica — Joseph de Maistre",
+      "url": "https://www.britannica.com/biography/Joseph-de-Maistre"
+    },
+    {
+      "id": "src-ic-rerum-novarum",
+      "title": "Leão XIII — Carta encíclica Rerum novarum (15 de maio de 1891), Santa Sé",
+      "url": "https://www.vatican.va/content/leo-xiii/pt/encyclicals/documents/hf_l-xiii_enc_15051891_rerum-novarum.html"
+    },
+    {
+      "id": "src-ic-britannica-christian-democracy",
+      "title": "Encyclopædia Britannica — Christian democracy",
+      "url": "https://www.britannica.com/topic/Christian-democracy"
+    },
+    {
+      "id": "src-ic-laudato-si",
+      "title": "Papa Francisco — Carta encíclica Laudato si' (24 de maio de 2015), Santa Sé",
+      "url": "https://www.vatican.va/content/francesco/pt/encyclicals/documents/papa-francesco_20150524_enciclica-laudato-si.html"
+    }
+  ]
+}

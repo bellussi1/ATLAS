@@ -1,0 +1,336 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-george-washington",
+  "slug": "george-washington",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 42 ([conferência de IA]). George Washington, da Virgínia colonial à presidência e à herança republicana; sem revisão humana.",
+  "title": "George Washington",
+  "kicker": "Primeiro presidente dos Estados Unidos",
+  "summary": "George Washington comandou o Exército Continental na guerra de independência dos Estados Unidos, presidiu a convenção que redigiu a Constituição e foi o primeiro presidente do país; símbolo do republicanismo por ter renunciado ao poder, foi também um grande proprietário de escravizados.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 42 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "George Washington foi um militar, proprietário rural e político norte-americano, comandante do Exército Continental na guerra de independência e primeiro presidente dos Estados Unidos, entre 1789 e 1797.",
+        "Atuou na adoção e na ratificação da Constituição e foi duas vezes eleito presidente pelo Colégio Eleitoral. Sua decisão de deixar o comando militar depois da guerra e de não buscar um terceiro mandato tornou-o símbolo da república.",
+        "Ao mesmo tempo, possuía escravizados e, por acreditar que preservaria a unidade nacional, apoiou medidas do Congresso que protegiam a escravidão. Libertou seus escravizados apenas no testamento, em 1799.",
+        "Sua trajetória reúne as contradições da fundação dos Estados Unidos: uma república que proclamava a igualdade e a liberdade, mas mantinha milhões de pessoas escravizadas e expandia-se sobre terras indígenas."
+      ],
+      "question": "Por que um general vitorioso abriu mão do poder?",
+      "bridge": "O capítulo seguinte acompanha sua origem na Virgínia.",
+      "sourceIds": ["src-wiki-topic-george-washington", "src-wiki-topic-estados-unidos"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-estados-unidos"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Washington nasceu em 22 de fevereiro de 1732, em Popes Creek, na colônia da Virgínia, numa família rica enriquecida com especulação imobiliária; seu bisavô imigrara da Inglaterra em 1656. Trabalhou como agrimensor na juventude.",
+        "Na guerra entre franceses e britânicos na América do Norte, a partir de 1754, comandou o Regimento da Virgínia. Alguns historiadores avaliam que a condução desse regimento foi seu único sucesso absoluto em campanhas militares.",
+        "Em 6 de janeiro de 1759, casou-se com Martha Dandridge Custis, viúva rica, e tornou-se um dos maiores proprietários da Virgínia, com a plantação de Mount Vernon trabalhada por escravizados. Participou da assembleia colonial e aproximou-se da oposição às políticas britânicas.",
+        "Como fazendeiro, Washington experimentou novas culturas, substituiu o tabaco pelo trigo e acumulou terras no oeste, interesses que o levaram a se opor às restrições britânicas à expansão colonial além dos Apalaches."
+      ],
+      "question": "Como a elite proprietária da Virgínia chegou à revolução?",
+      "bridge": "Os princípios mostram suas convicções políticas.",
+      "sourceIds": ["src-wiki-topic-george-washington"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "Washington defendia a independência e um governo republicano, em que o poder viesse do povo e fosse limitado por uma constituição. Acreditava, porém, que a nova nação precisava de um governo central mais forte do que o previsto nos primeiros arranjos entre os estados.",
+        "Valorizava a virtude cívica: o líder deveria servir à república e retirar-se quando sua missão terminasse, como o romano Cincinato, que voltara ao arado depois de salvar Roma.",
+        "Essa imagem foi cultivada conscientemente por Washington e por seus contemporâneos, que viam na moderação pessoal do líder uma garantia contra a tirania numa república ainda frágil.",
+        "Na política externa, defendia que os Estados Unidos evitassem alianças permanentes com potências europeias. Na política interna, temia as facções partidárias, que considerava ameaça à unidade nacional.",
+        "Também confiava na autoridade civil sobre os militares: durante a guerra, submeteu-se ao Congresso Continental, mesmo quando discordava de suas decisões."
+      ],
+      "question": "Os partidos ameaçam a república?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-george-washington", "src-wiki-topic-republicanismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-republicanismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Exército Continental foi a força militar criada pelo Congresso das colônias em 14 de junho de 1775. Colégio Eleitoral é o órgão formado por eleitores escolhidos pelos estados que elege o presidente dos Estados Unidos.",
+        "Federalismo é a organização que divide o poder entre a União e os estados. Federalistas e republicanos jeffersonianos foram as duas correntes que surgiram no governo Washington, divididas sobre o papel do governo central, a economia e a política externa.",
+        "Discurso de despedida é o texto de 1796 em que Washington anunciou que não buscaria um terceiro mandato e advertiu contra facções e alianças estrangeiras, amplamente considerado uma declaração proeminente sobre o republicanismo."
+      ],
+      "question": "Por que o limite de dois mandatos virou tradição?",
+      "bridge": "A cronologia acompanha a guerra e a presidência.",
+      "sourceIds": ["src-wiki-topic-george-washington", "src-wiki-topic-federalismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-federalismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Nomeado comandante em 1775, Washington expulsou os britânicos de Boston, mas perdeu Nova York em 1776. No fim daquele ano, atravessou o rio Delaware e venceu em Trenton. No inverno de 1777 para 1778, seu exército sofreu com frio, fome e doenças nos quartéis de Vale Forge.",
+        "Com a aliança francesa, firmada em 1778, a guerra mudou. Em 19 de outubro de 1781, as forças americanas e francesas obtiveram a rendição britânica no cerco de Yorktown. Depois do Tratado de Paris, de 1783, Washington despediu-se de seus oficiais e renunciou à comissão militar em dezembro.",
+        "Em 9 de maio de 1787, chegou à Filadélfia para a Convenção Constitucional, que presidiu. Eleito presidente, foi empossado em 30 de abril de 1789. Seu governo organizou as finanças públicas, manteve a neutralidade diante das guerras europeias e reprimiu uma revolta contra impostos sobre o uísque.",
+        "Recusou um terceiro mandato, publicou seu discurso de despedida em 1796 e voltou a Mount Vernon, onde morreu em 14 de dezembro de 1799."
+      ],
+      "question": "Por que a aliança com a França foi decisiva?",
+      "bridge": "O capítulo seguinte apresenta aliados e adversários.",
+      "sourceIds": ["src-wiki-topic-george-washington", "src-wiki-topic-revolucao-americana"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Alexander Hamilton, seu ajudante de ordens na guerra e secretário do Tesouro, defendeu um governo central forte, um banco nacional e o apoio à indústria. Thomas Jefferson, secretário de Estado, defendeu os direitos dos estados e uma república agrária.",
+        "Washington geralmente apoiou Hamilton nas questões econômicas, como a criação do banco nacional, o que levou Jefferson a deixar o governo e a organizar a oposição republicana.",
+        "O conflito entre os dois deu origem aos primeiros partidos americanos, contra a vontade de Washington. John Adams, seu vice-presidente, sucedeu-o na presidência.",
+        "O marquês de Lafayette, jovem aristocrata francês, lutou a seu lado e tornou-se símbolo da aliança franco-americana. Thomas Paine, que dedicara textos à causa americana, rompeu depois com Washington, acusando-o de abandoná-lo durante sua prisão na França."
+      ],
+      "question": "Hamilton ou Jefferson: que república Washington preferia?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": ["src-wiki-topic-thomas-jefferson", "src-wiki-topic-thomas-paine"],
+      "review": null,
+      "gap": "Verbetes dedicados de Alexander Hamilton, John Adams e do marquês de Lafayette aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-thomas-jefferson", "wiki-topic-thomas-paine"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "A tradição patriótica americana fez de Washington o pai da pátria, modelo de virtude e desprendimento, celebrado em monumentos, na capital que leva seu nome e na moeda.",
+        "Historiadores críticos destacam sua condição de grande proprietário de escravizados, sua participação na expansão sobre terras indígenas e seu papel na construção de uma república dominada por elites proprietárias.",
+        "Biógrafos mais recentes procuram uma visão equilibrada: um líder militar com derrotas importantes, mas hábil em manter o exército unido, e um político cauteloso que fixou práticas institucionais duradouras.",
+        "Também se destaca sua preocupação com a própria imagem e reputação, que o levou a calcular cuidadosamente gestos públicos, como a renúncia ao comando, conscientes de seu efeito político."
+      ],
+      "question": "Como avaliar um fundador que manteve a escravidão?",
+      "bridge": "As experiências mostram sua herança.",
+      "sourceIds": ["src-wiki-topic-george-washington"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "O limite de dois mandatos presidenciais, estabelecido por seu exemplo, foi respeitado até Franklin Roosevelt, eleito quatro vezes, e depois incorporado à Constituição americana em 1951.",
+        "Sua morte, em 1799, foi seguida de luto nacional e de um culto cívico que transformou Washington em figura quase mítica, celebrada em biografias moralizantes, pinturas e monumentos ao longo do século XIX.",
+        "Na América Latina, líderes das independências, como Simón Bolívar, admiravam Washington como modelo de general libertador que não se tornou tirano, embora a trajetória das repúblicas latino-americanas tenha sido diferente.",
+        "Em seu testamento de 1799, Washington determinou a libertação das pessoas que escravizava, após a morte de Martha. Cerca de metade das pessoas escravizadas em Mount Vernon pertencia à família da esposa e não foi alcançada pela decisão."
+      ],
+      "question": "Por que Bolívar admirava Washington?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": [
+        "src-wiki-topic-franklin-d-roosevelt",
+        "src-wiki-topic-simon-bolivar",
+        "src-wiki-topic-george-washington"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-simon-bolivar"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é sobre sua capacidade militar: Washington perdeu mais batalhas do que venceu, mas manteve o exército em funcionamento até que a aliança francesa e o desgaste britânico permitissem a vitória.",
+        "O segundo trata da escravidão: suas dúvidas privadas sobre a instituição e a libertação testamentária bastam para matizar sua responsabilidade, ou ele usou seu prestígio para proteger o sistema?",
+        "O terceiro trata da memória: nos Estados Unidos, monumentos a fundadores escravistas passaram a ser discutidos, num debate sobre como lembrar figuras centrais e contraditórias.",
+        "Há ainda a discussão sobre os povos indígenas: a política de Washington combinou tratados e guerras e abriu caminho para a expansão territorial que os expulsou de suas terras."
+      ],
+      "question": "Como lembrar fundadores contraditórios?",
+      "bridge": "O capítulo seguinte liga Washington a outras leituras.",
+      "sourceIds": ["src-wiki-topic-george-washington"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "George Washington dialoga com o republicanismo e o federalismo, com a escravidão e a abolição, com o Iluminismo e a revolução americana, com Thomas Paine e Thomas Jefferson e com as independências latino-americanas.",
+        "Liga-se também à Guerra Civil Americana, que resolveu pelas armas a contradição da escravidão."
+      ],
+      "question": "A Guerra Civil foi consequência das escolhas dos fundadores?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-iluminismo", "src-wiki-topic-guerra-civil-americana"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-george-washington"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "O discurso de despedida, de 1796, é o texto político mais conhecido de Washington. Biografias como as de Ron Chernow e de Joseph Ellis apresentam sua vida e o contexto da fundação dos Estados Unidos.",
+        "Estudos sobre a escravidão em Mount Vernon mostram o outro lado de sua trajetória."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-george-washington"],
+      "review": null,
+      "gap": "Edições brasileiras das biografias de Chernow e Ellis aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre George Washington, os Estados Unidos, o republicanismo, o federalismo, a revolução americana, Jefferson, Paine, Roosevelt, Bolívar, o Iluminismo e a Guerra Civil Americana.",
+        "As avaliações sobre Washington são atribuídas a seus intérpretes."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-george-washington",
+            "src-wiki-topic-estados-unidos",
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-federalismo",
+            "src-wiki-topic-revolucao-americana",
+            "src-wiki-topic-thomas-jefferson",
+            "src-wiki-topic-thomas-paine",
+            "src-wiki-topic-franklin-d-roosevelt",
+            "src-wiki-topic-simon-bolivar",
+            "src-wiki-topic-iluminismo",
+            "src-wiki-topic-guerra-civil-americana"
+          ]
+        }
+      ]
+    }
+  ]
+}

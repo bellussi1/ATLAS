@@ -3,16 +3,20 @@
   "id": "ideology-page-distributismo",
   "slug": "distributismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 33 ([conferência de IA]). Distributismo, da Rerum Novarum aos escritores católicos ingleses e às cooperativas contemporâneas; sem revisão humana.",
   "title": "Distributismo",
-  "kicker": "Ideologia política",
-  "summary": "O distributismo é uma teoria econômica baseada na doutrina social da Igreja Católica, articulada na encíclica Rerum novarum (1891) e explicada na Quadragesimo anno (1931). Propõe que os meios de produção sejam distribuídos amplamente entre a população, como alternativa ao socialismo e ao capitalismo. Influenciou movimentos democrata-cristãos e foi defendido por G. K. Chesterton e Hilaire Belloc. No Brasil, tem apoio entre chestertonianos e grupos integralistas.",
+  "kicker": "Doutrina econômica de inspiração católica",
+  "summary": "Nascido da doutrina social católica e popularizado por Chesterton e Belloc, o distributismo propõe espalhar a propriedade dos meios de produção pelo maior número possível de famílias, em pequenas empresas, cooperativas e propriedades rurais, como alternativa ao capitalismo concentrado e ao socialismo.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 33 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O distributismo é uma teoria econômica baseada na doutrina social da Igreja Católica, articulada na encíclica Rerum novarum (1891) e explicada na Quadragesimo anno (1931). Propõe que os meios de produção sejam distribuídos amplamente entre a população, como alternativa ao socialismo e ao capitalismo. Influenciou movimentos democrata-cristãos e foi defendido por G. K. Chesterton e Hilaire Belloc. No Brasil, tem apoio entre chestertonianos e grupos integralistas."
+        "Distributismo é a doutrina econômica segundo a qual a propriedade privada dos meios de produção deve ser distribuída o mais amplamente possível entre a população. Em vez de poucos donos e muitos assalariados, como no capitalismo concentrado, ou de propriedade estatal, como no socialismo, o ideal seria uma sociedade de pequenos proprietários, artesãos, agricultores familiares e cooperativas.",
+        "Segundo seus defensores, o socialismo não permite que as pessoas possuam os meios de produção, enquanto o capitalismo, na prática, permite que apenas alguns os possuam. O distributismo pretende ser uma terceira via entre os dois.",
+        "A corrente não privilegia uma ordem política em detrimento de outra e foi defendida por católicos, agraristas e reformadores de diferentes inclinações. Alguns autores a consideram mais uma aspiração moral do que um sistema econômico completo."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Uma economia de pequenos proprietários é possível em sociedades industriais?",
+      "bridge": "O capítulo seguinte volta à questão social do fim do século XIX.",
       "sourceIds": ["src-wiki-topic-distributismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,25 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A teoria foi articulada pela primeira vez pelo Papa Leão XIII na encíclica Rerum novarum, de 1891."
+        "No fim do século XIX, a industrialização concentrou capital em grandes empresas e transformou camponeses e artesãos em operários assalariados. A sociedade industrial alterou o contexto social e tornou a relação entre capital e trabalho uma questão decisiva para a Igreja Católica.",
+        "Na Inglaterra, os cercamentos de terras comunais nos séculos anteriores já haviam expulsado camponeses para as cidades, e críticos católicos e românticos viam na perda da pequena propriedade a origem da miséria operária e da dependência das famílias em relação aos salários.",
+        "A teoria distributista foi articulada pela primeira vez pelo papa Leão XIII na encíclica Rerum Novarum, de 1891, que defendeu a propriedade privada como direito natural, mas afirmou que as leis deveriam favorecê-la e multiplicar o número de proprietários entre os trabalhadores.",
+        "Em 1931, a encíclica Quadragesimo Anno, de Pio XI, reforçou essas ideias e formulou o princípio da subsidiariedade, segundo o qual instâncias maiores não devem assumir o que instâncias menores, como famílias e comunidades, podem fazer."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-distributismo"],
+      "question": "Por que a Igreja defendeu a propriedade privada e criticou sua concentração ao mesmo tempo?",
+      "bridge": "Os princípios mostram como a doutrina foi sistematizada.",
+      "sourceIds": ["src-wiki-topic-distributismo", "src-wiki-topic-doutrina-social-da-igreja"],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "A teoria foi articulada pela primeira vez pelo Papa Leão XIII na encíclica Rerum novarum, de 1891.",
-              "paragraphs": [
-                "A teoria foi articulada pela primeira vez pelo Papa Leão XIII na encíclica Rerum novarum, de 1891."
-              ],
-              "sourceIds": ["src-wiki-topic-distributismo"],
-              "entityIds": ["wiki-topic-distributismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-doutrina-social-da-igreja"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,56 +72,50 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A propriedade privada dos meios de produção deve ser distribuída o mais amplamente possível entre a população."
+        "O primeiro princípio é a propriedade amplamente distribuída: a liberdade política depende da independência econômica, e uma pessoa que não possui nada fica sujeita a patrões ou ao Estado.",
+        "O segundo é a subsidiariedade: a produção deve ser organizada na menor escala viável, em empresas familiares, oficinas e cooperativas, e o Estado deve intervir apenas para proteger e difundir a pequena propriedade.",
+        "O terceiro é a valorização da família e da comunidade local como unidades econômicas e morais. O quarto é a cooperação: onde a grande escala for inevitável, como em ferrovias ou bancos, a propriedade deveria assumir forma cooperativa ou associativa.",
+        "Os distributistas também defendiam políticas concretas: impostos progressivos sobre heranças e grandes fortunas, crédito barato para pequenos produtores, proteção ao comércio local contra grandes redes e leis que facilitassem a compra de terras e oficinas pelos trabalhadores."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-distributismo"],
+      "question": "A subsidiariedade limita o Estado ou o obriga a agir?",
+      "bridge": "O capítulo seguinte esclarece os conceitos dessa tradição.",
+      "sourceIds": ["src-wiki-topic-distributismo", "src-wiki-topic-doutrina-social-da-igreja"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "A propriedade privada dos meios de produção deve ser distribuída o mais amplamente possível entre a população.",
-              "paragraphs": [
-                "A propriedade privada dos meios de produção deve ser distribuída o mais amplamente possível entre a população."
-              ],
-              "sourceIds": ["src-wiki-topic-distributismo"],
-              "entityIds": ["wiki-topic-distributismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de distribucionismo."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-distributismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Subsidiariedade é o princípio de que decisões e tarefas devem caber à instância mais próxima das pessoas capaz de realizá-las. Estado servil é a expressão de Hilaire Belloc para uma sociedade em que a maioria, sem propriedade, troca liberdade por segurança garantida por patrões e pelo Estado.",
+        "Cooperativa é a sociedade cujo capital é formado pelos associados para objetivos comuns. Guilda, na tradição medieval idealizada pelos distributistas, é a associação de artesãos de um ofício que regula qualidade, preços e formação.",
+        "Terceira via é a expressão usada para propostas que se apresentam como alternativa ao capitalismo liberal e ao socialismo, da doutrina católica à social-democracia renovada dos anos 1990."
+      ],
+      "question": "Segurança econômica sem propriedade é uma forma de servidão?",
+      "bridge": "A cronologia acompanha a difusão do distributismo.",
+      "sourceIds": [
+        "src-wiki-topic-distributismo",
+        "src-wiki-topic-cooperativismo",
+        "src-wiki-topic-terceira-via"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-distributismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-distributismo": "Nomes alternativos: distribucionismo." }
+          "notes": {
+            "wiki-topic-distributismo": "Nomes alternativos: distribucionismo."
+          }
         }
       ]
     },
@@ -133,16 +124,16 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A encíclica Rerum novarum, do Papa Leão XIII, articula pela primeira vez o distributismo.",
-        "Hilaire Belloc expõe uma crítica que serve de ponto de partida para justificar o nome distributismo.",
-        "O Papa Pio XI explica o distributismo de forma mais extensa na encíclica Quadragesimo anno.",
-        "Segundo o texto, o socialismo não permite que as pessoas possuam os meios de produção, enquanto o capitalismo permite que apenas alguns os possuam."
+        "Na Inglaterra das décadas de 1900 a 1930, os escritores católicos G. K. Chesterton e Hilaire Belloc transformaram a doutrina papal em programa político e literário. Belloc publicou O Estado servil em 1912, e Chesterton, The Outline of Sanity em 1926, ano em que se fundou a Liga Distributista.",
+        "O lema três acres e uma vaca, retomado pelos distributistas, resumia o ideal de autossuficiência familiar, embora seus críticos o ridicularizassem como impraticável numa economia urbana e industrial.",
+        "Nos anos 1930, a crise econômica levou distributistas a defender a volta ao campo, pequenas propriedades rurais e o crédito cooperativo, enquanto, nos Estados Unidos, agraristas do Sul e o movimento Catholic Worker, de Dorothy Day, retomavam ideias semelhantes.",
+        "Depois de 1945, o distributismo perdeu presença como movimento organizado, mas suas ideias reapareceram no cooperativismo, na democracia cristã e na crítica ao gigantismo econômico, como em O negócio é ser pequeno, de E. F. Schumacher, de 1973."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-distributismo"],
+      "question": "Por que a crise de 1929 deu novo fôlego às ideias distributistas?",
+      "bridge": "O capítulo seguinte apresenta os principais autores.",
+      "sourceIds": ["src-wiki-topic-distributismo", "src-wiki-topic-democracia-crista"],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -204,9 +195,21 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1891, "end": 1891 },
-            { "itemId": "marco-2", "start": 1913, "end": 1913 },
-            { "itemId": "marco-3", "start": 1931, "end": 1931 }
+            {
+              "itemId": "marco-1",
+              "start": 1891,
+              "end": 1891
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1913,
+              "end": 1913
+            },
+            {
+              "itemId": "marco-3",
+              "start": 1931,
+              "end": 1931
+            }
           ],
           "entityIds": ["wiki-topic-distributismo"],
           "markerIds": []
@@ -218,13 +221,17 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Leão XIII e Pio XI deram à doutrina sua formulação oficial. G. K. Chesterton, ensaísta e romancista, difundiu-a com humor e paradoxos, defendendo a família proprietária contra o grande capital e o grande Estado.",
+        "Hilaire Belloc, historiador e político, formulou a crítica do Estado servil e a defesa da restauração da propriedade. O sacerdote basco José María Arizmendiarrieta inspirou, a partir de 1956, as cooperativas de Mondragón, frequentemente citadas como experiência próxima do ideal distributista.",
+        "E. F. Schumacher, economista alemão radicado na Inglaterra, retomou nos anos 1970 a defesa da pequena escala e da tecnologia apropriada."
+      ],
+      "question": "O que Chesterton e Schumacher, separados por meio século, tinham em comum?",
+      "bridge": "As vertentes mostram as diferentes apropriações.",
+      "sourceIds": ["src-wiki-topic-distributismo"],
+      "gap": "Verbetes dedicados de G. K. Chesterton, Hilaire Belloc, José María Arizmendiarrieta e E. F. Schumacher aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -233,13 +240,18 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O distributismo agrário privilegiou a pequena propriedade rural e a vida no campo. O distributismo cooperativo concentrou-se em empresas de propriedade dos trabalhadores e em crédito mútuo.",
+        "Na América Latina, pensadores católicos e movimentos de reforma agrária inspirados na doutrina social da Igreja retomaram, por outros caminhos, a ideia de que a terra deveria pertencer a quem nela trabalha, numa região marcada pela grande propriedade.",
+        "Correntes conservadoras usaram o distributismo para criticar o Estado de bem-estar, visto como forma de Estado servil, enquanto correntes de esquerda católica o aproximaram da economia solidária e da reforma agrária.",
+        "No século XXI, autores ligados ao pós-liberalismo e ao localismo retomaram o vocabulário distributista para criticar tanto a globalização financeira quanto a burocracia estatal."
+      ],
+      "question": "O distributismo é de direita ou de esquerda?",
+      "bridge": "As experiências mostram onde as ideias foram aplicadas.",
+      "sourceIds": ["src-wiki-topic-distributismo", "src-wiki-topic-capitalismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -248,13 +260,18 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "As cooperativas de Mondragón, no País Basco, cresceram de uma pequena escola técnica e uma oficina nos anos 1950 até se tornarem um dos maiores grupos cooperativos do mundo, com indústria, banco, distribuição e universidade.",
+        "Em Mondragón, os trabalhadores são sócios, elegem a direção em assembleia e as diferenças salariais entre cargos são limitadas, ainda que a expansão internacional tenha levado à contratação de empregados não sócios em fábricas no exterior, ponto criticado por observadores.",
+        "Movimentos de crédito cooperativo, como o de Antigonish, no Canadá, e programas de reforma agrária em vários países também foram associados a ideias distributistas, ainda que com inspirações diversas.",
+        "No Brasil, o cooperativismo, de modelo unitário e regulado por lei própria, e a agricultura familiar mostram que a propriedade distribuída tem peso econômico real, convivendo com grandes empresas e grandes propriedades."
+      ],
+      "question": "Cooperativas grandes ainda são distributistas?",
+      "bridge": "O capítulo de debates organiza as críticas.",
+      "sourceIds": ["src-wiki-topic-cooperativismo", "src-wiki-topic-distributismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -263,64 +280,60 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Alguns autores consideram o distributismo mais uma aspiração do que uma terceira via econômica."
+        "Críticos liberais argumentam que a pequena escala é menos produtiva e que tentar impô-la por lei reduziria a riqueza disponível. Críticos socialistas consideram o distributismo uma nostalgia pequeno-burguesa incapaz de enfrentar o capital moderno.",
+        "Outra objeção é política: para distribuir a propriedade, seria preciso um Estado forte capaz de limitar a concentração, o que contradiz a desconfiança distributista em relação ao poder estatal.",
+        "Historiadores econômicos lembram que a pequena propriedade rural, quando isolada de crédito, tecnologia e mercados, tende a empobrecer, e que políticas de distribuição de terras precisam ser acompanhadas de assistência técnica e infraestrutura para funcionar.",
+        "Defensores respondem que concentração econômica ameaça a liberdade política e que cooperativas e pequenas empresas podem ser eficientes, como mostram experiências duradouras.",
+        "Há também o debate sobre se o distributismo é um programa econômico ou, como afirmam alguns autores, sobretudo uma aspiração moral que orienta escolhas sem definir instituições."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-distributismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Eficiência econômica e independência pessoal podem ser conciliadas?",
+      "bridge": "O capítulo seguinte liga o distributismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-distributismo", "src-wiki-topic-socialismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Alguns autores consideram o distributismo mais uma aspiração do que uma terceira via econômica.",
-              "paragraphs": [
-                "Alguns autores consideram o distributismo mais uma aspiração do que uma terceira via econômica."
-              ],
-              "sourceIds": ["src-wiki-topic-distributismo"],
-              "entityIds": ["wiki-topic-distributismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O distributismo dialoga com a democracia cristã e o corporativismo, que vieram da mesma doutrina social, com o capitalismo e o socialismo, que critica, com o georgismo e o mutualismo, outras propostas de propriedade difundida, e com o cooperativismo.",
+        "Liga-se também ao ambientalismo, pela defesa da pequena escala."
+      ],
+      "question": "O que distributismo e georgismo propõem de diferente sobre a terra?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-democracia-crista", "src-wiki-topic-corporativismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-distributismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "A Rerum Novarum é o ponto de partida. O Estado servil, de Belloc, e The Outline of Sanity, de Chesterton, são os textos clássicos da corrente. O negócio é ser pequeno, de Schumacher, mostra sua atualização.",
+        "Estudos sobre as cooperativas de Mondragón permitem confrontar teoria e prática."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-distributismo"],
+      "gap": "Edições brasileiras de Chesterton, Belloc e Schumacher aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -329,9 +342,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 8 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre distributismo, Doutrina Social da Igreja, cooperativismo, terceira via, democracia cristã, capitalismo, socialismo e corporativismo.",
+        "Avaliações sobre viabilidade econômica são apresentadas como debate entre correntes."
       ],
       "question": null,
       "bridge": null,
@@ -339,7 +353,24 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-distributismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-distributismo",
+            "src-wiki-topic-doutrina-social-da-igreja",
+            "src-wiki-topic-cooperativismo",
+            "src-wiki-topic-terceira-via",
+            "src-wiki-topic-democracia-crista",
+            "src-wiki-topic-capitalismo",
+            "src-wiki-topic-socialismo",
+            "src-wiki-topic-corporativismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

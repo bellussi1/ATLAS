@@ -3,16 +3,20 @@
   "id": "ideology-page-paleoconservadorismo",
   "slug": "paleoconservadorismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 33 ([conferência de IA]). Paleoconservadorismo nos Estados Unidos, da Velha Direita aos anos 1990 e à política contemporânea; sem revisão humana.",
   "title": "Paleoconservadorismo",
-  "kicker": "Ideologia política",
-  "summary": "Paleoconservadorismo é uma vertente do conservadorismo estadunidense que defende tradicionalismo baseado no cristianismo, regionalismo, constitucionalismo e anticomunismo, junto com governo limitado e federalista e uma política externa protecionista, isolacionista e não-intervencionista. O termo surgiu após a Guerra do Vietnã, quando se dividiu o conservadorismo entre intervencionistas e isolacionistas. O verbete o associa às preocupações da Velha Direita que se opôs ao New Deal e menciona sua possível relação com o trumpismo na política contemporânea dos EUA.",
+  "kicker": "Corrente da direita norte-americana",
+  "summary": "Herdeiro da Velha Direita isolacionista e rival dos neoconservadores, o paleoconservadorismo defendeu nos Estados Unidos restrição à imigração, protecionismo, descentralização e não intervenção, ideias que reapareceram no trumpismo.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 33 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,52 +26,58 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Paleoconservadorismo é uma vertente do conservadorismo estadunidense que defende tradicionalismo baseado no cristianismo, regionalismo, constitucionalismo e anticomunismo, junto com governo limitado e federalista e uma política externa protecionista, isolacionista e não-intervencionista. O termo surgiu após a Guerra do Vietnã, quando se dividiu o conservadorismo entre intervencionistas e isolacionistas. O verbete o associa às preocupações da Velha Direita que se opôs ao New Deal e menciona sua possível relação com o trumpismo na política contemporânea dos EUA.",
-        "Posição política descrita na fonte: direita."
+        "Paleoconservadorismo é a corrente da direita norte-americana que defende restrições à imigração, descentralização política, tarifas comerciais e protecionismo, nacionalismo econômico e isolacionismo em política externa. O prefixo paleo, antigo, marca a oposição ao neoconservadorismo.",
+        "Os termos neoconservador e paleoconservador foram cunhados depois da Guerra do Vietnã e de uma divisão no conservadorismo americano entre intervencionistas e não intervencionistas. Os paleoconservadores se veem como herdeiros autênticos da Velha Direita, contrária ao New Deal e à entrada dos Estados Unidos em guerras estrangeiras.",
+        "Marginalizada no Partido Republicano durante décadas, a corrente ganhou nova relevância no século XXI: o trumpismo é visto por analistas como baseado no paleoconservadorismo, se não uma reformulação dele."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
+      "question": "O que significa ser conservador num país fundado por uma revolução?",
+      "bridge": "O capítulo seguinte volta à Velha Direita dos anos 1930.",
+      "sourceIds": [
+        "src-wiki-topic-paleoconservadorismo",
+        "src-wiki-topic-conservadorismo-nos-estados-unidos"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-conservadorismo-nos-estados-unidos"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "origens",
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os termos neoconservador e paleoconservador foram cunhados após a eclosão da Guerra do Vietnã e de uma divisão no conservadorismo estadunidense entre intervencionistas e isolacionistas."
+        "O conservadorismo americano tem origem no liberalismo clássico dos séculos XVIII e XIX, que defendia liberdades civis e políticas com democracia representativa e governo limitado. Nos anos 1930, a Velha Direita reuniu republicanos e democratas do Sul que se opunham ao New Deal de Franklin Roosevelt, visto como expansão excessiva do governo federal.",
+        "Às vésperas da Segunda Guerra Mundial, o Comitê América Primeiro, criado em 1940, fez campanha contra a entrada dos Estados Unidos no conflito europeu, até o ataque japonês a Pearl Harbor, em 1941.",
+        "No pós-guerra, o movimento conservador reorganizou-se em torno do anticomunismo. Em 1955, William F. Buckley fundou a revista National Review e propôs unir tradicionalistas, libertários e anticomunistas. A Guerra do Vietnã e a chegada de ex-esquerdistas, os neoconservadores, abriram a disputa que daria origem ao rótulo paleoconservador nos anos 1980.",
+        "Ao mesmo tempo, intelectuais tradicionalistas como Russell Kirk e Richard Weaver criticavam a sociedade de massas, o secularismo e a centralização, e ofereceram ao conservadorismo americano uma linhagem que remontava a Edmund Burke."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
+      "question": "Por que o anticomunismo uniu correntes conservadoras tão diferentes?",
+      "bridge": "Os princípios mostram o que distingue os paleoconservadores.",
+      "sourceIds": [
+        "src-wiki-topic-paleoconservadorismo",
+        "src-wiki-topic-conservadorismo-nos-estados-unidos",
+        "src-wiki-topic-new-deal"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "Os termos neoconservador e paleoconservador foram cunhados após a eclosão da Guerra do Vietnã e de uma divisão no conservadorismo estadunidense entre intervencionistas e isolacionistas.",
-              "paragraphs": [
-                "Os termos neoconservador e paleoconservador foram cunhados após a eclosão da Guerra do Vietnã e de uma divisão no conservadorismo estadunidense entre intervencionistas e isolacionistas."
-              ],
-              "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
-              "entityIds": ["wiki-topic-paleoconservadorismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-new-deal"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -76,34 +86,25 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os paleoconservadores apoiam restrições à imigração, descentralização, tarifas comerciais e protecionismo, nacionalismo econômico e isolacionismo."
+        "O primeiro princípio é o nacionalismo: a nação americana seria uma comunidade histórica com cultura, religião e herança europeia próprias, e não apenas um conjunto de princípios abstratos aberto a todos. Daí a defesa de restrições à imigração e a oposição ao multiculturalismo.",
+        "O segundo é a não intervenção: os Estados Unidos deveriam evitar guerras e compromissos no exterior que não envolvessem diretamente seus interesses. O terceiro é o protecionismo, com tarifas para proteger a indústria e os empregos nacionais contra a globalização.",
+        "O quarto é a descentralização: segundo o historiador Paul V. Murphy, os paleoconservadores desenvolveram foco no localismo e nos direitos dos estados contra o poder federal, a burocracia e os tribunais.",
+        "Os paleoconservadores também defendiam a religião cristã como base da cultura americana, a família tradicional e as comunidades locais, e criticavam a influência de universidades, grandes empresas de mídia e tribunais federais sobre os costumes."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
+      "question": "Uma nação é definida por princípios ou por herança cultural?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-paleoconservadorismo", "src-wiki-topic-imigracao"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "Os paleoconservadores apoiam restrições à imigração, descentralização, tarifas comerciais e protecionismo, nacionalismo econômico e isolacionismo.",
-              "paragraphs": [
-                "Os paleoconservadores apoiam restrições à imigração, descentralização, tarifas comerciais e protecionismo, nacionalismo econômico e isolacionismo."
-              ],
-              "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
-              "entityIds": ["wiki-topic-paleoconservadorismo"],
-              "classification": "tese atribuída"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-imigracao"],
+          "mode": "concepts",
+          "notes": {}
         }
       ]
     },
@@ -112,15 +113,17 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Também chamada de paleoconservador, paleoconservadores, paleoconservatism, paleocon, Neoconservadorismo, neoconservador, neoconservadores, neoconservatism, neocon."
+        "Velha Direita designa os conservadores americanos que, entre os anos 1930 e 1950, se opuseram ao New Deal e ao intervencionismo. America First, ou América Primeiro, é o lema do isolacionismo de 1940, retomado nas campanhas de Pat Buchanan nos anos 1990 e por Donald Trump.",
+        "Paleolibertarianismo foi a aliança proposta por Murray Rothbard e Lew Rockwell, por volta de 1990, entre libertários e paleoconservadores, combinando antiestatismo e valores culturais tradicionais.",
+        "Neoconfederado designa o movimento que reivindica a herança da Confederação e os direitos dos estados; segundo os pesquisadores Hague, Beirich e Sebesta, o antimodernismo paleoconservador definiu esse movimento nas décadas de 1980 e 1990."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "question": "Por que libertários e tradicionalistas se aliaram nos anos 1990?",
+      "bridge": "A cronologia acompanha a trajetória da corrente.",
+      "sourceIds": ["src-wiki-topic-paleoconservadorismo", "src-wiki-topic-anarcocapitalismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -138,15 +141,21 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A revista Chronicles promoveu uma visão de mundo tradicionalista do Sul a partir de meados da década de 1980.",
-        "Segundo o historiador Paul V. Murphy, os paleoconservadores desenvolveram um foco no localismo e nos direitos dos estados.",
-        "O verbete afirma que, segundo essa visão, seguidores da Velha Direita continuam a ter influência significativa no Partido Republicano."
+        "Nos anos 1980, durante o governo Reagan, paleoconservadores perderam espaço para os neoconservadores na disputa por cargos e influência. Com o fim da Guerra Fria, argumentaram que os Estados Unidos deveriam abandonar o papel de polícia do mundo.",
+        "Um episódio marcante foi a disputa, em 1981, pela direção de uma agência federal de humanidades, perdida pelo paleoconservador M. E. Bradford para um candidato apoiado pelos neoconservadores, episódio que os paleoconservadores interpretaram como exclusão deliberada.",
+        "Pat Buchanan, jornalista e ex-assessor de Nixon e Reagan, disputou as primárias republicanas de 1992 e 1996 com um programa de restrição à imigração, protecionismo e não intervenção, e se opôs à Guerra do Golfo e, depois, à Guerra do Iraque.",
+        "Em 2000, Buchanan deixou o Partido Republicano e disputou a Presidência pelo Partido da Reforma, com votação pequena, o que pareceu confirmar a marginalização da corrente antes de sua volta, anos depois, pela via do populismo.",
+        "Nos anos 2000, a corrente se manteve em revistas e institutos, criticando o governo Bush e a invasão do Iraque. Em 2016, Donald Trump retomou temas paleoconservadores, como América Primeiro, muro na fronteira, tarifas e críticas a guerras no exterior, e venceu a eleição presidencial."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
+      "question": "Por que ideias marginalizadas nos anos 1990 voltaram ao centro em 2016?",
+      "bridge": "O capítulo seguinte apresenta os principais nomes.",
+      "sourceIds": [
+        "src-wiki-topic-paleoconservadorismo",
+        "src-wiki-topic-donald-trump",
+        "src-wiki-topic-guerra-do-iraque"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -169,7 +178,7 @@
             },
             {
               "id": "contexto-1",
-              "title": "Contexto 1",
+              "title": "Contexto",
               "kicker": "Situação histórica",
               "summary": "Segundo o historiador Paul V. Murphy, os paleoconservadores desenvolveram um foco no localismo e nos direitos dos estados.",
               "paragraphs": [
@@ -181,11 +190,11 @@
             },
             {
               "id": "contexto-2",
-              "title": "Contexto 2",
+              "title": "Contexto",
               "kicker": "Situação histórica",
-              "summary": "O verbete afirma que, segundo essa visão, seguidores da Velha Direita continuam a ter influência significativa no Partido Republicano.",
+              "summary": "que, segundo essa visão, seguidores da Velha Direita continuam a ter influência significativa no Partido Republicano.",
               "paragraphs": [
-                "O verbete afirma que, segundo essa visão, seguidores da Velha Direita continuam a ter influência significativa no Partido Republicano."
+                "que, segundo essa visão, seguidores da Velha Direita continuam a ter influência significativa no Partido Republicano."
               ],
               "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
               "entityIds": ["wiki-topic-paleoconservadorismo"],
@@ -195,9 +204,21 @@
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 1980, "end": 1980 }],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 1980,
+              "end": 1980
+            }
+          ],
           "entityIds": ["wiki-topic-paleoconservadorismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-donald-trump", "wiki-topic-guerra-do-iraque"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -206,13 +227,20 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Russell Kirk, autor de A mente conservadora, de 1953, é referência para os paleoconservadores pela ênfase na tradição e na ordem moral, embora tenha morrido antes da consolidação da corrente. Pat Buchanan foi seu principal porta-voz político.",
+        "Samuel Francis, colunista, defendeu uma política voltada à classe média branca e foi criticado por posições consideradas racistas. Paul Gottfried, historiador, foi um dos formuladores teóricos e ajudou a popularizar o termo. Murray Rothbard aliou-se à corrente no fim da vida.",
+        "William F. Buckley, fundador da National Review, representou o conservadorismo de fusão que os paleoconservadores acabaram combatendo, por considerá-lo dominado pelos neoconservadores."
+      ],
+      "question": "Onde passa o limite entre nacionalismo cultural e racismo?",
+      "bridge": "As vertentes mostram as divisões internas.",
+      "sourceIds": [
+        "src-wiki-topic-paleoconservadorismo",
+        "src-wiki-topic-conservadorismo-nos-estados-unidos"
+      ],
+      "gap": "Verbetes dedicados de Pat Buchanan, Russell Kirk, Samuel Francis, Paul Gottfried e William F. Buckley aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -221,13 +249,18 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Uma vertente tradicionalista e religiosa, próxima de Kirk, enfatiza a ordem moral, a religião e as comunidades locais. Uma vertente nacionalista e populista, de Buchanan, enfatiza imigração, comércio e soberania.",
+        "Revistas como Chronicles, publicada em Illinois, e The American Conservative, fundada em 2002 por Buchanan e outros críticos da Guerra do Iraque, tornaram-se os principais espaços de debate da corrente.",
+        "Uma vertente paleolibertária, de Rothbard e Rockwell, combina antiestatismo radical e conservadorismo cultural. Correntes mais radicais aproximaram-se do nacionalismo branco e do movimento neoconfederado, o que levou a rompimentos dentro da própria direita.",
+        "Segundo análises recentes, seguidores da Velha Direita continuam a ter influência significativa no Partido Republicano, sobretudo depois da ascensão do trumpismo."
+      ],
+      "question": "Por que a direita americana se dividiu tanto depois da Guerra Fria?",
+      "bridge": "As experiências mostram a influência política concreta.",
+      "sourceIds": ["src-wiki-topic-paleoconservadorismo", "src-wiki-topic-populismo-de-direita"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -236,13 +269,17 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Nas primárias de 1992, Buchanan obteve votação expressiva contra o presidente George H. W. Bush, e seu discurso na convenção republicana daquele ano, sobre uma guerra cultural pela alma da América, tornou-se referência do conservadorismo cultural.",
+        "Durante décadas, porém, a política republicana seguiu a linha de livre-comércio e intervencionismo, e os paleoconservadores ficaram restritos a revistas, institutos e candidaturas minoritárias.",
+        "A partir de 2016, temas paleoconservadores entraram no governo: tarifas sobre importações, restrições migratórias, críticas à OTAN e a guerras no exterior. O Partido Republicano passou a abrigar uma ala nacionalista que se opõe aos defensores tradicionais do livre-comércio."
+      ],
+      "question": "O trumpismo realizou o programa paleoconservador ou apenas o usou?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-paleoconservadorismo", "src-wiki-topic-donald-trump"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -251,34 +288,25 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Segundo Hague, Beirich e Sebesta, o antimodernismo do movimento paleoconservador definiu o movimento neoconfederado das décadas de 1980 e 1990."
+        "Para defensores, o paleoconservadorismo protege comunidades, trabalhadores industriais e a soberania nacional contra a globalização, as guerras sem fim e elites desconectadas do país. Para críticos, sua defesa de uma identidade nacional étnica e cultural flerta com o nativismo e o racismo.",
+        "Analistas de diferentes campos observam que o paleoconservadorismo antecipou, nos anos 1990, críticas à globalização e às guerras no Oriente Médio que, duas décadas depois, ganhariam apoio amplo tanto na direita quanto em parte da esquerda.",
+        "Neoconservadores acusaram os paleoconservadores de isolacionismo irresponsável e de complacência com regimes autoritários; paleoconservadores acusaram os neoconservadores de imperialismo e de terem levado o país à Guerra do Iraque.",
+        "Economistas discutem também os efeitos do protecionismo: defensores apontam a recuperação de empregos industriais, enquanto críticos apontam aumento de preços e retaliações comerciais."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Protecionismo protege trabalhadores ou encarece a vida deles?",
+      "bridge": "O capítulo seguinte liga o paleoconservadorismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-paleoconservadorismo", "src-wiki-topic-neoconservadorismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Segundo Hague, Beirich e Sebesta, o antimodernismo do movimento paleoconservador definiu o movimento neoconfederado das décadas de 1980 e 1990.",
-              "paragraphs": [
-                "Segundo Hague, Beirich e Sebesta, o antimodernismo do movimento paleoconservador definiu o movimento neoconfederado das décadas de 1980 e 1990."
-              ],
-              "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
-              "entityIds": ["wiki-topic-paleoconservadorismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-neoconservadorismo"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -287,28 +315,45 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O paleoconservadorismo dialoga com o neoconservadorismo, seu rival, com o populismo de direita e o nacionalismo, com o tradicionalismo, com o anarcocapitalismo, pela aliança paleolibertária, e com a memória da Guerra Civil Americana, pelo movimento neoconfederado.",
+        "Liga-se também ao debate sobre globalização e imigração."
+      ],
+      "question": "O que a memória da Confederação tem a ver com o conservadorismo atual?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana", "src-wiki-topic-populismo-de-direita"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerra-civil-americana"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-paleoconservadorismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "A mente conservadora, de Russell Kirk, mostra a raiz tradicionalista. Os livros de Pat Buchanan, como A Republic, Not an Empire, de 1999, apresentam o programa político. Estudos de Paul Gottfried e de historiadores do conservadorismo americano reconstituem a disputa com os neoconservadores.",
+        "Pesquisas sobre o movimento neoconfederado ajudam a entender os limites e as derivas da corrente."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-paleoconservadorismo"],
+      "gap": "Edições brasileiras de Kirk e Buchanan aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -317,9 +362,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 8 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre paleoconservadorismo, conservadorismo nos Estados Unidos, New Deal, imigração, anarcocapitalismo, Donald Trump, Guerra do Iraque e neoconservadorismo.",
+        "Acusações de nativismo e racismo e a avaliação do protecionismo são atribuídas a críticos e defensores."
       ],
       "question": null,
       "bridge": null,
@@ -327,7 +373,26 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-paleoconservadorismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-paleoconservadorismo",
+            "src-wiki-topic-conservadorismo-nos-estados-unidos",
+            "src-wiki-topic-new-deal",
+            "src-wiki-topic-imigracao",
+            "src-wiki-topic-anarcocapitalismo",
+            "src-wiki-topic-donald-trump",
+            "src-wiki-topic-guerra-do-iraque",
+            "src-wiki-topic-populismo-de-direita",
+            "src-wiki-topic-neoconservadorismo",
+            "src-wiki-topic-guerra-civil-americana"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

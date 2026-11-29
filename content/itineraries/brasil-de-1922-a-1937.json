@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-brasil-de-1922-a-1937",
+  "slug": "brasil-de-1922-a-1937",
+  "kind": "historico",
+  "title": "Brasil de 1922 a 1937: dos tenentes ao Estado Novo",
+  "question": "Como a revolta dos jovens oficiais contra a Primeira República desembocou, em quinze anos, numa ditadura centralizadora?",
+  "deck": "Do tenentismo à Revolução de 1930, à radicalização dos anos 1930 e ao Estado Novo, cinco paradas acompanham a crise da república oligárquica e as saídas autoritárias que a encerraram.",
+  "summary": "O percurso segue o período em que militares rebeldes, oligarquias dissidentes, integralistas e comunistas disputaram o fim da Primeira República: as revoltas tenentistas de 1922 e 1924, a Revolução de 1930, a polarização entre integralismo e esquerda e o golpe de 1937, que adotou um modelo corporativo de Estado.",
+  "updatedAt": "2026-11-28",
+  "version": "1.1.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de tenentismo, Revolução de 1930, integralismo brasileiro, corporativismo e Era Vargas; fontes verificadas por acesso direto em 28/11/2026 (Atlas Histórico do Brasil e exposição do FGV CPDOC e Constituição de 1937 no Planalto). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-tenentismo",
+      "title": "Tenentismo: a revolta dos jovens oficiais",
+      "reason": "Apresenta o movimento de tenentes e capitães que se rebelou contra as oligarquias da Primeira República, com o levante do Forte de Copacabana em 1922, a revolta paulista de 1924 e a marcha da Coluna Prestes pelo interior do país.",
+      "question": "O que os tenentes queriam mudar na república e por que desconfiavam do voto?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tenentismo"
+      },
+      "justification": "Abre pelo movimento que abriu a crise militar da Primeira República.",
+      "contextEntityId": "wiki-topic-tenentismo",
+      "sourceIds": [
+        "src-br30-atlas-primeira-republica"
+      ]
+    },
+    {
+      "id": "leitura-revolucao-de-1930",
+      "title": "Revolução de 1930: o fim da república oligárquica",
+      "reason": "Examina o movimento que, depois da derrota da Aliança Liberal nas eleições de 1930, depôs Washington Luís e levou Getúlio Vargas ao poder com apoio de oligarquias dissidentes e de antigos tenentes.",
+      "question": "A Revolução de 1930 foi uma ruptura social ou um rearranjo entre elites?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-de-1930"
+      },
+      "justification": "Marco que encerra a Primeira República.",
+      "contextEntityId": "wiki-topic-revolucao-de-1930",
+      "sourceIds": [
+        "src-br30-cpdoc-vargas",
+        "src-br30-atlas-primeira-republica"
+      ]
+    },
+    {
+      "id": "leitura-integralismo",
+      "title": "Integralismo: a direita de massas",
+      "reason": "Acompanha a Ação Integralista Brasileira, fundada em 1932, que mobilizou milhares de militantes contra o liberalismo e o comunismo e disputou as ruas com a esquerda até ser posta na ilegalidade em 1937.",
+      "question": "Por que a polarização entre integralistas e comunistas favoreceu a solução autoritária de Vargas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "integralismo-brasileiro"
+      },
+      "justification": "Mostra a radicalização política que antecedeu o golpe de 1937.",
+      "contextEntityId": "wiki-topic-integralismo-brasileiro",
+      "sourceIds": [
+        "src-br30-cpdoc-vargas"
+      ]
+    },
+    {
+      "id": "leitura-corporativismo",
+      "title": "Corporativismo: o modelo do novo Estado",
+      "reason": "Apresenta a doutrina de organização da sociedade por categorias profissionais, que inspirou a Constituição de 1937 e sua previsão de uma economia organizada em corporações.",
+      "question": "Por que o corporativismo atraiu tantos regimes autoritários do entreguerras?",
+      "destination": {
+        "type": "leitura",
+        "slug": "corporativismo"
+      },
+      "justification": "Liga o debate doutrinário ao desenho institucional do Estado Novo.",
+      "contextEntityId": "wiki-topic-corporativismo",
+      "sourceIds": [
+        "src-br30-constituicao-1937"
+      ]
+    },
+    {
+      "id": "leitura-era-vargas",
+      "title": "Era Vargas: do governo provisório ao Estado Novo",
+      "reason": "Situa o período de 1930 a 1945, do governo provisório à Constituição de 1934 e ao golpe de novembro de 1937, que fechou o Congresso e instaurou o Estado Novo.",
+      "question": "Que continuidades ligam o governo provisório de 1930 à ditadura de 1937?",
+      "destination": {
+        "type": "leitura",
+        "slug": "era-vargas"
+      },
+      "justification": "Fecha com o regime em que desembocaram as disputas do período.",
+      "contextEntityId": "wiki-topic-era-vargas",
+      "sourceIds": [
+        "src-br30-cpdoc-vargas",
+        "src-br30-constituicao-1937"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-revolucao-1932",
+      "fromStop": "leitura-revolucao-de-1930",
+      "title": "Revolução Constitucionalista de 1932",
+      "reason": "Acompanha o levante paulista contra o governo provisório, que exigia uma nova Constituição.",
+      "question": "O que São Paulo perdeu e o que obteve com a derrota militar de 1932?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-constitucionalista-de-1932"
+      },
+      "convergesAt": "leitura-integralismo"
+    },
+    {
+      "id": "ramo-intentona",
+      "fromStop": "leitura-integralismo",
+      "title": "Intentona Comunista de 1935",
+      "reason": "Apresenta os levantes de novembro de 1935, cuja repressão serviu de justificativa para o endurecimento do regime.",
+      "question": "Como o governo usou a Intentona para ampliar seus poderes de exceção?",
+      "destination": {
+        "type": "verbete",
+        "slug": "intentona-comunista"
+      },
+      "convergesAt": "leitura-era-vargas"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo as revoltas de 1922 e 1924, a Revolução de 1930 e o golpe de 1937."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne militares, políticos e intelectuais do período."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Permite consultar a Ação Integralista, a Aliança Nacional Libertadora e o Partido Comunista."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-br30-atlas-primeira-republica",
+      "title": "FGV CPDOC — Atlas Histórico do Brasil: Primeira República (1889–1930)",
+      "url": "https://atlas.fgv.br/capitulos/primeira-republica-1889-1930"
+    },
+    {
+      "id": "src-br30-cpdoc-vargas",
+      "title": "FGV CPDOC — Exposição Virtual: Governo Vargas",
+      "url": "https://expo-virtual-cpdoc.fgv.br/governo-vargas"
+    },
+    {
+      "id": "src-br30-constituicao-1937",
+      "title": "Brasil — Constituição dos Estados Unidos do Brasil de 10 de novembro de 1937 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao37.htm"
+    }
+  ]
+}

@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-reforma-protestante",
+  "slug": "reforma-protestante",
+  "kind": "acontecimento",
+  "classificationNote": "Leitura preparada na Onda 39 ([conferência de IA]). Reforma Protestante, de 1517 à Paz de Vestfália e a seus efeitos de longo prazo; sem revisão humana.",
+  "title": "Reforma Protestante",
+  "kicker": "Ruptura religiosa do século XVI",
+  "summary": "Iniciada em 1517 com as teses de Martinho Lutero, a Reforma Protestante rompeu a unidade da cristandade ocidental, criou novas igrejas e provocou a Contrarreforma católica e décadas de guerras religiosas; suas consequências para o Estado, a cultura e a economia ainda são debatidas.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 39 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "A Reforma Protestante foi o movimento religioso, político e cultural que, no século XVI, rompeu a unidade da cristandade ocidental sob a autoridade do papa. Começou em 1517, quando o monge alemão Martinho Lutero divulgou suas noventa e cinco teses contra a venda de indulgências.",
+        "Dela nasceram as principais igrejas protestantes, como a luterana, a reformada ou calvinista e a anglicana, além de movimentos mais radicais. A Igreja Católica respondeu com a Contrarreforma, que renovou sua doutrina e sua organização.",
+        "A data de seu fim é discutida: alguns historiadores a encerram com a Paz de Augsburgo, em 1555; outros, com a Paz de Vestfália, em 1648, que pôs fim à Guerra dos Trinta Anos.",
+        "Mais do que um acontecimento único, a Reforma foi um conjunto de movimentos diversos, que divergiam entre si em teologia, organização e relação com o poder político, mas compartilhavam a rejeição da autoridade papal."
+      ],
+      "question": "Uma disputa teológica pode transformar a política de um continente?",
+      "bridge": "O capítulo seguinte volta à Igreja do fim da Idade Média.",
+      "sourceIds": ["src-wiki-topic-reforma-protestante", "src-wiki-topic-igreja-catolica"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-igreja-catolica"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "No fim da Idade Média, a Igreja enfrentava críticas por corrupção, acúmulo de riquezas e envolvimento político do papado. Reformadores anteriores, como John Wycliffe, na Inglaterra, e Jan Hus, na Boêmia, já haviam contestado a autoridade papal; Hus foi queimado como herege em 1415.",
+        "O Renascimento e o humanismo valorizaram a leitura direta dos textos antigos, inclusive da Bíblia em suas línguas originais, e humanistas como Erasmo criticaram os abusos do clero. A imprensa de tipos móveis permitiu que panfletos e traduções circulassem rapidamente.",
+        "O estopim foi a venda de indulgências, perdões de penas espirituais oferecidos em troca de contribuições, usada para financiar a reconstrução da Basílica de São Pedro, em Roma. Lutero contestou essa prática em 1517, em Wittenberg.",
+        "O contexto político também pesou. Príncipes alemães, cidades livres e reis viam na ruptura com Roma uma oportunidade de ampliar sua autonomia diante do imperador e do papa e de apropriar-se de bens da Igreja."
+      ],
+      "question": "Por que a imprensa foi decisiva para a Reforma?",
+      "bridge": "Os princípios mostram a teologia reformada.",
+      "sourceIds": [
+        "src-wiki-topic-reforma-protestante",
+        "src-wiki-topic-renascimento",
+        "src-wiki-topic-humanismo",
+        "src-wiki-topic-imprensa"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-renascimento", "wiki-topic-humanismo", "wiki-topic-imprensa"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "Três princípios resumem a teologia da Reforma. Somente a fé: a salvação vem da graça de Deus recebida pela fé, e não das obras ou das indulgências. Somente a Escritura: a Bíblia é a autoridade suprema, acima da tradição e do papa.",
+        "O sacerdócio universal dos crentes afirma que todo cristão tem acesso direto a Deus, sem necessidade da mediação exclusiva do clero. Daí a ênfase na tradução da Bíblia para as línguas vernáculas e na alfabetização dos fiéis.",
+        "Os reformadores também reduziram o número de sacramentos, aboliram o celibato obrigatório do clero e fecharam mosteiros, transformações que tiveram grandes efeitos sociais e econômicos nas regiões que aderiram à Reforma.",
+        "Calvino acrescentou a doutrina da predestinação, segundo a qual Deus escolhe desde sempre quem será salvo, e uma organização eclesiástica baseada em pastores, presbíteros e disciplina moral rigorosa da comunidade."
+      ],
+      "question": "Por que a tradução da Bíblia era um ato político?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-reforma-protestante", "src-wiki-topic-protestantismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-protestantismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Indulgência é a remissão de penas pelos pecados concedida pela Igreja. Protestante vem do protesto de príncipes luteranos, em 1529, contra decisões imperiais desfavoráveis. Luteranismo é a tradição que segue Lutero; calvinismo, a que segue João Calvino, com ênfase na predestinação.",
+        "Contrarreforma, ou Reforma Católica, é a reação da Igreja de Roma, com o Concílio de Trento, entre 1545 e 1563, a fundação da Companhia de Jesus, em 1540, e o fortalecimento da Inquisição.",
+        "Cuius regio, eius religio, de quem é a região, dele é a religião, é a fórmula da Paz de Augsburgo, de 1555, que permitia a cada príncipe do Sacro Império escolher entre o catolicismo e o luteranismo para seu território."
+      ],
+      "question": "A fórmula de Augsburgo era tolerância ou imposição?",
+      "bridge": "A cronologia acompanha a expansão e os conflitos.",
+      "sourceIds": [
+        "src-wiki-topic-luteranismo",
+        "src-wiki-topic-contrarreforma",
+        "src-wiki-topic-companhia-de-jesus",
+        "src-wiki-topic-sacro-imperio-romano-germanico"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-luteranismo",
+            "wiki-topic-contrarreforma",
+            "wiki-topic-companhia-de-jesus",
+            "wiki-topic-sacro-imperio-romano-germanico"
+          ],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Lutero foi excomungado em 1521 e, na Dieta de Worms, recusou-se a retratar-se. Protegido por príncipes alemães, traduziu a Bíblia para o alemão. Em Zurique, Ulrico Zuínglio liderou outra reforma, e em Genebra João Calvino organizou uma cidade reformada que se tornou modelo para protestantes da França, da Escócia e dos Países Baixos.",
+        "Na Inglaterra, Henrique VIII rompeu com Roma em 1534, por motivos dinásticos e políticos, e tornou-se chefe da Igreja da Inglaterra. Na Alemanha, a Guerra dos Camponeses, de 1524 e 1525, foi reprimida com apoio de Lutero, e os anabatistas, que rejeitavam o batismo de crianças, foram perseguidos por católicos e protestantes.",
+        "As guerras de religião devastaram a França na segunda metade do século XVI, e a Guerra dos Trinta Anos, entre 1618 e 1648, arrasou a Europa central, até que a Paz de Vestfália consolidou a divisão religiosa e a soberania dos Estados.",
+        "Na França, o massacre da noite de São Bartolomeu, em 1572, matou milhares de protestantes, chamados huguenotes. O Édito de Nantes, de 1598, concedeu-lhes tolerância limitada, revogada por Luís XIV em 1685."
+      ],
+      "question": "Por que a Guerra dos Trinta Anos foi tão destrutiva?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": ["src-wiki-topic-reforma-protestante", "src-wiki-topic-guerra-dos-trinta-anos"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerra-dos-trinta-anos"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Martinho Lutero, monge agostiniano e professor em Wittenberg, foi o iniciador da Reforma e um de seus autores mais lidos. João Calvino, jurista francês exilado em Genebra, sistematizou a teologia reformada nas Institutas da religião cristã.",
+        "Ulrico Zuínglio, em Zurique, e Filipe Melâncton, colaborador de Lutero, também tiveram papel central. Do lado católico, Inácio de Loyola fundou a Companhia de Jesus, que se tornou instrumento da Contrarreforma e das missões.",
+        "Séculos depois, o sociólogo Max Weber, em A ética protestante e o espírito do capitalismo, de 1905, argumentou que a ética calvinista do trabalho e da poupança favoreceu o desenvolvimento do capitalismo moderno."
+      ],
+      "question": "A religião explica o desenvolvimento econômico?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-max-weber",
+        "src-wiki-topic-a-etica-protestante-e-o-espirito-do-capitalismo"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Martinho Lutero, João Calvino, Ulrico Zuínglio e Inácio de Loyola aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-max-weber",
+            "wiki-topic-a-etica-protestante-e-o-espirito-do-capitalismo"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "A historiografia protestante tradicional viu a Reforma como libertação da consciência e precursora da liberdade moderna. A historiografia católica enfatizou a ruptura da unidade cristã e a violência que ela desencadeou.",
+        "Historiadores marxistas, como Friedrich Engels, interpretaram os conflitos da Reforma como expressão de lutas de classe, especialmente na Guerra dos Camponeses. Historiadores sociais mais recentes estudam a religião vivida, a família, a disciplina e a alfabetização.",
+        "Também se discute a chamada confessionalização: tanto Estados católicos quanto protestantes usaram a religião para disciplinar súditos e fortalecer o poder central, o que aproxima os dois lados mais do que as polêmicas sugerem.",
+        "Outra linha de pesquisa estuda os efeitos da Reforma sobre a educação e a alfabetização: a exigência de leitura da Bíblia teria favorecido a escolarização em regiões protestantes, hipótese que alguns economistas e historiadores testaram com dados quantitativos."
+      ],
+      "question": "A Reforma libertou consciências ou fortaleceu Estados?",
+      "bridge": "As experiências mostram a Reforma no Brasil.",
+      "sourceIds": ["src-wiki-topic-reforma-protestante", "src-wiki-topic-friedrich-engels"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "No Brasil colonial, a Contrarreforma esteve presente desde a chegada dos jesuítas, em 1549, que se dedicaram à catequese dos indígenas e à educação. O protestantismo apareceu em episódios ligados a invasões: a França Antártica, no Rio de Janeiro, com calvinistas franceses, e o domínio holandês no Nordeste, no século XVII.",
+        "No século XIX, imigrantes alemães trouxeram o luteranismo, e missionários americanos fundaram igrejas presbiterianas, metodistas e batistas. A Constituição republicana de 1891 separou Igreja e Estado e garantiu liberdade de culto.",
+        "No século XX, o crescimento pentecostal transformou o campo religioso brasileiro. Segundo o Censo de 2022, os evangélicos já representavam mais de um quarto da população, com crescente presença na vida política.",
+        "Esse percurso mostra que o protestantismo brasileiro tem origens diversas: igrejas de imigração, igrejas de missão e igrejas pentecostais e neopentecostais nascidas no próprio país, com doutrinas, públicos e posições políticas bastante diferentes."
+      ],
+      "question": "Como o crescimento evangélico está mudando a política brasileira?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-companhia-de-jesus", "src-wiki-topic-protestantismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é a tese de Weber: críticos argumentam que o capitalismo floresceu também em regiões católicas, como as cidades italianas, e que fatores econômicos e institucionais pesam mais que a religião.",
+        "O segundo é sobre a relação entre Reforma e modernidade: a Reforma abriu caminho para a tolerância, o individualismo e a democracia, ou produziu intolerância e Estados confessionais? Os reformadores não defendiam a liberdade religiosa, que surgiu mais tarde, em parte como resposta às guerras.",
+        "O terceiro trata do antissemitismo de textos tardios de Lutero, usados séculos depois pela propaganda nazista, tema que igrejas luteranas reconheceram e repudiaram publicamente."
+      ],
+      "question": "Os reformadores defendiam a liberdade religiosa?",
+      "bridge": "O capítulo seguinte liga a Reforma a outras leituras.",
+      "sourceIds": ["src-wiki-topic-reforma-protestante", "src-wiki-topic-capitalismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "A Reforma Protestante dialoga com a formação do Estado moderno e da soberania, com o capitalismo e a tese de Weber, com o Iluminismo e o liberalismo, que herdaram parte de sua defesa da consciência individual, e com a colonização das Américas, onde católicos e protestantes disputaram territórios e almas.",
+        "Liga-se também à democracia cristã e ao debate sobre religião e política no Brasil contemporâneo."
+      ],
+      "question": "O que a democracia cristã herdou das disputas religiosas?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-reforma-protestante",
+        "src-wiki-topic-colonizacao-espanhola-da-america"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-reforma-protestante"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "A ética protestante e o espírito do capitalismo, de Weber, é o clássico sociológico. Biografias de Lutero e de Calvino e histórias gerais da Reforma, como as de Diarmaid MacCulloch, apresentam o período.",
+        "Estudos sobre o protestantismo e o pentecostalismo no Brasil mostram a continuidade dessa história no país."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-a-etica-protestante-e-o-espirito-do-capitalismo"],
+      "review": null,
+      "gap": "Edições brasileiras de MacCulloch e das biografias de Lutero e Calvino aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre a Reforma Protestante, a Igreja Católica, o Renascimento, o humanismo, a imprensa, o protestantismo, o luteranismo, a Contrarreforma, a Companhia de Jesus, o Sacro Império, a Guerra dos Trinta Anos, Max Weber, Engels e o capitalismo.",
+        "As interpretações historiográficas são apresentadas como debate."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-reforma-protestante",
+            "src-wiki-topic-igreja-catolica",
+            "src-wiki-topic-renascimento",
+            "src-wiki-topic-humanismo",
+            "src-wiki-topic-imprensa",
+            "src-wiki-topic-protestantismo",
+            "src-wiki-topic-luteranismo",
+            "src-wiki-topic-contrarreforma",
+            "src-wiki-topic-companhia-de-jesus",
+            "src-wiki-topic-sacro-imperio-romano-germanico",
+            "src-wiki-topic-guerra-dos-trinta-anos",
+            "src-wiki-topic-max-weber",
+            "src-wiki-topic-a-etica-protestante-e-o-espirito-do-capitalismo",
+            "src-wiki-topic-friedrich-engels",
+            "src-wiki-topic-capitalismo",
+            "src-wiki-topic-colonizacao-espanhola-da-america"
+          ]
+        }
+      ]
+    }
+  ]
+}

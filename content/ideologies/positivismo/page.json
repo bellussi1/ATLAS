@@ -3,16 +3,20 @@
   "id": "ideology-page-positivismo",
   "slug": "positivismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 30 ([conferência de IA]). Positivismo de Comte, sua recepção na sociologia e na filosofia da ciência e sua influência na República brasileira; sem revisão humana.",
   "title": "Positivismo",
-  "kicker": "Ideologia política",
-  "summary": "Positivismo é uma corrente filosófica, sociológica e política associada principalmente a Auguste Comte, que defende que o conhecimento científico é a única forma de conhecimento verdadeiro. O termo surgiu por volta de 1830 nas línguas alemã e francesa, e a escola ganhou força na Europa na segunda metade do século XIX e início do XX. O verbete mostra sua influência na sociologia de Durkheim, na historiografia, no positivismo lógico e no Brasil, onde inspirou o lema da bandeira. Também registra críticas, como as de Dilthey e do antipositivismo de Max Weber.",
+  "kicker": "Doutrina filosófica e política",
+  "summary": "Criado por Auguste Comte para reorganizar a sociedade pela ciência depois da Revolução Francesa, o positivismo marcou a sociologia, inspirou militares republicanos brasileiros e deixou o lema Ordem e Progresso na bandeira.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 30 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,13 +26,15 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Positivismo é uma corrente filosófica, sociológica e política associada principalmente a Auguste Comte, que defende que o conhecimento científico é a única forma de conhecimento verdadeiro. O termo surgiu por volta de 1830 nas línguas alemã e francesa, e a escola ganhou força na Europa na segunda metade do século XIX e início do XX. O verbete mostra sua influência na sociologia de Durkheim, na historiografia, no positivismo lógico e no Brasil, onde inspirou o lema da bandeira. Também registra críticas, como as de Dilthey e do antipositivismo de Max Weber."
+        "Positivismo é a doutrina filosófica, criada por Auguste Comte na primeira metade do século XIX, segundo a qual o conhecimento científico é a única forma de conhecimento verdadeiro. Para os positivistas, só se pode afirmar que uma teoria é correta se ela foi comprovada por métodos científicos válidos.",
+        "Comte quis mais que uma teoria do conhecimento: buscou estabelecer uma nova doutrina social baseada na ciência, como resposta à desordem associada à Revolução Francesa. Daí nasceram a sociologia, termo que ele difundiu, e uma religião laica, a Religião da Humanidade.",
+        "O positivismo teve influência desigual pelo mundo, mas foi especialmente forte no Brasil, onde inspirou militares e políticos republicanos e deixou o lema Ordem e Progresso na bandeira nacional."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-positivismo"],
+      "question": "Por que uma filosofia da ciência se transformou em programa político e até em religião?",
+      "bridge": "O capítulo seguinte volta à França pós-revolucionária em que Comte formulou sua doutrina.",
+      "sourceIds": ["src-wiki-topic-positivismo", "src-wiki-topic-auguste-comte"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
@@ -39,66 +45,64 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo trata da origem desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Auguste Comte nasceu em Montpellier em 1798, numa França marcada pela Revolução, pelo Império napoleônico e pela Restauração. Jovem, trabalhou como secretário de Henri de Saint-Simon, e há debates sobre o quanto se apropriou das ideias do mestre.",
+        "Entre 1830 e 1842 publicou o Curso de filosofia positiva, em que apresentou a lei dos três estados e a classificação das ciências. Em 1838 introduziu o termo sociologia como neologismo, embora Sieyès já o tivesse usado em 1780 com outro sentido.",
+        "Nos últimos anos, até sua morte em Paris, em 1857, Comte dedicou-se à organização de um culto positivista, com calendário, sacramentos e santos laicos, o que dividiu seus seguidores entre os que aceitavam a religião e os que ficavam apenas com o método."
+      ],
+      "question": "O que a experiência revolucionária francesa ensinou a Comte sobre ordem e mudança?",
+      "bridge": "Os princípios da doutrina explicam essa ambição de reorganizar a sociedade inteira.",
+      "sourceIds": ["src-wiki-topic-auguste-comte"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-auguste-comte"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Para os positivistas, somente pode-se afirmar que uma teoria é correta se foi comprovada por métodos científicos válidos."
+        "A lei dos três estados afirma que o pensamento humano passa por uma fase teológica, que explica o mundo por vontades sobrenaturais, por uma fase metafísica, que recorre a entidades abstratas, e por uma fase positiva, que busca leis a partir da observação.",
+        "A classificação das ciências ordena os saberes do mais geral e simples ao mais complexo: matemática, astronomia, física, química, biologia e, no topo, a sociologia. Comte comparou a sociedade ao corpo humano e a sociologia à anatomia.",
+        "Dessa analogia decorria uma distinção entre estática social, que estuda as condições de ordem e coesão, e dinâmica social, que estuda as leis do progresso. O bom governo seria aquele que conciliasse as duas.",
+        "Na política, o positivismo valoriza ordem e progresso como termos inseparáveis: a mudança social deveria ocorrer sem rupturas, guiada por uma elite esclarecida e por um poder espiritual que formasse a opinião pública."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-positivismo"],
+      "question": "A analogia entre sociedade e organismo favorece a reforma ou a conservação?",
+      "bridge": "O capítulo seguinte esclarece os conceitos que circularam a partir dessas teses.",
+      "sourceIds": ["src-wiki-topic-positivismo", "src-wiki-topic-auguste-comte"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "Para os positivistas, somente pode-se afirmar que uma teoria é correta se foi comprovada por métodos científicos válidos.",
-              "paragraphs": [
-                "Para os positivistas, somente pode-se afirmar que uma teoria é correta se foi comprovada por métodos científicos válidos."
-              ],
-              "sourceIds": ["src-wiki-topic-positivismo"],
-              "entityIds": ["wiki-topic-positivismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Também chamada de positivism, Positivismo lógico, logical positivism, Círculo de Viena."
+        "Positivo, para Comte, significa real, útil, certo e preciso, em oposição ao especulativo. Altruísmo, palavra que ele cunhou, designa a disposição de viver para os outros, núcleo moral da Religião da Humanidade.",
+        "Poder espiritual e poder temporal são as duas autoridades da sociedade positiva: a primeira, exercida por sábios, educaria e aconselharia; a segunda, exercida por industriais e governantes, administraria.",
+        "Ditadura republicana foi a fórmula de parte dos positivistas brasileiros para um Executivo forte, acima dos partidos, encarregado de conduzir a sociedade ao estado positivo. Positivismo lógico, no século XX, é outra coisa: uma filosofia da ciência centrada na análise lógica da linguagem e na verificação empírica.",
+        "Definição operacional, termo cunhado no livro A lógica da física moderna, de 1927, expressa uma ideia afim ao espírito positivo: um conceito vale pelo procedimento que permite medi-lo."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-positivismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "question": "Por que o mesmo rótulo designa uma religião laica e uma filosofia analítica da ciência?",
+      "bridge": "A cronologia separa essas fases e lugares.",
+      "sourceIds": ["src-wiki-topic-positivismo", "src-wiki-topic-auguste-comte"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -116,17 +120,20 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Durkheim cria o primeiro departamento europeu de sociologia na Universidade de Bordeaux.",
-        "É publicado o livro A Lógica da Física Moderna, que cunhou o termo definição operacional.",
-        "Durkheim manteve e refinou o método positivista, sustentando que as ciências sociais continuam as ciências naturais no domínio da atividade humana.",
-        "O lema Ordem e Progresso da bandeira do Brasil foi inspirado pelo lema positivista, e várias pessoas envolvidas na Proclamação da República eram seguidoras de Comte.",
-        "O positivismo lógico cresceu a partir das discussões do Primeiro Círculo de Viena, que se reuniu no Café Central antes da Primeira Guerra Mundial."
+        "Na França do Segundo Império e da Terceira República, o positivismo influenciou reformas educacionais laicas e a nascente sociologia. Em 1895, Émile Durkheim criou na Universidade de Bordeaux o primeiro departamento europeu de sociologia, mantendo e refinando o método positivista.",
+        "No Brasil, a Igreja Positivista foi fundada em 1881 por Miguel Lemos e Raimundo Teixeira Mendes. Na Escola Militar, Benjamin Constant difundiu as ideias de Comte entre a jovem oficialidade, e em 1889 foi um dos principais articuladores do levante republicano.",
+        "Antes da Primeira Guerra Mundial, discussões no Café Central, em Viena, deram origem ao primeiro Círculo de Viena, berço do positivismo lógico, que nos anos 1920 e 1930 reuniu filósofos e cientistas em torno da unidade da ciência."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-positivismo"],
+      "question": "Por que o positivismo teve mais peso político no Brasil do que na própria França?",
+      "bridge": "O capítulo seguinte apresenta os principais nomes.",
+      "sourceIds": [
+        "src-wiki-topic-positivismo",
+        "src-wiki-topic-emile-durkheim",
+        "src-wiki-topic-auguste-comte",
+        "src-wiki-topic-benjamin-constant-militar"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -161,7 +168,7 @@
             },
             {
               "id": "contexto-1",
-              "title": "Contexto 1",
+              "title": "Contexto",
               "kicker": "Situação histórica",
               "summary": "Durkheim manteve e refinou o método positivista, sustentando que as ciências sociais continuam as ciências naturais no domínio da atividade humana.",
               "paragraphs": [
@@ -173,7 +180,7 @@
             },
             {
               "id": "contexto-2",
-              "title": "Contexto 2",
+              "title": "Contexto",
               "kicker": "Situação histórica",
               "summary": "O lema Ordem e Progresso da bandeira do Brasil foi inspirado pelo lema positivista, e várias pessoas envolvidas na Proclamação da República eram seguidoras de Comte.",
               "paragraphs": [
@@ -185,7 +192,7 @@
             },
             {
               "id": "contexto-3",
-              "title": "Contexto 3",
+              "title": "Contexto",
               "kicker": "Situação histórica",
               "summary": "O positivismo lógico cresceu a partir das discussões do Primeiro Círculo de Viena, que se reuniu no Café Central antes da Primeira Guerra Mundial.",
               "paragraphs": [
@@ -200,11 +207,25 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1895, "end": 1895 },
-            { "itemId": "marco-2", "start": 1927, "end": 1927 }
+            {
+              "itemId": "marco-1",
+              "start": 1895,
+              "end": 1895
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1927,
+              "end": 1927
+            }
           ],
           "entityIds": ["wiki-topic-positivismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-benjamin-constant-militar"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -213,28 +234,54 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Auguste Comte é frequentemente considerado o primeiro filósofo da ciência no sentido moderno. John Stuart Mill admirou seu método, mas rejeitou a religião positivista e o autoritarismo de seu projeto político.",
+        "Émile Durkheim afastou-se da metafísica de Comte, mas sustentou que as ciências sociais continuam as ciências naturais no domínio da atividade humana, e que fatos sociais devem ser tratados como coisas.",
+        "No Brasil, Benjamin Constant, nascido em Niterói em 1836 e morto em 1891, uniu positivismo e carreira militar, chegando a defender, em perspectiva distante, o fim das Forças Armadas. Júlio de Castilhos levou a doutrina ao governo do Rio Grande do Sul."
+      ],
+      "question": "O que Durkheim manteve e o que abandonou da herança de Comte?",
+      "bridge": "As vertentes mostram como esses autores se separaram.",
+      "sourceIds": [
+        "src-wiki-topic-auguste-comte",
+        "src-wiki-topic-john-stuart-mill",
+        "src-wiki-topic-emile-durkheim",
+        "src-wiki-topic-benjamin-constant-militar",
+        "src-wiki-topic-julio-de-castilhos"
+      ],
+      "gap": "Verbetes dedicados de Miguel Lemos, Raimundo Teixeira Mendes e Henri de Saint-Simon aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-auguste-comte",
+            "person-john-stuart-mill",
+            "wiki-topic-emile-durkheim",
+            "wiki-topic-julio-de-castilhos"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O positivismo ortodoxo, ou religioso, seguiu a fase final de Comte e organizou templos, como o Templo da Humanidade no Rio de Janeiro. O positivismo heterodoxo, ou científico, ficou com o método e a classificação das ciências e recusou o culto.",
+        "O positivismo político brasileiro defendeu uma república centralizada, laica e conduzida por um Executivo forte. No Rio Grande do Sul, o castilhismo deu a essa ideia forma constitucional, com amplos poderes ao presidente do estado.",
+        "O positivismo lógico do século XX, por fim, compartilha com Comte o respeito à ciência, mas não sua filosofia da história nem sua política."
+      ],
+      "question": "Uma república laica pode ser conduzida por um Executivo sem freios?",
+      "bridge": "As experiências mostram onde essas vertentes tiveram efeito concreto.",
+      "sourceIds": ["src-wiki-topic-positivismo", "src-wiki-topic-julio-de-castilhos"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -243,75 +290,93 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A bandeira republicana de 1889, com o lema Ordem e Progresso, foi inspirada na fórmula positivista. Várias pessoas envolvidas na Proclamação eram seguidoras de Comte, ainda que a Proclamação em si não possa ser atribuída aos positivistas, cuja influência foi maior durante a consolidação do regime.",
+        "O próprio desenho da bandeira, com o céu do Rio de Janeiro na manhã de 15 de novembro e a faixa com o lema, foi elaborado por Teixeira Mendes e Miguel Lemos com a colaboração de outros positivistas, o que dá dimensão da presença do grupo no novo regime.",
+        "Os positivistas defenderam a separação entre Igreja e Estado, o casamento civil e o ensino laico, incorporados à ordem republicana. No Rio Grande do Sul, a Constituição estadual inspirada por Júlio de Castilhos vigorou por décadas e formou uma geração de políticos gaúchos.",
+        "Essa tradição de Executivo forte e de modernização conduzida pelo Estado é apontada por parte da historiografia como uma das raízes do estilo político de Getúlio Vargas, formado no castilhismo."
+      ],
+      "question": "Até que ponto a República brasileira foi positivista?",
+      "bridge": "O capítulo de debates organiza as críticas.",
+      "sourceIds": [
+        "src-wiki-topic-positivismo",
+        "src-wiki-topic-julio-de-castilhos",
+        "src-wiki-topic-getulio-vargas"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-getulio-vargas"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["O positivismo tem sido criticado pelo seu reducionismo."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-positivismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "O positivismo tem sido criticado pelo seu reducionismo: ao exigir que todo conhecimento siga o modelo das ciências naturais, deixaria de fora a interpretação, os valores e a experiência histórica.",
+        "Na filosofia da ciência do século XX, críticos do positivismo lógico argumentaram que a verificação empírica não basta para separar ciência de não ciência e que a observação já está carregada de teoria.",
+        "Na política, liberais criticaram o autoritarismo do projeto comtiano, que subordinava liberdades individuais à ordem social. No Brasil, o debate é sobre o peso real dos positivistas em 1889 e sobre a herança de seu modelo de Estado tutelar.",
+        "Defensores do legado positivista lembram, porém, que a doutrina impulsionou a laicização do Estado, a educação científica e a ideia de que políticas públicas devem se apoiar em evidências, princípios hoje amplamente aceitos."
+      ],
+      "question": "A crítica ao reducionismo invalida o positivismo ou apenas seus excessos?",
+      "bridge": "O capítulo seguinte liga o positivismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-positivismo", "src-wiki-topic-john-stuart-mill"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "O positivismo tem sido criticado pelo seu reducionismo.",
-              "paragraphs": ["O positivismo tem sido criticado pelo seu reducionismo."],
-              "sourceIds": ["src-wiki-topic-positivismo"],
-              "entityIds": ["wiki-topic-positivismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O positivismo dialoga com o Iluminismo, de que herda a confiança na ciência, e com o republicanismo e a Primeira República, que ajudou a moldar no Brasil. Antecipa a tecnocracia, na ideia de governo por especialistas, e contrasta com o liberalismo, na relação entre ordem e liberdade.",
+        "A herança castilhista conecta a doutrina à Era Vargas e às discussões sobre centralização e federalismo."
+      ],
+      "question": "O que o federalismo de 1891 e o castilhismo gaúcho tinham em tensão?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-positivismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "O Discurso sobre o espírito positivo, de Comte, é a introdução mais curta à doutrina. Auguste Comte e o positivismo, de John Stuart Mill, de 1865, oferece a leitura crítica de um admirador. As regras do método sociológico, de Durkheim, mostra a herança na sociologia.",
+        "Para o Brasil, a historiografia sobre a Proclamação e sobre o castilhismo ajuda a medir a distância entre doutrina e prática."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-john-stuart-mill", "src-wiki-topic-emile-durkheim"],
+      "gap": "Edições brasileiras de Comte e Mill aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -320,9 +385,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 9 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre positivismo, Auguste Comte, Émile Durkheim, John Stuart Mill, Benjamin Constant, Júlio de Castilhos e Getúlio Vargas.",
+        "A avaliação do papel dos positivistas na Proclamação segue a ressalva registrada nas fontes e não atribui o evento a um único grupo."
       ],
       "question": null,
       "bridge": null,
@@ -330,7 +396,25 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-positivismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-positivismo",
+            "src-wiki-topic-auguste-comte",
+            "src-wiki-topic-emile-durkheim",
+            "src-wiki-topic-benjamin-constant-militar",
+            "src-wiki-topic-john-stuart-mill",
+            "src-wiki-topic-julio-de-castilhos",
+            "src-wiki-topic-getulio-vargas",
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-primeira-republica-brasileira"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

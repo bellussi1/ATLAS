@@ -3,16 +3,20 @@
   "id": "ideology-page-eurasianismo",
   "slug": "eurasianismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 34 ([conferência de IA]). Eurasianismo clássico dos emigrados e neoeurasianismo pós-soviético; sem revisão humana.",
   "title": "Eurasianismo",
-  "kicker": "Ideologia política",
-  "summary": "O eurasianismo é um movimento político russo que surgiu na comunidade de emigrantes russos na década de 1920 e postula que a Rússia pertence ao conceito geopolítico da Eurásia, nem europeu nem asiático. Apoiou em parte a revolução bolchevique sem aderir ao comunismo. Após deixar de publicar seus periódicos em 1929, ressurgiu parcialmente com a dissolução da União Soviética em 1991, quando parte de sua ideologia foi incorporada a um novo movimento com o mesmo nome. O verbete também trata de correntes neoeurasianas e de usos políticos posteriores.",
+  "kicker": "Doutrina geopolítica russa",
+  "summary": "Nascido entre emigrados russos dos anos 1920, o eurasianismo afirmou que a Rússia não é Europa nem Ásia, mas uma civilização eurasiática própria; renovado depois de 1991 por Aleksandr Dugin, tornou-se referência de projetos imperiais e antiocidentais.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 34 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O eurasianismo é um movimento político russo que surgiu na comunidade de emigrantes russos na década de 1920 e postula que a Rússia pertence ao conceito geopolítico da Eurásia, nem europeu nem asiático. Apoiou em parte a revolução bolchevique sem aderir ao comunismo. Após deixar de publicar seus periódicos em 1929, ressurgiu parcialmente com a dissolução da União Soviética em 1991, quando parte de sua ideologia foi incorporada a um novo movimento com o mesmo nome. O verbete também trata de correntes neoeurasianas e de usos políticos posteriores."
+        "Eurasianismo é a doutrina que defende que a civilização russa não pertence à categoria europeia nem à asiática, mas a um espaço geopolítico e cultural próprio, a Eurásia, formado pela convivência histórica de povos eslavos, turcos, mongóis e fino-úgricos.",
+        "O movimento desenvolveu-se na década de 1920 entre emigrados russos que haviam fugido da revolução, mas que, em parte, passaram a apoiar o regime bolchevique como continuador do Estado eurasiático. Depois da dissolução da União Soviética, parte de suas ideias foi incorporada a um novo movimento com o mesmo nome.",
+        "Hoje, o eurasianismo é estudado tanto como corrente intelectual quanto como referência de políticos e ideólogos que defendem a influência russa sobre o antigo espaço soviético e a oposição ao Ocidente liberal."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Uma civilização pode ser definida pela geografia?",
+      "bridge": "O capítulo seguinte volta à emigração russa dos anos 1920.",
       "sourceIds": ["src-wiki-topic-eurasianismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,29 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Movimento desenvolvido na década de 1920 na comunidade de emigrantes russos, que apoiou em parte a revolução bolchevique."
+        "A Revolução Russa e a guerra civil levaram centenas de milhares de russos ao exílio em cidades como Praga, Berlim, Paris e Sófia. Entre eles, jovens intelectuais buscaram explicar a revolução e o futuro da Rússia fora das categorias de restauração monárquica ou de democracia liberal.",
+        "Em 1920, o linguista Nikolai Trubetskoy publicou Europa e humanidade, crítica ao eurocentrismo. Em 1921, ele, o geógrafo Piotr Savitsky e outros lançaram em Sófia a coletânea Êxodo para o Oriente, manifesto do movimento.",
+        "Os eurasianistas reinterpretaram a dominação mongol sobre a Rússia medieval não como catástrofe, mas como fonte de unidade estatal, e defenderam que a Rússia deveria voltar-se para o Oriente e para suas raízes ortodoxas e asiáticas, em vez de imitar a Europa.",
+        "Também valorizaram a experiência dos impérios das estepes, de Gengis Khan aos czares, como antecedentes de um Estado capaz de unificar povos diversos num território imenso, e criticaram as reformas ocidentalizantes de Pedro, o Grande."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-eurasianismo"],
+      "question": "Por que a derrota na guerra civil levou emigrados a repensar a identidade russa?",
+      "bridge": "Os princípios mostram o núcleo da doutrina.",
+      "sourceIds": [
+        "src-wiki-topic-eurasianismo",
+        "src-wiki-topic-revolucao-russa-de-1917",
+        "src-wiki-topic-guerra-civil-russa"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "Movimento desenvolvido na década de 1920 na comunidade de emigrantes russos, que apoiou em parte a revolução bolchevique.",
-              "paragraphs": [
-                "Movimento desenvolvido na década de 1920 na comunidade de emigrantes russos, que apoiou em parte a revolução bolchevique."
-              ],
-              "sourceIds": ["src-wiki-topic-eurasianismo"],
-              "entityIds": ["wiki-topic-eurasianismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["event-russian-revolution", "wiki-topic-guerra-civil-russa"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,49 +76,37 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Defende que a civilização russa não pertence às categorias europeia ou asiática, mas ao conceito geopolítico da Eurásia."
+        "O primeiro princípio é a existência de civilizações distintas, cada uma com valores próprios, contra a ideia de uma civilização universal identificada com a Europa ocidental. O segundo é a unidade geográfica e histórica da Eurásia, cujas planícies teriam produzido uma comunidade de destino entre seus povos.",
+        "O terceiro é a ideocracia: o Estado eurasiático deveria ser guiado por uma ideia comum, e não pelo jogo de partidos e interesses da democracia liberal. O quarto é a centralidade da ortodoxia, combinada com respeito às outras religiões da região.",
+        "Os eurasianistas clássicos rejeitavam o racismo biológico e o pan-eslavismo étnico, insistindo na comunidade de destino entre povos de origens diferentes, ainda que sob liderança cultural russa, ponto que críticos consideram contraditório.",
+        "Parte dos eurasianistas viu no Estado soviético, apesar do ateísmo, a preservação da unidade eurasiática; opositores entre os emigrados acusaram-nos de pedir compromisso e apoio ao regime soviético."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Um Estado guiado por uma ideia única pode respeitar a diversidade de seus povos?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
       "sourceIds": ["src-wiki-topic-eurasianismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "Defende que a civilização russa não pertence às categorias europeia ou asiática, mas ao conceito geopolítico da Eurásia.",
-              "paragraphs": [
-                "Defende que a civilização russa não pertence às categorias europeia ou asiática, mas ao conceito geopolítico da Eurásia."
-              ],
-              "sourceIds": ["src-wiki-topic-eurasianismo"],
-              "entityIds": ["wiki-topic-eurasianismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Eurasianism, евразийство, yevraziystvo."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-eurasianismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Eurásia, no vocabulário do movimento, é o espaço geopolítico do antigo Império Russo e da União Soviética. Ideocracia é o governo orientado por uma ideia comum. Multipolaridade é a ordem internacional com vários centros de poder, oposta à hegemonia de uma única potência.",
+        "Neoeurasianismo designa a renovação da doutrina depois de 1991, sobretudo por Aleksandr Dugin. Passionariedade é o conceito do historiador Lev Gumilyov para a energia que, segundo ele, explicaria o surgimento e o declínio dos povos.",
+        "Mundo russo é a expressão usada por políticos e ideólogos para designar a comunidade de falantes de russo e de cultura russa além das fronteiras da Federação Russa."
+      ],
+      "question": "O conceito de mundo russo é cultural ou político?",
+      "bridge": "A cronologia acompanha a trajetória do movimento.",
+      "sourceIds": ["src-wiki-topic-eurasianismo", "src-wiki-topic-uniao-sovietica"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -135,14 +124,16 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os eurasianistas deixaram de publicar seus periódicos.",
-        "Após a dissolução da União Soviética, parte da ideologia do movimento foi incorporada a um novo movimento com o mesmo nome."
+        "Nos anos 1920, o movimento publicou livros e revistas e chegou a se dividir quando uma ala, em Paris, aproximou-se abertamente do comunismo soviético. Os eurasianistas criticaram as atividades anticomunistas de organizações como a União Militar Russa. Infiltrado pela polícia política soviética, o movimento declinou nos anos 1930.",
+        "O movimento teve presença em vários centros da emigração, com grupos em Praga, Belgrado, Paris e Berlim, e atraiu também músicos, historiadores e teólogos, que discutiam a missão histórica da Rússia depois da catástrofe da revolução.",
+        "Na União Soviética, o historiador Lev Gumilyov desenvolveu, sem se declarar eurasianista, teorias sobre a etnogênese dos povos das estepes que valorizavam a convivência entre russos e povos turcos e mongóis.",
+        "Depois da dissolução da União Soviética, em 1991, o eurasianismo ressurgiu na Rússia e no Cazaquistão. Aleksandr Dugin publicou em 1997 Fundamentos da geopolítica, e o presidente cazaque Nursultan Nazarbayev propôs a integração eurasiática, que resultou na União Econômica Eurasiática, em vigor desde 2015."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-eurasianismo"],
+      "question": "Por que o eurasianismo renasceu depois do fim da União Soviética?",
+      "bridge": "O capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": ["src-wiki-topic-eurasianismo", "src-wiki-topic-uniao-sovietica"],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -177,7 +168,13 @@
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 1929, "end": 1929 }],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 1929,
+              "end": 1929
+            }
+          ],
           "entityIds": ["wiki-topic-eurasianismo"],
           "markerIds": []
         }
@@ -188,43 +185,71 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Nikolai Trubetskoy, linguista de renome internacional, e Piotr Savitsky, geógrafo e economista, foram os fundadores do eurasianismo clássico. Lev Karsavin e Georges Vernadsky contribuíram com estudos de filosofia e história.",
+        "Lev Gumilyov, filho dos poetas Anna Akhmátova e Nikolai Gumilyov, passou anos nos campos do Gulag e formulou teorias sobre os povos das estepes que influenciaram o neoeurasianismo.",
+        "Aleksandr Dugin, filósofo e ativista, combinou eurasianismo, geopolítica e ideias da Escola Tradicionalista de René Guénon e Julius Evola, e defendeu uma quarta teoria política oposta ao liberalismo, ao comunismo e ao fascismo. A pesquisadora Marlène Laruelle é uma das principais estudiosas do movimento."
+      ],
+      "question": "O que o neoeurasianismo de Dugin conserva do eurasianismo clássico?",
+      "bridge": "As vertentes mostram as diferenças entre as fases.",
+      "sourceIds": ["src-wiki-topic-eurasianismo", "src-wiki-topic-tradicionalismo"],
+      "gap": "Verbetes dedicados de Nikolai Trubetskoy, Piotr Savitsky, Lev Gumilyov e Aleksandr Dugin aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-tradicionalismo"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O eurasianismo clássico dos anos 1920 era sobretudo um projeto intelectual de emigrados, centrado em cultura, linguística, geografia e religião. O neoeurasianismo pós-soviético tornou-se doutrina geopolítica, com ênfase na oposição aos Estados Unidos e à OTAN.",
+        "Entre os dois períodos, a doutrina sobreviveu em círculos reduzidos de emigrados e em leituras de intelectuais soviéticos dissidentes ou heterodoxos, até ser redescoberta e republicada na Rússia no fim dos anos 1980.",
+        "Há também um eurasianismo pragmático, adotado por governos da Ásia Central, especialmente o Cazaquistão, que usa a ideia para justificar integração econômica e convivência multiétnica sem projeto imperial russo.",
+        "O neoeurasianismo dialoga com o nacional-bolchevismo, que também busca unir radicais de esquerda e direita contra o liberalismo ocidental, e com movimentos de extrema-direita europeus que veem na Rússia um polo alternativo."
+      ],
+      "question": "O eurasianismo cazaque e o russo são o mesmo projeto?",
+      "bridge": "As experiências mostram a influência concreta.",
+      "sourceIds": ["src-wiki-topic-eurasianismo", "src-wiki-topic-nacional-bolchevismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-nacional-bolchevismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A União Econômica Eurasiática, que reúne Rússia, Belarus, Cazaquistão, Armênia e Quirguistão, é a principal realização institucional associada à ideia, embora seus fundamentos sejam mais econômicos que ideológicos.",
+        "No campo cultural, institutos, editoras e meios de comunicação ligados ao neoeurasianismo difundiram suas ideias em várias línguas, inclusive em português, e estabeleceram contatos com grupos políticos da Europa e da América Latina.",
+        "O vocabulário eurasianista de multipolaridade, civilizações próprias e oposição ao Ocidente passou a aparecer em discursos oficiais e na mídia russa nas décadas de 2000 e 2010, ainda que pesquisadores discutam até que ponto Dugin e outros ideólogos influenciam de fato as decisões do governo.",
+        "A anexação da Crimeia, em 2014, e a invasão da Ucrânia, em 2022, foram justificadas por apoiadores com argumentos próximos ao neoeurasianismo e à ideia de mundo russo, o que reavivou o debate internacional sobre a corrente."
+      ],
+      "question": "Ideologias geopolíticas orientam guerras ou apenas as justificam depois?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-eurasianismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -233,65 +258,58 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Opositores entre os emigrados argumentaram que os eurasianistas pediam compromisso e apoio ao regime soviético."
+        "Para críticos, o eurasianismo é uma ideologia imperial que legitima a dominação russa sobre povos vizinhos sob a linguagem da diversidade civilizacional. Para defensores, é uma crítica legítima ao eurocentrismo e à hegemonia ocidental.",
+        "Povos da Ásia Central, do Cáucaso e da Ucrânia frequentemente rejeitam a narrativa de um destino comum eurasiático, lembrando conquistas, deportações e russificação forçada sofridas sob o Império Russo e a União Soviética.",
+        "Pesquisadores como Marlène Laruelle destacam a diferença entre o eurasianismo clássico, mais cultural e erudito, e o neoeurasianismo, mais próximo da extrema-direita europeia e do pensamento tradicionalista.",
+        "Há ainda o debate sobre o peso real dessas ideias no Kremlin: para alguns analistas, Dugin é um ideólogo influente; para outros, uma figura marginal cuja importância é exagerada pela imprensa estrangeira."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Crítica ao eurocentrismo pode servir a projetos imperiais?",
+      "bridge": "O capítulo seguinte liga o eurasianismo a outras leituras.",
       "sourceIds": ["src-wiki-topic-eurasianismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Opositores entre os emigrados argumentaram que os eurasianistas pediam compromisso e apoio ao regime soviético.",
-              "paragraphs": [
-                "Opositores entre os emigrados argumentaram que os eurasianistas pediam compromisso e apoio ao regime soviético."
-              ],
-              "sourceIds": ["src-wiki-topic-eurasianismo"],
-              "entityIds": ["wiki-topic-eurasianismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O eurasianismo dialoga com a Revolução Russa e a União Soviética, com o nacionalismo e o imperialismo, com o tradicionalismo da Escola de Guénon, com o nacional-bolchevismo e com a Guerra Fria e suas consequências.",
+        "Liga-se também ao debate sobre descolonização e eurocentrismo e à crítica ao liberalismo ocidental."
+      ],
+      "question": "O que distingue a crítica eurasianista do eurocentrismo da crítica decolonial?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-nacionalismo", "src-wiki-topic-guerra-fria"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-eurasianismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Obra de Marlène Laruelle listada na bibliografia do verbete, publicada em 2015."
+        "Os estudos de Marlène Laruelle sobre o eurasianismo russo são a principal referência acadêmica. Europa e humanidade, de Trubetskoy, mostra o argumento original contra o eurocentrismo.",
+        "Para o neoeurasianismo, análises críticas sobre Dugin e a política externa russa ajudam a separar ideologia, propaganda e decisão de Estado."
       ],
       "question": null,
       "bridge": null,
       "sourceIds": ["src-wiki-topic-eurasianismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "gap": "Edições brasileiras de Trubetskoy e Laruelle aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -303,9 +321,9 @@
               "id": "leitura-1",
               "title": "Leitura citada",
               "kicker": "Roteiro de leitura",
-              "summary": "Obra de Marlène Laruelle listada na bibliografia do verbete, publicada em 2015.",
+              "summary": "Obra de Marlène Laruelle, obra de referência sobre o tema, publicada em 2015.",
               "paragraphs": [
-                "Obra de Marlène Laruelle listada na bibliografia do verbete, publicada em 2015."
+                "Obra de Marlène Laruelle, obra de referência sobre o tema, publicada em 2015."
               ],
               "sourceIds": ["src-wiki-topic-eurasianismo"],
               "entityIds": ["wiki-topic-eurasianismo"],
@@ -320,9 +338,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 9 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre eurasianismo, Revolução Russa, Guerra Civil Russa, União Soviética, tradicionalismo, nacional-bolchevismo, nacionalismo e Guerra Fria.",
+        "Avaliações sobre influência política e caráter imperial da doutrina são atribuídas a pesquisadores e críticos."
       ],
       "question": null,
       "bridge": null,
@@ -330,7 +349,24 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-eurasianismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-eurasianismo",
+            "src-wiki-topic-revolucao-russa-de-1917",
+            "src-wiki-topic-guerra-civil-russa",
+            "src-wiki-topic-uniao-sovietica",
+            "src-wiki-topic-tradicionalismo",
+            "src-wiki-topic-nacional-bolchevismo",
+            "src-wiki-topic-nacionalismo",
+            "src-wiki-topic-guerra-fria"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

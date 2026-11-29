@@ -7,6 +7,8 @@
 }
 
 .readings {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
   padding: clamp(3rem, 7vw, 6rem) var(--home-inline);
 }
 .atlas-band-number--square {
@@ -189,6 +191,8 @@
 
 /* Mapa-múndi: a schematic globe that opens the map, and dated entry points. */
 .map-band {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 600px;
   padding: clamp(3rem, 6vw, 5rem) var(--home-inline);
   border-top: 1px solid var(--color-border-strong);
 }

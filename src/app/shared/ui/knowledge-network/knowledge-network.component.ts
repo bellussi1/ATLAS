@@ -87,6 +87,8 @@ import {
   type NetworkStartRoute,
 } from './network-start/network-start.component';
 
+const ptBrCollator = new Intl.Collator('pt-BR');
+
 interface LabelView extends PlacedLabel {
   worldX: number;
   worldY: number;
@@ -927,7 +929,7 @@ export class KnowledgeNetworkComponent {
       .sort(
         (a, b) =>
           b.score - a.score ||
-          a.item.node.title.localeCompare(b.item.node.title, 'pt-BR') ||
+          ptBrCollator.compare(a.item.node.title, b.item.node.title) ||
           a.item.node.id.localeCompare(b.item.node.id),
       );
     const candidates: LabelCandidate[] = [];
@@ -1112,6 +1114,8 @@ export class KnowledgeNetworkComponent {
   private tweenToken = 0;
   private glideTarget: View | null = null;
   private glideTimer: ReturnType<typeof setTimeout> | undefined;
+  private dragSettleTimer: ReturnType<typeof setTimeout> | undefined;
+  private urlSyncTimer: ReturnType<typeof setTimeout> | undefined;
   private allK = 0.1;
   private cycleOrigin: string | null = null;
   /** Last selection received from the chapter, so the graph does not echo it back. */
@@ -1283,6 +1287,8 @@ export class KnowledgeNetworkComponent {
         if (this.slideFrame) cancelAnimationFrame(this.slideFrame);
         if (this.panFrame) cancelAnimationFrame(this.panFrame);
         if (this.pointerFrame) cancelAnimationFrame(this.pointerFrame);
+        clearTimeout(this.dragSettleTimer);
+        clearTimeout(this.urlSyncTimer);
         observer.disconnect();
         media?.removeEventListener('change', onMedia);
         wideMedia?.removeEventListener('change', onWide);
@@ -1566,7 +1572,7 @@ export class KnowledgeNetworkComponent {
       }
     }
     this.picked.emit(id);
-    this.syncUrl(id);
+    this.scheduleUrlSync(id);
   }
   /** Brings the record of the selected node into view under the map. */
   inspectSelected(): void {
@@ -1583,7 +1589,7 @@ export class KnowledgeNetworkComponent {
     this.selectedId.set(null);
     this.detailsCollapsed.set(false);
     this.picked.emit(null);
-    this.syncUrl(null);
+    this.scheduleUrlSync(null);
   }
   edgeDimmed(edge: NetworkEdge): boolean {
     const active = this.activeId();
@@ -1928,6 +1934,7 @@ export class KnowledgeNetworkComponent {
   }
   pointerDown(event: PointerEvent): void {
     if (event.pointerType === 'mouse' && event.button !== 0) return;
+    clearTimeout(this.dragSettleTimer);
     this.clearHover();
     this.stageEnter();
     this.suppressClick = false;
@@ -1991,7 +1998,7 @@ export class KnowledgeNetworkComponent {
     if (this.pinch) {
       if (this.touches.size < 2) {
         this.pinch = null;
-        this.dragging.set(false);
+        this.settleDragEnd();
         this.suppressClick = true;
         setTimeout(() => (this.suppressClick = false));
       }
@@ -2003,9 +2010,11 @@ export class KnowledgeNetworkComponent {
       this.suppressClick = true;
       // A drag ends with a click on whatever is under the pointer; let it pass first.
       setTimeout(() => (this.suppressClick = false));
+      this.settleDragEnd();
+    } else {
+      this.dragging.set(false);
     }
     this.pointer = null;
-    this.dragging.set(false);
   }
   canvasKey(event: KeyboardEvent): void {
     const step = event.shiftKey ? 240 : 60;
@@ -2029,6 +2038,22 @@ export class KnowledgeNetworkComponent {
       void this.router.navigate(['/verbete', node.slug]);
     } else if (box) {
       this.zoomBy(1.7, { x: event.clientX - box.left, y: event.clientY - box.top });
+    }
+  }
+
+  private scheduleUrlSync(id: string | null): void {
+    clearTimeout(this.urlSyncTimer);
+    this.urlSyncTimer = setTimeout(() => this.syncUrl(id), 0);
+  }
+
+  private settleDragEnd(): void {
+    clearTimeout(this.dragSettleTimer);
+    if (typeof requestAnimationFrame === 'function') {
+      requestAnimationFrame(() => {
+        this.dragSettleTimer = setTimeout(() => this.dragging.set(false), 60);
+      });
+    } else {
+      this.dragSettleTimer = setTimeout(() => this.dragging.set(false), 60);
     }
   }
 

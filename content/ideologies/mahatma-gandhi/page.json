@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-mahatma-gandhi",
+  "slug": "mahatma-gandhi",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 40 ([conferência de IA]). Mahatma Gandhi, da África do Sul à independência da Índia e à herança da não violência; sem revisão humana.",
+  "title": "Mahatma Gandhi",
+  "kicker": "Líder da independência indiana",
+  "summary": "Mohandas Karamchand Gandhi, chamado Mahatma, liderou o movimento pela independência da Índia com campanhas de desobediência civil não violenta; suas ideias inspiraram movimentos pelos direitos civis no mundo inteiro, embora sua trajetória também seja objeto de críticas e reavaliações.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 40 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Mohandas Karamchand Gandhi foi um advogado, ativista e líder político indiano, principal figura do movimento pela independência da Índia do domínio britânico. O título Mahatma, que significa grande alma, foi aplicado a ele pela primeira vez em 1914, ainda na África do Sul.",
+        "Ganhou notoriedade internacional pela política de desobediência civil não violenta e pelo uso do jejum como forma de protesto. Seus métodos influenciaram movimentos pelos direitos civis e pela liberdade em várias partes do mundo.",
+        "Há análises que o apresentam como modelo de vida ética e de pacifismo, e outras que o veem como figura mais complexa, contraditória e em evolução. Apesar de indicado várias vezes entre 1937 e 1948, nunca recebeu o Nobel da Paz."
+      ],
+      "question": "Por que um homem sem cargo de governo mobilizou milhões?",
+      "bridge": "O capítulo seguinte acompanha sua formação.",
+      "sourceIds": ["src-wiki-topic-mahatma-gandhi"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Gandhi nasceu em 1869 numa família hindu do litoral do Guzerate, na Índia ocidental, então parte do Império Britânico. Estudou Direito em Londres, onde entrou em contato com textos religiosos, vegetarianos e pacifistas.",
+        "Em 1893, foi trabalhar na África do Sul, onde enfrentou a discriminação racial contra os indianos. Em 1894, fundou o Congresso Indiano de Natal, e em setembro de 1906, no Transvaal, liderou o primeiro uso em massa da desobediência civil contra uma lei que obrigava os indianos a se registrar.",
+        "Leituras de Liev Tolstói, de John Ruskin e do ensaio A desobediência civil, de Henry David Thoreau, além das tradições religiosas indianas, contribuíram para a formação de suas ideias.",
+        "Na África do Sul, Gandhi também criou comunidades rurais, como a Fazenda Tolstói, onde experimentou uma vida simples, coletiva e baseada no trabalho manual, que seria um modelo para os ashrams que fundou depois na Índia."
+      ],
+      "question": "O que Gandhi aprendeu na África do Sul?",
+      "bridge": "Os princípios mostram sua filosofia política.",
+      "sourceIds": [
+        "src-wiki-topic-mahatma-gandhi",
+        "src-wiki-topic-imperio-britanico",
+        "src-wiki-topic-henry-david-thoreau",
+        "src-wiki-topic-a-desobediencia-civil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-imperio-britanico",
+            "wiki-topic-henry-david-thoreau",
+            "wiki-topic-a-desobediencia-civil"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O princípio central é a não violência, ou ahimsa: recusar-se a causar dano ao adversário, mesmo diante da violência. Para Gandhi, os meios deviam ser coerentes com os fins, e uma sociedade justa não poderia nascer da violência.",
+        "Satyagraha, a força da verdade, é o método de resistência que combina não violência, desobediência a leis injustas e disposição de sofrer as consequências, como a prisão, para despertar a consciência do adversário e da opinião pública.",
+        "Swaraj, o autogoverno, significava para Gandhi não apenas a independência política, mas também o domínio de si e a autonomia das comunidades. Swadeshi, a autossuficiência, levou-o a promover a fiação manual e o boicote aos tecidos britânicos.",
+        "No livro Hind Swaraj, de 1909, Gandhi criticou a civilização industrial moderna, os advogados, os médicos e as ferrovias, e defendeu uma sociedade de aldeias autônomas, visão que muitos de seus aliados não partilhavam."
+      ],
+      "question": "A não violência é estratégia ou princípio moral?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-mahatma-gandhi"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Desobediência civil é a violação pública e deliberada de uma lei considerada injusta, aceitando a punição. Não cooperação é a recusa coletiva de participar das instituições do poder dominante, como tribunais, escolas e empregos públicos.",
+        "Jejum de protesto é a abstenção de alimentos como forma de pressão moral, usada por Gandhi para conter a violência entre comunidades e para obter concessões políticas.",
+        "Intocáveis, ou dalits, eram os grupos considerados impuros no sistema de castas hindu. Gandhi chamou-os de harijans, filhos de Deus, e combateu a intocabilidade, embora sem rejeitar inteiramente o sistema de castas, o que gerou críticas."
+      ],
+      "question": "A desobediência civil é compatível com o Estado de direito?",
+      "bridge": "A cronologia acompanha a luta pela independência.",
+      "sourceIds": ["src-wiki-topic-mahatma-gandhi", "src-wiki-topic-estado-de-direito"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Gandhi voltou à Índia em 1915 e começou a organizar camponeses e trabalhadores. Em 1921, assumiu a liderança do Congresso Nacional Indiano e conduziu campanhas nacionais pelo swaraj. Em março de 1922, foi condenado a seis anos de prisão por desobediência civil.",
+        "Em 1930, conduziu a Marcha do Sal, caminhada de centenas de quilômetros até o mar para produzir sal em desafio ao monopólio e ao imposto britânicos. A marcha mobilizou milhões e repercutiu no mundo inteiro.",
+        "Em 1942, durante a Segunda Guerra Mundial, lançou a campanha Deixem a Índia, exigindo a saída dos britânicos, e foi novamente preso. A independência veio em 1947, acompanhada da partilha entre Índia e Paquistão e de violência entre hindus e muçulmanos que matou centenas de milhares de pessoas.",
+        "Em 30 de janeiro de 1948, Gandhi foi assassinado a tiros em Nova Délhi por Nathuram Godse, nacionalista hindu que o considerava complacente demais com os muçulmanos.",
+        "Nos meses anteriores, Gandhi havia jejuado para conter a violência entre hindus e muçulmanos em Calcutá e em Délhi, e pressionado o governo indiano a pagar ao Paquistão recursos devidos na divisão do patrimônio comum."
+      ],
+      "question": "Por que a independência veio acompanhada de tanta violência?",
+      "bridge": "O capítulo seguinte apresenta aliados e críticos.",
+      "sourceIds": [
+        "src-wiki-topic-mahatma-gandhi",
+        "src-wiki-topic-india",
+        "src-wiki-topic-paquistao"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-india", "wiki-topic-paquistao"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Jawaharlal Nehru, discípulo político de Gandhi, tornou-se o primeiro primeiro-ministro da Índia independente e conduziu um projeto de modernização industrial distante do ideal gandhiano de aldeias autossuficientes.",
+        "B. R. Ambedkar, líder dos dalits e principal redator da Constituição indiana, divergiu de Gandhi sobre a representação política dos intocáveis e criticou sua visão das castas. Muhammad Ali Jinnah, líder da Liga Muçulmana, defendeu a criação do Paquistão.",
+        "Fora da Índia, Martin Luther King Jr. adotou a não violência gandhiana no movimento pelos direitos civis nos Estados Unidos, e Nelson Mandela reconheceu sua influência, embora o Congresso Nacional Africano tenha adotado a luta armada em certo momento."
+      ],
+      "question": "Por que Ambedkar e Gandhi discordaram?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-jawaharlal-nehru",
+        "src-wiki-pessoa-martin-luther-king-jr",
+        "src-wiki-pessoa-nelson-mandela"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de B. R. Ambedkar e Muhammad Ali Jinnah aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-jawaharlal-nehru",
+            "wiki-pessoa-martin-luther-king-jr",
+            "wiki-pessoa-nelson-mandela"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "A interpretação hagiográfica apresenta Gandhi como santo político e modelo universal de ética. Historiadores do nacionalismo indiano destacam sua habilidade como organizador e estrategista, capaz de unir elites urbanas e massas camponesas.",
+        "Críticos apontam declarações racistas contra africanos em seus primeiros anos na África do Sul, sua posição ambígua sobre o sistema de castas e aspectos controversos de sua vida pessoal. Uma biografia controversa afirmou, por exemplo, que ele se separou da esposa em 1908 para viver com Hermann Kallenbach.",
+        "Para nacionalistas hindus, Gandhi teria sido complacente com os muçulmanos; para parte dos muçulmanos, foi um líder hindu. Para a esquerda, sua oposição à luta de classes e sua aliança com industriais limitaram as transformações sociais."
+      ],
+      "question": "Como avaliar uma figura histórica com virtudes e contradições?",
+      "bridge": "As experiências mostram a herança da não violência.",
+      "sourceIds": ["src-wiki-topic-mahatma-gandhi"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A não violência gandhiana inspirou o movimento pelos direitos civis nos Estados Unidos, campanhas contra o apartheid, movimentos pacifistas e ambientalistas e protestos contra regimes autoritários em várias partes do mundo.",
+        "Pesquisas de cientistas políticos sobre campanhas de resistência civil no século XX sugerem que movimentos não violentos tiveram, em média, mais sucesso que insurreições armadas, resultado que reforçou o interesse pelos métodos de Gandhi.",
+        "Na própria Índia, a figura de Gandhi aparece nas cédulas de dinheiro, em monumentos e em feriados nacionais, e seu método continuou a ser usado por movimentos camponeses, ambientais e contra a corrupção depois da independência.",
+        "No Brasil, a herança gandhiana aparece em movimentos pacifistas, em greves de fome de presos políticos durante a ditadura e em campanhas de desobediência civil, e o dia de seu nascimento, 2 de outubro, é celebrado como Dia Internacional da Não Violência pela ONU."
+      ],
+      "question": "A não violência funciona contra qualquer regime?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-mahatma-gandhi", "src-wiki-topic-apartheid"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-apartheid"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é sobre a eficácia da não violência: críticos argumentam que ela funcionou contra o Império Britânico, sensível à opinião pública, mas não funcionaria contra regimes totalitários. Defensores respondem que nenhum poder sobrevive sem a cooperação dos governados.",
+        "O segundo trata do peso de Gandhi na independência: outros fatores, como o enfraquecimento britânico depois da Segunda Guerra, motins nas forças armadas e a ação de outros líderes, também foram decisivos.",
+        "O terceiro trata da memória na Índia contemporânea, em que o crescimento do nacionalismo hindu reabriu discussões sobre Gandhi e sobre seu assassino.",
+        "Há também quem discuta a dimensão religiosa de sua política: Gandhi usava linguagem e símbolos hindus para mobilizar as massas, o que aproximou muitos hindus do movimento, mas pode ter afastado parte dos muçulmanos."
+      ],
+      "question": "A não violência teria funcionado contra o nazismo?",
+      "bridge": "O capítulo seguinte liga Gandhi a outras leituras.",
+      "sourceIds": ["src-wiki-topic-mahatma-gandhi"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "Gandhi dialoga com a descolonização e o fim dos impérios, com o colonialismo e o imperialismo britânico, com os direitos civis e Martin Luther King, com a luta contra o apartheid e Nelson Mandela, com o pacifismo e com o nacionalismo indiano.",
+        "Liga-se também ao anarquismo de Tolstói e ao debate sobre desobediência e Estado de direito."
+      ],
+      "question": "O que Gandhi e os anarquistas cristãos tinham em comum?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-india", "src-wiki-topic-imperio-britanico"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-mahatma-gandhi"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "A autobiografia de Gandhi, Minha vida e minhas experiências com a verdade, e o texto Hind Swaraj, de 1909, apresentam suas ideias em suas palavras. Biografias críticas, como as de Ramachandra Guha, situam sua trajetória.",
+        "Os escritos de Martin Luther King sobre a não violência mostram como suas ideias foram adaptadas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-mahatma-gandhi"],
+      "review": null,
+      "gap": "Edições brasileiras da autobiografia, de Hind Swaraj e das biografias aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Gandhi, o Império Britânico, Thoreau, A desobediência civil, o Estado de direito, a Índia, o Paquistão, Nehru, Martin Luther King, Nelson Mandela e o apartheid.",
+        "As avaliações sobre Gandhi são atribuídas a admiradores e críticos."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-mahatma-gandhi",
+            "src-wiki-topic-imperio-britanico",
+            "src-wiki-topic-henry-david-thoreau",
+            "src-wiki-topic-a-desobediencia-civil",
+            "src-wiki-topic-estado-de-direito",
+            "src-wiki-topic-india",
+            "src-wiki-topic-paquistao",
+            "src-wiki-topic-jawaharlal-nehru",
+            "src-wiki-pessoa-martin-luther-king-jr",
+            "src-wiki-pessoa-nelson-mandela",
+            "src-wiki-topic-apartheid"
+          ]
+        }
+      ]
+    }
+  ]
+}

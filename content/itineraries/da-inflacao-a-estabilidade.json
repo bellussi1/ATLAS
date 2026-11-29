@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-da-inflacao-a-estabilidade",
+  "slug": "da-inflacao-a-estabilidade",
+  "kind": "historico",
+  "title": "Da inflação à estabilidade: desenvolvimentismo, crise e Plano Real",
+  "question": "Como o Brasil passou de décadas de crescimento com inflação à hiperinflação dos anos 1980 e à estabilização de 1994?",
+  "deck": "Do desenvolvimentismo ao neoliberalismo e ao Plano Real, quatro paradas acompanham as escolhas de política econômica que marcaram o Brasil da segunda metade do século XX.",
+  "summary": "O percurso segue o modelo de industrialização dirigida pelo Estado, financiado em parte por endividamento externo, a crise da dívida e a hiperinflação dos anos 1980, o debate sobre reformas de mercado e o Plano Real, lançado em 1994, que criou nova moeda e acabou com a inflação descontrolada.",
+  "updatedAt": "2026-11-28",
+  "version": "1.1.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de desenvolvimentismo, ditadura militar brasileira, neoliberalismo e Plano Real; fontes verificadas por acesso direto em 28/11/2026 (Lei 9.069/1995 no Planalto, documento de 1949 no repositório da CEPAL e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-desenvolvimentismo",
+      "title": "Desenvolvimentismo: crescer pela indústria",
+      "reason": "Retoma o programa de industrialização com planejamento, empresas estatais e crédito público, aplicado no Brasil por governos democráticos e autoritários entre os anos 1930 e 1970.",
+      "question": "Por que o desenvolvimentismo tolerou inflação em nome do crescimento?",
+      "destination": {
+        "type": "leitura",
+        "slug": "desenvolvimentismo"
+      },
+      "justification": "Abre pelo modelo econômico dominante até os anos 1980.",
+      "contextEntityId": "wiki-topic-desenvolvimentismo",
+      "sourceIds": [
+        "src-inf-cepal-1949"
+      ]
+    },
+    {
+      "id": "leitura-ditadura-militar",
+      "title": "Milagre e dívida na ditadura",
+      "reason": "Situa o crescimento acelerado do fim dos anos 1960 e início dos 1970, financiado em parte por crédito externo, e a crise da dívida que se seguiu aos choques do petróleo e dos juros.",
+      "question": "Como o milagre econômico preparou a crise da década seguinte?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ditadura-militar-brasileira"
+      },
+      "justification": "Mostra o ponto de inflexão entre crescimento e crise.",
+      "contextEntityId": "wiki-topic-ditadura-militar-brasileira",
+      "sourceIds": [
+        "src-inf-britannica-brazil-economy"
+      ]
+    },
+    {
+      "id": "leitura-neoliberalismo",
+      "title": "Neoliberalismo: o debate das reformas",
+      "reason": "Apresenta o programa de abertura comercial, privatizações e disciplina fiscal que ganhou força internacional nos anos 1980 e influenciou o debate brasileiro sobre a crise.",
+      "question": "Até que ponto a estabilização brasileira seguiu o receituário neoliberal?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      },
+      "justification": "Fornece o contexto de ideias da virada dos anos 1990.",
+      "sourceIds": [
+        "src-inf-britannica-neoliberalism"
+      ]
+    },
+    {
+      "id": "leitura-plano-real",
+      "title": "Plano Real: o fim da hiperinflação",
+      "reason": "Acompanha o plano lançado em 1994, no governo Itamar Franco, sob coordenação de Fernando Henrique Cardoso, que usou uma unidade de valor transitória e criou o real, depois de uma década de planos fracassados.",
+      "question": "O que distinguiu o Plano Real dos planos de estabilização anteriores?",
+      "destination": {
+        "type": "leitura",
+        "slug": "plano-real"
+      },
+      "justification": "Fecha com a estabilização monetária.",
+      "sourceIds": [
+        "src-inf-lei-9069"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-fhc",
+      "fromStop": "leitura-plano-real",
+      "title": "Fernando Henrique Cardoso",
+      "reason": "Acompanha o sociólogo que, como ministro da Fazenda, coordenou o Plano Real e foi eleito presidente em 1994.",
+      "question": "Que papel o sucesso do Plano Real teve na eleição de 1994?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fernando-henrique-cardoso"
+      },
+      "exit": "Saída biográfica para os governos de FHC."
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-desenvolvimentismo",
+      "title": "Rede: desenvolvimentismo e seus economistas",
+      "reason": "Mostra no grafo as relações entre o desenvolvimentismo, a CEPAL e os economistas e governos que o aplicaram.",
+      "question": "Que economistas e governos o grafo liga ao desenvolvimentismo?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-desenvolvimentismo"
+      },
+      "convergesAt": "leitura-neoliberalismo"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo o milagre econômico, a crise da dívida e o lançamento do real."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne economistas e governantes citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar desenvolvimentismo, keynesianismo e neoliberalismo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-inf-cepal-1949",
+      "title": "Raúl Prebisch — El desarrollo económico de la América Latina y algunos de sus principales problemas (CEPAL, 1949)",
+      "url": "https://repositorio.cepal.org/handle/11362/40010"
+    },
+    {
+      "id": "src-inf-britannica-brazil-economy",
+      "title": "Encyclopædia Britannica — Brazil: Economy",
+      "url": "https://www.britannica.com/place/Brazil/Economy"
+    },
+    {
+      "id": "src-inf-britannica-neoliberalism",
+      "title": "Encyclopædia Britannica — Neoliberalism",
+      "url": "https://www.britannica.com/topic/neoliberalism"
+    },
+    {
+      "id": "src-inf-lei-9069",
+      "title": "Brasil — Lei nº 9.069, de 29 de junho de 1995 (dispõe sobre o Plano Real — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9069.htm"
+    }
+  ]
+}

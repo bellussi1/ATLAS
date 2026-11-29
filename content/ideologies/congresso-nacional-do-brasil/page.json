@@ -1,0 +1,397 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-congresso-nacional-do-brasil",
+  "slug": "congresso-nacional-do-brasil",
+  "kind": "instituicao",
+  "classificationNote": "Leitura preparada na Onda 42 ([conferência de IA]). Congresso Nacional, da Assembleia Geral do Império à Constituição de 1988; sem revisão humana.",
+  "title": "Congresso Nacional do Brasil",
+  "kicker": "Poder Legislativo federal",
+  "summary": "O Congresso Nacional, formado pela Câmara dos Deputados e pelo Senado Federal, é o Poder Legislativo do Brasil desde o Império; responsável por fazer leis e fiscalizar o governo, foi dissolvido ou fechado muitas vezes ao longo da história e ganhou novos poderes com a Constituição de 1988.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 42 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "O Congresso Nacional é o órgão que exerce o Poder Legislativo federal no Brasil. É bicameral, formado pela Câmara dos Deputados, que representa a população, e pelo Senado Federal, que representa os estados e o Distrito Federal.",
+        "O Congresso exerce as funções de elaborar e aprovar leis e de fiscalizar o Estado, além de funções atípicas de administrar e julgar, como nos processos de impeachment. O funcionamento conjunto das duas Casas é regulado pelo Regimento Comum.",
+        "Sua origem remonta à Assembleia Geral Legislativa do Império, criada pela Constituição de 1824. Ao longo da história, o parlamento foi dissolvido ou fechado dezoito vezes, em diferentes períodos, o que revela a instabilidade da democracia brasileira.",
+        "Com sede em Brasília, num conjunto arquitetônico projetado por Oscar Niemeyer, o Congresso tornou-se um dos símbolos da República e do poder político no país."
+      ],
+      "question": "Por que o parlamento foi fechado tantas vezes no Brasil?",
+      "bridge": "O capítulo seguinte volta ao Império.",
+      "sourceIds": ["src-wiki-topic-congresso-nacional-do-brasil", "src-wiki-topic-oscar-niemeyer"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-oscar-niemeyer"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Depois da independência, uma Assembleia Constituinte foi dissolvida por D. Pedro I em 1823. O imperador criou um Conselho de Estado para redigir a Constituição, que outorgou em 1824.",
+        "A Constituição de 1824 criou a Assembleia Geral Legislativa do Império do Brasil, instalada em 6 de maio de 1826, com uma Câmara dos Deputados eletiva e temporária e um Senado vitalício, cujos membros eram escolhidos pelo imperador a partir de listas eleitas.",
+        "A Constituição previa a dissolução eventual da Câmara dos Deputados, e não do Senado, por decisão do imperador no exercício do Poder Moderador, prerrogativa usada várias vezes no Segundo Reinado."
+      ],
+      "question": "O parlamento do Império limitava ou servia ao imperador?",
+      "bridge": "Os princípios mostram as funções do Legislativo.",
+      "sourceIds": [
+        "src-wiki-topic-congresso-nacional-do-brasil",
+        "src-wiki-topic-imperio-do-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-imperio-do-brasil", "work-constituicao-brasileira-de-1824"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O princípio central é a representação: os deputados representam o povo, eleitos proporcionalmente à população de cada estado, e os senadores representam as unidades da federação, com número igual por estado.",
+        "O segundo princípio é a separação de poderes: o Legislativo faz as leis, aprova o orçamento e fiscaliza o Executivo, inclusive por meio de comissões parlamentares de inquérito e do Tribunal de Contas da União.",
+        "O Senado tem competências próprias, como aprovar a escolha de ministros do Supremo Tribunal Federal, de embaixadores e de dirigentes do Banco Central, e julgar o presidente da República nos crimes de responsabilidade.",
+        "O terceiro é o bicameralismo: as leis passam pelas duas Casas, o que deveria garantir maior reflexão e equilíbrio entre os interesses da população e dos estados.",
+        "Os parlamentares têm imunidades, para proteger sua liberdade de opinião e de voto, garantia que também gerou debates sobre impunidade."
+      ],
+      "question": "Por que cada estado tem o mesmo número de senadores?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": [
+        "src-wiki-topic-congresso-nacional-do-brasil",
+        "src-wiki-topic-separacao-de-poderes"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-separacao-de-poderes"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Bicameralismo é a organização do Legislativo em duas câmaras. Legislatura é o período de quatro anos dos mandatos dos deputados, e sessão legislativa é o período anual de trabalho, alterado pela Emenda Constitucional n.º 50, de 2006.",
+        "Medida provisória é o ato com força de lei editado pelo presidente em caso de relevância e urgência, que precisa ser aprovado pelo Congresso. Comissão parlamentar de inquérito é o instrumento de investigação do Legislativo.",
+        "Foro por prerrogativa de função é a regra que faz parlamentares serem julgados pelo Supremo Tribunal Federal. Na Ação Penal 937, o STF decidiu que essa regra se aplica apenas a crimes cometidos durante o mandato e relacionados às funções."
+      ],
+      "question": "Medidas provisórias enfraquecem o Congresso?",
+      "bridge": "A cronologia acompanha os fechamentos e as reaberturas.",
+      "sourceIds": [
+        "src-wiki-topic-congresso-nacional-do-brasil",
+        "src-wiki-topic-supremo-tribunal-federal"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-supremo-tribunal-federal"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Com a República, em 1889, o parlamento passou a chamar-se Congresso Nacional, e o bicameralismo foi mantido pela Constituição de 1891, com senadores eleitos. Em 1891, o presidente Deodoro da Fonseca dissolveu o Congresso, mas foi forçado a renunciar.",
+        "Depois da Revolução de 1930, o Congresso foi fechado, reaberto em 1934 e novamente fechado com o golpe do Estado Novo, em 1937, só voltando a funcionar em 1946.",
+        "Na ditadura militar, o Ato Institucional n.º 2, de 1965, extinguiu os partidos e ampliou os poderes do presidente. Em 13 de dezembro de 1968, Costa e Silva baixou o AI-5 e fechou o Congresso, reaberto em 1969. Em 1977, Ernesto Geisel decretou novo fechamento para impor o Pacote de Abril.",
+        "Com a redemocratização, o Congresso eleito em 1986 funcionou como Assembleia Constituinte e promulgou a Constituição de 1988. Depois, conduziu os processos de impeachment de Fernando Collor, em 1992, e de Dilma Rousseff, em 2016."
+      ],
+      "question": "Como o Congresso passou de fechado pela ditadura a autor de impeachments?",
+      "bridge": "O capítulo seguinte apresenta figuras do parlamento.",
+      "sourceIds": [
+        "src-wiki-topic-congresso-nacional-do-brasil",
+        "src-wiki-topic-deodoro-da-fonseca",
+        "src-wiki-topic-ato-institucional-n-5",
+        "src-wiki-topic-pacote-de-abril",
+        "src-wiki-topic-fernando-collor"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-deodoro-da-fonseca",
+            "wiki-topic-ato-institucional-n-5",
+            "wiki-topic-fernando-collor"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "No Império, parlamentares como Joaquim Nabuco usaram a tribuna para a campanha abolicionista. Na República de 1946, Carlos Lacerda e outros oradores marcaram os debates. Na ditadura, Ulysses Guimarães liderou a oposição parlamentar.",
+        "O general Ernesto Geisel alegou que o MDB havia estabelecido uma ditadura da minoria para justificar o fechamento de 1977, episódio que mostra como o regime tolerava o parlamento apenas enquanto ele não ameaçava seus planos.",
+        "Cientistas políticos como Sérgio Abranches, Argelina Figueiredo e Fernando Limongi estudaram as relações entre Executivo e Legislativo depois de 1988, discutindo se o Congresso é obstáculo ou parceiro dos governos."
+      ],
+      "question": "O Congresso brasileiro atrapalha ou viabiliza os governos?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": ["src-wiki-topic-congresso-nacional-do-brasil", "src-wiki-topic-carlos-lacerda"],
+      "review": null,
+      "gap": "Verbetes dedicados de Joaquim Nabuco, Argelina Figueiredo e Fernando Limongi aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-ulysses-guimaraes", "wiki-topic-carlos-lacerda"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Uma interpretação destaca a fraqueza histórica do Legislativo brasileiro diante do Executivo, com longos períodos de fechamento, dependência do presidente e uso de medidas provisórias.",
+        "Essa interpretação também lembra o poder dos governadores e das oligarquias regionais sobre as bancadas, que marcou a Primeira República e a política de alianças nas décadas seguintes.",
+        "Outra, baseada em estudos posteriores a 1988, mostra que o Congresso é organizado por líderes partidários e coopera com os governos de forma previsível, aprovando a maior parte da agenda do Executivo.",
+        "Nessa visão, os presidentes contam com poderes de agenda, como as medidas provisórias e o controle sobre a liberação de verbas, que lhes permitem formar maiorias, desde que construam coalizões amplas.",
+        "Nos últimos anos, analistas apontaram o fortalecimento do Congresso, com o controle de grande parte do orçamento por meio de emendas parlamentares, o que mudou o equilíbrio entre os poderes."
+      ],
+      "question": "O Congresso ficou forte demais?",
+      "bridge": "As experiências mostram o parlamento em ação.",
+      "sourceIds": [
+        "src-wiki-topic-congresso-nacional-do-brasil",
+        "src-wiki-topic-presidencialismo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-presidencialismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "Desde 1960, o Congresso funciona em Brasília, no conjunto projetado por Oscar Niemeyer, com as cúpulas da Câmara e do Senado e as torres administrativas. Em 6 de dezembro de 2007, o Iphan decidiu pelo tombamento de sua estrutura arquitetônica.",
+        "Antes da mudança da capital, o Congresso funcionou no Rio de Janeiro, em prédios como o Palácio Tiradentes, sede da Câmara, e o Palácio Monroe, sede do Senado, demolido em 1976.",
+        "As comissões parlamentares de inquérito tornaram-se instrumentos importantes de fiscalização, como nos casos do impeachment de Collor, do mensalão e da pandemia de covid-19.",
+        "Em 8 de janeiro de 2023, o prédio do Congresso, o Palácio do Planalto e o Supremo Tribunal Federal foram invadidos e depredados por apoiadores do ex-presidente Jair Bolsonaro, episódio investigado como tentativa de golpe."
+      ],
+      "question": "O que os ataques de 8 de janeiro revelaram sobre a democracia?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": [
+        "src-wiki-topic-brasilia",
+        "src-wiki-topic-pandemia-de-covid-19-no-brasil",
+        "src-wiki-topic-jair-bolsonaro"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-brasilia"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata da representação: a desproporção entre estados populosos e pouco populosos na Câmara e no Senado distorce a vontade popular ou protege a federação?",
+        "O segundo trata das relações com o Executivo: medidas provisórias, emendas parlamentares e presidencialismo de coalizão favorecem a governabilidade ou a troca de favores?",
+        "O terceiro trata da confiança: pesquisas mostram baixa confiança da população no Congresso, ao lado de forte demanda por representação, contradição que alimenta discursos antipolíticos.",
+        "Há ainda o debate sobre o orçamento: o controle crescente dos parlamentares sobre recursos federais, inclusive por emendas de pouca transparência, foi questionado pelo Supremo Tribunal Federal."
+      ],
+      "question": "Como aumentar a confiança no parlamento?",
+      "bridge": "O capítulo seguinte liga o Congresso a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-congresso-nacional-do-brasil",
+        "src-wiki-topic-camara-dos-deputados-do-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-camara-dos-deputados-do-brasil"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O Congresso Nacional dialoga com o Império do Brasil e a Primeira República, com o Estado Novo e a ditadura militar, com o AI-5 e o Pacote de Abril, com a Constituinte e a Constituição de 1988, com o MDB e o PSDB e com o impeachment de Dilma Rousseff.",
+        "Liga-se também ao Estado de direito e à separação de poderes."
+      ],
+      "question": "O que significa um Congresso independente?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-impeachment-de-dilma-rousseff"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-congresso-nacional-do-brasil"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "O texto da Constituição de 1988 define as atribuições do Congresso. Executivo e Legislativo na nova ordem constitucional, de Argelina Figueiredo e Fernando Limongi, é estudo de referência sobre o funcionamento do parlamento depois de 1988.",
+        "Histórias do parlamento no Império e na República mostram sua longa e instável trajetória."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-congresso-nacional-do-brasil"],
+      "review": null,
+      "gap": "Referências completas de Figueiredo e Limongi aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre o Congresso Nacional, Oscar Niemeyer, o Império do Brasil, a separação de poderes, o STF, Deodoro da Fonseca, o AI-5, o Pacote de Abril, Collor, Lacerda, o presidencialismo, Brasília, a pandemia, Bolsonaro, a Câmara dos Deputados, a Constituição de 1988 e o impeachment de Dilma.",
+        "As avaliações sobre o parlamento são apresentadas como debate."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-congresso-nacional-do-brasil",
+            "src-wiki-topic-oscar-niemeyer",
+            "src-wiki-topic-imperio-do-brasil",
+            "src-wiki-topic-separacao-de-poderes",
+            "src-wiki-topic-supremo-tribunal-federal",
+            "src-wiki-topic-deodoro-da-fonseca",
+            "src-wiki-topic-ato-institucional-n-5",
+            "src-wiki-topic-pacote-de-abril",
+            "src-wiki-topic-fernando-collor",
+            "src-wiki-topic-carlos-lacerda",
+            "src-wiki-topic-presidencialismo",
+            "src-wiki-topic-brasilia",
+            "src-wiki-topic-pandemia-de-covid-19-no-brasil",
+            "src-wiki-topic-jair-bolsonaro",
+            "src-wiki-topic-camara-dos-deputados-do-brasil",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-impeachment-de-dilma-rousseff"
+          ]
+        }
+      ]
+    }
+  ]
+}

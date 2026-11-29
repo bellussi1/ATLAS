@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-lideres-da-guerra-fria",
+  "slug": "lideres-da-guerra-fria",
+  "kind": "historico",
+  "title": "Líderes da Guerra Fria: do degelo de Khrushchov à ofensiva de Reagan",
+  "question": "Que papel tiveram as escolhas pessoais dos dirigentes nas fases de tensão e de distensão da Guerra Fria?",
+  "deck": "De Nikita Khrushchov à Revolução Húngara, a Ronald Reagan e ao fim da União Soviética, seis paradas acompanham dirigentes que marcaram momentos decisivos da Guerra Fria.",
+  "summary": "O percurso segue Khrushchov, que denunciou os crimes de Stalin em 1956 e abriu um período de degelo, mas reprimiu a Revolução Húngara no mesmo ano e protagonizou a crise dos mísseis em Cuba, e Reagan, que nos anos 1980 combinou retórica anticomunista e corrida armamentista com negociações com Gorbatchov, até o colapso soviético.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-guerra-fria",
+      "title": "Guerra Fria: o quadro geral",
+      "reason": "Apresenta a disputa entre Estados Unidos e União Soviética de 1947 a 1991, alternando fases de confronto e de distensão.",
+      "question": "O que explica a alternância entre tensão e distensão ao longo da Guerra Fria?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Abre pelo contexto comum aos dirigentes estudados.",
+      "contextEntityId": "wiki-topic-guerra-fria",
+      "sourceIds": ["src-lg-britannica-cold-war"]
+    },
+    {
+      "id": "leitura-khrushchov",
+      "title": "Nikita Khrushchov: o degelo e seus limites",
+      "reason": "Acompanha o dirigente que sucedeu Stalin, denunciou seus crimes no Discurso Secreto de 1956, abriu um período de degelo e enfrentou os Estados Unidos na crise dos mísseis de Cuba em 1962.",
+      "question": "Por que a desestalinização de Khrushchov teve limites tão claros?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nikita-khrushchov"
+      },
+      "justification": "Primeiro dirigente estudado.",
+      "sourceIds": ["src-lg-britannica-khrushchev"]
+    },
+    {
+      "id": "leitura-revolucao-hungara",
+      "title": "Revolução Húngara de 1956: o limite do degelo",
+      "reason": "Mostra o levante húngaro esmagado pelo Exército Vermelho em novembro de 1956, meses depois do Discurso Secreto.",
+      "question": "Como o mesmo dirigente que denunciou Stalin decidiu reprimir a Hungria?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-hungara-de-1956"
+      },
+      "justification": "Mostra a contradição do degelo.",
+      "sourceIds": ["src-lg-britannica-hungarian-revolution"]
+    },
+    {
+      "id": "parada-primavera-de-praga",
+      "title": "Primavera de Praga: reforma e intervenção no bloco soviético",
+      "reason": "Insere outro episódio de contestação no Leste Europeu para comparação com a Revolução Húngara antes de passar ao governo Reagan.",
+      "question": "Quais limites à reforma interna a comparação entre Hungria e Tchecoslováquia ajuda a identificar?",
+      "destination": {
+        "type": "leitura",
+        "slug": "primavera-de-praga"
+      },
+      "sourceIds": ["src-lg-britannica-cold-war"]
+    },
+    {
+      "id": "leitura-reagan",
+      "title": "Ronald Reagan: pressão e negociação",
+      "reason": "Acompanha o presidente dos Estados Unidos de 1981 a 1989, que aumentou os gastos militares, chamou a União Soviética de império do mal e, no segundo mandato, negociou com Gorbatchov acordos de redução de armas nucleares.",
+      "question": "Qual foi o peso da política de Reagan no fim da Guerra Fria?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ronald-reagan"
+      },
+      "justification": "Segundo dirigente estudado.",
+      "sourceIds": ["src-lg-britannica-reagan"]
+    },
+    {
+      "id": "leitura-dissolucao-urss",
+      "title": "Dissolução da União Soviética",
+      "reason": "Fecha com o colapso dos regimes do Leste Europeu em 1989 e a dissolução da União Soviética em dezembro de 1991.",
+      "question": "O fim da União Soviética resultou mais de pressões externas ou de crises internas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "dissolucao-da-uniao-sovietica"
+      },
+      "justification": "Desfecho do percurso.",
+      "sourceIds": ["src-lg-britannica-gorbachev"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-crise-dos-misseis",
+      "fromStop": "leitura-khrushchov",
+      "title": "Crise dos mísseis de Cuba",
+      "reason": "Apresenta o confronto de outubro de 1962 em torno da instalação de mísseis soviéticos em Cuba, o momento em que a guerra nuclear pareceu mais próxima.",
+      "question": "Como a crise foi resolvida e o que mudou depois dela?",
+      "destination": {
+        "type": "verbete",
+        "slug": "crise-dos-misseis-de-cuba"
+      },
+      "convergesAt": "leitura-reagan"
+    },
+    {
+      "id": "ramo-partido-comunista-da-uniao-sovietica",
+      "fromStop": "leitura-reagan",
+      "title": "O partido diante das reformas soviéticas",
+      "reason": "Retoma a dinâmica interna do poder soviético para distinguir as reformas de Gorbatchov da pressão externa discutida na parada anterior.",
+      "question": "Como a posição institucional do partido moldou as alternativas abertas pelas reformas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "partido-comunista-da-uniao-sovietica"
+      },
+      "convergesAt": "leitura-dissolucao-urss"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne os dirigentes soviéticos e estadunidenses citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1956, 1962, 1983, 1987 e 1991."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
+      "reason": "Dá acesso aos registros das superpotências e de seus aliados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-lg-britannica-cold-war",
+      "title": "Encyclopædia Britannica — Cold War",
+      "url": "https://www.britannica.com/event/Cold-War"
+    },
+    {
+      "id": "src-lg-britannica-khrushchev",
+      "title": "Encyclopædia Britannica — Nikita Khrushchev",
+      "url": "https://www.britannica.com/biography/Nikita-Sergeyevich-Khrushchev"
+    },
+    {
+      "id": "src-lg-britannica-hungarian-revolution",
+      "title": "Encyclopædia Britannica — Hungarian Revolution",
+      "url": "https://www.britannica.com/event/Hungarian-Revolution-1956"
+    },
+    {
+      "id": "src-lg-britannica-reagan",
+      "title": "Encyclopædia Britannica — Ronald Reagan",
+      "url": "https://www.britannica.com/biography/Ronald-Reagan"
+    },
+    {
+      "id": "src-lg-britannica-gorbachev",
+      "title": "Encyclopædia Britannica — Mikhail Gorbachev",
+      "url": "https://www.britannica.com/biography/Mikhail-Gorbachev"
+    }
+  ]
+}

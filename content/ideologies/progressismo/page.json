@@ -3,16 +3,20 @@
   "id": "ideology-page-progressismo",
   "slug": "progressismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 31 ([conferência de IA]). Ideia de progresso, Era Progressiva norte-americana, New Deal, Nova Esquerda e usos contemporâneos do termo; sem revisão humana.",
   "title": "Progressismo",
-  "kicker": "Ideologia política",
-  "summary": "O progressismo é uma corrente política que defende o progresso, as transformações ou as reformas nos campos político, social e econômico. O verbete o descreve como um conjunto de doutrinas baseadas na ideia de que o avanço científico, tecnológico, econômico e comunitário é vital para o aperfeiçoamento da condição humana. A ideia de progresso ganha força na Europa com o Iluminismo, é relacionada ao evolucionismo e ao positivismo, e ganha desdobramentos no século XIX com o marxismo, o darwinismo social e, nos anos 1960 e 1970, a Nova Esquerda.",
+  "kicker": "Corrente política e cultural",
+  "summary": "Herdeiro da ideia iluminista de progresso, o progressismo designou primeiro as reformas da Era Progressiva nos Estados Unidos e depois um campo amplo que associa justiça social, direitos civis e de minorias e regulação dos mercados.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 31 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O progressismo é uma corrente política que defende o progresso, as transformações ou as reformas nos campos político, social e econômico. O verbete o descreve como um conjunto de doutrinas baseadas na ideia de que o avanço científico, tecnológico, econômico e comunitário é vital para o aperfeiçoamento da condição humana. A ideia de progresso ganha força na Europa com o Iluminismo, é relacionada ao evolucionismo e ao positivismo, e ganha desdobramentos no século XIX com o marxismo, o darwinismo social e, nos anos 1960 e 1970, a Nova Esquerda."
+        "Progressismo é a corrente política ligada à ideia de que a sociedade, a economia e a política podem ser transformadas deliberadamente para melhorar a vida humana. No contexto político, refere-se sobretudo à concepção de que o progresso é viabilizado pela liberdade civil, pela defesa dos direitos de minorias e do feminismo e pela correção das desigualdades.",
+        "O termo tem histórias diferentes. Nos Estados Unidos, designou um movimento reformista concreto entre o fim do século XIX e a Primeira Guerra Mundial. Em outros países, e no Brasil, passou a nomear de forma genérica o campo de centro-esquerda.",
+        "Hoje se distingue o progressismo fiscal ou econômico, que defende regulação dos mercados e redistribuição, do progressismo cultural, que se concentra em direitos civis, de gênero e de minorias. Uma pessoa pode ser progressista em um campo e conservadora ou centrista em outro."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Progresso é um fato histórico, uma hipótese ou um projeto político?",
+      "bridge": "O capítulo seguinte volta à filosofia que inventou a ideia moderna de progresso.",
       "sourceIds": ["src-wiki-topic-progressismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,24 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A ideia de progresso ganha grande avanço na Europa com o Iluminismo, quando alguns filósofos passaram a entender que o próprio ser humano, e não os deuses, poderia mudar a sociedade e seu modo de vida."
+        "A ideia de progresso ganhou grande impulso na Europa com o Iluminismo, quando filósofos passaram a entender que o próprio ser humano, e não os deuses, poderia mudar a sociedade e seu modo de vida. Condorcet, em obra publicada em 1795, descreveu a história como avanço contínuo do espírito humano.",
+        "No século XIX, a confiança na ciência, na indústria e na educação alimentou tanto o liberalismo reformista quanto o socialismo e o positivismo, todos convencidos de que a história tinha uma direção.",
+        "Nos Estados Unidos, a industrialização acelerada, as grandes corporações, a corrupção política urbana, o trabalho infantil e a pobreza dos imigrantes motivaram, a partir da década de 1890, um movimento de reformadores de classe média que se chamou progressista."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-progressismo"],
+      "question": "Por que a crença no progresso se espalhou junto com a Revolução Industrial?",
+      "bridge": "Os princípios mostram o que os progressistas queriam mudar.",
+      "sourceIds": ["src-wiki-topic-progressismo", "src-wiki-topic-iluminismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "A ideia de progresso ganha grande avanço na Europa com o Iluminismo, quando alguns filósofos passaram a entender que o próprio ser humano, e não os deuses, poderia mudar a sociedade e seu modo de vida.",
-              "paragraphs": [
-                "A ideia de progresso ganha grande avanço na Europa com o Iluminismo, quando alguns filósofos passaram a entender que o próprio ser humano, e não os deuses, poderia mudar a sociedade e seu modo de vida."
-              ],
-              "sourceIds": ["src-wiki-topic-progressismo"],
-              "entityIds": ["wiki-topic-progressismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-iluminismo"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,47 +71,25 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O progressismo está ligado à ideia de progresso infinito mediante transformações da sociedade, da economia e da política.",
-        "O progressismo fiscal baseia-se na ideia de que mercados capitalistas com regulamentação governamental limitada são injustos, favorecendo grandes empresas e os ricos."
+        "O primeiro princípio é o reformismo: mudanças sociais devem ser conduzidas por leis, instituições e conhecimento especializado, e não por revolução. O segundo é a regulação: o progressismo fiscal parte da ideia de que mercados capitalistas com pouca regulação são injustos e favorecem grandes empresas e os mais ricos.",
+        "Esse reformismo rejeitava tanto o laissez-faire, que deixava as condições de vida entregues ao mercado, quanto a revolução socialista, vista como destrutiva; o caminho seria o Estado regulador, apoiado em pesquisa social, estatísticas e opinião pública informada.",
+        "O terceiro é a ampliação de direitos: voto, educação pública, proteção ao trabalho e, mais tarde, direitos civis de grupos discriminados. O quarto é a confiança na ciência e na administração pública como instrumentos de política.",
+        "Woodrow Wilson, em The State, defendeu que governos poderiam legitimamente promover o bem-estar geral, por exemplo proibindo o trabalho infantil, formulação típica do espírito progressista."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-progressismo"],
+      "question": "Confiar em especialistas para governar é progressista ou tecnocrático?",
+      "bridge": "O capítulo seguinte esclarece os conceitos que circulam no debate.",
+      "sourceIds": ["src-wiki-topic-progressismo", "src-wiki-topic-woodrow-wilson"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central 1",
-              "kicker": "Pilares e princípios",
-              "summary": "O progressismo está ligado à ideia de progresso infinito mediante transformações da sociedade, da economia e da política.",
-              "paragraphs": [
-                "O progressismo está ligado à ideia de progresso infinito mediante transformações da sociedade, da economia e da política."
-              ],
-              "sourceIds": ["src-wiki-topic-progressismo"],
-              "entityIds": ["wiki-topic-progressismo"],
-              "classification": "tese atribuída"
-            },
-            {
-              "id": "ideia-2",
-              "title": "Ideia central 2",
-              "kicker": "Pilares e princípios",
-              "summary": "O progressismo fiscal baseia-se na ideia de que mercados capitalistas com regulamentação governamental limitada são injustos, favorecendo grandes empresas e os ricos.",
-              "paragraphs": [
-                "O progressismo fiscal baseia-se na ideia de que mercados capitalistas com regulamentação governamental limitada são injustos, favorecendo grandes empresas e os ricos."
-              ],
-              "sourceIds": ["src-wiki-topic-progressismo"],
-              "entityIds": ["wiki-topic-progressismo"],
-              "classification": "tese atribuída"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-woodrow-wilson"],
+          "mode": "concepts",
+          "notes": {}
         }
       ]
     },
@@ -124,13 +98,17 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de progressista, progressistas, progressivism."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-progressismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Era Progressiva é o período de reformas nos Estados Unidos, aproximadamente entre 1890 e 1920. Progressismo fiscal e progressismo cultural são as duas dimensões contemporâneas do termo. Liberalismo social é o nome dado, em vários países, à combinação de liberdades individuais com intervenção do Estado na economia.",
+        "Nova Esquerda designa os movimentos dos anos 1960 que deslocaram a agenda da esquerda do mundo do trabalho para temas como guerra, direitos civis, sexualidade e meio ambiente. Herbert Marcuse foi chamado de pai da Nova Esquerda.",
+        "Na linguagem política brasileira recente, progressista tornou-se rótulo amplo para o campo de esquerda e centro-esquerda, usado por aliados como identidade e por adversários como acusação."
+      ],
+      "question": "Um mesmo rótulo pode reunir sindicalistas, ambientalistas e defensores de direitos de minorias?",
+      "bridge": "A cronologia mostra como o progressismo mudou de conteúdo.",
+      "sourceIds": ["src-wiki-topic-progressismo", "src-wiki-topic-nova-esquerda"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -148,14 +126,20 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O movimento da Nova Esquerda começa a perder força.",
-        "No contexto político, o progressismo refere-se sobretudo à concepção de que o progresso humano é viabilizado pela liberdade civil, pela defesa dos direitos de minorias e do feminismo."
+        "Na Era Progressiva, reformas federais e estaduais regularam ferrovias, alimentos e medicamentos, combateram trustes, criaram o imposto de renda federal e a eleição direta de senadores, e culminaram no voto feminino nacional, em 1920. Woodrow Wilson, com seu programa da Nova Liberdade, voltada à quebra de trustes e à redução de tarifas, foi o único democrata a presidir o país nesse período.",
+        "Nos anos 1930, o New Deal de Franklin Roosevelt retomou o espírito reformista em escala inédita. Roosevelt atribuiu a Depressão à instabilidade do mercado e à demanda insuficiente e defendeu intervenção maciça do governo, com previdência social, regulação financeira e obras públicas.",
+        "Nos anos 1960, a Nova Esquerda e os movimentos por direitos civis deslocaram a pauta progressista para a igualdade racial, de gênero e sexual. A partir de 1970, a Nova Esquerda começou a perder força como movimento, mas sua agenda cultural se difundiu."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-progressismo"],
+      "question": "O New Deal foi a continuação da Era Progressiva ou uma ruptura?",
+      "bridge": "O capítulo seguinte apresenta os principais nomes.",
+      "sourceIds": [
+        "src-wiki-topic-progressismo",
+        "src-wiki-topic-woodrow-wilson",
+        "src-wiki-topic-new-deal",
+        "src-wiki-topic-nova-esquerda"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -190,9 +174,21 @@
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 1970, "end": 1970 }],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 1970,
+              "end": 1970
+            }
+          ],
           "entityIds": ["wiki-topic-progressismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-new-deal"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -201,20 +197,31 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Registros ligados à ideologia: Luiz Inácio Lula da Silva."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": null,
-      "coverage": "complete",
+      "minutes": 2,
+      "narrative": [
+        "Condorcet formulou a ideia filosófica de progresso. Na Era Progressiva, o filósofo John Dewey associou democracia, educação e experimentação social; jornalistas investigativos expuseram abusos de empresas e governos; Theodore Roosevelt fundou o Partido Progressista em 1912.",
+        "Mulheres reformadoras tiveram papel central: Jane Addams fundou em Chicago a Hull House, centro de assistência e pesquisa social em bairro operário de imigrantes, e recebeu o Nobel da Paz em 1931; ativistas do sufrágio, como Alice Paul, levaram a campanha pelo voto feminino às ruas da capital.",
+        "Woodrow Wilson foi professor de ciência política antes de presidente e escreveu sobre administração pública. Franklin Roosevelt levou o reformismo ao centro do Estado americano.",
+        "No pós-guerra, Herbert Marcuse influenciou a Nova Esquerda, e autores como John Rawls deram fundamento filosófico ao liberalismo igualitário associado ao progressismo contemporâneo."
+      ],
+      "question": "Por que tantos progressistas eram professores, jornalistas e assistentes sociais?",
+      "bridge": "As vertentes mostram as divisões internas do campo.",
+      "sourceIds": [
+        "src-wiki-topic-woodrow-wilson",
+        "src-wiki-topic-nova-esquerda",
+        "src-wiki-topic-new-deal"
+      ],
+      "gap": "Verbetes dedicados de Condorcet, John Dewey, Theodore Roosevelt e Franklin Roosevelt aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-luiz-inacio-lula-da-silva"],
           "mode": "thinkers",
-          "notes": { "wiki-topic-luiz-inacio-lula-da-silva": "Não é influência documentada." }
+          "notes": {
+            "wiki-topic-luiz-inacio-lula-da-silva": "Não é influência documentada."
+          }
         }
       ]
     },
@@ -223,13 +230,18 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O progressismo econômico está mais ligado à esquerda social-democrata ou socialista democrática, e alguns progressistas econômicos têm opiniões conservadoras em temas culturais. O progressismo cultural, por sua vez, pode conviver com posições econômicas centristas ou liberais.",
+        "No Brasil, o rótulo foi adotado por diferentes partidos ao longo do tempo, inclusive por legendas de centro e de direita que usam a palavra progressista no nome, o que mostra como o termo é disputado e varia de sentido conforme o país e a época.",
+        "Na América Latina dos anos 2000, governos eleitos de esquerda e centro-esquerda foram chamados de progressistas, com agendas que combinavam redistribuição e, em alguns casos, nacionalismo econômico.",
+        "Correntes ambientalistas e decoloniais criticam o próprio conceito de progresso herdado do século XIX, e defendem que o crescimento econômico e a modernização não são medidas suficientes de melhoria da vida."
+      ],
+      "question": "O ambientalismo é progressista ou uma crítica ao progresso?",
+      "bridge": "As experiências mostram os resultados concretos.",
+      "sourceIds": ["src-wiki-topic-progressismo", "src-wiki-topic-social-democracia"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -238,13 +250,18 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A Era Progressiva deixou instituições duradouras: agências reguladoras, leis antitruste, inspeção de alimentos, proteção ao trabalho infantil e o voto feminino. O New Deal criou a previdência social americana e a regulação bancária que vigorou por décadas.",
+        "Nos estados e cidades, os progressistas introduziram iniciativas populares, referendos e o recall de autoridades eleitas, além de reformas no serviço público para reduzir o clientelismo das máquinas partidárias.",
+        "Esse mesmo período teve lados sombrios: muitos reformadores apoiaram políticas de eugenia, restrições à imigração e a segregação racial. Historiadores criticaram Wilson por apoiar a segregação no serviço público federal, embora continuem a classificá-lo como presidente acima da média.",
+        "Nas décadas seguintes, conquistas associadas ao progressismo, como leis de direitos civis e de igualdade de gênero, foram incorporadas às constituições e aos tratados internacionais de direitos humanos."
+      ],
+      "question": "Como avaliar um movimento que ampliou direitos para uns e restringiu para outros?",
+      "bridge": "O capítulo de debates organiza as críticas.",
+      "sourceIds": ["src-wiki-topic-woodrow-wilson", "src-wiki-topic-new-deal"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -253,13 +270,22 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma controvérsia ou crítica consta no grafo para esta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Conservadores criticam o progressismo por confiar demais na capacidade do Estado e dos especialistas de redesenhar a sociedade e por desprezar tradições e instituições formadas lentamente. Liberais econômicos questionam a regulação e a tributação progressiva.",
+        "Críticos de inspiração religiosa, por sua vez, apontam no progressismo cultural uma visão de autonomia individual que dissolveria laços familiares e comunitários, enquanto progressistas respondem que essas mudanças apenas estenderam a todos liberdades antes reservadas a poucos.",
+        "Os historiadores debatem a eficácia dos programas do New Deal; a maioria aceita que o pleno emprego só foi alcançado com a entrada dos Estados Unidos na Segunda Guerra Mundial.",
+        "Dentro da esquerda, há quem veja na ênfase em temas culturais um afastamento das questões de classe e quem a considere ampliação necessária da luta por igualdade."
+      ],
+      "question": "Pautas culturais e pautas econômicas competem ou se reforçam?",
+      "bridge": "O capítulo seguinte liga o progressismo a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-new-deal",
+        "src-wiki-topic-conservadorismo",
+        "src-wiki-topic-progressismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": []
     },
@@ -268,28 +294,39 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O progressismo dialoga com o Iluminismo, de onde vem a ideia de progresso, com o liberalismo, que transformou em liberalismo social, com a social-democracia, com o feminismo e os direitos civis e, por contraste, com o conservadorismo.",
+        "Conecta-se também ao positivismo, outra filosofia do progresso, e à escola keynesiana, que deu fundamento econômico ao New Deal."
+      ],
+      "question": "Positivistas e progressistas entendiam progresso da mesma forma?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-liberalismo", "src-wiki-topic-feminismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-progressismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "O Esboço de um quadro histórico dos progressos do espírito humano, de Condorcet, é o texto clássico da ideia de progresso. Democracia e educação, de John Dewey, mostra a versão pedagógica do progressismo americano.",
+        "Para a crítica, vale ler autores conservadores e ambientalistas que questionam a ideia de progresso linear."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-progressismo"],
+      "gap": "Edições brasileiras de Condorcet e Dewey aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -298,9 +335,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 8 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre progressismo, Iluminismo, Woodrow Wilson, New Deal, Nova Esquerda, liberalismo e social-democracia.",
+        "Usos contemporâneos do termo são descritos sem atribuir o rótulo a partidos ou governos específicos como fato."
       ],
       "question": null,
       "bridge": null,
@@ -308,7 +346,25 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-progressismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-progressismo",
+            "src-wiki-topic-iluminismo",
+            "src-wiki-topic-woodrow-wilson",
+            "src-wiki-topic-nova-esquerda",
+            "src-wiki-topic-new-deal",
+            "src-wiki-topic-social-democracia",
+            "src-wiki-topic-conservadorismo",
+            "src-wiki-topic-liberalismo",
+            "src-wiki-topic-feminismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

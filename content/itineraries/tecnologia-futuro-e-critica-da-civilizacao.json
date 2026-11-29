@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-tecnologia-futuro-e-critica-da-civilizacao",
+  "slug": "tecnologia-futuro-e-critica-da-civilizacao",
+  "kind": "conceitual",
+  "title": "Tecnologia, futuro e crítica da civilização",
+  "question": "A técnica deve ser governada por especialistas, acelerada até transformar a sociedade ou recusada como origem da dominação?",
+  "deck": "Da tecnocracia ao debate sobre tecnologia e poder, ao aceleracionismo e ao anarcoprimitivismo, quatro paradas comparam visões opostas sobre o papel da técnica na política.",
+  "summary": "O percurso vai do otimismo técnico à rejeição da civilização industrial: começa pela proposta de entregar decisões a especialistas, discute vigilância, automação e plataformas digitais, examina as correntes que querem intensificar os processos do capitalismo e da tecnologia e termina na crítica radical que vê na agricultura e na domesticação a origem da coerção.",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de tecnocracia, tecnologia e poder, aceleracionismo e anarcoprimitivismo; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-tecnocracia",
+      "title": "Tecnocracia: o governo dos especialistas",
+      "reason": "Apresenta a ideia de entregar decisões públicas a especialistas, da utopia industrial de Saint-Simon ao movimento tecnocrático dos Estados Unidos nos anos 1930 e aos economistas da ditadura brasileira.",
+      "question": "Que tensão existe entre competência técnica e soberania popular?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tecnocracia"
+      },
+      "justification": "Abre pela visão que confia na técnica como forma de governo.",
+      "contextEntityId": "wiki-topic-tecnocracia",
+      "sourceIds": [
+        "src-tec-britannica-technocracy"
+      ]
+    },
+    {
+      "id": "leitura-tecnologia-e-poder",
+      "title": "Tecnologia e poder: vigilância, automação e plataformas",
+      "reason": "Examina como a técnica redistribui poder, da Revolução Industrial às plataformas digitais e à inteligência artificial, e o debate entre determinismo tecnológico e escolha política.",
+      "question": "A tecnologia determina a organização social ou é moldada por decisões políticas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tecnologia-e-poder"
+      },
+      "justification": "Fornece o quadro conceitual para as duas posições extremas seguintes.",
+      "sourceIds": [
+        "src-tec-sep-technology"
+      ]
+    },
+    {
+      "id": "leitura-aceleracionismo",
+      "title": "Aceleracionismo: intensificar para transformar",
+      "reason": "Analisa a corrente nascida na filosofia francesa dos anos 1970 que propõe intensificar os processos do capitalismo e da tecnologia, e suas versões de esquerda, de direita e tecnológicas.",
+      "question": "Por que o aceleracionismo atrai ao mesmo tempo autores de esquerda e de direita?",
+      "destination": {
+        "type": "leitura",
+        "slug": "aceleracionismo"
+      },
+      "justification": "Representa o polo que aposta na radicalização da técnica.",
+      "contextEntityId": "wiki-topic-aceleracionismo",
+      "sourceIds": [
+        "src-tec-britannica-accelerationism"
+      ]
+    },
+    {
+      "id": "leitura-anarcoprimitivismo",
+      "title": "Anarcoprimitivismo: contra a civilização",
+      "reason": "Apresenta a corrente que atribui à agricultura e à domesticação a origem da hierarquia e da guerra e propõe abandonar a civilização industrial, posição contestada por antropólogos e por outras correntes anarquistas.",
+      "question": "Que evidências antropológicas o anarcoprimitivismo usa e quais o contradizem?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarcoprimitivismo"
+      },
+      "justification": "Fecha com o polo que recusa a técnica como fonte de dominação.",
+      "sourceIds": [
+        "src-tec-britannica-anarcho-primitivism"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-saint-simon",
+      "fromStop": "leitura-tecnocracia",
+      "title": "Henri de Saint-Simon",
+      "reason": "Acompanha o pensador francês que imaginou uma sociedade dirigida por industriais, cientistas e engenheiros.",
+      "question": "Por que Saint-Simon é lembrado tanto pelos socialistas quanto pelos defensores da tecnocracia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "henri-de-saint-simon"
+      },
+      "convergesAt": "leitura-tecnologia-e-poder"
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-tecnologia-e-poder",
+      "title": "Rede: técnica, especialistas e poder",
+      "reason": "Mostra no grafo as relações entre a tecnocracia, seus formuladores e as correntes que a criticaram.",
+      "question": "Que autores e correntes o grafo liga à tecnocracia?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-tecnocracia"
+      },
+      "convergesAt": "leitura-aceleracionismo"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar essas posições com o anarquismo, o socialismo e o liberalismo."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
+      "reason": "Dá acesso a conceitos como progresso, técnica e vigilância."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne os pensadores citados no percurso."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-tec-britannica-technocracy",
+      "title": "Encyclopædia Britannica — Technocracy",
+      "url": "https://www.britannica.com/topic/technocracy"
+    },
+    {
+      "id": "src-tec-sep-technology",
+      "title": "Maarten Franssen et al. — Philosophy of Technology (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/technology/"
+    },
+    {
+      "id": "src-tec-britannica-accelerationism",
+      "title": "Encyclopædia Britannica — Accelerationism",
+      "url": "https://www.britannica.com/topic/accelerationism"
+    },
+    {
+      "id": "src-tec-britannica-anarcho-primitivism",
+      "title": "Encyclopædia Britannica — Anarcho-primitivism",
+      "url": "https://www.britannica.com/topic/anarcho-primitivism"
+    }
+  ]
+}

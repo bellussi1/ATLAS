@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "autonomia-e-movimentos-de-base",
+  "itineraryId": "itinerary-autonomia-e-movimentos-de-base",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.1",
+  "sourceDigest": "878d75fc525b07875116d7305d3a11da3cf9ef16779b4933bac478bb758b788d",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
+  "text": {
+    "title": "Autonomy and grassroots movements: from anarchism to Zapatismo",
+    "question": "Is it possible to transform society without seizing state power, by organising from workplaces and communities?",
+    "deck": "From classical anarchism to revolutionary syndicalism, libertarian socialism and the 1994 Zapatista uprising, six stops follow the tradition that bets on self-organisation against the state and capital.",
+    "summary": "The route follows a lineage that rejects both the unchecked market and state socialism: it compares the syndicalist general strike, proposals for councils and free municipalities and Indigenous autonomy in Chiapas, and examines the practical limits of these experiences.",
+    "stops": [
+      {
+        "id": "leitura-anarquismo",
+        "title": "Anarchism: the critique of authority",
+        "reason": "Presents the tradition that challenges the legitimacy of the state and other forms of domination, from Proudhon and Bakunin to the currents of the twentieth century, and its internal disagreements over property, organisation and the use of violence.",
+        "question": "What arguments support the anarchist rejection of the state, and what are the main objections to it?",
+        "justification": "Opens with the doctrinal source common to the following stops."
+      },
+      {
+        "id": "leitura-anarcossindicalismo",
+        "title": "Anarcho-syndicalism: the union as school and weapon",
+        "reason": "Examines the current that made the trade union the instrument of revolution and the embryo of the future society, with direct action and the general strike, and whose best-known chapters include the Spanish CNT and the Brazilian labour movement of the First Republic.",
+        "question": "Why did anarcho-syndicalism bet on the workplace, rather than parliament, as the arena of transformation?",
+        "justification": "Shows the doctrine translated into mass workers' organisation."
+      },
+      {
+        "id": "leitura-greve",
+        "title": "Strikes as collective action",
+        "reason": "Examines work stoppages as a question of deliberation, coordination, and mutual support in grassroots organisations.",
+        "question": "How do workers decide to launch and sustain a strike?"
+      },
+      {
+        "id": "leitura-socialismo-libertario",
+        "title": "Libertarian socialism: between councils and municipalities",
+        "reason": "Follows the field that rejects both capitalism and state socialism, from social anarchism to council communism, autonomism and Murray Bookchin's municipalism.",
+        "question": "What forms of organisation does libertarian socialism propose to replace the centralised state?",
+        "justification": "Extends the tradition beyond the union, towards councils and communities."
+      },
+      {
+        "id": "leitura-zapatismo",
+        "title": "The Zapatista movement: Indigenous autonomy in Chiapas",
+        "reason": "Analyses the Zapatista Army of National Liberation, which rose up in Chiapas on 1 January 1994, the day NAFTA came into force, and moved from armed insurrection to building autonomous governments in Indigenous communities.",
+        "question": "Where does Zapatismo come close to the libertarian tradition, and where does it differ from it?",
+        "justification": "Tests the ideas of the previous stops in a contemporary, Indigenous experience."
+      },
+      {
+        "id": "rede-anarquismo",
+        "title": "Network: thinkers, unions and movements",
+        "reason": "Shows in the graph the relations between anarchism, anarcho-syndicalism, libertarian socialism, thinkers such as Bakunin and Proudhon and organisations such as the CNT.",
+        "question": "How did the libertarian currents branch out and influence each other over a century and a half?",
+        "justification": "Closes the route with the documented genealogy of the tradition."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-bakunin",
+        "title": "Mikhail Bakunin and the split in the First International",
+        "reason": "Follows the Russian revolutionary whose dispute with Marx over the state and political organisation led to his expulsion from the International Workingmen's Association in 1872.",
+        "question": "What was at stake in the disagreement between Bakunin and Marx over the role of the state in the revolution?"
+      },
+      {
+        "id": "ramo-cnt",
+        "title": "National Confederation of Labour (CNT)",
+        "reason": "Presents the Spanish anarcho-syndicalist union federation, founded in 1910, which played a central role in the collectivisations during the Spanish Civil War.",
+        "question": "What did the 1936 collectivisations show about the possibilities and limits of self-management?"
+      },
+      {
+        "id": "ramo-emiliano-zapata",
+        "title": "Emiliano Zapata and the Mexican Revolution",
+        "reason": "Revisits the agrarian leader of the Mexican Revolution whose name and banner of land and liberty were claimed by the Zapatistas of 1994.",
+        "question": "What continuities and differences are there between the agrarian Zapatismo of 1910 and that of Chiapas?",
+        "exit": "Historical exit to the Mexican Revolution."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Compares the libertarian currents with Marxism and social democracy."
+      },
+      {
+        "reason": "Gathers the unions and organisations cited, such as the CNT and the First International."
+      },
+      {
+        "reason": "Gives access to thinkers and activists of the libertarian tradition."
+      }
+    ]
+  },
+  "review": {
+    "status": "pending",
+    "note": "[conferência de IA] Acréscimos em inglês pendentes de revisão editorial."
+  }
+}

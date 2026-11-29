@@ -3,16 +3,20 @@
   "id": "ideology-page-desenvolvimentismo",
   "slug": "desenvolvimentismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 30 ([conferência de IA]). Industrialização liderada pelo Estado na América Latina, do estruturalismo da CEPAL ao novo desenvolvimentismo; sem revisão humana.",
   "title": "Desenvolvimentismo",
-  "kicker": "Ideologia política",
-  "summary": "O desenvolvimentismo é uma política econômica voltada ao crescimento da produção industrial e da infraestrutura, com participação ativa do Estado. O verbete descreve sua aplicação na América Latina a partir da década de 1930 e no Brasil, tanto por regimes autoritários quanto democráticos, como nos governos Juscelino Kubitschek e na nova matriz econômica do governo Dilma Rousseff. Também trata de suas origens teóricas, da economia social de mercado, do paralelo com o ordoliberalismo alemão e de críticas ao modelo.",
+  "kicker": "Projeto econômico do século XX",
+  "summary": "Do pensamento da CEPAL à Brasília de Juscelino, o desenvolvimentismo defendeu que o Estado conduzisse a industrialização para superar o atraso, e voltou ao debate com o novo desenvolvimentismo e a crise de 2014.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 30 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,51 +26,54 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O desenvolvimentismo é uma política econômica voltada ao crescimento da produção industrial e da infraestrutura, com participação ativa do Estado. O verbete descreve sua aplicação na América Latina a partir da década de 1930 e no Brasil, tanto por regimes autoritários quanto democráticos, como nos governos Juscelino Kubitschek e na nova matriz econômica do governo Dilma Rousseff. Também trata de suas origens teóricas, da economia social de mercado, do paralelo com o ordoliberalismo alemão e de críticas ao modelo."
+        "Desenvolvimentismo designa um conjunto de ideias e políticas segundo as quais países periféricos só superariam o atraso econômico por meio de uma industrialização deliberada, conduzida ou fortemente apoiada pelo Estado.",
+        "Segundo a literatura, o desenvolvimentismo tem várias origens: a visão de Keynes e de economistas neokeynesianos sobre a insuficiência dos mercados, e a visão cepalina de transformação produtiva com equidade social. Na América Latina, o nacional-desenvolvimentismo foi executado a partir da década de 1930.",
+        "No Brasil, o economista Luiz Carlos Bresser-Pereira situa a vigência do modelo entre 1930 e 1960, período de crescimento acelerado e de forte transformação da estrutura produtiva."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
+      "question": "Por que a industrialização se tornou sinônimo de desenvolvimento na América Latina?",
+      "bridge": "O capítulo seguinte rastreia as origens intelectuais do projeto.",
+      "sourceIds": [
+        "src-wiki-topic-desenvolvimentismo",
+        "src-wiki-topic-desenvolvimento-economico"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-desenvolvimento-economico"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "origens",
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Segundo o verbete, o desenvolvimentismo tem diversas origens, entre elas a visão de Keynes e de economistas neo-keynesianos, além da visão cepalina de transformação produtiva com equidade social."
+        "A defesa da indústria nascente tem antecedentes no século XIX, em autores que justificavam a proteção tarifária para que economias atrasadas alcançassem a Inglaterra. A crise de 1929 deu novo impulso à ideia: com a queda dos preços do café e de outras matérias-primas, países exportadores passaram a produzir internamente o que antes importavam.",
+        "O argentino Raúl Prebisch, gerente-geral do Banco Central da Argentina desde sua fundação em 1935, observou de perto os efeitos da Grande Depressão. Em maio de 1949, na conferência da Comissão Econômica para a América Latina realizada em Havana, apresentou o estudo que expôs a teoria da industrialização por substituição de importações e a da deterioração dos termos de troca.",
+        "Albert Hirschman chamou esse estudo de Manifesto Latino-Americano, e Prebisch passou a ser apontado como o intelectual mais destacado da CEPAL e iniciador da linha estruturalista.",
+        "A Segunda Guerra Mundial reforçou a tendência: com o comércio interrompido, países como Brasil, Argentina e México ampliaram a produção local e passaram a ver o Estado como coordenador do investimento industrial."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
+      "question": "Que lições a Grande Depressão deu aos países exportadores de matérias-primas?",
+      "bridge": "Os princípios do estruturalismo cepalino organizam o argumento.",
+      "sourceIds": ["src-wiki-topic-desenvolvimentismo", "src-wiki-topic-raul-prebisch"],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "Segundo o verbete, o desenvolvimentismo tem diversas origens, entre elas a visão de Keynes e de economistas neo-keynesianos, além da visão cepalina de transformação produtiva com equidade social.",
-              "paragraphs": [
-                "Segundo o verbete, o desenvolvimentismo tem diversas origens, entre elas a visão de Keynes e de economistas neo-keynesianos, além da visão cepalina de transformação produtiva com equidade social."
-              ],
-              "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
-              "entityIds": ["wiki-topic-desenvolvimentismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-raul-prebisch"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,49 +82,39 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Greenwald e Stiglitz argumentam que, com mercados incompletos ou informação imperfeita, a alocação em mercados competitivos não é necessariamente Pareto-otimizada."
+        "O ponto de partida é a divisão do mundo entre centro industrializado e periferia exportadora de produtos primários. Como os preços das manufaturas tenderiam a subir mais que os das matérias-primas, a periferia precisaria exportar cada vez mais para importar o mesmo, transferindo ganhos de produtividade ao centro.",
+        "A resposta seria industrializar, com tarifas, crédito público, planejamento e empresas estatais em setores de base como aço, energia e petróleo. O Estado deveria coordenar investimentos que o mercado, sozinho, não faria.",
+        "Economistas como Bruce Greenwald e Joseph Stiglitz deram fundamento teórico posterior a essa intuição, ao mostrar que, com mercados incompletos ou informação imperfeita, a alocação de mercados competitivos não é necessariamente eficiente no sentido de Pareto."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
+      "question": "A deterioração dos termos de troca ainda descreve o comércio internacional de hoje?",
+      "bridge": "O capítulo seguinte define os conceitos centrais do vocabulário desenvolvimentista.",
+      "sourceIds": ["src-wiki-topic-desenvolvimentismo", "src-wiki-topic-raul-prebisch"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "Greenwald e Stiglitz argumentam que, com mercados incompletos ou informação imperfeita, a alocação em mercados competitivos não é necessariamente Pareto-otimizada.",
-              "paragraphs": [
-                "Greenwald e Stiglitz argumentam que, com mercados incompletos ou informação imperfeita, a alocação em mercados competitivos não é necessariamente Pareto-otimizada."
-              ],
-              "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
-              "entityIds": ["wiki-topic-desenvolvimentismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de nacional-desenvolvimentismo, neomercantilismo."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Substituição de importações é a estratégia de produzir internamente bens antes importados, começando pelos de consumo e avançando para os intermediários e de capital. Centro e periferia são as duas posições na economia mundial descritas pela CEPAL. Estrutura produtiva é o peso relativo de agricultura, indústria e serviços.",
+        "Nacional-desenvolvimentismo é a versão que associa industrialização a projeto de nação, com pacto entre empresários, trabalhadores urbanos e burocracia estatal. Novo desenvolvimentismo, formulado por Bresser-Pereira nos anos 2000, enfatiza câmbio competitivo e responsabilidade fiscal no lugar das tarifas altas.",
+        "Esses conceitos dialogam com indicadores posteriores, como o Índice de Desenvolvimento Humano, que deslocou a medida do progresso da produção para as capacidades das pessoas."
+      ],
+      "question": "Desenvolvimento econômico e desenvolvimento humano medem a mesma coisa?",
+      "bridge": "A cronologia acompanha a aplicação desses conceitos no Brasil.",
+      "sourceIds": [
+        "src-wiki-topic-desenvolvimentismo",
+        "src-wiki-topic-indice-de-desenvolvimento-humano"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -135,16 +132,21 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Início do período em que, segundo Bresser-Pereira, o modelo desenvolvimentista vigorou no Brasil.",
-        "Fim do período em que, segundo Bresser-Pereira, o modelo desenvolvimentista vigorou no Brasil.",
-        "Início da crise econômica brasileira, à qual a nova matriz econômica foi apontada como uma das causas.",
-        "Na América Latina, o nacional-desenvolvimentismo foi executado a partir da década de 1930."
+        "A Revolução de 1930 abriu o ciclo. Getúlio Vargas criou ministérios, autarquias e empresas estatais, e seu segundo governo, a partir de 1951, lançou o banco nacional de desenvolvimento e a Petrobras. Segundo Bresser-Pereira, o modelo foi em grande parte vitorioso por causa de um amplo pacto político popular-nacional.",
+        "Juscelino Kubitschek, presidente de 1956 a 1961, levou o projeto ao auge com o Plano de Metas, a indústria automobilística e a construção de Brasília, inaugurada em 1960. Seus críticos apontam que o mandato terminou com inflação crescente, concentração de renda e arrocho salarial.",
+        "A ditadura militar retomou o planejamento com o milagre econômico do fim dos anos 1960 e início dos 1970 e com grandes projetos financiados por dívida externa, cuja crise, nos anos 1980, encerrou o ciclo. O tema voltou com a nova matriz econômica do governo Dilma Rousseff, apontada como uma das causas da crise iniciada em 2014."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
+      "question": "Por que cada fase desenvolvimentista terminou em crise inflacionária ou de dívida?",
+      "bridge": "O capítulo seguinte apresenta os principais formuladores.",
+      "sourceIds": [
+        "src-wiki-topic-desenvolvimentismo",
+        "src-wiki-topic-revolucao-de-1930",
+        "src-wiki-topic-juscelino-kubitschek",
+        "src-wiki-topic-brasilia",
+        "src-wiki-topic-milagre-economico-brasileiro"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -206,12 +208,30 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1930, "end": 1930 },
-            { "itemId": "marco-2", "start": 1960, "end": 1960 },
-            { "itemId": "marco-3", "start": 2014, "end": 2014 }
+            {
+              "itemId": "marco-1",
+              "start": 1930,
+              "end": 1930
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1960,
+              "end": 1960
+            },
+            {
+              "itemId": "marco-3",
+              "start": 2014,
+              "end": 2014
+            }
           ],
           "entityIds": ["wiki-topic-desenvolvimentismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-juscelino-kubitschek", "wiki-topic-getulio-vargas"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -220,28 +240,55 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Raúl Prebisch, nascido em Tucumán em 1901, dirigiu a CEPAL até 1963 e, em 1964, abriu em Genebra a primeira conferência da UNCTAD com o informe Nova política comercial para o desenvolvimento. Em 1969, Gunnar Myrdal o indicou ao primeiro prêmio Nobel de economia, concedido a outros dois economistas.",
+        "Celso Furtado integrou a CEPAL nos anos 1950, escreveu Formação econômica do Brasil, dirigiu a Superintendência do Desenvolvimento do Nordeste, ocupou os ministérios do Planejamento e da Cultura e foi eleito para a Academia Brasileira de Letras em 1997.",
+        "John Maynard Keynes não foi desenvolvimentista, mas sua crítica à autorregulação dos mercados ofereceu a base teórica para a intervenção estatal. Luiz Carlos Bresser-Pereira é o principal formulador brasileiro do novo desenvolvimentismo."
+      ],
+      "question": "O que Furtado acrescentou ao modelo de Prebisch ao olhar para o Nordeste?",
+      "bridge": "As vertentes mostram como esses autores foram lidos de modos diferentes.",
+      "sourceIds": [
+        "src-wiki-topic-raul-prebisch",
+        "src-lote2-18",
+        "src-lote2-21",
+        "src-wiki-topic-john-maynard-keynes"
+      ],
+      "gap": "Verbetes dedicados de Luiz Carlos Bresser-Pereira, Maria da Conceição Tavares e Albert Hirschman aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-raul-prebisch",
+            "person-celso-furtado",
+            "wiki-topic-john-maynard-keynes"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O estruturalismo cepalino é a matriz técnica, centrada em diagnósticos sobre comércio, inflação e estrutura produtiva. O nacional-desenvolvimentismo, mais político, associou o projeto a alianças de classe e a lideranças como Vargas e Kubitschek.",
+        "A teoria da dependência, nos anos 1960 e 1970, criticou o otimismo cepalino: industrializar não bastaria se a periferia continuasse subordinada ao capital estrangeiro. Dividiu-se entre uma leitura marxista, que via na revolução a saída, e outra que admitia desenvolvimento associado ao capital internacional.",
+        "Na Ásia Oriental, Coreia do Sul e Taiwan seguiram um caminho diferente, com Estado indutor e foco em exportação de manufaturas, e são frequentemente comparados à experiência latino-americana. Há críticas à ideia de que modelos estrangeiros funcionem com a mesma eficiência em países de renda média como o Brasil."
+      ],
+      "question": "Por que a industrialização asiática teve resultados diferentes da latino-americana?",
+      "bridge": "As experiências concretas permitem avaliar os resultados.",
+      "sourceIds": [
+        "src-wiki-topic-desenvolvimentismo",
+        "src-wiki-topic-desenvolvimento-economico"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -250,13 +297,22 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Entre 1930 e 1980, o Brasil passou de uma economia agroexportadora a uma das maiores bases industriais do mundo em desenvolvimento, com siderurgia, petroquímica, automóveis e bens de capital. A urbanização acelerou e uma classe trabalhadora industrial se formou nas grandes cidades.",
+        "O custo foi alto: inflação persistente, endividamento externo, desequilíbrios regionais e concentração de renda. A Sudene foi criada justamente para enfrentar a distância entre o Nordeste e o Centro-Sul, que o crescimento havia ampliado.",
+        "Na Argentina, no México e no Chile, a substituição de importações também produziu indústria e emprego urbano, mas esbarrou em mercados internos pequenos, crises cambiais e instabilidade política.",
+        "Um traço comum das experiências bem-sucedidas foi a formação de burocracias técnicas estáveis, como bancos de desenvolvimento e institutos de planejamento, capazes de manter projetos de longo prazo através de mudanças de governo."
+      ],
+      "question": "O crescimento industrial pode reduzir desigualdades ou tende a ampliá-las?",
+      "bridge": "O capítulo de debates organiza as críticas e as defesas do modelo.",
+      "sourceIds": [
+        "src-wiki-topic-desenvolvimentismo",
+        "src-lote2-18",
+        "src-wiki-topic-juscelino-kubitschek"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -265,60 +321,28 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Há críticas à ideia de que o modelo alemão funcione com a mesma eficiência em países de renda média, como o Brasil.",
-        "A nova matriz econômica do governo Dilma Rousseff foi apontada como uma das causas da crise econômica brasileira de 2014.",
-        "Uma crítica geral ao desenvolvimentismo é que ele é planejado por grupos com necessidade de retornos financeiros, muitas vezes à revelia das populações afetadas."
+        "Uma crítica geral é que projetos desenvolvimentistas são planejados por grupos que precisam de retorno financeiro, muitas vezes à revelia das populações afetadas por grandes obras, barragens e deslocamentos. Críticos liberais acrescentam que tarifas e subsídios protegeram empresas ineficientes e alimentaram a inflação.",
+        "Os defensores respondem que nenhum país se industrializou com livre-comércio puro e que o abandono do planejamento nos anos 1990 levou à desindustrialização precoce. O debate se reacendeu nos anos 2010, quando a nova matriz econômica foi apontada como causa da recessão iniciada em 2014.",
+        "Há ainda a crítica ambiental: o modelo tratou natureza e território como recursos inesgotáveis, tema retomado pela noção de desenvolvimento sustentável.",
+        "Na Amazônia, rodovias, hidrelétricas e projetos de colonização das décadas de 1970 e 1980 tornaram-se exemplos centrais dessa crítica, por seus efeitos sobre povos indígenas, florestas e rios."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Que papel o Estado deve ter na política industrial do século XXI?",
+      "bridge": "O capítulo seguinte liga o desenvolvimentismo a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-desenvolvimentismo",
+        "src-wiki-topic-desenvolvimento-sustentavel"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia 1",
-              "kicker": "Argumentos e críticas",
-              "summary": "Há críticas à ideia de que o modelo alemão funcione com a mesma eficiência em países de renda média, como o Brasil.",
-              "paragraphs": [
-                "Há críticas à ideia de que o modelo alemão funcione com a mesma eficiência em países de renda média, como o Brasil."
-              ],
-              "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
-              "entityIds": ["wiki-topic-desenvolvimentismo"],
-              "classification": "alegação empírica"
-            },
-            {
-              "id": "critica-2",
-              "title": "Crítica ou controvérsia 2",
-              "kicker": "Argumentos e críticas",
-              "summary": "A nova matriz econômica do governo Dilma Rousseff foi apontada como uma das causas da crise econômica brasileira de 2014.",
-              "paragraphs": [
-                "A nova matriz econômica do governo Dilma Rousseff foi apontada como uma das causas da crise econômica brasileira de 2014."
-              ],
-              "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
-              "entityIds": ["wiki-topic-desenvolvimentismo"],
-              "classification": "alegação empírica"
-            },
-            {
-              "id": "critica-3",
-              "title": "Crítica ou controvérsia 3",
-              "kicker": "Argumentos e críticas",
-              "summary": "Uma crítica geral ao desenvolvimentismo é que ele é planejado por grupos com necessidade de retornos financeiros, muitas vezes à revelia das populações afetadas.",
-              "paragraphs": [
-                "Uma crítica geral ao desenvolvimentismo é que ele é planejado por grupos com necessidade de retornos financeiros, muitas vezes à revelia das populações afetadas."
-              ],
-              "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
-              "entityIds": ["wiki-topic-desenvolvimentismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-desenvolvimento-sustentavel"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -327,29 +351,42 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O desenvolvimentismo dialoga com a Era Vargas e o trabalhismo, que lhe deram base política, com a escola keynesiana, que lhe deu base teórica, e com a ditadura militar, que retomou o planejamento em chave autoritária.",
+        "Contrasta com o neoliberalismo e com a globalização financeira dos anos 1990 e reaparece no debate ambiental, que questiona o crescimento como medida única de progresso."
+      ],
+      "question": "Desenvolvimentismo é compatível com democracia e com sustentabilidade?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-era-vargas", "src-wiki-topic-ditadura-militar-brasileira"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-desenvolvimentismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Obra de Bresser-Pereira sobre o novo desenvolvimentismo, listada na bibliografia do verbete."
+        "O estudo de Prebisch de 1949 e Formação econômica do Brasil, de Celso Furtado, de 1959, são os pontos de partida clássicos. Para o balanço crítico, a obra de Bresser-Pereira sobre o novo desenvolvimentismo mostra como o tema foi reformulado depois da crise da dívida.",
+        "Ler esses textos ao lado das memórias do governo Kubitschek ajuda a perceber a distância entre diagnóstico técnico e decisão política."
       ],
       "question": null,
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "sourceIds": [
+        "src-wiki-topic-desenvolvimentismo",
+        "src-wiki-topic-raul-prebisch",
+        "src-lote2-21"
+      ],
+      "gap": "Edições e reedições de Prebisch e Furtado aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -361,9 +398,9 @@
               "id": "leitura-1",
               "title": "Leitura citada",
               "kicker": "Roteiro de leitura",
-              "summary": "Obra de Bresser-Pereira sobre o novo desenvolvimentismo, listada na bibliografia do verbete.",
+              "summary": "Obra de Bresser-Pereira sobre o novo desenvolvimentismo, obra de referência sobre o tema.",
               "paragraphs": [
-                "Obra de Bresser-Pereira sobre o novo desenvolvimentismo, listada na bibliografia do verbete."
+                "Obra de Bresser-Pereira sobre o novo desenvolvimentismo, obra de referência sobre o tema."
               ],
               "sourceIds": ["src-wiki-topic-desenvolvimentismo"],
               "entityIds": ["wiki-topic-desenvolvimentismo"],
@@ -378,9 +415,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 11 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre desenvolvimentismo, Raúl Prebisch, Celso Furtado, Juscelino Kubitschek, Brasília, a Revolução de 1930 e o milagre econômico.",
+        "Periodizações e avaliações de sucesso ou fracasso são atribuídas aos autores que as propõem, como Bresser-Pereira."
       ],
       "question": null,
       "bridge": null,
@@ -388,7 +426,30 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-desenvolvimentismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-desenvolvimentismo",
+            "src-wiki-topic-desenvolvimento-economico",
+            "src-wiki-topic-raul-prebisch",
+            "src-wiki-topic-indice-de-desenvolvimento-humano",
+            "src-wiki-topic-revolucao-de-1930",
+            "src-wiki-topic-juscelino-kubitschek",
+            "src-wiki-topic-brasilia",
+            "src-wiki-topic-milagre-economico-brasileiro",
+            "src-lote2-18",
+            "src-lote2-21",
+            "src-wiki-topic-john-maynard-keynes",
+            "src-wiki-topic-desenvolvimento-sustentavel",
+            "src-wiki-topic-era-vargas",
+            "src-wiki-topic-ditadura-militar-brasileira"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

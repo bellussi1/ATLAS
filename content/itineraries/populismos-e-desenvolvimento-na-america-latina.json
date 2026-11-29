@@ -1,0 +1,218 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-populismos-e-desenvolvimento-na-america-latina",
+  "slug": "populismos-e-desenvolvimento-na-america-latina",
+  "kind": "comparativo",
+  "title": "Populismos latino-americanos e o projeto de desenvolvimento nacional",
+  "question": "Por que Brasil e Argentina combinaram, em meados do século XX, liderança carismática, legislação trabalhista e industrialização dirigida pelo Estado, e o que separa essas experiências?",
+  "deck": "Do peronismo argentino à Era Vargas, do trabalhismo ao pensamento da CEPAL, seis paradas comparam como massas urbanas, sindicatos oficiais e planejamento econômico entraram na política sul-americana.",
+  "summary": "O percurso confronta duas experiências nacionais que a historiografia costuma reunir sob o rótulo de populismo, examina os limites desse conceito e acompanha a teoria econômica que deu forma ao nacional-desenvolvimentismo, de Raúl Prebisch a Celso Furtado.",
+  "updatedAt": "2026-11-28",
+  "version": "1.1.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de peronismo, Era Vargas, trabalhismo e desenvolvimentismo; fontes verificadas por acesso direto em 28/11/2026 (lei argentina 13.010 no portal oficial, exposição do FGV CPDOC, documento de 1949 no repositório da CEPAL, artigo da revista Dados no SciELO e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-peronismo",
+      "title": "Peronismo: trabalhadores, Estado e liderança",
+      "reason": "Apresenta o movimento formado em torno de Juan Domingo Perón a partir de 1945, sua base sindical urbana, a justiça social como bandeira e a ampliação de direitos políticos, como o voto feminino instituído pela Lei 13.010 de 1947.",
+      "question": "Como o peronismo transformou a relação entre sindicatos, Estado e eleitorado na Argentina?",
+      "destination": {
+        "type": "leitura",
+        "slug": "peronismo"
+      },
+      "justification": "Abre o percurso pelo caso argentino para servir de termo de comparação com o Brasil.",
+      "contextEntityId": "wiki-topic-peronismo",
+      "sourceIds": [
+        "src-pop-ley-13010",
+        "src-pop-britannica-peron"
+      ]
+    },
+    {
+      "id": "leitura-era-vargas",
+      "title": "Era Vargas: centralização e legislação social",
+      "reason": "Examina o período de 1930 a 1945, quando o governo central criou o Ministério do Trabalho, enquadrou os sindicatos na estrutura oficial e consolidou as leis trabalhistas na CLT de 1943, inclusive sob a ditadura do Estado Novo.",
+      "question": "O que a Era Vargas tem em comum com o peronismo e em que pontos o caso brasileiro se afasta dele?",
+      "destination": {
+        "type": "leitura",
+        "slug": "era-vargas"
+      },
+      "justification": "Põe o caso brasileiro lado a lado com o argentino no mesmo recorte de décadas.",
+      "contextEntityId": "wiki-topic-era-vargas",
+      "sourceIds": [
+        "src-pop-cpdoc-vargas",
+        "src-pop-clt-1943"
+      ]
+    },
+    {
+      "id": "leitura-trabalhismo",
+      "title": "Trabalhismo: a tradição partidária do getulismo",
+      "reason": "Acompanha a passagem do legado varguista para a disputa eleitoral do pós-1945, com o PTB, a defesa da legislação social e o debate historiográfico entre a tese da manipulação populista e a da conquista de direitos.",
+      "question": "O conceito de populismo explica bem a adesão dos trabalhadores ao trabalhismo, ou esconde a agência desses trabalhadores?",
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
+      "justification": "Introduz a controvérsia conceitual sobre o rótulo de populismo a partir do caso brasileiro.",
+      "contextEntityId": "wiki-topic-trabalhismo",
+      "sourceIds": [
+        "src-pop-gomes-trabalhismo",
+        "src-pop-britannica-populism"
+      ]
+    },
+    {
+      "id": "leitura-desenvolvimentismo",
+      "title": "Desenvolvimentismo: industrializar a periferia",
+      "reason": "Explica o programa econômico que acompanhou essas experiências: substituição de importações, planejamento, empresas estatais e crédito público, aplicado no Brasil tanto por governos eleitos quanto por regimes autoritários.",
+      "question": "Por que a industrialização se tornou, nas décadas de 1950 e 1960, sinônimo de soberania nacional na América Latina?",
+      "destination": {
+        "type": "leitura",
+        "slug": "desenvolvimentismo"
+      },
+      "justification": "Liga a dimensão política das paradas anteriores ao projeto econômico que lhes deu conteúdo.",
+      "contextEntityId": "wiki-topic-desenvolvimentismo",
+      "sourceIds": [
+        "src-pop-cepal-1949",
+        "src-pop-furtado-dados"
+      ]
+    },
+    {
+      "id": "verbete-prebisch",
+      "title": "Raúl Prebisch e a tese centro-periferia",
+      "reason": "Apresenta o economista argentino que, no texto de 1949 publicado pela CEPAL, argumentou que a deterioração dos termos de troca prejudicava os países exportadores de produtos primários e justificava a industrialização.",
+      "question": "Que argumento econômico a CEPAL ofereceu para a industrialização dirigida pelo Estado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "raul-prebisch"
+      },
+      "justification": "Dá nome e texto de origem à teoria que sustentou o desenvolvimentismo nos dois países.",
+      "contextEntityId": "wiki-topic-raul-prebisch",
+      "sourceIds": [
+        "src-pop-cepal-1949"
+      ]
+    },
+    {
+      "id": "rede-peronismo",
+      "title": "Rede: Perón, Vargas e o pensamento cepalino",
+      "reason": "Mostra no grafo as relações entre peronismo, trabalhismo, Getúlio Vargas, Juan e Eva Perón, CEPAL e desenvolvimentismo, para visualizar onde as trajetórias nacionais se tocam.",
+      "question": "Que pessoas, partidos e instituições aproximam as experiências argentina e brasileira?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-peronismo"
+      },
+      "justification": "Fecha o percurso com uma visão de conjunto das conexões documentadas.",
+      "contextEntityId": "wiki-topic-peronismo",
+      "sourceIds": [
+        "src-pop-britannica-peron",
+        "src-pop-cpdoc-vargas"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-eva-peron",
+      "fromStop": "leitura-peronismo",
+      "title": "Eva Perón e o voto feminino",
+      "reason": "Acompanha a atuação de Eva Perón na campanha pelos direitos políticos das mulheres e na Fundação Eva Perón.",
+      "question": "Qual foi o papel de Eva Perón na ampliação do eleitorado argentino?",
+      "destination": {
+        "type": "verbete",
+        "slug": "eva-peron"
+      },
+      "convergesAt": "leitura-trabalhismo"
+    },
+    {
+      "id": "ramo-furtado",
+      "fromStop": "leitura-desenvolvimentismo",
+      "title": "Celso Furtado e o planejamento no Brasil",
+      "reason": "Examina o economista que levou a perspectiva cepalina ao debate brasileiro, com a Formação econômica do Brasil (1959) e a criação da SUDENE.",
+      "question": "Como Furtado adaptou a tese centro-periferia às desigualdades regionais brasileiras?",
+      "destination": {
+        "type": "verbete",
+        "slug": "celso-furtado"
+      },
+      "convergesAt": "rede-peronismo"
+    },
+    {
+      "id": "ramo-populismo",
+      "fromStop": "leitura-trabalhismo",
+      "title": "O conceito de populismo",
+      "reason": "Reúne as definições concorrentes de populismo e as críticas ao uso do termo para descrever governos latino-americanos de meados do século XX.",
+      "question": "Populismo é uma categoria analítica precisa ou um rótulo polêmico?",
+      "destination": {
+        "type": "verbete",
+        "slug": "populismo"
+      },
+      "exit": "Saída conceitual para comparar usos do termo em outros contextos."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Permite comparar o Partido Justicialista, o PTB e outras siglas ligadas às duas tradições."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne lideranças políticas e economistas latino-americanos citados no percurso."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza no tempo a Revolução de 1930, o 17 de outubro de 1945 e os golpes que encerraram essas experiências."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pop-ley-13010",
+      "title": "Argentina — Ley Nº 13.010, Derechos políticos de la mujer (9 de septiembre de 1947)",
+      "url": "https://www.argentina.gob.ar/normativa/nacional/ley-13010-313264"
+    },
+    {
+      "id": "src-pop-britannica-peron",
+      "title": "Encyclopædia Britannica — Juan Perón",
+      "url": "https://www.britannica.com/biography/Juan-Peron"
+    },
+    {
+      "id": "src-pop-cpdoc-vargas",
+      "title": "FGV CPDOC — Exposição Virtual: Governo Vargas",
+      "url": "https://expo-virtual-cpdoc.fgv.br/governo-vargas"
+    },
+    {
+      "id": "src-pop-clt-1943",
+      "title": "Brasil — Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del5452.htm"
+    },
+    {
+      "id": "src-pop-gomes-trabalhismo",
+      "title": "Angela de Castro Gomes — A invenção do trabalhismo (Vértice, 1988; 3. ed. FGV, 2005)",
+      "url": "https://books.google.com.br/books?id=uhOHCgAAQBAJ"
+    },
+    {
+      "id": "src-pop-britannica-populism",
+      "title": "Encyclopædia Britannica — Populism",
+      "url": "https://www.britannica.com/topic/populism"
+    },
+    {
+      "id": "src-pop-cepal-1949",
+      "title": "Raúl Prebisch — El desarrollo económico de la América Latina y algunos de sus principales problemas (CEPAL, 1949)",
+      "url": "https://repositorio.cepal.org/handle/11362/40010"
+    },
+    {
+      "id": "src-pop-furtado-dados",
+      "title": "Celso Furtado: fundação e prospectiva do desenvolvimento (Dados, SciELO, 2005)",
+      "url": "https://doi.org/10.1590/S0011-52582005000100002"
+    }
+  ]
+}

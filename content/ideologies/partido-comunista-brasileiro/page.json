@@ -1,0 +1,365 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-partido-comunista-brasileiro",
+  "slug": "partido-comunista-brasileiro",
+  "kind": "instituicao",
+  "classificationNote": "Leitura preparada na Onda 38 ([conferência de IA]). Partido Comunista Brasileiro, da fundação em 1922 às divisões e à transformação de 1992; sem revisão humana.",
+  "title": "Partido Comunista Brasileiro",
+  "kicker": "Partido político brasileiro, 1922",
+  "summary": "Fundado em 1922 por ex-anarquistas inspirados na Revolução Russa, o Partido Comunista Brasileiro viveu a maior parte de sua história na ilegalidade, influenciou sindicatos, intelectuais e artistas, dividiu-se diante da ditadura e transformou-se em 1992.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 38 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "O Partido Comunista Brasileiro, inicialmente chamado Partido Comunista do Brasil, foi fundado em março de 1922 por ex-militantes anarquistas inspirados pela Revolução Russa. Sua base teórica é o marxismo-leninismo, segundo os princípios desenvolvidos por Lênin.",
+        "Diversos governos declararam a ilegalidade do partido sob pretextos variados, e ele atuou na clandestinidade durante a maior parte de sua história. Mesmo assim, influenciou sindicatos, movimentos sociais, intelectuais, escritores e artistas.",
+        "O partido define-se como partido de militantes e quadros revolucionários formados na luta de classes. Seu símbolo, segundo os estatutos, é a foice e o martelo cruzados."
+      ],
+      "question": "Como um partido quase sempre ilegal influenciou tanto a cultura brasileira?",
+      "bridge": "O capítulo seguinte volta à fundação em 1922.",
+      "sourceIds": ["src-wiki-topic-partido-comunista-brasileiro"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "O movimento operário da Primeira República era dominado por anarquistas e sindicalistas revolucionários, que lideraram greves como a de 1917. A Revolução Russa entusiasmou parte desses militantes, que passaram a defender a organização de um partido revolucionário.",
+        "Os fundadores vinham de São Paulo, do Rio de Janeiro, de Pernambuco e do Rio Grande do Sul, e eram em sua maioria operários e artesãos, como alfaiates, gráficos e sapateiros, que haviam militado em sindicatos e jornais libertários.",
+        "Em março de 1922, nove delegados fundaram o partido em Niterói e no Rio de Janeiro. Entre eles estava Astrogildo Pereira, que vinha da imprensa anarquista e operária e registrou, em texto de 1952, o papel das greves e organizações da Primeira República nos antecedentes da fundação.",
+        "O partido filiou-se à Internacional Comunista e foi declarado ilegal poucos meses depois, no estado de sítio do governo Artur Bernardes."
+      ],
+      "question": "Por que militantes anarquistas abraçaram o leninismo?",
+      "bridge": "Os princípios mostram a linha do partido.",
+      "sourceIds": [
+        "src-lote2-19",
+        "src-lote2-22",
+        "src-wiki-topic-partido-comunista-brasileiro",
+        "src-wiki-topic-greve-geral-de-1917"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-astrogildo-pereira", "wiki-topic-greve-geral-de-1917"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "Como partido leninista, o PCB defendia a organização disciplinada de militantes, o centralismo democrático e a direção da luta da classe operária rumo ao socialismo. Seguia em geral as orientações da Internacional Comunista e, depois, do Partido Comunista da União Soviética.",
+        "O partido organizava-se em células nas fábricas e bairros, mantinha jornais e editoras e formava quadros em escolas internas e, por vezes, em cursos na União Soviética.",
+        "Para o Brasil, o partido elaborou a tese de que o país vivia uma etapa de revolução democrático-burguesa, nacional e anti-imperialista, que exigia aliança com setores da burguesia nacional contra o latifúndio e o imperialismo, antes da passagem ao socialismo.",
+        "Essa estratégia de etapas foi criticada à esquerda por trotskistas, maoístas e defensores da luta armada."
+      ],
+      "question": "Aliança com a burguesia nacional era estratégia ou ilusão?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-partido-comunista-brasileiro", "src-wiki-topic-leninismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["ideology-leninism"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Partidão era o apelido popular do PCB. Revolução por etapas é a estratégia segundo a qual a revolução socialista seria precedida por uma etapa nacional-democrática. Frente única é a aliança com outras forças contra um inimigo comum.",
+        "Via pacífica designa a orientação, adotada na Declaração de Março de 1958, de chegar a transformações por meios legais e eleitorais. Luta armada é a estratégia de guerrilha adotada por dissidentes nos anos 1960.",
+        "Clandestinidade é a atuação fora da lei, com nomes falsos, gráficas secretas e células, condição em que o partido viveu durante a maior parte de sua história."
+      ],
+      "question": "Via pacífica ou luta armada: por que essa escolha dividiu tanto a esquerda?",
+      "bridge": "A cronologia acompanha os principais momentos.",
+      "sourceIds": ["src-wiki-topic-partido-comunista-brasileiro"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 1934, Luís Carlos Prestes, líder da Coluna, aderiu ao partido. Em 1935, a Aliança Nacional Libertadora, frente ampla com participação comunista, foi fechada pelo governo, e o levante de novembro, a Intentona Comunista, foi derrotado e seguido de forte repressão.",
+        "Depois da Intentona, Prestes foi preso e passou quase dez anos no cárcere, e sua companheira, a militante alemã Olga Benário, grávida, foi entregue pelo governo Vargas à Alemanha nazista e morreu num campo de extermínio em 1942.",
+        "Em 1945, com o fim do Estado Novo, o partido foi legalizado, elegeu Prestes senador e uma bancada de deputados, entre eles Carlos Marighella e o escritor Jorge Amado, e obteve quase dez por cento dos votos presidenciais. Em 1947, no início da Guerra Fria, teve o registro cassado.",
+        "Em 1962, uma dissidência formou o Partido Comunista do Brasil, que adotou o maoísmo. Depois do golpe de 1964, o PCB defendeu a resistência pacífica, e dissidentes como Marighella, expulso do partido, fundaram organizações de luta armada. O partido voltou à legalidade em 1985, e em 1992 uma convenção controversa o transformou em outro partido, enquanto dissidentes mantiveram a sigla.",
+        "No início dos anos 1960, o partido havia ampliado sua influência em sindicatos urbanos e rurais, na União Nacional dos Estudantes e em setores das Forças Armadas, o que o tornou alvo central da conspiração golpista."
+      ],
+      "question": "Por que o partido foi cassado em 1947, em plena democracia?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": [
+        "src-wiki-topic-intentona-comunista",
+        "src-wiki-topic-partido-comunista-brasileiro",
+        "src-wiki-topic-partido-comunista-do-brasil",
+        "src-wiki-topic-carlos-marighella"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-intentona-comunista",
+            "wiki-topic-partido-comunista-do-brasil",
+            "wiki-topic-carlos-marighella"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Astrogildo Pereira foi o principal fundador e primeiro secretário-geral. Luís Carlos Prestes, o Cavaleiro da Esperança, foi secretário-geral por décadas e a figura mais conhecida do comunismo brasileiro.",
+        "Octávio Brandão, autor de um dos primeiros estudos marxistas sobre o Brasil, e militantes operários como Minervino de Oliveira, primeiro candidato operário à Presidência, em 1930, marcaram os primeiros anos do partido.",
+        "Carlos Marighella, deputado constituinte em 1946 e depois expulso do partido, tornou-se o principal organizador da luta armada contra a ditadura e foi assassinado em 1969. Escritores e artistas como Jorge Amado, Graciliano Ramos, Oscar Niemeyer e Cândido Portinari militaram ou simpatizaram com o partido.",
+        "O historiador Edgard Carone publicou O PCB, de 1922 a 1943, obra de referência sobre o partido."
+      ],
+      "question": "Por que tantos artistas e escritores se aproximaram do comunismo?",
+      "bridge": "As vertentes mostram as divisões.",
+      "sourceIds": [
+        "src-lote2-19",
+        "src-wiki-topic-carlos-marighella",
+        "src-wiki-topic-partido-comunista-brasileiro"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Jorge Amado, Graciliano Ramos, Oscar Niemeyer e Edgard Carone aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-luiz-carlos-prestes"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "A linha majoritária do PCB, especialmente depois de 1958, privilegiou a via pacífica, as alianças amplas e a atuação nos sindicatos e no parlamento quando possível.",
+        "O Partido Comunista do Brasil, nascido da cisão de 1962, adotou o maoísmo entre 1962 e 1976 e organizou a Guerrilha do Araguaia. A Ação Libertadora Nacional, de Marighella, e outras organizações adotaram a guerrilha urbana.",
+        "Depois de 1992, a maioria do partido transformou-se numa legenda de esquerda democrática, enquanto um grupo de militantes refundou o PCB como partido marxista-leninista."
+      ],
+      "question": "Quem herdou o Partidão?",
+      "bridge": "As experiências mostram a influência do partido.",
+      "sourceIds": [
+        "src-wiki-topic-partido-comunista-do-brasil",
+        "src-wiki-topic-guerrilha-do-araguaia",
+        "src-wiki-topic-partido-comunista-brasileiro"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerrilha-do-araguaia"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "O PCB teve papel importante na organização sindical, nas campanhas nacionalistas, como a do petróleo nos anos 1950, e nas lutas camponesas, com as ligas e sindicatos rurais.",
+        "Nos anos 1950 e início dos 1960, militantes comunistas atuaram no Comando Geral dos Trabalhadores, nas reformas de base defendidas pelo governo João Goulart e nas campanhas pela reforma agrária, o que alimentou o anticomunismo que levou ao golpe de 1964.",
+        "A militância comunista enfrentou prisões, torturas e assassinatos sob o Estado Novo e sob a ditadura militar. Nos anos 1970, a repressão desmontou a direção do partido e matou vários de seus dirigentes.",
+        "Na cultura, a influência comunista apareceu na literatura, no teatro, no cinema e na arquitetura, e debates sobre realismo socialista e liberdade artística dividiram intelectuais."
+      ],
+      "question": "Que marcas o comunismo deixou na cultura brasileira?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": [
+        "src-wiki-topic-partido-comunista-brasileiro",
+        "src-wiki-topic-ditadura-militar-brasileira"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "Para defensores, o PCB foi a principal escola de organização da esquerda brasileira e esteve presente nas grandes lutas democráticas e sociais do século XX. Para críticos à esquerda, seguiu Moscou de forma acrítica e subestimou a capacidade de reação das elites.",
+        "Historiadores destacam ainda as tensões internas entre a direção e as bases, entre operários e intelectuais e entre as orientações de Moscou e a realidade brasileira, que marcaram toda a história do partido.",
+        "Para críticos liberais e conservadores, o partido defendeu regimes autoritários, como o soviético, e a Intentona de 1935 serviu de pretexto para o autoritarismo, mas também mostrou o risco da via insurrecional.",
+        "A convenção de 1992 que extinguiu o PCB foi considerada controversa, e o debate sobre a herança do partido continua entre suas organizações sucessoras."
+      ],
+      "question": "O PCB foi mais democrático ou mais leninista?",
+      "bridge": "O capítulo seguinte liga o partido a outras leituras.",
+      "sourceIds": ["src-wiki-topic-partido-comunista-brasileiro"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O Partido Comunista Brasileiro dialoga com o leninismo e o stalinismo, com a Internacional Comunista, com o anarquismo e o anarcossindicalismo, de onde vieram seus fundadores, com o tenentismo, pela trajetória de Prestes, e com o maoísmo e a luta armada.",
+        "Liga-se também à Era Vargas, à ditadura militar e à redemocratização."
+      ],
+      "question": "Como a trajetória de Prestes liga o tenentismo ao comunismo?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-internacional-comunista", "src-wiki-topic-tenentismo"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-internacional-comunista"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-partido-comunista-brasileiro"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "O PCB, de Edgard Carone, e as memórias de militantes como Gregório Bezerra reconstituem a história do partido. Biografias de Prestes e de Marighella mostram duas trajetórias opostas dentro da mesma tradição.",
+        "Os romances de Jorge Amado e Memórias do cárcere, de Graciliano Ramos, mostram o universo comunista e a repressão do Estado Novo."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-partido-comunista-brasileiro",
+        "src-wiki-topic-carlos-marighella"
+      ],
+      "review": null,
+      "gap": "Edições dos estudos sobre o PCB aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre o Partido Comunista Brasileiro, Astrogildo Pereira, a greve geral de 1917, o leninismo, a Intentona Comunista, o Partido Comunista do Brasil, Carlos Marighella, a Guerrilha do Araguaia, a Internacional Comunista e o tenentismo.",
+        "As avaliações sobre o papel do partido são atribuídas a defensores e críticos."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-partido-comunista-brasileiro",
+            "src-lote2-19",
+            "src-lote2-22",
+            "src-wiki-topic-greve-geral-de-1917",
+            "src-wiki-topic-leninismo",
+            "src-wiki-topic-intentona-comunista",
+            "src-wiki-topic-partido-comunista-do-brasil",
+            "src-wiki-topic-carlos-marighella",
+            "src-wiki-topic-guerrilha-do-araguaia",
+            "src-wiki-topic-ditadura-militar-brasileira",
+            "src-wiki-topic-internacional-comunista",
+            "src-wiki-topic-tenentismo"
+          ]
+        }
+      ]
+    }
+  ]
+}

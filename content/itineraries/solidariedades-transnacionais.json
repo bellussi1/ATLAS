@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-solidariedades-transnacionais",
+  "slug": "solidariedades-transnacionais",
+  "kind": "comparativo",
+  "title": "Solidariedades transnacionais: classe, fé e anticolonialismo",
+  "question": "Que lealdades acima das fronteiras nacionais mobilizaram movimentos políticos nos séculos XIX e XX, e por que entraram em choque com os Estados?",
+  "deck": "Do internacionalismo operário ao pan-islamismo, à descolonização e à Guerra Fria, cinco paradas comparam projetos que uniram povos por classe, religião ou condição colonial.",
+  "summary": "O percurso compara três fundamentos de solidariedade além da nação: a classe, nas Internacionais operárias; a fé, no pan-islamismo nascido como resposta ao avanço colonial europeu; e a experiência colonial comum, nos movimentos de independência. Mostra como essas solidariedades foram disputadas pelos blocos da Guerra Fria.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de internacionalismo, pan-islamismo, descolonização e Guerra Fria; fontes verificadas por acesso direto em 28/11/2026 (Mensagem Inaugural da AIT no Marxists Internet Archive, Carta das Nações Unidas, declaração de 1960 no portal do OHCHR e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-internacionalismo",
+      "title": "Internacionalismo: cooperação acima das fronteiras",
+      "reason": "Apresenta as versões liberal, socialista e anticolonial do internacionalismo, do projeto kantiano de paz perpétua às Internacionais operárias e às Nações Unidas, e as tensões entre elas.",
+      "question": "O que distingue o internacionalismo liberal do internacionalismo operário?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacionalismo"
+      },
+      "justification": "Abre pelo conceito que organiza as comparações seguintes.",
+      "contextEntityId": "wiki-topic-internacionalismo",
+      "sourceIds": ["src-sol-ait-mensagem", "src-sol-carta-onu"]
+    },
+    {
+      "id": "verbete-ait",
+      "title": "Associação Internacional dos Trabalhadores",
+      "reason": "Retoma a Primeira Internacional, fundada em Londres em 1864, que reuniu organizações operárias de vários países sob a ideia de que a emancipação dos trabalhadores exigia ação comum além das fronteiras.",
+      "question": "Por que a solidariedade de classe se mostrou difícil de manter diante das divisões nacionais e doutrinárias?",
+      "destination": {
+        "type": "verbete",
+        "slug": "associacao-internacional-dos-trabalhadores"
+      },
+      "justification": "Caso fundador da solidariedade de classe organizada.",
+      "contextEntityId": "wiki-topic-associacao-internacional-dos-trabalhadores",
+      "sourceIds": ["src-sol-ait-mensagem", "src-sol-britannica-first-international"]
+    },
+    {
+      "id": "leitura-pan-islamismo",
+      "title": "Pan-islamismo: a unidade dos muçulmanos",
+      "reason": "Examina o movimento nascido no século XIX como resposta ao avanço colonial europeu sobre o mundo muçulmano, que defendeu a unidade política dos muçulmanos, apoiou o califado otomano até sua abolição em 1924 e mais tarde se expressou na Organização para a Cooperação Islâmica.",
+      "question": "A solidariedade religiosa conseguiu competir com os nacionalismos nos países de maioria muçulmana?",
+      "destination": {
+        "type": "leitura",
+        "slug": "pan-islamismo"
+      },
+      "justification": "Mostra uma solidariedade fundada na fé, e não na classe.",
+      "contextEntityId": "wiki-topic-pan-islamismo",
+      "sourceIds": ["src-sol-britannica-pan-islamism"]
+    },
+    {
+      "id": "leitura-descolonizacao",
+      "title": "Descolonização: a solidariedade dos colonizados",
+      "reason": "Acompanha as independências na Ásia e na África depois de 1945, a Conferência de Bandung em 1955 e a declaração da ONU de 1960 sobre o direito dos povos coloniais à independência.",
+      "question": "Que interesses comuns aproximaram Estados recém-independentes de culturas e regimes tão diferentes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "descolonizacao"
+      },
+      "justification": "Terceiro fundamento de solidariedade: a condição colonial compartilhada.",
+      "contextEntityId": "wiki-topic-descolonizacao",
+      "sourceIds": ["src-sol-ohchr-1514"]
+    },
+    {
+      "id": "leitura-guerra-fria",
+      "title": "Guerra Fria: solidariedades disputadas pelos blocos",
+      "reason": "Mostra como Estados Unidos e União Soviética disputaram o apoio de movimentos operários, religiosos e anticoloniais entre 1947 e 1991, transformando solidariedades transnacionais em alinhamentos geopolíticos.",
+      "question": "Até que ponto os blocos da Guerra Fria absorveram ou instrumentalizaram essas solidariedades?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Fecha com o contexto em que as três solidariedades foram disputadas pelas superpotências.",
+      "contextEntityId": "wiki-topic-guerra-fria",
+      "sourceIds": ["src-sol-britannica-cold-war"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-internacional-comunista",
+      "fromStop": "verbete-ait",
+      "title": "Internacional Comunista",
+      "reason": "Apresenta a Terceira Internacional, criada em Moscou em 1919 e dissolvida em 1943, que submeteu os partidos comunistas às diretrizes soviéticas.",
+      "question": "Como a Internacional Comunista transformou o internacionalismo operário em instrumento da política externa soviética?",
+      "destination": {
+        "type": "verbete",
+        "slug": "internacional-comunista"
+      },
+      "convergesAt": "leitura-guerra-fria"
+    },
+    {
+      "id": "ramo-nao-alinhados",
+      "fromStop": "leitura-descolonizacao",
+      "title": "Movimento dos Países Não Alinhados",
+      "reason": "Reúne a articulação de Estados que recusaram a adesão automática aos blocos da Guerra Fria.",
+      "question": "O não alinhamento foi uma forma de solidariedade ou de equilíbrio entre potências?",
+      "destination": {
+        "type": "verbete",
+        "slug": "movimento-dos-paises-nao-alinhados"
+      },
+      "convergesAt": "leitura-guerra-fria"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "reason": "Reúne as Internacionais, a ONU e as organizações transnacionais registradas."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo a fundação da AIT, a abolição do califado e a Conferência de Bandung."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite comparar as solidariedades transnacionais com os nacionalismos do mesmo período."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sol-ait-mensagem",
+      "title": "Karl Marx — Mensagem Inaugural da Associação Internacional dos Trabalhadores (1864), Marxists Internet Archive",
+      "url": "https://www.marxists.org/portugues/marx/1864/10/27.htm"
+    },
+    {
+      "id": "src-sol-carta-onu",
+      "title": "Nações Unidas — Carta das Nações Unidas (1945)",
+      "url": "https://www.un.org/en/about-us/un-charter/full-text"
+    },
+    {
+      "id": "src-sol-britannica-first-international",
+      "title": "Encyclopædia Britannica — First International",
+      "url": "https://www.britannica.com/topic/First-International"
+    },
+    {
+      "id": "src-sol-britannica-pan-islamism",
+      "title": "Encyclopædia Britannica — Pan-Islamism",
+      "url": "https://www.britannica.com/topic/Pan-Islamism"
+    },
+    {
+      "id": "src-sol-ohchr-1514",
+      "title": "Nações Unidas / OHCHR — Declaração sobre a Concessão de Independência aos Países e Povos Coloniais (Resolução 1514 (XV), 1960)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/declaration-granting-independence-colonial-countries-and-peoples"
+    },
+    {
+      "id": "src-sol-britannica-cold-war",
+      "title": "Encyclopædia Britannica — Cold War",
+      "url": "https://www.britannica.com/event/Cold-War"
+    }
+  ]
+}

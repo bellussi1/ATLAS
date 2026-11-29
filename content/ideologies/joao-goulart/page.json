@@ -1,0 +1,375 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-joao-goulart",
+  "slug": "joao-goulart",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 43 ([conferência de IA]). João Goulart, do trabalhismo gaúcho ao golpe de 1964 e ao exílio; sem revisão humana.",
+  "title": "João Goulart",
+  "kicker": "Presidente deposto em 1964",
+  "summary": "João Goulart, o Jango, herdeiro político de Vargas, foi ministro do Trabalho, vice-presidente e presidente da República entre 1961 e 1964; suas Reformas de Base mobilizaram a esquerda e alarmaram conservadores, e ele foi deposto pelo golpe militar de 1964, morrendo no exílio em circunstâncias ainda discutidas.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 43 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "João Belchior Marques Goulart, conhecido como Jango, foi um político brasileiro, presidente da República entre setembro de 1961 e abril de 1964. Recuperou o presidencialismo pelo plebiscito de janeiro de 1963 e propôs as Reformas de Base até ser deposto pelo golpe militar.",
+        "Suas propostas de Reformas de Base são consideradas pioneiras por parte dos analistas, embora não tenham sido implementadas. Seu governo foi marcado por forte polarização política, inflação crescente e mobilização de movimentos sociais.",
+        "Análises que atribuem a culpa do golpe exclusivamente à personalidade ou à suposta incapacidade política de Jango são vistas como simplistas por muitos historiadores.",
+        "Exilado depois de 1964, morreu na Argentina em 1976. A causa oficial da morte foi um infarto, mas familiares e aliados levantaram a suspeita de assassinato."
+      ],
+      "question": "Por que as Reformas de Base assustaram tanta gente?",
+      "bridge": "O capítulo seguinte acompanha sua formação.",
+      "sourceIds": ["src-wiki-topic-joao-goulart", "src-academic-fgv-joao-goulart"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Jango nasceu em São Borja, no Rio Grande do Sul, em 1º de março de 1919, numa família de estancieiros. Vizinho de Getúlio Vargas, aproximou-se do ex-presidente durante seu afastamento do poder, depois de 1945.",
+        "Entrou para o Partido Trabalhista Brasileiro e tornou-se seu presidente, construindo relações com sindicatos e lideranças operárias. Em 1953, Vargas nomeou-o ministro do Trabalho.",
+        "Em 1954, sua proposta de aumentar o salário mínimo em cem por cento provocou o Manifesto dos Coronéis, de oficiais do Exército, e ele deixou o ministério. Pouco depois, Vargas suicidou-se em meio à crise política.",
+        "Para os setores conservadores e para parte dos militares, Jango era visto desde então como um político ligado aos sindicatos e suspeito de querer instaurar uma república sindicalista, imagem que o acompanharia até 1964."
+      ],
+      "question": "Por que um aumento do salário mínimo provocou uma crise militar?",
+      "bridge": "Os princípios mostram seu programa.",
+      "sourceIds": [
+        "src-wiki-topic-joao-goulart",
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-partido-trabalhista-brasileiro-1945"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-getulio-vargas",
+            "wiki-topic-partido-trabalhista-brasileiro-1945"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "Jango defendia o trabalhismo: proteção dos trabalhadores, fortalecimento dos sindicatos, nacionalismo econômico e papel ativo do Estado no desenvolvimento.",
+        "As Reformas de Base propunham reforma agrária, com desapropriação de terras às margens de rodovias e ferrovias, reforma urbana, bancária, tributária e universitária e extensão do voto aos analfabetos e aos militares de baixa patente.",
+        "Na política externa, manteve a política externa independente, buscando relações com todos os países e rejeitando o alinhamento automático aos Estados Unidos.",
+        "Seu governo também estendeu direitos trabalhistas ao campo, com o Estatuto do Trabalhador Rural, de 1963, e estimulou a sindicalização rural, num momento de crescimento das Ligas Camponesas no Nordeste.",
+        "Também limitou a remessa de lucros de empresas estrangeiras ao exterior, medida que gerou forte reação de investidores e do governo americano."
+      ],
+      "question": "A reforma agrária era revolucionária ou modernizadora?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-joao-goulart", "src-educational-memorias-joao-goulart"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Reformas de Base é o conjunto de reformas estruturais defendidas por Goulart. Trabalhismo é a tradição política iniciada por Vargas, de defesa dos direitos trabalhistas e do nacionalismo.",
+        "Parlamentarismo de 1961 foi a solução que permitiu a posse de Jango com poderes reduzidos. Plebiscito de 1963 foi a consulta que devolveu ao presidente os poderes plenos, com ampla vitória do presidencialismo.",
+        "Plano Trienal foi o programa econômico elaborado por Celso Furtado em 1963 para combater a inflação e retomar o crescimento, abandonado diante da oposição de vários setores.",
+        "República sindicalista era a expressão usada por adversários para acusar Goulart de querer governar apoiado nos sindicatos, contornando o Congresso, acusação que seus defensores consideravam propaganda."
+      ],
+      "question": "Por que o Plano Trienal fracassou?",
+      "bridge": "A cronologia acompanha os anos de governo.",
+      "sourceIds": ["src-wiki-topic-joao-goulart", "src-wiki-topic-plebiscito"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-plebiscito"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Goulart foi eleito vice-presidente em 1955, na chapa de Juscelino Kubitschek, e tomou posse em 31 de janeiro de 1956. Em 1960, foi eleito de novo vice, desta vez com Jânio Quadros, de outra chapa.",
+        "Com a renúncia de Jânio, em agosto de 1961, os ministros militares tentaram impedir sua posse. A Campanha da Legalidade, liderada por Leonel Brizola, e a adoção do parlamentarismo permitiram que tomasse posse em 7 de setembro de 1961.",
+        "Em janeiro de 1963, o plebiscito restaurou o presidencialismo. Em 13 de março de 1964, no Comício da Central, no Rio de Janeiro, Jango anunciou decretos de reforma diante de uma grande multidão. A reação conservadora incluiu a Marcha da Família com Deus pela Liberdade.",
+        "Em 31 de março e 1º de abril de 1964, um golpe militar, com apoio de governadores, empresários, setores da Igreja e do governo americano, depôs o presidente, que partiu para o exílio no Uruguai."
+      ],
+      "question": "O Comício da Central precipitou o golpe?",
+      "bridge": "O capítulo seguinte apresenta aliados e adversários.",
+      "sourceIds": [
+        "src-wiki-topic-joao-goulart",
+        "src-wiki-topic-leonel-brizola",
+        "src-wiki-topic-comicio-da-central",
+        "src-wiki-topic-golpe-de-estado-no-brasil-em-1964"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-leonel-brizola",
+            "wiki-topic-comicio-da-central",
+            "wiki-topic-golpe-de-estado-no-brasil-em-1964"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Leonel Brizola, cunhado de Jango, liderou a ala mais radical do trabalhismo e pressionou por reformas imediatas. Celso Furtado e San Tiago Dantas formularam políticas econômicas e externas de seu governo.",
+        "Movimentos como o Comando Geral dos Trabalhadores, as Ligas Camponesas e a União Nacional dos Estudantes pressionaram o governo pela aceleração das reformas, enquanto entidades empresariais e conservadoras financiaram campanhas contra ele.",
+        "Carlos Lacerda, governador da Guanabara, foi seu adversário mais duro. O marechal Humberto Castelo Branco, chefe do Estado-Maior do Exército, liderou a articulação militar e tornou-se o primeiro presidente da ditadura.",
+        "O historiador Jorge Ferreira publicou uma biografia de Goulart que criticou interpretações que reduziam o golpe à incapacidade pessoal do presidente."
+      ],
+      "question": "Brizola ajudou ou atrapalhou Jango?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-leonel-brizola",
+        "src-wiki-topic-carlos-lacerda",
+        "src-wiki-topic-humberto-castelo-branco"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de San Tiago Dantas e Jorge Ferreira aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-carlos-lacerda",
+            "wiki-topic-humberto-castelo-branco",
+            "person-celso-furtado"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para a esquerda, Jango foi um presidente reformista derrubado por uma conspiração das elites, dos militares e dos Estados Unidos contra as reformas sociais.",
+        "Para seus críticos da época, o presidente ameaçava a ordem constitucional, tolerava a influência comunista e a indisciplina militar e poderia promover uma ruptura à esquerda, argumentos usados para justificar o golpe.",
+        "Historiadores mais recentes destacam a radicalização de ambos os lados, a crise econômica, a polarização da Guerra Fria e a falta de compromisso com a democracia de diferentes atores, sem reduzir a explicação a uma única causa.",
+        "Documentos americanos liberados nas décadas seguintes mostraram que o governo dos Estados Unidos acompanhou a conspiração e preparou apoio naval aos golpistas, na operação conhecida como Brother Sam, que acabou não sendo necessária."
+      ],
+      "question": "O golpe foi preventivo ou reacionário?",
+      "bridge": "As experiências mostram o exílio e a morte.",
+      "sourceIds": ["src-wiki-topic-joao-goulart", "src-wiki-topic-guerra-fria"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "No exílio, no Uruguai e depois na Argentina, Jango dedicou-se a atividades rurais. Em 1967, aproximou-se de antigos adversários, Carlos Lacerda e Juscelino Kubitschek, na Frente Ampla, movimento pela redemocratização proibido pelo regime em 1968.",
+        "Morreu em 6 de dezembro de 1976, na Argentina, então sob ditadura militar. A causa oficial foi um infarto agudo do miocárdio, mas familiares e políticos, como Leonel Brizola, levantaram a suspeita de assassinato no contexto da Operação Condor.",
+        "Em 2008, um ex-agente uruguaio afirmou que Goulart fora envenenado. Seus restos foram exumados, e o laudo, divulgado em 2014, foi inconclusivo quanto à hipótese de envenenamento.",
+        "Jango foi o único presidente brasileiro a morrer no exílio. Seu enterro em São Borja reuniu uma multidão, apesar das restrições do regime à cobertura da imprensa."
+      ],
+      "question": "Jango foi vítima da Operação Condor?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": [
+        "src-wiki-topic-joao-goulart",
+        "src-wiki-topic-frente-ampla-brasil",
+        "src-wiki-topic-operacao-condor"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-frente-ampla-brasil", "wiki-topic-operacao-condor"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata das causas do golpe: conspiração contra as reformas, reação à radicalização política, crise econômica ou combinação desses fatores?",
+        "O segundo trata das Reformas de Base: eram necessárias para a modernização do país, como defendem muitos analistas, ou ameaçavam a ordem constitucional, como afirmavam seus opositores?",
+        "Pesquisas sobre a opinião pública da época, divulgadas décadas depois, indicaram que Jango e as reformas tinham apoio considerável da população às vésperas do golpe, o que contraria a ideia de um governo isolado.",
+        "O terceiro trata de sua morte: a falta de provas conclusivas mantém o caso aberto, e a Comissão Nacional da Verdade examinou as suspeitas sem chegar a uma conclusão definitiva.",
+        "Há ainda o debate sobre a memória: em 2013, o Congresso anulou simbolicamente a sessão que declarou vaga a presidência em 1964, e Jango recebeu honras de chefe de Estado na reinumação de seus restos."
+      ],
+      "question": "O golpe de 1964 poderia ter sido evitado?",
+      "bridge": "O capítulo seguinte liga Jango a outras leituras.",
+      "sourceIds": ["src-wiki-topic-joao-goulart", "src-wiki-topic-comissao-nacional-da-verdade"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-comissao-nacional-da-verdade"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "João Goulart dialoga com o trabalhismo e Getúlio Vargas, com Jânio Quadros e a crise de 1961, com o golpe de 1964 e a ditadura militar, com a Guerra Fria, com a Revolução Cubana e com a Operação Condor.",
+        "Liga-se também ao salário mínimo, cujo aumento provocou sua saída do Ministério do Trabalho."
+      ],
+      "question": "O que o caso de 1954 antecipou sobre 1964?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-trabalhismo", "src-wiki-topic-ditadura-militar-brasileira"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-joao-goulart"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "A biografia de João Goulart escrita por Jorge Ferreira é referência. O dicionário histórico do Centro de Pesquisa e Documentação de História Contemporânea do Brasil, da Fundação Getulio Vargas, e o acervo do Memorial João Goulart reúnem documentos.",
+        "Estudos sobre o golpe de 1964 e sobre o trabalhismo situam sua trajetória."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-academic-fgv-joao-goulart", "src-educational-memorias-joao-goulart"],
+      "review": null,
+      "gap": "Referência completa da biografia de Jorge Ferreira aguarda conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre João Goulart, Vargas, o PTB, o plebiscito, Brizola, o Comício da Central, o golpe de 1964, Lacerda, Castelo Branco, Celso Furtado, a Frente Ampla, a Operação Condor, a Comissão Nacional da Verdade, a Guerra Fria e o trabalhismo.",
+        "As interpretações do golpe são apresentadas como debate historiográfico."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-joao-goulart",
+            "src-academic-fgv-joao-goulart",
+            "src-wiki-topic-getulio-vargas",
+            "src-wiki-topic-partido-trabalhista-brasileiro-1945",
+            "src-educational-memorias-joao-goulart",
+            "src-wiki-topic-plebiscito",
+            "src-wiki-topic-leonel-brizola",
+            "src-wiki-topic-comicio-da-central",
+            "src-wiki-topic-golpe-de-estado-no-brasil-em-1964",
+            "src-wiki-topic-carlos-lacerda",
+            "src-wiki-topic-humberto-castelo-branco",
+            "src-wiki-topic-guerra-fria",
+            "src-wiki-topic-frente-ampla-brasil",
+            "src-wiki-topic-operacao-condor",
+            "src-wiki-topic-comissao-nacional-da-verdade",
+            "src-wiki-topic-trabalhismo",
+            "src-wiki-topic-ditadura-militar-brasileira"
+          ]
+        }
+      ]
+    }
+  ]
+}

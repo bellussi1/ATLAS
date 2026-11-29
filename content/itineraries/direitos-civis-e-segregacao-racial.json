@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-direitos-civis-e-segregacao-racial",
+  "slug": "direitos-civis-e-segregacao-racial",
+  "kind": "comparativo",
+  "title": "Segregação racial e luta por direitos: Brasil, Estados Unidos e África do Sul",
+  "question": "Como sociedades marcadas pela escravidão e pelo colonialismo construíram hierarquias raciais na lei, e como movimentos de direitos as desmontaram?",
+  "deck": "Da abolição brasileira ao movimento pelos direitos civis nos Estados Unidos e ao fim do apartheid na África do Sul, cinco paradas comparam regimes de segregação e as normas de direitos que os confrontaram.",
+  "summary": "O percurso compara três trajetórias: a abolição sem integração no Brasil, a segregação legal no sul dos Estados Unidos desmontada entre 1954 e 1965, e o apartheid sul-africano de 1948 a 1994, tendo como pano de fundo a afirmação internacional dos direitos humanos depois de 1948.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de escravidão e abolição, direitos civis, apartheid, direitos humanos e quilombismo; fontes verificadas por acesso direto em 28/11/2026 (Lei Áurea no Planalto, O Abolicionismo no Wikisource, documentos dos National Archives dos Estados Unidos, Constituição sul-africana de 1996 no portal do governo, verbete da Britannica e Declaração Universal dos Direitos Humanos no portal da ONU). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-escravidao",
+      "title": "Escravidão e abolição no Brasil",
+      "reason": "Retoma a escravidão como base da economia colonial e imperial, as leis graduais do século XIX, a campanha abolicionista e a Lei Áurea de 1888, que extinguiu a escravidão sem medidas de terra, educação ou indenização aos libertos.",
+      "question": "Que consequências teve uma abolição sem políticas de integração dos libertos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escravidao-e-abolicao"
+      },
+      "justification": "Abre pelo caso brasileiro, último das Américas a abolir a escravidão.",
+      "sourceIds": ["src-dcs-lei-aurea", "src-dcs-nabuco"]
+    },
+    {
+      "id": "leitura-direitos-civis",
+      "title": "Direitos civis: igualdade na lei e na prática",
+      "reason": "Define os direitos civis como liberdades individuais garantidas por lei e acompanha o movimento que enfrentou a segregação legal no sul dos Estados Unidos, da decisão Brown v. Board of Education (1954), que declarou inconstitucional a segregação nas escolas públicas, à Lei dos Direitos Civis de 1964.",
+      "question": "Como a combinação de mobilização de massas, litígio judicial e legislação federal derrubou a segregação legal?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-civis"
+      },
+      "justification": "Segundo caso: segregação imposta por lei e desmontada por decisões judiciais e legislação federal.",
+      "contextEntityId": "wiki-topic-direitos-civis",
+      "sourceIds": ["src-dcs-brown", "src-dcs-civil-rights-act"]
+    },
+    {
+      "id": "leitura-apartheid",
+      "title": "Apartheid na África do Sul",
+      "reason": "Examina o regime de segregação racial instituído a partir de 1948 pelos governos do Partido Nacional, com classificação racial da população, remoções forçadas e bantustões, e sua superação nas negociações iniciadas em 1990 e nas eleições multirraciais de 1994.",
+      "question": "Por que o apartheid se tornou o caso mais extremo de segregação legal do século XX e como foi desmontado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "apartheid"
+      },
+      "justification": "Terceiro caso: segregação levada ao estatuto de projeto de Estado.",
+      "contextEntityId": "wiki-topic-apartheid",
+      "sourceIds": ["src-dcs-britannica-apartheid", "src-dcs-constituicao-africa-do-sul"]
+    },
+    {
+      "id": "leitura-direitos-humanos",
+      "title": "Direitos humanos como norma internacional",
+      "reason": "Situa os três casos diante da Declaração Universal dos Direitos Humanos de 1948, que afirma a igualdade sem distinção de raça, e dos instrumentos internacionais que deram base às campanhas contra a segregação.",
+      "question": "Que diferença fez a linguagem internacional dos direitos humanos para os movimentos contra a segregação?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-humanos"
+      },
+      "justification": "Oferece o referencial normativo comum aos três casos nacionais.",
+      "contextEntityId": "wiki-topic-direitos-humanos",
+      "sourceIds": ["src-dcs-dudh"]
+    },
+    {
+      "id": "leitura-quilombismo",
+      "title": "Quilombismo: a resposta do movimento negro brasileiro",
+      "reason": "Retorna ao Brasil com a proposta de Abdias do Nascimento, formulada em 1980 em diálogo com o pan-africanismo e com os movimentos negros de outros países, contra a ideia de democracia racial.",
+      "question": "Em que o quilombismo se aproxima e em que se afasta das estratégias dos movimentos estadunidense e sul-africano?",
+      "destination": {
+        "type": "leitura",
+        "slug": "quilombismo"
+      },
+      "justification": "Fecha a comparação devolvendo a pergunta ao caso brasileiro.",
+      "contextEntityId": "wiki-topic-quilombismo",
+      "sourceIds": ["src-dcs-quilombismo-regepe"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-nabuco",
+      "fromStop": "leitura-escravidao",
+      "title": "Joaquim Nabuco e O Abolicionismo",
+      "reason": "Apresenta o político e escritor pernambucano cujo livro de 1883 defendeu que a abolição deveria ser acompanhada de reformas sociais.",
+      "question": "Que programa Nabuco propunha para depois da abolição e por que ele não foi adotado?",
+      "destination": {
+        "type": "verbete",
+        "slug": "joaquim-nabuco"
+      },
+      "convergesAt": "leitura-direitos-humanos"
+    },
+    {
+      "id": "ramo-africa-do-sul",
+      "fromStop": "leitura-apartheid",
+      "title": "África do Sul",
+      "reason": "Abre o registro do país para acompanhar no mapa os acontecimentos e as instituições ligados ao fim do apartheid.",
+      "question": "Que marcos institucionais acompanharam a transição sul-africana?",
+      "destination": {
+        "type": "verbete",
+        "slug": "africa-do-sul"
+      },
+      "exit": "Saída territorial para explorar o país no mapa e no acervo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Situa na linha do tempo a abolição de 1888, as leis de 1964 e 1965 e as eleições sul-africanas de 1994."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne abolicionistas, juristas e lideranças dos movimentos citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "conceitos" },
+      "reason": "Permite consultar conceitos como cidadania, igualdade e direitos civis."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-dcs-lei-aurea",
+      "title": "Império do Brasil — Lei nº 3.353, de 13 de maio de 1888 (Lei Áurea)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm"
+    },
+    {
+      "id": "src-dcs-nabuco",
+      "title": "Joaquim Nabuco — O Abolicionismo (1883)",
+      "url": "https://pt.wikisource.org/wiki/O_Abolicionismo"
+    },
+    {
+      "id": "src-dcs-brown",
+      "title": "National Archives (EUA) — Brown v. Board of Education (1954)",
+      "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education"
+    },
+    {
+      "id": "src-dcs-civil-rights-act",
+      "title": "National Archives (EUA) — Civil Rights Act (1964)",
+      "url": "https://www.archives.gov/milestone-documents/civil-rights-act"
+    },
+    {
+      "id": "src-dcs-britannica-apartheid",
+      "title": "Encyclopædia Britannica — Apartheid",
+      "url": "https://www.britannica.com/topic/apartheid"
+    },
+    {
+      "id": "src-dcs-constituicao-africa-do-sul",
+      "title": "República da África do Sul — Constituição de 1996 (portal oficial do governo)",
+      "url": "https://www.gov.za/documents/constitution/constitution-republic-south-africa-1996-1"
+    },
+    {
+      "id": "src-dcs-dudh",
+      "title": "Nações Unidas — Declaração Universal dos Direitos Humanos (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "src-dcs-quilombismo-regepe",
+      "title": "Fabrício Batista de Oliveira et al. — Quilombismo como base teórico-prática de emancipação negra no Brasil (REGEPE, SciELO)",
+      "url": "https://www.scielo.br/j/regepe/a/VgppHR9JFzCPPgCbnCYQbbN/"
+    }
+  ]
+}

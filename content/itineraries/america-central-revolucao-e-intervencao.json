@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-america-central-revolucao-e-intervencao",
+  "slug": "america-central-revolucao-e-intervencao",
+  "kind": "historico",
+  "title": "América Central: revolução, intervenção e seus críticos",
+  "question": "Como a Revolução Cubana e a Revolução Sandinista se tornaram frentes da Guerra Fria, e como a política dos Estados Unidos na região foi criticada?",
+  "deck": "Da Revolução Cubana a Daniel Ortega, à Guerra Fria e à crítica de Noam Chomsky, quatro paradas acompanham revoluções e intervenções no Caribe e na América Central.",
+  "summary": "O percurso parte da revolução de 1959 em Cuba, acompanha a Frente Sandinista, que derrubou Somoza em 1979 na Nicarágua e enfrentou nos anos 1980 a guerra dos Contras, apoiados pelos Estados Unidos, situa esses conflitos na Guerra Fria e termina na crítica de Chomsky à política externa estadunidense, além do retorno de Ortega ao poder e de seu governo cada vez mais autoritário.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Revolução Cubana, Daniel Ortega, Guerra Fria e Noam Chomsky; fontes verificadas por acesso direto em 29/11/2026 (verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-revolucao-cubana",
+      "title": "Revolução Cubana (1959)",
+      "reason": "Retoma a derrubada de Batista, a aproximação com a União Soviética e a crise dos mísseis, que fizeram de Cuba referência e alvo na região.",
+      "question": "Por que a revolução cubana inspirou guerrilhas em toda a América Latina?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-cubana"
+      },
+      "justification": "Abre pela revolução que serviu de modelo.",
+      "sourceIds": ["src-ac-britannica-cuban-revolution"]
+    },
+    {
+      "id": "leitura-daniel-ortega",
+      "title": "Daniel Ortega e a Revolução Sandinista",
+      "reason": "Apresenta o guerrilheiro da Frente Sandinista que ajudou a derrubar Somoza em 1979, presidiu a Nicarágua durante a guerra dos Contras, perdeu as eleições de 1990 e voltou ao poder em 2007 com um governo cada vez mais autoritário.",
+      "question": "Como o líder de uma revolução contra uma ditadura passou a ser acusado de construir outra?",
+      "destination": {
+        "type": "leitura",
+        "slug": "daniel-ortega"
+      },
+      "justification": "Núcleo do percurso.",
+      "sourceIds": ["src-ac-britannica-ortega", "src-ac-britannica-sandinista"]
+    },
+    {
+      "id": "leitura-guerra-fria",
+      "title": "Guerra Fria na América Central",
+      "reason": "Situa o apoio dos Estados Unidos aos Contras e a governos aliados e o apoio cubano e soviético aos sandinistas e às guerrilhas da região nos anos 1980.",
+      "question": "Por que a América Central se tornou frente da Guerra Fria nos anos 1980?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Mostra o contexto internacional dos conflitos.",
+      "contextEntityId": "wiki-topic-guerra-fria",
+      "sourceIds": ["src-ac-britannica-cold-war"]
+    },
+    {
+      "id": "leitura-chomsky",
+      "title": "Noam Chomsky: a crítica à política externa",
+      "reason": "Fecha com o linguista do MIT que se tornou um dos críticos mais conhecidos da política externa dos Estados Unidos, inclusive de suas intervenções na América Central.",
+      "question": "Que argumentos Chomsky usou contra a política estadunidense na região, e quais as principais objeções a eles?",
+      "destination": {
+        "type": "leitura",
+        "slug": "noam-chomsky"
+      },
+      "justification": "Mostra uma das críticas mais influentes às intervenções.",
+      "sourceIds": ["src-ac-britannica-chomsky"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-castro",
+      "fromStop": "leitura-revolucao-cubana",
+      "title": "Fidel Castro",
+      "reason": "Acompanha o líder cubano que apoiou os movimentos revolucionários da região.",
+      "question": "Que papel Cuba teve na vitória sandinista?",
+      "destination": {
+        "type": "verbete",
+        "slug": "fidel-castro"
+      },
+      "convergesAt": "leitura-daniel-ortega"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "paises" },
+      "reason": "Reúne os registros de Cuba, da Nicarágua e dos Estados Unidos."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1959, 1979, 1990 e 2007."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Dá acesso à Frente Sandinista e aos partidos comunistas da região."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ac-britannica-cuban-revolution",
+      "title": "Encyclopædia Britannica — Cuban Revolution",
+      "url": "https://www.britannica.com/event/Cuban-Revolution"
+    },
+    {
+      "id": "src-ac-britannica-ortega",
+      "title": "Encyclopædia Britannica — Daniel Ortega",
+      "url": "https://www.britannica.com/biography/Daniel-Ortega"
+    },
+    {
+      "id": "src-ac-britannica-sandinista",
+      "title": "Encyclopædia Britannica — Sandinista",
+      "url": "https://www.britannica.com/topic/Sandinista"
+    },
+    {
+      "id": "src-ac-britannica-cold-war",
+      "title": "Encyclopædia Britannica — Cold War",
+      "url": "https://www.britannica.com/event/Cold-War"
+    },
+    {
+      "id": "src-ac-britannica-chomsky",
+      "title": "Encyclopædia Britannica — Noam Chomsky",
+      "url": "https://www.britannica.com/biography/Noam-Chomsky"
+    }
+  ]
+}

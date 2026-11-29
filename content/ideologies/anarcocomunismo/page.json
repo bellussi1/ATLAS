@@ -3,16 +3,20 @@
   "id": "ideology-page-anarcocomunismo",
   "slug": "anarcocomunismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 32 ([conferência de IA]). Anarquismo comunista, de Kropotkin e Malatesta à Revolução Espanhola e ao anarquismo no Brasil; sem revisão humana.",
   "title": "Anarcocomunismo",
-  "kicker": "Ideologia política",
-  "summary": "O anarcocomunismo, também chamado anarquismo comunista ou comunismo libertário, é uma vertente do anarquismo que propõe uma sociedade sem classes, sem Estado e sem propriedade privada dos meios de produção, com distribuição segundo as necessidades de cada indivíduo. A concepção passou a ser desenvolvida em meados de 1870, em oposição ao coletivismo. Em 1876, Carlo Cafiero e Errico Malatesta expuseram o anarquismo comunista de forma sistemática, e a seção italiana da AIT o adotou em Florença. Na década de 1890 tornou-se hegemônico no movimento libertário, quase sinônimo de anarquismo social.",
+  "kicker": "Corrente do anarquismo",
+  "summary": "Formulado nos anos 1870 e sistematizado por Kropotkin, o anarcocomunismo propõe abolir o Estado, a propriedade privada dos meios de produção e o trabalho assalariado, distribuindo os bens segundo as necessidades, e teve suas maiores experiências na Ucrânia de Makhno e na Espanha de 1936.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 32 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O anarcocomunismo, também chamado anarquismo comunista ou comunismo libertário, é uma vertente do anarquismo que propõe uma sociedade sem classes, sem Estado e sem propriedade privada dos meios de produção, com distribuição segundo as necessidades de cada indivíduo. A concepção passou a ser desenvolvida em meados de 1870, em oposição ao coletivismo. Em 1876, Carlo Cafiero e Errico Malatesta expuseram o anarquismo comunista de forma sistemática, e a seção italiana da AIT o adotou em Florença. Na década de 1890 tornou-se hegemônico no movimento libertário, quase sinônimo de anarquismo social."
+        "Anarcocomunismo, ou comunismo libertário, é a corrente do anarquismo que propõe abolir o Estado, a propriedade privada dos meios de produção, o dinheiro e o trabalho assalariado, substituindo-os por comunas livres federadas e pela distribuição dos frutos do trabalho segundo as necessidades de cada pessoa.",
+        "Sua máxima é a fórmula de cada qual, segundo sua capacidade; a cada qual, segundo suas necessidades. A abolição do trabalho assalariado é considerada fundamental para o comunismo anarquista.",
+        "Anarquistas e marxistas compartilham o mesmo conceito de comunismo como sociedade sem classes e sem Estado, mas discordam sobre a transição: os anarquistas recusam a ideia de um Estado operário provisório."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "É possível chegar a uma sociedade sem Estado sem passar por um Estado revolucionário?",
+      "bridge": "O capítulo seguinte volta à Primeira Internacional, onde a corrente se formou.",
       "sourceIds": ["src-wiki-topic-anarcocomunismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,62 +45,55 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo trata da origem desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Na Associação Internacional dos Trabalhadores, fundada em 1864, a ala federalista liderada por Mikhail Bakunin rompeu com Marx. Bakunin defendia o coletivismo: os meios de produção seriam coletivos, mas cada trabalhador receberia segundo o trabalho realizado.",
+        "A concepção anarcocomunista passou a ser desenvolvida pelos anarquistas em meados da década de 1870, sobretudo na Itália, onde militantes como Errico Malatesta e Carlo Cafiero defenderam que também o produto do trabalho deveria ser comum.",
+        "Na Espanha, a Federação dos Trabalhadores da Região Espanhola, fundada em 1881, ainda rejeitava o comunismo, considerando-o autoritário, o que mostra que a passagem do coletivismo ao comunismo libertário foi disputada dentro do próprio anarquismo."
+      ],
+      "question": "Por que distribuir segundo o trabalho parecia insuficiente aos anarcocomunistas?",
+      "bridge": "Os princípios mostram como Kropotkin sistematizou a corrente.",
+      "sourceIds": [
+        "src-wiki-topic-mikhail-bakunin",
+        "src-wiki-topic-anarcocomunismo",
+        "src-wiki-topic-errico-malatesta"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-mikhail-bakunin", "wiki-topic-errico-malatesta"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O anarcocomunismo propõe a distribuição dos frutos do trabalho segundo as necessidades de cada indivíduo, expressa na máxima 'de cada qual, segundo sua capacidade; a cada qual, segundo suas necessidades'.",
-        "A abolição do trabalho assalariado é considerada fundamental para o comunismo anarquista."
+        "Piotr Kropotkin, considerado o fundador da vertente anarcocomunista, argumentou que a riqueza social é produto coletivo de gerações e que é impossível medir a contribuição individual de cada um. Por isso, os bens deveriam ser distribuídos segundo as necessidades, não segundo o trabalho.",
+        "Kropotkin também confiava na abundância produzida pela técnica moderna: com a integração entre agricultura e indústria e a redução do trabalho desperdiçado, as comunidades poderiam garantir bem-estar a todos com poucas horas diárias de trabalho.",
+        "O segundo princípio é a organização por comunas livres, federadas de baixo para cima, sem governo central. O terceiro é a abolição imediata do Estado na revolução, e não sua extinção gradual.",
+        "O quarto é a ajuda mútua: contra a interpretação dominante de Darwin como luta de todos contra todos, Kropotkin sustentou, em resposta a Thomas Huxley, que a cooperação é fator decisivo da evolução e da vida social."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcocomunismo"],
+      "question": "A cooperação é tão natural quanto a competição?",
+      "bridge": "O capítulo seguinte esclarece os conceitos da corrente.",
+      "sourceIds": ["src-wiki-topic-anarcocomunismo", "src-wiki-topic-piotr-kropotkin"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central 1",
-              "kicker": "Pilares e princípios",
-              "summary": "O anarcocomunismo propõe a distribuição dos frutos do trabalho segundo as necessidades de cada indivíduo, expressa na máxima 'de cada qual, segundo sua capacidade; a cada qual, segundo suas necessidades'.",
-              "paragraphs": [
-                "O anarcocomunismo propõe a distribuição dos frutos do trabalho segundo as necessidades de cada indivíduo, expressa na máxima 'de cada qual, segundo sua capacidade; a cada qual, segundo suas necessidades'."
-              ],
-              "sourceIds": ["src-wiki-topic-anarcocomunismo"],
-              "entityIds": ["wiki-topic-anarcocomunismo"],
-              "classification": "tese atribuída"
-            },
-            {
-              "id": "ideia-2",
-              "title": "Ideia central 2",
-              "kicker": "Pilares e princípios",
-              "summary": "A abolição do trabalho assalariado é considerada fundamental para o comunismo anarquista.",
-              "paragraphs": [
-                "A abolição do trabalho assalariado é considerada fundamental para o comunismo anarquista."
-              ],
-              "sourceIds": ["src-wiki-topic-anarcocomunismo"],
-              "entityIds": ["wiki-topic-anarcocomunismo"],
-              "classification": "tese atribuída"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-piotr-kropotkin"],
+          "mode": "concepts",
+          "notes": {}
         }
       ]
     },
@@ -103,15 +102,18 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Também chamada de anarquismo comunista, comunismo libertário, anarchist communism."
+        "Comuna livre é a unidade territorial autogovernada que reúne produtores e consumidores. Federação é a associação voluntária de comunas e sindicatos. Expropriação é a tomada coletiva dos meios de produção e dos bens acumulados.",
+        "Comunismo libertário foi a expressão adotada pela CNT espanhola em seu congresso de Saragoça, em maio de 1936, para descrever o programa de uma sociedade organizada em comunas livres e sindicatos, poucas semanas antes da guerra civil.",
+        "Coletivismo é a doutrina de Bakunin, que socializa os meios de produção mas mantém remuneração pelo trabalho. Plataformismo é a proposta, formulada em 1926 por exilados russos, de uma organização anarquista com unidade teórica, unidade tática, responsabilidade coletiva e federalismo.",
+        "Propaganda pelo ato foi a estratégia, adotada por parte dos anarquistas no fim do século XIX, de usar ações exemplares, inclusive atentados, para despertar as massas, estratégia depois abandonada pela maioria do movimento."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcocomunismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "question": "Por que a propaganda pelo ato foi abandonada pela maioria dos anarquistas?",
+      "bridge": "A cronologia acompanha as principais experiências.",
+      "sourceIds": ["src-wiki-topic-anarcocomunismo", "src-wiki-pessoa-nestor-makhno"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -129,26 +131,55 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo traz datas ou contexto histórico.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Em 1892, Kropotkin publicou A conquista do pão e Memórias de um revolucionário, que difundiram o anarcocomunismo pela Europa e pelas Américas. Nas décadas seguintes, imigrantes italianos, espanhóis e portugueses levaram essas ideias ao Brasil, à Argentina e aos Estados Unidos.",
+        "Durante a Guerra Civil Russa, Nestor Makhno organizou na Ucrânia a Makhnovtchina, movimento de massas com princípios anarquistas que combateu os exércitos brancos e, depois, os bolcheviques. Finda a guerra civil, sua milícia foi declarada ilegal e seus membros presos, deportados ou executados.",
+        "Na Espanha, depois do golpe militar de 18 de julho de 1936, trabalhadores ligados à Confederação Nacional do Trabalho coletivizaram fábricas e terras na Catalunha e em Aragão, com autogestão e democracia direta; em muitas localidades, o dinheiro e a propriedade privada foram abolidos."
+      ],
+      "question": "O que as experiências da Ucrânia e da Espanha tiveram em comum?",
+      "bridge": "O capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": [
+        "src-wiki-topic-piotr-kropotkin",
+        "src-wiki-pessoa-nestor-makhno",
+        "src-wiki-topic-guerra-civil-russa",
+        "src-wiki-topic-revolucao-espanhola"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-pessoa-nestor-makhno",
+            "wiki-topic-guerra-civil-russa",
+            "wiki-topic-revolucao-espanhola"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Registros ligados à ideologia: Piotr Kropotkin."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Piotr Kropotkin, geógrafo e naturalista russo, rejeitou na idade adulta o título de príncipe e dedicou-se ao anarquismo; além de A conquista do pão, escreveu Ajuda mútua e Campos, fábricas e oficinas. Errico Malatesta, italiano, foi organizador incansável e crítico tanto do individualismo quanto do plataformismo, que considerou autoritário e impraticável.",
+        "Emma Goldman, anarquista lituano-americana, difundiu o anarcocomunismo nos Estados Unidos, associando-o à liberdade sexual e ao direito das mulheres sobre o próprio corpo, e escreveu sobre sua desilusão com a Rússia bolchevique.",
+        "Nestor Makhno, camponês ucraniano, foi o comandante militar e político da Makhnovtchina e, no exílio, coautor da proposta plataformista."
+      ],
+      "question": "Por que Malatesta rejeitou a proposta plataformista de Makhno?",
+      "bridge": "As vertentes mostram as divisões internas.",
+      "sourceIds": [
+        "src-wiki-topic-piotr-kropotkin",
+        "src-wiki-topic-errico-malatesta",
+        "src-wiki-topic-emma-goldman",
+        "src-wiki-pessoa-nestor-makhno"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "thinkers",
@@ -157,7 +188,9 @@
           "type": "entities",
           "entityIds": ["wiki-topic-piotr-kropotkin"],
           "mode": "thinkers",
-          "notes": { "wiki-topic-piotr-kropotkin": "Não é influência documentada." }
+          "notes": {
+            "wiki-topic-piotr-kropotkin": "Não é influência documentada."
+          }
         }
       ]
     },
@@ -166,43 +199,81 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O anarcocomunismo organizacionista, ou plataformista, defendeu organizações anarquistas disciplinadas e unidade teórica. A corrente sintetista preferiu federações amplas, reunindo diferentes tendências anarquistas.",
+        "O anarquismo também se espalhou pela Ásia: na China e no Japão do início do século XX, intelectuais traduziram Kropotkin e fundaram grupos anarcocomunistas, e na Coreia ocupada pelos japoneses houve experiências de autogestão na Manchúria no fim dos anos 1920.",
+        "O anarcocomunismo insurrecionalista desconfiou de organizações formais e apostou na ação direta de pequenos grupos. O anarcossindicalismo, por sua vez, fez do sindicato o instrumento de construção do comunismo libertário, como na CNT espanhola.",
+        "No fim do século XX, correntes como o especifismo latino-americano, que separa a organização política anarquista da atuação em movimentos sociais, retomaram debates do plataformismo."
+      ],
+      "question": "Organização formal fortalece ou trai o anarquismo?",
+      "bridge": "As experiências mostram os resultados concretos.",
+      "sourceIds": [
+        "src-wiki-topic-anarcocomunismo",
+        "src-wiki-topic-confederacao-nacional-do-trabalho",
+        "src-wiki-topic-anarquismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-confederacao-nacional-do-trabalho"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Na Revolução Espanhola, as coletividades organizaram produção e distribuição em centenas de localidades. A experiência também teve lados violentos: forças revolucionárias cometeram brutalidades contra clérigos e religiosos, que o historiador Hugh Thomas associa ao ódio à religião em parte da população.",
+        "Em muitas aldeias de Aragão e da Catalunha, assembleias decidiam o que plantar, como distribuir a colheita e como organizar escolas e serviços; em Barcelona, comitês operários assumiram bondes, telefones, fábricas têxteis e indústrias de guerra.",
+        "A partir de 1937, conflitos com os comunistas e com o governo republicano, culminando nos confrontos de maio em Barcelona, e a vitória de Franco em 1939 encerraram as coletividades.",
+        "No Brasil, a Colônia Cecília, fundada no Paraná em 1890 por anarquistas italianos, tentou viver segundo princípios libertários e durou poucos anos. Militantes anarquistas tiveram papel destacado na imprensa operária e na greve geral de 1917.",
+        "Nas primeiras décadas do século XX, jornais anarquistas como A Plebe e A Lanterna circularam em São Paulo, e militantes criaram escolas modernas inspiradas no pedagogo catalão Francisco Ferrer, além de centros de cultura e grupos de teatro operário."
+      ],
+      "question": "As coletividades espanholas fracassaram por falhas internas ou pela guerra?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-espanhola",
+        "src-wiki-topic-guerra-civil-espanhola",
+        "src-wiki-topic-greve-geral-de-1917"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-greve-geral-de-1917"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma controvérsia ou crítica consta no grafo para esta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Marxistas criticam o anarcocomunismo por recusar uma fase de transição e por subestimar a necessidade de defender a revolução contra inimigos armados, como teria mostrado a derrota espanhola. Anarquistas respondem que o Estado revolucionário russo produziu uma nova dominação.",
+        "Historiadores do anarquismo destacam, por outro lado, a contribuição da corrente para temas que só depois ganharam centralidade, como a autonomia local, a crítica à burocracia, a educação libertária e a emancipação das mulheres.",
+        "Críticos liberais duvidam que uma economia complexa possa funcionar sem preços, mercados e incentivos individuais. Defensores apontam as experiências de autogestão e a ajuda mútua como evidência de que a cooperação é possível em larga escala.",
+        "Dentro do próprio anarquismo, individualistas criticam o comunismo libertário por subordinar o indivíduo à comunidade."
+      ],
+      "question": "Uma economia sem dinheiro é viável em sociedades complexas?",
+      "bridge": "O capítulo seguinte liga o anarcocomunismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-anarcocomunismo", "src-wiki-topic-revolucao-espanhola"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": []
     },
@@ -211,27 +282,38 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O anarcocomunismo dialoga com o anarquismo, o anarcossindicalismo e o socialismo libertário, com o marxismo, de que diverge sobre o Estado, com a Revolução Russa e a Guerra Civil Espanhola e com o socialismo utópico, de que herda o ideal comunitário.",
+        "No Brasil, liga-se à Primeira República e ao movimento operário de imigrantes."
+      ],
+      "question": "Que heranças do anarquismo de imigrantes sobreviveram no Brasil?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-anarquismo", "src-wiki-topic-guerra-civil-espanhola"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-anarcocomunismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["A obra A Conquista do Pão, de Piotr Kropotkin, é citada no verbete."],
+      "minutes": 2,
+      "narrative": [
+        "A conquista do pão e Ajuda mútua, de Kropotkin, são as obras fundamentais. Os escritos de Malatesta mostram a reflexão de um militante sobre organização e revolução. As memórias de Emma Goldman sobre a Rússia trazem o olhar desiludido de uma anarquista diante dos bolcheviques.",
+        "Para a Espanha, a biografia de Durruti escrita por Abel Paz é uma referência."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcocomunismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "sourceIds": ["src-wiki-topic-anarcocomunismo", "src-wiki-topic-revolucao-espanhola"],
+      "gap": "Edições brasileiras de Kropotkin e Malatesta aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -243,8 +325,8 @@
               "id": "leitura-1",
               "title": "Leitura citada",
               "kicker": "Roteiro de leitura",
-              "summary": "A obra A Conquista do Pão, de Piotr Kropotkin, é citada no verbete.",
-              "paragraphs": ["A obra A Conquista do Pão, de Piotr Kropotkin, é citada no verbete."],
+              "summary": "A obra A Conquista do Pão, de Piotr Kropotkin, é citada.",
+              "paragraphs": ["A obra A Conquista do Pão, de Piotr Kropotkin, é citada."],
               "sourceIds": ["src-wiki-topic-anarcocomunismo"],
               "entityIds": ["wiki-topic-anarcocomunismo"],
               "classification": "alegação empírica"
@@ -258,9 +340,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 6 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre anarcocomunismo, Piotr Kropotkin, Mikhail Bakunin, Errico Malatesta, Emma Goldman, Nestor Makhno, Guerra Civil Russa, Revolução Espanhola, CNT e greve geral de 1917.",
+        "As avaliações sobre viabilidade e violência são apresentadas como debate entre correntes."
       ],
       "question": null,
       "bridge": null,
@@ -268,7 +351,28 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-anarcocomunismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-anarcocomunismo",
+            "src-wiki-topic-mikhail-bakunin",
+            "src-wiki-topic-errico-malatesta",
+            "src-wiki-topic-piotr-kropotkin",
+            "src-wiki-pessoa-nestor-makhno",
+            "src-wiki-topic-guerra-civil-russa",
+            "src-wiki-topic-revolucao-espanhola",
+            "src-wiki-topic-emma-goldman",
+            "src-wiki-topic-confederacao-nacional-do-trabalho",
+            "src-wiki-topic-anarquismo",
+            "src-wiki-topic-guerra-civil-espanhola",
+            "src-wiki-topic-greve-geral-de-1917"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

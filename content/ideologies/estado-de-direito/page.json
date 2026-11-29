@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-estado-de-direito",
+  "slug": "estado-de-direito",
+  "kind": "conceito",
+  "classificationNote": "Leitura preparada na Onda 39 ([conferência de IA]). Estado de direito como conceito, de suas origens medievais às democracias constitucionais e aos debates atuais; sem revisão humana.",
+  "title": "Estado de direito",
+  "kicker": "Conceito jurídico e político",
+  "summary": "O Estado de direito é a ideia de que o poder deve estar subordinado à lei, e não à vontade dos governantes; nascido da contenção do poder absoluto, tornou-se pilar das democracias constitucionais e objeto de disputas sobre seu alcance e seus limites.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 39 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Estado de direito é o conceito segundo o qual o exercício do poder deve estar subordinado ao direito, em oposição ao arbítrio dos governantes. Governantes e governados estariam igualmente sujeitos a leis gerais, públicas, estáveis e aplicadas por tribunais independentes.",
+        "O conceito está intimamente relacionado ao constitucionalismo, à separação de poderes e à proteção de direitos individuais. Em alemão, a expressão equivalente é Rechtsstaat; em inglês, rule of law, popularizada no século XIX pelo jurista A. V. Dicey.",
+        "Apesar de seu uso amplo, o Estado de direito tem sido descrito como noção extremamente ilusória: juristas e filósofos discordam sobre o que exatamente ele exige, e governos de natureza muito diferente afirmam respeitá-lo.",
+        "Por isso, mais do que uma definição fechada, o Estado de direito funciona como um conjunto de exigências sobre como o poder deve ser exercido: com regras conhecidas antes da ação, com igualdade de tratamento e com possibilidade de recurso a um juiz independente quando a autoridade ultrapassa seus limites."
+      ],
+      "question": "Um governo que segue as leis que ele mesmo cria respeita o Estado de direito?",
+      "bridge": "O capítulo seguinte rastreia as origens da ideia.",
+      "sourceIds": ["src-wiki-topic-estado-de-direito"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "A ideia de que o governante deve submeter-se à lei aparece em pensadores antigos, como Aristóteles, que preferia o governo das leis ao governo dos homens, mas argumentos que atribuem o Estado de direito à Atenas clássica foram contestados.",
+        "Suas origens mais diretas são medievais, ligadas à contenção do poder absoluto. A Magna Carta inglesa, de 1215, limitou o poder do rei em favor dos barões e tornou-se símbolo da ideia de que ninguém está acima da lei.",
+        "No século XVII, John Locke argumentou que o governo deve agir por leis estabelecidas e conhecidas, e no século XVIII Montesquieu defendeu a separação entre os poderes legislativo, executivo e judiciário como garantia da liberdade.",
+        "Na Inglaterra, os conflitos entre a Coroa e o Parlamento no século XVII, que culminaram na Revolução Gloriosa de 1688, consolidaram a ideia de que o rei não podia cobrar impostos nem suspender leis sem o consentimento do Parlamento. Esse percurso foi longo, conflituoso e não linear."
+      ],
+      "question": "Por que a limitação do poder do rei se tornou base da democracia moderna?",
+      "bridge": "Os princípios mostram o que o conceito exige.",
+      "sourceIds": [
+        "src-wiki-topic-estado-de-direito",
+        "src-wiki-topic-aristoteles",
+        "src-wiki-topic-john-locke",
+        "src-wiki-topic-montesquieu"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-aristoteles", "person-john-locke", "person-montesquieu"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é a legalidade: o Estado só pode agir com base em leis previamente estabelecidas. O segundo é a igualdade perante a lei: as mesmas regras valem para todos, inclusive para os governantes.",
+        "O terceiro é a independência judicial: tribunais imparciais devem poder controlar a legalidade dos atos do governo. O quarto é a proteção de direitos fundamentais, que nem maiorias eventuais podem suprimir.",
+        "A separação de poderes organiza esses princípios: quem faz as leis não deve aplicá-las sozinho, e quem as aplica deve ser controlado por quem as julga.",
+        "Outros princípios frequentemente associados ao conceito são a publicidade das normas, a irretroatividade das leis penais, o devido processo legal e o direito de defesa. Sem eles, a obediência à lei se confundiria com a obediência à vontade de quem detém o poder em cada momento."
+      ],
+      "question": "Tribunais independentes limitam ou ameaçam a soberania popular?",
+      "bridge": "O capítulo seguinte esclarece as concepções em disputa.",
+      "sourceIds": ["src-wiki-topic-estado-de-direito", "src-wiki-topic-separacao-de-poderes"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-separacao-de-poderes"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Na teoria jurídica moderna, há pelo menos duas concepções principais. A concepção formal exige apenas que as leis sejam gerais, públicas, claras, estáveis e aplicadas de modo imparcial, qualquer que seja seu conteúdo. A concepção material exige também que as leis respeitem direitos fundamentais e a dignidade humana.",
+        "Rechtsstaat é a versão alemã do conceito, desenvolvida no século XIX, que enfatizou a submissão da administração à lei. Rule of law é a versão anglo-saxã, centrada nos tribunais e no direito comum.",
+        "Legalismo autoritário designa o uso das formas legais para concentrar poder e perseguir opositores, fenômeno que mostra que lei e Estado de direito não são a mesma coisa.",
+        "Estado democrático de direito é a fórmula adotada por várias constituições do pós-guerra, inclusive a brasileira de 1988, que combina a limitação legal do poder com a soberania popular e a garantia de direitos fundamentais, inclusive sociais."
+      ],
+      "question": "Uma lei injusta, mas aprovada corretamente, respeita o Estado de direito?",
+      "bridge": "A cronologia acompanha a difusão do conceito.",
+      "sourceIds": ["src-wiki-topic-estado-de-direito"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "As revoluções inglesa, americana e francesa transformaram a limitação do poder em constituições escritas, declarações de direitos e tribunais independentes. No século XIX, Dicey formulou o rule of law britânico, e juristas alemães o Rechtsstaat.",
+        "No século XX, regimes totalitários mostraram que o Estado podia usar a lei para cometer crimes. Depois de 1945, as novas constituições europeias e a Declaração Universal dos Direitos Humanos incorporaram uma concepção material, com tribunais constitucionais e direitos inalienáveis.",
+        "No fim do século XX, organismos internacionais passaram a promover o Estado de direito em democracias recentes. A Unesco argumentou que a educação tem papel importante nessa promoção.",
+        "Nas décadas seguintes, índices internacionais passaram a medir o Estado de direito em diferentes países, comparando independência judicial, corrupção, direitos fundamentais e cumprimento das decisões, embora seus critérios também sejam objeto de crítica metodológica."
+      ],
+      "question": "Por que o nazismo mudou a forma de pensar o Estado de direito?",
+      "bridge": "O capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": [
+        "src-wiki-topic-estado-de-direito",
+        "src-wiki-topic-declaracao-universal-dos-direitos-humanos"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-declaracao-universal-dos-direitos-humanos"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "A. V. Dicey sistematizou o rule of law britânico. Joseph Raz, filósofo do direito, defendeu a concepção formal e advertiu que a busca estrita do Estado de direito pode impedir alguns objetivos sociais. Lon Fuller formulou critérios de moralidade interna do direito.",
+        "O cientista político Guillermo O’Donnell sustentou que não há democracia plena sem Estado de direito, e Francis Fukuyama colocou o Estado de direito como requisito para a estabilidade política, ao lado de um Estado capaz e da responsabilização dos governantes.",
+        "Samuel Issacharoff advertiu que a própria legalidade pode ser usada para corroer a democracia, quando governantes eleitos usam leis e tribunais para eliminar a oposição.",
+        "Entre os clássicos, Locke e Montesquieu continuam sendo referências obrigatórias. Hans Kelsen, jurista austríaco, contribuiu com a teoria do controle de constitucionalidade por um tribunal especializado, modelo adotado em muitos países europeus depois de 1945."
+      ],
+      "question": "Legalidade pode ser arma contra a democracia?",
+      "bridge": "As vertentes mostram as divergências.",
+      "sourceIds": ["src-wiki-topic-estado-de-direito"],
+      "review": null,
+      "gap": "Verbetes dedicados de A. V. Dicey, Joseph Raz, Lon Fuller e Guillermo O’Donnell aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Liberais clássicos enfatizam a proteção da liberdade individual e da propriedade contra o Estado. Social-democratas e defensores do Estado social defendem que o Estado de direito também deve garantir direitos sociais.",
+        "Críticos marxistas e realistas argumentaram que o Estado de direito pode servir para proteger a ordem social existente e os interesses dos mais poderosos, embora autores como E. P. Thompson tenham defendido seu valor como limite ao poder.",
+        "Na Ásia, discute-se se o Estado de direito em países como China e Vietnã se limitará a questões comerciais, sem alcançar o controle do poder político.",
+        "Há também uma discussão sobre a universalidade do conceito: para alguns, trata-se de uma conquista válida para todas as sociedades; para outros, de um modelo ocidental que não pode ser exportado sem adaptação às tradições jurídicas locais."
+      ],
+      "question": "O Estado de direito protege os fracos ou os fortes?",
+      "bridge": "As experiências mostram o caso brasileiro.",
+      "sourceIds": ["src-wiki-topic-estado-de-direito", "src-wiki-topic-liberalismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "No Brasil, a ditadura militar governou por atos institucionais acima da Constituição, e o AI-5 suspendeu o habeas corpus para crimes políticos e proibiu o controle judicial de seus atos, negação explícita do Estado de direito.",
+        "A Constituição de 1988 definiu o Brasil como Estado democrático de direito, ampliou garantias individuais, fortaleceu o Judiciário e o Ministério Público e criou instrumentos de controle de constitucionalidade.",
+        "Nas décadas seguintes, o debate brasileiro passou a discutir o papel do Supremo Tribunal Federal, a judicialização da política e os limites entre controle legal e ativismo judicial.",
+        "A transição democrática brasileira também levantou a questão da responsabilização pelos crimes da ditadura, debatida em torno da Lei da Anistia e das decisões do sistema interamericano de direitos humanos, que questionaram sua compatibilidade com tratados internacionais."
+      ],
+      "question": "O que significa ser um Estado democrático de direito?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": [
+        "src-wiki-topic-ato-institucional-n-5",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-ato-institucional-n-5",
+            "wiki-topic-constituicao-brasileira-de-1988"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O principal debate é entre as concepções formal e material: basta que as leis sejam claras e gerais, ou é preciso que respeitem direitos? A concepção formal tem a vantagem da precisão; a material, a de impedir leis injustas.",
+        "Outro debate trata da relação com a democracia: tribunais que anulam leis aprovadas por maiorias protegem direitos ou usurpam a soberania popular? Juristas alertaram, por exemplo, para o impacto negativo de uma decisão de 2024 da Suprema Corte americana sobre imunidade presidencial.",
+        "Há ainda a preocupação com o retrocesso democrático, quando governantes eleitos usam meios legais para enfraquecer tribunais, imprensa e oposição.",
+        "Por fim, discute-se a eficácia: leis bem escritas não bastam quando a polícia, os tribunais e a administração não as aplicam igualmente a ricos e pobres, a poderosos e desprotegidos. Para muitos analistas, essa distância entre a norma e a prática é o maior desafio do conceito em países desiguais."
+      ],
+      "question": "Quem controla os controladores?",
+      "bridge": "O capítulo seguinte liga o conceito a outras leituras.",
+      "sourceIds": ["src-wiki-topic-estado-de-direito", "src-wiki-topic-democracia-liberal"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O Estado de direito dialoga com o liberalismo e o Iluminismo, com a democracia e o republicanismo, com os direitos humanos e os direitos civis, com a Constituição de 1988 e com a experiência das ditaduras e do AI-5.",
+        "Liga-se também ao debate sobre populismo e retrocesso democrático."
+      ],
+      "question": "O populismo ameaça o Estado de direito?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-democracia-liberal", "src-wiki-topic-populismo"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-estado-de-direito"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "O espírito das leis, de Montesquieu, e o Segundo tratado sobre o governo, de Locke, são os clássicos. Textos de Joseph Raz e de Lon Fuller apresentam o debate filosófico contemporâneo.",
+        "Para o Brasil, estudos sobre a Constituição de 1988 e sobre o papel do Supremo Tribunal Federal mostram o conceito em ação."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-montesquieu", "src-wiki-topic-john-locke"],
+      "review": null,
+      "gap": "Edições brasileiras de Raz e Fuller aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Estado de direito, Aristóteles, Locke, Montesquieu, separação de poderes, Declaração Universal dos Direitos Humanos, AI-5, Constituição de 1988 e democracia liberal.",
+        "As concepções e críticas do conceito são atribuídas a seus autores."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-estado-de-direito",
+            "src-wiki-topic-aristoteles",
+            "src-wiki-topic-john-locke",
+            "src-wiki-topic-montesquieu",
+            "src-wiki-topic-separacao-de-poderes",
+            "src-wiki-topic-declaracao-universal-dos-direitos-humanos",
+            "src-wiki-topic-liberalismo",
+            "src-wiki-topic-ato-institucional-n-5",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-democracia-liberal",
+            "src-wiki-topic-populismo"
+          ]
+        }
+      ]
+    }
+  ]
+}

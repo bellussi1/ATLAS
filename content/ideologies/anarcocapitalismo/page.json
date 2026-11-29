@@ -3,16 +3,20 @@
   "id": "ideology-page-anarcocapitalismo",
   "slug": "anarcocapitalismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 32 ([conferência de IA]). Anarcocapitalismo como teoria política e econômica e sua relação com o libertarianismo e a Escola Austríaca; sem revisão humana.",
   "title": "Anarcocapitalismo",
-  "kicker": "Ideologia política",
-  "summary": "O anarcocapitalismo é uma filosofia política e teoria político-econômica associada ao libertarianismo de direita. Defende a substituição do Estado por uma ordem baseada em propriedade privada, livre mercado e contratos voluntários, na qual defesa, arbitragem e aplicação do direito seriam oferecidas por agentes privados. Sua formulação moderna é geralmente associada ao economista Murray Rothbard. A classificação do movimento como forma de anarquismo é disputada entre fontes de teoria política e correntes anarquistas.",
+  "kicker": "Corrente libertária de direita",
+  "summary": "Formulado por Murray Rothbard nos Estados Unidos do pós-guerra, o anarcocapitalismo propõe abolir o Estado e entregar ao mercado até tribunais, polícia e defesa; reivindica a tradição anarquista, que em grande parte o rejeita, e ganhou visibilidade política no século XXI.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 32 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,13 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O anarcocapitalismo é uma filosofia política e teoria político-econômica associada ao libertarianismo de direita. Defende a substituição do Estado por uma ordem baseada em propriedade privada, livre mercado e contratos voluntários, na qual defesa, arbitragem e aplicação do direito seriam oferecidas por agentes privados. Sua formulação moderna é geralmente associada ao economista Murray Rothbard. A classificação do movimento como forma de anarquismo é disputada entre fontes de teoria política e correntes anarquistas.",
-        "Posição política descrita na fonte: direita."
+        "Anarcocapitalismo é a corrente política que propõe abolir o Estado e organizar toda a vida social por meio de contratos voluntários, propriedade privada e mercados livres. Seus defensores sustentam que funções tradicionalmente públicas, como tribunais, policiamento, defesa, emissão de moeda e regulação de contratos, poderiam ser oferecidas por empresas concorrentes.",
+        "A formulação moderna é geralmente associada ao economista norte-americano Murray Rothbard, que combinou elementos de diferentes tradições: o liberalismo clássico, a Escola Austríaca de economia e o anarquismo individualista americano do século XIX.",
+        "A classificação do anarcocapitalismo é disputada: grande parte da tradição anarquista não o reconhece como anarquismo, por causa da defesa da propriedade privada e do capitalismo, enquanto os anarcocapitalistas argumentam que a rejeição integral do Estado justifica sua inclusão."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Anarquismo significa ausência de Estado ou ausência de toda dominação?",
+      "bridge": "O capítulo seguinte rastreia os antecedentes da corrente.",
       "sourceIds": ["src-wiki-topic-anarcocapitalismo"],
       "gap": null,
       "coverage": "complete",
@@ -40,34 +45,29 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A formulação moderna do anarcocapitalismo é geralmente associada ao economista norte-americano Murray Rothbard, que combinou elementos de diferentes tradições."
+        "Em 1849, o economista belga Gustave de Molinari propôs que a segurança fosse produzida por empresas concorrentes, como qualquer outro bem, ideia retomada pelos anarcocapitalistas como precursora. Anarquistas individualistas americanos, como Lysander Spooner e Benjamin Tucker, criticaram o Estado em nome da soberania individual, embora fossem críticos do capitalismo de sua época.",
+        "A Escola Austríaca de economia, iniciada com a publicação dos Princípios de Carl Menger em 1871 e desenvolvida por Böhm-Bawerk, Wieser e Ludwig von Mises, ofereceu a base econômica: valor subjetivo, papel dos preços e crítica ao planejamento.",
+        "Mises argumentou que o socialismo é inviável porque, sem preços formados no mercado, não é possível calcular racionalmente a produção. O libertarianismo de direita desenvolveu-se nos Estados Unidos em meados do século XX a partir dessas fontes."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcocapitalismo"],
+      "question": "Por que a crítica de Mises ao socialismo se tornou base para criticar o próprio Estado?",
+      "bridge": "Os princípios mostram como Rothbard organizou essas influências.",
+      "sourceIds": [
+        "src-wiki-topic-anarcocapitalismo",
+        "src-wiki-topic-escola-austriaca",
+        "src-wiki-topic-ludwig-von-mises",
+        "src-wiki-topic-libertarianismo-de-direita"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "A formulação moderna do anarcocapitalismo é geralmente associada ao economista norte-americano Murray Rothbard, que combinou elementos de diferentes tradições.",
-              "paragraphs": [
-                "A formulação moderna do anarcocapitalismo é geralmente associada ao economista norte-americano Murray Rothbard, que combinou elementos de diferentes tradições."
-              ],
-              "sourceIds": ["src-wiki-topic-anarcocapitalismo"],
-              "entityIds": ["wiki-topic-anarcocapitalismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-escola-austriaca", "wiki-topic-ludwig-von-mises"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -76,34 +76,29 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Seus defensores sustentam que funções tradicionalmente públicas, como tribunais, policiamento, defesa, emissão monetária e regulação de contratos, poderiam ser oferecidas por agentes privados em concorrência."
+        "O princípio central é o da não agressão: ninguém pode iniciar o uso da força contra outra pessoa ou sua propriedade. Para os anarcocapitalistas, o Estado viola esse princípio por definição, porque cobra impostos sob ameaça e reivindica o monopólio legal da coerção.",
+        "A defesa dessa posição é feita tanto em termos morais, a partir de direitos naturais, quanto em termos econômicos, a partir da ideia de que monopólios estatais são ineficientes porque não enfrentam concorrência nem precisam conquistar a adesão voluntária dos clientes.",
+        "O segundo princípio é a autopropriedade: cada pessoa é dona de si mesma e, por extensão, dos frutos de seu trabalho e do que adquire por troca voluntária. O terceiro é a ordem espontânea: o mercado coordenaria a vida social melhor que qualquer planejamento centralizado.",
+        "Para Rothbard, a apropriação legítima da terra e dos recursos ocorre quando alguém mistura seu trabalho a algo sem dono, fórmula inspirada em John Locke, e toda transferência posterior só é justa se for voluntária.",
+        "Daí decorre a proposta de substituir o Estado por agências privadas de proteção e por tribunais de arbitragem escolhidos pelos clientes, que competiriam pela confiança do público."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcocapitalismo"],
+      "question": "O princípio da não agressão resolve conflitos sobre o que é propriedade legítima?",
+      "bridge": "O capítulo seguinte esclarece os conceitos do debate.",
+      "sourceIds": [
+        "src-wiki-topic-anarcocapitalismo",
+        "src-wiki-topic-libertarianismo-de-direita"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "Seus defensores sustentam que funções tradicionalmente públicas, como tribunais, policiamento, defesa, emissão monetária e regulação de contratos, poderiam ser oferecidas por agentes privados em concorrência.",
-              "paragraphs": [
-                "Seus defensores sustentam que funções tradicionalmente públicas, como tribunais, policiamento, defesa, emissão monetária e regulação de contratos, poderiam ser oferecidas por agentes privados em concorrência."
-              ],
-              "sourceIds": ["src-wiki-topic-anarcocapitalismo"],
-              "entityIds": ["wiki-topic-anarcocapitalismo"],
-              "classification": "tese atribuída"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-libertarianismo-de-direita"],
+          "mode": "concepts",
+          "notes": {}
         }
       ]
     },
@@ -112,58 +107,113 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "O grafo não registra nomes alternativos nem termos-chave desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Libertarianismo designa o conjunto de correntes que partem da autonomia pessoal para defender liberdades civis e a redução ou eliminação do Estado; o termo foi usado primeiro pelo comunista libertário francês Joseph Déjacque e depois adotado pela direita americana.",
+        "Minarquismo é a defesa de um Estado mínimo, limitado a polícia, tribunais e defesa; anarcocapitalismo, a defesa de sua abolição total. Há debate entre os dois campos sobre a legitimidade de qualquer Estado.",
+        "Lei policêntrica é a ideia de sistemas jurídicos concorrentes num mesmo território. Objetivismo, filosofia de Ayn Rand, defendeu o capitalismo e o egoísmo racional, mas rejeitou o anarcocapitalismo e apoiou um governo limitado."
+      ],
+      "question": "Por que Ayn Rand, defensora radical do capitalismo, recusou o anarcocapitalismo?",
+      "bridge": "A cronologia acompanha a difusão da corrente.",
+      "sourceIds": [
+        "src-wiki-topic-libertarianismo",
+        "src-wiki-topic-libertarianismo-de-direita",
+        "src-wiki-topic-objetivismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-libertarianismo", "wiki-topic-objetivismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo traz datas ou contexto histórico.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Nos anos 1960 e 1970, Rothbard publicou obras como Homem, economia e Estado e Por uma nova liberdade, além de fundar revistas e organizações libertárias. Em 1973, David Friedman, filho de Milton Friedman, publicou The Machinery of Freedom, defendendo o anarcocapitalismo com argumentos consequencialistas, e não morais.",
+        "Em 1974, Robert Nozick publicou Anarquia, Estado e utopia, que defendeu o Estado mínimo e argumentou que ele surgiria a partir de uma situação anárquica sem violar direitos, crítica direta ao anarcocapitalismo. No mesmo ano, Friedrich Hayek recebeu o Nobel de Economia, dividido com Gunnar Myrdal, o que deu novo impulso internacional à Escola Austríaca.",
+        "Nos anos 1990, Rothbard aproximou-se do paleoconservadorismo. No século XXI, a internet ampliou a difusão das ideias anarcocapitalistas, e organizações inspiradas na Escola Austríaca, inclusive no Brasil, popularizaram autores como Mises e Rothbard. Políticos que se declaram anarcocapitalistas chegaram a cargos de governo na América Latina."
+      ],
+      "question": "Como uma corrente marginal ganhou visibilidade política no século XXI?",
+      "bridge": "O capítulo seguinte apresenta os principais nomes.",
+      "sourceIds": [
+        "src-wiki-topic-anarcocapitalismo",
+        "src-wiki-topic-robert-nozick",
+        "liberalism-source-wikipedia-person-friedrich-hayek",
+        "src-wiki-topic-escola-austriaca",
+        "src-wiki-topic-paleoconservadorismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-robert-nozick",
+            "person-friedrich-hayek",
+            "wiki-topic-paleoconservadorismo"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Murray Rothbard, economista discípulo de Mises, foi o principal formulador da corrente e combinou direito natural, economia austríaca e anarquismo individualista. David Friedman ofereceu a versão consequencialista, centrada em eficiência econômica.",
+        "Hans-Hermann Hoppe, discípulo de Rothbard, defendeu que a monarquia seria preferível à democracia por incentivar governantes a preservar o capital, posição que gerou controvérsia inclusive entre libertários.",
+        "Ludwig von Mises, que não era anarcocapitalista, forneceu a base econômica; Marcuse, Anderson e Krohn alegaram que ele foi favorável ao fascismo italiano em textos dos anos 1920, ponto disputado por seus defensores."
+      ],
+      "question": "Por que a corrente se divide entre direito natural e consequencialismo?",
+      "bridge": "As vertentes mostram as divisões internas.",
+      "sourceIds": ["src-wiki-topic-anarcocapitalismo", "src-wiki-topic-ludwig-von-mises"],
+      "gap": "Verbetes dedicados de Murray Rothbard, David Friedman, Hans-Hermann Hoppe e Gustave de Molinari aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-ludwig-von-mises"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A vertente jusnaturalista, de Rothbard, parte de direitos naturais e do princípio da não agressão. A vertente consequencialista, de David Friedman, argumenta que instituições privadas produziriam melhores resultados.",
+        "O paleolibertarianismo, de Rothbard e Hoppe nos anos 1990, aliou o anarcocapitalismo a valores culturais conservadores e a críticas à imigração. Outra corrente, chamada às vezes de libertarianismo de esquerda de mercado, tenta reconciliar mercados livres com tradições anarquistas anticapitalistas.",
+        "O anarcocapitalismo é associado ao libertarianismo de direita, a forma dominante de libertarianismo nos Estados Unidos, segundo a socióloga Jennifer Carlson."
+      ],
+      "question": "Por que parte dos anarcocapitalistas se aliou a conservadores culturais?",
+      "bridge": "As experiências mostram o que há de concreto na proposta.",
+      "sourceIds": [
+        "src-wiki-topic-anarcocapitalismo",
+        "src-wiki-topic-libertarianismo-de-direita",
+        "src-wiki-topic-paleoconservadorismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -172,13 +222,19 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Nenhum Estado moderno foi abolido segundo o programa anarcocapitalista. Os defensores apontam exemplos históricos parciais, como o direito costumeiro da Islândia medieval, tribunais comerciais privados e a arbitragem internacional, como evidência de que a ordem jurídica pode funcionar sem monopólio estatal.",
+        "Situações de colapso estatal, como em regiões da Somália no fim do século XX, são citadas tanto por defensores, que apontam a existência de ordem sem governo central, quanto por críticos, que apontam a violência e o domínio de milícias armadas.",
+        "Experiências contemporâneas incluem projetos de cidades privadas, zonas econômicas especiais com regras próprias e o uso de criptomoedas como alternativa à moeda estatal, todos objeto de controvérsia.",
+        "Na política, governos de inspiração libertária adotaram cortes de gastos, privatizações e desregulamentação, sem abolir o Estado; seus resultados econômicos e sociais são avaliados de maneiras opostas por apoiadores e críticos.",
+        "No debate público brasileiro, institutos e influenciadores ligados à Escola Austríaca difundiram essas ideias a partir dos anos 2000 e 2010, sobretudo entre jovens e pelas redes sociais, ao lado de outras correntes liberais."
+      ],
+      "question": "Exemplos históricos parciais sustentam um programa completo?",
+      "bridge": "O capítulo de debates organiza as críticas.",
+      "sourceIds": ["src-wiki-topic-anarcocapitalismo", "src-wiki-topic-neoliberalismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -187,76 +243,66 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A classificação do anarcocapitalismo é disputada: grande parte da tradição anarquista não o reconhece como forma de anarquismo por causa da defesa da propriedade privada capitalista e das relações de mercado.",
-        "Autores anarcocapitalistas argumentam que a rejeição integral do Estado e do monopólio legal da coerção justificaria sua inclusão entre as teorias anarquistas."
+        "Anarquistas sociais argumentam que o anarcocapitalismo não é anarquismo, porque a propriedade privada dos meios de produção é ela mesma uma forma de dominação, e que agências privadas de proteção se tornariam novos Estados ou senhores da guerra.",
+        "Críticos também apontam que questões como meio ambiente, bens públicos e direitos de quem não pode contratar, como crianças, seriam mal resolvidas por mercados de proteção, enquanto defensores propõem soluções baseadas em propriedade, associações voluntárias e caridade.",
+        "Economistas da corrente dominante consideram a teoria austríaca dos ciclos econômicos inconsistente com as evidências empíricas, e críticos afirmam que a abordagem austríaca falha no teste de falseabilidade. O uso do princípio da não agressão como justificativa foi criticado como raciocínio circular.",
+        "Defensores respondem que o Estado é a maior fonte histórica de violência e que mercados livres ampliariam prosperidade e liberdade. O debate também envolve desigualdade: sem redistribuição, quem não tem propriedade dependeria inteiramente de quem tem."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcocapitalismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Sem Estado, o que impediria que os mais fortes impusessem suas regras?",
+      "bridge": "O capítulo seguinte liga o anarcocapitalismo a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-anarcocapitalismo",
+        "src-wiki-topic-escola-austriaca",
+        "src-wiki-topic-libertarianismo-de-direita"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia 1",
-              "kicker": "Argumentos e críticas",
-              "summary": "A classificação do anarcocapitalismo é disputada: grande parte da tradição anarquista não o reconhece como forma de anarquismo por causa da defesa da propriedade privada capitalista e das relações de mercado.",
-              "paragraphs": [
-                "A classificação do anarcocapitalismo é disputada: grande parte da tradição anarquista não o reconhece como forma de anarquismo por causa da defesa da propriedade privada capitalista e das relações de mercado."
-              ],
-              "sourceIds": ["src-wiki-topic-anarcocapitalismo"],
-              "entityIds": ["wiki-topic-anarcocapitalismo"],
-              "classification": "alegação empírica"
-            },
-            {
-              "id": "critica-2",
-              "title": "Crítica ou controvérsia 2",
-              "kicker": "Argumentos e críticas",
-              "summary": "Autores anarcocapitalistas argumentam que a rejeição integral do Estado e do monopólio legal da coerção justificaria sua inclusão entre as teorias anarquistas.",
-              "paragraphs": [
-                "Autores anarcocapitalistas argumentam que a rejeição integral do Estado e do monopólio legal da coerção justificaria sua inclusão entre as teorias anarquistas."
-              ],
-              "sourceIds": ["src-wiki-topic-anarcocapitalismo"],
-              "entityIds": ["wiki-topic-anarcocapitalismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O anarcocapitalismo dialoga com o liberalismo clássico, com o neoliberalismo e a Escola Austríaca, com o anarquismo individualista, com o objetivismo e com o paleoconservadorismo.",
+        "Por contraste, liga-se ao anarcocomunismo, ao anarquismo social e ao socialismo libertário, que usam o mesmo vocabulário antiestatal com conclusões opostas."
+      ],
+      "question": "Anarcocomunistas e anarcocapitalistas concordam em alguma coisa?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-liberalismo", "src-wiki-topic-anarquismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-anarcocapitalismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["O verbete lista For a New Liberty, de Murray N. Rothbard, publicado em 1978."],
+      "minutes": 2,
+      "narrative": [
+        "Por uma nova liberdade, de Murray Rothbard, é a exposição mais completa da corrente. The Machinery of Freedom, de David Friedman, apresenta a versão consequencialista. Anarquia, Estado e utopia, de Robert Nozick, é a principal crítica vinda do próprio campo liberal.",
+        "Ação humana, de Mises, tem edição brasileira e mostra a base econômica austríaca."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcocapitalismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "sourceIds": [
+        "src-wiki-topic-anarcocapitalismo",
+        "src-wiki-topic-ludwig-von-mises",
+        "src-wiki-topic-robert-nozick"
+      ],
+      "gap": "Edições brasileiras de Rothbard e Friedman aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -268,10 +314,8 @@
               "id": "leitura-1",
               "title": "Leitura citada",
               "kicker": "Roteiro de leitura",
-              "summary": "O verbete lista For a New Liberty, de Murray N. Rothbard, publicado em 1978.",
-              "paragraphs": [
-                "O verbete lista For a New Liberty, de Murray N. Rothbard, publicado em 1978."
-              ],
+              "summary": "For a New Liberty, de Murray N. Rothbard, publicado em 1978.",
+              "paragraphs": ["For a New Liberty, de Murray N. Rothbard, publicado em 1978."],
               "sourceIds": ["src-wiki-topic-anarcocapitalismo"],
               "entityIds": ["wiki-topic-anarcocapitalismo"],
               "classification": "alegação empírica"
@@ -285,9 +329,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 8 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre anarcocapitalismo, libertarianismo, libertarianismo de direita, Escola Austríaca, Ludwig von Mises, Friedrich Hayek, Robert Nozick, objetivismo e paleoconservadorismo.",
+        "A classificação da corrente como anarquismo é apresentada como disputa entre tradições."
       ],
       "question": null,
       "bridge": null,
@@ -295,7 +340,28 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-anarcocapitalismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-anarcocapitalismo",
+            "src-wiki-topic-escola-austriaca",
+            "src-wiki-topic-ludwig-von-mises",
+            "src-wiki-topic-libertarianismo-de-direita",
+            "src-wiki-topic-libertarianismo",
+            "src-wiki-topic-objetivismo",
+            "src-wiki-topic-robert-nozick",
+            "liberalism-source-wikipedia-person-friedrich-hayek",
+            "src-wiki-topic-paleoconservadorismo",
+            "src-wiki-topic-neoliberalismo",
+            "src-wiki-topic-liberalismo",
+            "src-wiki-topic-anarquismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

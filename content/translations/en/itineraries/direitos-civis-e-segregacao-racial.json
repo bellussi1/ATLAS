@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "itineraries",
+  "slug": "direitos-civis-e-segregacao-racial",
+  "itineraryId": "itinerary-direitos-civis-e-segregacao-racial",
+  "sourceLocale": "pt-BR",
+  "sourceVersion": "1.0.0",
+  "sourceDigest": "bdddc737697a9734ba71a3ac1981df3158e94e5339b208403ed41c1c529be8c3",
+  "preparedBy": "Claude Sonnet 5.5 (IA)",
+  "preparedAt": "2026-11-28",
+  "text": {
+    "title": "Racial segregation and the struggle for rights: Brazil, the United States and South Africa",
+    "question": "How did societies marked by slavery and colonialism build racial hierarchies into law, and how did rights movements dismantle them?",
+    "deck": "From Brazilian abolition to the civil rights movement in the United States and the end of apartheid in South Africa, five stops compare regimes of segregation and the rights norms that confronted them.",
+    "summary": "The route compares three paths: abolition without integration in Brazil, legal segregation in the American South dismantled between 1954 and 1965, and South African apartheid from 1948 to 1994, against the backdrop of the international affirmation of human rights after 1948.",
+    "stops": [
+      {
+        "id": "leitura-escravidao",
+        "title": "Slavery and abolition in Brazil",
+        "reason": "Revisits slavery as the basis of the colonial and imperial economy, the gradual laws of the nineteenth century, the abolitionist campaign and the 1888 Golden Law, which ended slavery without land, education or compensation for those freed.",
+        "question": "What were the consequences of an abolition without policies to integrate the freed population?",
+        "justification": "Opens with the Brazilian case, the last in the Americas to abolish slavery."
+      },
+      {
+        "id": "leitura-direitos-civis",
+        "title": "Civil rights: equality in law and in practice",
+        "reason": "Defines civil rights as individual liberties guaranteed by law and follows the movement that confronted legal segregation in the American South, from Brown v. Board of Education (1954), which declared segregation in public schools unconstitutional, to the Civil Rights Act of 1964.",
+        "question": "How did the combination of mass mobilisation, litigation and federal legislation bring down legal segregation?",
+        "justification": "Second case: segregation imposed by law and dismantled by court rulings and federal legislation."
+      },
+      {
+        "id": "leitura-apartheid",
+        "title": "Apartheid in South Africa",
+        "reason": "Examines the regime of racial segregation established from 1948 by National Party governments, with racial classification of the population, forced removals and bantustans, and its end through negotiations begun in 1990 and the multiracial elections of 1994.",
+        "question": "Why did apartheid become the most extreme case of legal segregation in the twentieth century, and how was it dismantled?",
+        "justification": "Third case: segregation raised to the status of a state project."
+      },
+      {
+        "id": "leitura-direitos-humanos",
+        "title": "Human rights as an international norm",
+        "reason": "Places the three cases against the 1948 Universal Declaration of Human Rights, which affirms equality without distinction of race, and the international instruments that supported the campaigns against segregation.",
+        "question": "What difference did the international language of human rights make to the movements against segregation?",
+        "justification": "Provides the normative framework common to the three national cases."
+      },
+      {
+        "id": "leitura-quilombismo",
+        "title": "Quilombismo: the answer of the Brazilian Black movement",
+        "reason": "Returns to Brazil with Abdias do Nascimento's proposal, formulated in 1980 in dialogue with Pan-Africanism and with Black movements in other countries, against the idea of racial democracy.",
+        "question": "How does quilombismo come close to, and depart from, the strategies of the American and South African movements?",
+        "justification": "Closes the comparison by returning the question to the Brazilian case."
+      }
+    ],
+    "branches": [
+      {
+        "id": "ramo-nabuco",
+        "title": "Joaquim Nabuco and O Abolicionismo",
+        "reason": "Presents the politician and writer from Pernambuco whose 1883 book argued that abolition should come with social reforms.",
+        "question": "What programme did Nabuco propose for after abolition, and why was it not adopted?"
+      },
+      {
+        "id": "ramo-africa-do-sul",
+        "title": "South Africa",
+        "reason": "Opens the country record to follow on the map the events and institutions tied to the end of apartheid.",
+        "question": "What institutional milestones accompanied the South African transition?",
+        "exit": "Territorial exit to explore the country on the map and in the archive."
+      }
+    ],
+    "connections": [
+      {
+        "reason": "Places the 1888 abolition, the laws of 1964 and 1965 and the 1994 South African elections on the timeline."
+      },
+      {
+        "reason": "Gathers abolitionists, jurists and leaders of the movements cited."
+      },
+      {
+        "reason": "Gives access to concepts such as citizenship, equality and civil rights."
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "Claude Sonnet 5.5 (IA)",
+    "reviewedAt": "2026-11-28",
+    "reference": "ATLAS-TR-2026-11-28-EN-direitos-civis-e-segregacao-racial",
+    "note": "Tradução assistida por IA (Claude Sonnet 5.5) [conferência de IA]: estrutura, datas, nomes próprios e vínculos conferidos contra o original em português. Sem revisão humana registrada."
+  }
+}

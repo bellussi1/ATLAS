@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-nacionalismos-do-seculo-xx",
+  "slug": "nacionalismos-do-seculo-xx",
+  "kind": "comparativo",
+  "title": "Nacionalismos do século XX: Estado, território e soberania",
+  "question": "Como movimentos nacionais tão diferentes quanto o sionismo, o kemalismo, o titoísmo e as lutas anticoloniais transformaram a ideia de nação em Estados soberanos?",
+  "deck": "Da teoria do nacionalismo a quatro experiências concretas, seis paradas comparam como projetos nacionais construíram Estados, redesenharam fronteiras e se posicionaram entre impérios e blocos.",
+  "summary": "O percurso começa pelo conceito de nação e de autodeterminação, compara a fundação do Estado de Israel, a república turca de Mustafa Kemal e a Iugoslávia de Tito, e termina na descolonização reconhecida pela ONU em 1960, destacando conflitos territoriais e minorias que cada projeto produziu.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de nacionalismo, sionismo, kemalismo, titoísmo e descolonização; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy, resolução 181 (II) da Assembleia Geral da ONU, declaração de 1960 no portal do OHCHR e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-nacionalismo",
+      "title": "Nacionalismo: o que faz uma nação",
+      "reason": "Apresenta as definições concorrentes de nação, cívica ou étnica, e o princípio de que cada nação teria direito a um Estado próprio, que orienta as experiências estudadas nas paradas seguintes.",
+      "question": "Que critérios definem uma nação e quem decide sobre eles?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nacionalismo"
+      },
+      "justification": "Fixa os conceitos antes da comparação entre casos.",
+      "contextEntityId": "wiki-topic-nacionalismo",
+      "sourceIds": ["src-nac-sep-nationalism"]
+    },
+    {
+      "id": "leitura-sionismo",
+      "title": "Sionismo: do Congresso de Basileia ao Estado de Israel",
+      "reason": "Acompanha o movimento organizado por Theodor Herzl no fim do século XIX, o plano de partilha da Palestina aprovado pela Assembleia Geral da ONU em 1947 e a fundação de Israel em 1948, com o deslocamento de centenas de milhares de palestinos que se seguiu à guerra.",
+      "question": "Como o sionismo passou de movimento de uma diáspora a Estado, e que conflito territorial essa passagem produziu?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sionismo"
+      },
+      "justification": "Primeiro caso comparado: nacionalismo de uma população dispersa que busca território.",
+      "contextEntityId": "wiki-topic-sionismo",
+      "sourceIds": ["src-nac-britannica-zionism", "src-nac-onu-181"]
+    },
+    {
+      "id": "leitura-kemalismo",
+      "title": "Kemalismo: a república turca contra o império",
+      "reason": "Examina o programa de Mustafa Kemal Atatürk após a queda do Império Otomano, com a república de 1923, a abolição do califado em 1924, o secularismo de Estado e os seis princípios que orientaram o partido republicano.",
+      "question": "Por que o kemalismo associou a construção da nação turca à secularização e à ocidentalização?",
+      "destination": {
+        "type": "leitura",
+        "slug": "kemalismo"
+      },
+      "justification": "Segundo caso: nacionalismo que nasce da dissolução de um império multinacional.",
+      "contextEntityId": "wiki-topic-kemalismo",
+      "sourceIds": ["src-nac-britannica-kemalism"]
+    },
+    {
+      "id": "leitura-titoismo",
+      "title": "Titoísmo: federação, autogestão e não alinhamento",
+      "reason": "Analisa a Iugoslávia de Josip Broz Tito após a ruptura com Stalin em 1948, a autogestão operária e a participação na fundação do Movimento dos Países Não Alinhados, em 1961, além da federação que conteve, sem resolver, as tensões entre nacionalidades.",
+      "question": "Como um Estado socialista multinacional tentou conciliar unidade federal e autonomia diante dos dois blocos da Guerra Fria?",
+      "destination": {
+        "type": "leitura",
+        "slug": "titoismo"
+      },
+      "justification": "Terceiro caso: Estado que tentou acomodar várias nações sob um mesmo projeto.",
+      "contextEntityId": "wiki-topic-titoismo",
+      "sourceIds": ["src-nac-britannica-tito"]
+    },
+    {
+      "id": "leitura-descolonizacao",
+      "title": "Descolonização: autodeterminação como direito",
+      "reason": "Acompanha a onda de independências na Ásia e na África após 1945, a Conferência de Bandung em 1955 e a Declaração sobre a Concessão de Independência aos Países e Povos Coloniais, aprovada pela ONU em 1960.",
+      "question": "Como a autodeterminação dos povos se tornou norma internacional e que limites ela encontrou?",
+      "destination": {
+        "type": "leitura",
+        "slug": "descolonizacao"
+      },
+      "justification": "Amplia a comparação para o movimento que mais criou Estados no século XX.",
+      "contextEntityId": "wiki-topic-descolonizacao",
+      "sourceIds": ["src-nac-ohchr-1514"]
+    },
+    {
+      "id": "rede-nacionalismo",
+      "title": "Rede: nações, Estados e alinhamentos",
+      "reason": "Mostra no grafo as conexões entre nacionalismo, os movimentos estudados, o Movimento dos Países Não Alinhados e os territórios onde essas correntes se instalaram.",
+      "question": "Que pontes ligam projetos nacionais tão distantes geográfica e ideologicamente?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-nacionalismo"
+      },
+      "justification": "Fecha o percurso com uma visão de conjunto das relações documentadas.",
+      "contextEntityId": "wiki-topic-nacionalismo",
+      "sourceIds": ["src-nac-sep-nationalism"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-tito",
+      "fromStop": "leitura-titoismo",
+      "title": "Josip Broz Tito",
+      "reason": "Acompanha a trajetória do líder dos partisans iugoslavos, chefe de governo e de Estado até sua morte em 1980.",
+      "question": "Que papel a liderança pessoal de Tito teve na coesão da federação iugoslava?",
+      "destination": {
+        "type": "verbete",
+        "slug": "josip-broz-tito"
+      },
+      "convergesAt": "leitura-descolonizacao"
+    },
+    {
+      "id": "ramo-nao-alinhados",
+      "fromStop": "leitura-descolonizacao",
+      "title": "Movimento dos Países Não Alinhados",
+      "reason": "Apresenta a articulação de Estados recém-independentes e de países que recusavam a adesão automática aos blocos da Guerra Fria.",
+      "question": "O não alinhamento foi uma política comum ou um rótulo para interesses muito diferentes?",
+      "destination": {
+        "type": "verbete",
+        "slug": "movimento-dos-paises-nao-alinhados"
+      },
+      "convergesAt": "rede-nacionalismo"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "paises" },
+      "reason": "Reúne os registros de países e Estados citados no percurso."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo a partilha da Palestina, a fundação da Turquia republicana e a Conferência de Bandung."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite comparar o nacionalismo com as demais correntes que disputaram os mesmos Estados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nac-sep-nationalism",
+      "title": "David Miller — Nationalism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/nationalism/"
+    },
+    {
+      "id": "src-nac-britannica-zionism",
+      "title": "Encyclopædia Britannica — Zionism",
+      "url": "https://www.britannica.com/topic/Zionism"
+    },
+    {
+      "id": "src-nac-onu-181",
+      "title": "Nações Unidas — Resolução 181 (II) da Assembleia Geral: Futuro governo da Palestina (29 de novembro de 1947)",
+      "url": "https://www.un.org/unispal/document/auto-insert-185393/"
+    },
+    {
+      "id": "src-nac-britannica-kemalism",
+      "title": "Encyclopædia Britannica — Kemalism",
+      "url": "https://www.britannica.com/topic/Kemalism"
+    },
+    {
+      "id": "src-nac-britannica-tito",
+      "title": "Encyclopædia Britannica — Josip Broz Tito",
+      "url": "https://www.britannica.com/biography/Josip-Broz-Tito"
+    },
+    {
+      "id": "src-nac-ohchr-1514",
+      "title": "Nações Unidas / OHCHR — Declaração sobre a Concessão de Independência aos Países e Povos Coloniais (Resolução 1514 (XV), 1960)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/declaration-granting-independence-colonial-countries-and-peoples"
+    }
+  ]
+}

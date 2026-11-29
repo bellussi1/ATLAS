@@ -3,16 +3,20 @@
   "id": "ideology-page-integralismo-brasileiro",
   "slug": "integralismo-brasileiro",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 30 ([conferência de IA]). Ação Integralista Brasileira, de 1932 ao Estado Novo, ao levante de 1938 e aos herdeiros do pós-guerra; sem revisão humana.",
   "title": "Integralismo brasileiro",
-  "kicker": "Ideologia política",
-  "summary": "Movimento político brasileiro de extrema-direita, de caráter nacionalista e fascista, desenvolvido por Plínio Salgado no início da década de 1930. Organizou-se na Sociedade de Estudos Políticos e, a partir do Manifesto de Outubro de 1932, na Ação Integralista Brasileira (AIB). O verbete descreve a doutrina, que reúne nacionalismo, corporativismo e Estado confessional católico, episódios como a Batalha da Praça da Sé, em 1934, e as sucessivas tentativas de recriação do movimento, inclusive o neointegralismo.",
+  "kicker": "Movimento político brasileiro dos anos 1930",
+  "summary": "Fundada por Plínio Salgado em 1932, a Ação Integralista Brasileira reuniu nacionalismo, catolicismo e corporativismo em um movimento de massas de camisas verdes que a historiografia discute até hoje como fascismo à brasileira.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 30 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,52 +26,58 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Movimento político brasileiro de extrema-direita, de caráter nacionalista e fascista, desenvolvido por Plínio Salgado no início da década de 1930. Organizou-se na Sociedade de Estudos Políticos e, a partir do Manifesto de Outubro de 1932, na Ação Integralista Brasileira (AIB). O verbete descreve a doutrina, que reúne nacionalismo, corporativismo e Estado confessional católico, episódios como a Batalha da Praça da Sé, em 1934, e as sucessivas tentativas de recriação do movimento, inclusive o neointegralismo.",
-        "Posição política descrita na fonte: extrema direita."
+        "Integralismo brasileiro é o movimento político criado por Plínio Salgado no início da década de 1930 e organizado na Ação Integralista Brasileira, a AIB. Foi o primeiro partido de massas de extrema direita no país e chegou a reunir centenas de milhares de filiados.",
+        "O movimento defendia nacionalismo, patriotismo, espiritualismo, uma democracia orgânica de base corporativa e um Estado confessional católico. Seus militantes usavam camisas verdes, adotavam a letra grega sigma como símbolo e se saudavam com a palavra Anauê, apresentada como de origem tupi.",
+        "Há ampla discussão entre autores sobre a proximidade do integralismo com o fascismo de Benito Mussolini. Esse debate atravessa toda a historiografia do tema."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-integralismo-brasileiro"],
+      "question": "O que tornou o integralismo atraente para setores das classes médias urbanas dos anos 1930?",
+      "bridge": "O capítulo seguinte reconstitui a fundação do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-integralismo-brasileiro",
+        "src-wiki-topic-acao-integralista-brasileira"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-acao-integralista-brasileira"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "origens",
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O integralismo foi desenvolvido por Plínio Salgado no início da década de 1930, inicialmente na Sociedade de Estudos Políticos."
+        "Plínio Salgado nasceu em São Bento do Sapucaí, em 1895, e fez carreira como jornalista e escritor ligado ao modernismo verde-amarelo. Em 1926 publicou o romance O Estrangeiro e, depois de uma viagem à Itália em 1930, aproximou-se do fascismo.",
+        "Em fevereiro de 1932 fundou a Sociedade de Estudos Políticos, em São Paulo, e em 7 de outubro daquele ano lançou o Manifesto de Outubro, ato de fundação da AIB. O contexto era o da Revolução de 1930, da crise econômica mundial e da polarização entre direita e esquerda.",
+        "O movimento cresceu rapidamente entre estudantes, funcionários públicos, militares, profissionais liberais e comerciantes, sobretudo nas cidades médias do Sul e do Sudeste, mas também atraiu trabalhadores e moradores do interior do Nordeste.",
+        "O movimento declarava inspiração no fascismo italiano e no integralismo lusitano e se baseava na Doutrina Social da Igreja Católica. Em seu início, recebeu financiamento do fascismo italiano."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-integralismo-brasileiro"],
+      "question": "Que peso teve a crise de 1929 no surgimento de movimentos de extrema direita na América do Sul?",
+      "bridge": "Os princípios mostram como o integralismo combinou essas influências.",
+      "sourceIds": [
+        "src-wiki-topic-integralismo-brasileiro",
+        "src-wiki-topic-plinio-salgado",
+        "src-wiki-topic-acao-integralista-brasileira"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "O integralismo foi desenvolvido por Plínio Salgado no início da década de 1930, inicialmente na Sociedade de Estudos Políticos.",
-              "paragraphs": [
-                "O integralismo foi desenvolvido por Plínio Salgado no início da década de 1930, inicialmente na Sociedade de Estudos Políticos."
-              ],
-              "sourceIds": ["src-wiki-topic-integralismo-brasileiro"],
-              "entityIds": ["wiki-topic-integralismo-brasileiro"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-plinio-salgado"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -76,34 +86,29 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O movimento defendia nacionalismo, patriotismo, espiritualismo, democracia orgânica corporativista e Estado confessional católico."
+        "O centro do pensamento de Plínio Salgado é o homem integral, cuja personalidade espiritual deveria ser preservada acima dos regimes políticos e econômicos. O lema Deus, Pátria e Família resumia a hierarquia de valores do movimento.",
+        "Na política, o integralismo rejeitava o liberalismo, acusado de dividir a nação em partidos, e o comunismo, acusado de dividi-la em classes. Propunha substituí-los por um Estado integral em que as corporações profissionais representariam a sociedade.",
+        "O movimento era nacionalista e defendia a valorização do interior e das tradições brasileiras. Uma de suas alas, liderada por Gustavo Barroso, difundiu o antissemitismo, ponto que dividiu os próprios integralistas.",
+        "A propaganda integralista recorria a desfiles, juramentos, hinos e uniformes, em ritual público que buscava produzir disciplina e sentimento de comunidade entre os militantes, à semelhança dos movimentos fascistas europeus."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-integralismo-brasileiro"],
+      "question": "O corporativismo integralista era compatível com eleições livres?",
+      "bridge": "O capítulo seguinte define os conceitos-chave do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-integralismo-brasileiro",
+        "src-wiki-topic-plinio-salgado",
+        "src-wiki-topic-corporativismo"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "O movimento defendia nacionalismo, patriotismo, espiritualismo, democracia orgânica corporativista e Estado confessional católico.",
-              "paragraphs": [
-                "O movimento defendia nacionalismo, patriotismo, espiritualismo, democracia orgânica corporativista e Estado confessional católico."
-              ],
-              "sourceIds": ["src-wiki-topic-integralismo-brasileiro"],
-              "entityIds": ["wiki-topic-integralismo-brasileiro"],
-              "classification": "tese atribuída"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-corporativismo"],
+          "mode": "concepts",
+          "notes": {}
         }
       ]
     },
@@ -112,30 +117,51 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "O grafo não registra nomes alternativos nem termos-chave desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Democracia orgânica é a representação por corporações profissionais, em vez de partidos e voto individual. Estado integral é o Estado que submete todas as esferas da vida a um projeto nacional e espiritual. Revolução espiritual era a expressão com que Plínio descrevia a transformação moral que precederia a política.",
+        "Chefe nacional era o título de Plínio Salgado, a quem os militantes juravam obediência, e a hierarquia interna seguia esse modelo, com chefes provinciais e municipais nomeados de cima para baixo.",
+        "Fascismo é o regime de partido único, culto ao líder, corporativismo e mobilização de massas criado por Mussolini na Itália. Integralismo lusitano é o movimento tradicionalista português do início do século XX que também inspirou a AIB.",
+        "Galinhas-verdes foi o apelido pejorativo dado aos integralistas por seus adversários, especialmente depois dos confrontos de rua de 1934."
+      ],
+      "question": "Até onde um movimento pode se inspirar no fascismo sem ser fascista?",
+      "bridge": "A cronologia mostra como o movimento cresceu e foi extinto.",
+      "sourceIds": [
+        "src-wiki-topic-integralismo-brasileiro",
+        "src-wiki-topic-fascismo",
+        "src-wiki-topic-benito-mussolini"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-fascismo", "wiki-topic-benito-mussolini"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Fundação do movimento por Plínio Salgado, segundo o verbete.",
-        "Realização do I Congresso Integralista para o Século XXI em São Paulo.",
-        "A Batalha da Praça da Sé é considerada um dos episódios mais violentos da história política do Brasil."
+        "Em 7 de outubro de 1934, uma manifestação integralista na Praça da Sé, em São Paulo, foi enfrentada por antifascistas de várias tendências. O confronto, conhecido como Batalha da Praça da Sé, é considerado um dos episódios mais violentos da história política brasileira.",
+        "Em novembro de 1935, a Intentona Comunista, levante liderado por Luís Carlos Prestes em nome da Aliança Nacional Libertadora, foi derrotada e gerou forte anticomunismo nos meios militares, ambiente favorável à AIB. Segundo a literatura, Getúlio Vargas via no integralismo um apoio mobilizado e disciplinado contra a esquerda.",
+        "O Estado Novo, instaurado em 10 de novembro de 1937, extinguiu a AIB junto com os demais partidos. Em 11 de maio de 1938, integralistas atacaram o Palácio Guanabara no chamado levante integralista. O fracasso levou à prisão de Plínio Salgado e, depois, ao seu exílio em Portugal."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-integralismo-brasileiro"],
+      "question": "Por que o integralismo se voltou contra Vargas depois de 1937?",
+      "bridge": "O capítulo seguinte apresenta os principais dirigentes.",
+      "sourceIds": [
+        "src-wiki-topic-integralismo-brasileiro",
+        "src-wiki-topic-intentona-comunista",
+        "src-wiki-topic-acao-integralista-brasileira",
+        "src-wiki-topic-plinio-salgado"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -148,8 +174,8 @@
               "id": "marco-1",
               "title": "1932",
               "kicker": "Marco datado",
-              "summary": "Fundação do movimento por Plínio Salgado, segundo o verbete.",
-              "paragraphs": ["Fundação do movimento por Plínio Salgado, segundo o verbete."],
+              "summary": "Fundação do movimento por Plínio Salgado.",
+              "paragraphs": ["Fundação do movimento por Plínio Salgado."],
               "sourceIds": ["src-wiki-topic-integralismo-brasileiro"],
               "entityIds": ["wiki-topic-integralismo-brasileiro"],
               "classification": "alegação empírica"
@@ -183,11 +209,25 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1932, "end": 1932 },
-            { "itemId": "marco-2", "start": 2004, "end": 2004 }
+            {
+              "itemId": "marco-1",
+              "start": 1932,
+              "end": 1932
+            },
+            {
+              "itemId": "marco-2",
+              "start": 2004,
+              "end": 2004
+            }
           ],
           "entityIds": ["wiki-topic-integralismo-brasileiro"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-intentona-comunista", "wiki-topic-getulio-vargas"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -196,28 +236,52 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Plínio Salgado foi o chefe nacional e principal doutrinador. Escritor prolífico, teve sua literatura duramente criticada por Jorge Amado, entre outros.",
+        "Miguel Reale, jurista, foi o principal formulador da teoria do Estado integralista e mais tarde não concordava com a classificação da AIB como fascista. Gustavo Barroso, escritor e diretor do Museu Histórico Nacional, representou a ala antissemita.",
+        "Fora da AIB, mas no mesmo campo católico conservador, Plinio Corrêa de Oliveira fundou em 1960 a Sociedade Brasileira de Defesa da Tradição, Família e Propriedade, expressão do tradicionalismo católico brasileiro que convém não confundir com o integralismo."
+      ],
+      "question": "Que diferenças separavam o integralismo do tradicionalismo católico da TFP?",
+      "bridge": "As vertentes mostram as divisões internas e a sobrevida do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-plinio-salgado",
+        "src-wiki-topic-acao-integralista-brasileira",
+        "src-wiki-topic-plinio-correa-de-oliveira"
+      ],
+      "gap": "Verbetes dedicados de Miguel Reale e Gustavo Barroso aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-plinio-salgado", "wiki-topic-plinio-correa-de-oliveira"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Dentro da AIB conviviam uma ala espiritualista, próxima a Plínio, uma ala doutrinária e jurídica, associada a Reale, e uma ala antissemita, associada a Barroso. As tensões entre elas apareceram nos debates sobre a relação com Vargas e com o nazismo.",
+        "Depois de 1945, os integralistas reorganizaram-se no Partido de Representação Popular, que disputou eleições na República de 1946. Plínio foi candidato à Presidência em 1955, com 8,28% dos votos, e deputado federal eleito pelo Paraná em 1958.",
+        "Grupos que reivindicam o integralismo voltaram a se organizar no século XXI, como mostra o I Congresso Integralista para o Século XXI, realizado em São Paulo em 2004.",
+        "Esses grupos são pequenos e divididos entre si, mas recorrem às redes digitais para difundir símbolos, textos de Plínio Salgado e uma memória idealizada da AIB."
+      ],
+      "question": "O que o neointegralismo conserva do movimento original?",
+      "bridge": "As experiências concretas ajudam a avaliar o peso real do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-acao-integralista-brasileira",
+        "src-wiki-topic-plinio-salgado",
+        "src-wiki-topic-integralismo-brasileiro"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -226,13 +290,18 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A AIB construiu uma estrutura nacional com núcleos municipais, escolas, jornais, milícia uniformizada, rituais públicos e organizações femininas e juvenis. Foi uma das primeiras experiências de partido de massas ideológico no Brasil.",
+        "As mulheres integralistas, organizadas em departamentos próprios, atuavam em assistência social, educação e propaganda, sob uma concepção que associava a mulher à família e à formação moral dos filhos.",
+        "O movimento disputou eleições municipais e elegeu vereadores e prefeitos em várias cidades, sobretudo no Sul e no interior paulista. Sua presença nas ruas, porém, também produziu violência, como na Praça da Sé.",
+        "Plínio Salgado decidiu se aposentar da vida política em 1974 e morreu em São Paulo em 1975. Sua trajetória atravessou o Estado Novo, a República de 1946 e o regime militar."
+      ],
+      "question": "Que heranças organizativas o integralismo deixou para a direita brasileira?",
+      "bridge": "O capítulo de debates retoma a questão do fascismo.",
+      "sourceIds": ["src-wiki-topic-acao-integralista-brasileira", "src-wiki-topic-plinio-salgado"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -241,64 +310,63 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Há ampla discussão entre autores sobre as proximidades do integralismo com o fascismo de Benito Mussolini."
+        "O debate central é a classificação. Parte dos historiadores considera a AIB uma manifestação do pensamento fascista, por sua milícia, seu culto ao chefe, seu corporativismo e o financiamento italiano. Os integralistas contestavam a classificação, e Miguel Reale insistiu na originalidade do movimento.",
+        "Outros autores preferem falar de um fascismo periférico, adaptado ao catolicismo e à sociedade agrária brasileira, ou destacam as diferenças entre a ala espiritualista e a antissemita. Estudos como o de Leandro Pereira Gonçalves, publicado em 2018, e o de Jefferson Rodrigues Barbosa sobre a ascensão da AIB entre 1932 e 1937 revisitam essas questões.",
+        "Há também a discussão sobre a relação com Vargas: aliado tático contra a esquerda, rival a partir de 1937 e, depois, perseguido pelo regime.",
+        "Por fim, discute-se a continuidade: até que ponto grupos contemporâneos que usam símbolos integralistas reproduzem o movimento dos anos 1930 e até que ponto apenas se apropriam de sua estética e de seu vocabulário."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-integralismo-brasileiro"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Que critérios usar para classificar um movimento como fascista fora da Europa?",
+      "bridge": "O capítulo seguinte liga o integralismo a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-integralismo-brasileiro",
+        "src-wiki-topic-acao-integralista-brasileira",
+        "src-wiki-topic-plinio-salgado"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Há ampla discussão entre autores sobre as proximidades do integralismo com o fascismo de Benito Mussolini.",
-              "paragraphs": [
-                "Há ampla discussão entre autores sobre as proximidades do integralismo com o fascismo de Benito Mussolini."
-              ],
-              "sourceIds": ["src-wiki-topic-integralismo-brasileiro"],
-              "entityIds": ["wiki-topic-integralismo-brasileiro"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O integralismo dialoga com o fascismo e o nazismo europeus, com o corporativismo e com o tradicionalismo católico. No Brasil, conecta-se à Era Vargas, ao anticomunismo produzido pela Intentona de 1935 e, por contraste, às tradições operárias e antifascistas que o enfrentaram.",
+        "Sua trajetória posterior também se liga à República de 1946 e ao apoio de setores da direita ao golpe de 1964."
+      ],
+      "question": "Que linhas ligam o anticomunismo dos anos 1930 ao de 1964?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-era-vargas", "src-wiki-topic-intentona-comunista"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-integralismo-brasileiro"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Integralismo: o fascismo brasileiro na década de 30, de Hélgio Trindade, é o estudo clássico. Para a biografia e a recepção de Plínio Salgado, a obra de Leandro Pereira Gonçalves publicada pela FGV Editora é uma referência recente.",
+        "O Manifesto de Outubro de 1932, lido ao lado de textos fascistas italianos, permite comparar diretamente os programas."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-plinio-salgado", "src-wiki-topic-integralismo-brasileiro"],
+      "gap": "Edição do estudo de Hélgio Trindade aguarda conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -307,9 +375,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 10 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre o integralismo brasileiro, a Ação Integralista Brasileira, Plínio Salgado, a Intentona Comunista, o fascismo e Benito Mussolini.",
+        "A classificação do movimento como fascista é apresentada como debate historiográfico, com as posições atribuídas a seus autores."
       ],
       "question": null,
       "bridge": null,
@@ -317,7 +386,25 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-integralismo-brasileiro"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-integralismo-brasileiro",
+            "src-wiki-topic-acao-integralista-brasileira",
+            "src-wiki-topic-plinio-salgado",
+            "src-wiki-topic-corporativismo",
+            "src-wiki-topic-fascismo",
+            "src-wiki-topic-benito-mussolini",
+            "src-wiki-topic-intentona-comunista",
+            "src-wiki-topic-plinio-correa-de-oliveira",
+            "src-wiki-topic-era-vargas"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

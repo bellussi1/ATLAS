@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-fascismos-fora-do-eixo",
+  "slug": "fascismos-fora-do-eixo",
+  "kind": "comparativo",
+  "title": "Fascismos fora do Eixo: Grã-Bretanha, Espanha, Áustria e Brasil",
+  "question": "Por que movimentos inspirados no fascismo italiano surgiram em países tão diferentes, e por que alguns chegaram ao poder e outros não?",
+  "deck": "Do fascismo italiano à União Britânica de Fascistas, à Falange, ao austrofascismo e ao integralismo, cinco paradas comparam a difusão do modelo fascista nos anos 1930.",
+  "summary": "O percurso parte do modelo italiano e compara quatro casos: o movimento de Oswald Mosley, que não conquistou o poder numa democracia consolidada; a Falange, absorvida pelo regime de Franco; o regime corporativo católico austríaco, que se opôs ao nazismo; e a Ação Integralista Brasileira, posta na ilegalidade pelo Estado Novo.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de fascismo, Oswald Mosley, falangismo, austrofascismo e integralismo brasileiro; fontes verificadas por acesso direto em 29/11/2026 (exposição do FGV CPDOC e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-fascismo",
+      "title": "Fascismo: o modelo italiano",
+      "reason": "Retoma o regime de Mussolini, com partido único, culto ao líder, milícias e Estado corporativo, que inspirou movimentos em toda a Europa e na América Latina.",
+      "question": "Que elementos do fascismo italiano foram copiados em outros países?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fascismo"
+      },
+      "justification": "Abre pelo modelo comum aos casos comparados.",
+      "contextEntityId": "wiki-topic-fascismo",
+      "sourceIds": ["src-fe-britannica-fascism"]
+    },
+    {
+      "id": "leitura-mosley",
+      "title": "Oswald Mosley: o fascismo britânico",
+      "reason": "Apresenta o aristocrata que passou pelos partidos Conservador e Trabalhista e fundou em 1932 a União Britânica de Fascistas, com seus camisas negras e propaganda antissemita, até ser preso durante a Segunda Guerra.",
+      "question": "Por que o fascismo não prosperou na Grã-Bretanha?",
+      "destination": {
+        "type": "leitura",
+        "slug": "oswald-mosley"
+      },
+      "justification": "Caso de fracasso numa democracia consolidada.",
+      "sourceIds": ["src-fe-britannica-mosley", "src-fe-britannica-buf"]
+    },
+    {
+      "id": "leitura-falangismo",
+      "title": "Falangismo: o fascismo espanhol",
+      "reason": "Acompanha a Falange, fundada em 1933 e absorvida pelo partido único de Franco durante a Guerra Civil.",
+      "question": "A Espanha de Franco foi um regime fascista ou um autoritarismo conservador que usou a Falange?",
+      "destination": {
+        "type": "leitura",
+        "slug": "falangismo"
+      },
+      "justification": "Caso de incorporação a uma ditadura militar.",
+      "contextEntityId": "wiki-topic-falangismo",
+      "sourceIds": ["src-fe-britannica-falange"]
+    },
+    {
+      "id": "leitura-austrofascismo",
+      "title": "Austrofascismo: o regime católico corporativo",
+      "reason": "Examina o regime austríaco de 1933 a 1938, que suprimiu o parlamento e se opôs ao nazismo até a anexação.",
+      "question": "Por que um regime autoritário de direita resistiu à anexação nazista?",
+      "destination": {
+        "type": "leitura",
+        "slug": "austrofascismo"
+      },
+      "justification": "Caso de fascismo católico em conflito com o nazismo.",
+      "contextEntityId": "wiki-topic-austrofascismo",
+      "sourceIds": ["src-fe-britannica-dollfuss"]
+    },
+    {
+      "id": "leitura-integralismo",
+      "title": "Integralismo: o fascismo brasileiro",
+      "reason": "Fecha com a Ação Integralista Brasileira, o maior movimento inspirado no fascismo fora da Europa, posto na ilegalidade pelo Estado Novo em 1937.",
+      "question": "Em que o integralismo se distinguia do fascismo europeu?",
+      "destination": {
+        "type": "leitura",
+        "slug": "integralismo-brasileiro"
+      },
+      "justification": "Caso latino-americano.",
+      "contextEntityId": "wiki-topic-integralismo-brasileiro",
+      "sourceIds": ["src-fe-cpdoc-vargas"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-mussolini",
+      "fromStop": "leitura-fascismo",
+      "title": "Benito Mussolini",
+      "reason": "Acompanha o fundador do fascismo, que governou a Itália de 1922 a 1943.",
+      "question": "Como Mussolini serviu de modelo aos líderes fascistas estrangeiros?",
+      "destination": {
+        "type": "verbete",
+        "slug": "benito-mussolini"
+      },
+      "convergesAt": "leitura-mosley"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Reúne os partidos e movimentos fascistas registrados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1922, 1932, 1933, 1936 e 1937."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Dá acesso aos líderes fascistas citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-fe-britannica-fascism",
+      "title": "Encyclopædia Britannica — Fascism",
+      "url": "https://www.britannica.com/topic/fascism"
+    },
+    {
+      "id": "src-fe-britannica-mosley",
+      "title": "Encyclopædia Britannica — Oswald Mosley",
+      "url": "https://www.britannica.com/biography/Oswald-Mosley"
+    },
+    {
+      "id": "src-fe-britannica-buf",
+      "title": "Encyclopædia Britannica — British Union of Fascists",
+      "url": "https://www.britannica.com/topic/British-Union-of-Fascists"
+    },
+    {
+      "id": "src-fe-britannica-falange",
+      "title": "Encyclopædia Britannica — Falange",
+      "url": "https://www.britannica.com/topic/Falange"
+    },
+    {
+      "id": "src-fe-britannica-dollfuss",
+      "title": "Encyclopædia Britannica — Engelbert Dollfuss",
+      "url": "https://www.britannica.com/biography/Engelbert-Dollfuss"
+    },
+    {
+      "id": "src-fe-cpdoc-vargas",
+      "title": "FGV CPDOC — Exposição Virtual: Governo Vargas",
+      "url": "https://expo-virtual-cpdoc.fgv.br/governo-vargas"
+    }
+  ]
+}

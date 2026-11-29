@@ -3,16 +3,20 @@
   "id": "ideology-page-austrofascismo",
   "slug": "austrofascismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 34 ([conferência de IA]). Regime austríaco de Dollfuss e Schuschnigg, de 1933 ao Anschluss de 1938; sem revisão humana.",
   "title": "Austrofascismo",
-  "kicker": "Ideologia política",
-  "summary": "Austrofascismo designa o sistema autoritário instalado na Áustria pela Constituição de Maio de 1934 e encerrado com a anexação do país à Alemanha Nazista em 1938. Baseado em modelo unipartidário, o regime foi dominado pela Frente Patriótica, que coordenava a milícia Heimwehr. Seus líderes foram Engelbert Dollfuss e, após seu assassinato, Kurt Schuschnigg. Historiadores questionam o nome por diferenças em relação aos regimes italiano e alemão.",
+  "kicker": "Regime autoritário austríaco",
+  "summary": "Entre 1933 e 1938, a Áustria viveu sob um regime de partido único, católico e corporativo, criado por Engelbert Dollfuss, que esmagou os socialistas e combateu os nazistas, até ser engolido pela anexação à Alemanha de Hitler.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 34 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,66 +26,87 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Austrofascismo designa o sistema autoritário instalado na Áustria pela Constituição de Maio de 1934 e encerrado com a anexação do país à Alemanha Nazista em 1938. Baseado em modelo unipartidário, o regime foi dominado pela Frente Patriótica, que coordenava a milícia Heimwehr. Seus líderes foram Engelbert Dollfuss e, após seu assassinato, Kurt Schuschnigg. Historiadores questionam o nome por diferenças em relação aos regimes italiano e alemão."
+        "Austrofascismo é o nome dado ao regime autoritário que governou a Áustria entre 1933 e 1938, sob Engelbert Dollfuss e Kurt Schuschnigg. O regime era baseado em modelo unipartidário, com o governo dominado pela Frente Patriótica, que também coordenava a Heimwehr, milícia paramilitar.",
+        "O austrofascismo estava enraizado no catolicismo político austríaco e foi modelado segundo ideais corporativistas católicos, com tons antissecularistas e semelhanças com o fascismo italiano.",
+        "Alguns historiadores questionaram a nomenclatura ao longo dos anos, preferindo falar em Estado corporativo ou em ditadura clerical-autoritária, porque o regime se opôs ao nazismo e não tinha a mobilização de massas típica dos fascismos."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-austrofascismo"],
+      "question": "Um regime pode ser fascista e antinazista ao mesmo tempo?",
+      "bridge": "O capítulo seguinte volta à Áustria do pós-guerra.",
+      "sourceIds": ["src-wiki-topic-austrofascismo", "src-wiki-topic-engelbert-dollfuss"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-engelbert-dollfuss"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "origens",
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo trata da origem desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A Áustria-Hungria foi uma das Potências Centrais na Primeira Guerra Mundial, e sua derrota levou à dissolução do império. O Tratado de Saint-Germain, de 1919, registrou o fim da monarquia e proibiu a união da pequena Áustria alemã com a Alemanha.",
+        "Depois da guerra, a Áustria tornou-se uma república parlamentarista marcada por crises econômicas, políticas e sociais. O país dividiu-se entre o Partido Social-Democrata, forte em Viena, e o Partido Social-Cristão, católico e conservador, forte no interior, cada um com suas milícias armadas.",
+        "Viena, governada pelos social-democratas, tornou-se a Viena Vermelha, com grandes conjuntos habitacionais públicos, escolas, serviços de saúde e políticas culturais para os trabalhadores, experiência admirada pela esquerda europeia e combatida pelos conservadores.",
+        "A crise de 1929, o desemprego e o crescimento do nazismo austríaco, que defendia a anexação à Alemanha, aprofundaram a polarização. Há divergência sobre o apoio eleitoral potencial dos nazistas austríacos em 1933: o historiador Stanley Payne estima cerca de 25%, enquanto a revista Time sugeria mais de 50%."
+      ],
+      "question": "Por que a primeira república austríaca não conseguiu se estabilizar?",
+      "bridge": "Os princípios mostram o projeto de Dollfuss.",
+      "sourceIds": [
+        "src-wiki-topic-austria-hungria",
+        "src-onda1b-treaty-saint-germain-1919",
+        "src-wiki-topic-austria",
+        "src-wiki-topic-engelbert-dollfuss"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-austria-hungria", "wiki-topic-austria"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O regime era baseado em modelo unipartidário, com o governo dominado pela Frente Patriótica."
+        "O primeiro princípio era a substituição da democracia parlamentar, vista como causa de divisão, por um Estado corporativo em que as profissões e estamentos, e não os partidos, representassem a sociedade, segundo a encíclica Quadragesimo Anno, de 1931.",
+        "A Constituição de 1934 foi proclamada em nome de Deus, de quem emanaria todo direito, fórmula que marcava a ruptura com a soberania popular da Constituição republicana de 1920.",
+        "O segundo era o catolicismo como base da identidade austríaca, que diferenciaria a Áustria da Alemanha protestante e nazista. O terceiro era o anticomunismo e o antissocialismo, dirigidos contra a social-democracia austríaca e seus sindicatos.",
+        "O quarto era a independência austríaca diante da Alemanha, sustentada pela aliança com a Itália de Mussolini e com a Hungria."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-austrofascismo"],
+      "question": "Um Estado corporativo católico podia resistir ao nazismo sem apoio democrático?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": [
+        "src-wiki-topic-austrofascismo",
+        "src-wiki-topic-doutrina-social-da-igreja",
+        "src-wiki-topic-corporativismo"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "O regime era baseado em modelo unipartidário, com o governo dominado pela Frente Patriótica.",
-              "paragraphs": [
-                "O regime era baseado em modelo unipartidário, com o governo dominado pela Frente Patriótica."
-              ],
-              "sourceIds": ["src-wiki-topic-austrofascismo"],
-              "entityIds": ["wiki-topic-austrofascismo"],
-              "classification": "tese atribuída"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-corporativismo", "wiki-topic-doutrina-social-da-igreja"],
+          "mode": "concepts",
+          "notes": {}
         }
       ]
     },
@@ -90,13 +115,17 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Austrofaschismus, Ständestaat."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-austrofascismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Estado corporativo, ou Ständestaat, é a organização política baseada em corporações profissionais, instituída pela Constituição austríaca de 1934. Frente Patriótica foi o partido único do regime. Heimwehr eram as milícias de direita formadas nos anos 1920, inicialmente para combater os socialistas.",
+        "Anschluss é a anexação da Áustria pela Alemanha nazista, em 1938. Catolicismo político designa partidos e movimentos que buscam orientar a política segundo a doutrina católica.",
+        "Fascismo clerical é uma expressão usada por alguns historiadores para regimes autoritários que combinaram traços fascistas com forte influência da Igreja, como os da Áustria, de Portugal e da Eslováquia."
+      ],
+      "question": "O rótulo fascismo clerical esclarece ou confunde?",
+      "bridge": "A cronologia acompanha a trajetória do regime.",
+      "sourceIds": ["src-wiki-topic-austrofascismo", "src-wiki-topic-austria"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -114,14 +143,21 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A anexação do Estado Federal da Áustria à Alemanha Nazista encerra o regime.",
-        "A Frente Patriótica também coordenava a Heimwehr, descrita como milícia paramilitar."
+        "Em março de 1933, aproveitando uma crise de procedimento no parlamento, o chanceler Dollfuss impediu que ele voltasse a se reunir e passou a governar por decreto. Em fevereiro de 1934, um levante da milícia social-democrata foi esmagado em poucos dias de guerra civil, com artilharia contra conjuntos habitacionais operários de Viena; o partido e os sindicatos foram proibidos.",
+        "Pouco depois, o governo proibiu o Partido Comunista e o partido nazista austríaco e dissolveu a milícia social-democrata, enquanto mantinha a Heimwehr como força auxiliar, o que deixou a esquerda sem meios legais de defesa.",
+        "Em maio de 1934, uma nova Constituição instituiu o Estado corporativo. Em 25 de julho do mesmo ano, nazistas austríacos tentaram um golpe e assassinaram Dollfuss na chancelaria; a tentativa fracassou, em parte porque Mussolini mobilizou tropas na fronteira em defesa da independência austríaca.",
+        "Kurt Schuschnigg, sucessor de Dollfuss, perdeu o apoio italiano quando Mussolini se aproximou de Hitler. Em março de 1938, sob pressão alemã, renunciou, e tropas alemãs entraram na Áustria. O plebiscito que se seguiu teve resultados manipulados, embora houvesse também apoio genuíno a Hitler."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-austrofascismo"],
+      "question": "Por que Mussolini defendeu a Áustria em 1934 e a abandonou em 1938?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": [
+        "src-wiki-topic-austrofascismo",
+        "src-wiki-topic-engelbert-dollfuss",
+        "src-wiki-topic-austria",
+        "src-wiki-topic-benito-mussolini"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -158,9 +194,21 @@
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 1938, "end": 1938 }],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 1938,
+              "end": 1938
+            }
+          ],
           "entityIds": ["wiki-topic-austrofascismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-benito-mussolini"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -169,28 +217,43 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Engelbert Dollfuss, político social-cristão de origem camponesa, foi o criador do regime; assassinado em 1934, tornou-se mártir para seus seguidores e ditador para seus adversários. Entre seus escritos está uma obra de 1929 sobre o sistema de câmaras na agricultura austríaca.",
+        "Kurt Schuschnigg governou de 1934 a 1938 e, depois do Anschluss, foi preso pelos nazistas até o fim da guerra. Ernst Rüdiger Starhemberg, líder da Heimwehr, foi vice-chanceler e principal representante da ala mais próxima do fascismo italiano.",
+        "O teórico Othmar Spann, defensor de um Estado corporativo universalista, influenciou setores do regime, embora suas ideias não tenham sido adotadas integralmente."
+      ],
+      "question": "Dollfuss foi mártir da independência austríaca ou coveiro da democracia?",
+      "bridge": "As vertentes mostram as divisões internas do regime.",
+      "sourceIds": ["src-wiki-topic-engelbert-dollfuss", "src-wiki-topic-austrofascismo"],
+      "gap": "Verbetes dedicados de Kurt Schuschnigg, Ernst Rüdiger Starhemberg e Othmar Spann aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-engelbert-dollfuss"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O regime reunia uma ala católica conservadora, ligada ao antigo Partido Social-Cristão e à hierarquia da Igreja, e uma ala mais próxima do fascismo italiano, ligada à Heimwehr. A disputa entre elas marcou os primeiros anos.",
+        "Havia ainda monarquistas legitimistas, que sonhavam com a restauração dos Habsburgo, e setores que defendiam algum entendimento com a Alemanha nazista, o que enfraqueceu a resistência ao Anschluss.",
+        "Depois de 1945, parte da antiga elite social-cristã fundou o Partido Popular Austríaco, e o debate sobre a herança de Dollfuss continuou na política do país por décadas."
+      ],
+      "question": "Por que o regime não buscou aliança com os socialistas contra Hitler?",
+      "bridge": "As experiências mostram os efeitos do regime.",
+      "sourceIds": ["src-wiki-topic-austrofascismo", "src-wiki-topic-austria"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -199,13 +262,18 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O regime dissolveu partidos, sindicatos livres e parlamento, instituiu censura e prendeu opositores socialistas, comunistas e nazistas em campos de detenção. Ao mesmo tempo, manteve a Igreja como aliada privilegiada, com influência na educação e na legislação.",
+        "O regime também criou organizações oficiais de juventude, cerimônias de massa e símbolos próprios, como a cruz potenciada, inspirada na cruz das Cruzadas, numa tentativa de competir com a propaganda nazista pela lealdade dos austríacos.",
+        "A política econômica de austeridade e a crise mantiveram o desemprego alto, o que enfraqueceu o apoio popular. A repressão aos socialistas dividiu a sociedade e impediu uma frente comum contra o nazismo.",
+        "Depois da Segunda Guerra Mundial, a Áustria reconstruiu a democracia e, em 1955, o parlamento aprovou a Declaração de Neutralidade, que tornou o país politicamente neutro."
+      ],
+      "question": "A repressão aos socialistas facilitou o Anschluss?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-austria", "src-wiki-topic-austrofascismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -214,34 +282,25 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Alguns historiadores questionaram a nomenclatura Austrofascismo ao longo dos anos."
+        "O primeiro debate é terminológico: para uns, o regime foi uma variante de fascismo, pelo partido único, pela milícia, pelo culto ao líder e pela repressão; para outros, foi uma ditadura autoritária católica, sem a mobilização revolucionária de massas que define o fascismo.",
+        "Historiadores austríacos usaram por muito tempo expressões diferentes conforme sua orientação política: Ständestaat entre conservadores, austrofascismo entre socialistas, e ditadura de Dollfuss e Schuschnigg em trabalhos que buscavam neutralidade.",
+        "O segundo é sobre a memória: durante décadas, conservadores austríacos viram Dollfuss como defensor da independência diante de Hitler, enquanto socialistas o lembravam como responsável pelo fim da democracia e pela guerra civil de 1934.",
+        "O terceiro é sobre a responsabilidade austríaca no nazismo: a tese da Áustria como primeira vítima de Hitler, dominante no pós-guerra, foi revista a partir dos anos 1980, com o reconhecimento da participação de austríacos nos crimes nazistas."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-austrofascismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "A Áustria foi vítima ou cúmplice do nazismo?",
+      "bridge": "O capítulo seguinte liga o austrofascismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-austrofascismo", "src-wiki-topic-nazismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Alguns historiadores questionaram a nomenclatura Austrofascismo ao longo dos anos.",
-              "paragraphs": [
-                "Alguns historiadores questionaram a nomenclatura Austrofascismo ao longo dos anos."
-              ],
-              "sourceIds": ["src-wiki-topic-austrofascismo"],
-              "entityIds": ["wiki-topic-austrofascismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-nazismo"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -250,28 +309,46 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O austrofascismo dialoga com o fascismo italiano, que o apoiou, com o nazismo, que o destruiu, com o corporativismo e a doutrina social católica, que o inspiraram, e com regimes semelhantes, como o Estado Novo português e o franquismo.",
+        "Também se compara ao regime de Horthy na Hungria e a outros autoritarismos da Europa central e do leste, que combinaram nacionalismo, catolicismo ou ortodoxia e anticomunismo no entreguerras.",
+        "Liga-se também à Primeira Guerra Mundial e ao fim do Império Austro-Húngaro."
+      ],
+      "question": "O que o Estado Novo português e o austrofascismo tinham em comum?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-fascismo", "src-wiki-topic-corporativismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-fascismo"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-austrofascismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Os estudos de Stanley Payne sobre os fascismos europeus situam o regime austríaco em perspectiva comparada. Histórias da Áustria no entreguerras e relatos sobre a guerra civil de 1934 ajudam a entender a polarização do país.",
+        "As memórias de Kurt Schuschnigg oferecem o ponto de vista do último chanceler antes da anexação."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-engelbert-dollfuss", "src-wiki-topic-austria"],
+      "gap": "Edições brasileiras de estudos sobre o austrofascismo aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -280,9 +357,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 6 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre austrofascismo, Engelbert Dollfuss, Áustria, Áustria-Hungria, Tratado de Saint-Germain, corporativismo, Doutrina Social da Igreja, Mussolini, fascismo e nazismo.",
+        "A classificação do regime e as estimativas eleitorais são apresentadas com as divergências registradas nas fontes."
       ],
       "question": null,
       "bridge": null,
@@ -290,7 +368,26 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-austrofascismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-austrofascismo",
+            "src-wiki-topic-engelbert-dollfuss",
+            "src-wiki-topic-austria-hungria",
+            "src-onda1b-treaty-saint-germain-1919",
+            "src-wiki-topic-austria",
+            "src-wiki-topic-doutrina-social-da-igreja",
+            "src-wiki-topic-corporativismo",
+            "src-wiki-topic-benito-mussolini",
+            "src-wiki-topic-nazismo",
+            "src-wiki-topic-fascismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

@@ -637,3 +637,43 @@ Amostra de 20 artigos de `marxismo` e `liberalismo`, com os artigos já contendo
   - **UX `/mapa` e `/grafos`:** `AtlasSectionSwitcherComponent`; picking em `/mapa` (`Só do foco`/`Todas`, _debounce_ `55ms`, timeline sem colisão); `106d3421` (`ThemeService` `atlas.theme`, toggle claro/escuro no header/`/grafos`/`/mapa` com `atlas-logo-inverse.svg`, `ui-contrast.spec.ts` light+dark e quebra mobile sem corte horizontal).
   - **i18n EN (`5d19078`, `58273fc`, `85c2ffa7`):** Zod, `entityShards` (`0` bytes EN em `pt-BR`), Lotes 2A/2B + Ondas 1–5 EN (`242` entidades em `23` shards — `atlas-segunda-guerra-mundial` `7/7`, `atlas-karl-marx` `11/11`, `atlas-adam-smith` `14/14`, `atlas-estado` `17/17`, `atlas-revolucao` `20/20` — + `37` itinerários + `15` leituras, `0` erros, `1` aviso DAP/NSDAP).
   - **Limpeza, visual e enriquecimento (25/11):** `.github/`, `content/metrics/`, skills em `.agents/skills/`, `telas-aprovadas/` (5 capturas), `enrich-dates-llm` (`109/155`), `firecrawl` (`182/182`), `expand-claims` + `enrich:apply` (`12.253` afirmações).
+
+
+## Snapshot do ACTIVE_CONTEXT em 28/11/2026 (antes da reformatação)
+
+## Estado atual
+
+- **28/11 — Performance/CWV (`a37c90c4`, `9d8aafa4`, `b3f7d01e` + lote 2 não commitado em `public/_headers`, `_redirects`, scss):** `edge_ttl` 30m, INP de `/grafos`, CLS/LCP e preconnect do CDN.
+
+- **28/11 — Ondas 31–32 (PT-BR; EN suspenso pelo Enzo):** `3e4c1413` +10, `05779da9` +9, `e7116d9c` +6, `37681b70` +6 e `92fdd6db` +8 temas novos → **106 listadas**; itinerários `5f2fe28b`/`e0a32cd5` (49); mapa `7b22c817`/`2f4c28ef`; grafo `c347f9c9`. Rascunhos restantes só com decisão humana: conservadorismo (#6), socialismo e ONU.
+- **28/11 — Onda 30 e grafo/mapa (local):** `b59828fa` +10 leituras; grafo `bcd2cd56` (marcador IA no merge), `ce551245`, `4b821feb` (97 fichas da Onda 8 com 115 arestas), `85e33843`; mapa `5877a1a9` (134 âncoras), `7913390f` (17 datas); itinerários `627f9575`. Falta `content:publish`.
+- **28/11 — tour (`e274e23a`):** auto-start modal virou convite no canto; tour só abre a pedido e devolve a posição de rolagem ao fechar. Passos reordenados (`src/app/shared/ui/tour/`); specs `15/15`, ESLint, `ngc`/`tsc` ok, conferido no navegador.
+- **28/11 — v0.22.0 em `master` (`c09e1f7`, PR `#158`), deploy bloqueado:** tag e GitHub Release criados pela web; R2 `0a58164d`. **GitHub marcou a conta como spam ("owner marked spammy"): workflows cancelados e `gh`/`git push` por token falham.** Site em `v0.21.0`; aguardar liberação e rodar de novo a Verificação #513.
+
+- **27/11 — conteúdo:** release R2 `2951ad29` (1.434 registros, 47/47 pacotes e EN); detalhes no histórico arquivado.
+
+- **Branch / deploy:** `develop` = `master` em `v0.22.0` (site ainda em `v0.21.0`, deploy bloqueado; antes: PR `#157`, `deploy-pages` e `infra:doctor` 100% verdes, R2 `0056c697`, `1,252 GB` / `12,5%` de `10 GB`) · origem `https://atlas.bellussi.dev` (Pages `atlas-bellussi`) · Obsidian em `Obsidian Vault/Projetos/ATLAS`.
+- **Cloudflare (26/11):** zona endurecida, Workers `atlas-content-delivery`/`atlas-raw-delivery` redeployados, `#116`/`#117` fechadas (detalhes no histórico arquivado).
+- **Acervo em `develop`:** `25` coleções, `1.469` entidades, `3.968` relações, `1.937` fontes, `106` leituras listadas (+ `stalinismo` unlisted) e `49` itinerários.
+- **Fila em `develop`:** Ondas 0–28, i18n EN, UX `/mapa`/`/grafos` e infra listadas em [`archive/2026-11/active-context-history.md`](archive/2026-11/active-context-history.md).
+- **Automação:** `atlas-enrich-daily.ps1` (`09:30`); Ollama (`gemma2`, `qwen3`, BGE-M3, Hy-MT2).
+
+## Pendências abertas (`17` + `18` contínuas `#132`–`#149`)
+
+1. **Infra & aprovação humana (`#83`):** `#116` e `#117` fechadas (`1,252 GB` / `12,5%`); `cdn.bellussi.dev` aplicado em `develop` com CSP de transição (após deploy em `master`, rodar `content:publish` para atualizar `baseUrl` no R2 sem janela de bloqueio CSP); revisar `#83`.
+2. **Revisão humana de entregas em `develop` (`#6`, `#8`, `#10`, `#32`, `#92`, `#119`, `#123`, `#9`, `#94`, `#95`):** validar conteúdo `[conferência de IA]`, testar `#123` em Android real (`#93`), triar filas RAG (`questions.jsonl` `#95`, imagens `#94`) e decidir promoção de `conservadorismo` (`#6`).
+3. **Produto & a11y (`#13`, `#31`, `#33`):** leitor de tela (`#13`), INP/zoom 200% (`#31`) e crop/lightbox mobile (`#33`).
+
+## Mapa rápido
+
+- Regras: [`../AGENTS.md`](../AGENTS.md) · Docs: [`README.md`](README.md) · Operações: [`operations/PRODUCAO.md`](operations/PRODUCAO.md)
+- Arquitetura: [`architecture/ARCHITECTURE.md`](architecture/ARCHITECTURE.md) · Dados: [`architecture/DADOS-E-CARREGAMENTO.md`](architecture/DADOS-E-CARREGAMENTO.md)
+- Design e voz: [`design/PAGE_STANDARD.md`](design/PAGE_STANDARD.md) · [`design/GUIA-DE-VOZ.md`](design/GUIA-DE-VOZ.md) · [`design/MAPA-MUNDI.md`](design/MAPA-MUNDI.md)
+
+
+## Integração editorial 2026-11-28 (atlas-dev)
+
+- Commits locais em `develop` (sem push): `c5060608` (7 obras, 7 lugares, 20 relações, 8 complementos, dossiê ONU) e `af842be4` (leituras EN ONU/Sindicalismo/Escola Keynesiana e 10 paradas bilíngues em 6 itinerários), sobre `3e4c1413`.
+- Tudo `pending`/`ok: null`, [conferência de IA]. Ajuste: Resolução 1514 sem repetir data já afirmada. Coleções antigas substituídas não foram excluídas.
+- Gates: `test:content` 263 ok/1 skip/0 falha (cópia isolada), `itinerary:check` e `translations:check` ok em develop, hooks de pré-commit ok, `verificar-integracao.mjs` confirmou os cinco lotes.
+- Próximo: revisão humana dos rascunhos; lotes Código Eleitoral 1932, Leopold e Beveridge/NHS seguem só no Obsidian.

@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-lei-da-anistia",
+  "slug": "lei-da-anistia",
+  "kind": "conceito",
+  "classificationNote": "Leitura preparada na Onda 37 ([conferência de IA]). Lei da Anistia de 1979 e o debate sobre memória, verdade e justiça no Brasil; sem revisão humana.",
+  "title": "Lei da Anistia",
+  "kicker": "Anistia e justiça de transição",
+  "summary": "Sancionada em 1979, durante a abertura, a Lei da Anistia permitiu a volta de exilados e a libertação de presos políticos, mas também protegeu agentes do Estado acusados de tortura e assassinato, tema que a Comissão Nacional da Verdade e tribunais internacionais reabriram.",
+  "published": false,
+  "atlasId": "atlas-golpe-de-1964",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 37 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "A Lei da Anistia, sancionada pelo presidente João Figueiredo em 28 de agosto de 1979, durante a abertura política da ditadura militar, perdoou crimes políticos e conexos cometidos entre 1961 e 1979. Foi aprovada depois do período de repressão do Ato Institucional nº 5.",
+        "A lei permitiu a volta de milhares de exilados e a libertação de presos políticos e foi celebrada como conquista da campanha pela anistia. Ao mesmo tempo, beneficiou militares e agentes do Estado responsáveis por tortura, assassinatos e desaparecimentos.",
+        "Por isso, a lei está no centro do debate brasileiro sobre justiça de transição: o equilíbrio entre reconciliação, memória, verdade e punição de crimes contra a humanidade."
+      ],
+      "question": "Pode haver reconciliação sem justiça?",
+      "bridge": "O capítulo seguinte volta à campanha pela anistia.",
+      "sourceIds": ["src-wiki-topic-lei-da-anistia", "src-wiki-topic-ato-institucional-n-5"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-ato-institucional-n-5"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Desde 1964, milhares de brasileiros foram cassados, presos, torturados, banidos ou forçados ao exílio. A partir de meados dos anos 1970, movimentos de familiares de presos e desaparecidos, igrejas, advogados e estudantes passaram a defender a anistia.",
+        "Muitos exilados viviam havia mais de uma década no Chile, na França, na Argélia, no México e em outros países, e alguns, banidos em troca de diplomatas sequestrados pela guerrilha, estavam formalmente proibidos de voltar.",
+        "Em 1975, surgiu o Movimento Feminino pela Anistia, e em 1978 formaram-se Comitês Brasileiros pela Anistia em várias cidades, com o lema anistia ampla, geral e irrestrita. A revogação do AI-5, no fim de 1978, abriu espaço para a discussão no Congresso.",
+        "O governo do general Figueiredo, que prometia continuar a abertura, encaminhou seu próprio projeto em junho de 1979, mais restrito que o reivindicado pela oposição."
+      ],
+      "question": "Por que mulheres e familiares lideraram a campanha pela anistia?",
+      "bridge": "Os princípios mostram o que estava em disputa.",
+      "sourceIds": [
+        "src-wiki-topic-lei-da-anistia",
+        "src-wiki-topic-joao-figueiredo",
+        "src-wiki-topic-ditadura-militar-brasileira"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-joao-figueiredo", "wiki-topic-ditadura-militar-brasileira"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "A oposição defendia uma anistia ampla, geral e irrestrita para todos os perseguidos políticos, inclusive os que haviam participado da luta armada, e a apuração dos crimes do regime.",
+        "A votação no Congresso foi apertada: a emenda da oposição que ampliava a anistia foi derrotada por poucos votos, e o projeto do governo foi aprovado com o apoio da maioria governista.",
+        "O projeto do governo excluiu condenados por atentados e assassinatos ligados à luta armada e, por meio da expressão crimes conexos, foi interpretado como perdão também a militares e responsáveis por tortura.",
+        "Para o regime, a anistia recíproca era condição para a transição: os militares não aceitariam devolver o poder sem garantias de que não seriam processados."
+      ],
+      "question": "A anistia recíproca era o preço inevitável da transição?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-lei-da-anistia"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Anistia é o perdão legal de crimes, que extingue a punibilidade. Crimes conexos, na lei de 1979, foram os crimes de qualquer natureza relacionados aos crimes políticos, expressão usada para incluir agentes da repressão.",
+        "Justiça de transição é o conjunto de medidas adotadas por sociedades que saem de regimes autoritários: busca da verdade, reparação às vítimas, reformas institucionais, memória e responsabilização de criminosos.",
+        "Crimes contra a humanidade, como tortura sistemática e desaparecimento forçado, são considerados pelo direito internacional imprescritíveis e insuscetíveis de anistia."
+      ],
+      "question": "O direito internacional pode se sobrepor a uma lei nacional?",
+      "bridge": "A cronologia acompanha a trajetória da lei.",
+      "sourceIds": ["src-wiki-topic-lei-da-anistia", "src-wiki-topic-direitos-humanos"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Depois da sanção, em agosto de 1979, exilados como Leonel Brizola, Miguel Arraes, Luís Carlos Prestes e Fernando Gabeira voltaram ao Brasil, recebidos por multidões nos aeroportos. Presos políticos foram libertados, embora alguns condenados por ações armadas só tenham saído depois, por revisão de penas.",
+        "Entre 1978 e 1981, grupos de militares radicais contrários à abertura promoveram dezenas de atentados, como bombas em bancas de jornal e na sede da Ordem dos Advogados, culminando no Atentado do Riocentro, em 30 de abril de 1981, quando uma bomba explodiu no colo de um sargento num show de 1º de maio. O caso foi arquivado.",
+        "Em 2010, o Supremo Tribunal Federal decidiu que a lei abrangia os agentes da repressão. No mesmo ano, a Corte Interamericana de Direitos Humanos condenou o Brasil no caso da Guerrilha do Araguaia e afirmou que a anistia não poderia impedir a investigação de graves violações."
+      ],
+      "question": "Por que o Riocentro nunca foi esclarecido judicialmente?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": ["src-wiki-topic-lei-da-anistia", "src-wiki-topic-guerrilha-do-araguaia"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerrilha-do-araguaia"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "João Figueiredo, último presidente militar, sancionou a lei e prometeu fazer do país uma democracia. Teotônio Vilela, senador, percorreu presídios e defendeu a anistia ampla.",
+        "Advogados de presos políticos, como Sobral Pinto, Heleno Fragoso e outros defensores, sustentaram durante anos a luta jurídica que preparou a campanha.",
+        "Therezinha Zerbini, fundadora do Movimento Feminino pela Anistia, e familiares de desaparecidos tiveram papel central na campanha e na luta posterior por verdade e memória.",
+        "Juristas e organismos internacionais de direitos humanos sustentaram que crimes como tortura e desaparecimento forçado não podem ser anistiados, posição contrária à do Supremo brasileiro."
+      ],
+      "question": "Quem tem a palavra final sobre a validade da anistia?",
+      "bridge": "As vertentes mostram as posições em disputa.",
+      "sourceIds": ["src-wiki-topic-joao-figueiredo", "src-wiki-topic-lei-da-anistia"],
+      "review": null,
+      "gap": "Verbetes dedicados de Therezinha Zerbini e do Comitê Brasileiro pela Anistia aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para militares e parte dos juristas, a anistia foi um pacto político bilateral que permitiu a transição pacífica e deve ser respeitado. Para familiares de vítimas, organizações de direitos humanos e parte dos juristas, foi uma autoanistia imposta pelo regime, incompatível com o direito internacional.",
+        "Para estes, a lei também protegeu opositores que haviam participado de ações armadas, e rever apenas a parte que beneficia agentes do Estado romperia o equilíbrio do acordo.",
+        "Na América Latina, os caminhos variaram: a Argentina anulou suas leis de anistia nos anos 2000 e julgou centenas de militares; o Chile e o Uruguai também reabriram processos; o Brasil manteve a lei e não julgou agentes da repressão por esses crimes.",
+        "O debate também envolve a memória: a criação de memoriais, a abertura de arquivos e o reconhecimento oficial dos crimes são vistos como alternativas ou complementos à punição."
+      ],
+      "question": "Por que o Brasil seguiu caminho diferente da Argentina?",
+      "bridge": "As experiências mostram as medidas adotadas.",
+      "sourceIds": ["src-wiki-topic-lei-da-anistia", "src-wiki-topic-comissao-nacional-da-verdade"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-comissao-nacional-da-verdade"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "O Estado brasileiro reconheceu responsabilidade pelas mortes e desaparecimentos com a lei de 1995 sobre mortos e desaparecidos políticos e criou comissões de reparação, que indenizaram perseguidos e familiares.",
+        "A busca pelos restos mortais de desaparecidos, como no cemitério de Perus, em São Paulo, onde uma vala clandestina foi descoberta em 1990, e na região do Araguaia, mobilizou familiares, peritos e comissões ao longo de décadas.",
+        "A Comissão Nacional da Verdade, cujos membros foram nomeados pela presidente Dilma Rousseff, concluiu em 2014 que detenções ilegais, tortura, execuções e desaparecimentos forçados resultaram de uma política estatal generalizada contra a população. Identificou 434 mortes e desaparecimentos sob responsabilidade do Estado entre 1946 e 1988 e listou 377 agentes públicos envolvidos.",
+        "Entre suas 29 recomendações estavam o reconhecimento pelas Forças Armadas de sua responsabilidade institucional e a responsabilização legal dos agentes, com o afastamento da aplicação da anistia a eles."
+      ],
+      "question": "O que muda quando o Estado reconhece oficialmente seus crimes?",
+      "bridge": "O capítulo de debates organiza as discussões atuais.",
+      "sourceIds": ["src-wiki-topic-comissao-nacional-da-verdade"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O principal debate é jurídico e político: rever ou manter a interpretação de que a lei protege agentes da repressão. A decisão do Supremo de 2010 e a condenação pela Corte Interamericana apontam em direções opostas.",
+        "Alguns juristas defendem que crimes de desaparecimento forçado são permanentes enquanto os corpos não forem encontrados, o que os colocaria fora do alcance de uma lei de 1979, tese usada pelo Ministério Público em ações contra agentes da repressão.",
+        "Outro debate trata da equivalência entre os lados: defensores da lei falam em perdão recíproco; críticos lembram que os opositores foram presos, torturados e julgados, enquanto os agentes do Estado nunca foram processados.",
+        "Há ainda a discussão sobre os efeitos da impunidade sobre a cultura política e as instituições de segurança, e sobre o uso da palavra anistia em debates políticos posteriores."
+      ],
+      "question": "Impunidade do passado influencia a violência do presente?",
+      "bridge": "O capítulo seguinte liga a anistia a outras leituras.",
+      "sourceIds": ["src-wiki-topic-lei-da-anistia", "src-wiki-topic-comissao-nacional-da-verdade"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "A Lei da Anistia dialoga com a ditadura militar e o golpe de 1964, com a redemocratização e as Diretas Já, com a Constituição de 1988, com os direitos humanos e com as experiências de justiça de transição na América Latina e na Europa.",
+        "Liga-se ainda à história da Constituinte de 1987 e 1988, que discutiu a ampliação da anistia a militares cassados e trabalhadores demitidos por motivos políticos.",
+        "Liga-se também ao golpe no Chile e às ditaduras do Cone Sul."
+      ],
+      "question": "O que o Brasil pode aprender com as comissões da verdade de outros países?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-diretas-ja", "src-wiki-topic-constituicao-brasileira-de-1988"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-lei-da-anistia"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "O relatório final da Comissão Nacional da Verdade, de 2014, é a fonte principal. Brasil: nunca mais, projeto coordenado pela Arquidiocese de São Paulo e publicado em 1985, documentou a tortura a partir de processos militares.",
+        "Estudos sobre justiça de transição comparam o caso brasileiro aos da Argentina, do Chile e da África do Sul."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-comissao-nacional-da-verdade"],
+      "review": null,
+      "gap": "Edições de Brasil: nunca mais e dos estudos de justiça de transição aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre a Lei da Anistia, o AI-5, a ditadura militar, João Figueiredo, a Guerrilha do Araguaia, a Comissão Nacional da Verdade, as Diretas Já e a Constituição de 1988.",
+        "Os números da Comissão Nacional da Verdade seguem seu relatório, e as posições sobre a validade da anistia são atribuídas a seus defensores."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-lei-da-anistia",
+            "src-wiki-topic-ato-institucional-n-5",
+            "src-wiki-topic-joao-figueiredo",
+            "src-wiki-topic-ditadura-militar-brasileira",
+            "src-wiki-topic-direitos-humanos",
+            "src-wiki-topic-guerrilha-do-araguaia",
+            "src-wiki-topic-comissao-nacional-da-verdade",
+            "src-wiki-topic-diretas-ja",
+            "src-wiki-topic-constituicao-brasileira-de-1988"
+          ]
+        }
+      ]
+    }
+  ]
+}

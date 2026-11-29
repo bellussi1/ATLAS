@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-africa-e-diaspora",
+  "slug": "africa-e-diaspora",
+  "kind": "comparativo",
+  "title": "África e diáspora: pan-africanismo, independência e luta antirracista",
+  "question": "Como africanos e afrodescendentes das Américas construíram projetos comuns de emancipação contra o colonialismo e o racismo?",
+  "deck": "Do pan-africanismo às independências africanas, ao fim do apartheid e ao quilombismo brasileiro, quatro paradas acompanham a circulação de ideias entre a África e a diáspora negra.",
+  "summary": "O percurso segue o movimento que nasceu entre intelectuais negros das Américas e do Caribe, ganhou forma nos congressos pan-africanos e orientou líderes das independências, como Kwame Nkrumah em Gana, e mostra seus desdobramentos na luta contra o apartheid e na formulação do quilombismo por Abdias do Nascimento.",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de pan-africanismo, descolonização, apartheid e quilombismo; fontes verificadas por acesso direto em 28/11/2026 (declaração de 1960 no portal do OHCHR, artigo da REGEPE no SciELO e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-pan-africanismo",
+      "title": "Pan-africanismo: unidade africana e diáspora",
+      "reason": "Apresenta o movimento formulado por intelectuais negros das Américas e do Caribe na passagem do século XIX ao XX, os congressos pan-africanos e sua retomada por dirigentes africanos que defenderam a unidade do continente.",
+      "question": "Por que um movimento nascido na diáspora se tornou programa de governos africanos independentes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "pan-africanismo"
+      },
+      "justification": "Abre pelo projeto que liga as demais paradas.",
+      "contextEntityId": "wiki-topic-pan-africanismo",
+      "sourceIds": [
+        "src-afr-britannica-pan-africanism"
+      ]
+    },
+    {
+      "id": "leitura-descolonizacao",
+      "title": "Descolonização: as independências africanas",
+      "reason": "Acompanha a onda de independências na África a partir dos anos 1950, começando por Gana em 1957, e a declaração da ONU de 1960 sobre o direito dos povos coloniais à independência.",
+      "question": "Que limites as fronteiras coloniais e a Guerra Fria impuseram aos novos Estados africanos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "descolonizacao"
+      },
+      "justification": "Mostra a realização política, e os limites, do projeto pan-africanista.",
+      "contextEntityId": "wiki-topic-descolonizacao",
+      "sourceIds": [
+        "src-afr-ohchr-1514",
+        "src-afr-britannica-nkrumah"
+      ]
+    },
+    {
+      "id": "leitura-apartheid",
+      "title": "Apartheid: a última fronteira da dominação branca",
+      "reason": "Examina o regime sul-africano de segregação racial de 1948 a 1994, o isolamento internacional que sofreu, com apoio decisivo de Estados africanos independentes, e as negociações que levaram às eleições multirraciais de 1994.",
+      "question": "Qual foi o peso da solidariedade africana e internacional no fim do apartheid?",
+      "destination": {
+        "type": "leitura",
+        "slug": "apartheid"
+      },
+      "justification": "Caso em que a luta contra o domínio racial se prolongou por décadas depois das independências.",
+      "contextEntityId": "wiki-topic-apartheid",
+      "sourceIds": [
+        "src-afr-britannica-apartheid"
+      ]
+    },
+    {
+      "id": "leitura-quilombismo",
+      "title": "Quilombismo: o pan-africanismo visto do Brasil",
+      "reason": "Retoma a proposta de Abdias do Nascimento, formulada em 1980 em diálogo com o pan-africanismo, que toma o quilombo como modelo de organização política da população negra brasileira.",
+      "question": "Como o quilombismo adaptou ideias pan-africanistas à história brasileira?",
+      "destination": {
+        "type": "leitura",
+        "slug": "quilombismo"
+      },
+      "justification": "Fecha o percurso na diáspora brasileira.",
+      "contextEntityId": "wiki-topic-quilombismo",
+      "sourceIds": [
+        "src-afr-quilombismo-regepe"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-nkrumah",
+      "fromStop": "leitura-pan-africanismo",
+      "title": "Kwame Nkrumah",
+      "reason": "Acompanha o líder da independência de Gana em 1957, defensor de uma união política africana e um dos fundadores da Organização da Unidade Africana em 1963.",
+      "question": "Por que o projeto de unidade continental de Nkrumah não se realizou?",
+      "destination": {
+        "type": "verbete",
+        "slug": "kwame-nkrumah"
+      },
+      "convergesAt": "leitura-descolonizacao"
+    },
+    {
+      "id": "ramo-abdias",
+      "fromStop": "leitura-quilombismo",
+      "title": "Abdias do Nascimento",
+      "reason": "Reúne a trajetória do intelectual e parlamentar fundador do Teatro Experimental do Negro.",
+      "question": "Que contatos com o movimento pan-africano marcaram a obra de Abdias do Nascimento?",
+      "destination": {
+        "type": "leitura",
+        "slug": "abdias-do-nascimento"
+      },
+      "exit": "Saída biográfica para o movimento negro brasileiro."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
+      "reason": "Reúne os registros dos países africanos e americanos citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso a intelectuais e líderes pan-africanistas e antirracistas."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo as independências, a Conferência de Bandung e o fim do apartheid."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-afr-britannica-pan-africanism",
+      "title": "Encyclopædia Britannica — Pan-Africanism",
+      "url": "https://www.britannica.com/topic/Pan-Africanism"
+    },
+    {
+      "id": "src-afr-ohchr-1514",
+      "title": "Nações Unidas / OHCHR — Declaração sobre a Concessão de Independência aos Países e Povos Coloniais (Resolução 1514 (XV), 1960)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/declaration-granting-independence-colonial-countries-and-peoples"
+    },
+    {
+      "id": "src-afr-britannica-nkrumah",
+      "title": "Encyclopædia Britannica — Kwame Nkrumah",
+      "url": "https://www.britannica.com/biography/Kwame-Nkrumah"
+    },
+    {
+      "id": "src-afr-britannica-apartheid",
+      "title": "Encyclopædia Britannica — Apartheid",
+      "url": "https://www.britannica.com/topic/apartheid"
+    },
+    {
+      "id": "src-afr-quilombismo-regepe",
+      "title": "Fabrício Batista de Oliveira et al. — Quilombismo como base teórico-prática de emancipação negra no Brasil (REGEPE, SciELO)",
+      "url": "https://www.scielo.br/j/regepe/a/VgppHR9JFzCPPgCbnCYQbbN/"
+    }
+  ]
+}

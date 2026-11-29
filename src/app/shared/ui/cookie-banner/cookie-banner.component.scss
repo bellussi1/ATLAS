@@ -1,5 +1,6 @@
 .cookie-banner {
   position: fixed;
+  contain: layout style;
   inset-block-end: max(var(--space-4), env(safe-area-inset-bottom));
   inset-inline-end: max(var(--space-4), env(safe-area-inset-right));
   z-index: var(--z-overlay);
