@@ -14837,6 +14837,194 @@
         "url": "https://en.wikipedia.org/wiki/Anti-Stalinist_left",
         "retrievedAt": "2026-11-24"
       }
+    },
+    {
+      "id": "rel-exp-person-astrogildo-pereira-wiki-topic-partido-comunista-do-brasil",
+      "fromEntityId": "person-astrogildo-pereira",
+      "toEntityId": "wiki-topic-partido-comunista-do-brasil",
+      "type": "documented-association",
+      "label": "fundou",
+      "reverseLabel": "foi fundado por",
+      "context": "[conferência de IA] Astrogildo Pereira participou da fundação do Partido Comunista do Brasil em março de 1922 após trajetória inicial na imprensa anarquista e operária.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-19", "ev-lote2-22"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-person-astrogildo-pereira-wiki-topic-partido-comunista",
+      "fromEntityId": "person-astrogildo-pereira",
+      "toEntityId": "wiki-topic-partido-comunista",
+      "type": "documented-association",
+      "label": "fundou",
+      "reverseLabel": "foi fundado por",
+      "context": "[conferência de IA] Astrogildo Pereira participou da fundação do Partido Comunista do Brasil em março de 1922 após trajetória inicial na imprensa anarquista e operária.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-19", "ev-lote2-22"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-work-critique-of-the-gotha-program-wiki-topic-internacionalismo-proletario",
+      "fromEntityId": "work-critique-of-the-gotha-program",
+      "toEntityId": "wiki-topic-internacionalismo-proletario",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] A obra discute a ditadura do proletariado, o período de transição do capitalismo para o comunismo, o internacionalismo proletário e o partido da classe trabalhadora.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-critique-of-the-gotha-program-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Cr%C3%ADtica_ao_Programa_de_Gotha",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-exp-person-karl-kautsky-institution-second-international",
+      "fromEntityId": "person-karl-kautsky",
+      "toEntityId": "institution-second-international",
+      "type": "documented-association",
+      "label": "foi o principal teórico de",
+      "reverseLabel": "teve como principal teórico",
+      "context": "[conferência de IA] Kautsky foi o principal teórico do SPD e da Segunda Internacional por décadas.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-kautsky-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Karl_Kautsky",
+        "retrievedAt": "2026-11-04"
+      }
+    },
+    {
+      "id": "rel-exp-ideology-socialism-institution-second-international",
+      "fromEntityId": "ideology-socialism",
+      "toEntityId": "institution-second-international",
+      "type": "documented-association",
+      "label": "fundou",
+      "reverseLabel": "foi fundada",
+      "context": "[conferência de IA] Foi fundada a Segunda Internacional. (1889).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-socialismo-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Socialismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-person-friedrich-engels-institution-second-international",
+      "fromEntityId": "person-friedrich-engels",
+      "toEntityId": "institution-second-international",
+      "type": "documented-association",
+      "label": "foi fundado por",
+      "reverseLabel": "fundou",
+      "context": "[conferência de IA] A Segunda Internacional foi formada em 1889 por iniciativa de Friedrich Engels durante o Congresso Internacional de Paris.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-ba31dfe2"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Associa%C3%A7%C3%A3o_Internacional_dos_Trabalhadores",
+        "retrievedAt": "2026-11-19"
+      }
+    },
+    {
+      "id": "rel-exp-person-anton-pannekoek-wiki-topic-conselhos-operarios",
+      "fromEntityId": "person-anton-pannekoek",
+      "toEntityId": "wiki-topic-conselhos-operarios",
+      "type": "documented-association",
+      "label": "defendeu",
+      "reverseLabel": "foi defendido por",
+      "context": "[conferência de IA] Segundo o texto, os conselhos operários são os órgãos do processo revolucionário e da nova sociedade fundada na autogestão.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-anton-pannekoek-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Anton_Pannekoek",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-exp-work-critique-of-the-gotha-program-wiki-topic-ditadura-do-proletariado",
+      "fromEntityId": "work-critique-of-the-gotha-program",
+      "toEntityId": "wiki-topic-ditadura-do-proletariado",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] A obra discute a ditadura do proletariado, o período de transição do capitalismo para o comunismo, o internacionalismo proletário e o partido da classe trabalhadora.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-critique-of-the-gotha-program-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Cr%C3%ADtica_ao_Programa_de_Gotha",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-exp-work-critique-of-the-gotha-program-wiki-topic-classe-trabalhadora",
+      "fromEntityId": "work-critique-of-the-gotha-program",
+      "toEntityId": "wiki-topic-classe-trabalhadora",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] A obra discute a ditadura do proletariado, o período de transição do capitalismo para o comunismo, o internacionalismo proletário e o partido da classe trabalhadora.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-critique-of-the-gotha-program-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Cr%C3%ADtica_ao_Programa_de_Gotha",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-exp-work-wealth-of-nations-wiki-topic-individualismo",
+      "fromEntityId": "work-wealth-of-nations",
+      "toEntityId": "wiki-topic-individualismo",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] A obra foi lida como defesa irrestrita do individualismo e do liberalismo, leitura que hoje é objeto de crítica pelos especialistas no pensamento de Adam Smith.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/A_Riqueza_das_Na%C3%A7%C3%B5es",
+        "retrievedAt": "2026-11-08"
+      }
+    },
+    {
+      "id": "rel-exp-ideology-leninism-wiki-topic-revolucao-proletaria",
+      "fromEntityId": "ideology-leninism",
+      "toEntityId": "wiki-topic-revolucao-proletaria",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] Lenin afirmou que o capitalismo só poderia ser derrubado por meio da revolução proletária, e não por reformas graduais.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-leninismo-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Leninismo",
+        "retrievedAt": "2026-11-09"
+      }
     }
   ],
   "learningPaths": []

@@ -17200,6 +17200,348 @@
         "url": "https://www.wikidata.org/wiki/Q1074954#P17",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-nazismo-wiki-topic-leis-de-nuremberg",
+      "fromEntityId": "wiki-topic-nazismo",
+      "toEntityId": "wiki-topic-leis-de-nuremberg",
+      "type": "documented-association",
+      "label": "criou",
+      "reverseLabel": "foi criada por",
+      "context": "[conferência de IA] Foram criadas as Leis de Nuremberg, que excluíam judeus da sociedade alemã. (1935).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nazismo-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Nazismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-vietna-wiki-topic-paleoconservadorismo",
+      "fromEntityId": "wiki-topic-vietna",
+      "toEntityId": "wiki-topic-paleoconservadorismo",
+      "type": "documented-association",
+      "label": "foi contexto para",
+      "reverseLabel": "surgiu a partir de",
+      "context": "[conferência de IA] Os termos neoconservador e paleoconservador foram cunhados após a eclosão da Guerra do Vietnã e de uma divisão no conservadorismo estadunidense entre intervencionistas e isolacionistas.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-paleoconservadorismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Paleoconservadorismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-presidente-da-argentina-wiki-topic-peronismo",
+      "fromEntityId": "wiki-topic-presidente-da-argentina",
+      "toEntityId": "wiki-topic-peronismo",
+      "type": "documented-association",
+      "label": "elegeu",
+      "reverseLabel": "foi eleito",
+      "context": "[conferência de IA] Perón foi eleito presidente da Argentina. (1946).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-peronismo-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Peronismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-juche-ideology-marxism-leninism",
+      "fromEntityId": "wiki-topic-juche",
+      "toEntityId": "ideology-marxism-leninism",
+      "type": "reacted_against",
+      "label": "substituiu",
+      "reverseLabel": "foi substituído por",
+      "context": "[conferência de IA] O Juche substituiu o marxismo-leninismo na constituição da Coreia do Norte. (1977).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-juche-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Juche",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-juche-ideology-leninism",
+      "fromEntityId": "wiki-topic-juche",
+      "toEntityId": "ideology-leninism",
+      "type": "reacted_against",
+      "label": "substituiu",
+      "reverseLabel": "foi substituído por",
+      "context": "[conferência de IA] O Juche substituiu o marxismo-leninismo na constituição da Coreia do Norte. (1977).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-juche-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Juche",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-juche-ideology-marxism",
+      "fromEntityId": "wiki-topic-juche",
+      "toEntityId": "ideology-marxism",
+      "type": "reacted_against",
+      "label": "substituiu",
+      "reverseLabel": "foi substituído por",
+      "context": "[conferência de IA] O Juche substituiu o marxismo-leninismo na constituição da Coreia do Norte. (1977).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-juche-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Juche",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-guerra-do-vietna-wiki-topic-paleoconservadorismo",
+      "fromEntityId": "wiki-topic-guerra-do-vietna",
+      "toEntityId": "wiki-topic-paleoconservadorismo",
+      "type": "documented-association",
+      "label": "foi contexto para",
+      "reverseLabel": "surgiu a partir de",
+      "context": "[conferência de IA] Os termos neoconservador e paleoconservador foram cunhados após a eclosão da Guerra do Vietnã e de uma divisão no conservadorismo estadunidense entre intervencionistas e isolacionistas.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-paleoconservadorismo-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Paleoconservadorismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-pan-islamismo-wiki-topic-islamismo",
+      "fromEntityId": "wiki-topic-pan-islamismo",
+      "toEntityId": "wiki-topic-islamismo",
+      "type": "documented-association",
+      "label": "esteve associado a",
+      "reverseLabel": "foi associado a",
+      "context": "[conferência de IA] No mundo pós-colonial, o pan-islamismo esteve fortemente associado ao islamismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-pan-islamismo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Pan-islamismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-place-amiens-franca-wiki-topic-sindicalismo-revolucionario",
+      "fromEntityId": "place-amiens-franca",
+      "toEntityId": "wiki-topic-sindicalismo-revolucionario",
+      "type": "documented-association",
+      "label": "foi expresso por",
+      "reverseLabel": "expressou",
+      "context": "[conferência de IA] Carta de Amiens, expressão do sindicalismo revolucionário, resultado do Congresso (1906).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-sindicalismo-revolucionario-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Sindicalismo_revolucion%C3%A1rio",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-revolucao-de-fevereiro-wiki-topic-comunismo-de-conselhos",
+      "fromEntityId": "wiki-acontecimento-revolucao-de-fevereiro",
+      "toEntityId": "wiki-topic-comunismo-de-conselhos",
+      "type": "documented-association",
+      "label": "foram considerados",
+      "reverseLabel": "defendem",
+      "context": "[conferência de IA] Os comunistas de conselhos sustentam que a Revolução de Fevereiro e os sovietes da época eram de natureza proletária.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-comunismo-de-conselhos-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Comunismo_de_conselhos",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-distributismo-wiki-topic-meios-de-producao",
+      "fromEntityId": "wiki-topic-distributismo",
+      "toEntityId": "wiki-topic-meios-de-producao",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] A propriedade privada dos meios de produção deve ser distribuída o mais amplamente possível entre a população.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-distributismo-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Distributismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-conselhos-operarios-wiki-topic-luxemburguismo",
+      "fromEntityId": "wiki-topic-conselhos-operarios",
+      "toEntityId": "wiki-topic-luxemburguismo",
+      "type": "documented-association",
+      "label": "é proposto",
+      "reverseLabel": "propõe",
+      "context": "[conferência de IA] Propõe uma república dos conselhos operários como forma de organização revolucionária.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luxemburguismo-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Luxemburguismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-paleoconservadorismo-wiki-topic-descentralizacao",
+      "fromEntityId": "wiki-topic-paleoconservadorismo",
+      "toEntityId": "wiki-topic-descentralizacao",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] Os paleoconservadores apoiam restrições à imigração, descentralização, tarifas comerciais e protecionismo, nacionalismo econômico e isolacionismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-paleoconservadorismo-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Paleoconservadorismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-comunismo-de-conselhos-person-vladimir-lenin",
+      "fromEntityId": "wiki-topic-comunismo-de-conselhos",
+      "toEntityId": "person-vladimir-lenin",
+      "type": "reacted_against",
+      "label": "criticou",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] Lenin criticou duramente esses grupos no folheto Esquerdismo: Doença Infantil do Comunismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-comunismo-de-conselhos-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Comunismo_de_conselhos",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-noite-das-facas-longas-wiki-topic-nazismo",
+      "fromEntityId": "wiki-topic-noite-das-facas-longas",
+      "toEntityId": "wiki-topic-nazismo",
+      "type": "documented-association",
+      "label": "foi purgado por",
+      "reverseLabel": "purgou",
+      "context": "[conferência de IA] Hitler purgou Ernst Röhm e outros membros radicais da SA, na Noite das Facas Longas. (1934-06-30).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nazismo-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Nazismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-stalinismo-wiki-topic-culto-de-personalidade",
+      "fromEntityId": "wiki-topic-stalinismo",
+      "toEntityId": "wiki-topic-culto-de-personalidade",
+      "type": "reacted_against",
+      "label": "condenou",
+      "reverseLabel": "foi condenado por",
+      "context": "[conferência de IA] Khrushchov condenou o culto de personalidade de Stalin no Discurso Secreto. (1956).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-stalinismo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Stalinismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-comunitarismo-ideology-liberalism",
+      "fromEntityId": "wiki-topic-comunitarismo",
+      "toEntityId": "ideology-liberalism",
+      "type": "documented-association",
+      "label": "discorda",
+      "reverseLabel": "é discordado por",
+      "context": "[conferência de IA] Teóricos liberais, como Simon Caney, discordam de que o comunitarismo filosófico apresente críticas relevantes ao liberalismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-comunitarismo-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Comunitarismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-distributismo-wiki-topic-terceira-via",
+      "fromEntityId": "wiki-topic-distributismo",
+      "toEntityId": "wiki-topic-terceira-via",
+      "type": "documented-association",
+      "label": "é visto como",
+      "reverseLabel": "é considerado",
+      "context": "[conferência de IA] Alguns autores consideram o distributismo mais uma aspiração do que uma terceira via econômica.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-distributismo-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Distributismo",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-escola-keynesiana-wiki-topic-ciclo-economico",
+      "fromEntityId": "wiki-topic-escola-keynesiana",
+      "toEntityId": "wiki-topic-ciclo-economico",
+      "type": "documented-association",
+      "label": "defende",
+      "reverseLabel": "é defendido por",
+      "context": "[conferência de IA] A escola sustenta que o ciclo econômico não é autorregulado e que a intervenção do Estado na economia é necessária.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-escola-keynesiana-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Escola_keynesiana",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []

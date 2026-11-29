@@ -4839,6 +4839,60 @@
         "url": "https://pt.wikipedia.org/wiki/Doutrina_Truman",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-exp-wiki-topic-batalha-de-stalingrado-wiki-topic-adolf-hitler",
+      "fromEntityId": "wiki-topic-batalha-de-stalingrado",
+      "toEntityId": "wiki-topic-adolf-hitler",
+      "type": "reacted_against",
+      "label": "ordenou o ataque a",
+      "reverseLabel": "foi alvo de",
+      "context": "[conferência de IA] Após a Operação Urano cercar o 6º Exército alemão, Adolf Hitler proibiu a retirada, mas o general Friedrich Paulus rendeu-se no início de 1943 com as tropas exaustas.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-batalha-de-stalingrado-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Batalha_de_Stalingrado",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-person-joseph-stalin-wiki-acontecimento-guerra-civil-da-grecia",
+      "fromEntityId": "person-joseph-stalin",
+      "toEntityId": "wiki-acontecimento-guerra-civil-da-grecia",
+      "type": "participated_in",
+      "label": "incluiu",
+      "reverseLabel": "foi incluída",
+      "context": "[conferência de IA] Relação com Josef Stalin: teve a Grécia incluída no acordo de percentuais entre Churchill e.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-guerra-civil-da-grecia-006"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Guerra_Civil_da_Gr%C3%A9cia",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-ideologia-doutrina-truman-wiki-topic-organizacao-do-tratado-do-atlantico-norte",
+      "fromEntityId": "wiki-ideologia-doutrina-truman",
+      "toEntityId": "wiki-topic-organizacao-do-tratado-do-atlantico-norte",
+      "type": "documented-association",
+      "label": "levou à formação",
+      "reverseLabel": "foi a causa da",
+      "context": "[conferência de IA] Relação com Organização do Tratado do Atlântico Norte: levou à formação da.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideologia-doutrina-truman-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Doutrina_Truman",
+        "retrievedAt": "2026-11-27"
+      }
     }
   ],
   "learningPaths": []

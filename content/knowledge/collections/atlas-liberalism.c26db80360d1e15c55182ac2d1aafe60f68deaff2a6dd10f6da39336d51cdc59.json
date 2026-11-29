@@ -13593,6 +13593,24 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda16a-nabuco-imperio-br"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-person-alexis-de-tocqueville-wiki-topic-democracia",
+      "fromEntityId": "person-alexis-de-tocqueville",
+      "toEntityId": "wiki-topic-democracia",
+      "type": "documented-association",
+      "label": "identificou",
+      "reverseLabel": "foi identificado por",
+      "context": "[conferência de IA] Tocqueville identificou os riscos inerentes à democracia, incluindo a possibilidade de evolução para uma ditadura da maioria.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-3620a541"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Alexis_de_Tocqueville",
+        "retrievedAt": "2026-11-24"
+      }
     }
   ],
   "learningPaths": []

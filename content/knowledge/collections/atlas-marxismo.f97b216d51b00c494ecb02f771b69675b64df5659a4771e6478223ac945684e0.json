@@ -2910,6 +2910,24 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-livre-associacao-marxismo"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-wiki-topic-santiago-carrillo-wiki-topic-eurocomunismo",
+      "fromEntityId": "wiki-topic-santiago-carrillo",
+      "toEntityId": "wiki-topic-eurocomunismo",
+      "type": "documented-association",
+      "label": "foi defendido por",
+      "reverseLabel": "defendeu",
+      "context": "[conferência de IA] Obra de Santiago Carrillo sobre o tema, listada na bibliografia do artigo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eurocomunismo-005"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Eurocomunismo",
+        "retrievedAt": "2026-11-06"
+      }
     }
   ],
   "learningPaths": []

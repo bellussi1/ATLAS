@@ -1901,6 +1901,45 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-acervo-br-person-afonso-arinos-de-melo-franco-1"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-work-constituicao-brasileira-de-1946-wiki-topic-assembleia-constituinte",
+      "fromEntityId": "work-constituicao-brasileira-de-1946",
+      "toEntityId": "wiki-topic-assembleia-constituinte",
+      "type": "documented-association",
+      "label": "promulgou",
+      "reverseLabel": "foi promulgada por",
+      "context": "[conferência de IA] A Constituição dos Estados Unidos do Brasil foi promulgada pela Assembleia Constituinte em 18 de setembro de 1946.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-07"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-work-constituicao-brasileira-de-1891-wiki-topic-estados-unidos",
+      "fromEntityId": "work-constituicao-brasileira-de-1891",
+      "toEntityId": "wiki-topic-estados-unidos",
+      "type": "participated_in",
+      "label": "foi promulgada em",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] A Constituição da República dos Estados Unidos do Brasil foi promulgada em 24 de fevereiro de 1891 pelo Congresso Nacional Constituinte.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-05"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-work-constituicao-brasileira-de-1946-wiki-topic-estados-unidos",
+      "fromEntityId": "work-constituicao-brasileira-de-1946",
+      "toEntityId": "wiki-topic-estados-unidos",
+      "type": "documented-association",
+      "label": "foi promulgada em",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] A Constituição dos Estados Unidos do Brasil foi promulgada pela Assembleia Constituinte em 18 de setembro de 1946.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-07"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

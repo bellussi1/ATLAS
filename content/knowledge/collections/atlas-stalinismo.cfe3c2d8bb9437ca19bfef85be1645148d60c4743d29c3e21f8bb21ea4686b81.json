@@ -3734,6 +3734,114 @@
         "url": "https://pt.wikipedia.org/wiki/Viatcheslav_Molotov",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-exp-wiki-outro-pacto-molotov-ribbentrop-wiki-topic-finlandia",
+      "fromEntityId": "wiki-outro-pacto-molotov-ribbentrop",
+      "toEntityId": "wiki-topic-finlandia",
+      "type": "participated_in",
+      "label": "foi atribuída",
+      "reverseLabel": "atribuiu",
+      "context": "[conferência de IA] Pelo protocolo adicional secreto, Alemanha e União Soviética concordaram em dividir a Segunda República Polonesa e atribuíram Letônia, Estônia, Finlândia e Bessarábia à esfera soviética.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-outro-pacto-molotov-ribbentrop-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Pacto_Molotov-Ribbentrop",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-outro-pacto-molotov-ribbentrop-wiki-topic-estonia",
+      "fromEntityId": "wiki-outro-pacto-molotov-ribbentrop",
+      "toEntityId": "wiki-topic-estonia",
+      "type": "participated_in",
+      "label": "atribuiu",
+      "reverseLabel": "foi atribuída",
+      "context": "[conferência de IA] Pelo protocolo adicional secreto, Alemanha e União Soviética concordaram em dividir a Segunda República Polonesa e atribuíram Letônia, Estônia, Finlândia e Bessarábia à esfera soviética.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-outro-pacto-molotov-ribbentrop-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Pacto_Molotov-Ribbentrop",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-viatcheslav-molotov-wiki-topic-operacao-barbarossa",
+      "fromEntityId": "wiki-pessoa-viatcheslav-molotov",
+      "toEntityId": "wiki-topic-operacao-barbarossa",
+      "type": "reacted_against",
+      "label": "rompeu",
+      "reverseLabel": "foi rompida por",
+      "context": "[conferência de IA] O pacto de 1939 vigorou até 22 de junho de 1941, quando Hitler o rompeu com a invasão da URSS na Operação Barbarossa.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-pessoa-viatcheslav-molotov-008"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Viatcheslav_Molotov",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica-wiki-topic-stalinismo",
+      "fromEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
+      "toEntityId": "wiki-topic-stalinismo",
+      "type": "reacted_against",
+      "label": "reversou",
+      "reverseLabel": "foi revertido por",
+      "context": "[conferência de IA] Início da expropriação em larga escala, na reversão da política anterior do stalinismo (1929).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Coletiviza%C3%A7%C3%A3o_for%C3%A7ada_na_Uni%C3%A3o_Sovi%C3%A9tica",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-acontecimento-ruptura-tito-stalin-wiki-topic-potencias-do-eixo",
+      "fromEntityId": "wiki-acontecimento-ruptura-tito-stalin",
+      "toEntityId": "wiki-topic-potencias-do-eixo",
+      "type": "reacted_against",
+      "label": "opôs-se a",
+      "reverseLabel": "foi alvo de",
+      "context": "[conferência de IA] Potências do Eixo invadem o Reino da Iugoslávia (1941-04-06).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-acontecimento-ruptura-tito-stalin-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ruptura_Tito%E2%80%93Stalin",
+        "retrievedAt": "2026-11-27"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-grande-expurgo-wiki-topic-mundo-ocidental",
+      "fromEntityId": "wiki-topic-grande-expurgo",
+      "toEntityId": "wiki-topic-mundo-ocidental",
+      "type": "influenced",
+      "label": "popularizou",
+      "reverseLabel": "foi popularizado por",
+      "context": "[conferência de IA] O livro de Robert Conquest, de 1968, popularizou a expressão The Great Terror no mundo ocidental.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-grande-expurgo-010"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Grande_Expurgo",
+        "retrievedAt": "2026-11-09"
+      }
     }
   ],
   "learningPaths": []

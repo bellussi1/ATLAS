@@ -22093,6 +22093,24 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda14a-pierre-joseph-proudhon-direito-de-propriedade"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-wiki-topic-daniel-ortega-wiki-topic-revolucao-sandinista",
+      "fromEntityId": "wiki-topic-daniel-ortega",
+      "toEntityId": "wiki-topic-revolucao-sandinista",
+      "type": "reacted_against",
+      "label": "liderou",
+      "reverseLabel": "foi derrotado por",
+      "context": "[conferência de IA] Triunfo da Revolução Sandinista contra Anastasio Somoza Debayle. (1979-07-17).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-daniel-ortega-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Daniel_Ortega",
+        "retrievedAt": "2026-11-05"
+      }
     }
   ],
   "learningPaths": []

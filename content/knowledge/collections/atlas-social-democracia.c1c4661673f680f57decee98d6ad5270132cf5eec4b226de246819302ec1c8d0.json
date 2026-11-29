@@ -24224,6 +24224,150 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda18a-labour-thatcher"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-wiki-pessoa-cornelius-castoriadis-wiki-topic-democracia-representativa",
+      "fromEntityId": "wiki-pessoa-cornelius-castoriadis",
+      "toEntityId": "wiki-topic-democracia-representativa",
+      "type": "documented-association",
+      "label": "foi defendido por",
+      "reverseLabel": "defende",
+      "context": "[conferência de IA] Consta na bibliografia uma obra de Cornelius Castoriadis, editada pela Brasiliense em 1983.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-democracia-representativa-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Democracia_representativa",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-huber-matos-wiki-topic-cuba",
+      "fromEntityId": "wiki-topic-huber-matos",
+      "toEntityId": "wiki-topic-cuba",
+      "type": "documented-association",
+      "label": "nasceu em",
+      "reverseLabel": "hospedou",
+      "context": "[conferência de IA] Nasceu em Yara, na província do Oriente, em Cuba.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huber-matos-001"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Huber_Matos",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-huber-matos-wiki-topic-revolucao-cubana",
+      "fromEntityId": "wiki-topic-huber-matos",
+      "toEntityId": "wiki-topic-revolucao-cubana",
+      "type": "reacted_against",
+      "label": "criticou",
+      "reverseLabel": "foi criticado por",
+      "context": "[conferência de IA] Mais tarde tornou-se crítico da aproximação entre a Revolução Cubana e o marxismo.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huber-matos-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Huber_Matos",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-alfredo-palacio-wiki-topic-equador",
+      "fromEntityId": "wiki-topic-alfredo-palacio",
+      "toEntityId": "wiki-topic-equador",
+      "type": "participated_in",
+      "label": "governou",
+      "reverseLabel": "foi governado por",
+      "context": "[conferência de IA] Foi presidente do Equador entre 20 de abril de 2005 e 15 de janeiro de 2007.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-alfredo-palacio-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Alfredo_Palacio",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-ferdinand-lassalle-wiki-acontecimento-revolucoes-de-1848",
+      "fromEntityId": "wiki-topic-ferdinand-lassalle",
+      "toEntityId": "wiki-acontecimento-revolucoes-de-1848",
+      "type": "participated_in",
+      "label": "participou",
+      "reverseLabel": "ocorreu",
+      "context": "[conferência de IA] Lassalle esteve ativo nas revoluções de 1848. (1848).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Ferdinand_Lassalle",
+        "retrievedAt": "2026-11-04"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-huber-matos-wiki-topic-fidel-castro",
+      "fromEntityId": "wiki-topic-huber-matos",
+      "toEntityId": "wiki-topic-fidel-castro",
+      "type": "reacted_against",
+      "label": "acusou",
+      "reverseLabel": "foi acusado por",
+      "context": "[conferência de IA] Após a Revolução foi acusado de sedição pelo regime de Fidel Castro e condenado a vinte anos de prisão.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huber-matos-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Huber_Matos",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-uniao-civica-radical-wiki-topic-peronismo",
+      "fromEntityId": "wiki-topic-uniao-civica-radical",
+      "toEntityId": "wiki-topic-peronismo",
+      "type": "reacted_against",
+      "label": "derrotou",
+      "reverseLabel": "foi derrotado por",
+      "context": "[conferência de IA] Em 1983 foi a primeira vez que a UCR derrotou o Peronismo em eleição livre.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-uniao-civica-radical-012"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Uni%C3%A3o_C%C3%ADvica_Radical",
+        "retrievedAt": "2026-11-05"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-willy-brandt-wiki-topic-berlim",
+      "fromEntityId": "wiki-topic-willy-brandt",
+      "toEntityId": "wiki-topic-berlim",
+      "type": "participated_in",
+      "label": "governou",
+      "reverseLabel": "foi governado",
+      "context": "[conferência de IA] Início do mandato como prefeito de Berlim. (1957).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-willy-brandt-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Willy_Brandt",
+        "retrievedAt": "2026-11-04"
+      }
     }
   ],
   "learningPaths": []

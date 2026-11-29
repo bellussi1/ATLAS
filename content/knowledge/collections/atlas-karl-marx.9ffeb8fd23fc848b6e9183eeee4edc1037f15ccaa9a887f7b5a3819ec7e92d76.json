@@ -3589,6 +3589,24 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda10b-poesia-literatura"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-wiki-topic-antigo-testamento-wiki-topic-egito",
+      "fromEntityId": "wiki-topic-antigo-testamento",
+      "toEntityId": "wiki-topic-egito",
+      "type": "documented-association",
+      "label": "foi encontrado",
+      "reverseLabel": "contém",
+      "context": "[conferência de IA] O Papiro Nash, que contém o decálogo, foi encontrado no Egito. (1902).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-antigo-testamento-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Antigo_Testamento",
+        "retrievedAt": "2026-11-17"
+      }
     }
   ],
   "learningPaths": []

@@ -3304,6 +3304,78 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-latifiyan-ira"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-exp-wiki-topic-adam-ferguson-wiki-topic-republica-romana",
+      "fromEntityId": "wiki-topic-adam-ferguson",
+      "toEntityId": "wiki-topic-republica-romana",
+      "type": "influenced",
+      "label": "estudou",
+      "reverseLabel": "foi estudada por",
+      "context": "[conferência de IA] Publicação da História do Progresso e Terminação da República Romana (1783).",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-ferguson-007"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Adam_Ferguson",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-robert-nozick-wiki-topic-universidade-harvard",
+      "fromEntityId": "wiki-topic-robert-nozick",
+      "toEntityId": "wiki-topic-universidade-harvard",
+      "type": "participated_in",
+      "label": "foi professor de",
+      "reverseLabel": "teve como professor",
+      "context": "[conferência de IA] Robert Nozick foi professor da Universidade Harvard.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-robert-nozick-004"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Robert_Nozick",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-robert-nozick-person-john-rawls",
+      "fromEntityId": "wiki-topic-robert-nozick",
+      "toEntityId": "person-john-rawls",
+      "type": "reacted_against",
+      "label": "opôs-se a",
+      "reverseLabel": "foi respondido por",
+      "context": "[conferência de IA] A obra Anarquia, Estado e Utopia, de 1974, é descrita como uma resposta libertarista à teoria da justiça de John Rawls.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-robert-nozick-002"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Robert_Nozick",
+        "retrievedAt": "2026-11-06"
+      }
+    },
+    {
+      "id": "rel-exp-wiki-topic-frederic-bastiat-wiki-topic-pierre-joseph-proudhon",
+      "fromEntityId": "wiki-topic-frederic-bastiat",
+      "toEntityId": "wiki-topic-pierre-joseph-proudhon",
+      "type": "reacted_against",
+      "label": "debateu",
+      "reverseLabel": "foi debatido por",
+      "context": "[conferência de IA] Bastiat envolveu-se em debate com Pierre-Joseph Proudhon, entre 1849 e 1850, sobre a legitimidade dos juros.",
+      "temporalExtent": null,
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-003"],
+      "editorialStatus": "pending",
+      "provenance": {
+        "source": "wikipedia",
+        "url": "https://pt.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Bastiat",
+        "retrievedAt": "2026-11-06"
+      }
     }
   ],
   "learningPaths": []
