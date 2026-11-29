@@ -236,6 +236,19 @@ export async function deleteR2Objects(config, keys) {
 }
 
 /**
+ * Immutability rests on the key naming its own bytes: the last path segment is the SHA-256 of the
+ * (decompressed) body, optionally followed by an extension. Any other key could be overwritten
+ * with different bytes under the same name, so it is refused before any request.
+ */
+export function assertContentAddressed(key, body) {
+  const digest = sha256Hex(body);
+  const name = key.slice(key.lastIndexOf('/') + 1);
+  const extension = name.startsWith(`${digest}.`) ? name.slice(digest.length + 1) : null;
+  if (name !== digest && !/^[a-z0-9]+$/.test(extension ?? ''))
+    throw new Error(`Chave não endereçada pelo conteúdo: ${key}`);
+}
+
+/**
  * Content-addressed objects are immutable: an existing key with the same content is reused.
  * With `compress`, the object is stored gzipped; the key and the pinned digest describe the
  * decompressed bytes, which is what fetch returns. An uncompressed copy is replaced in place.
@@ -245,6 +258,7 @@ export async function putImmutable(
   { key, body, contentType, compress = false },
   { dryRun = false, quiet = false, skipHead = false } = {},
 ) {
+  assertContentAddressed(key, body);
   if (dryRun) {
     if (!quiet) console.log(`[dry-run] ${key} (${body.byteLength} bytes)`);
     return;

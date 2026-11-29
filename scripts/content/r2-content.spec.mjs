@@ -199,7 +199,12 @@ test('putImmutable gzips a compressed object and replaces an uncompressed copy o
     });
   });
   t.mock.method(console, 'log', () => undefined);
-  const object = { key: 'c/x.json', body, contentType: 'application/json', compress: true };
+  const object = {
+    key: `c/${sha256Hex(body)}.json`,
+    body,
+    contentType: 'application/json',
+    compress: true,
+  };
   await putImmutable(config, object);
   await putImmutable(config, object);
   assert.equal(puts.length, 1);
@@ -225,7 +230,12 @@ test('putImmutable with skipHead skips HEAD and uploads compressed payload direc
   t.mock.method(console, 'log', () => undefined);
   await putImmutable(
     config,
-    { key: 'raw/x.bin', body: payload, contentType: 'application/json', compress: true },
+    {
+      key: `raw/${sha256Hex(payload)}.bin`,
+      body: payload,
+      contentType: 'application/json',
+      compress: true,
+    },
     { skipHead: true, quiet: true },
   );
   assert.deepEqual(methods, ['PUT']);
