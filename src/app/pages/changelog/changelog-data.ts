@@ -26,9 +26,9 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
     version: 'v0.24.0',
     date: '29/11/2026',
     isoDate: '2026-11-29',
-    title: 'Conexões derivadas do conteúdo, progresso nos itinerários e páginas mais leves',
+    title: 'Guia de uso, progresso nos itinerários, acervo reorganizado e páginas mais leves',
     summary:
-      'Fichas e itinerários passam a apontar para as leituras que os citam, e leituras com poucas conexões ganham conexões derivadas do próprio conteúdo; o acervo ganha 275 relações ancoradas em afirmações com fonte; os itinerários guardam as paradas lidas durante a sessão; a paginação aparece no topo e no fim das listas; e as páginas de itinerários ficam até três vezes mais leves.',
+      'Fichas e itinerários passam a apontar para as leituras que os citam, e leituras com poucas conexões ganham conexões derivadas do próprio conteúdo; o acervo ganha 275 relações ancoradas em afirmações com fonte; os itinerários guardam as paradas lidas durante a sessão e ganham cartões compactos; o acervo tem grade fixa e ordenações; um guia de uso passa a ter página própria; a paginação aparece no topo e no fim das listas; e as páginas de itinerários ficam até três vezes mais leves.',
     curated: true,
     githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.24.0',
     sections: [
@@ -62,8 +62,23 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
           },
           {
             scope: 'Paginação',
-            text: 'Paginador repetido no topo das listas de leituras e itinerários e grade de duas por duas ajustada à altura da tela.',
+            text: 'Paginador repetido no topo das listas, com transições e rolagem suave, grade de duas por duas ajustada à altura da tela e cartões de itinerário com trilha de paradas e rodapé de bilhete.',
             route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Guia e acervo',
+        items: [
+          {
+            scope: 'Como usar',
+            text: 'Guia detalhado em página própria, ligado no menu, e chamada curta na página inicial no lugar da antiga seção de ligações.',
+            route: '/como-usar',
+          },
+          {
+            scope: 'Acervo',
+            text: 'Grade fixa, paginador no topo e no fim, ordenações úteis e posição de rolagem preservada na troca de página.',
+            route: '/acervo',
           },
         ],
       },
