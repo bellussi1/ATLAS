@@ -409,33 +409,81 @@
   .itineraries__grid .itinerary-card__body {
     min-block-size: 0;
   }
+  /* Rail moves to a side column so the text keeps the whole card height. */
   .itineraries__grid .itinerary-card__face {
-    grid-template-rows: auto minmax(0, 1fr);
-    gap: 0.75rem;
+    grid-template-columns: clamp(5.5rem, 8vw, 7.5rem) minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr);
+    gap: 1.25rem;
     block-size: 100%;
   }
+  .itineraries__grid .itinerary-card__rail {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+    align-items: start;
+  }
   .itineraries__grid .itinerary-card__mosaic {
-    max-block-size: clamp(2.5rem, 6dvh, 4.5rem);
+    max-inline-size: none;
+  }
+  .itineraries__grid .itinerary-card__body > * {
+    flex-shrink: 0;
+  }
+  .itineraries__grid .itinerary-card__body > .itinerary-card__question {
+    flex-shrink: 1;
+    min-block-size: 1.4em;
   }
   .itineraries__grid .itinerary-card__body {
     display: flex;
     flex-direction: column;
     overflow: hidden;
   }
+  /* The question already frames the itinerary; the summary stays on the itinerary page. */
   .itineraries__grid .itinerary-card__summary {
+    display: none;
+  }
+  .itineraries__grid .itinerary-card__question {
     display: -webkit-box;
     overflow: hidden;
     -webkit-box-orient: vertical;
     -webkit-line-clamp: 2;
     line-clamp: 2;
   }
+  /* Compact roadmap: numbered nodes on one line; stop titles stay for assistive tech. */
   .itineraries__grid .itinerary-card__trail {
-    flex: 0 1 auto;
-    min-block-size: 0;
-    margin-block-start: 0.75rem;
-    padding-block: 0.6rem;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 0;
+    margin-block-start: 0.85rem;
+    padding: 0;
+    border: 0;
+    background: none;
+  }
+  .itineraries__grid .trail-step {
+    flex: 0 0 auto;
+    align-items: center;
+  }
+  .itineraries__grid .trail-step + .trail-step::before {
+    content: '';
+    inline-size: clamp(1rem, 2.5vw, 2.25rem);
+    block-size: 2px;
+    background: var(--color-ink);
+  }
+  .itineraries__grid .trail-step.is-read + .trail-step.is-read::before {
+    background: var(--color-moss);
+  }
+  .itineraries__grid .trail-step + .trail-step {
+    gap: 0;
+  }
+  .itineraries__grid .trail-step__node {
+    inline-size: 1.9rem;
+    block-size: 1.9rem;
+  }
+  .itineraries__grid .trail-step__text {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
     overflow: hidden;
-    mask-image: linear-gradient(to bottom, #000 75%, transparent);
+    clip-path: inset(50%);
+    white-space: nowrap;
   }
   .itineraries__grid .itinerary-card__coverage {
     display: none;
