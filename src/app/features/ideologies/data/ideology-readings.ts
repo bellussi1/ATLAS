@@ -5213,6 +5213,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'juscelino-kubitschek',
+    label: 'Juscelino Kubitschek',
+    metaDescription:
+      'Juscelino Kubitschek: o presidente do Plano de Metas e de Brasília, do desenvolvimentismo e da indústria automobilística, cassado pela ditadura em 1964 e morto num acidente em 1976.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O Plano de Metas foi o auge do desenvolvimentismo?',
+        reason: 'Liga JK à doutrina da industrialização planejada.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'continuidade',
+        question: 'JK foi herdeiro político de Vargas?',
+        reason: 'Situa seu governo na aliança entre PSD e PTB criada por Vargas.',
+      },
+      {
+        slug: 'janio-quadros',
+        relation: 'contraste',
+        question: 'Por que o sucessor de JK fez campanha contra ele?',
+        reason: 'Contrasta o otimismo de JK com a vassoura moralizadora de Jânio.',
+      },
+    ],
+  },
+  {
+    slug: 'fernando-collor',
+    label: 'Fernando Collor',
+    metaDescription:
+      'Fernando Collor: o primeiro presidente eleito diretamente após a ditadura, o confisco da poupança, a abertura comercial, o impeachment e a renúncia de 1992 e a condenação de 2023.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Collor inaugurou o neoliberalismo no Brasil?',
+        reason: 'Liga a abertura e as privatizações às reformas de mercado dos anos 1990.',
+      },
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'aprofundamento',
+        question: 'O impeachment testou a nova democracia?',
+        reason: 'Aprofunda a primeira crise presidencial da Nova República.',
+      },
+      {
+        slug: 'plano-real',
+        relation: 'contraste',
+        question: 'Por que o Plano Real deu certo onde o Plano Collor falhou?',
+        reason: 'Contrasta o choque de 1990 com a estabilização de 1994.',
+      },
+    ],
+  },
+  {
+    slug: 'chico-mendes',
+    label: 'Chico Mendes',
+    metaDescription:
+      'Chico Mendes: o seringueiro e sindicalista do Acre que liderou os empates, defendeu as reservas extrativistas e se tornou símbolo mundial da defesa da Amazônia, assassinado em 1988.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ambientalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Chico Mendes foi ambientalista ou sindicalista?',
+        reason: 'Liga sua luta ao movimento ambiental internacional.',
+      },
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'aprofundamento',
+        question: 'Quem defende a floresta são os que vivem dela?',
+        reason: 'Aprofunda a relação entre justiça social e proteção ambiental.',
+      },
+      {
+        slug: 'sindicalismo',
+        relation: 'continuidade',
+        question: 'Como o sindicalismo rural chegou à Amazônia?',
+        reason: 'Situa os sindicatos de seringueiros no movimento operário brasileiro.',
+      },
+    ],
+  },
+  {
+    slug: 'abdias-do-nascimento',
+    label: 'Abdias do Nascimento',
+    metaDescription:
+      'Abdias do Nascimento: fundador do Teatro Experimental do Negro, formulador do quilombismo, exilado pela ditadura, deputado e senador, uma das principais referências do movimento negro no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'quilombismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'O que é o quilombismo de Abdias?',
+        reason: 'Aprofunda a proposta política formulada por ele em 1980.',
+      },
+      {
+        slug: 'pan-africanismo',
+        relation: 'continuidade',
+        question: 'Como o movimento negro brasileiro se ligou à diáspora africana?',
+        reason: 'Liga sua trajetória ao pan-africanismo e à negritude.',
+      },
+      {
+        slug: 'integralismo-brasileiro',
+        relation: 'contraste',
+        question: 'Por que um jovem negro deixou o integralismo?',
+        reason: 'Contrasta sua militância antirracista com o movimento que abandonou.',
+      },
+    ],
+  },
+  {
+    slug: 'daniel-ortega',
+    label: 'Daniel Ortega',
+    metaDescription:
+      'Daniel Ortega: o guerrilheiro sandinista que derrubou Somoza, governou a Nicarágua nos anos 1980, voltou ao poder em 2007 e chefia um regime acusado de ditadura e de violações de direitos humanos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-cubana',
+        relation: 'continuidade',
+        lead: true,
+        question: 'A Revolução Sandinista seguiu o modelo cubano?',
+        reason: 'Liga os sandinistas à inspiração e ao apoio de Cuba.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Por que a Nicarágua virou campo de batalha da Guerra Fria?',
+        reason: 'Aprofunda a guerra dos Contras e a intervenção dos Estados Unidos.',
+      },
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'divergencia',
+        question: 'Um governo de esquerda pode se tornar ditadura?',
+        reason: 'Contrapõe a origem revolucionária ao autoritarismo do regime atual.',
+      },
+    ],
+  },
+  {
+    slug: 'noam-chomsky',
+    label: 'Noam Chomsky',
+    metaDescription:
+      'Noam Chomsky: o linguista da gramática gerativa e da faculdade inata da linguagem, crítico da política externa americana e da mídia, socialista libertário e personagem de grandes polêmicas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'socialismo-libertario',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que é ser socialista libertário?',
+        reason: 'Liga Chomsky à tradição que ele reivindica.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'aprofundamento',
+        question: 'Como a Guerra do Vietnã transformou um linguista em dissidente?',
+        reason: 'Aprofunda o conflito que o levou à militância.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'aprofundamento',
+        question: 'Chomsky é anarquista?',
+        reason: 'Aprofunda sua simpatia pelo anarcossindicalismo e pela crítica às hierarquias.',
+      },
+    ],
+  },
+  {
+    slug: 'oswald-mosley',
+    label: 'Oswald Mosley',
+    metaDescription:
+      'Oswald Mosley: o político britânico que deixou o trabalhismo para fundar a União Britânica de Fascistas, com camisas negras e antissemitismo, foi internado na guerra e morreu exilado na França.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'fascismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o fascismo atraiu um aristocrata britânico?',
+        reason: 'Liga Mosley ao modelo italiano que ele imitou.',
+      },
+      {
+        slug: 'antissemitismo',
+        relation: 'aprofundamento',
+        question: 'Como o antissemitismo se tornou bandeira dos camisas negras?',
+        reason: 'Aprofunda a campanha contra os judeus do East End.',
+      },
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        question: 'Qual era a relação entre Mosley e o regime de Hitler?',
+        reason: 'Aprofunda a aproximação da UBF com a Alemanha nazista.',
+      },
+    ],
+  },
+  {
+    slug: 'papa-francisco',
+    label: 'Papa Francisco',
+    metaDescription:
+      'Papa Francisco: o jesuíta argentino que se tornou o primeiro papa das Américas, defendeu os pobres e o meio ambiente com a Laudato si’, enfrentou conservadores e morreu em 2025.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'democracia-crista',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a doutrina social da Igreja chegou a Francisco?',
+        reason: 'Liga seu pontificado à tradição social católica.',
+      },
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'aprofundamento',
+        question: 'Por que um papa escreveu sobre o clima?',
+        reason: 'Aprofunda a ecologia integral da Laudato si’.',
+      },
+      {
+        slug: 'tradicionalismo',
+        relation: 'contraste',
+        question: 'Por que conservadores católicos se opuseram a Francisco?',
+        reason: 'Contrasta suas reformas com a resistência tradicionalista.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

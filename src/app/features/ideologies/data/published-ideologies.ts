@@ -199,4 +199,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'henri-de-saint-simon': readingSource('henri-de-saint-simon'),
   'paul-von-hindenburg': readingSource('paul-von-hindenburg'),
   'ferdinand-lassalle': readingSource('ferdinand-lassalle'),
+  'juscelino-kubitschek': readingSource('juscelino-kubitschek'),
+  'fernando-collor': readingSource('fernando-collor'),
+  'chico-mendes': readingSource('chico-mendes'),
+  'abdias-do-nascimento': readingSource('abdias-do-nascimento'),
+  'daniel-ortega': readingSource('daniel-ortega'),
+  'noam-chomsky': readingSource('noam-chomsky'),
+  'oswald-mosley': readingSource('oswald-mosley'),
+  'papa-francisco': readingSource('papa-francisco'),
 };

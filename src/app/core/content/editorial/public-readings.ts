@@ -1078,6 +1078,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Família judaica de Breslau, hegelianismo, caso Hatzfeldt, revolução de 1848, amizade e rivalidade com Marx, Heráclito e O sistema dos direitos adquiridos, A essência da Constituição, ADAV, lei de bronze dos salários, cooperativas estatais, conversas com Bismarck, duelo e morte, e a fusão de Gotha.',
   },
+  {
+    slug: 'juscelino-kubitschek',
+    title: 'Juscelino Kubitschek',
+    summary:
+      'Infância em Diamantina, medicina, prefeitura de Belo Horizonte e Pampulha, governo de Minas e Cemig, eleição de 1955 e golpe preventivo de Lott, Plano de Metas, indústria automobilística, Brasília, Sudene, Operação Pan-Americana, ruptura com o FMI, cassação, Frente Ampla e morte em 1976.',
+  },
+  {
+    slug: 'fernando-collor',
+    title: 'Fernando Collor',
+    summary:
+      'Família política alagoana, prefeitura de Maceió pela Arena, governo de Alagoas, eleição de 1989 contra Lula, Plano Collor e bloqueio da poupança, abertura comercial, privatizações, Mercosul, denúncias de Pedro Collor e PC Farias, caras-pintadas, impeachment e renúncia, mandato de senador e condenação de 2023.',
+  },
+  {
+    slug: 'chico-mendes',
+    title: 'Chico Mendes',
+    summary:
+      'Infância no seringal, alfabetização tardia, sindicatos de Brasiléia e Xapuri, empates, política da ditadura para a Amazônia, fundação do PT, Conselho Nacional dos Seringueiros, Aliança dos Povos da Floresta, prêmio Global 500, reservas extrativistas, assassinato e legado internacional.',
+  },
+  {
+    slug: 'abdias-do-nascimento',
+    title: 'Abdias do Nascimento',
+    summary:
+      'Infância em Franca, Frente Negra Brasileira, passagem e ruptura com o integralismo, prisão e Teatro do Sentenciado, Teatro Experimental do Negro, jornal Quilombo, Museu de Arte Negra, exílio nos Estados Unidos e na Nigéria, O genocídio do negro brasileiro, O quilombismo, MNU, PDT, mandatos de deputado e senador e Ipeafro.',
+  },
+  {
+    slug: 'daniel-ortega',
+    title: 'Daniel Ortega',
+    summary:
+      'Juventude em Manágua, Frente Sandinista, prisão e libertação, insurreição de 1979, junta de governo, guerra dos Contras, eleição de 1984, derrota para Violeta Chamorro, acusação de Zoilamérica, pacto com Arnoldo Alemán, volta ao poder em 2007, reeleição indefinida, protestos de 2018, prisões de 2021 e sanções.',
+  },
+  {
+    slug: 'noam-chomsky',
+    title: 'Noam Chomsky',
+    summary:
+      'Família judaica na Filadélfia, Universidade da Pensilvânia e Zellig Harris, MIT, Estruturas sintáticas, crítica a Skinner, gramática universal, oposição à Guerra do Vietnã, A responsabilidade dos intelectuais, modelo de propaganda, controvérsias sobre o Camboja e o caso Faurisson, Fórum Social Mundial e relação com o Brasil.',
+  },
+  {
+    slug: 'oswald-mosley',
+    title: 'Oswald Mosley',
+    summary:
+      'Família de baronetes, Primeira Guerra Mundial, deputado conservador, independente e trabalhista, memorando de 1930, Partido Novo, União Britânica de Fascistas, camisas negras, comício de Olympia, batalha de Cable Street, lei de ordem pública de 1936, casamento com Diana Mitford, internação em 1940, Movimento da União e exílio.',
+  },
+  {
+    slug: 'papa-francisco',
+    title: 'Papa Francisco',
+    summary:
+      'Família de imigrantes italianos, Companhia de Jesus, provincial durante a ditadura argentina, arcebispo de Buenos Aires, cardeal, eleição de 2013, Evangelii gaudium, Laudato si’, Amoris laetitia, Fratelli tutti, sínodo da Amazônia, abusos sexuais, acordo com a China, bênçãos a casais do mesmo sexo e morte em 2025.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(
