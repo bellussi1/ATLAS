@@ -23,6 +23,76 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.23.0',
+    date: '29/11/2026',
+    isoDate: '2026-11-29',
+    title: '186 leituras, 110 itinerários e mais registros situados no mapa',
+    summary:
+      'Expansão do catálogo de 57 para 186 leituras listadas com as Ondas 30 a 45, todas com pelo menos 1.300 palavras narrativas e temas mistos do mundo e do Brasil; itinerários públicos passam de 37 para 110 e cobrem todas as leituras listadas; o acervo ganha 47 pessoas, eventos e documentos citados pelas leituras e o mapa ancora mais de 150 registros a países e cidades.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.23.0',
+    sections: [
+      {
+        title: 'Catálogo de leituras (57 → 186 listadas)',
+        items: [
+          {
+            scope: 'Ondas 30 a 34',
+            text: 'Promoção de 41 leituras com fontes e pelo menos 1.300 palavras narrativas, a partir dos temas preparados no acervo.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Ondas 35 a 45',
+            text: 'Criação de 88 leituras de temas novos, como Lula, João Goulart, Fernando Collor, Juscelino Kubitschek, Dilma Rousseff, Deodoro da Fonseca, Chico Mendes, Abdias do Nascimento, Perón, José Martí, Evo Morales, Jean Jaurès, Saint-Simon, Hindenburg, greve e tortura, com conferência de IA indicada em cada leitura.',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Itinerários (37 → 110)',
+        items: [
+          {
+            scope: 'Percursos',
+            text: 'Criação de 73 itinerários e reorganização de paradas existentes para que cada leitura listada apareça em pelo menos um percurso, combinando leituras e registros do grafo.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'i18n',
+            text: 'Tradução para o inglês de seis itinerários novos e correção do autor de uma referência da Stanford Encyclopedia of Philosophy.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Acervo, grafo e mapa',
+        items: [
+          {
+            scope: 'Acervo',
+            text: 'Inclusão de 31 pessoas e 16 eventos e documentos citados pelas leituras, com 100 relações de citação literal, e ligação das 97 fichas da Onda 8 ao grafo com 115 relações.',
+            route: '/acervo',
+          },
+          {
+            scope: 'Mapa',
+            text: 'Ancoragem de mais de 150 registros a países e cidades com declarações do Wikidata, remoção de cinco âncoras sem apoio na evidência e datação de 25 acontecimentos que estavam sem ano.',
+            route: '/mapa',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Desempenho',
+            text: 'Reserva da altura do conteúdo principal, preconexão com a origem do conteúdo, carregamento antecipado das fontes e redirecionamentos normalizados.',
+          },
+          {
+            scope: 'Correções',
+            text: 'Tour guiado passa a ser um convite e preserva a rolagem, arrasto mais estável no grafo e linha do tempo do mapa mantida na coluna central com a legenda fechada.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.22.0',
     date: '28/11/2026',
     isoDate: '2026-11-28',
