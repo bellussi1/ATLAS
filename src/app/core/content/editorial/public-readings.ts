@@ -838,6 +838,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Fundação em 1919, ruptura com a Segunda Internacional, 21 condições, frente única, bolchevização, terceiro período e social-fascismo, Frente Popular, expulsão de Trotsky, Pacto Molotov-Ribbentrop, dissolução em 1943 e o PCB e a Intentona de 1935.',
   },
+  {
+    slug: 'antissemitismo',
+    title: 'Antissemitismo',
+    summary:
+      'Antijudaísmo cristão, Cruzadas, expulsões, Lutero, criação do termo em 1880, pogroms, caso Dreyfus, Protocolos, antissemitismo nazista e Holocausto, Estado Novo e integralismo no Brasil e definições contemporâneas.',
+  },
+  {
+    slug: 'pandemia-de-covid-19',
+    title: 'Pandemia de covid-19',
+    summary:
+      'Surto em Wuhan, emergência internacional e pandemia, quarentenas, recessão global, vacinas, origem do vírus, fim da emergência em 2023, primeiro caso no Brasil, crise de Manaus, vacinação, CPI da covid e debates sobre a resposta do governo.',
+  },
+  {
+    slug: 'escandalo-do-mensalao',
+    title: 'Escândalo do mensalão',
+    summary:
+      'Entrevista de Roberto Jefferson em 2005, acusações de pagamentos a parlamentares, Marcos Valério, cassação de Jefferson e Dirceu, denúncia de 40 nomes, julgamento da Ação Penal 470 em 2012, mensalão mineiro, teoria do domínio do fato e efeitos políticos.',
+  },
+  {
+    slug: 'partido-comunista-da-china',
+    title: 'Partido Comunista da China',
+    summary:
+      'Fundação em 1921 com apoio da Internacional Comunista, frentes únicas com o Kuomintang, Longa Marcha, vitória em 1949, Grande Salto Adiante, Revolução Cultural, reformas de Deng, Tiananmen, socialismo com características chinesas e Xi Jinping.',
+  },
+  {
+    slug: 'salario-minimo',
+    title: 'Salário mínimo',
+    summary:
+      'Leis da Nova Zelândia e de Victoria, sentença Harvester, Reino Unido em 1909, New Deal, Organização Internacional do Trabalho, Vargas e o decreto de 1940, CLT, Constituição de 1988, política de valorização e o debate entre economistas sobre emprego e pobreza.',
+  },
+  {
+    slug: 'mahatma-gandhi',
+    title: 'Mahatma Gandhi',
+    summary:
+      'Formação em Londres, África do Sul e primeira desobediência civil em 1906, retorno à Índia em 1915, liderança do Congresso, Marcha do Sal, Deixem a Índia, partilha de 1947, assassinato em 1948, satyagraha, swaraj e a influência sobre King e Mandela.',
+  },
+  {
+    slug: 'margaret-thatcher',
+    title: 'Margaret Thatcher',
+    summary:
+      'Origem em Grantham, Finchley, Ministério da Educação, liderança conservadora em 1975, eleição de 1979, monetarismo, privatizações, greve dos mineiros, Guerra das Malvinas, aliança com Reagan, imposto comunitário, queda em 1990 e debates sobre o thatcherismo.',
+  },
+  {
+    slug: 'democracia-direta',
+    title: 'Democracia direta',
+    summary:
+      'Assembleia ateniense, Rousseau e a soberania inalienável, Comuna e conselhos, democracia semidireta suíça, referendo, plebiscito e iniciativa popular, Uruguai e Bolívia, Constituição de 1988, orçamento participativo e a crítica da tirania da maioria.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

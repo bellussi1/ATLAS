@@ -157,4 +157,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'reforma-protestante': readingSource('reforma-protestante'),
   'colonizacao-espanhola-da-america': readingSource('colonizacao-espanhola-da-america'),
   'internacional-comunista': readingSource('internacional-comunista'),
+  antissemitismo: readingSource('antissemitismo'),
+  'pandemia-de-covid-19': readingSource('pandemia-de-covid-19'),
+  'escandalo-do-mensalao': readingSource('escandalo-do-mensalao'),
+  'partido-comunista-da-china': readingSource('partido-comunista-da-china'),
+  'salario-minimo': readingSource('salario-minimo'),
+  'mahatma-gandhi': readingSource('mahatma-gandhi'),
+  'margaret-thatcher': readingSource('margaret-thatcher'),
+  'democracia-direta': readingSource('democracia-direta'),
 };

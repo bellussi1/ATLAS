@@ -1,0 +1,346 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-escandalo-do-mensalao",
+  "slug": "escandalo-do-mensalao",
+  "kind": "acontecimento",
+  "classificationNote": "Leitura preparada na Onda 40 ([conferência de IA]). Escândalo do mensalão, da denúncia de 2005 ao julgamento no STF; sem revisão humana.",
+  "title": "Escândalo do mensalão",
+  "kicker": "Crise política e julgamento",
+  "summary": "Revelado em 2005, o escândalo do mensalão envolveu acusações de compra de apoio parlamentar com recursos desviados durante o primeiro governo Lula; o julgamento no Supremo Tribunal Federal, em 2012, condenou dirigentes políticos e abriu um longo debate sobre corrupção, financiamento de campanhas e Justiça.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 40 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Escândalo do mensalão é o nome dado ao esquema de pagamentos a parlamentares em troca de apoio ao governo no Congresso Nacional, denunciado em 2005, durante o primeiro mandato do presidente Luiz Inácio Lula da Silva. O nome vem da acusação de que deputados receberiam uma mesada mensal.",
+        "O escândalo estourou com a entrevista do deputado Roberto Jefferson, presidente do PTB, ao jornal Folha de S.Paulo, em 6 de junho de 2005. Segundo a denúncia posterior, os recursos vinham de orçamentos de publicidade de empresas estatais e de empréstimos bancários, canalizados por agências do publicitário Marcos Valério.",
+        "O caso levou a cassações de mandatos, à queda de ministros e, em 2012, ao julgamento da Ação Penal 470 pelo Supremo Tribunal Federal, um dos mais longos e acompanhados da história do tribunal.",
+        "O escândalo atingiu o partido que havia chegado ao poder com a bandeira da ética na política e provocou uma das maiores crises do sistema político brasileiro desde o impeachment de Fernando Collor, em 1992."
+      ],
+      "question": "Como uma entrevista desencadeou a maior crise do governo Lula?",
+      "bridge": "O capítulo seguinte volta ao contexto político de 2005.",
+      "sourceIds": [
+        "src-wiki-topic-escandalo-do-mensalao",
+        "src-wiki-topic-luiz-inacio-lula-da-silva"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-luiz-inacio-lula-da-silva"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Eleito em 2002, Lula governava com uma coalizão heterogênea no Congresso, em que o Partido dos Trabalhadores não tinha maioria. A formação dessas coalizões, num sistema com muitos partidos, é característica do chamado presidencialismo de coalizão brasileiro.",
+        "Em maio de 2005, uma gravação mostrou um funcionário dos Correios recebendo propina e citando Roberto Jefferson. Pressionado, Jefferson acusou o governo de pagar parlamentares e apontou o ministro-chefe da Casa Civil, José Dirceu, como mentor do esquema.",
+        "O livro O Operador, de Lucas Figueiredo, mostrou que Marcos Valério já havia atuado no financiamento de campanhas tanto do PSDB quanto do PT, indicando que práticas semelhantes eram anteriores ao governo Lula.",
+        "A crise ganhou força com depoimentos em CPIs transmitidos ao vivo pela televisão, com a revelação de saques em dinheiro em agências bancárias e com a renúncia de dirigentes do PT, entre eles o presidente do partido, José Genoino."
+      ],
+      "question": "O mensalão foi uma exceção ou parte de práticas antigas?",
+      "bridge": "Os princípios mostram o que estava em jogo.",
+      "sourceIds": [
+        "src-wiki-topic-escandalo-do-mensalao",
+        "src-wiki-topic-partido-dos-trabalhadores",
+        "src-wiki-topic-partido-da-social-democracia-brasileira"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-partido-dos-trabalhadores",
+            "wiki-topic-partido-da-social-democracia-brasileira"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O caso pôs em questão princípios básicos da democracia representativa: parlamentares devem votar segundo suas convicções e o interesse de seus eleitores, e não em troca de dinheiro. A compra de apoio violaria a separação entre os poderes e a autonomia do Legislativo.",
+        "Também estava em jogo a probidade na administração pública, pois a acusação envolvia o desvio de recursos de empresas estatais e contratos de publicidade.",
+        "Por fim, o caso tocou no financiamento de campanhas: parte dos acusados afirmou que os recursos eram sobras de campanha não declaradas, o chamado caixa dois, e não pagamentos por votos.",
+        "O caso também testou a capacidade das instituições de controle criadas ou fortalecidas pela Constituição de 1988, como o Ministério Público, a Polícia Federal e as comissões parlamentares de inquérito, de investigar o próprio núcleo do poder."
+      ],
+      "question": "Caixa dois e compra de votos são a mesma coisa?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-escandalo-do-mensalao", "src-wiki-topic-corrupcao"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-corrupcao"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Presidencialismo de coalizão é a expressão usada para descrever o sistema brasileiro, em que o presidente precisa formar maiorias com vários partidos. Caixa dois designa recursos de campanha não declarados à Justiça Eleitoral.",
+        "Ação Penal 470 é o processo julgado pelo STF. Foro privilegiado, ou por prerrogativa de função, é a regra que faz autoridades serem julgadas diretamente por tribunais superiores.",
+        "Teoria do domínio do fato é a doutrina penal, de origem alemã, segundo a qual pode ser considerado autor de um crime quem controla sua execução, mesmo sem praticá-lo diretamente. Seu uso no julgamento foi muito debatido."
+      ],
+      "question": "Por que a teoria do domínio do fato gerou controvérsia?",
+      "bridge": "A cronologia acompanha a crise e o julgamento.",
+      "sourceIds": [
+        "src-wiki-topic-escandalo-do-mensalao",
+        "src-wiki-topic-supremo-tribunal-federal"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-supremo-tribunal-federal"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 2005, CPIs no Congresso investigaram o caso. Roberto Jefferson teve o mandato cassado em 14 de setembro, e José Dirceu, que havia deixado a Casa Civil e voltado à Câmara, foi cassado em 1º de dezembro. Apenas os dois perderam o mandato por causa do escândalo, ficando inelegíveis.",
+        "Em 11 de abril de 2006, o procurador-geral da República denunciou quarenta pessoas ao STF, que recebeu praticamente todas as denúncias. Apesar da crise, Lula foi reeleito em 2006.",
+        "Em 2 de agosto de 2012, o STF começou o julgamento dos 38 réus restantes, transmitido pela televisão. O tribunal condenou José Dirceu, o ex-presidente do PT José Genoino, o ex-tesoureiro Delúbio Soares, Marcos Valério e outros. Em 2014, depois de recursos, parte das condenações por formação de quadrilha foi revertida.",
+        "Descobriu-se em 2008 a participação do Banco Opportunity como fonte de recursos, e em 2011 um relatório da Polícia Federal foi divulgado como confirmação do esquema. Os condenados começaram a cumprir pena em 2013, e vários foram depois beneficiados por progressão de regime ou indulto."
+      ],
+      "question": "Por que o julgamento televisionado mobilizou tanto o país?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": ["src-wiki-topic-escandalo-do-mensalao"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Roberto Jefferson foi o delator do esquema e acusou José Dirceu de ser seu mentor. Dirceu, histórico militante de esquerda e principal articulador político do governo, negou as acusações. Delúbio Soares negou a existência do mensalão e falou em recursos não contabilizados de campanha.",
+        "No STF, o ministro Joaquim Barbosa, relator do processo e primeiro negro a presidir o tribunal, tornou-se figura nacional. O ministro Ricardo Lewandowski, revisor, divergiu em vários pontos, e os embates entre os dois marcaram o julgamento.",
+        "O cientista político Sérgio Abranches, autor da expressão presidencialismo de coalizão, e outros analistas usaram o caso para discutir os custos da governabilidade no Brasil."
+      ],
+      "question": "Como o julgamento transformou ministros do STF em figuras públicas?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": ["src-wiki-topic-escandalo-do-mensalao"],
+      "review": null,
+      "gap": "Verbetes dedicados de Roberto Jefferson, José Dirceu, Marcos Valério e Joaquim Barbosa aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para a acusação e para boa parte da imprensa, o mensalão foi um esquema de compra de apoio parlamentar com dinheiro público, prova de corrupção sistemática no governo do PT.",
+        "Para a defesa e para setores do PT, tratou-se de caixa dois eleitoral, prática ilegal mas comum a todos os partidos, e o julgamento teria sido político, com condenações sem provas suficientes e uso inadequado da teoria do domínio do fato.",
+        "Analistas institucionais destacaram que o caso mostrou a força do Ministério Público, da Polícia Federal e do STF depois de 1988, e também seus riscos, como a exposição midiática dos julgamentos.",
+        "Pesquisadores também observam que a cobertura da imprensa e a reação da opinião pública variaram conforme o partido envolvido, o que alimentou acusações de seletividade de um lado e de corporativismo partidário de outro."
+      ],
+      "question": "O julgamento foi técnico ou político?",
+      "bridge": "As experiências mostram os efeitos do caso.",
+      "sourceIds": [
+        "src-wiki-topic-escandalo-do-mensalao",
+        "src-wiki-topic-supremo-tribunal-federal"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "O mensalão mineiro, ou mensalão tucano, investigou um esquema semelhante na campanha do PSDB ao governo de Minas Gerais em 1998, também envolvendo Marcos Valério, e levou à condenação do ex-governador Eduardo Azeredo anos depois, na Justiça estadual.",
+        "O caso influenciou o debate sobre financiamento eleitoral. Em 2015, o STF proibiu doações de empresas a campanhas, e o Congresso criou depois um fundo público eleitoral.",
+        "O texto de referência afirma que a economia brasileira não foi substancialmente impactada pelo escândalo, mas seus efeitos políticos foram duradouros, preparando o terreno para investigações maiores, como a Operação Lava Jato."
+      ],
+      "question": "Como o mensalão abriu caminho para a Lava Jato?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-escandalo-do-mensalao", "src-wiki-topic-operacao-lava-jato"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-operacao-lava-jato"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é sobre a natureza do esquema: compra de votos ou caixa dois de campanha? A diferença tem consequências jurídicas e políticas.",
+        "O segundo trata do julgamento: para críticos, o STF flexibilizou exigências de prova e usou a teoria do domínio do fato de forma inadequada; para defensores, o tribunal enfrentou a impunidade de políticos poderosos.",
+        "O terceiro trata da relação entre corrupção e sistema político: para muitos cientistas políticos, o problema não se resume a indivíduos, mas ao custo das campanhas e à fragmentação partidária, que tornam caro formar maiorias.",
+        "Há também a discussão sobre a duração dos processos: o julgamento ocorreu sete anos depois da denúncia, e casos relacionados, como o mensalão mineiro, demoraram ainda mais, o que alimentou críticas à lentidão da Justiça e ao foro privilegiado."
+      ],
+      "question": "A corrupção é problema de pessoas ou do sistema político?",
+      "bridge": "O capítulo seguinte liga o caso a outras leituras.",
+      "sourceIds": ["src-wiki-topic-escandalo-do-mensalao", "src-wiki-topic-corrupcao"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O escândalo do mensalão dialoga com a redemocratização e a Nova República, com a Constituição de 1988 e o papel do STF e do Ministério Público, com a Operação Lava Jato, com a trajetória do PT e do PSDB e com o debate sobre democracia, corrupção e representação.",
+        "Liga-se também ao Congresso Nacional e ao presidencialismo de coalizão."
+      ],
+      "question": "O presidencialismo de coalizão favorece a corrupção?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-congresso-nacional-do-brasil",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-escandalo-do-mensalao"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "O Operador, de Lucas Figueiredo, investiga a trajetória de Marcos Valério. O acórdão da Ação Penal 470, publicado pelo STF, reúne votos e argumentos do julgamento.",
+        "Presidencialismo de coalizão, de Sérgio Abranches, oferece a moldura para entender o sistema político em que o caso ocorreu."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-escandalo-do-mensalao"],
+      "review": null,
+      "gap": "Referências completas das edições de Figueiredo e Abranches aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre o escândalo do mensalão, Lula, o PT, o PSDB, a corrupção, o STF, a Operação Lava Jato, o Congresso Nacional e a Constituição de 1988.",
+        "As acusações e as defesas são atribuídas às partes, e as avaliações do julgamento são apresentadas como debate."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-escandalo-do-mensalao",
+            "src-wiki-topic-luiz-inacio-lula-da-silva",
+            "src-wiki-topic-partido-dos-trabalhadores",
+            "src-wiki-topic-partido-da-social-democracia-brasileira",
+            "src-wiki-topic-corrupcao",
+            "src-wiki-topic-supremo-tribunal-federal",
+            "src-wiki-topic-operacao-lava-jato",
+            "src-wiki-topic-congresso-nacional-do-brasil",
+            "src-wiki-topic-constituicao-brasileira-de-1988"
+          ]
+        }
+      ]
+    }
+  ]
+}

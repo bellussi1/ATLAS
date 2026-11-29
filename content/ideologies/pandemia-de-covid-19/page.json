@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-pandemia-de-covid-19",
+  "slug": "pandemia-de-covid-19",
+  "kind": "acontecimento",
+  "classificationNote": "Leitura preparada na Onda 40 ([conferência de IA]). Pandemia de covid-19, de 2019 ao fim da emergência internacional em 2023, com destaque para o Brasil; sem revisão humana.",
+  "title": "Pandemia de covid-19",
+  "kicker": "Crise sanitária global",
+  "summary": "Identificada em Wuhan, na China, no fim de 2019, a covid-19 tornou-se pandemia em março de 2020, matou milhões de pessoas, provocou a maior recessão desde a Grande Depressão e testou governos, sistemas de saúde e a cooperação internacional; no Brasil, a crise teve alto custo humano e intensa disputa política.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 40 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "A pandemia de covid-19 é a pandemia causada pelo coronavírus SARS-CoV-2, identificado pela primeira vez a partir de um surto em Wuhan, na China, em dezembro de 2019. Em 11 de março de 2020, a Organização Mundial da Saúde classificou a propagação da doença como pandemia.",
+        "A covid-19 é transmitida quando as pessoas respiram ar contaminado por gotículas e partículas que contêm o vírus. Até fevereiro de 2026, a OMS registrava mais de 779 milhões de casos confirmados em 233 países e territórios, e as contagens oficiais de mortes são consideradas subestimadas.",
+        "A pandemia provocou instabilidade social e econômica global significativa, incluindo a maior recessão mundial desde a Grande Depressão, e transformou a vida cotidiana de bilhões de pessoas, com quarentenas, escolas fechadas e trabalho remoto."
+      ],
+      "question": "Como uma doença nova paralisou o mundo em poucos meses?",
+      "bridge": "O capítulo seguinte volta aos primeiros meses da crise.",
+      "sourceIds": [
+        "src-wiki-topic-pandemia-de-covid-19",
+        "src-wiki-topic-organizacao-mundial-da-saude"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-organizacao-mundial-da-saude"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "O surto foi identificado em Wuhan, cidade industrial do centro da China, em dezembro de 2019. Em 13 de janeiro de 2020, foi confirmado o primeiro caso fora da China, na Tailândia, e em 30 de janeiro a OMS declarou uma Emergência de Saúde Pública de Âmbito Internacional.",
+        "O consenso científico é que o vírus é muito provavelmente de origem zoonótica, isto é, passou de animais para seres humanos. A hipótese de um vazamento de laboratório foi levantada e investigada, e a controvérsia sobre a origem aumentou as divisões geopolíticas, sobretudo entre os Estados Unidos e a China.",
+        "A rápida difusão mostrou a vulnerabilidade de um mundo integrado por viagens aéreas, cadeias produtivas e grandes cidades densamente povoadas.",
+        "Nos primeiros meses, faltaram testes, equipamentos de proteção e respiradores em muitos países, e a disputa internacional por esses produtos revelou a dependência de poucas cadeias de fornecimento, concentradas sobretudo na Ásia."
+      ],
+      "question": "Por que a origem do vírus se tornou disputa política?",
+      "bridge": "Os princípios mostram as estratégias de contenção.",
+      "sourceIds": ["src-wiki-topic-pandemia-de-covid-19", "src-wiki-topic-globalizacao"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "Antes das vacinas, as principais estratégias eram medidas não farmacêuticas: distanciamento social, uso de máscaras, testagem, rastreamento de contatos, isolamento de infectados e restrições à circulação, como quarentenas e fechamento de serviços.",
+        "O objetivo central era achatar a curva, reduzindo a velocidade de transmissão para evitar o colapso dos hospitais. Países que agiram cedo e testaram em massa tiveram, em geral, menos mortes na primeira fase.",
+        "As medidas tinham custos econômicos e sociais elevados, o que gerou tensões entre a proteção da saúde, a manutenção de empregos e renda e a garantia de liberdades individuais.",
+        "Para reduzir esses custos, muitos governos adotaram programas de transferência de renda e de proteção do emprego. No Brasil, o auxílio emergencial, aprovado pelo Congresso em 2020, pagou benefícios a dezenas de milhões de pessoas."
+      ],
+      "question": "Como equilibrar saúde, economia e liberdade numa emergência?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-pandemia-de-covid-19"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Pandemia é uma epidemia que se espalha por vários continentes. Emergência de Saúde Pública de Âmbito Internacional é o nível máximo de alerta da OMS. Zoonose é a doença transmitida de animais para seres humanos.",
+        "Onda epidêmica designa o aumento e a queda sucessivos de casos, embora a ideia não seja consensual na epidemiologia. Variante é uma versão do vírus com mutações, como as variantes Delta e Ômicron, que afetaram a transmissibilidade e a gravidade.",
+        "Excesso de mortalidade é a diferença entre as mortes registradas e as esperadas num período, medida usada para estimar o impacto real da pandemia além das contagens oficiais."
+      ],
+      "question": "Por que o excesso de mortalidade é melhor medida que a contagem oficial?",
+      "bridge": "A cronologia acompanha as fases da pandemia.",
+      "sourceIds": [
+        "src-wiki-topic-pandemia-de-covid-19",
+        "src-wiki-topic-pandemia-de-covid-19-no-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 2020, a doença atingiu fortemente a Itália, a Espanha, os Estados Unidos e depois a América Latina e a Índia. Governos adotaram quarentenas, fronteiras foram fechadas e bancos centrais e tesouros lançaram programas de auxílio de grandes proporções.",
+        "No fim de 2020, as primeiras vacinas foram aprovadas, desenvolvidas em tempo recorde. Segundo um estudo de junho de 2022, as vacinas evitaram entre 14,4 e 19,8 milhões de mortes adicionais entre dezembro de 2020 e dezembro de 2021. A distribuição, porém, foi desigual entre países ricos e pobres.",
+        "Em 2021, a variante Delta provocou novas ondas, e em 2022 a Ômicron, mais transmissível, mas em geral menos grave numa população já vacinada, espalhou-se rapidamente. Em 5 de maio de 2023, a OMS declarou o fim da emergência internacional, embora o vírus continue circulando."
+      ],
+      "question": "Por que a vacinação foi tão desigual entre os países?",
+      "bridge": "O capítulo seguinte apresenta os principais atores.",
+      "sourceIds": ["src-wiki-topic-pandemia-de-covid-19"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Cientistas, epidemiologistas e profissionais de saúde estiveram no centro da resposta, assim como a Organização Mundial da Saúde, dirigida por Tedros Adhanom Ghebreyesus, alvo de elogios e de críticas por sua atuação nos primeiros meses.",
+        "Líderes como Donald Trump, nos Estados Unidos, e Jair Bolsonaro, no Brasil, minimizaram a gravidade da doença, criticaram medidas de isolamento e promoveram tratamentos sem eficácia comprovada, o que os opôs a cientistas e a autoridades locais.",
+        "Pesquisadores de várias áreas discutiram as consequências da pandemia para a desigualdade, a educação, o trabalho, a saúde mental e a democracia."
+      ],
+      "question": "Que papel a ciência deve ter nas decisões de governo?",
+      "bridge": "As vertentes mostram as diferentes respostas.",
+      "sourceIds": [
+        "src-wiki-topic-pandemia-de-covid-19",
+        "src-wiki-topic-donald-trump",
+        "src-wiki-topic-jair-bolsonaro"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-donald-trump", "wiki-topic-jair-bolsonaro"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Alguns países adotaram estratégias de eliminação, como a China, com sua política de covid zero mantida até o fim de 2022, a Nova Zelândia e a Austrália. Outros buscaram mitigação, convivendo com o vírus e protegendo grupos de risco, como a Suécia, cuja estratégia foi muito debatida.",
+        "Críticos das quarentenas prolongadas apontaram seus custos para a economia, a educação de crianças e a saúde mental. Defensores argumentaram que elas salvaram vidas enquanto não havia vacinas.",
+        "Também houve divergências entre níveis de governo: em países federativos como Brasil e Estados Unidos, governadores e prefeitos adotaram medidas diferentes das defendidas pelos governos nacionais, e tribunais foram chamados a decidir quem tinha competência para agir.",
+        "A pandemia também alimentou movimentos antivacina e teorias conspiratórias, difundidas sobretudo pelas redes sociais."
+      ],
+      "question": "Eliminar ou conviver com o vírus?",
+      "bridge": "As experiências mostram a pandemia no Brasil.",
+      "sourceIds": ["src-wiki-topic-pandemia-de-covid-19"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro caso de covid-19 no Brasil foi confirmado em 26 de fevereiro de 2020, em São Paulo. O país teve uma das maiores contagens de mortes do mundo, superando 700 mil óbitos, e trocou várias vezes de ministro da Saúde durante a crise.",
+        "Em 2021, o Brasil registrou mortes em filas de espera por leitos e falta de oxigênio, como em Manaus, em janeiro daquele ano. Em 17 de janeiro de 2021, a Anvisa autorizou o uso emergencial das vacinas CoronaVac e AstraZeneca, produzidas no país pelo Instituto Butantan e pela Fiocruz, e a vacinação começou em todo o território nacional dois dias depois.",
+        "Em 27 de abril de 2021, o Senado instaurou a CPI da covid-19 para investigar ações e omissões do poder público. A vacinação foi considerada uma das principais causas da redução de óbitos e internações no Brasil, apoiada pela rede pública de saúde."
+      ],
+      "question": "O que a CPI da covid concluiu sobre a resposta do governo?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-pandemia-de-covid-19-no-brasil"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pandemia-de-covid-19-no-brasil"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata da origem do vírus e da transparência da China nos primeiros dias do surto. O segundo, da eficácia e dos custos das quarentenas e do fechamento de escolas.",
+        "No Brasil, o debate mais intenso trata da responsabilidade do governo federal: a CPI da covid atribuiu ao governo atrasos na compra de vacinas e incentivo a medicamentos ineficazes, enquanto apoiadores do presidente defenderam sua atuação e criticaram as restrições impostas por governadores e prefeitos.",
+        "Outro debate trata da preparação para futuras pandemias: a OMS e seus membros discutiram um acordo internacional sobre prevenção, preparação e resposta, cercado de disputas sobre soberania, patentes e financiamento.",
+        "Há ainda o debate sobre as desigualdades reveladas pela crise: trabalhadores informais, moradores de periferias, povos indígenas e populações negras tiveram, em muitos países, taxas mais altas de contágio e de morte, além de menos acesso a tratamento."
+      ],
+      "question": "O mundo está mais preparado para a próxima pandemia?",
+      "bridge": "O capítulo seguinte liga a pandemia a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-pandemia-de-covid-19",
+        "src-wiki-topic-pandemia-de-covid-19-no-brasil"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "A pandemia de covid-19 dialoga com a globalização, com o papel do Estado e da saúde pública, com o populismo de direita e a desconfiança na ciência, com a rivalidade entre Estados Unidos e China e com as desigualdades sociais, que definiram quem mais adoeceu e morreu.",
+        "Liga-se também à tecnologia e ao poder, pelo crescimento do trabalho remoto e dos serviços digitais."
+      ],
+      "question": "A pandemia acelerou mudanças que já estavam em curso?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-globalizacao", "src-wiki-topic-desigualdade-economica"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-pandemia-de-covid-19"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "O relatório final da CPI da covid-19, aprovado pelo Senado em 2021, reúne a investigação brasileira. Relatórios da OMS sobre excesso de mortalidade estimam o impacto global da pandemia.",
+        "Livros de jornalistas e cientistas sobre a crise sanitária no Brasil e no mundo registram as decisões tomadas sob incerteza."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-pandemia-de-covid-19-no-brasil"],
+      "review": null,
+      "gap": "Referências completas dos relatórios e livros aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre a pandemia de covid-19, a pandemia no Brasil, a OMS, a globalização, Donald Trump, Jair Bolsonaro e a desigualdade econômica.",
+        "Os números de casos e mortes seguem as datas indicadas nas fontes, e as avaliações políticas são apresentadas como debate."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-pandemia-de-covid-19",
+            "src-wiki-topic-organizacao-mundial-da-saude",
+            "src-wiki-topic-globalizacao",
+            "src-wiki-topic-pandemia-de-covid-19-no-brasil",
+            "src-wiki-topic-donald-trump",
+            "src-wiki-topic-jair-bolsonaro",
+            "src-wiki-topic-desigualdade-economica"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -4091,6 +4091,231 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'antissemitismo',
+    label: 'Antissemitismo',
+    metaDescription:
+      'Antissemitismo: do antijudaísmo religioso às Cruzadas, ao antissemitismo racial do século XIX, ao nazismo e ao Holocausto, ao Brasil do Estado Novo e aos debates atuais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'holocausto',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o preconceito levou ao extermínio?',
+        reason: 'Liga a história do antissemitismo ao genocídio dos judeus europeus.',
+      },
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        question: 'Por que o antissemitismo era central para o nazismo?',
+        reason: 'Aprofunda o antissemitismo racial como núcleo da ideologia nazista.',
+      },
+      {
+        slug: 'sionismo',
+        relation: 'contraste',
+        question: 'O sionismo foi uma resposta ao antissemitismo?',
+        reason: 'Contrasta o preconceito com o projeto nacional judaico que reagiu a ele.',
+      },
+    ],
+  },
+  {
+    slug: 'pandemia-de-covid-19',
+    label: 'Pandemia de covid-19',
+    metaDescription:
+      'Pandemia de covid-19: do surto em Wuhan à declaração da OMS, às quarentenas, às vacinas e à recessão global, à crise no Brasil, à CPI e aos debates sobre a resposta dos governos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'globalizacao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que um vírus se espalhou tão rápido pelo mundo?',
+        reason: 'Liga a pandemia à intensa circulação de pessoas e mercadorias.',
+      },
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        question: 'O que a pandemia revelou sobre o papel do Estado?',
+        reason: 'Aprofunda a discussão sobre saúde pública, quarentenas e capacidade estatal.',
+      },
+      {
+        slug: 'populismo-de-direita',
+        relation: 'contraste',
+        question: 'Por que a pandemia foi politizada?',
+        reason: 'Contrasta as recomendações científicas com a resposta de líderes populistas.',
+      },
+    ],
+  },
+  {
+    slug: 'escandalo-do-mensalao',
+    label: 'Escândalo do mensalão',
+    metaDescription:
+      'Escândalo do mensalão: da entrevista de Roberto Jefferson em 2005 às cassações, à denúncia ao STF, ao julgamento de 2012 e aos debates sobre corrupção e financiamento de campanhas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que o mensalão revelou sobre a Nova República?',
+        reason: 'Liga o escândalo às práticas políticas do Brasil redemocratizado.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'aprofundamento',
+        question: 'Como as instituições de 1988 reagiram ao escândalo?',
+        reason:
+          'Aprofunda o papel do Ministério Público e do STF criados ou fortalecidos pela Constituição.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'Comprar votos no Congresso corrompe a democracia?',
+        reason: 'Contrasta a representação democrática com a compra de apoio parlamentar.',
+      },
+    ],
+  },
+  {
+    slug: 'partido-comunista-da-china',
+    label: 'Partido Comunista da China',
+    metaDescription:
+      'Partido Comunista da China: da fundação em 1921 à vitória de 1949, ao maoismo, às reformas de Deng Xiaoping, a Tiananmen e ao poder de Xi Jinping.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'maoismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que restou do maoismo no partido atual?',
+        reason: 'Liga o partido à doutrina de seu principal fundador.',
+      },
+      {
+        slug: 'guerra-civil-chinesa',
+        relation: 'aprofundamento',
+        question: 'Como o partido chegou ao poder?',
+        reason: 'Aprofunda a guerra contra o Kuomintang que levou à vitória de 1949.',
+      },
+      {
+        slug: 'dissolucao-da-uniao-sovietica',
+        relation: 'contraste',
+        question: 'Por que o partido chinês sobreviveu e o soviético não?',
+        reason: 'Contrasta a permanência do PCC com o colapso do comunismo soviético.',
+      },
+    ],
+  },
+  {
+    slug: 'salario-minimo',
+    label: 'Salário mínimo',
+    metaDescription:
+      'Salário mínimo: das primeiras leis na Oceania ao New Deal, à criação no Brasil por Vargas, à Constituição de 1988, à política de valorização e ao debate sobre emprego e pobreza.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'trabalhismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o salário mínimo é símbolo do trabalhismo?',
+        reason: 'Liga o piso salarial à legislação trabalhista da era Vargas.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'aprofundamento',
+        question: 'O salário mínimo estimula a economia?',
+        reason: 'Aprofunda a defesa keynesiana da demanda e da estabilidade.',
+      },
+      {
+        slug: 'escola-austriaca',
+        relation: 'contraste',
+        question: 'O salário mínimo causa desemprego?',
+        reason: 'Contrasta a regulação salarial com a crítica liberal à intervenção nos preços.',
+      },
+    ],
+  },
+  {
+    slug: 'mahatma-gandhi',
+    label: 'Mahatma Gandhi',
+    metaDescription:
+      'Mahatma Gandhi: da desobediência civil na África do Sul à Marcha do Sal, à independência e à partilha da Índia, ao assassinato em 1948 e à herança da não violência.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'descolonizacao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a independência indiana inspirou a descolonização?',
+        reason: 'Liga Gandhi ao fim dos impérios coloniais depois de 1945.',
+      },
+      {
+        slug: 'direitos-civis',
+        relation: 'aprofundamento',
+        question: 'Como a não violência chegou aos Estados Unidos?',
+        reason: 'Aprofunda a influência de Gandhi sobre Martin Luther King.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'contraste',
+        question: 'A mudança social exige violência?',
+        reason: 'Contrasta a não violência com as tradições revolucionárias armadas.',
+      },
+    ],
+  },
+  {
+    slug: 'margaret-thatcher',
+    label: 'Margaret Thatcher',
+    metaDescription:
+      'Margaret Thatcher: da eleição de 1979 às privatizações, ao confronto com os sindicatos, à Guerra das Malvinas, à aliança com Reagan e aos debates sobre o thatcherismo e o neoliberalismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que Thatcher se tornou símbolo do neoliberalismo?',
+        reason: 'Liga o thatcherismo à virada liberal das décadas de 1980 e 1990.',
+      },
+      {
+        slug: 'neoconservadorismo',
+        relation: 'aprofundamento',
+        question: 'Como Thatcher e Reagan uniram mercado e Guerra Fria?',
+        reason: 'Aprofunda a aliança anglo-americana contra a União Soviética.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'O que Thatcher desmontou do consenso do pós-guerra?',
+        reason: 'Contrasta o thatcherismo com o Estado de bem-estar social-democrata.',
+      },
+    ],
+  },
+  {
+    slug: 'democracia-direta',
+    label: 'Democracia direta',
+    metaDescription:
+      'Democracia direta: da assembleia ateniense a Rousseau, aos referendos suíços, aos plebiscitos e à iniciativa popular no Brasil e aos debates sobre participação e tirania da maioria.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que a democracia direta ensina sobre a democracia em geral?',
+        reason: 'Liga a participação direta à história mais ampla da democracia.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'aprofundamento',
+        question: 'Por que anarquistas defendem assembleias?',
+        reason: 'Aprofunda a tradição de autogoverno sem representantes.',
+      },
+      {
+        slug: 'republicanismo',
+        relation: 'contraste',
+        question: 'Representação ou participação direta?',
+        reason: 'Contrasta o governo do povo com o governo por representantes.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

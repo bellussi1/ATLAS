@@ -1,0 +1,363 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-salario-minimo",
+  "slug": "salario-minimo",
+  "kind": "conceito",
+  "classificationNote": "Leitura preparada na Onda 40 ([conferência de IA]). Salário mínimo, das primeiras leis na Oceania ao Brasil de Vargas e aos debates econômicos atuais; sem revisão humana.",
+  "title": "Salário mínimo",
+  "kicker": "Piso legal da remuneração",
+  "summary": "O salário mínimo é a menor remuneração que a lei permite pagar a um trabalhador; criado no fim do século XIX na Oceania e adotado hoje em quase todos os países, ele é defendido como instrumento contra a pobreza e criticado por seus possíveis efeitos sobre o emprego, num debate que atravessa a economia e a política.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 40 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Salário mínimo é a menor remuneração que um empregador pode legalmente pagar a seus empregados por hora, dia ou mês de trabalho. É também o preço mais baixo pelo qual um trabalhador pode vender sua força de trabalho dentro da lei.",
+        "O salário mínimo existe hoje em praticamente todos os países do mundo, com valores, regras de reajuste e coberturas muito diferentes. Em alguns, é fixado em lei nacional; em outros, por setor, região ou negociação coletiva.",
+        "Há grande desacordo sobre se ele é eficaz em atingir seus objetivos. Defensores afirmam que aumenta o nível de vida dos trabalhadores e reduz a pobreza; opositores afirmam que, se for alto o suficiente para ser eficaz, aumenta o desemprego. A medida tem mais apoio no público em geral do que entre economistas."
+      ],
+      "question": "Quem deve decidir o menor salário possível: o mercado ou a lei?",
+      "bridge": "O capítulo seguinte volta às primeiras leis.",
+      "sourceIds": ["src-wiki-topic-salario-minimo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "A ideia de regular salários é antiga. Um decreto do século XIV do rei Eduardo III, da Inglaterra, fixava, ao contrário, um salário máximo, depois que a peste negra reduziu a mão de obra e elevou a remuneração dos trabalhadores.",
+        "As leis modernas de salário mínimo surgiram na Nova Zelândia e na Austrália, entre o fim do século XIX e o início do XX. A colônia de Victoria instituiu suas leis em 1894, e em 1907 o juiz Henry Bournes Higgins decidiu, na chamada sentença Harvester, que uma empresa deveria pagar um salário suficiente para sustentar uma família.",
+        "Em 1909, o Reino Unido adotou leis semelhantes para setores com salários muito baixos, e em 1911 a maioria dos estados australianos já tinha suas próprias regras. A Organização Internacional do Trabalho, criada em 1919, passou a promover convenções sobre o tema.",
+        "Essas primeiras leis responderam a denúncias sobre o chamado trabalho suado, em oficinas de costura e pequenas indústrias onde mulheres e imigrantes trabalhavam longas jornadas por remuneração muito baixa, tema de campanhas de reformadores sociais na Grã-Bretanha e na Austrália."
+      ],
+      "question": "Por que as primeiras leis surgiram na Oceania?",
+      "bridge": "Os princípios mostram as justificativas.",
+      "sourceIds": [
+        "src-wiki-topic-salario-minimo",
+        "src-wiki-topic-organizacao-internacional-do-trabalho"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-organizacao-internacional-do-trabalho"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "A justificativa central é proteger trabalhadores com pouco poder de negociação, impedindo salários tão baixos que não garantam a sobrevivência. Muitas legislações associam o mínimo às necessidades básicas do trabalhador e de sua família.",
+        "Outra justificativa é econômica: um piso salarial elevaria a demanda por bens de consumo e estimularia a produção. Para economistas da escola keynesiana, o salário mínimo providencia estabilidade e crescimento econômico.",
+        "Há também uma justificativa de equidade: limitar a concorrência baseada em salários muito baixos e reduzir a desigualdade de renda, sobretudo entre os trabalhadores menos qualificados.",
+        "A discussão central é se os mercados, sozinhos, podem promover distribuição de renda adequada para os membros menos favorecidos da força de trabalho."
+      ],
+      "question": "Um salário deve cobrir as necessidades de uma família?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-salario-minimo", "src-wiki-topic-escola-keynesiana"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-escola-keynesiana"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Salário nominal é o valor em dinheiro; salário real é o poder de compra desse valor, que depende da inflação. Piso salarial é o mínimo fixado para uma categoria profissional por negociação ou lei.",
+        "Salário mínimo necessário é o valor que, segundo cálculo do Departamento Intersindical de Estatística e Estudos Socioeconômicos, seria suficiente para cobrir as necessidades previstas na Constituição brasileira, bem superior ao mínimo legal.",
+        "Monopsônio é a situação em que um único empregador, ou poucos, dominam o mercado de trabalho de uma região e podem pagar menos do que pagariam com concorrência. Nesse caso, segundo parte dos economistas, um salário mínimo pode aumentar salários sem reduzir o emprego.",
+        "Efeito farol designa a influência do salário mínimo sobre a remuneração de trabalhadores informais, que mesmo sem proteção legal tendem a usar o mínimo como referência."
+      ],
+      "question": "Por que o salário real importa mais que o nominal?",
+      "bridge": "A cronologia acompanha a difusão do mínimo.",
+      "sourceIds": ["src-wiki-topic-salario-minimo", "src-wiki-topic-inflacao"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-inflacao"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Nos Estados Unidos, leis de salário mínimo foram introduzidas em 1938, sob o presidente Franklin D. Roosevelt, como parte do New Deal, depois que a Suprema Corte havia derrubado leis estaduais anteriores.",
+        "No Brasil, o salário mínimo foi instituído no governo de Getúlio Vargas. Previsto em lei de 1936, teve seus valores fixados pelo Decreto-Lei nº 2.162 e passou a vigorar em 1º de maio de 1940, com valores diferentes por região. O primeiro reajuste ocorreu em julho de 1943, ano da Consolidação das Leis do Trabalho.",
+        "Durante a ditadura militar, em dezembro de 1964, foram revogados os artigos da CLT referentes às comissões de salário mínimo, e a política salarial do regime reduziu o valor real do mínimo. A Constituição de 1988 estabeleceu o direito de todo trabalhador a um salário mínimo nacionalmente unificado.",
+        "Em 2003, quando Lula assumiu a presidência, o mínimo era de R$ 200,00. Nos anos seguintes, uma política de valorização combinou reposição da inflação com o crescimento da economia e elevou seu valor real."
+      ],
+      "question": "Por que o valor real do mínimo caiu na ditadura e subiu depois?",
+      "bridge": "O capítulo seguinte apresenta os principais autores.",
+      "sourceIds": [
+        "src-wiki-topic-salario-minimo",
+        "src-wiki-topic-franklin-d-roosevelt",
+        "src-wiki-topic-new-deal",
+        "src-wiki-topic-getulio-vargas"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-franklin-d-roosevelt",
+            "wiki-topic-new-deal",
+            "wiki-topic-getulio-vargas"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Sidney e Beatrice Webb defenderam o salário mínimo na Grã-Bretanha como forma de impedir a exploração e de estimular a eficiência das empresas. John Maynard Keynes enfatizou o papel da demanda e da renda dos trabalhadores na economia.",
+        "Economistas da tradição neoclássica e da escola austríaca argumentaram que um preço mínimo acima do equilíbrio reduz a procura por trabalho, prejudicando justamente os menos qualificados. Milton Friedman foi um crítico conhecido da medida.",
+        "Nos anos 1990, os economistas David Card e Alan Krueger estudaram o aumento do mínimo em Nova Jersey e não encontraram queda no emprego em restaurantes, resultado que abriu um longo debate empírico e contribuiu para o Nobel de Card em 2021."
+      ],
+      "question": "Os dados confirmam a teoria de que o mínimo causa desemprego?",
+      "bridge": "As vertentes mostram as posições.",
+      "sourceIds": [
+        "src-wiki-topic-john-maynard-keynes",
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-salario-minimo"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de David Card, Alan Krueger e Henry Bournes Higgins aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-john-maynard-keynes", "wiki-topic-milton-friedman"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Sindicatos, partidos trabalhistas e social-democratas defendem o salário mínimo como direito social e instrumento de redução da pobreza e da desigualdade.",
+        "Liberais e libertários criticam a medida como interferência no contrato entre partes livres, que tiraria do mercado de trabalho formal quem produz menos do que o mínimo exigido.",
+        "Entre economistas, há posições intermediárias: muitos aceitam que aumentos moderados têm pouco efeito sobre o emprego, mas alertam que aumentos muito altos em relação ao salário médio podem ter custos, sobretudo em regiões pobres e para jovens."
+      ],
+      "question": "Existe um valor ideal para o salário mínimo?",
+      "bridge": "As experiências mostram o caso brasileiro.",
+      "sourceIds": ["src-wiki-topic-salario-minimo", "src-wiki-topic-sindicalismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "No Brasil, o salário mínimo tem peso especial porque serve de piso para aposentadorias e benefícios assistenciais. Por isso, seus reajustes afetam diretamente milhões de aposentados e as contas públicas.",
+        "Estudos associam a valorização real do mínimo nos anos 2000 e 2010 à redução da desigualdade de renda e da pobreza, ao lado de programas de transferência de renda. Críticos apontam o impacto sobre a Previdência e sobre a formalização em regiões mais pobres.",
+        "Em outros países, o debate também é intenso: a Alemanha adotou um salário mínimo nacional apenas em 2015, e nos Estados Unidos o valor federal ficou congelado por longos períodos, enquanto estados e cidades fixaram mínimos mais altos."
+      ],
+      "question": "Por que o mínimo brasileiro pesa tanto nas contas públicas?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-salario-minimo", "src-wiki-topic-pobreza"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pobreza"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O debate principal é sobre emprego: o salário mínimo reduz vagas para os menos qualificados ou aumenta a renda sem grandes perdas? As evidências variam conforme o país, o nível do mínimo e a metodologia.",
+        "Outro debate é sobre a regra de reajuste: vincular o mínimo ao crescimento econômico distribui ganhos aos trabalhadores, mas pode pressionar gastos públicos quando benefícios sociais estão atrelados a ele.",
+        "Há ainda a discussão sobre a informalidade: em países com muitos trabalhadores informais, como o Brasil, o mínimo não alcança diretamente todos, embora influencie a remuneração fora do mercado formal.",
+        "Por fim, discute-se se o salário mínimo é o melhor instrumento contra a pobreza ou se transferências de renda e créditos tributários seriam mais eficientes, já que muitos pobres não têm emprego formal e muitos trabalhadores que ganham o mínimo não vivem em famílias pobres."
+      ],
+      "question": "Desvincular benefícios do salário mínimo protege ou prejudica os pobres?",
+      "bridge": "O capítulo seguinte liga o tema a outras leituras.",
+      "sourceIds": ["src-wiki-topic-salario-minimo", "src-wiki-topic-desemprego"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-desemprego"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O salário mínimo dialoga com o trabalhismo e a era Vargas, com a economia keynesiana e a escola austríaca, com o sindicalismo, com o Estado de bem-estar e com o debate sobre neoliberalismo e desigualdade.",
+        "Liga-se também à Constituição de 1988 e ao Plano Real, que mudaram as regras de proteção do poder de compra."
+      ],
+      "question": "Como a inflação corroía o salário mínimo antes do Plano Real?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-sindicalismo",
+        "src-wiki-topic-constituicao-brasileira-de-1988"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-salario-minimo"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Myth and Measurement, de David Card e Alan Krueger, é o estudo que reabriu o debate empírico. Estudos do DIEESE e do Ipea acompanham o salário mínimo brasileiro e seus efeitos.",
+        "Histórias da legislação trabalhista da era Vargas mostram a origem do mínimo no Brasil."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-salario-minimo"],
+      "review": null,
+      "gap": "Referências completas de Card e Krueger e dos estudos do DIEESE e do Ipea aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre salário mínimo, Organização Internacional do Trabalho, escola keynesiana, inflação, Roosevelt, New Deal, Getúlio Vargas, Keynes, Milton Friedman, sindicalismo, pobreza, desemprego e Constituição de 1988.",
+        "As posições dos economistas são apresentadas como debate."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-salario-minimo",
+            "src-wiki-topic-organizacao-internacional-do-trabalho",
+            "src-wiki-topic-escola-keynesiana",
+            "src-wiki-topic-inflacao",
+            "src-wiki-topic-franklin-d-roosevelt",
+            "src-wiki-topic-new-deal",
+            "src-wiki-topic-getulio-vargas",
+            "src-wiki-topic-john-maynard-keynes",
+            "src-wiki-topic-milton-friedman",
+            "src-wiki-topic-sindicalismo",
+            "src-wiki-topic-pobreza",
+            "src-wiki-topic-desemprego",
+            "src-wiki-topic-constituicao-brasileira-de-1988"
+          ]
+        }
+      ]
+    }
+  ]
+}
