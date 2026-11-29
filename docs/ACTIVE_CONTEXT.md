@@ -9,8 +9,9 @@ Estado da frente atual, não histórico (≤ 3 KB). Histórico: [`archive/2026-1
 
 - **Branch:** `develop` à frente de `master` (`v0.22.0`, `c09e1f7`), sem push. Site público ainda em `v0.21.0`.
 - **Bloqueio:** GitHub marcou a conta como spam; workflows cancelados e `git push`/`gh` por token falham. Ao liberar: rodar de novo a Verificação #513, depois `content:publish` (atualiza `baseUrl` para `cdn.bellussi.dev`).
-- **Acervo em `develop`:** 25 coleções, 1.469 entidades, 3.968 relações, 1.937 fontes, 114 leituras listadas (+ `stalinismo` unlisted; Ondas 30–36 até `431e4b24`), 59+ itinerários. Leituras novas só em PT-BR (EN suspenso pelo Enzo).
-- **Não commitado:** lote 2 de performance (`public/_headers`, `_redirects`, scss de home e mapa), coleção `atlas-verbetes-citados` regenerada e raws em `scripts/ingestion/wiki-extract/raw/`.
+- **Acervo em `develop`:** 25 coleções, 1.469 entidades, 3.968 relações, 1.937 fontes, 146 leituras listadas (+ `stalinismo` unlisted; Ondas 30–40), 81 itinerários. Leituras novas só em PT-BR (EN suspenso pelo Enzo).
+- **Performance local:** hospedagem (`61e5b568`), home, mapa e grafo (`a4634b7b`).
+- **Não commitado:** coleção `atlas-verbetes-citados` regenerada e raws em `scripts/ingestion/wiki-extract/raw/`.
 - **Conteúdo IA:** tudo `pending` / `ok: null` com `[conferência de IA]`; publicação é decisão humana.
 
 ## Pendências
@@ -21,7 +22,7 @@ Estado da frente atual, não histórico (≤ 3 KB). Histórico: [`archive/2026-1
 
 ## Próxima ação
 
-Seguir com ondas de temas novos em PT-BR (sessão principal), lacunas do grafo e itinerários (sessões paralelas); commitar o lote de performance, rodar `npm run lint`, `typecheck` e `test`; push e publicação só com aprovação.
+Seguir com ondas de temas novos em PT-BR (sessão principal), lacunas do grafo e itinerários (sessões paralelas); rodar `npm run lint`, `typecheck` e `test`; push e publicação só com aprovação.
 
 ## Mapa rápido
 
