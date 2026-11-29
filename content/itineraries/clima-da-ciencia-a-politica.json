@@ -7,8 +7,8 @@
   "question": "Como um consenso científico sobre o aquecimento global se transformou em disputa política sobre responsabilidades e custos?",
   "deck": "Do aquecimento global ao ambientalismo, à justiça climática e ao ecossocialismo, quatro paradas acompanham a passagem da ciência do clima ao debate político.",
   "summary": "O percurso parte da ciência que atribui o aquecimento global sobretudo às emissões humanas de gases de efeito estufa, sintetizada nos relatórios do IPCC, acompanha o movimento ambiental que a levou à agenda pública, os acordos internacionais e o debate sobre a repartição desigual de responsabilidades, e termina nas propostas que veem na crise climática um problema do próprio modelo econômico.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -26,7 +26,10 @@
         "slug": "aquecimento-global"
       },
       "justification": "Abre pela base científica do debate.",
-      "sourceIds": ["src-cl-ipcc-ar6", "src-cl-britannica-global-warming"]
+      "sourceIds": [
+        "src-cl-ipcc-ar6",
+        "src-cl-britannica-global-warming"
+      ]
     },
     {
       "id": "leitura-ambientalismo",
@@ -39,7 +42,9 @@
       },
       "justification": "Mostra a mobilização social que precedeu o debate climático.",
       "contextEntityId": "wiki-topic-ambientalismo",
-      "sourceIds": ["src-cl-britannica-global-warming"]
+      "sourceIds": [
+        "src-cl-britannica-global-warming"
+      ]
     },
     {
       "id": "leitura-justica-climatica",
@@ -51,7 +56,10 @@
         "slug": "meio-ambiente-e-justica-climatica"
       },
       "justification": "Mostra o problema distributivo da crise.",
-      "sourceIds": ["src-cl-paris", "src-cl-sep-climate-justice"]
+      "sourceIds": [
+        "src-cl-paris",
+        "src-cl-sep-climate-justice"
+      ]
     },
     {
       "id": "leitura-ecossocialismo",
@@ -64,7 +72,9 @@
       },
       "justification": "Mostra a resposta mais radical ao problema.",
       "contextEntityId": "wiki-topic-ecossocialismo",
-      "sourceIds": ["src-cl-sep-climate-justice"]
+      "sourceIds": [
+        "src-cl-sep-climate-justice"
+      ]
     }
   ],
   "branches": [
@@ -87,23 +97,44 @@
       "reason": "Acompanha o líder seringueiro que associou a defesa da Amazônia ao direito dos povos da floresta.",
       "question": "Que papel a Amazônia ocupa no debate climático?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "chico-mendes"
       },
       "convergesAt": "leitura-justica-climatica"
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-ambientalismo",
+      "title": "Rede: correntes ambientais",
+      "reason": "Mostra no grafo as relações entre o ambientalismo, as correntes ecológicas e seus autores e militantes.",
+      "question": "Que autores e movimentos o grafo liga ao ambientalismo?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-ambientalismo"
+      },
+      "convergesAt": "leitura-ecossocialismo"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "conceitos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
       "reason": "Dá acesso a conceitos como efeito estufa, transição energética e justiça climática."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo Estocolmo 1972, a Rio-92 e o Acordo de Paris."
     },
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Reúne organizações internacionais ligadas ao clima."
     }
   ],

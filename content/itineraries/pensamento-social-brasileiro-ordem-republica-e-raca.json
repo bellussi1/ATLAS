@@ -7,8 +7,8 @@
   "question": "Que projetos de nação disputaram o Brasil entre a proclamação da República e a redemocratização, e quem ficou de fora de cada um deles?",
   "deck": "Do positivismo dos militares de 1889 ao integralismo dos anos 1930 e ao quilombismo de Abdias do Nascimento, seis paradas percorrem ideias que tentaram definir a ordem política e o lugar da população negra no país.",
   "summary": "O trajeto parte das matrizes doutrinárias da Primeira República, passa pela crítica republicana e pela reação autoritária do entreguerras e termina na formulação de um projeto político afro-brasileiro, mostrando como cada corrente respondeu à herança da escravidão.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -27,7 +27,10 @@
       },
       "justification": "Abre pelo repertório doutrinário que acompanhou a mudança de regime em 1889.",
       "contextEntityId": "wiki-topic-positivismo",
-      "sourceIds": ["src-psb-sep-comte", "src-psb-decreto-119a"]
+      "sourceIds": [
+        "src-psb-sep-comte",
+        "src-psb-decreto-119a"
+      ]
     },
     {
       "id": "leitura-republicanismo",
@@ -40,7 +43,9 @@
       },
       "justification": "Fornece a régua conceitual usada na parada seguinte para ler a Primeira República.",
       "contextEntityId": "wiki-topic-republicanismo",
-      "sourceIds": ["src-psb-sep-republicanism"]
+      "sourceIds": [
+        "src-psb-sep-republicanism"
+      ]
     },
     {
       "id": "leitura-primeira-republica",
@@ -52,7 +57,11 @@
         "slug": "primeira-republica"
       },
       "justification": "Situa as ideias das paradas anteriores na prática institucional do regime.",
-      "sourceIds": ["src-psb-constituicao-1891", "src-psb-atlas-primeira-republica", "src-psb-lei-aurea"]
+      "sourceIds": [
+        "src-psb-constituicao-1891",
+        "src-psb-atlas-primeira-republica",
+        "src-psb-lei-aurea"
+      ]
     },
     {
       "id": "leitura-integralismo",
@@ -65,7 +74,9 @@
       },
       "justification": "Mostra a vertente que rejeitou a democracia liberal na crise da Primeira República.",
       "contextEntityId": "wiki-topic-integralismo-brasileiro",
-      "sourceIds": ["src-psb-cpdoc-vargas"]
+      "sourceIds": [
+        "src-psb-cpdoc-vargas"
+      ]
     },
     {
       "id": "leitura-quilombismo",
@@ -78,7 +89,10 @@
       },
       "justification": "Fecha o eixo central com a corrente que tomou a herança da escravidão como ponto de partida.",
       "contextEntityId": "wiki-topic-quilombismo",
-      "sourceIds": ["src-psb-quilombismo-regepe", "src-psb-lei-aurea"]
+      "sourceIds": [
+        "src-psb-quilombismo-regepe",
+        "src-psb-lei-aurea"
+      ]
     },
     {
       "id": "verbete-abdias",
@@ -86,12 +100,14 @@
       "reason": "Reúne a trajetória do intelectual, artista e parlamentar fundador do Teatro Experimental do Negro, autor de O quilombismo.",
       "question": "Que percurso intelectual e político conduziu Abdias do Nascimento à formulação do quilombismo?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "abdias-do-nascimento"
       },
       "justification": "Liga a doutrina a seu autor e a outras frentes de atuação do movimento negro.",
       "contextEntityId": "wiki-pessoa-abdias-do-nascimento",
-      "sourceIds": ["src-psb-quilombismo-regepe"]
+      "sourceIds": [
+        "src-psb-quilombismo-regepe"
+      ]
     }
   ],
   "branches": [
@@ -122,15 +138,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os autores e dirigentes citados, de Comte a Abdias do Nascimento."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar as correntes do percurso com outras tradições do acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Situa a abolição, a proclamação da República e a Revolução de 1930 na linha do tempo."
     }
   ],

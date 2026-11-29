@@ -7,8 +7,8 @@
   "question": "A crise ambiental pede reformas dentro da economia de mercado, uma mudança de valores ou a superação do capitalismo?",
   "deck": "Do ambientalismo dos anos 1960 à ecologia profunda, ao ecossocialismo e ao debate sobre justiça climática, seis paradas comparam como diferentes correntes explicam a degradação ambiental e o que propõem contra ela.",
   "summary": "O percurso organiza as respostas políticas à questão ambiental em três famílias, a reformista, a ecocêntrica e a anticapitalista, e as confronta com o problema distributivo da mudança climática e com a experiência dos seringueiros da Amazônia.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -27,7 +27,10 @@
       },
       "justification": "Abre pelo tronco comum das correntes comparadas.",
       "contextEntityId": "wiki-topic-ambientalismo",
-      "sourceIds": ["src-eco-britannica-environmentalism", "src-eco-estocolmo-1972"]
+      "sourceIds": [
+        "src-eco-britannica-environmentalism",
+        "src-eco-estocolmo-1972"
+      ]
     },
     {
       "id": "leitura-ecologia-profunda",
@@ -40,7 +43,10 @@
       },
       "justification": "Representa a vertente que desloca o problema para os valores e a ética.",
       "contextEntityId": "wiki-topic-ecologia-profunda",
-      "sourceIds": ["src-eco-britannica-deep-ecology", "src-eco-sep-environmental-ethics"]
+      "sourceIds": [
+        "src-eco-britannica-deep-ecology",
+        "src-eco-sep-environmental-ethics"
+      ]
     },
     {
       "id": "leitura-ecossocialismo",
@@ -53,7 +59,9 @@
       },
       "justification": "Representa a vertente que desloca o problema para a economia política.",
       "contextEntityId": "wiki-topic-ecossocialismo",
-      "sourceIds": ["src-eco-martinez-alier"]
+      "sourceIds": [
+        "src-eco-martinez-alier"
+      ]
     },
     {
       "id": "leitura-justica-climatica",
@@ -65,7 +73,10 @@
         "slug": "meio-ambiente-e-justica-climatica"
       },
       "justification": "Testa as três correntes diante do problema ambiental de maior escala.",
-      "sourceIds": ["src-eco-sep-climate-justice", "src-eco-paris"]
+      "sourceIds": [
+        "src-eco-sep-climate-justice",
+        "src-eco-paris"
+      ]
     },
     {
       "id": "verbete-chico-mendes",
@@ -73,12 +84,14 @@
       "reason": "Apresenta o líder seringueiro de Xapuri, no Acre, que associou a defesa da floresta ao direito de quem vive dela e foi assassinado em 1988.",
       "question": "O que a luta dos seringueiros acrescenta ao debate entre preservação e desenvolvimento?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "chico-mendes"
       },
       "justification": "Traz para o percurso um caso brasileiro de ecologia ligada ao trabalho e à terra.",
       "contextEntityId": "wiki-pessoa-chico-mendes",
-      "sourceIds": ["src-eco-martinez-alier"]
+      "sourceIds": [
+        "src-eco-martinez-alier"
+      ]
     },
     {
       "id": "rede-ecossocialismo",
@@ -91,7 +104,9 @@
       },
       "justification": "Fecha o percurso com a genealogia documentada das correntes.",
       "contextEntityId": "wiki-topic-ecossocialismo",
-      "sourceIds": ["src-eco-sep-environmental-ethics"]
+      "sourceIds": [
+        "src-eco-sep-environmental-ethics"
+      ]
     }
   ],
   "branches": [
@@ -122,15 +137,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar as correntes ecológicas com as tradições socialistas e liberais do acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne autores e ativistas ambientais citados no percurso."
     },
     {
-      "destination": { "type": "catalogo", "path": "conceitos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
       "reason": "Dá acesso a conceitos como desenvolvimento sustentável e justiça climática."
     }
   ],
