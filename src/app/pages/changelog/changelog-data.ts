@@ -51,6 +51,11 @@ export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
         title: 'Itinerários e navegação',
         items: [
           {
+            scope: 'Revisão',
+            text: 'Ampliação de 76 itinerários com novas paradas, ramos e complementos em inglês, após revisão editorial com conferência de IA.',
+            route: '/itinerarios',
+          },
+          {
             scope: 'Progresso',
             text: 'As paradas visitadas ficam marcadas como lidas durante a sessão, no itinerário e no cartão da listagem.',
             route: '/itinerarios',
