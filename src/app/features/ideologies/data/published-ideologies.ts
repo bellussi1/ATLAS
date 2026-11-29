@@ -165,4 +165,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'mahatma-gandhi': readingSource('mahatma-gandhi'),
   'margaret-thatcher': readingSource('margaret-thatcher'),
   'democracia-direta': readingSource('democracia-direta'),
+  'nikita-khrushchov': readingSource('nikita-khrushchov'),
+  'ronald-reagan': readingSource('ronald-reagan'),
+  'janio-quadros': readingSource('janio-quadros'),
+  'raul-prebisch': readingSource('raul-prebisch'),
+  'milton-friedman': readingSource('milton-friedman'),
+  'aquecimento-global': readingSource('aquecimento-global'),
+  'eurico-gaspar-dutra': readingSource('eurico-gaspar-dutra'),
+  'norberto-bobbio': readingSource('norberto-bobbio'),
 };

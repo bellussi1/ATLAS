@@ -886,6 +886,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Assembleia ateniense, Rousseau e a soberania inalienável, Comuna e conselhos, democracia semidireta suíça, referendo, plebiscito e iniciativa popular, Uruguai e Bolívia, Constituição de 1988, orçamento participativo e a crítica da tirania da maioria.',
   },
+  {
+    slug: 'nikita-khrushchov',
+    title: 'Nikita Khrushchov',
+    summary:
+      'Origem camponesa e operária, carreira sob Stalin, luta pela sucessão em 1953, Discurso Secreto de 1956, degelo, Hungria, grupo antipartido, Sputnik, coexistência pacífica, ruptura sino-soviética, Muro de Berlim, crise dos mísseis e deposição em 1964.',
+  },
+  {
+    slug: 'ronald-reagan',
+    title: 'Ronald Reagan',
+    summary:
+      'Carreira em Hollywood, discurso de 1964, governo da Califórnia, eleição de 1980, economia pelo lado da oferta, déficits, greve dos controladores, Iniciativa de Defesa Estratégica, Contras e Irã-Contras, cúpulas com Gorbachev e herança no Partido Republicano.',
+  },
+  {
+    slug: 'janio-quadros',
+    title: 'Jânio Quadros',
+    summary:
+      'Ascensão em São Paulo, vassoura e moralismo, eleição de 1960 com apoio da UDN, João Goulart vice, política externa independente, condecoração de Che Guevara, renúncia em 1961, crise da legalidade, parlamentarismo, cassação em 1964 e segunda prefeitura.',
+  },
+  {
+    slug: 'raul-prebisch',
+    title: 'Raúl Prebisch',
+    summary:
+      'Formação em Buenos Aires, Banco Central da Argentina, saída sob pressão de Perón, CEPAL e o estudo de 1949, centro e periferia, termos de troca, substituição de importações, UNCTAD, influência sobre Furtado e o desenvolvimentismo e críticas liberais e dependentistas.',
+  },
+  {
+    slug: 'milton-friedman',
+    title: 'Milton Friedman',
+    summary:
+      'Formação em Chicago, função consumo e renda permanente, Capitalismo e liberdade, história monetária e Grande Depressão, curva de Phillips e estagflação, Nobel de 1976, Chile de Pinochet, Livre para escolher, propostas de imposto de renda negativo e vouchers e críticas keynesianas.',
+  },
+  {
+    slug: 'aquecimento-global',
+    title: 'Aquecimento global',
+    summary:
+      'Efeito estufa, Arrhenius, Callendar, Broecker, relatório Charney, Hansen em 1988, IPCC, Rio 92, Quioto, Acordo de Paris e meta de 1,5 °C, aumento de 1,09 °C, impactos, negacionismo, justiça climática e desmatamento no Brasil.',
+  },
+  {
+    slug: 'eurico-gaspar-dutra',
+    title: 'Eurico Gaspar Dutra',
+    summary:
+      'Carreira militar, Ministério da Guerra em 1936, participação no Estado Novo, Força Expedicionária Brasileira, deposição de Vargas, eleição de 1945, Constituição de 1946, proibição dos jogos de azar, cassação do PCB, rompimento com a União Soviética, Plano SALTE e fundação da Arena.',
+  },
+  {
+    slug: 'norberto-bobbio',
+    title: 'Norberto Bobbio',
+    summary:
+      'Formação em Turim, filiação ao Partido Fascista, Justiça e Liberdade, carta de Siena, Resistência e Partido de Ação, positivismo jurídico, democracia como regras do jogo, socialismo liberal, A era dos direitos, Direita e esquerda, senador vitalício e recepção no Brasil.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

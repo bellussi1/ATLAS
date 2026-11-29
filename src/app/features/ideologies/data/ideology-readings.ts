@@ -4316,6 +4316,231 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'nikita-khrushchov',
+    label: 'Nikita Khrushchov',
+    metaDescription:
+      'Nikita Khrushchov: da carreira sob Stalin ao Discurso Secreto de 1956, ao degelo, à repressão na Hungria, à crise dos mísseis de Cuba e à deposição em 1964.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Khrushchov mudou a Guerra Fria?',
+        reason: 'Liga o dirigente ao período mais tenso do confronto entre blocos.',
+      },
+      {
+        slug: 'revolucao-hungara-de-1956',
+        relation: 'aprofundamento',
+        question: 'Por que o degelo não chegou à Hungria?',
+        reason: 'Aprofunda os limites da desestalinização no bloco soviético.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        question: 'Khrushchov rompeu com o stalinismo ou apenas com Stalin?',
+        reason: 'Contrasta a desestalinização com o sistema que ela manteve.',
+      },
+    ],
+  },
+  {
+    slug: 'ronald-reagan',
+    label: 'Ronald Reagan',
+    metaDescription:
+      'Ronald Reagan: de Hollywood à presidência dos Estados Unidos, aos cortes de impostos, à corrida armamentista, aos Contras, à negociação com Gorbachev e à herança conservadora.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'margaret-thatcher',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que unia Reagan e Thatcher?',
+        reason: 'Liga os dois governos da virada liberal e anticomunista dos anos 1980.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Reagan apressou o fim da Guerra Fria?',
+        reason: 'Aprofunda o confronto e a negociação com a União Soviética.',
+      },
+      {
+        slug: 'nova-esquerda',
+        relation: 'contraste',
+        question: 'Por que o reaganismo reagiu aos anos 1960?',
+        reason: 'Contrasta o conservadorismo de Reagan com os movimentos contestatórios.',
+      },
+    ],
+  },
+  {
+    slug: 'janio-quadros',
+    label: 'Jânio Quadros',
+    metaDescription:
+      'Jânio Quadros: da vassoura contra a corrupção à presidência em 1961, à política externa independente, à renúncia, à crise da legalidade e à volta à prefeitura de São Paulo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'populismos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Jânio foi um populista?',
+        reason: 'Liga seu estilo político ao debate sobre populismo no Brasil.',
+      },
+      {
+        slug: 'golpe-de-1964',
+        relation: 'aprofundamento',
+        question: 'Como a renúncia de 1961 levou a 1964?',
+        reason: 'Aprofunda a crise que desestabilizou a democracia de 1946.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question: 'Por que Jânio e Jango representavam projetos diferentes?',
+        reason: 'Contrasta o moralismo janista com o trabalhismo de Goulart.',
+      },
+    ],
+  },
+  {
+    slug: 'raul-prebisch',
+    label: 'Raúl Prebisch',
+    metaDescription:
+      'Raúl Prebisch: do Banco Central argentino à CEPAL, ao manifesto de 1949, à teoria centro-periferia, à substituição de importações, à UNCTAD e à influência no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como as ideias da CEPAL chegaram ao Brasil?',
+        reason: 'Liga Prebisch ao projeto desenvolvimentista latino-americano.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'aprofundamento',
+        question: 'O que Prebisch partilhava com Keynes?',
+        reason: 'Aprofunda o papel do Estado na economia defendido por ambos.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'Por que os neoliberais criticaram a substituição de importações?',
+        reason: 'Contrasta o estruturalismo com a abertura econômica dos anos 1990.',
+      },
+    ],
+  },
+  {
+    slug: 'milton-friedman',
+    label: 'Milton Friedman',
+    metaDescription:
+      'Milton Friedman: da escola de Chicago ao monetarismo, a Capitalismo e liberdade, à crítica da curva de Phillips, ao Nobel de 1976, ao Chile de Pinochet e ao debate com os keynesianos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Friedman foi o principal economista do neoliberalismo?',
+        reason: 'Liga sua obra à virada liberal das décadas de 1970 e 1980.',
+      },
+      {
+        slug: 'golpe-no-chile-1973',
+        relation: 'aprofundamento',
+        question: 'Qual foi o papel de Chicago no Chile de Pinochet?',
+        reason: 'Aprofunda a relação entre a escola de Chicago e a ditadura chilena.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'contraste',
+        question: 'Moeda ou demanda: quem explica a economia?',
+        reason: 'Contrasta o monetarismo com a economia keynesiana.',
+      },
+    ],
+  },
+  {
+    slug: 'aquecimento-global',
+    label: 'Aquecimento global',
+    metaDescription:
+      'Aquecimento global: da descoberta do efeito estufa ao consenso científico, ao IPCC, aos acordos de Quioto e Paris, aos impactos, ao negacionismo e ao papel do Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Quem paga o preço do aquecimento global?',
+        reason: 'Liga a ciência do clima ao debate sobre justiça climática.',
+      },
+      {
+        slug: 'ambientalismo',
+        relation: 'aprofundamento',
+        question: 'Como o clima se tornou a principal causa ambiental?',
+        reason: 'Aprofunda a trajetória do movimento ambientalista.',
+      },
+      {
+        slug: 'revolucao-industrial',
+        relation: 'contraste',
+        question: 'O progresso movido a carvão criou o problema?',
+        reason:
+          'Contrasta o crescimento baseado em combustíveis fósseis com seus custos climáticos.',
+      },
+    ],
+  },
+  {
+    slug: 'eurico-gaspar-dutra',
+    label: 'Eurico Gaspar Dutra',
+    metaDescription:
+      'Eurico Gaspar Dutra: do Estado Novo à deposição de Vargas, à eleição de 1945, à Constituição de 1946, à cassação do PCB e ao alinhamento com os Estados Unidos na Guerra Fria.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'estado-novo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como um ministro do Estado Novo se tornou presidente democrático?',
+        reason: 'Liga Dutra à ditadura de que foi um dos pilares.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Por que o Brasil rompeu com a União Soviética em 1947?',
+        reason: 'Aprofunda o alinhamento brasileiro aos Estados Unidos.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'contraste',
+        question: 'Dutra continuou ou rompeu com Vargas?',
+        reason: 'Contrasta o governo conservador de Dutra com o varguismo.',
+      },
+    ],
+  },
+  {
+    slug: 'norberto-bobbio',
+    label: 'Norberto Bobbio',
+    metaDescription:
+      'Norberto Bobbio: do antifascismo em Turim à teoria da democracia como regras do jogo, ao socialismo liberal, aos direitos humanos, a Direita e esquerda e à influência no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que são as regras do jogo democrático?',
+        reason: 'Liga Bobbio à teoria contemporânea da democracia.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'Os direitos humanos são históricos ou naturais?',
+        reason: 'Aprofunda a tese de Bobbio sobre a era dos direitos.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'contraste',
+        question: 'Como Bobbio passou da adesão formal ao antifascismo?',
+        reason: 'Contrasta sua obra democrática com o regime sob o qual se formou.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));
