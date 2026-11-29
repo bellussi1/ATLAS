@@ -16,66 +16,26 @@
     </h2>
     <p>{{ 'howto.lead' | t }}</p>
   </header>
-  <dl class="howto-purpose" appReveal>
-    @for (item of purpose; track item.termKey; let index = $index) {
-      <div class="howto-purpose__item" data-stagger [style.--stagger]="index">
-        <dt>
-          <span
-            class="howto-purpose__mark"
-            [attr.data-shape]="item.shape"
-            aria-hidden="true"
-          ></span>
-          {{ item.termKey | t }}
-        </dt>
-        <dd>{{ item.textKey | t }}</dd>
-      </div>
-    }
-  </dl>
-  <h3 class="howto-subtitle" appReveal>{{ 'howto.subtitle' | t }}</h3>
-  <div class="howto-paths" appReveal>
-    @let leadItem = lead();
-    <article class="howto-lead" [attr.data-tone]="leadItem.tone">
-      <span class="howto-mark" aria-hidden="true"
-        ><span class="howto-glyph" [attr.data-shape]="leadItem.shape"></span
-      ></span>
-      <h4>
-        <a [routerLink]="leadItem.path">{{ leadItem.verbKey | t }}</a>
-      </h4>
-      <p>{{ leadItem.textKey | t }}</p>
-      <p class="howto-example">
-        <span>{{ 'howto.exampleLabel' | t }}</span>
-        {{ leadItem.example }}
-      </p>
-      <span class="howto-go" aria-hidden="true"><app-icon name="arrow-right" /></span>
-    </article>
-    <ul class="howto-others" [attr.aria-label]="'howto.othersAria' | t">
-      @for (item of others(); track item.id; let index = $index) {
-        <li class="howto-row" [attr.data-tone]="item.tone" data-stagger [style.--stagger]="index">
-          <span class="howto-mark" aria-hidden="true"
-            ><span class="howto-glyph" [attr.data-shape]="item.shape"></span
-          ></span>
-          <h4>
-            <a [routerLink]="item.path" [queryParams]="item.queryParams">{{ item.verbKey | t }}</a>
-          </h4>
-          <p>{{ item.textKey | t }}</p>
-          <p class="howto-example">
-            <span>{{ 'howto.exampleLabel' | t }}</span>
-            {{ item.example }}
-          </p>
-          <span class="howto-go" aria-hidden="true"><app-icon name="arrow-right" /></span>
+  <div class="howto-body" appReveal>
+    <ul class="howto-jumps" [attr.aria-label]="'howto.jumpAria' | t">
+      @for (jump of jumps; track jump.fragment; let index = $index) {
+        <li data-stagger [style.--stagger]="index">
+          <a
+            class="howto-jump atlas-press"
+            [attr.data-tone]="jump.tone"
+            routerLink="/como-usar"
+            [fragment]="jump.fragment"
+          >
+            <span class="howto-jump__swatch" aria-hidden="true"
+              ><span class="howto-jump__glyph" [attr.data-glyph]="jump.glyph"></span
+            ></span>
+            <span class="howto-jump__label">{{ jump.labelKey | t }}</span>
+          </a>
         </li>
       }
     </ul>
-  </div>
-  <p class="howto-archive" appReveal>
-    <span class="howto-archive__copy">
-      {{ 'howto.archive.prompt' | t }}
-      <span class="howto-archive__stats">{{
-        'howto.archive.stats' | t: { verbetes: archive().verbetes, sources: archive().sources }
-      }}</span>
-    </span>
-    <a class="howto-archive__cta atlas-press" routerLink="/acervo"
-      >{{ 'howto.archive.cta' | t }} <app-icon name="arrow-right"
+    <a class="howto-cta atlas-press" routerLink="/como-usar"
+      >{{ 'howto.cta' | t }} <app-icon name="arrow-right"
     /></a>
-  </p>
+  </div>
 </section>
