@@ -173,4 +173,14 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'aquecimento-global': readingSource('aquecimento-global'),
   'eurico-gaspar-dutra': readingSource('eurico-gaspar-dutra'),
   'norberto-bobbio': readingSource('norberto-bobbio'),
+  'thomas-paine': readingSource('thomas-paine'),
+  'joseph-schumpeter': readingSource('joseph-schumpeter'),
+  'robert-owen': readingSource('robert-owen'),
+  'charles-fourier': readingSource('charles-fourier'),
+  'george-washington': readingSource('george-washington'),
+  'partido-da-social-democracia-brasileira': readingSource(
+    'partido-da-social-democracia-brasileira',
+  ),
+  'movimento-democratico-brasileiro': readingSource('movimento-democratico-brasileiro'),
+  'congresso-nacional-do-brasil': readingSource('congresso-nacional-do-brasil'),
 };

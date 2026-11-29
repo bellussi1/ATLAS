@@ -4541,6 +4541,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'thomas-paine',
+    label: 'Thomas Paine',
+    metaDescription:
+      'Thomas Paine: de Senso comum e da independência americana aos Direitos do homem, à Revolução Francesa, à crítica religiosa de A idade da razão e à proposta de renda mínima de Justiça agrária.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Paine levou o Iluminismo às ruas?',
+        reason: 'Liga o panfletário à difusão popular das ideias ilustradas.',
+      },
+      {
+        slug: 'revolucao-francesa',
+        relation: 'aprofundamento',
+        question: 'Por que Paine foi preso pela revolução que defendia?',
+        reason: 'Aprofunda sua participação na Convenção e no Terror.',
+      },
+      {
+        slug: 'tradicionalismo',
+        relation: 'contraste',
+        question: 'Paine ou Burke: razão ou tradição?',
+        reason: 'Contrasta sua defesa dos direitos com a crítica conservadora da revolução.',
+      },
+    ],
+  },
+  {
+    slug: 'joseph-schumpeter',
+    label: 'Joseph Schumpeter',
+    metaDescription:
+      'Joseph Schumpeter: da inovação e do empreendedor à destruição criadora, aos ciclos econômicos, a Capitalismo, socialismo e democracia e à economia da inovação.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que move o capitalismo?',
+        reason: 'Liga Schumpeter à análise da dinâmica capitalista.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'A democracia é só a escolha de quem governa?',
+        reason: 'Aprofunda a concepção competitiva e elitista da democracia.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Por que Schumpeter previu o fim do capitalismo sem ser marxista?',
+        reason: 'Contrasta sua teoria com a de Marx, que admirava e criticava.',
+      },
+    ],
+  },
+  {
+    slug: 'robert-owen',
+    label: 'Robert Owen',
+    metaDescription:
+      'Robert Owen: da fábrica-modelo de New Lanark às comunidades cooperativas de New Harmony, ao sindicalismo, ao cooperativismo e à crítica do socialismo utópico.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'socialismo-utopico',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que torna Owen um socialista utópico?',
+        reason: 'Liga Owen à primeira geração do socialismo.',
+      },
+      {
+        slug: 'sindicalismo',
+        relation: 'aprofundamento',
+        question: 'Como Owen se aproximou do movimento operário?',
+        reason: 'Aprofunda sua participação no sindicalismo britânico dos anos 1830.',
+      },
+      {
+        slug: 'revolucao-industrial',
+        relation: 'contraste',
+        question: 'Pode haver uma fábrica humana?',
+        reason: 'Contrasta a fábrica-modelo de Owen com as condições da Revolução Industrial.',
+      },
+    ],
+  },
+  {
+    slug: 'charles-fourier',
+    label: 'Charles Fourier',
+    metaDescription:
+      'Charles Fourier: da crítica da civilização comercial à teoria das paixões, aos falanstérios, à defesa da igualdade das mulheres e às comunidades fourieristas, inclusive no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'socialismo-utopico',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que Fourier acrescentou ao socialismo utópico?',
+        reason: 'Liga Fourier à primeira geração socialista.',
+      },
+      {
+        slug: 'feminismo',
+        relation: 'aprofundamento',
+        question: 'Por que Fourier defendeu a igualdade das mulheres em 1808?',
+        reason: 'Aprofunda sua crítica da família e da condição feminina.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'contraste',
+        question: 'Falanstério ou associação livre?',
+        reason: 'Contrasta o plano detalhado de Fourier com a recusa anarquista de modelos.',
+      },
+    ],
+  },
+  {
+    slug: 'george-washington',
+    label: 'George Washington',
+    metaDescription:
+      'George Washington: da guerra de independência dos Estados Unidos à Convenção Constitucional, à presidência, ao discurso de despedida e à contradição entre república e escravidão.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'republicanismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que renunciar ao poder fez de Washington um símbolo republicano?',
+        reason: 'Liga Washington à tradição republicana da virtude cívica.',
+      },
+      {
+        slug: 'federalismo',
+        relation: 'aprofundamento',
+        question: 'Como a Constituição americana organizou o poder entre União e estados?',
+        reason: 'Aprofunda o federalismo que Washington ajudou a instituir.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'contraste',
+        question: 'Como conciliar liberdade e escravidão na fundação dos Estados Unidos?',
+        reason: 'Contrasta o ideal republicano com a escravidão que Washington manteve.',
+      },
+    ],
+  },
+  {
+    slug: 'partido-da-social-democracia-brasileira',
+    label: 'Partido da Social Democracia Brasileira',
+    metaDescription:
+      'PSDB: da fundação por dissidentes do PMDB em 1988 ao Plano Real, aos governos Fernando Henrique, às privatizações, à polarização com o PT e ao declínio depois de 2016.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o PSDB nasceu da redemocratização?',
+        reason: 'Liga o partido à transição democrática e à Constituinte.',
+      },
+      {
+        slug: 'plano-real',
+        relation: 'aprofundamento',
+        question: 'Como o Plano Real levou o PSDB ao poder?',
+        reason: 'Aprofunda a estabilização que elegeu Fernando Henrique.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'O PSDB foi de fato social-democrata?',
+        reason: 'Contrasta o nome do partido com as políticas que adotou.',
+      },
+    ],
+  },
+  {
+    slug: 'movimento-democratico-brasileiro',
+    label: 'Movimento Democrático Brasileiro',
+    metaDescription:
+      'MDB: da oposição legal à ditadura em 1966 às vitórias de 1974, às Diretas Já, à Constituinte de Ulysses Guimarães, ao PMDB da Nova República e ao governo Temer.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como fazer oposição dentro de uma ditadura?',
+        reason: 'Liga o MDB à oposição legal ao regime militar.',
+      },
+      {
+        slug: 'diretas-ja',
+        relation: 'aprofundamento',
+        question: 'Qual foi o papel do PMDB nas Diretas Já?',
+        reason: 'Aprofunda a liderança do partido na campanha pelas eleições diretas.',
+      },
+      {
+        slug: 'ai-5',
+        relation: 'contraste',
+        question: 'Por que o regime fechou o Congresso para conter o MDB?',
+        reason: 'Contrasta a oposição parlamentar com o arbítrio do regime.',
+      },
+    ],
+  },
+  {
+    slug: 'congresso-nacional-do-brasil',
+    label: 'Congresso Nacional do Brasil',
+    metaDescription:
+      'Congresso Nacional do Brasil: da Assembleia Geral do Império aos fechamentos da Primeira República, do Estado Novo e da ditadura, à Constituição de 1988, aos impeachments e às CPIs.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que poderes a Constituição de 1988 deu ao Congresso?',
+        reason: 'Liga o Congresso atual à Constituição que o redefiniu.',
+      },
+      {
+        slug: 'imperio-do-brasil',
+        relation: 'aprofundamento',
+        question: 'Como funcionava o parlamento do Império?',
+        reason: 'Aprofunda as origens do Legislativo brasileiro.',
+      },
+      {
+        slug: 'ai-5',
+        relation: 'contraste',
+        question: 'Por que regimes autoritários fecham o parlamento?',
+        reason: 'Contrasta o Legislativo com os fechamentos impostos pela ditadura.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

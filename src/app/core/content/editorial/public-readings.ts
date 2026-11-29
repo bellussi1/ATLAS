@@ -934,6 +934,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Formação em Turim, filiação ao Partido Fascista, Justiça e Liberdade, carta de Siena, Resistência e Partido de Ação, positivismo jurídico, democracia como regras do jogo, socialismo liberal, A era dos direitos, Direita e esquerda, senador vitalício e recepção no Brasil.',
   },
+  {
+    slug: 'thomas-paine',
+    title: 'Thomas Paine',
+    summary:
+      'Origem em Thetford, chegada à América com carta de Franklin, Senso comum em 1776, A crise americana, Os direitos do homem contra Burke, Convenção Nacional francesa, prisão em Paris, A idade da razão, Justiça agrária e a ideia de renda mínima, volta aos Estados Unidos e herança.',
+  },
+  {
+    slug: 'joseph-schumpeter',
+    title: 'Joseph Schumpeter',
+    summary:
+      'Formação em Viena, Teoria do desenvolvimento econômico, ministro das Finanças da Áustria, falência bancária, Bonn e Harvard, Econometric Society, Ciclos econômicos, Capitalismo, socialismo e democracia, destruição criadora, teoria elitista da democracia e os neoschumpeterianos.',
+  },
+  {
+    slug: 'robert-owen',
+    title: 'Robert Owen',
+    summary:
+      'Origem em Newtown, gerência de fábricas em Manchester, New Lanark, jornada de 10,5 horas, escolas infantis, Uma nova visão da sociedade, adesão ao socialismo em 1817, New Harmony, sindicato nacional, bolsas de trabalho, cooperativismo, espiritualismo e crítica de Marx e Engels.',
+  },
+  {
+    slug: 'charles-fourier',
+    title: 'Charles Fourier',
+    summary:
+      'Origem em Besançon, comércio em Lyon, primeiro livro em 1808, teoria das paixões, falanstérios de 400 famílias, quatro fases da história, crítica do comércio, igualdade de gênero, Index, influência em 1848, falanstério do Saí no Brasil e crítica de Marx e Engels.',
+  },
+  {
+    slug: 'george-washington',
+    title: 'George Washington',
+    summary:
+      'Família de proprietários da Virgínia, Regimento da Virgínia, casamento com Martha Custis, Exército Continental, Vale Forge, Yorktown, renúncia ao comando em 1783, Convenção Constitucional, presidência entre 1789 e 1797, discurso de despedida e escravidão em Mount Vernon.',
+  },
+  {
+    slug: 'partido-da-social-democracia-brasileira',
+    title: 'Partido da Social Democracia Brasileira',
+    summary:
+      'Dissidência do PMDB na Constituinte, Covas, Montoro e Fernando Henrique, social-democracia e parlamentarismo, Plano Real, governos FHC, reeleição, privatizações, polarização com o PT de 2003 a 2016, impeachment de Dilma, governo Temer e declínio eleitoral.',
+  },
+  {
+    slug: 'movimento-democratico-brasileiro',
+    title: 'Movimento Democrático Brasileiro',
+    summary:
+      'Bipartidarismo e criação em 1966, oposição consentida, autênticos, eleições de 1974, Pacote de Abril, refundação como PMDB em 1980, governadores de 1982, Diretas Já, Tancredo e Sarney, Constituinte e Ulysses Guimarães, partido guarda-chuva, governo Temer e volta ao nome MDB.',
+  },
+  {
+    slug: 'congresso-nacional-do-brasil',
+    title: 'Congresso Nacional do Brasil',
+    summary:
+      'Assembleia Geral do Império criada em 1824, Senado vitalício, Poder Moderador, bicameralismo republicano de 1891, fechamentos e dissoluções, AI-2, AI-5 e Pacote de Abril, Constituinte de 1987, Constituição de 1988, impeachments, CPIs, foro privilegiado e prédio de Niemeyer.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

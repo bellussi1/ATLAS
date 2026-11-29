@@ -1,0 +1,337 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-robert-owen",
+  "slug": "robert-owen",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 42 ([conferência de IA]). Robert Owen, de New Lanark às comunidades cooperativas e ao movimento operário; sem revisão humana.",
+  "title": "Robert Owen",
+  "kicker": "Industrial e socialista utópico",
+  "summary": "O industrial galês Robert Owen transformou a fábrica de New Lanark numa experiência de reforma social, com jornada reduzida, escolas e melhores moradias, e depois defendeu comunidades cooperativas e a reorganização da sociedade; é considerado um dos fundadores do socialismo e do cooperativismo.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 42 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Robert Owen foi um industrial e reformador social galês, considerado um dos fundadores do socialismo e do cooperativismo e um dos mais importantes socialistas utópicos.",
+        "Tornou-se famoso pela administração da fábrica de algodão de New Lanark, na Escócia, onde reduziu a jornada de trabalho, criou escolas e melhorou as condições de vida dos operários, mantendo a empresa lucrativa.",
+        "Para Owen, o caráter humano é formado por condições que os indivíduos não controlam; por isso, as pessoas não deveriam ser elogiadas nem culpadas por sua situação, e a sociedade deveria criar ambientes que formassem pessoas melhores."
+      ],
+      "question": "Mudar as condições de vida muda as pessoas?",
+      "bridge": "O capítulo seguinte acompanha sua ascensão.",
+      "sourceIds": ["src-wiki-topic-robert-owen", "src-wiki-topic-socialismo-utopico"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-socialismo-utopico"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Owen nasceu em Newtown, no País de Gales, em 14 de maio de 1771, filho de um seleiro e ferreiro. Começou a trabalhar ainda criança como aprendiz de comerciante de tecidos.",
+        "Em Manchester, cidade símbolo da Revolução Industrial, tornou-se gerente de uma fiação de algodão aos vinte anos, revelando talento administrativo e interesse pelas novas máquinas.",
+        "Com sócios, comprou as fábricas de New Lanark, na Escócia, fundadas por David Dale, cuja filha ele desposou. Ali, a partir do início do século XIX, começou suas experiências de reforma.",
+        "Na época, as fábricas britânicas empregavam crianças em jornadas de doze horas ou mais, em ambientes insalubres, e os bairros operários concentravam pobreza, doenças e alcoolismo, condições que Owen considerava responsáveis pelos vícios atribuídos aos trabalhadores."
+      ],
+      "question": "Por que um industrial bem-sucedido se tornou crítico do sistema?",
+      "bridge": "Os princípios mostram sua filosofia social.",
+      "sourceIds": ["src-wiki-topic-robert-owen", "src-wiki-topic-revolucao-industrial"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-revolucao-industrial"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O princípio central de Owen é que o caráter é formado pelo ambiente. Educação, condições de trabalho e moradia adequadas produziriam pessoas racionais, cooperativas e felizes.",
+        "Essa convicção fazia de Owen um otimista radical: se o ambiente fosse transformado, crimes, vícios e conflitos diminuiriam, e a humanidade poderia ser reeducada em poucas gerações.",
+        "Daí derivava a crítica à concorrência, ao lucro individual e à religião, que, segundo ele, culpavam os indivíduos por condições que não escolheram. Em 1817, afirmou publicamente que todas as religiões eram falsas.",
+        "Owen propunha substituir a sociedade competitiva por comunidades cooperativas, com propriedade comum, trabalho partilhado e educação para todos, que se multiplicariam pelo exemplo.",
+        "Diferentemente dos revolucionários, acreditava que a transformação poderia vir da persuasão de governantes e proprietários e da força dos bons exemplos.",
+        "Com o tempo, porém, perdeu a confiança nos governantes e passou a dirigir-se aos próprios trabalhadores, aproximando-se dos sindicatos e das cooperativas operárias.",
+        "Owen escreveu a governantes, parlamentares e monarcas europeus e chegou a apresentar seus planos a congressos internacionais, convencido de que bastaria demonstrar racionalmente as vantagens de seu sistema."
+      ],
+      "question": "O exemplo basta para transformar a sociedade?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-robert-owen", "src-wiki-topic-cooperativismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-cooperativismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Socialismo utópico é o nome dado por Marx e Engels aos primeiros socialistas, como Owen, Fourier e Saint-Simon, que propunham modelos ideais de sociedade sem uma teoria da luta de classes.",
+        "Cooperativismo é o movimento de associações em que os membros são ao mesmo tempo donos e usuários de uma empresa, de consumo, de produção ou de crédito.",
+        "Aldeias de cooperação eram as comunidades propostas por Owen, com algumas centenas a milhares de pessoas, combinando agricultura e indústria. Notas de trabalho eram certificados baseados nas horas trabalhadas, usados em bolsas de troca organizadas por seus seguidores.",
+        "Formação do caráter era a expressão usada por Owen para a educação ampla, que começava na primeira infância e incluía música, dança e atividades ao ar livre, sem castigos físicos, prática inovadora para a época."
+      ],
+      "question": "O dinheiro poderia ser substituído por horas de trabalho?",
+      "bridge": "A cronologia acompanha suas experiências.",
+      "sourceIds": ["src-wiki-topic-robert-owen", "src-wiki-topic-socialismo-utopico"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em New Lanark, Owen reduziu a jornada de trabalho para 10,5 horas diárias, deixou de empregar crianças pequenas e criou, em 1816, uma escola para crianças, considerada uma das primeiras escolas infantis do Reino Unido. Visitantes de toda a Europa iam conhecer a fábrica-modelo.",
+        "Em 1813, publicou Uma nova visão da sociedade e, em 1815, Observações sobre o efeito do sistema manufatureiro. Fez campanha por uma lei que limitasse o trabalho infantil nas fábricas, aprovada em versão mais fraca em 1819.",
+        "Em 1817, passou a defender abertamente o socialismo, o que o texto de referência apresenta como ponto de virada em sua vida. Em 1825, fundou a comunidade de New Harmony, nos Estados Unidos, que fracassou em poucos anos.",
+        "Nos anos 1830, envolveu-se com o movimento operário britânico e com um grande sindicato nacional, que se desfez rapidamente. Em 1854, converteu-se ao espiritualismo. Morreu em Newtown, em 17 de novembro de 1858.",
+        "Nesse período, seus seguidores criaram bolsas nacionais de trabalho, onde artesãos trocavam produtos por notas baseadas nas horas trabalhadas, experiência que durou pouco, mas antecipou debates sobre moedas sociais."
+      ],
+      "question": "Por que New Harmony fracassou?",
+      "bridge": "O capítulo seguinte apresenta aliados e críticos.",
+      "sourceIds": ["src-wiki-topic-robert-owen", "src-wiki-topic-sindicalismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Owen é situado ao lado de Charles Fourier e Henri de Saint-Simon entre os socialistas utópicos. Seus seguidores, os owenistas, organizaram sociedades cooperativas, jornais e bolsas de trabalho.",
+        "Karl Marx e Friedrich Engels reconheceram em Owen um crítico perspicaz do capitalismo industrial e um precursor, mas criticaram sua crença na persuasão das classes dominantes e sua falta de teoria da luta de classes.",
+        "Os Pioneiros de Rochdale, que fundaram em 1844 uma cooperativa de consumo considerada marco do cooperativismo moderno, inspiraram-se em parte nas ideias owenistas.",
+        "O movimento cartista, que lutou nos anos 1830 e 1840 pelo sufrágio masculino universal na Grã-Bretanha, também teve entre seus militantes antigos owenistas, que combinavam reforma política e projetos cooperativos."
+      ],
+      "question": "O cooperativismo é herdeiro do socialismo?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-charles-fourier",
+        "src-wiki-topic-henri-de-saint-simon",
+        "src-wiki-topic-friedrich-engels"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de David Dale, New Lanark, New Harmony e dos Pioneiros de Rochdale aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-charles-fourier",
+            "wiki-topic-henri-de-saint-simon",
+            "person-friedrich-engels"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para o movimento cooperativo, Owen é fundador e inspiração. Para reformadores sociais, é pioneiro da legislação trabalhista, da educação infantil e da responsabilidade social das empresas.",
+        "Para historiadores da educação, sua escola infantil de New Lanark é um marco da pedagogia moderna, pela valorização do jogo, da curiosidade e do afeto no aprendizado das crianças pequenas.",
+        "Para a tradição marxista, é um precursor importante, mas utópico, cujas comunidades isoladas não poderiam transformar o sistema capitalista como um todo.",
+        "Historiadores também destacam o paternalismo de New Lanark: os operários tinham melhores condições, mas sob regras rígidas de disciplina, vigilância e comportamento definidas pelo patrão.",
+        "Outros destacam a contradição entre seu discurso igualitário e sua posição de proprietário, que controlava a vida dos operários e decidia sozinho sobre as regras da comunidade fabril."
+      ],
+      "question": "New Lanark era emancipação ou paternalismo?",
+      "bridge": "As experiências mostram sua herança.",
+      "sourceIds": ["src-wiki-topic-robert-owen", "src-wiki-topic-marxismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "New Lanark manteve-se como fábrica até o século XX e hoje é patrimônio mundial da Unesco, visitado como testemunho da Revolução Industrial e da reforma social.",
+        "O movimento cooperativo se espalhou pelo mundo e chegou ao Brasil no fim do século XIX e no século XX, com cooperativas agrícolas, de consumo e de crédito, que hoje reúnem milhões de associados.",
+        "As propostas de Owen sobre jornada de trabalho, educação infantil e proibição do trabalho de crianças antecederam leis que se tornaram comuns em muitos países.",
+        "Sua ideia de que o ambiente forma o caráter influenciou pedagogos, reformadores urbanos e defensores da educação pública, e reaparece em debates atuais sobre desigualdade de oportunidades e políticas para a primeira infância."
+      ],
+      "question": "Por que o cooperativismo cresceu tanto no Brasil rural?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-robert-owen", "src-wiki-topic-cooperativismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é sobre o sucesso de Owen: New Lanark provou que era possível conciliar lucro e bem-estar, ou foi uma exceção dependente de condições especiais e da personalidade do patrão?",
+        "Os números de New Lanark impressionaram contemporâneos: a fábrica tinha mais de mil trabalhadores e continuava lucrativa, o que Owen usava como prova de que tratar bem os operários não arruinava os negócios.",
+        "O segundo trata do fracasso das comunidades: problemas de organização, conflitos internos, seleção dos membros e isolamento num ambiente capitalista são as explicações mais citadas.",
+        "O terceiro trata de sua atualidade: empresas cooperativas, economia solidária e experiências comunitárias retomam aspectos de suas ideias.",
+        "Há também a discussão sobre sua religiosidade tardia: a conversão ao espiritualismo, em 1854, foi vista por alguns como contradição com seu racionalismo anterior e por outros como continuidade de sua busca por uma nova moral."
+      ],
+      "question": "Comunidades alternativas podem sobreviver num mundo capitalista?",
+      "bridge": "O capítulo seguinte liga Owen a outras leituras.",
+      "sourceIds": ["src-wiki-topic-robert-owen"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "Robert Owen dialoga com o socialismo utópico e Charles Fourier, com a Revolução Industrial, com o sindicalismo e o cooperativismo, com o marxismo, que o criticou, e com o mutualismo e o anarquismo, que também propuseram associações livres de produtores.",
+        "Liga-se também à social-democracia, pelas reformas trabalhistas que antecipou."
+      ],
+      "question": "Reforma ou revolução: onde está Owen?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-socialismo-utopico", "src-wiki-topic-social-democracia"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-robert-owen"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Uma nova visão da sociedade, de 1813, e Observações sobre o efeito do sistema manufatureiro, de 1815, apresentam suas ideias. Do socialismo utópico ao socialismo científico, de Engels, contém a avaliação marxista.",
+        "Histórias do cooperativismo e do movimento operário britânico situam sua influência."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-robert-owen", "src-wiki-topic-friedrich-engels"],
+      "review": null,
+      "gap": "Edições brasileiras das obras de Owen aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Robert Owen, o socialismo utópico, a Revolução Industrial, o cooperativismo, o sindicalismo, Fourier, Saint-Simon, Engels, o marxismo e a social-democracia.",
+        "As avaliações de sua obra são atribuídas a seus intérpretes."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-robert-owen",
+            "src-wiki-topic-socialismo-utopico",
+            "src-wiki-topic-revolucao-industrial",
+            "src-wiki-topic-cooperativismo",
+            "src-wiki-topic-sindicalismo",
+            "src-wiki-topic-charles-fourier",
+            "src-wiki-topic-henri-de-saint-simon",
+            "src-wiki-topic-friedrich-engels",
+            "src-wiki-topic-marxismo",
+            "src-wiki-topic-social-democracia"
+          ]
+        }
+      ]
+    }
+  ]
+}

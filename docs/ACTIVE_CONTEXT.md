@@ -9,7 +9,7 @@ Estado da frente atual, não histórico (≤ 3 KB). Histórico: [`archive/2026-1
 
 - **Branch:** `develop` à frente de `master` (`v0.22.0`, `c09e1f7`), enviado ao GitHub (`origin/develop`). Site público ainda em `v0.21.0`.
 - **GitHub:** `git push` de `develop` voltou a funcionar em 28/11 (`4ff8950b`); workflows e `gh` não reconferidos. Próximo: conferir a Verificação no CI e só então `content:publish` (atualiza `baseUrl` para `cdn.bellussi.dev`), com aprovação.
-- **Acervo em `develop`:** 25 coleções, 1.469 entidades, 3.968 relações, 1.937 fontes, 154 leituras listadas (+ `stalinismo` unlisted; Ondas 30–41), 86 itinerários. Leituras novas só em PT-BR (EN suspenso pelo Enzo).
+- **Acervo em `develop`:** 25 coleções, 1.469 entidades, 3.968 relações, 1.937 fontes, 162 leituras listadas (+ `stalinismo` unlisted; Ondas 30–42), 91 itinerários. Leituras novas só em PT-BR (EN suspenso pelo Enzo).
 - **Performance local:** hospedagem (`61e5b568`), home, mapa e grafo (`a4634b7b`).
 - **Não commitado:** coleção `atlas-verbetes-citados` regenerada e raws em `scripts/ingestion/wiki-extract/raw/`.
 - **Conteúdo IA:** tudo `pending` / `ok: null` com `[conferência de IA]`; publicação é decisão humana.
