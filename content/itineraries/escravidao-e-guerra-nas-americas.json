@@ -5,17 +5,30 @@
   "kind": "historico",
   "title": "Escravidão e guerra nas Américas do século XIX",
   "question": "Que papel as guerras dos anos 1860 tiveram no fim da escravidão nos Estados Unidos e no Brasil, e por que a liberdade não trouxe igualdade?",
-  "deck": "Da Guerra Civil Americana à Guerra do Paraguai, à abolição brasileira e às lutas por direitos civis do século XX, quatro paradas comparam escravidão, guerra e cidadania nas duas maiores sociedades escravistas das Américas.",
+  "deck": "Da Guerra Civil Americana à Guerra do Paraguai, à abolição brasileira e às lutas por direitos civis do século XX, seis paradas comparam escravidão, guerra e cidadania nas duas maiores sociedades escravistas das Américas.",
   "summary": "O percurso põe lado a lado as duas maiores sociedades escravistas das Américas na mesma década: nos Estados Unidos, a guerra de 1861 a 1865 levou à abolição pela Décima Terceira Emenda; no Brasil, a Guerra do Paraguai, de 1864 a 1870, precedeu leis graduais e a abolição de 1888. Termina nas lutas do século XX contra a segregação e a desigualdade que se seguiram.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Guerra Civil Americana, Guerra do Paraguai, escravidão e abolição e direitos civis; fontes verificadas por acesso direto em 28/11/2026 (Proclamação de Emancipação e Décima Terceira Emenda nos National Archives dos Estados Unidos, Lei do Ventre Livre e Lei Áurea no Planalto e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
+    {
+      "id": "parada-escravatura",
+      "title": "A escravidão como ponto de partida",
+      "reason": "Apresenta a instituição em torno da qual giram os conflitos e as medidas de emancipação examinados no percurso.",
+      "question": "Que diferença faz distinguir trabalho compulsório, tráfico e propriedade sobre pessoas antes de comparar as guerras?",
+      "destination": {
+        "type": "verbete",
+        "slug": "escravatura"
+      },
+      "sourceIds": [
+        "src-esc-13th"
+      ]
+    },
     {
       "id": "leitura-guerra-civil-americana",
       "title": "Guerra Civil Americana: a guerra que aboliu a escravidão",
@@ -27,7 +40,11 @@
       },
       "justification": "Abre pelo caso em que a abolição resultou diretamente de uma guerra.",
       "contextEntityId": "wiki-topic-guerra-civil-americana",
-      "sourceIds": ["src-esc-britannica-civil-war", "src-esc-emancipation", "src-esc-13th"]
+      "sourceIds": [
+        "src-esc-britannica-civil-war",
+        "src-esc-emancipation",
+        "src-esc-13th"
+      ]
     },
     {
       "id": "leitura-guerra-do-paraguai",
@@ -40,7 +57,9 @@
       },
       "justification": "Segundo caso: guerra que não aboliu a escravidão, mas acelerou sua crise.",
       "contextEntityId": "wiki-topic-guerra-do-paraguai",
-      "sourceIds": ["src-esc-britannica-triple-alliance"]
+      "sourceIds": [
+        "src-esc-britannica-triple-alliance"
+      ]
     },
     {
       "id": "leitura-escravidao-e-abolicao",
@@ -52,7 +71,24 @@
         "slug": "escravidao-e-abolicao"
       },
       "justification": "Completa o caso brasileiro com a abolição gradual e tardia.",
-      "sourceIds": ["src-esc-ventre-livre", "src-esc-lei-aurea"]
+      "sourceIds": [
+        "src-esc-ventre-livre",
+        "src-esc-lei-aurea"
+      ]
+    },
+    {
+      "id": "parada-cidadania",
+      "title": "Da emancipação ao exercício da cidadania",
+      "reason": "Distingue a supressão do estatuto jurídico da escravidão da disputa subsequente por direitos civis.",
+      "question": "Que direitos precisam ser defendidos mesmo depois de abolida a escravidão?",
+      "destination": {
+        "type": "verbete",
+        "slug": "cidadania"
+      },
+      "sourceIds": [
+        "src-esc-13th",
+        "src-esc-civil-rights-act"
+      ]
     },
     {
       "id": "leitura-direitos-civis",
@@ -65,7 +101,9 @@
       },
       "justification": "Fecha o percurso com as consequências de longo prazo das abolições.",
       "contextEntityId": "wiki-topic-direitos-civis",
-      "sourceIds": ["src-esc-civil-rights-act"]
+      "sourceIds": [
+        "src-esc-civil-rights-act"
+      ]
     }
   ],
   "branches": [
@@ -80,19 +118,40 @@
         "slug": "joaquim-nabuco"
       },
       "convergesAt": "leitura-direitos-civis"
+    },
+    {
+      "id": "ramo-imperio-do-brasil",
+      "fromStop": "leitura-escravidao-e-abolicao",
+      "title": "O Império e a sociedade escravista",
+      "reason": "Volta à formação do Estado imperial para situar o alcance das mudanças jurídicas antes de passar ao caso dos Estados Unidos.",
+      "question": "O que muda quando uma sociedade construída sobre escravidão extingue juridicamente essa instituição?",
+      "destination": {
+        "type": "leitura",
+        "slug": "imperio-do-brasil"
+      },
+      "convergesAt": "leitura-direitos-civis"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo as duas guerras, as leis de emancipação e a abolição de 1888."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne governantes, abolicionistas e lideranças dos direitos civis."
     },
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Dá acesso aos registros de Estados Unidos, Brasil, Paraguai, Argentina e Uruguai."
     }
   ],

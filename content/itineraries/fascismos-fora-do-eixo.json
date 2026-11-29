@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Fascismos fora do Eixo: Grã-Bretanha, Espanha, Áustria e Brasil",
   "question": "Por que movimentos inspirados no fascismo italiano surgiram em países tão diferentes, e por que alguns chegaram ao poder e outros não?",
-  "deck": "Do fascismo italiano à União Britânica de Fascistas, à Falange, ao austrofascismo e ao integralismo, cinco paradas comparam a difusão do modelo fascista nos anos 1930.",
+  "deck": "Do fascismo italiano à União Britânica de Fascistas, à Falange, ao austrofascismo e ao integralismo, seis paradas comparam a difusão do modelo fascista nos anos 1930.",
   "summary": "O percurso parte do modelo italiano e compara quatro casos: o movimento de Oswald Mosley, que não conquistou o poder numa democracia consolidada; a Falange, absorvida pelo regime de Franco; o regime corporativo católico austríaco, que se opôs ao nazismo; e a Ação Integralista Brasileira, posta na ilegalidade pelo Estado Novo.",
   "updatedAt": "2026-11-29",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de fascismo, Oswald Mosley, falangismo, austrofascismo e integralismo brasileiro; fontes verificadas por acesso direto em 29/11/2026 (exposição do FGV CPDOC e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pelo modelo comum aos casos comparados.",
       "contextEntityId": "wiki-topic-fascismo",
-      "sourceIds": ["src-fe-britannica-fascism"]
+      "sourceIds": [
+        "src-fe-britannica-fascism"
+      ]
     },
     {
       "id": "leitura-mosley",
@@ -39,7 +41,10 @@
         "slug": "oswald-mosley"
       },
       "justification": "Caso de fracasso numa democracia consolidada.",
-      "sourceIds": ["src-fe-britannica-mosley", "src-fe-britannica-buf"]
+      "sourceIds": [
+        "src-fe-britannica-mosley",
+        "src-fe-britannica-buf"
+      ]
     },
     {
       "id": "leitura-falangismo",
@@ -52,7 +57,22 @@
       },
       "justification": "Caso de incorporação a uma ditadura militar.",
       "contextEntityId": "wiki-topic-falangismo",
-      "sourceIds": ["src-fe-britannica-falange"]
+      "sourceIds": [
+        "src-fe-britannica-falange"
+      ]
+    },
+    {
+      "id": "parada-guerra-civil-espanhola",
+      "title": "Guerra Civil Espanhola: da organização à disputa pelo Estado",
+      "reason": "Situa a Falange na guerra e prepara a comparação com movimentos que atuaram em condições políticas diferentes.",
+      "question": "Como a guerra mudou o papel da Falange na disputa pelo poder?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-civil-espanhola"
+      },
+      "sourceIds": [
+        "src-fe-britannica-falange"
+      ]
     },
     {
       "id": "leitura-austrofascismo",
@@ -65,7 +85,9 @@
       },
       "justification": "Caso de fascismo católico em conflito com o nazismo.",
       "contextEntityId": "wiki-topic-austrofascismo",
-      "sourceIds": ["src-fe-britannica-dollfuss"]
+      "sourceIds": [
+        "src-fe-britannica-dollfuss"
+      ]
     },
     {
       "id": "leitura-integralismo",
@@ -78,7 +100,9 @@
       },
       "justification": "Caso latino-americano.",
       "contextEntityId": "wiki-topic-integralismo-brasileiro",
-      "sourceIds": ["src-fe-cpdoc-vargas"]
+      "sourceIds": [
+        "src-fe-cpdoc-vargas"
+      ]
     }
   ],
   "branches": [
@@ -93,19 +117,40 @@
         "slug": "benito-mussolini"
       },
       "convergesAt": "leitura-mosley"
+    },
+    {
+      "id": "ramo-corporativismo",
+      "fromStop": "leitura-falangismo",
+      "title": "A organização corporativa como ponto de comparação",
+      "reason": "Apresenta o corporativismo como critério para distinguir propostas de representação social de movimentos de extrema direita.",
+      "question": "Que papel os projetos corporativos reservavam às organizações de trabalhadores e empregadores?",
+      "destination": {
+        "type": "leitura",
+        "slug": "corporativismo"
+      },
+      "convergesAt": "parada-guerra-civil-espanhola"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Reúne os partidos e movimentos fascistas registrados."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1922, 1932, 1933, 1936 e 1937."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso aos líderes fascistas citados."
     }
   ],

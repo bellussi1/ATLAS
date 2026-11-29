@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "A República de 1946: de Dutra ao golpe de 1964",
   "question": "Como a primeira experiência democrática de massas do Brasil durou dezoito anos e terminou num golpe militar?",
-  "deck": "De Eurico Gaspar Dutra a Getúlio Vargas eleito, à renúncia de Jânio Quadros e ao golpe de 1964, cinco paradas acompanham a democracia instituída pela Constituição de 1946.",
+  "deck": "De Eurico Gaspar Dutra a Getúlio Vargas eleito, à renúncia de Jânio Quadros e ao golpe de 1964, seis paradas acompanham a democracia instituída pela Constituição de 1946.",
   "summary": "O percurso segue os presidentes e as crises do período democrático aberto em 1945: o governo Dutra, que promulgou a Constituição de 1946 e alinhou o Brasil aos Estados Unidos, a volta de Vargas pelas urnas e seu suicídio em 1954, a renúncia de Jânio Quadros em 1961, que abriu a crise da posse de João Goulart, e o golpe de 1964.",
-  "updatedAt": "2026-11-28",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Eurico Gaspar Dutra, Getúlio Vargas, Jânio Quadros, trabalhismo e golpe de 1964; fontes verificadas por acesso direto em 28/11/2026 (Constituição de 1946 no Planalto, Atlas Histórico do Brasil do FGV CPDOC e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -71,6 +71,19 @@
       },
       "justification": "Mostra a força política que dominou a reta final do período.",
       "contextEntityId": "wiki-topic-trabalhismo",
+      "sourceIds": [
+        "src-r46-atlas-goulart"
+      ]
+    },
+    {
+      "id": "aprofundar-joao-goulart",
+      "title": "Goulart: da sucessão à crise",
+      "reason": "A leitura acompanha a posse de Goulart após a renúncia de Jânio e o conflito em torno de seu governo.",
+      "question": "Que impasses sobreviveram à solução negociada para a posse?",
+      "destination": {
+        "type": "verbete",
+        "slug": "joao-goulart"
+      },
       "sourceIds": [
         "src-r46-atlas-goulart"
       ]

@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Líderes da Guerra Fria: do degelo de Khrushchov à ofensiva de Reagan",
   "question": "Que papel tiveram as escolhas pessoais dos dirigentes nas fases de tensão e de distensão da Guerra Fria?",
-  "deck": "De Nikita Khrushchov à Revolução Húngara, a Ronald Reagan e ao fim da União Soviética, cinco paradas acompanham dirigentes que marcaram momentos decisivos da Guerra Fria.",
+  "deck": "De Nikita Khrushchov à Revolução Húngara, a Ronald Reagan e ao fim da União Soviética, seis paradas acompanham dirigentes que marcaram momentos decisivos da Guerra Fria.",
   "summary": "O percurso segue Khrushchov, que denunciou os crimes de Stalin em 1956 e abriu um período de degelo, mas reprimiu a Revolução Húngara no mesmo ano e protagonizou a crise dos mísseis em Cuba, e Reagan, que nos anos 1980 combinou retórica anticomunista e corrida armamentista com negociações com Gorbatchov, até o colapso soviético.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Guerra Fria, Nikita Khrushchov, Revolução Húngara de 1956, Ronald Reagan e dissolução da União Soviética; fontes verificadas por acesso direto em 28/11/2026 (verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pelo contexto comum aos dirigentes estudados.",
       "contextEntityId": "wiki-topic-guerra-fria",
-      "sourceIds": ["src-lg-britannica-cold-war"]
+      "sourceIds": [
+        "src-lg-britannica-cold-war"
+      ]
     },
     {
       "id": "leitura-khrushchov",
@@ -39,7 +41,9 @@
         "slug": "nikita-khrushchov"
       },
       "justification": "Primeiro dirigente estudado.",
-      "sourceIds": ["src-lg-britannica-khrushchev"]
+      "sourceIds": [
+        "src-lg-britannica-khrushchev"
+      ]
     },
     {
       "id": "leitura-revolucao-hungara",
@@ -51,7 +55,22 @@
         "slug": "revolucao-hungara-de-1956"
       },
       "justification": "Mostra a contradição do degelo.",
-      "sourceIds": ["src-lg-britannica-hungarian-revolution"]
+      "sourceIds": [
+        "src-lg-britannica-hungarian-revolution"
+      ]
+    },
+    {
+      "id": "parada-primavera-de-praga",
+      "title": "Primavera de Praga: reforma e intervenção no bloco soviético",
+      "reason": "Insere outro episódio de contestação no Leste Europeu para comparação com a Revolução Húngara antes de passar ao governo Reagan.",
+      "question": "Quais limites à reforma interna a comparação entre Hungria e Tchecoslováquia ajuda a identificar?",
+      "destination": {
+        "type": "leitura",
+        "slug": "primavera-de-praga"
+      },
+      "sourceIds": [
+        "src-lg-britannica-cold-war"
+      ]
     },
     {
       "id": "leitura-reagan",
@@ -63,7 +82,9 @@
         "slug": "ronald-reagan"
       },
       "justification": "Segundo dirigente estudado.",
-      "sourceIds": ["src-lg-britannica-reagan"]
+      "sourceIds": [
+        "src-lg-britannica-reagan"
+      ]
     },
     {
       "id": "leitura-dissolucao-urss",
@@ -75,7 +96,9 @@
         "slug": "dissolucao-da-uniao-sovietica"
       },
       "justification": "Desfecho do percurso.",
-      "sourceIds": ["src-lg-britannica-gorbachev"]
+      "sourceIds": [
+        "src-lg-britannica-gorbachev"
+      ]
     }
   ],
   "branches": [
@@ -90,19 +113,40 @@
         "slug": "crise-dos-misseis-de-cuba"
       },
       "convergesAt": "leitura-reagan"
+    },
+    {
+      "id": "ramo-partido-comunista-da-uniao-sovietica",
+      "fromStop": "leitura-reagan",
+      "title": "O partido diante das reformas soviéticas",
+      "reason": "Retoma a dinâmica interna do poder soviético para distinguir as reformas de Gorbatchov da pressão externa discutida na parada anterior.",
+      "question": "Como a posição institucional do partido moldou as alternativas abertas pelas reformas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "partido-comunista-da-uniao-sovietica"
+      },
+      "convergesAt": "leitura-dissolucao-urss"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os dirigentes soviéticos e estadunidenses citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1956, 1962, 1983, 1987 e 1991."
     },
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Dá acesso aos registros das superpotências e de seus aliados."
     }
   ],

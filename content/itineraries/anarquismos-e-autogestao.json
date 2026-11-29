@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Anarquismos e autogestão: do comunismo libertário aos conselhos operários",
   "question": "Como organizar a produção e a distribuição sem patrões, sem mercado capitalista e sem Estado central?",
-  "deck": "Do anarcocomunismo de Kropotkin ao comunismo de conselhos, ao anarcossindicalismo e ao socialismo libertário, cinco paradas comparam modelos de autogestão e as experiências históricas que os testaram.",
+  "deck": "Do anarcocomunismo de Kropotkin ao comunismo de conselhos, ao anarcossindicalismo e ao socialismo libertário, seis paradas comparam modelos de autogestão e as experiências históricas que os testaram.",
   "summary": "O percurso reúne correntes que apostaram na gestão direta da economia pelos próprios trabalhadores e comunidades: a distribuição segundo as necessidades do anarcocomunismo, os conselhos eleitos nos locais de trabalho, o sindicato como base da nova sociedade e as propostas libertárias do século XX, com atenção às diferenças entre elas e aos limites que encontraram.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de anarcocomunismo, comunismo de conselhos, anarcossindicalismo, socialismo libertário e anarquismo; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy, texto de Rudolf Rocker na The Anarchist Library e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,10 @@
       },
       "justification": "Abre pela corrente com o programa econômico mais completo da tradição anarquista.",
       "contextEntityId": "wiki-topic-anarcocomunismo",
-      "sourceIds": ["src-auto-britannica-anarchist-communism", "src-auto-britannica-kropotkin"]
+      "sourceIds": [
+        "src-auto-britannica-anarchist-communism",
+        "src-auto-britannica-kropotkin"
+      ]
     },
     {
       "id": "leitura-comunismo-de-conselhos",
@@ -40,7 +43,9 @@
       },
       "justification": "Mostra uma versão marxista da autogestão, crítica tanto do reformismo quanto do bolchevismo.",
       "contextEntityId": "wiki-topic-comunismo-de-conselhos",
-      "sourceIds": ["src-auto-sep-socialism"]
+      "sourceIds": [
+        "src-auto-sep-socialism"
+      ]
     },
     {
       "id": "leitura-anarcossindicalismo",
@@ -53,7 +58,22 @@
       },
       "justification": "Compara a forma sindical de autogestão com a forma conselhista.",
       "contextEntityId": "wiki-topic-anarcossindicalismo",
-      "sourceIds": ["src-auto-rocker"]
+      "sourceIds": [
+        "src-auto-rocker"
+      ]
+    },
+    {
+      "id": "leitura-sindicalismo-revolucionario",
+      "title": "A ação direta e o local de trabalho",
+      "reason": "Testa a autogestão na prática sindical ao ligar ação direta, organização no trabalho e capacidade de decisão dos trabalhadores.",
+      "question": "Que instituições coletivas poderiam sustentar a autonomia conquistada numa greve?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sindicalismo-revolucionario"
+      },
+      "sourceIds": [
+        "src-auto-rocker"
+      ]
     },
     {
       "id": "leitura-socialismo-libertario",
@@ -66,7 +86,10 @@
       },
       "justification": "Fecha o eixo central com o quadro de conjunto das correntes autogestionárias.",
       "contextEntityId": "wiki-topic-socialismo-libertario",
-      "sourceIds": ["src-auto-sep-anarchism", "src-auto-sep-socialism"]
+      "sourceIds": [
+        "src-auto-sep-anarchism",
+        "src-auto-sep-socialism"
+      ]
     },
     {
       "id": "rede-anarcocomunismo",
@@ -79,7 +102,9 @@
       },
       "justification": "Visão de conjunto das conexões documentadas.",
       "contextEntityId": "wiki-topic-anarcocomunismo",
-      "sourceIds": ["src-auto-sep-anarchism"]
+      "sourceIds": [
+        "src-auto-sep-anarchism"
+      ]
     }
   ],
   "branches": [
@@ -110,15 +135,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar as correntes autogestionárias com o marxismo-leninismo e a social-democracia."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne pensadores e militantes da tradição libertária."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo as revoluções de 1917 a 1919 e a Guerra Civil Espanhola."
     }
   ],

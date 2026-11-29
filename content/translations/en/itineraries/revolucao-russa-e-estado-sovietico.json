@@ -5,10 +5,10 @@
   "slug": "revolucao-russa-e-estado-sovietico",
   "itineraryId": "itinerary-revolucao-russa-e-estado-sovietico",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.0.0",
-  "sourceDigest": "e4e5b2cf4785c40ccc9d9f408ecefd79b1a45abca4775ae7c3f64426b9ae9258",
-  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
-  "preparedAt": "2026-11-25",
+  "sourceVersion": "1.0.1",
+  "sourceDigest": "b46918d326be032e2f7ac212be5fc776794b51c0cc3157677222343d9585949e",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
   "text": {
     "title": "From the Tsarist autocracy to the Soviet state: 1917 and its interpretations",
     "question": "How did the collapse of the Russian Empire in 1917 lead to the Soviets, the Bolshevik seizure of power, and the formation of the Soviet Union?",
@@ -42,6 +42,12 @@
         "reason": "The 1917 events shed light on the classic debate between orthodox Marxism, anarchism, and social democracy regarding state power seizure, council democracy, and economic transition.",
         "question": "What historical lessons did October leave for modern theories of revolution and the state?",
         "justification": "It connects the Russian process to other modern revolutions in the comparative reading of ATLAS."
+      },
+      {
+        "id": "aprofundar-leninismo",
+        "title": "Party and power after the revolution",
+        "reason": "The reading on Leninism compares proposals for revolutionary organization with the formation of the new state.",
+        "question": "What roles did the party and the councils play in Lenin's proposals?"
       },
       {
         "id": "grafo-revolucao-russa",
@@ -80,9 +86,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-25",
-    "reference": "ATLAS-TR-2026-11-25-EN-ITIN-W1",
-    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+    "reviewer": "AI assistant",
+    "reviewedAt": "2026-11-29",
+    "reference": "itineraries-2026-11-29 batch",
+    "note": "[conferência de IA] Tradução assistida por IA, alinhada à estrutura; sem revisão humana."
   }
 }

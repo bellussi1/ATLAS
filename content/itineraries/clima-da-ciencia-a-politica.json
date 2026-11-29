@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Clima: da ciência à política",
   "question": "Como um consenso científico sobre o aquecimento global se transformou em disputa política sobre responsabilidades e custos?",
-  "deck": "Do aquecimento global ao ambientalismo, à justiça climática e ao ecossocialismo, quatro paradas acompanham a passagem da ciência do clima ao debate político.",
+  "deck": "Do aquecimento global ao ambientalismo, à justiça climática e ao ecossocialismo, seis paradas acompanham a passagem da ciência do clima ao debate político.",
   "summary": "O percurso parte da ciência que atribui o aquecimento global sobretudo às emissões humanas de gases de efeito estufa, sintetizada nos relatórios do IPCC, acompanha o movimento ambiental que a levou à agenda pública, os acordos internacionais e o debate sobre a repartição desigual de responsabilidades, e termina nas propostas que veem na crise climática um problema do próprio modelo econômico.",
   "updatedAt": "2026-11-29",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de aquecimento global, ambientalismo, meio ambiente e justiça climática e ecossocialismo; fontes verificadas por acesso direto em 28/11/2026 (relatório-síntese AR6 do IPCC, página da UNFCCC sobre o Acordo de Paris, Stanford Encyclopedia of Philosophy e verbete da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -47,6 +47,19 @@
       ]
     },
     {
+      "id": "leitura-organizacao-multilateral",
+      "title": "O clima na negociação multilateral",
+      "reason": "Dá contexto institucional ao Acordo de Paris e à coordenação entre países por meio da convenção climática.",
+      "question": "Por que a definição de metas nacionais exige negociação internacional?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-organizacao-das-nacoes-unidas"
+      },
+      "sourceIds": [
+        "src-cl-paris"
+      ]
+    },
+    {
       "id": "leitura-justica-climatica",
       "title": "Justiça climática: responsabilidades desiguais",
       "reason": "Discute a responsabilidade histórica desigual entre países e o Acordo de Paris de 2015, que fixou a meta de limitar o aquecimento a bem menos de 2 °C.",
@@ -59,6 +72,20 @@
       "sourceIds": [
         "src-cl-paris",
         "src-cl-sep-climate-justice"
+      ]
+    },
+    {
+      "id": "leitura-desenvolvimentismo",
+      "title": "Transição climática e estratégia de desenvolvimento",
+      "reason": "Relaciona o debate sobre investimentos e transformação produtiva ao problema de financiar a transição climática em economias desiguais.",
+      "question": "Que dilemas surgem quando países precisam financiar, ao mesmo tempo, infraestrutura e descarbonização?",
+      "destination": {
+        "type": "leitura",
+        "slug": "desenvolvimentismo"
+      },
+      "sourceIds": [
+        "src-cl-ipcc-ar6",
+        "src-inf-cepal-1949"
       ]
     },
     {
@@ -158,6 +185,11 @@
       "id": "src-cl-sep-climate-justice",
       "title": "Simon Caney — Climate Justice (Stanford Encyclopedia of Philosophy)",
       "url": "https://plato.stanford.edu/entries/justice-climate/"
+    },
+    {
+      "id": "src-inf-cepal-1949",
+      "title": "Raúl Prebisch — El desarrollo económico de la América Latina y algunos de sus principales problemas (CEPAL, 1949)",
+      "url": "https://repositorio.cepal.org/handle/11362/40010"
     }
   ]
 }

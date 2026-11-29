@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Tortura: do Estado de exceção à proibição absoluta",
   "question": "Como a tortura, condenada desde o Iluminismo, voltou a ser prática de Estado nas ditaduras do século XX e como foi proibida pelo direito internacional?",
-  "deck": "Da tortura como prática estatal ao AI-5, à ditadura militar brasileira, ao Chile de Pinochet, à Lei da Anistia e aos direitos humanos, cinco paradas acompanham a violência de Estado e as respostas jurídicas a ela.",
+  "deck": "Da tortura como prática estatal ao AI-5, à ditadura militar brasileira, ao Chile de Pinochet, à Lei da Anistia e aos direitos humanos, seis paradas acompanham a violência de Estado e as respostas jurídicas a ela.",
   "summary": "O percurso parte da tortura como prática antiga dos sistemas judiciais, condenada pelo Iluminismo e proibida pela Declaração Universal de 1948, acompanha seu uso sistemático pelos regimes militares do Brasil e do Chile, a anistia brasileira de 1979, que também protegeu agentes acusados, e a Convenção da ONU contra a Tortura, de 1984, incorporada ao direito brasileiro pela lei de 1997.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de tortura, AI-5, ditadura militar brasileira, golpe no Chile de 1973, Lei da Anistia e direitos humanos; fontes verificadas por acesso direto em 28/11/2026 (Convenção contra a Tortura no portal do OHCHR, Lei 9.455/1997, AI-5 e Lei da Anistia no Planalto e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,10 @@
         "slug": "tortura"
       },
       "justification": "Abre pelo conceito central do percurso.",
-      "sourceIds": ["src-tt-britannica-torture", "src-tt-convencao"]
+      "sourceIds": [
+        "src-tt-britannica-torture",
+        "src-tt-convencao"
+      ]
     },
     {
       "id": "leitura-ai-5",
@@ -38,7 +41,9 @@
         "slug": "ai-5"
       },
       "justification": "Mostra a base jurídica do Estado de exceção.",
-      "sourceIds": ["src-tt-ai5"]
+      "sourceIds": [
+        "src-tt-ai5"
+      ]
     },
     {
       "id": "leitura-golpe-chile",
@@ -50,7 +55,9 @@
         "slug": "golpe-no-chile-1973"
       },
       "justification": "Caso comparativo do Cone Sul.",
-      "sourceIds": ["src-tt-britannica-pinochet"]
+      "sourceIds": [
+        "src-tt-britannica-pinochet"
+      ]
     },
     {
       "id": "leitura-lei-da-anistia",
@@ -62,7 +69,23 @@
         "slug": "lei-da-anistia"
       },
       "justification": "Mostra a resposta brasileira aos crimes da ditadura.",
-      "sourceIds": ["src-tt-lei-anistia"]
+      "sourceIds": [
+        "src-tt-lei-anistia"
+      ]
+    },
+    {
+      "id": "aprofundar-estado-de-direito",
+      "title": "Limites jurídicos à ação do Estado",
+      "reason": "A leitura de Estado de Direito oferece critérios para discutir controle institucional e responsabilização por abusos.",
+      "question": "Quais controles ajudam a tornar efetiva a proibição da tortura?",
+      "destination": {
+        "type": "leitura",
+        "slug": "estado-de-direito"
+      },
+      "sourceIds": [
+        "src-tt-convencao",
+        "src-tt-lei-9455"
+      ]
     },
     {
       "id": "leitura-direitos-humanos",
@@ -75,7 +98,10 @@
       },
       "justification": "Mostra a resposta normativa à prática.",
       "contextEntityId": "wiki-topic-direitos-humanos",
-      "sourceIds": ["src-tt-convencao", "src-tt-lei-9455"]
+      "sourceIds": [
+        "src-tt-convencao",
+        "src-tt-lei-9455"
+      ]
     }
   ],
   "branches": [
@@ -106,15 +132,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Reúne órgãos de repressão e comissões de verdade."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1968, 1973, 1979, 1984 e 1997."
     },
     {
-      "destination": { "type": "catalogo", "path": "obras" },
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
       "reason": "Dá acesso a leis, convenções e relatórios registrados."
     }
   ],

@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Ditaduras do Cone Sul e justiça de transição",
   "question": "Como Brasil e Chile lidaram, depois das ditaduras, com os crimes cometidos por agentes do Estado?",
-  "deck": "Da ditadura militar brasileira ao golpe chileno de 1973, à Lei da Anistia de 1979 e aos direitos humanos, quatro paradas comparam regimes militares e as escolhas de memória, verdade e justiça que vieram depois.",
+  "deck": "Da ditadura militar brasileira ao golpe chileno de 1973, à Lei da Anistia de 1979 e aos direitos humanos, seis paradas comparam regimes militares e as escolhas de memória, verdade e justiça que vieram depois.",
   "summary": "O percurso compara duas ditaduras militares do Cone Sul e o modo como cada transição tratou a repressão: a anistia brasileira de 1979, que beneficiou também agentes acusados de tortura e foi revisitada pela Comissão Nacional da Verdade, e a experiência chilena depois de Pinochet, à luz das normas internacionais de direitos humanos.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de ditadura militar brasileira, golpe no Chile de 1973, Lei da Anistia e direitos humanos; fontes verificadas por acesso direto em 28/11/2026 (Lei da Anistia e AI-5 no Planalto, Declaração Universal no portal da ONU e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pelo caso brasileiro.",
       "contextEntityId": "wiki-topic-ditadura-militar-brasileira",
-      "sourceIds": ["src-cs-ai5"]
+      "sourceIds": [
+        "src-cs-ai5"
+      ]
     },
     {
       "id": "leitura-golpe-chile",
@@ -39,7 +41,23 @@
         "slug": "golpe-no-chile-1973"
       },
       "justification": "Segundo caso, para comparação.",
-      "sourceIds": ["src-cs-britannica-allende-government", "src-cs-britannica-pinochet"]
+      "sourceIds": [
+        "src-cs-britannica-allende-government",
+        "src-cs-britannica-pinochet"
+      ]
+    },
+    {
+      "id": "leitura-tortura",
+      "title": "Repressão de Estado e proibição da tortura",
+      "reason": "Situa a tortura como prática de repressão e introduz a proibição expressa no artigo 5 da Declaração Universal.",
+      "question": "Como documentar práticas clandestinas de repressão ajuda a aplicar uma proibição jurídica?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tortura"
+      },
+      "sourceIds": [
+        "src-cs-dudh"
+      ]
     },
     {
       "id": "leitura-lei-da-anistia",
@@ -51,7 +69,22 @@
         "slug": "lei-da-anistia"
       },
       "justification": "Mostra a escolha brasileira sobre os crimes da ditadura.",
-      "sourceIds": ["src-cs-lei-anistia"]
+      "sourceIds": [
+        "src-cs-lei-anistia"
+      ]
+    },
+    {
+      "id": "leitura-constituinte",
+      "title": "Reconstrução de garantias constitucionais",
+      "reason": "Acompanha a inserção de garantias e direitos na ordem constitucional posterior à ditadura brasileira.",
+      "question": "Que garantias constitucionais respondem a experiências de repressão política?",
+      "destination": {
+        "type": "leitura",
+        "slug": "constituinte-de-1987"
+      },
+      "sourceIds": [
+        "src-dc-constituicao-1988"
+      ]
     },
     {
       "id": "leitura-direitos-humanos",
@@ -64,7 +97,9 @@
       },
       "justification": "Fecha com o referencial normativo que pressionou as duas transições.",
       "contextEntityId": "wiki-topic-direitos-humanos",
-      "sourceIds": ["src-cs-dudh"]
+      "sourceIds": [
+        "src-cs-dudh"
+      ]
     }
   ],
   "branches": [
@@ -95,15 +130,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "regimes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
       "reason": "Reúne os regimes militares sul-americanos registrados no acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo os golpes de 1964 e 1973, a anistia e as transições."
     },
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Dá acesso a órgãos de repressão e a comissões de verdade."
     }
   ],
@@ -132,6 +176,11 @@
       "id": "src-cs-dudh",
       "title": "Nações Unidas — Declaração Universal dos Direitos Humanos (1948)",
       "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "src-dc-constituicao-1988",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
     }
   ]
 }

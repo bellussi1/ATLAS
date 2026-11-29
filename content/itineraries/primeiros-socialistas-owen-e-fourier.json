@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Os primeiros socialistas: Owen, Fourier e as comunidades cooperativas",
   "question": "Como os primeiros socialistas tentaram reformar a sociedade industrial antes de Marx, e por que suas comunidades fracassaram?",
-  "deck": "Do socialismo utópico a Robert Owen, a Charles Fourier, ao mutualismo e ao marxismo, cinco paradas comparam os projetos de reforma social do início do século XIX.",
+  "deck": "Do socialismo utópico a Robert Owen, a Charles Fourier, ao mutualismo e ao marxismo, seis paradas comparam os projetos de reforma social do início do século XIX.",
   "summary": "O percurso compara dois reformadores: Owen, industrial galês que transformou a fábrica de New Lanark e fundou comunidades nos Estados Unidos, e Fourier, crítico francês da civilização comercial que imaginou os falanstérios. Acompanha também as sociedades de socorro mútuo criadas pelos trabalhadores e a crítica de Marx e Engels, que chamaram esses projetos de utópicos.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de socialismo utópico, Robert Owen, Charles Fourier, mutualismo e marxismo; fontes verificadas por acesso direto em 28/11/2026 (Manifesto do Partido Comunista no Marxists Internet Archive e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pelo conjunto que reúne os autores estudados.",
       "contextEntityId": "wiki-topic-socialismo-utopico",
-      "sourceIds": ["src-ps-britannica-utopian"]
+      "sourceIds": [
+        "src-ps-britannica-utopian"
+      ]
     },
     {
       "id": "leitura-robert-owen",
@@ -39,7 +41,9 @@
         "slug": "robert-owen"
       },
       "justification": "Primeiro reformador comparado.",
-      "sourceIds": ["src-ps-britannica-owen"]
+      "sourceIds": [
+        "src-ps-britannica-owen"
+      ]
     },
     {
       "id": "leitura-charles-fourier",
@@ -51,7 +55,24 @@
         "slug": "charles-fourier"
       },
       "justification": "Segundo reformador comparado.",
-      "sourceIds": ["src-ps-britannica-fourier"]
+      "sourceIds": [
+        "src-ps-britannica-fourier"
+      ]
+    },
+    {
+      "id": "cooperacao-e-instituicoes",
+      "title": "Cooperativismo: como organizar a vida econômica em comum",
+      "reason": "Passa dos projetos de comunidade às formas de cooperação que podem operar em diferentes escalas.",
+      "question": "Quais problemas uma cooperativa resolve sem exigir que toda a sociedade se reorganize de uma só vez?",
+      "destination": {
+        "type": "verbete",
+        "slug": "cooperativismo"
+      },
+      "justification": "Cria uma ponte entre experimentos comunitários e associações voluntárias.",
+      "sourceIds": [
+        "src-ps-britannica-owen",
+        "src-ps-britannica-friendly-society"
+      ]
     },
     {
       "id": "leitura-mutualismo",
@@ -63,7 +84,9 @@
         "slug": "mutualismo-movimento"
       },
       "justification": "Contrapõe a reforma planejada à organização vinda de baixo.",
-      "sourceIds": ["src-ps-britannica-friendly-society"]
+      "sourceIds": [
+        "src-ps-britannica-friendly-society"
+      ]
     },
     {
       "id": "leitura-marxismo",
@@ -75,7 +98,9 @@
         "slug": "marxismo"
       },
       "justification": "Mostra a corrente que sucedeu e criticou os primeiros socialistas.",
-      "sourceIds": ["src-ps-manifesto"]
+      "sourceIds": [
+        "src-ps-manifesto"
+      ]
     }
   ],
   "branches": [
@@ -90,19 +115,40 @@
         "slug": "colonia-cecilia"
       },
       "exit": "Saída para uma experiência comunitária brasileira."
+    },
+    {
+      "id": "ramo-autogestao",
+      "fromStop": "leitura-mutualismo",
+      "convergesAt": "leitura-marxismo",
+      "title": "Da associação voluntária à autogestão",
+      "reason": "Abre uma comparação sobre como organizações de base coordenam trabalho e decisões.",
+      "question": "Que lugar a associação voluntária ocupa em projetos que recusam a direção de cima para baixo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarquismo"
+      }
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os reformadores e socialistas citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar o socialismo utópico com o marxismo e o anarquismo."
     },
     {
-      "destination": { "type": "catalogo", "path": "lugares" },
+      "destination": {
+        "type": "catalogo",
+        "path": "lugares"
+      },
       "reason": "Dá acesso às comunidades e lugares das experiências citadas."
     }
   ],

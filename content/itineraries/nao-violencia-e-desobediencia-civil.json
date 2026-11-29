@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "Não violência e desobediência civil: de Gandhi aos direitos civis",
   "question": "Como a desobediência civil não violenta derrotou um império e leis de segregação, e onde encontrou seus limites?",
-  "deck": "De Mahatma Gandhi à independência indiana, ao movimento pelos direitos civis nos Estados Unidos e à luta contra o apartheid, quatro paradas comparam o uso da não violência como estratégia política.",
+  "deck": "De Mahatma Gandhi à independência indiana, ao movimento pelos direitos civis nos Estados Unidos e à luta contra o apartheid, seis paradas comparam o uso da não violência como estratégia política.",
   "summary": "O percurso parte das campanhas de Gandhi contra o domínio britânico, como a Marcha do Sal de 1930, acompanha a independência da Índia em 1947 no contexto da descolonização, mostra a adoção de métodos semelhantes pelo movimento dos direitos civis nos Estados Unidos e termina na África do Sul, onde a resistência ao apartheid debateu a não violência e a luta armada.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Mahatma Gandhi, descolonização, direitos civis e apartheid; fontes verificadas por acesso direto em 28/11/2026 (Civil Rights Act nos National Archives dos Estados Unidos e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,10 @@
         "slug": "mahatma-gandhi"
       },
       "justification": "Abre pelo formulador da estratégia.",
-      "sourceIds": ["src-nv-britannica-gandhi", "src-nv-britannica-salt-march"]
+      "sourceIds": [
+        "src-nv-britannica-gandhi",
+        "src-nv-britannica-salt-march"
+      ]
     },
     {
       "id": "leitura-descolonizacao",
@@ -39,7 +42,20 @@
       },
       "justification": "Mostra o resultado e os limites da campanha indiana.",
       "contextEntityId": "wiki-topic-descolonizacao",
-      "sourceIds": ["src-nv-britannica-indian-independence"]
+      "sourceIds": [
+        "src-nv-britannica-indian-independence"
+      ]
+    },
+    {
+      "id": "verbete-king",
+      "title": "Martin Luther King Jr.: mobilização e desobediência",
+      "reason": "Situa King no movimento que enfrentou a segregação por meio de campanhas públicas e ação coletiva.",
+      "question": "Como uma campanha pode desafiar uma regra injusta e reivindicar proteção legal?",
+      "destination": {
+        "type": "verbete",
+        "slug": "martin-luther-king-jr"
+      },
+      "justification": "Apresenta uma liderança do movimento antes de examinar o resultado legislativo."
     },
     {
       "id": "leitura-direitos-civis",
@@ -52,7 +68,9 @@
       },
       "justification": "Mostra a difusão internacional da estratégia.",
       "contextEntityId": "wiki-topic-direitos-civis",
-      "sourceIds": ["src-nv-civil-rights-act"]
+      "sourceIds": [
+        "src-nv-civil-rights-act"
+      ]
     },
     {
       "id": "leitura-apartheid",
@@ -65,7 +83,23 @@
       },
       "justification": "Mostra o limite da estratégia diante de um regime repressivo.",
       "contextEntityId": "wiki-topic-apartheid",
-      "sourceIds": ["src-nv-britannica-apartheid"]
+      "sourceIds": [
+        "src-nv-britannica-apartheid"
+      ]
+    },
+    {
+      "id": "verbete-mandela",
+      "title": "Nelson Mandela: os limites da comparação",
+      "reason": "Volta à luta sul-africana para discutir as mudanças de estratégia da oposição ao apartheid.",
+      "question": "Por que a trajetória de Mandela impede reduzir toda a oposição ao apartheid a uma única forma de resistência?",
+      "destination": {
+        "type": "verbete",
+        "slug": "nelson-mandela"
+      },
+      "justification": "Fecha com um contraponto às campanhas estritamente não violentas.",
+      "sourceIds": [
+        "src-nv-britannica-apartheid"
+      ]
     }
   ],
   "branches": [
@@ -80,19 +114,40 @@
         "slug": "jawaharlal-nehru"
       },
       "exit": "Saída biográfica para a Índia independente."
+    },
+    {
+      "id": "ramo-legislacao-segregacao",
+      "fromStop": "leitura-direitos-civis",
+      "convergesAt": "leitura-apartheid",
+      "title": "A lei e a segregação nos Estados Unidos",
+      "reason": "Consulta a lei de 1964 para identificar práticas segregacionistas que ela procurou proibir.",
+      "question": "Que diferença há entre contestar uma prática segregacionista e revogar a regra que a autoriza?",
+      "destination": {
+        "type": "verbete",
+        "slug": "lei-dos-direitos-civis-de-1964"
+      }
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne líderes de movimentos não violentos e anticoloniais."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1930, 1947, 1955, 1960 e 1964."
     },
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Dá acesso aos registros da Índia, dos Estados Unidos e da África do Sul."
     }
   ],

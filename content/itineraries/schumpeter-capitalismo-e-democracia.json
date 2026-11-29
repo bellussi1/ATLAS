@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Schumpeter: inovação, capitalismo e democracia",
   "question": "O capitalismo é movido pela inovação que destrói o velho, e a democracia é apenas a competição entre elites pelo voto?",
-  "deck": "De Joseph Schumpeter ao capitalismo, à Escola Austríaca, à escola keynesiana e à democracia, quatro paradas discutem as teses de um dos economistas mais influentes do século XX.",
+  "deck": "De Joseph Schumpeter ao capitalismo, à Escola Austríaca, à escola keynesiana e à democracia, seis paradas discutem as teses de um dos economistas mais influentes do século XX.",
   "summary": "O percurso parte de Schumpeter, que pôs a inovação e o empreendedor no centro da dinâmica capitalista e cunhou a ideia de destruição criadora, compara suas teses com as da Escola Austríaca e de Keynes e termina em sua definição de democracia como competição entre lideranças pelo voto popular.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Joseph Schumpeter, capitalismo, Escola Austríaca, escola keynesiana e democracia; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,10 @@
         "slug": "joseph-schumpeter"
       },
       "justification": "Abre pelo autor que organiza o percurso.",
-      "sourceIds": ["src-sch-britannica-schumpeter", "src-sch-britannica-creative-destruction"]
+      "sourceIds": [
+        "src-sch-britannica-schumpeter",
+        "src-sch-britannica-creative-destruction"
+      ]
     },
     {
       "id": "leitura-capitalismo",
@@ -38,7 +41,22 @@
         "slug": "capitalismo"
       },
       "justification": "Mostra o objeto da teoria schumpeteriana.",
-      "sourceIds": ["src-sch-britannica-capitalism"]
+      "sourceIds": [
+        "src-sch-britannica-capitalism"
+      ]
+    },
+    {
+      "id": "aprofundar-inovacao",
+      "title": "Inovação e deslocamento econômico",
+      "reason": "Explore no grafo o contexto intelectual de Schumpeter antes de comparar sua explicação da inovação com a tradição austríaca.",
+      "question": "Quem se beneficia da mudança e quem perde espaço com ela?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-joseph-schumpeter"
+      },
+      "sourceIds": [
+        "src-sch-britannica-creative-destruction"
+      ]
     },
     {
       "id": "leitura-escola-austriaca",
@@ -50,7 +68,19 @@
         "slug": "escola-austriaca"
       },
       "justification": "Mostra a tradição de origem do autor.",
-      "sourceIds": ["src-sch-britannica-austrian"]
+      "sourceIds": [
+        "src-sch-britannica-austrian"
+      ]
+    },
+    {
+      "id": "aprofundar-liberalismo",
+      "title": "Mercado e governo representativo",
+      "reason": "A leitura de Liberalismo oferece um contraponto para examinar a comparação entre competição econômica e disputa política.",
+      "question": "Em que ponto a analogia entre consumidores e eleitores deixa de esclarecer a democracia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo"
+      }
     },
     {
       "id": "leitura-democracia",
@@ -62,7 +92,9 @@
         "slug": "democracia"
       },
       "justification": "Mostra a contribuição do autor à teoria política.",
-      "sourceIds": ["src-sch-sep-democracy"]
+      "sourceIds": [
+        "src-sch-sep-democracy"
+      ]
     }
   ],
   "branches": [
@@ -93,15 +125,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os economistas citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar as escolas econômicas registradas."
     },
     {
-      "destination": { "type": "catalogo", "path": "conceitos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
       "reason": "Dá acesso a conceitos como inovação, ciclo econômico e democracia."
     }
   ],

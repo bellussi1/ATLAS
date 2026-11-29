@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Vargas em três tempos: revolução, ditadura e herança trabalhista",
   "question": "Como Getúlio Vargas passou de chefe de uma revolução a ditador e depois a presidente eleito, e o que essa trajetória deixou ao país?",
-  "deck": "Da Revolução de 1930 ao Estado Novo e ao trabalhismo, quatro paradas acompanham os três momentos de Vargas no poder e a tradição política que nasceu deles.",
+  "deck": "Da Revolução de 1930 ao Estado Novo e ao trabalhismo, seis paradas acompanham os três momentos de Vargas no poder e a tradição política que nasceu deles.",
   "summary": "O percurso segue Vargas no governo provisório aberto em 1930, na ditadura do Estado Novo, instaurada em 1937, com fechamento do Congresso e legislação trabalhista, e no segundo governo eleito, encerrado em 1954, e termina no trabalhismo que reivindicou essa herança.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Revolução de 1930, Estado Novo, Getúlio Vargas e trabalhismo; fontes verificadas por acesso direto em 28/11/2026 (exposição do FGV CPDOC e Constituição de 1937 e CLT no Planalto). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Primeiro tempo: o chefe revolucionário.",
       "contextEntityId": "wiki-topic-revolucao-de-1930",
-      "sourceIds": ["src-v3-cpdoc-vargas"]
+      "sourceIds": [
+        "src-v3-cpdoc-vargas"
+      ]
     },
     {
       "id": "leitura-estado-novo",
@@ -39,7 +41,23 @@
         "slug": "estado-novo"
       },
       "justification": "Segundo tempo: o ditador.",
-      "sourceIds": ["src-v3-constituicao-1937", "src-v3-clt-1943"]
+      "sourceIds": [
+        "src-v3-constituicao-1937",
+        "src-v3-clt-1943"
+      ]
+    },
+    {
+      "id": "aprofundar-constituicao-de-1937",
+      "title": "A ordem constitucional do Estado Novo",
+      "reason": "O texto de 1937 permite observar como se organizava o poder durante a ditadura.",
+      "question": "Quais mecanismos concentravam no Executivo decisões antes distribuídas entre instituições?",
+      "destination": {
+        "type": "verbete",
+        "slug": "constituicao-brasileira-de-1937"
+      },
+      "sourceIds": [
+        "src-v3-constituicao-1937"
+      ]
     },
     {
       "id": "leitura-getulio-vargas",
@@ -52,7 +70,9 @@
       },
       "justification": "Terceiro tempo: o presidente eleito.",
       "contextEntityId": "wiki-topic-getulio-vargas",
-      "sourceIds": ["src-v3-cpdoc-vargas"]
+      "sourceIds": [
+        "src-v3-cpdoc-vargas"
+      ]
     },
     {
       "id": "leitura-trabalhismo",
@@ -65,7 +85,22 @@
       },
       "justification": "Fecha com a herança política dos três tempos.",
       "contextEntityId": "wiki-topic-trabalhismo",
-      "sourceIds": ["src-v3-cpdoc-vargas"]
+      "sourceIds": [
+        "src-v3-cpdoc-vargas"
+      ]
+    },
+    {
+      "id": "aprofundar-salario-minimo",
+      "title": "O salário mínimo na política trabalhista",
+      "reason": "O piso salarial permite examinar uma medida concreta da intervenção estatal nas relações de trabalho.",
+      "question": "Como o piso diferenciava a proteção legal da negociação direta sobre salários?",
+      "destination": {
+        "type": "leitura",
+        "slug": "salario-minimo"
+      },
+      "sourceIds": [
+        "src-v3-clt-1943"
+      ]
     }
   ],
   "branches": [
@@ -80,19 +115,40 @@
         "slug": "petrobras"
       },
       "exit": "Saída para a história da Petrobras."
+    },
+    {
+      "id": "ramo-republica-de-1946-comparacao",
+      "fromStop": "leitura-estado-novo",
+      "title": "O retorno a eleições competitivas",
+      "reason": "A ordem republicana aberta em 1946 permite comparar o Estado Novo com o período em que Vargas voltaria pelo voto.",
+      "question": "O que a mudança de regime alterou nas condições da disputa presidencial?",
+      "destination": {
+        "type": "verbete",
+        "slug": "constituicao-brasileira-de-1946"
+      },
+      "convergesAt": "leitura-getulio-vargas"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1930, 1937, 1945, 1950 e 1954."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Reúne o PTB, o PSD e a UDN do período democrático de 1945 a 1964."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso aos aliados e opositores de Vargas."
     }
   ],

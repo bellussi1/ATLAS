@@ -5,15 +5,15 @@
   "kind": "institucional",
   "title": "Segurança coletiva: da Sociedade das Nações à OTAN e à OEA",
   "question": "Por que as tentativas de organizar a paz depois das guerras mundiais seguiram caminhos tão diferentes, do universalismo de 1919 às alianças regionais da Guerra Fria?",
-  "deck": "Da Primeira Guerra Mundial à Sociedade das Nações, à Segunda Guerra, à OTAN e à OEA, cinco paradas comparam modelos de segurança coletiva no século XX.",
+  "deck": "Da Primeira Guerra Mundial à Sociedade das Nações, à Segunda Guerra, à OTAN e à OEA, seis paradas comparam modelos de segurança coletiva no século XX.",
   "summary": "O percurso parte da guerra de 1914 a 1918 e da Sociedade das Nações, criada em 1920 para evitar novos conflitos pela segurança coletiva e pelo desarmamento, acompanha seu fracasso diante das agressões dos anos 1930 e chega às organizações do pós-1945: a aliança militar do Atlântico Norte, de 1949, e a organização regional das Américas, fundada em Bogotá em 1948.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Primeira Guerra Mundial, Sociedade das Nações, Segunda Guerra Mundial, OTAN e OEA; fontes verificadas por acesso direto em 28/11/2026 (Pacto da Sociedade das Nações no Avalon Project da Universidade Yale, Tratado do Atlântico Norte no portal da OTAN e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pelo conflito que motivou a primeira organização universal.",
       "contextEntityId": "wiki-topic-primeira-guerra-mundial",
-      "sourceIds": ["src-sc-britannica-wwi"]
+      "sourceIds": [
+        "src-sc-britannica-wwi"
+      ]
     },
     {
       "id": "leitura-sociedade-das-nacoes",
@@ -39,7 +41,10 @@
         "slug": "sociedade-das-nacoes"
       },
       "justification": "Primeiro modelo: segurança coletiva universal.",
-      "sourceIds": ["src-sc-pacto-sdn", "src-sc-britannica-league"]
+      "sourceIds": [
+        "src-sc-pacto-sdn",
+        "src-sc-britannica-league"
+      ]
     },
     {
       "id": "leitura-segunda-guerra",
@@ -51,7 +56,23 @@
         "slug": "segunda-guerra-mundial"
       },
       "justification": "Liga o fracasso de 1919 às soluções de 1945 em diante.",
-      "sourceIds": ["src-sc-britannica-un"]
+      "sourceIds": [
+        "src-sc-britannica-un"
+      ]
+    },
+    {
+      "id": "aprofundar-organizacao-das-nacoes-unidas",
+      "title": "A Carta da ONU e a segurança coletiva",
+      "reason": "A ONU permite distinguir a segurança coletiva de alcance mundial da defesa mútua prevista numa aliança regional.",
+      "question": "Que diferença existe entre uma decisão do Conselho de Segurança e a defesa mútua entre aliados?",
+      "destination": {
+        "type": "verbete",
+        "slug": "carta-das-nacoes-unidas"
+      },
+      "sourceIds": [
+        "src-sc-britannica-un",
+        "src-sc-tratado-otan"
+      ]
     },
     {
       "id": "leitura-otan",
@@ -63,7 +84,10 @@
         "slug": "otan"
       },
       "justification": "Segundo modelo: aliança militar regional.",
-      "sourceIds": ["src-sc-tratado-otan", "src-sc-britannica-nato"]
+      "sourceIds": [
+        "src-sc-tratado-otan",
+        "src-sc-britannica-nato"
+      ]
     },
     {
       "id": "leitura-oea",
@@ -75,7 +99,9 @@
         "slug": "oea"
       },
       "justification": "Terceiro modelo: organização regional política.",
-      "sourceIds": ["src-sc-britannica-oas"]
+      "sourceIds": [
+        "src-sc-britannica-oas"
+      ]
     }
   ],
   "branches": [
@@ -106,15 +132,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Reúne as organizações internacionais e alianças registradas."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1919, 1945, 1948, 1949 e 1955."
     },
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Dá acesso aos países membros e às potências citadas."
     }
   ],

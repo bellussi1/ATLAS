@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Igreja católica e política: da Reforma ao papa Francisco",
   "question": "Como a Igreja católica respondeu à Reforma, às revoluções modernas e à questão social, e que correntes políticas nasceram dessas respostas?",
-  "deck": "Da Reforma Protestante ao tradicionalismo, à democracia cristã e ao papa Francisco, quatro paradas acompanham a relação entre a Igreja e a política moderna.",
+  "deck": "Da Reforma Protestante ao tradicionalismo, à democracia cristã e ao papa Francisco, seis paradas acompanham a relação entre a Igreja e a política moderna.",
   "summary": "O percurso parte da ruptura de 1517, acompanha a reação tradicionalista às revoluções liberais, a doutrina social inaugurada pela encíclica Rerum novarum, de 1891, que inspirou os partidos democrata-cristãos, e termina no primeiro papa das Américas, que pôs a pobreza e a crise ecológica no centro de seu pontificado.",
   "updatedAt": "2026-11-29",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Reforma Protestante, tradicionalismo, democracia cristã e papa Francisco; fontes verificadas por acesso direto em 29/11/2026 (encíclicas Rerum novarum e Laudato si' no portal do Vaticano e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,9 @@
         "slug": "reforma-protestante"
       },
       "justification": "Abre pela primeira grande crise moderna da Igreja.",
-      "sourceIds": ["src-ic-britannica-reformation"]
+      "sourceIds": [
+        "src-ic-britannica-reformation"
+      ]
     },
     {
       "id": "leitura-tradicionalismo",
@@ -39,7 +41,22 @@
       },
       "justification": "Mostra a resposta conservadora da Igreja às revoluções.",
       "contextEntityId": "wiki-topic-tradicionalismo",
-      "sourceIds": ["src-ic-britannica-maistre"]
+      "sourceIds": [
+        "src-ic-britannica-maistre"
+      ]
+    },
+    {
+      "id": "parada-distributismo",
+      "title": "Propriedade e trabalho na doutrina social",
+      "reason": "Lê a questão da propriedade e do trabalho na encíclica de Leão XIII antes de seguir para os partidos democrata-cristãos.",
+      "question": "Que problema a doutrina social identifica na relação entre propriedade privada e trabalho?",
+      "destination": {
+        "type": "leitura",
+        "slug": "distributismo"
+      },
+      "sourceIds": [
+        "src-ic-rerum-novarum"
+      ]
     },
     {
       "id": "leitura-democracia-crista",
@@ -51,7 +68,10 @@
         "slug": "democracia-crista"
       },
       "justification": "Mostra a reconciliação entre catolicismo e democracia.",
-      "sourceIds": ["src-ic-rerum-novarum", "src-ic-britannica-christian-democracy"]
+      "sourceIds": [
+        "src-ic-rerum-novarum",
+        "src-ic-britannica-christian-democracy"
+      ]
     },
     {
       "id": "leitura-papa-francisco",
@@ -63,7 +83,22 @@
         "slug": "papa-francisco"
       },
       "justification": "Mostra a posição recente da Igreja no debate político.",
-      "sourceIds": ["src-ic-laudato-si"]
+      "sourceIds": [
+        "src-ic-laudato-si"
+      ]
+    },
+    {
+      "id": "parada-meio-ambiente-e-justica-climatica",
+      "title": "A questão ambiental depois da Laudato si’",
+      "reason": "Retoma a dimensão social da encíclica para examinar a distribuição desigual dos impactos ambientais.",
+      "question": "Por que Francisco aproxima o debate ecológico das condições de vida dos grupos mais vulneráveis?",
+      "destination": {
+        "type": "leitura",
+        "slug": "meio-ambiente-e-justica-climatica"
+      },
+      "sourceIds": [
+        "src-ic-laudato-si"
+      ]
     }
   ],
   "branches": [
@@ -78,19 +113,40 @@
         "nodeId": "wiki-topic-igreja-catolica"
       },
       "convergesAt": "leitura-papa-francisco"
+    },
+    {
+      "id": "ramo-joseph-de-maistre",
+      "fromStop": "leitura-tradicionalismo",
+      "title": "Joseph de Maistre e a questão da autoridade",
+      "reason": "Aprofunda a defesa tradicionalista da autoridade antes de retomar outra intervenção católica, voltada à propriedade e ao trabalho.",
+      "question": "Como distinguir a defesa de uma ordem política do diagnóstico sobre a questão social?",
+      "destination": {
+        "type": "leitura",
+        "slug": "joseph-de-maistre"
+      },
+      "convergesAt": "parada-distributismo"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Reúne a Igreja católica e as instituições religiosas registradas."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Dá acesso aos partidos democrata-cristãos."
     },
     {
-      "destination": { "type": "catalogo", "path": "obras" },
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
       "reason": "Reúne encíclicas e documentos citados."
     }
   ],

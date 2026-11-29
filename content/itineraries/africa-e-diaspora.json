@@ -5,15 +5,15 @@
   "kind": "comparativo",
   "title": "África e diáspora: pan-africanismo, independência e luta antirracista",
   "question": "Como africanos e afrodescendentes das Américas construíram projetos comuns de emancipação contra o colonialismo e o racismo?",
-  "deck": "Do pan-africanismo às independências africanas, ao fim do apartheid e ao quilombismo brasileiro, quatro paradas acompanham a circulação de ideias entre a África e a diáspora negra.",
+  "deck": "Do pan-africanismo às independências africanas, ao fim do apartheid e ao quilombismo brasileiro, seis paradas acompanham a circulação de ideias entre a África e a diáspora negra.",
   "summary": "O percurso segue o movimento que nasceu entre intelectuais negros das Américas e do Caribe, ganhou forma nos congressos pan-africanos e orientou líderes das independências, como Kwame Nkrumah em Gana, e mostra seus desdobramentos na luta contra o apartheid e na formulação do quilombismo por Abdias do Nascimento.",
   "updatedAt": "2026-11-29",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de pan-africanismo, descolonização, apartheid e quilombismo; fontes verificadas por acesso direto em 28/11/2026 (declaração de 1960 no portal do OHCHR, artigo da REGEPE no SciELO e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -29,6 +29,19 @@
       "contextEntityId": "wiki-topic-pan-africanismo",
       "sourceIds": [
         "src-afr-britannica-pan-africanism"
+      ]
+    },
+    {
+      "id": "leitura-ordem-colonial",
+      "title": "A ordem colonial contestada",
+      "reason": "Distingue a dominação colonial da soberania que os movimentos de independência reivindicaram.",
+      "question": "Que poderes uma administração colonial exercia sobre os povos que governava?",
+      "destination": {
+        "type": "leitura",
+        "slug": "colonialismo-e-imperialismo"
+      },
+      "sourceIds": [
+        "src-sep-colonialism"
       ]
     },
     {
@@ -60,6 +73,19 @@
       "contextEntityId": "wiki-topic-apartheid",
       "sourceIds": [
         "src-afr-britannica-apartheid"
+      ]
+    },
+    {
+      "id": "leitura-direitos-civis",
+      "title": "Direitos civis e igualdade racial",
+      "reason": "Muda a escala da comparação da segregação sul-africana para a disputa por igualdade legal nos Estados Unidos.",
+      "question": "Que papel a legislação ocupa em cada luta contra a segregação?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-civis"
+      },
+      "sourceIds": [
+        "src-dcs-civil-rights-act"
       ]
     },
     {
@@ -152,6 +178,16 @@
       "id": "src-afr-quilombismo-regepe",
       "title": "Fabrício Batista de Oliveira et al. — Quilombismo como base teórico-prática de emancipação negra no Brasil (REGEPE, SciELO)",
       "url": "https://www.scielo.br/j/regepe/a/VgppHR9JFzCPPgCbnCYQbbN/"
+    },
+    {
+      "id": "src-sep-colonialism",
+      "title": "Stanford Encyclopedia of Philosophy — Colonialism",
+      "url": "https://plato.stanford.edu/entries/colonialism/"
+    },
+    {
+      "id": "src-dcs-civil-rights-act",
+      "title": "National Archives (EUA) — Civil Rights Act (1964)",
+      "url": "https://www.archives.gov/milestone-documents/civil-rights-act"
     }
   ]
 }

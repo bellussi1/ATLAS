@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Impérios, religião e libertação: do domínio colonial ao Vietnã",
   "question": "Como o domínio colonial europeu foi justificado, contestado em nome da religião e da nação e derrotado em guerras de libertação?",
-  "deck": "Do colonialismo e do imperialismo ao islã diante da expansão europeia, ao pan-islamismo, à descolonização e à Guerra do Vietnã, cinco paradas acompanham impérios e resistências.",
+  "deck": "Do colonialismo e do imperialismo ao islã diante da expansão europeia, ao pan-islamismo, à descolonização e à Guerra do Vietnã, seis paradas acompanham impérios e resistências.",
   "summary": "O percurso começa pelas teorias e práticas do colonialismo moderno, examina como sociedades muçulmanas responderam ao avanço europeu com projetos de unidade religiosa, acompanha as independências afro-asiáticas e termina na Guerra do Vietnã, em que a luta anticolonial contra a França se converteu num dos maiores conflitos da Guerra Fria.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de colonialismo e imperialismo, islamismo, pan-islamismo, descolonização e Guerra do Vietnã; fontes verificadas por acesso direto em 28/11/2026 (declaração de 1960 no portal do OHCHR e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,10 @@
         "slug": "colonialismo-e-imperialismo"
       },
       "justification": "Abre pelo sistema contra o qual as paradas seguintes reagiram.",
-      "sourceIds": ["src-imp-britannica-colonialism", "src-imp-britannica-imperialism"]
+      "sourceIds": [
+        "src-imp-britannica-colonialism",
+        "src-imp-britannica-imperialism"
+      ]
     },
     {
       "id": "leitura-islamismo",
@@ -38,7 +41,23 @@
         "slug": "islamismo"
       },
       "justification": "Fornece o contexto religioso e histórico da parada seguinte.",
-      "sourceIds": ["src-imp-britannica-islam"]
+      "sourceIds": [
+        "src-imp-britannica-islam"
+      ]
+    },
+    {
+      "id": "parada-imperio-otomano",
+      "title": "Império Otomano e solidariedade política",
+      "reason": "Situa o pan-islamismo diante do problema de articular vínculos religiosos num mundo marcado por impérios e pressão colonial.",
+      "question": "Que diferença existe entre solidariedade religiosa e lealdade a uma estrutura imperial?",
+      "destination": {
+        "type": "leitura",
+        "slug": "imperio-otomano"
+      },
+      "sourceIds": [
+        "src-imp-britannica-pan-islamism",
+        "src-imp-britannica-imperialism"
+      ]
     },
     {
       "id": "leitura-pan-islamismo",
@@ -51,7 +70,9 @@
       },
       "justification": "Mostra uma resposta religiosa e transnacional ao imperialismo.",
       "contextEntityId": "wiki-topic-pan-islamismo",
-      "sourceIds": ["src-imp-britannica-pan-islamism"]
+      "sourceIds": [
+        "src-imp-britannica-pan-islamism"
+      ]
     },
     {
       "id": "leitura-descolonizacao",
@@ -64,7 +85,9 @@
       },
       "justification": "Mostra o desmonte dos impérios coloniais.",
       "contextEntityId": "wiki-topic-descolonizacao",
-      "sourceIds": ["src-imp-ohchr-1514"]
+      "sourceIds": [
+        "src-imp-ohchr-1514"
+      ]
     },
     {
       "id": "leitura-guerra-do-vietna",
@@ -77,7 +100,9 @@
       },
       "justification": "Fecha com o caso em que descolonização e Guerra Fria se fundiram.",
       "contextEntityId": "wiki-topic-guerra-do-vietna",
-      "sourceIds": ["src-imp-britannica-vietnam-war"]
+      "sourceIds": [
+        "src-imp-britannica-vietnam-war"
+      ]
     }
   ],
   "branches": [
@@ -92,19 +117,40 @@
         "slug": "conferencia-de-bandung"
       },
       "convergesAt": "leitura-guerra-do-vietna"
+    },
+    {
+      "id": "ramo-nao-alinhados",
+      "fromStop": "leitura-descolonizacao",
+      "title": "Independência e ação internacional",
+      "reason": "Acompanha o problema de preservar autonomia diplomática depois da independência antes de voltar ao caso vietnamita.",
+      "question": "Por que obter soberania jurídica e conquistar margem diplomática são desafios distintos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nao-alinhados"
+      },
+      "convergesAt": "leitura-guerra-do-vietna"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Reúne os países colonizadores e colonizados citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo a Partilha da África, a abolição do califado e a queda de Saigon."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar as respostas religiosas, nacionalistas e socialistas ao imperialismo."
     }
   ],

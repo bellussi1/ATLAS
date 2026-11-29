@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Socialismos antes e fora de Moscou",
   "question": "Que caminhos o socialismo imaginou antes da Revolução de 1917 e quais correntes recusaram o modelo soviético depois dela?",
-  "deck": "Das comunidades de Owen e Fourier à crítica de Rosa Luxemburgo aos bolcheviques, à autogestão iugoslava e às tradições libertárias, cinco paradas acompanham socialismos que não seguiram o partido-Estado soviético.",
+  "deck": "Das comunidades de Owen e Fourier à crítica de Rosa Luxemburgo aos bolcheviques, à autogestão iugoslava e às tradições libertárias, seis paradas acompanham socialismos que não seguiram o partido-Estado soviético.",
   "summary": "O percurso mostra que o socialismo não se reduz ao modelo de Moscou: começa pelos reformadores do início do século XIX que Marx e Engels chamaram de utópicos, passa pela defesa da democracia operária por Rosa Luxemburgo, pela ruptura iugoslava de 1948 e pelas correntes anarquistas e libertárias, e compara suas respostas sobre Estado, mercado e democracia.",
-  "updatedAt": "2026-11-28",
-  "version": "1.1.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de socialismo utópico, luxemburguismo, titoísmo, anarquismo e socialismo libertário; fontes verificadas por acesso direto em 28/11/2026 (Manifesto do Partido Comunista no Marxists Internet Archive, Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -77,6 +77,16 @@
       "sourceIds": [
         "src-soc-sep-anarchism"
       ]
+    },
+    {
+      "id": "aprofundar-conselhos-operarios",
+      "title": "Conselhos de trabalhadores e poder de decisão",
+      "reason": "Os conselhos oferecem um caso para comparar organização direta de trabalhadores e direção partidária.",
+      "question": "Quem decide e perante quem os representantes respondem em um conselho?",
+      "destination": {
+        "type": "verbete",
+        "slug": "conselhos-operarios"
+      }
     },
     {
       "id": "leitura-socialismo-libertario",

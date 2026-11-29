@@ -5,17 +5,30 @@
   "kind": "historico",
   "title": "Do lulismo ao impeachment de 2016",
   "question": "Como o ciclo de governos do PT, iniciado em 2003, terminou no impeachment de Dilma Rousseff em 2016?",
-  "deck": "De Lula a Dilma Rousseff, ao Congresso e ao debate sobre a democracia, quatro paradas acompanham a ascensão e a crise dos governos do Partido dos Trabalhadores.",
+  "deck": "De Lula a Dilma Rousseff, ao Congresso e ao debate sobre a democracia, seis paradas acompanham a ascensão e a crise dos governos do Partido dos Trabalhadores.",
   "summary": "O percurso segue os governos de Lula, a eleição de sua sucessora em 2010, a primeira mulher a presidir o país, a crise econômica e política do segundo mandato e o processo de impeachment conduzido pelo Congresso, que afastou Dilma Rousseff em 2016 sob acusação de crime de responsabilidade fiscal, num julgamento cuja legitimidade segue em disputa.",
   "updatedAt": "2026-11-29",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Luiz Inácio Lula da Silva, Dilma Rousseff, Congresso Nacional e democracia; fontes verificadas por acesso direto em 29/11/2026 (Constituição de 1988 no Planalto, Stanford Encyclopedia of Philosophy e verbetes da Britannica). O percurso registra a controvérsia sobre o impeachment sem tomar partido. Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
+    {
+      "id": "leitura-fhc",
+      "title": "A alternância presidencial de 2002",
+      "reason": "Recua ao governo anterior para situar a passagem de poder ao PT na Nova República.",
+      "question": "Que indicações uma alternância entre partidos oferece sobre a competição eleitoral?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fernando-henrique-cardoso"
+      },
+      "sourceIds": [
+        "src-li-britannica-lula"
+      ]
+    },
     {
       "id": "leitura-lula",
       "title": "Lula: o ciclo petista",
@@ -26,7 +39,9 @@
         "slug": "luiz-inacio-lula-da-silva"
       },
       "justification": "Abre pelo início do ciclo.",
-      "sourceIds": ["src-li-britannica-lula"]
+      "sourceIds": [
+        "src-li-britannica-lula"
+      ]
     },
     {
       "id": "leitura-dilma",
@@ -38,7 +53,9 @@
         "slug": "dilma-rousseff"
       },
       "justification": "Mostra a sucessora e o segundo momento do ciclo.",
-      "sourceIds": ["src-li-britannica-dilma"]
+      "sourceIds": [
+        "src-li-britannica-dilma"
+      ]
     },
     {
       "id": "leitura-congresso",
@@ -50,7 +67,22 @@
         "slug": "congresso-nacional-do-brasil"
       },
       "justification": "Mostra a instituição que conduziu o processo.",
-      "sourceIds": ["src-li-constituicao-1988"]
+      "sourceIds": [
+        "src-li-constituicao-1988"
+      ]
+    },
+    {
+      "id": "leitura-constituicao",
+      "title": "Regras constitucionais do impedimento",
+      "reason": "Vincula o papel do Congresso às regras constitucionais para acusação e julgamento do presidente.",
+      "question": "Quais atribuições a Constituição distribui entre a Câmara dos Deputados e o Senado no processo de impedimento?",
+      "destination": {
+        "type": "leitura",
+        "slug": "constituicao-brasileira-de-1988"
+      },
+      "sourceIds": [
+        "src-li-constituicao-1988"
+      ]
     },
     {
       "id": "leitura-democracia",
@@ -62,7 +94,9 @@
         "slug": "democracia"
       },
       "justification": "Mostra a controvérsia sem tomar partido.",
-      "sourceIds": ["src-li-sep-democracy"]
+      "sourceIds": [
+        "src-li-sep-democracy"
+      ]
     }
   ],
   "branches": [
@@ -93,15 +127,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Reúne o PT, o MDB, o PSDB e os partidos das coalizões do período."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 2003, 2010, 2013, 2014 e 2016."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso aos presidentes e parlamentares citados."
     }
   ],

@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Estado de direito: limites ao poder, do Iluminismo a 1988",
   "question": "Como a ideia de que o poder deve obedecer à lei se transformou em instituições, direitos e constituições?",
-  "deck": "Do Estado de direito ao Iluminismo, ao federalismo, aos direitos humanos e à Constituição de 1988, cinco paradas acompanham os mecanismos que limitam o poder.",
+  "deck": "Do Estado de direito ao Iluminismo, ao federalismo, aos direitos humanos e à Constituição de 1988, seis paradas acompanham os mecanismos que limitam o poder.",
   "summary": "O percurso parte do princípio de que governantes também estão subordinados à lei, passa pela crítica iluminista ao poder absoluto e pela separação de poderes, pela divisão territorial do poder no federalismo e pela afirmação internacional dos direitos humanos, e termina na Constituição brasileira de 1988.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Estado de direito, Iluminismo, federalismo, direitos humanos e Constituição de 1988; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy, Declaração Universal no portal da ONU e Constituição de 1988 no Planalto). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -71,6 +71,20 @@
       "contextEntityId": "wiki-topic-direitos-humanos",
       "sourceIds": [
         "src-ed-dudh"
+      ]
+    },
+    {
+      "id": "parada-tortura",
+      "title": "Tortura: limite concreto ao poder de punir",
+      "reason": "Aplica o debate sobre limites do poder à proibição da tortura que aparece nas normas de direitos humanos e na Constituição.",
+      "question": "Que mecanismos fazem uma proibição formal valer diante do abuso estatal?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tortura"
+      },
+      "sourceIds": [
+        "src-ed-dudh",
+        "src-ed-constituicao-1988"
       ]
     },
     {

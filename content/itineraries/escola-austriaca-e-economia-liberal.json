@@ -5,17 +5,30 @@
   "kind": "conceitual",
   "title": "Escola Austríaca e economia liberal: de Menger ao anarcocapitalismo",
   "question": "Como uma escola de teoria econômica nascida em Viena se tornou a principal crítica intelectual ao socialismo e ao planejamento?",
-  "deck": "Da Escola Austríaca ao neoliberalismo, ao anarcocapitalismo e ao objetivismo, quatro paradas acompanham a defesa teórica do mercado e suas consequências políticas.",
+  "deck": "Da Escola Austríaca ao neoliberalismo, ao anarcocapitalismo e ao objetivismo, seis paradas acompanham a defesa teórica do mercado e suas consequências políticas.",
   "summary": "O percurso parte da teoria do valor subjetivo de Carl Menger e da crítica de Mises e Hayek ao cálculo econômico socialista, acompanha a passagem dessas ideias ao programa neoliberal do pós-guerra e termina em duas radicalizações estadunidenses: o anarcocapitalismo de Rothbard e o objetivismo de Ayn Rand.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Escola Austríaca, neoliberalismo, anarcocapitalismo e objetivismo; fontes verificadas por acesso direto em 28/11/2026 (verbetes da Britannica e Human Action no Mises Institute). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
+    {
+      "id": "parada-liberalismo",
+      "title": "Liberalismo: o problema da coordenação",
+      "reason": "Parte da relação entre liberdade individual, propriedade e regras comuns para situar o debate econômico que vem a seguir.",
+      "question": "Quais instituições uma economia liberal pressupõe para que a troca seja possível?",
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo"
+      },
+      "sourceIds": [
+        "src-lib-sep-liberalism"
+      ]
+    },
     {
       "id": "leitura-escola-austriaca",
       "title": "Escola Austríaca: valor subjetivo e limites do conhecimento",
@@ -26,7 +39,10 @@
         "slug": "escola-austriaca"
       },
       "justification": "Abre pela matriz teórica das demais paradas.",
-      "sourceIds": ["src-aus-britannica-austrian-school", "src-aus-britannica-menger"]
+      "sourceIds": [
+        "src-aus-britannica-austrian-school",
+        "src-aus-britannica-menger"
+      ]
     },
     {
       "id": "leitura-neoliberalismo",
@@ -38,7 +54,22 @@
         "slug": "neoliberalismo"
       },
       "justification": "Mostra a tradução política da crítica austríaca.",
-      "sourceIds": ["src-aus-britannica-hayek"]
+      "sourceIds": [
+        "src-aus-britannica-hayek"
+      ]
+    },
+    {
+      "id": "parada-milton-friedman",
+      "title": "Monetarismo: outra tradição pró-mercado",
+      "reason": "Oferece um contraste com a tradição austríaca pelas perguntas que Friedman faz sobre moeda, política monetária e inflação.",
+      "question": "Como distinguir a defesa de mercados da teoria econômica usada para sustentá-la?",
+      "destination": {
+        "type": "leitura",
+        "slug": "milton-friedman"
+      },
+      "sourceIds": [
+        "src-ed-britannica-friedman"
+      ]
     },
     {
       "id": "leitura-anarcocapitalismo",
@@ -51,7 +82,9 @@
       },
       "justification": "Representa a vertente mais radical derivada da escola.",
       "contextEntityId": "wiki-topic-anarcocapitalismo",
-      "sourceIds": ["src-aus-mises-human-action"]
+      "sourceIds": [
+        "src-aus-mises-human-action"
+      ]
     },
     {
       "id": "leitura-objetivismo",
@@ -63,7 +96,9 @@
         "slug": "objetivismo"
       },
       "justification": "Fecha com uma justificativa filosófica, e não econômica, do mercado livre.",
-      "sourceIds": ["src-aus-britannica-objectivism"]
+      "sourceIds": [
+        "src-aus-britannica-objectivism"
+      ]
     }
   ],
   "branches": [
@@ -94,15 +129,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os economistas e filósofos citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "obras" },
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
       "reason": "Dá acesso às obras de referência da escola registradas no acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar a tradição austríaca com o keynesianismo e o socialismo."
     }
   ],
@@ -131,6 +175,16 @@
       "id": "src-aus-britannica-objectivism",
       "title": "Encyclopædia Britannica — Objectivism (philosophy)",
       "url": "https://www.britannica.com/topic/Objectivism-philosophy"
+    },
+    {
+      "id": "src-lib-sep-liberalism",
+      "title": "Shane D. Courtland, Gerald Gaus e David Schmidtz — Liberalism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+      "id": "src-ed-britannica-friedman",
+      "title": "Encyclopædia Britannica — Milton Friedman",
+      "url": "https://www.britannica.com/biography/Milton-Friedman"
     }
   ]
 }

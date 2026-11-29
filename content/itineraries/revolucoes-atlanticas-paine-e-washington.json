@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Revoluções atlânticas: Paine, Washington e 1789",
   "question": "Como as ideias iluministas viraram independência, república e direitos nos dois lados do Atlântico no fim do século XVIII?",
-  "deck": "Do Iluminismo a Thomas Paine, a George Washington, ao republicanismo e à Revolução Francesa, cinco paradas acompanham a era das revoluções atlânticas.",
+  "deck": "Do Iluminismo a Thomas Paine, a George Washington, ao republicanismo e à Revolução Francesa, seis paradas acompanham a era das revoluções atlânticas.",
   "summary": "O percurso parte das ideias iluministas sobre direitos naturais e soberania popular, acompanha Thomas Paine, que defendeu a independência americana em Senso comum e os direitos do homem diante dos críticos da Revolução Francesa, George Washington, comandante da guerra de independência e primeiro presidente dos Estados Unidos, e termina na república e na Revolução Francesa.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Iluminismo, Thomas Paine, George Washington, republicanismo e Revolução Francesa; fontes verificadas por acesso direto em 28/11/2026 (Declaração de Independência e Constituição dos Estados Unidos nos National Archives, Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,9 @@
         "slug": "iluminismo"
       },
       "justification": "Abre pela matriz intelectual comum das revoluções.",
-      "sourceIds": ["src-ra-sep-republicanism"]
+      "sourceIds": [
+        "src-ra-sep-republicanism"
+      ]
     },
     {
       "id": "leitura-thomas-paine",
@@ -38,7 +40,10 @@
         "slug": "thomas-paine"
       },
       "justification": "Liga as duas revoluções por meio de um mesmo autor.",
-      "sourceIds": ["src-ra-britannica-paine", "src-ra-declaracao"]
+      "sourceIds": [
+        "src-ra-britannica-paine",
+        "src-ra-declaracao"
+      ]
     },
     {
       "id": "leitura-george-washington",
@@ -50,7 +55,24 @@
         "slug": "george-washington"
       },
       "justification": "Mostra a passagem da revolução à construção institucional.",
-      "sourceIds": ["src-ra-britannica-washington", "src-ra-constituicao-eua"]
+      "sourceIds": [
+        "src-ra-britannica-washington",
+        "src-ra-constituicao-eua"
+      ]
+    },
+    {
+      "id": "aprofundar-revolucao-americana",
+      "title": "Da ruptura colonial à fundação política",
+      "reason": "A Revolução Americana liga a declaração de independência à criação de instituições comuns.",
+      "question": "Que problemas surgiram quando as antigas colônias precisaram governar em conjunto?",
+      "destination": {
+        "type": "leitura",
+        "slug": "federalismo"
+      },
+      "sourceIds": [
+        "src-ra-declaracao",
+        "src-ra-constituicao-eua"
+      ]
     },
     {
       "id": "leitura-republicanismo",
@@ -63,7 +85,9 @@
       },
       "justification": "Mostra a doutrina política das novas repúblicas.",
       "contextEntityId": "wiki-topic-republicanismo",
-      "sourceIds": ["src-ra-sep-republicanism"]
+      "sourceIds": [
+        "src-ra-sep-republicanism"
+      ]
     },
     {
       "id": "leitura-revolucao-francesa",
@@ -75,7 +99,9 @@
         "slug": "revolucao-francesa"
       },
       "justification": "Mostra a segunda grande revolução atlântica.",
-      "sourceIds": ["src-ra-britannica-french-revolution"]
+      "sourceIds": [
+        "src-ra-britannica-french-revolution"
+      ]
     }
   ],
   "branches": [
@@ -90,19 +116,41 @@
         "nodeId": "event-french-revolution"
       },
       "exit": "Saída para o grafo."
+    },
+    {
+      "id": "ramo-federalismo-comparacao",
+      "fromStop": "leitura-george-washington",
+      "title": "A Constituição dos Estados Unidos",
+      "reason": "O federalismo permite examinar como o novo governo distribuiu poderes com os estados.",
+      "question": "Quais poderes passaram a ser compartilhados em escala federal?",
+      "destination": {
+        "type": "catalogo",
+        "path": "fontes",
+        "query": "Constituição dos Estados Unidos"
+      },
+      "convergesAt": "leitura-republicanismo"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1776, 1787 e 1789."
     },
     {
-      "destination": { "type": "catalogo", "path": "obras" },
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
       "reason": "Reúne declarações, constituições e panfletos do período."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso aos revolucionários e pensadores citados."
     }
   ],

@@ -5,15 +5,15 @@
   "kind": "institucional",
   "title": "O partido que governou a União Soviética",
   "question": "Como um partido revolucionário se tornou o centro de um Estado por mais de setenta anos, e por que perdeu o poder?",
-  "deck": "Do leninismo ao Partido Comunista da União Soviética, ao stalinismo, a Khrushchov e à dissolução de 1991, cinco paradas acompanham a instituição que governou a URSS.",
+  "deck": "Do leninismo ao Partido Comunista da União Soviética, ao stalinismo, a Khrushchov e à dissolução de 1991, seis paradas acompanham a instituição que governou a URSS.",
   "summary": "O percurso segue o partido nascido da facção bolchevique do Partido Operário Social-Democrata Russo, que governou como partido único de 1917 a 1991: a doutrina leninista da vanguarda, a concentração de poder sob Stalin, a desestalinização de Khrushchov e as reformas de Gorbatchov que levaram ao fim do monopólio do partido e da própria União Soviética.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico, o verbete de stalinismo e as leituras de leninismo, Partido Comunista da União Soviética, Nikita Khrushchov e dissolução da União Soviética; fontes verificadas por acesso direto em 28/11/2026 (verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,23 @@
         "slug": "leninismo"
       },
       "justification": "Abre pela doutrina organizativa do partido.",
-      "sourceIds": ["src-pcus-britannica-leninism"]
+      "sourceIds": [
+        "src-pcus-britannica-leninism"
+      ]
+    },
+    {
+      "id": "revolucao-e-governo-bolchevique",
+      "title": "A Revolução de 1917 e a tomada do poder",
+      "reason": "Passa da formulação leninista ao contexto revolucionário que levou os bolcheviques ao governo.",
+      "question": "Que diferença existe entre um partido que disputa o poder e um partido que passa a governar?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-russa"
+      },
+      "justification": "Mostra a passagem entre teoria política e exercício de governo.",
+      "sourceIds": [
+        "src-pu-britannica-russian-revolution"
+      ]
     },
     {
       "id": "leitura-pcus",
@@ -38,7 +54,9 @@
         "slug": "partido-comunista-da-uniao-sovietica"
       },
       "justification": "Núcleo do percurso.",
-      "sourceIds": ["src-pcus-britannica-cpsu"]
+      "sourceIds": [
+        "src-pcus-britannica-cpsu"
+      ]
     },
     {
       "id": "verbete-stalinismo",
@@ -51,7 +69,9 @@
       },
       "justification": "Mostra o auge da concentração de poder.",
       "contextEntityId": "wiki-topic-stalinismo",
-      "sourceIds": ["src-pcus-britannica-stalinism"]
+      "sourceIds": [
+        "src-pcus-britannica-stalinism"
+      ]
     },
     {
       "id": "leitura-khrushchov",
@@ -63,7 +83,9 @@
         "slug": "nikita-khrushchov"
       },
       "justification": "Mostra a tentativa de reforma interna.",
-      "sourceIds": ["src-pcus-britannica-khrushchev"]
+      "sourceIds": [
+        "src-pcus-britannica-khrushchev"
+      ]
     },
     {
       "id": "leitura-dissolucao-urss",
@@ -75,7 +97,9 @@
         "slug": "dissolucao-da-uniao-sovietica"
       },
       "justification": "Desfecho do percurso.",
-      "sourceIds": ["src-pcus-britannica-gorbachev"]
+      "sourceIds": [
+        "src-pcus-britannica-gorbachev"
+      ]
     }
   ],
   "branches": [
@@ -90,19 +114,40 @@
         "slug": "desestalinizacao"
       },
       "convergesAt": "leitura-dissolucao-urss"
+    },
+    {
+      "id": "ramo-bloco-sovietico",
+      "fromStop": "leitura-khrushchov",
+      "convergesAt": "leitura-dissolucao-urss",
+      "title": "A crise do bloco soviético",
+      "reason": "Abre a escala internacional para relacionar as tensões no bloco às mudanças no centro soviético.",
+      "question": "Como distinguir a perda de controle sobre os aliados da dissolução da própria União?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      }
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Reúne os partidos comunistas registrados no acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso aos dirigentes soviéticos citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1917, 1924, 1956, 1964 e 1991."
     }
   ],
@@ -131,6 +176,11 @@
       "id": "src-pcus-britannica-gorbachev",
       "title": "Encyclopædia Britannica — Mikhail Gorbachev",
       "url": "https://www.britannica.com/biography/Mikhail-Gorbachev"
+    },
+    {
+      "id": "src-pu-britannica-russian-revolution",
+      "title": "Encyclopædia Britannica — Russian Revolution",
+      "url": "https://www.britannica.com/event/Russian-Revolution"
     }
   ]
 }

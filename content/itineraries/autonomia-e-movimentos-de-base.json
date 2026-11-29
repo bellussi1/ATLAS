@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Autonomia e movimentos de base: do anarquismo ao zapatismo",
   "question": "É possível transformar a sociedade sem tomar o poder do Estado, organizando-se a partir dos locais de trabalho e das comunidades?",
-  "deck": "Do anarquismo clássico ao sindicalismo revolucionário, ao socialismo libertário e ao levante zapatista de 1994, cinco paradas acompanham a tradição que aposta na auto-organização contra o Estado e o capital.",
+  "deck": "Do anarquismo clássico ao sindicalismo revolucionário, ao socialismo libertário e ao levante zapatista de 1994, seis paradas acompanham a tradição que aposta na auto-organização contra o Estado e o capital.",
   "summary": "O percurso segue uma linhagem que recusa tanto o mercado sem controle quanto o socialismo de Estado: compara a greve geral sindicalista, as propostas de conselhos e municípios livres e a autonomia indígena em Chiapas, e examina os limites práticos dessas experiências.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de anarquismo, anarcossindicalismo, socialismo libertário e movimento zapatista; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy, textos de Rudolf Rocker e Noam Chomsky na The Anarchist Library, Primeira Declaração da Selva Lacandona no portal Enlace Zapatista e verbete da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pela matriz doutrinária comum às paradas seguintes.",
       "contextEntityId": "wiki-topic-anarquismo",
-      "sourceIds": ["src-aut-sep-anarchism"]
+      "sourceIds": [
+        "src-aut-sep-anarchism"
+      ]
     },
     {
       "id": "leitura-anarcossindicalismo",
@@ -40,7 +42,22 @@
       },
       "justification": "Mostra a tradução da doutrina em organização operária de massa.",
       "contextEntityId": "wiki-topic-anarcossindicalismo",
-      "sourceIds": ["src-aut-rocker"]
+      "sourceIds": [
+        "src-aut-rocker"
+      ]
+    },
+    {
+      "id": "leitura-greve",
+      "title": "A greve como ação coletiva",
+      "reason": "Examina a interrupção do trabalho como problema de deliberação, coordenação e sustentação coletiva nas organizações de base.",
+      "question": "Como os trabalhadores decidem iniciar e sustentar uma paralisação?",
+      "destination": {
+        "type": "leitura",
+        "slug": "greve"
+      },
+      "sourceIds": [
+        "src-aut-rocker"
+      ]
     },
     {
       "id": "leitura-socialismo-libertario",
@@ -53,7 +70,10 @@
       },
       "justification": "Amplia a tradição para além do sindicato, em direção a conselhos e comunidades.",
       "contextEntityId": "wiki-topic-socialismo-libertario",
-      "sourceIds": ["src-aut-chomsky", "src-aut-sep-anarchism"]
+      "sourceIds": [
+        "src-aut-chomsky",
+        "src-aut-sep-anarchism"
+      ]
     },
     {
       "id": "leitura-zapatismo",
@@ -66,7 +86,10 @@
       },
       "justification": "Testa as ideias das paradas anteriores em uma experiência contemporânea e indígena.",
       "contextEntityId": "wiki-topic-movimento-zapatista",
-      "sourceIds": ["src-aut-lacandona", "src-aut-britannica-ezln"]
+      "sourceIds": [
+        "src-aut-lacandona",
+        "src-aut-britannica-ezln"
+      ]
     },
     {
       "id": "rede-anarquismo",
@@ -79,7 +102,9 @@
       },
       "justification": "Fecha o percurso com a genealogia documentada da tradição.",
       "contextEntityId": "wiki-topic-anarquismo",
-      "sourceIds": ["src-aut-sep-anarchism"]
+      "sourceIds": [
+        "src-aut-sep-anarchism"
+      ]
     }
   ],
   "branches": [
@@ -122,15 +147,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar as correntes libertárias com o marxismo e a social-democracia."
     },
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Reúne sindicatos e organizações citados, como a CNT e a Primeira Internacional."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso a pensadores e militantes da tradição libertária."
     }
   ],

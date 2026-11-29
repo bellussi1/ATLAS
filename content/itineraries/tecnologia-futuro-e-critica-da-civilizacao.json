@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Tecnologia, futuro e crítica da civilização",
   "question": "A técnica deve ser governada por especialistas, acelerada até transformar a sociedade ou recusada como origem da dominação?",
-  "deck": "Da tecnocracia ao debate sobre tecnologia e poder, ao aceleracionismo e ao anarcoprimitivismo, quatro paradas comparam visões opostas sobre o papel da técnica na política.",
+  "deck": "Da tecnocracia ao debate sobre tecnologia e poder, ao aceleracionismo e ao anarcoprimitivismo, seis paradas comparam visões opostas sobre o papel da técnica na política.",
   "summary": "O percurso vai do otimismo técnico à rejeição da civilização industrial: começa pela proposta de entregar decisões a especialistas, discute vigilância, automação e plataformas digitais, examina as correntes que querem intensificar os processos do capitalismo e da tecnologia e termina na crítica radical que vê na agricultura e na domesticação a origem da coerção.",
   "updatedAt": "2026-11-29",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de tecnocracia, tecnologia e poder, aceleracionismo e anarcoprimitivismo; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -46,6 +46,16 @@
       ]
     },
     {
+      "id": "aprofundar-revolucao-industrial",
+      "title": "A técnica muda a organização do trabalho",
+      "reason": "A Revolução Industrial oferece um caso histórico para avaliar o vínculo entre mudança técnica e reorganização social.",
+      "question": "Como a produção fabril redistribuiu autonomia e controle sobre o trabalho?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-industrial"
+      }
+    },
+    {
       "id": "leitura-aceleracionismo",
       "title": "Aceleracionismo: intensificar para transformar",
       "reason": "Analisa a corrente nascida na filosofia francesa dos anos 1970 que propõe intensificar os processos do capitalismo e da tecnologia, e suas versões de esquerda, de direita e tecnológicas.",
@@ -73,6 +83,16 @@
       "sourceIds": [
         "src-tec-britannica-anarcho-primitivism"
       ]
+    },
+    {
+      "id": "aprofundar-ambientalismo",
+      "title": "Custos ambientais e decisões técnicas",
+      "reason": "A leitura de Ambientalismo põe em discussão os efeitos ambientais das escolhas de produção e infraestrutura.",
+      "question": "Quem pode contestar uma decisão técnica quando seus custos recaem sobre outras pessoas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ambientalismo"
+      }
     }
   ],
   "branches": [

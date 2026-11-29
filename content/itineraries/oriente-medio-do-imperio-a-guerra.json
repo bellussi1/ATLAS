@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Oriente Médio: do Império Otomano à Guerra do Iraque",
   "question": "Como a dissolução do Império Otomano abriu um século de disputas por Estado, religião e território no Oriente Médio?",
-  "deck": "Do Império Otomano ao kemalismo, ao sionismo, à Revolução Iraniana e à Guerra do Iraque, cinco paradas acompanham a formação do Oriente Médio contemporâneo.",
+  "deck": "Do Império Otomano ao kemalismo, ao sionismo, à Revolução Iraniana e à Guerra do Iraque, seis paradas acompanham a formação do Oriente Médio contemporâneo.",
   "summary": "O percurso parte do império que dominou a região por séculos e foi dissolvido depois da Primeira Guerra Mundial, acompanha os projetos que ocuparam seu lugar, a república laica turca e o Estado de Israel, a revolução islâmica de 1979 no Irã e a invasão do Iraque em 2003, com seus efeitos sobre a região.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Império Otomano, kemalismo, sionismo, Revolução Iraniana e Guerra do Iraque; fontes verificadas por acesso direto em 28/11/2026 (resolução 181 (II) da ONU e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,24 @@
         "slug": "imperio-otomano"
       },
       "justification": "Abre pela ordem anterior às fronteiras atuais.",
-      "sourceIds": ["src-om-britannica-ottoman"]
+      "sourceIds": [
+        "src-om-britannica-ottoman"
+      ]
+    },
+    {
+      "id": "fim-dos-imperios",
+      "title": "Primeira Guerra Mundial: o fim da ordem imperial",
+      "reason": "Coloca a derrota otomana no contexto do fim de vários impérios e da disputa pela ordem do pós-guerra.",
+      "question": "Como uma guerra entre impérios abriu caminho para novas disputas por fronteiras e soberania?",
+      "destination": {
+        "type": "leitura",
+        "slug": "primeira-guerra-mundial"
+      },
+      "justification": "Explica a passagem entre o quadro imperial e a reconstrução política na Turquia.",
+      "sourceIds": [
+        "src-om-britannica-ottoman",
+        "src-sc-britannica-wwi"
+      ]
     },
     {
       "id": "leitura-kemalismo",
@@ -39,7 +56,9 @@
       },
       "justification": "Primeiro sucessor do império: o Estado-nação laico.",
       "contextEntityId": "wiki-topic-kemalismo",
-      "sourceIds": ["src-om-britannica-ataturk"]
+      "sourceIds": [
+        "src-om-britannica-ataturk"
+      ]
     },
     {
       "id": "leitura-sionismo",
@@ -52,7 +71,9 @@
       },
       "justification": "Mostra um dos conflitos territoriais herdados do império.",
       "contextEntityId": "wiki-topic-sionismo",
-      "sourceIds": ["src-om-onu-181"]
+      "sourceIds": [
+        "src-om-onu-181"
+      ]
     },
     {
       "id": "leitura-revolucao-iraniana",
@@ -64,7 +85,9 @@
         "slug": "revolucao-iraniana"
       },
       "justification": "Mostra a alternativa religiosa ao modelo laico.",
-      "sourceIds": ["src-om-britannica-iranian-revolution"]
+      "sourceIds": [
+        "src-om-britannica-iranian-revolution"
+      ]
     },
     {
       "id": "leitura-guerra-do-iraque",
@@ -76,7 +99,10 @@
         "slug": "guerra-do-iraque"
       },
       "justification": "Fecha com o conflito que redesenhou a região no século XXI.",
-      "sourceIds": ["src-om-britannica-iraq-war", "src-om-britannica-saddam"]
+      "sourceIds": [
+        "src-om-britannica-iraq-war",
+        "src-om-britannica-saddam"
+      ]
     }
   ],
   "branches": [
@@ -91,19 +117,40 @@
         "slug": "mustafa-kemal-ataturk"
       },
       "convergesAt": "leitura-sionismo"
+    },
+    {
+      "id": "ramo-partilha",
+      "fromStop": "leitura-sionismo",
+      "convergesAt": "leitura-revolucao-iraniana",
+      "title": "Formação de Israel e a proposta de partilha",
+      "reason": "Abre a ficha de Israel para examinar a diferença entre uma proposta internacional de partilha e a formação de um Estado.",
+      "question": "Quais questões de soberania a resolução de partilha deixava em disputa?",
+      "destination": {
+        "type": "verbete",
+        "slug": "israel"
+      }
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "paises" },
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
       "reason": "Reúne os Estados que sucederam o império e os envolvidos nos conflitos."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1453, 1923, 1948, 1979 e 2003."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar nacionalismos laicos e projetos religiosos na região."
     }
   ],
@@ -137,6 +184,11 @@
       "id": "src-om-britannica-saddam",
       "title": "Encyclopædia Britannica — Saddam Hussein",
       "url": "https://www.britannica.com/biography/Saddam-Hussein"
+    },
+    {
+      "id": "src-sc-britannica-wwi",
+      "title": "Encyclopædia Britannica — World War I",
+      "url": "https://www.britannica.com/event/World-War-I"
     }
   ]
 }

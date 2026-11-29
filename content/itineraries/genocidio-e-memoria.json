@@ -5,15 +5,15 @@
   "kind": "historico",
   "title": "Genocídio e memória: do Holocausto aos direitos humanos",
   "question": "Como o extermínio dos judeus da Europa foi possível e que normas e memórias o mundo construiu depois dele?",
-  "deck": "Do nazismo ao Holocausto, aos julgamentos de Nuremberg, à Convenção sobre o Genocídio e aos direitos humanos, cinco paradas acompanham o crime e as respostas jurídicas e políticas que ele provocou.",
+  "deck": "Do nazismo ao Holocausto, aos julgamentos de Nuremberg, à Convenção sobre o Genocídio e aos direitos humanos, seis paradas acompanham o crime e as respostas jurídicas e políticas que ele provocou.",
   "summary": "O percurso segue a ideologia que fez do antissemitismo política de Estado, o assassinato sistemático de cerca de seis milhões de judeus e de outras vítimas pelo regime nazista e seus colaboradores, e as respostas do pós-guerra: os julgamentos dos dirigentes nazistas, a definição jurídica de genocídio, a Declaração Universal de 1948 e o vínculo entre o Holocausto e a criação do Estado de Israel.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de nazismo, Holocausto, direitos humanos e sionismo; fontes verificadas por acesso direto em 28/11/2026 (Holocaust Encyclopedia do United States Holocaust Memorial Museum, Convenção sobre o Genocídio no portal do OHCHR, Declaração Universal no portal da ONU e verbete da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,22 @@
       },
       "justification": "Abre pela ideologia e pelo Estado que conceberam o genocídio.",
       "contextEntityId": "wiki-topic-nazismo",
-      "sourceIds": ["src-gen-ushmm-intro"]
+      "sourceIds": [
+        "src-gen-ushmm-intro"
+      ]
+    },
+    {
+      "id": "parada-antissemitismo",
+      "title": "Antissemitismo: a perseguição e seus antecedentes",
+      "reason": "Delimita o lugar da hostilidade aos judeus na ideologia nazista antes de examinar a passagem à perseguição e ao extermínio.",
+      "question": "Que continuidades e rupturas ligam o preconceito antissemita às políticas do regime nazista?",
+      "destination": {
+        "type": "leitura",
+        "slug": "antissemitismo"
+      },
+      "sourceIds": [
+        "src-gen-ushmm-intro"
+      ]
     },
     {
       "id": "leitura-holocausto",
@@ -40,7 +55,10 @@
       },
       "justification": "Núcleo do percurso: o crime em si.",
       "contextEntityId": "wiki-topic-holocausto",
-      "sourceIds": ["src-gen-ushmm-intro", "src-gen-ushmm-wannsee"]
+      "sourceIds": [
+        "src-gen-ushmm-intro",
+        "src-gen-ushmm-wannsee"
+      ]
     },
     {
       "id": "verbete-nuremberg",
@@ -53,7 +71,9 @@
       },
       "justification": "Primeira resposta jurídica internacional ao crime.",
       "contextEntityId": "wiki-topic-julgamentos-de-nuremberga",
-      "sourceIds": ["src-gen-ushmm-nuremberg"]
+      "sourceIds": [
+        "src-gen-ushmm-nuremberg"
+      ]
     },
     {
       "id": "leitura-direitos-humanos",
@@ -66,7 +86,10 @@
       },
       "justification": "Mostra o legado normativo do Holocausto.",
       "contextEntityId": "wiki-topic-direitos-humanos",
-      "sourceIds": ["src-gen-convencao-genocidio", "src-gen-dudh"]
+      "sourceIds": [
+        "src-gen-convencao-genocidio",
+        "src-gen-dudh"
+      ]
     },
     {
       "id": "leitura-sionismo",
@@ -79,7 +102,9 @@
       },
       "justification": "Fecha com uma consequência política direta e ainda disputada do genocídio.",
       "contextEntityId": "wiki-topic-sionismo",
-      "sourceIds": ["src-gen-britannica-zionism"]
+      "sourceIds": [
+        "src-gen-britannica-zionism"
+      ]
     }
   ],
   "branches": [
@@ -94,19 +119,40 @@
         "slug": "conferencia-de-wannsee"
       },
       "convergesAt": "verbete-nuremberg"
+    },
+    {
+      "id": "ramo-republica-de-weimar",
+      "fromStop": "leitura-nazismo",
+      "title": "O antissemitismo político em Weimar",
+      "reason": "Recua à república que precedeu o regime nazista para retomar a mobilização política do preconceito antes de voltar ao Holocausto.",
+      "question": "Por que recuperar o contexto de Weimar ajuda a distinguir crise democrática de política de extermínio?",
+      "destination": {
+        "type": "leitura",
+        "slug": "republica-de-weimar"
+      },
+      "convergesAt": "leitura-holocausto"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo as Leis de Nuremberg, a Conferência de Wannsee e os julgamentos de 1945–1946."
     },
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Reúne as organizações do Estado nazista e as instituições internacionais do pós-guerra."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso a perpetradores, vítimas, testemunhas e juristas registrados no acervo."
     }
   ],

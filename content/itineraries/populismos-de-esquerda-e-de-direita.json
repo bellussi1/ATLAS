@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Populismos de esquerda e de direita",
   "question": "Se o populismo divide a sociedade entre povo e elite, o que muda quando quem define o povo está à esquerda ou à direita?",
-  "deck": "Do conceito de populismo ao peronismo, ao populismo de esquerda latino-americano e europeu e ao populismo de direita, cinco paradas comparam quem cada vertente inclui no povo e quem aponta como elite.",
+  "deck": "Do conceito de populismo ao peronismo, ao populismo de esquerda latino-americano e europeu e ao populismo de direita, seis paradas comparam quem cada vertente inclui no povo e quem aponta como elite.",
   "summary": "O percurso trata o populismo como lógica política, e não como ideologia completa: mostra como ela se combina com programas de redistribuição e anti-imperialismo à esquerda e com nacionalismo e restrição da imigração à direita, e discute os efeitos de ambos sobre as instituições democráticas.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico, o verbete de populismo e as leituras de peronismo, populismo de esquerda, populismo de direita e progressismo; fontes verificadas por acesso direto em 28/11/2026 (lei argentina 13.010 no portal oficial e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pelo conceito comum às duas vertentes.",
       "contextEntityId": "wiki-topic-populismo",
-      "sourceIds": ["src-popd-britannica-populism"]
+      "sourceIds": [
+        "src-popd-britannica-populism"
+      ]
     },
     {
       "id": "leitura-peronismo",
@@ -40,7 +42,10 @@
       },
       "justification": "Caso histórico que mostra a ambivalência ideológica do populismo.",
       "contextEntityId": "wiki-topic-peronismo",
-      "sourceIds": ["src-popd-britannica-peron", "src-popd-ley-13010"]
+      "sourceIds": [
+        "src-popd-britannica-peron",
+        "src-popd-ley-13010"
+      ]
     },
     {
       "id": "leitura-populismo-de-esquerda",
@@ -53,7 +58,23 @@
       },
       "justification": "Primeira vertente contemporânea comparada.",
       "contextEntityId": "wiki-topic-populismo-de-esquerda",
-      "sourceIds": ["src-popd-britannica-populism"]
+      "sourceIds": [
+        "src-popd-britannica-populism"
+      ]
+    },
+    {
+      "id": "trajetoria-evo-morales",
+      "title": "Evo Morales: do movimento social ao governo",
+      "reason": "Coloca a experiência boliviana ao lado das formulações abstratas sobre populismo de esquerda.",
+      "question": "Que aspectos da base social de Morales o rótulo populista pode deixar em segundo plano?",
+      "destination": {
+        "type": "leitura",
+        "slug": "evo-morales"
+      },
+      "justification": "Testa a categoria em um caso latino-americano antes de passar às direitas.",
+      "sourceIds": [
+        "src-pi-britannica-evo"
+      ]
     },
     {
       "id": "leitura-populismo-de-direita",
@@ -66,7 +87,9 @@
       },
       "justification": "Segunda vertente contemporânea comparada.",
       "contextEntityId": "wiki-topic-populismo-de-direita",
-      "sourceIds": ["src-popd-britannica-populism"]
+      "sourceIds": [
+        "src-popd-britannica-populism"
+      ]
     },
     {
       "id": "leitura-progressismo",
@@ -79,7 +102,9 @@
       },
       "justification": "Fecha o percurso pelo campo que os dois populismos costumam atacar.",
       "contextEntityId": "wiki-topic-progressismo",
-      "sourceIds": ["src-popd-britannica-progressivism"]
+      "sourceIds": [
+        "src-popd-britannica-progressivism"
+      ]
     }
   ],
   "branches": [
@@ -110,15 +135,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar os populismos com as ideologias de núcleo amplo com que se combinam."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Reúne partidos populistas de esquerda e de direita registrados no acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso a lideranças e teóricos do populismo."
     }
   ],
@@ -142,6 +176,11 @@
       "id": "src-popd-britannica-progressivism",
       "title": "Encyclopædia Britannica — Progressivism",
       "url": "https://www.britannica.com/topic/progressivism"
+    },
+    {
+      "id": "src-pi-britannica-evo",
+      "title": "Encyclopædia Britannica — Evo Morales",
+      "url": "https://www.britannica.com/biography/Evo-Morales"
     }
   ]
 }

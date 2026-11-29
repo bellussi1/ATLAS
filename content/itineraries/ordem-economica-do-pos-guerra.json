@@ -5,15 +5,15 @@
   "kind": "institucional",
   "title": "A ordem econômica do pós-guerra: Keynes, Bretton Woods e o Plano Marshall",
   "question": "Que instituições e ideias organizaram a economia mundial depois de 1945, e o que restou delas na globalização?",
-  "deck": "Da economia keynesiana a Bretton Woods, ao Plano Marshall e à globalização, quatro paradas acompanham a construção e a transformação da ordem econômica ocidental.",
+  "deck": "Da economia keynesiana a Bretton Woods, ao Plano Marshall e à globalização, seis paradas acompanham a construção e a transformação da ordem econômica ocidental.",
   "summary": "O percurso parte das ideias de Keynes sobre demanda e emprego, acompanha a conferência de 1944 que criou o FMI, o Banco Mundial e o câmbio fixo ancorado no dólar, o programa de ajuda à reconstrução europeia lançado em 1947 e termina na globalização que se seguiu ao fim da conversibilidade do dólar em ouro.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de escola keynesiana, Bretton Woods, Plano Marshall e globalização; fontes verificadas por acesso direto em 28/11/2026 (George C. Marshall Foundation e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pela teoria que inspirou a ordem econômica do pós-guerra.",
       "contextEntityId": "wiki-topic-escola-keynesiana",
-      "sourceIds": ["src-oe-britannica-keynes"]
+      "sourceIds": [
+        "src-oe-britannica-keynes"
+      ]
     },
     {
       "id": "leitura-bretton-woods",
@@ -39,7 +41,24 @@
         "slug": "bretton-woods"
       },
       "justification": "Instituições centrais da ordem econômica ocidental.",
-      "sourceIds": ["src-oe-britannica-bretton-woods"]
+      "sourceIds": [
+        "src-oe-britannica-bretton-woods"
+      ]
+    },
+    {
+      "id": "contexto-guerra-fria",
+      "title": "Reconstrução e disputa entre potências",
+      "reason": "Situa a reconstrução europeia no início da disputa entre Estados Unidos e União Soviética.",
+      "question": "Por que a ajuda econômica à Europa tinha consequências para as alianças internacionais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Prepara a passagem das regras monetárias multilaterais ao programa de ajuda americano.",
+      "sourceIds": [
+        "src-gf-britannica-cold-war",
+        "src-oe-britannica-marshall-plan"
+      ]
     },
     {
       "id": "leitura-plano-marshall",
@@ -51,7 +70,24 @@
         "slug": "plano-marshall"
       },
       "justification": "Mostra a dimensão geopolítica da ordem econômica.",
-      "sourceIds": ["src-oe-britannica-marshall-plan", "src-oe-marshall-foundation"]
+      "sourceIds": [
+        "src-oe-britannica-marshall-plan",
+        "src-oe-marshall-foundation"
+      ]
+    },
+    {
+      "id": "inflexao-neoliberal",
+      "title": "Regras de mercado e a inflexão neoliberal",
+      "reason": "Introduz o debate sobre desregulação e abertura econômica que ajuda a explicar mudanças na integração internacional.",
+      "question": "Como as reformas de mercado alteraram as formas de intervenção econômica dos governos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      },
+      "justification": "Distingue a montagem da ordem do pós-guerra das revisões posteriores.",
+      "sourceIds": [
+        "src-inf-britannica-neoliberalism"
+      ]
     },
     {
       "id": "leitura-globalizacao",
@@ -63,7 +99,9 @@
         "slug": "globalizacao"
       },
       "justification": "Fecha com a transformação da ordem do pós-guerra.",
-      "sourceIds": ["src-oe-britannica-globalization"]
+      "sourceIds": [
+        "src-oe-britannica-globalization"
+      ]
     }
   ],
   "branches": [
@@ -94,15 +132,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Reúne o FMI, o Banco Mundial e outras instituições multilaterais."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1944, 1947 e o fim da conversibilidade do dólar."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso a economistas e governantes citados."
     }
   ],
@@ -131,6 +178,16 @@
       "id": "src-oe-britannica-globalization",
       "title": "Encyclopædia Britannica — Globalization",
       "url": "https://www.britannica.com/topic/globalization"
+    },
+    {
+      "id": "src-gf-britannica-cold-war",
+      "title": "Encyclopædia Britannica — Cold War",
+      "url": "https://www.britannica.com/event/Cold-War"
+    },
+    {
+      "id": "src-inf-britannica-neoliberalism",
+      "title": "Encyclopædia Britannica — Neoliberalism",
+      "url": "https://www.britannica.com/topic/neoliberalism"
     }
   ]
 }

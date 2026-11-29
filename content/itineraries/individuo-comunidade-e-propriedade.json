@@ -5,15 +5,15 @@
   "kind": "conceitual",
   "title": "Indivíduo, comunidade e propriedade: alternativas ao Estado e ao grande capital",
   "question": "A liberdade depende do indivíduo soberano, da comunidade que o forma ou da propriedade espalhada entre muitas famílias?",
-  "deck": "Do objetivismo de Ayn Rand ao comunitarismo, ao distributismo católico e ao mutualismo operário, quatro paradas comparam respostas sobre o lugar do indivíduo, da comunidade e da propriedade.",
+  "deck": "Do objetivismo de Ayn Rand ao comunitarismo, ao distributismo católico e ao mutualismo operário, seis paradas comparam respostas sobre o lugar do indivíduo, da comunidade e da propriedade.",
   "summary": "O percurso coloca em diálogo quatro correntes que recusam, por razões opostas, tanto o Estado centralizado quanto a concentração da propriedade: o individualismo radical do objetivismo, a crítica comunitarista ao liberalismo de Rawls, a defesa católica da pequena propriedade e as sociedades de socorro mútuo criadas por trabalhadores antes da previdência pública.",
-  "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de objetivismo, comunitarismo, distributismo e mutualismo; fontes verificadas por acesso direto em 28/11/2026 (Stanford Encyclopedia of Philosophy, encíclica Rerum novarum no portal do Vaticano e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -26,7 +26,22 @@
         "slug": "objetivismo"
       },
       "justification": "Abre pelo polo individualista da comparação.",
-      "sourceIds": ["src-icp-britannica-objectivism"]
+      "sourceIds": [
+        "src-icp-britannica-objectivism"
+      ]
+    },
+    {
+      "id": "parada-liberalismo",
+      "title": "Liberalismo: escolhas e vínculos sociais",
+      "reason": "Apresenta o interlocutor do comunitarismo antes de discutir o peso das instituições e dos vínculos na formação das escolhas.",
+      "question": "A crítica comunitarista rejeita os direitos individuais ou questiona como se explica o indivíduo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo"
+      },
+      "sourceIds": [
+        "src-icp-sep-communitarianism"
+      ]
     },
     {
       "id": "leitura-comunitarismo",
@@ -38,7 +53,9 @@
         "slug": "comunitarismo"
       },
       "justification": "Representa o polo oposto ao objetivismo no debate filosófico.",
-      "sourceIds": ["src-icp-sep-communitarianism"]
+      "sourceIds": [
+        "src-icp-sep-communitarianism"
+      ]
     },
     {
       "id": "leitura-distributismo",
@@ -50,7 +67,9 @@
         "slug": "distributismo"
       },
       "justification": "Traz uma resposta comunitária baseada na propriedade, e não no Estado.",
-      "sourceIds": ["src-icp-rerum-novarum"]
+      "sourceIds": [
+        "src-icp-rerum-novarum"
+      ]
     },
     {
       "id": "leitura-mutualismo",
@@ -62,7 +81,22 @@
         "slug": "mutualismo-movimento"
       },
       "justification": "Fecha com a experiência prática de autoproteção coletiva.",
-      "sourceIds": ["src-icp-britannica-friendly-society"]
+      "sourceIds": [
+        "src-icp-britannica-friendly-society"
+      ]
+    },
+    {
+      "id": "parada-cooperativismo",
+      "title": "Da ajuda mútua à organização econômica",
+      "reason": "Usa as sociedades de auxílio mútuo como termo de comparação para perguntar como membros podem organizar recursos e dividir gestão.",
+      "question": "O que muda quando a associação atua na produção, além de proteger seus membros de riscos?",
+      "destination": {
+        "type": "verbete",
+        "slug": "cooperativismo"
+      },
+      "sourceIds": [
+        "src-icp-britannica-friendly-society"
+      ]
     }
   ],
   "branches": [
@@ -77,19 +111,40 @@
         "slug": "pierre-joseph-proudhon"
       },
       "exit": "Saída biográfica para o mutualismo econômico."
+    },
+    {
+      "id": "ramo-democracia-crista",
+      "fromStop": "leitura-distributismo",
+      "title": "Uma resposta política à questão social",
+      "reason": "Abre um caminho da doutrina social católica para a política partidária antes de voltar às formas associativas.",
+      "question": "Como a ação partidária difere da organização direta de associações e cooperativas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia-crista"
+      },
+      "convergesAt": "leitura-mutualismo"
     }
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar essas correntes com o liberalismo, o socialismo e o conservadorismo."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne os filósofos e formuladores citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "conceitos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
       "reason": "Dá acesso a conceitos como propriedade, comunidade e bem comum."
     }
   ],
