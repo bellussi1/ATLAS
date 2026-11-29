@@ -38,17 +38,19 @@ import {
   explorerLayers,
   explorerMatchKind,
   explorerPage,
+  type ExplorerSort,
   parseExplorerPage,
 } from '@core/content/queries/knowledge-explorer';
 import { contentLanguageLabels } from '@core/content/queries/localized-content';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
 import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
+import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 import { readingPath } from '@core/routing/reading-routes';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
-import { AtlasKindIconComponent, iconKind } from '@shared/ui/kind-icon/kind-icon.component';
+import { iconKind } from '@shared/ui/kind-icon/kind-icon.component';
 import { AtlasPaginationComponent } from '@shared/ui/pagination/pagination.component';
 import { RecordCardComponent } from '@shared/ui/record-card/record-card.component';
 import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
@@ -60,7 +62,6 @@ import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
     RouterLink,
     AtlasChevronComponent,
     AtlasGeometricMosaicComponent,
-    AtlasKindIconComponent,
     AtlasPaginationComponent,
     RecordCardComponent,
     AtlasStampComponent,
@@ -117,7 +118,6 @@ export class ExplorerComponent {
   /** The input keeps the reader's text while the debounced query settles in the URL. */
   readonly queryDraft = signal(this.params().get('q') ?? '');
   readonly filtersOpen = signal(false);
-  readonly phone = signal(false);
   /** Universal archive only: records, sources and readings are different layers. */
   readonly showLayers = this.catalogue.path === 'acervo';
   readonly layer = computed(() => {
@@ -141,32 +141,22 @@ export class ExplorerComponent {
     const value = this.params().get('escopo') ?? '';
     return ['nucleo', 'contexto', 'fora'].includes(value) ? value : '';
   });
-  readonly sort = computed(() => (this.params().get('ordem') === 'titulo' ? 'title' : 'relevance'));
-  readonly view = computed<'grade' | 'list'>(() => {
-    const value = this.params().get('vista');
-    if (value === 'grade') return 'grade';
-    if (value === 'lista') return 'list';
-    return this.defaultView();
+  /** URL value (`ordem`) of each order; relevance is the default and leaves the URL clean. */
+  readonly sortOptions: readonly {
+    value: ExplorerSort;
+    param: string | null;
+    key: UiTranslationKey;
+  }[] = [
+    { value: 'relevance', param: null, key: 'explorer.sort.relevance' },
+    { value: 'title', param: 'titulo', key: 'explorer.sort.title' },
+    { value: 'title-desc', param: 'titulo-desc', key: 'explorer.sort.titleDesc' },
+    { value: 'cited', param: 'citados', key: 'explorer.sort.cited' },
+    { value: 'kind', param: 'tipo', key: 'explorer.sort.kind' },
+  ];
+  readonly sort = computed<ExplorerSort>(() => {
+    const param = this.params().get('ordem');
+    return this.sortOptions.find((option) => option.param === param)?.value ?? 'relevance';
   });
-  /** Tudo mixes records, sources and readings; a single grid would flatten their difference. */
-  private readonly defaultView = computed<'grade' | 'list'>(() => {
-    if (this.phone()) return 'list';
-    if (this.showLayers && !this.layer()) return 'list';
-    return this.sourceList() || this.editorialList() ? 'list' : 'grade';
-  });
-  readonly recordGrid = computed(
-    () =>
-      this.view() === 'grade' &&
-      !this.sourceList() &&
-      !this.editorialList() &&
-      (!this.showLayers || this.layer() === 'registros'),
-  );
-  readonly viewToggleShown = computed(
-    () =>
-      !this.sourceList() &&
-      !this.editorialList() &&
-      (!this.showLayers || this.layer() === 'registros'),
-  );
   readonly requestedLocale = computed(
     () =>
       this.params().get('idioma') ?? (this.i18n.locale() === 'pt-BR' ? null : this.i18n.locale()),
@@ -318,9 +308,6 @@ export class ExplorerComponent {
     });
     // Hydration can start the router without the initial query string; the real URL settles it.
     afterNextRender(() => {
-      this.phone.set(
-        this.document.defaultView?.matchMedia('(max-width: 47.99rem)').matches ?? false,
-      );
       this.syncFromLocation();
       this.ensureDefaultLayer();
       setTimeout(() => this.syncFromLocation(), 0);
@@ -442,19 +429,12 @@ export class ExplorerComponent {
     this.applyQuery('', true);
     queueMicrotask(() => this.document.getElementById('explorer-query')?.focus());
   }
-  applySort(event: Event): void {
-    const value = (event.target as HTMLSelectElement).value;
+  applySort(sort: ExplorerSort): void {
+    if (sort === this.sort()) return;
+    const param = this.sortOptions.find((option) => option.value === sort)?.param ?? null;
     void this.router.navigate([], {
       relativeTo: this.route,
-      queryParams: { ordem: value === 'titulo' ? 'titulo' : null, pagina: null },
-      queryParamsHandling: 'merge',
-    });
-  }
-  applyView(view: 'grade' | 'list'): void {
-    if (view === this.view()) return;
-    void this.router.navigate([], {
-      relativeTo: this.route,
-      queryParams: { vista: view === 'grade' ? 'grade' : 'lista', pagina: null },
+      queryParams: { ordem: param, vista: null, pagina: null },
       queryParamsHandling: 'merge',
     });
   }
@@ -545,17 +525,7 @@ export class ExplorerComponent {
   }
   private queryString(): string {
     const params = new URLSearchParams();
-    for (const key of [
-      'q',
-      'tipo',
-      'estado',
-      'escopo',
-      'pagina',
-      'idioma',
-      'camada',
-      'ordem',
-      'vista',
-    ]) {
+    for (const key of ['q', 'tipo', 'estado', 'escopo', 'pagina', 'idioma', 'camada', 'ordem']) {
       const value = this.params().get(key);
       if (value) params.set(key, value);
     }

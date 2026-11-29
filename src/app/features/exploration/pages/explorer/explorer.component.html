@@ -282,31 +282,6 @@
       <div class="results-toolbar">
         <p class="result-count" role="status" aria-live="polite">{{ countLabel() }}</p>
         <div class="results-tools">
-          <label class="sort-field">
-            {{ 'explorer.sort.label' | t }}
-            <select [value]="sort()" (change)="applySort($event)">
-              <option value="relevance">{{ 'explorer.sort.relevance' | t }}</option>
-              <option value="title">{{ 'explorer.sort.title' | t }}</option>
-            </select>
-          </label>
-          @if (viewToggleShown()) {
-            <div class="view-toggle" role="group" [attr.aria-label]="'explorer.view.aria' | t">
-              <button
-                type="button"
-                [attr.aria-pressed]="view() === 'grade'"
-                (click)="applyView('grade')"
-              >
-                {{ 'explorer.view.grid' | t }}
-              </button>
-              <button
-                type="button"
-                [attr.aria-pressed]="view() === 'list'"
-                (click)="applyView('list')"
-              >
-                {{ 'explorer.view.list' | t }}
-              </button>
-            </div>
-          }
           <button
             type="button"
             class="filters-toggle"
@@ -321,6 +296,28 @@
         </div>
       </div>
 
+      <div class="sort-bar" role="group" [attr.aria-label]="'explorer.sort.label' | t">
+        <span class="sort-bar__label" aria-hidden="true">{{ 'explorer.sort.label' | t }}</span>
+        @for (option of sortOptions; track option.value) {
+          <button
+            type="button"
+            class="sort-chip"
+            [attr.aria-pressed]="sort() === option.value"
+            (click)="applySort(option.value)"
+          >
+            {{ option.key | t }}
+          </button>
+        }
+      </div>
+
+      <app-pagination
+        position="top"
+        [label]="'explorer.pagination.aria' | t"
+        [page]="paged().page"
+        [pageCount]="paged().pageCount"
+        (pageChange)="goToPage($event)"
+      />
+
       @if (matchKind() === 'text') {
         <p class="notice">
           {{ 'explorer.notice.textMatch' | t: { query: params().get('q') ?? '' } }}
@@ -330,15 +327,19 @@
       <section
         id="explorer-results"
         [attr.aria-label]="'explorer.results.aria' | t"
-        class="results"
-        [class.results--cards]="recordGrid()"
+        class="results results--cards"
         [class.is-busy]="navigating()"
         [attr.aria-busy]="navigating()"
         [attr.data-query]="params().get('q') ?? ''"
       >
-        @for (entry of visibleResults(); track entry.id) {
+        @for (entry of visibleResults(); track entry.id; let i = $index) {
           @if (entry.kind === 'fonte') {
-            <article [id]="entry.fragment ?? entry.id" class="result source-row">
+            <article
+              [id]="entry.fragment ?? entry.id"
+              class="result source-row"
+              animate.enter="atlas-page-enter"
+              [style.--i]="i"
+            >
               <div class="source-row__head">
                 <div>
                   <p class="result-meta">
@@ -378,7 +379,12 @@
               </details>
             </article>
           } @else if (entry.kind === 'leitura') {
-            <article [id]="entry.fragment ?? entry.id" class="result reading-row">
+            <article
+              [id]="entry.fragment ?? entry.id"
+              class="result reading-row"
+              animate.enter="atlas-page-enter"
+              [style.--i]="i"
+            >
               <p class="result-meta">
                 <span class="kind-tag" [attr.data-kind]="entry.kind">{{ entry.kindLabel }}</span>
                 · {{ entry.stateLabel }}
@@ -388,8 +394,13 @@
               </h2>
               <p>{{ shown(entry).summary }}</p>
             </article>
-          } @else if (recordGrid()) {
-            <article [id]="entry.fragment ?? entry.id" class="result-card">
+          } @else {
+            <article
+              [id]="entry.fragment ?? entry.id"
+              class="result-card"
+              animate.enter="atlas-page-enter"
+              [style.--i]="i"
+            >
               <a
                 appRecordCard
                 [routerLink]="entry.path"
@@ -414,38 +425,6 @@
                 "
                 [attr.lang]="shown(entry).locale"
               ></a>
-            </article>
-          } @else {
-            <article [id]="entry.fragment ?? entry.id" class="record-row">
-              <a
-                class="record-row__main"
-                [routerLink]="entry.path"
-                [fragment]="entry.fragment"
-                [queryParams]="{ origem: origin(), idioma: params().get('idioma') }"
-              >
-                <span class="record-row__icon">
-                  <app-kind-icon [kind]="icon(entry.kind)" />
-                </span>
-                <span class="record-row__body">
-                  <span class="record-meta">
-                    {{ entry.kindLabel }} · {{ entry.stateLabel }}
-                    @if (entry.backlinks.length) {
-                      ·
-                      {{
-                        (entry.backlinks.length === 1
-                          ? 'explorer.citation.singular'
-                          : 'explorer.citation.plural'
-                        ) | t: { count: entry.backlinks.length }
-                      }}
-                    }
-                  </span>
-                  <strong [attr.lang]="shown(entry).locale">{{ shown(entry).title }}</strong>
-                  <span class="record-row__summary" [attr.lang]="shown(entry).locale">
-                    {{ shown(entry).summary }}
-                  </span>
-                </span>
-                <span class="record-row__go" aria-hidden="true"><app-chevron /></span>
-              </a>
             </article>
           }
         } @empty {
@@ -472,6 +451,7 @@
       </section>
 
       <app-pagination
+        position="bottom"
         [label]="'explorer.pagination.aria' | t"
         [page]="paged().page"
         [pageCount]="paged().pageCount"
