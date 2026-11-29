@@ -84,8 +84,6 @@ export class ExplorerComponent {
   private searchTimer?: ReturnType<typeof setTimeout>;
   // Pager links keep the reader's place: the router would otherwise scroll to the top of the page.
   private keptScrollY: number | null = null;
-  // A page change brings the first result of the new page into view instead.
-  private scrollToResults = false;
   // A #source-… link may point to another page; the scroll restoration must not undo it.
   private resolvingFragment = false;
   private resolvedFragment: string | null = null;
@@ -323,12 +321,11 @@ export class ExplorerComponent {
       // Filters, search and pager only change the query string: the reader stays where they are.
       if (event instanceof NavigationStart) {
         const samePage = event.url.split('?')[0] === this.router.url.split('?')[0];
-        this.keptScrollY =
-          this.resolvingFragment || this.scrollToResults
-            ? null
-            : samePage
-              ? this.viewport.getScrollPosition()[1]
-              : null;
+        this.keptScrollY = this.resolvingFragment
+          ? null
+          : samePage
+            ? this.viewport.getScrollPosition()[1]
+            : null;
         this.navigating.set(samePage);
       }
       if (event instanceof NavigationEnd) {
@@ -342,15 +339,6 @@ export class ExplorerComponent {
           this.ensureDefaultLayer();
           setTimeout(() => this.syncFromLocation(), 0);
         }
-      }
-      if (event instanceof Scroll && this.scrollToResults) {
-        this.scrollToResults = false;
-        // After the router's own scroll to the top and the new page's render.
-        requestAnimationFrame(() =>
-          this.document
-            .getElementById('explorer-results')
-            ?.scrollIntoView({ block: 'start', behavior: 'instant' }),
-        );
       }
       if (event instanceof Scroll && this.keptScrollY !== null) {
         const y = this.keptScrollY;
@@ -438,8 +426,8 @@ export class ExplorerComponent {
       queryParamsHandling: 'merge',
     });
   }
+  /** Pagers sit above and below the grid, so the page keeps its scroll position. */
   goToPage(page: number): void {
-    this.scrollToResults = true;
     void this.router.navigate([], {
       relativeTo: this.route,
       queryParams: { pagina: page === 1 ? null : page },
