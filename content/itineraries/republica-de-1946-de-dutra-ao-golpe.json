@@ -8,7 +8,7 @@
   "deck": "De Eurico Gaspar Dutra a Getúlio Vargas eleito, à renúncia de Jânio Quadros e ao golpe de 1964, cinco paradas acompanham a democracia instituída pela Constituição de 1946.",
   "summary": "O percurso segue os presidentes e as crises do período democrático aberto em 1945: o governo Dutra, que promulgou a Constituição de 1946 e alinhou o Brasil aos Estados Unidos, a volta de Vargas pelas urnas e seu suicídio em 1954, a renúncia de Jânio Quadros em 1961, que abriu a crise da posse de João Goulart, e o golpe de 1964.",
   "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -26,7 +26,10 @@
         "slug": "eurico-gaspar-dutra"
       },
       "justification": "Abre pelo primeiro governo do período.",
-      "sourceIds": ["src-r46-constituicao-1946", "src-r46-britannica-dutra"]
+      "sourceIds": [
+        "src-r46-constituicao-1946",
+        "src-r46-britannica-dutra"
+      ]
     },
     {
       "id": "leitura-getulio-vargas",
@@ -39,7 +42,9 @@
       },
       "justification": "Mostra a principal liderança do período e sua crise.",
       "contextEntityId": "wiki-topic-getulio-vargas",
-      "sourceIds": ["src-r46-britannica-second-republic"]
+      "sourceIds": [
+        "src-r46-britannica-second-republic"
+      ]
     },
     {
       "id": "leitura-janio",
@@ -51,7 +56,9 @@
         "slug": "janio-quadros"
       },
       "justification": "Mostra o ponto de ruptura que antecedeu o fim do regime.",
-      "sourceIds": ["src-r46-britannica-quadros"]
+      "sourceIds": [
+        "src-r46-britannica-quadros"
+      ]
     },
     {
       "id": "leitura-trabalhismo",
@@ -64,7 +71,9 @@
       },
       "justification": "Mostra a força política que dominou a reta final do período.",
       "contextEntityId": "wiki-topic-trabalhismo",
-      "sourceIds": ["src-r46-atlas-goulart"]
+      "sourceIds": [
+        "src-r46-atlas-goulart"
+      ]
     },
     {
       "id": "leitura-golpe-1964",
@@ -76,7 +85,9 @@
         "slug": "golpe-de-1964"
       },
       "justification": "Desfecho do período.",
-      "sourceIds": ["src-r46-atlas-goulart"]
+      "sourceIds": [
+        "src-r46-atlas-goulart"
+      ]
     }
   ],
   "branches": [
@@ -87,7 +98,7 @@
       "reason": "Acompanha o vice que assumiu depois da renúncia de Jânio sob um parlamentarismo improvisado e recuperou os poderes presidenciais no plebiscito de 1963.",
       "question": "Como Goulart governou entre o parlamentarismo e o presidencialismo?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "joao-goulart"
       },
       "convergesAt": "leitura-trabalhismo"
@@ -95,15 +106,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Reúne o PSD, a UDN e o PTB do período."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1945, 1946, 1954, 1961 e 1964."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso aos presidentes e lideranças citados."
     }
   ],

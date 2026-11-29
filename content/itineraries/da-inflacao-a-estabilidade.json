@@ -8,7 +8,7 @@
   "deck": "Do desenvolvimentismo ao neoliberalismo e ao Plano Real, quatro paradas acompanham as escolhas de política econômica que marcaram o Brasil da segunda metade do século XX.",
   "summary": "O percurso segue o modelo de industrialização dirigida pelo Estado, financiado em parte por endividamento externo, a crise da dívida e a hiperinflação dos anos 1980, o debate sobre reformas de mercado e o Plano Real, lançado em 1994, que criou nova moeda e acabou com a inflação descontrolada.",
   "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pelo modelo econômico dominante até os anos 1980.",
       "contextEntityId": "wiki-topic-desenvolvimentismo",
-      "sourceIds": ["src-inf-cepal-1949"]
+      "sourceIds": [
+        "src-inf-cepal-1949"
+      ]
     },
     {
       "id": "leitura-ditadura-militar",
@@ -40,7 +42,9 @@
       },
       "justification": "Mostra o ponto de inflexão entre crescimento e crise.",
       "contextEntityId": "wiki-topic-ditadura-militar-brasileira",
-      "sourceIds": ["src-inf-britannica-brazil-economy"]
+      "sourceIds": [
+        "src-inf-britannica-brazil-economy"
+      ]
     },
     {
       "id": "leitura-neoliberalismo",
@@ -52,7 +56,9 @@
         "slug": "neoliberalismo"
       },
       "justification": "Fornece o contexto de ideias da virada dos anos 1990.",
-      "sourceIds": ["src-inf-britannica-neoliberalism"]
+      "sourceIds": [
+        "src-inf-britannica-neoliberalism"
+      ]
     },
     {
       "id": "leitura-plano-real",
@@ -64,7 +70,9 @@
         "slug": "plano-real"
       },
       "justification": "Fecha com a estabilização monetária.",
-      "sourceIds": ["src-inf-lei-9069"]
+      "sourceIds": [
+        "src-inf-lei-9069"
+      ]
     }
   ],
   "branches": [
@@ -75,7 +83,7 @@
       "reason": "Acompanha o sociólogo que, como ministro da Fazenda, coordenou o Plano Real e foi eleito presidente em 1994.",
       "question": "Que papel o sucesso do Plano Real teve na eleição de 1994?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "fernando-henrique-cardoso"
       },
       "exit": "Saída biográfica para os governos de FHC."
@@ -83,15 +91,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo o milagre econômico, a crise da dívida e o lançamento do real."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne economistas e governantes citados."
     },
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar desenvolvimentismo, keynesianismo e neoliberalismo."
     }
   ],

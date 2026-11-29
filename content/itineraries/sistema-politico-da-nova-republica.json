@@ -8,7 +8,7 @@
   "deck": "Do MDB de oposição ao regime militar à Constituinte, ao Congresso Nacional, ao PSDB e ao Plano Real, cinco paradas acompanham a formação do sistema político da Nova República.",
   "summary": "O percurso segue o MDB, criado em 1966 como oposição legal à ditadura e protagonista das Diretas e da Constituinte, o Congresso Nacional que redigiu a Constituição de 1988 e passou a dividir o poder com o Executivo, e o PSDB, fundado em 1988 por dissidentes do PMDB, que governou o país entre 1995 e 2003 depois do Plano Real.",
   "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -26,7 +26,9 @@
         "slug": "movimento-democratico-brasileiro"
       },
       "justification": "Abre pelo partido que atravessa a transição.",
-      "sourceIds": ["src-npr-britannica-civilian"]
+      "sourceIds": [
+        "src-npr-britannica-civilian"
+      ]
     },
     {
       "id": "leitura-constituinte",
@@ -38,7 +40,9 @@
         "slug": "constituinte-de-1987"
       },
       "justification": "Mostra a origem das regras do sistema.",
-      "sourceIds": ["src-npr-ec26"]
+      "sourceIds": [
+        "src-npr-ec26"
+      ]
     },
     {
       "id": "leitura-congresso",
@@ -50,7 +54,11 @@
         "slug": "congresso-nacional-do-brasil"
       },
       "justification": "Mostra a instituição central do sistema.",
-      "sourceIds": ["src-npr-camara", "src-npr-senado", "src-npr-constituicao-1988"]
+      "sourceIds": [
+        "src-npr-camara",
+        "src-npr-senado",
+        "src-npr-constituicao-1988"
+      ]
     },
     {
       "id": "leitura-psdb",
@@ -62,7 +70,9 @@
         "slug": "partido-da-social-democracia-brasileira"
       },
       "justification": "Mostra o partido que governou a primeira fase de estabilidade.",
-      "sourceIds": ["src-npr-britannica-fhc"]
+      "sourceIds": [
+        "src-npr-britannica-fhc"
+      ]
     },
     {
       "id": "leitura-plano-real",
@@ -74,7 +84,9 @@
         "slug": "plano-real"
       },
       "justification": "Mostra a política que marcou o período.",
-      "sourceIds": ["src-npr-lei-9069"]
+      "sourceIds": [
+        "src-npr-lei-9069"
+      ]
     }
   ],
   "branches": [
@@ -85,7 +97,7 @@
       "reason": "Acompanha o sociólogo, ministro da Fazenda do Plano Real e presidente de 1995 a 2002.",
       "question": "Como FHC aprovou a reeleição e as reformas no Congresso?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "fernando-henrique-cardoso"
       },
       "convergesAt": "leitura-plano-real"
@@ -93,15 +105,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Reúne os partidos da Nova República registrados no acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
       "reason": "Dá acesso ao Congresso, ao Supremo e às demais instituições."
     },
     {
-      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
       "reason": "Localiza na linha do tempo 1966, 1985, 1988 e 1994."
     }
   ],
