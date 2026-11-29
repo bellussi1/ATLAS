@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-primeiros-socialistas-owen-e-fourier",
+  "slug": "primeiros-socialistas-owen-e-fourier",
+  "kind": "comparativo",
+  "title": "Os primeiros socialistas: Owen, Fourier e as comunidades cooperativas",
+  "question": "Como os primeiros socialistas tentaram reformar a sociedade industrial antes de Marx, e por que suas comunidades fracassaram?",
+  "deck": "Do socialismo utópico a Robert Owen, a Charles Fourier, ao mutualismo e ao marxismo, cinco paradas comparam os projetos de reforma social do início do século XIX.",
+  "summary": "O percurso compara dois reformadores: Owen, industrial galês que transformou a fábrica de New Lanark e fundou comunidades nos Estados Unidos, e Fourier, crítico francês da civilização comercial que imaginou os falanstérios. Acompanha também as sociedades de socorro mútuo criadas pelos trabalhadores e a crítica de Marx e Engels, que chamaram esses projetos de utópicos.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de socialismo utópico, Robert Owen, Charles Fourier, mutualismo e marxismo; fontes verificadas por acesso direto em 28/11/2026 (Manifesto do Partido Comunista no Marxists Internet Archive e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-socialismo-utopico",
+      "title": "Socialismo utópico: o rótulo e as ideias",
+      "reason": "Apresenta Saint-Simon, Fourier e Owen e o nome que lhes deram Marx e Engels, que os acusaram de propor sociedades ideais sem base nas condições materiais.",
+      "question": "O rótulo de utópico é justo com esses autores?",
+      "destination": {
+        "type": "leitura",
+        "slug": "socialismo-utopico"
+      },
+      "justification": "Abre pelo conjunto que reúne os autores estudados.",
+      "contextEntityId": "wiki-topic-socialismo-utopico",
+      "sourceIds": ["src-ps-britannica-utopian"]
+    },
+    {
+      "id": "leitura-robert-owen",
+      "title": "Robert Owen: a fábrica como experiência",
+      "reason": "Acompanha o industrial galês que reduziu a jornada, criou escolas e melhorou moradias em New Lanark e depois fundou a comunidade de New Harmony, nos Estados Unidos.",
+      "question": "Por que New Harmony fracassou depois do sucesso de New Lanark?",
+      "destination": {
+        "type": "leitura",
+        "slug": "robert-owen"
+      },
+      "justification": "Primeiro reformador comparado.",
+      "sourceIds": ["src-ps-britannica-owen"]
+    },
+    {
+      "id": "leitura-charles-fourier",
+      "title": "Charles Fourier: os falanstérios",
+      "reason": "Examina o crítico francês da civilização comercial, que propôs comunidades cooperativas organizadas segundo as paixões humanas e defendeu a igualdade entre homens e mulheres.",
+      "question": "Que tentativas de criar falanstérios houve, inclusive no Brasil, e o que aconteceu com elas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "charles-fourier"
+      },
+      "justification": "Segundo reformador comparado.",
+      "sourceIds": ["src-ps-britannica-fourier"]
+    },
+    {
+      "id": "leitura-mutualismo",
+      "title": "Mutualismo: a autoproteção operária",
+      "reason": "Situa as sociedades de socorro mútuo criadas pelos próprios trabalhadores no mesmo período, como alternativa prática às comunidades planejadas.",
+      "question": "Por que as sociedades mutualistas duraram mais do que as comunidades utópicas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "mutualismo-movimento"
+      },
+      "justification": "Contrapõe a reforma planejada à organização vinda de baixo.",
+      "sourceIds": ["src-ps-britannica-friendly-society"]
+    },
+    {
+      "id": "leitura-marxismo",
+      "title": "Marxismo: a crítica ao socialismo utópico",
+      "reason": "Fecha com o socialismo de Marx e Engels, que se apresentou como científico e atribuiu a transformação social à luta de classes, e não ao exemplo de comunidades modelo.",
+      "question": "Que diferença Marx e Engels viam entre seu socialismo e o dos utópicos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "marxismo"
+      },
+      "justification": "Mostra a corrente que sucedeu e criticou os primeiros socialistas.",
+      "sourceIds": ["src-ps-manifesto"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-colonia-cecilia",
+      "fromStop": "leitura-charles-fourier",
+      "title": "Colônia Cecília",
+      "reason": "Apresenta a comunidade anarquista fundada por imigrantes italianos no Paraná em 1890, uma das experiências comunitárias no Brasil.",
+      "question": "Que problemas práticos levaram ao fim da Colônia Cecília?",
+      "destination": {
+        "type": "verbete",
+        "slug": "colonia-cecilia"
+      },
+      "exit": "Saída para uma experiência comunitária brasileira."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne os reformadores e socialistas citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite comparar o socialismo utópico com o marxismo e o anarquismo."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "lugares" },
+      "reason": "Dá acesso às comunidades e lugares das experiências citadas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ps-britannica-utopian",
+      "title": "Encyclopædia Britannica — Utopian socialism",
+      "url": "https://www.britannica.com/topic/utopian-socialism"
+    },
+    {
+      "id": "src-ps-britannica-owen",
+      "title": "Encyclopædia Britannica — Robert Owen",
+      "url": "https://www.britannica.com/biography/Robert-Owen"
+    },
+    {
+      "id": "src-ps-britannica-fourier",
+      "title": "Encyclopædia Britannica — Charles Fourier",
+      "url": "https://www.britannica.com/biography/Charles-Fourier"
+    },
+    {
+      "id": "src-ps-britannica-friendly-society",
+      "title": "Encyclopædia Britannica — Friendly society",
+      "url": "https://www.britannica.com/topic/friendly-society"
+    },
+    {
+      "id": "src-ps-manifesto",
+      "title": "Karl Marx e Friedrich Engels — Manifesto do Partido Comunista (1848), Marxists Internet Archive",
+      "url": "https://www.marxists.org/portugues/marx/1848/ManifestoDoPartidoComunista/index.htm"
+    }
+  ]
+}
