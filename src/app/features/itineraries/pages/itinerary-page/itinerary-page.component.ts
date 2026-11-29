@@ -27,12 +27,16 @@ import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { readingPath } from '@core/routing/reading-routes';
 import {
-  destinationKey,
   type Itinerary,
   type ItineraryDestination,
   type ItineraryKind,
   itineraryKindLabels,
 } from '@itineraries/models/itinerary.schema';
+import {
+  type ItinerarySummary,
+  summaryKeys,
+  toItinerarySummary,
+} from '@itineraries/models/itinerary-summary';
 import { ItineraryRepository } from '@itineraries/services/itinerary-repository.service';
 import {
   itineraryDestinationTitle,
@@ -43,6 +47,7 @@ import {
   isAiTranslatedItinerary,
   ITINERARY_KIND_UI_KEYS,
   localizeItinerary,
+  localizeItinerarySummary,
 } from '@itineraries/utils/localized-itinerary';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
@@ -126,7 +131,7 @@ export class ItineraryPageComponent {
   readonly kindUiKeys = ITINERARY_KIND_UI_KEYS;
   readonly loading = signal(true);
   private readonly rawItinerary = signal<Itinerary | null>(null);
-  private readonly rawCatalogue = signal<readonly Itinerary[]>([]);
+  private readonly rawCatalogue = signal<readonly ItinerarySummary[]>([]);
   private readonly activeTranslation = computed(() => {
     const current = this.rawItinerary();
     if (!current || this.i18n.locale() !== 'en') return null;
@@ -143,7 +148,7 @@ export class ItineraryPageComponent {
     const list = this.rawCatalogue();
     if (this.i18n.locale() !== 'en') return list;
     return list.map((item) =>
-      localizeItinerary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
+      localizeItinerarySummary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
     );
   });
   readonly showingAiTranslation = computed(() =>
@@ -313,16 +318,11 @@ export class ItineraryPageComponent {
   readonly relatedItineraries = computed<readonly RelatedItinerary[]>(() => {
     const current = this.itinerary();
     if (!current) return [];
-    const keysOf = (item: Itinerary) =>
-      new Set([
-        ...[...item.stops, ...item.branches].map((s) => destinationKey(s.destination)),
-        ...item.stops.flatMap((s) => (s.contextEntityId ? [`entity:${s.contextEntityId}`] : [])),
-      ]);
-    const own = keysOf(current);
+    const own = summaryKeys(toItinerarySummary(current));
     return this.catalogue()
       .filter((item) => item.slug !== current.slug)
       .map((item) => {
-        const shared = [...keysOf(item)].filter((key) => own.has(key)).length;
+        const shared = [...summaryKeys(item)].filter((key) => own.has(key)).length;
         return { item, shared, sameKind: item.kind === current.kind ? 1 : 0 };
       })
       .filter((entry) => entry.shared > 0 || entry.sameKind)
@@ -407,10 +407,10 @@ export class ItineraryPageComponent {
       )
       .subscribe((graph) => this.graphSignal.set(graph));
 
-    from(this.repository.list())
+    from(this.repository.summaries())
       .pipe(
         pendingUntilEvent(this.injector),
-        catchError(() => of([] as readonly Itinerary[])),
+        catchError(() => of([] as readonly ItinerarySummary[])),
         takeUntilDestroyed(),
       )
       .subscribe((items) => this.rawCatalogue.set(items));

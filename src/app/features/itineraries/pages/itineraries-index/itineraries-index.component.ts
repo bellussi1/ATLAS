@@ -17,15 +17,18 @@ import { ContentRepository } from '@core/content/repositories/content-repository
 import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
 import {
-  type Itinerary,
   type ItineraryDestination,
   type ItineraryKind,
   itineraryKindLabels,
   itineraryKinds,
 } from '@itineraries/models/itinerary.schema';
+import type { ItinerarySummary } from '@itineraries/models/itinerary-summary';
 import { ItineraryRepository } from '@itineraries/services/itinerary-repository.service';
 import { resolveItineraryDestination } from '@itineraries/utils/itinerary-destination';
-import { ITINERARY_KIND_UI_KEYS, localizeItinerary } from '@itineraries/utils/localized-itinerary';
+import {
+  ITINERARY_KIND_UI_KEYS,
+  localizeItinerarySummary,
+} from '@itineraries/utils/localized-itinerary';
 import popularity from '@metrics/popularity.json';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
@@ -71,12 +74,12 @@ export class ItinerariesIndexComponent {
   readonly kindUiKeys = ITINERARY_KIND_UI_KEYS;
   readonly kinds = itineraryKinds;
   readonly loading = signal(true);
-  private readonly rawItems = signal<readonly Itinerary[]>([]);
+  private readonly rawItems = signal<readonly ItinerarySummary[]>([]);
   readonly items = computed(() => {
     const list = this.rawItems();
     if (this.i18n.locale() !== 'en') return list;
     return list.map((item) =>
-      localizeItinerary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
+      localizeItinerarySummary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
     );
   });
   readonly selectedKind = signal<ItineraryKind | 'all'>('all');
@@ -101,7 +104,7 @@ export class ItinerariesIndexComponent {
       this.selectedKind();
       untracked(() => this.page.set(1));
     });
-    from(this.repository.list())
+    from(this.repository.summaries())
       .pipe(pendingUntilEvent(this.injector), takeUntilDestroyed())
       .subscribe({
         next: (items) => {
@@ -132,7 +135,7 @@ export class ItinerariesIndexComponent {
     return hash;
   }
 
-  statusLabel(status: Itinerary['status']): string {
+  statusLabel(status: ItinerarySummary['status']): string {
     return this.i18n.t(
       status === 'verified' ? 'itineraries.status.verified' : 'itineraries.status.aiReviewed',
     );

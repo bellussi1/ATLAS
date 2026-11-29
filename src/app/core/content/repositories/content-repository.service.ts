@@ -84,6 +84,8 @@ export class ContentRepository {
   private readonly prefetchEnabled = inject(CONTENT_PREFETCH);
   private state = inject(CONTENT_INITIAL_PACKAGE);
   private readonly requests = new Map<string, Promise<string>>();
+  /** Keys some caller asked to carry in the prerendered HTML; snapshots copy only these. */
+  private readonly transferredKeys = new Set<string>();
   private pointer?: Promise<ContentPointer>;
   private pinned?: ContentPointer;
   private mirror: ReadonlyMap<string, string> | null = null;
@@ -136,8 +138,16 @@ export class ContentRepository {
     const available = new Set(pointer.artifacts.map((item) => item.sha256));
     return resources.every((resource) => available.has(resource.sha256));
   }
-  verifiedResource(resource: { sha256: string; bytes: number }, label: string): Promise<unknown> {
-    return this.resource(resource, label);
+  /**
+   * A release artifact verified by digest. `transfer: false` keeps it out of the prerendered HTML,
+   * for callers that only derive a smaller value from it.
+   */
+  verifiedResource(
+    resource: { sha256: string; bytes: number },
+    label: string,
+    options: { readonly transfer?: boolean } = {},
+  ): Promise<unknown> {
+    return this.resource(resource, label, options.transfer ?? true);
   }
 
   async loadCollection(id: string): Promise<Atlas | undefined> {
@@ -494,25 +504,30 @@ export class ContentRepository {
     return this.state;
   }
   /** Small assets hydrate directly. Larger objects use the browser cache and verified R2 release. */
-  private asset(key: string): Promise<string> {
-    const previous = this.requests.get(key);
-    if (previous) return previous;
+  private asset(key: string, transfer = true): Promise<string> {
     const transferKey = makeStateKey<string>(`content:${key}`);
-    const request = (async () => {
-      if (this.browser && this.transfer.hasKey(transferKey)) {
-        const value = this.transfer.get(transferKey, '');
-        this.transfer.remove(transferKey);
-        return value;
-      }
-      const value = await this.read(key);
-      if (!this.browser && isTransferable(value)) this.transfer.set(transferKey, value);
+    let request = this.requests.get(key);
+    if (!request) {
+      request = (async () => {
+        if (this.browser && this.transfer.hasKey(transferKey)) {
+          const value = this.transfer.get(transferKey, '');
+          this.transfer.remove(transferKey);
+          return value;
+        }
+        return this.read(key);
+      })().catch((error: unknown) => {
+        this.requests.delete(key);
+        throw error;
+      });
+      this.requests.set(key, request);
+    }
+    // Decided per caller, so a shared request still reaches the HTML when any page needs it.
+    if (!transfer || this.browser) return request;
+    this.transferredKeys.add(key);
+    return request.then((value) => {
+      if (isTransferable(value)) this.transfer.set(transferKey, value);
       return value;
-    })().catch((error: unknown) => {
-      this.requests.delete(key);
-      throw error;
     });
-    this.requests.set(key, request);
-    return request;
   }
   /** The live pointer is the only mutable object; everything it names is verified by digest. */
   private getPointer(): Promise<ContentPointer> {
@@ -557,10 +572,11 @@ export class ContentRepository {
   private async resource(
     resource: { sha256: string; bytes: number },
     label: string,
+    transfer = true,
   ): Promise<unknown> {
     const key = artifactKey(resource.sha256);
     try {
-      const text = await this.asset(key);
+      const text = await this.asset(key, transfer);
       const bytes = new TextEncoder().encode(text);
       const hash = Array.from(
         new Uint8Array(await globalThis.crypto.subtle.digest('SHA-256', bytes)),
@@ -681,7 +697,7 @@ export class ContentRepository {
         const built = await build();
         const assets = await Promise.all(
           [...this.requests]
-            .filter(([key]) => key !== 'pointer.json')
+            .filter(([key]) => key !== 'pointer.json' && this.transferredKeys.has(key))
             .map(async ([key, request]) => [key, await request] as const),
         );
         return {
@@ -697,6 +713,7 @@ export class ContentRepository {
     const cached = await snapshot;
     for (const [key, text] of cached.assets) {
       this.requests.set(key, Promise.resolve(text));
+      this.transferredKeys.add(key);
       this.transfer.set(makeStateKey<string>(`content:${key}`), text);
     }
     return cached.state;

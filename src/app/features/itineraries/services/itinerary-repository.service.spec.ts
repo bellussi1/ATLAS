@@ -2,6 +2,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 
 import { provideHttpClient } from '@angular/common/http';
+import { makeStateKey, PLATFORM_ID, TransferState } from '@angular/core';
 import { TestBed } from '@angular/core/testing';
 import { CONTENT_INITIAL_PACKAGE } from '@core/content/repositories/content-assets';
 import { ContentRepository } from '@core/content/repositories/content-repository.service';
@@ -59,5 +60,67 @@ describe('ItineraryRepository', () => {
     expect(items.map((item) => item.slug)).toEqual([sampleItinerary.slug]);
     expect(verifiedResource).toHaveBeenCalledTimes(1);
     expect(loadKnowledgeGraph).not.toHaveBeenCalled();
+  });
+
+  function publishedRelease(verifiedResource: ReturnType<typeof vi.fn>) {
+    TestBed.overrideProvider(CONTENT_INITIAL_PACKAGE, { useValue: null });
+    TestBed.overrideProvider(ContentRepository, {
+      useValue: {
+        bundledItineraries: undefined,
+        manifestSnapshot: async () => ({
+          itineraries: [
+            {
+              id: sampleItinerary.id,
+              slug: sampleItinerary.slug,
+              file: 'itinerary-comparativo-liberdade.abc.json',
+              sha256: 'a'.repeat(64),
+              bytes: 123,
+            },
+          ],
+        }),
+        hasPublishedArtifacts: async () => true,
+        verifiedResource,
+        loadKnowledgeGraph: vi.fn(),
+      },
+    });
+  }
+
+  it('keeps full itineraries out of the prerendered page when listing', async () => {
+    const verifiedResource = vi.fn(async () => sampleItinerary);
+    publishedRelease(verifiedResource);
+    await TestBed.inject(ItineraryRepository).list();
+    expect(verifiedResource).toHaveBeenCalledWith(expect.anything(), expect.any(String), {
+      transfer: false,
+    });
+  });
+
+  it('transfers only the summaries when prerendering', async () => {
+    const verifiedResource = vi.fn(async () => sampleItinerary);
+    publishedRelease(verifiedResource);
+    TestBed.overrideProvider(PLATFORM_ID, { useValue: 'server' });
+    const summaries = await TestBed.inject(ItineraryRepository).summaries();
+    expect(summaries.map((item) => item.slug)).toEqual([sampleItinerary.slug]);
+    expect(summaries[0]).not.toHaveProperty('branches');
+    const state = TestBed.inject(TransferState);
+    expect(state.get(makeStateKey<unknown[]>('itinerary-summaries'), [])).toHaveLength(1);
+  });
+
+  it('hydrates summaries from the page without loading itineraries', async () => {
+    const verifiedResource = vi.fn(async () => sampleItinerary);
+    publishedRelease(verifiedResource);
+    const summary = { slug: sampleItinerary.slug };
+    TestBed.inject(TransferState).set(makeStateKey<unknown[]>('itinerary-summaries'), [summary]);
+    const summaries = await TestBed.inject(ItineraryRepository).summaries();
+    expect(summaries).toEqual([summary]);
+    expect(verifiedResource).not.toHaveBeenCalled();
+  });
+
+  it('loads one itinerary by slug without the rest of the catalogue', async () => {
+    const verifiedResource = vi.fn(async () => sampleItinerary);
+    publishedRelease(verifiedResource);
+    const item = await TestBed.inject(ItineraryRepository).bySlug(sampleItinerary.slug);
+    expect(item?.slug).toBe(sampleItinerary.slug);
+    expect(verifiedResource).toHaveBeenCalledTimes(1);
+    expect(verifiedResource).toHaveBeenCalledWith(expect.anything(), expect.any(String));
   });
 });

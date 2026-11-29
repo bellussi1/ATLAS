@@ -93,10 +93,8 @@
                 <p class="itinerary-card__meta">
                   <span class="itinerary-card__kind">{{ kindUiKeys[item.kind] | t }}</span>
                   <span>{{ 'itineraries.meta.stops' | t: { count: item.stops.length } }}</span>
-                  @if (item.branches.length > 0) {
-                    <span>{{
-                      'itineraries.meta.branches' | t: { count: item.branches.length }
-                    }}</span>
+                  @if (item.branchCount > 0) {
+                    <span>{{ 'itineraries.meta.branches' | t: { count: item.branchCount } }}</span>
                   }
                 </p>
                 <h2>
