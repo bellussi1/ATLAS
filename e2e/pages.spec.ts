@@ -26,6 +26,7 @@ const declaredDestinations = [
   '/itinerarios',
   '/grafos',
   '/mapa',
+  '/como-usar',
   '/privacidade',
   '/cookies',
   '/changelog',
