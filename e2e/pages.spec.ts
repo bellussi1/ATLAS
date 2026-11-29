@@ -315,9 +315,10 @@ test('a verbete with a continuous reading offers the contextual path', async ({ 
   await expect(
     page.getByRole('heading', { name: 'Este verbete tem contexto maior' }),
   ).toBeVisible();
-  await expect(page.getByRole('link', { name: 'Continuar em Marxismo' })).toHaveAttribute(
+  // The reading rooted at the record itself comes first; Marxismo still appears among the links.
+  await expect(page.getByRole('link', { name: 'Continuar em Karl Marx' })).toHaveAttribute(
     'href',
-    '/leitura/marxismo',
+    '/leitura/karl-marx',
   );
   await expect(page.getByRole('link', { name: 'Voltar ao topo' })).toBeVisible();
 });
