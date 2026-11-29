@@ -4,6 +4,7 @@ import {
   connectionsOf,
   ideologyReadings,
   MAX_READING_CONNECTIONS,
+  MIN_READING_CONNECTIONS,
   paletteOf,
   readingPalette,
 } from '@ideologies/data/ideology-readings';
@@ -69,21 +70,25 @@ describe('ideology readings', () => {
         Math.min(listedCount, MAX_READING_CONNECTIONS),
       );
       expect(resolved.length).toBeLessThanOrEqual(MAX_READING_CONNECTIONS);
-      expect(resolved.filter((connection) => !connection.derived).length).toBe(listedCount);
+      expect(resolved.filter((connection) => !connection.derived).length).toBe(
+        Math.min(listedCount, MAX_READING_CONNECTIONS),
+      );
       expect(new Set(resolved.map((connection) => connection.slug)).size).toBe(resolved.length);
     }
   });
 
-  it('adds derived paths after the curated ones, each with a reason and a listed target', () => {
+  it('tops up readings with fewer than three curated paths with derived ones, after them', () => {
     const derivedCount = ideologyReadings.reduce(
       (sum, reading) => sum + connectionsOf(reading.slug).filter((c) => c.derived).length,
       0,
     );
-    expect(derivedCount).toBeGreaterThan(ideologyReadings.length);
+    expect(derivedCount).toBeGreaterThan(0);
     for (const reading of ideologyReadings) {
       const resolved = connectionsOf(reading.slug);
       const firstDerived = resolved.findIndex((connection) => connection.derived);
       if (firstDerived < 0) continue;
+      expect(firstDerived).toBeLessThan(MIN_READING_CONNECTIONS);
+      expect(resolved.length).toBeLessThanOrEqual(MIN_READING_CONNECTIONS);
       expect(resolved.slice(firstDerived).every((connection) => connection.derived)).toBe(true);
       for (const connection of resolved.slice(firstDerived)) {
         expect(connection.reason.length).toBeGreaterThan(0);
