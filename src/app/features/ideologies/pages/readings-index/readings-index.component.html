@@ -80,6 +80,13 @@
   </p>
 
   @if (filtered().length) {
+    <app-pagination
+      position="top"
+      [label]="'readingsIndex.pagination.aria' | t"
+      [page]="paged().page"
+      [pageCount]="paged().pageCount"
+      (pageChange)="goToPage($event)"
+    />
     <ol class="readings-index__grid">
       @for (item of visibleCards(); track item.slug) {
         <li class="reading-card" [attr.data-palette]="item.palette">
@@ -127,6 +134,7 @@
       }
     </ol>
     <app-pagination
+      position="bottom"
       [label]="'readingsIndex.pagination.aria' | t"
       [page]="paged().page"
       [pageCount]="paged().pageCount"

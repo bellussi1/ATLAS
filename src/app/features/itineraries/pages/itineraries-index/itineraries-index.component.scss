@@ -380,6 +380,71 @@
   text-underline-offset: 0.2em;
 }
 
+.trail-step.is-read .trail-step__node {
+  border-color: var(--color-moss);
+  background: var(--color-moss);
+  color: var(--color-on-strong-surface);
+}
+.itinerary-card__progress {
+  padding: 0.1rem 0.45rem;
+  border: 1.5px solid var(--color-moss);
+  color: var(--color-ink);
+  font-weight: 700;
+}
+
+/*
+ * Desktop: the two-by-two page fills the viewport left between the header, the count and both
+ * pagers, so paging never needs a scroll. Summary and trail are clamped inside the card instead.
+ */
+@media (min-width: 60rem) and (min-height: 34rem) {
+  .itineraries__grid {
+    --itineraries-chrome: calc(var(--header-bar, 4rem) + 13.5rem);
+
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 1.5rem;
+    block-size: max(30rem, calc(100dvh - var(--itineraries-chrome)));
+  }
+  .itineraries__grid .itinerary-card__stamp,
+  .itineraries__grid .itinerary-card__face,
+  .itineraries__grid .itinerary-card__body {
+    min-block-size: 0;
+  }
+  .itineraries__grid .itinerary-card__face {
+    grid-template-rows: auto minmax(0, 1fr);
+    gap: 0.75rem;
+    block-size: 100%;
+  }
+  .itineraries__grid .itinerary-card__mosaic {
+    max-block-size: clamp(2.5rem, 6dvh, 4.5rem);
+  }
+  .itineraries__grid .itinerary-card__body {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  .itineraries__grid .itinerary-card__summary {
+    display: -webkit-box;
+    overflow: hidden;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+  }
+  .itineraries__grid .itinerary-card__trail {
+    flex: 0 1 auto;
+    min-block-size: 0;
+    margin-block-start: 0.75rem;
+    padding-block: 0.6rem;
+    overflow: hidden;
+    mask-image: linear-gradient(to bottom, #000 75%, transparent);
+  }
+  .itineraries__grid .itinerary-card__coverage {
+    display: none;
+  }
+  .itineraries__grid .itinerary-card__cta-row {
+    margin-block-start: auto;
+  }
+}
+
 @media (max-width: 59.99rem) {
   .itineraries__head {
     grid-template-columns: minmax(0, 1fr);

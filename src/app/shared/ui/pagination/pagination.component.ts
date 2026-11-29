@@ -36,9 +36,17 @@ export class AtlasPaginationComponent {
   readonly pageCount = input.required<number>();
   /** Accessible name of the navigation landmark, e.g. "Páginas de leituras". */
   readonly label = input<string | null>(null);
+  /** Where this pager sits when a list repeats it above and below; names the two landmarks apart. */
+  readonly position = input<'top' | 'bottom' | null>(null);
   readonly pageChange = output<number>();
 
-  readonly effectiveLabel = computed(() => this.label() ?? this.i18n.t('pagination.label'));
+  readonly effectiveLabel = computed(() => {
+    const base = this.label() ?? this.i18n.t('pagination.label');
+    const position = this.position();
+    return position
+      ? `${base} (${this.i18n.t(position === 'top' ? 'pagination.top' : 'pagination.bottom')})`
+      : base;
+  });
   readonly pages = computed(() => pageWindow(this.page(), this.pageCount()));
 
   go(target: number): void {

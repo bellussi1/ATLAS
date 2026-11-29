@@ -1,5 +1,5 @@
 @if (pageCount() > 1) {
-  <nav class="pager" [attr.aria-label]="effectiveLabel()">
+  <nav class="pager" [attr.data-position]="position()" [attr.aria-label]="effectiveLabel()">
     <button
       type="button"
       class="pager__step atlas-press"

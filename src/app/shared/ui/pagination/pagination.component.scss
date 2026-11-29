@@ -9,6 +9,12 @@
   gap: 0.5rem 0.75rem;
   padding-block: 1.5rem 0.5rem;
 }
+.pager[data-position='top'] {
+  padding-block: 0 1rem;
+}
+.pager[data-position='bottom'] {
+  padding-block: 1rem 0.5rem;
+}
 .pager__pages {
   display: flex;
   flex-wrap: wrap;
