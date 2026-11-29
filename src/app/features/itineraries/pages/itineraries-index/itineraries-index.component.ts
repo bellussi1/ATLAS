@@ -1,5 +1,6 @@
 import { DOCUMENT } from '@angular/common';
 import {
+  afterNextRender,
   ChangeDetectionStrategy,
   Component,
   computed,
@@ -34,7 +35,10 @@ import popularity from '@metrics/popularity.json';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
 import { AtlasIconComponent } from '@shared/ui/icon/icon.component';
-import { AtlasPaginationComponent } from '@shared/ui/pagination/pagination.component';
+import {
+  AtlasPaginationComponent,
+  scrollToListTop,
+} from '@shared/ui/pagination/pagination.component';
 import { AtlasSealComponent } from '@shared/ui/seal/seal.component';
 import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
 import { from } from 'rxjs';
@@ -176,8 +180,8 @@ export class ItinerariesIndexComponent {
   goToPage(page: number): void {
     this.pageDirection.set(page < this.paged().page ? 'prev' : 'next');
     this.page.set(page);
-    this.document
-      .getElementById('itineraries-results')
-      ?.scrollIntoView({ block: 'start', behavior: 'smooth' });
+    afterNextRender(() => scrollToListTop(this.document.getElementById('itineraries-results')), {
+      injector: this.injector,
+    });
   }
 }
