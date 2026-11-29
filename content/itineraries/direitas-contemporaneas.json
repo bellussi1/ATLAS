@@ -8,7 +8,7 @@
   "deck": "Do conservadorismo clássico ao neoconservadorismo estadunidense, à economia neoliberal e ao populismo de direita, cinco paradas comparam diagnósticos, alianças e tensões internas da direita contemporânea.",
   "summary": "O percurso distingue quatro famílias que costumam ser reunidas sob o mesmo rótulo: a defesa conservadora da tradição e das instituições, o neoconservadorismo com sua política externa intervencionista, o neoliberalismo centrado no mercado e o populismo de direita que opõe o povo às elites, e mostra onde essas correntes se aliaram e onde entraram em conflito.",
   "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -27,7 +27,9 @@
       },
       "justification": "Abre pela tradição mais antiga do campo, como referência para as demais.",
       "contextEntityId": "wiki-topic-conservadorismo",
-      "sourceIds": ["src-dir-sep-conservatism"]
+      "sourceIds": [
+        "src-dir-sep-conservatism"
+      ]
     },
     {
       "id": "leitura-neoconservadorismo",
@@ -40,7 +42,9 @@
       },
       "justification": "Mostra uma vertente que nasce de dissidência, e não da tradição conservadora clássica.",
       "contextEntityId": "wiki-topic-neoconservadorismo",
-      "sourceIds": ["src-dir-britannica-neoconservatism"]
+      "sourceIds": [
+        "src-dir-britannica-neoconservatism"
+      ]
     },
     {
       "id": "leitura-neoliberalismo",
@@ -52,7 +56,9 @@
         "slug": "neoliberalismo"
       },
       "justification": "Traz a dimensão econômica da direita contemporânea.",
-      "sourceIds": ["src-dir-britannica-neoliberalism"]
+      "sourceIds": [
+        "src-dir-britannica-neoliberalism"
+      ]
     },
     {
       "id": "leitura-populismo-de-direita",
@@ -65,7 +71,9 @@
       },
       "justification": "Corrente mais recente e mais disputada do campo.",
       "contextEntityId": "wiki-topic-populismo-de-direita",
-      "sourceIds": ["src-dir-britannica-populism"]
+      "sourceIds": [
+        "src-dir-britannica-populism"
+      ]
     },
     {
       "id": "leitura-progressismo",
@@ -78,7 +86,9 @@
       },
       "justification": "Fecha o percurso pelo campo adversário, para delimitar o que as direitas têm em comum.",
       "contextEntityId": "wiki-topic-progressismo",
-      "sourceIds": ["src-dir-britannica-progressivism"]
+      "sourceIds": [
+        "src-dir-britannica-progressivism"
+      ]
     }
   ],
   "branches": [
@@ -89,7 +99,7 @@
       "reason": "Acompanha a primeira-ministra britânica de 1979 a 1990, cujo governo combinou privatizações, confronto com os sindicatos e defesa de valores tradicionais.",
       "question": "O que o thatcherismo mostra sobre a aliança entre mercado livre e Estado forte?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "margaret-thatcher"
       },
       "convergesAt": "leitura-populismo-de-direita"
@@ -109,15 +119,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar as quatro famílias da direita com outras correntes do acervo."
     },
     {
-      "destination": { "type": "catalogo", "path": "partidos" },
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
       "reason": "Reúne partidos conservadores, liberais e populistas citados nas leituras."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Dá acesso a intelectuais e governantes associados a essas correntes."
     }
   ],
