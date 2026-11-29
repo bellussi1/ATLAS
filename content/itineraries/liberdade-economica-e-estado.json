@@ -8,7 +8,7 @@
   "deck": "Do liberalismo clássico ao neoliberalismo, ao anarcocapitalismo e ao georgismo, quatro paradas comparam respostas sobre o tamanho do Estado, a propriedade e a tributação.",
   "summary": "O percurso organiza um debate interno às tradições favoráveis ao mercado: o liberalismo que limita o poder do Estado, o neoliberalismo que reconstrói o Estado para garantir a concorrência, o anarcocapitalismo que propõe aboli-lo e o georgismo, que aceita o mercado mas quer tributar a terra como bem comum.",
   "updatedAt": "2026-11-28",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -26,7 +26,9 @@
         "slug": "liberalismo"
       },
       "justification": "Abre pelo tronco comum das demais posições.",
-      "sourceIds": ["src-lib-sep-liberalism"]
+      "sourceIds": [
+        "src-lib-sep-liberalism"
+      ]
     },
     {
       "id": "leitura-neoliberalismo",
@@ -38,7 +40,9 @@
         "slug": "neoliberalismo"
       },
       "justification": "Mostra a versão que reformula, e não elimina, o papel do Estado.",
-      "sourceIds": ["src-lib-britannica-neoliberalism"]
+      "sourceIds": [
+        "src-lib-britannica-neoliberalism"
+      ]
     },
     {
       "id": "leitura-anarcocapitalismo",
@@ -51,7 +55,10 @@
       },
       "justification": "Representa o extremo antiestatal do campo favorável ao mercado.",
       "contextEntityId": "wiki-topic-anarcocapitalismo",
-      "sourceIds": ["src-lib-britannica-anarcho-capitalism", "src-lib-sep-libertarianism"]
+      "sourceIds": [
+        "src-lib-britannica-anarcho-capitalism",
+        "src-lib-sep-libertarianism"
+      ]
     },
     {
       "id": "leitura-georgismo",
@@ -64,7 +71,10 @@
       },
       "justification": "Fecha com uma posição que aceita o mercado mas contesta a apropriação privada da renda da terra.",
       "contextEntityId": "wiki-topic-georgismo",
-      "sourceIds": ["src-lib-britannica-henry-george", "src-lib-britannica-single-tax"]
+      "sourceIds": [
+        "src-lib-britannica-henry-george",
+        "src-lib-britannica-single-tax"
+      ]
     }
   ],
   "branches": [
@@ -87,7 +97,7 @@
       "reason": "Apresenta o economista da Universidade de Chicago associado ao monetarismo e à defesa de mercados livres.",
       "question": "Que influência as ideias de Friedman tiveram sobre governos dos anos 1970 e 1980?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "milton-friedman"
       },
       "exit": "Saída biográfica para o monetarismo e a Escola de Chicago."
@@ -95,15 +105,24 @@
   ],
   "connections": [
     {
-      "destination": { "type": "catalogo", "path": "ideologias" },
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
       "reason": "Permite comparar essas posições com as tradições socialistas e keynesianas."
     },
     {
-      "destination": { "type": "catalogo", "path": "pessoas" },
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
       "reason": "Reúne economistas e filósofos citados no percurso."
     },
     {
-      "destination": { "type": "catalogo", "path": "obras" },
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
       "reason": "Dá acesso às obras de referência dessas correntes registradas no acervo."
     }
   ],
