@@ -1,259 +1,775 @@
 {
   "schemaVersion": 1,
   "baseUrl": "https://cdn.bellussi.dev",
-  "release": "0a58164da42c15e39824a99bdfe6bc7aec5ddcbbb2072057288783bb30a6e45b",
+  "release": "1746b861b7628ecd86ee332fc79c81e8c498e8fbf2da4fe7844e90b07b3b7794",
   "manifest": {
-    "sha256": "e2d49d66ca89cf07cab13cb99d18c9a73db99fc9fc2abfa684eb36f54e965c24",
-    "bytes": 72359
+    "sha256": "03579abf9b14b29e888d10d8d771a102e5eaee33ade59584776e842f732b9610",
+    "bytes": 165756
   },
   "bundle": {
-    "sha256": "84e72192c61e48969d0f3c48e863a8bb441c00633de876f1b7bcfdb527933a91",
-    "bytes": 38856184
+    "sha256": "9751485e51d31101ff97ca5a64d160cbb39824dfc2c615d69ca056c7ee6e6c5b",
+    "bytes": 43169798
   },
   "networkBundle": {
-    "sha256": "d4d26d512077f6a0093323a7843dafb58c0ede5994435fc783563b7a9ac94c88",
-    "bytes": 5756469
+    "sha256": "03552370c8fc76968b05204c65e6fdb1f21d3cdd0e4b90da419c293d40119ae8",
+    "bytes": 6075021
   },
   "mirror": {
     "sha256": "6a996532a2ba54d3963b97b0b9dc9f78c33e8e83757ad360e2d96ed8dc706338",
     "bytes": 91653
   },
   "readingBundle": {
-    "sha256": "4c180e5b4eb47f0ab03c16ddd011d31c07736b3ebd056d231212b11461944e2e",
-    "bytes": 27106464
+    "sha256": "b83a76fec3383b0424568837376f1884d7d1b28304fd4c121f849018ca344b7e",
+    "bytes": 31003672
   },
   "readingPackages": {
     "marxismo": {
-      "sha256": "a89d37ebe9b3597df430efccdfcb7e96598191a0847394971211f741830da418",
-      "bytes": 1403705
+      "sha256": "103ba970ade857349adcff536bcbe1bff6b13ae2b54c5b29d54096e6bfa56001",
+      "bytes": 1410027
     },
     "liberalismo": {
-      "sha256": "6284886d89c69e902aad134fddee042de54075031deda2ccdb5568c68e380083",
-      "bytes": 1461882
+      "sha256": "85e7e81f52f391f0a3ee3559d167d59fdaeb59ffbc48ccd9ed48cecc8eeaddd6",
+      "bytes": 1468082
     },
     "social-democracia": {
-      "sha256": "c1415e8e23da0f190a0072d2f4a095cf96c16e4b4427d7603d93941c7f2f7cc6",
-      "bytes": 2223323
+      "sha256": "68dad7cbc4e40fc21a995a6e44f99fa542a100bd07cea4a50ce2c587e60d87ec",
+      "bytes": 2228390
     },
     "anarquismo": {
-      "sha256": "2223a9fb3fc17cf9e66c37128f0a8ed1056e4de0198bc420d2efa62744a40e28",
-      "bytes": 2056669
+      "sha256": "9687731ace00b5aa43cea95532fb394e126b6e7c6bcde57623cb57bd7dad0b2c",
+      "bytes": 2059292
     },
     "nazismo": {
-      "sha256": "6617a8395b592e6d651b694eccf9c7668bb6ef2877ec5368ab598b0f5fb7ae5a",
-      "bytes": 981736
+      "sha256": "b5243d443807cf79bf1289dc91427fb3510ec76e2b4b1b99ed7b85f9d5f689cd",
+      "bytes": 1066122
     },
     "stalinismo": {
-      "sha256": "927e7b918299feae743ca0c13d2d1988a385c4828ab9227a73bfedef3684f6c9",
-      "bytes": 704974
+      "sha256": "80ad5817dfc5fdee44bc635fb4405ba32d158f740a856e76689fcea41986d15f",
+      "bytes": 743737
     },
     "trabalhismo": {
-      "sha256": "962e00433fa227e291a1567fd2365da8e46e7a5fbf3d6a7dfd13894373235bc3",
-      "bytes": 1153240
+      "sha256": "0dbfe414c214eaed5bd4c3901be68f70262d4e4d6c5e26873794b34b1dd241b7",
+      "bytes": 1158307
     },
     "era-vargas": {
-      "sha256": "97ec3f0cd7ebf44d7d2dbca4a7b4b6a9d950a89657c106105e9c6bffa8439bb2",
-      "bytes": 954885
+      "sha256": "d0c47149d079cf2a456e4baaaab016f446ccc8298f60baf104998a34dee38a50",
+      "bytes": 1005606
     },
     "golpe-de-1964": {
-      "sha256": "de8d0b6d3deea2c079eb847edc195e129ce81fc13351c929a8b7b6e12a509681",
-      "bytes": 744698
+      "sha256": "28b336d5bc2758a15f0ec88244cd44f603c7ae6727d5df63bf56f4731ece0104",
+      "bytes": 773319
     },
     "estado": {
-      "sha256": "3db0983a15b2bc231c2e3f47d77d69bab057588e602f5b28f71aad01f2618dbd",
-      "bytes": 908803
+      "sha256": "df278b36bd93ccaea7b398e13f02788b78fceddb3cc385f500fed6c8453882bd",
+      "bytes": 913870
     },
     "revolucao": {
-      "sha256": "18d1137cae4607f7abe60eb0827ce33cd70a687d4f3fbe50ac80d8959278c36a",
-      "bytes": 1079081
+      "sha256": "a5522c23878a641fe7b6a688f216aee97fad78f044ecc37e93096fb151d6cd75",
+      "bytes": 1116204
     },
     "karl-marx": {
-      "sha256": "053178a6286ec54796ea5d2a4d5c77b7f5a5cc361fd212e40c38c981a46b4615",
-      "bytes": 812356
+      "sha256": "012396ecff64b4725547c9d9db5a7e2f6cbbfbf074970ff44f775e9ae09418c6",
+      "bytes": 817423
     },
     "adam-smith": {
-      "sha256": "cbd7e1458568bfa61c7dde6689296ab832acea3d44333019f18e282c57b67a7a",
-      "bytes": 653706
+      "sha256": "5da198c35e66d6f1bf222b228b65a3b64d6e97349a52a8b62927f933559e9b6d",
+      "bytes": 659906
     },
     "segunda-guerra-mundial": {
-      "sha256": "f4be188af22fa16846d3e3f2d56321b2158b60508e05a472715276769994bb1b",
-      "bytes": 910433
+      "sha256": "2173ecd79489b7490250e37858ea1a0789ad16bb10b9115c686a2d5ca7c1e61f",
+      "bytes": 957099
     },
     "ditadura-militar-brasileira": {
-      "sha256": "afc29a03fdc11cc7bbdeedb8be05cbbf2b182c899b7ae0b9808a5bbe120f5c76",
-      "bytes": 983973
+      "sha256": "305538118ff8f90c5e0eb7a98678456f4da1528a88b52323aab8e4ce34ec470e",
+      "bytes": 1069605
     },
     "capitalismo": {
-      "sha256": "2db80bf669c0fdb086672b6d9560ce93bbf87f65208f70613e07af97f47da413",
-      "bytes": 709663
+      "sha256": "f298610289fd60f36a98b378cabc45e393eb5d22f21a415c833fd3a44adfc83c",
+      "bytes": 714730
     },
     "feminismo": {
-      "sha256": "ec70196a95b7aed241612b6fc2566553ac761beec389f8e59de626449ad2d494",
-      "bytes": 436600
+      "sha256": "ee4bb2f7f7d924dd95d706088e034cf7daea49a29ec36efe11a0f1c90a0217b7",
+      "bytes": 441667
     },
     "constituicao-brasileira-de-1988": {
-      "sha256": "187728a1d3d1cbf6250ba3a2a336cdf9ef360dc761934cf82add4b19daf30c8c",
-      "bytes": 466181
+      "sha256": "2f59a0cd6cec7b265a13520fb0f36f63a2b57b5b477ff29ba8e9bcf5e3f802b4",
+      "bytes": 471248
     },
     "democracia": {
-      "sha256": "cce0394d9f96aa42d61f5e66f92276bb5f0870b57b3eebbcd0f0de543c5e5cb9",
-      "bytes": 1739521
+      "sha256": "a7ade2dea0aa3ac37d5e6a3cd6b20a846f9c0f51c33144add9556f2cd1a7121c",
+      "bytes": 1735597
     },
     "fascismo": {
-      "sha256": "70a686bbb655bc9f6fcae6f7dd05ce95afd981b576d31b9a62efd637453fb53b",
-      "bytes": 1729100
+      "sha256": "b9bb13094afd6ebed3724e0f83da9b771e6442ef952c00c9c5ac3a79fb3d23e2",
+      "bytes": 1725176
     },
     "guerra-fria": {
-      "sha256": "61b3d83493e5389e4cd06701d0ccfa6651eecabbfb2ca047a47d8878c3bb8e6b",
-      "bytes": 1827462
+      "sha256": "3c194eca5d4c717b6e92e884194cb7f72675ba8feff278f44e9ed247e7e90cf9",
+      "bytes": 1825969
     },
     "iluminismo": {
-      "sha256": "b7bf2989bf486700e3776e94d17e6dffaad4615a094d7112e0bb93d4d5450b83",
-      "bytes": 1725572
+      "sha256": "58ed6111ed97f4236793360f866909eb16e82beda1ad5bd9de923223adff24f3",
+      "bytes": 1721648
     },
     "escravidao-e-abolicao": {
-      "sha256": "fb7b2685b0480cca2b5e7e41b6315efa1c0aadfd8b682b5dfbcbdc06147913de",
-      "bytes": 1720650
+      "sha256": "166bd7fe644e82ce1fc3df26288d9091af48a2c0f24561b9ecff91c91b2b9ce6",
+      "bytes": 1716726
     },
     "revolucao-francesa": {
-      "sha256": "93b36cdcaae85ac16cb2c5c186d2ac1a7db9ca57954f03e375faa8c82a32339a",
-      "bytes": 1727318
+      "sha256": "e50b32b50cb394558bf40665f711bfffacf2ef38b17bc6171601b325bbb4b830",
+      "bytes": 1723394
     },
     "direitos-humanos": {
-      "sha256": "05dc57d79f1f6a84bff6fdcbfd9c0bcab23cf92ecb6702c9a0318133cf400a11",
-      "bytes": 1772786
+      "sha256": "d7f42160166cc4f5ff120e52ad777165bca39273f19b8ae19c4dc22e2f77feea",
+      "bytes": 1771082
     },
     "nacionalismo": {
-      "sha256": "19719719b1c75d452c5e572b5baf3b777be1f74264b7c05ed64e42b4da6e0f2d",
-      "bytes": 1771820
+      "sha256": "6034b563883904034df56dad11cce12d84d41d1025c7c59ddf07d439fcad2f2e",
+      "bytes": 1767896
     },
     "colonialismo-e-imperialismo": {
-      "sha256": "aacaa5d5304597a971f02ea8d96da64a7a700dc70aebafd893296d4bd6b9f81d",
-      "bytes": 1786497
+      "sha256": "511122b3f2882a293e0d908b9b72c20ee6720111de3c4134e5a984b197a6401f",
+      "bytes": 1782573
     },
     "populismos": {
-      "sha256": "97ba3a1f63c5232a75f044c15ce655f74780f2137e8e4934434c2622e24bb941",
-      "bytes": 1708543
+      "sha256": "70fa6ba804f7e246a3ff8dca40819e68d24adff3ae0dfed3b229b0d00e55e405",
+      "bytes": 1705752
     },
     "primeira-republica": {
-      "sha256": "1e6dd00a845fc19b6ab2daad0add25a4fe82598b4b12f4960132dab99899cbba",
-      "bytes": 1697591
+      "sha256": "635ba566aa7898c57db9b09140a2b8044fe8221c17049b7d8f276b90dc87f3fa",
+      "bytes": 1693667
     },
     "getulio-vargas": {
-      "sha256": "23b77c4b8a9633051e170e827e49b1d0235948c945a2ebc2e35b9ee05e980c09",
-      "bytes": 1745127
+      "sha256": "47fa3bdb6c84c6f4fce27fc758a92e5f677fc06cb3345c083eb9676ea647ea90",
+      "bytes": 1741264
     },
     "meio-ambiente-e-justica-climatica": {
-      "sha256": "9b864e8d79edeaac35fc5f48e10d0ca6e024a8768bec60e8fbac79b5ca250fe9",
-      "bytes": 1696689
+      "sha256": "b9015894883b1a34b44b338b62947acbda2580539a8be08179dcd445328377f4",
+      "bytes": 1692765
     },
     "tecnologia-e-poder": {
-      "sha256": "c28e240bd7d69bf701892cee05098bc492174263d85a3b2a843d37c523867818",
-      "bytes": 1690003
+      "sha256": "5695bd3426322067e42ea27d9c2236ae2cc26111091e3991001c387d64321a09",
+      "bytes": 1686079
     },
     "revolucao-russa": {
-      "sha256": "380b496fd69b8b7f78b5ac4fc8e4ed2ea44d110f2a3359d33eb3d49e5da71685",
-      "bytes": 818130
+      "sha256": "c8d79f81125a7cf0e3b5f85ea917c3b199b891f061390e1efe1f73adc48a293b",
+      "bytes": 830897
     },
     "revolucao-cubana": {
-      "sha256": "3804ba80e9f8e1dffd676dd18ea0c68c584b3b02f3e06f984f64683303331b80",
-      "bytes": 956493
+      "sha256": "6d21d8f008e4653b817cd6d7397610efa7f0ab92cb4608b3ad7bb2970ce38e40",
+      "bytes": 961560
     },
     "guerra-do-paraguai": {
-      "sha256": "9ba76f1f35f22f5d87afa15214b83d85741d4956abffbb6f38f3aac9d531102a",
-      "bytes": 430901
+      "sha256": "1bb1283126aac9d717a0732561460812d2808899ceb71215ac62b023aad55b4b",
+      "bytes": 435968
     },
     "independencia-do-brasil": {
-      "sha256": "98092563284233cf3df2eb8c690e77e66d0fbdda1131116e84567ae9d06ec404",
-      "bytes": 488976
+      "sha256": "a91da14c7e402cd389b39d0d4542a48301d98256e025632494422e18e1ecd07b",
+      "bytes": 494043
     },
     "revolucao-industrial": {
-      "sha256": "2fd9c7153a8e92bbcfaf92c580a710771fd95d2adecfa0d9e7f9d5636bd295eb",
-      "bytes": 2141481
+      "sha256": "8b81b17d6ca959888b62826cccb63c1dd6ea69da7ab690275782297e1a69d6f8",
+      "bytes": 2146548
     },
     "primeira-guerra-mundial": {
-      "sha256": "170e1a2c5b3914127833a0d9a1a712aa37d89236299a1c261031d99761c80859",
-      "bytes": 900571
+      "sha256": "aa6a3e626ca478649eb456ab53053182cbacd241c46474f5447f72102a885b84",
+      "bytes": 925364
     },
     "uniao-sovietica": {
-      "sha256": "de20319c88a2ea9b4d66d64a300e05a33db715c5a919109af5e2c01b55df545b",
-      "bytes": 793725
+      "sha256": "d4fb69fc93a5f542c5605d14e370749221579c45f1dc5b1ec77f667059ce0dd1",
+      "bytes": 798915
     },
     "uniao-europeia": {
-      "sha256": "9e06bc6d83e97cc4cd04d08176d7049abdb377c973915d123056c010452aab8a",
-      "bytes": 1356232
+      "sha256": "7c35de6a46173e8c2e6ce4a2fd3025e2beffa9418950fa7e6835957f62efe55e",
+      "bytes": 1371246
     },
     "imperio-do-brasil": {
-      "sha256": "9ef7ca98f1cc681d39ed81189b2562a923eb743b0b59ea2f80407287e4e1cf13",
-      "bytes": 544736
+      "sha256": "fca3d2fb007134f4d63589ea9c6e4b74d53612ceb0a0a034ade7d1481e85615b",
+      "bytes": 549803
     },
     "sindicalismo": {
-      "sha256": "416d9781a6e385459c125dba4d961ecc3ee65871e0fe493c5db8222c8edbbc38",
-      "bytes": 784742
+      "sha256": "d25ca4a4d0ef8b5ab760a6fecf00f739c0787aa77a63dc3af732795661520d72",
+      "bytes": 807327
     },
     "globalizacao": {
-      "sha256": "d2287052e192e01355f10b5823d72d28a80bde597afcba9a1e68f59b1a574d38",
-      "bytes": 951560
+      "sha256": "3898ef66c8661609a5d56972ed9eb259ff7fae251438eebfb1500b03cb876f97",
+      "bytes": 966169
     },
     "neoliberalismo": {
-      "sha256": "60d39c9ae245fc20acd10f330bdcc1f206b3940ad4b6a5b3e7d259971c9fa99f",
-      "bytes": 1414292
+      "sha256": "28c611330f85efccc784aef622b4bab8ab08aa7a681e2c07aa6362d173b1cdf8",
+      "bytes": 1419359
     },
     "redemocratizacao-do-brasil": {
-      "sha256": "342282101578c79b9df7b70524a194e7f911941d82a8be1fefb594107e98b841",
-      "bytes": 642753
+      "sha256": "8f21c5e97487ac10cef73273f86445fc1c9e6b818a70e3aa22e8b02629b33652",
+      "bytes": 652927
     },
     "democracia-crista": {
-      "sha256": "98458366097c011b45e8205ed9f526b6de8a70e034587a8a8c28c9fc2698e465",
-      "bytes": 1731034
+      "sha256": "3af0e29016e99518869e6952c02ecb635fc64b10704c29839f04bfca8f12b659",
+      "bytes": 1727110
     },
     "federalismo": {
-      "sha256": "a2ea6494a534dd4374d8c2aeb4f3a654492780319bfabbf736024f615f6bf757",
-      "bytes": 1695352
+      "sha256": "58e2fc768b058f0c8cac1b847c1f04f6198e6a8d1ab1fb1432e6d5c78f076c4c",
+      "bytes": 1691428
     },
     "descolonizacao": {
-      "sha256": "4800e9e3d29eec77860544196f6760ad707fb6bb9d6aea295a0ef5c28d5ebc6b",
-      "bytes": 520145
+      "sha256": "615d442226858680729f836d4c7c0e0bd7b8d701a85e127dc36b3638a673e95e",
+      "bytes": 574272
     },
     "republicanismo": {
-      "sha256": "126362d4bf7e5ef78bd895512c9e67e6ca2b46860872b8088e4cda468a7c768f",
-      "bytes": 1685903
+      "sha256": "c6c37d2bd9107b6f772fb360e1707c70b9d1e3197e0ec9f9e53bf229f7afe245",
+      "bytes": 1681979
     },
     "anarcossindicalismo": {
-      "sha256": "8d4a6a829fc4446fa81023860c40a99aa0dc22bbe11ff30110198a1cf0550497",
-      "bytes": 1707309
+      "sha256": "831e65193c538871a5ad5633f21935ae5dc53cd0a677ae71fd94a269c059d39b",
+      "bytes": 1706732
     },
     "tecnocracia": {
-      "sha256": "fe35fa6942b80f130e667a0a7b3d0767d6c094f8405a400a9ef4fd1ee1b27874",
-      "bytes": 1667477
+      "sha256": "508a701d5dfe1aa49ef406d48a6f68aec39f609cf9386da0c5b57145d9f39a37",
+      "bytes": 1665053
     },
     "escola-keynesiana": {
-      "sha256": "67ef1d7bc3e538fd511c0b031455743116bd14e9791c2826080b0abcfe655852",
-      "bytes": 1659756
+      "sha256": "1544e5c8efaa973b348fa29139a594c53023290918f0164ad5726afd8b45d7d8",
+      "bytes": 1657489
     },
     "quilombismo": {
-      "sha256": "33326727a12893dfd118d4394a5addd9b318be7c578bfa031ee1b732878d1bc6",
-      "bytes": 1673135
+      "sha256": "bec973c2f85bb24e01a98fc4aae24d56266ad642f161991768bc34598bacadc6",
+      "bytes": 1669211
     },
     "socialismo-libertario": {
-      "sha256": "dd5779420064badc4da45551c90971b687e02a6aef725df4dd380e6499be3d47",
-      "bytes": 1707801
+      "sha256": "2dd9735d03f0beaadcd33b6e84348123880ca47a0c02a4d4346e21a39ea63e96",
+      "bytes": 1705602
     },
     "ambientalismo": {
-      "sha256": "cc85026089eca01f53986821a51c5a8ae0f8ba94eacd4fb1cfe272adea91e616",
-      "bytes": 1658737
+      "sha256": "52222f5e255e14a4b11fc93c474411f4836d8840e1f33d9d5a4c989867c0aa78",
+      "bytes": 1656578
     },
     "ecossocialismo": {
-      "sha256": "168cd4a87422c577fb4e2de841cfaab1a673a09afd7efb32c8d0cc38e23c5b37",
-      "bytes": 1631125
+      "sha256": "bb39b03177744ebd8a3bc60ab5ada18aa0766fb2fbe8b30a37b749795781cadc",
+      "bytes": 1627201
     },
     "ecologia-profunda": {
-      "sha256": "9458b43a5a8777c92f5e87bb7896baceda5a45738ff1532cfb41d7b667b20850",
-      "bytes": 1627682
+      "sha256": "8fb5e3e94c46ee61c5b75197704b490dfdfa518729893992728220eb91ab393c",
+      "bytes": 1625523
     },
     "islamismo": {
-      "sha256": "20030c14f18249d4306deb57fcc4cb730c51e1f1aaa292941fd41fea3c21965c",
-      "bytes": 1685907
+      "sha256": "b229566a56ebe52aee301a542b933df8b8866f18656a8edd1bd201151b2ddea6",
+      "bytes": 1685325
+    },
+    "peronismo": {
+      "sha256": "247f7272288304161fdf1bd07d6103ca0235ca1af82e2916d22ee48b12b588be",
+      "bytes": 1693647
+    },
+    "desenvolvimentismo": {
+      "sha256": "1e654e82701aade6c152b57cbca77c3650fd8621139e040a85e51a45ee1414ac",
+      "bytes": 1697661
+    },
+    "positivismo": {
+      "sha256": "ef4a1e632532cad6dd9f27a1503d771bea78cfbb908b90c3b9c6e018309ee170",
+      "bytes": 1653014
+    },
+    "integralismo-brasileiro": {
+      "sha256": "631cb18edfabefc27092203190130fc03fc2294d8751926b0486b5dc1ddc0716",
+      "bytes": 1667762
+    },
+    "sionismo": {
+      "sha256": "e0e0be6ab1c59b8cb64ceb907c15cf12ac8ccf71d28f3b6d9ed44af54ce43195",
+      "bytes": 1725549
+    },
+    "kemalismo": {
+      "sha256": "35dd169de84bab1371338d9aed7966a67065738e28bc85f717ca6c4416fa495e",
+      "bytes": 1677187
+    },
+    "titoismo": {
+      "sha256": "f745fac847659e581966dd6e8230e6afe6f6c1426792e073a635a1fb31efb734",
+      "bytes": 1720360
+    },
+    "apartheid": {
+      "sha256": "55ebb4b79bc89f1ec4ffcffd834aa977cca18cc7ba4132d0acf71b5a9aaf7fe1",
+      "bytes": 631813
+    },
+    "direitos-civis": {
+      "sha256": "4c1a4892495d59655a5e002fbe10b4cecb6183e0ef48f794cc54bd2e57302310",
+      "bytes": 411165
+    },
+    "movimento-zapatista": {
+      "sha256": "ebe831093e9b1f3292ee8183c50890f6de2b3c2c9b574839cfa1357e2a05d81f",
+      "bytes": 1639427
+    },
+    "corporativismo": {
+      "sha256": "652e48cb95324b9c1732892a2bf6bf3f4e13a6ff0a456ad64aa93a3bdd9177b1",
+      "bytes": 1678938
+    },
+    "progressismo": {
+      "sha256": "e7683fb4e0ec9a38c6e4c8b0846d363d9d4d4057900a53aee11022af6a156534",
+      "bytes": 1673473
+    },
+    "populismo-de-esquerda": {
+      "sha256": "d7b0a6a7371463ab3564482dc9ca25bea61517124340b24a6f115400249f2067",
+      "bytes": 1688123
+    },
+    "populismo-de-direita": {
+      "sha256": "57b6eb6b445f22fd7c6a96b911e315a5cc56fc67e8189c8d60d775ae27668735",
+      "bytes": 1653226
+    },
+    "socialismo-utopico": {
+      "sha256": "d49f005684391eb0b1811a09d03f85ba87140bf25f4bf8271a05d847dffbe280",
+      "bytes": 1684776
+    },
+    "luxemburguismo": {
+      "sha256": "efb3562eb6a039f0e96f1e6252871be42a6ea23d0e19bf8cd9340f31820ecfe1",
+      "bytes": 1720022
+    },
+    "sindicalismo-revolucionario": {
+      "sha256": "04226c4d6930ed30ef15a7865fe94e1a463371b8446ec76d6e276b33d120e478",
+      "bytes": 1677627
+    },
+    "neoconservadorismo": {
+      "sha256": "6a494ab4574190fd8d495e3638de40a8adcb9c61a56d3e101790b52c5a1a9710",
+      "bytes": 1682487
+    },
+    "falangismo": {
+      "sha256": "3a0fdad3df0660cc889dcbf1d8bec95fdaea36630a3232dafed925cff2f0904d",
+      "bytes": 1669491
+    },
+    "juche": {
+      "sha256": "ba1c295e80e9579f36b59feb63944af0b0ddd3691de3bfc1c93e69f3001fdff1",
+      "bytes": 1658319
+    },
+    "guerra-civil-americana": {
+      "sha256": "9bdd3ac9d35f807b8a67c057ffa568de90c14b5875bf0f38cceb164cc6ee9023",
+      "bytes": 306545
+    },
+    "bonapartismo": {
+      "sha256": "266809104ad11e8b76fefbd398e7d67d6f5b583e2a80a879e48202274b0225b5",
+      "bytes": 1670306
+    },
+    "militarismo": {
+      "sha256": "2f2104dd7e8c7ac8cfe5350622f3647b9365c9fb8c973d839ca7eeb1546352d8",
+      "bytes": 1719127
+    },
+    "comunismo-de-conselhos": {
+      "sha256": "eaad4275c94a39eb70f0376e13f2965b190f3b065426eefde309afe6ec007230",
+      "bytes": 1688935
+    },
+    "anarcocomunismo": {
+      "sha256": "99339a1f244b134b83debf0ec8d5bb75364472cc2d1368a85e3cd92fa27b5ee8",
+      "bytes": 1711570
+    },
+    "anarcocapitalismo": {
+      "sha256": "4fa1e56c74064d0768895b7da9c2b3dce715d68e3c9e8b09f7919be3a6402ec1",
+      "bytes": 1650543
+    },
+    "pan-islamismo": {
+      "sha256": "1a55f65a6c7726c5e552ef6fb3ed89c91db92662b933c1410b5094512368daac",
+      "bytes": 1683580
+    },
+    "internacionalismo": {
+      "sha256": "fc7b28c2f7ccc167cc0a85a3f9ea209c2b92632785cb645e17af6188b4ce60b7",
+      "bytes": 1747259
+    },
+    "georgismo": {
+      "sha256": "51f4aa7cb76e89b986d263ba73c7cebc73bd7804389d5479542ecfa27865de69",
+      "bytes": 1647018
+    },
+    "distributismo": {
+      "sha256": "987dde52cd8fbd50ab063bf077c222c95e69ec594b2a02eac771e01fac0bf280",
+      "bytes": 1667524
+    },
+    "comunitarismo": {
+      "sha256": "bcfcb88b2b2065e73c749c1a4cda4360acd57ae0c286828e03863b6009d3c9cd",
+      "bytes": 1650306
+    },
+    "tradicionalismo": {
+      "sha256": "fb6e523bf2593539f77e958f0ca516685862bbd25b31e85b9f5b31aec7314746",
+      "bytes": 1671973
+    },
+    "paleoconservadorismo": {
+      "sha256": "25e80b64864737c8eae50ef8a85da5e6ae310923cd30035eeef8a851b48a2b60",
+      "bytes": 1683699
+    },
+    "objetivismo": {
+      "sha256": "3c7033f3185efdec9539c47444eaab3a69b3797b48fe20a7b32266cbed219519",
+      "bytes": 1648164
+    },
+    "mutualismo-movimento": {
+      "sha256": "25d396cae0353f52599be87da87107cd17c92fa0d54fe81a3d6934e8c0a46943",
+      "bytes": 1649727
+    },
+    "carlismo": {
+      "sha256": "50712de0e350be04b8d9f115712b0bfd121959568af17c79cc657f335eac727a",
+      "bytes": 1641004
+    },
+    "austrofascismo": {
+      "sha256": "8545c5b3c167949cb2807fc592a381459655f910ff1c99702f55869544f51ece",
+      "bytes": 1666736
+    },
+    "eurasianismo": {
+      "sha256": "3de3c46f4620783eeadb9aad593ee2e491f30cd032e1af606f04a4aa19fa5b1f",
+      "bytes": 1667870
+    },
+    "nacional-bolchevismo": {
+      "sha256": "f52b20a8af1cc786d125e8dbf5570786d7c8ce9d403b6adc42325158d125b5c3",
+      "bytes": 1685920
+    },
+    "aceleracionismo": {
+      "sha256": "7f982b25abd0d3269c7fb57ad7ff4220bb7ebcb15e5467afa62c4e85a1fde1e3",
+      "bytes": 1621252
+    },
+    "anarcoprimitivismo": {
+      "sha256": "5e7282744de5286095f1b120d9e815852cbff90e2044063c2fd72ebe9777089c",
+      "bytes": 1637394
+    },
+    "leninismo": {
+      "sha256": "4ad78fbf42f62a1171dd7803aeb7e81f16d2dd10ee46052b06794e8bb36fb031",
+      "bytes": 1244248
+    },
+    "trotskismo": {
+      "sha256": "4b456ec98c4e55797d4ddfc87b50afb4443e266de15fb9d044099feb85a99585",
+      "bytes": 1252479
+    },
+    "maoismo": {
+      "sha256": "db9e05dbc3142b9569e9dd3915548bcc30f392b9a9812191062e3787f1ca4b51",
+      "bytes": 607890
+    },
+    "tenentismo": {
+      "sha256": "56669303538f392317eeee7c3b760418aa4455a5ff006b9201f5ad5c45c19004",
+      "bytes": 1027141
+    },
+    "holocausto": {
+      "sha256": "d012f6919ec05a9a8ffb40acfc09b1303c8136bdc520529095698293b420c457",
+      "bytes": 424733
+    },
+    "pan-africanismo": {
+      "sha256": "f2550e0b05ce1f4dfe93d302abbe08d2aa6282089a7d0c43b93481a70486c832",
+      "bytes": 411125
+    },
+    "revolucao-de-1930": {
+      "sha256": "fb1a03f72d4234dabb6d7966f1427a46de943587ff0904e0a5fe81247ffadf05",
+      "bytes": 420442
+    },
+    "guerra-do-vietna": {
+      "sha256": "e12346aa1ac222835ad049db971fc7313cefe87bc6644b6e69f1f6f84b50e273",
+      "bytes": 1987497
+    },
+    "guerra-da-coreia": {
+      "sha256": "e565b4803d00e66cb488590b34a5e9ccf93bab69d24e23e2417493cdad844894",
+      "bytes": 1965598
+    },
+    "revolucao-iraniana": {
+      "sha256": "730cd5d5e261b491a3bdfa4e21ce9883103ab59a260c8031d076765f82ec91d7",
+      "bytes": 365256
+    },
+    "revolucao-constitucionalista-de-1932": {
+      "sha256": "64f7e538e07220bdc77abf336263132a5c626e488eab805d401b3b724d253214",
+      "bytes": 676944
+    },
+    "nova-esquerda": {
+      "sha256": "7d491d48df3db1ef66919316a3bb75603ff7e3430a9ec20de8412dc7d4143676",
+      "bytes": 482147
+    },
+    "escola-austriaca": {
+      "sha256": "df6119d9d0d86d5d33e1f70c6f30f2a546779500394f2a2881425d4208544b38",
+      "bytes": 461970
+    },
+    "guerra-civil-espanhola": {
+      "sha256": "2ac21107a602c80fc42ba30c9919bd2f46f3208e29df0c0664f05318c5f910de",
+      "bytes": 453350
+    },
+    "diretas-ja": {
+      "sha256": "18657f90f0f6dc24beec74e35966652436c6e798f9429feb8e7607abd1072d39",
+      "bytes": 476185
+    },
+    "dissolucao-da-uniao-sovietica": {
+      "sha256": "9caad7f72daf1b11e9ccd82f8d125a93b002a2f230f9a82adb5eb821f7315b21",
+      "bytes": 494776
+    },
+    "estado-novo": {
+      "sha256": "652b5e61771b631c60064dcaf5b9368f40c336a63eb8633ff0c67c6fc48dfad3",
+      "bytes": 500009
+    },
+    "plano-real": {
+      "sha256": "1660dfda88be2e1566fb4fea0322680328d6d66890a72832f37c60c63baa133e",
+      "bytes": 450775
+    },
+    "lei-da-anistia": {
+      "sha256": "015416678e0827989a8942ae2e75fbd0dc116cfd3908efd9079c295262bf1c66",
+      "bytes": 424915
+    },
+    "golpe-no-chile-1973": {
+      "sha256": "141c36acefed020cf7ec1ae6b3431c3cf921b66166d11e591b1397ffb0ec7126",
+      "bytes": 763992
+    },
+    "primavera-de-praga": {
+      "sha256": "b1af9458036bbee0f034a765e0c8e597a25f276b9376f000d22e4d3694767a50",
+      "bytes": 406683
+    },
+    "revolucao-hungara-de-1956": {
+      "sha256": "06f82a0888196594a533f760775e884c51795b148968c9df1fd5278875f440ee",
+      "bytes": 2006814
+    },
+    "bretton-woods": {
+      "sha256": "ea98644904aee3e37073eb54be59ecd0382246cf24d425294228e7bfb14268ed",
+      "bytes": 488869
+    },
+    "plano-marshall": {
+      "sha256": "6f83efebfaadf9a0aca83203e477ededac67dddbb81fb684b6619e25f865b0b7",
+      "bytes": 591871
+    },
+    "guerra-civil-chinesa": {
+      "sha256": "bb64d5835305b3303d2ee46882d6f2c9ee67ad539106ae36c1b6776432ae422a",
+      "bytes": 543391
+    },
+    "constituinte-de-1987": {
+      "sha256": "82617ba02cd788622a08eeb592cc02afa837145d20f77c7e705b001c675d853f",
+      "bytes": 443030
+    },
+    "republica-de-weimar": {
+      "sha256": "35b15e238410822be7207723800de6e0be51749a3423292b9fc5514de2268f52",
+      "bytes": 461945
+    },
+    "partido-comunista-brasileiro": {
+      "sha256": "fb54936badc3451bfcd8a0ed48a8ed000c71ca38a8cb3b4c2e0a986de2c3095a",
+      "bytes": 486964
+    },
+    "nao-alinhados": {
+      "sha256": "e1403ba63b11ca3f3161eeebddb66f729ddd11078a130200778570dd1059c360",
+      "bytes": 665007
+    },
+    "imperio-otomano": {
+      "sha256": "a16a0882de0712bfcf04ab702ebd88d80b07ddfb94b404ec253beb2cdfba3b86",
+      "bytes": 408076
+    },
+    "ai-5": {
+      "sha256": "8559c2a45877edd685ebb97257fb3dbb7d23ea64bbcec8948d6a7c2b5f881b81",
+      "bytes": 425643
+    },
+    "guerra-do-iraque": {
+      "sha256": "71ace3f281e6b3f17f2f4ea23c7dd830c70d22eac9369ffafc44c094976681a4",
+      "bytes": 664422
+    },
+    "estado-de-direito": {
+      "sha256": "0785dd41edc0f00df9bcd888c6c47f07da478a9521b6ca7d3be124e762f444ee",
+      "bytes": 446712
+    },
+    "sociedade-das-nacoes": {
+      "sha256": "0e91090a13cb768174361e881c6262fc0470c5604135b29bcc0870f7d7309d22",
+      "bytes": 781297
+    },
+    "otan": {
+      "sha256": "fd551037905421ffd89e563ba9c86337dedcc3d11d60a37097662c154fd711c7",
+      "bytes": 638907
+    },
+    "oea": {
+      "sha256": "4ea5357bc8454ae99921f980f9defcb92c24cc6f44d1c0ac85f766eb639430c4",
+      "bytes": 412266
+    },
+    "sociedade-fabiana": {
+      "sha256": "e5a4464b0eb74f192981d317e57e3952659f9b4be174961c5dd8801603f8b236",
+      "bytes": 620351
+    },
+    "reforma-protestante": {
+      "sha256": "f495590ff3d203bd3d07e2d2dc4fd29cb4b6f37f765fbb0edf875601163f3932",
+      "bytes": 499845
+    },
+    "colonizacao-espanhola-da-america": {
+      "sha256": "1b3a3aa0f428758c1520400771becd218ba0b2ff786e78dedfd157c0a2f67e61",
+      "bytes": 364081
+    },
+    "internacional-comunista": {
+      "sha256": "d1fe038b7f4c9b72b1c5dc26f41276913bb4facc6aa8b8c090b86493b03348b2",
+      "bytes": 613980
+    },
+    "antissemitismo": {
+      "sha256": "ae3c309d064142d91fba00aa911471dd1f1f49e0f22244d0a438475b166925e1",
+      "bytes": 527894
+    },
+    "pandemia-de-covid-19": {
+      "sha256": "fa97791ac76b07e4db874c419f9c01c2691e90735d0e73cb6fd7ba01cc84c860",
+      "bytes": 456334
+    },
+    "escandalo-do-mensalao": {
+      "sha256": "76e11b5ef4756acdaeaada77db821a013b3a15af5065c520aef458a12225c76e",
+      "bytes": 411183
+    },
+    "partido-comunista-da-china": {
+      "sha256": "9a107d016b0a801b83d411b743f1982e21d3a4921072eb9d926b2b1ffdd91877",
+      "bytes": 507480
+    },
+    "salario-minimo": {
+      "sha256": "3de6f0c0978be36ad733203914f6e4d5e3c3e8cbc7b55e12ddbb2bc5bbf0e7b1",
+      "bytes": 550081
+    },
+    "mahatma-gandhi": {
+      "sha256": "4f05116479fc0e894351c3ae313fa309c3a949a1a01424138d56321d959a6244",
+      "bytes": 480066
+    },
+    "margaret-thatcher": {
+      "sha256": "28e7f7214c111c369bff1ce2aaf5c5db37cdd9874c9f5f39a5ad6d811a86b4c1",
+      "bytes": 564495
+    },
+    "democracia-direta": {
+      "sha256": "c118726172d59c43c78da1bd00d7bc980cc8fb78f1a5f80b3c1cf97bf8fd9737",
+      "bytes": 433105
+    },
+    "nikita-khrushchov": {
+      "sha256": "37514d22f98bf9e3efc1bdb1872c6fe0969c6b6ace11a91e776b394287dc88aa",
+      "bytes": 653165
+    },
+    "ronald-reagan": {
+      "sha256": "3626e95bab3589856037cab679ad4ccbeb3295a65d66e0823acdfc108932cd68",
+      "bytes": 592915
+    },
+    "janio-quadros": {
+      "sha256": "a9e147c569d22a0d6cd0060c214054e34e808c0818818e9cd41832221dd0faa5",
+      "bytes": 482918
+    },
+    "raul-prebisch": {
+      "sha256": "dfde97972f6dcfdbf75712e428035cb6ada3052234830b91fd3d2e3b145b252d",
+      "bytes": 659672
+    },
+    "milton-friedman": {
+      "sha256": "8462a099aec3b43fe82ba8ebe8a7d16f0eb456daa839330458d68054964327ff",
+      "bytes": 455326
+    },
+    "aquecimento-global": {
+      "sha256": "4e32399562c1c71ff4ad61f511487b527bba8db7cb4da733684d44cea3158790",
+      "bytes": 547544
+    },
+    "eurico-gaspar-dutra": {
+      "sha256": "a3668f0655337fcd6f2ce56ad824d3eeabbb92972868b29eedc9c3b6c17ac58d",
+      "bytes": 520869
+    },
+    "norberto-bobbio": {
+      "sha256": "aeec2caaa6881e4d8ea6cfa6d8f6ca00cb0c9bce7cad08207fe6479e5e5aee04",
+      "bytes": 603850
+    },
+    "thomas-paine": {
+      "sha256": "35d60ca4833ff6ceb158a732d8d7b7a70591e059201d878ea91b25b8fec2861b",
+      "bytes": 377463
+    },
+    "joseph-schumpeter": {
+      "sha256": "3c28846a1c9637cf10d7913dae96a8a90a92f19ea34757661b68012c8eccdef7",
+      "bytes": 505959
+    },
+    "robert-owen": {
+      "sha256": "5dd55aff16ce82c2e55f6e20109840a6687abf73616d099ce4b16fcae2099261",
+      "bytes": 377225
+    },
+    "charles-fourier": {
+      "sha256": "ab1b0d913e6bff6728abaefa1890c79052d9b61f0cdacf3a8c169e63c9c00c1d",
+      "bytes": 435700
+    },
+    "george-washington": {
+      "sha256": "9b878cb30e416b83bd756627c478ae81cdcf05a0da726861e41c593a73b37617",
+      "bytes": 587269
+    },
+    "partido-da-social-democracia-brasileira": {
+      "sha256": "25a725ca0bbf349b011cb0764a9c1f760d12f13a05fe364986026d6cfab8ba8f",
+      "bytes": 589582
+    },
+    "movimento-democratico-brasileiro": {
+      "sha256": "3dca0d027a87edc800d1da258b7a22cfc944de9369ca3c029a0601619eb37222",
+      "bytes": 365180
+    },
+    "congresso-nacional-do-brasil": {
+      "sha256": "4513d96ac2f42b149a2806c8a01cb3558a5f97df01863afff8045f43d4ccafa8",
+      "bytes": 621340
+    },
+    "luiz-inacio-lula-da-silva": {
+      "sha256": "364b58c84ef1089331e11f2d11b9ad97b6845ff11e9e7acb582ab1474423e442",
+      "bytes": 526530
+    },
+    "joao-goulart": {
+      "sha256": "b2385dd5c15bd9681f0f8f23979d32ac57a48cfc5a6345286ffb3df555b43272",
+      "bytes": 566228
+    },
+    "fernando-henrique-cardoso": {
+      "sha256": "430aadc6d1104a1667dc18b9cb55ba7ddcafd8e8683b06d37a211fa8d588ea28",
+      "bytes": 514640
+    },
+    "jose-marti": {
+      "sha256": "35c53dba20d0b8e187deb5002c1dcce09216a2897399fcb01d5431dcc90bda80",
+      "bytes": 381532
+    },
+    "juan-domingo-peron": {
+      "sha256": "f8d9d3eb3bd0edcd3d931231ee8e2971800fa6ce7e32290966a7152c9f3ce4fc",
+      "bytes": 604287
+    },
+    "tortura": {
+      "sha256": "112bdf82facd9c422e9949eae7deafa316e69b8ad18eace094a78f519b96bfef",
+      "bytes": 417682
+    },
+    "partido-comunista-da-uniao-sovietica": {
+      "sha256": "815d881f3f4b33efa3a63a4b425cd4465050177980ffd77448b47ce7c404c528",
+      "bytes": 782550
+    },
+    "joseph-de-maistre": {
+      "sha256": "68ee59acba5e57f529434686216e896fd0495f5de35fe63549be4fe6242513b6",
+      "bytes": 440543
+    },
+    "deodoro-da-fonseca": {
+      "sha256": "d7ee4c0e7af28de3216ea1bb314774ae8bad86ed962759eba9e4694bf648cc1e",
+      "bytes": 454991
+    },
+    "dilma-rousseff": {
+      "sha256": "79a9f9c045221d5f049dd49e90ad9a6f86c5384ea27c400e1b7fd68cf5f0056f",
+      "bytes": 521085
+    },
+    "evo-morales": {
+      "sha256": "fb80b42d134cb2f7e5bf1abf26d5faf5b4ec3b072a45b7491a07046a94c66279",
+      "bytes": 345506
+    },
+    "greve": {
+      "sha256": "a2e6eb6895e5bd463dfd5442b0026b941e4c51d8b3ff04f982256bcef88ece0a",
+      "bytes": 517092
+    },
+    "jean-jaures": {
+      "sha256": "e31f04dd7062c63890610a645fcf8a1a27701e55cec311eeb9fcfa1c3d94bb8e",
+      "bytes": 756140
+    },
+    "henri-de-saint-simon": {
+      "sha256": "3853e86de5acd93dcfac7392022cbc61ec9a3956c65517d2042e418b121327c7",
+      "bytes": 487355
+    },
+    "paul-von-hindenburg": {
+      "sha256": "82e7033b5d3aacef480054492d0ce5bd3d27b234cbfa9d18331a65481f2a3894",
+      "bytes": 594364
+    },
+    "ferdinand-lassalle": {
+      "sha256": "c507ed185b232075ec67430772de6d7164d46a856dbeff4281834dbd59909f31",
+      "bytes": 525109
+    },
+    "juscelino-kubitschek": {
+      "sha256": "8a42eaef1afbb6fdd5db5b91d15f93bcad5772cd6c1bbddb5b1fca9c97187611",
+      "bytes": 605261
+    },
+    "fernando-collor": {
+      "sha256": "20de6bc0935434f65c63b2009f3e95405f03e6936ab3856407f44e45c5f1a08c",
+      "bytes": 496096
+    },
+    "chico-mendes": {
+      "sha256": "74dceedc061c9a09bf066ca8cc052034ffa4a7334980d2811d4f4e21b38f9210",
+      "bytes": 659639
+    },
+    "abdias-do-nascimento": {
+      "sha256": "98a8164933b7add8e613745f0c38d616d54ffc511e3afa8e6871fa6852e89c3f",
+      "bytes": 376619
+    },
+    "daniel-ortega": {
+      "sha256": "ab4cd052651cb8f203657927e8c6cead0a66858d977e30a2b69bf8423c501246",
+      "bytes": 439758
+    },
+    "noam-chomsky": {
+      "sha256": "559b3fef25c21dadb2efb01287d559fc2dc588a0e09d1f4642759e46f2983e9b",
+      "bytes": 406183
+    },
+    "oswald-mosley": {
+      "sha256": "bca11f6b14f13724dc3befba0c2020c0e439919ce32f4b94dc7a0e8664b96edb",
+      "bytes": 530473
+    },
+    "papa-francisco": {
+      "sha256": "42d1e38eb538a5907e3872f059ff1bda7e3f6d473536578ed41376fb921fa23b",
+      "bytes": 395735
     }
   },
   "locales": {
@@ -547,8 +1063,8 @@
         }
       },
       "itineraries": {
-        "sha256": "8b826a6dc1b9c76141ca9616eac723a6b51c4a52a03bb09f626b3908429ff46d",
-        "bytes": 227841
+        "sha256": "b7039e938e544d176a37570698ea26c9141e30b8e196806e59d3b718966c65ff",
+        "bytes": 261082
       }
     }
   },
@@ -579,9 +1095,9 @@
       "file": "atlas-marx-valor.dc8ee9db5444c21a5704a3b51671c229e85f6938ef29539c4014deabb488060e.json"
     },
     {
-      "sha256": "4d1f270716a83c05e87cde180f6f9d147f95fd4ef8cb66cfd380782a6656e043",
-      "bytes": 50220,
-      "file": "atlas-constitutional-contexts.4d1f270716a83c05e87cde180f6f9d147f95fd4ef8cb66cfd380782a6656e043.json"
+      "sha256": "5d345ac3a18a4c2d5e7da80f29e37cb2c19b05c85d15b2115bf3ca5ee68c9f43",
+      "bytes": 196351,
+      "file": "atlas-constitutional-contexts.5d345ac3a18a4c2d5e7da80f29e37cb2c19b05c85d15b2115bf3ca5ee68c9f43.json"
     },
     {
       "sha256": "db50f9b0cc5b8bbacd12949e2e48edc3dd813b4b241fc2c7d282d04702aa7697",
@@ -604,29 +1120,29 @@
       "file": "atlas-social-democracia.a9f41946e7df79330f7b1f66d81ab6a25d0ac90611b1de283acab936f7ca7b3d.json"
     },
     {
-      "sha256": "5104b89e70863ef12cba5abd125afa54962549a45994fd617019010d36c3e4ce",
-      "bytes": 758711,
-      "file": "atlas-anarquismo.5104b89e70863ef12cba5abd125afa54962549a45994fd617019010d36c3e4ce.json"
+      "sha256": "8639abcaa0a61212c77eb88ed172ce39e7c7529c43b258658ef9fc3ff7cf4f04",
+      "bytes": 757268,
+      "file": "atlas-anarquismo.8639abcaa0a61212c77eb88ed172ce39e7c7529c43b258658ef9fc3ff7cf4f04.json"
     },
     {
-      "sha256": "8621d592ac3fa90a782a46f02920b1f834858ea56712e3b1e712f0d0cee94c45",
-      "bytes": 637907,
-      "file": "atlas-ideologias-principais.8621d592ac3fa90a782a46f02920b1f834858ea56712e3b1e712f0d0cee94c45.json"
+      "sha256": "7f474e839e4b35d8c849d53e45eed58a81fd962b44a9b05973c9f53d9238ff61",
+      "bytes": 637995,
+      "file": "atlas-ideologias-principais.7f474e839e4b35d8c849d53e45eed58a81fd962b44a9b05973c9f53d9238ff61.json"
     },
     {
-      "sha256": "03de93c2907039c9f269e3766b99e36d7bf4fd9e183eda1d663d04e25b3a31e6",
-      "bytes": 12884450,
-      "file": "atlas-verbetes-citados.03de93c2907039c9f269e3766b99e36d7bf4fd9e183eda1d663d04e25b3a31e6.json"
+      "sha256": "0d901c8adc1b4c770e497d0c0b3b13337e963b02203b1918b02bba963ba06e36",
+      "bytes": 13353123,
+      "file": "atlas-verbetes-citados.0d901c8adc1b4c770e497d0c0b3b13337e963b02203b1918b02bba963ba06e36.json"
     },
     {
-      "sha256": "de7f719ed158bdd076b24777163b050b71a091d9d60993f6099c69f1e54f731e",
-      "bytes": 325945,
-      "file": "atlas-nazismo.de7f719ed158bdd076b24777163b050b71a091d9d60993f6099c69f1e54f731e.json"
+      "sha256": "02cf3db1e7368839cb27d158505da210fc367b12e3ee8c40e8afd286f343b22b",
+      "bytes": 358005,
+      "file": "atlas-nazismo.02cf3db1e7368839cb27d158505da210fc367b12e3ee8c40e8afd286f343b22b.json"
     },
     {
-      "sha256": "2698fbeba7860a2ab698a84888a62697672bb34fc13d17ffd3120bae4b073dad",
-      "bytes": 117961,
-      "file": "atlas-stalinismo.2698fbeba7860a2ab698a84888a62697672bb34fc13d17ffd3120bae4b073dad.json"
+      "sha256": "bd055871aae4d76889087f3a9e36455ae0df892a2112d54144695210c50211aa",
+      "bytes": 131036,
+      "file": "atlas-stalinismo.bd055871aae4d76889087f3a9e36455ae0df892a2112d54144695210c50211aa.json"
     },
     {
       "sha256": "3e215fd8231e79a6152b74f978fb9f5548c578b0cbe44a1722b7d361f37ea8a2",
@@ -634,19 +1150,19 @@
       "file": "atlas-trabalhismo.3e215fd8231e79a6152b74f978fb9f5548c578b0cbe44a1722b7d361f37ea8a2.json"
     },
     {
-      "sha256": "2b7a90032b3125cdd52d2c678ede7888e9f01763f543128e9c58a849436f3605",
-      "bytes": 265377,
-      "file": "atlas-era-vargas.2b7a90032b3125cdd52d2c678ede7888e9f01763f543128e9c58a849436f3605.json"
+      "sha256": "6bb4d3bd17d73bcb001ef33530ec7fa15b73f126596071b8418f22c3f123cfcc",
+      "bytes": 280647,
+      "file": "atlas-era-vargas.6bb4d3bd17d73bcb001ef33530ec7fa15b73f126596071b8418f22c3f123cfcc.json"
     },
     {
-      "sha256": "f4da2db1185dbdfc8f420eb27ae31aab68ccf46bea643df59f678e07c451b87b",
-      "bytes": 310187,
-      "file": "atlas-ditadura-militar-brasileira.f4da2db1185dbdfc8f420eb27ae31aab68ccf46bea643df59f678e07c451b87b.json"
+      "sha256": "5089cd6d19c876af01ea396eda77f06f6ae02210ca25cbec58cdd381301ea691",
+      "bytes": 334705,
+      "file": "atlas-ditadura-militar-brasileira.5089cd6d19c876af01ea396eda77f06f6ae02210ca25cbec58cdd381301ea691.json"
     },
     {
-      "sha256": "d23286afea8700e560ca6fdcc76b5c8710644ed77d44fb1f25ff1a505443fed6",
-      "bytes": 278209,
-      "file": "atlas-revolucao.d23286afea8700e560ca6fdcc76b5c8710644ed77d44fb1f25ff1a505443fed6.json"
+      "sha256": "97fbb22108da0dd304b758ed6542516ce1cbdfa1abe90431bd17536278f7dc0f",
+      "bytes": 283764,
+      "file": "atlas-revolucao.97fbb22108da0dd304b758ed6542516ce1cbdfa1abe90431bd17536278f7dc0f.json"
     },
     {
       "sha256": "b53a989bc9149287be067b318a94060d0ef0a5f59dba04d68dfabed78a354b49",
@@ -664,19 +1180,24 @@
       "file": "atlas-adam-smith.a066f8368e287928d020ca6b0aa415314a794dbf27fa6aaebcdfb3a4c3868616.json"
     },
     {
-      "sha256": "0f45728e09e10745fb7b6dd5cfecbed129ca59b5b289e287a5cdf0b7fc66981c",
-      "bytes": 162375,
-      "file": "atlas-segunda-guerra-mundial.0f45728e09e10745fb7b6dd5cfecbed129ca59b5b289e287a5cdf0b7fc66981c.json"
+      "sha256": "f44ebb4987a25a8773e37c711a7df0f100dba1ccfbafcdb3de38b38426d5e072",
+      "bytes": 175704,
+      "file": "atlas-segunda-guerra-mundial.f44ebb4987a25a8773e37c711a7df0f100dba1ccfbafcdb3de38b38426d5e072.json"
     },
     {
-      "sha256": "6c201a5cd398cae30ff2e9d6f221f6321686300eff6144978a4d3cebf13c26d1",
-      "bytes": 67979,
-      "file": "atlas-golpe-de-1964.6c201a5cd398cae30ff2e9d6f221f6321686300eff6144978a4d3cebf13c26d1.json"
+      "sha256": "79325beebe55b8e8422dac2f934a7da8207b13e415de6c56c21953b054e9fa5e",
+      "bytes": 76228,
+      "file": "atlas-golpe-de-1964.79325beebe55b8e8422dac2f934a7da8207b13e415de6c56c21953b054e9fa5e.json"
     },
     {
-      "sha256": "98447736f59f45363e27395aa1b00935f04701073a200d4e5bfb871fc3922268",
-      "bytes": 86557,
-      "file": "atlas-organizacao-das-nacoes-unidas.98447736f59f45363e27395aa1b00935f04701073a200d4e5bfb871fc3922268.json"
+      "sha256": "60df0c7eefb0baf54051bfe134941ef881c48e78229680d61fc024bf15be6146",
+      "bytes": 95249,
+      "file": "atlas-organizacao-das-nacoes-unidas.60df0c7eefb0baf54051bfe134941ef881c48e78229680d61fc024bf15be6146.json"
+    },
+    {
+      "sha256": "e4507e33ae3bef779fda4d36069163f6386f43cf317c5f1137afeed7c3eda649",
+      "bytes": 33626,
+      "file": "atlas-integracao-editorial-2026-11-28.e4507e33ae3bef779fda4d36069163f6386f43cf317c5f1137afeed7c3eda649.json"
     },
     {
       "sha256": "4b27452e9947464e63c289b22db62a1a360423152784ce4836e5217564814fc1",
@@ -969,9 +1490,689 @@
       "file": "ideology-islamismo.6b3d756837d45e7d70692a3b64da0e45cb33eaca0f8646b5b438c1b11233b917.json"
     },
     {
+      "sha256": "204671948045d78aff2f47159531dd30fd34e1b524a58bfa3f71e874f4de3399",
+      "bytes": 18487,
+      "file": "ideology-peronismo.204671948045d78aff2f47159531dd30fd34e1b524a58bfa3f71e874f4de3399.json"
+    },
+    {
+      "sha256": "99b98603ca6596f65f7aaacb3247ed9a92d4f7f57f04654b4a8c88260544da2d",
+      "bytes": 19683,
+      "file": "ideology-desenvolvimentismo.99b98603ca6596f65f7aaacb3247ed9a92d4f7f57f04654b4a8c88260544da2d.json"
+    },
+    {
+      "sha256": "921f9e22aee78e8a1b443e03ab181aec74df0a0055e758da7289d8b3d7ba711a",
+      "bytes": 18765,
+      "file": "ideology-positivismo.921f9e22aee78e8a1b443e03ab181aec74df0a0055e758da7289d8b3d7ba711a.json"
+    },
+    {
+      "sha256": "d18d1fd1051c81c49eede974451fa5dcdbd27dc8c48f26582c8c3e501fd019a2",
+      "bytes": 18113,
+      "file": "ideology-integralismo-brasileiro.d18d1fd1051c81c49eede974451fa5dcdbd27dc8c48f26582c8c3e501fd019a2.json"
+    },
+    {
+      "sha256": "1156f8269af2723e643e1edf9e94731a08b4da4343e465f8e44b89831245c6ad",
+      "bytes": 16973,
+      "file": "ideology-sionismo.1156f8269af2723e643e1edf9e94731a08b4da4343e465f8e44b89831245c6ad.json"
+    },
+    {
+      "sha256": "3bacb26a6eea0984d01fe04a361aa80806297521b264e0fe99da73479e016a37",
+      "bytes": 15891,
+      "file": "ideology-kemalismo.3bacb26a6eea0984d01fe04a361aa80806297521b264e0fe99da73479e016a37.json"
+    },
+    {
+      "sha256": "487665671dd62e5b73c20412788cabed0575265c8432b256e77eafb95fdbcce1",
+      "bytes": 19108,
+      "file": "ideology-titoismo.487665671dd62e5b73c20412788cabed0575265c8432b256e77eafb95fdbcce1.json"
+    },
+    {
+      "sha256": "6703bb5c39e85a70df3272ec1f9e3c09e3b068ddf67933e42873de9f90c74b9a",
+      "bytes": 16402,
+      "file": "ideology-apartheid.6703bb5c39e85a70df3272ec1f9e3c09e3b068ddf67933e42873de9f90c74b9a.json"
+    },
+    {
+      "sha256": "e69c851f7971b2c2962079b0eebe1b2d9e1c9031b60930d5128628ac5cd7d00d",
+      "bytes": 16625,
+      "file": "ideology-direitos-civis.e69c851f7971b2c2962079b0eebe1b2d9e1c9031b60930d5128628ac5cd7d00d.json"
+    },
+    {
+      "sha256": "b96b29e56bb7193a7e1412ee0a155185f8dbbd667a90101f666cc6b79970b6f5",
+      "bytes": 16467,
+      "file": "ideology-movimento-zapatista.b96b29e56bb7193a7e1412ee0a155185f8dbbd667a90101f666cc6b79970b6f5.json"
+    },
+    {
+      "sha256": "b4a6f2384ca4d6b159929b3db7f8d845691b568c7eed7b5cce7d03b80ec40c52",
+      "bytes": 19554,
+      "file": "ideology-corporativismo.b4a6f2384ca4d6b159929b3db7f8d845691b568c7eed7b5cce7d03b80ec40c52.json"
+    },
+    {
+      "sha256": "610eb99a75128f54c7a595fde5adf34bd1e31ef70457695c97f09b357d1dbbc4",
+      "bytes": 17496,
+      "file": "ideology-progressismo.610eb99a75128f54c7a595fde5adf34bd1e31ef70457695c97f09b357d1dbbc4.json"
+    },
+    {
+      "sha256": "ffd52ac86fc120677fde4922a82d2cc173d31acd8d6ca45f43a8f641265d1b78",
+      "bytes": 16564,
+      "file": "ideology-populismo-de-esquerda.ffd52ac86fc120677fde4922a82d2cc173d31acd8d6ca45f43a8f641265d1b78.json"
+    },
+    {
+      "sha256": "0575c42e932ba87e6a3b8aaadde7e3f2c30865f7f84886e0dce7a7f9b83aca72",
+      "bytes": 16857,
+      "file": "ideology-populismo-de-direita.0575c42e932ba87e6a3b8aaadde7e3f2c30865f7f84886e0dce7a7f9b83aca72.json"
+    },
+    {
+      "sha256": "44a6e18ecd6b620a6641af78011a64b934e593a42427eb873a897c2d92850d09",
+      "bytes": 17828,
+      "file": "ideology-socialismo-utopico.44a6e18ecd6b620a6641af78011a64b934e593a42427eb873a897c2d92850d09.json"
+    },
+    {
+      "sha256": "5cbdb1c2b1c169b9b1db90f1a6915a05483ce90125768cd5cc13d39ad5a1c7fc",
+      "bytes": 17520,
+      "file": "ideology-luxemburguismo.5cbdb1c2b1c169b9b1db90f1a6915a05483ce90125768cd5cc13d39ad5a1c7fc.json"
+    },
+    {
+      "sha256": "b665251d271bdfb6eba5f3df5951e5e341f5e2ee6ca653d97a99401bbc9979d6",
+      "bytes": 18287,
+      "file": "ideology-sindicalismo-revolucionario.b665251d271bdfb6eba5f3df5951e5e341f5e2ee6ca653d97a99401bbc9979d6.json"
+    },
+    {
+      "sha256": "e04f2e9c78a10469dfb1d5bde4bee79d8dd6c675daba10d931e5e1cbf563c7b7",
+      "bytes": 17353,
+      "file": "ideology-neoconservadorismo.e04f2e9c78a10469dfb1d5bde4bee79d8dd6c675daba10d931e5e1cbf563c7b7.json"
+    },
+    {
+      "sha256": "5cfddb93ac77c88d5b58cc4991c4c7b10edd2932c0b7b7b29a578a069d1fe10d",
+      "bytes": 16725,
+      "file": "ideology-falangismo.5cfddb93ac77c88d5b58cc4991c4c7b10edd2932c0b7b7b29a578a069d1fe10d.json"
+    },
+    {
+      "sha256": "c115889ffe574b55f674de69caba61c89214dd42fcdbef15681293200f8703ce",
+      "bytes": 16400,
+      "file": "ideology-juche.c115889ffe574b55f674de69caba61c89214dd42fcdbef15681293200f8703ce.json"
+    },
+    {
+      "sha256": "62ada81cdf6886fde32507c07e8839553ee6c08a68cad223b171ff4cdd24119d",
+      "bytes": 15184,
+      "file": "ideology-guerra-civil-americana.62ada81cdf6886fde32507c07e8839553ee6c08a68cad223b171ff4cdd24119d.json"
+    },
+    {
+      "sha256": "139824eee3702031b076969855c21fd161f7947d550006e93a469935ccc2753f",
+      "bytes": 17800,
+      "file": "ideology-bonapartismo.139824eee3702031b076969855c21fd161f7947d550006e93a469935ccc2753f.json"
+    },
+    {
+      "sha256": "271b4152b1dc3c367d09b01810d251ab692c4018fe70d5ad05948324041ad65a",
+      "bytes": 16595,
+      "file": "ideology-militarismo.271b4152b1dc3c367d09b01810d251ab692c4018fe70d5ad05948324041ad65a.json"
+    },
+    {
+      "sha256": "cc88f70e94571ad903934c12dea2f28f6b94b4ab02eb43e1e1ad79f6502393f5",
+      "bytes": 17802,
+      "file": "ideology-comunismo-de-conselhos.cc88f70e94571ad903934c12dea2f28f6b94b4ab02eb43e1e1ad79f6502393f5.json"
+    },
+    {
+      "sha256": "917b982c07e0f45dc0bc3c55eacc245a75f752d8c906f13d1a2c08a4ebfe9e23",
+      "bytes": 17385,
+      "file": "ideology-anarcocomunismo.917b982c07e0f45dc0bc3c55eacc245a75f752d8c906f13d1a2c08a4ebfe9e23.json"
+    },
+    {
+      "sha256": "145a24f27e96302fcb068bb70802eb7580fdc04abd4e660777db8f482b4f1ce4",
+      "bytes": 17702,
+      "file": "ideology-anarcocapitalismo.145a24f27e96302fcb068bb70802eb7580fdc04abd4e660777db8f482b4f1ce4.json"
+    },
+    {
+      "sha256": "6aadf1146cd257b8b05de3829be2a39b028dcf73d944293e822e65637deb57a9",
+      "bytes": 16543,
+      "file": "ideology-pan-islamismo.6aadf1146cd257b8b05de3829be2a39b028dcf73d944293e822e65637deb57a9.json"
+    },
+    {
+      "sha256": "aa1379088c1fef54ea674afd96df28f201aedf5d7ef4f0404cdeb6c4d93a1112",
+      "bytes": 18135,
+      "file": "ideology-internacionalismo.aa1379088c1fef54ea674afd96df28f201aedf5d7ef4f0404cdeb6c4d93a1112.json"
+    },
+    {
+      "sha256": "bb849fe4320b955e3fc4bc7e1792cb0e753b6fc198fe328f722cb291ed3c53fe",
+      "bytes": 17894,
+      "file": "ideology-georgismo.bb849fe4320b955e3fc4bc7e1792cb0e753b6fc198fe328f722cb291ed3c53fe.json"
+    },
+    {
+      "sha256": "a30b23f1e1bfc1135a5a83c310790efa9f0cc87994ba8f63e2e1857198732cce",
+      "bytes": 17947,
+      "file": "ideology-distributismo.a30b23f1e1bfc1135a5a83c310790efa9f0cc87994ba8f63e2e1857198732cce.json"
+    },
+    {
+      "sha256": "72be839f2c5155962ed96d120438dfab8413653d79fc35ee9d20e9b8e9d866eb",
+      "bytes": 16848,
+      "file": "ideology-comunitarismo.72be839f2c5155962ed96d120438dfab8413653d79fc35ee9d20e9b8e9d866eb.json"
+    },
+    {
+      "sha256": "e56a1a9e85cfed7749ca21495eb776e945bccb0f9d35b1904e145c9a0fe6b451",
+      "bytes": 16870,
+      "file": "ideology-tradicionalismo.e56a1a9e85cfed7749ca21495eb776e945bccb0f9d35b1904e145c9a0fe6b451.json"
+    },
+    {
+      "sha256": "1e320727c432e61c12f3e3d577949dfedd3d082b9a2b95351295341aeb6e43cb",
+      "bytes": 18629,
+      "file": "ideology-paleoconservadorismo.1e320727c432e61c12f3e3d577949dfedd3d082b9a2b95351295341aeb6e43cb.json"
+    },
+    {
+      "sha256": "9e29cda13cbc258a54b148e5b23c821b43c2c9e91181c862689416b51d4ff18b",
+      "bytes": 15637,
+      "file": "ideology-objetivismo.9e29cda13cbc258a54b148e5b23c821b43c2c9e91181c862689416b51d4ff18b.json"
+    },
+    {
+      "sha256": "cd46af9368e25169ddb433817d43a360ae7715c3580f74d93a128a6a8bbfbbb8",
+      "bytes": 17041,
+      "file": "ideology-mutualismo-movimento.cd46af9368e25169ddb433817d43a360ae7715c3580f74d93a128a6a8bbfbbb8.json"
+    },
+    {
+      "sha256": "e8f819db1541eb6d48c09327ea6459818d1554780387b826332dfc8ccf53a8e5",
+      "bytes": 17771,
+      "file": "ideology-carlismo.e8f819db1541eb6d48c09327ea6459818d1554780387b826332dfc8ccf53a8e5.json"
+    },
+    {
+      "sha256": "16d1b03d0982e106f22cbc749c05963535e33e096aac91f6751b80a72d1a8afd",
+      "bytes": 17434,
+      "file": "ideology-austrofascismo.16d1b03d0982e106f22cbc749c05963535e33e096aac91f6751b80a72d1a8afd.json"
+    },
+    {
+      "sha256": "c1c5c35bb30dfd7bae7dbc07d38ea18da55a73ac394a4d012e40c5856f53e119",
+      "bytes": 17439,
+      "file": "ideology-eurasianismo.c1c5c35bb30dfd7bae7dbc07d38ea18da55a73ac394a4d012e40c5856f53e119.json"
+    },
+    {
+      "sha256": "c0584193031ac0dec3decf6566532ed360d121fd092187debe1c38545988c09c",
+      "bytes": 18219,
+      "file": "ideology-nacional-bolchevismo.c0584193031ac0dec3decf6566532ed360d121fd092187debe1c38545988c09c.json"
+    },
+    {
+      "sha256": "8a166dce7885602caef997dbe395f3797dd68cf891b6100ac06bc95d79991d32",
+      "bytes": 16851,
+      "file": "ideology-aceleracionismo.8a166dce7885602caef997dbe395f3797dd68cf891b6100ac06bc95d79991d32.json"
+    },
+    {
+      "sha256": "0bcc2c0f978c35bbd0bee61ef73aa74d70afbeba163ae0e252e0056601f3bf71",
+      "bytes": 16266,
+      "file": "ideology-anarcoprimitivismo.0bcc2c0f978c35bbd0bee61ef73aa74d70afbeba163ae0e252e0056601f3bf71.json"
+    },
+    {
+      "sha256": "4042a77e3aa7ec75601664bb3bc869d45a5335fb51fcc2d45924ff61c27dd65a",
+      "bytes": 16756,
+      "file": "ideology-leninismo.4042a77e3aa7ec75601664bb3bc869d45a5335fb51fcc2d45924ff61c27dd65a.json"
+    },
+    {
+      "sha256": "9bc49693a322288ea018ac3ec5b3dcdcdc0830db993629f28b2db6f355ca1264",
+      "bytes": 16219,
+      "file": "ideology-trotskismo.9bc49693a322288ea018ac3ec5b3dcdcdc0830db993629f28b2db6f355ca1264.json"
+    },
+    {
+      "sha256": "8c5d8d5c794726da0a64cd5e7ef66e55961a8a91a92d18a0ec702734b3591ff0",
+      "bytes": 16063,
+      "file": "ideology-maoismo.8c5d8d5c794726da0a64cd5e7ef66e55961a8a91a92d18a0ec702734b3591ff0.json"
+    },
+    {
+      "sha256": "9b421da7756d6a1c327cc8625bb08a62a49cc142ecee480332a927b7719fd4ef",
+      "bytes": 15768,
+      "file": "ideology-tenentismo.9b421da7756d6a1c327cc8625bb08a62a49cc142ecee480332a927b7719fd4ef.json"
+    },
+    {
+      "sha256": "abd2dbd17d43374083b80446f9da2475a356d7636ad6ae5dc1662cade6ab9fa9",
+      "bytes": 16441,
+      "file": "ideology-holocausto.abd2dbd17d43374083b80446f9da2475a356d7636ad6ae5dc1662cade6ab9fa9.json"
+    },
+    {
+      "sha256": "9ef6500ae383ecba9453a9cf09ff26dfc71c74b33aead9bc8c7319123207c937",
+      "bytes": 16525,
+      "file": "ideology-pan-africanismo.9ef6500ae383ecba9453a9cf09ff26dfc71c74b33aead9bc8c7319123207c937.json"
+    },
+    {
+      "sha256": "3ab8440a4549efc8cf563d3602f25b27920d14a8671ac3862658ae946027cb2b",
+      "bytes": 15907,
+      "file": "ideology-revolucao-de-1930.3ab8440a4549efc8cf563d3602f25b27920d14a8671ac3862658ae946027cb2b.json"
+    },
+    {
+      "sha256": "e784799d4eb3b1e7daad180ed427206937e3fc5dd19826afa0d3c7f382d8191b",
+      "bytes": 14959,
+      "file": "ideology-guerra-do-vietna.e784799d4eb3b1e7daad180ed427206937e3fc5dd19826afa0d3c7f382d8191b.json"
+    },
+    {
+      "sha256": "fe9f97711646eb52ff1c96e51f80a7f4fee5422d6b0a6a608a75fad71e5dd9a0",
+      "bytes": 15715,
+      "file": "ideology-guerra-da-coreia.fe9f97711646eb52ff1c96e51f80a7f4fee5422d6b0a6a608a75fad71e5dd9a0.json"
+    },
+    {
+      "sha256": "fceb813dbb0c0095d9fbe1e6a0ba2bebe1b74a554d92aa0d5929b2376db9d48a",
+      "bytes": 15721,
+      "file": "ideology-revolucao-iraniana.fceb813dbb0c0095d9fbe1e6a0ba2bebe1b74a554d92aa0d5929b2376db9d48a.json"
+    },
+    {
+      "sha256": "6226afc8a06978023db50146e386d689e1b595166ca9564879e7707ecb45366b",
+      "bytes": 15658,
+      "file": "ideology-revolucao-constitucionalista-de-1932.6226afc8a06978023db50146e386d689e1b595166ca9564879e7707ecb45366b.json"
+    },
+    {
+      "sha256": "e679c60ef8b64f10cd475756fa9f6b84a86a9f7d4b66a651e0f9db352c9b032e",
+      "bytes": 15780,
+      "file": "ideology-nova-esquerda.e679c60ef8b64f10cd475756fa9f6b84a86a9f7d4b66a651e0f9db352c9b032e.json"
+    },
+    {
+      "sha256": "eadb36d8eb142910eee84d1fe624f889015d74b9c7fad12e0b8e1ab9bb2eba2a",
+      "bytes": 16222,
+      "file": "ideology-escola-austriaca.eadb36d8eb142910eee84d1fe624f889015d74b9c7fad12e0b8e1ab9bb2eba2a.json"
+    },
+    {
+      "sha256": "80a0a29543c0e31e2512eb3b2ada9393a957a6f02b2923d30c9a45bfcd080394",
+      "bytes": 15918,
+      "file": "ideology-guerra-civil-espanhola.80a0a29543c0e31e2512eb3b2ada9393a957a6f02b2923d30c9a45bfcd080394.json"
+    },
+    {
+      "sha256": "880d167f684f0a13de94bf0065a3f4877c7884e0ec13bbac3f9295a1a0890579",
+      "bytes": 15837,
+      "file": "ideology-diretas-ja.880d167f684f0a13de94bf0065a3f4877c7884e0ec13bbac3f9295a1a0890579.json"
+    },
+    {
+      "sha256": "ef5624fbbeca9516fcb512f48fa9edf2502c8320e50c7aa8ea9b10a7010a78f4",
+      "bytes": 16001,
+      "file": "ideology-dissolucao-da-uniao-sovietica.ef5624fbbeca9516fcb512f48fa9edf2502c8320e50c7aa8ea9b10a7010a78f4.json"
+    },
+    {
+      "sha256": "c3ef5f8f0d039ca4c97ffe3fbf6e4e81f1b8dfb156bec19028c953c6a9cd2091",
+      "bytes": 16582,
+      "file": "ideology-estado-novo.c3ef5f8f0d039ca4c97ffe3fbf6e4e81f1b8dfb156bec19028c953c6a9cd2091.json"
+    },
+    {
+      "sha256": "940935cb4b4993bfcd25f3ecc464e4e5a8173662323d347ec9fa5d2d880c529c",
+      "bytes": 15230,
+      "file": "ideology-plano-real.940935cb4b4993bfcd25f3ecc464e4e5a8173662323d347ec9fa5d2d880c529c.json"
+    },
+    {
+      "sha256": "18cb7edf1f59f2198cb50cbc38c605089db8de84009e813639ed1a0dcdbd2c32",
+      "bytes": 15774,
+      "file": "ideology-lei-da-anistia.18cb7edf1f59f2198cb50cbc38c605089db8de84009e813639ed1a0dcdbd2c32.json"
+    },
+    {
+      "sha256": "c25e24acf92b44954e7ecab925c9aa4a244d8c1f01ae00995c28d5dbb7f2acd2",
+      "bytes": 15895,
+      "file": "ideology-golpe-no-chile-1973.c25e24acf92b44954e7ecab925c9aa4a244d8c1f01ae00995c28d5dbb7f2acd2.json"
+    },
+    {
+      "sha256": "26b3a373da4ced63b08dcd5f27fd034c2c793afe71a8295c46b0fa5de6f7bec7",
+      "bytes": 15354,
+      "file": "ideology-primavera-de-praga.26b3a373da4ced63b08dcd5f27fd034c2c793afe71a8295c46b0fa5de6f7bec7.json"
+    },
+    {
+      "sha256": "d75959111173e8051ba0ce8dcb81edbe3833b48be8ab109c4c57e217eed381fa",
+      "bytes": 15815,
+      "file": "ideology-revolucao-hungara-de-1956.d75959111173e8051ba0ce8dcb81edbe3833b48be8ab109c4c57e217eed381fa.json"
+    },
+    {
+      "sha256": "16f4d3e7887067efbac6903eb9aaf5160370e8024e230f872b507ee2e6f50f80",
+      "bytes": 15801,
+      "file": "ideology-bretton-woods.16f4d3e7887067efbac6903eb9aaf5160370e8024e230f872b507ee2e6f50f80.json"
+    },
+    {
+      "sha256": "44d468d24f33bb9287ec281a263d9105a0bb8f0ce36578ef2c4f00eb83b8fdfe",
+      "bytes": 15890,
+      "file": "ideology-plano-marshall.44d468d24f33bb9287ec281a263d9105a0bb8f0ce36578ef2c4f00eb83b8fdfe.json"
+    },
+    {
+      "sha256": "6468ccdaf2cb51df7d7c0c020d15389b8e31491a7ed8394d2456bb41bb89a9bf",
+      "bytes": 15606,
+      "file": "ideology-guerra-civil-chinesa.6468ccdaf2cb51df7d7c0c020d15389b8e31491a7ed8394d2456bb41bb89a9bf.json"
+    },
+    {
+      "sha256": "8e5bae4dc732321ae6cc2ab6f00fe0343e7af98ae5a86846ce923bf1a5ea5fca",
+      "bytes": 16228,
+      "file": "ideology-constituinte-de-1987.8e5bae4dc732321ae6cc2ab6f00fe0343e7af98ae5a86846ce923bf1a5ea5fca.json"
+    },
+    {
+      "sha256": "e7d56c0bbde7457466578548dd0ebc15070c6187cb3a2340704dc6a562cc6bd9",
+      "bytes": 15516,
+      "file": "ideology-republica-de-weimar.e7d56c0bbde7457466578548dd0ebc15070c6187cb3a2340704dc6a562cc6bd9.json"
+    },
+    {
+      "sha256": "6682be8057a0f3cdce8bc65c4ff73ebdaafcd590e2aa81ac2d59a74727cd2023",
+      "bytes": 16237,
+      "file": "ideology-partido-comunista-brasileiro.6682be8057a0f3cdce8bc65c4ff73ebdaafcd590e2aa81ac2d59a74727cd2023.json"
+    },
+    {
+      "sha256": "79d7a94435aacdfe94bcaaea7e7c0fecb7aa292e5a9416ddba960cfc2bdd8709",
+      "bytes": 15904,
+      "file": "ideology-nao-alinhados.79d7a94435aacdfe94bcaaea7e7c0fecb7aa292e5a9416ddba960cfc2bdd8709.json"
+    },
+    {
+      "sha256": "5ca3ad03e927c8f9c5fcdc72d11bb670dc6c0c46b95dd64d239d89617eb9ff6b",
+      "bytes": 15427,
+      "file": "ideology-imperio-otomano.5ca3ad03e927c8f9c5fcdc72d11bb670dc6c0c46b95dd64d239d89617eb9ff6b.json"
+    },
+    {
+      "sha256": "dd0c3d3d3eb78bc16ea360fb1d840beb5a9cf88fe0700a390409af6f4cc97c2a",
+      "bytes": 15861,
+      "file": "ideology-ai-5.dd0c3d3d3eb78bc16ea360fb1d840beb5a9cf88fe0700a390409af6f4cc97c2a.json"
+    },
+    {
+      "sha256": "2877e569dfbc5f8d585ae9afddd88eda669d7f22bfd34945a568c9cfb9b6ef84",
+      "bytes": 15325,
+      "file": "ideology-guerra-do-iraque.2877e569dfbc5f8d585ae9afddd88eda669d7f22bfd34945a568c9cfb9b6ef84.json"
+    },
+    {
+      "sha256": "4bc7572f35f80000c538f716f1432b36b1006d385818471ad519fdad7d024f60",
+      "bytes": 16759,
+      "file": "ideology-estado-de-direito.4bc7572f35f80000c538f716f1432b36b1006d385818471ad519fdad7d024f60.json"
+    },
+    {
+      "sha256": "c94d351ea99cee8fdd8e36e945edc3ec10178176099493ad21921c187913135f",
+      "bytes": 16058,
+      "file": "ideology-sociedade-das-nacoes.c94d351ea99cee8fdd8e36e945edc3ec10178176099493ad21921c187913135f.json"
+    },
+    {
+      "sha256": "fac5bd267f84ad17d594160f6205375c11e4f56873d78883d31f2593fce5d2f9",
+      "bytes": 16274,
+      "file": "ideology-otan.fac5bd267f84ad17d594160f6205375c11e4f56873d78883d31f2593fce5d2f9.json"
+    },
+    {
+      "sha256": "e0a620daef571f3dabaeee4371c6f3d7772e0a8fc042cef2698d4208a1c23dff",
+      "bytes": 16088,
+      "file": "ideology-oea.e0a620daef571f3dabaeee4371c6f3d7772e0a8fc042cef2698d4208a1c23dff.json"
+    },
+    {
+      "sha256": "b4917df62298911aaaccd282347cbaa5136d0320d10b3f8615d561892065183c",
+      "bytes": 17151,
+      "file": "ideology-sociedade-fabiana.b4917df62298911aaaccd282347cbaa5136d0320d10b3f8615d561892065183c.json"
+    },
+    {
+      "sha256": "342869019557f64204a4646d0a1c0e87359681a7625936d896305fd346146ef3",
+      "bytes": 17126,
+      "file": "ideology-reforma-protestante.342869019557f64204a4646d0a1c0e87359681a7625936d896305fd346146ef3.json"
+    },
+    {
+      "sha256": "633af4d19fc30985896daea0228d82d8d59b83fb89b668922c23347ff8c8ec0b",
+      "bytes": 16535,
+      "file": "ideology-colonizacao-espanhola-da-america.633af4d19fc30985896daea0228d82d8d59b83fb89b668922c23347ff8c8ec0b.json"
+    },
+    {
+      "sha256": "3fb70ea8608c5e97275055086aab81db8088729cf605839df1091a56baf90996",
+      "bytes": 16941,
+      "file": "ideology-internacional-comunista.3fb70ea8608c5e97275055086aab81db8088729cf605839df1091a56baf90996.json"
+    },
+    {
+      "sha256": "6d164f07cf64c054d2812a0fb30a1fb513f844c94fe77b34738d18e0102ec221",
+      "bytes": 16223,
+      "file": "ideology-antissemitismo.6d164f07cf64c054d2812a0fb30a1fb513f844c94fe77b34738d18e0102ec221.json"
+    },
+    {
+      "sha256": "a4f58f4663e627bb47b330c8f3a06e5f7d98c9782782f08d52a48cb947dc913b",
+      "bytes": 15374,
+      "file": "ideology-pandemia-de-covid-19.a4f58f4663e627bb47b330c8f3a06e5f7d98c9782782f08d52a48cb947dc913b.json"
+    },
+    {
+      "sha256": "2b9de817f00a3d44ba4d6a8c9d1a54ecbcd62b767ba60bcca337c7ed4603ad84",
+      "bytes": 16027,
+      "file": "ideology-escandalo-do-mensalao.2b9de817f00a3d44ba4d6a8c9d1a54ecbcd62b767ba60bcca337c7ed4603ad84.json"
+    },
+    {
+      "sha256": "b29c0bd86d0639d00e85c667a4a18b51ee82ee25d9aa7063bb0ecb370c69fae9",
+      "bytes": 16007,
+      "file": "ideology-partido-comunista-da-china.b29c0bd86d0639d00e85c667a4a18b51ee82ee25d9aa7063bb0ecb370c69fae9.json"
+    },
+    {
+      "sha256": "e81af515c4c5ad6dafb1bead897993f5eb5e3f24feb9ad5040f31764b36d5d59",
+      "bytes": 16158,
+      "file": "ideology-salario-minimo.e81af515c4c5ad6dafb1bead897993f5eb5e3f24feb9ad5040f31764b36d5d59.json"
+    },
+    {
+      "sha256": "b0fcf0c558546038f8816c1e05344714db9209c2729e3f8d52acee1fb21b12b0",
+      "bytes": 15952,
+      "file": "ideology-mahatma-gandhi.b0fcf0c558546038f8816c1e05344714db9209c2729e3f8d52acee1fb21b12b0.json"
+    },
+    {
+      "sha256": "36858a9d0520c68a75ba30bc3f510f61d9d4252cadba7f9d9d588a2f1b2e9cc4",
+      "bytes": 16014,
+      "file": "ideology-margaret-thatcher.36858a9d0520c68a75ba30bc3f510f61d9d4252cadba7f9d9d588a2f1b2e9cc4.json"
+    },
+    {
+      "sha256": "2fa30ea8a8bdeb6998928c4cd68114709b3c2cc6a139992c0bbb53fb7cd29f32",
+      "bytes": 16386,
+      "file": "ideology-democracia-direta.2fa30ea8a8bdeb6998928c4cd68114709b3c2cc6a139992c0bbb53fb7cd29f32.json"
+    },
+    {
+      "sha256": "d786024c923c8a043d9e3c3a6b29b80a1aee044ce5c6daa727441e702e3a7e30",
+      "bytes": 16217,
+      "file": "ideology-nikita-khrushchov.d786024c923c8a043d9e3c3a6b29b80a1aee044ce5c6daa727441e702e3a7e30.json"
+    },
+    {
+      "sha256": "aca1651b007bad19b72dac434cbb747602e5b97228e031f2640e2d3e291d2267",
+      "bytes": 15929,
+      "file": "ideology-ronald-reagan.aca1651b007bad19b72dac434cbb747602e5b97228e031f2640e2d3e291d2267.json"
+    },
+    {
+      "sha256": "e2ab0b9eb70fba2a547b59150ce7c8ef1c84e298db097d06e694d54a00bccb5c",
+      "bytes": 15416,
+      "file": "ideology-janio-quadros.e2ab0b9eb70fba2a547b59150ce7c8ef1c84e298db097d06e694d54a00bccb5c.json"
+    },
+    {
+      "sha256": "e58cc6acd511392366eb05769fb82e4fd14fc9f71817b0ceb85e2bff7753e824",
+      "bytes": 16300,
+      "file": "ideology-raul-prebisch.e58cc6acd511392366eb05769fb82e4fd14fc9f71817b0ceb85e2bff7753e824.json"
+    },
+    {
+      "sha256": "992c309f257aa7ea78fe89225887249620bfb014abafac699a097cab4dc76007",
+      "bytes": 16034,
+      "file": "ideology-milton-friedman.992c309f257aa7ea78fe89225887249620bfb014abafac699a097cab4dc76007.json"
+    },
+    {
+      "sha256": "39c5bc4ccfa98665ee2954eabee81c072d56e87ef3bf764805f0566132a309ec",
+      "bytes": 15790,
+      "file": "ideology-aquecimento-global.39c5bc4ccfa98665ee2954eabee81c072d56e87ef3bf764805f0566132a309ec.json"
+    },
+    {
+      "sha256": "9659828da8af1498e3bfd975f6a534d689caa4ddaf4a26870ee8fdce5d42ead5",
+      "bytes": 15861,
+      "file": "ideology-eurico-gaspar-dutra.9659828da8af1498e3bfd975f6a534d689caa4ddaf4a26870ee8fdce5d42ead5.json"
+    },
+    {
+      "sha256": "b291ecb0a0e19113afa57607d9fa21f84f7b52a6909ef30904e66ff24a887c75",
+      "bytes": 16284,
+      "file": "ideology-norberto-bobbio.b291ecb0a0e19113afa57607d9fa21f84f7b52a6909ef30904e66ff24a887c75.json"
+    },
+    {
+      "sha256": "1a4d713844368e58b244656477fbe3358a5af75821b17f6d6984180947dc07a7",
+      "bytes": 15167,
+      "file": "ideology-thomas-paine.1a4d713844368e58b244656477fbe3358a5af75821b17f6d6984180947dc07a7.json"
+    },
+    {
+      "sha256": "fc49d28c1627042f1ac422d2e668c9f3e41f66402b28b2487f40455b7235e3dc",
+      "bytes": 15742,
+      "file": "ideology-joseph-schumpeter.fc49d28c1627042f1ac422d2e668c9f3e41f66402b28b2487f40455b7235e3dc.json"
+    },
+    {
+      "sha256": "de7a72a10955090964aef9328ba755167d2a32a3c9c016b0f7f730ba37150f68",
+      "bytes": 16113,
+      "file": "ideology-robert-owen.de7a72a10955090964aef9328ba755167d2a32a3c9c016b0f7f730ba37150f68.json"
+    },
+    {
+      "sha256": "1b40cf1889278d4f5619bf9d668e87369f1abc2d719f1572b3231ca39a60c9a0",
+      "bytes": 15658,
+      "file": "ideology-charles-fourier.1b40cf1889278d4f5619bf9d668e87369f1abc2d719f1572b3231ca39a60c9a0.json"
+    },
+    {
+      "sha256": "0252f3eea03a079f765cc5a06ffae3e11b65df0dcfe04c9994409565b887315e",
+      "bytes": 15833,
+      "file": "ideology-george-washington.0252f3eea03a079f765cc5a06ffae3e11b65df0dcfe04c9994409565b887315e.json"
+    },
+    {
+      "sha256": "b5e762221fe176cae3a1d29c3e5cc36605ef82f558d0b044c8ec4b8e88588851",
+      "bytes": 16713,
+      "file": "ideology-partido-da-social-democracia-brasileira.b5e762221fe176cae3a1d29c3e5cc36605ef82f558d0b044c8ec4b8e88588851.json"
+    },
+    {
+      "sha256": "60ea63c80cd76028cd9415da232438736ace5f4630fd1fe6674a5577b48dc66a",
+      "bytes": 15897,
+      "file": "ideology-movimento-democratico-brasileiro.60ea63c80cd76028cd9415da232438736ace5f4630fd1fe6674a5577b48dc66a.json"
+    },
+    {
+      "sha256": "a15846a8da411ffb8306eb2e2c68bc4fc41c74402f6f6aff3364bf2ea9161e31",
+      "bytes": 16718,
+      "file": "ideology-congresso-nacional-do-brasil.a15846a8da411ffb8306eb2e2c68bc4fc41c74402f6f6aff3364bf2ea9161e31.json"
+    },
+    {
+      "sha256": "7a9a982e2ea8270fe9a972b04a9fd87e7fde6efc8f243c964c9f71bbd333f1fe",
+      "bytes": 15826,
+      "file": "ideology-luiz-inacio-lula-da-silva.7a9a982e2ea8270fe9a972b04a9fd87e7fde6efc8f243c964c9f71bbd333f1fe.json"
+    },
+    {
+      "sha256": "f1a09f930faef52a98f70dffb4ed124614c33c7063f4fe6c600a62e00c8433de",
+      "bytes": 16555,
+      "file": "ideology-joao-goulart.f1a09f930faef52a98f70dffb4ed124614c33c7063f4fe6c600a62e00c8433de.json"
+    },
+    {
+      "sha256": "f9af3bfcc0ca3c4ebba73dfc800cb9d2aaa210eedc204b071303530a84f38e8b",
+      "bytes": 16199,
+      "file": "ideology-fernando-henrique-cardoso.f9af3bfcc0ca3c4ebba73dfc800cb9d2aaa210eedc204b071303530a84f38e8b.json"
+    },
+    {
+      "sha256": "2f72e6c8fdc3ffbd74f90ec71a7827cd1808af9ce35b7be7b5551fb84d206a18",
+      "bytes": 15395,
+      "file": "ideology-jose-marti.2f72e6c8fdc3ffbd74f90ec71a7827cd1808af9ce35b7be7b5551fb84d206a18.json"
+    },
+    {
+      "sha256": "2d182b9990e485596adcaac20d07c9b8fbe5395a45ca6589a9024b3a841a5067",
+      "bytes": 15862,
+      "file": "ideology-juan-domingo-peron.2d182b9990e485596adcaac20d07c9b8fbe5395a45ca6589a9024b3a841a5067.json"
+    },
+    {
+      "sha256": "cd85e671a69fcba27cffb5b9a32e449304d368b655d14dd1dbcb7ac227b9687d",
+      "bytes": 16312,
+      "file": "ideology-tortura.cd85e671a69fcba27cffb5b9a32e449304d368b655d14dd1dbcb7ac227b9687d.json"
+    },
+    {
+      "sha256": "185fdd74712dcfcdfc9daee2ba16ee42190475dcf07cd45d7ae40e9ebc2820ec",
+      "bytes": 17051,
+      "file": "ideology-partido-comunista-da-uniao-sovietica.185fdd74712dcfcdfc9daee2ba16ee42190475dcf07cd45d7ae40e9ebc2820ec.json"
+    },
+    {
+      "sha256": "c2573c8d83aee740371bc4d967dd9fb0f7ac1d345d1c9d9e6045aec1fb4f0fae",
+      "bytes": 15936,
+      "file": "ideology-joseph-de-maistre.c2573c8d83aee740371bc4d967dd9fb0f7ac1d345d1c9d9e6045aec1fb4f0fae.json"
+    },
+    {
+      "sha256": "7a999cd8ea792dc53036ca09eddff36d5b169b474a0aa0803d2f6086eafdee16",
+      "bytes": 18562,
+      "file": "ideology-deodoro-da-fonseca.7a999cd8ea792dc53036ca09eddff36d5b169b474a0aa0803d2f6086eafdee16.json"
+    },
+    {
+      "sha256": "2bcad16ee6d0accd8d239e4ae6102b48b6c285d95fa7a58f0b9c38e21e06eea9",
+      "bytes": 18428,
+      "file": "ideology-dilma-rousseff.2bcad16ee6d0accd8d239e4ae6102b48b6c285d95fa7a58f0b9c38e21e06eea9.json"
+    },
+    {
+      "sha256": "7a9d9454180f489144cf21796e8108e232df8f220d60745780ecb9ebec913533",
+      "bytes": 17393,
+      "file": "ideology-evo-morales.7a9d9454180f489144cf21796e8108e232df8f220d60745780ecb9ebec913533.json"
+    },
+    {
+      "sha256": "695da458c4e5dcf5f14a2083ccc298b47285b16918fe6bec752f8909daa142bf",
+      "bytes": 17440,
+      "file": "ideology-greve.695da458c4e5dcf5f14a2083ccc298b47285b16918fe6bec752f8909daa142bf.json"
+    },
+    {
+      "sha256": "d0bb522a4d2a0ad0d674d64bf9b97377a18f33d2123b62f8dabae947f984cfd0",
+      "bytes": 17316,
+      "file": "ideology-jean-jaures.d0bb522a4d2a0ad0d674d64bf9b97377a18f33d2123b62f8dabae947f984cfd0.json"
+    },
+    {
+      "sha256": "33889707b12f70a64649bba4bdeb2ab28f45c6dfec4f026318a16370b614fcce",
+      "bytes": 17786,
+      "file": "ideology-henri-de-saint-simon.33889707b12f70a64649bba4bdeb2ab28f45c6dfec4f026318a16370b614fcce.json"
+    },
+    {
+      "sha256": "e8fd3deb5c53e40087f88fd6383a13f81f6983a7d4d834597cad85162abe8bdc",
+      "bytes": 17652,
+      "file": "ideology-paul-von-hindenburg.e8fd3deb5c53e40087f88fd6383a13f81f6983a7d4d834597cad85162abe8bdc.json"
+    },
+    {
+      "sha256": "a420b0323132ebd7b854ffa3ad70928c1d70f56b164597bd07c9df08dbac2709",
+      "bytes": 18202,
+      "file": "ideology-ferdinand-lassalle.a420b0323132ebd7b854ffa3ad70928c1d70f56b164597bd07c9df08dbac2709.json"
+    },
+    {
+      "sha256": "028d1bae960a3fcc01e76edac400952dc5af9b10b9448a0e9051a60eb2054b64",
+      "bytes": 17344,
+      "file": "ideology-juscelino-kubitschek.028d1bae960a3fcc01e76edac400952dc5af9b10b9448a0e9051a60eb2054b64.json"
+    },
+    {
+      "sha256": "6b46020b214b36df19f4fda8b724552a65e84d3c8551890af3343cef802385ab",
+      "bytes": 16713,
+      "file": "ideology-fernando-collor.6b46020b214b36df19f4fda8b724552a65e84d3c8551890af3343cef802385ab.json"
+    },
+    {
+      "sha256": "dae294ee97e0335f2f3f031281a44ac9d1b8b3c34a01850936623f0c2ecb9635",
+      "bytes": 16520,
+      "file": "ideology-chico-mendes.dae294ee97e0335f2f3f031281a44ac9d1b8b3c34a01850936623f0c2ecb9635.json"
+    },
+    {
+      "sha256": "b12aa25f3afe5ee78cc463db8e38b92f2864710901bfe901574b427119bd1180",
+      "bytes": 16912,
+      "file": "ideology-abdias-do-nascimento.b12aa25f3afe5ee78cc463db8e38b92f2864710901bfe901574b427119bd1180.json"
+    },
+    {
+      "sha256": "60a53c35368511e27630617d14bbe29c7bf10ceb0f7d95bf770c0aa084a6c15b",
+      "bytes": 16789,
+      "file": "ideology-daniel-ortega.60a53c35368511e27630617d14bbe29c7bf10ceb0f7d95bf770c0aa084a6c15b.json"
+    },
+    {
+      "sha256": "9827fbc6544703ef28b81cec2da9f2d1d587723eb49c92335070b03c64d585ce",
+      "bytes": 16559,
+      "file": "ideology-noam-chomsky.9827fbc6544703ef28b81cec2da9f2d1d587723eb49c92335070b03c64d585ce.json"
+    },
+    {
+      "sha256": "303be76c46325deda590c80060c953bc9cba9cf25759e2ccc55a925e4cb8e69f",
+      "bytes": 16326,
+      "file": "ideology-oswald-mosley.303be76c46325deda590c80060c953bc9cba9cf25759e2ccc55a925e4cb8e69f.json"
+    },
+    {
+      "sha256": "92d671d147655b70ba6f3bf50e268b8c14de73e542a6f106c90faabc60a17a13",
+      "bytes": 16443,
+      "file": "ideology-papa-francisco.92d671d147655b70ba6f3bf50e268b8c14de73e542a6f106c90faabc60a17a13.json"
+    },
+    {
+      "sha256": "3b03b870261fb4995ebd6c205b5a1f9203511cf48bd99a6867b483e57a6ad20e",
+      "bytes": 6198,
+      "file": "itinerary-africa-e-diaspora.3b03b870261fb4995ebd6c205b5a1f9203511cf48bd99a6867b483e57a6ad20e.json"
+    },
+    {
+      "sha256": "c8ffb1a65c1b3b19be0f3da94d67a2ea5d17277890220ae9a1006bad37790d2d",
+      "bytes": 5152,
+      "file": "itinerary-amazonia-floresta-e-clima.c8ffb1a65c1b3b19be0f3da94d67a2ea5d17277890220ae9a1006bad37790d2d.json"
+    },
+    {
+      "sha256": "7cb31cec5a857a2097d8ccac6ad28fbc1a060a8215049e14a505a3e3d78df76f",
+      "bytes": 5037,
+      "file": "itinerary-america-central-revolucao-e-intervencao.7cb31cec5a857a2097d8ccac6ad28fbc1a060a8215049e14a505a3e3d78df76f.json"
+    },
+    {
       "sha256": "6c6ed91ed44311c2b54abc6b925c381dff009b06c95579f4376db057198b5ba1",
       "bytes": 6476,
       "file": "itinerary-america-latina-revolucoes-e-ditaduras.6c6ed91ed44311c2b54abc6b925c381dff009b06c95579f4376db057198b5ba1.json"
+    },
+    {
+      "sha256": "f33bc0c8c7926faa6c7d4acc41a3e3bb499fdc166629e2b96ef2e7fe11d09161",
+      "bytes": 6991,
+      "file": "itinerary-anarquismos-e-autogestao.f33bc0c8c7926faa6c7d4acc41a3e3bb499fdc166629e2b96ef2e7fe11d09161.json"
+    },
+    {
+      "sha256": "f34454c60a525c27f28002ff6ad02e4fbfff86ca5808450912691a181037a1e0",
+      "bytes": 4799,
+      "file": "itinerary-anos-jk-desenvolvimento-e-democracia.f34454c60a525c27f28002ff6ad02e4fbfff86ca5808450912691a181037a1e0.json"
+    },
+    {
+      "sha256": "b45a95dae48a13c8d665c103b7da3b4464391f42ed3d890a05173816ea0a8c1b",
+      "bytes": 6004,
+      "file": "itinerary-antissemitismo-do-preconceito-ao-genocidio.b45a95dae48a13c8d665c103b7da3b4464391f42ed3d890a05173816ea0a8c1b.json"
+    },
+    {
+      "sha256": "76f1c40355f66d553237047e3ea40485f75f6875b977821b83ba57bc6e63527e",
+      "bytes": 7690,
+      "file": "itinerary-autonomia-e-movimentos-de-base.76f1c40355f66d553237047e3ea40485f75f6875b977821b83ba57bc6e63527e.json"
     },
     {
       "sha256": "9e29c39e743b3153aa9ec78157e04c53025d06040b0052cc72222c892532f3bd",
@@ -979,9 +2180,29 @@
       "file": "itinerary-autoritarismo-totalitarismo-e-resistencia.9e29c39e743b3153aa9ec78157e04c53025d06040b0052cc72222c892532f3bd.json"
     },
     {
+      "sha256": "c12938ca0f9f0bac2e93bbf693a1ead59385c25621707fd4914ea77275206f62",
+      "bytes": 5317,
+      "file": "itinerary-bloco-sovietico-em-crise.c12938ca0f9f0bac2e93bbf693a1ead59385c25621707fd4914ea77275206f62.json"
+    },
+    {
+      "sha256": "6c21342484e0056f5e03726ad0bbed577972ea733d5871fd9ccd1a864b9f648c",
+      "bytes": 5210,
+      "file": "itinerary-bobbio-democracia-e-direitos.6c21342484e0056f5e03726ad0bbed577972ea733d5871fd9ccd1a864b9f648c.json"
+    },
+    {
+      "sha256": "a6a96305dacaf304ddf7c57a20894dd89d06ad271b1adc5a51bf42c15c56eb62",
+      "bytes": 6356,
+      "file": "itinerary-brasil-de-1922-a-1937.a6a96305dacaf304ddf7c57a20894dd89d06ad271b1adc5a51bf42c15c56eb62.json"
+    },
+    {
       "sha256": "f151af89dd5668784bf6df1664295b7323aa338aba5ea311f03484f9732b854d",
       "bytes": 9190,
       "file": "itinerary-capitalismo-trabalho-e-industrializacao.f151af89dd5668784bf6df1664295b7323aa338aba5ea311f03484f9732b854d.json"
+    },
+    {
+      "sha256": "7305731cb3152696879e12e2b007969bb3a8aa0f7ec36a18806253455fb22ab3",
+      "bytes": 5998,
+      "file": "itinerary-china-do-partido-a-potencia.7305731cb3152696879e12e2b007969bb3a8aa0f7ec36a18806253455fb22ab3.json"
     },
     {
       "sha256": "71af0a410f28534518e52ff3aea3d67df3ee7d4e5083558f9620e392a5a8252f",
@@ -989,9 +2210,24 @@
       "file": "itinerary-ciencia-estado-e-tecnocracia.71af0a410f28534518e52ff3aea3d67df3ee7d4e5083558f9620e392a5a8252f.json"
     },
     {
+      "sha256": "af3932dc329f89422231da8763ab52b57226991f5d1c881161fd11756a5464f0",
+      "bytes": 5853,
+      "file": "itinerary-clima-da-ciencia-a-politica.af3932dc329f89422231da8763ab52b57226991f5d1c881161fd11756a5464f0.json"
+    },
+    {
       "sha256": "b5b10dfcb78b32fb27dde7212e9ab07261d32f30d53aae648a8fb3cfd7688aa1",
       "bytes": 9154,
       "file": "itinerary-comparativo-liberdade.b5b10dfcb78b32fb27dde7212e9ab07261d32f30d53aae648a8fb3cfd7688aa1.json"
+    },
+    {
+      "sha256": "c051a737f088e05f2dd67ea6e9d3fb4ec01c33f7dcefb1e81e66ea3083a7fdf7",
+      "bytes": 4704,
+      "file": "itinerary-comunismo-no-brasil.c051a737f088e05f2dd67ea6e9d3fb4ec01c33f7dcefb1e81e66ea3083a7fdf7.json"
+    },
+    {
+      "sha256": "a1645be86f6cbd41460a325487786dab332c0a5e0186e9236fc1c4397117d565",
+      "bytes": 6941,
+      "file": "itinerary-comunismos-no-seculo-xx.a1645be86f6cbd41460a325487786dab332c0a5e0186e9236fc1c4397117d565.json"
     },
     {
       "sha256": "2874cfade55cbcc1c2c3b632390f5d08747c1e0cd73032c7d9f3453b77a0949e",
@@ -1004,14 +2240,44 @@
       "file": "itinerary-constituicoes-e-republica-no-brasil.a2fadcb28f802b51aa54ff9d1949f4c249f9b5d21be05340df7b25967a456303.json"
     },
     {
+      "sha256": "2a29f89a0666c1ded28ed48f730c922d0bc67642d95789ebab45eadcfc966cf4",
+      "bytes": 7909,
+      "file": "itinerary-corporativismo-e-estado-autoritario.2a29f89a0666c1ded28ed48f730c922d0bc67642d95789ebab45eadcfc966cf4.json"
+    },
+    {
+      "sha256": "90a0d84e28aa4ce7bebd25756170ec6739a89f43dbd89fabd6865bf589fe1f19",
+      "bytes": 5978,
+      "file": "itinerary-cristandade-dividida-e-conquista-da-america.90a0d84e28aa4ce7bebd25756170ec6739a89f43dbd89fabd6865bf589fe1f19.json"
+    },
+    {
       "sha256": "cc5eba73b62c1076a5cab12779024a6ed55af1d60ac17c66770768a24083da5e",
       "bytes": 9390,
       "file": "itinerary-criticas-aos-autoritarismos.cc5eba73b62c1076a5cab12779024a6ed55af1d60ac17c66770768a24083da5e.json"
     },
     {
-      "sha256": "6ae0a515261d9e92a7581f34dc481b01737fd0af11cd113ffa4086814b569ba0",
+      "sha256": "e7c5decc588d9294cf65cbbde295bcef849f1611c73cbb97536fe903310d8965",
+      "bytes": 5465,
+      "file": "itinerary-da-ditadura-a-constituicao.e7c5decc588d9294cf65cbbde295bcef849f1611c73cbb97536fe903310d8965.json"
+    },
+    {
+      "sha256": "58ff3aa3b1d0751fc203ee1457992fc53c336301a4887e2d091848cec46bea02",
+      "bytes": 5571,
+      "file": "itinerary-da-inflacao-a-estabilidade.58ff3aa3b1d0751fc203ee1457992fc53c336301a4887e2d091848cec46bea02.json"
+    },
+    {
+      "sha256": "49b1c45d5086c449459ab699a2fa30f7e473c8b34cfd2f8e1e8dbcb4f85c0929",
       "bytes": 9525,
-      "file": "itinerary-de-bretton-woods-a-globalizacao-neoliberal.6ae0a515261d9e92a7581f34dc481b01737fd0af11cd113ffa4086814b569ba0.json"
+      "file": "itinerary-de-bretton-woods-a-globalizacao-neoliberal.49b1c45d5086c449459ab699a2fa30f7e473c8b34cfd2f8e1e8dbcb4f85c0929.json"
+    },
+    {
+      "sha256": "d4c625f275b06b3a7d7dac66a15cc0b8051f8c9d7b877454a11eb11080755d7d",
+      "bytes": 6796,
+      "file": "itinerary-democracia-da-revolucao-francesa-a-redemocratizacao.d4c625f275b06b3a7d7dac66a15cc0b8051f8c9d7b877454a11eb11080755d7d.json"
+    },
+    {
+      "sha256": "f4ba7ce4434fcb22b025fa0e29f5359da261181584aaf456ad7a05ad66063de3",
+      "bytes": 5198,
+      "file": "itinerary-democracias-que-cairam.f4ba7ce4434fcb22b025fa0e29f5359da261181584aaf456ad7a05ad66063de3.json"
     },
     {
       "sha256": "12fa5e20f95b65c148c303e385fe9797c863a89aab6d20eb3591b5e95c99d92e",
@@ -1024,14 +2290,54 @@
       "file": "itinerary-desigualdade-capital-e-trabalho.b43d83a481da26c51da4a4f64bc7dc7bb85c12989e5ddd7c630cc7c01c50ebfe.json"
     },
     {
+      "sha256": "6eb5ea2574ea8e2d4f0dc6b513bb1b1a39ec3fd09678530a5ea82a9bfbc39544",
+      "bytes": 6817,
+      "file": "itinerary-direitas-contemporaneas.6eb5ea2574ea8e2d4f0dc6b513bb1b1a39ec3fd09678530a5ea82a9bfbc39544.json"
+    },
+    {
+      "sha256": "91e8624793a6c33a87aaf7533778f45f4af0d197ae520ce396985d2cac04767c",
+      "bytes": 7277,
+      "file": "itinerary-direitas-tradicionalistas.91e8624793a6c33a87aaf7533778f45f4af0d197ae520ce396985d2cac04767c.json"
+    },
+    {
+      "sha256": "0d71e9abf9dfa06bc6ed09bc2f76b883323f786b0f814bcff1b226e4a2766ad3",
+      "bytes": 7856,
+      "file": "itinerary-direitos-civis-e-segregacao-racial.0d71e9abf9dfa06bc6ed09bc2f76b883323f786b0f814bcff1b226e4a2766ad3.json"
+    },
+    {
       "sha256": "1895026f5e5bbd480e6d10b17d5b307eae5d3c3f976ad169bbf0ddfb592e3e10",
       "bytes": 7294,
       "file": "itinerary-direitos-humanos-e-efetividade.1895026f5e5bbd480e6d10b17d5b307eae5d3c3f976ad169bbf0ddfb592e3e10.json"
     },
     {
-      "sha256": "a4d213aaad56e929214935342dbc4f8a36126d4efe791cdd2be978c7e94c89e5",
+      "sha256": "736199f8f809afcde7c29da10ce751d87c9910c0ca38a65abf588d2ada3cf650",
       "bytes": 10911,
-      "file": "itinerary-ditadura-militar-e-redemocratizacao.a4d213aaad56e929214935342dbc4f8a36126d4efe791cdd2be978c7e94c89e5.json"
+      "file": "itinerary-ditadura-militar-e-redemocratizacao.736199f8f809afcde7c29da10ce751d87c9910c0ca38a65abf588d2ada3cf650.json"
+    },
+    {
+      "sha256": "4b6d95c8b854a79078035463f22ae205f8de9b4d4a8aeda85ee2a39b57ea2617",
+      "bytes": 5870,
+      "file": "itinerary-ditaduras-do-cone-sul-e-justica-de-transicao.4b6d95c8b854a79078035463f22ae205f8de9b4d4a8aeda85ee2a39b57ea2617.json"
+    },
+    {
+      "sha256": "991d4509f6456753e9e9b9f854826fb486678542b0edd1efe90141d91daa3d68",
+      "bytes": 5148,
+      "file": "itinerary-do-lulismo-ao-impeachment.991d4509f6456753e9e9b9f854826fb486678542b0edd1efe90141d91daa3d68.json"
+    },
+    {
+      "sha256": "5d65b73986750ce44e0e1b40a243910f1831391201476fd3d57be4b7e99fdfca",
+      "bytes": 7913,
+      "file": "itinerary-ecologia-politica-do-ambientalismo-ao-ecossocialismo.5d65b73986750ce44e0e1b40a243910f1831391201476fd3d57be4b7e99fdfca.json"
+    },
+    {
+      "sha256": "65c0c2bf57b8146ded91e9a9f7060253a3d5e0ab95aec73b7b741563240003e6",
+      "bytes": 5668,
+      "file": "itinerary-economistas-em-disputa.65c0c2bf57b8146ded91e9a9f7060253a3d5e0ab95aec73b7b741563240003e6.json"
+    },
+    {
+      "sha256": "940a4adc5cbf9a557b41d7f2a6c1c8b89172e9cef0bbbbee5d0c759fa89405f9",
+      "bytes": 5724,
+      "file": "itinerary-escola-austriaca-e-economia-liberal.940a4adc5cbf9a557b41d7f2a6c1c8b89172e9cef0bbbbee5d0c759fa89405f9.json"
     },
     {
       "sha256": "a9ac59978f354b89e95a15ec5c861b644e40d7b867abf765cf3d7ff7cc8217e8",
@@ -1039,14 +2345,34 @@
       "file": "itinerary-escravidao-abolicionismo-e-cidadania.a9ac59978f354b89e95a15ec5c861b644e40d7b867abf765cf3d7ff7cc8217e8.json"
     },
     {
+      "sha256": "9654688696eadcabc794e0c76ec67ab0bb053d4102146dc976fce8582a21c6b7",
+      "bytes": 6448,
+      "file": "itinerary-escravidao-e-guerra-nas-americas.9654688696eadcabc794e0c76ec67ab0bb053d4102146dc976fce8582a21c6b7.json"
+    },
+    {
+      "sha256": "a950eaa1f7dc768c6152afe9f37a31f73f921e894b5fbb38a794ce16ef9ecf3c",
+      "bytes": 5391,
+      "file": "itinerary-espanha-guerra-civil-e-ideologias.a950eaa1f7dc768c6152afe9f37a31f73f921e894b5fbb38a794ce16ef9ecf3c.json"
+    },
+    {
       "sha256": "670ededc2164832be37928cf910bc62568b8648bd8f0aa4452fe766d7d1ad059",
       "bytes": 6112,
       "file": "itinerary-esquerda-direita-e-populismos.670ededc2164832be37928cf910bc62568b8648bd8f0aa4452fe766d7d1ad059.json"
     },
     {
+      "sha256": "d6c457cfb3c805d6c3e6ad13da78434a391db814aea0fa0f4d4e3cf5dbdd8174",
+      "bytes": 6211,
+      "file": "itinerary-estado-de-direito-e-limites-do-poder.d6c457cfb3c805d6c3e6ad13da78434a391db814aea0fa0f4d4e3cf5dbdd8174.json"
+    },
+    {
       "sha256": "dd4d7515b9b0fe0cf1afafcc7c889faa5cb8643a64cac7051c4610d7cb38c61a",
       "bytes": 9010,
       "file": "itinerary-estado-democracia-e-representacao.dd4d7515b9b0fe0cf1afafcc7c889faa5cb8643a64cac7051c4610d7cb38c61a.json"
+    },
+    {
+      "sha256": "33bb818937e0f52aea39d306256191af36f5fd11d71f5a9385b0322d57dc6c82",
+      "bytes": 5511,
+      "file": "itinerary-fascismos-fora-do-eixo.33bb818937e0f52aea39d306256191af36f5fd11d71f5a9385b0322d57dc6c82.json"
     },
     {
       "sha256": "607e1d0690a5f418363464af509b69693768678eccc4101be32dc27ca1e97e3a",
@@ -1059,9 +2385,29 @@
       "file": "itinerary-feminismo-cidadania-e-direitos.7c73cccc1ba565217b84565718b7681e0b7bbf9f9bdc4126c20574764f641f30.json"
     },
     {
-      "sha256": "3bf0b0260edcb44c74bdfbbc651af4fd983aa35c5d5f092a2b66188a3d646b7c",
+      "sha256": "2434311ded945edd4b8017693ca0c408cd2463816fcbc23e81cede4e52eedb34",
+      "bytes": 5391,
+      "file": "itinerary-fhc-e-lula-dois-projetos.2434311ded945edd4b8017693ca0c408cd2463816fcbc23e81cede4e52eedb34.json"
+    },
+    {
+      "sha256": "6788163a14f4ed30bb1243bf15bc7e24b74890f406af660a969cf3bbad89d352",
+      "bytes": 6815,
+      "file": "itinerary-genocidio-e-memoria.6788163a14f4ed30bb1243bf15bc7e24b74890f406af660a969cf3bbad89d352.json"
+    },
+    {
+      "sha256": "f349e76c70f707014745d141d42c48bcf54069775215bb2edc9a486587fa2039",
+      "bytes": 6063,
+      "file": "itinerary-greve-de-crime-a-direito.f349e76c70f707014745d141d42c48bcf54069775215bb2edc9a486587fa2039.json"
+    },
+    {
+      "sha256": "22d619601d302fb8fd5782e343d64f35ed8ef9f3c158471d0d7a1815a2bd4c62",
+      "bytes": 6271,
+      "file": "itinerary-guerra-fria-do-inicio-ao-fim.22d619601d302fb8fd5782e343d64f35ed8ef9f3c158471d0d7a1815a2bd4c62.json"
+    },
+    {
+      "sha256": "641f6f3e95df83ee06b1eab214f830cb4a8d6970dca0923b33794523c9e2bd55",
       "bytes": 10881,
-      "file": "itinerary-guerra-fria-e-ordem-internacional.3bf0b0260edcb44c74bdfbbc651af4fd983aa35c5d5f092a2b66188a3d646b7c.json"
+      "file": "itinerary-guerra-fria-e-ordem-internacional.641f6f3e95df83ee06b1eab214f830cb4a8d6970dca0923b33794523c9e2bd55.json"
     },
     {
       "sha256": "7a1bb84802b1559ee236f15432205a4c78788e52af7eefabdd11da64708aa0d0",
@@ -1069,9 +2415,19 @@
       "file": "itinerary-guerras-mundiais-e-ordem-internacional.7a1bb84802b1559ee236f15432205a4c78788e52af7eefabdd11da64708aa0d0.json"
     },
     {
+      "sha256": "5dc1d84145749dc9f5720b5876f14cd7f229cb53375a730aa41162330a3b996c",
+      "bytes": 5194,
+      "file": "itinerary-igreja-catolica-e-politica.5dc1d84145749dc9f5720b5876f14cd7f229cb53375a730aa41162330a3b996c.json"
+    },
+    {
       "sha256": "c9cb1a7605a9c4ee92d2cf378e77211558bce42c43992b0613f33edc39096672",
       "bytes": 12625,
       "file": "itinerary-iluminismo-contratualismo-e-revolucoes-atlanticas.c9cb1a7605a9c4ee92d2cf378e77211558bce42c43992b0613f33edc39096672.json"
+    },
+    {
+      "sha256": "975779c7fd9f7dc3f1c42bacd497a8da9e12d085be180a2db8f0d7c64345bf70",
+      "bytes": 6366,
+      "file": "itinerary-imperios-religiao-e-libertacao.975779c7fd9f7dc3f1c42bacd497a8da9e12d085be180a2db8f0d7c64345bf70.json"
     },
     {
       "sha256": "551478af2d9603205de7597b84a9bd59d67a3f47d5c1a223887c65080ed8a73a",
@@ -1079,14 +2435,29 @@
       "file": "itinerary-independencia-e-imperio-no-brasil.551478af2d9603205de7597b84a9bd59d67a3f47d5c1a223887c65080ed8a73a.json"
     },
     {
+      "sha256": "6639f226b489031c9802e3b55a2847ea15ad5c9270fd98f17ec762dc4eb010ef",
+      "bytes": 5569,
+      "file": "itinerary-individuo-comunidade-e-propriedade.6639f226b489031c9802e3b55a2847ea15ad5c9270fd98f17ec762dc4eb010ef.json"
+    },
+    {
       "sha256": "a36b19202fcccd0aeef4e6a17304e7034462bbe377dba9eaa596f6dccd0df461",
       "bytes": 10047,
       "file": "itinerary-integracao-europeia-e-blocos-regionais.a36b19202fcccd0aeef4e6a17304e7034462bbe377dba9eaa596f6dccd0df461.json"
     },
     {
-      "sha256": "44213663ef3d068f67f7795cd100f7699b134c67a7c7716735ee1c223207a063",
-      "bytes": 7758,
-      "file": "itinerary-meio-ambiente-crise-climatica-e-justica.44213663ef3d068f67f7795cd100f7699b134c67a7c7716735ee1c223207a063.json"
+      "sha256": "c32d81b4169eec196627a478972e77ac412b871c16ca1105c436d5e7b212026e",
+      "bytes": 6145,
+      "file": "itinerary-liberdade-economica-e-estado.c32d81b4169eec196627a478972e77ac412b871c16ca1105c436d5e7b212026e.json"
+    },
+    {
+      "sha256": "ec7c136118a50e099827e4fba4bc539b45254a610c10b5d7566d650287e589af",
+      "bytes": 5438,
+      "file": "itinerary-lideres-da-guerra-fria.ec7c136118a50e099827e4fba4bc539b45254a610c10b5d7566d650287e589af.json"
+    },
+    {
+      "sha256": "d59a73dba5f9f838d38c8751e29d4aa33eb2103b64f36b3be4c18a3512d4c684",
+      "bytes": 7733,
+      "file": "itinerary-meio-ambiente-crise-climatica-e-justica.d59a73dba5f9f838d38c8751e29d4aa33eb2103b64f36b3be4c18a3512d4c684.json"
     },
     {
       "sha256": "6ac179c2af6f1cd14bab5e9ab3453f226207c5d73932474534eef7b5ea68d3f0",
@@ -1094,14 +2465,84 @@
       "file": "itinerary-nacao-nacionalismo-e-imperio.6ac179c2af6f1cd14bab5e9ab3453f226207c5d73932474534eef7b5ea68d3f0.json"
     },
     {
-      "sha256": "c69c918c33641cb3497f6c7f6d11dfafecb0c485bbac09ca2d4c38a965660835",
+      "sha256": "af46909703d2d29dabfca0364579450195ac966c68fb8c41c2c78317c1dc98a5",
+      "bytes": 7905,
+      "file": "itinerary-nacionalismos-do-seculo-xx.af46909703d2d29dabfca0364579450195ac966c68fb8c41c2c78317c1dc98a5.json"
+    },
+    {
+      "sha256": "cb14bd32cadfd39b318e9843b8a5f262c94d537d319cf0400b6e5569789e16db",
+      "bytes": 5107,
+      "file": "itinerary-nacionalismos-latino-americanos-marti-e-peron.cb14bd32cadfd39b318e9843b8a5f262c94d537d319cf0400b6e5569789e16db.json"
+    },
+    {
+      "sha256": "9325068582a94d78b3aa4aff733e382c2ba13918b04a9c410e3f8577c63ad622",
+      "bytes": 5388,
+      "file": "itinerary-nao-violencia-e-desobediencia-civil.9325068582a94d78b3aa4aff733e382c2ba13918b04a9c410e3f8577c63ad622.json"
+    },
+    {
+      "sha256": "4e8ddccf07428447c8e7a24ceb467ae22eabc5ab621ffa9e264fbbdef26f449d",
       "bytes": 10067,
-      "file": "itinerary-nazismo-crise-de-weimar-e-holocausto.c69c918c33641cb3497f6c7f6d11dfafecb0c485bbac09ca2d4c38a965660835.json"
+      "file": "itinerary-nazismo-crise-de-weimar-e-holocausto.4e8ddccf07428447c8e7a24ceb467ae22eabc5ab621ffa9e264fbbdef26f449d.json"
+    },
+    {
+      "sha256": "bd33a1a355a9b2a0c5b6c5d65d00f3271fcc71ca4d3addb6b8b06bba5ff138da",
+      "bytes": 5907,
+      "file": "itinerary-nova-esquerda-e-1968.bd33a1a355a9b2a0c5b6c5d65d00f3271fcc71ca4d3addb6b8b06bba5ff138da.json"
+    },
+    {
+      "sha256": "839a1b15766824210a50bc3cc944b5980e9de0685ec7751740187ab30679f6d2",
+      "bytes": 5416,
+      "file": "itinerary-nova-republica-de-collor-a-dilma.839a1b15766824210a50bc3cc944b5980e9de0685ec7751740187ab30679f6d2.json"
+    },
+    {
+      "sha256": "c9f09f709ed13534a50cee20835377c2b511b214622303e418a845d89aa442dc",
+      "bytes": 5348,
+      "file": "itinerary-o-partido-que-governou-a-urss.c9f09f709ed13534a50cee20835377c2b511b214622303e418a845d89aa442dc.json"
+    },
+    {
+      "sha256": "c204c7ce3ad47fe98c8b786a6c587524f1b9409224db6ae35e7217f5ca938629",
+      "bytes": 5693,
+      "file": "itinerary-ordem-economica-do-pos-guerra.c204c7ce3ad47fe98c8b786a6c587524f1b9409224db6ae35e7217f5ca938629.json"
     },
     {
       "sha256": "622b6819af6a91c0892446fb2680764fd9245e795ad607fd73ba6f227c121014",
       "bytes": 11564,
       "file": "itinerary-organizacoes-internacionais-onu-e-ordem-pos-1945.622b6819af6a91c0892446fb2680764fd9245e795ad607fd73ba6f227c121014.json"
+    },
+    {
+      "sha256": "20c9d755460a53c69a4c4162e96988d453a9b90ddba68869917b0f5f3015b997",
+      "bytes": 5915,
+      "file": "itinerary-oriente-medio-do-imperio-a-guerra.20c9d755460a53c69a4c4162e96988d453a9b90ddba68869917b0f5f3015b997.json"
+    },
+    {
+      "sha256": "ef3ce041bf737265d728fe4a669994b4f2d871c62325dd305803ebddfcc676c1",
+      "bytes": 7090,
+      "file": "itinerary-partido-unico-e-guerra-fria-na-asia.ef3ce041bf737265d728fe4a669994b4f2d871c62325dd305803ebddfcc676c1.json"
+    },
+    {
+      "sha256": "9db23c55fc0e30b7c2d918f9015d79c42efa57e0f80173db7c17815ff5de68fc",
+      "bytes": 8393,
+      "file": "itinerary-pensamento-social-brasileiro-ordem-republica-e-raca.9db23c55fc0e30b7c2d918f9015d79c42efa57e0f80173db7c17815ff5de68fc.json"
+    },
+    {
+      "sha256": "b9aff136f35e5d49e28061946c6c181ef66d8053cd65be53bd10f2bccd6c9d15",
+      "bytes": 5697,
+      "file": "itinerary-poder-pessoal-e-militares.b9aff136f35e5d49e28061946c6c181ef66d8053cd65be53bd10f2bccd6c9d15.json"
+    },
+    {
+      "sha256": "8ea662564cb254c093a4aa2bd1fb719e197ce0f6fa4f3790845b4d7acb6efbe5",
+      "bytes": 6398,
+      "file": "itinerary-populismos-de-esquerda-e-de-direita.8ea662564cb254c093a4aa2bd1fb719e197ce0f6fa4f3790845b4d7acb6efbe5.json"
+    },
+    {
+      "sha256": "edfa5b816254f41388fa1b822159f02f4a47eec9b461eb07fb750d1d7f397104",
+      "bytes": 8901,
+      "file": "itinerary-populismos-e-desenvolvimento-na-america-latina.edfa5b816254f41388fa1b822159f02f4a47eec9b461eb07fb750d1d7f397104.json"
+    },
+    {
+      "sha256": "bd7a0a0e0cc6aa3cd40968f161c6b192391a7a89ea046d3f16cda5f986e0e46b",
+      "bytes": 5025,
+      "file": "itinerary-povos-indigenas-e-estado-na-america-latina.bd7a0a0e0cc6aa3cd40968f161c6b192391a7a89ea046d3f16cda5f986e0e46b.json"
     },
     {
       "sha256": "964d3320750788fd5b716b3be67d8d70300e9b9a1576d95b493a9aef17190851",
@@ -1114,6 +2555,16 @@
       "file": "itinerary-primeira-republica-e-cidadania.fc835ebb762f96eefa55e4dd553bf2c466298ba01637437f0d4c1346ecfba7ac.json"
     },
     {
+      "sha256": "c8f3af4d0ddbab6d840a6604398378e3bdac1e4837726a3c447c84c158d2be10",
+      "bytes": 5681,
+      "file": "itinerary-primeiros-socialistas-owen-e-fourier.c8f3af4d0ddbab6d840a6604398378e3bdac1e4837726a3c447c84c158d2be10.json"
+    },
+    {
+      "sha256": "970ab5e5c665917192c9cbe33032d1cb7c81ebf39db61712d4f6fdaca2ed1a09",
+      "bytes": 6025,
+      "file": "itinerary-reforma-ou-revolucao-fabianos-e-comintern.970ab5e5c665917192c9cbe33032d1cb7c81ebf39db61712d4f6fdaca2ed1a09.json"
+    },
+    {
       "sha256": "af0e0e3cbf1af56f2d7708d8ec0c3cd0b798eba5893ecb0d349336a6e91a646c",
       "bytes": 10291,
       "file": "itinerary-regimes-historicos-e-transicoes-politicas.af0e0e3cbf1af56f2d7708d8ec0c3cd0b798eba5893ecb0d349336a6e91a646c.json"
@@ -1124,9 +2575,29 @@
       "file": "itinerary-religiao-politica-e-secularizacao.45d06a5fff97e740a1d808347f1d09c8526eaebd596eccb91344eaf4a735bb45.json"
     },
     {
+      "sha256": "5804187bea9dab478c0d837cfac36c8cad3bb48d184529b266968a2c6114cfdd",
+      "bytes": 5229,
+      "file": "itinerary-representacao-em-crise.5804187bea9dab478c0d837cfac36c8cad3bb48d184529b266968a2c6114cfdd.json"
+    },
+    {
+      "sha256": "87b5fdbd3de5df0c5e0ae1b6d4303e930e2613539114ca283f6e6f789ae3a160",
+      "bytes": 5808,
+      "file": "itinerary-republica-da-espada.87b5fdbd3de5df0c5e0ae1b6d4303e930e2613539114ca283f6e6f789ae3a160.json"
+    },
+    {
+      "sha256": "ee66e3019b341f6d613bebcdf06db4d35fca16b7adc12029acdc258919e48b4d",
+      "bytes": 6060,
+      "file": "itinerary-republica-de-1946-de-dutra-ao-golpe.ee66e3019b341f6d613bebcdf06db4d35fca16b7adc12029acdc258919e48b4d.json"
+    },
+    {
       "sha256": "36b8c8387df27e67be4c88ece5fc362d13a8ff5a1516b1093d15ce62798fb42e",
       "bytes": 7481,
       "file": "itinerary-revolucao-russa-e-estado-sovietico.36b8c8387df27e67be4c88ece5fc362d13a8ff5a1516b1093d15ce62798fb42e.json"
+    },
+    {
+      "sha256": "930d83a4fd6a74551e7ae32d4a9235d2687e1c213ea490b4d4a50eb6e10aafb6",
+      "bytes": 5994,
+      "file": "itinerary-revolucoes-atlanticas-paine-e-washington.930d83a4fd6a74551e7ae32d4a9235d2687e1c213ea490b4d4a50eb6e10aafb6.json"
     },
     {
       "sha256": "f1b8a99d0b315232c6ca42cca3ecb662c6d7baafa726711f9ec3a0426d12ad29",
@@ -1134,9 +2605,34 @@
       "file": "itinerary-revolucoes-e-contrarrevolucoes.f1b8a99d0b315232c6ca42cca3ecb662c6d7baafa726711f9ec3a0426d12ad29.json"
     },
     {
+      "sha256": "0e2b2325ca6d081b340949c366f8b561a71133b6fd9beed03865fc59ebc115ff",
+      "bytes": 5109,
+      "file": "itinerary-salario-minimo-e-estado-social.0e2b2325ca6d081b340949c366f8b561a71133b6fd9beed03865fc59ebc115ff.json"
+    },
+    {
+      "sha256": "a8d9a5c6162cb16e143b951b30f771ae122343122325cc613f4b357940891176",
+      "bytes": 5452,
+      "file": "itinerary-schumpeter-capitalismo-e-democracia.a8d9a5c6162cb16e143b951b30f771ae122343122325cc613f4b357940891176.json"
+    },
+    {
+      "sha256": "e30339df8a627b47f0025064beb1f5eee315388f9997eb95e7626034a895b64e",
+      "bytes": 6785,
+      "file": "itinerary-seguranca-coletiva-de-genebra-a-otan.e30339df8a627b47f0025064beb1f5eee315388f9997eb95e7626034a895b64e.json"
+    },
+    {
       "sha256": "73d336d9c70cfe34c521c0a6dfd3fb8d70e22ab66ac5ef150b8825ece62f1a44",
       "bytes": 9893,
       "file": "itinerary-sindicalismo-trabalho-e-direitos-sociais.73d336d9c70cfe34c521c0a6dfd3fb8d70e22ab66ac5ef150b8825ece62f1a44.json"
+    },
+    {
+      "sha256": "b5266a06529f281589a5fc996806b5f6ab123a810ed3727292def96f3a297c64",
+      "bytes": 6404,
+      "file": "itinerary-sistema-politico-da-nova-republica.b5266a06529f281589a5fc996806b5f6ab123a810ed3727292def96f3a297c64.json"
+    },
+    {
+      "sha256": "15fbe262b7db332a1df4511f5c73af293b432df85e62efd4e8c230940bbb43e4",
+      "bytes": 5536,
+      "file": "itinerary-socialismo-democratico-lassalle-e-jaures.15fbe262b7db332a1df4511f5c73af293b432df85e62efd4e8c230940bbb43e4.json"
     },
     {
       "sha256": "9522214e8d3fc307c373e8679cf360d10289bcbbcddcc2bf9a98eb1705eeebda",
@@ -1144,9 +2640,39 @@
       "file": "itinerary-socialismo-reforma-e-revolucao.9522214e8d3fc307c373e8679cf360d10289bcbbcddcc2bf9a98eb1705eeebda.json"
     },
     {
-      "sha256": "04f9b3689eadbce4bdb3e5cb279805f336e2f027f94cd85e7f486199cc349019",
+      "sha256": "793872dc65bd82f208992aae1134d0173e672cb269a209c61df157d45bcf2322",
+      "bytes": 7429,
+      "file": "itinerary-socialismos-antes-e-fora-de-moscou.793872dc65bd82f208992aae1134d0173e672cb269a209c61df157d45bcf2322.json"
+    },
+    {
+      "sha256": "e568420b72acc4df526bb904b96c4c18bb6e606311f72248f1a5935839333201",
+      "bytes": 7409,
+      "file": "itinerary-solidariedades-transnacionais.e568420b72acc4df526bb904b96c4c18bb6e606311f72248f1a5935839333201.json"
+    },
+    {
+      "sha256": "09a0e1ca62fa91d45f551fbbe0efe95178b5da0d205fda9dccebfb9b6aab42ef",
+      "bytes": 5638,
+      "file": "itinerary-sul-global.09a0e1ca62fa91d45f551fbbe0efe95178b5da0d205fda9dccebfb9b6aab42ef.json"
+    },
+    {
+      "sha256": "14dbe83d176cf16404d7c04639cd84554e9356f7f020a0e9ca8e16834f6b4bea",
+      "bytes": 5720,
+      "file": "itinerary-tecnologia-futuro-e-critica-da-civilizacao.14dbe83d176cf16404d7c04639cd84554e9356f7f020a0e9ca8e16834f6b4bea.json"
+    },
+    {
+      "sha256": "ecedbdcbb0c9e3cf57a4036fa9c0e3f36d23cb0535226c5d27ac7b027748b05a",
+      "bytes": 6343,
+      "file": "itinerary-tortura-estado-de-excecao-e-proibicao.ecedbdcbb0c9e3cf57a4036fa9c0e3f36d23cb0535226c5d27ac7b027748b05a.json"
+    },
+    {
+      "sha256": "02643b816d13505aeb7d18a0316a4848bb5b6533d7864db6b6d933d5af7654d1",
       "bytes": 10754,
-      "file": "itinerary-trabalhismo-e-estado-social.04f9b3689eadbce4bdb3e5cb279805f336e2f027f94cd85e7f486199cc349019.json"
+      "file": "itinerary-trabalhismo-e-estado-social.02643b816d13505aeb7d18a0316a4848bb5b6533d7864db6b6d933d5af7654d1.json"
+    },
+    {
+      "sha256": "7a610fd24d8a004bd391f08dd673147103860694b4be3df168daf616aa4d36fe",
+      "bytes": 6736,
+      "file": "itinerary-trabalho-greve-e-sindicalismo.7a610fd24d8a004bd391f08dd673147103860694b4be3df168daf616aa4d36fe.json"
     },
     {
       "sha256": "6f1c732f54acc675664c54d850f4f4a529fa829e71aaa8ae536613f0b89a993f",
@@ -1154,329 +2680,979 @@
       "file": "itinerary-uniao-sovietica-do-stalinismo-a-dissolucao.6f1c732f54acc675664c54d850f4f4a529fa829e71aaa8ae536613f0b89a993f.json"
     },
     {
-      "sha256": "00cb8fc34a4fb46c9360fc7146f05e376153f6442c3ce53144a338b10bb31e92",
-      "bytes": 13950280,
-      "file": "search.00cb8fc34a4fb46c9360fc7146f05e376153f6442c3ce53144a338b10bb31e92.json"
+      "sha256": "72fc0a77d954ced8e3661493a88a8f8bdb29760a07657df245ef53eb1b2dc26b",
+      "bytes": 4753,
+      "file": "itinerary-vargas-em-tres-tempos.72fc0a77d954ced8e3661493a88a8f8bdb29760a07657df245ef53eb1b2dc26b.json"
     },
     {
-      "sha256": "f91a0de971593b18eeb75a49c780d8e0fc1fce8c52d3a4f062cee435d811ef4b",
-      "bytes": 3752800,
-      "file": "adjacency.f91a0de971593b18eeb75a49c780d8e0fc1fce8c52d3a4f062cee435d811ef4b.json"
+      "sha256": "b432a014816f3db75882d8d02150e3b85e0df90299bca6a7ab4406e6c5fedca4",
+      "bytes": 14520509,
+      "file": "search.b432a014816f3db75882d8d02150e3b85e0df90299bca6a7ab4406e6c5fedca4.json"
     },
     {
-      "sha256": "3e66e195dde10f288a22f5366e87dea619d9fdbb9e5235a426e79a5df443c0e7",
-      "bytes": 2875060,
-      "file": "layouts.3e66e195dde10f288a22f5366e87dea619d9fdbb9e5235a426e79a5df443c0e7.json"
+      "sha256": "414482d953747048c03ca8d36147326da79ae31029923b9f8feb605c6fbc88f9",
+      "bytes": 4130685,
+      "file": "adjacency.414482d953747048c03ca8d36147326da79ae31029923b9f8feb605c6fbc88f9.json"
     },
     {
-      "sha256": "0b8ae62581eb456fb6d085d57d143621797e56c5038e5644b1a8cf2ae02b9f25",
-      "bytes": 5642695,
-      "file": "network.0b8ae62581eb456fb6d085d57d143621797e56c5038e5644b1a8cf2ae02b9f25.json"
+      "sha256": "39f3214bbefb2619051a9ad5f9874f0084376236b2ae6fad80edf9de76edebe4",
+      "bytes": 3146051,
+      "file": "layouts.39f3214bbefb2619051a9ad5f9874f0084376236b2ae6fad80edf9de76edebe4.json"
     },
     {
-      "sha256": "84e72192c61e48969d0f3c48e863a8bb441c00633de876f1b7bcfdb527933a91",
-      "bytes": 38856184,
-      "file": "bundle.84e72192c61e48969d0f3c48e863a8bb441c00633de876f1b7bcfdb527933a91.json"
+      "sha256": "01aa5bf8ce396360e3d30f53b484ac59cfe84a78974f6f2dfb9f5ea89379cf26",
+      "bytes": 5956319,
+      "file": "network.01aa5bf8ce396360e3d30f53b484ac59cfe84a78974f6f2dfb9f5ea89379cf26.json"
     },
     {
-      "sha256": "d4d26d512077f6a0093323a7843dafb58c0ede5994435fc783563b7a9ac94c88",
-      "bytes": 5756469,
-      "file": "network-bundle.d4d26d512077f6a0093323a7843dafb58c0ede5994435fc783563b7a9ac94c88.json"
+      "sha256": "9751485e51d31101ff97ca5a64d160cbb39824dfc2c615d69ca056c7ee6e6c5b",
+      "bytes": 43169798,
+      "file": "bundle.9751485e51d31101ff97ca5a64d160cbb39824dfc2c615d69ca056c7ee6e6c5b.json"
     },
     {
-      "sha256": "4c180e5b4eb47f0ab03c16ddd011d31c07736b3ebd056d231212b11461944e2e",
-      "bytes": 27106464,
-      "file": "reading-bundle.4c180e5b4eb47f0ab03c16ddd011d31c07736b3ebd056d231212b11461944e2e.json"
+      "sha256": "03552370c8fc76968b05204c65e6fdb1f21d3cdd0e4b90da419c293d40119ae8",
+      "bytes": 6075021,
+      "file": "network-bundle.03552370c8fc76968b05204c65e6fdb1f21d3cdd0e4b90da419c293d40119ae8.json"
     },
     {
-      "sha256": "a89d37ebe9b3597df430efccdfcb7e96598191a0847394971211f741830da418",
-      "bytes": 1403705,
-      "file": "reading-package-marxismo.a89d37ebe9b3597df430efccdfcb7e96598191a0847394971211f741830da418.json"
+      "sha256": "b83a76fec3383b0424568837376f1884d7d1b28304fd4c121f849018ca344b7e",
+      "bytes": 31003672,
+      "file": "reading-bundle.b83a76fec3383b0424568837376f1884d7d1b28304fd4c121f849018ca344b7e.json"
     },
     {
-      "sha256": "6284886d89c69e902aad134fddee042de54075031deda2ccdb5568c68e380083",
-      "bytes": 1461882,
-      "file": "reading-package-liberalismo.6284886d89c69e902aad134fddee042de54075031deda2ccdb5568c68e380083.json"
+      "sha256": "103ba970ade857349adcff536bcbe1bff6b13ae2b54c5b29d54096e6bfa56001",
+      "bytes": 1410027,
+      "file": "reading-package-marxismo.103ba970ade857349adcff536bcbe1bff6b13ae2b54c5b29d54096e6bfa56001.json"
     },
     {
-      "sha256": "c1415e8e23da0f190a0072d2f4a095cf96c16e4b4427d7603d93941c7f2f7cc6",
-      "bytes": 2223323,
-      "file": "reading-package-social-democracia.c1415e8e23da0f190a0072d2f4a095cf96c16e4b4427d7603d93941c7f2f7cc6.json"
+      "sha256": "85e7e81f52f391f0a3ee3559d167d59fdaeb59ffbc48ccd9ed48cecc8eeaddd6",
+      "bytes": 1468082,
+      "file": "reading-package-liberalismo.85e7e81f52f391f0a3ee3559d167d59fdaeb59ffbc48ccd9ed48cecc8eeaddd6.json"
     },
     {
-      "sha256": "2223a9fb3fc17cf9e66c37128f0a8ed1056e4de0198bc420d2efa62744a40e28",
-      "bytes": 2056669,
-      "file": "reading-package-anarquismo.2223a9fb3fc17cf9e66c37128f0a8ed1056e4de0198bc420d2efa62744a40e28.json"
+      "sha256": "68dad7cbc4e40fc21a995a6e44f99fa542a100bd07cea4a50ce2c587e60d87ec",
+      "bytes": 2228390,
+      "file": "reading-package-social-democracia.68dad7cbc4e40fc21a995a6e44f99fa542a100bd07cea4a50ce2c587e60d87ec.json"
     },
     {
-      "sha256": "6617a8395b592e6d651b694eccf9c7668bb6ef2877ec5368ab598b0f5fb7ae5a",
-      "bytes": 981736,
-      "file": "reading-package-nazismo.6617a8395b592e6d651b694eccf9c7668bb6ef2877ec5368ab598b0f5fb7ae5a.json"
+      "sha256": "9687731ace00b5aa43cea95532fb394e126b6e7c6bcde57623cb57bd7dad0b2c",
+      "bytes": 2059292,
+      "file": "reading-package-anarquismo.9687731ace00b5aa43cea95532fb394e126b6e7c6bcde57623cb57bd7dad0b2c.json"
     },
     {
-      "sha256": "927e7b918299feae743ca0c13d2d1988a385c4828ab9227a73bfedef3684f6c9",
-      "bytes": 704974,
-      "file": "reading-package-stalinismo.927e7b918299feae743ca0c13d2d1988a385c4828ab9227a73bfedef3684f6c9.json"
+      "sha256": "b5243d443807cf79bf1289dc91427fb3510ec76e2b4b1b99ed7b85f9d5f689cd",
+      "bytes": 1066122,
+      "file": "reading-package-nazismo.b5243d443807cf79bf1289dc91427fb3510ec76e2b4b1b99ed7b85f9d5f689cd.json"
     },
     {
-      "sha256": "962e00433fa227e291a1567fd2365da8e46e7a5fbf3d6a7dfd13894373235bc3",
-      "bytes": 1153240,
-      "file": "reading-package-trabalhismo.962e00433fa227e291a1567fd2365da8e46e7a5fbf3d6a7dfd13894373235bc3.json"
+      "sha256": "80ad5817dfc5fdee44bc635fb4405ba32d158f740a856e76689fcea41986d15f",
+      "bytes": 743737,
+      "file": "reading-package-stalinismo.80ad5817dfc5fdee44bc635fb4405ba32d158f740a856e76689fcea41986d15f.json"
     },
     {
-      "sha256": "97ec3f0cd7ebf44d7d2dbca4a7b4b6a9d950a89657c106105e9c6bffa8439bb2",
-      "bytes": 954885,
-      "file": "reading-package-era-vargas.97ec3f0cd7ebf44d7d2dbca4a7b4b6a9d950a89657c106105e9c6bffa8439bb2.json"
+      "sha256": "0dbfe414c214eaed5bd4c3901be68f70262d4e4d6c5e26873794b34b1dd241b7",
+      "bytes": 1158307,
+      "file": "reading-package-trabalhismo.0dbfe414c214eaed5bd4c3901be68f70262d4e4d6c5e26873794b34b1dd241b7.json"
     },
     {
-      "sha256": "de8d0b6d3deea2c079eb847edc195e129ce81fc13351c929a8b7b6e12a509681",
-      "bytes": 744698,
-      "file": "reading-package-golpe-de-1964.de8d0b6d3deea2c079eb847edc195e129ce81fc13351c929a8b7b6e12a509681.json"
+      "sha256": "d0c47149d079cf2a456e4baaaab016f446ccc8298f60baf104998a34dee38a50",
+      "bytes": 1005606,
+      "file": "reading-package-era-vargas.d0c47149d079cf2a456e4baaaab016f446ccc8298f60baf104998a34dee38a50.json"
     },
     {
-      "sha256": "3db0983a15b2bc231c2e3f47d77d69bab057588e602f5b28f71aad01f2618dbd",
-      "bytes": 908803,
-      "file": "reading-package-estado.3db0983a15b2bc231c2e3f47d77d69bab057588e602f5b28f71aad01f2618dbd.json"
+      "sha256": "28b336d5bc2758a15f0ec88244cd44f603c7ae6727d5df63bf56f4731ece0104",
+      "bytes": 773319,
+      "file": "reading-package-golpe-de-1964.28b336d5bc2758a15f0ec88244cd44f603c7ae6727d5df63bf56f4731ece0104.json"
     },
     {
-      "sha256": "18d1137cae4607f7abe60eb0827ce33cd70a687d4f3fbe50ac80d8959278c36a",
-      "bytes": 1079081,
-      "file": "reading-package-revolucao.18d1137cae4607f7abe60eb0827ce33cd70a687d4f3fbe50ac80d8959278c36a.json"
+      "sha256": "df278b36bd93ccaea7b398e13f02788b78fceddb3cc385f500fed6c8453882bd",
+      "bytes": 913870,
+      "file": "reading-package-estado.df278b36bd93ccaea7b398e13f02788b78fceddb3cc385f500fed6c8453882bd.json"
     },
     {
-      "sha256": "053178a6286ec54796ea5d2a4d5c77b7f5a5cc361fd212e40c38c981a46b4615",
-      "bytes": 812356,
-      "file": "reading-package-karl-marx.053178a6286ec54796ea5d2a4d5c77b7f5a5cc361fd212e40c38c981a46b4615.json"
+      "sha256": "a5522c23878a641fe7b6a688f216aee97fad78f044ecc37e93096fb151d6cd75",
+      "bytes": 1116204,
+      "file": "reading-package-revolucao.a5522c23878a641fe7b6a688f216aee97fad78f044ecc37e93096fb151d6cd75.json"
     },
     {
-      "sha256": "cbd7e1458568bfa61c7dde6689296ab832acea3d44333019f18e282c57b67a7a",
-      "bytes": 653706,
-      "file": "reading-package-adam-smith.cbd7e1458568bfa61c7dde6689296ab832acea3d44333019f18e282c57b67a7a.json"
+      "sha256": "012396ecff64b4725547c9d9db5a7e2f6cbbfbf074970ff44f775e9ae09418c6",
+      "bytes": 817423,
+      "file": "reading-package-karl-marx.012396ecff64b4725547c9d9db5a7e2f6cbbfbf074970ff44f775e9ae09418c6.json"
     },
     {
-      "sha256": "f4be188af22fa16846d3e3f2d56321b2158b60508e05a472715276769994bb1b",
-      "bytes": 910433,
-      "file": "reading-package-segunda-guerra-mundial.f4be188af22fa16846d3e3f2d56321b2158b60508e05a472715276769994bb1b.json"
+      "sha256": "5da198c35e66d6f1bf222b228b65a3b64d6e97349a52a8b62927f933559e9b6d",
+      "bytes": 659906,
+      "file": "reading-package-adam-smith.5da198c35e66d6f1bf222b228b65a3b64d6e97349a52a8b62927f933559e9b6d.json"
     },
     {
-      "sha256": "afc29a03fdc11cc7bbdeedb8be05cbbf2b182c899b7ae0b9808a5bbe120f5c76",
-      "bytes": 983973,
-      "file": "reading-package-ditadura-militar-brasileira.afc29a03fdc11cc7bbdeedb8be05cbbf2b182c899b7ae0b9808a5bbe120f5c76.json"
+      "sha256": "2173ecd79489b7490250e37858ea1a0789ad16bb10b9115c686a2d5ca7c1e61f",
+      "bytes": 957099,
+      "file": "reading-package-segunda-guerra-mundial.2173ecd79489b7490250e37858ea1a0789ad16bb10b9115c686a2d5ca7c1e61f.json"
     },
     {
-      "sha256": "2db80bf669c0fdb086672b6d9560ce93bbf87f65208f70613e07af97f47da413",
-      "bytes": 709663,
-      "file": "reading-package-capitalismo.2db80bf669c0fdb086672b6d9560ce93bbf87f65208f70613e07af97f47da413.json"
+      "sha256": "305538118ff8f90c5e0eb7a98678456f4da1528a88b52323aab8e4ce34ec470e",
+      "bytes": 1069605,
+      "file": "reading-package-ditadura-militar-brasileira.305538118ff8f90c5e0eb7a98678456f4da1528a88b52323aab8e4ce34ec470e.json"
     },
     {
-      "sha256": "ec70196a95b7aed241612b6fc2566553ac761beec389f8e59de626449ad2d494",
-      "bytes": 436600,
-      "file": "reading-package-feminismo.ec70196a95b7aed241612b6fc2566553ac761beec389f8e59de626449ad2d494.json"
+      "sha256": "f298610289fd60f36a98b378cabc45e393eb5d22f21a415c833fd3a44adfc83c",
+      "bytes": 714730,
+      "file": "reading-package-capitalismo.f298610289fd60f36a98b378cabc45e393eb5d22f21a415c833fd3a44adfc83c.json"
     },
     {
-      "sha256": "187728a1d3d1cbf6250ba3a2a336cdf9ef360dc761934cf82add4b19daf30c8c",
-      "bytes": 466181,
-      "file": "reading-package-constituicao-brasileira-de-1988.187728a1d3d1cbf6250ba3a2a336cdf9ef360dc761934cf82add4b19daf30c8c.json"
+      "sha256": "ee4bb2f7f7d924dd95d706088e034cf7daea49a29ec36efe11a0f1c90a0217b7",
+      "bytes": 441667,
+      "file": "reading-package-feminismo.ee4bb2f7f7d924dd95d706088e034cf7daea49a29ec36efe11a0f1c90a0217b7.json"
     },
     {
-      "sha256": "cce0394d9f96aa42d61f5e66f92276bb5f0870b57b3eebbcd0f0de543c5e5cb9",
-      "bytes": 1739521,
-      "file": "reading-package-democracia.cce0394d9f96aa42d61f5e66f92276bb5f0870b57b3eebbcd0f0de543c5e5cb9.json"
+      "sha256": "2f59a0cd6cec7b265a13520fb0f36f63a2b57b5b477ff29ba8e9bcf5e3f802b4",
+      "bytes": 471248,
+      "file": "reading-package-constituicao-brasileira-de-1988.2f59a0cd6cec7b265a13520fb0f36f63a2b57b5b477ff29ba8e9bcf5e3f802b4.json"
     },
     {
-      "sha256": "70a686bbb655bc9f6fcae6f7dd05ce95afd981b576d31b9a62efd637453fb53b",
-      "bytes": 1729100,
-      "file": "reading-package-fascismo.70a686bbb655bc9f6fcae6f7dd05ce95afd981b576d31b9a62efd637453fb53b.json"
+      "sha256": "a7ade2dea0aa3ac37d5e6a3cd6b20a846f9c0f51c33144add9556f2cd1a7121c",
+      "bytes": 1735597,
+      "file": "reading-package-democracia.a7ade2dea0aa3ac37d5e6a3cd6b20a846f9c0f51c33144add9556f2cd1a7121c.json"
     },
     {
-      "sha256": "61b3d83493e5389e4cd06701d0ccfa6651eecabbfb2ca047a47d8878c3bb8e6b",
-      "bytes": 1827462,
-      "file": "reading-package-guerra-fria.61b3d83493e5389e4cd06701d0ccfa6651eecabbfb2ca047a47d8878c3bb8e6b.json"
+      "sha256": "b9bb13094afd6ebed3724e0f83da9b771e6442ef952c00c9c5ac3a79fb3d23e2",
+      "bytes": 1725176,
+      "file": "reading-package-fascismo.b9bb13094afd6ebed3724e0f83da9b771e6442ef952c00c9c5ac3a79fb3d23e2.json"
     },
     {
-      "sha256": "b7bf2989bf486700e3776e94d17e6dffaad4615a094d7112e0bb93d4d5450b83",
-      "bytes": 1725572,
-      "file": "reading-package-iluminismo.b7bf2989bf486700e3776e94d17e6dffaad4615a094d7112e0bb93d4d5450b83.json"
+      "sha256": "3c194eca5d4c717b6e92e884194cb7f72675ba8feff278f44e9ed247e7e90cf9",
+      "bytes": 1825969,
+      "file": "reading-package-guerra-fria.3c194eca5d4c717b6e92e884194cb7f72675ba8feff278f44e9ed247e7e90cf9.json"
     },
     {
-      "sha256": "fb7b2685b0480cca2b5e7e41b6315efa1c0aadfd8b682b5dfbcbdc06147913de",
-      "bytes": 1720650,
-      "file": "reading-package-escravidao-e-abolicao.fb7b2685b0480cca2b5e7e41b6315efa1c0aadfd8b682b5dfbcbdc06147913de.json"
+      "sha256": "58ed6111ed97f4236793360f866909eb16e82beda1ad5bd9de923223adff24f3",
+      "bytes": 1721648,
+      "file": "reading-package-iluminismo.58ed6111ed97f4236793360f866909eb16e82beda1ad5bd9de923223adff24f3.json"
     },
     {
-      "sha256": "93b36cdcaae85ac16cb2c5c186d2ac1a7db9ca57954f03e375faa8c82a32339a",
-      "bytes": 1727318,
-      "file": "reading-package-revolucao-francesa.93b36cdcaae85ac16cb2c5c186d2ac1a7db9ca57954f03e375faa8c82a32339a.json"
+      "sha256": "166bd7fe644e82ce1fc3df26288d9091af48a2c0f24561b9ecff91c91b2b9ce6",
+      "bytes": 1716726,
+      "file": "reading-package-escravidao-e-abolicao.166bd7fe644e82ce1fc3df26288d9091af48a2c0f24561b9ecff91c91b2b9ce6.json"
     },
     {
-      "sha256": "05dc57d79f1f6a84bff6fdcbfd9c0bcab23cf92ecb6702c9a0318133cf400a11",
-      "bytes": 1772786,
-      "file": "reading-package-direitos-humanos.05dc57d79f1f6a84bff6fdcbfd9c0bcab23cf92ecb6702c9a0318133cf400a11.json"
+      "sha256": "e50b32b50cb394558bf40665f711bfffacf2ef38b17bc6171601b325bbb4b830",
+      "bytes": 1723394,
+      "file": "reading-package-revolucao-francesa.e50b32b50cb394558bf40665f711bfffacf2ef38b17bc6171601b325bbb4b830.json"
     },
     {
-      "sha256": "19719719b1c75d452c5e572b5baf3b777be1f74264b7c05ed64e42b4da6e0f2d",
-      "bytes": 1771820,
-      "file": "reading-package-nacionalismo.19719719b1c75d452c5e572b5baf3b777be1f74264b7c05ed64e42b4da6e0f2d.json"
+      "sha256": "d7f42160166cc4f5ff120e52ad777165bca39273f19b8ae19c4dc22e2f77feea",
+      "bytes": 1771082,
+      "file": "reading-package-direitos-humanos.d7f42160166cc4f5ff120e52ad777165bca39273f19b8ae19c4dc22e2f77feea.json"
     },
     {
-      "sha256": "aacaa5d5304597a971f02ea8d96da64a7a700dc70aebafd893296d4bd6b9f81d",
-      "bytes": 1786497,
-      "file": "reading-package-colonialismo-e-imperialismo.aacaa5d5304597a971f02ea8d96da64a7a700dc70aebafd893296d4bd6b9f81d.json"
+      "sha256": "6034b563883904034df56dad11cce12d84d41d1025c7c59ddf07d439fcad2f2e",
+      "bytes": 1767896,
+      "file": "reading-package-nacionalismo.6034b563883904034df56dad11cce12d84d41d1025c7c59ddf07d439fcad2f2e.json"
     },
     {
-      "sha256": "97ba3a1f63c5232a75f044c15ce655f74780f2137e8e4934434c2622e24bb941",
-      "bytes": 1708543,
-      "file": "reading-package-populismos.97ba3a1f63c5232a75f044c15ce655f74780f2137e8e4934434c2622e24bb941.json"
+      "sha256": "511122b3f2882a293e0d908b9b72c20ee6720111de3c4134e5a984b197a6401f",
+      "bytes": 1782573,
+      "file": "reading-package-colonialismo-e-imperialismo.511122b3f2882a293e0d908b9b72c20ee6720111de3c4134e5a984b197a6401f.json"
     },
     {
-      "sha256": "1e6dd00a845fc19b6ab2daad0add25a4fe82598b4b12f4960132dab99899cbba",
-      "bytes": 1697591,
-      "file": "reading-package-primeira-republica.1e6dd00a845fc19b6ab2daad0add25a4fe82598b4b12f4960132dab99899cbba.json"
+      "sha256": "70fa6ba804f7e246a3ff8dca40819e68d24adff3ae0dfed3b229b0d00e55e405",
+      "bytes": 1705752,
+      "file": "reading-package-populismos.70fa6ba804f7e246a3ff8dca40819e68d24adff3ae0dfed3b229b0d00e55e405.json"
     },
     {
-      "sha256": "23b77c4b8a9633051e170e827e49b1d0235948c945a2ebc2e35b9ee05e980c09",
-      "bytes": 1745127,
-      "file": "reading-package-getulio-vargas.23b77c4b8a9633051e170e827e49b1d0235948c945a2ebc2e35b9ee05e980c09.json"
+      "sha256": "635ba566aa7898c57db9b09140a2b8044fe8221c17049b7d8f276b90dc87f3fa",
+      "bytes": 1693667,
+      "file": "reading-package-primeira-republica.635ba566aa7898c57db9b09140a2b8044fe8221c17049b7d8f276b90dc87f3fa.json"
     },
     {
-      "sha256": "9b864e8d79edeaac35fc5f48e10d0ca6e024a8768bec60e8fbac79b5ca250fe9",
-      "bytes": 1696689,
-      "file": "reading-package-meio-ambiente-e-justica-climatica.9b864e8d79edeaac35fc5f48e10d0ca6e024a8768bec60e8fbac79b5ca250fe9.json"
+      "sha256": "47fa3bdb6c84c6f4fce27fc758a92e5f677fc06cb3345c083eb9676ea647ea90",
+      "bytes": 1741264,
+      "file": "reading-package-getulio-vargas.47fa3bdb6c84c6f4fce27fc758a92e5f677fc06cb3345c083eb9676ea647ea90.json"
     },
     {
-      "sha256": "c28e240bd7d69bf701892cee05098bc492174263d85a3b2a843d37c523867818",
-      "bytes": 1690003,
-      "file": "reading-package-tecnologia-e-poder.c28e240bd7d69bf701892cee05098bc492174263d85a3b2a843d37c523867818.json"
+      "sha256": "b9015894883b1a34b44b338b62947acbda2580539a8be08179dcd445328377f4",
+      "bytes": 1692765,
+      "file": "reading-package-meio-ambiente-e-justica-climatica.b9015894883b1a34b44b338b62947acbda2580539a8be08179dcd445328377f4.json"
     },
     {
-      "sha256": "380b496fd69b8b7f78b5ac4fc8e4ed2ea44d110f2a3359d33eb3d49e5da71685",
-      "bytes": 818130,
-      "file": "reading-package-revolucao-russa.380b496fd69b8b7f78b5ac4fc8e4ed2ea44d110f2a3359d33eb3d49e5da71685.json"
+      "sha256": "5695bd3426322067e42ea27d9c2236ae2cc26111091e3991001c387d64321a09",
+      "bytes": 1686079,
+      "file": "reading-package-tecnologia-e-poder.5695bd3426322067e42ea27d9c2236ae2cc26111091e3991001c387d64321a09.json"
     },
     {
-      "sha256": "3804ba80e9f8e1dffd676dd18ea0c68c584b3b02f3e06f984f64683303331b80",
-      "bytes": 956493,
-      "file": "reading-package-revolucao-cubana.3804ba80e9f8e1dffd676dd18ea0c68c584b3b02f3e06f984f64683303331b80.json"
+      "sha256": "c8d79f81125a7cf0e3b5f85ea917c3b199b891f061390e1efe1f73adc48a293b",
+      "bytes": 830897,
+      "file": "reading-package-revolucao-russa.c8d79f81125a7cf0e3b5f85ea917c3b199b891f061390e1efe1f73adc48a293b.json"
     },
     {
-      "sha256": "9ba76f1f35f22f5d87afa15214b83d85741d4956abffbb6f38f3aac9d531102a",
-      "bytes": 430901,
-      "file": "reading-package-guerra-do-paraguai.9ba76f1f35f22f5d87afa15214b83d85741d4956abffbb6f38f3aac9d531102a.json"
+      "sha256": "6d21d8f008e4653b817cd6d7397610efa7f0ab92cb4608b3ad7bb2970ce38e40",
+      "bytes": 961560,
+      "file": "reading-package-revolucao-cubana.6d21d8f008e4653b817cd6d7397610efa7f0ab92cb4608b3ad7bb2970ce38e40.json"
     },
     {
-      "sha256": "98092563284233cf3df2eb8c690e77e66d0fbdda1131116e84567ae9d06ec404",
-      "bytes": 488976,
-      "file": "reading-package-independencia-do-brasil.98092563284233cf3df2eb8c690e77e66d0fbdda1131116e84567ae9d06ec404.json"
+      "sha256": "1bb1283126aac9d717a0732561460812d2808899ceb71215ac62b023aad55b4b",
+      "bytes": 435968,
+      "file": "reading-package-guerra-do-paraguai.1bb1283126aac9d717a0732561460812d2808899ceb71215ac62b023aad55b4b.json"
     },
     {
-      "sha256": "2fd9c7153a8e92bbcfaf92c580a710771fd95d2adecfa0d9e7f9d5636bd295eb",
-      "bytes": 2141481,
-      "file": "reading-package-revolucao-industrial.2fd9c7153a8e92bbcfaf92c580a710771fd95d2adecfa0d9e7f9d5636bd295eb.json"
+      "sha256": "a91da14c7e402cd389b39d0d4542a48301d98256e025632494422e18e1ecd07b",
+      "bytes": 494043,
+      "file": "reading-package-independencia-do-brasil.a91da14c7e402cd389b39d0d4542a48301d98256e025632494422e18e1ecd07b.json"
     },
     {
-      "sha256": "170e1a2c5b3914127833a0d9a1a712aa37d89236299a1c261031d99761c80859",
-      "bytes": 900571,
-      "file": "reading-package-primeira-guerra-mundial.170e1a2c5b3914127833a0d9a1a712aa37d89236299a1c261031d99761c80859.json"
+      "sha256": "8b81b17d6ca959888b62826cccb63c1dd6ea69da7ab690275782297e1a69d6f8",
+      "bytes": 2146548,
+      "file": "reading-package-revolucao-industrial.8b81b17d6ca959888b62826cccb63c1dd6ea69da7ab690275782297e1a69d6f8.json"
     },
     {
-      "sha256": "de20319c88a2ea9b4d66d64a300e05a33db715c5a919109af5e2c01b55df545b",
-      "bytes": 793725,
-      "file": "reading-package-uniao-sovietica.de20319c88a2ea9b4d66d64a300e05a33db715c5a919109af5e2c01b55df545b.json"
+      "sha256": "aa6a3e626ca478649eb456ab53053182cbacd241c46474f5447f72102a885b84",
+      "bytes": 925364,
+      "file": "reading-package-primeira-guerra-mundial.aa6a3e626ca478649eb456ab53053182cbacd241c46474f5447f72102a885b84.json"
     },
     {
-      "sha256": "9e06bc6d83e97cc4cd04d08176d7049abdb377c973915d123056c010452aab8a",
-      "bytes": 1356232,
-      "file": "reading-package-uniao-europeia.9e06bc6d83e97cc4cd04d08176d7049abdb377c973915d123056c010452aab8a.json"
+      "sha256": "d4fb69fc93a5f542c5605d14e370749221579c45f1dc5b1ec77f667059ce0dd1",
+      "bytes": 798915,
+      "file": "reading-package-uniao-sovietica.d4fb69fc93a5f542c5605d14e370749221579c45f1dc5b1ec77f667059ce0dd1.json"
     },
     {
-      "sha256": "9ef7ca98f1cc681d39ed81189b2562a923eb743b0b59ea2f80407287e4e1cf13",
-      "bytes": 544736,
-      "file": "reading-package-imperio-do-brasil.9ef7ca98f1cc681d39ed81189b2562a923eb743b0b59ea2f80407287e4e1cf13.json"
+      "sha256": "7c35de6a46173e8c2e6ce4a2fd3025e2beffa9418950fa7e6835957f62efe55e",
+      "bytes": 1371246,
+      "file": "reading-package-uniao-europeia.7c35de6a46173e8c2e6ce4a2fd3025e2beffa9418950fa7e6835957f62efe55e.json"
     },
     {
-      "sha256": "416d9781a6e385459c125dba4d961ecc3ee65871e0fe493c5db8222c8edbbc38",
-      "bytes": 784742,
-      "file": "reading-package-sindicalismo.416d9781a6e385459c125dba4d961ecc3ee65871e0fe493c5db8222c8edbbc38.json"
+      "sha256": "fca3d2fb007134f4d63589ea9c6e4b74d53612ceb0a0a034ade7d1481e85615b",
+      "bytes": 549803,
+      "file": "reading-package-imperio-do-brasil.fca3d2fb007134f4d63589ea9c6e4b74d53612ceb0a0a034ade7d1481e85615b.json"
     },
     {
-      "sha256": "d2287052e192e01355f10b5823d72d28a80bde597afcba9a1e68f59b1a574d38",
-      "bytes": 951560,
-      "file": "reading-package-globalizacao.d2287052e192e01355f10b5823d72d28a80bde597afcba9a1e68f59b1a574d38.json"
+      "sha256": "d25ca4a4d0ef8b5ab760a6fecf00f739c0787aa77a63dc3af732795661520d72",
+      "bytes": 807327,
+      "file": "reading-package-sindicalismo.d25ca4a4d0ef8b5ab760a6fecf00f739c0787aa77a63dc3af732795661520d72.json"
     },
     {
-      "sha256": "60d39c9ae245fc20acd10f330bdcc1f206b3940ad4b6a5b3e7d259971c9fa99f",
-      "bytes": 1414292,
-      "file": "reading-package-neoliberalismo.60d39c9ae245fc20acd10f330bdcc1f206b3940ad4b6a5b3e7d259971c9fa99f.json"
+      "sha256": "3898ef66c8661609a5d56972ed9eb259ff7fae251438eebfb1500b03cb876f97",
+      "bytes": 966169,
+      "file": "reading-package-globalizacao.3898ef66c8661609a5d56972ed9eb259ff7fae251438eebfb1500b03cb876f97.json"
     },
     {
-      "sha256": "342282101578c79b9df7b70524a194e7f911941d82a8be1fefb594107e98b841",
-      "bytes": 642753,
-      "file": "reading-package-redemocratizacao-do-brasil.342282101578c79b9df7b70524a194e7f911941d82a8be1fefb594107e98b841.json"
+      "sha256": "28c611330f85efccc784aef622b4bab8ab08aa7a681e2c07aa6362d173b1cdf8",
+      "bytes": 1419359,
+      "file": "reading-package-neoliberalismo.28c611330f85efccc784aef622b4bab8ab08aa7a681e2c07aa6362d173b1cdf8.json"
     },
     {
-      "sha256": "98458366097c011b45e8205ed9f526b6de8a70e034587a8a8c28c9fc2698e465",
-      "bytes": 1731034,
-      "file": "reading-package-democracia-crista.98458366097c011b45e8205ed9f526b6de8a70e034587a8a8c28c9fc2698e465.json"
+      "sha256": "8f21c5e97487ac10cef73273f86445fc1c9e6b818a70e3aa22e8b02629b33652",
+      "bytes": 652927,
+      "file": "reading-package-redemocratizacao-do-brasil.8f21c5e97487ac10cef73273f86445fc1c9e6b818a70e3aa22e8b02629b33652.json"
     },
     {
-      "sha256": "a2ea6494a534dd4374d8c2aeb4f3a654492780319bfabbf736024f615f6bf757",
-      "bytes": 1695352,
-      "file": "reading-package-federalismo.a2ea6494a534dd4374d8c2aeb4f3a654492780319bfabbf736024f615f6bf757.json"
+      "sha256": "3af0e29016e99518869e6952c02ecb635fc64b10704c29839f04bfca8f12b659",
+      "bytes": 1727110,
+      "file": "reading-package-democracia-crista.3af0e29016e99518869e6952c02ecb635fc64b10704c29839f04bfca8f12b659.json"
     },
     {
-      "sha256": "4800e9e3d29eec77860544196f6760ad707fb6bb9d6aea295a0ef5c28d5ebc6b",
-      "bytes": 520145,
-      "file": "reading-package-descolonizacao.4800e9e3d29eec77860544196f6760ad707fb6bb9d6aea295a0ef5c28d5ebc6b.json"
+      "sha256": "58e2fc768b058f0c8cac1b847c1f04f6198e6a8d1ab1fb1432e6d5c78f076c4c",
+      "bytes": 1691428,
+      "file": "reading-package-federalismo.58e2fc768b058f0c8cac1b847c1f04f6198e6a8d1ab1fb1432e6d5c78f076c4c.json"
     },
     {
-      "sha256": "126362d4bf7e5ef78bd895512c9e67e6ca2b46860872b8088e4cda468a7c768f",
-      "bytes": 1685903,
-      "file": "reading-package-republicanismo.126362d4bf7e5ef78bd895512c9e67e6ca2b46860872b8088e4cda468a7c768f.json"
+      "sha256": "615d442226858680729f836d4c7c0e0bd7b8d701a85e127dc36b3638a673e95e",
+      "bytes": 574272,
+      "file": "reading-package-descolonizacao.615d442226858680729f836d4c7c0e0bd7b8d701a85e127dc36b3638a673e95e.json"
     },
     {
-      "sha256": "8d4a6a829fc4446fa81023860c40a99aa0dc22bbe11ff30110198a1cf0550497",
-      "bytes": 1707309,
-      "file": "reading-package-anarcossindicalismo.8d4a6a829fc4446fa81023860c40a99aa0dc22bbe11ff30110198a1cf0550497.json"
+      "sha256": "c6c37d2bd9107b6f772fb360e1707c70b9d1e3197e0ec9f9e53bf229f7afe245",
+      "bytes": 1681979,
+      "file": "reading-package-republicanismo.c6c37d2bd9107b6f772fb360e1707c70b9d1e3197e0ec9f9e53bf229f7afe245.json"
     },
     {
-      "sha256": "fe35fa6942b80f130e667a0a7b3d0767d6c094f8405a400a9ef4fd1ee1b27874",
-      "bytes": 1667477,
-      "file": "reading-package-tecnocracia.fe35fa6942b80f130e667a0a7b3d0767d6c094f8405a400a9ef4fd1ee1b27874.json"
+      "sha256": "831e65193c538871a5ad5633f21935ae5dc53cd0a677ae71fd94a269c059d39b",
+      "bytes": 1706732,
+      "file": "reading-package-anarcossindicalismo.831e65193c538871a5ad5633f21935ae5dc53cd0a677ae71fd94a269c059d39b.json"
     },
     {
-      "sha256": "67ef1d7bc3e538fd511c0b031455743116bd14e9791c2826080b0abcfe655852",
-      "bytes": 1659756,
-      "file": "reading-package-escola-keynesiana.67ef1d7bc3e538fd511c0b031455743116bd14e9791c2826080b0abcfe655852.json"
+      "sha256": "508a701d5dfe1aa49ef406d48a6f68aec39f609cf9386da0c5b57145d9f39a37",
+      "bytes": 1665053,
+      "file": "reading-package-tecnocracia.508a701d5dfe1aa49ef406d48a6f68aec39f609cf9386da0c5b57145d9f39a37.json"
     },
     {
-      "sha256": "33326727a12893dfd118d4394a5addd9b318be7c578bfa031ee1b732878d1bc6",
-      "bytes": 1673135,
-      "file": "reading-package-quilombismo.33326727a12893dfd118d4394a5addd9b318be7c578bfa031ee1b732878d1bc6.json"
+      "sha256": "1544e5c8efaa973b348fa29139a594c53023290918f0164ad5726afd8b45d7d8",
+      "bytes": 1657489,
+      "file": "reading-package-escola-keynesiana.1544e5c8efaa973b348fa29139a594c53023290918f0164ad5726afd8b45d7d8.json"
     },
     {
-      "sha256": "dd5779420064badc4da45551c90971b687e02a6aef725df4dd380e6499be3d47",
-      "bytes": 1707801,
-      "file": "reading-package-socialismo-libertario.dd5779420064badc4da45551c90971b687e02a6aef725df4dd380e6499be3d47.json"
+      "sha256": "bec973c2f85bb24e01a98fc4aae24d56266ad642f161991768bc34598bacadc6",
+      "bytes": 1669211,
+      "file": "reading-package-quilombismo.bec973c2f85bb24e01a98fc4aae24d56266ad642f161991768bc34598bacadc6.json"
     },
     {
-      "sha256": "cc85026089eca01f53986821a51c5a8ae0f8ba94eacd4fb1cfe272adea91e616",
-      "bytes": 1658737,
-      "file": "reading-package-ambientalismo.cc85026089eca01f53986821a51c5a8ae0f8ba94eacd4fb1cfe272adea91e616.json"
+      "sha256": "2dd9735d03f0beaadcd33b6e84348123880ca47a0c02a4d4346e21a39ea63e96",
+      "bytes": 1705602,
+      "file": "reading-package-socialismo-libertario.2dd9735d03f0beaadcd33b6e84348123880ca47a0c02a4d4346e21a39ea63e96.json"
     },
     {
-      "sha256": "168cd4a87422c577fb4e2de841cfaab1a673a09afd7efb32c8d0cc38e23c5b37",
-      "bytes": 1631125,
-      "file": "reading-package-ecossocialismo.168cd4a87422c577fb4e2de841cfaab1a673a09afd7efb32c8d0cc38e23c5b37.json"
+      "sha256": "52222f5e255e14a4b11fc93c474411f4836d8840e1f33d9d5a4c989867c0aa78",
+      "bytes": 1656578,
+      "file": "reading-package-ambientalismo.52222f5e255e14a4b11fc93c474411f4836d8840e1f33d9d5a4c989867c0aa78.json"
     },
     {
-      "sha256": "9458b43a5a8777c92f5e87bb7896baceda5a45738ff1532cfb41d7b667b20850",
-      "bytes": 1627682,
-      "file": "reading-package-ecologia-profunda.9458b43a5a8777c92f5e87bb7896baceda5a45738ff1532cfb41d7b667b20850.json"
+      "sha256": "bb39b03177744ebd8a3bc60ab5ada18aa0766fb2fbe8b30a37b749795781cadc",
+      "bytes": 1627201,
+      "file": "reading-package-ecossocialismo.bb39b03177744ebd8a3bc60ab5ada18aa0766fb2fbe8b30a37b749795781cadc.json"
     },
     {
-      "sha256": "20030c14f18249d4306deb57fcc4cb730c51e1f1aaa292941fd41fea3c21965c",
-      "bytes": 1685907,
-      "file": "reading-package-islamismo.20030c14f18249d4306deb57fcc4cb730c51e1f1aaa292941fd41fea3c21965c.json"
+      "sha256": "8fb5e3e94c46ee61c5b75197704b490dfdfa518729893992728220eb91ab393c",
+      "bytes": 1625523,
+      "file": "reading-package-ecologia-profunda.8fb5e3e94c46ee61c5b75197704b490dfdfa518729893992728220eb91ab393c.json"
+    },
+    {
+      "sha256": "b229566a56ebe52aee301a542b933df8b8866f18656a8edd1bd201151b2ddea6",
+      "bytes": 1685325,
+      "file": "reading-package-islamismo.b229566a56ebe52aee301a542b933df8b8866f18656a8edd1bd201151b2ddea6.json"
+    },
+    {
+      "sha256": "247f7272288304161fdf1bd07d6103ca0235ca1af82e2916d22ee48b12b588be",
+      "bytes": 1693647,
+      "file": "reading-package-peronismo.247f7272288304161fdf1bd07d6103ca0235ca1af82e2916d22ee48b12b588be.json"
+    },
+    {
+      "sha256": "1e654e82701aade6c152b57cbca77c3650fd8621139e040a85e51a45ee1414ac",
+      "bytes": 1697661,
+      "file": "reading-package-desenvolvimentismo.1e654e82701aade6c152b57cbca77c3650fd8621139e040a85e51a45ee1414ac.json"
+    },
+    {
+      "sha256": "ef4a1e632532cad6dd9f27a1503d771bea78cfbb908b90c3b9c6e018309ee170",
+      "bytes": 1653014,
+      "file": "reading-package-positivismo.ef4a1e632532cad6dd9f27a1503d771bea78cfbb908b90c3b9c6e018309ee170.json"
+    },
+    {
+      "sha256": "631cb18edfabefc27092203190130fc03fc2294d8751926b0486b5dc1ddc0716",
+      "bytes": 1667762,
+      "file": "reading-package-integralismo-brasileiro.631cb18edfabefc27092203190130fc03fc2294d8751926b0486b5dc1ddc0716.json"
+    },
+    {
+      "sha256": "e0e0be6ab1c59b8cb64ceb907c15cf12ac8ccf71d28f3b6d9ed44af54ce43195",
+      "bytes": 1725549,
+      "file": "reading-package-sionismo.e0e0be6ab1c59b8cb64ceb907c15cf12ac8ccf71d28f3b6d9ed44af54ce43195.json"
+    },
+    {
+      "sha256": "35dd169de84bab1371338d9aed7966a67065738e28bc85f717ca6c4416fa495e",
+      "bytes": 1677187,
+      "file": "reading-package-kemalismo.35dd169de84bab1371338d9aed7966a67065738e28bc85f717ca6c4416fa495e.json"
+    },
+    {
+      "sha256": "f745fac847659e581966dd6e8230e6afe6f6c1426792e073a635a1fb31efb734",
+      "bytes": 1720360,
+      "file": "reading-package-titoismo.f745fac847659e581966dd6e8230e6afe6f6c1426792e073a635a1fb31efb734.json"
+    },
+    {
+      "sha256": "55ebb4b79bc89f1ec4ffcffd834aa977cca18cc7ba4132d0acf71b5a9aaf7fe1",
+      "bytes": 631813,
+      "file": "reading-package-apartheid.55ebb4b79bc89f1ec4ffcffd834aa977cca18cc7ba4132d0acf71b5a9aaf7fe1.json"
+    },
+    {
+      "sha256": "4c1a4892495d59655a5e002fbe10b4cecb6183e0ef48f794cc54bd2e57302310",
+      "bytes": 411165,
+      "file": "reading-package-direitos-civis.4c1a4892495d59655a5e002fbe10b4cecb6183e0ef48f794cc54bd2e57302310.json"
+    },
+    {
+      "sha256": "ebe831093e9b1f3292ee8183c50890f6de2b3c2c9b574839cfa1357e2a05d81f",
+      "bytes": 1639427,
+      "file": "reading-package-movimento-zapatista.ebe831093e9b1f3292ee8183c50890f6de2b3c2c9b574839cfa1357e2a05d81f.json"
+    },
+    {
+      "sha256": "652e48cb95324b9c1732892a2bf6bf3f4e13a6ff0a456ad64aa93a3bdd9177b1",
+      "bytes": 1678938,
+      "file": "reading-package-corporativismo.652e48cb95324b9c1732892a2bf6bf3f4e13a6ff0a456ad64aa93a3bdd9177b1.json"
+    },
+    {
+      "sha256": "e7683fb4e0ec9a38c6e4c8b0846d363d9d4d4057900a53aee11022af6a156534",
+      "bytes": 1673473,
+      "file": "reading-package-progressismo.e7683fb4e0ec9a38c6e4c8b0846d363d9d4d4057900a53aee11022af6a156534.json"
+    },
+    {
+      "sha256": "d7b0a6a7371463ab3564482dc9ca25bea61517124340b24a6f115400249f2067",
+      "bytes": 1688123,
+      "file": "reading-package-populismo-de-esquerda.d7b0a6a7371463ab3564482dc9ca25bea61517124340b24a6f115400249f2067.json"
+    },
+    {
+      "sha256": "57b6eb6b445f22fd7c6a96b911e315a5cc56fc67e8189c8d60d775ae27668735",
+      "bytes": 1653226,
+      "file": "reading-package-populismo-de-direita.57b6eb6b445f22fd7c6a96b911e315a5cc56fc67e8189c8d60d775ae27668735.json"
+    },
+    {
+      "sha256": "d49f005684391eb0b1811a09d03f85ba87140bf25f4bf8271a05d847dffbe280",
+      "bytes": 1684776,
+      "file": "reading-package-socialismo-utopico.d49f005684391eb0b1811a09d03f85ba87140bf25f4bf8271a05d847dffbe280.json"
+    },
+    {
+      "sha256": "efb3562eb6a039f0e96f1e6252871be42a6ea23d0e19bf8cd9340f31820ecfe1",
+      "bytes": 1720022,
+      "file": "reading-package-luxemburguismo.efb3562eb6a039f0e96f1e6252871be42a6ea23d0e19bf8cd9340f31820ecfe1.json"
+    },
+    {
+      "sha256": "04226c4d6930ed30ef15a7865fe94e1a463371b8446ec76d6e276b33d120e478",
+      "bytes": 1677627,
+      "file": "reading-package-sindicalismo-revolucionario.04226c4d6930ed30ef15a7865fe94e1a463371b8446ec76d6e276b33d120e478.json"
+    },
+    {
+      "sha256": "6a494ab4574190fd8d495e3638de40a8adcb9c61a56d3e101790b52c5a1a9710",
+      "bytes": 1682487,
+      "file": "reading-package-neoconservadorismo.6a494ab4574190fd8d495e3638de40a8adcb9c61a56d3e101790b52c5a1a9710.json"
+    },
+    {
+      "sha256": "3a0fdad3df0660cc889dcbf1d8bec95fdaea36630a3232dafed925cff2f0904d",
+      "bytes": 1669491,
+      "file": "reading-package-falangismo.3a0fdad3df0660cc889dcbf1d8bec95fdaea36630a3232dafed925cff2f0904d.json"
+    },
+    {
+      "sha256": "ba1c295e80e9579f36b59feb63944af0b0ddd3691de3bfc1c93e69f3001fdff1",
+      "bytes": 1658319,
+      "file": "reading-package-juche.ba1c295e80e9579f36b59feb63944af0b0ddd3691de3bfc1c93e69f3001fdff1.json"
+    },
+    {
+      "sha256": "9bdd3ac9d35f807b8a67c057ffa568de90c14b5875bf0f38cceb164cc6ee9023",
+      "bytes": 306545,
+      "file": "reading-package-guerra-civil-americana.9bdd3ac9d35f807b8a67c057ffa568de90c14b5875bf0f38cceb164cc6ee9023.json"
+    },
+    {
+      "sha256": "266809104ad11e8b76fefbd398e7d67d6f5b583e2a80a879e48202274b0225b5",
+      "bytes": 1670306,
+      "file": "reading-package-bonapartismo.266809104ad11e8b76fefbd398e7d67d6f5b583e2a80a879e48202274b0225b5.json"
+    },
+    {
+      "sha256": "2f2104dd7e8c7ac8cfe5350622f3647b9365c9fb8c973d839ca7eeb1546352d8",
+      "bytes": 1719127,
+      "file": "reading-package-militarismo.2f2104dd7e8c7ac8cfe5350622f3647b9365c9fb8c973d839ca7eeb1546352d8.json"
+    },
+    {
+      "sha256": "eaad4275c94a39eb70f0376e13f2965b190f3b065426eefde309afe6ec007230",
+      "bytes": 1688935,
+      "file": "reading-package-comunismo-de-conselhos.eaad4275c94a39eb70f0376e13f2965b190f3b065426eefde309afe6ec007230.json"
+    },
+    {
+      "sha256": "99339a1f244b134b83debf0ec8d5bb75364472cc2d1368a85e3cd92fa27b5ee8",
+      "bytes": 1711570,
+      "file": "reading-package-anarcocomunismo.99339a1f244b134b83debf0ec8d5bb75364472cc2d1368a85e3cd92fa27b5ee8.json"
+    },
+    {
+      "sha256": "4fa1e56c74064d0768895b7da9c2b3dce715d68e3c9e8b09f7919be3a6402ec1",
+      "bytes": 1650543,
+      "file": "reading-package-anarcocapitalismo.4fa1e56c74064d0768895b7da9c2b3dce715d68e3c9e8b09f7919be3a6402ec1.json"
+    },
+    {
+      "sha256": "1a55f65a6c7726c5e552ef6fb3ed89c91db92662b933c1410b5094512368daac",
+      "bytes": 1683580,
+      "file": "reading-package-pan-islamismo.1a55f65a6c7726c5e552ef6fb3ed89c91db92662b933c1410b5094512368daac.json"
+    },
+    {
+      "sha256": "fc7b28c2f7ccc167cc0a85a3f9ea209c2b92632785cb645e17af6188b4ce60b7",
+      "bytes": 1747259,
+      "file": "reading-package-internacionalismo.fc7b28c2f7ccc167cc0a85a3f9ea209c2b92632785cb645e17af6188b4ce60b7.json"
+    },
+    {
+      "sha256": "51f4aa7cb76e89b986d263ba73c7cebc73bd7804389d5479542ecfa27865de69",
+      "bytes": 1647018,
+      "file": "reading-package-georgismo.51f4aa7cb76e89b986d263ba73c7cebc73bd7804389d5479542ecfa27865de69.json"
+    },
+    {
+      "sha256": "987dde52cd8fbd50ab063bf077c222c95e69ec594b2a02eac771e01fac0bf280",
+      "bytes": 1667524,
+      "file": "reading-package-distributismo.987dde52cd8fbd50ab063bf077c222c95e69ec594b2a02eac771e01fac0bf280.json"
+    },
+    {
+      "sha256": "bcfcb88b2b2065e73c749c1a4cda4360acd57ae0c286828e03863b6009d3c9cd",
+      "bytes": 1650306,
+      "file": "reading-package-comunitarismo.bcfcb88b2b2065e73c749c1a4cda4360acd57ae0c286828e03863b6009d3c9cd.json"
+    },
+    {
+      "sha256": "fb6e523bf2593539f77e958f0ca516685862bbd25b31e85b9f5b31aec7314746",
+      "bytes": 1671973,
+      "file": "reading-package-tradicionalismo.fb6e523bf2593539f77e958f0ca516685862bbd25b31e85b9f5b31aec7314746.json"
+    },
+    {
+      "sha256": "25e80b64864737c8eae50ef8a85da5e6ae310923cd30035eeef8a851b48a2b60",
+      "bytes": 1683699,
+      "file": "reading-package-paleoconservadorismo.25e80b64864737c8eae50ef8a85da5e6ae310923cd30035eeef8a851b48a2b60.json"
+    },
+    {
+      "sha256": "3c7033f3185efdec9539c47444eaab3a69b3797b48fe20a7b32266cbed219519",
+      "bytes": 1648164,
+      "file": "reading-package-objetivismo.3c7033f3185efdec9539c47444eaab3a69b3797b48fe20a7b32266cbed219519.json"
+    },
+    {
+      "sha256": "25d396cae0353f52599be87da87107cd17c92fa0d54fe81a3d6934e8c0a46943",
+      "bytes": 1649727,
+      "file": "reading-package-mutualismo-movimento.25d396cae0353f52599be87da87107cd17c92fa0d54fe81a3d6934e8c0a46943.json"
+    },
+    {
+      "sha256": "50712de0e350be04b8d9f115712b0bfd121959568af17c79cc657f335eac727a",
+      "bytes": 1641004,
+      "file": "reading-package-carlismo.50712de0e350be04b8d9f115712b0bfd121959568af17c79cc657f335eac727a.json"
+    },
+    {
+      "sha256": "8545c5b3c167949cb2807fc592a381459655f910ff1c99702f55869544f51ece",
+      "bytes": 1666736,
+      "file": "reading-package-austrofascismo.8545c5b3c167949cb2807fc592a381459655f910ff1c99702f55869544f51ece.json"
+    },
+    {
+      "sha256": "3de3c46f4620783eeadb9aad593ee2e491f30cd032e1af606f04a4aa19fa5b1f",
+      "bytes": 1667870,
+      "file": "reading-package-eurasianismo.3de3c46f4620783eeadb9aad593ee2e491f30cd032e1af606f04a4aa19fa5b1f.json"
+    },
+    {
+      "sha256": "f52b20a8af1cc786d125e8dbf5570786d7c8ce9d403b6adc42325158d125b5c3",
+      "bytes": 1685920,
+      "file": "reading-package-nacional-bolchevismo.f52b20a8af1cc786d125e8dbf5570786d7c8ce9d403b6adc42325158d125b5c3.json"
+    },
+    {
+      "sha256": "7f982b25abd0d3269c7fb57ad7ff4220bb7ebcb15e5467afa62c4e85a1fde1e3",
+      "bytes": 1621252,
+      "file": "reading-package-aceleracionismo.7f982b25abd0d3269c7fb57ad7ff4220bb7ebcb15e5467afa62c4e85a1fde1e3.json"
+    },
+    {
+      "sha256": "5e7282744de5286095f1b120d9e815852cbff90e2044063c2fd72ebe9777089c",
+      "bytes": 1637394,
+      "file": "reading-package-anarcoprimitivismo.5e7282744de5286095f1b120d9e815852cbff90e2044063c2fd72ebe9777089c.json"
+    },
+    {
+      "sha256": "4ad78fbf42f62a1171dd7803aeb7e81f16d2dd10ee46052b06794e8bb36fb031",
+      "bytes": 1244248,
+      "file": "reading-package-leninismo.4ad78fbf42f62a1171dd7803aeb7e81f16d2dd10ee46052b06794e8bb36fb031.json"
+    },
+    {
+      "sha256": "4b456ec98c4e55797d4ddfc87b50afb4443e266de15fb9d044099feb85a99585",
+      "bytes": 1252479,
+      "file": "reading-package-trotskismo.4b456ec98c4e55797d4ddfc87b50afb4443e266de15fb9d044099feb85a99585.json"
+    },
+    {
+      "sha256": "db9e05dbc3142b9569e9dd3915548bcc30f392b9a9812191062e3787f1ca4b51",
+      "bytes": 607890,
+      "file": "reading-package-maoismo.db9e05dbc3142b9569e9dd3915548bcc30f392b9a9812191062e3787f1ca4b51.json"
+    },
+    {
+      "sha256": "56669303538f392317eeee7c3b760418aa4455a5ff006b9201f5ad5c45c19004",
+      "bytes": 1027141,
+      "file": "reading-package-tenentismo.56669303538f392317eeee7c3b760418aa4455a5ff006b9201f5ad5c45c19004.json"
+    },
+    {
+      "sha256": "d012f6919ec05a9a8ffb40acfc09b1303c8136bdc520529095698293b420c457",
+      "bytes": 424733,
+      "file": "reading-package-holocausto.d012f6919ec05a9a8ffb40acfc09b1303c8136bdc520529095698293b420c457.json"
+    },
+    {
+      "sha256": "f2550e0b05ce1f4dfe93d302abbe08d2aa6282089a7d0c43b93481a70486c832",
+      "bytes": 411125,
+      "file": "reading-package-pan-africanismo.f2550e0b05ce1f4dfe93d302abbe08d2aa6282089a7d0c43b93481a70486c832.json"
+    },
+    {
+      "sha256": "fb1a03f72d4234dabb6d7966f1427a46de943587ff0904e0a5fe81247ffadf05",
+      "bytes": 420442,
+      "file": "reading-package-revolucao-de-1930.fb1a03f72d4234dabb6d7966f1427a46de943587ff0904e0a5fe81247ffadf05.json"
+    },
+    {
+      "sha256": "e12346aa1ac222835ad049db971fc7313cefe87bc6644b6e69f1f6f84b50e273",
+      "bytes": 1987497,
+      "file": "reading-package-guerra-do-vietna.e12346aa1ac222835ad049db971fc7313cefe87bc6644b6e69f1f6f84b50e273.json"
+    },
+    {
+      "sha256": "e565b4803d00e66cb488590b34a5e9ccf93bab69d24e23e2417493cdad844894",
+      "bytes": 1965598,
+      "file": "reading-package-guerra-da-coreia.e565b4803d00e66cb488590b34a5e9ccf93bab69d24e23e2417493cdad844894.json"
+    },
+    {
+      "sha256": "730cd5d5e261b491a3bdfa4e21ce9883103ab59a260c8031d076765f82ec91d7",
+      "bytes": 365256,
+      "file": "reading-package-revolucao-iraniana.730cd5d5e261b491a3bdfa4e21ce9883103ab59a260c8031d076765f82ec91d7.json"
+    },
+    {
+      "sha256": "64f7e538e07220bdc77abf336263132a5c626e488eab805d401b3b724d253214",
+      "bytes": 676944,
+      "file": "reading-package-revolucao-constitucionalista-de-1932.64f7e538e07220bdc77abf336263132a5c626e488eab805d401b3b724d253214.json"
+    },
+    {
+      "sha256": "7d491d48df3db1ef66919316a3bb75603ff7e3430a9ec20de8412dc7d4143676",
+      "bytes": 482147,
+      "file": "reading-package-nova-esquerda.7d491d48df3db1ef66919316a3bb75603ff7e3430a9ec20de8412dc7d4143676.json"
+    },
+    {
+      "sha256": "df6119d9d0d86d5d33e1f70c6f30f2a546779500394f2a2881425d4208544b38",
+      "bytes": 461970,
+      "file": "reading-package-escola-austriaca.df6119d9d0d86d5d33e1f70c6f30f2a546779500394f2a2881425d4208544b38.json"
+    },
+    {
+      "sha256": "2ac21107a602c80fc42ba30c9919bd2f46f3208e29df0c0664f05318c5f910de",
+      "bytes": 453350,
+      "file": "reading-package-guerra-civil-espanhola.2ac21107a602c80fc42ba30c9919bd2f46f3208e29df0c0664f05318c5f910de.json"
+    },
+    {
+      "sha256": "18657f90f0f6dc24beec74e35966652436c6e798f9429feb8e7607abd1072d39",
+      "bytes": 476185,
+      "file": "reading-package-diretas-ja.18657f90f0f6dc24beec74e35966652436c6e798f9429feb8e7607abd1072d39.json"
+    },
+    {
+      "sha256": "9caad7f72daf1b11e9ccd82f8d125a93b002a2f230f9a82adb5eb821f7315b21",
+      "bytes": 494776,
+      "file": "reading-package-dissolucao-da-uniao-sovietica.9caad7f72daf1b11e9ccd82f8d125a93b002a2f230f9a82adb5eb821f7315b21.json"
+    },
+    {
+      "sha256": "652b5e61771b631c60064dcaf5b9368f40c336a63eb8633ff0c67c6fc48dfad3",
+      "bytes": 500009,
+      "file": "reading-package-estado-novo.652b5e61771b631c60064dcaf5b9368f40c336a63eb8633ff0c67c6fc48dfad3.json"
+    },
+    {
+      "sha256": "1660dfda88be2e1566fb4fea0322680328d6d66890a72832f37c60c63baa133e",
+      "bytes": 450775,
+      "file": "reading-package-plano-real.1660dfda88be2e1566fb4fea0322680328d6d66890a72832f37c60c63baa133e.json"
+    },
+    {
+      "sha256": "015416678e0827989a8942ae2e75fbd0dc116cfd3908efd9079c295262bf1c66",
+      "bytes": 424915,
+      "file": "reading-package-lei-da-anistia.015416678e0827989a8942ae2e75fbd0dc116cfd3908efd9079c295262bf1c66.json"
+    },
+    {
+      "sha256": "141c36acefed020cf7ec1ae6b3431c3cf921b66166d11e591b1397ffb0ec7126",
+      "bytes": 763992,
+      "file": "reading-package-golpe-no-chile-1973.141c36acefed020cf7ec1ae6b3431c3cf921b66166d11e591b1397ffb0ec7126.json"
+    },
+    {
+      "sha256": "b1af9458036bbee0f034a765e0c8e597a25f276b9376f000d22e4d3694767a50",
+      "bytes": 406683,
+      "file": "reading-package-primavera-de-praga.b1af9458036bbee0f034a765e0c8e597a25f276b9376f000d22e4d3694767a50.json"
+    },
+    {
+      "sha256": "06f82a0888196594a533f760775e884c51795b148968c9df1fd5278875f440ee",
+      "bytes": 2006814,
+      "file": "reading-package-revolucao-hungara-de-1956.06f82a0888196594a533f760775e884c51795b148968c9df1fd5278875f440ee.json"
+    },
+    {
+      "sha256": "ea98644904aee3e37073eb54be59ecd0382246cf24d425294228e7bfb14268ed",
+      "bytes": 488869,
+      "file": "reading-package-bretton-woods.ea98644904aee3e37073eb54be59ecd0382246cf24d425294228e7bfb14268ed.json"
+    },
+    {
+      "sha256": "6f83efebfaadf9a0aca83203e477ededac67dddbb81fb684b6619e25f865b0b7",
+      "bytes": 591871,
+      "file": "reading-package-plano-marshall.6f83efebfaadf9a0aca83203e477ededac67dddbb81fb684b6619e25f865b0b7.json"
+    },
+    {
+      "sha256": "bb64d5835305b3303d2ee46882d6f2c9ee67ad539106ae36c1b6776432ae422a",
+      "bytes": 543391,
+      "file": "reading-package-guerra-civil-chinesa.bb64d5835305b3303d2ee46882d6f2c9ee67ad539106ae36c1b6776432ae422a.json"
+    },
+    {
+      "sha256": "82617ba02cd788622a08eeb592cc02afa837145d20f77c7e705b001c675d853f",
+      "bytes": 443030,
+      "file": "reading-package-constituinte-de-1987.82617ba02cd788622a08eeb592cc02afa837145d20f77c7e705b001c675d853f.json"
+    },
+    {
+      "sha256": "35b15e238410822be7207723800de6e0be51749a3423292b9fc5514de2268f52",
+      "bytes": 461945,
+      "file": "reading-package-republica-de-weimar.35b15e238410822be7207723800de6e0be51749a3423292b9fc5514de2268f52.json"
+    },
+    {
+      "sha256": "fb54936badc3451bfcd8a0ed48a8ed000c71ca38a8cb3b4c2e0a986de2c3095a",
+      "bytes": 486964,
+      "file": "reading-package-partido-comunista-brasileiro.fb54936badc3451bfcd8a0ed48a8ed000c71ca38a8cb3b4c2e0a986de2c3095a.json"
+    },
+    {
+      "sha256": "e1403ba63b11ca3f3161eeebddb66f729ddd11078a130200778570dd1059c360",
+      "bytes": 665007,
+      "file": "reading-package-nao-alinhados.e1403ba63b11ca3f3161eeebddb66f729ddd11078a130200778570dd1059c360.json"
+    },
+    {
+      "sha256": "a16a0882de0712bfcf04ab702ebd88d80b07ddfb94b404ec253beb2cdfba3b86",
+      "bytes": 408076,
+      "file": "reading-package-imperio-otomano.a16a0882de0712bfcf04ab702ebd88d80b07ddfb94b404ec253beb2cdfba3b86.json"
+    },
+    {
+      "sha256": "8559c2a45877edd685ebb97257fb3dbb7d23ea64bbcec8948d6a7c2b5f881b81",
+      "bytes": 425643,
+      "file": "reading-package-ai-5.8559c2a45877edd685ebb97257fb3dbb7d23ea64bbcec8948d6a7c2b5f881b81.json"
+    },
+    {
+      "sha256": "71ace3f281e6b3f17f2f4ea23c7dd830c70d22eac9369ffafc44c094976681a4",
+      "bytes": 664422,
+      "file": "reading-package-guerra-do-iraque.71ace3f281e6b3f17f2f4ea23c7dd830c70d22eac9369ffafc44c094976681a4.json"
+    },
+    {
+      "sha256": "0785dd41edc0f00df9bcd888c6c47f07da478a9521b6ca7d3be124e762f444ee",
+      "bytes": 446712,
+      "file": "reading-package-estado-de-direito.0785dd41edc0f00df9bcd888c6c47f07da478a9521b6ca7d3be124e762f444ee.json"
+    },
+    {
+      "sha256": "0e91090a13cb768174361e881c6262fc0470c5604135b29bcc0870f7d7309d22",
+      "bytes": 781297,
+      "file": "reading-package-sociedade-das-nacoes.0e91090a13cb768174361e881c6262fc0470c5604135b29bcc0870f7d7309d22.json"
+    },
+    {
+      "sha256": "fd551037905421ffd89e563ba9c86337dedcc3d11d60a37097662c154fd711c7",
+      "bytes": 638907,
+      "file": "reading-package-otan.fd551037905421ffd89e563ba9c86337dedcc3d11d60a37097662c154fd711c7.json"
+    },
+    {
+      "sha256": "4ea5357bc8454ae99921f980f9defcb92c24cc6f44d1c0ac85f766eb639430c4",
+      "bytes": 412266,
+      "file": "reading-package-oea.4ea5357bc8454ae99921f980f9defcb92c24cc6f44d1c0ac85f766eb639430c4.json"
+    },
+    {
+      "sha256": "e5a4464b0eb74f192981d317e57e3952659f9b4be174961c5dd8801603f8b236",
+      "bytes": 620351,
+      "file": "reading-package-sociedade-fabiana.e5a4464b0eb74f192981d317e57e3952659f9b4be174961c5dd8801603f8b236.json"
+    },
+    {
+      "sha256": "f495590ff3d203bd3d07e2d2dc4fd29cb4b6f37f765fbb0edf875601163f3932",
+      "bytes": 499845,
+      "file": "reading-package-reforma-protestante.f495590ff3d203bd3d07e2d2dc4fd29cb4b6f37f765fbb0edf875601163f3932.json"
+    },
+    {
+      "sha256": "1b3a3aa0f428758c1520400771becd218ba0b2ff786e78dedfd157c0a2f67e61",
+      "bytes": 364081,
+      "file": "reading-package-colonizacao-espanhola-da-america.1b3a3aa0f428758c1520400771becd218ba0b2ff786e78dedfd157c0a2f67e61.json"
+    },
+    {
+      "sha256": "d1fe038b7f4c9b72b1c5dc26f41276913bb4facc6aa8b8c090b86493b03348b2",
+      "bytes": 613980,
+      "file": "reading-package-internacional-comunista.d1fe038b7f4c9b72b1c5dc26f41276913bb4facc6aa8b8c090b86493b03348b2.json"
+    },
+    {
+      "sha256": "ae3c309d064142d91fba00aa911471dd1f1f49e0f22244d0a438475b166925e1",
+      "bytes": 527894,
+      "file": "reading-package-antissemitismo.ae3c309d064142d91fba00aa911471dd1f1f49e0f22244d0a438475b166925e1.json"
+    },
+    {
+      "sha256": "fa97791ac76b07e4db874c419f9c01c2691e90735d0e73cb6fd7ba01cc84c860",
+      "bytes": 456334,
+      "file": "reading-package-pandemia-de-covid-19.fa97791ac76b07e4db874c419f9c01c2691e90735d0e73cb6fd7ba01cc84c860.json"
+    },
+    {
+      "sha256": "76e11b5ef4756acdaeaada77db821a013b3a15af5065c520aef458a12225c76e",
+      "bytes": 411183,
+      "file": "reading-package-escandalo-do-mensalao.76e11b5ef4756acdaeaada77db821a013b3a15af5065c520aef458a12225c76e.json"
+    },
+    {
+      "sha256": "9a107d016b0a801b83d411b743f1982e21d3a4921072eb9d926b2b1ffdd91877",
+      "bytes": 507480,
+      "file": "reading-package-partido-comunista-da-china.9a107d016b0a801b83d411b743f1982e21d3a4921072eb9d926b2b1ffdd91877.json"
+    },
+    {
+      "sha256": "3de6f0c0978be36ad733203914f6e4d5e3c3e8cbc7b55e12ddbb2bc5bbf0e7b1",
+      "bytes": 550081,
+      "file": "reading-package-salario-minimo.3de6f0c0978be36ad733203914f6e4d5e3c3e8cbc7b55e12ddbb2bc5bbf0e7b1.json"
+    },
+    {
+      "sha256": "4f05116479fc0e894351c3ae313fa309c3a949a1a01424138d56321d959a6244",
+      "bytes": 480066,
+      "file": "reading-package-mahatma-gandhi.4f05116479fc0e894351c3ae313fa309c3a949a1a01424138d56321d959a6244.json"
+    },
+    {
+      "sha256": "28e7f7214c111c369bff1ce2aaf5c5db37cdd9874c9f5f39a5ad6d811a86b4c1",
+      "bytes": 564495,
+      "file": "reading-package-margaret-thatcher.28e7f7214c111c369bff1ce2aaf5c5db37cdd9874c9f5f39a5ad6d811a86b4c1.json"
+    },
+    {
+      "sha256": "c118726172d59c43c78da1bd00d7bc980cc8fb78f1a5f80b3c1cf97bf8fd9737",
+      "bytes": 433105,
+      "file": "reading-package-democracia-direta.c118726172d59c43c78da1bd00d7bc980cc8fb78f1a5f80b3c1cf97bf8fd9737.json"
+    },
+    {
+      "sha256": "37514d22f98bf9e3efc1bdb1872c6fe0969c6b6ace11a91e776b394287dc88aa",
+      "bytes": 653165,
+      "file": "reading-package-nikita-khrushchov.37514d22f98bf9e3efc1bdb1872c6fe0969c6b6ace11a91e776b394287dc88aa.json"
+    },
+    {
+      "sha256": "3626e95bab3589856037cab679ad4ccbeb3295a65d66e0823acdfc108932cd68",
+      "bytes": 592915,
+      "file": "reading-package-ronald-reagan.3626e95bab3589856037cab679ad4ccbeb3295a65d66e0823acdfc108932cd68.json"
+    },
+    {
+      "sha256": "a9e147c569d22a0d6cd0060c214054e34e808c0818818e9cd41832221dd0faa5",
+      "bytes": 482918,
+      "file": "reading-package-janio-quadros.a9e147c569d22a0d6cd0060c214054e34e808c0818818e9cd41832221dd0faa5.json"
+    },
+    {
+      "sha256": "dfde97972f6dcfdbf75712e428035cb6ada3052234830b91fd3d2e3b145b252d",
+      "bytes": 659672,
+      "file": "reading-package-raul-prebisch.dfde97972f6dcfdbf75712e428035cb6ada3052234830b91fd3d2e3b145b252d.json"
+    },
+    {
+      "sha256": "8462a099aec3b43fe82ba8ebe8a7d16f0eb456daa839330458d68054964327ff",
+      "bytes": 455326,
+      "file": "reading-package-milton-friedman.8462a099aec3b43fe82ba8ebe8a7d16f0eb456daa839330458d68054964327ff.json"
+    },
+    {
+      "sha256": "4e32399562c1c71ff4ad61f511487b527bba8db7cb4da733684d44cea3158790",
+      "bytes": 547544,
+      "file": "reading-package-aquecimento-global.4e32399562c1c71ff4ad61f511487b527bba8db7cb4da733684d44cea3158790.json"
+    },
+    {
+      "sha256": "a3668f0655337fcd6f2ce56ad824d3eeabbb92972868b29eedc9c3b6c17ac58d",
+      "bytes": 520869,
+      "file": "reading-package-eurico-gaspar-dutra.a3668f0655337fcd6f2ce56ad824d3eeabbb92972868b29eedc9c3b6c17ac58d.json"
+    },
+    {
+      "sha256": "aeec2caaa6881e4d8ea6cfa6d8f6ca00cb0c9bce7cad08207fe6479e5e5aee04",
+      "bytes": 603850,
+      "file": "reading-package-norberto-bobbio.aeec2caaa6881e4d8ea6cfa6d8f6ca00cb0c9bce7cad08207fe6479e5e5aee04.json"
+    },
+    {
+      "sha256": "35d60ca4833ff6ceb158a732d8d7b7a70591e059201d878ea91b25b8fec2861b",
+      "bytes": 377463,
+      "file": "reading-package-thomas-paine.35d60ca4833ff6ceb158a732d8d7b7a70591e059201d878ea91b25b8fec2861b.json"
+    },
+    {
+      "sha256": "3c28846a1c9637cf10d7913dae96a8a90a92f19ea34757661b68012c8eccdef7",
+      "bytes": 505959,
+      "file": "reading-package-joseph-schumpeter.3c28846a1c9637cf10d7913dae96a8a90a92f19ea34757661b68012c8eccdef7.json"
+    },
+    {
+      "sha256": "5dd55aff16ce82c2e55f6e20109840a6687abf73616d099ce4b16fcae2099261",
+      "bytes": 377225,
+      "file": "reading-package-robert-owen.5dd55aff16ce82c2e55f6e20109840a6687abf73616d099ce4b16fcae2099261.json"
+    },
+    {
+      "sha256": "ab1b0d913e6bff6728abaefa1890c79052d9b61f0cdacf3a8c169e63c9c00c1d",
+      "bytes": 435700,
+      "file": "reading-package-charles-fourier.ab1b0d913e6bff6728abaefa1890c79052d9b61f0cdacf3a8c169e63c9c00c1d.json"
+    },
+    {
+      "sha256": "9b878cb30e416b83bd756627c478ae81cdcf05a0da726861e41c593a73b37617",
+      "bytes": 587269,
+      "file": "reading-package-george-washington.9b878cb30e416b83bd756627c478ae81cdcf05a0da726861e41c593a73b37617.json"
+    },
+    {
+      "sha256": "25a725ca0bbf349b011cb0764a9c1f760d12f13a05fe364986026d6cfab8ba8f",
+      "bytes": 589582,
+      "file": "reading-package-partido-da-social-democracia-brasileira.25a725ca0bbf349b011cb0764a9c1f760d12f13a05fe364986026d6cfab8ba8f.json"
+    },
+    {
+      "sha256": "3dca0d027a87edc800d1da258b7a22cfc944de9369ca3c029a0601619eb37222",
+      "bytes": 365180,
+      "file": "reading-package-movimento-democratico-brasileiro.3dca0d027a87edc800d1da258b7a22cfc944de9369ca3c029a0601619eb37222.json"
+    },
+    {
+      "sha256": "4513d96ac2f42b149a2806c8a01cb3558a5f97df01863afff8045f43d4ccafa8",
+      "bytes": 621340,
+      "file": "reading-package-congresso-nacional-do-brasil.4513d96ac2f42b149a2806c8a01cb3558a5f97df01863afff8045f43d4ccafa8.json"
+    },
+    {
+      "sha256": "364b58c84ef1089331e11f2d11b9ad97b6845ff11e9e7acb582ab1474423e442",
+      "bytes": 526530,
+      "file": "reading-package-luiz-inacio-lula-da-silva.364b58c84ef1089331e11f2d11b9ad97b6845ff11e9e7acb582ab1474423e442.json"
+    },
+    {
+      "sha256": "b2385dd5c15bd9681f0f8f23979d32ac57a48cfc5a6345286ffb3df555b43272",
+      "bytes": 566228,
+      "file": "reading-package-joao-goulart.b2385dd5c15bd9681f0f8f23979d32ac57a48cfc5a6345286ffb3df555b43272.json"
+    },
+    {
+      "sha256": "430aadc6d1104a1667dc18b9cb55ba7ddcafd8e8683b06d37a211fa8d588ea28",
+      "bytes": 514640,
+      "file": "reading-package-fernando-henrique-cardoso.430aadc6d1104a1667dc18b9cb55ba7ddcafd8e8683b06d37a211fa8d588ea28.json"
+    },
+    {
+      "sha256": "35c53dba20d0b8e187deb5002c1dcce09216a2897399fcb01d5431dcc90bda80",
+      "bytes": 381532,
+      "file": "reading-package-jose-marti.35c53dba20d0b8e187deb5002c1dcce09216a2897399fcb01d5431dcc90bda80.json"
+    },
+    {
+      "sha256": "f8d9d3eb3bd0edcd3d931231ee8e2971800fa6ce7e32290966a7152c9f3ce4fc",
+      "bytes": 604287,
+      "file": "reading-package-juan-domingo-peron.f8d9d3eb3bd0edcd3d931231ee8e2971800fa6ce7e32290966a7152c9f3ce4fc.json"
+    },
+    {
+      "sha256": "112bdf82facd9c422e9949eae7deafa316e69b8ad18eace094a78f519b96bfef",
+      "bytes": 417682,
+      "file": "reading-package-tortura.112bdf82facd9c422e9949eae7deafa316e69b8ad18eace094a78f519b96bfef.json"
+    },
+    {
+      "sha256": "815d881f3f4b33efa3a63a4b425cd4465050177980ffd77448b47ce7c404c528",
+      "bytes": 782550,
+      "file": "reading-package-partido-comunista-da-uniao-sovietica.815d881f3f4b33efa3a63a4b425cd4465050177980ffd77448b47ce7c404c528.json"
+    },
+    {
+      "sha256": "68ee59acba5e57f529434686216e896fd0495f5de35fe63549be4fe6242513b6",
+      "bytes": 440543,
+      "file": "reading-package-joseph-de-maistre.68ee59acba5e57f529434686216e896fd0495f5de35fe63549be4fe6242513b6.json"
+    },
+    {
+      "sha256": "d7ee4c0e7af28de3216ea1bb314774ae8bad86ed962759eba9e4694bf648cc1e",
+      "bytes": 454991,
+      "file": "reading-package-deodoro-da-fonseca.d7ee4c0e7af28de3216ea1bb314774ae8bad86ed962759eba9e4694bf648cc1e.json"
+    },
+    {
+      "sha256": "79a9f9c045221d5f049dd49e90ad9a6f86c5384ea27c400e1b7fd68cf5f0056f",
+      "bytes": 521085,
+      "file": "reading-package-dilma-rousseff.79a9f9c045221d5f049dd49e90ad9a6f86c5384ea27c400e1b7fd68cf5f0056f.json"
+    },
+    {
+      "sha256": "fb80b42d134cb2f7e5bf1abf26d5faf5b4ec3b072a45b7491a07046a94c66279",
+      "bytes": 345506,
+      "file": "reading-package-evo-morales.fb80b42d134cb2f7e5bf1abf26d5faf5b4ec3b072a45b7491a07046a94c66279.json"
+    },
+    {
+      "sha256": "a2e6eb6895e5bd463dfd5442b0026b941e4c51d8b3ff04f982256bcef88ece0a",
+      "bytes": 517092,
+      "file": "reading-package-greve.a2e6eb6895e5bd463dfd5442b0026b941e4c51d8b3ff04f982256bcef88ece0a.json"
+    },
+    {
+      "sha256": "e31f04dd7062c63890610a645fcf8a1a27701e55cec311eeb9fcfa1c3d94bb8e",
+      "bytes": 756140,
+      "file": "reading-package-jean-jaures.e31f04dd7062c63890610a645fcf8a1a27701e55cec311eeb9fcfa1c3d94bb8e.json"
+    },
+    {
+      "sha256": "3853e86de5acd93dcfac7392022cbc61ec9a3956c65517d2042e418b121327c7",
+      "bytes": 487355,
+      "file": "reading-package-henri-de-saint-simon.3853e86de5acd93dcfac7392022cbc61ec9a3956c65517d2042e418b121327c7.json"
+    },
+    {
+      "sha256": "82e7033b5d3aacef480054492d0ce5bd3d27b234cbfa9d18331a65481f2a3894",
+      "bytes": 594364,
+      "file": "reading-package-paul-von-hindenburg.82e7033b5d3aacef480054492d0ce5bd3d27b234cbfa9d18331a65481f2a3894.json"
+    },
+    {
+      "sha256": "c507ed185b232075ec67430772de6d7164d46a856dbeff4281834dbd59909f31",
+      "bytes": 525109,
+      "file": "reading-package-ferdinand-lassalle.c507ed185b232075ec67430772de6d7164d46a856dbeff4281834dbd59909f31.json"
+    },
+    {
+      "sha256": "8a42eaef1afbb6fdd5db5b91d15f93bcad5772cd6c1bbddb5b1fca9c97187611",
+      "bytes": 605261,
+      "file": "reading-package-juscelino-kubitschek.8a42eaef1afbb6fdd5db5b91d15f93bcad5772cd6c1bbddb5b1fca9c97187611.json"
+    },
+    {
+      "sha256": "20de6bc0935434f65c63b2009f3e95405f03e6936ab3856407f44e45c5f1a08c",
+      "bytes": 496096,
+      "file": "reading-package-fernando-collor.20de6bc0935434f65c63b2009f3e95405f03e6936ab3856407f44e45c5f1a08c.json"
+    },
+    {
+      "sha256": "74dceedc061c9a09bf066ca8cc052034ffa4a7334980d2811d4f4e21b38f9210",
+      "bytes": 659639,
+      "file": "reading-package-chico-mendes.74dceedc061c9a09bf066ca8cc052034ffa4a7334980d2811d4f4e21b38f9210.json"
+    },
+    {
+      "sha256": "98a8164933b7add8e613745f0c38d616d54ffc511e3afa8e6871fa6852e89c3f",
+      "bytes": 376619,
+      "file": "reading-package-abdias-do-nascimento.98a8164933b7add8e613745f0c38d616d54ffc511e3afa8e6871fa6852e89c3f.json"
+    },
+    {
+      "sha256": "ab4cd052651cb8f203657927e8c6cead0a66858d977e30a2b69bf8423c501246",
+      "bytes": 439758,
+      "file": "reading-package-daniel-ortega.ab4cd052651cb8f203657927e8c6cead0a66858d977e30a2b69bf8423c501246.json"
+    },
+    {
+      "sha256": "559b3fef25c21dadb2efb01287d559fc2dc588a0e09d1f4642759e46f2983e9b",
+      "bytes": 406183,
+      "file": "reading-package-noam-chomsky.559b3fef25c21dadb2efb01287d559fc2dc588a0e09d1f4642759e46f2983e9b.json"
+    },
+    {
+      "sha256": "bca11f6b14f13724dc3befba0c2020c0e439919ce32f4b94dc7a0e8664b96edb",
+      "bytes": 530473,
+      "file": "reading-package-oswald-mosley.bca11f6b14f13724dc3befba0c2020c0e439919ce32f4b94dc7a0e8664b96edb.json"
+    },
+    {
+      "sha256": "42d1e38eb538a5907e3872f059ff1bda7e3f6d473536578ed41376fb921fa23b",
+      "bytes": 395735,
+      "file": "reading-package-papa-francisco.42d1e38eb538a5907e3872f059ff1bda7e3f6d473536578ed41376fb921fa23b.json"
     },
     {
       "sha256": "e5ece6593ad024c1497c30ffd688cd0b936157d5307cac9e12d2336c65ee30a2",
@@ -1834,9 +4010,9 @@
       "file": "locale-en-reading-uniao-sovietica.414363437810f86d8de1bd200965ed1def8d986c4aecf0df11064d607fc6fb60.json"
     },
     {
-      "sha256": "8b826a6dc1b9c76141ca9616eac723a6b51c4a52a03bb09f626b3908429ff46d",
-      "bytes": 227841,
-      "file": "locale-en-itineraries.8b826a6dc1b9c76141ca9616eac723a6b51c4a52a03bb09f626b3908429ff46d.json"
+      "sha256": "b7039e938e544d176a37570698ea26c9141e30b8e196806e59d3b718966c65ff",
+      "bytes": 261082,
+      "file": "locale-en-itineraries.b7039e938e544d176a37570698ea26c9141e30b8e196806e59d3b718966c65ff.json"
     },
     {
       "sha256": "6a996532a2ba54d3963b97b0b9dc9f78c33e8e83757ad360e2d96ed8dc706338",
