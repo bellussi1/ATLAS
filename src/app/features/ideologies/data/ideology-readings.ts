@@ -4765,6 +4765,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'luiz-inacio-lula-da-silva',
+    label: 'Luiz Inácio Lula da Silva',
+    metaDescription:
+      'Lula: do sindicato dos metalúrgicos à fundação do PT, aos governos de 2003 a 2010, ao Bolsa Família, à prisão na Lava Jato, à anulação das condenações e ao terceiro mandato.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'sindicalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o novo sindicalismo levou um operário à presidência?',
+        reason: 'Liga Lula às greves do ABC e ao sindicalismo dos anos 1970.',
+      },
+      {
+        slug: 'escandalo-do-mensalao',
+        relation: 'aprofundamento',
+        question: 'Como o mensalão afetou o governo Lula?',
+        reason: 'Aprofunda a principal crise política de seu primeiro mandato.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'O governo Lula rompeu com a política econômica anterior?',
+        reason: 'Contrasta seus programas sociais com a agenda liberal dos anos 1990.',
+      },
+    ],
+  },
+  {
+    slug: 'joao-goulart',
+    label: 'João Goulart',
+    metaDescription:
+      'João Goulart: do trabalhismo de Vargas à posse sob o parlamentarismo, ao plebiscito de 1963, às Reformas de Base, ao golpe de 1964, ao exílio e às suspeitas sobre sua morte.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'trabalhismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Jango foi o herdeiro do trabalhismo de Vargas?',
+        reason: 'Liga Goulart à tradição trabalhista do PTB.',
+      },
+      {
+        slug: 'golpe-de-1964',
+        relation: 'aprofundamento',
+        question: 'Por que Jango foi deposto?',
+        reason: 'Aprofunda a crise que levou ao golpe militar.',
+      },
+      {
+        slug: 'janio-quadros',
+        relation: 'contraste',
+        question: 'Por que Jânio e Jango representavam projetos opostos?',
+        reason: 'Contrasta o trabalhismo de Goulart com o moralismo janista.',
+      },
+    ],
+  },
+  {
+    slug: 'fernando-henrique-cardoso',
+    label: 'Fernando Henrique Cardoso',
+    metaDescription:
+      'Fernando Henrique Cardoso: da sociologia e da teoria da dependência ao exílio, ao PSDB, ao Plano Real, aos dois mandatos presidenciais, às privatizações e à transição para Lula.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'plano-real',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Qual foi o papel de Fernando Henrique no Plano Real?',
+        reason: 'Liga sua trajetória ao plano que o levou à presidência.',
+      },
+      {
+        slug: 'partido-da-social-democracia-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como Fernando Henrique moldou o PSDB?',
+        reason: 'Aprofunda sua liderança no partido que fundou.',
+      },
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'contraste',
+        question: 'Por que o teórico da dependência abandonou o desenvolvimentismo?',
+        reason: 'Contrasta suas reformas com o modelo de Estado desenvolvimentista.',
+      },
+    ],
+  },
+  {
+    slug: 'jose-marti',
+    label: 'José Martí',
+    metaDescription:
+      'José Martí: da prisão e do exílio à poesia modernista, ao ensaio Nossa América, ao Partido Revolucionário Cubano, à morte em Dos Ríos e às disputas por sua memória.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-cubana',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a Revolução Cubana se disse herdeira de Martí?',
+        reason: 'Liga Martí à revolução que o reivindicou como precursor.',
+      },
+      {
+        slug: 'colonizacao-espanhola-da-america',
+        relation: 'aprofundamento',
+        question: 'Por que Cuba foi uma das últimas colônias espanholas?',
+        reason: 'Aprofunda o fim do império espanhol nas Américas.',
+      },
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'contraste',
+        question: 'Martí temia mais a Espanha ou os Estados Unidos?',
+        reason: 'Contrasta a luta anticolonial com o novo imperialismo americano.',
+      },
+    ],
+  },
+  {
+    slug: 'juan-domingo-peron',
+    label: 'Juan Domingo Perón',
+    metaDescription:
+      'Juan Domingo Perón: da Secretaria do Trabalho ao 17 de outubro de 1945, aos governos de 1946 a 1955, a Eva Perón, ao exílio, à volta ao poder em 1973 e à herança do peronismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'peronismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O peronismo sobreviveu a Perón?',
+        reason: 'Liga o líder ao movimento que leva seu nome.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'aprofundamento',
+        question: 'O que Perón e Vargas tinham em comum?',
+        reason: 'Aprofunda a comparação entre os dois líderes trabalhistas sul-americanos.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'contraste',
+        question: 'O peronismo foi um fascismo?',
+        reason: 'Contrasta o justicialismo com o fascismo italiano que Perón conheceu.',
+      },
+    ],
+  },
+  {
+    slug: 'tortura',
+    label: 'Tortura',
+    metaDescription:
+      'Tortura: das penas cruéis e da tortura judicial à crítica iluminista, à proibição internacional, ao uso pelas ditaduras, ao caso brasileiro e aos debates sobre segurança e direitos humanos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'direitos-humanos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a proibição da tortura é absoluta?',
+        reason: 'Liga a tortura ao núcleo dos direitos humanos.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como a tortura funcionou na ditadura brasileira?',
+        reason: 'Aprofunda a repressão política no Brasil entre 1964 e 1985.',
+      },
+      {
+        slug: 'estado-de-direito',
+        relation: 'contraste',
+        question: 'Pode um Estado de direito torturar?',
+        reason: 'Contrasta a legalidade com a violência estatal clandestina.',
+      },
+    ],
+  },
+  {
+    slug: 'partido-comunista-da-uniao-sovietica',
+    label: 'Partido Comunista da União Soviética',
+    metaDescription:
+      'Partido Comunista da União Soviética: dos bolcheviques à revolução de 1917, a Stalin e aos expurgos, à desestalinização, à estagnação, a Gorbachev e ao fim do partido em 1991.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'leninismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o modelo de partido de Lenin moldou a União Soviética?',
+        reason: 'Liga o partido à teoria leninista da vanguarda.',
+      },
+      {
+        slug: 'nikita-khrushchov',
+        relation: 'aprofundamento',
+        question: 'O que mudou no partido depois do Discurso Secreto?',
+        reason: 'Aprofunda a desestalinização dentro do partido.',
+      },
+      {
+        slug: 'partido-comunista-da-china',
+        relation: 'contraste',
+        question: 'Por que o partido chinês sobreviveu e o soviético não?',
+        reason: 'Contrasta os destinos dos dois grandes partidos comunistas.',
+      },
+    ],
+  },
+  {
+    slug: 'joseph-de-maistre',
+    label: 'Joseph de Maistre',
+    metaDescription:
+      'Joseph de Maistre: da Saboia ao exílio, às Considerações sobre a França, à defesa da monarquia e do papa, às Noites de São Petersburgo e à herança do pensamento contrarrevolucionário.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'tradicionalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que Maistre é um fundador do tradicionalismo?',
+        reason: 'Liga Maistre à tradição contrarrevolucionária.',
+      },
+      {
+        slug: 'revolucao-francesa',
+        relation: 'aprofundamento',
+        question: 'Como Maistre interpretou a Revolução Francesa?',
+        reason: 'Aprofunda a leitura providencialista da revolução.',
+      },
+      {
+        slug: 'thomas-paine',
+        relation: 'contraste',
+        question: 'Direitos do homem ou ordem divina?',
+        reason: 'Contrasta Maistre com o defensor dos direitos universais.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

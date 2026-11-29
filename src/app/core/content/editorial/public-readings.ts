@@ -982,6 +982,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Assembleia Geral do Império criada em 1824, Senado vitalício, Poder Moderador, bicameralismo republicano de 1891, fechamentos e dissoluções, AI-2, AI-5 e Pacote de Abril, Constituinte de 1987, Constituição de 1988, impeachments, CPIs, foro privilegiado e prédio de Niemeyer.',
   },
+  {
+    slug: 'luiz-inacio-lula-da-silva',
+    title: 'Luiz Inácio Lula da Silva',
+    summary:
+      'Infância em Garanhuns e migração para São Paulo, sindicato de São Bernardo, greves de 1978 a 1980, fundação do PT, Diretas Já, Constituinte, derrotas de 1989 a 1998, eleição de 2002, Fome Zero e Bolsa Família, mensalão, Lava Jato, prisão e anulação das condenações e volta ao poder em 2023.',
+  },
+  {
+    slug: 'joao-goulart',
+    title: 'João Goulart',
+    summary:
+      'Origem em São Borja, ligação com Vargas, Ministério do Trabalho e salário mínimo, vice-presidente de JK e Jânio, crise da legalidade, parlamentarismo, plebiscito de 1963, Reformas de Base, Comício da Central, golpe de 1964, exílio, Frente Ampla e suspeitas sobre sua morte.',
+  },
+  {
+    slug: 'fernando-henrique-cardoso',
+    title: 'Fernando Henrique Cardoso',
+    summary:
+      'Origem militar, sociologia na USP, Dependência e desenvolvimento na América Latina, exílio no Chile, aposentadoria compulsória, Cebrap, MDB e Senado, fundação do PSDB, Ministério da Fazenda e Plano Real, eleição de 1994, reeleição, privatizações, Lei de Responsabilidade Fiscal e transição para Lula.',
+  },
+  {
+    slug: 'jose-marti',
+    title: 'José Martí',
+    summary:
+      'Nascimento em Havana, prisão e deportação, estudos na Espanha, exílio no México, na Guatemala e em Nova York, jornalismo e poesia modernista, Nossa América, crítica ao expansionismo americano, Partido Revolucionário Cubano, morte em Dos Ríos e apropriações de sua memória.',
+  },
+  {
+    slug: 'juan-domingo-peron',
+    title: 'Juan Domingo Perón',
+    summary:
+      'Carreira militar, golpe de 1943, Secretaria do Trabalho, 17 de outubro de 1945, eleição de 1946, Eva Perón, justicialismo e terceira posição, voto feminino, reeleição de 1951, conflito com a Igreja, queda em 1955, exílio, proscrição, volta em 1973 e morte em 1974.',
+  },
+  {
+    slug: 'tortura',
+    title: 'Tortura',
+    summary:
+      'Tortura judicial e penas cruéis, Declaração de Direitos inglesa de 1689, crítica iluminista, regimes totalitários e guerras coloniais, Convenção de Genebra, Declaração Universal, Convenção da ONU de 1984, ditadura brasileira e DOI-Codi, Brasil: nunca mais, Comissão Nacional da Verdade e debates contemporâneos.',
+  },
+  {
+    slug: 'partido-comunista-da-uniao-sovietica',
+    title: 'Partido Comunista da União Soviética',
+    summary:
+      'Partido Operário Social-Democrata Russo, bolcheviques e mencheviques, tomada do poder em 1917, Nova Política Econômica, Stalin e o marxismo-leninismo, expurgos, Congresso, Comitê Central e Politburo, Khrushchov, estagnação, Gorbachev, glasnost e perestroika e suspensão em 1991.',
+  },
+  {
+    slug: 'joseph-de-maistre',
+    title: 'Joseph de Maistre',
+    summary:
+      'Origem na Saboia, Senado da Saboia, invasão francesa e exílio, Cartas de um monarquista saboiano, Estudo sobre a soberania, Considerações sobre a França, embaixada em São Petersburgo, Do papa, Noites de São Petersburgo, ultramontanismo e comparação com Burke.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

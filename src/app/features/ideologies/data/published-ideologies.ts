@@ -183,4 +183,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   ),
   'movimento-democratico-brasileiro': readingSource('movimento-democratico-brasileiro'),
   'congresso-nacional-do-brasil': readingSource('congresso-nacional-do-brasil'),
+  'luiz-inacio-lula-da-silva': readingSource('luiz-inacio-lula-da-silva'),
+  'joao-goulart': readingSource('joao-goulart'),
+  'fernando-henrique-cardoso': readingSource('fernando-henrique-cardoso'),
+  'jose-marti': readingSource('jose-marti'),
+  'juan-domingo-peron': readingSource('juan-domingo-peron'),
+  tortura: readingSource('tortura'),
+  'partido-comunista-da-uniao-sovietica': readingSource('partido-comunista-da-uniao-sovietica'),
+  'joseph-de-maistre': readingSource('joseph-de-maistre'),
 };
