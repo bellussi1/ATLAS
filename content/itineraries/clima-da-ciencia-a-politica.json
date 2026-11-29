@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-clima-da-ciencia-a-politica",
+  "slug": "clima-da-ciencia-a-politica",
+  "kind": "conceitual",
+  "title": "Clima: da ciência à política",
+  "question": "Como um consenso científico sobre o aquecimento global se transformou em disputa política sobre responsabilidades e custos?",
+  "deck": "Do aquecimento global ao ambientalismo, à justiça climática e ao ecossocialismo, quatro paradas acompanham a passagem da ciência do clima ao debate político.",
+  "summary": "O percurso parte da ciência que atribui o aquecimento global sobretudo às emissões humanas de gases de efeito estufa, sintetizada nos relatórios do IPCC, acompanha o movimento ambiental que a levou à agenda pública, os acordos internacionais e o debate sobre a repartição desigual de responsabilidades, e termina nas propostas que veem na crise climática um problema do próprio modelo econômico.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de aquecimento global, ambientalismo, meio ambiente e justiça climática e ecossocialismo; fontes verificadas por acesso direto em 28/11/2026 (relatório-síntese AR6 do IPCC, página da UNFCCC sobre o Acordo de Paris, Stanford Encyclopedia of Philosophy e verbete da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-aquecimento-global",
+      "title": "Aquecimento global: o que diz a ciência",
+      "reason": "Apresenta o aumento da temperatura média da atmosfera e dos oceanos causado sobretudo pelas emissões humanas de gases de efeito estufa, reconhecido por consenso científico e sintetizado nos relatórios do IPCC.",
+      "question": "Como os cientistas estabeleceram a atribuição humana do aquecimento?",
+      "destination": {
+        "type": "leitura",
+        "slug": "aquecimento-global"
+      },
+      "justification": "Abre pela base científica do debate.",
+      "sourceIds": ["src-cl-ipcc-ar6", "src-cl-britannica-global-warming"]
+    },
+    {
+      "id": "leitura-ambientalismo",
+      "title": "Ambientalismo: a questão chega à política",
+      "reason": "Retoma o movimento que levou a proteção ambiental à agenda internacional desde a Conferência de Estocolmo de 1972.",
+      "question": "Como a pauta ambiental passou da conservação à questão climática?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ambientalismo"
+      },
+      "justification": "Mostra a mobilização social que precedeu o debate climático.",
+      "contextEntityId": "wiki-topic-ambientalismo",
+      "sourceIds": ["src-cl-britannica-global-warming"]
+    },
+    {
+      "id": "leitura-justica-climatica",
+      "title": "Justiça climática: responsabilidades desiguais",
+      "reason": "Discute a responsabilidade histórica desigual entre países e o Acordo de Paris de 2015, que fixou a meta de limitar o aquecimento a bem menos de 2 °C.",
+      "question": "Quem deve pagar pela transição energética?",
+      "destination": {
+        "type": "leitura",
+        "slug": "meio-ambiente-e-justica-climatica"
+      },
+      "justification": "Mostra o problema distributivo da crise.",
+      "sourceIds": ["src-cl-paris", "src-cl-sep-climate-justice"]
+    },
+    {
+      "id": "leitura-ecossocialismo",
+      "title": "Ecossocialismo: a crítica ao modelo econômico",
+      "reason": "Fecha com a corrente que atribui a crise ambiental à lógica de acumulação capitalista e considera insuficientes as soluções de mercado.",
+      "question": "A crise climática pode ser resolvida dentro do modelo econômico atual?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ecossocialismo"
+      },
+      "justification": "Mostra a resposta mais radical ao problema.",
+      "contextEntityId": "wiki-topic-ecossocialismo",
+      "sourceIds": ["src-cl-sep-climate-justice"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-globalizacao",
+      "fromStop": "leitura-justica-climatica",
+      "title": "Globalização",
+      "reason": "Abre a leitura sobre a integração econômica mundial, cujo crescimento elevou as emissões e espalhou a produção por países com regras ambientais diferentes.",
+      "question": "Que relação existe entre globalização e emissões?",
+      "destination": {
+        "type": "leitura",
+        "slug": "globalizacao"
+      },
+      "exit": "Saída para a leitura sobre a globalização."
+    },
+    {
+      "id": "ramo-chico-mendes",
+      "fromStop": "leitura-ambientalismo",
+      "title": "Chico Mendes",
+      "reason": "Acompanha o líder seringueiro que associou a defesa da Amazônia ao direito dos povos da floresta.",
+      "question": "Que papel a Amazônia ocupa no debate climático?",
+      "destination": {
+        "type": "verbete",
+        "slug": "chico-mendes"
+      },
+      "convergesAt": "leitura-justica-climatica"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "conceitos" },
+      "reason": "Dá acesso a conceitos como efeito estufa, transição energética e justiça climática."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo Estocolmo 1972, a Rio-92 e o Acordo de Paris."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "reason": "Reúne organizações internacionais ligadas ao clima."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cl-ipcc-ar6",
+      "title": "IPCC — AR6 Synthesis Report: Climate Change 2023",
+      "url": "https://www.ipcc.ch/report/ar6/syr/"
+    },
+    {
+      "id": "src-cl-britannica-global-warming",
+      "title": "Encyclopædia Britannica — Global warming",
+      "url": "https://www.britannica.com/science/global-warming"
+    },
+    {
+      "id": "src-cl-paris",
+      "title": "UNFCCC — The Paris Agreement (2015)",
+      "url": "https://unfccc.int/process-and-meetings/the-paris-agreement"
+    },
+    {
+      "id": "src-cl-sep-climate-justice",
+      "title": "Simon Caney — Climate Justice (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/justice-climate/"
+    }
+  ]
+}
