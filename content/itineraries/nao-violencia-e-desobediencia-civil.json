@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-nao-violencia-e-desobediencia-civil",
+  "slug": "nao-violencia-e-desobediencia-civil",
+  "kind": "comparativo",
+  "title": "Não violência e desobediência civil: de Gandhi aos direitos civis",
+  "question": "Como a desobediência civil não violenta derrotou um império e leis de segregação, e onde encontrou seus limites?",
+  "deck": "De Mahatma Gandhi à independência indiana, ao movimento pelos direitos civis nos Estados Unidos e à luta contra o apartheid, quatro paradas comparam o uso da não violência como estratégia política.",
+  "summary": "O percurso parte das campanhas de Gandhi contra o domínio britânico, como a Marcha do Sal de 1930, acompanha a independência da Índia em 1947 no contexto da descolonização, mostra a adoção de métodos semelhantes pelo movimento dos direitos civis nos Estados Unidos e termina na África do Sul, onde a resistência ao apartheid debateu a não violência e a luta armada.",
+  "updatedAt": "2026-11-28",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Mahatma Gandhi, descolonização, direitos civis e apartheid; fontes verificadas por acesso direto em 28/11/2026 (Civil Rights Act nos National Archives dos Estados Unidos e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-gandhi",
+      "title": "Mahatma Gandhi: a força da não violência",
+      "reason": "Apresenta o líder do movimento pela independência indiana e suas campanhas de desobediência civil não violenta, como a Marcha do Sal de 1930 contra o monopólio britânico do sal.",
+      "question": "Por que Gandhi considerava a não violência mais eficaz do que a luta armada?",
+      "destination": {
+        "type": "leitura",
+        "slug": "mahatma-gandhi"
+      },
+      "justification": "Abre pelo formulador da estratégia.",
+      "sourceIds": ["src-nv-britannica-gandhi", "src-nv-britannica-salt-march"]
+    },
+    {
+      "id": "leitura-descolonizacao",
+      "title": "Descolonização: a independência da Índia",
+      "reason": "Situa a independência da Índia em 1947, acompanhada da partilha que criou o Paquistão e provocou violência e deslocamentos em massa, como marco inicial da onda de independências.",
+      "question": "Que peso teve a não violência e que peso tiveram outros fatores no fim do domínio britânico?",
+      "destination": {
+        "type": "leitura",
+        "slug": "descolonizacao"
+      },
+      "justification": "Mostra o resultado e os limites da campanha indiana.",
+      "contextEntityId": "wiki-topic-descolonizacao",
+      "sourceIds": ["src-nv-britannica-indian-independence"]
+    },
+    {
+      "id": "leitura-direitos-civis",
+      "title": "Direitos civis: a não violência nos Estados Unidos",
+      "reason": "Acompanha o movimento contra a segregação, que adotou boicotes, marchas e ocupações não violentas inspiradas em Gandhi, até a Lei dos Direitos Civis de 1964.",
+      "question": "Como os métodos de Gandhi foram adaptados ao sul dos Estados Unidos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-civis"
+      },
+      "justification": "Mostra a difusão internacional da estratégia.",
+      "contextEntityId": "wiki-topic-direitos-civis",
+      "sourceIds": ["src-nv-civil-rights-act"]
+    },
+    {
+      "id": "leitura-apartheid",
+      "title": "Apartheid: entre a não violência e a luta armada",
+      "reason": "Fecha com a África do Sul, onde Gandhi iniciou sua atuação política e onde, depois do massacre de Sharpeville em 1960, parte da resistência ao apartheid passou à luta armada.",
+      "question": "Por que a resistência sul-africana abandonou em parte a não violência?",
+      "destination": {
+        "type": "leitura",
+        "slug": "apartheid"
+      },
+      "justification": "Mostra o limite da estratégia diante de um regime repressivo.",
+      "contextEntityId": "wiki-topic-apartheid",
+      "sourceIds": ["src-nv-britannica-apartheid"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-nehru",
+      "fromStop": "leitura-descolonizacao",
+      "title": "Jawaharlal Nehru",
+      "reason": "Acompanha o primeiro primeiro-ministro da Índia independente, de 1947 a 1964, e um dos fundadores do Movimento dos Países Não Alinhados.",
+      "question": "Em que o projeto de Nehru para a Índia se afastou das ideias de Gandhi?",
+      "destination": {
+        "type": "verbete",
+        "slug": "jawaharlal-nehru"
+      },
+      "exit": "Saída biográfica para a Índia independente."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne líderes de movimentos não violentos e anticoloniais."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1930, 1947, 1955, 1960 e 1964."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "paises" },
+      "reason": "Dá acesso aos registros da Índia, dos Estados Unidos e da África do Sul."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nv-britannica-gandhi",
+      "title": "Encyclopædia Britannica — Mahatma Gandhi",
+      "url": "https://www.britannica.com/biography/Mahatma-Gandhi"
+    },
+    {
+      "id": "src-nv-britannica-salt-march",
+      "title": "Encyclopædia Britannica — Salt March",
+      "url": "https://www.britannica.com/topic/Salt-March"
+    },
+    {
+      "id": "src-nv-britannica-indian-independence",
+      "title": "Encyclopædia Britannica — Indian independence movement",
+      "url": "https://www.britannica.com/event/Indian-independence-movement"
+    },
+    {
+      "id": "src-nv-civil-rights-act",
+      "title": "National Archives (EUA) — Civil Rights Act (1964)",
+      "url": "https://www.archives.gov/milestone-documents/civil-rights-act"
+    },
+    {
+      "id": "src-nv-britannica-apartheid",
+      "title": "Encyclopædia Britannica — Apartheid",
+      "url": "https://www.britannica.com/topic/apartheid"
+    }
+  ]
+}
