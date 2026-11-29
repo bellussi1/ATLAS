@@ -115,6 +115,15 @@ test('origens usa a seção Origem com a classificação da afirmação', () => 
   assert.equal(origens.blocks[0].items[0].classification, 'interpretação');
 });
 
+// 2ef37f4a: sem seção de origem nem de contexto, o capítulo usa fatos documentados em vez de ficar vazio.
+test('origens recorre a fatos documentados quando o grafo não tem seção de origem', () => {
+  const page = build([claim(1, 'Críticos a acusam de excesso.')]);
+  const origens = chapter(page, 'origens');
+  assert.equal(origens.coverage, 'partial');
+  assert.match(origens.gap ?? origens.partial ?? '', /fatos documentados/);
+  assert.ok(origens.blocks[0].items.length > 0);
+});
+
 test('épocas só monta cronologia com datas; contexto sem data fica parcial', () => {
   const dated = build([claim(1, 'Fundou o partido. (1905).')]);
   const epocas = chapter(dated, 'epocas');
