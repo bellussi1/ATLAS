@@ -71,29 +71,7 @@
           <p class="itinerary__coverage" role="note">{{ item.coverageNote }}</p>
         }
 
-        <div
-          class="itinerary__progress"
-          role="group"
-          [attr.aria-label]="'itinerary.progress.aria' | t"
-          [attr.data-complete]="readCount() === item.stops.length ? 'true' : null"
-        >
-          <p class="itinerary__progress-text" aria-live="polite">
-            <strong>{{
-              'itinerary.progress.count' | t: { read: readCount(), total: item.stops.length }
-            }}</strong>
-            <small>{{ 'itinerary.progress.note' | t }}</small>
-          </p>
-          <span class="itinerary__progress-bar" aria-hidden="true">
-            @for (stop of item.stops; track stop.id) {
-              <span [class.is-read]="isStopRead(stop.id)"></span>
-            }
-          </span>
-          @if (readCount()) {
-            <button type="button" class="itinerary__progress-reset" (click)="resetProgress()">
-              {{ 'itinerary.progress.reset' | t }}
-            </button>
-          }
-        </div>
+        <app-itinerary-progress [marks]="stopMarks()" (resetProgress)="resetProgress()" />
 
         @if (readCount() && nextUnreadStop(); as resume) {
           <a
@@ -281,24 +259,10 @@
                     }
 
                     <div class="stop__actions">
-                      <button
-                        type="button"
-                        class="stop__mark atlas-press"
-                        [attr.aria-pressed]="isStopRead(stop.id)"
-                        (click)="toggleStopRead(stop.id)"
-                      >
-                        <span class="stop__mark-box" aria-hidden="true">
-                          @if (isStopRead(stop.id)) {
-                            <app-icon name="check" />
-                          }
-                        </span>
-                        {{
-                          (isStopRead(stop.id)
-                            ? 'itinerary.stop.markedRead'
-                            : 'itinerary.stop.markRead'
-                          ) | t
-                        }}
-                      </button>
+                      <app-stop-mark
+                        [read]="isStopRead(stop.id)"
+                        (toggled)="toggleStopRead(stop.id)"
+                      />
                       <a
                         class="stop__link atlas-press"
                         [routerLink]="dest.commands"

@@ -1,0 +1,23 @@
+<div
+  class="progress"
+  role="group"
+  [attr.aria-label]="'itinerary.progress.aria' | t"
+  [attr.data-complete]="complete() ? 'true' : null"
+>
+  <p class="progress__text" aria-live="polite">
+    <strong>{{
+      'itinerary.progress.count' | t: { read: readCount(), total: marks().length }
+    }}</strong>
+    <small>{{ 'itinerary.progress.note' | t }}</small>
+  </p>
+  <span class="progress__bar" aria-hidden="true">
+    @for (read of marks(); track $index) {
+      <span [class.is-read]="read"></span>
+    }
+  </span>
+  @if (readCount()) {
+    <button type="button" class="progress__reset" (click)="resetProgress.emit()">
+      {{ 'itinerary.progress.reset' | t }}
+    </button>
+  }
+</div>

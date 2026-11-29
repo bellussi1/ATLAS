@@ -1283,102 +1283,6 @@
   }
 }
 
-/* Reading progress: a perforated strip of one cell per stop, filled in moss as stops are marked. */
-.itinerary__progress {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  gap: var(--space-2) var(--space-3);
-  align-items: center;
-  max-inline-size: 36rem;
-  margin-block-start: var(--space-4);
-  padding: var(--space-3);
-  border: 2px dashed var(--color-ink);
-  background: var(--color-surface-raised);
-}
-.itinerary__progress-text {
-  display: grid;
-  gap: 0.15rem;
-  margin: 0;
-  font: 700 var(--text-small) / 1.3 var(--font-sans);
-
-  small {
-    color: var(--color-ink-muted);
-    font: var(--text-small) / 1.3 var(--font-mono);
-  }
-}
-.itinerary__progress-bar {
-  display: flex;
-  grid-column: 1 / -1;
-  gap: 4px;
-  block-size: 0.85rem;
-
-  span {
-    flex: 1;
-    border: 2px solid var(--color-ink);
-    background: var(--color-canvas);
-    transition: background-color var(--motion-fast) var(--ease-out);
-  }
-
-  .is-read {
-    background: var(--color-moss);
-  }
-}
-.itinerary__progress[data-complete] {
-  border-style: solid;
-  border-color: var(--color-moss);
-}
-.itinerary__progress-reset {
-  grid-column: 2;
-  grid-row: 1;
-  min-block-size: var(--control-min-size);
-  padding: 0.35rem 0.8rem;
-  border: 2px solid var(--color-ink);
-  background: transparent;
-  color: var(--color-ink);
-  font: 700 var(--text-small) / 1 var(--font-sans);
-  cursor: pointer;
-
-  &:hover,
-  &:focus-visible {
-    background: var(--color-ink);
-    color: var(--color-canvas);
-  }
-}
-
-.stop__mark {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  min-block-size: var(--control-min-size);
-  padding: 0.45rem 0.95rem;
-  border: 2px solid var(--color-ink);
-  background: var(--color-canvas);
-  color: var(--color-ink);
-  font: 700 var(--text-small) / 1 var(--font-sans);
-  cursor: pointer;
-  transition:
-    background-color var(--motion-fast),
-    color var(--motion-fast);
-
-  &:hover,
-  &:focus-visible {
-    background: var(--color-ochre-paper);
-  }
-
-  &[aria-pressed='true'] {
-    border-color: var(--color-moss);
-    background: var(--color-moss);
-    color: var(--color-on-strong-surface);
-  }
-}
-.stop__mark-box {
-  display: inline-grid;
-  place-items: center;
-  inline-size: 1.1rem;
-  block-size: 1.1rem;
-  border: 2px solid currentcolor;
-}
-
 .itinerary-index__item.is-read .itinerary-index__marker,
 .roadmap-overview__node.is-read .roadmap-overview__pin,
 .roadmap-item.is-read .roadmap-node__pin {
@@ -1392,8 +1296,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .itinerary__start,
-  .itinerary__progress-bar span,
-  .stop__mark,
   .itinerary-index__marker,
   .roadmap-overview__pin,
   .roadmap-node__pin,

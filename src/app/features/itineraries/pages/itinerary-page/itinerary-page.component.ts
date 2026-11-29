@@ -26,6 +26,8 @@ import { ContentRepository } from '@core/content/repositories/content-repository
 import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { readingPath } from '@core/routing/reading-routes';
+import { ItineraryProgressComponent } from '@itineraries/components/itinerary-progress/itinerary-progress.component';
+import { StopMarkComponent } from '@itineraries/components/stop-mark/stop-mark.component';
 import {
   type Itinerary,
   type ItineraryDestination,
@@ -109,6 +111,8 @@ interface RelatedItinerary {
     AtlasIconComponent,
     AtlasSealComponent,
     AtlasStampComponent,
+    ItineraryProgressComponent,
+    StopMarkComponent,
     TranslatePipe,
   ],
   templateUrl: './itinerary-page.component.html',
@@ -375,6 +379,10 @@ export class ItineraryPageComponent {
     return new Set([...this.progress.readStops(item.slug)].filter((id) => known.has(id)));
   });
   readonly readCount = computed(() => this.readStops().size);
+  /** Read state of each stop, in order, for the progress strip. */
+  readonly stopMarks = computed(
+    () => this.itinerary()?.stops.map((stop) => this.readStops().has(stop.id)) ?? [],
+  );
   /** First stop not yet marked: where the roadmap resumes. */
   readonly nextUnreadStop = computed(
     () => this.itinerary()?.stops.find((stop) => !this.readStops().has(stop.id)) ?? null,
