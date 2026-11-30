@@ -52,15 +52,15 @@ Known gaps are declared at chapter level instead of being filled with generic te
 
 ## The content, in numbers
 
-From the published `v0.9.0` release ([changelog](https://atlas.bellussi.dev/changelog)):
+From the published `v0.24.0` release ([changelog](https://atlas.bellussi.dev/changelog)):
 
-|                                            |                                                                                                                 |
-| ------------------------------------------ | --------------------------------------------------------------------------------------------------------------- |
-| **1,318** entities                         | people, works, concepts, events, institutions, parties, places, ideologies (`1,316` visible nodes in the graph) |
-| **12,146** claims                          | every one with a citation                                                                                       |
-| **1,482** sources                          |                                                                                                                 |
-| **3,138** typed relations                  | `2,955` documented, `2,630` visible links in `/grafos`                                                          |
-| **14** listed readings, **21** itineraries | 168 chapters (12 per reading)                                                                                   |
+|                                       |                                                                            |
+| ------------------------------------- | -------------------------------------------------------------------------- |
+| **1,510** entities                    | people, works, concepts, events, institutions, parties, places, ideologies |
+| **13,350** claims                     | every one with a citation                                                  |
+| **2,016** sources                     |                                                                            |
+| **4,339** typed relations             | `4,196` backed by evidence                                                 |
+| **187** readings, **110** itineraries | across `26` collections                                                    |
 
 ## Four views of the same graph
 
@@ -113,30 +113,46 @@ Open `http://localhost:4200`. `npm run setup` prepares everything in one go (dep
 
 ```mermaid
 flowchart TB
-  subgraph sources["1 · Sources & Curation"]
+  subgraph ingest["1 · Ingestion (reproducible, never publishes)"]
     direction LR
-    W["Wikipedia · Wikidata · Commons"] -->|"reproducible ingestion"| S["Versioned snapshots"]
-    E["Editorial curation<br/>JSON + sources"]
+    WM["Wikipedia · Wikidata · Commons"] -->|"ingest:* · wiki:extract"| SN["Versioned snapshots<br/>raw/ in R2"]
+    FC["Firecrawl<br/>allowlisted sites"] -->|"firecrawl:extract"| SN
+    SN --> TP["Tradition pipeline<br/>npm run tradicao · gated stages"]
+    SN --> RAG["Local RAG · Ollama<br/>bge-m3 + reranker"]
   end
 
-  subgraph pipeline["2 · Validation & Content Build"]
+  subgraph review["2 · Drafts & Review"]
     direction LR
-    V{"Zod validation<br/>IDs, slugs, refs, licenses"} -->|"content:build"| G["Compiled artifacts<br/>manifest, search, graph"]
-    G -->|"content:publish"| R[("Cloudflare R2<br/>immutable hash objects")]
+    TP --> DR[("atlas-drafts<br/>private bucket")]
+    RAG -->|"relations · claims · gaps"| DR
+    DR --> HR{"Review<br/>human or labelled AI"}
+    HR -->|"approved"| CT["content/<br/>JSON + translations"]
+    ED["Editorial curation"] --> CT
   end
 
-  subgraph delivery["3 · Static Build & Delivery"]
+  subgraph build["3 · Validation & Compilation"]
     direction LR
-    C["Local content cache<br/>SHA-256 verified"] --> A["Angular 21<br/>Signals · standalone"]
-    A -->|"prerender"| H["Static site<br/>no API at read time"]
+    CT --> ZV{"Zod + invariants<br/>IDs, refs, licenses"}
+    ZV -->|"content:build · SHA-256 cache"| GA["Compiled artifacts<br/>manifest, search, graph, reading packages"]
+    GA -.->|"content:links"| CT
   end
 
-  S --> V
-  E --> V
-  R -->|"content:fetch"| C
+  subgraph publish["4 · Publication (human decision)"]
+    direction LR
+    GA -->|"content:publish"| R2[("atlas-public R2<br/>c/&lt;sha256&gt; · m/&lt;sha256&gt;")]
+    R2 --- PT["pointer.json<br/>only mutable object"]
+    R2 --> WK["Content Worker<br/>CDN in front of R2"]
+  end
+
+  subgraph deliver["5 · Static Build & Delivery"]
+    direction LR
+    WK -->|"prebuild: content:fetch"| CC["Local cache<br/>size + SHA-256 checked"]
+    CC --> NG["Angular 21 build<br/>prerender + headers + SEO"]
+    NG -->|"CI on master · deploy-pages"| CP["Cloudflare Pages<br/>atlas.bellussi.dev"]
+  end
 ```
 
-- **Static-first and content-addressed.** Compiled content is published to R2 as immutable objects (`c/<sha256>.json`, `m/<sha256>.<ext>`), including self-contained per-reading packages (`readingPackages`) and `1,078` mirrored Wikimedia images. Only `pointer.json` is mutable. The build fetches the pinned release, checking size and SHA-256, and prerenders `1,413` published routes. There is no API at reading time.
+- **Static-first and content-addressed.** Compiled content is published to R2 as immutable objects (`c/<sha256>.json`, `m/<sha256>.<ext>`), including self-contained per-reading packages (`readingPackages`) and mirrored Wikimedia images. Only `pointer.json` is mutable. The build fetches the pinned release, checking size and SHA-256, and prerenders every published route. There is no API at reading time.
 - **Validated before it compiles.** Zod schemas check IDs, slugs, references and asset licenses.
 - **Angular 21.** Signals, standalone components, and TransferState so hydration does not download content twice.
 - **Enforced boundaries.** A custom ESLint rule (`architecture/boundaries`) keeps `core`, `shared` and features apart and blocks import cycles.
