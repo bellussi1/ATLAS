@@ -52,7 +52,7 @@
     "ingest:fetch-raw": "node scripts/ingestion/fetch-raw.mjs",
     "ingest:publish-raw": "node scripts/ingestion/publish-raw.mjs",
     "ingest:compress-raw": "node scripts/ingestion/compress-raw.mjs",
-    "test:ingestion": "node --test scripts/ingestion/wikimedia/*.spec.mjs scripts/ingestion/wiki-extract/*.spec.mjs scripts/ingestion/firecrawl/*.spec.mjs",
+    "test:ingestion": "node --test scripts/ingestion/*.spec.mjs scripts/ingestion/wikimedia/*.spec.mjs scripts/ingestion/wiki-extract/*.spec.mjs scripts/ingestion/firecrawl/*.spec.mjs",
     "firecrawl:extract": "node scripts/ingestion/firecrawl/extract.mjs",
     "firecrawl:discover": "node scripts/ingestion/firecrawl/discover.mjs",
     "wiki:extract": "node scripts/wiki-extract.mjs",
