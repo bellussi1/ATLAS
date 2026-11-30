@@ -223,4 +223,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'nelson-mandela': readingSource('nelson-mandela'),
   'martin-luther-king-jr': readingSource('martin-luther-king-jr'),
   'willy-brandt': readingSource('willy-brandt'),
+  'olof-palme': readingSource('olof-palme'),
+  'antonio-gramsci': readingSource('antonio-gramsci'),
+  'malcolm-x': readingSource('malcolm-x'),
+  'simon-bolivar': readingSource('simon-bolivar'),
+  'oswaldo-aranha': readingSource('oswaldo-aranha'),
+  'julio-prestes': readingSource('julio-prestes'),
+  'tancredo-neves': readingSource('tancredo-neves'),
+  papado: readingSource('papado'),
 };

@@ -5895,6 +5895,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'olof-palme',
+    label: 'Olof Palme',
+    metaDescription:
+      'Olof Palme: o primeiro-ministro sueco da social-democracia escandinava, crítico da Guerra do Vietnã e do apartheid, assassinado em Estocolmo em 1986 num crime até hoje discutido.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que era o modelo sueco?',
+        reason: 'Liga Palme ao Estado social escandinavo.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'aprofundamento',
+        question: 'Por que a Suécia rompeu com Washington por causa do Vietnã?',
+        reason: 'Aprofunda o discurso de 1972 e o congelamento das relações.',
+      },
+      {
+        slug: 'internacional-socialista',
+        relation: 'continuidade',
+        question: 'Como os social-democratas nórdicos agiam no mundo?',
+        reason: 'Liga Palme à rede social-democrata internacional.',
+      },
+    ],
+  },
+  {
+    slug: 'antonio-gramsci',
+    label: 'Antonio Gramsci',
+    metaDescription:
+      'Antonio Gramsci: o fundador do Partido Comunista Italiano preso pelo fascismo, autor dos Cadernos do cárcere e da teoria da hegemonia cultural, do intelectual orgânico e da guerra de posição.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'O que Gramsci acrescentou ao marxismo?',
+        reason: 'Aprofunda a teoria marxista da cultura e do Estado.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'contraste',
+        question: 'Por que o fascismo quis calar Gramsci?',
+        reason: 'Contrasta o pensador preso com o regime que o prendeu.',
+      },
+      {
+        slug: 'internacional-comunista',
+        relation: 'continuidade',
+        question: 'Qual era a relação de Gramsci com Moscou?',
+        reason: 'Liga Gramsci ao movimento comunista internacional.',
+      },
+    ],
+  },
+  {
+    slug: 'malcolm-x',
+    label: 'Malcolm X',
+    metaDescription:
+      'Malcolm X: o ministro muçulmano e nacionalista negro que defendeu a autodefesa contra o racismo, divergiu de Martin Luther King, rompeu com a Nação do Islã e foi assassinado em 1965.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'martin-luther-king-jr',
+        relation: 'divergencia',
+        lead: true,
+        question: 'Malcolm X e King eram opostos?',
+        reason: 'Contrapõe a autodefesa à não violência.',
+      },
+      {
+        slug: 'pan-africanismo',
+        relation: 'continuidade',
+        question: 'Como Malcolm X ligou a luta americana à África?',
+        reason: 'Liga seu nacionalismo negro ao pan-africanismo.',
+      },
+      {
+        slug: 'islamismo',
+        relation: 'aprofundamento',
+        question: 'Qual o lugar do islã no movimento negro americano?',
+        reason: 'Aprofunda a conversão e a trajetória religiosa de Malcolm X.',
+      },
+    ],
+  },
+  {
+    slug: 'simon-bolivar',
+    label: 'Simón Bolívar',
+    metaDescription:
+      'Simón Bolívar: o Libertador das independências sul-americanas, a Carta da Jamaica, a Grã-Colômbia, o Congresso do Panamá, sua morte em 1830 e o bolivarianismo como símbolo disputado.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'colonizacao-espanhola-da-america',
+        relation: 'contraste',
+        lead: true,
+        question: 'Contra que ordem colonial Bolívar lutou?',
+        reason: 'Contrasta as independências com o domínio espanhol.',
+      },
+      {
+        slug: 'republicanismo',
+        relation: 'continuidade',
+        question: 'Que república Bolívar queria?',
+        reason: 'Liga suas constituições ao republicanismo do século XIX.',
+      },
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'aprofundamento',
+        question: 'Por que Chávez se dizia bolivariano?',
+        reason: 'Aprofunda o uso político da figura de Bolívar no século XXI.',
+      },
+    ],
+  },
+  {
+    slug: 'oswaldo-aranha',
+    label: 'Oswaldo Aranha',
+    metaDescription:
+      'Oswaldo Aranha: o articulador da Revolução de 1930 e chanceler de Vargas que levou o Brasil ao lado dos Aliados na Segunda Guerra e presidiu a Assembleia da ONU que votou a partilha da Palestina.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'getulio-vargas',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Qual foi o papel de Aranha ao lado de Vargas?',
+        reason: 'Liga Aranha ao líder que acompanhou por duas décadas.',
+      },
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Como o Brasil escolheu o lado dos Aliados?',
+        reason: 'Aprofunda a ruptura com o Eixo em 1942.',
+      },
+      {
+        slug: 'revolucao-de-1930',
+        relation: 'aprofundamento',
+        question: 'Quem organizou a Revolução de 1930?',
+        reason: 'Aprofunda o papel de Aranha na conspiração.',
+      },
+    ],
+  },
+  {
+    slug: 'julio-prestes',
+    label: 'Júlio Prestes',
+    metaDescription:
+      'Júlio Prestes: o paulista eleito presidente em 1930 e impedido de tomar posse pela Revolução de 1930, último presidente eleito da Primeira República.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-republica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como funcionava a política dos governadores?',
+        reason: 'Liga Prestes ao sistema que representava.',
+      },
+      {
+        slug: 'revolucao-de-1930',
+        relation: 'contraste',
+        question: 'A Revolução de 1930 derrubou um presidente eleito?',
+        reason: 'Contrasta o resultado das urnas com o movimento armado.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'contraste',
+        question: 'Por que Vargas perdeu a eleição e ganhou o poder?',
+        reason: 'Contrasta os dois candidatos de 1930.',
+      },
+    ],
+  },
+  {
+    slug: 'tancredo-neves',
+    label: 'Tancredo Neves',
+    metaDescription:
+      'Tancredo Neves: o político mineiro que foi ministro de Vargas, primeiro-ministro em 1961, líder da oposição moderada e presidente eleito em 1985, morto antes de tomar posse.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a transição foi negociada?',
+        reason: 'Liga Tancredo à saída negociada da ditadura.',
+      },
+      {
+        slug: 'diretas-ja',
+        relation: 'aprofundamento',
+        question: 'Por que as Diretas Já não venceram?',
+        reason: 'Aprofunda a campanha derrotada que levou à eleição indireta.',
+      },
+      {
+        slug: 'movimento-democratico-brasileiro',
+        relation: 'continuidade',
+        question: 'Qual foi o papel do MDB na abertura?',
+        reason: 'Liga Tancredo ao partido da oposição consentida.',
+      },
+    ],
+  },
+  {
+    slug: 'papado',
+    label: 'Papado',
+    metaDescription:
+      'Papado: o ofício do bispo de Roma, sua história da Antiguidade ao Vaticano II, o poder temporal, a infalibilidade, a doutrina social, os conclaves e a eleição de Leão XIV em 2025.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'papa-francisco',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'O que Francisco mudou no papado?',
+        reason: 'Aprofunda o pontificado recente mais estudado.',
+      },
+      {
+        slug: 'reforma-protestante',
+        relation: 'contraste',
+        question: 'Por que os reformadores rejeitaram o papa?',
+        reason: 'Contrasta o primado romano com a ruptura protestante.',
+      },
+      {
+        slug: 'democracia-crista',
+        relation: 'continuidade',
+        question: 'Como a doutrina social da Igreja inspirou partidos?',
+        reason: 'Liga as encíclicas sociais à democracia cristã.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

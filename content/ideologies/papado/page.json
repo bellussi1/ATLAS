@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-papado",
+  "slug": "papado",
+  "kind": "instituicao",
+  "classificationNote": "Leitura preparada na Onda 49 ([conferência de IA]). O papado, de Pedro a Leão XIV; sem revisão humana.",
+  "title": "Papado",
+  "kicker": "A mais antiga monarquia do mundo",
+  "summary": "O papado, ofício do bispo de Roma considerado pela tradição católica sucessor de Pedro, é uma das instituições mais antigas e contínuas da história; atravessou o império romano, a Idade Média, a Reforma e as revoluções modernas, perdeu e reconquistou poder temporal e chegou ao século XXI com a eleição de Leão XIV, em 2025.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-30"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 49 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "O papa é o bispo de Roma e chefe da Igreja Católica. Desde os primórdios do cristianismo, o bispo de Roma é considerado sucessor de Pedro, que, segundo a tradição, foi o primeiro papa.",
+        "O papado é uma das instituições mais antigas e contínuas da história da humanidade, com influência religiosa, cultural e política ao longo de quase dois milênios.",
+        "Segundo a tradição católica, o papa tem autoridade para governar toda a Igreja na Terra. O ofício pontifício é vitalício, e o papa é também o chefe de Estado da Cidade do Vaticano.",
+        "A escolha do papa é feita pelo Colégio dos Cardeais reunido no conclave. Em 8 de maio de 2025, foi eleito Leão XIV, sucessor de Francisco."
+      ],
+      "question": "Como uma instituição sobreviveu a dois mil anos de mudanças?",
+      "bridge": "O capítulo seguinte acompanha as origens.",
+      "sourceIds": ["src-wiki-topic-papa"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "A tradição católica afirma que Jesus confiou a Pedro a liderança da Igreja e que Pedro foi martirizado em Roma, onde estaria sepultado sob a basílica de São Pedro.",
+        "A questão é debatida: alguns historiadores argumentam que Pedro nunca foi realmente a Roma, enquanto outros estudiosos concluem que ele foi de fato martirizado na cidade.",
+        "Nos primeiros séculos, os bispos de Roma tinham prestígio por estarem na capital do império e na igreja ligada a Pedro e Paulo, mas sua autoridade sobre as outras igrejas era limitada e discutida.",
+        "Com a conversão de Constantino, no século IV, e a queda do império no Ocidente, no século V, os papas ganharam papel político, negociando com reis bárbaros e assumindo funções de governo em Roma.",
+        "No século VIII, a doação do rei franco Pepino criou os Estados Pontifícios, território governado pelos papas na Itália central por mais de mil anos."
+      ],
+      "question": "Pedro esteve em Roma?",
+      "bridge": "Os princípios mostram a doutrina do papado.",
+      "sourceIds": ["src-wiki-topic-papa"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O fundamento do papado é o primado de Pedro: a ideia de que o papa, como sucessor do apóstolo, tem autoridade suprema sobre a Igreja universal.",
+        "Na Idade Média, papas como Gregório VII e Inocêncio III defenderam a superioridade do poder espiritual sobre o poder dos reis e imperadores.",
+        "O Concílio Vaticano I, em 1870, definiu o dogma da infalibilidade papal: quando o papa proclama solenemente uma doutrina de fé ou moral, não pode errar.",
+        "A partir do fim do século XIX, os papas desenvolveram a doutrina social da Igreja, que critica tanto o liberalismo econômico sem freios quanto o socialismo e defende a dignidade do trabalho.",
+        "O Concílio Vaticano II, entre 1962 e 1965, valorizou a colegialidade dos bispos, o diálogo com o mundo moderno e com outras religiões e a liberdade religiosa."
+      ],
+      "question": "O papa é infalível?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-papa", "src-wiki-topic-igreja-catolica"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-igreja-catolica"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Conclave é a reunião dos cardeais, em local fechado, para eleger o papa. A palavra vem do latim com chave, porque os eleitores ficam isolados até a escolha.",
+        "Infalibilidade papal é o dogma segundo o qual o papa não erra quando define solenemente uma doutrina de fé ou moral, prerrogativa usada raras vezes.",
+        "Encíclica é a carta solene do papa aos bispos e fiéis, instrumento principal de seu ensino sobre temas religiosos, morais e sociais.",
+        "Estados Pontifícios foram os territórios governados pelos papas na Itália, do século VIII a 1870, quando Roma foi incorporada ao Reino da Itália.",
+        "Santa Sé é a entidade jurídica que representa o papa e o governo central da Igreja nas relações internacionais, distinta do Estado da Cidade do Vaticano."
+      ],
+      "question": "Qual a diferença entre Santa Sé e Vaticano?",
+      "bridge": "A cronologia acompanha a história do papado.",
+      "sourceIds": ["src-wiki-topic-papa"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 1059, a eleição do papa passou a ser reservada ao Colégio dos Cardeais da Igreja Romana, para reduzir a interferência de imperadores e famílias nobres.",
+        "Em 1054, a ruptura entre Roma e Constantinopla separou a Igreja Católica da Igreja Ortodoxa. Entre 1309 e 1377, os papas residiram em Avinhão, sob influência francesa, e depois a Igreja viveu o Grande Cisma, com dois e até três papas.",
+        "No século XVI, a Reforma Protestante rejeitou a autoridade papal, e a Igreja respondeu com o Concílio de Trento e a Contrarreforma.",
+        "Em 1870, Roma foi tomada pelo Reino da Itália, e os papas se declararam prisioneiros no Vaticano. Em 1891, Leão XIII publicou a encíclica Rerum Novarum, sobre a questão operária.",
+        "Em 1929, o Tratado de Latrão estabeleceu a independência do Vaticano. Em 1937, Pio XI emitiu a encíclica Mit brennender Sorge, contra a ideologia nazista. O Concílio Vaticano II, entre 1962 e 1965, renovou a Igreja.",
+        "João Paulo II, polonês, papa de 1978 a 2005, teve papel importante na queda do comunismo na Europa do Leste. Bento XVI renunciou em 2013, e Francisco, argentino, governou até 2025. Em 8 de maio de 2025, foi eleito Leão XIV, o primeiro papa nascido nos Estados Unidos."
+      ],
+      "question": "Por que a renúncia de Bento XVI foi histórica?",
+      "bridge": "O capítulo seguinte apresenta papas e críticos.",
+      "sourceIds": ["src-wiki-topic-papa", "src-wiki-topic-papa-francisco"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-papa-francisco"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Gregório VII, no século XI, liderou a reforma gregoriana e a luta contra a interferência dos imperadores na nomeação de bispos, conhecida como querela das investiduras.",
+        "Martinho Lutero, monge alemão, contestou a autoridade do papa e as indulgências em 1517 e deu início à Reforma Protestante.",
+        "Leão XIII, com a Rerum Novarum, inaugurou a doutrina social da Igreja e influenciou movimentos operários católicos e partidos democratas-cristãos.",
+        "Pio XII, papa durante a Segunda Guerra Mundial, é alvo de um debate histórico sobre seu silêncio público diante do Holocausto e sobre as ações discretas de proteção a judeus.",
+        "João XXIII convocou o Concílio Vaticano II, e João Paulo II, Bento XVI e Francisco marcaram o papado recente, com ênfases diferentes sobre doutrina, política e sociedade."
+      ],
+      "question": "Pio XII se calou diante do Holocausto?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": ["src-wiki-topic-reforma-protestante", "src-wiki-topic-papa"],
+      "review": null,
+      "gap": "Verbetes dedicados de Gregório VII, Leão XIII, Pio XII e João Paulo II aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para a tradição católica, o papado é instituição divina, garantia da unidade da Igreja e da fidelidade à doutrina ao longo dos séculos.",
+        "Para as igrejas ortodoxas, o bispo de Roma tem primazia de honra, mas não jurisdição sobre as outras igrejas, divergência que está na origem do cisma de 1054.",
+        "Para as igrejas protestantes, a autoridade papal não tem fundamento bíblico, e a Reforma rompeu com ela em nome da autoridade das Escrituras.",
+        "Para historiadores, o papado é também uma instituição política, que negociou com impérios, monarquias, ditaduras e democracias, com momentos de grande poder e de crise.",
+        "Para críticos contemporâneos, a instituição enfrenta problemas de transparência, de governança financeira e de resposta aos abusos sexuais cometidos por clérigos."
+      ],
+      "question": "O papado é instituição religiosa ou política?",
+      "bridge": "As experiências mostram o papado em ação.",
+      "sourceIds": ["src-wiki-topic-papa", "src-wiki-topic-reforma-protestante"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "Os conclaves modernos seguem regras rígidas: os cardeais com menos de 80 anos votam na Capela Sistina, e a fumaça branca anuncia ao mundo a eleição de um novo papa.",
+        "A Rerum Novarum inspirou sindicatos católicos, leis trabalhistas e partidos democratas-cristãos, e a doutrina social foi retomada por encíclicas posteriores sobre desenvolvimento, paz e meio ambiente.",
+        "A Mit brennender Sorge, de 1937, foi lida em igrejas alemãs e condenou o racismo e a idolatria do Estado, embora o Vaticano tivesse assinado uma concordata com o regime nazista em 1933.",
+        "As viagens de João Paulo II à Polônia, a partir de 1979, fortaleceram o movimento Solidariedade e são vistas como fator na queda dos regimes comunistas.",
+        "A renúncia de Bento XVI, em 2013, a primeira em quase seis séculos, abriu um precedente e mudou a percepção do papado como cargo necessariamente vitalício."
+      ],
+      "question": "Um papa pode ajudar a derrubar um regime?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-papa"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata da origem do papado: historiadores discutem a presença de Pedro em Roma e o momento em que o primado romano se consolidou.",
+        "O segundo trata do poder temporal: a perda dos Estados Pontifícios em 1870 é vista por uns como libertação para a missão espiritual e por outros como perda de independência, compensada pelo Tratado de Latrão.",
+        "O terceiro trata das relações com os regimes autoritários do século XX, das concordatas com Mussolini e Hitler ao papel de Pio XII durante a guerra.",
+        "O quarto trata da centralização: o Vaticano II valorizou a colegialidade dos bispos, mas o governo da Igreja continuou muito centralizado em Roma.",
+        "Há também o debate sobre os abusos sexuais, a transparência financeira e o papel das mulheres, temas que pressionam o papado no século XXI."
+      ],
+      "question": "O papado pode se reformar?",
+      "bridge": "O capítulo seguinte liga o papado a outras leituras.",
+      "sourceIds": ["src-wiki-topic-papa"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O papado dialoga com o papa Francisco e a democracia cristã, com a Reforma Protestante, com o fascismo e o nazismo e com a queda do comunismo.",
+        "Liga-se também ao divórcio e à doutrina católica sobre o casamento."
+      ],
+      "question": "Como a Igreja influencia a política moderna?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-papa-francisco", "src-wiki-topic-democracia-crista"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-papa"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "A Rerum Novarum e os documentos do Concílio Vaticano II são fontes centrais. Histórias do papado, como a de Eamon Duffy, apresentam sua trajetória.",
+        "Estudos sobre Pio XII e sobre a diplomacia vaticana permitem comparar perspectivas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-papa"],
+      "review": null,
+      "gap": "Referências completas dos documentos e histórias aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre o papado, a Igreja Católica, o papa Francisco, a Reforma Protestante e a democracia cristã.",
+        "As interpretações sobre o papado são atribuídas a tradições religiosas e historiadores identificados."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-papa",
+            "src-wiki-topic-igreja-catolica",
+            "src-wiki-topic-papa-francisco",
+            "src-wiki-topic-reforma-protestante",
+            "src-wiki-topic-democracia-crista"
+          ]
+        }
+      ]
+    }
+  ]
+}

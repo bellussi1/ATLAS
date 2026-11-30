@@ -1222,6 +1222,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Nascimento em Lübeck como Herbert Frahm, militância socialista, exílio na Noruega e na Suécia, retorno, prefeitura de Berlim e o Muro, grande coalizão, chancelaria, Ostpolitik, genuflexão de Varsóvia, Nobel, reformas internas, caso Guillaume, Internacional Socialista e Comissão Norte-Sul.',
   },
+  {
+    slug: 'olof-palme',
+    title: 'Olof Palme',
+    summary:
+      'Família aristocrática em Estocolmo, estudos nos Estados Unidos, juventude social-democrata, assessor de Tage Erlander, primeiro-ministro em 1969, reforma constitucional, Vietnã e o discurso de 1972, visita a Cuba, derrota de 1976, fundos dos assalariados, volta em 1982, Comissão Palme e assassinato de 1986.',
+  },
+  {
+    slug: 'antonio-gramsci',
+    title: 'Antonio Gramsci',
+    summary:
+      'Infância na Sardenha, Universidade de Turim, Partido Socialista, L’Ordine Nuovo e conselhos de fábrica, fundação do Partido Comunista em 1921, Moscou e a Internacional, prisão em 1926, julgamento, Cadernos do cárcere, hegemonia, intelectual orgânico, guerra de posição, morte em 1937 e recepção no Brasil.',
+  },
+  {
+    slug: 'malcolm-x',
+    title: 'Malcolm X',
+    summary:
+      'Infância em Omaha e Michigan, morte do pai, juventude em Boston e no Harlem, prisão e conversão, Nação do Islã, ministro no Harlem, crítica à integração, ruptura em 1964, peregrinação a Meca, Organização para a Unidade Afro-Americana, assassinato em 1965 e a autobiografia.',
+  },
+  {
+    slug: 'simon-bolivar',
+    title: 'Simón Bolívar',
+    summary:
+      'Família criolla em Caracas, formação com Simón Rodríguez, juramento de Roma, primeira república venezuelana, Campanha Admirável, guerra de morte, Carta da Jamaica, apoio do Haiti, Angostura, Boyacá, Grã-Colômbia, Carabobo, Ayacucho, Bolívia, Congresso do Panamá, ditadura, dissolução e morte em 1830.',
+  },
+  {
+    slug: 'oswaldo-aranha',
+    title: 'Oswaldo Aranha',
+    summary:
+      'Origem em Alegrete, advocacia e política gaúcha, Aliança Liberal, Revolução de 1930, ministérios da Justiça e da Fazenda, embaixada em Washington, chancelaria, disputa com os militares germanófilos, Conferência do Rio de 1942, presidência da Assembleia Geral da ONU, partilha da Palestina e volta à Fazenda em 1953.',
+  },
+  {
+    slug: 'julio-prestes',
+    title: 'Júlio Prestes',
+    summary:
+      'Nascimento em Itapetininga, direito em São Paulo, Partido Republicano Paulista, deputado estadual e federal, governo de São Paulo, indicação de Washington Luís, ruptura do café com leite, eleição de 1930, acusações de fraude, Revolução de 1930, exílio, volta e morte em 1946.',
+  },
+  {
+    slug: 'tancredo-neves',
+    title: 'Tancredo Neves',
+    summary:
+      'Nascimento em São João del-Rei, vereador em 1935, PSD, ministério da Justiça de Vargas, crise de 1954, primeiro-ministro em 1961, oposição moderada à ditadura no MDB, Partido Popular e PMDB, governo de Minas, Diretas Já, Aliança Democrática, Colégio Eleitoral, doença, morte em 1985 e a versão sobre a causa da morte.',
+  },
+  {
+    slug: 'papado',
+    title: 'Papado',
+    summary:
+      'Sucessão de Pedro e debate histórico, primado de Roma, Estados Pontifícios, reforma gregoriana e eleição pelos cardeais em 1059, cisma do Oriente, papado de Avinhão, Grande Cisma, Reforma, infalibilidade de 1870, Rerum Novarum, Tratado de Latrão, Pio XI e o nazismo, Vaticano II, João Paulo II, Francisco e Leão XIV.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

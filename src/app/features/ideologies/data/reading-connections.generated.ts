@@ -193,6 +193,21 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Antissemitismo trata de Reforma Protestante no capítulo “Origens e formação”.',
     },
   ],
+  'antonio-gramsci': [
+    {
+      slug: 'karl-marx',
+      relation: 'continuidade',
+      question: 'O que passa de Antonio Gramsci para Karl Marx, e o que muda no caminho?',
+      reason: 'No acervo, Antonio Gramsci é listado no Wikidata como influenciado por Karl Marx.',
+    },
+    {
+      slug: 'norberto-bobbio',
+      relation: 'aprofundamento',
+      question: 'Que contexto Norberto Bobbio acrescenta ao que se leu em Antonio Gramsci?',
+      reason:
+        'A leitura de Norberto Bobbio retoma Antonio Gramsci no capítulo “Pensadores e obras”.',
+    },
+  ],
   apartheid: [
     {
       slug: 'nelson-mandela',
@@ -224,18 +239,18 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Aquecimento global trata de Ecossocialismo no capítulo “Correntes e vertentes”.',
     },
     {
-      slug: 'papa-francisco',
-      relation: 'aprofundamento',
-      question: 'Que contexto Papa Francisco acrescenta ao que se leu em Aquecimento global?',
-      reason:
-        'A leitura de Papa Francisco retoma Aquecimento global no capítulo “Conceitos e palavras-chave”.',
-    },
-    {
       slug: 'guerra-fria',
       relation: 'aprofundamento',
       question: 'Que contexto Guerra Fria acrescenta ao que se leu em Aquecimento global?',
       reason:
         'A leitura de Aquecimento global trata de Guerra Fria no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'papa-francisco',
+      relation: 'aprofundamento',
+      question: 'Que contexto Papa Francisco acrescenta ao que se leu em Aquecimento global?',
+      reason:
+        'A leitura de Papa Francisco retoma Aquecimento global no capítulo “Conceitos e palavras-chave”.',
     },
   ],
   'augusto-pinochet': [
@@ -445,6 +460,16 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Ditadura militar brasileira retoma Colonialismo e imperialismo no capítulo “Conexões com outras tradições”.',
     },
   ],
+  'colonizacao-espanhola-da-america': [
+    {
+      slug: 'simon-bolivar',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Simón Bolívar acrescenta ao que se leu em Colonização espanhola da América?',
+      reason:
+        'A leitura de Colonização espanhola da América trata de Simón Bolívar no capítulo “História e épocas”.',
+    },
+  ],
   'comunismo-de-conselhos': [
     {
       slug: 'revolucao-hungara-de-1956',
@@ -506,6 +531,14 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
     },
   ],
   'constituinte-de-1987': [
+    {
+      slug: 'tancredo-neves',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Tancredo Neves acrescenta ao que se leu em Assembleia Nacional Constituinte de 1987?',
+      reason:
+        'A leitura de Assembleia Nacional Constituinte de 1987 trata de Tancredo Neves no capítulo “Origens e formação”.',
+    },
     {
       slug: 'luiz-inacio-lula-da-silva',
       relation: 'aprofundamento',
@@ -669,17 +702,17 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'direitos-civis': [
     {
-      slug: 'martin-luther-king-jr',
-      relation: 'aprofundamento',
-      question: 'Que contexto Martin Luther King Jr. acrescenta ao que se leu em Direitos civis?',
-      reason: 'No acervo, Martin Luther King Jr. liderou o movimento pelos Direitos civis.',
-    },
-    {
       slug: 'guerra-civil-americana',
       relation: 'aprofundamento',
       question: 'Que contexto Guerra Civil Americana acrescenta ao que se leu em Direitos civis?',
       reason:
         'A leitura de Direitos civis trata de Guerra Civil Americana no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'martin-luther-king-jr',
+      relation: 'aprofundamento',
+      question: 'Que contexto Martin Luther King Jr. acrescenta ao que se leu em Direitos civis?',
+      reason: 'No acervo, Martin Luther King Jr. liderou o movimento pelos Direitos civis.',
     },
     {
       slug: 'bernie-sanders',
@@ -722,10 +755,10 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Fernando Henrique Cardoso participou de Diretas Já.',
     },
     {
-      slug: 'lei-da-anistia',
+      slug: 'tancredo-neves',
       relation: 'aprofundamento',
-      question: 'Que contexto Lei da Anistia acrescenta ao que se leu em Diretas Já?',
-      reason: 'A leitura de Diretas Já trata de Lei da Anistia no capítulo “Origens e formação”.',
+      question: 'Que contexto Tancredo Neves acrescenta ao que se leu em Diretas Já?',
+      reason: 'A leitura de Diretas Já trata de Tancredo Neves no capítulo “História e épocas”.',
     },
   ],
   'dissolucao-da-uniao-sovietica': [
@@ -799,6 +832,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'era-vargas': [
     {
+      slug: 'julio-prestes',
+      relation: 'divergencia',
+      question: 'Em que ponto Júlio Prestes e Era Vargas se separam?',
+      reason: 'No acervo, Era Vargas impediu Júlio Prestes.',
+    },
+    {
       slug: 'estado',
       relation: 'continuidade',
       question: 'O que passa de Era Vargas para Estado, e o que muda no caminho?',
@@ -809,12 +848,6 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       relation: 'aprofundamento',
       question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em Era Vargas?',
       reason: 'No acervo, Era Vargas associado a Getúlio Vargas.',
-    },
-    {
-      slug: 'revolucao',
-      relation: 'continuidade',
-      question: 'O que passa de Era Vargas para Revolução, e o que muda no caminho?',
-      reason: 'No acervo, Era Vargas influenciou Revolução.',
     },
   ],
   'escandalo-do-mensalao': [
@@ -913,16 +946,16 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Evo Morales influenciou Estado.',
     },
     {
+      slug: 'olof-palme',
+      relation: 'continuidade',
+      question: 'O que passa de Estado para Olof Palme, e o que muda no caminho?',
+      reason: 'No acervo, Olof Palme influenciou Estado.',
+    },
+    {
       slug: 'paul-von-hindenburg',
       relation: 'aprofundamento',
       question: 'Que contexto Paul von Hindenburg acrescenta ao que se leu em Estado?',
       reason: 'No acervo, Paul von Hindenburg associado a Estado.',
-    },
-    {
-      slug: 'era-vargas',
-      relation: 'continuidade',
-      question: 'O que passa de Estado para Era Vargas, e o que muda no caminho?',
-      reason: 'No acervo, Era Vargas influenciou Estado.',
     },
   ],
   'estado-de-direito': [
@@ -1007,6 +1040,13 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'Que contexto Partido Comunista Brasileiro acrescenta ao que se leu em Eurico Gaspar Dutra?',
       reason:
         'A leitura de Eurico Gaspar Dutra trata de Partido Comunista Brasileiro no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'oswaldo-aranha',
+      relation: 'aprofundamento',
+      question: 'Que contexto Oswaldo Aranha acrescenta ao que se leu em Eurico Gaspar Dutra?',
+      reason:
+        'A leitura de Oswaldo Aranha retoma Eurico Gaspar Dutra no capítulo “Pensadores e obras”.',
     },
   ],
   'evo-morales': [
@@ -1173,6 +1213,13 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'george-washington': [
     {
+      slug: 'simon-bolivar',
+      relation: 'aprofundamento',
+      question: 'Que contexto Simón Bolívar acrescenta ao que se leu em George Washington?',
+      reason:
+        'A leitura de George Washington trata de Simón Bolívar no capítulo “Experiências históricas”.',
+    },
+    {
       slug: 'thomas-paine',
       relation: 'aprofundamento',
       question: 'Que contexto Thomas Paine acrescenta ao que se leu em George Washington?',
@@ -1196,6 +1243,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'getulio-vargas': [
     {
+      slug: 'julio-prestes',
+      relation: 'divergencia',
+      question: 'Em que ponto Júlio Prestes e Getúlio Vargas se separam?',
+      reason: 'No acervo, Júlio Prestes foi impedido de assumir pelo movimento de Getúlio Vargas.',
+    },
+    {
       slug: 'revolucao-de-1930',
       relation: 'aprofundamento',
       question: 'Que contexto Revolução de 1930 acrescenta ao que se leu em Getúlio Vargas?',
@@ -1207,12 +1260,6 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question: 'Em que ponto Revolução Constitucionalista de 1932 e Getúlio Vargas se separam?',
       reason:
         'No acervo, Revolução Constitucionalista de 1932 tentou derrubar o governo provisório de Getúlio Vargas.',
-    },
-    {
-      slug: 'carlos-lacerda',
-      relation: 'divergencia',
-      question: 'Em que ponto Carlos Lacerda e Getúlio Vargas se separam?',
-      reason: 'No acervo, Carlos Lacerda opôs-se a Getúlio Vargas.',
     },
   ],
   globalizacao: [
@@ -1609,20 +1656,19 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Internacional Comunista liderou Partido Comunista da União Soviética.',
     },
     {
+      slug: 'antonio-gramsci',
+      relation: 'aprofundamento',
+      question: 'Que contexto Antonio Gramsci acrescenta ao que se leu em Internacional Comunista?',
+      reason:
+        'A leitura de Internacional Comunista trata de Antonio Gramsci no capítulo “Pensadores e obras”.',
+    },
+    {
       slug: 'guerra-civil-espanhola',
       relation: 'aprofundamento',
       question:
         'Que contexto Guerra Civil Espanhola acrescenta ao que se leu em Internacional Comunista?',
       reason:
         'A leitura de Internacional Comunista trata de Guerra Civil Espanhola no capítulo “História e épocas”.',
-    },
-    {
-      slug: 'partido-comunista-brasileiro',
-      relation: 'aprofundamento',
-      question:
-        'Que contexto Partido Comunista Brasileiro acrescenta ao que se leu em Internacional Comunista?',
-      reason:
-        'A leitura de Partido Comunista Brasileiro retoma Internacional Comunista no capítulo “Conexões com outras tradições”.',
     },
   ],
   'internacional-socialista': [
@@ -1639,6 +1685,13 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question: 'Que contexto Willy Brandt acrescenta ao que se leu em Internacional Socialista?',
       reason:
         'A leitura de Willy Brandt retoma Internacional Socialista no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'olof-palme',
+      relation: 'aprofundamento',
+      question: 'Que contexto Olof Palme acrescenta ao que se leu em Internacional Socialista?',
+      reason:
+        'A leitura de Olof Palme retoma Internacional Socialista no capítulo “Correntes e vertentes”.',
     },
   ],
   internacionalismo: [
@@ -1762,6 +1815,15 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Ditadura militar brasileira retoma José Martí no capítulo “Intérpretes e obras”.',
     },
   ],
+  'joseph-de-maistre': [
+    {
+      slug: 'papado',
+      relation: 'aprofundamento',
+      question: 'Que contexto Papado acrescenta ao que se leu em Joseph de Maistre?',
+      reason:
+        'A leitura de Joseph de Maistre trata de Papado no capítulo “Conceitos e palavras-chave”.',
+    },
+  ],
   'joseph-schumpeter': [
     {
       slug: 'escola-austriaca',
@@ -1819,6 +1881,21 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       relation: 'divergencia',
       question: 'Em que ponto Marxismo e Juche se separam?',
       reason: 'No acervo, Juche substituiu Marxismo.',
+    },
+  ],
+  'julio-prestes': [
+    {
+      slug: 'era-vargas',
+      relation: 'divergencia',
+      question: 'Em que ponto Era Vargas e Júlio Prestes se separam?',
+      reason: 'No acervo, Era Vargas impediu Júlio Prestes.',
+    },
+    {
+      slug: 'oswaldo-aranha',
+      relation: 'aprofundamento',
+      question: 'Que contexto Oswaldo Aranha acrescenta ao que se leu em Júlio Prestes?',
+      reason:
+        'A leitura de Júlio Prestes trata de Oswaldo Aranha no capítulo “Pensadores e obras”.',
     },
   ],
   'juscelino-kubitschek': [
@@ -2050,6 +2127,14 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'No acervo, Margaret Thatcher restringiu greves e reduziu o poder de barganha dos sindicatos na greve de 1984–1985 contra o Sindicalismo.',
     },
   ],
+  'martin-luther-king-jr': [
+    {
+      slug: 'malcolm-x',
+      relation: 'divergencia',
+      question: 'Em que ponto Malcolm X e Martin Luther King Jr. se separam?',
+      reason: 'No acervo, Malcolm X divergiu da não violência de Martin Luther King Jr..',
+    },
+  ],
   marxismo: [
     {
       slug: 'aceleracionismo',
@@ -2064,10 +2149,10 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Che Guevara foi influenciado por Marxismo.',
     },
     {
-      slug: 'juche',
-      relation: 'divergencia',
-      question: 'Em que ponto Juche e Marxismo se separam?',
-      reason: 'No acervo, Juche substituiu Marxismo.',
+      slug: 'partido-comunista-brasileiro',
+      relation: 'aprofundamento',
+      question: 'Que contexto Partido Comunista Brasileiro acrescenta ao que se leu em Marxismo?',
+      reason: 'No acervo, Partido Comunista Brasileiro baseia-se Marxismo.',
     },
   ],
   'meio-ambiente-e-justica-climatica': [
@@ -2134,6 +2219,13 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'movimento-democratico-brasileiro': [
     {
+      slug: 'tancredo-neves',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Tancredo Neves acrescenta ao que se leu em Movimento Democrático Brasileiro?',
+      reason: 'No acervo, Tancredo Neves foi filiado a Movimento Democrático Brasileiro (1980).',
+    },
+    {
       slug: 'fernando-collor',
       relation: 'aprofundamento',
       question:
@@ -2185,10 +2277,10 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Nacional-bolchevismo defendia Nacionalismo.',
     },
     {
-      slug: 'integralismo-brasileiro',
+      slug: 'simon-bolivar',
       relation: 'aprofundamento',
-      question: 'Que contexto Integralismo brasileiro acrescenta ao que se leu em Nacionalismo?',
-      reason: 'No acervo, Integralismo brasileiro defendia Nacionalismo.',
+      question: 'Que contexto Simón Bolívar acrescenta ao que se leu em Nacionalismo?',
+      reason: 'No acervo, Simón Bolívar participou de Nacionalismo.',
     },
   ],
   'nao-alinhados': [
@@ -2322,6 +2414,15 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Noam Chomsky é associado ao movimento Nova Esquerda.',
     },
   ],
+  'norberto-bobbio': [
+    {
+      slug: 'antonio-gramsci',
+      relation: 'aprofundamento',
+      question: 'Que contexto Antonio Gramsci acrescenta ao que se leu em Norberto Bobbio?',
+      reason:
+        'A leitura de Norberto Bobbio trata de Antonio Gramsci no capítulo “Pensadores e obras”.',
+    },
+  ],
   'nova-esquerda': [
     {
       slug: 'noam-chomsky',
@@ -2362,6 +2463,26 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Segunda Guerra Mundial retoma Organização dos Estados Americanos no capítulo “Experiências históricas”.',
     },
   ],
+  'olof-palme': [
+    {
+      slug: 'estado',
+      relation: 'continuidade',
+      question: 'O que passa de Olof Palme para Estado, e o que muda no caminho?',
+      reason: 'No acervo, Olof Palme influenciou Estado.',
+    },
+    {
+      slug: 'revolucao',
+      relation: 'continuidade',
+      question: 'O que passa de Olof Palme para Revolução, e o que muda no caminho?',
+      reason: 'No acervo, Olof Palme influenciou Revolução.',
+    },
+    {
+      slug: 'willy-brandt',
+      relation: 'aprofundamento',
+      question: 'Que contexto Willy Brandt acrescenta ao que se leu em Olof Palme?',
+      reason: 'A leitura de Olof Palme trata de Willy Brandt no capítulo “Pensadores e obras”.',
+    },
+  ],
   'oswald-mosley': [
     {
       slug: 'sociedade-fabiana',
@@ -2374,6 +2495,27 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       relation: 'aprofundamento',
       question: 'Que contexto Primeira Guerra Mundial acrescenta ao que se leu em Oswald Mosley?',
       reason: 'No acervo, Oswald Mosley participou de Primeira Guerra Mundial.',
+    },
+  ],
+  'oswaldo-aranha': [
+    {
+      slug: 'era-vargas',
+      relation: 'aprofundamento',
+      question: 'Que contexto Era Vargas acrescenta ao que se leu em Oswaldo Aranha?',
+      reason: 'No acervo, Oswaldo Aranha participou da Era Vargas.',
+    },
+    {
+      slug: 'eurico-gaspar-dutra',
+      relation: 'aprofundamento',
+      question: 'Que contexto Eurico Gaspar Dutra acrescenta ao que se leu em Oswaldo Aranha?',
+      reason:
+        'A leitura de Oswaldo Aranha trata de Eurico Gaspar Dutra no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'julio-prestes',
+      relation: 'aprofundamento',
+      question: 'Que contexto Júlio Prestes acrescenta ao que se leu em Oswaldo Aranha?',
+      reason: 'A leitura de Júlio Prestes retoma Oswaldo Aranha no capítulo “Pensadores e obras”.',
     },
   ],
   otan: [
@@ -2483,6 +2625,13 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'papa-francisco': [
     {
+      slug: 'papado',
+      relation: 'aprofundamento',
+      question: 'Que contexto Papado acrescenta ao que se leu em Papa Francisco?',
+      reason:
+        'A leitura de Papa Francisco trata de Papado no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
       slug: 'aquecimento-global',
       relation: 'aprofundamento',
       question: 'Que contexto Aquecimento global acrescenta ao que se leu em Papa Francisco?',
@@ -2494,6 +2643,21 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       relation: 'aprofundamento',
       question: 'Que contexto Revolução acrescenta ao que se leu em Papa Francisco?',
       reason: 'A leitura de Revolução retoma Papa Francisco no capítulo “Formuladores e usos”.',
+    },
+  ],
+  papado: [
+    {
+      slug: 'joseph-de-maistre',
+      relation: 'aprofundamento',
+      question: 'Que contexto Joseph de Maistre acrescenta ao que se leu em Papado?',
+      reason:
+        'A leitura de Joseph de Maistre retoma Papado no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'adam-smith',
+      relation: 'aprofundamento',
+      question: 'Que contexto Adam Smith acrescenta ao que se leu em Papado?',
+      reason: 'A leitura de Adam Smith retoma Papado no capítulo “Atuação pública e legados”.',
     },
   ],
   'partido-comunista-brasileiro': [
@@ -2762,11 +2926,11 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'No acervo, Deodoro da Fonseca proclamou e presidiu o início da Primeira República Brasileira.',
     },
     {
-      slug: 'revolucao-de-1930',
-      relation: 'continuidade',
-      question:
-        'O que passa de Primeira República para Revolução de 1930, e o que muda no caminho?',
-      reason: 'No acervo, Primeira República Brasileira influenciou Revolução de 1930.',
+      slug: 'julio-prestes',
+      relation: 'aprofundamento',
+      question: 'Que contexto Júlio Prestes acrescenta ao que se leu em Primeira República?',
+      reason:
+        'No acervo, Júlio Prestes foi o último presidente eleito na Primeira República Brasileira.',
     },
     {
       slug: 'republicanismo',
@@ -2835,6 +2999,13 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
     },
   ],
   'redemocratizacao-do-brasil': [
+    {
+      slug: 'tancredo-neves',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Tancredo Neves acrescenta ao que se leu em Redemocratização do Brasil?',
+      reason: 'No acervo, Tancredo Neves liderou a transição civil na Redemocratização do Brasil.',
+    },
     {
       slug: 'diretas-ja',
       relation: 'continuidade',
@@ -2970,19 +3141,16 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Getúlio Vargas chefiou o governo provisório da Revolução de 1930.',
     },
     {
-      slug: 'revolucao-constitucionalista-de-1932',
-      relation: 'aprofundamento',
-      question:
-        'Que contexto Revolução Constitucionalista de 1932 acrescenta ao que se leu em Revolução de 1930?',
-      reason:
-        'A leitura de Revolução de 1930 trata de Revolução Constitucionalista de 1932 no capítulo “Correntes e vertentes”.',
+      slug: 'julio-prestes',
+      relation: 'divergencia',
+      question: 'Em que ponto Júlio Prestes e Revolução de 1930 se separam?',
+      reason: 'No acervo, Júlio Prestes reagiu contra Revolução de 1930.',
     },
     {
-      slug: 'revolucao',
+      slug: 'oswaldo-aranha',
       relation: 'aprofundamento',
-      question: 'Que contexto Revolução acrescenta ao que se leu em Revolução de 1930?',
-      reason:
-        'A leitura de Revolução retoma Revolução de 1930 no capítulo “Experiências históricas”.',
+      question: 'Que contexto Oswaldo Aranha acrescenta ao que se leu em Revolução de 1930?',
+      reason: 'No acervo, Oswaldo Aranha participou de Revolução de 1930.',
     },
   ],
   'revolucao-francesa': [
@@ -3153,18 +3321,39 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Segunda Guerra Mundial sucedeu Primeira Guerra Mundial.',
     },
     {
-      slug: 'eurico-gaspar-dutra',
-      relation: 'aprofundamento',
-      question:
-        'Que contexto Eurico Gaspar Dutra acrescenta ao que se leu em Segunda Guerra Mundial?',
-      reason: 'No acervo, Eurico Gaspar Dutra participou de Segunda Guerra Mundial.',
-    },
-    {
       slug: 'holocausto',
       relation: 'aprofundamento',
       question: 'Que contexto Holocausto acrescenta ao que se leu em Segunda Guerra Mundial?',
       reason:
         'No acervo, Holocausto foi perpetrado pelos regimes do Eixo sob ocupação militar durante a Segunda Guerra Mundial.',
+    },
+    {
+      slug: 'nikita-khrushchov',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Nikita Khrushchov acrescenta ao que se leu em Segunda Guerra Mundial?',
+      reason: 'No acervo, Nikita Khrushchov participou de Segunda Guerra Mundial.',
+    },
+  ],
+  'simon-bolivar': [
+    {
+      slug: 'nacionalismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nacionalismo acrescenta ao que se leu em Simón Bolívar?',
+      reason: 'No acervo, Simón Bolívar participou de Nacionalismo.',
+    },
+    {
+      slug: 'george-washington',
+      relation: 'aprofundamento',
+      question: 'Que contexto George Washington acrescenta ao que se leu em Simón Bolívar?',
+      reason:
+        'A leitura de George Washington retoma Simón Bolívar no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'revolucao',
+      relation: 'aprofundamento',
+      question: 'Que contexto Revolução acrescenta ao que se leu em Simón Bolívar?',
+      reason: 'A leitura de Revolução retoma Simón Bolívar no capítulo “Formuladores e usos”.',
     },
   ],
   sindicalismo: [
@@ -3306,6 +3495,16 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Oswald Mosley foi membro de Sociedade Fabiana.',
     },
   ],
+  'tancredo-neves': [
+    {
+      slug: 'constituinte-de-1987',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Assembleia Nacional Constituinte de 1987 acrescenta ao que se leu em Tancredo Neves?',
+      reason:
+        'A leitura de Assembleia Nacional Constituinte de 1987 retoma Tancredo Neves no capítulo “Origens e formação”.',
+    },
+  ],
   tecnocracia: [
     {
       slug: 'tecnologia-e-poder',
@@ -3404,16 +3603,16 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   tortura: [
     {
-      slug: 'iluminismo',
-      relation: 'aprofundamento',
-      question: 'Que contexto Iluminismo acrescenta ao que se leu em Tortura?',
-      reason: 'A leitura de Tortura trata de Iluminismo no capítulo “Origens e formação”.',
-    },
-    {
       slug: 'lei-da-anistia',
       relation: 'aprofundamento',
       question: 'Que contexto Lei da Anistia acrescenta ao que se leu em Tortura?',
       reason: 'A leitura de Tortura trata de Lei da Anistia no capítulo “Experiências históricas”.',
+    },
+    {
+      slug: 'iluminismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Iluminismo acrescenta ao que se leu em Tortura?',
+      reason: 'A leitura de Tortura trata de Iluminismo no capítulo “Origens e formação”.',
     },
     {
       slug: 'golpe-de-1964',
@@ -3522,6 +3721,14 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question:
         'Que contexto Partido Comunista da União Soviética acrescenta ao que se leu em União Soviética?',
       reason: 'No acervo, Partido Comunista da União Soviética governou União Soviética.',
+    },
+  ],
+  'willy-brandt': [
+    {
+      slug: 'olof-palme',
+      relation: 'aprofundamento',
+      question: 'Que contexto Olof Palme acrescenta ao que se leu em Willy Brandt?',
+      reason: 'A leitura de Olof Palme retoma Willy Brandt no capítulo “Pensadores e obras”.',
     },
   ],
 };
