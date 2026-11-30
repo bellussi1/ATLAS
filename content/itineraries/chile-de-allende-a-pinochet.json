@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-chile-de-allende-a-pinochet",
+  "slug": "chile-de-allende-a-pinochet",
+  "kind": "historico",
+  "title": "Chile: de Allende a Pinochet",
+  "question": "Como o primeiro governo socialista eleito das Américas terminou num golpe militar e numa ditadura que serviu de laboratório para reformas de mercado?",
+  "deck": "De Salvador Allende ao golpe de 1973, a Augusto Pinochet e a Milton Friedman, quatro paradas acompanham a ruptura chilena e seus desdobramentos.",
+  "summary": "O percurso segue Allende, eleito em 1970 como primeiro socialista marxista a chegar à presidência pelo voto, o golpe de 11 de setembro de 1973, a ditadura de Pinochet, responsável por milhares de mortos, desaparecidos e torturados, e as reformas de mercado conduzidas por economistas formados em Chicago, com a polêmica sobre a relação entre liberalização econômica e regime autoritário.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Salvador Allende, golpe no Chile de 1973, Augusto Pinochet e Milton Friedman; fontes verificadas por acesso direto em 30/11/2026 (verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-allende",
+      "title": "Salvador Allende: a via chilena ao socialismo",
+      "reason": "Apresenta o médico e fundador do Partido Socialista eleito em 1970, cujo governo da Unidade Popular nacionalizou o cobre e aprofundou a reforma agrária em meio a forte polarização.",
+      "question": "Por que a via democrática ao socialismo de Allende enfrentou tanta resistência interna e externa?",
+      "destination": {
+        "type": "leitura",
+        "slug": "salvador-allende"
+      },
+      "justification": "Abre pelo governo derrubado em 1973.",
+      "sourceIds": ["src-cap-britannica-allende-government"]
+    },
+    {
+      "id": "leitura-golpe-chile",
+      "title": "Golpe de 1973",
+      "reason": "Acompanha a derrubada do governo pelas Forças Armadas em 11 de setembro de 1973, com apoio dos Estados Unidos, e a morte de Allende no Palácio de La Moneda.",
+      "question": "Que fatores internos e externos levaram ao golpe?",
+      "destination": {
+        "type": "leitura",
+        "slug": "golpe-no-chile-1973"
+      },
+      "justification": "Mostra a ruptura.",
+      "sourceIds": ["src-cap-britannica-allende-government"]
+    },
+    {
+      "id": "leitura-pinochet",
+      "title": "Augusto Pinochet: dezessete anos de ditadura",
+      "reason": "Examina o general que governou o Chile até 1990, à frente de uma ditadura responsável por milhares de mortos, desaparecidos e torturados, derrotado no plebiscito de 1988 e preso em Londres em 1998.",
+      "question": "Como a ditadura chilena terminou por um plebiscito?",
+      "destination": {
+        "type": "leitura",
+        "slug": "augusto-pinochet"
+      },
+      "justification": "Mostra o regime que se seguiu ao golpe.",
+      "sourceIds": ["src-cap-britannica-pinochet"]
+    },
+    {
+      "id": "leitura-friedman",
+      "title": "Milton Friedman e os Chicago boys",
+      "reason": "Fecha com o economista da escola de Chicago cujas ideias inspiraram as reformas de mercado conduzidas no Chile por economistas formados naquela universidade, e com a controvérsia sobre a relação entre liberalização econômica e ditadura.",
+      "question": "Que lições se pode tirar da combinação entre reformas de mercado e regime autoritário no Chile?",
+      "destination": {
+        "type": "leitura",
+        "slug": "milton-friedman"
+      },
+      "justification": "Mostra a dimensão econômica do regime.",
+      "sourceIds": ["src-cap-britannica-friedman"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-golpe-chile",
+      "title": "Rede: ditaduras do Cone Sul",
+      "reason": "Mostra no grafo as relações entre as ditaduras militares sul-americanas e seus personagens.",
+      "question": "Que vínculos o grafo registra entre os regimes militares da região?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-augusto-pinochet"
+      },
+      "convergesAt": "leitura-friedman"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1970, 1973, 1988, 1990 e 1998."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne políticos, militares e economistas citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "regimes" },
+      "reason": "Dá acesso aos regimes chilenos registrados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cap-britannica-allende-government",
+      "title": "Encyclopædia Britannica — Chile: The Allende government",
+      "url": "https://www.britannica.com/place/Chile/The-Allende-government"
+    },
+    {
+      "id": "src-cap-britannica-pinochet",
+      "title": "Encyclopædia Britannica — Augusto Pinochet",
+      "url": "https://www.britannica.com/biography/Augusto-Pinochet"
+    },
+    {
+      "id": "src-cap-britannica-friedman",
+      "title": "Encyclopædia Britannica — Milton Friedman",
+      "url": "https://www.britannica.com/biography/Milton-Friedman"
+    }
+  ]
+}

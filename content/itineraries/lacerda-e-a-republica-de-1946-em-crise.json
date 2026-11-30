@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-lacerda-e-a-republica-de-1946-em-crise",
+  "slug": "lacerda-e-a-republica-de-1946-em-crise",
+  "kind": "historico",
+  "title": "Carlos Lacerda e a República de 1946 em crise",
+  "question": "Como a oposição de Carlos Lacerda a Vargas, a JK e a Goulart ajudou a definir as crises que levaram ao golpe de 1964?",
+  "deck": "De Carlos Lacerda a Getúlio Vargas, a Juscelino Kubitschek, a João Goulart e ao golpe de 1964, cinco paradas acompanham o maior opositor da República de 1946.",
+  "summary": "O percurso segue o jornalista e orador que passou do comunismo à UDN, foi o principal adversário de Vargas, sobreviveu ao atentado da Rua Tonelero em 1954, que precipitou a crise final do governo, combateu a posse de JK e de Goulart e apoiou o golpe de 1964, antes de romper com o regime militar e ter os direitos políticos cassados.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Carlos Lacerda, Getúlio Vargas, Juscelino Kubitschek, João Goulart e golpe de 1964; fontes verificadas por acesso direto em 30/11/2026 (exposição do FGV CPDOC, Atlas Histórico do Brasil e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-lacerda",
+      "title": "Carlos Lacerda: o tribuno da oposição",
+      "reason": "Apresenta o jornalista e orador que passou do comunismo à direita da UDN, governou o estado da Guanabara e se tornou o mais combativo adversário dos governos trabalhistas.",
+      "question": "Por que Lacerda foi tão eficaz como opositor e tão polêmico como aliado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "carlos-lacerda"
+      },
+      "justification": "Abre pelo personagem que atravessa o percurso.",
+      "sourceIds": ["src-cl-britannica-second-republic"]
+    },
+    {
+      "id": "leitura-getulio-vargas",
+      "title": "Vargas e a crise de 1954",
+      "reason": "Retoma o atentado da Rua Tonelero, em agosto de 1954, que feriu Lacerda e matou um major da Aeronáutica, e a crise que terminou com o suicídio de Vargas.",
+      "question": "Como o atentado contra Lacerda precipitou a queda de Vargas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "getulio-vargas"
+      },
+      "justification": "Primeira grande crise do período.",
+      "contextEntityId": "wiki-topic-getulio-vargas",
+      "sourceIds": ["src-cl-cpdoc-vargas"]
+    },
+    {
+      "id": "leitura-jk",
+      "title": "JK e a posse contestada",
+      "reason": "Acompanha a eleição de Juscelino Kubitschek em 1955, a campanha de Lacerda contra sua posse e o contragolpe preventivo de novembro de 1955 que a garantiu.",
+      "question": "Por que a posse de JK precisou ser garantida pelo Exército?",
+      "destination": {
+        "type": "leitura",
+        "slug": "juscelino-kubitschek"
+      },
+      "justification": "Segunda crise do período.",
+      "sourceIds": ["src-cl-britannica-kubitschek"]
+    },
+    {
+      "id": "leitura-goulart",
+      "title": "João Goulart e as reformas de base",
+      "reason": "Situa o governo Goulart, de 1961 a 1964, e a oposição de Lacerda às reformas de base.",
+      "question": "Que papel Lacerda teve na mobilização contra Goulart?",
+      "destination": {
+        "type": "leitura",
+        "slug": "joao-goulart"
+      },
+      "justification": "Terceira crise do período.",
+      "sourceIds": ["src-cl-atlas-goulart"]
+    },
+    {
+      "id": "leitura-golpe-1964",
+      "title": "Golpe de 1964 e o rompimento",
+      "reason": "Fecha com o golpe que Lacerda apoiou, sua ruptura com o regime quando as eleições presidenciais foram adiadas, a Frente Ampla com JK e Goulart e a cassação de seus direitos políticos em 1968.",
+      "question": "Por que um dos principais apoiadores civis do golpe acabou cassado pelo regime?",
+      "destination": {
+        "type": "leitura",
+        "slug": "golpe-de-1964"
+      },
+      "justification": "Desfecho do percurso.",
+      "sourceIds": ["src-cl-atlas-goulart"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-lacerda",
+      "title": "Rede: a UDN e seus adversários",
+      "reason": "Mostra no grafo as relações entre Lacerda, a UDN e os governos trabalhistas.",
+      "question": "Que alianças e rivalidades o grafo registra em torno de Lacerda?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-carlos-lacerda"
+      },
+      "convergesAt": "leitura-golpe-1964"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Reúne a UDN, o PTB e o PSD do período."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1954, 1955, 1961, 1964 e 1968."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Dá acesso aos políticos citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cl-britannica-second-republic",
+      "title": "Encyclopædia Britannica — Brazil: The Second Republic",
+      "url": "https://www.britannica.com/place/Brazil/The-Second-Republic"
+    },
+    {
+      "id": "src-cl-cpdoc-vargas",
+      "title": "FGV CPDOC — Exposição Virtual: Governo Vargas",
+      "url": "https://expo-virtual-cpdoc.fgv.br/governo-vargas"
+    },
+    {
+      "id": "src-cl-britannica-kubitschek",
+      "title": "Encyclopædia Britannica — Juscelino Kubitschek",
+      "url": "https://www.britannica.com/biography/Juscelino-Kubitschek"
+    },
+    {
+      "id": "src-cl-atlas-goulart",
+      "title": "FGV CPDOC / Atlas Histórico do Brasil — Governo João Goulart (1961–1964)",
+      "url": "https://atlas.fgv.br/marcos/governo-joao-goulart-1961-1964"
+    }
+  ]
+}

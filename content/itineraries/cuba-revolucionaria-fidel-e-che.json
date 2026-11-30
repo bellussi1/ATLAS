@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-cuba-revolucionaria-fidel-e-che",
+  "slug": "cuba-revolucionaria-fidel-e-che",
+  "kind": "historico",
+  "title": "Cuba revolucionária: Fidel, Che e a Guerra Fria",
+  "question": "Como uma guerrilha que derrubou um ditador em 1959 se tornou um Estado de partido único aliado da União Soviética, e qual foi o custo dessa trajetória?",
+  "deck": "Da Revolução Cubana a Fidel Castro, a Che Guevara e à Guerra Fria, quatro paradas acompanham a revolução que mais influenciou a esquerda latino-americana.",
+  "summary": "O percurso segue a derrubada de Fulgencio Batista em 1959, a liderança de Fidel Castro até 2008 e a aliança com a União Soviética, a trajetória de Che Guevara, da reforma agrária e do Ministério da Indústria à tentativa de exportar a guerrilha até sua morte na Bolívia em 1967, e o lugar de Cuba na Guerra Fria, incluindo a repressão a opositores.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Revolução Cubana, Fidel Castro, Che Guevara e Guerra Fria; fontes verificadas por acesso direto em 30/11/2026 (verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-revolucao-cubana",
+      "title": "Revolução Cubana (1959)",
+      "reason": "Retoma a guerrilha da Sierra Maestra e a derrubada de Batista em janeiro de 1959.",
+      "question": "Por que a revolução contra Batista teve apoio tão amplo no início?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-cubana"
+      },
+      "justification": "Abre pelo acontecimento que organiza o percurso.",
+      "sourceIds": ["src-cu-britannica-cuban-revolution"]
+    },
+    {
+      "id": "leitura-fidel-castro",
+      "title": "Fidel Castro: do guerrilheiro ao Estado",
+      "reason": "Apresenta o líder que governou Cuba como primeiro-ministro e presidente até 2008, aliou-se à União Soviética, enfrentou a invasão da baía dos Porcos e a crise dos mísseis e manteve um regime de partido único que reprimiu opositores.",
+      "question": "Como Castro transformou uma revolução nacionalista num regime comunista?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fidel-castro"
+      },
+      "justification": "Mostra a liderança da revolução no poder.",
+      "sourceIds": ["src-cu-britannica-castro"]
+    },
+    {
+      "id": "leitura-che-guevara",
+      "title": "Che Guevara: a revolução para exportação",
+      "reason": "Acompanha o médico argentino que foi comandante da revolução, dirigiu a reforma agrária e o Ministério da Indústria, defendeu a extensão da guerrilha a outros países e foi morto na Bolívia em 1967.",
+      "question": "Por que a estratégia guerrilheira de Che fracassou fora de Cuba?",
+      "destination": {
+        "type": "leitura",
+        "slug": "che-guevara"
+      },
+      "justification": "Mostra a dimensão internacionalista da revolução.",
+      "sourceIds": ["src-cu-britannica-che"]
+    },
+    {
+      "id": "leitura-guerra-fria",
+      "title": "Guerra Fria: Cuba entre as superpotências",
+      "reason": "Fecha com o lugar de Cuba no confronto entre Estados Unidos e União Soviética, do embargo à crise dos mísseis de 1962.",
+      "question": "Como a aliança com a União Soviética garantiu a sobrevivência do regime cubano?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Mostra o contexto internacional.",
+      "contextEntityId": "wiki-topic-guerra-fria",
+      "sourceIds": ["src-cu-britannica-cold-war"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-crise-dos-misseis",
+      "fromStop": "leitura-fidel-castro",
+      "title": "Crise dos mísseis de Cuba",
+      "reason": "Apresenta o confronto de outubro de 1962, o momento de maior risco de guerra nuclear.",
+      "question": "Que papel Cuba teve na decisão final entre as superpotências?",
+      "destination": {
+        "type": "verbete",
+        "slug": "crise-dos-misseis-de-cuba"
+      },
+      "convergesAt": "leitura-guerra-fria"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1959, 1961, 1962, 1967 e 2008."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne os revolucionários e governantes citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "paises" },
+      "reason": "Dá acesso aos registros de Cuba, Estados Unidos, União Soviética e Bolívia."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cu-britannica-cuban-revolution",
+      "title": "Encyclopædia Britannica — Cuban Revolution",
+      "url": "https://www.britannica.com/event/Cuban-Revolution"
+    },
+    {
+      "id": "src-cu-britannica-castro",
+      "title": "Encyclopædia Britannica — Fidel Castro",
+      "url": "https://www.britannica.com/biography/Fidel-Castro"
+    },
+    {
+      "id": "src-cu-britannica-che",
+      "title": "Encyclopædia Britannica — Che Guevara",
+      "url": "https://www.britannica.com/biography/Che-Guevara"
+    },
+    {
+      "id": "src-cu-britannica-cold-war",
+      "title": "Encyclopædia Britannica — Cold War",
+      "url": "https://www.britannica.com/event/Cold-War"
+    }
+  ]
+}
