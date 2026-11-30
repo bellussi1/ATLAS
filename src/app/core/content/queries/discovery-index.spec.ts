@@ -2,10 +2,10 @@ import { methodologyKnowledgeGraph } from '@testing/content-fixture';
 
 import {
   buildDiscoveryIndex,
-  filterDiscoveryIndex,
-  safeDiscoveryOrigin,
+  lexicalFallbackMatches,
   validateDiscoveryDestinations,
 } from './discovery-index';
+import { explorerEntries } from './knowledge-explorer';
 
 describe('static discovery index', () => {
   const index = buildDiscoveryIndex(methodologyKnowledgeGraph);
@@ -32,17 +32,17 @@ describe('static discovery index', () => {
       fragment: expect.stringMatching(/^source-/),
     });
     expect(
-      filterDiscoveryIndex(index, { query: 'silveira guimaraes' }).map((item) => item.title),
+      explorerEntries(index, { query: 'silveira guimaraes' }).map((item) => item.title),
     ).toContain('Ulysses Guimarães');
-    expect(filterDiscoveryIndex(index, { query: 'CF/88' }).map((item) => item.title)).toContain(
+    expect(explorerEntries(index, { query: 'CF/88' }).map((item) => item.title)).toContain(
       'Constituição da República Federativa do Brasil de 1988',
     );
-    const lula = filterDiscoveryIndex(index, { query: 'lula' }).map((item) => item.title);
+    const lula = explorerEntries(index, { query: 'lula' }).map((item) => item.title);
     expect(lula[0]).toBe('Luiz Inácio Lula da Silva');
     expect(lula).not.toContain('Partido dos Trabalhadores');
     expect(lula.every((title) => title.toLowerCase().includes('lula'))).toBe(true);
     expect(
-      filterDiscoveryIndex(index, { kind: 'artigo', state: 'pending' }).map((item) => item.title),
+      explorerEntries(index, { kind: 'artigo', state: 'pending' }).map((item) => item.title),
     ).toEqual(['O caput do artigo 5º da Constituição de 1988']);
   });
 
@@ -81,27 +81,21 @@ describe('static discovery index', () => {
     ).toContain('Destino inexistente: /verbete/pagina-inexistente');
   });
 
-  it('accepts only a same-site knowledge search as a contextual return destination', () => {
-    expect(safeDiscoveryOrigin('/acervo?q=ulysses&tipo=person&estado=registered')).toBe(
-      '/acervo?q=ulysses&tipo=person&estado=registered',
-    );
-    expect(safeDiscoveryOrigin('https://example.org/acervo')).toBeNull();
-    expect(safeDiscoveryOrigin('/verbete/ulysses-guimaraes')).toBeNull();
-  });
-
   it('supports natural-language Portuguese queries by stripping stop words and punctuation with BM25 fallback (ADR-001)', () => {
-    const constitutionMatches = filterDiscoveryIndex(index, {
-      query: 'O que a Constituição Federal de 1988 prevê sobre igualdade perante a lei?',
-    });
+    const constitutionMatches = lexicalFallbackMatches(
+      index,
+      'O que a Constituição Federal de 1988 prevê sobre igualdade perante a lei?',
+    );
     expect(constitutionMatches.length).toBeGreaterThan(0);
     expect(constitutionMatches[0]?.path).toBe('/verbete/igualdade-perante-a-lei');
     expect(constitutionMatches.slice(0, 3).map((entry) => entry.path)).toEqual(
       expect.arrayContaining(['/verbete/igualdade-perante-a-lei', '/verbete/constituicao-de-1988']),
     );
 
-    const relaxedMajority = filterDiscoveryIndex(index, {
-      query: 'Quais princípios tratam da igualdade perante a lei e inexistenteextra?',
-    });
+    const relaxedMajority = lexicalFallbackMatches(
+      index,
+      'Quais princípios tratam da igualdade perante a lei e inexistenteextra?',
+    );
     expect(relaxedMajority.some((entry) => entry.path === '/verbete/igualdade-perante-a-lei')).toBe(
       true,
     );

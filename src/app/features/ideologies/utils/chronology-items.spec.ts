@@ -1,6 +1,6 @@
 import type { Entity } from '@core/content/models/content-schema';
 
-import { chronologyGroupOf, chronologyItemOf, entityKindLabel } from './chronology-items';
+import { chronologyItemOf, entityKindLabel } from './chronology-items';
 
 const entity = (extent: Partial<NonNullable<Entity['temporalExtent']>> | null) =>
   ({
@@ -35,13 +35,5 @@ describe('chronologyItemOf', () => {
     expect(entityKindLabel('place', 'country')).toBe('País');
     expect(entityKindLabel('place', 'regime')).toBe('Regime');
     expect(entityKindLabel('place')).toBe('Território');
-  });
-  it('sends each kind to the group the filters and lists use', () => {
-    expect(chronologyGroupOf('person')).toBe('people');
-    expect(chronologyGroupOf('work')).toBe('works');
-    expect(chronologyGroupOf('article')).toBe('works');
-    expect(chronologyGroupOf('event')).toBe('events');
-    expect(chronologyGroupOf('institution')).toBe('organizations');
-    expect(chronologyGroupOf('party')).toBe('organizations');
   });
 });

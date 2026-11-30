@@ -1,4 +1,3 @@
-import { safeDiscoveryOrigin } from '@core/content/queries/discovery-index';
 import { queryKnowledgeRelations } from '@core/content/queries/knowledge-graph';
 import { methodologyKnowledgeGraph } from '@testing/content-fixture';
 
@@ -95,26 +94,5 @@ describe('Marxism atlas content', () => {
         (item) => item.label,
       ),
     ).toContain('é analisado criticamente por');
-  });
-  it('only accepts a valid local map context', () => {
-    expect(safeDiscoveryOrigin('/atlas/marxismo')).toBe('/atlas/marxismo');
-    expect(safeDiscoveryOrigin('/leitura/marxismo?argumento=marx&vinculo=critica#conceitos')).toBe(
-      '/leitura/marxismo?argumento=marx&vinculo=critica#conceitos',
-    );
-    expect(safeDiscoveryOrigin('/marxismo')).toBe('/marxismo');
-    expect(
-      safeDiscoveryOrigin('/atlas/marxismo/valor-e-trabalho?argumento=marx&vinculo=critica'),
-    ).toBe('/atlas/marxismo/valor-e-trabalho?argumento=marx&vinculo=critica');
-    expect(safeDiscoveryOrigin('/atlas/marxismo/valor-e-trabalho?argumento=outro')).toBeNull();
-    expect(safeDiscoveryOrigin('/atlas/marxismo?destino=https://example.org')).toBeNull();
-    expect(safeDiscoveryOrigin('/atlas/marxismo?argumento=marx')).toBe(
-      '/atlas/marxismo?argumento=marx',
-    );
-    expect(safeDiscoveryOrigin('/atlas/marxismo?argumento=marx&vinculo=critica')).toBe(
-      '/atlas/marxismo?argumento=marx&vinculo=critica',
-    );
-    expect(safeDiscoveryOrigin('/atlas/marxismo?argumento=marx&vinculo=invalido')).toBeNull();
-    expect(safeDiscoveryOrigin('/atlas/marxismo?argumento=outro')).toBeNull();
-    expect(safeDiscoveryOrigin('https://example.org/atlas/marxismo?argumento=marx')).toBeNull();
   });
 });

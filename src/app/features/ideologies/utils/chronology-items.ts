@@ -1,23 +1,5 @@
 import { type Entity, type PlaceType, placeTypeOf } from '@core/content/models/content-schema';
 
-/** Groups a reader can filter the chronology by; they match the reading order of the lists. */
-export type ChronologyGroup = 'people' | 'works' | 'events' | 'organizations';
-
-export const chronologyGroups: readonly { key: ChronologyGroup; label: string }[] = [
-  { key: 'people', label: 'Pessoas' },
-  { key: 'works', label: 'Obras' },
-  { key: 'events', label: 'Acontecimentos' },
-  { key: 'organizations', label: 'Organizações' },
-];
-
-/** The group of a record kind; anything that is not a person, work or event is an organization. */
-export function chronologyGroupOf(kind: string): ChronologyGroup {
-  if (kind === 'person') return 'people';
-  if (kind === 'work' || kind === 'article') return 'works';
-  if (kind === 'event') return 'events';
-  return 'organizations';
-}
-
 const kindLabels: Record<Entity['kind'], string> = {
   person: 'Pessoa',
   ideology: 'Corrente ideológica',

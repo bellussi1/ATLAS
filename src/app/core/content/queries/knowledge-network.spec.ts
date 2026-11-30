@@ -9,7 +9,6 @@ import {
   filterNetwork,
   firstSentence,
   labelRelevance,
-  linksOf,
   MAX_NODE_SCALE,
   natureOf,
   type NetworkEdge,
@@ -448,13 +447,6 @@ describe('knowledge network', () => {
     expect(hits.map((n) => n.id)).toContain(node.id);
     expect(searchNodes(network.nodes, '   ')).toEqual([]);
     expect(searchNodes(network.nodes, 'zzzz-inexistente')).toEqual([]);
-  });
-
-  it('lists the links of a node with their direction', () => {
-    const edge = network.edges[0];
-    const index = new Map(network.nodes.map((n) => [n.id, n]));
-    const links = linksOf(edge.source, network.edges, index);
-    expect(links.find((l) => l.edge.id === edge.id)?.outgoing).toBe(true);
   });
 
   it('shows collection titles without production notes and omits site-internal collections', () => {

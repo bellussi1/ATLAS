@@ -1,5 +1,5 @@
 import type { PositionClaim } from '@ideologies/models/ideology-page.schema';
-import { positionAxes, positionAxis, type PositionAxisId } from '@ideologies/models/position-axes';
+import { positionAxis, type PositionAxisId } from '@ideologies/models/position-axes';
 
 /**
  * Estimates positions from sourced claims. A claim is one attributed statement with a
@@ -65,39 +65,6 @@ export function estimateAxis(
   const status: AxisStatus =
     own.length < 2 || sources < 2 ? 'indicativa' : high - low >= 1 ? 'divergente' : 'estimada';
   return { axisId, status, value, low, high, claims: own.length, sources };
-}
-
-export function estimateEntity(claims: readonly PositionClaim[], entityId: string): AxisEstimate[] {
-  return positionAxes.map((axis) => estimateAxis(claims, entityId, axis.id));
-}
-
-export interface PairDifference {
-  first: string;
-  second: string;
-  axisId: PositionAxisId;
-  difference: number;
-}
-
-/** The largest difference between two entities on any axis where both have a value. */
-export function largestPairDifference(
-  rows: readonly { id: string; axes: readonly AxisEstimate[] }[],
-): PairDifference | null {
-  let best: PairDifference | null = null;
-  for (let i = 0; i < rows.length; i += 1)
-    for (let j = i + 1; j < rows.length; j += 1)
-      for (const a of rows[i].axes) {
-        const b = rows[j].axes.find((axis) => axis.axisId === a.axisId);
-        if (a.value === null || b?.value == null) continue;
-        const difference = round(Math.abs(a.value - b.value));
-        if (!best || difference > best.difference)
-          best = {
-            first: rows[i].id,
-            second: rows[j].id,
-            axisId: a.axisId,
-            difference,
-          };
-      }
-  return best;
 }
 
 /** Reader-facing status with the evidence count; never a single confidence score. */

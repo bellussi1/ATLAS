@@ -36,16 +36,4 @@ export const studyPathSchema = z.object({
   prerequisites: z.array(z.string().trim().min(1)),
   lessons: z.array(lessonSchema).min(1),
 });
-export const reviewItemSchema = z.object({
-  exerciseId: id,
-  dueAt: z.iso.date(),
-  intervalDays: z.number().int().nonnegative(),
-});
-export const progressVersionSchema = z.object({
-  version: z.literal(1),
-  pathId: id,
-  completedLessonIds: z.array(id),
-  reviewItems: z.array(reviewItemSchema),
-});
-export type Lesson = z.infer<typeof lessonSchema>;
 export type Exercise = z.infer<typeof exerciseSchema>;

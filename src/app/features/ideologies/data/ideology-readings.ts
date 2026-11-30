@@ -5451,10 +5451,6 @@ export const ideologyReadings: readonly IdeologyReading[] = [
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));
 
-export function readingOf(slug: string): IdeologyReading | undefined {
-  return readingBySlug.get(slug);
-}
-
 /** Palette of a published reading, used by the closing cards before the target dossier loads. */
 export function readingPalette(slug: string): MosaicPalette {
   return readingBySlug.get(slug)?.palette ?? 'atlas';

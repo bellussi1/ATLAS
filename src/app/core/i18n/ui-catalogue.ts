@@ -1,7 +1,6 @@
 export type UiLocale = 'pt-BR' | 'en';
 
 export const DEFAULT_LOCALE: UiLocale = 'pt-BR';
-export const SUPPORTED_LOCALES: readonly UiLocale[] = ['pt-BR', 'en'];
 
 export function normalizeLocale(value: string | null | undefined): UiLocale | null {
   if (!value) return null;

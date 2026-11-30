@@ -985,25 +985,6 @@ export interface NodeLink {
   outgoing: boolean;
 }
 
-export function linksOf(
-  id: string,
-  edges: readonly NetworkEdge[],
-  nodes: ReadonlyMap<string, NetworkNode>,
-): NodeLink[] {
-  const links: NodeLink[] = [];
-  for (const edge of edges) {
-    if (edge.source !== id && edge.target !== id) continue;
-    const other = nodes.get(edge.source === id ? edge.target : edge.source);
-    if (other) links.push({ edge, other, outgoing: edge.source === id });
-  }
-  return links.sort(
-    (a, b) =>
-      relationWeightDefinition(a.edge.weight).rank - relationWeightDefinition(b.edge.weight).rank ||
-      relationNatureDefinition(a.edge.nature).rank - relationNatureDefinition(b.edge.nature).rank ||
-      b.other.degree - a.other.degree,
-  );
-}
-
 const positionPattern = /\b(esquerda|direita|centro|extrema|progressist|conservador)/i;
 
 /** Claims that place an ideology on the political spectrum come first; each stays attributed. */

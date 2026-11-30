@@ -26,30 +26,6 @@ export const explorerLayers = [
   { id: 'editorial', title: 'Leituras' },
 ] as const;
 
-/** Reader-facing groups of record kinds, used by the type index. */
-export const explorerRecordGroups = [
-  { id: 'pessoas-ideias', title: 'Pessoas e ideias', kinds: ['pessoa', 'ideology', 'concept'] },
-  { id: 'obras', title: 'Obras', kinds: ['work', 'artigo'] },
-  {
-    id: 'contexto',
-    title: 'Contexto',
-    kinds: [
-      'evento',
-      'institution',
-      'party',
-      'place',
-      'country',
-      'regime',
-      'city',
-      'state',
-      'region',
-      'continent',
-      'site',
-      'other',
-    ],
-  },
-] as const;
-
 export function explorerContentGroup(kind: string): ExplorerContentGroup {
   if (kind === 'fonte') return 'fontes';
   return editorialKinds.includes(kind) ? 'editorial' : 'registros';
@@ -96,13 +72,6 @@ export interface ExplorerFilter {
  * cited. `title`/`title-desc`: alphabetical. `cited`: most cited first. `kind`: grouped by type.
  */
 export type ExplorerSort = 'relevance' | 'title' | 'title-desc' | 'cited' | 'kind';
-export const explorerSorts: readonly ExplorerSort[] = [
-  'relevance',
-  'title',
-  'title-desc',
-  'cited',
-  'kind',
-];
 
 const SCOPE_RANK: Record<string, number> = { nucleo: 0, contexto: 1, fora: 2 };
 type Entry = DiscoveryIndexEntry;
