@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-palmares-e-consciencia-negra",
+  "slug": "palmares-e-consciencia-negra",
+  "kind": "historico",
+  "title": "Palmares e consciência negra: de Zumbi ao 20 de novembro",
+  "question": "Como a memória do Quilombo dos Palmares se tornou símbolo do movimento negro brasileiro?",
+  "deck": "De Zumbi dos Palmares à escravidão e à abolição, ao quilombismo e a Abdias do Nascimento, quatro paradas acompanham a resistência negra e sua memória.",
+  "summary": "O percurso parte de Zumbi, principal liderança de Palmares depois do acordo fracassado de 1678, que resistiu até a queda da cerca do Macaco em 1694 e foi morto em 20 de novembro de 1695. Passa pela escravidão e pela abolição, pela formulação do quilombismo e pela atuação de Abdias do Nascimento, e termina no reconhecimento do 20 de novembro como Dia Nacional de Zumbi e da Consciência Negra.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Zumbi dos Palmares, escravidão e abolição, quilombismo e Abdias do Nascimento; fontes verificadas por acesso direto em 30/11/2026 (Lei Áurea, Lei 12.519/2011 e Lei 14.759/2023 no Planalto, artigo da REGEPE no SciELO e verbete da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-zumbi",
+      "title": "Zumbi dos Palmares",
+      "reason": "Apresenta a principal liderança do Quilombo dos Palmares depois do acordo fracassado de 1678, que resistiu às expedições coloniais até a queda da cerca do Macaco, em 1694.",
+      "question": "Por que Palmares resistiu por tanto tempo às expedições coloniais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "zumbi-dos-palmares"
+      },
+      "justification": "Abre pela figura que dá nome ao percurso.",
+      "sourceIds": ["src-pa-britannica-palmares"]
+    },
+    {
+      "id": "leitura-escravidao",
+      "title": "Escravidão e abolição",
+      "reason": "Situa Palmares na longa história da escravidão no Brasil, das formas de resistência às leis graduais e à Lei Áurea de 1888.",
+      "question": "Que lugar os quilombos ocupam na história da resistência à escravidão?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escravidao-e-abolicao"
+      },
+      "justification": "Fornece o contexto de longo prazo.",
+      "sourceIds": ["src-pa-lei-aurea"]
+    },
+    {
+      "id": "leitura-quilombismo",
+      "title": "Quilombismo: Palmares como projeto",
+      "reason": "Examina a proposta de 1980 que tomou o quilombo como modelo de organização política da população negra.",
+      "question": "Como o quilombismo transformou Palmares de passado em programa?",
+      "destination": {
+        "type": "leitura",
+        "slug": "quilombismo"
+      },
+      "justification": "Mostra a releitura política de Palmares.",
+      "contextEntityId": "wiki-topic-quilombismo",
+      "sourceIds": ["src-pa-quilombismo-regepe"]
+    },
+    {
+      "id": "leitura-abdias",
+      "title": "Abdias do Nascimento",
+      "reason": "Fecha com o fundador do Teatro Experimental do Negro e formulador do quilombismo, que viveu treze anos no exílio e atuou como deputado e senador, e com a instituição do Dia Nacional de Zumbi e da Consciência Negra em 2011, tornado feriado nacional em 2023.",
+      "question": "Como o movimento negro conseguiu inscrever o 20 de novembro no calendário oficial?",
+      "destination": {
+        "type": "leitura",
+        "slug": "abdias-do-nascimento"
+      },
+      "justification": "Mostra o movimento que transformou a memória em política.",
+      "sourceIds": ["src-pa-lei-12519", "src-pa-lei-14759"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-quilombismo",
+      "title": "Rede: movimento negro",
+      "reason": "Mostra no grafo as relações entre o quilombismo, seus formuladores e os movimentos negros no Brasil e no exterior.",
+      "question": "Que pessoas e movimentos o grafo liga ao quilombismo?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-quilombismo"
+      },
+      "convergesAt": "leitura-abdias"
+    },
+    {
+      "id": "ramo-pan-africanismo",
+      "fromStop": "leitura-abdias",
+      "title": "Pan-africanismo",
+      "reason": "Abre a leitura sobre o movimento internacional com que Abdias do Nascimento dialogou durante o exílio.",
+      "question": "Que contatos ligaram o movimento negro brasileiro ao pan-africanismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "pan-africanismo"
+      },
+      "exit": "Saída para a leitura sobre o pan-africanismo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1678, 1694, 1695, 1888, 2011 e 2023."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne lideranças quilombolas e do movimento negro."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "lugares" },
+      "reason": "Dá acesso aos registros de lugares ligados aos quilombos."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pa-britannica-palmares",
+      "title": "Encyclopædia Britannica — Palmares",
+      "url": "https://www.britannica.com/place/Palmares"
+    },
+    {
+      "id": "src-pa-lei-aurea",
+      "title": "Império do Brasil — Lei nº 3.353, de 13 de maio de 1888 (Lei Áurea)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm"
+    },
+    {
+      "id": "src-pa-quilombismo-regepe",
+      "title": "Fabrício Batista de Oliveira et al. — Quilombismo como base teórico-prática de emancipação negra no Brasil (REGEPE, SciELO)",
+      "url": "https://www.scielo.br/j/regepe/a/VgppHR9JFzCPPgCbnCYQbbN/"
+    },
+    {
+      "id": "src-pa-lei-12519",
+      "title": "Brasil — Lei nº 12.519, de 10 de novembro de 2011 (institui o Dia Nacional de Zumbi e da Consciência Negra — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2011-2014/2011/lei/l12519.htm"
+    },
+    {
+      "id": "src-pa-lei-14759",
+      "title": "Brasil — Lei nº 14.759, de 21 de dezembro de 2023 (declara feriado nacional o Dia Nacional de Zumbi e da Consciência Negra — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2023/lei/l14759.htm"
+    }
+  ]
+}

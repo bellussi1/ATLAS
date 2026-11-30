@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-venezuela-do-petroleo-ao-chavismo",
+  "slug": "venezuela-do-petroleo-ao-chavismo",
+  "kind": "historico",
+  "title": "Venezuela: do petróleo ao chavismo",
+  "question": "Como a democracia venezuelana mais estável da América do Sul entrou em crise e abriu caminho para Hugo Chávez?",
+  "deck": "De Carlos Andrés Pérez ao neoliberalismo, ao populismo de esquerda e à democracia, quatro paradas acompanham a crise venezuelana dos anos 1980 e 1990.",
+  "summary": "O percurso segue o líder da Ação Democrática que presidiu o país na bonança do petróleo dos anos 1970 e nacionalizou o ferro e o petróleo, voltou ao poder em 1989 com um programa de ajuste que provocou protestos e saques, enfrentou a tentativa de golpe de Hugo Chávez em 1992 e foi afastado do cargo em 1993. Termina na ascensão do chavismo.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Carlos Andrés Pérez, neoliberalismo, populismo de esquerda e democracia; fontes verificadas por acesso direto em 30/11/2026 (Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-carlos-andres-perez",
+      "title": "Carlos Andrés Pérez: da bonança ao ajuste",
+      "reason": "Apresenta o presidente que nacionalizou o ferro e o petróleo nos anos 1970 e, ao voltar ao poder em 1989, adotou um programa de ajuste que desencadeou protestos violentos em Caracas, enfrentou duas tentativas de golpe em 1992 e foi afastado em 1993.",
+      "question": "Por que o mesmo presidente da nacionalização aplicou depois um programa de ajuste?",
+      "destination": {
+        "type": "leitura",
+        "slug": "carlos-andres-perez"
+      },
+      "justification": "Abre pelo personagem que atravessa a crise.",
+      "sourceIds": ["src-ve-britannica-perez"]
+    },
+    {
+      "id": "leitura-neoliberalismo",
+      "title": "Neoliberalismo: o programa de 1989",
+      "reason": "Situa as reformas de mercado adotadas em vários países latino-americanos depois da crise da dívida, das quais o pacote venezuelano de 1989 foi um dos mais contestados.",
+      "question": "Por que as reformas de mercado provocaram reações tão fortes na Venezuela?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      },
+      "justification": "Mostra o contexto internacional das reformas.",
+      "sourceIds": ["src-ve-britannica-neoliberalism"]
+    },
+    {
+      "id": "leitura-populismo-de-esquerda",
+      "title": "Populismo de esquerda: a resposta chavista",
+      "reason": "Examina a corrente que chegou ao poder com Hugo Chávez, eleito em 1998 com discurso contra os partidos tradicionais e as reformas de mercado.",
+      "question": "Como a crise dos anos 1990 favoreceu a vitória de Chávez?",
+      "destination": {
+        "type": "leitura",
+        "slug": "populismo-de-esquerda"
+      },
+      "justification": "Mostra o desdobramento político da crise.",
+      "contextEntityId": "wiki-topic-populismo-de-esquerda",
+      "sourceIds": ["src-ve-britannica-chavez"]
+    },
+    {
+      "id": "leitura-democracia",
+      "title": "Democracia: estabilidade e erosão",
+      "reason": "Fecha com o debate sobre como uma democracia considerada estável desde 1958 entrou em crise e sobre a erosão institucional posterior.",
+      "question": "Que fatores explicam a crise de uma democracia sustentada pela renda do petróleo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia"
+      },
+      "justification": "Fornece o quadro conceitual para avaliar o caso.",
+      "sourceIds": ["src-ve-sep-democracy"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-chavez",
+      "fromStop": "leitura-carlos-andres-perez",
+      "title": "Hugo Chávez",
+      "reason": "Acompanha o tenente-coronel que liderou a tentativa de golpe de fevereiro de 1992 e foi eleito presidente em 1998.",
+      "question": "Como o líder de um golpe fracassado chegou ao poder pelas urnas seis anos depois?",
+      "destination": {
+        "type": "verbete",
+        "slug": "hugo-chavez"
+      },
+      "convergesAt": "leitura-populismo-de-esquerda"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "paises" },
+      "reason": "Reúne o registro da Venezuela e dos países citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1976, 1989, 1992, 1993 e 1998."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Dá acesso aos partidos venezuelanos registrados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ve-britannica-perez",
+      "title": "Encyclopædia Britannica — Carlos Andrés Pérez",
+      "url": "https://www.britannica.com/biography/Carlos-Andres-Perez"
+    },
+    {
+      "id": "src-ve-britannica-neoliberalism",
+      "title": "Encyclopædia Britannica — Neoliberalism",
+      "url": "https://www.britannica.com/topic/neoliberalism"
+    },
+    {
+      "id": "src-ve-britannica-chavez",
+      "title": "Encyclopædia Britannica — Hugo Chávez",
+      "url": "https://www.britannica.com/biography/Hugo-Chavez"
+    },
+    {
+      "id": "src-ve-sep-democracy",
+      "title": "Tom Christiano e Sameer Bajaj — Democracy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/democracy/"
+    }
+  ]
+}

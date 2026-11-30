@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-internacionais-operarias",
+  "slug": "internacionais-operarias",
+  "kind": "institucional",
+  "title": "As Internacionais operárias: da AIT à Internacional Socialista",
+  "question": "Por que o movimento operário tentou tantas vezes se organizar além das fronteiras, e por que essas organizações se dividiram?",
+  "deck": "Do internacionalismo à Associação Internacional dos Trabalhadores, à Internacional Comunista e à Internacional Socialista, quatro paradas acompanham as organizações internacionais do movimento operário.",
+  "summary": "O percurso segue a Primeira Internacional, fundada em Londres em 1864 e dividida entre marxistas e anarquistas, a Segunda, que reuniu os partidos socialistas até a Primeira Guerra, a Terceira, criada em Moscou em 1919, e a Internacional Socialista, fundada em 1951 como herdeira da tradição social-democrata.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de internacionalismo, Internacional Comunista e Internacional Socialista; fontes verificadas por acesso direto em 30/11/2026 (Mensagem Inaugural da AIT no Marxists Internet Archive, portal da Internacional Socialista e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-internacionalismo",
+      "title": "Internacionalismo: a ideia",
+      "reason": "Apresenta a defesa da cooperação entre povos acima das fronteiras, em suas versões liberal, socialista e anticolonial.",
+      "question": "Por que o movimento operário fez do internacionalismo um princípio?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacionalismo"
+      },
+      "justification": "Abre pelo princípio comum às organizações.",
+      "contextEntityId": "wiki-topic-internacionalismo",
+      "sourceIds": ["src-io-ait"]
+    },
+    {
+      "id": "verbete-ait",
+      "title": "Primeira Internacional (1864–1876)",
+      "reason": "Retoma a Associação Internacional dos Trabalhadores, fundada em Londres em 1864, e sua divisão entre marxistas e anarquistas.",
+      "question": "Por que a Primeira Internacional se dividiu?",
+      "destination": {
+        "type": "verbete",
+        "slug": "associacao-internacional-dos-trabalhadores"
+      },
+      "justification": "Mostra a primeira organização internacional operária.",
+      "contextEntityId": "wiki-topic-associacao-internacional-dos-trabalhadores",
+      "sourceIds": ["src-io-ait", "src-io-britannica-first"]
+    },
+    {
+      "id": "leitura-internacional-comunista",
+      "title": "Internacional Comunista (1919–1943)",
+      "reason": "Acompanha a Terceira Internacional, criada em Moscou depois que a Segunda se dividiu diante da Primeira Guerra Mundial, e sua subordinação à política soviética.",
+      "question": "Como a Primeira Guerra Mundial dividiu o socialismo internacional?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacional-comunista"
+      },
+      "justification": "Mostra a cisão entre comunistas e social-democratas.",
+      "contextEntityId": "wiki-topic-internacional-comunista",
+      "sourceIds": ["src-io-britannica-second", "src-io-britannica-third"]
+    },
+    {
+      "id": "leitura-internacional-socialista",
+      "title": "Internacional Socialista (desde 1951)",
+      "reason": "Fecha com a organização que reúne partidos social-democratas, socialistas e trabalhistas desde 1951, herdeira da Segunda Internacional.",
+      "question": "Que papel a Internacional Socialista teve na Guerra Fria e depois dela?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacional-socialista"
+      },
+      "justification": "Mostra a organização da vertente social-democrata.",
+      "sourceIds": ["src-io-si"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-pcb",
+      "fromStop": "leitura-internacional-comunista",
+      "title": "Partido Comunista Brasileiro",
+      "reason": "Abre a leitura sobre o partido brasileiro filiado à Internacional Comunista.",
+      "question": "Como as diretrizes de Moscou chegaram ao Brasil?",
+      "destination": {
+        "type": "leitura",
+        "slug": "partido-comunista-brasileiro"
+      },
+      "exit": "Saída para o caso brasileiro."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "instituicoes" },
+      "reason": "Reúne as Internacionais e as organizações operárias registradas."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Dá acesso aos partidos filiados às Internacionais."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1864, 1889, 1914, 1919, 1943 e 1951."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-io-ait",
+      "title": "Karl Marx — Mensagem Inaugural da Associação Internacional dos Trabalhadores (1864), Marxists Internet Archive",
+      "url": "https://www.marxists.org/portugues/marx/1864/10/27.htm"
+    },
+    {
+      "id": "src-io-britannica-first",
+      "title": "Encyclopædia Britannica — First International",
+      "url": "https://www.britannica.com/topic/First-International"
+    },
+    {
+      "id": "src-io-britannica-second",
+      "title": "Encyclopædia Britannica — Second International",
+      "url": "https://www.britannica.com/topic/Second-International"
+    },
+    {
+      "id": "src-io-britannica-third",
+      "title": "Encyclopædia Britannica — Third International",
+      "url": "https://www.britannica.com/topic/Third-International"
+    },
+    {
+      "id": "src-io-si",
+      "title": "Internacional Socialista — portal oficial",
+      "url": "https://www.socialistinternational.org/"
+    }
+  ]
+}
