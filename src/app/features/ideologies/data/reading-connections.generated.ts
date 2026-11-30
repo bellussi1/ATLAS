@@ -195,6 +195,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   apartheid: [
     {
+      slug: 'nelson-mandela',
+      relation: 'divergencia',
+      question: 'Em que ponto Nelson Mandela e Apartheid se separam?',
+      reason: 'No acervo, Nelson Mandela lutou contra o Apartheid.',
+    },
+    {
       slug: 'pan-africanismo',
       relation: 'aprofundamento',
       question: 'Que contexto Pan-africanismo acrescenta ao que se leu em Apartheid?',
@@ -207,12 +213,6 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question: 'Que contexto Abdias do Nascimento acrescenta ao que se leu em Apartheid?',
       reason:
         'A leitura de Apartheid trata de Abdias do Nascimento no capítulo “Conexões com outras tradições”.',
-    },
-    {
-      slug: 'mahatma-gandhi',
-      relation: 'aprofundamento',
-      question: 'Que contexto Mahatma Gandhi acrescenta ao que se leu em Apartheid?',
-      reason: 'A leitura de Mahatma Gandhi retoma Apartheid no capítulo “Experiências históricas”.',
     },
   ],
   'aquecimento-global': [
@@ -236,6 +236,28 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question: 'Que contexto Guerra Fria acrescenta ao que se leu em Aquecimento global?',
       reason:
         'A leitura de Aquecimento global trata de Guerra Fria no capítulo “História e épocas”.',
+    },
+  ],
+  'augusto-pinochet': [
+    {
+      slug: 'salvador-allende',
+      relation: 'aprofundamento',
+      question: 'Que contexto Salvador Allende acrescenta ao que se leu em Augusto Pinochet?',
+      reason:
+        'A leitura de Augusto Pinochet trata de Salvador Allende no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'direitos-humanos',
+      relation: 'divergencia',
+      question: 'Em que ponto Direitos humanos e Augusto Pinochet se separam?',
+      reason: 'No acervo, Augusto Pinochet criticou / reagiu contra Direitos humanos.',
+    },
+    {
+      slug: 'golpe-de-1964',
+      relation: 'aprofundamento',
+      question: 'Que contexto Golpe de 1964 acrescenta ao que se leu em Augusto Pinochet?',
+      reason:
+        'A leitura de Golpe de 1964 retoma Augusto Pinochet no capítulo “Protagonistas e relatos”.',
     },
   ],
   'bernie-sanders': [
@@ -310,6 +332,28 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Carlismo trata de Guerra Civil Espanhola no capítulo “História e épocas”.',
     },
   ],
+  'carlos-lacerda': [
+    {
+      slug: 'joao-goulart',
+      relation: 'aprofundamento',
+      question: 'Que contexto João Goulart acrescenta ao que se leu em Carlos Lacerda?',
+      reason: 'A leitura de Carlos Lacerda trata de João Goulart no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'congresso-nacional-do-brasil',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Congresso Nacional do Brasil acrescenta ao que se leu em Carlos Lacerda?',
+      reason:
+        'A leitura de Congresso Nacional do Brasil retoma Carlos Lacerda no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'janio-quadros',
+      relation: 'aprofundamento',
+      question: 'Que contexto Jânio Quadros acrescenta ao que se leu em Carlos Lacerda?',
+      reason: 'A leitura de Jânio Quadros retoma Carlos Lacerda no capítulo “História e épocas”.',
+    },
+  ],
   'charles-fourier': [
     {
       slug: 'robert-owen',
@@ -329,6 +373,27 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question: 'Que contexto Henri de Saint-Simon acrescenta ao que se leu em Charles Fourier?',
       reason:
         'A leitura de Henri de Saint-Simon retoma Charles Fourier no capítulo “Pensadores e obras”.',
+    },
+  ],
+  'che-guevara': [
+    {
+      slug: 'fidel-castro',
+      relation: 'aprofundamento',
+      question: 'Que contexto Fidel Castro acrescenta ao que se leu em Che Guevara?',
+      reason: 'No acervo, Che Guevara lutou ao lado de Fidel Castro.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Che Guevara?',
+      reason: 'No acervo, Che Guevara é classificado em associação com Karl Marx.',
+    },
+    {
+      slug: 'ditadura-militar-brasileira',
+      relation: 'aprofundamento',
+      question: 'Que contexto Ditadura militar brasileira acrescenta ao que se leu em Che Guevara?',
+      reason:
+        'A leitura de Ditadura militar brasileira retoma Che Guevara no capítulo “Intérpretes e obras”.',
     },
   ],
   'chico-mendes': [
@@ -398,20 +463,20 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Congresso Nacional do Brasil associado a Estado.',
     },
     {
+      slug: 'carlos-lacerda',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Carlos Lacerda acrescenta ao que se leu em Congresso Nacional do Brasil?',
+      reason:
+        'A leitura de Congresso Nacional do Brasil trata de Carlos Lacerda no capítulo “Pensadores e obras”.',
+    },
+    {
       slug: 'deodoro-da-fonseca',
       relation: 'aprofundamento',
       question:
         'Que contexto Deodoro da Fonseca acrescenta ao que se leu em Congresso Nacional do Brasil?',
       reason:
         'A leitura de Congresso Nacional do Brasil trata de Deodoro da Fonseca no capítulo “História e épocas”.',
-    },
-    {
-      slug: 'fernando-collor',
-      relation: 'aprofundamento',
-      question:
-        'Que contexto Fernando Collor acrescenta ao que se leu em Congresso Nacional do Brasil?',
-      reason:
-        'A leitura de Congresso Nacional do Brasil trata de Fernando Collor no capítulo “História e épocas”.',
     },
   ],
   'constituicao-brasileira-de-1988': [
@@ -563,26 +628,27 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Descolonização trata de Pan-africanismo no capítulo “Conceitos e palavras-chave”.',
     },
     {
-      slug: 'apartheid',
+      slug: 'mahatma-gandhi',
       relation: 'aprofundamento',
-      question: 'Que contexto Apartheid acrescenta ao que se leu em Descolonização?',
-      reason: 'A leitura de Descolonização trata de Apartheid no capítulo “História e épocas”.',
+      question: 'Que contexto Mahatma Gandhi acrescenta ao que se leu em Descolonização?',
+      reason:
+        'A leitura de Descolonização trata de Mahatma Gandhi no capítulo “Pensadores e obras”.',
     },
   ],
   desenvolvimentismo: [
-    {
-      slug: 'juscelino-kubitschek',
-      relation: 'aprofundamento',
-      question: 'Que contexto Juscelino Kubitschek acrescenta ao que se leu em Desenvolvimentismo?',
-      reason:
-        'A leitura de Desenvolvimentismo trata de Juscelino Kubitschek no capítulo “História e épocas”.',
-    },
     {
       slug: 'raul-prebisch',
       relation: 'aprofundamento',
       question: 'Que contexto Raúl Prebisch acrescenta ao que se leu em Desenvolvimentismo?',
       reason:
         'A leitura de Desenvolvimentismo trata de Raúl Prebisch no capítulo “Origens e formação”.',
+    },
+    {
+      slug: 'juscelino-kubitschek',
+      relation: 'aprofundamento',
+      question: 'Que contexto Juscelino Kubitschek acrescenta ao que se leu em Desenvolvimentismo?',
+      reason:
+        'A leitura de Desenvolvimentismo trata de Juscelino Kubitschek no capítulo “História e épocas”.',
     },
     {
       slug: 'fernando-henrique-cardoso',
@@ -603,6 +669,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'direitos-civis': [
     {
+      slug: 'martin-luther-king-jr',
+      relation: 'aprofundamento',
+      question: 'Que contexto Martin Luther King Jr. acrescenta ao que se leu em Direitos civis?',
+      reason: 'No acervo, Martin Luther King Jr. liderou o movimento pelos Direitos civis.',
+    },
+    {
       slug: 'guerra-civil-americana',
       relation: 'aprofundamento',
       question: 'Que contexto Guerra Civil Americana acrescenta ao que se leu em Direitos civis?',
@@ -615,15 +687,14 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question: 'Que contexto Bernie Sanders acrescenta ao que se leu em Direitos civis?',
       reason: 'A leitura de Bernie Sanders retoma Direitos civis no capítulo “Origens e formação”.',
     },
-    {
-      slug: 'mahatma-gandhi',
-      relation: 'aprofundamento',
-      question: 'Que contexto Mahatma Gandhi acrescenta ao que se leu em Direitos civis?',
-      reason:
-        'A leitura de Direitos civis trata de Mahatma Gandhi no capítulo “Pensadores e obras”.',
-    },
   ],
   'direitos-humanos': [
+    {
+      slug: 'augusto-pinochet',
+      relation: 'divergencia',
+      question: 'Em que ponto Augusto Pinochet e Direitos humanos se separam?',
+      reason: 'No acervo, Augusto Pinochet criticou / reagiu contra Direitos humanos.',
+    },
     {
       slug: 'daniel-ortega',
       relation: 'continuidade',
@@ -631,17 +702,10 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Daniel Ortega influenciou Direitos humanos.',
     },
     {
-      slug: 'norberto-bobbio',
-      relation: 'aprofundamento',
-      question: 'Que contexto Norberto Bobbio acrescenta ao que se leu em Direitos humanos?',
-      reason:
-        'A leitura de Norberto Bobbio retoma Direitos humanos no capítulo “Argumentos, críticas e respostas”.',
-    },
-    {
-      slug: 'guerra-fria',
-      relation: 'aprofundamento',
-      question: 'Que contexto Guerra Fria acrescenta ao que se leu em Direitos humanos?',
-      reason: 'A leitura de Direitos humanos trata de Guerra Fria no capítulo “Marcos e épocas”.',
+      slug: 'fidel-castro',
+      relation: 'continuidade',
+      question: 'O que passa de Direitos humanos para Fidel Castro, e o que muda no caminho?',
+      reason: 'No acervo, Fidel Castro influenciou Direitos humanos.',
     },
   ],
   'diretas-ja': [
@@ -1087,6 +1151,26 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Fernando Collor retoma Fernando Henrique Cardoso no capítulo “Pensadores e obras”.',
     },
   ],
+  'fidel-castro': [
+    {
+      slug: 'che-guevara',
+      relation: 'aprofundamento',
+      question: 'Que contexto Che Guevara acrescenta ao que se leu em Fidel Castro?',
+      reason: 'No acervo, Che Guevara lutou ao lado de Fidel Castro.',
+    },
+    {
+      slug: 'jose-marti',
+      relation: 'continuidade',
+      question: 'O que passa de Fidel Castro para José Martí, e o que muda no caminho?',
+      reason: 'No acervo, José Martí influenciou Fidel Castro.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'continuidade',
+      question: 'O que passa de Fidel Castro para Karl Marx, e o que muda no caminho?',
+      reason: 'No acervo, Karl Marx influenciou Fidel Castro.',
+    },
+  ],
   'george-washington': [
     {
       slug: 'thomas-paine',
@@ -1125,10 +1209,10 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'No acervo, Revolução Constitucionalista de 1932 tentou derrubar o governo provisório de Getúlio Vargas.',
     },
     {
-      slug: 'eurico-gaspar-dutra',
-      relation: 'aprofundamento',
-      question: 'Que contexto Eurico Gaspar Dutra acrescenta ao que se leu em Getúlio Vargas?',
-      reason: 'No acervo, Getúlio Vargas sucedeu Eurico Gaspar Dutra.',
+      slug: 'carlos-lacerda',
+      relation: 'divergencia',
+      question: 'Em que ponto Carlos Lacerda e Getúlio Vargas se separam?',
+      reason: 'No acervo, Carlos Lacerda opôs-se a Getúlio Vargas.',
     },
   ],
   globalizacao: [
@@ -1177,6 +1261,18 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
     },
   ],
   'golpe-no-chile-1973': [
+    {
+      slug: 'augusto-pinochet',
+      relation: 'aprofundamento',
+      question: 'Que contexto Augusto Pinochet acrescenta ao que se leu em Golpe no Chile de 1973?',
+      reason: 'No acervo, Augusto Pinochet encabeçou o Golpe de Estado no Chile em 1973.',
+    },
+    {
+      slug: 'salvador-allende',
+      relation: 'aprofundamento',
+      question: 'Que contexto Salvador Allende acrescenta ao que se leu em Golpe no Chile de 1973?',
+      reason: 'No acervo, Golpe de Estado no Chile em 1973 derrubou Salvador Allende.',
+    },
     {
       slug: 'milton-friedman',
       relation: 'aprofundamento',
@@ -1317,6 +1413,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'guerra-do-vietna': [
     {
+      slug: 'martin-luther-king-jr',
+      relation: 'divergencia',
+      question: 'Em que ponto Martin Luther King Jr. e Guerra do Vietnã se separam?',
+      reason: 'No acervo, Martin Luther King Jr. opôs-se à Guerra do Vietnã.',
+    },
+    {
       slug: 'nova-esquerda',
       relation: 'aprofundamento',
       question: 'Que contexto Nova Esquerda acrescenta ao que se leu em Guerra do Vietnã?',
@@ -1328,12 +1430,6 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       relation: 'aprofundamento',
       question: 'Que contexto Paleoconservadorismo acrescenta ao que se leu em Guerra do Vietnã?',
       reason: 'No acervo, Guerra do Vietnã foi contexto para Paleoconservadorismo.',
-    },
-    {
-      slug: 'noam-chomsky',
-      relation: 'aprofundamento',
-      question: 'Que contexto Noam Chomsky acrescenta ao que se leu em Guerra do Vietnã?',
-      reason: 'A leitura de Noam Chomsky retoma Guerra do Vietnã no capítulo “História e épocas”.',
     },
   ],
   'guerra-fria': [
@@ -1428,12 +1524,11 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'No acervo, Império do Brasil conteve aspirações provinciais descentralizadoras ao rejeitar o Federalismo.',
     },
     {
-      slug: 'congresso-nacional-do-brasil',
+      slug: 'deodoro-da-fonseca',
       relation: 'aprofundamento',
-      question:
-        'Que contexto Congresso Nacional do Brasil acrescenta ao que se leu em Império do Brasil?',
+      question: 'Que contexto Deodoro da Fonseca acrescenta ao que se leu em Império do Brasil?',
       reason:
-        'A leitura de Congresso Nacional do Brasil retoma Império do Brasil no capítulo “Origens e formação”.',
+        'A leitura de Deodoro da Fonseca retoma Império do Brasil no capítulo “História e épocas”.',
     },
   ],
   'imperio-otomano': [
@@ -1538,6 +1633,13 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason:
         'A leitura de Internacional Socialista trata de Jean Jaurès no capítulo “Origens e formação”.',
     },
+    {
+      slug: 'willy-brandt',
+      relation: 'aprofundamento',
+      question: 'Que contexto Willy Brandt acrescenta ao que se leu em Internacional Socialista?',
+      reason:
+        'A leitura de Willy Brandt retoma Internacional Socialista no capítulo “Pensadores e obras”.',
+    },
   ],
   internacionalismo: [
     {
@@ -1590,6 +1692,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question: 'Que contexto Juscelino Kubitschek acrescenta ao que se leu em Jânio Quadros?',
       reason: 'No acervo, Jânio Quadros sucedeu Juscelino Kubitschek.',
     },
+    {
+      slug: 'carlos-lacerda',
+      relation: 'aprofundamento',
+      question: 'Que contexto Carlos Lacerda acrescenta ao que se leu em Jânio Quadros?',
+      reason: 'A leitura de Jânio Quadros trata de Carlos Lacerda no capítulo “História e épocas”.',
+    },
   ],
   'jean-jaures': [
     {
@@ -1599,17 +1707,17 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Jean Jaurès influenciou Revolução.',
     },
     {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Jean Jaurès?',
+      reason: 'A leitura de Jean Jaurès trata de Karl Marx no capítulo “Pensadores e obras”.',
+    },
+    {
       slug: 'internacional-socialista',
       relation: 'aprofundamento',
       question: 'Que contexto Internacional Socialista acrescenta ao que se leu em Jean Jaurès?',
       reason:
         'A leitura de Internacional Socialista retoma Jean Jaurès no capítulo “Origens e formação”.',
-    },
-    {
-      slug: 'karl-marx',
-      relation: 'aprofundamento',
-      question: 'Que contexto Karl Marx acrescenta ao que se leu em Jean Jaurès?',
-      reason: 'A leitura de Jean Jaurès trata de Karl Marx no capítulo “Pensadores e obras”.',
     },
   ],
   'joao-goulart': [
@@ -1627,13 +1735,19 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'No acervo, João Goulart exerceu a vice-presidência da República (1956–1961) na chapa de Juscelino Kubitschek.',
     },
     {
-      slug: 'getulio-vargas',
+      slug: 'carlos-lacerda',
       relation: 'aprofundamento',
-      question: 'Que contexto Getúlio Vargas acrescenta ao que se leu em João Goulart?',
-      reason: 'A leitura de João Goulart trata de Getúlio Vargas no capítulo “Origens e formação”.',
+      question: 'Que contexto Carlos Lacerda acrescenta ao que se leu em João Goulart?',
+      reason: 'A leitura de João Goulart trata de Carlos Lacerda no capítulo “Pensadores e obras”.',
     },
   ],
   'jose-marti': [
+    {
+      slug: 'fidel-castro',
+      relation: 'continuidade',
+      question: 'O que passa de José Martí para Fidel Castro, e o que muda no caminho?',
+      reason: 'No acervo, José Martí influenciou Fidel Castro.',
+    },
     {
       slug: 'revolucao',
       relation: 'continuidade',
@@ -1646,12 +1760,6 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question: 'Que contexto Ditadura militar brasileira acrescenta ao que se leu em José Martí?',
       reason:
         'A leitura de Ditadura militar brasileira retoma José Martí no capítulo “Intérpretes e obras”.',
-    },
-    {
-      slug: 'era-vargas',
-      relation: 'aprofundamento',
-      question: 'Que contexto Era Vargas acrescenta ao que se leu em José Martí?',
-      reason: 'A leitura de Era Vargas retoma José Martí no capítulo “Intérpretes e obras”.',
     },
   ],
   'joseph-schumpeter': [
@@ -1715,6 +1823,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'juscelino-kubitschek': [
     {
+      slug: 'carlos-lacerda',
+      relation: 'divergencia',
+      question: 'Em que ponto Carlos Lacerda e Juscelino Kubitschek se separam?',
+      reason: 'No acervo, Carlos Lacerda tentou impedir a posse de Juscelino Kubitschek.',
+    },
+    {
       slug: 'joao-goulart',
       relation: 'aprofundamento',
       question: 'Que contexto João Goulart acrescenta ao que se leu em Juscelino Kubitschek?',
@@ -1727,13 +1841,6 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question: 'Em que ponto Ditadura militar brasileira e Juscelino Kubitschek se separam?',
       reason:
         'No acervo, Juscelino Kubitschek sofreu perseguição e teve morte apurada sob a Ditadura militar brasileira.',
-    },
-    {
-      slug: 'raul-prebisch',
-      relation: 'aprofundamento',
-      question: 'Que contexto Raúl Prebisch acrescenta ao que se leu em Juscelino Kubitschek?',
-      reason:
-        'A leitura de Raúl Prebisch retoma Juscelino Kubitschek no capítulo “Experiências históricas”.',
     },
   ],
   'karl-marx': [
@@ -1877,17 +1984,26 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'mahatma-gandhi': [
     {
+      slug: 'martin-luther-king-jr',
+      relation: 'continuidade',
+      question:
+        'O que passa de Mahatma Gandhi para Martin Luther King Jr., e o que muda no caminho?',
+      reason:
+        'No acervo, Martin Luther King Jr. inspirou-se no ativismo não violento de Mahatma Gandhi.',
+    },
+    {
+      slug: 'nelson-mandela',
+      relation: 'aprofundamento',
+      question: 'Que contexto Nelson Mandela acrescenta ao que se leu em Mahatma Gandhi?',
+      reason:
+        'A leitura de Mahatma Gandhi trata de Nelson Mandela no capítulo “Pensadores e obras”.',
+    },
+    {
       slug: 'apartheid',
       relation: 'aprofundamento',
       question: 'Que contexto Apartheid acrescenta ao que se leu em Mahatma Gandhi?',
       reason:
         'A leitura de Mahatma Gandhi trata de Apartheid no capítulo “Experiências históricas”.',
-    },
-    {
-      slug: 'pan-islamismo',
-      relation: 'aprofundamento',
-      question: 'Que contexto Pan-islamismo acrescenta ao que se leu em Mahatma Gandhi?',
-      reason: 'A leitura de Pan-islamismo retoma Mahatma Gandhi no capítulo “História e épocas”.',
     },
   ],
   maoismo: [
@@ -1942,16 +2058,16 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Marxismo é associado por Mark Fisher ao Aceleracionismo.',
     },
     {
+      slug: 'che-guevara',
+      relation: 'continuidade',
+      question: 'O que passa de Marxismo para Che Guevara, e o que muda no caminho?',
+      reason: 'No acervo, Che Guevara foi influenciado por Marxismo.',
+    },
+    {
       slug: 'juche',
       relation: 'divergencia',
       question: 'Em que ponto Juche e Marxismo se separam?',
       reason: 'No acervo, Juche substituiu Marxismo.',
-    },
-    {
-      slug: 'karl-marx',
-      relation: 'aprofundamento',
-      question: 'Que contexto Karl Marx acrescenta ao que se leu em Marxismo?',
-      reason: 'A leitura de Marxismo trata de Karl Marx no capítulo “Épocas de uma tradição”.',
     },
   ],
   'meio-ambiente-e-justica-climatica': [
@@ -2009,11 +2125,11 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Milton Friedman influenciou Margaret Thatcher.',
     },
     {
-      slug: 'bretton-woods',
+      slug: 'augusto-pinochet',
       relation: 'aprofundamento',
-      question: 'Que contexto Bretton Woods acrescenta ao que se leu em Milton Friedman?',
+      question: 'Que contexto Augusto Pinochet acrescenta ao que se leu em Milton Friedman?',
       reason:
-        'A leitura de Milton Friedman trata de Bretton Woods no capítulo “Experiências históricas”.',
+        'A leitura de Milton Friedman trata de Augusto Pinochet no capítulo “História e épocas”.',
     },
   ],
   'movimento-democratico-brasileiro': [
@@ -2591,11 +2707,11 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Positivismo trata de Getúlio Vargas no capítulo “Experiências históricas”.',
     },
     {
-      slug: 'deodoro-da-fonseca',
+      slug: 'henri-de-saint-simon',
       relation: 'aprofundamento',
-      question: 'Que contexto Deodoro da Fonseca acrescenta ao que se leu em Positivismo?',
+      question: 'Que contexto Henri de Saint-Simon acrescenta ao que se leu em Positivismo?',
       reason:
-        'A leitura de Deodoro da Fonseca retoma Positivismo no capítulo “Pilares e princípios”.',
+        'A leitura de Henri de Saint-Simon retoma Positivismo no capítulo “Correntes e vertentes”.',
     },
   ],
   'primavera-de-praga': [
@@ -2798,12 +2914,6 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   revolucao: [
     {
-      slug: 'jose-marti',
-      relation: 'continuidade',
-      question: 'O que passa de Revolução para José Martí, e o que muda no caminho?',
-      reason: 'No acervo, José Martí influenciou Revolução.',
-    },
-    {
       slug: 'era-vargas',
       relation: 'continuidade',
       question: 'O que passa de Revolução para Era Vargas, e o que muda no caminho?',
@@ -2814,6 +2924,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       relation: 'continuidade',
       question: 'O que passa de Revolução para Daniel Ortega, e o que muda no caminho?',
       reason: 'No acervo, Daniel Ortega influenciou Revolução.',
+    },
+    {
+      slug: 'jean-jaures',
+      relation: 'continuidade',
+      question: 'O que passa de Revolução para Jean Jaurès, e o que muda no caminho?',
+      reason: 'No acervo, Jean Jaurès influenciou Revolução.',
     },
   ],
   'revolucao-constitucionalista-de-1932': [
@@ -2827,26 +2943,23 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'revolucao-cubana': [
     {
+      slug: 'che-guevara',
+      relation: 'aprofundamento',
+      question: 'Que contexto Che Guevara acrescenta ao que se leu em Revolução Cubana?',
+      reason: 'No acervo, Che Guevara participou de Revolução Cubana.',
+    },
+    {
+      slug: 'fidel-castro',
+      relation: 'aprofundamento',
+      question: 'Que contexto Fidel Castro acrescenta ao que se leu em Revolução Cubana?',
+      reason: 'No acervo, Fidel Castro participou de Revolução Cubana.',
+    },
+    {
       slug: 'uniao-sovietica',
       relation: 'aprofundamento',
       question: 'Que contexto União Soviética acrescenta ao que se leu em Revolução Cubana?',
       reason:
         'A leitura de Revolução Cubana trata de União Soviética no capítulo “História e épocas”.',
-    },
-    {
-      slug: 'jose-marti',
-      relation: 'aprofundamento',
-      question: 'Que contexto José Martí acrescenta ao que se leu em Revolução Cubana?',
-      reason:
-        'A leitura de José Martí retoma Revolução Cubana no capítulo “Correntes e vertentes”.',
-    },
-    {
-      slug: 'oea',
-      relation: 'aprofundamento',
-      question:
-        'Que contexto Organização dos Estados Americanos acrescenta ao que se leu em Revolução Cubana?',
-      reason:
-        'A leitura de Organização dos Estados Americanos retoma Revolução Cubana no capítulo “História e épocas”.',
     },
   ],
   'revolucao-de-1930': [
@@ -3009,6 +3122,28 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Salário mínimo trata de Milton Friedman no capítulo “Pensadores e obras”.',
     },
   ],
+  'salvador-allende': [
+    {
+      slug: 'augusto-pinochet',
+      relation: 'aprofundamento',
+      question: 'Que contexto Augusto Pinochet acrescenta ao que se leu em Salvador Allende?',
+      reason:
+        'A leitura de Salvador Allende trata de Augusto Pinochet no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'fidel-castro',
+      relation: 'aprofundamento',
+      question: 'Que contexto Fidel Castro acrescenta ao que se leu em Salvador Allende?',
+      reason:
+        'A leitura de Salvador Allende trata de Fidel Castro no capítulo “Pensadores e obras”.',
+    },
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Salvador Allende?',
+      reason: 'A leitura de Karl Marx retoma Salvador Allende no capítulo “Trajetória e obras”.',
+    },
+  ],
   'segunda-guerra-mundial': [
     {
       slug: 'primeira-guerra-mundial',
@@ -3018,18 +3153,18 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Segunda Guerra Mundial sucedeu Primeira Guerra Mundial.',
     },
     {
+      slug: 'eurico-gaspar-dutra',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Eurico Gaspar Dutra acrescenta ao que se leu em Segunda Guerra Mundial?',
+      reason: 'No acervo, Eurico Gaspar Dutra participou de Segunda Guerra Mundial.',
+    },
+    {
       slug: 'holocausto',
       relation: 'aprofundamento',
       question: 'Que contexto Holocausto acrescenta ao que se leu em Segunda Guerra Mundial?',
       reason:
         'No acervo, Holocausto foi perpetrado pelos regimes do Eixo sob ocupação militar durante a Segunda Guerra Mundial.',
-    },
-    {
-      slug: 'nikita-khrushchov',
-      relation: 'aprofundamento',
-      question:
-        'Que contexto Nikita Khrushchov acrescenta ao que se leu em Segunda Guerra Mundial?',
-      reason: 'No acervo, Nikita Khrushchov participou de Segunda Guerra Mundial.',
     },
   ],
   sindicalismo: [

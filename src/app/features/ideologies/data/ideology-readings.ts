@@ -5671,6 +5671,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'salvador-allende',
+    label: 'Salvador Allende',
+    metaDescription:
+      'Salvador Allende: o primeiro socialista marxista eleito presidente nas Américas, a Unidade Popular, a nacionalização do cobre, a crise de 1972 e o golpe militar de 11 de setembro de 1973.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'golpe-no-chile-1973',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como caiu o governo de Allende?',
+        reason: 'Liga a Unidade Popular ao golpe que a encerrou.',
+      },
+      {
+        slug: 'revolucao-cubana',
+        relation: 'contraste',
+        question: 'Via eleitoral ou luta armada?',
+        reason: 'Contrasta a via chilena com a revolução cubana.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'É possível construir o socialismo pela democracia representativa?',
+        reason: 'Aprofunda a aposta de Allende nas instituições.',
+      },
+    ],
+  },
+  {
+    slug: 'che-guevara',
+    label: 'Che Guevara',
+    metaDescription:
+      'Che Guevara: o médico argentino que se tornou comandante da Revolução Cubana, ministro em Cuba, teórico do foco guerrilheiro e ícone mundial, executado na Bolívia em 1967.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-cubana',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Qual foi o papel de Che na Revolução Cubana?',
+        reason: 'Liga Guevara à revolução que ajudou a vencer e a governar.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Como a Guerra Fria moldou a revolução latino-americana?',
+        reason: 'Aprofunda o contexto da Baía dos Porcos e da exportação da revolução.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'aprofundamento',
+        question: 'Que marxismo Guevara defendia?',
+        reason: 'Aprofunda sua leitura do marxismo e do homem novo.',
+      },
+    ],
+  },
+  {
+    slug: 'fidel-castro',
+    label: 'Fidel Castro',
+    metaDescription:
+      'Fidel Castro: o líder da Revolução Cubana que governou Cuba de 1959 a 2008, aliado da União Soviética, defensor do socialismo e do anti-imperialismo e acusado de violações de direitos humanos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-cubana',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a revolução se tornou regime?',
+        reason: 'Liga Fidel à revolução que liderou e governou.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Por que Cuba esteve no centro da Guerra Fria?',
+        reason: 'Aprofunda a Baía dos Porcos e a Crise dos Mísseis.',
+      },
+      {
+        slug: 'uniao-sovietica',
+        relation: 'aprofundamento',
+        question: 'Cuba dependia da União Soviética?',
+        reason: 'Aprofunda a aliança com Moscou e o Período Especial.',
+      },
+    ],
+  },
+  {
+    slug: 'augusto-pinochet',
+    label: 'Augusto Pinochet',
+    metaDescription:
+      'Augusto Pinochet: o general que liderou o golpe de 1973, a ditadura chilena e suas violações de direitos humanos, as reformas dos Chicago Boys, o plebiscito de 1988 e a prisão em Londres.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'golpe-no-chile-1973',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o golpe se tornou uma ditadura de dezessete anos?',
+        reason: 'Liga Pinochet ao golpe que liderou.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        question: 'O Chile foi o laboratório do neoliberalismo?',
+        reason: 'Aprofunda as reformas dos Chicago Boys.',
+      },
+      {
+        slug: 'milton-friedman',
+        relation: 'aprofundamento',
+        question: 'Qual foi a relação de Friedman com o Chile?',
+        reason: 'Aprofunda a influência da Escola de Chicago sobre a ditadura.',
+      },
+    ],
+  },
+  {
+    slug: 'carlos-lacerda',
+    label: 'Carlos Lacerda',
+    metaDescription:
+      'Carlos Lacerda: o jornalista e governador da Guanabara que liderou a oposição a Vargas, sobreviveu ao atentado da Tonelero, apoiou o golpe de 1964 e foi cassado pela ditadura em 1968.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'getulio-vargas',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que Lacerda foi o maior inimigo de Vargas?',
+        reason: 'Contrasta o udenismo com o varguismo que ele combateu.',
+      },
+      {
+        slug: 'juscelino-kubitschek',
+        relation: 'contraste',
+        question: 'Por que Lacerda tentou impedir a posse de JK?',
+        reason: 'Contrasta o golpismo de 1955 com o governo que se seguiu.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Por que a ditadura cassou um de seus apoiadores?',
+        reason: 'Aprofunda a relação de Lacerda com o regime que ajudou a instalar.',
+      },
+    ],
+  },
+  {
+    slug: 'nelson-mandela',
+    label: 'Nelson Mandela',
+    metaDescription:
+      'Nelson Mandela: o líder do Congresso Nacional Africano que passou 27 anos preso, negociou o fim do apartheid, recebeu o Nobel da Paz e presidiu a África do Sul de 1994 a 1999.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'apartheid',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Mandela derrotou o apartheid?',
+        reason: 'Liga Mandela ao regime de segregação que combateu.',
+      },
+      {
+        slug: 'mahatma-gandhi',
+        relation: 'divergencia',
+        question: 'Por que Mandela abandonou a não violência?',
+        reason: 'Contrapõe a luta armada à resistência pacífica de Gandhi na África do Sul.',
+      },
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        question: 'O fim do apartheid foi o último capítulo da descolonização?',
+        reason: 'Aprofunda a luta africana contra a dominação branca.',
+      },
+    ],
+  },
+  {
+    slug: 'martin-luther-king-jr',
+    label: 'Martin Luther King Jr.',
+    metaDescription:
+      'Martin Luther King Jr.: o pastor que liderou o movimento pelos direitos civis com não violência, discursou na Marcha sobre Washington, recebeu o Nobel da Paz e foi assassinado em 1968.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'direitos-civis',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o movimento dos direitos civis derrubou a segregação legal?',
+        reason: 'Liga King ao movimento que liderou.',
+      },
+      {
+        slug: 'mahatma-gandhi',
+        relation: 'continuidade',
+        question: 'O que King aprendeu com Gandhi?',
+        reason: 'Liga a não violência americana à indiana.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'aprofundamento',
+        question: 'Por que King se opôs à Guerra do Vietnã?',
+        reason: 'Aprofunda a ligação entre racismo, pobreza e guerra em seus últimos anos.',
+      },
+    ],
+  },
+  {
+    slug: 'willy-brandt',
+    label: 'Willy Brandt',
+    metaDescription:
+      'Willy Brandt: o chanceler social-democrata da Ostpolitik, Nobel da Paz de 1971, prefeito de Berlim na época do Muro, presidente da Internacional Socialista e autor do relatório Norte-Sul.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que Brandt representou para a social-democracia?',
+        reason: 'Liga Brandt à tradição social-democrata alemã.',
+      },
+      {
+        slug: 'internacional-socialista',
+        relation: 'continuidade',
+        question: 'Como Brandt abriu a Internacional Socialista ao Sul?',
+        reason: 'Liga sua presidência da organização à agenda Norte-Sul.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'A Ostpolitik ajudou a acabar com a Guerra Fria?',
+        reason: 'Aprofunda a política de distensão com o bloco soviético.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

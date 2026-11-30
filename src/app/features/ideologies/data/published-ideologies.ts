@@ -215,4 +215,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'jose-ortega-y-gasset': readingSource('jose-ortega-y-gasset'),
   'louis-blanc': readingSource('louis-blanc'),
   'internacional-socialista': readingSource('internacional-socialista'),
+  'salvador-allende': readingSource('salvador-allende'),
+  'che-guevara': readingSource('che-guevara'),
+  'fidel-castro': readingSource('fidel-castro'),
+  'augusto-pinochet': readingSource('augusto-pinochet'),
+  'carlos-lacerda': readingSource('carlos-lacerda'),
+  'nelson-mandela': readingSource('nelson-mandela'),
+  'martin-luther-king-jr': readingSource('martin-luther-king-jr'),
+  'willy-brandt': readingSource('willy-brandt'),
 };

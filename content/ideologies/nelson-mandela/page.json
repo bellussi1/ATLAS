@@ -1,0 +1,312 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-nelson-mandela",
+  "slug": "nelson-mandela",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 48 ([conferência de IA]). Nelson Mandela, da resistência ao apartheid à presidência; sem revisão humana.",
+  "title": "Nelson Mandela",
+  "kicker": "Da prisão à presidência",
+  "summary": "Nelson Mandela, advogado e líder do Congresso Nacional Africano, organizou a resistência ao apartheid, aderiu à luta armada, passou 27 anos na prisão, negociou a transição democrática com Frederik de Klerk, recebeu o Nobel da Paz em 1993 e foi o primeiro presidente negro da África do Sul, de 1994 a 1999.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-30"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 48 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Nelson Rolihlahla Mandela foi um advogado, líder político e estadista sul-africano, presidente da África do Sul de 1994 a 1999, o primeiro eleito em eleições com participação de todas as raças.",
+        "Foi o mais poderoso símbolo da luta contra o apartheid, o regime de segregação racial imposto pela minoria branca, e passou 27 anos na prisão.",
+        "Libertado em 1990, negociou a transição democrática e recebeu em 1993 o Prêmio Nobel da Paz, dividido com o presidente Frederik de Klerk.",
+        "Foi também uma figura controversa: durante décadas, foi denunciado por críticos como terrorista comunista, por ter liderado a luta armada contra o regime."
+      ],
+      "question": "Como um prisioneiro se tornou o símbolo de uma nação?",
+      "bridge": "O capítulo seguinte acompanha sua formação.",
+      "sourceIds": ["src-wiki-pessoa-nelson-mandela"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Mandela nasceu em Mvezo, no Cabo Oriental, em 18 de julho de 1918, numa família ligada à realeza do povo thembu. Depois da morte do pai, foi criado pelo regente do clã, em Qunu.",
+        "Estudou em escolas metodistas e na Universidade de Fort Hare, uma das poucas abertas a negros, de onde foi suspenso por participar de um protesto estudantil.",
+        "Em 1941, fugiu de um casamento arranjado e mudou-se para Joanesburgo, onde trabalhou como guarda de mina e escrevente e estudou direito, tornando-se um dos primeiros advogados negros da cidade.",
+        "Em 1944, ajudou a fundar a Liga Jovem do Congresso Nacional Africano, com Walter Sisulu e Oliver Tambo, que pressionou o partido a adotar táticas de massa contra a discriminação.",
+        "Em 1948, o Partido Nacional venceu as eleições, restritas aos brancos, e começou a implantar o apartheid, sistema legal de segregação que classificava a população por raça."
+      ],
+      "question": "O que mudou na África do Sul em 1948?",
+      "bridge": "Os princípios mostram suas ideias.",
+      "sourceIds": ["src-wiki-pessoa-nelson-mandela", "src-wiki-topic-apartheid"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-apartheid"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O objetivo de Mandela era uma África do Sul democrática e não racial, em que todos tivessem os mesmos direitos, ideia expressa na Carta da Liberdade, de 1955.",
+        "Inicialmente defendia a resistência não violenta, inspirada em parte na campanha de Gandhi na África do Sul, com desobediência civil, greves e boicotes.",
+        "Depois do massacre de Sharpeville e da proibição do Congresso Nacional Africano, em 1960, concluiu que a luta pacífica havia se esgotado e defendeu a luta armada, inicialmente com sabotagem de alvos sem vítimas.",
+        "Aliou-se ao Partido Comunista Sul-Africano, sem se declarar comunista, e defendia a nacionalização de setores da economia, posição que moderou depois da libertação.",
+        "Como presidente, priorizou a reconciliação nacional e a construção de instituições democráticas, buscando evitar a vingança e a guerra civil."
+      ],
+      "question": "Quando a não violência deixa de ser possível?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-pessoa-nelson-mandela", "src-wiki-topic-mahatma-gandhi"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-mahatma-gandhi"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Apartheid, palavra africâner que significa separação, foi o sistema legal de segregação racial que vigorou na África do Sul entre 1948 e o início dos anos 1990.",
+        "Congresso Nacional Africano, o CNA, é o movimento fundado em 1912 para defender os direitos dos africanos negros, que se tornou o principal partido da luta contra o apartheid.",
+        "Umkhonto we Sizwe, que significa a lança da nação, foi o braço armado do CNA, fundado em 1961 com Mandela como comandante.",
+        "Bantustões eram os territórios criados pelo regime para os grupos negros, apresentados como pátrias independentes, usados para retirar a cidadania sul-africana da maioria negra.",
+        "Comissão da Verdade e Reconciliação foi o órgão criado em 1995, presidido pelo arcebispo Desmond Tutu, para investigar as violações do apartheid e conceder anistia a quem confessasse crimes políticos."
+      ],
+      "question": "Verdade em troca de anistia: justiça ou acordo?",
+      "bridge": "A cronologia acompanha sua trajetória.",
+      "sourceIds": ["src-wiki-pessoa-nelson-mandela", "src-wiki-topic-apartheid"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 1952, liderou a Campanha de Desafio, de desobediência às leis do apartheid. Em 1956, foi acusado de traição com outros 155 militantes, num julgamento que terminou em absolvição em 1961.",
+        "Depois do massacre de Sharpeville, em 1960, e da proibição do CNA, passou à clandestinidade e fundou o Umkhonto we Sizwe. Foi preso em 1962. Segundo o New York Times, a CIA foi decisiva para sua prisão.",
+        "No julgamento de Rivonia, em 1964, declarou estar disposto a morrer pelo ideal de uma sociedade democrática e livre. Foi condenado à prisão perpétua e enviado a Robben Island, onde passou 18 anos.",
+        "Nos anos 1980, com o crescimento dos protestos internos e das sanções internacionais, o governo iniciou contatos secretos com Mandela, transferido para outras prisões.",
+        "Em fevereiro de 1990, depois de 27 anos de prisão, foi libertado pelo presidente Frederik de Klerk, que também legalizou o CNA. Em 1993, os dois receberam o Prêmio Nobel da Paz.",
+        "Em 1994, nas primeiras eleições com sufrágio universal, o CNA venceu, e Mandela foi presidente da África do Sul de 1994 a 1999. Não buscou um segundo mandato e morreu em 2013, aos 95 anos."
+      ],
+      "question": "Por que Mandela não buscou a reeleição?",
+      "bridge": "O capítulo seguinte apresenta aliados e adversários.",
+      "sourceIds": ["src-wiki-pessoa-nelson-mandela"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Walter Sisulu e Oliver Tambo, seus companheiros desde a Liga Jovem, foram os principais dirigentes do CNA: Sisulu esteve preso com ele, e Tambo liderou o movimento no exílio.",
+        "Winnie Madikizela-Mandela, sua segunda esposa, manteve viva a luta durante sua prisão, mas envolveu-se em denúncias de violência, e o casal se separou depois da libertação.",
+        "Frederik de Klerk, último presidente do apartheid, negociou a transição e dividiu com ele o Nobel, embora as relações entre os dois tenham sido tensas.",
+        "Desmond Tutu, arcebispo anglicano e também Nobel da Paz, presidiu a Comissão da Verdade e Reconciliação e foi uma das grandes vozes morais da luta contra o apartheid.",
+        "Mahatma Gandhi, que viveu na África do Sul entre 1893 e 1914 e lá desenvolveu a resistência não violenta, foi uma referência inicial do movimento, retomada por Mandela depois da prisão."
+      ],
+      "question": "Qual foi o papel de Winnie na luta contra o apartheid?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": ["src-wiki-topic-mahatma-gandhi", "src-wiki-pessoa-nelson-mandela"],
+      "review": null,
+      "gap": "Verbetes dedicados de Walter Sisulu, Oliver Tambo, Winnie Madikizela-Mandela e Frederik de Klerk aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para a maior parte do mundo, Mandela é um símbolo universal de resistência, dignidade e reconciliação, comparável a Gandhi e a Martin Luther King.",
+        "Para os governos do apartheid e parte dos conservadores ocidentais, foi durante décadas um terrorista comunista. Os Estados Unidos o mantiveram numa lista de vigilância até 2008.",
+        "Para críticos de esquerda na própria África do Sul, a transição negociada preservou a desigualdade econômica herdada do apartheid e priorizou a reconciliação em detrimento da justiça social.",
+        "Para historiadores, sua imagem de santo laico esconde a complexidade de um líder político que defendeu a luta armada, negociou duramente e fez escolhas pragmáticas.",
+        "Estudos sobre a transição destacam o papel coletivo do CNA, dos sindicatos, das igrejas e da pressão internacional, que a centralidade de Mandela às vezes deixa na sombra."
+      ],
+      "question": "A reconciliação sacrificou a justiça econômica?",
+      "bridge": "As experiências mostram sua ação.",
+      "sourceIds": ["src-wiki-pessoa-nelson-mandela"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A Carta da Liberdade, aprovada em 1955 no Congresso do Povo, afirmou que a África do Sul pertence a todos os que nela vivem, negros e brancos, e tornou-se o programa da luta.",
+        "Em Robben Island, Mandela e outros presos organizaram estudos e debates, e a prisão ficou conhecida como universidade, de onde saíram futuros dirigentes do país.",
+        "A campanha internacional Libertem Mandela, nos anos 1980, com shows, boicotes esportivos e sanções econômicas, isolou o regime e transformou o prisioneiro em celebridade mundial.",
+        "Como presidente, adotou uma nova Constituição em 1996, com ampla carta de direitos, e usou gestos simbólicos, como o apoio à seleção de rúgbi na Copa de 1995, para aproximar brancos e negros.",
+        "Depois de deixar o governo, dedicou-se à luta contra a aids, depois de inicialmente ter sido criticado pela demora em enfrentar a epidemia, e a fundações de educação e desenvolvimento."
+      ],
+      "question": "Como um esporte se tornou instrumento de reconciliação?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-pessoa-nelson-mandela"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata da luta armada: para críticos, terrorismo; para defensores, legítima defesa diante de um regime que fechou todas as vias pacíficas, como reconheceu parte da comunidade internacional.",
+        "O segundo trata da relação com o comunismo: documentos posteriores indicam que Mandela teve ligação com o Partido Comunista nos anos 1960, tema que ele não admitiu publicamente.",
+        "O terceiro trata da transição: a anistia e a preservação da economia herdada evitaram uma guerra civil, mas deixaram intactas desigualdades raciais profundas.",
+        "O quarto trata do papel dos Estados Unidos e de outras potências, que apoiaram o regime do apartheid durante a Guerra Fria, como mostra a participação da CIA em sua prisão.",
+        "Há também o debate sobre o legado do CNA depois de Mandela, marcado por denúncias de corrupção e desgaste eleitoral, que levanta a questão sobre o que restou de seu projeto."
+      ],
+      "question": "O que restou do projeto de Mandela?",
+      "bridge": "O capítulo seguinte liga Mandela a outras leituras.",
+      "sourceIds": ["src-wiki-pessoa-nelson-mandela"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "Mandela dialoga com o apartheid e os direitos civis, com Mahatma Gandhi e Martin Luther King, com a descolonização e o pan-africanismo e com Fidel Castro, cujas tropas enfrentaram o exército sul-africano em Angola.",
+        "Liga-se também aos direitos humanos e à justiça de transição."
+      ],
+      "question": "O que une Mandela, Gandhi e King?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-apartheid", "src-wiki-topic-mahatma-gandhi"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-pessoa-nelson-mandela"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Longa caminhada até a liberdade, autobiografia de Mandela, e o relatório da Comissão da Verdade e Reconciliação são fontes centrais.",
+        "Biografias e estudos sobre a transição sul-africana permitem comparar perspectivas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-pessoa-nelson-mandela"],
+      "review": null,
+      "gap": "Referências completas da autobiografia e do relatório aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Nelson Mandela, o apartheid e Mahatma Gandhi.",
+        "As avaliações de sua trajetória são atribuídas a apoiadores, críticos e historiadores identificados."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-pessoa-nelson-mandela",
+            "src-wiki-topic-apartheid",
+            "src-wiki-topic-mahatma-gandhi"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1174,6 +1174,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Antecedentes na Segunda Internacional e na Internacional Operária e Socialista, fundação em 1951, Declaração de Frankfurt, Guerra Fria, presidência de Willy Brandt, apoio às transições de Portugal e Espanha, sandinistas, América Latina, expulsões de 2011, Aliança Progressista e debates sobre sua coerência.',
   },
+  {
+    slug: 'salvador-allende',
+    title: 'Salvador Allende',
+    summary:
+      'Família de Valparaíso, medicina, fundação do Partido Socialista, ministério da Saúde, Senado, quatro candidaturas, eleição de 1970, Unidade Popular, nacionalização do cobre, reforma agrária, crise econômica, oposição dos Estados Unidos, greves, golpe de 1973 e a perícia de 2011.',
+  },
+  {
+    slug: 'che-guevara',
+    title: 'Che Guevara',
+    summary:
+      'Infância em Rosário e Córdoba, medicina, viagens pela América Latina, Guatemala, encontro com os Castro, Granma e Sierra Maestra, Santa Clara, La Cabaña, reforma agrária, Banco Nacional e Ministério da Indústria, homem novo, Congo, Bolívia, execução em La Higuera e o mito.',
+  },
+  {
+    slug: 'fidel-castro',
+    title: 'Fidel Castro',
+    summary:
+      'Infância em Birán, direito em Havana, assalto ao Moncada, A história me absolverá, exílio no México, Granma, Sierra Maestra, queda de Batista, reforma agrária, Baía dos Porcos, Crise dos Mísseis, Partido Comunista, Angola, Mariel, Período Especial, transição para Raúl e morte em 2016.',
+  },
+  {
+    slug: 'augusto-pinochet',
+    title: 'Augusto Pinochet',
+    summary:
+      'Carreira militar, nomeação por Allende, golpe de 11 de setembro, junta militar, DINA e repressão, assassinato de Letelier, Chicago Boys, Constituição de 1980, crise de 1982, atentado de 1986, plebiscito de 1988, transição, prisão em Londres, contas secretas e o legado controverso.',
+  },
+  {
+    slug: 'carlos-lacerda',
+    title: 'Carlos Lacerda',
+    summary:
+      'Família política do Rio, juventude comunista, leitura do manifesto da ANL, ruptura em 1939, Tribuna da Imprensa, UDN, campanha contra Vargas, atentado da Rua Tonelero, crise de 1955, governo da Guanabara, apoio ao golpe de 1964, Frente Ampla, cassação em 1968 e morte em 1977.',
+  },
+  {
+    slug: 'nelson-mandela',
+    title: 'Nelson Mandela',
+    summary:
+      'Infância em Mvezo e Qunu, Fort Hare e Joanesburgo, Liga Jovem do CNA, Campanha de Desafio, Carta da Liberdade, julgamento por traição, Sharpeville, Umkhonto we Sizwe, prisão de 1962, julgamento de Rivonia, Robben Island, libertação em 1990, Nobel, presidência, Comissão da Verdade e Reconciliação e controvérsias.',
+  },
+  {
+    slug: 'martin-luther-king-jr',
+    title: 'Martin Luther King Jr.',
+    summary:
+      'Infância em Atlanta, formação teológica, boicote de Montgomery, Conferência da Liderança Cristã do Sul, Birmingham e a Carta da prisão, Marcha sobre Washington, Nobel, leis de direitos civis e de voto, Selma, Chicago, oposição à Guerra do Vietnã, Campanha dos Pobres, vigilância do FBI e assassinato.',
+  },
+  {
+    slug: 'willy-brandt',
+    title: 'Willy Brandt',
+    summary:
+      'Nascimento em Lübeck como Herbert Frahm, militância socialista, exílio na Noruega e na Suécia, retorno, prefeitura de Berlim e o Muro, grande coalizão, chancelaria, Ostpolitik, genuflexão de Varsóvia, Nobel, reformas internas, caso Guillaume, Internacional Socialista e Comissão Norte-Sul.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(
