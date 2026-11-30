@@ -5,10 +5,10 @@
   "slug": "autoritarismo-totalitarismo-e-resistencia",
   "itineraryId": "itinerary-autoritarismo-totalitarismo-e-resistencia",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.1.0",
-  "sourceDigest": "7409ba3485ec123c1173dbe416243e9223ef4a45f2bb4e36acea8f493c18deb5",
-  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
-  "preparedAt": "2026-11-23",
+  "sourceVersion": "1.1.1",
+  "sourceDigest": "a8e24d598c0f2322ce41f7e81d8cd0eadf2fb64ddbd75c7f7153f0ed512fbdc2",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
   "text": {
     "title": "Authoritarianism, Totalitarianism, and Resistance in the 20th Century",
     "question": "How did authoritarian and totalitarian regimes manifest in the 20th century, and what were the forms of resistance?",
@@ -44,6 +44,12 @@
         "justification": "This stop contextualizes the topic within Brazilian history, illustrating how resistance took various forms."
       },
       {
+        "id": "leitura-direitos-humanos",
+        "title": "Rights under emergency powers",
+        "reason": "Reads the 1948 Universal Declaration alongside restrictions on rights under the dictatorships covered in the route.",
+        "question": "Which guarantees in the 1948 declaration help assess political repression?"
+      },
+      {
         "id": "ideologias-e-movimentos-de-resistencia",
         "title": "Ideologies and Movements of Resistance: A Global Perspective",
         "reason": "This stop explores the various ideologies and movements of resistance that opposed authoritarian and totalitarian regimes in the 20th century.",
@@ -76,9 +82,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-23",
-    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
-    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+    "reviewer": "AI assistant",
+    "reviewedAt": "2026-11-29",
+    "reference": "itineraries-2026-11-29 batch",
+    "note": "[conferência de IA] Tradução assistida por IA, alinhada à estrutura; sem revisão humana."
   }
 }

@@ -12,7 +12,7 @@
   "review": {
     "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-21"
+    "updatedAt": "2026-11-28"
   },
   "identity": {
     "accent": "teal",
@@ -55,11 +55,17 @@
         "Filósofo e crítico da economia política; publicou o primeiro volume de O Capital em 1867.",
         "Nascido em Tréveris, na Renânia prussiana, estudou direito e filosofia nas universidades de Bonn e Berlim, onde entrou em contato com os jovens hegelianos e com a crítica religiosa e política de Ludwig Feuerbach.",
         "Após atuar como jornalista na Gazeta Renana e exilar-se em Paris, Bruxelas e Londres, articulou a crítica filosófica alemã com a economia política britânica e o socialismo francês, consolidando sua colaboração com Engels.",
-        "O contexto industrial europeu, as crises econômicas periódicas e a condição operária nas fábricas inglesas forneceram o laboratório empírico para sua transição do jornalismo político para o estudo sistemático da economia."
+        "O contexto industrial europeu, as crises econômicas periódicas e a condição operária nas fábricas inglesas forneceram o laboratório empírico para sua transição do jornalismo político para o estudo sistemático da economia.",
+        "Doutorou-se em 1841 pela Universidade de Jena com uma tese sobre a diferença entre as filosofias da natureza de Demócrito e de Epicuro. Sem perspectiva de carreira acadêmica na Prússia, tornou-se redator da Gazeta Renana em Colônia, em 1842, até o fechamento do jornal pela censura no ano seguinte. Em 1843 casou-se com Jenny von Westphalen e mudou-se para Paris.",
+        "Em Paris, em 1844, iniciou a amizade duradoura com Friedrich Engels, filho de industriais têxteis que havia estudado a condição operária em Manchester. Dessa fase datam os Manuscritos econômico-filosóficos e, já em Bruxelas, a Ideologia Alemã, escrita com Engels entre 1845 e 1846; ambos os textos só foram publicados integralmente em 1932."
       ],
       "question": "Como e em que contexto Karl Marx surgiu?",
       "bridge": "Visto o contexto de formação, seguem os eixos e processos centrais.",
-      "sourceIds": ["source-marx-marx-bio"],
+      "sourceIds": [
+        "source-marx-marx-bio",
+        "src-wiki-topic-jovens-hegelianos",
+        "src-wiki-topic-friedrich-engels"
+      ],
       "review": null,
       "gap": "Usa passagens de contexto histórico porque a fonte principal não separa uma seção de origens.",
       "coverage": "partial",
@@ -97,8 +103,9 @@
         "A obra de Marx teve grande influência sobre intelectuais, sindicatos e partidos políticos em todo o mundo, e muitos a modificaram ou adaptaram.",
         "Na crítica da economia política, distinguiu valor de uso e valor de troca, analisando como a mais-valia resulta da diferença entre o valor produzido pela força de trabalho e o salário pago ao trabalhador.",
         "Defendeu também que as instituições jurídicas e políticas não são neutras em relação à base material da sociedade, mas expressam relações históricas de propriedade e poder.",
-        "Uma das obras listadas na bibliografia do verbete é Classical Sociological Theory, de Craig J. Calhoun, publicada em 2002.",
-        "Na concepção materialista da história, cada formação social combina forças produtivas e relações de produção, cujas tensões explicam as grandes transformações jurídicas, políticas e ideológicas."
+        "Entre as obras de referência sobre a tradição sociológica que discute Marx está Classical Sociological Theory, organizada por Craig J. Calhoun e publicada em 2002.",
+        "Na concepção materialista da história, cada formação social combina forças produtivas e relações de produção, cujas tensões explicam as grandes transformações jurídicas, políticas e ideológicas.",
+        "Nas Teses sobre Feuerbach, redigidas em 1845, Marx criticou o materialismo que concebe a realidade apenas como objeto de contemplação. A última tese afirma que os filósofos apenas interpretaram o mundo de diferentes maneiras e que o que importa é transformá-lo."
       ],
       "question": "Quais ideias, escolhas e posições políticas marcaram Karl Marx?",
       "bridge": "Com os eixos principais definidos, o próximo capítulo organiza os conceitos-chave.",
@@ -206,11 +213,19 @@
         "Publicação da primeira tradução do Tomo I de O Capital, na Rússia.",
         "Filósofo e crítico da economia política; publicou o primeiro volume de O Capital em 1867.",
         "A trajetória de Marx acompanhou as transformações industriais da Europa oitocentista: da redação do Manifesto Comunista às vésperas das revoluções de 1848 ao exílio londrino, passando pela fundação da Primeira Internacional em 1864 e pelos debates em torno da Comuna de Paris em 1871.",
-        "Seus últimos anos em Londres foram dedicados à revisão de manuscritos econômicos, à correspondência com socialistas russos e à redação de notas sobre história e antropologia."
+        "Seus últimos anos em Londres foram dedicados à revisão de manuscritos econômicos, à correspondência com socialistas russos e à redação de notas sobre história e antropologia.",
+        "O Manifesto Comunista, escrito com Engels por encomenda da Liga dos Comunistas, saiu em Londres em fevereiro de 1848. Durante as revoluções daquele ano, Marx dirigiu em Colônia a Nova Gazeta Renana; expulso da Prússia em 1849, fixou-se definitivamente em Londres, onde viveu com a família em dificuldades financeiras, sustentado em parte por artigos para o New York Daily Tribune e pela ajuda regular de Engels.",
+        "Em 1864 redigiu a mensagem inaugural da Associação Internacional dos Trabalhadores e, em 1871, A Guerra Civil na França, sobre a Comuna de Paris. Morreu em Londres em 14 de março de 1883 e foi sepultado no cemitério de Highgate. Engels editou a partir dos manuscritos os livros II e III de O Capital, publicados em 1885 e 1894."
       ],
       "question": "Em que períodos históricos Karl Marx se formou e mudou?",
       "bridge": "Da cronologia, passamos aos atores, protagonistas e obras ligadas ao recorte.",
-      "sourceIds": ["src-wiki-topic-karl-marx", "source-marx-marx-bio"],
+      "sourceIds": [
+        "src-wiki-topic-karl-marx",
+        "source-marx-marx-bio",
+        "src-wiki-topic-manifesto-comunista",
+        "src-wiki-topic-associacao-internacional-dos-trabalhadores",
+        "src-wiki-topic-o-capital"
+      ],
       "review": null,
       "gap": null,
       "coverage": "complete",
@@ -556,7 +571,7 @@
       "minutes": 1,
       "narrative": [
         "Registros ligados à ideologia: Ateísmo marxista-leninista, Casamento, Marxismo, Comunismo, Socialismo, Positivismo, Judaísmo, Cristianismo, Protestantismo, Social-democracia.",
-        "As conexões do verbete cruzam filosofia alemã, economia política britânica, movimentos sindicais e tradições religiosas ou seculares que debateram a questão social moderna."
+        "Essas conexões cruzam filosofia alemã, economia política britânica, movimentos sindicais e tradições religiosas ou seculares que debateram a questão social moderna."
       ],
       "question": "Como Karl Marx se liga ao restante do grafo?",
       "bridge": "Para aprofundar além do mapa, seguem as referências de leitura.",
@@ -833,7 +848,11 @@
         "src-wiki-topic-antigo-testamento",
         "src-wiki-topic-tanakh",
         "src-wiki-topic-biblia",
-        "src-wiki-topic-poesia"
+        "src-wiki-topic-poesia",
+        "src-wiki-topic-jovens-hegelianos",
+        "src-wiki-topic-friedrich-engels",
+        "src-wiki-topic-manifesto-comunista",
+        "src-wiki-topic-associacao-internacional-dos-trabalhadores"
       ],
       "review": null,
       "gap": null,
@@ -915,7 +934,11 @@
             "src-wiki-topic-antigo-testamento",
             "src-wiki-topic-tanakh",
             "src-wiki-topic-biblia",
-            "src-wiki-topic-poesia"
+            "src-wiki-topic-poesia",
+            "src-wiki-topic-jovens-hegelianos",
+            "src-wiki-topic-friedrich-engels",
+            "src-wiki-topic-manifesto-comunista",
+            "src-wiki-topic-associacao-internacional-dos-trabalhadores"
           ]
         }
       ]

@@ -1,4 +1,10 @@
 import { isUnlistedReading } from '@core/content/editorial/public-readings';
+import {
+  ITINERARY_LINKS,
+  READING_ROOT_NODES,
+  READING_TITLES,
+  READINGS_BY_ENTITY,
+} from '@core/content/editorial/reading-links.generated';
 import { readingPath } from '@core/routing/reading-routes';
 
 export interface LinkedReading {
@@ -294,8 +300,18 @@ const PUBLISHED_ITINERARIES: readonly StaticItineraryEntry[] = [
   },
 ];
 
+/** A record cited across many chapters lists the readings rooted closest first, then stops. */
+const MAX_READINGS_PER_ENTITY = 6;
+
 export function readingRootNodeId(readingSlug: string): string | null {
-  return ROOT_NODE_BY_READING[readingSlug] ?? null;
+  return ROOT_NODE_BY_READING[readingSlug] ?? READING_ROOT_NODES[readingSlug] ?? null;
+}
+
+function linkedReading(slug: string): LinkedReading | null {
+  const known = READINGS_BY_SLUG[slug];
+  if (known) return known;
+  const title = READING_TITLES[slug];
+  return title ? { slug, title, path: readingPath(slug) } : null;
 }
 
 export function readingsForEntity(
@@ -305,16 +321,22 @@ export function readingsForEntity(
   isUnlisted: (readingSlug: string) => boolean = isUnlistedReading,
 ): readonly LinkedReading[] {
   const atlasIds = Array.isArray(atlasId) ? atlasId : atlasId ? [atlasId] : [];
+  const generated = READINGS_BY_ENTITY[entityId] ?? [];
+  const rooted = generated.filter((readingSlug) => READING_ROOT_NODES[readingSlug] === entityId);
   const readingSlugs = new Set<string>([
+    ...rooted,
     ...(READINGS_BY_ENTITY_ID[entityId] ?? []),
     ...(slug ? (READINGS_BY_SLUG_PARAM[slug] ?? []) : []),
     ...atlasIds.flatMap((id) => READINGS_BY_ATLAS_ID[id] ?? []),
+    ...generated,
   ]);
-  return [...readingSlugs].flatMap((readingSlug) => {
-    if (isUnlisted(readingSlug)) return [];
-    const reading = READINGS_BY_SLUG[readingSlug];
-    return reading ? [reading] : [];
-  });
+  return [...readingSlugs]
+    .flatMap((readingSlug) => {
+      if (isUnlisted(readingSlug)) return [];
+      const reading = linkedReading(readingSlug);
+      return reading ? [reading] : [];
+    })
+    .slice(0, MAX_READINGS_PER_ENTITY);
 }
 
 function toLinkedItinerary(entry: {
@@ -332,9 +354,12 @@ function toLinkedItinerary(entry: {
 
 export function itinerariesForReading(readingSlug: string): readonly LinkedItinerary[] {
   if (!readingSlug) return [];
-  return PUBLISHED_ITINERARIES.filter((item) => item.readingSlugs.includes(readingSlug)).map(
-    toLinkedItinerary,
-  );
+  const bySlug = new Map<string, LinkedItinerary>();
+  for (const item of [...PUBLISHED_ITINERARIES, ...ITINERARY_LINKS]) {
+    if (item.readingSlugs.includes(readingSlug) && !bySlug.has(item.slug))
+      bySlug.set(item.slug, toLinkedItinerary(item));
+  }
+  return [...bySlug.values()];
 }
 
 interface RawDestination {

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-estado-de-direito-e-limites-do-poder",
+  "slug": "estado-de-direito-e-limites-do-poder",
+  "kind": "conceitual",
+  "title": "Estado de direito: limites ao poder, do Iluminismo a 1988",
+  "question": "Como a ideia de que o poder deve obedecer à lei se transformou em instituições, direitos e constituições?",
+  "deck": "Do Estado de direito ao Iluminismo, ao federalismo, aos direitos humanos e à Constituição de 1988, seis paradas acompanham os mecanismos que limitam o poder.",
+  "summary": "O percurso parte do princípio de que governantes também estão subordinados à lei, passa pela crítica iluminista ao poder absoluto e pela separação de poderes, pela divisão territorial do poder no federalismo e pela afirmação internacional dos direitos humanos, e termina na Constituição brasileira de 1988.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-estado-de-direito",
+      "title": "Estado de direito: o governo das leis",
+      "reason": "Apresenta a ideia de que o poder deve estar subordinado à lei, e não à vontade dos governantes, nascida da contenção do poder absoluto e tornada pilar das democracias constitucionais.",
+      "question": "O que distingue governar por meio de leis de governar sob a lei?",
+      "destination": {
+        "type": "leitura",
+        "slug": "estado-de-direito"
+      },
+      "justification": "Abre pelo conceito central do percurso.",
+      "sourceIds": [
+        "src-ed-sep-rule-of-law"
+      ]
+    },
+    {
+      "id": "leitura-iluminismo",
+      "title": "Iluminismo: razão contra o poder absoluto",
+      "reason": "Retoma os pensadores que, nos séculos XVII e XVIII, defenderam direitos naturais, tolerância e separação de poderes como freios ao absolutismo.",
+      "question": "Que argumentos iluministas sustentam a ideia de limitar o poder pela lei?",
+      "destination": {
+        "type": "leitura",
+        "slug": "iluminismo"
+      },
+      "justification": "Mostra a origem intelectual moderna do conceito.",
+      "sourceIds": [
+        "src-ed-sep-rule-of-law"
+      ]
+    },
+    {
+      "id": "leitura-federalismo",
+      "title": "Federalismo: dividir o poder no território",
+      "reason": "Examina a repartição de competências entre União e estados, que acrescenta à separação de poderes uma divisão vertical da autoridade.",
+      "question": "Como o federalismo limita o poder central e que riscos traz?",
+      "destination": {
+        "type": "leitura",
+        "slug": "federalismo"
+      },
+      "justification": "Mostra outro mecanismo institucional de limitação do poder.",
+      "sourceIds": [
+        "src-ed-constituicao-1988"
+      ]
+    },
+    {
+      "id": "leitura-direitos-humanos",
+      "title": "Direitos humanos: limites que valem para todos os Estados",
+      "reason": "Acompanha a afirmação internacional, a partir de 1948, de direitos que nenhum governo pode suprimir, e os sistemas que os monitoram.",
+      "question": "Os direitos humanos são limites jurídicos efetivos ou compromissos morais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-humanos"
+      },
+      "justification": "Leva o limite ao poder ao plano internacional.",
+      "contextEntityId": "wiki-topic-direitos-humanos",
+      "sourceIds": [
+        "src-ed-dudh"
+      ]
+    },
+    {
+      "id": "parada-tortura",
+      "title": "Tortura: limite concreto ao poder de punir",
+      "reason": "Aplica o debate sobre limites do poder à proibição da tortura que aparece nas normas de direitos humanos e na Constituição.",
+      "question": "Que mecanismos fazem uma proibição formal valer diante do abuso estatal?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tortura"
+      },
+      "sourceIds": [
+        "src-ed-dudh",
+        "src-ed-constituicao-1988"
+      ]
+    },
+    {
+      "id": "leitura-constituicao-1988",
+      "title": "Constituição de 1988: o Estado de direito no Brasil",
+      "reason": "Fecha com a Constituição que declarou o Brasil um Estado democrático de direito, ampliou direitos fundamentais e fortaleceu o controle judicial dos atos de governo.",
+      "question": "Como a Constituição de 1988 organizou os limites ao poder depois da ditadura?",
+      "destination": {
+        "type": "leitura",
+        "slug": "constituicao-brasileira-de-1988"
+      },
+      "justification": "Aplica os conceitos ao caso brasileiro.",
+      "sourceIds": [
+        "src-ed-constituicao-1988"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-revolucao-francesa",
+      "fromStop": "leitura-iluminismo",
+      "title": "Revolução Francesa e a Declaração de 1789",
+      "reason": "Mostra a passagem das ideias iluministas a um texto que afirmou a separação de poderes e a garantia de direitos como condição de toda constituição.",
+      "question": "Por que a Declaração de 1789 associou constituição à garantia de direitos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-francesa"
+      },
+      "convergesAt": "leitura-federalismo"
+    },
+    {
+      "id": "ramo-golpe-1964",
+      "fromStop": "leitura-constituicao-1988",
+      "title": "Golpe de 1964",
+      "reason": "Contrapõe o caso de ruptura institucional que a Constituição de 1988 buscou superar.",
+      "question": "Que garantias suspensas depois de 1964 foram restabelecidas em 1988?",
+      "destination": {
+        "type": "leitura",
+        "slug": "golpe-de-1964"
+      },
+      "exit": "Saída histórica para a ruptura de 1964."
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-direitos-humanos",
+      "title": "Rede: direitos e instituições",
+      "reason": "Mostra no grafo as relações documentadas em torno dos direitos humanos, das declarações e das instituições que os protegem.",
+      "question": "Que instituições e documentos o grafo liga aos direitos humanos?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-direitos-humanos"
+      },
+      "convergesAt": "leitura-constituicao-1988"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
+      "reason": "Dá acesso a conceitos como separação de poderes, soberania e direitos fundamentais."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
+      "reason": "Reúne constituições e declarações registradas no acervo."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso a pensadores e juristas citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ed-sep-rule-of-law",
+      "title": "Jeremy Waldron e Kristen Rundle — The Rule of Law (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/rule-of-law/"
+    },
+    {
+      "id": "src-ed-dudh",
+      "title": "Nações Unidas — Declaração Universal dos Direitos Humanos (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "src-ed-constituicao-1988",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+  ]
+}

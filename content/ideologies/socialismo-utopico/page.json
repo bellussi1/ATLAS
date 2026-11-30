@@ -3,16 +3,20 @@
   "id": "ideology-page-socialismo-utopico",
   "slug": "socialismo-utopico",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 31 ([conferência de IA]). Socialismo pré-marxista de Saint-Simon, Fourier e Owen, suas comunidades experimentais e a crítica marxista; sem revisão humana.",
   "title": "Socialismo utópico",
-  "kicker": "Ideologia política",
-  "summary": "O socialismo utópico é uma corrente do socialismo que apresenta visões de sociedades ideais, movidas principalmente por ideais positivos. Seus críticos, sobretudo marxistas, passaram a vê-lo como não fundamentado nas condições materiais reais. O termo é mais frequentemente aplicado a socialistas do início do século XIX, como Saint-Simon, Fourier, Louis Blanc e Robert Owen. O texto associa o nome à obra Utopia de Thomas More e à distinção feita por Engels entre socialismo utópico e científico. A corrente importa por marcar o debate sobre reforma, igualdade real e os caminhos do socialismo.",
+  "kicker": "Primeiro socialismo do século XIX",
+  "summary": "Saint-Simon, Fourier e Owen imaginaram, nas primeiras décadas da industrialização, sociedades organizadas pela cooperação, pelo mérito e pela harmonia das paixões; chamados de utópicos por Marx e Engels, deixaram heranças no cooperativismo, no urbanismo e no próprio socialismo.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 31 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,45 +26,83 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O socialismo utópico é uma corrente do socialismo que apresenta visões de sociedades ideais, movidas principalmente por ideais positivos. Seus críticos, sobretudo marxistas, passaram a vê-lo como não fundamentado nas condições materiais reais. O termo é mais frequentemente aplicado a socialistas do início do século XIX, como Saint-Simon, Fourier, Louis Blanc e Robert Owen. O texto associa o nome à obra Utopia de Thomas More e à distinção feita por Engels entre socialismo utópico e científico. A corrente importa por marcar o debate sobre reforma, igualdade real e os caminhos do socialismo."
+        "Socialismo utópico é o nome dado às primeiras correntes socialistas do século XIX, anteriores ao marxismo, que propunham reorganizar a sociedade com base na cooperação, na associação e na justiça, muitas vezes por meio de comunidades-modelo. Seus nomes mais conhecidos são Henri de Saint-Simon, Charles Fourier e Robert Owen.",
+        "O rótulo não foi escolhido por eles. Marx e Engels incluíram esses autores entre os representantes do socialismo crítico-utópico, e Engels desenvolveu a distinção na obra Do socialismo utópico ao socialismo científico, editada em 1892.",
+        "Os socialistas utópicos acreditavam que a implantação do socialismo ocorreria de forma lenta e gradual, pela demonstração prática de suas vantagens e pela persuasão, inclusive dos ricos e poderosos, e não pela luta de classes."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-socialismo-utopico"],
+      "question": "Uma utopia é um sonho impossível ou um programa ainda não realizado?",
+      "bridge": "O capítulo seguinte volta à França e à Grã-Bretanha do início da industrialização.",
+      "sourceIds": ["src-wiki-topic-socialismo-utopico", "src-wiki-topic-friedrich-engels"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-friedrich-engels"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "origens",
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo trata da origem desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A palavra utopia vem do livro de Thomas More, de 1516, que descrevia uma ilha imaginária de propriedade comum. No fim do século XVIII e no início do XIX, duas revoluções deram novo sentido a essas imagens: a Revolução Francesa, que prometera igualdade e liberdade, e a Revolução Industrial, que concentrou trabalhadores em fábricas e cidades insalubres.",
+        "Saint-Simon, nascido em Paris em 1760, interpretou a Revolução Francesa como uma mudança econômica sangrenta marcada por conflitos de classe e concluiu que a sociedade industrial poderia superar a crise do país. Fourier, nascido em Besançon em 1772, observou em Lyon o comércio e a miséria e passou a criticar a civilização mercantil.",
+        "Owen, nascido em Newtown, no País de Gales, em 1771, tornou-se diretor de fiação em New Lanark, na Escócia, e transformou a fábrica em laboratório de reformas sociais.",
+        "O contexto comum era o da questão social: jornadas de catorze horas ou mais, trabalho infantil nas fábricas têxteis, salários baixos, epidemias nos bairros operários e crises periódicas de desemprego, que contrastavam com a riqueza produzida pelas máquinas."
+      ],
+      "question": "Por que as primeiras críticas socialistas vieram de um aristocrata, de um comerciante e de um industrial?",
+      "bridge": "Os princípios mostram o que cada um propunha.",
+      "sourceIds": [
+        "src-wiki-topic-henri-de-saint-simon",
+        "src-wiki-topic-charles-fourier",
+        "src-wiki-topic-robert-owen"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-henri-de-saint-simon",
+            "wiki-topic-charles-fourier",
+            "wiki-topic-robert-owen"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo descreve as ideias centrais desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Saint-Simon defendia uma sociedade dirigida pelos produtores, industriais, cientistas e artistas, e não por aristocratas e ociosos. Enfatizava o reconhecimento do mérito individual e uma hierarquia de mérito, e criticava a intervenção do governo que fosse além de remover obstáculos ao trabalho produtivo. Renunciou ao título de nobreza e defendeu uma forma de meritocracia.",
+        "Fourier propôs unidades de produção e consumo chamadas falanges ou falanstérios, com cerca de 400 famílias, organizadas em cooperativismo integral e na livre expressão das paixões individuais, de modo que o trabalho se tornasse atraente. Defendia abertamente a igualdade entre homens e mulheres já em 1808.",
+        "Owen sustentava que o caráter humano é formado por condições que os indivíduos não controlam; por isso, ninguém deveria ser elogiado ou culpado por sua situação, e mudar o ambiente social mudaria as pessoas.",
+        "Apesar das diferenças, os três compartilhavam a crítica à concorrência desenfreada e ao individualismo, a confiança na educação e na ciência e a convicção de que a sociedade poderia ser reorganizada de forma racional, sem violência."
+      ],
+      "question": "A ideia de que o ambiente forma o caráter justifica reformar a sociedade ou controlar as pessoas?",
+      "bridge": "O capítulo seguinte esclarece os conceitos associados a essas propostas.",
+      "sourceIds": [
+        "src-wiki-topic-henri-de-saint-simon",
+        "src-wiki-topic-charles-fourier",
+        "src-wiki-topic-robert-owen"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": []
     },
@@ -69,20 +111,31 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de utopian socialism."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-socialismo-utopico"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Sansimonismo é a doutrina criada a partir das ideias de Saint-Simon e difundida por seus discípulos, que a transformaram em movimento quase religioso. Falanstério é o edifício coletivo imaginado por Fourier para abrigar a falange. Cooperativa é a sociedade cujo capital é formado pelos associados para alcançar objetivos comuns.",
+        "Socialismo crítico-utópico é a categoria do Manifesto Comunista para autores que criticavam a sociedade existente, mas não identificavam no proletariado e na luta de classes o motor da transformação. Socialismo científico, por oposição, é o nome que Engels deu ao marxismo.",
+        "Fourier dividiu a história anterior em quatro fases, selvageria, barbárie, patriarcado e civilização, e anunciou uma futura era de harmonia."
+      ],
+      "question": "A distinção entre utópico e científico é justa com esses autores?",
+      "bridge": "A cronologia mostra como as ideias viraram experiências.",
+      "sourceIds": [
+        "src-wiki-topic-socialismo-utopico",
+        "src-wiki-topic-cooperativismo",
+        "src-wiki-topic-manifesto-comunista",
+        "src-wiki-topic-charles-fourier"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-socialismo-utopico"],
           "mode": "concepts",
-          "notes": { "wiki-topic-socialismo-utopico": "Nomes alternativos: utopian socialism." }
+          "notes": {
+            "wiki-topic-socialismo-utopico": "Nomes alternativos: utopian socialism."
+          }
         }
       ]
     },
@@ -91,13 +144,21 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "É fundada em Londres a Associação Internacional dos Trabalhadores, mais tarde conhecida como Primeira Internacional."
+        "Em 1813, Owen publicou Uma nova visão da sociedade e, em New Lanark, reduziu a jornada para dez horas e meia, criou escolas para crianças e melhorou as moradias. Em 1817 abraçou publicamente o socialismo. Fourier publicou seu primeiro livro em 1808; Saint-Simon lançou em 1817 a Declaração de princípios e, em 1825, ano de sua morte, Novo cristianismo.",
+        "Na década de 1820, Owen fundou nos Estados Unidos a comunidade de New Harmony, que fracassou em poucos anos. Discípulos de Fourier criaram falanstérios na França, nos Estados Unidos e até no Brasil, onde o Falanstério do Saí, em Santa Catarina, funcionou no início da década de 1840. Em 1844, tecelões de Rochdale, na Inglaterra, fundaram a cooperativa de consumo que deu origem ao cooperativismo moderno.",
+        "Seguidores de Fourier influenciaram a Primavera dos Povos de 1848. Em 1864, fundou-se em Londres a Associação Internacional dos Trabalhadores, em que o socialismo utópico já perdia espaço para o marxismo e o anarquismo."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-socialismo-utopico"],
+      "question": "Por que as comunidades utópicas duraram tão pouco?",
+      "bridge": "O capítulo seguinte apresenta os autores com mais detalhe.",
+      "sourceIds": [
+        "src-wiki-topic-socialismo-utopico",
+        "src-wiki-topic-robert-owen",
+        "src-wiki-topic-henri-de-saint-simon",
+        "src-wiki-topic-cooperativismo",
+        "src-wiki-topic-charles-fourier"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -122,7 +183,13 @@
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 1864, "end": 1864 }],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 1864,
+              "end": 1864
+            }
+          ],
           "entityIds": ["wiki-topic-socialismo-utopico"],
           "markerIds": []
         }
@@ -133,43 +200,81 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Henri de Saint-Simon, morto em Paris em 1825, é considerado um dos fundadores do socialismo, embora o historiador Alan Ryan atribua o crescimento do socialismo utópico mais a certos seguidores do que a ele mesmo. Seus discípulos promoveram bancos, ferrovias e grandes obras de engenharia.",
+        "Charles Fourier, morto em Paris em 1837, nunca conseguiu o apoio de empresários e investidores para financiar um falanstério. Seus escritos foram incluídos pela Igreja Católica no Índice de Livros Proibidos, e parte de sua obra sobre amor e sexualidade só foi publicada em 1967.",
+        "Robert Owen, morto em 1858, é considerado um dos fundadores do socialismo e do cooperativismo. Declarou em 1817 que todas as religiões eram falsas e, no fim da vida, converteu-se ao espiritualismo."
+      ],
+      "question": "O que tornava Fourier mais radical que Saint-Simon?",
+      "bridge": "As vertentes mostram o que aconteceu com essas ideias depois deles.",
+      "sourceIds": [
+        "src-wiki-topic-henri-de-saint-simon",
+        "src-wiki-topic-charles-fourier",
+        "src-wiki-topic-robert-owen"
+      ],
+      "gap": "Verbetes dedicados de Étienne Cabet, Prosper Enfantin e Benoît Jules Mure aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-henri-de-saint-simon",
+            "wiki-topic-charles-fourier",
+            "wiki-topic-robert-owen"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O sansimonismo evoluiu para uma ideologia tecnocrática e modernizadora, que inspirou engenheiros, banqueiros e, indiretamente, o positivismo de Auguste Comte, ex-secretário de Saint-Simon. O fourierismo deu origem a comunidades e ao movimento associativo, e foi retomado no século XX por críticos da sociedade de consumo.",
+        "O owenismo desembocou no cooperativismo e no sindicalismo britânico. Outros autores do período, como Étienne Cabet, com a comunidade Icária, também foram classificados como utópicos.",
+        "Pierre-Joseph Proudhon, que criticou tanto os utópicos quanto o comunismo, abriu outra linhagem, a do mutualismo e do anarquismo."
+      ],
+      "question": "Por que o mesmo sansimonismo inspirou socialistas e banqueiros?",
+      "bridge": "As experiências mostram o legado concreto.",
+      "sourceIds": [
+        "src-wiki-topic-henri-de-saint-simon",
+        "src-wiki-topic-pierre-joseph-proudhon",
+        "src-wiki-topic-cooperativismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pierre-joseph-proudhon"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "New Lanark tornou-se modelo de fábrica com escola, jornada reduzida e moradia digna, visitado por reformadores de toda a Europa. As comunidades owenistas e fourieristas, por outro lado, quase sempre se dissolveram por conflitos internos, falta de capital ou dificuldades econômicas.",
+        "O cooperativismo foi o legado mais duradouro. Os princípios de Rochdale, como adesão livre e gestão democrática, orientam a maioria das cooperativas atuais; a Aliança Cooperativa Internacional foi criada em 1895, e no Brasil a Organização das Cooperativas Brasileiras surgiu em 1969.",
+        "Ideias de planejamento urbano, educação infantil, igualdade de gênero e redução da jornada, presentes nesses autores, foram incorporadas por movimentos e Estados muito tempo depois."
+      ],
+      "question": "Um projeto que fracassa como comunidade pode vencer como instituição?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-robert-owen", "src-wiki-topic-cooperativismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -178,13 +283,18 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma controvérsia ou crítica consta no grafo para esta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Críticos posteriores, sobretudo marxistas, viram o socialismo utópico como não fundamentado nas condições materiais da sociedade existente: ao apelar à boa vontade dos ricos e ignorar a luta de classes, seria incapaz de transformar a sociedade.",
+        "Outros intérpretes valorizam justamente a imaginação utópica, que permitiu pensar alternativas concretas de vida cotidiana, trabalho e relações entre os sexos, temas que o marxismo ortodoxo muitas vezes deixou em segundo plano.",
+        "Filósofos do século XX, como Ernst Bloch, retomaram a ideia de utopia como princípio de esperança, capaz de orientar a ação política para possibilidades ainda não realizadas, em contraste com o realismo resignado.",
+        "Liberais, por sua vez, apontaram o risco autoritário de projetos que pretendiam desenhar em detalhe a vida de todos, e há debate sobre o quanto Saint-Simon antecipou mais a tecnocracia do que o socialismo."
+      ],
+      "question": "A imaginação utópica é necessária à política ou perigosa para ela?",
+      "bridge": "O capítulo seguinte liga o socialismo utópico a outras leituras.",
+      "sourceIds": ["src-wiki-topic-socialismo-utopico", "src-wiki-topic-henri-de-saint-simon"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": []
     },
@@ -193,29 +303,38 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O socialismo utópico dialoga com o Iluminismo e a Revolução Francesa, de onde vem a confiança na razão e na reforma, com a Revolução Industrial, que criticou, com o marxismo, que o superou e o classificou, e com o anarquismo e o cooperativismo, que herdaram parte de suas práticas.",
+        "Liga-se também ao positivismo e à tecnocracia, pela via do sansimonismo."
+      ],
+      "question": "Que ideias de Saint-Simon reaparecem no positivismo de Comte?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-friedrich-engels", "src-wiki-topic-anarquismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-socialismo-utopico"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Engels publicou a obra Do Socialismo Utópico ao Socialismo Científico, editada em 1892, que expõe essa distinção."
+        "Do socialismo utópico ao socialismo científico, de Engels, é a leitura crítica clássica. Uma nova visão da sociedade, de Owen, e trechos de Fourier sobre o falanstério permitem ouvir os próprios utópicos.",
+        "A Utopia de Thomas More ajuda a entender a tradição de onde vem o nome."
       ],
       "question": null,
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-socialismo-utopico"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "sourceIds": ["src-wiki-topic-socialismo-utopico", "src-wiki-topic-robert-owen"],
+      "gap": "Edições brasileiras de Fourier e Owen aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -244,9 +363,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 5 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre socialismo utópico, Henri de Saint-Simon, Charles Fourier, Robert Owen, cooperativismo, Friedrich Engels, Manifesto Comunista e Pierre-Joseph Proudhon.",
+        "A avaliação do caráter utópico desses autores é apresentada como debate entre leituras marxistas, liberais e outras."
       ],
       "question": null,
       "bridge": null,
@@ -254,7 +374,25 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-socialismo-utopico"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-socialismo-utopico",
+            "src-wiki-topic-friedrich-engels",
+            "src-wiki-topic-henri-de-saint-simon",
+            "src-wiki-topic-charles-fourier",
+            "src-wiki-topic-robert-owen",
+            "src-wiki-topic-cooperativismo",
+            "src-wiki-topic-manifesto-comunista",
+            "src-wiki-topic-pierre-joseph-proudhon",
+            "src-wiki-topic-anarquismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

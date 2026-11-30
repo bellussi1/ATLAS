@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-trabalho-greve-e-sindicalismo",
+  "slug": "trabalho-greve-e-sindicalismo",
+  "kind": "historico",
+  "title": "Trabalho e greve: do sindicalismo revolucionário ao trabalhismo",
+  "question": "A organização dos trabalhadores deveria derrubar o Estado pela greve geral ou conquistar direitos por meio dele?",
+  "deck": "Do sindicalismo da Primeira Internacional à Carta de Amiens, ao anarcossindicalismo, à greve geral de 1917 em São Paulo e ao trabalhismo varguista, seis paradas comparam estratégias do movimento operário.",
+  "summary": "O percurso acompanha duas respostas à questão social: a ação direta dos sindicatos autônomos, que fez da greve geral seu instrumento, e a incorporação dos trabalhadores ao Estado por meio da legislação trabalhista e do sindicato oficial, que no Brasil marcou a passagem da Primeira República à Era Vargas.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-sindicalismo",
+      "title": "Sindicalismo: negociar, resistir, disputar",
+      "reason": "Apresenta a organização dos trabalhadores nascida com a Revolução Industrial e projetada internacionalmente a partir da Primeira Internacional, com suas ferramentas de negociação coletiva, greve e disputa política.",
+      "question": "Quais estratégias o movimento sindical combinou desde o século XIX?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sindicalismo"
+      },
+      "justification": "Abre pelo tronco comum das estratégias comparadas.",
+      "contextEntityId": "wiki-topic-sindicalismo",
+      "sourceIds": [
+        "src-trab-britannica-syndicalism"
+      ]
+    },
+    {
+      "id": "leitura-sindicalismo-revolucionario",
+      "title": "Sindicalismo revolucionário: a greve geral como horizonte",
+      "reason": "Examina a orientação formulada na França em torno da Confederação Geral do Trabalho, cuja Carta de Amiens (1906) afirmou a independência dos sindicatos diante dos partidos e fez da greve geral o meio da emancipação.",
+      "question": "Por que o sindicalismo revolucionário recusou a mediação dos partidos políticos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sindicalismo-revolucionario"
+      },
+      "justification": "Mostra a vertente que fez do sindicato o próprio sujeito da revolução.",
+      "contextEntityId": "wiki-topic-sindicalismo-revolucionario",
+      "sourceIds": [
+        "src-trab-britannica-syndicalism"
+      ]
+    },
+    {
+      "id": "leitura-anarcossindicalismo",
+      "title": "Anarcossindicalismo: sindicato e sociedade sem Estado",
+      "reason": "Acompanha a fusão entre sindicalismo revolucionário e anarquismo, que teve na CNT espanhola sua organização mais conhecida e forte presença no movimento operário brasileiro da Primeira República.",
+      "question": "O que o anarcossindicalismo acrescentou ao sindicalismo revolucionário?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarcossindicalismo"
+      },
+      "justification": "Liga a estratégia sindical a um projeto de sociedade.",
+      "contextEntityId": "wiki-topic-anarcossindicalismo",
+      "sourceIds": [
+        "src-trab-rocker"
+      ]
+    },
+    {
+      "id": "verbete-greve-1917",
+      "title": "Greve geral de 1917 em São Paulo",
+      "reason": "Apresenta a paralisação que, em julho de 1917, começou em fábricas têxteis e se estendeu por São Paulo, reunindo trabalhadores em grande parte imigrantes sob forte influência anarquista.",
+      "question": "O que a greve de 1917 obteve e por que suas conquistas foram frágeis?",
+      "destination": {
+        "type": "verbete",
+        "slug": "greve-geral-de-1917"
+      },
+      "justification": "Caso brasileiro da estratégia de ação direta.",
+      "contextEntityId": "wiki-topic-greve-geral-de-1917",
+      "sourceIds": [
+        "src-trab-cpdoc-greve-1917"
+      ]
+    },
+    {
+      "id": "aprofundar-greve",
+      "title": "A paralisação como instrumento de negociação",
+      "reason": "A leitura de Greve permite separar o ato coletivo de suspender o trabalho das diferentes doutrinas sindicais.",
+      "question": "O que faz uma greve funcionar como instrumento de negociação?",
+      "destination": {
+        "type": "leitura",
+        "slug": "greve"
+      }
+    },
+    {
+      "id": "leitura-trabalhismo",
+      "title": "Trabalhismo: direitos por meio do Estado",
+      "reason": "Retoma a resposta varguista à questão social, que trocou a autonomia sindical pelo sindicato oficial e pela legislação consolidada na CLT de 1943, e a tradição partidária que dela nasceu.",
+      "question": "A tutela estatal dos sindicatos foi uma derrota do movimento operário ou uma conquista de direitos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
+      "justification": "Fecha com a estratégia oposta à ação direta, no mesmo país.",
+      "contextEntityId": "wiki-topic-trabalhismo",
+      "sourceIds": [
+        "src-trab-clt-1943"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-pelloutier",
+      "fromStop": "leitura-sindicalismo-revolucionario",
+      "title": "Fernand Pelloutier e as Bolsas do Trabalho",
+      "reason": "Acompanha o militante francês que organizou a federação das Bolsas do Trabalho e defendeu a aproximação entre anarquistas e sindicatos.",
+      "question": "Que papel as Bolsas do Trabalho tiveram na formação do sindicalismo francês?",
+      "destination": {
+        "type": "verbete",
+        "slug": "fernand-pelloutier"
+      },
+      "convergesAt": "leitura-anarcossindicalismo"
+    },
+    {
+      "id": "ramo-iww",
+      "fromStop": "leitura-anarcossindicalismo",
+      "title": "Industrial Workers of the World",
+      "reason": "Apresenta a organização fundada em Chicago em 1905, que defendeu um sindicato único de todos os trabalhadores e a ação direta nos Estados Unidos.",
+      "question": "Em que o sindicalismo dos IWW se diferenciava do sindicalismo por ofício da época?",
+      "destination": {
+        "type": "verbete",
+        "slug": "industrial-workers-of-the-world"
+      },
+      "exit": "Saída comparativa para o sindicalismo nos Estados Unidos."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
+      "reason": "Reúne sindicatos, confederações e organizações operárias citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo a Primeira Internacional, a greve de 1917 e a CLT."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso a militantes e formuladores do movimento operário."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-trab-britannica-syndicalism",
+      "title": "Encyclopædia Britannica — Syndicalism",
+      "url": "https://www.britannica.com/topic/syndicalism"
+    },
+    {
+      "id": "src-trab-rocker",
+      "title": "Rudolf Rocker — Anarcho-Syndicalism (1938)",
+      "url": "https://theanarchistlibrary.org/library/rudolf-rocker-anarchosyndicalism"
+    },
+    {
+      "id": "src-trab-cpdoc-greve-1917",
+      "title": "FGV CPDOC — Greve Geral de 1917 em São Paulo",
+      "url": "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/GREVE%20GERAL%20DE%201917%20EM%20S%C3%83O%20PAULO.pdf"
+    },
+    {
+      "id": "src-trab-clt-1943",
+      "title": "Brasil — Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del5452.htm"
+    }
+  ]
+}

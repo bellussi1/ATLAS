@@ -47,11 +47,12 @@ test('the universal archive separates records, sources and readings into layers'
   await nav.getByRole('link', { name: 'Fontes' }).click();
   await expect(page).toHaveURL(/\/acervo\/fontes$/);
   await expect(page.locator('.source-row').first()).toBeVisible();
-  await expect(page.locator('.results--cards')).toHaveCount(0);
+  // Sources share the fixed grid but never render as record cards.
+  await expect(page.locator('.result-card')).toHaveCount(0);
   await expect(nav.getByRole('link', { name: 'Fontes' })).toHaveAttribute('aria-current', 'page');
   await nav.getByRole('link', { name: 'Tudo' }).click();
   await expect(page).toHaveURL(/camada=tudo/);
-  await expect(page.locator('.record-row').first()).toBeVisible();
+  await expect(page.locator('.result-card').first()).toBeVisible();
 });
 
 test('the scope index separates core, context and out-of-scope records', async ({ page }) => {

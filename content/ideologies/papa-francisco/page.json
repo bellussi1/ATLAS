@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-papa-francisco",
+  "slug": "papa-francisco",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 45 ([conferência de IA]). O papa Francisco, de Buenos Aires ao Vaticano; sem revisão humana.",
+  "title": "Papa Francisco",
+  "kicker": "O papa do fim do mundo",
+  "summary": "Jorge Mario Bergoglio, jesuíta argentino eleito papa em 2013 com o nome de Francisco, primeiro pontífice das Américas, defendeu uma Igreja pobre e voltada aos excluídos, colocou as mudanças climáticas no centro de seu pontificado com a encíclica Laudato si’ e enfrentou resistências internas até sua morte, em 2025.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-29"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 45 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Francisco, nascido Jorge Mario Bergoglio, foi um sacerdote jesuíta argentino eleito papa da Igreja Católica em 13 de março de 2013. Foi o primeiro papa das Américas, o primeiro jesuíta e o primeiro a utilizar o nome Francisco.",
+        "Escolheu o nome em referência a Francisco de Assis e à sua simplicidade e dedicação aos pobres. Destacou-se por humildade, preocupação com os pobres e compromisso com o diálogo inter-religioso.",
+        "Enfatizou a ação sobre as mudanças climáticas como foco de seu papado, sobretudo com a encíclica Laudato si’, de 2015, e defendeu migrantes, refugiados e trabalhadores excluídos da economia globalizada.",
+        "Seu pontificado enfrentou resistências de setores conservadores da Igreja, o escândalo dos abusos sexuais e divisões doutrinárias. Morreu no Vaticano em 21 de abril de 2025."
+      ],
+      "question": "O que mudou na Igreja com o primeiro papa latino-americano?",
+      "bridge": "O capítulo seguinte acompanha sua origem.",
+      "sourceIds": ["src-wiki-topic-papa-francisco"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Bergoglio nasceu em Buenos Aires, em 17 de dezembro de 1936, filho de imigrantes italianos. O pai era contador ferroviário, e a família vivia no bairro de Flores, de classe média modesta.",
+        "Formou-se técnico químico e trabalhou num laboratório antes de decidir pelo sacerdócio. Em 11 de março de 1958, ingressou no noviciado da Companhia de Jesus.",
+        "Estudou humanidades no Chile e filosofia e teologia na Argentina, foi professor de literatura e psicologia em colégios jesuítas e foi ordenado presbítero em 13 de dezembro de 1969.",
+        "Entre 1973 e 1979, foi superior provincial dos jesuítas na Argentina, período que coincidiu com a violência política e a ditadura militar instaurada em 1976.",
+        "Depois de anos afastado de cargos de direção, foi nomeado bispo auxiliar de Buenos Aires em 1992 e arcebispo em 1998. Em 21 de fevereiro de 2001, foi criado cardeal no consistório convocado por João Paulo II."
+      ],
+      "question": "Qual foi o papel de Bergoglio durante a ditadura argentina?",
+      "bridge": "Os princípios mostram suas ideias.",
+      "sourceIds": ["src-wiki-topic-papa-francisco", "src-wiki-topic-companhia-de-jesus"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-companhia-de-jesus"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "Francisco defendeu uma Igreja pobre e para os pobres, que saísse ao encontro das periferias geográficas e existenciais, em vez de se fechar em si mesma e em disputas doutrinárias.",
+        "Sua teologia tinha raízes na teologia do povo, corrente argentina próxima da teologia da libertação, mas que valorizava a religiosidade popular e a cultura dos pobres mais do que a análise marxista.",
+        "Criticou a economia que mata, a idolatria do dinheiro e a cultura do descarte, que exclui pobres, idosos, migrantes e nascituros, e defendeu terra, teto e trabalho como direitos fundamentais.",
+        "Propôs a ecologia integral, segundo a qual a crise ambiental e a crise social são uma única crise, e a defesa da casa comum exige mudança nos padrões de produção e consumo dos países ricos.",
+        "Manteve a doutrina tradicional sobre aborto, sacerdócio masculino e casamento, mas enfatizou a misericórdia, o acolhimento pastoral e a recusa de julgar as pessoas, mudando o tom da Igreja diante de temas morais."
+      ],
+      "question": "Mudar o tom é mudar a doutrina?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-papa-francisco", "src-wiki-topic-igreja-catolica"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-igreja-catolica"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Encíclica é a carta solene do papa dirigida aos bispos e fiéis sobre questões de fé, moral ou temas sociais. Francisco publicou, entre outras, Laudato si’, sobre o meio ambiente, e Fratelli tutti, sobre fraternidade e amizade social.",
+        "Laudato si’, de 2015, tratou das mudanças climáticas, da poluição, da perda de biodiversidade e da desigualdade, apoiando-se no consenso científico sobre o aquecimento global e pedindo uma conversão ecológica.",
+        "Sinodalidade é o princípio de participação e escuta de todo o povo de Deus nas decisões da Igreja, que Francisco promoveu com sínodos que incluíram leigos e mulheres com direito a voto.",
+        "Teologia do povo é a corrente argentina que valoriza a fé e a cultura popular como lugar de encontro com Deus, influente na formação de Bergoglio.",
+        "Cúria Romana é o conjunto de órgãos que administram a Igreja a partir do Vaticano. Francisco reformou sua estrutura e suas finanças, enfrentando resistências internas e escândalos financeiros."
+      ],
+      "question": "O que significa uma Igreja sinodal?",
+      "bridge": "A cronologia acompanha sua trajetória.",
+      "sourceIds": [
+        "src-wiki-topic-papa-francisco",
+        "src-wiki-topic-papa",
+        "src-wiki-topic-aquecimento-global"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-papa", "wiki-topic-aquecimento-global"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Como arcebispo de Buenos Aires, Bergoglio vivia num apartamento simples, usava transporte público e visitava as favelas da cidade, onde apoiou padres que trabalhavam com os pobres.",
+        "Em 2007, coordenou a redação do documento final da conferência dos bispos latino-americanos em Aparecida, no Brasil, que enfatizou a missão da Igreja junto aos pobres e à natureza.",
+        "Depois da renúncia de Bento XVI, foi eleito papa em 13 de março de 2013. No mesmo ano, publicou a exortação Evangelii gaudium e, em julho, visitou o Rio de Janeiro na Jornada Mundial da Juventude.",
+        "Em 2015, publicou a encíclica Laudato si’, meses antes da conferência do clima de Paris. Em 2016, a exortação Amoris laetitia abriu a possibilidade, em certos casos, de comunhão para divorciados recasados.",
+        "Em 2019, presidiu o sínodo da Amazônia, que discutiu a situação dos povos indígenas, a destruição da floresta e a falta de padres na região, e reuniu-se com líderes muçulmanos em Abu Dhabi para assinar um documento sobre a fraternidade humana.",
+        "Em 2020, publicou Fratelli tutti. Em 2023, a declaração Fiducia supplicans permitiu bênçãos não litúrgicas a casais em situação irregular, inclusive do mesmo sexo, decisão que dividiu bispos em várias partes do mundo.",
+        "Morreu no Vaticano em 21 de abril de 2025, segunda-feira de Páscoa, um dia depois de sua última aparição pública. Foi sucedido por Leão XIV."
+      ],
+      "question": "Por que a Fiducia supplicans dividiu a Igreja?",
+      "bridge": "O capítulo seguinte apresenta aliados e adversários.",
+      "sourceIds": ["src-wiki-topic-papa-francisco", "src-wiki-topic-papa"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Francisco de Assis, santo italiano do século XIII, foi a inspiração do nome e do programa do pontificado, com sua pobreza, seu amor aos pobres e seu Cântico das criaturas, cuja expressão inicial deu título à Laudato si’.",
+        "Bento XVI, seu antecessor, renunciou em 2013 e viveu no Vaticano como papa emérito até 2022. A convivência entre os dois foi usada por conservadores como contraponto às reformas de Francisco.",
+        "Teólogos argentinos como Lucio Gera e Juan Carlos Scannone formularam a teologia do povo que influenciou Bergoglio.",
+        "Entre os opositores internos, cardeais conservadores como Raymond Burke questionaram publicamente a Amoris laetitia, e o arcebispo Carlo Maria Viganò acusou-o de acobertar abusos e chegou a pedir sua renúncia, sendo depois excomungado.",
+        "O jornalista Paul Vallely escreveu sobre a trajetória e as contradições do papa, inclusive sobre seu passado como provincial jesuíta na Argentina."
+      ],
+      "question": "Por que a oposição a Francisco foi tão aberta?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": ["src-wiki-topic-papa-francisco", "src-wiki-topic-igreja-catolica"],
+      "review": null,
+      "gap": "Verbetes dedicados de Bento XVI, Francisco de Assis e da Laudato si’ aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para católicos progressistas e parte da opinião pública, Francisco renovou a Igreja, aproximou-a dos pobres e dos excluídos e deu-lhe voz relevante em temas como clima, migração e desigualdade.",
+        "Para conservadores e tradicionalistas, seu pontificado gerou confusão doutrinária, enfraqueceu a disciplina moral e cedeu às pressões do mundo moderno, sobretudo em temas ligados à família e à sexualidade.",
+        "Para críticos de esquerda e vítimas de abusos, as reformas foram tímidas: a Igreja manteve a exclusão das mulheres do sacerdócio e respondeu de forma lenta e inconsistente aos casos de abuso sexual.",
+        "Economistas liberais criticaram suas posições sobre o mercado, que consideraram hostis ao capitalismo e à criação de riqueza, enquanto movimentos sociais viram nele um aliado contra o neoliberalismo.",
+        "Historiadores da Igreja destacam a mudança de centro de gravidade do catolicismo, da Europa para o Sul global, simbolizada por um papa latino-americano que nomeou cardeais de países periféricos."
+      ],
+      "question": "Francisco foi reformador ou conservador com outro estilo?",
+      "bridge": "As experiências mostram o pontificado em ação.",
+      "sourceIds": ["src-wiki-topic-papa-francisco"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A primeira viagem do pontificado foi à ilha italiana de Lampedusa, em 2013, onde lembrou os migrantes mortos no Mediterrâneo e denunciou a globalização da indiferença.",
+        "A Laudato si’ influenciou o debate climático internacional, foi citada por cientistas e governos e mobilizou organizações católicas em campanhas ambientais e de desinvestimento em combustíveis fósseis.",
+        "Na crise dos abusos sexuais, reconheceu erros no caso chileno, em 2018, convocou uma cúpula mundial em 2019 e publicou normas que obrigam clérigos a denunciar abusos, embora críticos considerem as medidas insuficientes.",
+        "Em 2018, o Vaticano firmou com a China um acordo provisório sobre a nomeação de bispos, criticado por católicos que o viram como concessão a um regime que persegue fiéis.",
+        "Visitou mais de sessenta países, incluindo o Iraque, em 2021, e Estados de maioria muçulmana, e mediou contatos que contribuíram para a reaproximação entre Estados Unidos e Cuba, anunciada em 2014."
+      ],
+      "question": "Um papa pode ser mediador na política internacional?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-papa-francisco"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata de seu papel na ditadura argentina, em especial no sequestro de dois jesuítas em 1976: acusações de omissão foram feitas por jornalistas, e outros relatos afirmam que ele agiu discretamente para protegê-los e libertá-los.",
+        "O segundo trata da doutrina: para alguns, a ênfase pastoral alterou na prática o ensino da Igreja; para outros, aplicou a doutrina tradicional com misericórdia, sem mudá-la.",
+        "O terceiro trata dos abusos sexuais: avanços reais nas normas e no reconhecimento das vítimas convivem com casos em que o papa demorou a agir ou defendeu bispos acusados de acobertamento.",
+        "O quarto trata da economia: suas críticas ao capitalismo foram lidas como defesa da justiça social na tradição da doutrina social católica, ou como desconhecimento dos benefícios do mercado.",
+        "Há também o debate sobre a herança: suas nomeações de cardeais, as reformas da Cúria e o processo sinodal definem até que ponto o caminho que abriu continuará depois dele."
+      ],
+      "question": "O que o papa sabia e fez durante a ditadura argentina?",
+      "bridge": "O capítulo seguinte liga Francisco a outras leituras.",
+      "sourceIds": ["src-wiki-topic-papa-francisco"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "Francisco dialoga com a democracia cristã e a doutrina social da Igreja, com o aquecimento global e a justiça climática, com o conservadorismo e o tradicionalismo e com a reforma protestante.",
+        "Liga-se também à pandemia de covid-19, quando rezou sozinho na praça de São Pedro vazia, e aos direitos humanos."
+      ],
+      "question": "O que a Igreja tem a dizer sobre a crise climática?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-igreja-catolica", "src-wiki-topic-aquecimento-global"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-papa-francisco"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Laudato si’, Evangelii gaudium e Fratelli tutti são seus textos principais. O livro de Paul Vallely sobre o papa Francisco acompanha sua trajetória.",
+        "Biografias como a de Austen Ivereigh e estudos sobre a teologia do povo permitem comparar perspectivas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-papa-francisco"],
+      "review": null,
+      "gap": "Referências completas de Vallely, Ivereigh e dos documentos pontifícios aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre o papa Francisco, o papado, a Igreja Católica, a Companhia de Jesus e o aquecimento global.",
+        "As avaliações do pontificado são atribuídas a católicos progressistas e conservadores, vítimas, historiadores e analistas identificados."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-papa-francisco",
+            "src-wiki-topic-companhia-de-jesus",
+            "src-wiki-topic-igreja-catolica",
+            "src-wiki-topic-papa",
+            "src-wiki-topic-aquecimento-global"
+          ]
+        }
+      ]
+    }
+  ]
+}

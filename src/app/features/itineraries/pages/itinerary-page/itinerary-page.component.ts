@@ -26,13 +26,20 @@ import { ContentRepository } from '@core/content/repositories/content-repository
 import { I18nService } from '@core/i18n/i18n.service';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
 import { readingPath } from '@core/routing/reading-routes';
+import { ItineraryProgressComponent } from '@itineraries/components/itinerary-progress/itinerary-progress.component';
+import { StopMarkComponent } from '@itineraries/components/stop-mark/stop-mark.component';
 import {
-  destinationKey,
   type Itinerary,
   type ItineraryDestination,
   type ItineraryKind,
   itineraryKindLabels,
 } from '@itineraries/models/itinerary.schema';
+import {
+  type ItinerarySummary,
+  summaryKeys,
+  toItinerarySummary,
+} from '@itineraries/models/itinerary-summary';
+import { ItineraryProgressService } from '@itineraries/services/itinerary-progress.service';
 import { ItineraryRepository } from '@itineraries/services/itinerary-repository.service';
 import {
   itineraryDestinationTitle,
@@ -43,6 +50,7 @@ import {
   isAiTranslatedItinerary,
   ITINERARY_KIND_UI_KEYS,
   localizeItinerary,
+  localizeItinerarySummary,
 } from '@itineraries/utils/localized-itinerary';
 import { AtlasGeometricMosaicComponent } from '@shared/ui/geometric-mosaic/geometric-mosaic.component';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
@@ -103,6 +111,8 @@ interface RelatedItinerary {
     AtlasIconComponent,
     AtlasSealComponent,
     AtlasStampComponent,
+    ItineraryProgressComponent,
+    StopMarkComponent,
     TranslatePipe,
   ],
   templateUrl: './itinerary-page.component.html',
@@ -121,12 +131,13 @@ export class ItineraryPageComponent {
   private readonly meta = inject(Meta);
   private readonly location = inject(Location);
   private readonly injector = inject(Injector);
+  private readonly progress = inject(ItineraryProgressService);
 
   readonly kindLabels = itineraryKindLabels;
   readonly kindUiKeys = ITINERARY_KIND_UI_KEYS;
   readonly loading = signal(true);
   private readonly rawItinerary = signal<Itinerary | null>(null);
-  private readonly rawCatalogue = signal<readonly Itinerary[]>([]);
+  private readonly rawCatalogue = signal<readonly ItinerarySummary[]>([]);
   private readonly activeTranslation = computed(() => {
     const current = this.rawItinerary();
     if (!current || this.i18n.locale() !== 'en') return null;
@@ -143,7 +154,7 @@ export class ItineraryPageComponent {
     const list = this.rawCatalogue();
     if (this.i18n.locale() !== 'en') return list;
     return list.map((item) =>
-      localizeItinerary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
+      localizeItinerarySummary(item, this.content.itineraryTranslation?.(item.slug, 'en')),
     );
   });
   readonly showingAiTranslation = computed(() =>
@@ -313,16 +324,11 @@ export class ItineraryPageComponent {
   readonly relatedItineraries = computed<readonly RelatedItinerary[]>(() => {
     const current = this.itinerary();
     if (!current) return [];
-    const keysOf = (item: Itinerary) =>
-      new Set([
-        ...[...item.stops, ...item.branches].map((s) => destinationKey(s.destination)),
-        ...item.stops.flatMap((s) => (s.contextEntityId ? [`entity:${s.contextEntityId}`] : [])),
-      ]);
-    const own = keysOf(current);
+    const own = summaryKeys(toItinerarySummary(current));
     return this.catalogue()
       .filter((item) => item.slug !== current.slug)
       .map((item) => {
-        const shared = [...keysOf(item)].filter((key) => own.has(key)).length;
+        const shared = [...summaryKeys(item)].filter((key) => own.has(key)).length;
         return { item, shared, sameKind: item.kind === current.kind ? 1 : 0 };
       })
       .filter((entry) => entry.shared > 0 || entry.sameKind)
@@ -364,6 +370,23 @@ export class ItineraryPageComponent {
         : [];
     });
   });
+
+  /** Stops the reader marked as read in this itinerary, kept for the browser session. */
+  readonly readStops = computed(() => {
+    const item = this.itinerary();
+    if (!item) return new Set<string>();
+    const known = new Set(item.stops.map((stop) => stop.id));
+    return new Set([...this.progress.readStops(item.slug)].filter((id) => known.has(id)));
+  });
+  readonly readCount = computed(() => this.readStops().size);
+  /** Read state of each stop, in order, for the progress strip. */
+  readonly stopMarks = computed(
+    () => this.itinerary()?.stops.map((stop) => this.readStops().has(stop.id)) ?? [],
+  );
+  /** First stop not yet marked: where the roadmap resumes. */
+  readonly nextUnreadStop = computed(
+    () => this.itinerary()?.stops.find((stop) => !this.readStops().has(stop.id)) ?? null,
+  );
 
   constructor() {
     effect(() => {
@@ -407,10 +430,10 @@ export class ItineraryPageComponent {
       )
       .subscribe((graph) => this.graphSignal.set(graph));
 
-    from(this.repository.list())
+    from(this.repository.summaries())
       .pipe(
         pendingUntilEvent(this.injector),
-        catchError(() => of([] as readonly Itinerary[])),
+        catchError(() => of([] as readonly ItinerarySummary[])),
         takeUntilDestroyed(),
       )
       .subscribe((items) => this.rawCatalogue.set(items));
@@ -474,6 +497,20 @@ export class ItineraryPageComponent {
    * Marks a stop as the one being read. With `scrollIntoView`, brings it to the top and moves
    * focus to its heading so keyboard and screen-reader users land where the eye goes.
    */
+  isStopRead(stopId: string): boolean {
+    return this.readStops().has(stopId);
+  }
+
+  toggleStopRead(stopId: string): void {
+    const item = this.itinerary();
+    if (item) this.progress.toggle(item.slug, stopId);
+  }
+
+  resetProgress(): void {
+    const item = this.itinerary();
+    if (item) this.progress.reset(item.slug);
+  }
+
   selectStop(stopId: string, scrollIntoView = false): void {
     this.activeStopId.set(stopId);
     if (!scrollIntoView) return;

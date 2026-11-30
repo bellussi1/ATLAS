@@ -27,7 +27,7 @@ import { promisify } from 'node:util';
 import { fileURLToPath, pathToFileURL } from 'node:url';
 import { parseArgs } from 'node:util';
 
-import { parsePostFile, validatePostText } from './schedule.mjs';
+import { parsePostFile, validateNaturalText, validatePostText } from './schedule.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const API = 'https://api.linkedin.com/rest';
@@ -312,6 +312,36 @@ export function validateAcervoText(text, hashtags) {
   return { issues, links: { site, atlas, portfolio } };
 }
 
+/** Perfil atlas-link-unico: só o link do ATLAS com UTM é obrigatório; GitHub é opcional e limpo. */
+export function validateAtlasSingleLink(text, hashtags) {
+  const issues = [];
+  const site = /https:\/\/atlas\.bellussi\.dev\/\S*/.exec(text)?.[0] ?? '';
+  if (!site) issues.push('falta o link do ATLAS com UTM');
+  else {
+    let url = null;
+    try {
+      url = new URL(site);
+    } catch {
+      issues.push('link do ATLAS inválido');
+    }
+    if (url) {
+      if (!url.pathname.endsWith('/')) issues.push('o link precisa de barra final antes do UTM');
+      if (url.searchParams.get('utm_source') !== 'linkedin')
+        issues.push('falta utm_source=linkedin');
+    }
+  }
+  const github = /https:\/\/github\.com\/bellussi1\/ATLAS\S*/.exec(text)?.[0] ?? '';
+  if (github.includes('?')) issues.push('link do GitHub com parâmetros');
+  const urls = text.match(/https?:\/\/\S+/g) ?? [];
+  if (urls.length > 2) issues.push(`${urls.length} links (máximo 2: ATLAS e, opcional, GitHub)`);
+  if (/[—–]/.test(text)) issues.push('travessão no texto');
+  if (/[\u{1F300}-\u{1FAFF}\u{2600}-\u{27BF}]/u.test(text)) issues.push('emoji no texto');
+  if (/\bissues?\b/i.test(text)) issues.push('menção a issue');
+  const tags = hashtags.split(/\s+/).filter(Boolean);
+  if (tags.length < 3 || tags.length > 5) issues.push(`${tags.length} hashtags (precisa de 3 a 5)`);
+  return { issues, links: { site, ...(github ? { github } : {}) } };
+}
+
 /** Confere os PNG/JPEG de um post com várias imagens. */
 export async function inspectImages(paths) {
   const issues = [];
@@ -438,6 +468,21 @@ if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1]
       const acervo = validateAcervoText(post.text, post.hashtags);
       validation.issues = acervo.issues;
       validation.links = acervo.links;
+    } else if (values.profile === 'atlas-natural') {
+      const natural = validateNaturalText(post.text, post.hashtags);
+      validation.issues = natural.issues;
+      validation.links = natural.links;
+      if (!pdf) validation.issues.push('carrossel.pdf ausente');
+      else {
+        const head = (await readFile(pdf.path)).toString('latin1');
+        if (!head.startsWith('%PDF')) validation.issues.push('carrossel.pdf inválido (sem cabeçalho %PDF)');
+        if (!/\/Count 4\b/.test(head)) validation.issues.push('carrossel.pdf sem 4 páginas');
+        if (pdf.bytes > 20 * 1024 * 1024) validation.issues.push('carrossel.pdf acima de 20 MB');
+      }
+    } else if (values.profile === 'atlas-link-unico') {
+      const single = validateAtlasSingleLink(post.text, post.hashtags);
+      validation.issues = single.issues;
+      validation.links = single.links;
     } else if (values.profile) {
       throw new Error(`perfil desconhecido: ${values.profile}`);
     }

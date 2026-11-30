@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-ordem-economica-do-pos-guerra",
+  "slug": "ordem-economica-do-pos-guerra",
+  "kind": "institucional",
+  "title": "A ordem econômica do pós-guerra: Keynes, Bretton Woods e o Plano Marshall",
+  "question": "Que instituições e ideias organizaram a economia mundial depois de 1945, e o que restou delas na globalização?",
+  "deck": "Da economia keynesiana a Bretton Woods, ao Plano Marshall e à globalização, seis paradas acompanham a construção e a transformação da ordem econômica ocidental.",
+  "summary": "O percurso parte das ideias de Keynes sobre demanda e emprego, acompanha a conferência de 1944 que criou o FMI, o Banco Mundial e o câmbio fixo ancorado no dólar, o programa de ajuda à reconstrução europeia lançado em 1947 e termina na globalização que se seguiu ao fim da conversibilidade do dólar em ouro.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-escola-keynesiana",
+      "title": "Escola keynesiana: o Estado contra o desemprego",
+      "reason": "Apresenta a teoria de John Maynard Keynes, que, depois da crise de 1929, defendeu a intervenção do Estado para sustentar a demanda e o emprego.",
+      "question": "Por que as ideias de Keynes se tornaram dominantes depois da Segunda Guerra Mundial?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escola-keynesiana"
+      },
+      "justification": "Abre pela teoria que inspirou a ordem econômica do pós-guerra.",
+      "contextEntityId": "wiki-topic-escola-keynesiana",
+      "sourceIds": [
+        "src-oe-britannica-keynes"
+      ]
+    },
+    {
+      "id": "leitura-bretton-woods",
+      "title": "Bretton Woods: o sistema monetário do pós-guerra",
+      "reason": "Acompanha a conferência de 1944 em que 44 países aliados criaram o FMI, o Banco Mundial e um sistema de câmbio fixo ancorado no dólar e no ouro, que durou até o fim da conversibilidade do dólar no início dos anos 1970.",
+      "question": "Por que o sistema de Bretton Woods entrou em crise e foi abandonado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "bretton-woods"
+      },
+      "justification": "Instituições centrais da ordem econômica ocidental.",
+      "sourceIds": [
+        "src-oe-britannica-bretton-woods"
+      ]
+    },
+    {
+      "id": "contexto-guerra-fria",
+      "title": "Reconstrução e disputa entre potências",
+      "reason": "Situa a reconstrução europeia no início da disputa entre Estados Unidos e União Soviética.",
+      "question": "Por que a ajuda econômica à Europa tinha consequências para as alianças internacionais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Prepara a passagem das regras monetárias multilaterais ao programa de ajuda americano.",
+      "sourceIds": [
+        "src-gf-britannica-cold-war",
+        "src-oe-britannica-marshall-plan"
+      ]
+    },
+    {
+      "id": "leitura-plano-marshall",
+      "title": "Plano Marshall: reconstrução e Guerra Fria",
+      "reason": "Examina o programa anunciado em 1947, que destinou bilhões de dólares à reconstrução da Europa ocidental, estimulou a cooperação econômica europeia e foi recusado pela União Soviética e seus aliados.",
+      "question": "O Plano Marshall foi sobretudo ajuda econômica ou instrumento de contenção do comunismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "plano-marshall"
+      },
+      "justification": "Mostra a dimensão geopolítica da ordem econômica.",
+      "sourceIds": [
+        "src-oe-britannica-marshall-plan",
+        "src-oe-marshall-foundation"
+      ]
+    },
+    {
+      "id": "inflexao-neoliberal",
+      "title": "Regras de mercado e a inflexão neoliberal",
+      "reason": "Introduz o debate sobre desregulação e abertura econômica que ajuda a explicar mudanças na integração internacional.",
+      "question": "Como as reformas de mercado alteraram as formas de intervenção econômica dos governos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      },
+      "justification": "Distingue a montagem da ordem do pós-guerra das revisões posteriores.",
+      "sourceIds": [
+        "src-inf-britannica-neoliberalism"
+      ]
+    },
+    {
+      "id": "leitura-globalizacao",
+      "title": "Globalização: o mundo depois de Bretton Woods",
+      "reason": "Situa a integração econômica mundial que se acelerou depois do fim do câmbio fixo, com liberalização financeira e comercial e novas instituições multilaterais.",
+      "question": "Que diferenças separam a ordem de Bretton Woods da globalização do fim do século XX?",
+      "destination": {
+        "type": "leitura",
+        "slug": "globalizacao"
+      },
+      "justification": "Fecha com a transformação da ordem do pós-guerra.",
+      "sourceIds": [
+        "src-oe-britannica-globalization"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-fmi",
+      "fromStop": "leitura-bretton-woods",
+      "title": "Fundo Monetário Internacional",
+      "reason": "Apresenta a instituição criada em Bretton Woods para supervisionar o sistema monetário e emprestar a países em crise de balanço de pagamentos.",
+      "question": "Como o papel do FMI mudou depois do fim do câmbio fixo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "fundo-monetario-internacional"
+      },
+      "convergesAt": "leitura-globalizacao"
+    },
+    {
+      "id": "ramo-keynes",
+      "fromStop": "leitura-escola-keynesiana",
+      "title": "John Maynard Keynes",
+      "reason": "Acompanha o economista britânico autor da Teoria geral (1936) e chefe da delegação britânica em Bretton Woods.",
+      "question": "Que proposta Keynes levou a Bretton Woods e por que ela não prevaleceu?",
+      "destination": {
+        "type": "verbete",
+        "slug": "john-maynard-keynes"
+      },
+      "convergesAt": "leitura-bretton-woods"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
+      "reason": "Reúne o FMI, o Banco Mundial e outras instituições multilaterais."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1944, 1947 e o fim da conversibilidade do dólar."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso a economistas e governantes citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-oe-britannica-keynes",
+      "title": "Encyclopædia Britannica — John Maynard Keynes",
+      "url": "https://www.britannica.com/biography/John-Maynard-Keynes"
+    },
+    {
+      "id": "src-oe-britannica-bretton-woods",
+      "title": "Encyclopædia Britannica — Bretton Woods Conference",
+      "url": "https://www.britannica.com/event/Bretton-Woods-Conference"
+    },
+    {
+      "id": "src-oe-britannica-marshall-plan",
+      "title": "Encyclopædia Britannica — Marshall Plan",
+      "url": "https://www.britannica.com/event/Marshall-Plan"
+    },
+    {
+      "id": "src-oe-marshall-foundation",
+      "title": "George C. Marshall Foundation — The Marshall Plan",
+      "url": "https://www.marshallfoundation.org/the-marshall-plan/"
+    },
+    {
+      "id": "src-oe-britannica-globalization",
+      "title": "Encyclopædia Britannica — Globalization",
+      "url": "https://www.britannica.com/topic/globalization"
+    },
+    {
+      "id": "src-gf-britannica-cold-war",
+      "title": "Encyclopædia Britannica — Cold War",
+      "url": "https://www.britannica.com/event/Cold-War"
+    },
+    {
+      "id": "src-inf-britannica-neoliberalism",
+      "title": "Encyclopædia Britannica — Neoliberalism",
+      "url": "https://www.britannica.com/topic/neoliberalism"
+    }
+  ]
+}

@@ -56,7 +56,9 @@ jobs:
       - run: npm ci
       - run: npm test
         env:
-          NODE_OPTIONS: --max-old-space-size=4096
+          NODE_OPTIONS: --max-old-space-size=6144
+          # O bundle de testes passou de 100 MB; mais de um worker esgota a memória do runner.
+          VITEST_MAX_WORKERS: 1
 
   ingestion:
     runs-on: ubuntu-latest

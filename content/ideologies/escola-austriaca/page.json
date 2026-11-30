@@ -1,0 +1,343 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-escola-austriaca",
+  "slug": "escola-austriaca",
+  "kind": "corrente",
+  "classificationNote": "Leitura preparada na Onda 36 ([conferência de IA]). Escola Austríaca, de Menger a Mises, Hayek e aos austríacos contemporâneos; sem revisão humana.",
+  "title": "Escola Austríaca",
+  "kicker": "Escola de pensamento econômico",
+  "summary": "Nascida em Viena com Carl Menger em 1871, a Escola Austríaca de economia enfatizou o valor subjetivo, o papel dos preços e os limites do conhecimento centralizado; com Mises e Hayek, tornou-se a principal crítica teórica ao socialismo e ao intervencionismo.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 36 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "A Escola Austríaca é uma tradição de pensamento econômico que se originou em Viena entre o fim do século XIX e o início do século XX, com contribuições de Carl Menger, Eugen von Böhm-Bawerk e Friedrich von Wieser. O início dessa tradição é associado à publicação dos Princípios de Menger, em 1871.",
+        "A escola enfatiza que o valor dos bens depende das avaliações subjetivas dos indivíduos, que os preços de mercado transmitem informações dispersas na sociedade e que a ação humana deve ser compreendida a partir de seus propósitos.",
+        "No século XX, com Ludwig von Mises e Friedrich Hayek, tornou-se a principal crítica teórica ao socialismo e ao intervencionismo estatal. É hoje uma corrente heterodoxa, minoritária na economia acadêmica, mas influente em movimentos liberais e libertários."
+      ],
+      "question": "O valor de um bem está no trabalho que custou ou na utilidade que tem para alguém?",
+      "bridge": "O capítulo seguinte volta à Viena do século XIX.",
+      "sourceIds": ["src-wiki-topic-escola-austriaca"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Em 1871, Carl Menger, ao lado do inglês William Stanley Jevons e do francês Léon Walras, participou da chamada revolução marginalista, que explicou o valor pela utilidade da última unidade de um bem para quem o consome, rompendo com a teoria do valor-trabalho dos clássicos.",
+        "Nos anos 1880, Menger travou com a escola histórica alemã, liderada por Gustav von Schmoller, a disputa do método: os alemães defendiam o estudo histórico e estatístico de cada economia; Menger, a formulação de leis econômicas gerais a partir de princípios teóricos. O nome Escola Austríaca nasceu, de forma depreciativa, nessa polêmica.",
+        "Böhm-Bawerk desenvolveu a teoria do capital e dos juros e fez uma das críticas mais conhecidas à teoria do valor de Marx; Wieser formulou o conceito de custo de oportunidade.",
+        "Viena, capital de um império multinacional em crise, era então um dos centros intelectuais da Europa, e os economistas austríacos conviviam com filósofos, juristas e cientistas que discutiam método, linguagem e política em cafés e seminários privados."
+      ],
+      "question": "Economia se estuda com leis gerais ou com a história de cada país?",
+      "bridge": "Os princípios resumem a abordagem austríaca.",
+      "sourceIds": ["src-wiki-topic-escola-austriaca"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é o individualismo metodológico: fenômenos econômicos devem ser explicados a partir das escolhas de indivíduos. O segundo é o subjetivismo: valor e custo dependem das avaliações de cada pessoa.",
+        "O terceiro é o papel dos preços como sistema de informação: nenhum planejador central poderia reunir o conhecimento disperso entre milhões de pessoas, que os preços de mercado coordenam. O quarto é a importância do tempo e da incerteza, que fazem do empreendedor o agente que descobre oportunidades.",
+        "Hayek ilustrou a ideia com o exemplo do estanho: se uma mina se esgota, o aumento do preço leva milhões de usuários a economizar o metal sem que precisem saber o motivo, coordenando a economia sem um comando central.",
+        "Mises acrescentou a praxeologia, ciência da ação humana deduzida a partir de axiomas, e sustentou que o socialismo é inviável porque, sem preços de mercado para os meios de produção, não é possível calcular racionalmente o que produzir."
+      ],
+      "question": "Um planejador central pode saber o que milhões de pessoas sabem?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-escola-austriaca", "src-wiki-topic-ludwig-von-mises"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-ludwig-von-mises"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Utilidade marginal é a satisfação proporcionada pela última unidade de um bem. Custo de oportunidade é o valor da melhor alternativa sacrificada. Cálculo econômico é a capacidade de comparar custos e benefícios por meio de preços.",
+        "Teoria austríaca dos ciclos é a explicação segundo a qual crédito barato criado pelos bancos centrais leva a investimentos mal direcionados, cuja correção provoca a crise. Ordem espontânea, conceito de Hayek, designa instituições que surgem da interação humana sem terem sido planejadas.",
+        "Praxeologia é o método de Mises, baseado em deduções lógicas a partir do axioma de que os seres humanos agem com propósitos."
+      ],
+      "question": "Crises nascem do excesso de crédito ou da falta de demanda?",
+      "bridge": "A cronologia acompanha a trajetória da escola.",
+      "sourceIds": ["src-wiki-topic-escola-austriaca"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 1920, Mises publicou o artigo sobre o cálculo econômico na comunidade socialista, abrindo um debate com economistas socialistas, como Oskar Lange, que durou duas décadas. Mises lecionou na Universidade de Viena de 1913 a 1934 e emigrou depois para os Estados Unidos.",
+        "Nos anos 1930, Hayek, em Londres, debateu com John Maynard Keynes sobre as causas da Grande Depressão. A teoria keynesiana prevaleceu nas políticas do pós-guerra. Em 1944, Hayek publicou O caminho da servidão, alertando que o planejamento econômico levaria ao totalitarismo, e em 1947 fundou a Sociedade Mont Pèlerin, rede internacional de intelectuais liberais.",
+        "Em 1974, Hayek recebeu o Prêmio Nobel de Economia, dividido com Gunnar Myrdal, o que deu novo impulso internacional à escola. Nos Estados Unidos, Murray Rothbard e outros desenvolveram uma vertente mais radical, ligada ao libertarianismo."
+      ],
+      "question": "Por que Keynes venceu o debate dos anos 1930 e Hayek ganhou prestígio nos anos 1970?",
+      "bridge": "O capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": [
+        "src-wiki-topic-ludwig-von-mises",
+        "src-wiki-topic-john-maynard-keynes",
+        "liberalism-source-wikipedia-person-friedrich-hayek",
+        "src-wiki-topic-escola-austriaca"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-john-maynard-keynes", "person-friedrich-hayek"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Carl Menger fundou a escola. Eugen von Böhm-Bawerk, ministro das Finanças austríaco, desenvolveu a teoria do capital. Ludwig von Mises, nascido em Lviv, então parte do Império Austro-Húngaro, escreveu Ação humana, de 1949, e foi conselheiro econômico de Otto von Habsburgo.",
+        "Friedrich Hayek, aluno de Wieser e colaborador de Mises, escreveu sobre conhecimento, ordem espontânea, direito e liberdade, e foi uma das inspirações intelectuais do neoliberalismo. Murray Rothbard radicalizou a escola em direção ao anarcocapitalismo.",
+        "Israel Kirzner desenvolveu a teoria do empreendedor como descobridor de oportunidades. Joseph Schumpeter, formado em Viena, ficou à margem da escola, mas compartilhou o interesse pelo empreendedorismo e pela inovação."
+      ],
+      "question": "Hayek foi um economista ou um filósofo político?",
+      "bridge": "As vertentes mostram as divisões internas.",
+      "sourceIds": [
+        "src-wiki-topic-ludwig-von-mises",
+        "liberalism-source-wikipedia-person-friedrich-hayek",
+        "src-wiki-topic-anarcocapitalismo"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Carl Menger, Böhm-Bawerk, Israel Kirzner e Joseph Schumpeter aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-anarcocapitalismo"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "A vertente hayekiana, mais próxima do liberalismo clássico, aceita um Estado limitado que garanta regras gerais e algumas redes de proteção. A vertente misesiana e rothbardiana é mais radical, rejeita quase toda intervenção estatal e, no caso de Rothbard, o próprio Estado.",
+        "Hayek chegou a defender uma renda mínima garantida e algumas funções estatais de proteção, posições criticadas pelos austríacos mais radicais, que viam nelas concessões perigosas ao intervencionismo.",
+        "Há também austríacos que dialogam com a economia dominante, sobretudo em teoria do empreendedorismo, do conhecimento e das instituições, e outros que rejeitam métodos matemáticos e estatísticos.",
+        "A influência austríaca combinou-se com outras correntes liberais, como a Escola de Chicago, de Milton Friedman, que compartilhava a defesa do mercado, mas divergia na metodologia e na política monetária."
+      ],
+      "question": "O que separa um austríaco de um economista de Chicago?",
+      "bridge": "As experiências mostram a influência prática.",
+      "sourceIds": ["src-wiki-topic-escola-austriaca", "src-wiki-topic-milton-friedman"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-milton-friedman"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "As ideias de Hayek influenciaram governos que promoveram privatizações, desregulamentação e combate à inflação a partir dos anos 1980, como os de Margaret Thatcher e Ronald Reagan, ainda que esses governos também tenham seguido outras correntes.",
+        "No Chile, durante a ditadura de Augusto Pinochet, economistas liberais aplicaram reformas de mercado, e a visita de Hayek ao país, em 1981, gerou controvérsia pelas declarações em que relativizou a ausência de democracia.",
+        "A crítica austríaca ao planejamento central ganhou prestígio com o colapso das economias socialistas no fim dos anos 1980. Depois da crise financeira de 2008, a teoria dos ciclos voltou a circular entre críticos dos bancos centrais.",
+        "No Brasil, a partir dos anos 2000, institutos e editoras passaram a traduzir e difundir Mises, Hayek e Rothbard, e a escola ganhou influência em movimentos liberais e em parte da política."
+      ],
+      "question": "O colapso soviético confirmou a crítica de Mises?",
+      "bridge": "O capítulo de debates organiza as críticas.",
+      "sourceIds": [
+        "src-wiki-topic-escola-austriaca",
+        "src-wiki-topic-ronald-reagan",
+        "src-wiki-topic-neoliberalismo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["ideology-neoliberalism"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "Críticos afirmam que a abordagem austríaca falha no teste de falseabilidade, por basear-se em deduções a partir de axiomas que não poderiam ser refutados por evidências. Alguns economistas descrevem sua metodologia como a priori ou não empírica.",
+        "Outros críticos lembram que a crise de 1929 e a de 2008 levaram governos de diferentes orientações a intervir fortemente, e que a recusa austríaca de políticas anticíclicas teria agravado o desemprego e o sofrimento social.",
+        "A pesquisa econômica dominante considera a teoria austríaca dos ciclos inconsistente com as evidências empíricas. Defensores respondem que a economia lida com escolhas humanas, que não se prestam ao método das ciências naturais, e que modelos matemáticos ignoram o tempo e a incerteza.",
+        "Há ainda o debate político: para críticos, a escola serviu para justificar desigualdades e o desmonte de proteções sociais; para defensores, ofereceu a crítica mais lúcida aos riscos do poder concentrado no Estado."
+      ],
+      "question": "Uma teoria econômica precisa ser testável para ser científica?",
+      "bridge": "O capítulo seguinte liga a escola a outras leituras.",
+      "sourceIds": ["src-wiki-topic-escola-austriaca"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "A Escola Austríaca dialoga com o liberalismo e o neoliberalismo, com o anarcocapitalismo e o objetivismo, com a escola keynesiana, sua grande rival, e com o marxismo, cuja teoria do valor criticou.",
+        "Liga-se também ao debate sobre socialismo, planejamento e mercado."
+      ],
+      "question": "O que a crítica austríaca ao valor-trabalho mudou no debate com o marxismo?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-liberalismo", "src-wiki-topic-objetivismo"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-escola-austriaca"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "O caminho da servidão, de Hayek, é a obra mais conhecida da escola. Ação humana, de Mises, tem edição brasileira. O ensaio de Hayek sobre o uso do conhecimento na sociedade é a melhor introdução à ideia de preços como informação.",
+        "Para a crítica, as obras de Keynes e os textos de economistas sobre a metodologia austríaca apresentam as principais objeções."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-ludwig-von-mises",
+        "liberalism-source-wikipedia-person-friedrich-hayek"
+      ],
+      "review": null,
+      "gap": "Edições brasileiras de Menger e Böhm-Bawerk aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre a Escola Austríaca, Ludwig von Mises, Friedrich Hayek, John Maynard Keynes, Milton Friedman, Ronald Reagan, neoliberalismo, anarcocapitalismo e objetivismo.",
+        "As críticas metodológicas e empíricas são atribuídas a seus autores, assim como as respostas dos defensores."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-escola-austriaca",
+            "src-wiki-topic-ludwig-von-mises",
+            "src-wiki-topic-john-maynard-keynes",
+            "liberalism-source-wikipedia-person-friedrich-hayek",
+            "src-wiki-topic-anarcocapitalismo",
+            "src-wiki-topic-milton-friedman",
+            "src-wiki-topic-ronald-reagan",
+            "src-wiki-topic-neoliberalismo",
+            "src-wiki-topic-liberalismo",
+            "src-wiki-topic-objetivismo"
+          ]
+        }
+      ]
+    }
+  ]
+}

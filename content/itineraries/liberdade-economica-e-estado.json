@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-liberdade-economica-e-estado",
+  "slug": "liberdade-economica-e-estado",
+  "kind": "comparativo",
+  "title": "Liberdade econômica e Estado: do liberalismo ao anarcocapitalismo",
+  "question": "Até onde o Estado deve recuar para garantir a liberdade econômica, e quem deve ficar com a renda da terra e dos recursos naturais?",
+  "deck": "Do liberalismo clássico ao neoliberalismo, ao anarcocapitalismo e ao georgismo, seis paradas comparam respostas sobre o tamanho do Estado, a propriedade e a tributação.",
+  "summary": "O percurso organiza um debate interno às tradições favoráveis ao mercado: o liberalismo que limita o poder do Estado, o neoliberalismo que reconstrói o Estado para garantir a concorrência, o anarcocapitalismo que propõe aboli-lo e o georgismo, que aceita o mercado mas quer tributar a terra como bem comum.",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-liberalismo",
+      "title": "Liberalismo: liberdade individual e governo limitado",
+      "reason": "Apresenta a tradição que, desde os séculos XVII e XVIII, defende direitos individuais, propriedade, mercado e limites constitucionais ao poder, e que se dividiu entre versões clássicas e sociais.",
+      "question": "Que papel o liberalismo clássico reserva ao Estado na economia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo"
+      },
+      "justification": "Abre pelo tronco comum das demais posições.",
+      "sourceIds": [
+        "src-lib-sep-liberalism"
+      ]
+    },
+    {
+      "id": "parada-escola-austriaca",
+      "title": "Escola Austríaca: coordenação sem direção central",
+      "reason": "Separa a discussão a respeito dos processos de mercado do debate posterior sobre programas de política econômica.",
+      "question": "Por que explicar a coordenação por preços não resolve por si só a questão dos limites do Estado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escola-austriaca"
+      },
+      "sourceIds": [
+        "src-aus-britannica-austrian-school"
+      ]
+    },
+    {
+      "id": "leitura-neoliberalismo",
+      "title": "Neoliberalismo: o Estado a serviço da concorrência",
+      "reason": "Acompanha o pensamento formado entre o Colóquio Walter Lippmann (1938) e a Sociedade Mont Pèlerin (1947), que não propõe a ausência do Estado, mas um Estado ativo na garantia de mercados competitivos e da estabilidade monetária.",
+      "question": "Em que o neoliberalismo se distingue do laissez-faire do século XIX?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      },
+      "justification": "Mostra a versão que reformula, e não elimina, o papel do Estado.",
+      "sourceIds": [
+        "src-lib-britannica-neoliberalism"
+      ]
+    },
+    {
+      "id": "leitura-anarcocapitalismo",
+      "title": "Anarcocapitalismo: o mercado sem Estado",
+      "reason": "Examina a proposta formulada por Murray Rothbard nos Estados Unidos do pós-guerra, que entrega ao mercado até tribunais, polícia e defesa, e sua relação conflituosa com a tradição anarquista, que em grande parte a rejeita.",
+      "question": "Uma sociedade sem Estado pode proteger a propriedade privada sem recriar um poder coercitivo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarcocapitalismo"
+      },
+      "justification": "Representa o extremo antiestatal do campo favorável ao mercado.",
+      "contextEntityId": "wiki-topic-anarcocapitalismo",
+      "sourceIds": [
+        "src-lib-britannica-anarcho-capitalism",
+        "src-lib-sep-libertarianism"
+      ]
+    },
+    {
+      "id": "parada-escola-keynesiana",
+      "title": "Estabilização econômica e ação pública",
+      "reason": "Introduz uma defesa de intervenção para estabilizar a economia antes de examinar a proposta georgista para a renda da terra.",
+      "question": "Em que uma política voltada ao nível de emprego difere de uma reforma tributária sobre a renda fundiária?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escola-keynesiana"
+      },
+      "sourceIds": [
+        "src-ed-britannica-keynes"
+      ]
+    },
+    {
+      "id": "leitura-georgismo",
+      "title": "Georgismo: mercado livre, terra comum",
+      "reason": "Apresenta a proposta de Henry George, autor de Progresso e pobreza (1879), segundo a qual a terra e os recursos naturais pertencem a todos e o Estado deve se financiar sobretudo com um imposto sobre o valor da terra.",
+      "question": "Por que o georgismo atrai ao mesmo tempo defensores do mercado e críticos da desigualdade?",
+      "destination": {
+        "type": "leitura",
+        "slug": "georgismo"
+      },
+      "justification": "Fecha com uma posição que aceita o mercado mas contesta a apropriação privada da renda da terra.",
+      "contextEntityId": "wiki-topic-georgismo",
+      "sourceIds": [
+        "src-lib-britannica-henry-george",
+        "src-lib-britannica-single-tax"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-hayek",
+      "fromStop": "leitura-neoliberalismo",
+      "title": "Friedrich Hayek",
+      "reason": "Acompanha o economista austríaco que fundou a Sociedade Mont Pèlerin e escreveu O caminho da servidão (1944).",
+      "question": "Por que Hayek via no planejamento centralizado uma ameaça à liberdade política?",
+      "destination": {
+        "type": "verbete",
+        "slug": "friedrich-hayek"
+      },
+      "convergesAt": "leitura-anarcocapitalismo"
+    },
+    {
+      "id": "ramo-friedman",
+      "fromStop": "leitura-neoliberalismo",
+      "title": "Milton Friedman",
+      "reason": "Apresenta o economista da Universidade de Chicago associado ao monetarismo e à defesa de mercados livres.",
+      "question": "Que influência as ideias de Friedman tiveram sobre governos dos anos 1970 e 1980?",
+      "destination": {
+        "type": "leitura",
+        "slug": "milton-friedman"
+      },
+      "exit": "Saída biográfica para o monetarismo e a Escola de Chicago."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar essas posições com as tradições socialistas e keynesianas."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne economistas e filósofos citados no percurso."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
+      "reason": "Dá acesso às obras de referência dessas correntes registradas no acervo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-lib-sep-liberalism",
+      "title": "Shane D. Courtland, Gerald Gaus e David Schmidtz — Liberalism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+      "id": "src-lib-britannica-neoliberalism",
+      "title": "Encyclopædia Britannica — Neoliberalism",
+      "url": "https://www.britannica.com/topic/neoliberalism"
+    },
+    {
+      "id": "src-lib-britannica-anarcho-capitalism",
+      "title": "Encyclopædia Britannica — Anarcho-capitalism",
+      "url": "https://www.britannica.com/topic/anarcho-capitalism"
+    },
+    {
+      "id": "src-lib-sep-libertarianism",
+      "title": "Bas van der Vossen e Billy Christmas — Libertarianism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/libertarianism/"
+    },
+    {
+      "id": "src-lib-britannica-henry-george",
+      "title": "Encyclopædia Britannica — Henry George",
+      "url": "https://www.britannica.com/biography/Henry-George"
+    },
+    {
+      "id": "src-lib-britannica-single-tax",
+      "title": "Encyclopædia Britannica — Single tax",
+      "url": "https://www.britannica.com/topic/single-tax"
+    },
+    {
+      "id": "src-aus-britannica-austrian-school",
+      "title": "Encyclopædia Britannica — Austrian school of economics",
+      "url": "https://www.britannica.com/topic/Austrian-school-of-economics"
+    },
+    {
+      "id": "src-ed-britannica-keynes",
+      "title": "Encyclopædia Britannica — John Maynard Keynes",
+      "url": "https://www.britannica.com/biography/John-Maynard-Keynes"
+    }
+  ]
+}

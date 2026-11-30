@@ -3,16 +3,20 @@
   "id": "ideology-page-aceleracionismo",
   "slug": "aceleracionismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 34 ([conferência de IA]). Aceleracionismo, de Deleuze e Guattari às versões de esquerda, de direita e tecnológicas; sem revisão humana.",
   "title": "Aceleracionismo",
-  "kicker": "Ideologia política",
-  "summary": "Aceleracionismo é a ideia de que o capitalismo e certos processos sociais e tecnológicos devem ser ampliados, reaproveitados ou acelerados para gerar mudança social. Suas raízes aparecem em Marx, Nietzsche e na teoria de Deleuze e Guattari, e o termo foi usado por correntes de esquerda e de direita. A partir do fim da década de 2010, grupos neofascistas e supremacistas brancos passaram a empregá-lo com objetivos extremistas. O verbete o relaciona a Marx, Nietzsche, Deleuze e Guattari e Nick Land.",
+  "kicker": "Corrente de teoria política e cultural",
+  "summary": "O aceleracionismo sustenta que processos do capitalismo e da tecnologia devem ser intensificados para produzir transformação social; nascido da filosofia francesa dos anos 1970, dividiu-se em versões de esquerda, de direita e tecnológicas, e teve o nome apropriado por redes extremistas violentas.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 34 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Aceleracionismo é a ideia de que o capitalismo e certos processos sociais e tecnológicos devem ser ampliados, reaproveitados ou acelerados para gerar mudança social. Suas raízes aparecem em Marx, Nietzsche e na teoria de Deleuze e Guattari, e o termo foi usado por correntes de esquerda e de direita. A partir do fim da década de 2010, grupos neofascistas e supremacistas brancos passaram a empregá-lo com objetivos extremistas. O verbete o relaciona a Marx, Nietzsche, Deleuze e Guattari e Nick Land."
+        "Aceleracionismo é o conjunto de ideias segundo as quais o sistema capitalista e certos processos sociais e tecnológicos devem ser ampliados, reaproveitados ou acelerados para gerar mudança social radical. Não é uma ideologia única, mas um campo de teorias com conclusões políticas opostas.",
+        "O termo é usado às vezes de forma pejorativa para designar a intensificação do capitalismo na crença de que ela levaria ao colapso; parte dos estudiosos considera esse uso equivocado, porque muitos aceleracionistas não buscam o colapso, mas a reorientação da tecnologia.",
+        "A partir do fim da década de 2010, redes neofascistas, neonazistas e supremacistas brancas passaram a usar cada vez mais o termo para designar a estratégia de provocar violência e caos para precipitar o colapso da sociedade, o que tornou o nome objeto de preocupação de autoridades de segurança."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "O que significa acelerar algo que se critica?",
+      "bridge": "O capítulo seguinte rastreia as origens do termo.",
       "sourceIds": ["src-wiki-topic-aceleracionismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,24 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Muito do pensamento aceleracionista contemporâneo parte da teoria da desterritorialização de Deleuze e Guattari."
+        "O termo foi usado pela primeira vez pelo escritor de ficção científica Roger Zelazny, em 1967, no romance Senhor da luz. A ideia de fundo, porém, remonta a Marx e Engels, que no Manifesto Comunista descreveram o capitalismo como força que dissolve tudo o que é sólido e cria as condições de sua própria superação.",
+        "Muito do pensamento aceleracionista contemporâneo parte da teoria da desterritorialização de Gilles Deleuze e Félix Guattari. Em O anti-Édipo, de 1972, eles sugeriram que, em vez de recuar diante dos fluxos do capitalismo, seria preciso ir ainda mais longe no movimento do mercado, da decodificação e da desterritorialização.",
+        "Jean-François Lyotard, em Economia libidinal, de 1974, levou a provocação adiante. O crítico Benjamin Noys cunhou em 2010 o nome aceleracionismo para designar essa linhagem, de forma crítica."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-aceleracionismo"],
+      "question": "Por que filósofos de esquerda flertaram com a intensificação do capitalismo?",
+      "bridge": "Os princípios mostram o que une as diferentes versões.",
+      "sourceIds": ["src-wiki-topic-aceleracionismo", "src-wiki-topic-manifesto-comunista"],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "Muito do pensamento aceleracionista contemporâneo parte da teoria da desterritorialização de Deleuze e Guattari.",
-              "paragraphs": [
-                "Muito do pensamento aceleracionista contemporâneo parte da teoria da desterritorialização de Deleuze e Guattari."
-              ],
-              "sourceIds": ["src-wiki-topic-aceleracionismo"],
-              "entityIds": ["wiki-topic-aceleracionismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["work-communist-manifesto"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,56 +71,46 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A ideia central é que o sistema capitalista e certos processos sociais e tecnológicos devem ser ampliados, reaproveitados ou acelerados para gerar mudança social."
+        "O ponto comum das versões aceleracionistas é a recusa da nostalgia: não se trataria de voltar a formas comunitárias ou artesanais anteriores ao capitalismo, mas de atravessar a modernidade técnica e econômica para chegar a algo novo.",
+        "No aceleracionismo de esquerda, o princípio é reapropriar a tecnologia, a automação e a infraestrutura criadas pelo capitalismo para reduzir o trabalho, ampliar a liberdade e construir uma sociedade pós-capitalista. Para Mark Fisher, o marxismo não é nada se não for aceleracionista.",
+        "Seus defensores insistem em que a esquerda deve disputar o futuro, e não apenas resistir ao presente: propor grandes projetos, usar ciência e tecnologia e construir instituições capazes de operar em escala global, em vez de privilegiar ações locais e horizontais.",
+        "No aceleracionismo de direita, associado a Nick Land, o princípio é deixar o capital e a técnica avançarem sem freios democráticos ou humanistas, vistos como obstáculos à inteligência tecnológica."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-aceleracionismo"],
+      "question": "Tecnologia é neutra a ponto de servir a projetos opostos?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-aceleracionismo", "src-wiki-topic-capitalismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "A ideia central é que o sistema capitalista e certos processos sociais e tecnológicos devem ser ampliados, reaproveitados ou acelerados para gerar mudança social.",
-              "paragraphs": [
-                "A ideia central é que o sistema capitalista e certos processos sociais e tecnológicos devem ser ampliados, reaproveitados ou acelerados para gerar mudança social."
-              ],
-              "sourceIds": ["src-wiki-topic-aceleracionismo"],
-              "entityIds": ["wiki-topic-aceleracionismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de accelerationism, /acc."],
-      "question": null,
-      "bridge": null,
+      "minutes": 2,
+      "narrative": [
+        "Desterritorialização é o conceito de Deleuze e Guattari para a dissolução de códigos, identidades e territórios estáveis. Realismo capitalista é a expressão de Mark Fisher para a sensação de que é impossível imaginar uma alternativa ao capitalismo.",
+        "Pós-trabalho designa a proposta de reduzir drasticamente o trabalho assalariado por meio da automação e de uma renda básica universal. Neorreação, ou Iluminismo Sombrio, é a corrente antidemocrática ligada a Nick Land, que defende governos tecnocráticos ou corporativos.",
+        "Aceleracionismo efetivo é uma corrente surgida no setor de tecnologia nos anos 2020, que defende o desenvolvimento acelerado da inteligência artificial e de outras tecnologias, com pouca regulação."
+      ],
+      "question": "A renda básica universal é uma proposta de esquerda ou de direita?",
+      "bridge": "A cronologia acompanha a trajetória das diferentes vertentes.",
       "sourceIds": ["src-wiki-topic-aceleracionismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-aceleracionismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-aceleracionismo": "Nomes alternativos: accelerationism, /acc." }
+          "notes": {
+            "wiki-topic-aceleracionismo": "Nomes alternativos: accelerationism, /acc."
+          }
         }
       ]
     },
@@ -133,14 +119,19 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Karl Marx fez o discurso Sobre a questão do livre-câmbio, citado como exemplo de ideia aceleracionista.",
-        "Roger Zelazny usou pela primeira vez o termo aceleracionismo na obra Senhor da Luz."
+        "Nos anos 1990, na Universidade de Warwick, na Inglaterra, Nick Land e o grupo de pesquisa CCRU, a Unidade de Pesquisa de Cultura Cibernética, misturaram filosofia, ficção científica, música eletrônica e teoria da informação, formulando visões extremas sobre tecnologia e capital.",
+        "O CCRU funcionava de modo informal, à margem da estrutura acadêmica, e produziu textos experimentais que misturavam teoria, ficção e ocultismo. Seus integrantes influenciaram a crítica cultural, a música eletrônica e a filosofia britânica das décadas seguintes.",
+        "Depois da crise de 2008, a questão voltou à esquerda. Em 2009, Mark Fisher publicou Realismo capitalista. Em 2013, Nick Srnicek e Alex Williams lançaram o Manifesto por uma política aceleracionista e, em 2015, o livro Inventar o futuro, defendendo automação, redução da jornada e renda básica.",
+        "Na década de 2010, Land aproximou-se da neorreação. No fim da década, redes extremistas violentas adotaram o termo; autores de atentados terroristas fizeram referência a ele, o que levou estudiosos a distinguir claramente as correntes teóricas dessa apropriação."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-aceleracionismo"],
+      "question": "Como um termo acadêmico foi apropriado por redes extremistas?",
+      "bridge": "O capítulo seguinte apresenta os principais autores.",
+      "sourceIds": [
+        "src-wiki-topic-aceleracionismo",
+        "src-wiki-topic-crise-financeira-de-2007-2008"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -178,8 +169,16 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1848, "end": 1848 },
-            { "itemId": "marco-2", "start": 1967, "end": 1967 }
+            {
+              "itemId": "marco-1",
+              "start": 1848,
+              "end": 1848
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1967,
+              "end": 1967
+            }
           ],
           "entityIds": ["wiki-topic-aceleracionismo"],
           "markerIds": []
@@ -191,13 +190,17 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Gilles Deleuze e Félix Guattari forneceram os conceitos de base, embora não se definissem como aceleracionistas. Nick Land transformou a provocação em teoria de um capitalismo autônomo em relação aos seres humanos e, depois, aproximou-se da extrema-direita antidemocrática.",
+        "Mark Fisher, crítico cultural britânico e ex-integrante do CCRU, analisou a depressão, a cultura pop e o bloqueio da imaginação política. Nick Srnicek e Alex Williams formularam o aceleracionismo de esquerda e o programa pós-trabalho.",
+        "Benjamin Noys, crítico do aceleracionismo, deu nome à corrente e questionou a ideia de que intensificar o capitalismo levaria à emancipação."
+      ],
+      "question": "Como um mesmo grupo de pesquisa produziu Fisher e Land?",
+      "bridge": "As vertentes mostram as divisões.",
+      "sourceIds": ["src-wiki-topic-aceleracionismo"],
+      "gap": "Verbetes dedicados de Gilles Deleuze, Félix Guattari, Nick Land, Mark Fisher e Nick Srnicek aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -206,13 +209,18 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O aceleracionismo de esquerda busca usar a tecnologia para um projeto pós-capitalista democrático. O aceleracionismo de direita aceita ou celebra a dissolução de instituições democráticas em favor de mercados e tecnologia.",
+        "Alguns autores de esquerda preferiram falar em xenofeminismo, corrente surgida em 2015 que defende o uso da tecnologia para superar desigualdades de gênero, e em comunismo de luxo totalmente automatizado, expressão de tom provocador que circulou entre ativistas britânicos.",
+        "O aceleracionismo incondicional, ou sem orientação política definida, trata a aceleração como processo impessoal a ser descrito, não guiado. O aceleracionismo tecnológico do setor empresarial defende inovação rápida e desregulamentação.",
+        "O chamado aceleracionismo terrorista, de redes neonazistas, não tem relação teórica direta com essas correntes: usa o termo para justificar violência destinada a provocar guerra racial e colapso social, e é tratado por autoridades como ameaça de segurança."
+      ],
+      "question": "Por que é importante distinguir a teoria acadêmica da apropriação violenta?",
+      "bridge": "As experiências mostram a influência concreta.",
+      "sourceIds": ["src-wiki-topic-aceleracionismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -221,13 +229,18 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "As ideias do aceleracionismo de esquerda influenciaram debates sobre renda básica universal, redução da jornada de trabalho e plataformas cooperativas, presentes em programas de partidos e em experiências-piloto de transferência de renda em vários países.",
+        "O debate sobre a automação ganhou força com estudos que estimaram a substituição de grande parte dos empregos por máquinas e algoritmos, e com a difusão de plataformas digitais de trabalho, que alguns veem como precarização e outros como oportunidade.",
+        "O vocabulário tecnológico aceleracionista circula entre empresários e investidores do setor de tecnologia, especialmente no debate sobre inteligência artificial, regulação e riscos.",
+        "Ao mesmo tempo, a apropriação extremista levou plataformas digitais e autoridades a monitorar grupos que usam o termo, e pesquisadores a estudar a radicalização em fóruns on-line."
+      ],
+      "question": "O debate sobre inteligência artificial reproduz a divisão aceleracionista?",
+      "bridge": "O capítulo de debates organiza as críticas.",
+      "sourceIds": ["src-wiki-topic-aceleracionismo", "src-wiki-topic-extrema-direita"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -236,34 +249,25 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O termo é eventualmente usado de forma pejorativa para designar a intensificação do capitalismo, na crença de que ela levaria ao colapso. O texto considera esse uso equivocado."
+        "Críticos de esquerda, como Noys, argumentam que intensificar o capitalismo não leva à emancipação, mas a mais exploração, e que a fé na tecnologia ignora quem controla as máquinas. Críticos ecológicos apontam que acelerar a produção agrava a crise climática.",
+        "Há também quem aponte o aspecto estético da corrente, atraída por imagens de velocidade, máquinas e futuro, e lembre que movimentos de vanguarda do início do século XX, como o futurismo italiano, celebraram a técnica e acabaram próximos do fascismo.",
+        "Defensores do aceleracionismo de esquerda respondem que a recusa da tecnologia condena a esquerda à nostalgia e à derrota, e que a questão é quem controla e para que serve a técnica.",
+        "Críticos humanistas e democráticos alertam para o caráter antidemocrático das versões de direita e para o risco de que o vocabulário teórico seja usado para legitimar violência."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-aceleracionismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "A técnica pode ser democratizada ou sempre concentra poder?",
+      "bridge": "O capítulo seguinte liga o aceleracionismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-aceleracionismo", "src-wiki-topic-karl-marx"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "O termo é eventualmente usado de forma pejorativa para designar a intensificação do capitalismo, na crença de que ela levaria ao colapso. O texto considera esse uso equivocado.",
-              "paragraphs": [
-                "O termo é eventualmente usado de forma pejorativa para designar a intensificação do capitalismo, na crença de que ela levaria ao colapso. O texto considera esse uso equivocado."
-              ],
-              "sourceIds": ["src-wiki-topic-aceleracionismo"],
-              "entityIds": ["wiki-topic-aceleracionismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["person-karl-marx"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -272,28 +276,39 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O aceleracionismo dialoga com o marxismo, de que retoma a análise do dinamismo capitalista, com a tecnocracia e o debate sobre tecnologia e poder, com o ambientalismo e a ecologia profunda, que o contestam, e com o neoliberalismo e a extrema-direita contemporânea.",
+        "Liga-se também ao anarcoprimitivismo, seu oposto simétrico na avaliação da técnica."
+      ],
+      "question": "Aceleracionismo e anarcoprimitivismo são espelhos invertidos?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-tecnocracia", "src-wiki-topic-ambientalismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-aceleracionismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Realismo capitalista, de Mark Fisher, é a entrada mais acessível e tem edição brasileira. O Manifesto por uma política aceleracionista e Inventar o futuro, de Srnicek e Williams, apresentam a versão de esquerda.",
+        "Para a crítica, os textos de Benjamin Noys e estudos sobre a radicalização on-line ajudam a separar teoria e extremismo."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-aceleracionismo"],
+      "gap": "Edições brasileiras de Srnicek, Williams e Land aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -302,9 +317,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 9 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre aceleracionismo, Manifesto Comunista, Karl Marx, capitalismo, crise financeira de 2007 e 2008, extrema-direita, tecnocracia e ambientalismo.",
+        "A distinção entre correntes teóricas e apropriações extremistas segue a separação feita pelos estudiosos citados."
       ],
       "question": null,
       "bridge": null,
@@ -312,7 +328,24 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-aceleracionismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-aceleracionismo",
+            "src-wiki-topic-manifesto-comunista",
+            "src-wiki-topic-capitalismo",
+            "src-wiki-topic-crise-financeira-de-2007-2008",
+            "src-wiki-topic-extrema-direita",
+            "src-wiki-topic-karl-marx",
+            "src-wiki-topic-tecnocracia",
+            "src-wiki-topic-ambientalismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

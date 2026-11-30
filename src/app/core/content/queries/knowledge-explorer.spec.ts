@@ -52,6 +52,24 @@ describe('Knowledge Explorer', () => {
       '/verbete/igualdade-perante-a-lei',
     );
   });
+  it('orders by relevance, title, citations and type', () => {
+    const base = { catalogue: 'acervo', layer: 'registros' };
+    const titles = (sort: Parameters<typeof explorerEntries>[1]['sort']) =>
+      explorerEntries(discoveryIndex, { ...base, sort }).map((e) => e.title);
+    const az = titles('title');
+    expect(az).toEqual([...az].sort((a, b) => a.localeCompare(b, 'pt-BR')));
+    expect(titles('title-desc')).toEqual([...az].reverse());
+    const cited = explorerEntries(discoveryIndex, { ...base, sort: 'cited' });
+    for (let i = 1; i < cited.length; i++)
+      expect(cited[i - 1].backlinks.length).toBeGreaterThanOrEqual(cited[i].backlinks.length);
+    const byKind = explorerEntries(discoveryIndex, { ...base, sort: 'kind' }).map(
+      (e) => e.kindLabel,
+    );
+    expect(byKind).toEqual([...byKind].sort((a, b) => a.localeCompare(b, 'pt-BR')));
+    const rank = { nucleo: 0, contexto: 1, fora: 2 } as Record<string, number>;
+    const relevance = explorerEntries(discoveryIndex, base).map((e) => rank[e.scope] ?? 3);
+    expect(relevance).toEqual([...relevance].sort((a, b) => a - b));
+  });
   it('keeps catalogues limited to graph records rather than methodological examples', () => {
     const people = explorerEntries(discoveryIndex, { catalogue: 'pessoas' });
     expect(people.length).toBeGreaterThan(0);

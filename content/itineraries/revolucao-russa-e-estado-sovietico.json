@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Criado na Onda 14 com enciclopédia histórica acadêmica (1914-1918-online International Encyclopedia), textos primários (Marxists Internet Archive: Lênin e Rosa Luxemburgo) e edição brasileira (Companhia das Letras — John Reed); aguarda revisão humana."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -25,7 +25,10 @@
       },
       "justification": "Estabelece os antecedentes estruturais e o ensaio institucional dos primeiros sovietes.",
       "contextEntityId": "wiki-topic-revolucao-russa-de-1905",
-      "sourceIds": ["src-encyclopedia-1917", "src-companhia-reed"]
+      "sourceIds": [
+        "src-encyclopedia-1917",
+        "src-companhia-reed"
+      ]
     },
     {
       "id": "duplo-poder-e-sovietes",
@@ -38,7 +41,11 @@
       },
       "justification": "Explora o mecanismo institucional específico dos conselhos populares na crise de 1917.",
       "contextEntityId": "wiki-topic-conselhos-operarios",
-      "sourceIds": ["src-encyclopedia-1917", "src-mia-lenin-abril", "src-mia-lenin-staterev"]
+      "sourceIds": [
+        "src-encyclopedia-1917",
+        "src-mia-lenin-abril",
+        "src-mia-lenin-staterev"
+      ]
     },
     {
       "id": "outubro-bolchevique-e-guerra-civil",
@@ -51,7 +58,11 @@
       },
       "justification": "Focaliza a transição da insurreição revolucionária para a guerra civil e a formação da URSS.",
       "contextEntityId": "wiki-topic-revolucao-de-outubro",
-      "sourceIds": ["src-companhia-reed", "src-mia-luxemburg-1918", "src-encyclopedia-1917"]
+      "sourceIds": [
+        "src-companhia-reed",
+        "src-mia-luxemburg-1918",
+        "src-encyclopedia-1917"
+      ]
     },
     {
       "id": "teoria-revolucionaria-comparada",
@@ -64,7 +75,24 @@
         "anchor": "experiencias"
       },
       "justification": "Conecta o processo russo a outras revoluções modernas na leitura comparada do ATLAS.",
-      "sourceIds": ["src-mia-lenin-staterev", "src-mia-luxemburg-1918"]
+      "sourceIds": [
+        "src-mia-lenin-staterev",
+        "src-mia-luxemburg-1918"
+      ]
+    },
+    {
+      "id": "aprofundar-leninismo",
+      "title": "Partido e poder depois da revolução",
+      "reason": "A leitura de Leninismo permite comparar as propostas de organização revolucionária com a formação do novo Estado.",
+      "question": "Que lugar partido e conselhos ocupavam nas propostas de Lenin?",
+      "destination": {
+        "type": "leitura",
+        "slug": "leninismo"
+      },
+      "sourceIds": [
+        "src-mia-lenin-abril",
+        "src-mia-lenin-staterev"
+      ]
     },
     {
       "id": "grafo-revolucao-russa",
@@ -76,7 +104,9 @@
         "nodeId": "wiki-topic-revolucao-de-outubro"
       },
       "justification": "Permite navegar pelas conexões diretas entre atores, frações e países do ciclo revolucionário.",
-      "sourceIds": ["src-encyclopedia-1917"]
+      "sourceIds": [
+        "src-encyclopedia-1917"
+      ]
     }
   ],
   "branches": [
@@ -150,6 +180,6 @@
       "url": "https://www.companhiadasletras.com.br/9788563560087-dez-dias-que-abalaram-o-mundo-4869/p"
     }
   ],
-  "updatedAt": "2026-11-24",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1"
 }

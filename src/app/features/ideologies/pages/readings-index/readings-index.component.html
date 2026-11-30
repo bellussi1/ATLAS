@@ -80,9 +80,21 @@
   </p>
 
   @if (filtered().length) {
-    <ol class="readings-index__grid">
-      @for (item of paged().items; track item.slug) {
-        <li class="reading-card" [attr.data-palette]="item.palette">
+    <app-pagination
+      position="top"
+      [label]="'readingsIndex.pagination.aria' | t"
+      [page]="paged().page"
+      [pageCount]="paged().pageCount"
+      (pageChange)="goToPage($event)"
+    />
+    <ol class="readings-index__grid" [attr.data-direction]="pageDirection()">
+      @for (item of visibleCards(); track item.slug; let i = $index) {
+        <li
+          class="reading-card"
+          [attr.data-palette]="item.palette"
+          animate.enter="atlas-page-enter"
+          [style.--i]="i"
+        >
           <app-stamp class="reading-card__stamp" tone="cal">
             <div class="reading-card__stripe" aria-hidden="true">
               <app-geometric-mosaic
@@ -96,21 +108,28 @@
               <p class="reading-card__meta">
                 <app-seal
                   class="reading-card__status"
-                  [label]="item.statusLabel"
+                  [label]="statusKey(item) | t"
                   [tone]="isDraft(item) ? 'neutral' : 'accent'"
                 />
                 @if (item.minutes) {
                   <span>{{ item.minutes }} min</span>
                 }
                 @if (item.chapters) {
-                  <span>{{ item.completeChapters ?? item.chapters }}/{{ item.chapters }} cap.</span>
+                  <span
+                    >{{ item.completeChapters ?? item.chapters }}/{{ item.chapters }}
+                    {{ 'readingsIndex.card.chapters' | t }}</span
+                  >
                 }
               </p>
-              <h2 class="reading-card__title">
+              <h2 class="reading-card__title" [attr.lang]="contentLang(item)">
                 <a [routerLink]="entryPath(item.slug)">{{ item.title }}</a>
               </h2>
-              <p class="reading-card__tagline">{{ item.tagline }}</p>
-              <p class="reading-card__summary">{{ item.summary }}</p>
+              <p class="reading-card__tagline" [attr.lang]="contentLang(item)">
+                {{ item.tagline }}
+              </p>
+              <p class="reading-card__summary" [attr.lang]="contentLang(item)">
+                {{ item.summary }}
+              </p>
               <span class="reading-card__cta" aria-hidden="true">
                 {{ 'readingsIndex.card.open' | t }} <app-chevron />
               </span>
@@ -120,6 +139,7 @@
       }
     </ol>
     <app-pagination
+      position="bottom"
       [label]="'readingsIndex.pagination.aria' | t"
       [page]="paged().page"
       [pageCount]="paged().pageCount"

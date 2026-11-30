@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-cristandade-dividida-e-conquista-da-america",
+  "slug": "cristandade-dividida-e-conquista-da-america",
+  "kind": "historico",
+  "title": "Cristandade dividida e conquista da América",
+  "question": "Como a ruptura religiosa da Europa e a conquista das Américas, no mesmo século XVI, moldaram o mundo moderno?",
+  "deck": "Da Reforma Protestante à colonização espanhola da América, ao colonialismo europeu e à escravidão, seis paradas acompanham religião, império e exploração no início da era moderna.",
+  "summary": "O percurso põe lado a lado dois processos simultâneos: a Reforma iniciada em 1517, que rompeu a unidade da cristandade ocidental e provocou a Contrarreforma, e a conquista espanhola iniciada em 1492, que destruiu impérios indígenas, provocou um colapso demográfico e extraiu prata em escala mundial. Termina na expansão colonial europeia e no tráfico de africanos escravizados.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-reforma-protestante",
+      "title": "Reforma Protestante: a cristandade dividida",
+      "reason": "Apresenta a ruptura iniciada em 1517 com as teses de Martinho Lutero, a formação de novas igrejas, a Contrarreforma católica e as guerras religiosas que se seguiram.",
+      "question": "Como uma disputa teológica se transformou em conflito político entre Estados?",
+      "destination": {
+        "type": "leitura",
+        "slug": "reforma-protestante"
+      },
+      "justification": "Abre pela transformação religiosa da Europa no século XVI.",
+      "sourceIds": [
+        "src-cd-britannica-reformation",
+        "src-cd-britannica-luther"
+      ]
+    },
+    {
+      "id": "leitura-reforma-catolica",
+      "title": "A Reforma Católica fora da Europa",
+      "reason": "Acompanha as missões religiosas para conectar a reorganização da Igreja católica à presença de suas ordens na América colonial.",
+      "question": "Como o trabalho missionário levou a disputa religiosa europeia a outros territórios?",
+      "destination": {
+        "type": "leitura",
+        "slug": "reforma-protestante",
+        "anchor": "experiencias"
+      },
+      "sourceIds": [
+        "src-cd-britannica-reformation"
+      ]
+    },
+    {
+      "id": "leitura-colonizacao-espanhola",
+      "title": "Colonização espanhola da América",
+      "reason": "Acompanha a conquista iniciada com a chegada de Colombo em 1492, a destruição dos impérios asteca e inca, o colapso demográfico indígena, o trabalho forçado nas encomiendas e a extração de prata que alimentou a economia mundial.",
+      "question": "Que papel a Igreja católica da Contrarreforma teve na conquista e na justificação do domínio espanhol?",
+      "destination": {
+        "type": "leitura",
+        "slug": "colonizacao-espanhola-da-america"
+      },
+      "justification": "Mostra o império católico que se expandiu enquanto a Europa se dividia.",
+      "sourceIds": [
+        "src-cd-britannica-latin-america-colonial",
+        "src-cd-britannica-encomienda"
+      ]
+    },
+    {
+      "id": "leitura-encomienda",
+      "title": "A encomienda e a extração do trabalho",
+      "reason": "Isola a encomienda no interior da experiência espanhola para examinar a relação entre autoridade colonial, tributo e trabalho indígena.",
+      "question": "Que obrigações a encomienda impunha às comunidades indígenas e a quem beneficiava?",
+      "destination": {
+        "type": "leitura",
+        "slug": "colonizacao-espanhola-da-america",
+        "anchor": "conceitos"
+      },
+      "sourceIds": [
+        "src-cd-britannica-encomienda"
+      ]
+    },
+    {
+      "id": "leitura-colonialismo",
+      "title": "Colonialismo e imperialismo",
+      "reason": "Amplia a comparação para a expansão das demais potências europeias, católicas e protestantes, nas Américas, na África e na Ásia, e para as teorias que tentaram explicá-la.",
+      "question": "A divisão religiosa da Europa mudou a forma de colonizar?",
+      "destination": {
+        "type": "leitura",
+        "slug": "colonialismo-e-imperialismo"
+      },
+      "justification": "Mostra o quadro geral da expansão europeia.",
+      "sourceIds": [
+        "src-cd-britannica-colonialism"
+      ]
+    },
+    {
+      "id": "leitura-escravidao",
+      "title": "Escravidão: o tráfico atlântico",
+      "reason": "Fecha com o sistema que levou milhões de africanos escravizados às Américas para substituir a mão de obra indígena dizimada, e que no Brasil durou até 1888.",
+      "question": "Por que o colapso demográfico indígena levou à expansão do tráfico de africanos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escravidao-e-abolicao"
+      },
+      "justification": "Liga a conquista à escravidão atlântica.",
+      "sourceIds": [
+        "src-cd-lei-aurea"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-revolucao-industrial",
+      "fromStop": "leitura-colonialismo",
+      "title": "Revolução Industrial",
+      "reason": "Abre a leitura sobre a transformação econômica que mudou a escala e as formas da expansão europeia a partir do século XVIII.",
+      "question": "Como a industrialização mudou a relação entre metrópoles e colônias?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-industrial"
+      },
+      "exit": "Saída para a leitura sobre a Revolução Industrial."
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-reforma-protestante",
+      "title": "Rede: religião e poder",
+      "reason": "Mostra no grafo as relações documentadas em torno da Igreja Católica, das igrejas reformadas e dos Estados europeus.",
+      "question": "Que conexões entre religião e Estado o grafo revela?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-igreja-catolica"
+      },
+      "convergesAt": "leitura-colonizacao-espanhola"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1492, 1517 e as guerras religiosas."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
+      "reason": "Reúne os impérios e países europeus e americanos citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
+      "reason": "Dá acesso a igrejas e instituições coloniais registradas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cd-britannica-reformation",
+      "title": "Encyclopædia Britannica — Reformation",
+      "url": "https://www.britannica.com/event/Reformation"
+    },
+    {
+      "id": "src-cd-britannica-luther",
+      "title": "Encyclopædia Britannica — Martin Luther",
+      "url": "https://www.britannica.com/biography/Martin-Luther"
+    },
+    {
+      "id": "src-cd-britannica-latin-america-colonial",
+      "title": "Encyclopædia Britannica — Latin America: The early colonial period",
+      "url": "https://www.britannica.com/place/Latin-America/The-early-colonial-period"
+    },
+    {
+      "id": "src-cd-britannica-encomienda",
+      "title": "Encyclopædia Britannica — Encomienda",
+      "url": "https://www.britannica.com/topic/encomienda"
+    },
+    {
+      "id": "src-cd-britannica-colonialism",
+      "title": "Encyclopædia Britannica — Colonialism",
+      "url": "https://www.britannica.com/topic/colonialism"
+    },
+    {
+      "id": "src-cd-lei-aurea",
+      "title": "Império do Brasil — Lei nº 3.353, de 13 de maio de 1888 (Lei Áurea)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm"
+    }
+  ]
+}

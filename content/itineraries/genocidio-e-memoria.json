@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-genocidio-e-memoria",
+  "slug": "genocidio-e-memoria",
+  "kind": "historico",
+  "title": "Genocídio e memória: do Holocausto aos direitos humanos",
+  "question": "Como o extermínio dos judeus da Europa foi possível e que normas e memórias o mundo construiu depois dele?",
+  "deck": "Do nazismo ao Holocausto, aos julgamentos de Nuremberg, à Convenção sobre o Genocídio e aos direitos humanos, seis paradas acompanham o crime e as respostas jurídicas e políticas que ele provocou.",
+  "summary": "O percurso segue a ideologia que fez do antissemitismo política de Estado, o assassinato sistemático de cerca de seis milhões de judeus e de outras vítimas pelo regime nazista e seus colaboradores, e as respostas do pós-guerra: os julgamentos dos dirigentes nazistas, a definição jurídica de genocídio, a Declaração Universal de 1948 e o vínculo entre o Holocausto e a criação do Estado de Israel.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-nazismo",
+      "title": "Nazismo: o antissemitismo como política de Estado",
+      "reason": "Retoma a ideologia do Partido Nacional-Socialista, sua doutrina racial e a escalada de perseguições depois de 1933, das Leis de Nuremberg de 1935 ao pogrom de novembro de 1938.",
+      "question": "Como a perseguição aos judeus passou da exclusão legal ao extermínio?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nazismo"
+      },
+      "justification": "Abre pela ideologia e pelo Estado que conceberam o genocídio.",
+      "contextEntityId": "wiki-topic-nazismo",
+      "sourceIds": [
+        "src-gen-ushmm-intro"
+      ]
+    },
+    {
+      "id": "parada-antissemitismo",
+      "title": "Antissemitismo: a perseguição e seus antecedentes",
+      "reason": "Delimita o lugar da hostilidade aos judeus na ideologia nazista antes de examinar a passagem à perseguição e ao extermínio.",
+      "question": "Que continuidades e rupturas ligam o preconceito antissemita às políticas do regime nazista?",
+      "destination": {
+        "type": "leitura",
+        "slug": "antissemitismo"
+      },
+      "sourceIds": [
+        "src-gen-ushmm-intro"
+      ]
+    },
+    {
+      "id": "leitura-holocausto",
+      "title": "Holocausto: o extermínio sistemático",
+      "reason": "Examina o assassinato de cerca de seis milhões de judeus europeus entre 1941 e 1945, por fuzilamentos em massa e nos campos de extermínio, a coordenação burocrática registrada na Conferência de Wannsee em 1942 e a perseguição a roma e sinti, pessoas com deficiência e outros grupos.",
+      "question": "Que instituições, burocracias e colaborações tornaram o extermínio possível em escala continental?",
+      "destination": {
+        "type": "leitura",
+        "slug": "holocausto"
+      },
+      "justification": "Núcleo do percurso: o crime em si.",
+      "contextEntityId": "wiki-topic-holocausto",
+      "sourceIds": [
+        "src-gen-ushmm-intro",
+        "src-gen-ushmm-wannsee"
+      ]
+    },
+    {
+      "id": "verbete-nuremberg",
+      "title": "Julgamentos de Nuremberg",
+      "reason": "Apresenta o tribunal militar internacional de 1945 e 1946, que julgou dirigentes nazistas por crimes contra a paz, crimes de guerra e crimes contra a humanidade.",
+      "question": "Que princípios do direito internacional os julgamentos de Nuremberg estabeleceram?",
+      "destination": {
+        "type": "verbete",
+        "slug": "julgamentos-de-nuremberga"
+      },
+      "justification": "Primeira resposta jurídica internacional ao crime.",
+      "contextEntityId": "wiki-topic-julgamentos-de-nuremberga",
+      "sourceIds": [
+        "src-gen-ushmm-nuremberg"
+      ]
+    },
+    {
+      "id": "leitura-direitos-humanos",
+      "title": "Direitos humanos e a Convenção sobre o Genocídio",
+      "reason": "Acompanha a aprovação, em dezembro de 1948, da Convenção para a Prevenção e a Repressão do Crime de Genocídio e da Declaração Universal dos Direitos Humanos, respostas normativas à experiência da guerra e do extermínio.",
+      "question": "As normas de 1948 conseguiram prevenir novos genocídios?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-humanos"
+      },
+      "justification": "Mostra o legado normativo do Holocausto.",
+      "contextEntityId": "wiki-topic-direitos-humanos",
+      "sourceIds": [
+        "src-gen-convencao-genocidio",
+        "src-gen-dudh"
+      ]
+    },
+    {
+      "id": "leitura-sionismo",
+      "title": "Sionismo e a fundação de Israel",
+      "reason": "Situa a relação entre o Holocausto, os sobreviventes deslocados e o apoio internacional à criação de um Estado judeu em 1948, e a controvérsia sobre o deslocamento de palestinos que a acompanhou.",
+      "question": "Como o Holocausto pesou no reconhecimento internacional do Estado de Israel?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sionismo"
+      },
+      "justification": "Fecha com uma consequência política direta e ainda disputada do genocídio.",
+      "contextEntityId": "wiki-topic-sionismo",
+      "sourceIds": [
+        "src-gen-britannica-zionism"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-wannsee",
+      "fromStop": "leitura-holocausto",
+      "title": "Conferência de Wannsee",
+      "reason": "Apresenta a reunião de janeiro de 1942 em que altos funcionários nazistas coordenaram a execução da chamada Solução Final.",
+      "question": "O que o protocolo de Wannsee revela sobre a participação da burocracia estatal no genocídio?",
+      "destination": {
+        "type": "verbete",
+        "slug": "conferencia-de-wannsee"
+      },
+      "convergesAt": "verbete-nuremberg"
+    },
+    {
+      "id": "ramo-republica-de-weimar",
+      "fromStop": "leitura-nazismo",
+      "title": "O antissemitismo político em Weimar",
+      "reason": "Recua à república que precedeu o regime nazista para retomar a mobilização política do preconceito antes de voltar ao Holocausto.",
+      "question": "Por que recuperar o contexto de Weimar ajuda a distinguir crise democrática de política de extermínio?",
+      "destination": {
+        "type": "leitura",
+        "slug": "republica-de-weimar"
+      },
+      "convergesAt": "leitura-holocausto"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo as Leis de Nuremberg, a Conferência de Wannsee e os julgamentos de 1945–1946."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
+      "reason": "Reúne as organizações do Estado nazista e as instituições internacionais do pós-guerra."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso a perpetradores, vítimas, testemunhas e juristas registrados no acervo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-gen-ushmm-intro",
+      "title": "United States Holocaust Memorial Museum — Introduction to the Holocaust (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust"
+    },
+    {
+      "id": "src-gen-ushmm-wannsee",
+      "title": "United States Holocaust Memorial Museum — Wannsee Conference and the Final Solution (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/wannsee-conference-and-the-final-solution"
+    },
+    {
+      "id": "src-gen-ushmm-nuremberg",
+      "title": "United States Holocaust Memorial Museum — The Nuremberg Trials (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-nuremberg-trials"
+    },
+    {
+      "id": "src-gen-convencao-genocidio",
+      "title": "Nações Unidas / OHCHR — Convenção para a Prevenção e a Repressão do Crime de Genocídio (1948)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-prevention-and-punishment-crime-genocide"
+    },
+    {
+      "id": "src-gen-dudh",
+      "title": "Nações Unidas — Declaração Universal dos Direitos Humanos (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "src-gen-britannica-zionism",
+      "title": "Encyclopædia Britannica — Zionism",
+      "url": "https://www.britannica.com/topic/Zionism"
+    }
+  ]
+}

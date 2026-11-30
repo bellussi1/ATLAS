@@ -3,32 +3,42 @@
   "id": "ideology-page-republicanismo",
   "slug": "republicanismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Tradição da coisa pública, da virtude cívica e da liberdade como não-dominação, de Roma ao neorrepublicanismo; sem revisão humana.",
   "title": "Republicanismo",
-  "kicker": "Ideologia política",
-  "summary": "O republicanismo é a ideologia segundo a qual uma nação é governada como república, em que o chefe de Estado é escolhido por voto ou congresso por um período determinado, em contraste com a monarquia. O verbete traça sua história desde o termo na antiguidade greco-romana, passando pelo humanismo cívico renascentista e por Maquiavel, pela experiência inglesa do século XVII, pelo caso norte-americano e pela Revolução Francesa, até o neorrepublicanismo dos anos 1980 e 1990. Importa por mostrar diferentes formas históricas da ideia de liberdade e participação política.",
+  "kicker": "Tradição política",
+  "summary": "Da res publica romana aos humanistas florentinos, às revoluções americana e francesa e à Proclamação de 1889 no Brasil, o republicanismo pensa a liberdade como autogoverno de cidadãos e ausência de dominação arbitrária.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-27"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O republicanismo é a ideologia segundo a qual uma nação é governada como república, em que o chefe de Estado é escolhido por voto ou congresso por um período determinado, em contraste com a monarquia. O verbete traça sua história desde o termo na antiguidade greco-romana, passando pelo humanismo cívico renascentista e por Maquiavel, pela experiência inglesa do século XVII, pelo caso norte-americano e pela Revolução Francesa, até o neorrepublicanismo dos anos 1980 e 1990. Importa por mostrar diferentes formas históricas da ideia de liberdade e participação política."
+        "Republicanismo é a tradição política que entende o governo como coisa pública, res publica, isto é, como assunto comum dos cidadãos e não propriedade de um monarca, de uma família ou de uma facção. Em sentido institucional, opõe a república, com chefes de Estado escolhidos por tempo determinado, à monarquia hereditária.",
+        "Em sentido teórico, o republicanismo reúne autores que, de Roma ao Renascimento e às revoluções do século XVIII, associaram liberdade a autogoverno, participação cívica, império da lei e prevenção da corrupção, entendida como captura do interesse público por interesses privados.",
+        "A partir das décadas de 1970 e 1980, historiadores e filósofos recuperaram essa tradição como alternativa ao liberalismo, dando origem ao chamado neorrepublicanismo, que define a liberdade como ausência de dominação arbitrária.",
+        "No Brasil, o republicanismo marcou revoltas coloniais e imperiais, o Manifesto de 1870 e a Proclamação de 15 de novembro de 1889, e segue presente nos debates sobre cidadania, igualdade perante a lei e uso privado do Estado."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-republicanismo"],
+      "question": "O que diferencia ser uma república de ser governado de modo republicano?",
+      "bridge": "O capítulo seguinte volta à Roma antiga, onde o vocabulário republicano nasceu.",
+      "sourceIds": ["src-wiki-topic-republicanismo", "src-wiki-topic-republica-romana"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
@@ -39,11 +49,19 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["O termo república remonta à antiguidade greco-romana."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-republicanismo"],
+      "minutes": 2,
+      "narrative": [
+        "O termo república remonta à antiguidade greco-romana. Segundo a tradição romana, a monarquia foi abolida por volta de 509 a.C. e substituída por magistraturas eletivas, colegiadas e anuais, sob o lema do Senado e do povo de Roma.",
+        "Políbio descreveu a estabilidade romana como resultado de uma constituição mista, que combinava elementos monárquicos (os cônsules), aristocráticos (o Senado) e populares (as assembleias). Cícero, no século I a.C., definiu a república como coisa do povo, entendido não como qualquer multidão, mas como associação unida por um acordo sobre o direito e pela utilidade comum.",
+        "A crise da República romana e a ascensão do Principado de Augusto converteram-se, para os autores posteriores, em exemplo clássico de como a ambição pessoal e a desigualdade podem corromper instituições livres."
+      ],
+      "question": "Por que a queda da República romana virou lição permanente para os republicanos?",
+      "bridge": "Dessas origens derivam os princípios que a tradição consolidou.",
+      "sourceIds": [
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-republica-romana",
+        "src-wiki-topic-cicero"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -71,12 +89,14 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "No neorrepublicanismo de Pettit, a liberdade é entendida como não-arbitrariedade, e não apenas como ausência de obstáculos."
+        "O primeiro princípio republicano é a liberdade entendida como condição de quem não vive sob o arbítrio de outro. Para o neorrepublicanismo de Philip Pettit, a liberdade não se reduz à ausência de obstáculos: um escravizado com senhor benevolente continua sem liberdade, pois depende da vontade alheia.",
+        "O segundo é o império da lei, igual para todos e elaborado por instituições controladas pelos cidadãos. O terceiro é a virtude cívica, disposição de participar dos assuntos comuns e de colocar o bem público acima do interesse imediato.",
+        "Completam o quadro a rotatividade dos cargos, a separação e o equilíbrio entre poderes e a vigilância contra a corrupção, que a tradição associa à concentração de riqueza e de poder em poucas mãos."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "A liberdade como não-dominação exige mais do Estado do que a liberdade liberal?",
+      "bridge": "Os princípios se desdobram em um vocabulário próprio.",
       "sourceIds": ["src-wiki-topic-republicanismo"],
       "gap": null,
       "coverage": "complete",
@@ -107,20 +127,26 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de republicanism."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-republicanismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Constituição mista designa o arranjo que combina governo de um, de poucos e de muitos para evitar a degeneração de cada forma pura. Virtude cívica nomeia o compromisso ativo do cidadão com a coisa pública, e corrupção, o processo inverso, pelo qual instituições passam a servir a interesses particulares.",
+        "Humanismo cívico é a expressão usada por historiadores para a retomada dessas ideias nas cidades italianas do Renascimento, sobretudo Florença. Já não-dominação, conceito central de Pettit, indica a ausência de poder arbitrário de interferência, mesmo quando esse poder não é exercido.",
+        "Em português, também se fala em espírito republicano para designar a impessoalidade da administração e a igualdade de tratamento dos cidadãos pelo Estado."
+      ],
+      "question": "Qual a relação entre virtude cívica e corrupção na linguagem republicana?",
+      "bridge": "O capítulo seguinte acompanha a tradição ao longo das épocas.",
+      "sourceIds": ["src-wiki-topic-republicanismo", "src-wiki-topic-nicolau-maquiavel"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-republicanismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-republicanismo": "Nomes alternativos: republicanism." }
+          "notes": {
+            "wiki-topic-republicanismo": "Nomes alternativos: republicanism."
+          }
         }
       ]
     },
@@ -129,15 +155,23 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Maquiavel argumentou que o conflito institucionalizado entre diferentes interesses era elemento positivo da vida republicana."
+        "No Renascimento, Florença e Veneza tornaram-se laboratórios republicanos. Maquiavel, nos Discursos sobre a primeira década de Tito Lívio, argumentou que o conflito institucionalizado entre nobres e povo havia sido fonte da liberdade romana. Na Inglaterra, a Commonwealth de 1649 a 1660 e a Oceana de James Harrington (1656) prolongaram esse pensamento.",
+        "No século XVIII, Montesquieu fez da virtude o princípio das repúblicas, e Rousseau ligou a soberania à vontade geral dos cidadãos. A Revolução Americana, com a independência de 1776 e a Constituição de 1787, e a Revolução Francesa, que proclamou a república em 1792, levaram o ideal a grandes Estados territoriais.",
+        "No Brasil, a Inconfidência Mineira (1789), a Revolução Pernambucana (1817), a Confederação do Equador (1824) e a República Rio-Grandense (1836) antecederam o Manifesto Republicano de 1870 e a Proclamação de 1889, seguida da Constituição de 1891."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-republicanismo"],
-      "gap": "Há contexto histórico, mas nenhuma data verificada para montar a cronologia.",
-      "coverage": "partial",
+      "question": "Por que o republicanismo moderno precisou se adaptar a Estados grandes e populosos?",
+      "bridge": "As épocas são inseparáveis dos autores que as pensaram.",
+      "sourceIds": [
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-nicolau-maquiavel",
+        "src-wiki-topic-revolucao-americana",
+        "src-wiki-topic-revolucao-francesa",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
       "blocks": [
         {
@@ -165,28 +199,56 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Na Antiguidade, Políbio e Cícero formularam a teoria da constituição mista e a definição de república como coisa do povo. No Renascimento, Maquiavel valorizou o conflito social regulado e as milícias de cidadãos como bases da liberdade.",
+        "Montesquieu e Rousseau reelaboraram a tradição no Iluminismo, e James Madison, nos artigos de O Federalista, defendeu uma república extensa, em que a multiplicidade de facções e os freios e contrapesos impediriam a tirania da maioria. Thomas Jefferson associou a república a uma sociedade de pequenos proprietários.",
+        "No século XX, Hannah Arendt revalorizou a ação política e o espaço público; J. G. A. Pocock, em O momento maquiaveliano (1975), e Quentin Skinner reconstruíram historicamente a tradição; Philip Pettit, em Republicanism (1997), sistematizou a liberdade como não-dominação."
+      ],
+      "question": "O que Pocock e Skinner mudaram na história das ideias políticas?",
+      "bridge": "Esses autores dão origem a vertentes distintas.",
+      "sourceIds": [
+        "src-wiki-topic-cicero",
+        "src-wiki-topic-nicolau-maquiavel",
+        "src-wiki-topic-montesquieu",
+        "src-wiki-topic-jean-jacques-rousseau",
+        "src-wiki-topic-thomas-jefferson",
+        "src-wiki-topic-republicanismo"
+      ],
+      "gap": "Verbetes dedicados de Políbio, James Madison, Hannah Arendt e Philip Pettit aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-cicero",
+            "wiki-topic-nicolau-maquiavel",
+            "person-montesquieu",
+            "wiki-topic-jean-jacques-rousseau",
+            "wiki-topic-thomas-jefferson"
+          ],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Costuma-se distinguir um republicanismo neo-ateniense, que vê na participação política um bem em si e uma realização da natureza humana, de um republicanismo neorromano, que valoriza a participação sobretudo como meio de proteger a liberdade contra a dominação.",
+        "Há também um republicanismo cívico de inspiração comunitarista, preocupado com a formação moral dos cidadãos, e um republicanismo democrático radical, que associa a não-dominação à igualdade econômica e ao controle popular sobre o poder privado.",
+        "Na prática histórica, o rótulo republicano abrigou ainda correntes muito diversas, do jacobinismo francês ao republicanismo oligárquico das primeiras décadas da República brasileira, o que obriga a distinguir doutrina e regime."
+      ],
+      "question": "A participação política é um fim em si ou um instrumento da liberdade?",
+      "bridge": "O capítulo seguinte reúne experiências concretas de repúblicas.",
+      "sourceIds": ["src-wiki-topic-republicanismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -195,31 +257,49 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Os Estados Unidos fundaram a primeira grande república federativa moderna. A Constituição de 1787 combinou eleição de representantes, separação de poderes e federalismo, mas manteve a escravidão, contradição só resolvida após a Guerra Civil.",
+        "A França conheceu cinco repúblicas desde 1792, alternadas com impérios e restaurações. A Terceira República (1870–1940) consolidou a escola pública laica e a ideia de cidadania republicana que marcou a cultura política francesa.",
+        "No Brasil, a República nasceu de um golpe militar com apoio de elites civis, em 15 de novembro de 1889. A Constituição de 1891 instituiu o federalismo e o presidencialismo, mas o voto restrito e a política dos governadores limitaram a participação popular, frustrando parte do ideário de 1870."
+      ],
+      "question": "Por que a República brasileira foi chamada por críticos de república sem povo?",
+      "bridge": "As experiências alimentam os debates contemporâneos.",
+      "sourceIds": [
+        "src-wiki-topic-revolucao-americana",
+        "src-wiki-topic-revolucao-francesa",
+        "src-wiki-topic-primeira-republica-brasileira",
+        "src-lote2-05"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["work-constituicao-brasileira-de-1891"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Pocock sustentou que o republicanismo teve papel tão decisivo quanto o liberalismo na cultura política das colônias, revisando a leitura centrada apenas em Locke.",
-        "A interpretação que localizava as raízes da Revolução Americana quase exclusivamente em Locke foi amplamente revisada."
+        "Pocock sustentou que o republicanismo teve papel tão decisivo quanto o liberalismo na cultura política das Treze Colônias, revisando a leitura que localizava as raízes da Revolução Americana quase exclusivamente em Locke. A tese gerou longa controvérsia entre historiadores.",
+        "No plano filosófico, liberais argumentam que a exigência de virtude cívica pode justificar paternalismo estatal; republicanos respondem que a liberdade liberal tolera formas de dominação privada, no trabalho, na família ou no mercado.",
+        "Outra discussão envolve a exclusão histórica: muitas repúblicas clássicas restringiram a cidadania a homens proprietários. Críticos feministas e antirracistas perguntam se a tradição pode ser reformada sem perder seu núcleo.",
+        "No Brasil, o debate republicano reaparece sempre que se discute o uso privado de recursos públicos, o nepotismo e a captura de órgãos do Estado por grupos particulares. Para autores que retomam a tradição, a corrupção não é apenas crime individual, mas sintoma de instituições incapazes de impedir a dominação de poucos sobre a coisa pública, o que desloca o foco da punição para o desenho institucional."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "A virtude cívica pode ser exigida sem ameaçar a liberdade individual?",
+      "bridge": "Esses debates conectam o republicanismo a outras tradições.",
       "sourceIds": ["src-wiki-topic-republicanismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
@@ -259,27 +339,41 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O republicanismo dialoga com o liberalismo, com o qual compartilha o constitucionalismo e o império da lei, e diverge na concepção de liberdade. Aproxima-se do comunitarismo na valorização da vida cívica e da democracia na defesa do autogoverno.",
+        "No Brasil, conecta-se ao federalismo da Constituição de 1891, ao positivismo de parte dos militares de 1889 e aos debates da Primeira República sobre cidadania e voto."
+      ],
+      "question": "O que o republicanismo e o federalismo têm em comum na história brasileira?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-republicanismo",
+        "src-wiki-topic-primeira-republica-brasileira"
+      ],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-republicanismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["O verbete cita como obra de Phillip Pettit o livro Republicanism."],
+      "minutes": 2,
+      "narrative": [
+        "Uma boa porta de entrada é ler Cícero e os Discursos de Maquiavel ao lado de O Federalista, para comparar república antiga e moderna. Em seguida, Republicanism, de Philip Pettit, apresenta a formulação contemporânea da liberdade como não-dominação.",
+        "Para o caso brasileiro, a historiografia sobre o Manifesto de 1870 e a Proclamação de 1889 ajuda a entender a distância entre o ideário republicano e a república efetivamente instalada."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": ["src-wiki-topic-republicanismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "sourceIds": ["src-wiki-topic-republicanismo", "src-wiki-topic-nicolau-maquiavel"],
+      "gap": "Edições brasileiras de Pettit e Pocock aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -306,9 +400,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 7 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura parte da síntese enciclopédica sobre republicanismo e a cruza com os verbetes do grafo sobre a República Romana, Cícero, Maquiavel, as revoluções atlânticas e a Primeira República brasileira.",
+        "As afirmações factuais foram conferidas contra essas fontes; teses historiográficas aparecem atribuídas aos autores. A redação teve apoio de IA e aguarda revisão humana."
       ],
       "question": null,
       "bridge": null,
@@ -316,7 +411,24 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-republicanismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-republica-romana",
+            "src-wiki-topic-cicero",
+            "src-wiki-topic-nicolau-maquiavel",
+            "src-wiki-topic-revolucao-americana",
+            "src-wiki-topic-revolucao-francesa",
+            "src-wiki-topic-primeira-republica-brasileira",
+            "src-wiki-topic-montesquieu",
+            "src-wiki-topic-jean-jacques-rousseau",
+            "src-wiki-topic-thomas-jefferson",
+            "src-lote2-05"
+          ]
+        }
+      ]
     }
   ]
 }

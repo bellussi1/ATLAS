@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-comunismos-no-seculo-xx",
+  "slug": "comunismos-no-seculo-xx",
+  "kind": "comparativo",
+  "title": "Comunismos no século XX: Lenin, Trotsky, Stalin e Mao",
+  "question": "Como uma mesma tradição revolucionária se dividiu em correntes rivais sobre o partido, a revolução mundial e o papel dos camponeses?",
+  "deck": "Da Revolução Russa ao leninismo, ao trotskismo, ao stalinismo e ao maoismo, seis paradas comparam as principais variantes do comunismo no poder e na oposição.",
+  "summary": "O percurso parte da tomada do poder pelos bolcheviques em 1917 e acompanha as divergências que se seguiram: o partido de vanguarda de Lenin, a revolução permanente de Trotsky, o socialismo em um só país de Stalin e a revolução camponesa de Mao, com atenção às consequências políticas e humanas de cada experiência.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-revolucao-russa",
+      "title": "Revolução Russa: o ponto de partida",
+      "reason": "Retoma a queda do czarismo em fevereiro de 1917, a tomada do poder pelos bolcheviques em outubro e a guerra civil que consolidou o novo Estado.",
+      "question": "Que problemas práticos do poder revolucionário deram origem às divergências entre os comunistas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-russa"
+      },
+      "justification": "Abre pelo acontecimento comum a todas as correntes comparadas.",
+      "sourceIds": [
+        "src-com-britannica-russian-revolution"
+      ]
+    },
+    {
+      "id": "leitura-leninismo",
+      "title": "Leninismo: o partido de vanguarda",
+      "reason": "Examina a doutrina de Lenin sobre o partido de revolucionários profissionais, o imperialismo como fase do capitalismo e a ditadura do proletariado exercida pelo partido.",
+      "question": "Por que o partido de vanguarda se tornou o núcleo de todas as variantes posteriores do comunismo no poder?",
+      "destination": {
+        "type": "leitura",
+        "slug": "leninismo"
+      },
+      "justification": "Apresenta a matriz organizativa das correntes seguintes.",
+      "sourceIds": [
+        "src-com-britannica-leninism",
+        "src-com-britannica-lenin"
+      ]
+    },
+    {
+      "id": "leitura-internacional-comunista",
+      "title": "Organização internacional dos partidos",
+      "reason": "Mostra o meio institucional pelo qual a experiência soviética entrou no debate estratégico de partidos de diferentes países.",
+      "question": "Como um programa internacional convivia com as condições políticas de cada país?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacional-comunista"
+      },
+      "sourceIds": [
+        "src-com-britannica-leninism"
+      ]
+    },
+    {
+      "id": "leitura-trotskismo",
+      "title": "Trotskismo: revolução permanente e oposição",
+      "reason": "Acompanha a teoria da revolução permanente de Trotsky, sua oposição à burocracia soviética, o exílio, a fundação da Quarta Internacional em 1938 e seu assassinato no México em 1940.",
+      "question": "Em que a crítica de Trotsky ao stalinismo se distingue de uma crítica ao leninismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "trotskismo"
+      },
+      "justification": "Mostra a principal oposição comunista ao regime soviético.",
+      "sourceIds": [
+        "src-com-britannica-trotskyism",
+        "src-com-britannica-trotsky"
+      ]
+    },
+    {
+      "id": "verbete-stalinismo",
+      "title": "Stalinismo: o socialismo em um só país",
+      "reason": "Apresenta o sistema de Stalin, com coletivização forçada, industrialização planificada, expurgos e campos de trabalho, que se tornou o modelo oficial do movimento comunista internacional.",
+      "question": "Por que o stalinismo prevaleceu sobre as alternativas dentro do partido bolchevique?",
+      "destination": {
+        "type": "verbete",
+        "slug": "stalinismo"
+      },
+      "justification": "Representa a corrente que venceu a disputa pelo poder na União Soviética.",
+      "contextEntityId": "wiki-topic-stalinismo",
+      "sourceIds": [
+        "src-com-britannica-stalinism"
+      ]
+    },
+    {
+      "id": "leitura-maoismo",
+      "title": "Maoismo: a revolução camponesa",
+      "reason": "Analisa a adaptação de Mao Zedong, que fez dos camponeses a base da revolução chinesa, proclamou a República Popular em 1949, rompeu com Moscou e conduziu o Grande Salto Adiante e a Revolução Cultural.",
+      "question": "O que o maoismo mudou no modelo soviético e que preço a China pagou por essas mudanças?",
+      "destination": {
+        "type": "leitura",
+        "slug": "maoismo"
+      },
+      "justification": "Fecha com a variante que disputou com Moscou a liderança do comunismo mundial.",
+      "contextEntityId": "wiki-topic-maoismo",
+      "sourceIds": [
+        "src-com-britannica-maoism",
+        "src-com-britannica-mao"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-lenin",
+      "fromStop": "leitura-leninismo",
+      "title": "Vladimir Lenin",
+      "reason": "Acompanha o dirigente bolchevique que chefiou o governo soviético de 1917 até sua morte, em 1924.",
+      "question": "Que disputa sucessória a morte de Lenin abriu no partido?",
+      "destination": {
+        "type": "verbete",
+        "slug": "vladimir-lenin"
+      },
+      "convergesAt": "leitura-trotskismo"
+    },
+    {
+      "id": "ramo-trotsky",
+      "fromStop": "leitura-trotskismo",
+      "title": "Leon Trotsky",
+      "reason": "Reúne a trajetória do organizador do Exército Vermelho que se tornou o principal opositor de Stalin.",
+      "question": "Por que Trotsky perdeu a disputa pelo poder depois de 1924?",
+      "destination": {
+        "type": "verbete",
+        "slug": "leon-trotsky"
+      },
+      "convergesAt": "verbete-stalinismo"
+    },
+    {
+      "id": "ramo-mao",
+      "fromStop": "leitura-maoismo",
+      "title": "Mao Zedong",
+      "reason": "Apresenta o dirigente do Partido Comunista Chinês de 1935 até sua morte, em 1976.",
+      "question": "Como Mao manteve o poder após o fracasso do Grande Salto Adiante?",
+      "destination": {
+        "type": "verbete",
+        "slug": "mao-zedong"
+      },
+      "exit": "Saída biográfica para a história da China comunista."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne os dirigentes e teóricos comunistas citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Permite comparar partidos comunistas de diferentes correntes registrados no acervo."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo a Revolução de Outubro, a vitória comunista na China e a ruptura sino-soviética."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-com-britannica-russian-revolution",
+      "title": "Encyclopædia Britannica — Russian Revolution",
+      "url": "https://www.britannica.com/event/Russian-Revolution"
+    },
+    {
+      "id": "src-com-britannica-leninism",
+      "title": "Encyclopædia Britannica — Leninism",
+      "url": "https://www.britannica.com/topic/Leninism"
+    },
+    {
+      "id": "src-com-britannica-lenin",
+      "title": "Encyclopædia Britannica — Vladimir Lenin",
+      "url": "https://www.britannica.com/biography/Vladimir-Lenin"
+    },
+    {
+      "id": "src-com-britannica-trotskyism",
+      "title": "Encyclopædia Britannica — Trotskyism",
+      "url": "https://www.britannica.com/topic/Trotskyism"
+    },
+    {
+      "id": "src-com-britannica-trotsky",
+      "title": "Encyclopædia Britannica — Leon Trotsky",
+      "url": "https://www.britannica.com/biography/Leon-Trotsky"
+    },
+    {
+      "id": "src-com-britannica-stalinism",
+      "title": "Encyclopædia Britannica — Stalinism",
+      "url": "https://www.britannica.com/topic/Stalinism"
+    },
+    {
+      "id": "src-com-britannica-maoism",
+      "title": "Encyclopædia Britannica — Maoism",
+      "url": "https://www.britannica.com/topic/Maoism"
+    },
+    {
+      "id": "src-com-britannica-mao",
+      "title": "Encyclopædia Britannica — Mao Zedong",
+      "url": "https://www.britannica.com/biography/Mao-Zedong"
+    }
+  ]
+}

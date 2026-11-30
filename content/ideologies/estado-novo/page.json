@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-estado-novo",
+  "slug": "estado-novo",
+  "kind": "periodo",
+  "classificationNote": "Leitura preparada na Onda 37 ([conferência de IA]). Estado Novo brasileiro, do golpe de 1937 à deposição de Vargas em 1945; sem revisão humana.",
+  "title": "Estado Novo",
+  "kicker": "Ditadura de Vargas, 1937–1945",
+  "summary": "Instaurado por um golpe em novembro de 1937, o Estado Novo concentrou o poder em Getúlio Vargas, fechou o Congresso, extinguiu partidos e censurou a imprensa, enquanto criava leis trabalhistas e empresas estatais; terminou com a deposição de Vargas em 1945.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 37 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Estado Novo é o nome do regime instaurado por Getúlio Vargas em 10 de novembro de 1937, por um golpe que fechou o Congresso, suspendeu as eleições previstas para 1938 e outorgou uma nova Constituição. Durou até 29 de outubro de 1945, quando Vargas foi deposto pelos militares.",
+        "O Estado Novo foi caracterizado pela centralização do poder, pelo nacionalismo, pelo anticomunismo e pelo autoritarismo. A propaganda era coordenada pelo Departamento de Imprensa e Propaganda, o DIP, e havia censura à imprensa.",
+        "O regime também criou o salário mínimo, consolidou as leis trabalhistas e fundou empresas estatais que marcaram a industrialização brasileira. Essa combinação de ditadura e modernização faz do Estado Novo um dos períodos mais debatidos da história do país."
+      ],
+      "question": "Como uma ditadura pode ser lembrada também como época de direitos?",
+      "bridge": "O capítulo seguinte reconstitui o caminho até o golpe.",
+      "sourceIds": [
+        "src-wiki-outro-estado-novo-brasil",
+        "src-wiki-topic-departamento-de-imprensa-e-propaganda"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-departamento-de-imprensa-e-propaganda"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "A Constituição de 1934 previa eleições presidenciais em janeiro de 1938, e Vargas não poderia se reeleger. Depois da Intentona Comunista de 1935, o governo obteve do Congresso estado de sítio e estado de guerra sucessivos, prendeu opositores e ampliou a repressão.",
+        "A campanha presidencial já estava em curso, com candidatos como Armando de Sales Oliveira, apoiado por São Paulo, José Américo de Almeida, apoiado por setores do governo, e Plínio Salgado, pelos integralistas, quando o golpe a interrompeu.",
+        "Em setembro de 1937, o governo divulgou o Plano Cohen, suposto plano comunista de tomada do poder, que depois se revelou um documento falso redigido por um oficial integralista. O plano serviu de pretexto para o golpe.",
+        "Em 10 de novembro, tropas cercaram o Congresso, e Vargas anunciou pelo rádio a nova ordem. Os integralistas, que esperavam participar do novo regime, foram surpreendidos pela extinção de todos os partidos, inclusive a Ação Integralista Brasileira."
+      ],
+      "question": "Como uma fraude documental serviu para justificar um golpe?",
+      "bridge": "Os princípios mostram o projeto do regime.",
+      "sourceIds": [
+        "src-wiki-topic-intentona-comunista",
+        "src-wiki-outro-estado-novo-brasil",
+        "src-wiki-topic-acao-integralista-brasileira"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-intentona-comunista",
+            "wiki-topic-acao-integralista-brasileira"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O regime defendia um Estado forte e centralizado, acima de partidos e interesses regionais, capaz de unificar a nação, modernizar a economia e harmonizar capital e trabalho. Os estados perderam autonomia, e numa cerimônia simbólica as bandeiras estaduais foram queimadas.",
+        "A educação e a cultura foram mobilizadas para construir uma identidade nacional unificada: o ensino em língua estrangeira foi restringido nas escolas de colônias de imigrantes, e o canto orfeônico, o futebol e o samba foram valorizados como expressões da brasilidade.",
+        "O nacionalismo econômico orientou a criação de indústrias de base e o controle sobre recursos como petróleo e minério. O corporativismo inspirou a organização dos sindicatos sob tutela do Ministério do Trabalho.",
+        "O anticomunismo e a defesa da ordem justificaram a repressão. Vargas apresentava-se como líder paternal, próximo do povo e dos trabalhadores, imagem difundida pela propaganda oficial."
+      ],
+      "question": "Centralização era modernização ou concentração de poder?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-outro-estado-novo-brasil", "src-wiki-topic-corporativismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-corporativismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Constituição Polaca é o apelido da Carta de 1937, redigida por Francisco Campos e inspirada no modelo autoritário polonês. Extremamente centralizadora, concentrava os poderes executivo e legislativo no presidente, previa eleições indiretas com mandato de seis anos e a pena de morte.",
+        "DIP era o órgão de propaganda e censura, criado em 1939, que controlava jornais, rádio, cinema e manifestações culturais e produzia o programa oficial Hora do Brasil. Interventores eram os governantes estaduais nomeados por Vargas.",
+        "Estado de compromisso e autoritarismo paternalista são categorias usadas por historiadores para descrever um regime que arbitrava entre grupos sociais sem partido único nem mobilização de massas."
+      ],
+      "question": "Por que a Constituição de 1937 recebeu o apelido de Polaca?",
+      "bridge": "A cronologia acompanha os oito anos do regime.",
+      "sourceIds": [
+        "src-wiki-topic-constituicao-brasileira-de-1937",
+        "src-wiki-topic-departamento-de-imprensa-e-propaganda"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-constituicao-brasileira-de-1937"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em maio de 1938, integralistas tentaram um levante contra Vargas e atacaram o Palácio Guanabara, sendo derrotados. Em 1940, o governo instituiu o salário mínimo; em 1941, criou a Companhia Siderúrgica Nacional, em Volta Redonda, com financiamento americano; em 1942, a Companhia Vale do Rio Doce.",
+        "Em 1º de maio de 1943, o Decreto-Lei 5.452 aprovou a Consolidação das Leis do Trabalho. No mesmo ano, intelectuais e políticos mineiros publicaram o Manifesto dos Mineiros, pedindo a volta da democracia.",
+        "Em agosto de 1942, depois de ataques de submarinos alemães a navios brasileiros, o Brasil declarou guerra ao Eixo, e em 1944 a Força Expedicionária Brasileira foi enviada à Itália. A contradição de combater o fascismo no exterior mantendo uma ditadura em casa fortaleceu a oposição, e em 29 de outubro de 1945 Vargas foi deposto pelos militares."
+      ],
+      "question": "Por que a guerra contra o fascismo minou o Estado Novo?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": [
+        "src-wiki-topic-acao-integralista-brasileira",
+        "src-lote2-09",
+        "src-wiki-topic-segunda-guerra-mundial",
+        "src-wiki-topic-getulio-vargas"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["work-consolidacao-das-leis-do-trabalho", "wiki-topic-getulio-vargas"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Getúlio Vargas foi o chefe do regime. Francisco Campos, jurista, redigiu a Constituição de 1937 e foi o principal teórico do Estado autoritário. Filinto Müller, chefe da polícia do Distrito Federal, comandou a repressão política.",
+        "Oswaldo Aranha, ministro das Relações Exteriores durante a guerra, liderou a aproximação com os Estados Unidos e a ruptura com o Eixo, contra a ala do governo mais simpática à Alemanha.",
+        "Gustavo Capanema, ministro da Educação, reuniu intelectuais e artistas modernistas em projetos culturais e educacionais. Lourival Fontes dirigiu o DIP. O general Eurico Gaspar Dutra, ministro da Guerra, e Góis Monteiro sustentaram o regime nas Forças Armadas e depois participaram de sua deposição.",
+        "Oliveira Vianna, jurista e sociólogo, formulou a justificativa intelectual da legislação sindical e corporativa."
+      ],
+      "question": "Por que intelectuais modernistas colaboraram com uma ditadura?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-constituicao-brasileira-de-1937",
+        "src-wiki-topic-getulio-vargas"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Francisco Campos, Filinto Müller, Gustavo Capanema e Eurico Gaspar Dutra aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Uma interpretação destaca o caráter autoritário e repressivo do regime, com censura, prisões, tortura e a entrega de presos políticos à Alemanha nazista, como a militante comunista Olga Benário, deportada em 1936, ainda antes do golpe.",
+        "Outra interpretação enfatiza a modernização: industrialização, burocracia técnica, legislação trabalhista e integração nacional. Segundo parte dos historiadores, o Estado Novo não teve partido único, mobilização das massas nem projetos expansionistas, sendo mais um regime paternalista autoritário do que fascista.",
+        "Uma terceira linha discute o trabalhismo como construção simbólica: a imagem de Vargas como pai dos pobres, difundida pela propaganda, criou uma relação duradoura entre Estado, líder e trabalhadores."
+      ],
+      "question": "Modernização justifica autoritarismo?",
+      "bridge": "As experiências mostram a vida sob o regime.",
+      "sourceIds": ["src-wiki-topic-constituicao-brasileira-de-1937", "src-wiki-topic-trabalhismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-trabalhismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "Para os trabalhadores urbanos com carteira assinada, o regime trouxe salário mínimo, jornada regulada, férias e Justiça do Trabalho, ao mesmo tempo em que proibiu greves e colocou os sindicatos sob controle estatal. Trabalhadores rurais e domésticos ficaram fora dessas proteções.",
+        "Durante a guerra, imigrantes alemães, italianos e japoneses e seus descendentes foram submetidos a restrições, vigilância e, em alguns casos, prisão, e jornais em línguas estrangeiras foram proibidos.",
+        "A propaganda transformou datas como o 1º de Maio em festas cívicas no estádio de São Januário, com discursos de Vargas, e o rádio levou a voz do presidente a todo o país.",
+        "Para opositores, comunistas, liberais e integralistas, o regime significou prisões, exílio e censura. O Tribunal de Segurança Nacional, criado em 1936, julgou crimes políticos sem as garantias da justiça comum."
+      ],
+      "question": "Quem ganhou e quem perdeu com o Estado Novo?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": ["src-wiki-topic-justica-do-trabalho", "src-wiki-outro-estado-novo-brasil"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-justica-do-trabalho"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O principal debate é sobre a natureza do regime: fascismo à brasileira, ditadura modernizadora, autoritarismo paternalista ou Estado de compromisso. A comparação com Portugal de Salazar e com a Itália de Mussolini é recorrente.",
+        "Historiadores também discutem a relação entre o Estado Novo e os Estados Unidos: a aproximação durante a guerra trouxe financiamento para a siderurgia, bases militares no Nordeste e influência cultural americana, simbolizada pela política da boa vizinhança.",
+        "Outro debate trata do legado: as instituições criadas no Estado Novo, como a CLT, a estrutura sindical, as empresas estatais e a burocracia federal, sobreviveram à ditadura e marcaram o Brasil por décadas.",
+        "Há ainda a discussão sobre a memória de Vargas, que voltou à Presidência pelo voto em 1951 e continua sendo uma das figuras mais populares e controversas da história brasileira."
+      ],
+      "question": "Por que o ditador de 1937 voltou ao poder pelo voto em 1950?",
+      "bridge": "O capítulo seguinte liga o Estado Novo a outras leituras.",
+      "sourceIds": [
+        "src-wiki-outro-estado-novo-brasil",
+        "src-wiki-topic-getulio-vargas",
+        "src-wiki-topic-fascismo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O Estado Novo dialoga com a Era Vargas, a Revolução de 1930 e o tenentismo, com o integralismo e o fascismo, com o corporativismo e o trabalhismo, com o desenvolvimentismo e com a Segunda Guerra Mundial.",
+        "Também se relaciona com o Estado Novo português de Salazar, que inspirou o nome do regime brasileiro.",
+        "Liga-se ainda ao populismo latino-americano e ao peronismo, contemporâneo do segundo governo Vargas."
+      ],
+      "question": "O que o Estado Novo e o peronismo têm em comum?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-era-vargas", "src-wiki-topic-integralismo-brasileiro"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-outro-estado-novo-brasil"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Biografias de Getúlio Vargas e estudos sobre o Estado Novo, como os da Fundação Getulio Vargas, reconstituem o período. A invenção do trabalhismo, de Angela de Castro Gomes, analisa a relação entre Estado e trabalhadores.",
+        "Olga, de Fernando Morais, narra a deportação de Olga Benário e a repressão do período."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-getulio-vargas", "src-wiki-topic-fundacao-getulio-vargas"],
+      "review": null,
+      "gap": "Edições dos estudos sobre o Estado Novo aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre o Estado Novo, a Constituição de 1937, o DIP, a Intentona Comunista, a Ação Integralista Brasileira, a CLT, a Justiça do Trabalho, Getúlio Vargas, o corporativismo e o trabalhismo.",
+        "A classificação do regime é apresentada como debate historiográfico."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-outro-estado-novo-brasil",
+            "src-wiki-topic-departamento-de-imprensa-e-propaganda",
+            "src-wiki-topic-intentona-comunista",
+            "src-wiki-topic-acao-integralista-brasileira",
+            "src-wiki-topic-corporativismo",
+            "src-wiki-topic-constituicao-brasileira-de-1937",
+            "src-lote2-09",
+            "src-wiki-topic-segunda-guerra-mundial",
+            "src-wiki-topic-getulio-vargas",
+            "src-wiki-topic-trabalhismo",
+            "src-wiki-topic-justica-do-trabalho",
+            "src-wiki-topic-fascismo",
+            "src-wiki-topic-era-vargas",
+            "src-wiki-topic-integralismo-brasileiro",
+            "src-wiki-topic-fundacao-getulio-vargas"
+          ]
+        }
+      ]
+    }
+  ]
+}

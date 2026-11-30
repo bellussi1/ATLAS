@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-fhc-e-lula-dois-projetos",
+  "slug": "fhc-e-lula-dois-projetos",
+  "kind": "comparativo",
+  "title": "FHC e Lula: dois projetos para o Brasil democrático",
+  "question": "O que mudou e o que permaneceu entre os governos de Fernando Henrique Cardoso e de Luiz Inácio Lula da Silva?",
+  "deck": "Do Plano Real a FHC, ao PSDB, a Lula e ao escândalo do mensalão, seis paradas comparam os dois presidentes que dominaram a política brasileira de 1995 a 2010.",
+  "summary": "O percurso compara o sociólogo da teoria da dependência que coordenou o Plano Real e governou de 1995 a 2002 com o metalúrgico que liderou as greves do ABC, fundou o PT e governou de 2003 a 2010, discutindo continuidades na política econômica, diferenças nas políticas sociais e a crise do mensalão.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "parada-redemocratizacao-do-brasil",
+      "title": "A Nova República antes da comparação",
+      "reason": "Recoloca a estabilização monetária e a disputa entre partidos na sequência de mudanças institucionais aberta pela redemocratização.",
+      "question": "Como distinguir o contexto herdado por cada governo das escolhas que ele fez?",
+      "destination": {
+        "type": "leitura",
+        "slug": "redemocratizacao-do-brasil"
+      },
+      "sourceIds": [
+        "src-fl-lei-9069",
+        "src-fl-britannica-pt"
+      ]
+    },
+    {
+      "id": "leitura-plano-real",
+      "title": "Plano Real: o ponto de partida",
+      "reason": "Retoma o plano de 1994 que acabou com a hiperinflação e deu base aos governos seguintes.",
+      "question": "Por que nenhum governo posterior abandonou o núcleo da política de estabilização?",
+      "destination": {
+        "type": "leitura",
+        "slug": "plano-real"
+      },
+      "justification": "Abre pela política que os dois governos herdaram ou mantiveram.",
+      "sourceIds": [
+        "src-fl-lei-9069"
+      ]
+    },
+    {
+      "id": "leitura-fhc",
+      "title": "Fernando Henrique Cardoso",
+      "reason": "Apresenta o sociólogo exilado pela ditadura, fundador do PSDB, ministro da Fazenda no lançamento do Plano Real e presidente de 1995 a 2002, com privatizações e a aprovação da reeleição.",
+      "question": "Como o autor da teoria da dependência governou com reformas de mercado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fernando-henrique-cardoso"
+      },
+      "justification": "Primeiro presidente comparado.",
+      "sourceIds": [
+        "src-fl-britannica-fhc"
+      ]
+    },
+    {
+      "id": "leitura-psdb",
+      "title": "PSDB: o partido do governo",
+      "reason": "Situa o partido fundado em 1988 que deu sustentação ao governo FHC e depois liderou a oposição aos governos do PT.",
+      "question": "Que base social e política sustentou o PSDB?",
+      "destination": {
+        "type": "leitura",
+        "slug": "partido-da-social-democracia-brasileira"
+      },
+      "justification": "Mostra a força partidária do primeiro governo.",
+      "sourceIds": [
+        "src-fl-britannica-fhc"
+      ]
+    },
+    {
+      "id": "leitura-lula",
+      "title": "Luiz Inácio Lula da Silva",
+      "reason": "Acompanha o metalúrgico que liderou as greves do ABC, fundou o Partido dos Trabalhadores e governou de 2003 a 2010, combinando estabilidade macroeconômica e ampliação de programas sociais.",
+      "question": "Em que o governo Lula rompeu e em que deu continuidade à política de FHC?",
+      "destination": {
+        "type": "leitura",
+        "slug": "luiz-inacio-lula-da-silva"
+      },
+      "justification": "Segundo presidente comparado.",
+      "sourceIds": [
+        "src-fl-britannica-lula",
+        "src-fl-britannica-pt"
+      ]
+    },
+    {
+      "id": "leitura-mensalao",
+      "title": "Escândalo do mensalão",
+      "reason": "Fecha com as acusações de compra de apoio parlamentar no primeiro governo Lula, reveladas em 2005, e o julgamento da Ação Penal 470 pelo Supremo Tribunal Federal em 2012.",
+      "question": "O que o mensalão revelou sobre a formação de maiorias no Congresso?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escandalo-do-mensalao"
+      },
+      "justification": "Mostra a principal crise política do período.",
+      "sourceIds": [
+        "src-fl-stf-ap470"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-pt",
+      "fromStop": "leitura-lula",
+      "title": "Partido dos Trabalhadores",
+      "reason": "Apresenta o partido fundado em 1980 a partir do novo sindicalismo, de movimentos sociais e de setores da Igreja.",
+      "question": "Como o PT passou de partido de oposição a partido de governo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "partido-dos-trabalhadores"
+      },
+      "convergesAt": "leitura-mensalao"
+    },
+    {
+      "id": "ramo-congresso-nacional-do-brasil",
+      "fromStop": "leitura-psdb",
+      "title": "Coalizões e governabilidade",
+      "reason": "Abre um desvio institucional para examinar a articulação entre o Executivo e o Congresso nos governos comparados.",
+      "question": "Por que a composição do Congresso importa para entender as diferenças entre programas e governos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "congresso-nacional-do-brasil"
+      },
+      "convergesAt": "leitura-lula"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Reúne o PSDB, o PT e os partidos das coalizões do período."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1994, 2002, 2005 e 2012."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso aos presidentes e ministros citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-fl-lei-9069",
+      "title": "Brasil — Lei nº 9.069, de 29 de junho de 1995 (dispõe sobre o Plano Real — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9069.htm"
+    },
+    {
+      "id": "src-fl-britannica-fhc",
+      "title": "Encyclopædia Britannica — Fernando Henrique Cardoso",
+      "url": "https://www.britannica.com/biography/Fernando-Henrique-Cardoso"
+    },
+    {
+      "id": "src-fl-britannica-lula",
+      "title": "Encyclopædia Britannica — Luiz Inácio Lula da Silva",
+      "url": "https://www.britannica.com/biography/Luiz-Inacio-Lula-da-Silva"
+    },
+    {
+      "id": "src-fl-britannica-pt",
+      "title": "Encyclopædia Britannica — Workers' Party (Brazil)",
+      "url": "https://www.britannica.com/topic/Workers-Party-political-party-Brazil"
+    },
+    {
+      "id": "src-fl-stf-ap470",
+      "title": "Supremo Tribunal Federal — Ação Penal 470 (acompanhamento processual)",
+      "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=11541"
+    }
+  ]
+}

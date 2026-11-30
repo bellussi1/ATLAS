@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Criado na Onda 14 com verbetes filosóficos acadêmicos (SEP Environmental Ethics e Climate Justice), documentação climática multilateral (ONU e UNFCCC Acordo de Paris) e obras publicadas no Brasil (Contexto — Joan Martínez Alier; Companhia das Letras — Ailton Krenak); aguarda revisão humana."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -25,7 +25,11 @@
       },
       "justification": "Apresenta a base material e científica da questão climática no debate político.",
       "contextEntityId": "wiki-topic-mudanca-do-clima",
-      "sourceIds": ["src-un-climate", "src-unfccc-paris", "src-sep-climate-justice"]
+      "sourceIds": [
+        "src-un-climate",
+        "src-unfccc-paris",
+        "src-sep-climate-justice"
+      ]
     },
     {
       "id": "ambientalismo-e-etica-ecologica",
@@ -38,7 +42,10 @@
       },
       "justification": "Mapeia o surgimento das correntes verdes e da ética ambiental contemporânea.",
       "contextEntityId": "wiki-topic-ambientalismo",
-      "sourceIds": ["src-sep-env-ethics", "src-un-climate"]
+      "sourceIds": [
+        "src-sep-env-ethics",
+        "src-un-climate"
+      ]
     },
     {
       "id": "ecossocialismo-e-critica-do-capital",
@@ -51,7 +58,10 @@
       },
       "justification": "Confronta a economia política da crise ambiental e as propostas de transição pós-capitalista.",
       "contextEntityId": "wiki-topic-ecossocialismo",
-      "sourceIds": ["src-sep-climate-justice", "src-contexto-alier"]
+      "sourceIds": [
+        "src-sep-climate-justice",
+        "src-contexto-alier"
+      ]
     },
     {
       "id": "desenvolvimento-e-justica-socioambiental",
@@ -64,7 +74,26 @@
       },
       "justification": "Integra justiça distributiva, conflitos territoriais brasileiros e crítica ao desenvolvimento convencional.",
       "contextEntityId": "wiki-topic-desenvolvimento-sustentavel",
-      "sourceIds": ["src-contexto-alier", "src-companhia-krenak", "src-unfccc-paris"]
+      "sourceIds": [
+        "src-contexto-alier",
+        "src-companhia-krenak",
+        "src-unfccc-paris"
+      ]
+    },
+    {
+      "id": "justica-do-acordo-de-paris",
+      "title": "Acordo de Paris: quem pode fazer mais?",
+      "reason": "Retoma a governança climática pela diferença entre responsabilidades, capacidades nacionais e recursos para lidar com os impactos.",
+      "question": "Como distribuir os custos da mitigação e da adaptação entre países com capacidades diferentes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "aquecimento-global"
+      },
+      "justification": "Aplica os debates sobre justiça ambiental ao desenho de um acordo internacional.",
+      "sourceIds": [
+        "src-unfccc-paris",
+        "src-sep-climate-justice"
+      ]
     },
     {
       "id": "grafo-ecologia-politica",
@@ -76,7 +105,10 @@
         "nodeId": "wiki-topic-ambientalismo"
       },
       "justification": "Visualiza as ligações entre correntes ecológicas e tradições clássicas no acervo.",
-      "sourceIds": ["src-sep-env-ethics", "src-sep-climate-justice"]
+      "sourceIds": [
+        "src-sep-env-ethics",
+        "src-sep-climate-justice"
+      ]
     }
   ],
   "branches": [
@@ -132,7 +164,7 @@
     },
     {
       "id": "src-sep-climate-justice",
-      "title": "Lukas Meyer e Dominic Roser (et al.) — Climate Justice (Stanford Encyclopedia of Philosophy)",
+      "title": "Simon Caney — Climate Justice (Stanford Encyclopedia of Philosophy)",
       "url": "https://plato.stanford.edu/entries/justice-climate/"
     },
     {
@@ -156,6 +188,6 @@
       "url": "https://www.companhiadasletras.com.br/9788535933581-ideias-para-adiar-o-fim-do-mundo--nova-edicao--4056/p"
     }
   ],
-  "updatedAt": "2026-11-24",
-  "version": "1.0.0"
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1"
 }

@@ -3,32 +3,42 @@
   "id": "ideology-page-ecossocialismo",
   "slug": "ecossocialismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 29 ([conferência de IA]). Corrente que articula crítica marxista do capitalismo e ecologia política; sem revisão humana.",
   "title": "Ecossocialismo",
-  "kicker": "Ideologia política",
-  "summary": "O ecossocialismo é uma ideologia marxista revolucionária que combina elementos do socialismo com a ecologia. Segundo o verbete, defende que a expansão do capitalismo causa exclusão social, pobreza, exploração e degradação ambiental, e propõe uma revolução socialista rumo a uma sociedade sem classes e sem exploração. Suas raízes são atribuídas a Karl Marx e William Morris no fim do século XIX, e a discussão se ampliou após a Revolução Russa, nos anos 1970 e 1980 e a partir da década de 1990. No Brasil, o verbete cita sua presença em partidos como PSOL, PSTU e PT.",
+  "kicker": "Corrente socialista e ecológica",
+  "summary": "Herdeiro de Marx e de William Morris, formulado por autores como Barry Commoner, André Gorz, James O’Connor, Joel Kovel e Michael Löwy, o ecossocialismo sustenta que a lógica de acumulação capitalista destrói as bases naturais da vida e propõe planejamento democrático e produção orientada por necessidades.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-27"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 29 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
+  "poster": {
+    "figures": []
+  },
   "chapters": [
     {
       "id": "introducao",
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O ecossocialismo é uma ideologia marxista revolucionária que combina elementos do socialismo com a ecologia. Segundo o verbete, defende que a expansão do capitalismo causa exclusão social, pobreza, exploração e degradação ambiental, e propõe uma revolução socialista rumo a uma sociedade sem classes e sem exploração. Suas raízes são atribuídas a Karl Marx e William Morris no fim do século XIX, e a discussão se ampliou após a Revolução Russa, nos anos 1970 e 1980 e a partir da década de 1990. No Brasil, o verbete cita sua presença em partidos como PSOL, PSTU e PT."
+        "O ecossocialismo é uma corrente que combina elementos do socialismo, sobretudo marxista, com a ecologia política. Sustenta que a expansão do sistema capitalista, movido pela acumulação ilimitada de capital, causa exclusão social, pobreza, exploração e degradação ambiental.",
+        "Como alternativa, propõe uma transformação socialista rumo a uma sociedade sem classes e sem exploração, na qual a produção seja orientada pelas necessidades sociais e pelos limites ecológicos, e não pelo lucro.",
+        "A corrente também rejeita o produtivismo das experiências do socialismo real, como a União Soviética, que adotaram metas de crescimento industrial com graves custos ambientais. Por isso, o ecossocialismo se apresenta como crítica dupla, ao capitalismo e ao socialismo burocrático.",
+        "É também chamado ecomarxismo, e suas propostas ganharam visibilidade com a crise climática, especialmente em fóruns sociais, partidos de esquerda e movimentos por justiça climática."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ecossocialismo"],
+      "question": "Por que o ecossocialismo critica tanto o capitalismo quanto o socialismo soviético?",
+      "bridge": "O capítulo seguinte recua às raízes da corrente no século XIX.",
+      "sourceIds": ["src-wiki-topic-ecossocialismo", "src-wiki-topic-capitalismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
@@ -39,13 +49,15 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O ecossocialismo é descrito como ideologia marxista revolucionária que combina socialismo e ecologia."
+        "As raízes são atribuídas a Karl Marx e a William Morris no fim do século XIX. Marx analisou, a partir dos estudos de química agrícola de Justus von Liebig, o esgotamento dos solos provocado pela separação entre campo e cidade, ideia que autores posteriores chamaram de falha metabólica.",
+        "William Morris, artista e socialista inglês, criticou a produção industrial em massa e imaginou, em Notícias de lugar nenhum (1890), uma sociedade de trabalho artesanal e harmonia com a paisagem. É geralmente creditado pelo desenvolvimento de princípios que mais tarde seriam chamados ecossocialistas.",
+        "Depois da Revolução Russa houve debates sobre conservação e reservas naturais, mas a industrialização acelerada sob Stalin subordinou a natureza às metas do plano. A discussão ecológica no interior do marxismo só ganhou corpo nas décadas de 1970 e 1980."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ecossocialismo"],
+      "question": "O que a noção de falha metabólica acrescenta à leitura de Marx?",
+      "bridge": "Das origens derivam os princípios da corrente.",
+      "sourceIds": ["src-wiki-topic-ecossocialismo", "src-wiki-topic-karl-marx"],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -75,12 +87,14 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os ecossocialistas afirmam que a expansão do sistema capitalista causa exclusão social, pobreza, exploração e degradação ambiental."
+        "O primeiro princípio é que a crise ecológica não é um efeito colateral corrigível do capitalismo, mas resultado de sua lógica de expansão contínua da produção e do consumo de mercadorias.",
+        "O segundo é a prioridade do valor de uso sobre o valor de troca: bens e serviços deveriam ser produzidos por sua utilidade social, com durabilidade, redução de desperdício e prioridade para necessidades básicas como alimentação, moradia, saúde, transporte coletivo e energia limpa.",
+        "O terceiro é o planejamento democrático: decisões sobre o que, quanto e como produzir caberiam à sociedade organizada, com participação de trabalhadores e comunidades, e não a mercados ou burocracias centralizadas."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Quem decide o que deve ser produzido em uma economia ecossocialista?",
+      "bridge": "Os princípios ganham precisão em conceitos próprios.",
       "sourceIds": ["src-wiki-topic-ecossocialismo"],
       "gap": null,
       "coverage": "complete",
@@ -111,15 +125,17 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Também chamada de comunismo solar, ecomarxismo, leninismo ecológico, ecosocialism."
+        "Falha metabólica, conceito difundido por John Bellamy Foster, designa a ruptura no intercâmbio de matéria e energia entre sociedade e natureza provocada pela produção capitalista. A segunda contradição do capitalismo, formulada por James O’Connor em 1988, indica que o capital degrada as condições naturais e sociais de que depende.",
+        "Produtivismo é a valorização do crescimento da produção como fim em si, presente tanto no capitalismo quanto no socialismo de Estado. Decrescimento é a proposta de reduzir de modo planejado o consumo material das sociedades ricas.",
+        "Outros nomes para a corrente, como comunismo solar e leninismo ecológico, indicam a variedade de propostas sobre energia e estratégia política."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Qual a diferença entre ecossocialismo e decrescimento?",
+      "bridge": "O capítulo seguinte acompanha a história da corrente.",
       "sourceIds": ["src-wiki-topic-ecossocialismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -137,13 +153,14 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Barry Commoner postulou que as tecnologias capitalistas foram as principais responsáveis pela degradação ambiental.",
-        "William Morris é geralmente creditado pelo desenvolvimento de princípios-chave do que mais tarde foi chamado ecossocialismo."
+        "Nos anos 1970, Barry Commoner postulou em O círculo que se fecha (1971) que as tecnologias capitalistas eram as principais responsáveis pela degradação ambiental, e André Gorz, em Ecologia e política (1975), aproximou o pensamento socialista da crítica ecológica.",
+        "Nos anos 1980, a revista Capitalism Nature Socialism, fundada por James O’Connor, e os partidos verdes europeus ampliaram o debate. Em 2001, Joel Kovel e Michael Löwy publicaram o Manifesto Ecossocialista, e em 2009 a Declaração Ecossocialista de Belém foi apresentada no Fórum Social Mundial realizado na capital paraense.",
+        "A partir da década de 2010, a crise climática e obras como O capital no Antropoceno, de Kohei Saito, levaram o ecossocialismo a novos públicos, especialmente entre jovens militantes."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Por que o Fórum Social Mundial foi um espaço importante para a corrente?",
+      "bridge": "A corrente foi construída por autores de várias tradições.",
       "sourceIds": ["src-wiki-topic-ecossocialismo"],
       "gap": null,
       "coverage": "complete",
@@ -181,7 +198,13 @@
         },
         {
           "type": "chronology",
-          "epochs": [{ "itemId": "marco-1", "start": 1970, "end": 1970 }],
+          "epochs": [
+            {
+              "itemId": "marco-1",
+              "start": 1970,
+              "end": 1970
+            }
+          ],
           "entityIds": ["wiki-topic-ecossocialismo"],
           "markerIds": []
         }
@@ -192,28 +215,44 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Karl Marx e William Morris são as referências fundadoras. Barry Commoner, biólogo estadunidense, formulou as leis da ecologia e associou poluição a escolhas tecnológicas; André Gorz criticou o consumismo e defendeu a redução do tempo de trabalho.",
+        "James O’Connor elaborou a teoria da segunda contradição; John Bellamy Foster reconstruiu a ecologia de Marx; Joel Kovel e Michael Löwy, este último nascido no Brasil e radicado na França, escreveram o Manifesto Ecossocialista. Löwy também publicou Ecosocialism: A Radical Alternative to Capitalist Catastrophe.",
+        "Mais recentemente, Kohei Saito defendeu um comunismo do decrescimento, e autores do Sul Global associaram o ecossocialismo às lutas camponesas e indígenas."
+      ],
+      "question": "Como Löwy articula marxismo, ecologia e lutas latino-americanas?",
+      "bridge": "Esses autores dão origem a vertentes distintas.",
+      "sourceIds": ["src-wiki-topic-ecossocialismo", "src-wiki-topic-karl-marx"],
+      "gap": "Verbetes dedicados de William Morris, Barry Commoner, André Gorz e Michael Löwy aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-karl-marx"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Uma vertente marxista ortodoxa, associada a Foster, enfatiza a continuidade entre Marx e a ecologia. Outra, mais heterodoxa, representada por Löwy e Kovel, reconhece limites produtivistas no próprio Marx e incorpora contribuições do anarquismo, do feminismo e dos povos indígenas.",
+        "Há ainda uma vertente do decrescimento, que propõe reduzir produção e consumo nos países ricos, e uma vertente modernizadora, às vezes chamada de comunismo solar ou ecomodernista de esquerda, que confia na eletrificação massiva com energias renováveis sob controle público.",
+        "Essas vertentes divergem sobre o papel do Estado, do mercado e da tecnologia na transição.",
+        "Na América Latina, a corrente ganhou traços próprios ao dialogar com movimentos camponeses, indígenas e de atingidos por barragens e mineração, que associam a defesa dos territórios à crítica do extrativismo e da exportação de matérias-primas como base do desenvolvimento."
+      ],
+      "question": "A transição ecológica exige consumir menos ou produzir de outro modo?",
+      "bridge": "O capítulo seguinte examina experiências e programas concretos.",
+      "sourceIds": ["src-wiki-topic-ecossocialismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -222,13 +261,18 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Não há um país governado segundo o programa ecossocialista completo, mas propostas da corrente aparecem em programas de partidos de esquerda e verdes na Europa e na América Latina e em movimentos camponeses como a Via Campesina, que defende a soberania alimentar e a agroecologia.",
+        "No Brasil, o Movimento dos Trabalhadores Rurais Sem Terra passou a promover a agroecologia em assentamentos, e correntes de partidos de esquerda incorporaram o ecossocialismo em seus programas.",
+        "As experiências do socialismo real servem como contraexemplo: a quase extinção do mar de Aral, causada pelo desvio de rios para a monocultura do algodão na União Soviética, é citada pelos ecossocialistas como prova de que a estatização sem democracia não resolve a crise ecológica.",
+        "Programas inspirados na corrente propõem medidas como transporte público gratuito, expansão de energia renovável sob controle público ou comunitário, redução da jornada de trabalho, reforma agrária com produção agroecológica e planejamento democrático de investimentos. Seus defensores apresentam essas propostas como transição gradual; críticos questionam custos fiscais, viabilidade técnica e a capacidade de coordenar essas mudanças sem mecanismos de mercado."
+      ],
+      "question": "Que lições o mar de Aral oferece aos socialistas?",
+      "bridge": "As experiências alimentam os debates sobre a corrente.",
+      "sourceIds": ["src-wiki-topic-ecossocialismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -237,13 +281,17 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Há divergência entre autores sobre a leitura ecológica de Marx."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-ecossocialismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Há divergência entre autores sobre a leitura ecológica de Marx: para alguns, ele antecipou a crítica ecológica; para outros, compartilhou o otimismo produtivista do século XIX.",
+        "Liberais e defensores do crescimento verde argumentam que mercados de carbono, inovação e regulação são mais eficientes que o planejamento, e lembram o histórico ambiental negativo das economias planificadas. Ecossocialistas respondem que mecanismos de mercado não conseguiram reduzir emissões na velocidade necessária.",
+        "Dentro da esquerda, debate-se se o ecossocialismo deve priorizar o decrescimento ou a expansão de serviços públicos e de energia limpa, e como conciliar empregos industriais com a transição."
+      ],
+      "question": "Planejamento democrático pode ser eficiente em escala nacional?",
+      "bridge": "Os debates conectam o ecossocialismo a outras tradições.",
+      "sourceIds": ["src-wiki-topic-ecossocialismo", "src-wiki-topic-capitalismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
@@ -269,29 +317,43 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O ecossocialismo deriva do marxismo e dialoga com o ambientalismo, a ecologia social de Bookchin, o ecofeminismo e o socialismo libertário. Diverge da ecologia profunda por manter o foco nas relações sociais de produção, e não apenas nos valores.",
+        "Conecta-se também à crítica do capitalismo, à justiça climática e aos debates sobre a globalização e a desigualdade entre Norte e Sul.",
+        "Na história brasileira, aproxima-se dos movimentos socioambientais da Amazônia e das lutas pela terra, em que a defesa da floresta e dos direitos de comunidades tradicionais aparece ligada à crítica da concentração fundiária."
+      ],
+      "question": "Em que o ecossocialismo e a ecologia profunda divergem?",
+      "bridge": "O roteiro a seguir sugere caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-ecologia-profunda",
+        "src-wiki-topic-murray-bookchin",
+        "src-wiki-topic-ambientalismo"
+      ],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-ecossocialismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Uma das obras listadas no bloco de bibliografia é Ecosocialism: A Radical Alternative to Capitalist Catastrophe, de Michael Löwy."
+        "O que é o ecossocialismo, de Michael Löwy, é uma introdução breve. Uma das obras de referência em inglês é Ecosocialism: A Radical Alternative to Capitalist Catastrophe, do mesmo autor, e A ecologia de Marx, de John Bellamy Foster, reconstrói a base teórica.",
+        "Notícias de lugar nenhum, de William Morris, permite conhecer a utopia que inspirou a corrente, e os textos de André Gorz mostram a passagem da crítica do trabalho à ecologia política."
       ],
       "question": null,
       "bridge": null,
       "sourceIds": ["src-wiki-topic-ecossocialismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "gap": "Edições brasileiras de Löwy, Foster e Gorz aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -320,9 +382,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 9 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura parte da síntese enciclopédica sobre ecossocialismo e a cruza com os verbetes do grafo sobre Marx, capitalismo, ambientalismo, ecologia profunda e Murray Bookchin.",
+        "Afirmações factuais foram conferidas contra essas fontes, e interpretações sobre Marx aparecem como controvérsia. A redação teve apoio de IA e aguarda revisão humana."
       ],
       "question": null,
       "bridge": null,
@@ -330,7 +393,19 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-ecossocialismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-ecossocialismo",
+            "src-wiki-topic-capitalismo",
+            "src-wiki-topic-karl-marx",
+            "src-wiki-topic-ecologia-profunda",
+            "src-wiki-topic-murray-bookchin",
+            "src-wiki-topic-ambientalismo"
+          ]
+        }
+      ]
     }
   ]
 }

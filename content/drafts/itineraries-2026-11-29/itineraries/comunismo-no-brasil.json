@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-comunismo-no-brasil",
+  "slug": "comunismo-no-brasil",
+  "kind": "historico",
+  "title": "Comunismo no Brasil: do PCB de 1922 às dissidências",
+  "question": "Como o comunismo brasileiro se organizou, sobreviveu na ilegalidade e se dividiu diante das ditaduras do século XX?",
+  "deck": "Do Partido Comunista Brasileiro ao tenentismo de Prestes, ao Estado Novo e ao maoismo, seis paradas acompanham a trajetória do comunismo no país.",
+  "summary": "O percurso segue o partido fundado em 1922 por ex-anarquistas inspirados na Revolução Russa, a adesão de Luís Carlos Prestes, vindo do tenentismo, a repressão depois do levante de 1935 e no Estado Novo, e as cisões dos anos 1960, entre elas a do PCdoB, que adotou o maoismo.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-revolucao-russa",
+      "title": "O antecedente russo",
+      "reason": "Reconstrói o contexto internacional anterior à organização partidária comunista brasileira.",
+      "question": "O que a experiência de 1917 oferecia aos movimentos que passaram a se organizar como partidos comunistas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-russa"
+      },
+      "sourceIds": ["src-com-britannica-russian-revolution"]
+    },
+    {
+      "id": "leitura-pcb",
+      "title": "Partido Comunista Brasileiro",
+      "reason": "Apresenta o partido fundado em 1922, que viveu a maior parte de sua história na ilegalidade, influenciou sindicatos, intelectuais e artistas e se dividiu diante das ditaduras.",
+      "question": "Como o PCB manteve influência mesmo proibido durante a maior parte de sua história?",
+      "destination": {
+        "type": "leitura",
+        "slug": "partido-comunista-brasileiro"
+      },
+      "justification": "Abre pela organização central do percurso.",
+      "sourceIds": ["src-cb-atlas-primeira-republica"]
+    },
+    {
+      "id": "leitura-tenentismo",
+      "title": "Tenentismo: de onde veio Prestes",
+      "reason": "Retoma o movimento dos jovens oficiais dos anos 1920 e a Coluna Prestes, cujo comandante, Luís Carlos Prestes, aderiu depois ao comunismo e se tornou o principal dirigente do PCB.",
+      "question": "Por que um líder tenentista se converteu ao comunismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tenentismo"
+      },
+      "justification": "Mostra a ponte entre a rebelião militar e o comunismo brasileiro.",
+      "contextEntityId": "wiki-topic-tenentismo",
+      "sourceIds": ["src-cb-britannica-prestes"]
+    },
+    {
+      "id": "leitura-estado-novo",
+      "title": "Estado Novo: a repressão anticomunista",
+      "reason": "Situa o levante de novembro de 1935, sua repressão e o uso do anticomunismo para justificar o golpe de 1937 e a ditadura do Estado Novo.",
+      "question": "Como o anticomunismo serviu de justificativa para o golpe de 1937?",
+      "destination": {
+        "type": "leitura",
+        "slug": "estado-novo"
+      },
+      "justification": "Mostra o principal período de repressão antes de 1964.",
+      "sourceIds": ["src-cb-cpdoc-vargas"]
+    },
+    {
+      "id": "leitura-ditadura-militar",
+      "title": "A repressão anticomunista após 1964",
+      "reason": "Leva a discussão da repressão policial do Estado Novo para os instrumentos de exceção da ditadura posterior.",
+      "question": "Quais continuidades e diferenças a comparação entre os dois regimes deixa ver?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ditadura-militar-brasileira"
+      },
+      "sourceIds": ["src-planalto-ai5"]
+    },
+    {
+      "id": "leitura-maoismo",
+      "title": "Maoismo: a cisão do PCdoB",
+      "reason": "Acompanha a corrente chinesa que inspirou a dissidência do PCdoB nos anos 1960 e sua estratégia de guerra popular no campo.",
+      "question": "Por que a ruptura sino-soviética repercutiu nas divisões da esquerda brasileira?",
+      "destination": {
+        "type": "leitura",
+        "slug": "maoismo"
+      },
+      "justification": "Fecha com uma das cisões do comunismo brasileiro.",
+      "contextEntityId": "wiki-topic-maoismo",
+      "sourceIds": ["src-cb-britannica-maoism"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-intentona",
+      "fromStop": "leitura-pcb",
+      "title": "Intentona Comunista de 1935",
+      "reason": "Apresenta os levantes de novembro de 1935 em Natal, Recife e Rio de Janeiro, organizados sob liderança comunista.",
+      "question": "Por que os levantes de 1935 fracassaram tão rapidamente?",
+      "destination": {
+        "type": "verbete",
+        "slug": "intentona-comunista"
+      },
+      "convergesAt": "leitura-estado-novo"
+    },
+    {
+      "id": "ramo-internacional-comunista",
+      "fromStop": "leitura-revolucao-russa",
+      "title": "O partido em rede internacional",
+      "reason": "Introduz a Internacional Comunista como via para entender a circulação de estratégias e orientações entre partidos.",
+      "question": "Que margem para estratégia própria restava a uma organização nacional vinculada a uma internacional?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacional-comunista"
+      },
+      "convergesAt": "leitura-pcb"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Reúne o PCB, o PCdoB e outras organizações de esquerda."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1922, 1935, 1937 e as cisões dos anos 1960."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso a dirigentes e militantes comunistas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cb-atlas-primeira-republica",
+      "title": "FGV CPDOC — Atlas Histórico do Brasil: Primeira República (1889–1930)",
+      "url": "https://atlas.fgv.br/capitulos/primeira-republica-1889-1930"
+    },
+    {
+      "id": "src-cb-britannica-prestes",
+      "title": "Encyclopædia Britannica — Luís Carlos Prestes",
+      "url": "https://www.britannica.com/biography/Luis-Carlos-Prestes"
+    },
+    {
+      "id": "src-cb-cpdoc-vargas",
+      "title": "FGV CPDOC — Exposição Virtual: Governo Vargas",
+      "url": "https://expo-virtual-cpdoc.fgv.br/governo-vargas"
+    },
+    {
+      "id": "src-cb-britannica-maoism",
+      "title": "Encyclopædia Britannica — Maoism",
+      "url": "https://www.britannica.com/topic/Maoism"
+    },
+    {
+      "id": "src-com-britannica-russian-revolution",
+      "title": "Encyclopædia Britannica — Russian Revolution",
+      "url": "https://www.britannica.com/event/Russian-Revolution"
+    },
+    {
+      "id": "src-planalto-ai5",
+      "title": "Brasil — Ato Institucional nº 5, de 13 de dezembro de 1968 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm"
+    }
+  ]
+}

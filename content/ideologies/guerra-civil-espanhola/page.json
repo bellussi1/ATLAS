@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-guerra-civil-espanhola",
+  "slug": "guerra-civil-espanhola",
+  "kind": "acontecimento",
+  "classificationNote": "Leitura preparada na Onda 36 ([conferência de IA]). Guerra Civil Espanhola, da Segunda República à vitória franquista e ao exílio; sem revisão humana.",
+  "title": "Guerra Civil Espanhola",
+  "kicker": "Guerra civil e ensaio da Segunda Guerra",
+  "summary": "Entre 1936 e 1939, o golpe militar contra a Segunda República Espanhola transformou-se numa guerra civil em que se enfrentaram república e reação, revolução e fascismo, com intervenção da Alemanha, da Itália e da União Soviética, e terminou na ditadura de Franco.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 36 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "A Guerra Civil Espanhola começou depois do fracasso parcial do golpe de Estado de 17 de julho de 1936, desencadeado por parte das Forças Armadas contra o governo eleito da Segunda República, e terminou em 1º de abril de 1939, com a vitória dos rebeldes, liderados pelo general Francisco Franco.",
+        "O conflito teve múltiplas facetas: luta de classes, guerra de religião, confronto entre centralismo e nacionalismos regionais e enfrentamento entre fascismo e comunismo. Ambos os lados cometeram graves crimes na frente e na retaguarda.",
+        "As consequências foram excepcionalmente dramáticas e duradouras, demográficas, materiais, intelectuais e políticas, e a guerra é vista como ensaio da Segunda Guerra Mundial."
+      ],
+      "question": "Por que uma guerra civil num país europeu mobilizou o mundo inteiro?",
+      "bridge": "O capítulo seguinte volta à Segunda República.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-espanhola"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "A Segunda República, proclamada em 1931, promoveu reforma agrária, separação entre Igreja e Estado, autonomia para a Catalunha, reformas militares e direitos sociais. Essas medidas enfrentaram a oposição da Igreja, de grandes proprietários, de parte do Exército e de monarquistas, e foram consideradas insuficientes por anarquistas e socialistas radicais.",
+        "A Espanha era então um país majoritariamente agrário, com grandes latifúndios no sul trabalhados por jornaleiros sem terra, uma Igreja Católica poderosa, um Exército com muitos oficiais e pouca modernização, e regiões industriais na Catalunha e no País Basco com fortes identidades próprias.",
+        "A polarização cresceu com a revolta operária das Astúrias, em 1934, reprimida pelo Exército, e com a vitória eleitoral da Frente Popular, coalizão de esquerda, em fevereiro de 1936. Assassinatos políticos, greves, ocupações de terras e violência de rua marcaram os meses seguintes.",
+        "Franco, conservador e monarquista, havia lamentado a abolição da monarquia. Em julho de 1936, generais conspiradores lançaram o golpe, que triunfou em parte do país, mas fracassou em Madri, Barcelona e outras cidades, onde milícias operárias resistiram."
+      ],
+      "question": "Por que o golpe fracassou nas grandes cidades?",
+      "bridge": "Os princípios mostram o que cada lado defendia.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-espanhola", "src-wiki-topic-francisco-franco"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-francisco-franco"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O lado nacionalista reuniu militares, monarquistas, carlistas, falangistas e católicos em defesa da ordem, da unidade da Espanha, da religião e da propriedade, contra o que viam como ameaça revolucionária e anticlerical.",
+        "A Igreja Católica espanhola apoiou majoritariamente os rebeldes, apresentando a guerra como cruzada, depois que milhares de padres, freiras e religiosos foram assassinados na retaguarda republicana nos primeiros meses do conflito.",
+        "O lado republicano reuniu liberais, socialistas, comunistas, anarquistas e nacionalistas catalães e bascos em defesa da República, mas com projetos muito diferentes: preservar a democracia parlamentar, fazer a revolução social ou garantir autonomias regionais.",
+        "Essas divergências internas, especialmente entre comunistas e anarquistas, pesaram sobre a capacidade militar da República, enquanto Franco unificou seu lado sob comando único."
+      ],
+      "question": "Revolução e guerra podiam ser feitas ao mesmo tempo?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": [
+        "src-wiki-topic-guerra-civil-espanhola",
+        "src-wiki-topic-carlismo",
+        "src-wiki-topic-falangismo"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-carlismo", "wiki-topic-falangismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Frente Popular é a coalizão eleitoral de partidos de esquerda e republicanos, estratégia adotada pela Internacional Comunista em 1935. Não intervenção foi a política de França e Reino Unido de não vender armas a nenhum dos lados, que na prática prejudicou a República.",
+        "Brigadas Internacionais eram unidades de voluntários estrangeiros, organizadas com apoio da Internacional Comunista, que lutaram pela República. Revolução Espanhola designa as coletivizações e a autogestão promovidas por anarquistas e socialistas na retaguarda republicana.",
+        "Terror Vermelho e Terror Branco são os nomes dados à violência política na retaguarda republicana e na nacionalista, respectivamente."
+      ],
+      "question": "A não intervenção foi neutralidade ou cumplicidade?",
+      "bridge": "A cronologia acompanha a guerra.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-espanhola", "src-wiki-topic-revolucao-espanhola"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-revolucao-espanhola"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "A rebelião militar teve apoio aéreo e militar da Alemanha nazista e da Itália fascista, que transportaram tropas do Marrocos espanhol para a península nos primeiros dias. A União Soviética passou a fornecer armas e assessores à República. Em novembro de 1936, Madri resistiu ao ataque nacionalista sob o lema não passarão.",
+        "A Itália enviou dezenas de milhares de soldados, e a Alemanha usou a guerra para testar aviões, táticas de bombardeio e equipamentos que depois empregaria na Segunda Guerra Mundial.",
+        "Em abril de 1937, aviões da Legião Condor alemã bombardearam a cidade basca de Guernica, destruindo-a. Em maio, confrontos em Barcelona entre comunistas e anarquistas e trotskistas enfraqueceram a revolução na retaguarda republicana. O norte caiu sob controle nacionalista no mesmo ano.",
+        "Em 1938, com o apoio soviético diminuindo e a França fechando a fronteira, a República retirou as Brigadas Internacionais, numa cerimônia de despedida em Barcelona, na esperança de que a pressão internacional levasse também à retirada das tropas italianas e alemãs.",
+        "Em 1938, a batalha do Ebro, a maior da guerra, esgotou o exército republicano. Barcelona caiu em janeiro de 1939, e centenas de milhares de republicanos fugiram para a França. Madri rendeu-se em março, e em 1º de abril Franco assinou o último comunicado de guerra declarando a vitória."
+      ],
+      "question": "Por que Guernica se tornou símbolo mundial?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-espanhola", "src-wiki-topic-revolucao-espanhola"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Francisco Franco, nascido em Ferrol em 1892, foi proclamado generalíssimo e chefe de Estado em Burgos em outubro de 1936 e governou a Espanha até sua morte, em 1975. Manuel Azaña, presidente da República, e Juan Negrín, chefe do governo nos últimos anos, lideraram o lado republicano.",
+        "Buenaventura Durruti, líder anarquista, tornou-se símbolo da revolução e morreu na defesa de Madri. Dolores Ibárruri, a Pasionaria, dirigente comunista, ficou conhecida por seus discursos.",
+        "Escritores e artistas estrangeiros testemunharam a guerra: George Orwell, que lutou numa milícia e escreveu Homenagem à Catalunha, Ernest Hemingway e Pablo Picasso, que pintou Guernica para a Exposição Internacional de Paris de 1937."
+      ],
+      "question": "O que Orwell aprendeu sobre a esquerda na Espanha?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": ["src-wiki-topic-francisco-franco", "src-wiki-topic-revolucao-espanhola"],
+      "review": null,
+      "gap": "Verbetes dedicados de Manuel Azaña, Juan Negrín, Buenaventura Durruti, Dolores Ibárruri e George Orwell aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "A historiografia franquista apresentou a guerra como cruzada contra o comunismo e o ateísmo. A historiografia republicana e de esquerda viu-a como luta da democracia e do povo contra o fascismo.",
+        "Durante a ditadura, apenas os mortos do lado vencedor foram homenageados oficialmente, enquanto as vítimas republicanas permaneceram em valas comuns, e as famílias foram impedidas de lembrá-las publicamente.",
+        "Historiadores estrangeiros, como Hugh Thomas e Paul Preston, e espanhóis depois da redemocratização reconstituíram a complexidade do conflito, inclusive a violência dos dois lados e as divisões internas da República.",
+        "Alguns historiadores e juristas defendem que os rebeldes tentaram exterminar a oposição política, com repressão planejada, e lembram que os crimes dos vencedores nunca foram investigados nem julgados."
+      ],
+      "question": "A violência dos dois lados foi equivalente?",
+      "bridge": "As experiências mostram as consequências.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-espanhola"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A guerra deixou centenas de milhares de mortos, em combate, em bombardeios e em execuções na retaguarda, com estimativas que variam entre os historiadores. Centenas de milhares de espanhóis partiram para o exílio, sobretudo na França e no México.",
+        "Crianças foram enviadas para o exterior para escapar dos bombardeios, como os chamados meninos da guerra acolhidos na União Soviética, no México e em outros países, muitos dos quais nunca voltaram.",
+        "Depois da vitória, a repressão franquista prendeu, executou e submeteu a trabalhos forçados dezenas de milhares de republicanos. O regime durou até a morte de Franco, em 1975.",
+        "Para os combatentes estrangeiros das Brigadas Internacionais, a guerra foi prelúdio da Segunda Guerra Mundial, que começaria poucos meses depois do fim do conflito espanhol."
+      ],
+      "question": "Como a Espanha democrática lidou com a memória da guerra?",
+      "bridge": "O capítulo de debates organiza as discussões.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-espanhola", "src-wiki-topic-francisco-franco"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "Um debate trata da responsabilidade: para uns, a guerra foi provocada pelo golpe militar contra um governo eleito; para outros, pela radicalização revolucionária que teria tornado a República ingovernável.",
+        "Também se discute o papel da União Soviética, que forneceu armas decisivas à República, mas cobrou em ouro do Banco da Espanha e usou sua influência para perseguir anarquistas e trotskistas, como mostrou Orwell.",
+        "Outro trata da derrota republicana: as divisões internas, a política de não intervenção das democracias e a superioridade da ajuda alemã e italiana são os fatores mais citados.",
+        "Na Espanha democrática, leis de memória histórica, a exumação de valas comuns e a retirada dos restos de Franco do Vale dos Caídos, em 2019, reacenderam o debate sobre reconciliação, justiça e esquecimento."
+      ],
+      "question": "Esquecer ou lembrar ajuda mais a reconciliação?",
+      "bridge": "O capítulo seguinte liga a guerra a outras leituras.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-espanhola"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "A Guerra Civil Espanhola dialoga com o falangismo e o carlismo, com o anarcossindicalismo e o anarcocomunismo, com o fascismo e o nazismo, que apoiaram Franco, com o stalinismo, que apoiou a República, e com a Segunda Guerra Mundial.",
+        "Liga-se também ao internacionalismo, pelas Brigadas Internacionais."
+      ],
+      "question": "O que as Brigadas Internacionais revelam sobre o internacionalismo?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-segunda-guerra-mundial",
+        "src-wiki-topic-confederacao-nacional-do-trabalho"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-confederacao-nacional-do-trabalho"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-guerra-civil-espanhola"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Homenagem à Catalunha, de Orwell, é o testemunho mais lido. A Guerra Civil Espanhola, de Hugh Thomas, e os livros de Paul Preston oferecem a síntese histórica.",
+        "O quadro Guernica, de Picasso, hoje no Museu Reina Sofia, em Madri, é ponto de partida para discutir arte e guerra."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-guerra-civil-espanhola"],
+      "review": null,
+      "gap": "Edições brasileiras de Thomas e Preston aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre a Guerra Civil Espanhola, Francisco Franco, a Revolução Espanhola, o carlismo, o falangismo, a CNT e a Segunda Guerra Mundial.",
+        "As estimativas de vítimas e as responsabilidades pela guerra são apresentadas como debate historiográfico."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-guerra-civil-espanhola",
+            "src-wiki-topic-francisco-franco",
+            "src-wiki-topic-carlismo",
+            "src-wiki-topic-falangismo",
+            "src-wiki-topic-revolucao-espanhola",
+            "src-wiki-topic-segunda-guerra-mundial",
+            "src-wiki-topic-confederacao-nacional-do-trabalho"
+          ]
+        }
+      ]
+    }
+  ]
+}

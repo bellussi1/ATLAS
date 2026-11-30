@@ -1,31 +1,30 @@
 Status: atual
-Última verificação: 26/11/2026
+Última verificação: 29/11/2026
 
 # Contexto vivo do ATLAS
 
-Handoff enxuto (≤ 5 KB). Histórico (18–22/11): [`archive/2026-11/active-context-history.md`](archive/2026-11/active-context-history.md) · Divulgação: [`../generated/release-summary.json`](../generated/release-summary.json).
+Estado da frente atual, não histórico (≤ 3 KB). Histórico: [`archive/2026-11/active-context-history.md`](archive/2026-11/active-context-history.md) · Decisões: [`DECISIONS.md`](DECISIONS.md) · Métricas: [`../generated/release-summary.json`](../generated/release-summary.json) · Toda entrega também vai para o Obsidian (`Projetos/ATLAS/Histórico, Releases e Pendências.md`).
 
-## Estado atual
+## Estado
 
-- **Branch / deploy:** `develop` pós-`v0.20.1` (`master` em `v0.20.1` via PR `#154`, R2 `0056c697`, `1,252 GB` / `12,5%` de `10 GB`) · origem `https://atlas.bellussi.dev` (Pages `atlas-bellussi`) · Obsidian em `Obsidian Vault/Projetos/ATLAS`.
-- **Cloudflare & Workers Paid (26/11):** zona `bellussi.dev` endurecida (Smart Tiered Cache, Speed Brain, `browser_check: on`, Cache Rules HTML `5m` + `cdn.bellussi.dev` bypass `/pointer.json` e `1y` `/c/*`/`/m/*`, WAF sondas, `security_level: medium`, SPF `-all` / DMARC `reject`); redeploy de `atlas-content-delivery` (`caches.default` + `observability 0.25` + `cdn.bellussi.dev`) e `atlas-raw-delivery` (`observability 0.1`); `#116` e `#117` fechadas; `infra:backup-drafts` e `infra:mirror-media` (`1.083/1.083`, `0` falhas).
-- **Acervo em `develop` (`content:build`, `test:content` `264/264`, `test:ingestion` `99/99`, Vitest `93/93` / `616`):** `25` coleções, `1.337` entidades (`928` verbetes), `3.622` relações, `1.668+` fontes (`0` `deg0`), `153/153` coords, `14` países, `12` regimes, **`46` leituras listadas** (`552` caps., + `stalinismo` unlisted = `47`; todas `47/47` `com-fontes` acima de `1.000` palavras — Ondas 26–28: `+24` leituras!) e `37` itinerários (`54` paradas ligadas a leituras completas; `0/37` `wikiOnly`, `0` links Wikipédia).
-- **Fila em `develop`:**
-  - **Infra & Fase 0 EN:** `a5ad7ff`..`3a8427c`, `16fe952`, `dfcb457` (`#116`/`#117`), `dfefc16`, `aba376d2` (CodeQL `ladder.mjs` `#17`/`#18`: entidades em passo único e remoção iterativa de tags) e `323f7629` (LinkedIn multi-imagens / perfil Acervo USP).
-  - **Ondas 0–25 (`#6`, `#8`, `#9`, `#10`, `#32`, `#92`, `#119`, `#123`, `#132`–`#149`):** Ondas 0–21 (`7a5ad18`..`5a5a30c`); Onda 5 itinerários (`8b80534`, `85be3ab`, `614bf60`); Onda 22 (`1af8474`, `a75efff`, `eaaf8e7`); Onda 23 (`f0fee3c`, `9fbe693`); Onda 24 (`a727bac3`, `37` itins.); Onda 25 (`estado` `518→1.217` e `revolucao` `551→1.178` palavras + EN, zerando leituras <1.000 palavras).
-  - **UX `/mapa` e `/grafos`:** `AtlasSectionSwitcherComponent`; picking em `/mapa` (`Só do foco`/`Todas`, _debounce_ `55ms`, timeline sem colisão); `106d3421` (`ThemeService` `atlas.theme`, toggle claro/escuro no header/`/grafos`/`/mapa` com `atlas-logo-inverse.svg`, `ui-contrast.spec.ts` light+dark e quebra mobile sem corte horizontal).
-  - **i18n EN (`5d19078`, `58273fc`, `85c2ffa7`):** Zod, `entityShards` (`0` bytes EN em `pt-BR`), Lotes 2A/2B + Ondas 1–5 EN (`242` entidades em `23` shards — `atlas-segunda-guerra-mundial` `7/7`, `atlas-karl-marx` `11/11`, `atlas-adam-smith` `14/14`, `atlas-estado` `17/17`, `atlas-revolucao` `20/20` — + `37` itinerários + `15` leituras, `0` erros, `1` aviso DAP/NSDAP).
-  - **Limpeza, visual e enriquecimento (25/11):** `.github/`, `content/metrics/`, skills em `.agents/skills/`, `telas-aprovadas/` (5 capturas), `enrich-dates-llm` (`109/155`), `firecrawl` (`182/182`), `expand-claims` + `enrich:apply` (`12.253` afirmações).
-- **Automação:** `atlas-enrich-daily.ps1` (`09:30`); Ollama (`gemma2`, `qwen3`, BGE-M3, Hy-MT2).
+- **Branch:** `develop` à frente de `master` (`v0.22.0`, `c09e1f7`), enviado ao GitHub até `9c3f6fcb`; itinerários da onda 44 (`c9a33195`) e onda 45 (`95dc5cb3`) só locais. Site público ainda em `v0.21.0`.
+- **GitHub:** `git push` de `develop` voltou a funcionar em 28/11 (`4ff8950b`); workflows e `gh` não reconferidos. Próximo: conferir a Verificação no CI e só então `content:publish` (atualiza `baseUrl` para `cdn.bellussi.dev`), com aprovação.
+- **Acervo em `develop`:** 25 coleções, 1.469 entidades, 3.968 relações, 1.937 fontes, 186 leituras listadas (+ `stalinismo` unlisted; Ondas 30–45), 104 itinerários (onda 45 pendente na sessão do mapa). Leituras novas só em PT-BR (EN suspenso pelo Enzo).
+- **Não commitado:** coleção `atlas-verbetes-citados` regenerada e raws em `scripts/ingestion/wiki-extract/raw/`.
+- **Conteúdo IA:** tudo `pending` / `ok: null` com `[conferência de IA]`; publicação é decisão humana.
+- **Itinerários:** ampliação de 76 dos 110 em [revisão editorial](../content/drafts/itineraries-2026-11-29/manifest.json), com 109 paradas, 31 ramos e 11 complementos em inglês. Cobertura validada: 6–7 paradas e 2–3 ramos em todos. Descolonização e Sul Global conciliado com o dossiê da ONU.
+- **Conexões e roadmap (29/11, local):** `75910ba2`…`4e6d6c63`. `npm run content:links` regenera conexões derivadas de leituras, ficha→leituras e leitura→itinerários; rode após mudar grafo, leituras ou itinerários. Itinerário marca paradas lidas (`sessionStorage`); paginador duplo e grade 2x2 em altura de tela. `ng` exige Node ≥ 24.15: use o nvm (24.21), config `atlas-node24` em `.claude/launch.json`.
 
-## Pendências abertas (`17` + `18` contínuas `#132`–`#149`)
+## Pendências
 
-1. **Infra & aprovação humana (`#83`):** `#116` e `#117` fechadas (`1,252 GB` / `12,5%`); `cdn.bellussi.dev` aplicado em `develop` com CSP de transição (após deploy em `master`, rodar `content:publish` para atualizar `baseUrl` no R2 sem janela de bloqueio CSP); revisar `#83`.
-2. **Revisão humana de entregas em `develop` (`#6`, `#8`, `#10`, `#32`, `#92`, `#119`, `#123`, `#9`, `#94`, `#95`):** validar conteúdo `[conferência de IA]`, testar `#123` em Android real (`#93`), triar filas RAG (`questions.jsonl` `#95`, imagens `#94`) e decidir promoção de `conservadorismo` (`#6`).
-3. **Produto & a11y (`#13`, `#31`, `#33`):** leitor de tela (`#13`), INP/zoom 200% (`#31`) e crop/lightbox mobile (`#33`).
+1. Infra (`#83`): deploy de `v0.22.0`, `content:publish`, revisar `#83`.
+2. Revisão humana (`#6`, `#8`, `#9`, `#10`, `#32`, `#92`, `#94`, `#95`, `#119`, `#123`): rascunhos, Android real (`#93`), filas RAG e promoção de `conservadorismo`. Rascunhos de socialismo e ONU aguardam decisão.
+3. Produto e a11y: leitor de tela (`#13`), INP/zoom 200% (`#31`), crop/lightbox mobile (`#33`).
+
+## Próxima ação
+
+Seguir com ondas de temas novos em PT-BR (sessão principal), lacunas do grafo e itinerários (sessões paralelas); rodar `npm run lint`, `typecheck` e `test`; push e publicação só com aprovação.
 
 ## Mapa rápido
 
-- Regras: [`../AGENTS.md`](../AGENTS.md) · Docs: [`README.md`](README.md) · Operações: [`operations/PRODUCAO.md`](operations/PRODUCAO.md)
-- Arquitetura: [`architecture/ARCHITECTURE.md`](architecture/ARCHITECTURE.md) · Dados: [`architecture/DADOS-E-CARREGAMENTO.md`](architecture/DADOS-E-CARREGAMENTO.md)
-- Design e voz: [`design/PAGE_STANDARD.md`](design/PAGE_STANDARD.md) · [`design/GUIA-DE-VOZ.md`](design/GUIA-DE-VOZ.md) · [`design/MAPA-MUNDI.md`](design/MAPA-MUNDI.md)
+[`../AGENTS.md`](../AGENTS.md) · [`agents/PROMPT-SYSTEM.md`](agents/PROMPT-SYSTEM.md) · [`operations/PRODUCAO.md`](operations/PRODUCAO.md) · [`architecture/ARCHITECTURE.md`](architecture/ARCHITECTURE.md) · [`design/PAGE_STANDARD.md`](design/PAGE_STANDARD.md) · [`design/GUIA-DE-VOZ.md`](design/GUIA-DE-VOZ.md)

@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-bretton-woods",
+  "slug": "bretton-woods",
+  "kind": "acontecimento",
+  "classificationNote": "Leitura preparada na Onda 37 ([conferência de IA]). Sistema de Bretton Woods, da conferência de 1944 ao fim da conversibilidade em 1971; sem revisão humana.",
+  "title": "Bretton Woods",
+  "kicker": "Ordem monetária do pós-guerra",
+  "summary": "Em 1944, 44 países aliados reunidos em Bretton Woods criaram o FMI, o Banco Mundial e um sistema de câmbio fixo ancorado no dólar e no ouro, que organizou a economia mundial do pós-guerra até o fim da conversibilidade do dólar, em 1971.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 37 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Os Acordos de Bretton Woods resultaram da conferência que reuniu representantes de 44 países aliados em julho de 1944, no hotel Mount Washington, em Bretton Woods, nos Estados Unidos, para planejar a ordem econômica do pós-guerra.",
+        "Os participantes concordaram em manter taxas de câmbio relativamente estáveis em relação ao dólar americano, para reduzir as oscilações das moedas, e criaram o Fundo Monetário Internacional e o Banco Internacional para Reconstrução e Desenvolvimento, núcleo do Banco Mundial.",
+        "O sistema perdeu suas regras principais no começo dos anos 1970, depois que os Estados Unidos deixaram de converter dólares em ouro, em 1971. Discute-se até hoje o balanço entre os benefícios da estabilidade cambial do pós-guerra e as dificuldades ligadas à dependência de uma única moeda nacional."
+      ],
+      "question": "Por que os países decidiram organizar a economia mundial antes mesmo do fim da guerra?",
+      "bridge": "O capítulo seguinte volta à crise dos anos 1930.",
+      "sourceIds": ["src-wiki-topic-acordos-de-bretton-woods"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Nos anos 1930, a Grande Depressão levou ao abandono do padrão-ouro, a desvalorizações competitivas, a tarifas protecionistas e ao colapso do comércio internacional. Muitos economistas e governos associaram esse caos econômico à ascensão do fascismo e à guerra.",
+        "A conferência econômica de Londres, de 1933, fracassou em coordenar uma resposta internacional, e cada país buscou proteger-se isoladamente, aprofundando a crise do comércio mundial e as rivalidades políticas.",
+        "Durante a Segunda Guerra Mundial, os Estados Unidos e o Reino Unido prepararam planos para uma nova ordem. O britânico John Maynard Keynes propôs uma união de compensação internacional com moeda própria; o americano Harry Dexter White propôs um fundo de estabilização baseado no dólar.",
+        "Como os Estados Unidos eram a maior economia e o maior credor do mundo, o plano americano prevaleceu em linhas gerais, com concessões às ideias de Keynes."
+      ],
+      "question": "Por que o plano americano venceu o de Keynes?",
+      "bridge": "Os princípios mostram como o sistema funcionava.",
+      "sourceIds": [
+        "src-wiki-topic-acordos-de-bretton-woods",
+        "src-wiki-topic-john-maynard-keynes",
+        "src-wiki-topic-segunda-guerra-mundial"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-john-maynard-keynes"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "No sistema de Bretton Woods, cada país fixava o valor de sua moeda em relação ao dólar, e o dólar era conversível em ouro a 35 dólares por onça. Ajustes no câmbio eram permitidos apenas em casos de desequilíbrio fundamental, com consulta ao FMI.",
+        "Os países podiam desvalorizar ou valorizar suas moedas em até dez por cento sem autorização, mas ajustes maiores exigiam consulta ao Fundo, regra que buscava evitar as desvalorizações competitivas dos anos 1930.",
+        "Os países podiam controlar a entrada e a saída de capitais, para proteger suas políticas de emprego e crescimento da especulação financeira. O FMI emprestaria recursos a países com dificuldades no balanço de pagamentos, e o banco financiaria a reconstrução e o desenvolvimento.",
+        "O cientista político John Ruggie chamou esse arranjo de liberalismo embutido: comércio internacional mais aberto, combinado com Estados de bem-estar e políticas keynesianas internas."
+      ],
+      "question": "É possível ter comércio aberto e controle de capitais ao mesmo tempo?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": [
+        "src-wiki-topic-acordos-de-bretton-woods",
+        "src-wiki-topic-fundo-monetario-internacional",
+        "src-wiki-topic-banco-mundial"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-fundo-monetario-internacional", "wiki-topic-banco-mundial"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Padrão-ouro é o sistema em que as moedas são conversíveis em ouro a uma taxa fixa. Câmbio fixo é a taxa estável entre moedas, mantida pelos bancos centrais. Câmbio flutuante é a taxa determinada pelo mercado.",
+        "Dilema de Triffin, formulado pelo economista Robert Triffin, descreve a contradição do sistema: para abastecer o mundo de dólares, os Estados Unidos precisavam ter déficits, mas os déficits minavam a confiança na conversibilidade do dólar em ouro.",
+        "GATT, o Acordo Geral de Tarifas e Comércio, de 1947, completou a arquitetura com rodadas de redução de tarifas e deu origem, em 1995, à Organização Mundial do Comércio."
+      ],
+      "question": "Por que o sucesso do dólar como moeda mundial ameaçava o próprio sistema?",
+      "bridge": "A cronologia acompanha a trajetória do sistema.",
+      "sourceIds": ["src-wiki-topic-acordos-de-bretton-woods"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "O sistema começou a funcionar plenamente no fim dos anos 1950, quando as moedas europeias se tornaram conversíveis. As décadas de 1950 e 1960 foram de crescimento acelerado, inflação baixa e expansão do comércio nos países ocidentais, os chamados anos dourados.",
+        "Na prática, a Europa e o Japão mantiveram controles de capitais e de câmbio por muitos anos, e a escassez de dólares no pós-guerra foi aliviada pelo Plano Marshall e pelos gastos militares americanos no exterior.",
+        "Nos anos 1960, os déficits americanos, ampliados pela Guerra do Vietnã e pelos programas sociais, fizeram crescer os dólares fora dos Estados Unidos e a desconfiança na conversibilidade. França e outros países passaram a trocar dólares por ouro.",
+        "Em agosto de 1971, o presidente Richard Nixon suspendeu a conversibilidade do dólar em ouro. Tentativas de reorganizar o câmbio fixo fracassaram, e a partir de 1973 as principais moedas passaram a flutuar."
+      ],
+      "question": "O fim de Bretton Woods foi decisão política ou imposição dos mercados?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": ["src-wiki-topic-acordos-de-bretton-woods", "src-wiki-topic-guerra-do-vietna"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "John Maynard Keynes liderou a delegação britânica e foi o principal intelectual da conferência; morreu em 1946, pouco depois da criação das instituições. Harry Dexter White, do Tesouro americano, foi o arquiteto do plano vencedor.",
+        "A delegação soviética participou da conferência, mas a União Soviética não ratificou os acordos, o que marcou desde o início a divisão econômica que a Guerra Fria aprofundaria.",
+        "Robert Triffin identificou a fragilidade estrutural do sistema. Economistas monetaristas, como Milton Friedman, defenderam o câmbio flutuante desde os anos 1950.",
+        "Economistas latino-americanos, como Raúl Prebisch, criticaram o pouco espaço dado aos problemas dos países exportadores de matérias-primas na ordem de Bretton Woods.",
+        "O Brasil participou da conferência de 1944 como um dos 44 países e tornou-se membro fundador do FMI e do Banco Mundial."
+      ],
+      "question": "O que Keynes perdeu e o que ganhou em Bretton Woods?",
+      "bridge": "As vertentes mostram as avaliações.",
+      "sourceIds": [
+        "src-wiki-topic-john-maynard-keynes",
+        "src-wiki-topic-milton-friedman",
+        "src-wiki-topic-acordos-de-bretton-woods"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Harry Dexter White e Robert Triffin aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-milton-friedman"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para defensores, Bretton Woods foi a base da prosperidade do pós-guerra, combinando estabilidade, comércio e políticas de pleno emprego. Para críticos, garantiu privilégios aos Estados Unidos, cuja moeda nacional funcionava como moeda mundial.",
+        "O político francês Valéry Giscard d’Estaing, então ministro das Finanças, chamou de privilégio exorbitante a capacidade dos Estados Unidos de financiar déficits com sua própria moeda, expressão que se tornou clássica nesse debate.",
+        "Países em desenvolvimento criticaram o pouco espaço que tinham nas instituições, cujo poder de voto dependia das cotas de capital, e as condições impostas pelo FMI em seus empréstimos.",
+        "Depois de 1971, surgiram propostas de um novo Bretton Woods, retomadas em crises como a de 2008, para reformar o sistema monetário internacional."
+      ],
+      "question": "O privilégio do dólar ainda existe?",
+      "bridge": "As experiências mostram os efeitos concretos.",
+      "sourceIds": [
+        "src-wiki-topic-acordos-de-bretton-woods",
+        "src-wiki-topic-fundo-monetario-internacional"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "O FMI e o Banco Mundial tornaram-se instituições centrais da economia global, com empréstimos, assistência técnica e programas de ajuste que geraram tanto apoio quanto protestos em países da América Latina, da África e da Ásia.",
+        "O Banco Mundial deslocou seu foco da reconstrução europeia para o financiamento de infraestrutura, agricultura e, depois, programas sociais em países em desenvolvimento, inclusive grandes obras no Brasil, como hidrelétricas e estradas.",
+        "No Brasil, acordos com o FMI marcaram crises como a da dívida externa nos anos 1980 e a de 1998 e 1999, e as condições exigidas, como cortes de gastos e juros altos, foram objeto de intenso debate político.",
+        "O fim do câmbio fixo abriu caminho à liberalização financeira das décadas seguintes, com maior mobilidade de capitais, crescimento do mercado financeiro global e crises cambiais frequentes."
+      ],
+      "question": "Por que os acordos com o FMI eram tão impopulares?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-fundo-monetario-internacional", "src-wiki-topic-globalizacao"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-globalizacao"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O principal debate é sobre a relação entre o sistema e o crescimento do pós-guerra: foi Bretton Woods que garantiu a prosperidade, ou a reconstrução, o avanço tecnológico e o Plano Marshall foram mais importantes?",
+        "Alguns economistas apontam que o crescimento do pós-guerra também se explica pela reconstrução, pela incorporação de tecnologias e pela migração do campo para as cidades, fatores independentes do arranjo monetário.",
+        "Outro debate trata do fim do sistema: inevitável, por causa do dilema de Triffin, ou resultado de escolhas políticas americanas diante da Guerra do Vietnã e da inflação.",
+        "Discute-se até hoje o balanço entre os benefícios da estabilidade cambial e as dificuldades da dependência de uma única moeda nacional como reserva mundial."
+      ],
+      "question": "Que lições Bretton Woods oferece para a economia global atual?",
+      "bridge": "O capítulo seguinte liga o sistema a outras leituras.",
+      "sourceIds": ["src-wiki-topic-acordos-de-bretton-woods"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "Bretton Woods dialoga com a escola keynesiana e com a Segunda Guerra Mundial, com o Plano Marshall e a Guerra Fria, com a globalização e o neoliberalismo e com a história das crises da dívida e do Plano Real no Brasil.",
+        "Liga-se também à União Europeia, que criou depois sua própria moeda comum."
+      ],
+      "question": "O euro resolveu o dilema que Bretton Woods não resolveu?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-conceito-plano-marshall", "src-wiki-topic-neoliberalismo"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-acordos-de-bretton-woods"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "A batalha de Bretton Woods, de Benn Steil, reconstitui a disputa entre Keynes e White. Histórias do sistema monetário internacional, como a de Barry Eichengreen, explicam a trajetória do padrão-ouro ao câmbio flutuante.",
+        "Os textos de Keynes sobre a união de compensação mostram a alternativa que não prevaleceu."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [
+        "src-wiki-topic-acordos-de-bretton-woods",
+        "src-wiki-topic-john-maynard-keynes"
+      ],
+      "review": null,
+      "gap": "Edições brasileiras de Steil e Eichengreen aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre os Acordos de Bretton Woods, Keynes, Milton Friedman, o FMI, o Banco Mundial, a Segunda Guerra Mundial, a Guerra do Vietnã, a globalização, o neoliberalismo e o Plano Marshall.",
+        "As avaliações sobre o sistema são apresentadas como debate entre economistas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-acordos-de-bretton-woods",
+            "src-wiki-topic-john-maynard-keynes",
+            "src-wiki-topic-segunda-guerra-mundial",
+            "src-wiki-topic-fundo-monetario-internacional",
+            "src-wiki-topic-banco-mundial",
+            "src-wiki-topic-guerra-do-vietna",
+            "src-wiki-topic-milton-friedman",
+            "src-wiki-topic-globalizacao",
+            "src-wiki-conceito-plano-marshall",
+            "src-wiki-topic-neoliberalismo"
+          ]
+        }
+      ]
+    }
+  ]
+}

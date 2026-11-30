@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-greve-de-crime-a-direito",
+  "slug": "greve-de-crime-a-direito",
+  "kind": "historico",
+  "title": "Greve: de crime a direito",
+  "question": "Como a paralisação coletiva do trabalho deixou de ser crime e se tornou um direito reconhecido, e com que limites?",
+  "deck": "Da greve ao sindicalismo, ao sindicalismo revolucionário e ao trabalhismo, seis paradas acompanham a história da greve como arma e como direito.",
+  "summary": "O percurso segue a greve desde o século XIX, quando era tratada como crime, passa pela greve geral como estratégia revolucionária do sindicalismo francês, pelo controle estatal das greves no Brasil de Vargas e chega ao reconhecimento do direito de greve pela Constituição de 1988 e à lei de 1989 que o regulamenta.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-greve",
+      "title": "Greve: a interrupção coletiva do trabalho",
+      "reason": "Apresenta a greve como meio de pressão sobre empregadores e governos e sua passagem de crime a direito entre os séculos XIX e XX.",
+      "question": "Por que os Estados passaram a reconhecer a greve como direito?",
+      "destination": {
+        "type": "leitura",
+        "slug": "greve"
+      },
+      "justification": "Abre pelo conceito central do percurso.",
+      "sourceIds": [
+        "src-gr-britannica-strike"
+      ]
+    },
+    {
+      "id": "leitura-sindicalismo",
+      "title": "Sindicalismo: a organização por trás da greve",
+      "reason": "Retoma a formação dos sindicatos, que transformaram paralisações espontâneas em ação coletiva organizada.",
+      "question": "Que diferença faz a organização sindical para o resultado de uma greve?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sindicalismo"
+      },
+      "justification": "Mostra a organização que sustenta a greve.",
+      "contextEntityId": "wiki-topic-sindicalismo",
+      "sourceIds": [
+        "src-gr-britannica-strike"
+      ]
+    },
+    {
+      "id": "leitura-sindicalismo-revolucionario",
+      "title": "Sindicalismo revolucionário: a greve geral",
+      "reason": "Examina a corrente que fez da greve geral o meio da emancipação dos trabalhadores, forte no movimento operário brasileiro da Primeira República, como na greve de 1917 em São Paulo.",
+      "question": "Por que a greve geral foi vista como alternativa à conquista eleitoral do poder?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sindicalismo-revolucionario"
+      },
+      "justification": "Mostra a greve como estratégia revolucionária.",
+      "contextEntityId": "wiki-topic-sindicalismo-revolucionario",
+      "sourceIds": [
+        "src-gr-cpdoc-1917"
+      ]
+    },
+    {
+      "id": "leitura-trabalhismo",
+      "title": "Trabalhismo: a greve sob controle do Estado",
+      "reason": "Situa o enquadramento dos sindicatos pelo Estado na Era Vargas, que restringiu as greves e canalizou os conflitos para a Justiça do Trabalho.",
+      "question": "Que efeito teve a tutela estatal sobre o direito de greve no Brasil?",
+      "destination": {
+        "type": "leitura",
+        "slug": "trabalhismo"
+      },
+      "justification": "Mostra a resposta estatal à greve.",
+      "contextEntityId": "wiki-topic-trabalhismo",
+      "sourceIds": [
+        "src-gr-clt"
+      ]
+    },
+    {
+      "id": "leitura-constituicao-1988",
+      "title": "Constituição de 1988: o direito de greve",
+      "reason": "Fecha com o reconhecimento do direito de greve na Constituição de 1988 e sua regulamentação pela Lei 7.783 de 1989, que definiu atividades essenciais e limites.",
+      "question": "Que limites a lei impõe ao direito de greve nos serviços essenciais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "constituicao-brasileira-de-1988"
+      },
+      "justification": "Mostra o direito de greve na ordem democrática.",
+      "sourceIds": [
+        "src-gr-lei-7783",
+        "src-gr-constituicao-1988"
+      ]
+    },
+    {
+      "id": "parada-estado-de-direito",
+      "title": "Da garantia constitucional ao exercício da greve",
+      "reason": "Usa o texto constitucional e a lei de 1989 para distinguir a garantia do direito das regras sobre como exercê-lo.",
+      "question": "Que diferença existe entre reconhecer uma greve como direito e regular suas condições de exercício?",
+      "destination": {
+        "type": "leitura",
+        "slug": "estado-de-direito"
+      },
+      "sourceIds": [
+        "src-gr-lei-7783",
+        "src-gr-constituicao-1988"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-greve-1917",
+      "fromStop": "leitura-sindicalismo-revolucionario",
+      "title": "Greve geral de 1917",
+      "reason": "Apresenta a paralisação de julho de 1917 em São Paulo, iniciada em fábricas têxteis.",
+      "question": "O que a greve de 1917 obteve?",
+      "destination": {
+        "type": "verbete",
+        "slug": "greve-geral-de-1917"
+      },
+      "convergesAt": "leitura-trabalhismo"
+    },
+    {
+      "id": "ramo-lula",
+      "fromStop": "leitura-trabalhismo",
+      "title": "Lula e as greves do ABC",
+      "reason": "Abre a leitura sobre o metalúrgico que liderou as greves do ABC no fim dos anos 1970, ainda sob a ditadura.",
+      "question": "Por que as greves do ABC tiveram tanto peso político na abertura?",
+      "destination": {
+        "type": "leitura",
+        "slug": "luiz-inacio-lula-da-silva"
+      },
+      "exit": "Saída para a leitura sobre Lula."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1917, 1943, 1978–1980, 1988 e 1989."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
+      "reason": "Reúne sindicatos e centrais sindicais registrados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
+      "reason": "Dá acesso às leis e constituições citadas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-gr-britannica-strike",
+      "title": "Encyclopædia Britannica — Strike (industrial relations)",
+      "url": "https://www.britannica.com/topic/strike-industrial-relations"
+    },
+    {
+      "id": "src-gr-cpdoc-1917",
+      "title": "FGV CPDOC — Greve Geral de 1917 em São Paulo",
+      "url": "https://cpdoc.fgv.br/sites/default/files/verbetes/primeira-republica/GREVE%20GERAL%20DE%201917%20EM%20S%C3%83O%20PAULO.pdf"
+    },
+    {
+      "id": "src-gr-clt",
+      "title": "Brasil — Decreto-Lei nº 5.452, de 1º de maio de 1943 (Consolidação das Leis do Trabalho)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto-lei/Del5452.htm"
+    },
+    {
+      "id": "src-gr-lei-7783",
+      "title": "Brasil — Lei nº 7.783, de 28 de junho de 1989 (dispõe sobre o exercício do direito de greve — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l7783.htm"
+    },
+    {
+      "id": "src-gr-constituicao-1988",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+  ]
+}

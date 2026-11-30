@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-bloco-sovietico-em-crise",
+  "slug": "bloco-sovietico-em-crise",
+  "kind": "historico",
+  "title": "O bloco soviético em crise: Budapeste, Praga e o fim",
+  "question": "Por que as tentativas de reformar os regimes comunistas do Leste Europeu foram esmagadas em 1956 e 1968 e triunfaram em 1989?",
+  "deck": "Da Revolução Húngara de 1956 à Primavera de Praga de 1968 e à dissolução da União Soviética, seis paradas acompanham as crises do bloco soviético até seu colapso.",
+  "summary": "O percurso compara três momentos: o levante húngaro esmagado pelo Exército Vermelho em novembro de 1956, a experiência do socialismo com rosto humano interrompida pela invasão do Pacto de Varsóvia em agosto de 1968 e as revoluções de 1989, que Moscou não reprimiu e que abriram caminho à dissolução da União Soviética em 1991.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "verbete-stalinismo",
+      "title": "Stalinismo e a desestalinização",
+      "reason": "Retoma o sistema imposto ao Leste Europeu depois de 1945 e a crítica de Khrushchov a Stalin em 1956, que abriu expectativas de mudança em todo o bloco.",
+      "question": "Por que a desestalinização encorajou movimentos que Moscou depois reprimiu?",
+      "destination": {
+        "type": "verbete",
+        "slug": "stalinismo"
+      },
+      "justification": "Abre pelo modelo contra o qual os reformistas se levantaram.",
+      "contextEntityId": "wiki-topic-stalinismo",
+      "sourceIds": ["src-bs-britannica-stalinism"]
+    },
+    {
+      "id": "leitura-khrushchov",
+      "title": "A desestalinização e seus limites",
+      "reason": "Acompanha o questionamento do legado de Stalin dentro da direção soviética antes da revolta húngara.",
+      "question": "Em que medida criticar Stalin abria espaço para mudanças fora de Moscou?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nikita-khrushchov"
+      },
+      "sourceIds": ["src-bs-britannica-stalinism"]
+    },
+    {
+      "id": "leitura-revolucao-hungara",
+      "title": "Revolução Húngara de 1956",
+      "reason": "Acompanha o levante de estudantes e trabalhadores contra o regime stalinista, o governo de Imre Nagy, o anúncio da saída do Pacto de Varsóvia e a intervenção soviética de 4 de novembro.",
+      "question": "Por que a saída do Pacto de Varsóvia foi o limite que Moscou não tolerou?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-hungara-de-1956"
+      },
+      "justification": "Primeira grande revolta esmagada pelo Exército Vermelho.",
+      "sourceIds": ["src-bs-britannica-hungarian-revolution", "src-bs-britannica-nagy"]
+    },
+    {
+      "id": "leitura-primavera-de-praga",
+      "title": "Primavera de Praga (1968)",
+      "reason": "Examina a reforma liderada por Alexander Dubček, que aboliu a censura e prometeu um socialismo com rosto humano, até a invasão das tropas do Pacto de Varsóvia em agosto de 1968.",
+      "question": "Em que a Primavera de Praga diferia da revolução húngara e por que teve o mesmo fim?",
+      "destination": {
+        "type": "leitura",
+        "slug": "primavera-de-praga"
+      },
+      "justification": "Segunda tentativa de reforma, desta vez conduzida pelo próprio partido comunista.",
+      "sourceIds": ["src-bs-britannica-prague-spring", "src-bs-britannica-dubcek"]
+    },
+    {
+      "id": "leitura-partido-sovietico",
+      "title": "O partido diante das reformas",
+      "reason": "Distingue as reformas conduzidas no centro do poder soviético do processo pelo qual o partido perdeu o monopólio político.",
+      "question": "Como a mudança das regras políticas afetou a capacidade de o partido dirigir a União?",
+      "destination": {
+        "type": "leitura",
+        "slug": "partido-comunista-da-uniao-sovietica"
+      },
+      "sourceIds": ["src-bs-britannica-gorbachev"]
+    },
+    {
+      "id": "leitura-dissolucao-urss",
+      "title": "Dissolução da União Soviética",
+      "reason": "Acompanha as reformas de Gorbatchov, as revoluções de 1989 no Leste Europeu, que a União Soviética não reprimiu, e a dissolução do país em dezembro de 1991.",
+      "question": "Por que Moscou não interveio em 1989 como havia feito em 1956 e 1968?",
+      "destination": {
+        "type": "leitura",
+        "slug": "dissolucao-da-uniao-sovietica"
+      },
+      "justification": "Fecha com o desfecho das crises do bloco.",
+      "sourceIds": ["src-bs-britannica-gorbachev"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-desestalinizacao",
+      "fromStop": "verbete-stalinismo",
+      "title": "Desestalinização",
+      "reason": "Apresenta o processo aberto pelo discurso secreto de Khrushchov no XX Congresso do Partido Comunista da União Soviética, em 1956.",
+      "question": "Até onde foi a desestalinização na União Soviética e no bloco?",
+      "destination": {
+        "type": "verbete",
+        "slug": "desestalinizacao"
+      },
+      "convergesAt": "leitura-revolucao-hungara"
+    },
+    {
+      "id": "ramo-bloco-aos-nao-alinhados",
+      "fromStop": "leitura-primavera-de-praga",
+      "title": "Soberania fora dos blocos",
+      "reason": "Usa o não alinhamento como contraste para avaliar os limites de autonomia dentro do bloco soviético.",
+      "question": "Que recursos um Estado tinha para defender autonomia dentro ou fora de uma aliança militar?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nao-alinhados"
+      },
+      "convergesAt": "leitura-dissolucao-urss"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1956, 1968, 1989 e 1991."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
+      "reason": "Reúne os regimes comunistas do Leste Europeu registrados no acervo."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso aos dirigentes reformistas e soviéticos citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-bs-britannica-stalinism",
+      "title": "Encyclopædia Britannica — Stalinism",
+      "url": "https://www.britannica.com/topic/Stalinism"
+    },
+    {
+      "id": "src-bs-britannica-hungarian-revolution",
+      "title": "Encyclopædia Britannica — Hungarian Revolution",
+      "url": "https://www.britannica.com/event/Hungarian-Revolution-1956"
+    },
+    {
+      "id": "src-bs-britannica-nagy",
+      "title": "Encyclopædia Britannica — Imre Nagy",
+      "url": "https://www.britannica.com/biography/Imre-Nagy"
+    },
+    {
+      "id": "src-bs-britannica-prague-spring",
+      "title": "Encyclopædia Britannica — Prague Spring",
+      "url": "https://www.britannica.com/event/Prague-Spring"
+    },
+    {
+      "id": "src-bs-britannica-dubcek",
+      "title": "Encyclopædia Britannica — Alexander Dubček",
+      "url": "https://www.britannica.com/biography/Alexander-Dubcek"
+    },
+    {
+      "id": "src-bs-britannica-gorbachev",
+      "title": "Encyclopædia Britannica — Mikhail Gorbachev",
+      "url": "https://www.britannica.com/biography/Mikhail-Gorbachev"
+    }
+  ]
+}

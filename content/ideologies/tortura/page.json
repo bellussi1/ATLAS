@@ -1,0 +1,359 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-tortura",
+  "slug": "tortura",
+  "kind": "conceito",
+  "classificationNote": "Leitura preparada na Onda 43 ([conferência de IA]). Tortura, da prática judicial antiga à proibição internacional e ao caso brasileiro; sem revisão humana.",
+  "title": "Tortura",
+  "kicker": "Violação absoluta de direitos",
+  "summary": "A tortura é a imposição deliberada de dor física ou psicológica para punir, intimidar ou obter confissões; prática antiga dos sistemas judiciais, foi condenada pelo Iluminismo, proibida pelo direito internacional depois de 1945 e mesmo assim persistiu em ditaduras, guerras e prisões, inclusive no Brasil.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 43 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Tortura é a imposição de dor física ou psicológica a uma pessoa, com crueldade, para intimidar, punir ou obter informações e confissões. Constitui uma grave violação dos direitos humanos.",
+        "Por grande parte da história, foi usada como instrumento legal dos sistemas judiciais e penais, e a pena capital foi muitas vezes deliberadamente dolorosa.",
+        "Depois da Segunda Guerra Mundial, a tortura foi proibida pelo direito internacional em quaisquer circunstâncias. Ainda assim, a prática persiste, muitas vezes encoberta por definições imprecisas nas legislações locais.",
+        "No Brasil, a tortura foi usada sistematicamente contra opositores durante a ditadura militar e continua a ser denunciada em delegacias e prisões."
+      ],
+      "question": "Por que uma prática proibida em todo o mundo persiste?",
+      "bridge": "O capítulo seguinte volta à história da tortura judicial.",
+      "sourceIds": ["src-wiki-topic-tortura", "src-wiki-topic-direitos-humanos"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-direitos-humanos"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "No direito romano e nos sistemas judiciais europeus da Idade Média e da época moderna, a tortura era um meio legal de obter a confissão, considerada a rainha das provas. Tribunais eclesiásticos e laicos a regulamentavam em detalhe.",
+        "As punições públicas, com mutilações, açoites e execuções dolorosas, eram espetáculos destinados a mostrar o poder do soberano e a intimidar a população.",
+        "Na Inglaterra, as penas cruéis e incomuns foram abolidas pela Declaração de Direitos de 1689. No século XVIII, pensadores iluministas, como Cesare Beccaria, argumentaram que a tortura era injusta e ineficaz, porque fazia inocentes fracos confessarem e permitia que culpados fortes resistissem, e vários Estados europeus a aboliram."
+      ],
+      "question": "Por que o Iluminismo condenou a tortura?",
+      "bridge": "Os princípios mostram os fundamentos da proibição.",
+      "sourceIds": ["src-wiki-topic-tortura", "src-wiki-topic-iluminismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-iluminismo"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O fundamento da proibição é a dignidade humana: nenhuma pessoa pode ser reduzida a objeto de sofrimento para servir aos fins do Estado ou de outras pessoas.",
+        "A proibição da tortura é absoluta no direito internacional: não admite exceções, nem em guerra, nem em emergência, nem diante de ameaças à segurança.",
+        "Também são proibidos os tratamentos cruéis, desumanos ou degradantes, e provas obtidas sob tortura não podem ser usadas em processos judiciais.",
+        "Os Estados têm o dever de prevenir, investigar e punir a tortura, e de reparar as vítimas, inclusive quando praticada por agentes públicos."
+      ],
+      "question": "Uma proibição pode ser absoluta?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": [
+        "src-wiki-topic-tortura",
+        "src-wiki-topic-declaracao-universal-dos-direitos-humanos"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-declaracao-universal-dos-direitos-humanos"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Tortura judicial era a tortura regulada por lei para obter confissões. Tortura política é a usada por Estados contra opositores. Tratamento cruel, desumano ou degradante designa formas de violência que não chegam a ser tortura, mas também são proibidas.",
+        "Desaparecimento forçado é a prisão de uma pessoa por agentes do Estado seguida da negação de seu paradeiro, frequentemente associada à tortura e ao assassinato.",
+        "Crime imprescritível e inafiançável é a classificação dada pela Constituição brasileira de 1988 à tortura, ao lado do racismo e do terrorismo, o que significa que não admite fiança nem anistia segundo o texto constitucional."
+      ],
+      "question": "A anistia pode alcançar torturadores?",
+      "bridge": "A cronologia acompanha a proibição internacional.",
+      "sourceIds": ["src-wiki-topic-tortura", "src-wiki-topic-constituicao-brasileira-de-1988"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-constituicao-brasileira-de-1988"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "No século XX, a tortura voltou em larga escala com os regimes totalitários, as polícias políticas e as guerras coloniais, como a guerra da Argélia, em que o exército francês a usou sistematicamente.",
+        "A tortura foi proibida pela Terceira Convenção de Genebra, de 1929, para prisioneiros de guerra. A Declaração Universal dos Direitos Humanos, de 1948, marcou o reconhecimento, ao menos formal, da proibição, embora seu efeito prático tenha sido limitado.",
+        "Em 10 de dezembro de 1984, a Assembleia Geral das Nações Unidas adotou a Convenção contra a Tortura, que o Brasil ratificou em 28 de setembro de 1989. Em 1997, uma lei brasileira definiu o crime de tortura.",
+        "No século XXI, o uso de técnicas de interrogatório consideradas tortura por forças americanas em prisões como Abu Ghraib e Guantánamo, depois dos atentados de 2001, reabriu o debate internacional."
+      ],
+      "question": "Por que democracias voltaram a torturar depois de 2001?",
+      "bridge": "O capítulo seguinte apresenta críticos e testemunhas.",
+      "sourceIds": [
+        "src-wiki-topic-tortura",
+        "src-wiki-topic-guerra-de-independencia-argelina",
+        "src-wiki-topic-ataques-de-11-de-setembro-de-2001"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-guerra-de-independencia-argelina",
+            "wiki-topic-ataques-de-11-de-setembro-de-2001"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Cesare Beccaria, em Dos delitos e das penas, de 1764, fez a crítica clássica da tortura judicial. O filósofo Michel Foucault, em Vigiar e punir, analisou a passagem dos suplícios públicos para a disciplina das prisões modernas.",
+        "O escritor francês Henri Alleg, torturado na Argélia, denunciou a prática em A tortura. A filósofa Hannah Arendt e o escritor Jean Améry, sobrevivente da tortura nazista, refletiram sobre seus efeitos sobre a pessoa e a confiança no mundo.",
+        "No Brasil, dom Paulo Evaristo Arns e o pastor Jaime Wright coordenaram o projeto Brasil: nunca mais, que documentou a tortura na ditadura a partir de processos da Justiça Militar."
+      ],
+      "question": "O que os sobreviventes revelam sobre a tortura?",
+      "bridge": "As vertentes mostram os debates.",
+      "sourceIds": ["src-wiki-topic-tortura"],
+      "review": null,
+      "gap": "Verbetes dedicados de Cesare Beccaria, Michel Foucault, Jean Améry, dom Paulo Evaristo Arns e do projeto Brasil: nunca mais aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "A posição dominante no direito internacional e na ética é a proibição absoluta, por razões morais e práticas: a tortura degrada vítimas e torturadores, produz informações falsas e corrompe as instituições.",
+        "Alguns autores discutiram cenários hipotéticos, como o da bomba-relógio, em que torturar um suspeito poderia salvar muitas vidas. Críticos respondem que esses cenários são irreais e abrem caminho para a generalização da prática.",
+        "Organizações de defesa dos direitos humanos afirmam que vários Estados continuam a usar a tortura, inclusive para obter confissões, como denunciado no caso da China, e que a prática persiste em democracias, sobretudo contra pobres e presos.",
+        "Pesquisas sobre torturadores mostram que muitos eram pessoas comuns treinadas e protegidas por instituições, o que indica que a prática depende de estruturas hierárquicas, de ideologias que desumanizam o inimigo e da garantia de impunidade."
+      ],
+      "question": "O cenário da bomba-relógio justifica alguma exceção?",
+      "bridge": "As experiências mostram o caso brasileiro.",
+      "sourceIds": ["src-wiki-topic-tortura", "src-wiki-topic-direitos-humanos"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "Na escravidão, a tortura e os castigos físicos foram práticas cotidianas contra pessoas escravizadas no Brasil, com instrumentos de suplício presentes em fazendas e cidades.",
+        "No Império e na Primeira República, a polícia e as prisões também recorreram a castigos e torturas contra pobres, ex-escravizados e trabalhadores, prática que a historiografia relaciona à herança escravista.",
+        "Durante a ditadura militar, especialmente depois do AI-5, a tortura foi usada sistematicamente contra presos políticos em órgãos como o DOI-Codi. A Comissão Nacional da Verdade, em 2014, reconheceu centenas de mortos e desaparecidos e apontou responsáveis.",
+        "Em 2008, a Justiça paulista reconheceu, em ação civil movida por vítimas, o coronel Carlos Alberto Brilhante Ustra como torturador. A Lei da Anistia, porém, impediu a punição criminal dos agentes do regime, tema questionado pela Corte Interamericana de Direitos Humanos.",
+        "Na democracia, denúncias de tortura em delegacias, presídios e unidades de internação de adolescentes continuam frequentes, e em 2013 foi criado um sistema nacional de prevenção e combate à tortura."
+      ],
+      "question": "Por que a tortura não desapareceu com o fim da ditadura?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": [
+        "src-wiki-topic-doi-codi",
+        "src-wiki-topic-comissao-nacional-da-verdade",
+        "src-wiki-topic-lei-da-anistia"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-doi-codi",
+            "wiki-topic-comissao-nacional-da-verdade",
+            "wiki-topic-lei-da-anistia"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata da responsabilização: torturadores de ditaduras devem ser julgados mesmo depois de leis de anistia? Argentina e Chile julgaram militares; o Brasil manteve a anistia, confirmada pelo Supremo Tribunal Federal em 2010.",
+        "Em 2010, a Corte Interamericana de Direitos Humanos, no caso da Guerrilha do Araguaia, considerou a anistia brasileira incompatível com a Convenção Americana para crimes como tortura e desaparecimento forçado, criando tensão com a decisão do STF.",
+        "O segundo trata da eficácia: estudos e relatórios de inteligência indicam que a tortura produz informações pouco confiáveis, ao contrário do que sustentam seus defensores.",
+        "Um relatório do Senado americano de 2014 sobre o programa de interrogatórios da agência de inteligência dos Estados Unidos concluiu que os métodos usados não produziram informações decisivas que não pudessem ser obtidas de outra forma.",
+        "O terceiro trata da memória: a exaltação pública de torturadores por líderes políticos gerou forte reação de vítimas, familiares e entidades de direitos humanos, que a consideram apologia de crime.",
+        "Há ainda o debate sobre a violência policial cotidiana, que atinge sobretudo jovens negros e pobres e raramente é punida, o que mostra a distância entre a proibição legal e a prática."
+      ],
+      "question": "A anistia brasileira deve ser revista?",
+      "bridge": "O capítulo seguinte liga o tema a outras leituras.",
+      "sourceIds": ["src-wiki-topic-tortura", "src-wiki-topic-supremo-tribunal-federal"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "A tortura dialoga com os direitos humanos e o Estado de direito, com a ditadura militar brasileira, o AI-5 e a Lei da Anistia, com o golpe no Chile e a Operação Condor, com o Holocausto e o totalitarismo, com a escravidão e com a guerra da Argélia e a descolonização.",
+        "Liga-se também à Comissão Nacional da Verdade e ao debate sobre memória."
+      ],
+      "question": "O que a Comissão Nacional da Verdade revelou?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-operacao-condor", "src-wiki-topic-ditadura-militar-brasileira"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-tortura"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Brasil: nunca mais, publicado em 1985, documenta a tortura na ditadura brasileira. O relatório da Comissão Nacional da Verdade, de 2014, é a principal investigação oficial.",
+        "Dos delitos e das penas, de Beccaria, e Vigiar e punir, de Foucault, são clássicos sobre a punição. Os textos de Jean Améry tratam da experiência das vítimas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-comissao-nacional-da-verdade"],
+      "review": null,
+      "gap": "Referências completas de Brasil: nunca mais, Beccaria, Foucault e Améry aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre tortura, direitos humanos, Iluminismo, Declaração Universal, Constituição de 1988, guerra da Argélia, ataques de 11 de setembro, DOI-Codi, Comissão Nacional da Verdade, Lei da Anistia, STF, Operação Condor e ditadura militar.",
+        "Os números de vítimas seguem os relatórios oficiais, e os debates são atribuídos a seus participantes."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-tortura",
+            "src-wiki-topic-direitos-humanos",
+            "src-wiki-topic-iluminismo",
+            "src-wiki-topic-declaracao-universal-dos-direitos-humanos",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-guerra-de-independencia-argelina",
+            "src-wiki-topic-ataques-de-11-de-setembro-de-2001",
+            "src-wiki-topic-doi-codi",
+            "src-wiki-topic-comissao-nacional-da-verdade",
+            "src-wiki-topic-lei-da-anistia",
+            "src-wiki-topic-supremo-tribunal-federal",
+            "src-wiki-topic-operacao-condor",
+            "src-wiki-topic-ditadura-militar-brasileira"
+          ]
+        }
+      ]
+    }
+  ]
+}

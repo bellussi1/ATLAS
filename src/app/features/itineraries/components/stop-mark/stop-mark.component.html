@@ -1,0 +1,13 @@
+<button
+  type="button"
+  class="stop-mark atlas-press"
+  [attr.aria-pressed]="read()"
+  (click)="toggled.emit()"
+>
+  <span class="stop-mark__box" aria-hidden="true">
+    @if (read()) {
+      <app-icon name="check" />
+    }
+  </span>
+  {{ (read() ? 'itinerary.stop.markedRead' : 'itinerary.stop.markRead') | t }}
+</button>

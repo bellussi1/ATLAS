@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-bobbio-democracia-e-direitos",
+  "slug": "bobbio-democracia-e-direitos",
+  "kind": "conceitual",
+  "title": "Norberto Bobbio: democracia, direitos e a distinção entre direita e esquerda",
+  "question": "O que é preciso para que uma democracia funcione, e o que ainda separa direita e esquerda?",
+  "deck": "De Norberto Bobbio à democracia, ao Estado de direito, aos direitos humanos e ao debate sobre direita e esquerda, seis paradas percorrem os temas de um dos principais teóricos da democracia do século XX.",
+  "summary": "O percurso parte da obra do filósofo italiano, que definiu a democracia como um conjunto de regras sobre quem decide e como, defendeu a proteção dos direitos humanos como condição da paz e da democracia e sustentou que a igualdade continua sendo o critério que distingue a esquerda da direita.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-bobbio",
+      "title": "Norberto Bobbio",
+      "reason": "Apresenta o filósofo italiano do direito e da política que defendeu a democracia como conjunto de regras e como ideal igualitário, estudou os direitos humanos e a distinção entre direita e esquerda.",
+      "question": "Por que Bobbio insistia numa definição procedimental da democracia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "norberto-bobbio"
+      },
+      "justification": "Abre pelo autor que organiza o percurso.",
+      "sourceIds": [
+        "src-bb-treccani"
+      ]
+    },
+    {
+      "id": "leitura-democracia",
+      "title": "Democracia: regras do jogo",
+      "reason": "Examina as condições da democracia representativa, como sufrágio, pluralismo e alternância, e os debates sobre suas promessas não cumpridas.",
+      "question": "Que promessas a democracia não conseguiu cumprir, segundo seus críticos e defensores?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia"
+      },
+      "justification": "Aplica a definição de Bobbio às democracias reais.",
+      "sourceIds": [
+        "src-bb-sep-democracy"
+      ]
+    },
+    {
+      "id": "leitura-democracia-direta",
+      "title": "Participação direta e representação",
+      "reason": "Compara a eleição de representantes com os mecanismos em que cidadãos decidem questões específicas.",
+      "question": "Que decisão cabe ao eleitor num referendo e que decisão cabe a um representante eleito?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia-direta"
+      },
+      "sourceIds": [
+        "src-bb-sep-democracy"
+      ]
+    },
+    {
+      "id": "leitura-estado-de-direito",
+      "title": "Estado de direito: o poder sob a lei",
+      "reason": "Retoma a ideia de que o poder deve estar subordinado à lei, condição para que as regras democráticas valham para todos.",
+      "question": "Pode haver democracia sem Estado de direito?",
+      "destination": {
+        "type": "leitura",
+        "slug": "estado-de-direito"
+      },
+      "justification": "Mostra a base jurídica da democracia.",
+      "sourceIds": [
+        "src-bb-sep-rule-of-law"
+      ]
+    },
+    {
+      "id": "leitura-direitos-civis",
+      "title": "O exercício dos direitos na prática",
+      "reason": "Leva a discussão sobre garantias democráticas à aplicação de direitos civis e à contestação de regras discriminatórias.",
+      "question": "Como decisões judiciais e mobilização pública podem tornar exigível um direito?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-civis"
+      },
+      "sourceIds": [
+        "src-dcs-brown"
+      ]
+    },
+    {
+      "id": "leitura-direitos-humanos",
+      "title": "Direitos humanos: fundamentar ou proteger",
+      "reason": "Fecha com a afirmação internacional dos direitos humanos a partir de 1948 e com o argumento de que o problema principal deixou de ser fundamentá-los e passou a ser protegê-los.",
+      "question": "Por que a proteção efetiva dos direitos se tornou o principal desafio depois de 1948?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-humanos"
+      },
+      "justification": "Mostra a dimensão internacional da obra.",
+      "contextEntityId": "wiki-topic-direitos-humanos",
+      "sourceIds": [
+        "src-bb-dudh"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-populismos",
+      "fromStop": "leitura-democracia",
+      "title": "Populismos",
+      "reason": "Abre a comparação com a crítica populista às regras e mediações que Bobbio considerava essenciais.",
+      "question": "Em que o populismo desafia a concepção procedimental de democracia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "populismos"
+      },
+      "exit": "Saída para a leitura sobre populismos."
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-direitos-humanos",
+      "title": "Rede: direitos e instituições",
+      "reason": "Mostra no grafo as relações em torno dos direitos humanos, das declarações e das instituições que os protegem.",
+      "question": "Que instituições o grafo liga aos direitos humanos?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-direitos-humanos"
+      },
+      "exit": "Saída para o grafo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
+      "reason": "Dá acesso a conceitos como igualdade, pluralismo e Estado de direito."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne filósofos e juristas citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite situar as correntes de direita e de esquerda discutidas por Bobbio."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-bb-treccani",
+      "title": "Enciclopedia Treccani — Norberto Bobbio",
+      "url": "https://www.treccani.it/enciclopedia/norberto-bobbio/"
+    },
+    {
+      "id": "src-bb-sep-democracy",
+      "title": "Tom Christiano e Sameer Bajaj — Democracy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/democracy/"
+    },
+    {
+      "id": "src-bb-sep-rule-of-law",
+      "title": "Jeremy Waldron e Kristen Rundle — The Rule of Law (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/rule-of-law/"
+    },
+    {
+      "id": "src-bb-dudh",
+      "title": "Nações Unidas — Declaração Universal dos Direitos Humanos (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "src-dcs-brown",
+      "title": "National Archives (EUA) — Brown v. Board of Education (1954)",
+      "url": "https://www.archives.gov/milestone-documents/brown-v-board-of-education"
+    }
+  ]
+}

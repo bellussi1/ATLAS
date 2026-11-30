@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "kind": "wikipedia-capture",
+  "tradition": "verbetes-citados",
+  "capturedAt": "2026-11-28T15:19:40.253Z",
+  "requests": [
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Teixeira_Mendes_(fil%C3%B3sofo)",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"73234290/b67e87dc-e925-11f1-a5d4-7552ae9d1cbc/view\"",
+      "sha256": "af22f3f24cacbb228621192ecb22775d7df298ea9da8cb173e082165ee031e37",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Caxias+%28Maranh%C3%A3o%29%7C5+de+janeiro%7C1855%7CRio+de+Janeiro%7C28+de+junho%7C1927%7CFil%C3%B3sofo%7CMatem%C3%A1tico%7CBrasil%7CBandeira+do+Brasil%7CProclama%C3%A7%C3%A3o+da+Rep%C3%BAblica+Brasileira%7CAugusto+Comte%7CPositivismo%7CReligi%C3%A3o+da+Humanidade%7CMiguel+Lemos%7CIgreja+Positivista+do+Brasil%7CConsolida%C3%A7%C3%A3o+das+Leis+do+Trabalho%7CGet%C3%BAlio+Vargas%7CAboli%C3%A7%C3%A3o+da+escravatura%7CProclama%C3%A7%C3%A3o+da+Rep%C3%BAblica+do+Brasil%7C1888+no+Brasil%7CConstitui%C3%A7%C3%A3o+brasileira+de+1824%7CBenjamin+Constant+%28militar%29%7CGoverno%7CVisconde+de+Ouro+Preto%7CCampo+de+Santana+%28Rio+de+Janeiro%29%7CDem%C3%A9trio+Ribeiro%7CBandeira+nacional%7CComte%7CBar%C3%A3o+do+Rio+Branco%7CI+Guerra+Mundial%7CRep%C3%BAblica+Velha%7CCemit%C3%A9rio+de+S%C3%A3o+Jo%C3%A3o+Batista+%28Rio+de+Janeiro%29%7CS%C3%A3o+Lu%C3%ADs+%28Maranh%C3%A3o%29%7CComplexo+Deodoro%7CJesus+Luz%7CPassa+ou+Repassa%7CAcademia+Maranhense+de+Letras%7CPortal%3ABiografias%7CPortal%3AMatem%C3%A1tica%7CPortal%3AFilosofia%7CPortal%3AMaranh%C3%A3o%7CPortal%3ABrasil&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "9dd3c88468ea66598e3fda517b19a288f13691e9fdeda79ba48df6b093b654ad",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Raimundo+Teixeira+Mendes&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "c00b0ca476698bccd18c935d696bafbaab4349e224ee06d6516a17b18e8a6ad2",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1063239%7CQ1620908%7CQ53617407%7CQ18635222%7CQ71758646%7CQ66591985%7CQ71550118%7CQ110678372%7CQ63344712%7CQ309314%7CQ192276%7CQ21855572%7CQ4373292%7CQ80091%7CQ1207505%7CQ2091629%7CQ101079448%7CQ141256417%7CQ732577%7CQ17537576%7CQ194980%7CQ106213450%7CQ110879282%7CQ110910970%7CQ20937557%7CQ4671277%7CQ38723%7CQ3914%7CQ955824%7CQ497893%7CQ327333%7CQ14204246%7CQ17442446%7CQ51728742%7CQ1156854%7CQ15474042%7CQ58494026&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ee796a04a8352ed7f5ad31a447d4bb245326dbf4dba08fc4ccac0bf5866d8021",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1215083&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "05a4ae81e70806bc056bd81f33575531a817f15c5cf02cef6332b175faa042fd",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q141104744%7CQ3268571%7CQ2659904%7CQ1799794%7CQ121344523%7CQ5962346%7CQ137018865%7CQ124250988%7CQ108586636%7CQ141257229%7CQ141222791%7CQ141750035%7CQ141751599%7CQ123095572%7CQ141447415%7CQ135524358%7CQ138341612%7CQ573%7CQ138341156%7CQ3257686%7CQ123964505%7CQ18247357%7CQ23958852%7CQ7048977%7CQ141756718%7CQ714737%7CQ141756883%7CQ141681465%7CQ19868531%7CQ115490628%7CQ16889133%7CQ24017465%7CQ23959932%7CQ141749534%7CQ141523012%7CQ828962%7CQ140287352%7CQ110281945%7CQ211606%7CQ155076%7CQ1896989%7CQ28108%7CQ104098715%7CQ10541491%7CQ117023459%7CQ137022846%7CQ82794%7CQ1673271%7CQ180684%7CQ116505632&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ba9d19fb8602e1745986e3791662d3ae75c9d5596ea1d462f4c46504b971e721",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q16334295%7CQ110401222%7CQ5390013%7CQ811102%7CQ24398318%7CQ44539%7CQ17350442%7CQ1756157%7CQ1567259%7CQ185363%7CQ18340550%7CQ63718619%7CQ820655%7CQ846882%7CQ106706188%7CQ680655%7CQ7748%7CQ141594779%7CQ134602570%7CQ141444839%7CQ96116695%7CQ21146257%7CQ106559804%7CQ106668099%7CQ1639378%7CQ854457%7CQ131085629%7CQ811979%7CQ111415237%7CQ2015628%7CQ83620%7CQ2221906%7CQ137393561%7CQ13226383%7CQ35145743%7CQ338112%7CQ29457028%7CQ1462272%7CQ14660%7CQ80071%7CQ124867660%7CQ198%7CQ17524420%7CQ186081%7CQ19953632%7CQ96196009%7CQ19832712%7CQ618123%7CQ12131650%7CQ107715&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "a3b6834df4bf899c6ac61d7cca26bfac505dcb3a4212da4fc0f84a697a5b59ab",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q216200%7CQ627436%7CQ33104279%7CQ58778%7CQ142310010%7CQ134602526%7CQ142282822%7CQ141444832%7CQ96251598%7CQ142320397%7CQ24229398%7CQ142238051%7CQ488383%7CQ99527517%7CQ111972893%7CQ11908691%7CQ811430%7CQ386724%7CQ134301417%7CQ111414683%7CQ294440%7CQ137256103%7CQ2874718%7CQ137255322%7CQ96253971%7CQ137015716%7CQ27096213%7CQ141149247%7CQ12046615%7CQ121359%7CQ8205328%7CQ27096235%7CQ1165944%7CQ4430275%7CQ4502142%7CQ16686448%7CQ17335294%7CQ3695082%7CQ1272626%7CQ141152439%7CQ125092269%7CQ350604%7CQ1920219%7CQ15835236%7CQ17091170%7CQ21040055%7CQ124711104%7CQ135524362%7CQ96088545%7CQ52551684&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ad98e0c914ad34e81401a1508fa03afa8529c862094362382e18995b2a87fea7",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q21871294%7CQ795052%7CQ141164427%7CQ72638%7CQ729%7CQ2135465%7CQ134601860%7CQ111360549%7CQ3778211%7CQ134264207%7CQ15978631%7CQ55597235%7CQ141148364%7CQ595523%7CQ2145290%7CQ769620%7CQ646293%7CQ3249551%7CQ483247%7CQ921513%7CQ5193493%7CQ125542526%7CQ1914636%7CQ141131708%7CQ134601727%7CQ134261520%7CQ3622126%7CQ131733833%7CQ12910132%7CQ41176%7CQ1370598%7CQ697295%7CQ11862829%7CQ1047113%7CQ223393%7CQ2267856%7CQ30277550%7CQ47461344%7CQ7725634%7CQ186117%7CQ13406463%7CQ109542218%7CQ49848%7CQ1151067%7CQ141248195%7CQ112234259%7CQ3523102%7CQ2135536%7CQ4441297%7CQ421829&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "aaae57090d8b6d9bfbc1d94ab1003771b8088524fad50d053a05060a362c97ff",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q30337763%7CQ181175%7CQ123410660%7CQ3386703%7CQ1991596%7CQ1277572%7CQ322481%7CQ110562117%7CQ11578774%7CQ2431196%7CQ10301427%7CQ162633%7CQ1639780%7CQ4656150%7CQ118555179%7CQ17379835&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "bde588dd12f7af1ff0f39d3c983e4d7416912057b3bac814a3d39e32aa36e27c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q3184121%7CQ1549591%7CQ14795564%7CQ11188066%7CQ3186692%7CQ235687%7CQ174844%7CQ129268952%7CQ11187366%7CQ235673%7CQ12737077%7CQ16727193%7CQ28640%7CQ901%7CQ108289378%7CQ3624078%7CQ859563%7CQ6256%7CQ3449092%7CQ7995869%7CQ5%7CQ1387659%7CQ49773%7CQ3424401%7CQ16970%7CQ628967%7CQ2738074%7CQ18340514%7CQ7755%7CQ17197366%7CQ43229%7CQ895526%7CQ174782%7CQ22698%7CQ69506823%7CQ1128637%7CQ103495%7CQ11514315%7CQ3024240%7CQ39614%7CQ11500%7CQ15416%7CQ2093358%7CQ4663903&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "62dbef5ff8b7f3c0fc11ba787bc110c28f03f4f05d3fdd7b95bfabc286be75f4",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q56061%7CQ10374536%7CQ1048835%7CQ15284%7CQ12357832%7CQ192611%7CQ98966309%7CQ515%7CQ1190554%7CQ186408%7CQ116600668%7CQ205892%7CQ142194941%7CQ142195144%7CQ56290623%7CQ235729%7CQ1637706%7CQ7930989%7CQ486972%7CQ27554677%7CQ151885%7CQ937228%7CQ1807498%7CQ141250146%7CQ20826540%7CQ19478619%7CQ24017414%7CQ4164871%7CQ1650915%7CQ108300140%7CQ108289028%7CQ7275%7CQ183039%7CQ15617994%7CQ4835091%7CQ45382%7CQ10931%7CQ55983715%7CQ2250224%7CQ164509%7CQ154954%7CQ5891007%7CQ215627%7CQ12558574%7CQ110401282%7CQ3533467%7CQ2305441%7CQ2548752%7CQ1510761%7CQ24902509&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8d5bd4019d2c22cec01a7f5f313ece6cfa3213ec9c331961569f67e4eefe1ab9",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q997107%7CQ2202%7CQ7673%7CQ8678%7CQ2660%7CQ18110%7CQ4964182%7CQ170790%7CQ155%7CQ82194%7CQ2294549%7CQ12718%7CQ131015%7CQ1861716%7CQ10329810%7CQ10300201%7CQ5163323%7CQ156844%7CQ169390%7CQ9546995%7CQ2995067%7CQ973294%7CQ7188%7CQ932350%7CQ10353440%7CQ10265017%7CQ186516%7CQ1791364%7CQ361%7CQ2414171%7CQ5058741%7CQ28441%7CQ61002583%7CQ3808176%7CQ10345893%7CQ9570768%7CQ5364766%7CQ7778173%7CQ3290113%7CQ20124288%7CQ6062964&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "3debcdcd2dded14474f1915999432869daea8bdc318ab607ccf6b437c85556da",
+      "license": "CC0 1.0"
+    }
+  ]
+}

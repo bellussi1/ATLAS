@@ -1,4 +1,5 @@
 import { isUnlistedReading } from '@core/content/editorial/public-readings';
+import { DERIVED_READING_CONNECTIONS } from '@ideologies/data/reading-connections.generated';
 import type { IdeologyPage } from '@ideologies/models/ideology-page.schema';
 import type { MosaicPalette } from '@shared/ui/geometric-mosaic/mosaic-tiles';
 
@@ -39,7 +40,16 @@ export interface IdeologyReading {
 
 export interface ResolvedReadingConnection extends ReadingConnection {
   label: string;
+  /** Derived from a documented graph relation or a chapter, not from curation. */
+  derived?: boolean;
 }
+
+/**
+ * PAGE_STANDARD: a reading closes with 3 to 5 curated connections. Derived paths only top up a
+ * reading that has fewer than MIN_READING_CONNECTIONS curated ones; they never push past it.
+ */
+export const MIN_READING_CONNECTIONS = 3;
+export const MAX_READING_CONNECTIONS = 5;
 
 /**
  * Public readings. Publishing a reading adds one entry here and one in `published-ideologies.ts`;
@@ -1463,6 +1473,3980 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'descolonizacao',
+    label: 'Descolonização',
+    metaDescription:
+      'Descolonização: das independências asiáticas e africanas ao Movimento Não Alinhado, à Resolução 1514 da ONU e ao debate sobre neocolonialismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que estruturas coloniais as independências do século XX precisaram desmontar?',
+        reason:
+          'Recua à partilha imperial e aos mecanismos de dominação que a descolonização enfrentou.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Como a rivalidade entre Washington e Moscou moldou as lutas de libertação?',
+        reason: 'Mostra a disputa das superpotências por aliados entre os novos Estados.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'contraste',
+        question: 'O nacionalismo anticolonial é o mesmo nacionalismo dos Estados europeus?',
+        reason: 'Compara a nação como projeto de libertação e como projeto de expansão.',
+      },
+    ],
+  },
+  {
+    slug: 'republicanismo',
+    label: 'Republicanismo',
+    metaDescription:
+      'Republicanismo: coisa pública, virtude cívica e liberdade como não-dominação, de Roma e Maquiavel às revoluções atlânticas e à República brasileira.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Montesquieu e Rousseau reelaboraram a ideia de república?',
+        reason:
+          'Liga a tradição clássica às teorias do século XVIII sobre soberania e separação de poderes.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'aprofundamento',
+        question: 'O que a República brasileira de 1889 realizou do ideário republicano?',
+        reason:
+          'Examina a experiência brasileira entre o federalismo de 1891 e o domínio oligárquico.',
+      },
+      {
+        slug: 'liberalismo',
+        relation: 'contraste',
+        question: 'Liberdade como não-interferência ou como não-dominação?',
+        reason: 'Confronta as duas concepções de liberdade que estruturam o debate contemporâneo.',
+      },
+    ],
+  },
+  {
+    slug: 'anarcossindicalismo',
+    label: 'Anarcossindicalismo',
+    metaDescription:
+      'Anarcossindicalismo: ação direta, greve geral e autogestão, da Primeira Internacional à CNT espanhola e à greve geral de 1917 em São Paulo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'anarquismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que ideias anarquistas o sindicalismo revolucionário levou para as fábricas?',
+        reason: 'Volta à tradição de Proudhon, Bakunin e Kropotkin que formou a corrente.',
+      },
+      {
+        slug: 'sindicalismo',
+        relation: 'aprofundamento',
+        question: 'Como o anarcossindicalismo se diferenciou do sindicalismo reformista?',
+        reason: 'Situa a corrente na história mais ampla da organização dos trabalhadores.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question: 'Por que o sindicato oficial da Era Vargas rompeu com a tradição anarquista?',
+        reason: 'Contrasta a autonomia operária com o sindicalismo tutelado pelo Estado.',
+      },
+    ],
+  },
+  {
+    slug: 'tecnocracia',
+    label: 'Tecnocracia',
+    metaDescription:
+      'Tecnocracia: governo por especialistas, de Saint-Simon e do movimento dos anos 1930 aos economistas da ditadura brasileira e aos gabinetes técnicos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a burocracia moderna abriu espaço para o governo de especialistas?',
+        reason: 'Liga a tecnocracia à formação do Estado administrativo e à burocracia weberiana.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Por que o regime de 1964 apostou em economistas e planejadores?',
+        reason: 'Examina a aliança entre militares e tecnocratas no planejamento econômico.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'Quem deve decidir: especialistas ou cidadãos?',
+        reason: 'Confronta competência técnica e soberania popular.',
+      },
+    ],
+  },
+  {
+    slug: 'escola-keynesiana',
+    label: 'Escola keynesiana',
+    metaDescription:
+      'Escola keynesiana: demanda efetiva, política anticíclica e pleno emprego, da Grande Depressão ao pós-guerra, à estagflação e à crise de 2008.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que Keynes quis salvar o capitalismo de suas próprias crises?',
+        reason: 'Situa a teoria keynesiana na história das crises e das reformas do capitalismo.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'aprofundamento',
+        question: 'Como a política keynesiana sustentou o Estado de bem-estar europeu?',
+        reason: 'Mostra a aliança entre gestão da demanda e proteção social no pós-guerra.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'O que monetaristas e neoliberais criticaram no keynesianismo?',
+        reason: 'Confronta intervenção anticíclica e prioridade à estabilidade de preços.',
+      },
+    ],
+  },
+  {
+    slug: 'quilombismo',
+    label: 'Quilombismo',
+    metaDescription:
+      'Quilombismo: a filosofia política de Abdias Nascimento, do quilombo de Palmares à crítica da democracia racial e aos direitos quilombolas de 1988.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que heranças da escravidão o quilombismo pretende enfrentar?',
+        reason: 'Recua à escravidão atlântica e aos quilombos como forma de resistência.',
+      },
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        question:
+          'Como o pan-africanismo e as independências africanas influenciaram Abdias Nascimento?',
+        reason: 'Liga o quilombismo às lutas anticoloniais e ao pan-africanismo.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question: 'Como a Constituição de 1988 reconheceu os territórios quilombolas?',
+        reason: 'Mostra a tradução jurídica de parte das reivindicações do movimento negro.',
+      },
+    ],
+  },
+  {
+    slug: 'socialismo-libertario',
+    label: 'Socialismo libertário',
+    metaDescription:
+      'Socialismo libertário: autogestão, conselhos e democracia direta, de Déjacque e Bakunin a Kronstadt, à Revolução Espanhola, a Chomsky e a Bookchin.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'anarquismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que o socialismo libertário herda do anarquismo social?',
+        reason: 'Volta à tradição anarquista que forma a maior parte dessa família.',
+      },
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'aprofundamento',
+        question: 'Como sindicatos e conselhos poderiam gerir a economia sem Estado?',
+        reason: 'Mostra uma das estratégias organizativas mais influentes da corrente.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'divergencia',
+        question:
+          'Por que libertários e marxistas-leninistas divergiram sobre o Estado na transição?',
+        reason: 'Confronta autogestão imediata e ditadura do proletariado.',
+      },
+    ],
+  },
+  {
+    slug: 'ambientalismo',
+    label: 'Ambientalismo',
+    metaDescription:
+      'Ambientalismo: de Thoreau e Rachel Carson a Estocolmo 1972, Rio-92, Chico Mendes e ao Acordo de Paris, com vertentes, conquistas e controvérsias.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-industrial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a industrialização criou os problemas que o ambientalismo enfrenta?',
+        reason:
+          'Recua à transformação energética e produtiva que alterou a relação com a natureza.',
+      },
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'aprofundamento',
+        question: 'Como a crise climática redefiniu a agenda ambiental?',
+        reason: 'Aprofunda o debate sobre clima, desigualdade e responsabilidades históricas.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'contraste',
+        question: 'Comércio global e proteção ambiental são compatíveis?',
+        reason: 'Confronta integração econômica e limites ecológicos.',
+      },
+    ],
+  },
+  {
+    slug: 'ecossocialismo',
+    label: 'Ecossocialismo',
+    metaDescription:
+      'Ecossocialismo: de Marx e William Morris a Löwy e Kovel, a crítica ecológica do capitalismo e do produtivismo soviético e o planejamento democrático.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Há uma ecologia em Marx?',
+        reason: 'Volta às análises de Marx sobre trabalho, natureza e metabolismo social.',
+      },
+      {
+        slug: 'ambientalismo',
+        relation: 'aprofundamento',
+        question: 'O que o ecossocialismo critica no ambientalismo reformista?',
+        reason: 'Situa a corrente no campo mais amplo dos movimentos ecológicos.',
+      },
+      {
+        slug: 'capitalismo',
+        relation: 'contraste',
+        question: 'A acumulação de capital é compatível com limites ecológicos?',
+        reason: 'Confronta a dinâmica capitalista com a crítica ecossocialista.',
+      },
+    ],
+  },
+  {
+    slug: 'ecologia-profunda',
+    label: 'Ecologia profunda',
+    metaDescription:
+      'Ecologia profunda: Arne Næss, valor intrínseco da natureza, igualitarismo biocêntrico e as críticas de Bookchin, ecofeministas e do Sul Global.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ambientalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que distingue a ecologia profunda do ambientalismo reformista?',
+        reason: 'Situa a corrente no campo dos movimentos ecológicos.',
+      },
+      {
+        slug: 'ecossocialismo',
+        relation: 'divergencia',
+        question: 'A crise ecológica é questão de valores ou de estruturas econômicas?',
+        reason: 'Confronta biocentrismo e crítica marxista do capitalismo.',
+      },
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'aprofundamento',
+        question: 'Como a justiça climática responde às críticas feitas ao biocentrismo?',
+        reason: 'Aprofunda o debate sobre natureza, desigualdade e responsabilidades.',
+      },
+    ],
+  },
+  {
+    slug: 'islamismo',
+    label: 'Islamismo',
+    metaDescription:
+      'Islã e política: crenças, califados, sunitas e xiitas, Império Otomano, pan-islamismo, islã político contemporâneo e presença muçulmana no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como o islã político se relacionou com as lutas anticoloniais?',
+        reason: 'Liga a religião às independências e aos nacionalismos do século XX.',
+      },
+      {
+        slug: 'estado',
+        relation: 'continuidade',
+        question: 'Que relação o Estado moderno estabelece com a religião?',
+        reason: 'Situa o debate sobre secularização, teocracia e laicidade.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'Religião e soberania popular podem conviver?',
+        reason: 'Confronta modelos de legitimidade religiosa e democrática.',
+      },
+    ],
+  },
+  {
+    slug: 'peronismo',
+    label: 'Peronismo',
+    metaDescription:
+      'Peronismo: do 17 de outubro de 1945 ao justicialismo, a Evita, ao golpe de 1955, ao retorno de 1973 e às disputas entre suas vertentes.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'populismos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O peronismo é o caso exemplar do populismo latino-americano?',
+        reason: 'Situa o movimento argentino no debate conceitual sobre populismo.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question: 'O que separa o trabalhismo varguista do justicialismo de Perón?',
+        reason:
+          'Compara duas experiências contemporâneas de incorporação dos trabalhadores pelo Estado.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'aprofundamento',
+        question: 'Por que Vargas e Perón costumam ser estudados juntos?',
+        reason:
+          'Aprofunda a comparação entre os dois líderes que redefiniram a política sul-americana em meados do século XX.',
+      },
+    ],
+  },
+  {
+    slug: 'desenvolvimentismo',
+    label: 'Desenvolvimentismo',
+    metaDescription:
+      'Desenvolvimentismo: da CEPAL e de Raúl Prebisch ao Plano de Metas, a Celso Furtado, ao milagre econômico e ao novo desenvolvimentismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Era Vargas lançou as bases do Estado desenvolvimentista brasileiro?',
+        reason: 'Volta às empresas estatais e à legislação que inauguraram o ciclo de 1930 a 1960.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'aprofundamento',
+        question: 'O que o desenvolvimentismo tomou de Keynes e o que acrescentou?',
+        reason: 'Aprofunda a raiz keynesiana da defesa da intervenção estatal.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'Por que o Consenso de Washington foi lido como o fim do desenvolvimentismo?',
+        reason:
+          'Contrasta a industrialização dirigida com a agenda de liberalização dos anos 1990.',
+      },
+    ],
+  },
+  {
+    slug: 'positivismo',
+    label: 'Positivismo',
+    metaDescription:
+      'Positivismo: de Auguste Comte à sociologia de Durkheim, ao Círculo de Viena e à influência positivista na República brasileira e no Rio Grande do Sul.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'republicanismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que república os positivistas brasileiros queriam?',
+        reason:
+          'Liga a doutrina de Comte ao ideário republicano que ajudou a consolidar a República de 1889.',
+      },
+      {
+        slug: 'tecnocracia',
+        relation: 'aprofundamento',
+        question: 'A tecnocracia é herdeira do governo dos sábios imaginado por Comte?',
+        reason: 'Aprofunda a ideia de que decisões públicas devem caber a especialistas.',
+      },
+      {
+        slug: 'iluminismo',
+        relation: 'contraste',
+        question: 'O positivismo prolonga ou corrige o Iluminismo?',
+        reason:
+          'Contrasta a confiança iluminista na razão com a ênfase positivista em ordem e hierarquia.',
+      },
+    ],
+  },
+  {
+    slug: 'integralismo-brasileiro',
+    label: 'Integralismo brasileiro',
+    metaDescription:
+      'Integralismo brasileiro: da Ação Integralista de Plínio Salgado à Batalha da Praça da Sé, ao levante de 1938 e ao debate sobre fascismo no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'fascismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O integralismo foi a versão brasileira do fascismo?',
+        reason: 'Retoma o modelo italiano que inspirou e financiou o movimento no início.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'aprofundamento',
+        question: 'Por que Vargas tolerou e depois dissolveu os integralistas?',
+        reason: 'Mostra a relação entre a AIB e o regime que a extinguiu em 1937.',
+      },
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'contraste',
+        question: 'Quem estava do outro lado da Praça da Sé em 1934?',
+        reason:
+          'Contrasta o integralismo com as tradições operárias e antifascistas que o enfrentaram nas ruas.',
+      },
+    ],
+  },
+  {
+    slug: 'sionismo',
+    label: 'Sionismo',
+    metaDescription:
+      'Sionismo: do Congresso de Basileia à Declaração Balfour, ao Holocausto, à partilha da ONU, à criação de Israel e à controvérsia sobre a questão palestina.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nacionalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O sionismo é um nacionalismo como os outros do século XIX?',
+        reason:
+          'Situa o movimento judaico na onda europeia de nacionalismos que buscavam Estado próprio.',
+      },
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        question: 'Como o Holocausto mudou o apoio internacional à criação de um Estado judeu?',
+        reason: 'Aprofunda o contexto do genocídio que precedeu a partilha de 1947.',
+      },
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'contraste',
+        question:
+          'Por que críticos descrevem o sionismo como colonialismo e defensores como libertação nacional?',
+        reason: 'Confronta a leitura anticolonial e a leitura nacional do mesmo movimento.',
+      },
+    ],
+  },
+  {
+    slug: 'kemalismo',
+    label: 'Kemalismo',
+    metaDescription:
+      'Kemalismo: das ruínas do Império Otomano à república laica de Atatürk, às seis flechas, às reformas por decreto e à tutela militar na Turquia.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nacionalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o nacionalismo transformou um império multiétnico em Estado-nação?',
+        reason: 'Retoma o nacionalismo como força que dissolveu os impérios depois de 1918.',
+      },
+      {
+        slug: 'primeira-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Que papel a derrota de 1918 teve na criação da república turca?',
+        reason: 'Aprofunda o colapso otomano que abriu caminho a Mustafa Kemal.',
+      },
+      {
+        slug: 'islamismo',
+        relation: 'contraste',
+        question: 'Por que o islamismo político cresceu justamente onde o laicismo foi imposto?',
+        reason: 'Contrasta o projeto laico kemalista com o retorno da religião à política.',
+      },
+    ],
+  },
+  {
+    slug: 'titoismo',
+    label: 'Titoísmo',
+    metaDescription:
+      'Titoísmo: da resistência partisan à ruptura com Stalin, à autogestão iugoslava, ao Movimento Não Alinhado e à dissolução da Iugoslávia.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'O que Tito recusou do modelo soviético?',
+        reason: 'Contrasta a via iugoslava com o modelo do qual rompeu em 1948.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        question: 'Como um país comunista ficou fora dos dois blocos?',
+        reason: 'Situa a Iugoslávia entre Moscou, Washington e o Terceiro Mundo.',
+      },
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        question: 'Por que os novos Estados da Ásia e da África se aproximaram de Belgrado?',
+        reason: 'Aprofunda o vínculo entre não alinhamento e independências do pós-guerra.',
+      },
+    ],
+  },
+  {
+    slug: 'apartheid',
+    label: 'Apartheid',
+    metaDescription:
+      'Apartheid: da segregação colonial à legislação de 1948, a Sharpeville, a Soweto, às sanções internacionais, a Mandela e às eleições multirraciais de 1994.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que heranças coloniais o apartheid transformou em lei?',
+        reason:
+          'Recua à colonização holandesa e britânica que produziu a segregação anterior a 1948.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'Como a ONU passou a tratar o apartheid como crime?',
+        reason:
+          'Aprofunda a resposta internacional ao regime e a afirmação da igualdade racial no direito.',
+      },
+      {
+        slug: 'quilombismo',
+        relation: 'contraste',
+        question:
+          'O que o Brasil da democracia racial tinha a ver com a África do Sul do apartheid?',
+        reason:
+          'Confronta segregação legal e racismo sem lei explícita, tema central do pensamento negro brasileiro.',
+      },
+    ],
+  },
+  {
+    slug: 'direitos-civis',
+    label: 'Direitos civis',
+    metaDescription:
+      'Direitos civis: de Locke ao Pacto Internacional de 1966, ao movimento negro nos Estados Unidos e à criminalização do racismo no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'direitos-humanos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Qual a diferença entre direitos civis e direitos humanos?',
+        reason: 'Situa os direitos do cidadão no quadro mais amplo dos direitos de toda pessoa.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'aprofundamento',
+        question: 'Por que a abolição não trouxe direitos civis plenos aos libertos?',
+        reason:
+          'Aprofunda a herança da escravidão nas Américas que os movimentos por direitos civis enfrentaram.',
+      },
+      {
+        slug: 'apartheid',
+        relation: 'contraste',
+        question:
+          'O que separava a segregação do Sul dos Estados Unidos do apartheid sul-africano?',
+        reason:
+          'Compara dois sistemas de segregação legal contemporâneos e as lutas que os derrubaram.',
+      },
+    ],
+  },
+  {
+    slug: 'movimento-zapatista',
+    label: 'Movimento zapatista',
+    metaDescription:
+      'Movimento zapatista: de Emiliano Zapata ao levante de Chiapas em 1994, aos Acordos de San Andrés, à autonomia indígena e ao movimento altermundialista.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que o levante coincidiu com a entrada em vigor do NAFTA?',
+        reason:
+          'Contrapõe a autonomia indígena à liberalização comercial que o movimento denunciou.',
+      },
+      {
+        slug: 'socialismo-libertario',
+        relation: 'continuidade',
+        question: 'O zapatismo é uma forma de socialismo libertário?',
+        reason: 'Liga a autonomia e a recusa do poder estatal às tradições libertárias.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'aprofundamento',
+        question: 'Como um movimento local se tornou referência global?',
+        reason: 'Aprofunda o papel do zapatismo no altermundialismo e no Fórum Social Mundial.',
+      },
+    ],
+  },
+  {
+    slug: 'corporativismo',
+    label: 'Corporativismo',
+    metaDescription:
+      'Corporativismo: da doutrina social católica à Itália fascista, ao Estado Novo de Vargas, à CLT e ao neocorporativismo das democracias europeias.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'era-vargas',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como o corporativismo moldou sindicatos e leis trabalhistas no Brasil?',
+        reason: 'Aprofunda a montagem do Estado corporativo brasileiro entre 1930 e 1945.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'continuidade',
+        question: 'Por que o fascismo italiano fez do corporativismo sua vitrine econômica?',
+        reason: 'Retoma o regime que transformou a doutrina em modelo de Estado.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'A concertação social nórdica é corporativismo democrático?',
+        reason:
+          'Contrasta o corporativismo autoritário com os pactos tripartites das democracias europeias.',
+      },
+    ],
+  },
+  {
+    slug: 'progressismo',
+    label: 'Progressismo',
+    metaDescription:
+      'Progressismo: da ideia iluminista de progresso à Era Progressiva, ao New Deal, à Nova Esquerda e às divisões entre progressismo econômico e cultural.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'De onde vem a crença de que a sociedade pode ser melhorada deliberadamente?',
+        reason: 'Volta à filosofia iluminista do progresso que dá nome à corrente.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'aprofundamento',
+        question: 'Qual a diferença entre ser progressista e ser social-democrata?',
+        reason: 'Aprofunda a relação entre progressismo econômico e a esquerda reformista.',
+      },
+      {
+        slug: 'liberalismo',
+        relation: 'contraste',
+        question: 'Por que nos Estados Unidos liberal virou sinônimo de progressista?',
+        reason:
+          'Contrasta o liberalismo clássico com o liberalismo social que os progressistas defenderam.',
+      },
+    ],
+  },
+  {
+    slug: 'populismo-de-esquerda',
+    label: 'Populismo de esquerda',
+    metaDescription:
+      'Populismo de esquerda: de Laclau e Mouffe a Chávez, Evo Morales, Podemos e Syriza, e o debate sobre igualdade, liderança e instituições.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'populismos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que o populismo de esquerda compartilha com outros populismos?',
+        reason: 'Retoma o conceito geral de populismo antes de sua variante de esquerda.',
+      },
+      {
+        slug: 'peronismo',
+        relation: 'aprofundamento',
+        question: 'O peronismo é o antepassado do populismo de esquerda latino-americano?',
+        reason: 'Aprofunda a matriz nacional-popular argentina que inspirou teóricos como Laclau.',
+      },
+      {
+        slug: 'populismo-de-direita',
+        relation: 'contraste',
+        question: 'Quem é o povo e quem é a elite para cada populismo?',
+        reason: 'Contrasta as definições de povo e de inimigo nas duas variantes.',
+      },
+    ],
+  },
+  {
+    slug: 'populismo-de-direita',
+    label: 'Populismo de direita',
+    metaDescription:
+      'Populismo de direita: definição, nativismo, partidos europeus, Trump, Bolsonaro e o debate acadêmico sobre democracia, imigração e retrocesso democrático.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'populismos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que o populismo de direita compartilha com outros populismos?',
+        reason: 'Retoma o conceito geral de populismo e suas definições concorrentes.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'aprofundamento',
+        question: 'Por que o nativismo é central na direita populista?',
+        reason:
+          'Aprofunda o nacionalismo étnico e cultural que alimenta o discurso sobre imigração.',
+      },
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'contraste',
+        question: 'Quem é o povo e quem é a elite para cada populismo?',
+        reason: 'Contrasta as definições de povo e de inimigo nas duas variantes.',
+      },
+    ],
+  },
+  {
+    slug: 'socialismo-utopico',
+    label: 'Socialismo utópico',
+    metaDescription:
+      'Socialismo utópico: Saint-Simon, Fourier e Robert Owen, falanstérios, New Lanark, cooperativismo e a crítica de Marx e Engels ao socialismo utópico.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-industrial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que problemas da fábrica e da cidade industrial os utópicos queriam resolver?',
+        reason: 'Volta à Revolução Industrial que motivou os primeiros projetos socialistas.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Por que Marx e Engels chamaram seus antecessores de utópicos?',
+        reason: 'Contrasta os projetos de sociedade ideal com a análise materialista da história.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'aprofundamento',
+        question: 'O que o anarquismo herdou das comunidades cooperativas do início do século XIX?',
+        reason:
+          'Aprofunda a linhagem de autogestão e associação livre que passa dos utópicos aos libertários.',
+      },
+    ],
+  },
+  {
+    slug: 'luxemburguismo',
+    label: 'Luxemburguismo',
+    metaDescription:
+      'Luxemburguismo: Rosa Luxemburgo, a crítica ao reformismo e ao centralismo leninista, a greve de massas, a Revolução Alemã e o socialismo democrático revolucionário.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que leitura de Marx sustenta a confiança de Luxemburgo nas massas?',
+        reason: 'Situa o luxemburguismo dentro da tradição marxista que ele reinterpreta.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'Por que Rosa Luxemburgo rompeu com o partido que ajudou a construir?',
+        reason: 'Contrasta a via revolucionária com o reformismo que dominou o SPD.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'aprofundamento',
+        question: 'O que Rosa Luxemburgo criticou nos bolcheviques já em 1918?',
+        reason:
+          'Aprofunda a crítica luxemburguista à supressão das liberdades na Rússia revolucionária.',
+      },
+    ],
+  },
+  {
+    slug: 'sindicalismo-revolucionario',
+    label: 'Sindicalismo revolucionário',
+    metaDescription:
+      'Sindicalismo revolucionário: da Carta de Amiens à ação direta, à greve geral, ao IWW e à greve geral de 1917 no Brasil da Primeira República.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Onde termina o sindicalismo revolucionário e começa o anarcossindicalismo?',
+        reason: 'Liga duas correntes vizinhas cuja fronteira é ambígua em muitos contextos.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'aprofundamento',
+        question:
+          'Como o sindicalismo revolucionário organizou os operários brasileiros antes de 1930?',
+        reason: 'Aprofunda o movimento operário da Primeira República e a greve geral de 1917.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question:
+          'Por que o sindicato tutelado de Vargas foi o oposto do sindicato revolucionário?',
+        reason:
+          'Contrasta a autonomia sindical com o modelo corporativo que a substituiu no Brasil.',
+      },
+    ],
+  },
+  {
+    slug: 'neoconservadorismo',
+    label: 'Neoconservadorismo',
+    metaDescription:
+      'Neoconservadorismo: de Irving Kristol e da crítica à Nova Esquerda ao governo Reagan, ao 11 de setembro, à invasão do Iraque e ao seu declínio no trumpismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o anticomunismo da Guerra Fria formou os neoconservadores?',
+        reason:
+          'Retoma o confronto com a União Soviética que deu sentido à política externa neoconservadora.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        question: 'Neoconservadorismo e neoliberalismo são a mesma coisa?',
+        reason:
+          'Distingue duas correntes que se aliaram no governo Reagan, mas têm origens e prioridades diferentes.',
+      },
+      {
+        slug: 'populismo-de-direita',
+        relation: 'contraste',
+        question: 'Por que o trumpismo rompeu com o intervencionismo neoconservador?',
+        reason:
+          'Contrasta a promoção da democracia no exterior com o nacionalismo isolacionista da nova direita.',
+      },
+    ],
+  },
+  {
+    slug: 'falangismo',
+    label: 'Falangismo',
+    metaDescription:
+      'Falangismo: da Falange de José Antonio Primo de Rivera à Guerra Civil Espanhola, ao partido único de Franco, aos sindicatos verticais e à memória do franquismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'fascismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O falangismo foi uma cópia do fascismo italiano?',
+        reason: 'Situa a Falange no conjunto dos fascismos europeus do entreguerras.',
+      },
+      {
+        slug: 'corporativismo',
+        relation: 'aprofundamento',
+        question: 'Como funcionavam os sindicatos verticais do franquismo?',
+        reason: 'Aprofunda o modelo corporativo que a Falange administrou sob Franco.',
+      },
+      {
+        slug: 'integralismo-brasileiro',
+        relation: 'contraste',
+        question: 'Por que a Falange chegou ao poder e o integralismo não?',
+        reason: 'Compara dois movimentos católicos de inspiração fascista com destinos opostos.',
+      },
+    ],
+  },
+  {
+    slug: 'juche',
+    label: 'Juche',
+    metaDescription:
+      'Juche: da divisão da Coreia e da Guerra da Coreia à ideologia de autossuficiência de Kim Il-sung, ao culto à personalidade e ao regime norte-coreano atual.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'stalinismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que o regime norte-coreano herdou do modelo stalinista?',
+        reason:
+          'Retoma o modelo soviético de partido único e culto à personalidade de onde o regime partiu.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Como a Guerra da Coreia moldou a ideologia do Norte?',
+        reason: 'Aprofunda a divisão da península e o conflito que definiram o regime.',
+      },
+      {
+        slug: 'titoismo',
+        relation: 'contraste',
+        question: 'Tito e Kim Il-sung buscaram independência de Moscou de formas diferentes?',
+        reason: 'Compara duas vias nacionais ao socialismo com resultados políticos opostos.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-civil-americana',
+    label: 'Guerra Civil Americana',
+    metaDescription:
+      'Guerra Civil Americana: escravidão e secessão, Lincoln, Proclamação de Emancipação, Gettysburg, Appomattox, Reconstrução, Causa Perdida e os confederados no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a escravidão nos Estados Unidos só terminou com uma guerra?',
+        reason: 'Liga a guerra à história atlântica da escravidão e dos abolicionismos.',
+      },
+      {
+        slug: 'direitos-civis',
+        relation: 'aprofundamento',
+        question: 'Por que a vitória de 1865 não garantiu direitos iguais aos libertos?',
+        reason:
+          'Aprofunda o caminho que vai da Reconstrução à luta pelos direitos civis do século XX.',
+      },
+      {
+        slug: 'guerra-do-paraguai',
+        relation: 'contraste',
+        question: 'O que a guerra americana e a Guerra do Paraguai, contemporâneas, têm em comum?',
+        reason:
+          'Compara duas grandes guerras americanas dos anos 1860 e seus efeitos sobre a escravidão.',
+      },
+    ],
+  },
+  {
+    slug: 'bonapartismo',
+    label: 'Bonapartismo',
+    metaDescription:
+      'Bonapartismo: de Napoleão ao Segundo Império de Napoleão III e ao conceito de Marx, Gramsci e Trotsky sobre poder pessoal plebiscitário e autonomia do Estado.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-francesa',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Napoleão encerrou ou consolidou a Revolução Francesa?',
+        reason: 'Volta à revolução de que o bonapartismo nasceu.',
+      },
+      {
+        slug: 'populismos',
+        relation: 'aprofundamento',
+        question: 'O bonapartismo é um antepassado do populismo?',
+        reason: 'Aprofunda a relação entre liderança plebiscitária e apelo direto ao povo.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'O voto popular basta para tornar um regime democrático?',
+        reason: 'Contrasta plebiscitos controlados com democracia representativa e liberdades.',
+      },
+    ],
+  },
+  {
+    slug: 'militarismo',
+    label: 'Militarismo',
+    metaDescription:
+      'Militarismo: da Prússia e do Japão imperial à Primeira Guerra Mundial, ao tenentismo, ao golpe de 1964 e ao debate sobre controle civil das Forças Armadas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que papel a corrida armamentista teve na eclosão da Primeira Guerra?',
+        reason: 'Retoma o conflito em que o militarismo europeu levou à guerra total.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como a ideia de missão militar justificou a ditadura de 1964?',
+        reason: 'Aprofunda o militarismo brasileiro em sua forma mais duradoura de governo.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'O que significa controle civil das Forças Armadas numa democracia?',
+        reason: 'Contrasta a tutela militar com a subordinação das Forças Armadas ao poder civil.',
+      },
+    ],
+  },
+  {
+    slug: 'comunismo-de-conselhos',
+    label: 'Comunismo de conselhos',
+    metaDescription:
+      'Comunismo de conselhos: Pannekoek, Gorter, a crítica a Lênin, os conselhos operários da Revolução Alemã e a tese do capitalismo de Estado soviético.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'luxemburguismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O comunismo de conselhos levou adiante a herança de Rosa Luxemburgo?',
+        reason:
+          'Liga duas correntes que defenderam a auto-organização operária contra o centralismo.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'contraste',
+        question: 'Os sovietes de 1917 foram traídos pelos bolcheviques?',
+        reason: 'Contrasta a defesa dos conselhos com o Estado de partido único soviético.',
+      },
+      {
+        slug: 'socialismo-libertario',
+        relation: 'aprofundamento',
+        question: 'Onde marxistas antiautoritários e libertários se encontram?',
+        reason: 'Aprofunda o campo comum entre conselhismo e socialismo libertário.',
+      },
+    ],
+  },
+  {
+    slug: 'anarcocomunismo',
+    label: 'Anarcocomunismo',
+    metaDescription:
+      'Anarcocomunismo: de Kropotkin e da ajuda mútua a Malatesta, à Makhnovtchina, à Revolução Espanhola de 1936 e às experiências anarquistas no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'anarquismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que lugar o comunismo ocupa no conjunto das correntes anarquistas?',
+        reason: 'Situa o anarcocomunismo no campo anarquista mais amplo.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Se anarquistas e marxistas compartilham o comunismo, por que se separaram?',
+        reason: 'Contrasta o mesmo objetivo final com estratégias opostas sobre o Estado.',
+      },
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'aprofundamento',
+        question: 'Como o anarcocomunismo se organizou dentro dos sindicatos?',
+        reason:
+          'Aprofunda a relação entre comunismo libertário e sindicalismo na Espanha e no Brasil.',
+      },
+    ],
+  },
+  {
+    slug: 'anarcocapitalismo',
+    label: 'Anarcocapitalismo',
+    metaDescription:
+      'Anarcocapitalismo: de Molinari à Escola Austríaca, a Murray Rothbard, ao princípio da não agressão e ao debate sobre mercado, Estado e anarquismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O anarcocapitalismo é o liberalismo levado ao extremo?',
+        reason:
+          'Retoma o liberalismo clássico de onde vêm os direitos de propriedade defendidos pela corrente.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        question: 'O que separa um neoliberal de um anarcocapitalista?',
+        reason: 'Distingue a reforma do Estado pelo mercado da proposta de abolir o Estado.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'contraste',
+        question: 'Por que a maioria dos anarquistas não reconhece o anarcocapitalismo?',
+        reason:
+          'Contrasta duas tradições que usam a mesma palavra com sentidos opostos sobre a propriedade.',
+      },
+    ],
+  },
+  {
+    slug: 'pan-islamismo',
+    label: 'Pan-islamismo',
+    metaDescription:
+      'Pan-islamismo: de Jamal al-Din al-Afghani e do califado otomano ao movimento Khilafat, à abolição de 1924, à cooperação entre Estados muçulmanos e ao islamismo político.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'islamismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a ideia de unidade muçulmana alimentou o islamismo político?',
+        reason: 'Liga o pan-islamismo do século XIX ao islamismo político que o sucedeu.',
+      },
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'aprofundamento',
+        question: 'Por que o domínio europeu provocou um movimento de unidade religiosa?',
+        reason: 'Aprofunda o contexto imperial a que o pan-islamismo respondeu.',
+      },
+      {
+        slug: 'kemalismo',
+        relation: 'contraste',
+        question:
+          'Por que a Turquia republicana aboliu o califado que os pan-islamistas defendiam?',
+        reason: 'Contrasta a unidade religiosa transnacional com o Estado-nação laico.',
+      },
+    ],
+  },
+  {
+    slug: 'internacionalismo',
+    label: 'Internacionalismo',
+    metaDescription:
+      'Internacionalismo: de Kant e do Manifesto Comunista às Internacionais operárias, à Liga das Nações, à ONU, ao não alinhamento e à Intentona Comunista no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nacionalismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que o nacionalismo venceu o internacionalismo operário em 1914?',
+        reason:
+          'Contrasta a solidariedade de classe com a lealdade nacional que prevaleceu na guerra.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        question: 'O que significa proletários de todos os países, uni-vos?',
+        reason: 'Retoma a matriz marxista do internacionalismo socialista.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'aprofundamento',
+        question: 'A globalização é uma forma de internacionalismo?',
+        reason: 'Aprofunda a relação entre integração econômica mundial e cooperação política.',
+      },
+    ],
+  },
+  {
+    slug: 'georgismo',
+    label: 'Georgismo',
+    metaDescription:
+      'Georgismo: Henry George, Progresso e pobreza, o imposto sobre o valor da terra, sua influência de Sun Yat-sen ao urbanismo e o debate sobre especulação imobiliária.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O georgismo é liberal ou socialista?',
+        reason: 'Retoma a economia política clássica de onde vem a teoria da renda da terra.',
+      },
+      {
+        slug: 'progressismo',
+        relation: 'aprofundamento',
+        question: 'Qual foi o papel de Henry George na Era Progressiva?',
+        reason: 'Aprofunda a influência georgista sobre os reformadores norte-americanos.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Socializar a renda da terra é o mesmo que socializar os meios de produção?',
+        reason:
+          'Contrasta a reforma tributária georgista com a proposta socialista de propriedade coletiva.',
+      },
+    ],
+  },
+  {
+    slug: 'distributismo',
+    label: 'Distributismo',
+    metaDescription:
+      'Distributismo: da Rerum Novarum a Chesterton e Belloc, à propriedade amplamente distribuída, às cooperativas de Mondragón e ao debate sobre terceira via.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'democracia-crista',
+        relation: 'continuidade',
+        lead: true,
+        question:
+          'O que a democracia cristã herdou da doutrina social que inspirou o distributismo?',
+        reason: 'Retoma a matriz católica comum às duas correntes.',
+      },
+      {
+        slug: 'corporativismo',
+        relation: 'contraste',
+        question:
+          'Por que duas propostas nascidas da mesma encíclica chegaram a resultados tão diferentes?',
+        reason: 'Contrasta propriedade distribuída e corporações tuteladas pelo Estado.',
+      },
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        question: 'Concentração de propriedade é um problema do capitalismo ou de seu desvio?',
+        reason: 'Aprofunda a crítica distributista ao capitalismo concentrado.',
+      },
+    ],
+  },
+  {
+    slug: 'comunitarismo',
+    label: 'Comunitarismo',
+    metaDescription:
+      'Comunitarismo: a crítica de MacIntyre, Sandel, Taylor e Walzer ao liberalismo de Rawls, o comunitarismo responsivo de Etzioni e o debate sobre bem comum e direitos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'O indivíduo vem antes da comunidade ou é formado por ela?',
+        reason:
+          'Contrasta o individualismo liberal com a ênfase comunitarista nos vínculos sociais.',
+      },
+      {
+        slug: 'republicanismo',
+        relation: 'continuidade',
+        question: 'O que comunitarismo e republicanismo compartilham sobre a vida cívica?',
+        reason: 'Liga duas tradições que valorizam virtude cívica e participação.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'Democracia precisa de valores compartilhados?',
+        reason: 'Aprofunda o papel das comunidades e associações na vida democrática.',
+      },
+    ],
+  },
+  {
+    slug: 'tradicionalismo',
+    label: 'Tradicionalismo',
+    metaDescription:
+      'Tradicionalismo: de Joseph de Maistre e da contrarrevolução ao carlismo, ao integralismo lusitano, à Escola Tradicionalista e à TFP no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-francesa',
+        relation: 'contraste',
+        lead: true,
+        question: 'O que os tradicionalistas viam de criminoso na Revolução Francesa?',
+        reason: 'Contrasta a contrarrevolução com o projeto revolucionário que ela combateu.',
+      },
+      {
+        slug: 'integralismo-brasileiro',
+        relation: 'aprofundamento',
+        question: 'Como o tradicionalismo português e católico chegou ao Brasil?',
+        reason:
+          'Aprofunda a influência do integralismo lusitano e do catolicismo conservador no Brasil.',
+      },
+      {
+        slug: 'democracia-crista',
+        relation: 'continuidade',
+        question: 'Por que parte do catolicismo político abandonou a contrarrevolução?',
+        reason: 'Liga o tradicionalismo católico à corrente que aceitou a democracia.',
+      },
+    ],
+  },
+  {
+    slug: 'paleoconservadorismo',
+    label: 'Paleoconservadorismo',
+    metaDescription:
+      'Paleoconservadorismo: da Velha Direita isolacionista às campanhas de Pat Buchanan, à disputa com os neoconservadores e à influência no trumpismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoconservadorismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que paleo e neoconservadores disputaram a alma da direita americana?',
+        reason: 'Contrasta isolacionismo nacionalista e intervencionismo democrático.',
+      },
+      {
+        slug: 'populismo-de-direita',
+        relation: 'continuidade',
+        question: 'O trumpismo é uma reformulação do paleoconservadorismo?',
+        reason: 'Liga a corrente ao populismo de direita contemporâneo.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'aprofundamento',
+        question: 'Que tipo de nacionalismo os paleoconservadores defendem?',
+        reason: 'Aprofunda o nacionalismo econômico e cultural da corrente.',
+      },
+    ],
+  },
+  {
+    slug: 'objetivismo',
+    label: 'Objetivismo',
+    metaDescription:
+      'Objetivismo: a filosofia de Ayn Rand, de A nascente ao egoísmo racional, ao capitalismo laissez-faire e à influência no libertarianismo americano.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O objetivismo radicaliza o liberalismo clássico?',
+        reason: 'Retoma a defesa liberal dos direitos individuais e da propriedade.',
+      },
+      {
+        slug: 'anarcocapitalismo',
+        relation: 'contraste',
+        question: 'Por que Rand recusou a abolição do Estado defendida pelos anarcocapitalistas?',
+        reason: 'Contrasta governo limitado e ausência de Estado entre defensores do capitalismo.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'aprofundamento',
+        question: 'Como a experiência soviética marcou a filosofia de Rand?',
+        reason: 'Aprofunda o contexto da revolução e do regime soviético de que ela fugiu.',
+      },
+    ],
+  },
+  {
+    slug: 'mutualismo-movimento',
+    label: 'Mutualismo (movimento)',
+    metaDescription:
+      'Mutualismo: das sociedades de socorro mútuo de trabalhadores e imigrantes ao mutualismo econômico de Proudhon, às cooperativas e à origem da previdência social.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'sindicalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como sociedades de ajuda mútua deram origem a sindicatos?',
+        reason: 'Liga as associações de socorro mútuo às primeiras organizações operárias.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'aprofundamento',
+        question: 'O que o mutualismo econômico de Proudhon propunha?',
+        reason: 'Aprofunda a vertente econômica do mutualismo no anarquismo.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question: 'Por que a previdência estatal substituiu as sociedades de socorro mútuo?',
+        reason: 'Contrasta a proteção voluntária entre trabalhadores com a previdência pública.',
+      },
+    ],
+  },
+  {
+    slug: 'carlismo',
+    label: 'Carlismo',
+    metaDescription:
+      'Carlismo: da disputa dinástica de 1833 às guerras carlistas, aos foros, aos requetés de 1936, à unificação com a Falange e ao Partido Carlista da transição.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'tradicionalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O carlismo é a forma espanhola do tradicionalismo contrarrevolucionário?',
+        reason: 'Situa o movimento na tradição contrarrevolucionária europeia.',
+      },
+      {
+        slug: 'falangismo',
+        relation: 'contraste',
+        question: 'Por que carlistas e falangistas conviveram mal no mesmo partido?',
+        reason: 'Contrasta monarquismo católico tradicional e fascismo modernizador.',
+      },
+      {
+        slug: 'federalismo',
+        relation: 'aprofundamento',
+        question: 'O que os foros regionais têm a ver com autonomia e federalismo?',
+        reason: 'Aprofunda a defesa carlista dos direitos históricos das regiões.',
+      },
+    ],
+  },
+  {
+    slug: 'austrofascismo',
+    label: 'Austrofascismo',
+    metaDescription:
+      'Austrofascismo: o regime católico e corporativo de Dollfuss e Schuschnigg, a guerra civil de 1934, o combate aos nazistas e o Anschluss de 1938.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'fascismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O regime de Dollfuss foi fascista?',
+        reason: 'Situa o regime austríaco no debate sobre os fascismos europeus.',
+      },
+      {
+        slug: 'corporativismo',
+        relation: 'aprofundamento',
+        question: 'Como a doutrina social católica inspirou o Estado corporativo austríaco?',
+        reason: 'Aprofunda o modelo corporativo católico aplicado na Áustria.',
+      },
+      {
+        slug: 'nazismo',
+        relation: 'contraste',
+        question: 'Por que um regime autoritário de direita combateu os nazistas?',
+        reason:
+          'Contrasta o autoritarismo católico austríaco com o nacional-socialismo pangermanista.',
+      },
+    ],
+  },
+  {
+    slug: 'eurasianismo',
+    label: 'Eurasianismo',
+    metaDescription:
+      'Eurasianismo: dos emigrados russos dos anos 1920 a Gumilyov e ao neoeurasianismo de Dugin, à multipolaridade e ao debate sobre o imperialismo russo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'uniao-sovietica',
+        relation: 'continuidade',
+        lead: true,
+        question:
+          'Por que emigrados antibolcheviques passaram a ver a União Soviética com simpatia?',
+        reason: 'Liga o eurasianismo à experiência soviética, que parte dos eurasianistas apoiou.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'aprofundamento',
+        question: 'Eurasianismo é nacionalismo russo ou projeto imperial multinacional?',
+        reason: 'Aprofunda a relação entre identidade civilizacional e nacionalismo.',
+      },
+      {
+        slug: 'liberalismo',
+        relation: 'contraste',
+        question: 'Por que o eurasianismo trata o liberalismo ocidental como inimigo?',
+        reason: 'Contrasta a ideia de civilizações próprias com o universalismo liberal.',
+      },
+    ],
+  },
+  {
+    slug: 'nacional-bolchevismo',
+    label: 'Nacional-bolchevismo',
+    metaDescription:
+      'Nacional-bolchevismo: da Alemanha de Weimar e de Ernst Niekisch ao Partido Nacional-Bolchevique de Limonov e Dugin na Rússia pós-soviética.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que os nazistas perseguiram os nacional-bolcheviques?',
+        reason: 'Contrasta a aproximação com Moscou e o anticomunismo radical do nazismo.',
+      },
+      {
+        slug: 'eurasianismo',
+        relation: 'continuidade',
+        question: 'Como o nacional-bolchevismo se uniu ao neoeurasianismo na Rússia?',
+        reason: 'Liga as duas correntes que convergiram no pós-soviético.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'aprofundamento',
+        question: 'O que os nacional-bolcheviques admiravam no Estado soviético de Stálin?',
+        reason:
+          'Aprofunda o modelo soviético de planejamento e mobilização que a corrente tomou como referência.',
+      },
+    ],
+  },
+  {
+    slug: 'aceleracionismo',
+    label: 'Aceleracionismo',
+    metaDescription:
+      'Aceleracionismo: de Deleuze e Guattari a Nick Land, ao aceleracionismo de esquerda de Srnicek e Williams, a Mark Fisher e às apropriações tecnológicas e extremistas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Marx foi o primeiro aceleracionista?',
+        reason: 'Retoma a análise marxista do dinamismo revolucionário do capitalismo.',
+      },
+      {
+        slug: 'tecnologia-e-poder',
+        relation: 'aprofundamento',
+        question: 'A automação pode libertar do trabalho ou apenas concentrar poder?',
+        reason: 'Aprofunda a relação entre tecnologia, trabalho e poder político.',
+      },
+      {
+        slug: 'ambientalismo',
+        relation: 'contraste',
+        question: 'Acelerar ou desacelerar diante da crise climática?',
+        reason:
+          'Contrasta a aposta na intensificação tecnológica com a crítica ecológica ao crescimento.',
+      },
+    ],
+  },
+  {
+    slug: 'anarcoprimitivismo',
+    label: 'Anarcoprimitivismo',
+    metaDescription:
+      'Anarcoprimitivismo: a crítica da civilização e da domesticação de John Zerzan, suas fontes antropológicas, sua relação com a ecologia profunda e as críticas de antropólogos e anarquistas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'anarquismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O anarcoprimitivismo é anarquismo?',
+        reason: 'Situa a corrente no campo anarquista, onde sua classificação é disputada.',
+      },
+      {
+        slug: 'ecologia-profunda',
+        relation: 'aprofundamento',
+        question: 'O que a ecologia profunda e o anarcoprimitivismo compartilham?',
+        reason: 'Aprofunda a crítica ecológica radical à civilização industrial.',
+      },
+      {
+        slug: 'revolucao-industrial',
+        relation: 'contraste',
+        question: 'A industrialização foi progresso ou catástrofe?',
+        reason: 'Contrasta a narrativa do progresso técnico com a crítica primitivista.',
+      },
+    ],
+  },
+  {
+    slug: 'leninismo',
+    label: 'Leninismo',
+    metaDescription:
+      'Leninismo: de Que fazer? e do partido de vanguarda à Revolução de Outubro, à guerra civil, à NEP e à formação do marxismo-leninismo soviético.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que Lênin acrescentou ao marxismo?',
+        reason: 'Situa o leninismo como interpretação do marxismo para a Rússia czarista.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'aprofundamento',
+        question: 'Como o partido de vanguarda chegou ao poder em 1917?',
+        reason: 'Aprofunda a revolução em que o leninismo foi posto em prática.',
+      },
+      {
+        slug: 'luxemburguismo',
+        relation: 'contraste',
+        question: 'Por que Rosa Luxemburgo criticou o centralismo de Lênin?',
+        reason: 'Contrasta o partido de vanguarda com a confiança na espontaneidade das massas.',
+      },
+    ],
+  },
+  {
+    slug: 'trotskismo',
+    label: 'Trotskismo',
+    metaDescription:
+      'Trotskismo: da revolução permanente e da oposição a Stálin à Quarta Internacional, ao Estado operário degenerado e às correntes trotskistas no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que Trótski e Stálin se tornaram inimigos mortais?',
+        reason: 'Contrasta revolução permanente e socialismo em um só país.',
+      },
+      {
+        slug: 'revolucao-russa',
+        relation: 'continuidade',
+        question: 'Que papel Trótski teve em 1905 e em 1917?',
+        reason: 'Volta à revolução em que Trótski foi protagonista.',
+      },
+      {
+        slug: 'internacionalismo',
+        relation: 'aprofundamento',
+        question: 'Por que Trótski fundou uma nova Internacional?',
+        reason: 'Aprofunda o internacionalismo revolucionário oposto à Internacional stalinista.',
+      },
+    ],
+  },
+  {
+    slug: 'maoismo',
+    label: 'Maoísmo',
+    metaDescription:
+      'Maoísmo: da revolução camponesa de Mao Tsé-tung ao Grande Salto, à Revolução Cultural, ao PCdoB e à Guerrilha do Araguaia e ao Sendero Luminoso.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'leninismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Mao adaptou ou transformou o leninismo?',
+        reason: 'Situa o maoísmo na herança leninista que ele reinterpretou.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        question: 'Por que a China rompeu com a União Soviética?',
+        reason: 'Contrasta o maoísmo com o modelo soviético depois de Stálin.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como o maoísmo chegou ao Araguaia?',
+        reason: 'Aprofunda a guerrilha maoísta enfrentada pela ditadura brasileira.',
+      },
+    ],
+  },
+  {
+    slug: 'tenentismo',
+    label: 'Tenentismo',
+    metaDescription:
+      'Tenentismo: dos 18 do Forte e da Coluna Prestes à Revolução de 1930, aos interventores tenentistas e ao debate sobre os militares na política brasileira.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-republica',
+        relation: 'contraste',
+        lead: true,
+        question: 'O que os tenentes criticavam na República oligárquica?',
+        reason: 'Contrasta o movimento com o regime que ele combateu.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        question: 'Que papel os tenentes tiveram no governo Vargas?',
+        reason: 'Liga o tenentismo à revolução e ao regime que ajudou a criar.',
+      },
+      {
+        slug: 'militarismo',
+        relation: 'aprofundamento',
+        question: 'O tenentismo foi uma forma de militarismo?',
+        reason: 'Aprofunda a tradição de intervenção militar na política brasileira.',
+      },
+    ],
+  },
+  {
+    slug: 'holocausto',
+    label: 'Holocausto',
+    metaDescription:
+      'Holocausto: das Leis de Nuremberg e da Noite dos Cristais à Conferência de Wannsee, aos campos de extermínio, aos julgamentos de Nuremberg e à Convenção sobre Genocídio.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a ideologia nazista conduziu ao extermínio?',
+        reason: 'Liga o genocídio à ideologia e ao regime que o planejaram.',
+      },
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Que relação há entre a guerra no Leste e a decisão de exterminar os judeus?',
+        reason: 'Aprofunda o contexto da guerra em que o genocídio foi executado.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'contraste',
+        question: 'Como o Holocausto mudou o direito internacional?',
+        reason: 'Contrasta a destruição da dignidade humana com a resposta jurídica do pós-guerra.',
+      },
+    ],
+  },
+  {
+    slug: 'pan-africanismo',
+    label: 'Pan-africanismo',
+    metaDescription:
+      'Pan-africanismo: dos congressos de Du Bois e de Garvey ao Congresso de Manchester, a Nkrumah, à Organização da Unidade Africana e ao pensamento negro no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'descolonizacao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o pan-africanismo inspirou as independências africanas?',
+        reason: 'Liga o movimento ao processo de libertação dos países africanos.',
+      },
+      {
+        slug: 'quilombismo',
+        relation: 'aprofundamento',
+        question: 'O que o quilombismo brasileiro herdou do pan-africanismo?',
+        reason: 'Aprofunda a conexão entre pan-africanismo e pensamento negro no Brasil.',
+      },
+      {
+        slug: 'pan-islamismo',
+        relation: 'contraste',
+        question: 'Unidade racial e unidade religiosa: que diferenças?',
+        reason: 'Compara dois movimentos transnacionais de resposta ao colonialismo.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-de-1930',
+    label: 'Revolução de 1930',
+    metaDescription:
+      'Revolução de 1930: da crise da Primeira República e da Aliança Liberal à deposição de Washington Luís, ao Governo Provisório de Vargas e ao debate historiográfico.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-republica',
+        relation: 'contraste',
+        lead: true,
+        question: 'O que a Revolução de 1930 encerrou?',
+        reason: 'Contrasta o novo regime com a república oligárquica que ele derrubou.',
+      },
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        question: 'Como a revolução abriu os quinze anos de Vargas no poder?',
+        reason: 'Liga o movimento de 1930 ao período que ele inaugurou.',
+      },
+      {
+        slug: 'tenentismo',
+        relation: 'aprofundamento',
+        question: 'Qual foi o peso dos tenentes na vitória de 1930?',
+        reason: 'Aprofunda o papel dos oficiais rebeldes no movimento.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-do-vietna',
+    label: 'Guerra do Vietnã',
+    metaDescription:
+      'Guerra do Vietnã: da Primeira Guerra da Indochina à intervenção americana, à Ofensiva do Tet, ao movimento antiguerra e à queda de Saigon em 1975.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que um país pequeno virou campo de batalha das superpotências?',
+        reason: 'Situa a guerra no confronto global entre os blocos.',
+      },
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        question: 'A guerra foi de independência ou ideológica?',
+        reason: 'Aprofunda a origem anticolonial do conflito.',
+      },
+      {
+        slug: 'neoconservadorismo',
+        relation: 'contraste',
+        question: 'Como a derrota no Vietnã dividiu a direita e a esquerda americanas?',
+        reason: 'Contrasta as lições que intervencionistas e críticos tiraram da guerra.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-da-coreia',
+    label: 'Guerra da Coreia',
+    metaDescription:
+      'Guerra da Coreia: da divisão da península à invasão de 1950, à intervenção da ONU e da China, ao armistício de 1953 e à divisão que dura até hoje.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a Coreia foi o primeiro campo de batalha da Guerra Fria?',
+        reason: 'Situa a guerra no confronto global entre os blocos.',
+      },
+      {
+        slug: 'juche',
+        relation: 'aprofundamento',
+        question: 'Como a guerra moldou o regime norte-coreano?',
+        reason: 'Aprofunda a origem do Estado e da ideologia do Norte.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'contraste',
+        question: 'Por que a Coreia terminou dividida e o Vietnã reunificado?',
+        reason: 'Compara as duas guerras quentes da Guerra Fria na Ásia.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-iraniana',
+    label: 'Revolução Iraniana',
+    metaDescription:
+      'Revolução Iraniana: do golpe de 1953 e do xá Pahlavi a Khomeini, à república islâmica, à crise dos reféns e aos protestos que desafiam o regime.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'islamismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a revolução de 1979 transformou o islamismo político?',
+        reason: 'Liga a revolução ao islamismo político que ela consagrou no poder.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'aprofundamento',
+        question: 'Uma revolução religiosa é uma revolução como as outras?',
+        reason: 'Aprofunda o conceito de revolução com um caso não ocidental e não marxista.',
+      },
+      {
+        slug: 'kemalismo',
+        relation: 'contraste',
+        question: 'Por que o Irã seguiu o caminho inverso da Turquia laica?',
+        reason: 'Contrasta modernização laica e revolução religiosa no mundo muçulmano.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-constitucionalista-de-1932',
+    label: 'Revolução Constitucionalista de 1932',
+    metaDescription:
+      'Revolução Constitucionalista de 1932: de São Paulo contra o Governo Provisório ao MMDC, aos 87 dias de combate e à Constituinte de 1934.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-de-1930',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que São Paulo se levantou contra a revolução de 1930?',
+        reason: 'Liga o movimento paulista aos desdobramentos da revolução anterior.',
+      },
+      {
+        slug: 'federalismo',
+        relation: 'aprofundamento',
+        question: 'O que a guerra de 1932 revela sobre o federalismo brasileiro?',
+        reason: 'Aprofunda a tensão entre autonomia estadual e centralização.',
+      },
+      {
+        slug: 'tenentismo',
+        relation: 'contraste',
+        question: 'Por que os paulistas rejeitavam os interventores tenentistas?',
+        reason:
+          'Contrasta o constitucionalismo liberal paulista com o reformismo autoritário dos tenentes.',
+      },
+    ],
+  },
+  {
+    slug: 'nova-esquerda',
+    label: 'Nova Esquerda',
+    metaDescription:
+      'Nova Esquerda: da crise de 1956 aos movimentos estudantis, a Marcuse, aos protestos contra a Guerra do Vietnã, ao maio de 1968 e aos novos movimentos sociais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'A Nova Esquerda rompeu com o marxismo ou o renovou?',
+        reason: 'Situa o movimento em relação à tradição marxista.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'aprofundamento',
+        question: 'Como a Guerra do Vietnã mobilizou os estudantes?',
+        reason: 'Aprofunda o conflito que deu unidade ao movimento nos Estados Unidos.',
+      },
+      {
+        slug: 'neoconservadorismo',
+        relation: 'contraste',
+        question: 'Por que a Nova Esquerda produziu, como reação, os neoconservadores?',
+        reason: 'Contrasta o movimento com a corrente que nasceu para combatê-lo.',
+      },
+    ],
+  },
+  {
+    slug: 'escola-austriaca',
+    label: 'Escola Austríaca',
+    metaDescription:
+      'Escola Austríaca: de Carl Menger a Mises e Hayek, o valor subjetivo, o debate do cálculo socialista, a disputa com Keynes e as críticas da economia dominante.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que liberalismo a Escola Austríaca defende?',
+        reason: 'Liga a escola à tradição liberal clássica que ela renovou.',
+      },
+      {
+        slug: 'anarcocapitalismo',
+        relation: 'aprofundamento',
+        question: 'Como a economia austríaca virou base do anarcocapitalismo?',
+        reason: 'Aprofunda a ponte entre a teoria econômica e a política libertária.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'contraste',
+        question: 'Por que Hayek e Keynes discordavam sobre as crises?',
+        reason: 'Contrasta duas explicações opostas dos ciclos econômicos.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-civil-espanhola',
+    label: 'Guerra Civil Espanhola',
+    metaDescription:
+      'Guerra Civil Espanhola: do golpe de 1936 à revolução anarquista, às Brigadas Internacionais, a Guernica, à vitória de Franco e à memória da guerra.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'falangismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a guerra levou a Falange ao poder?',
+        reason: 'Liga a guerra ao partido único do regime franquista.',
+      },
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'aprofundamento',
+        question: 'O que foi a revolução anarquista dentro da guerra?',
+        reason: 'Aprofunda a experiência revolucionária da CNT na Catalunha e em Aragão.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'Por que as democracias europeias não ajudaram a República?',
+        reason: 'Contrasta a política de não intervenção com a ajuda das ditaduras aos rebeldes.',
+      },
+    ],
+  },
+  {
+    slug: 'diretas-ja',
+    label: 'Diretas Já',
+    metaDescription:
+      'Diretas Já: da emenda Dante de Oliveira aos grandes comícios de 1984, à derrota no Congresso, à eleição de Tancredo e à redemocratização.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que papel as Diretas Já tiveram na redemocratização?',
+        reason: 'Liga a campanha ao processo de transição democrática.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        question: 'Por que o regime resistiu às eleições diretas?',
+        reason: 'Contrasta a mobilização popular com a transição controlada pelos militares.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'aprofundamento',
+        question: 'O que as Diretas Já deixaram para a Constituição de 1988?',
+        reason: 'Aprofunda o caminho da mobilização à nova ordem constitucional.',
+      },
+    ],
+  },
+  {
+    slug: 'dissolucao-da-uniao-sovietica',
+    label: 'Dissolução da União Soviética',
+    metaDescription:
+      'Dissolução da União Soviética: da perestroika de Gorbatchov à queda do Muro de Berlim, ao golpe de 1991 e ao fim do Estado soviético em dezembro de 1991.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'uniao-sovietica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o Estado soviético não sobreviveu às reformas?',
+        reason: 'Liga o colapso à história da União Soviética.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Quem venceu a Guerra Fria, e como?',
+        reason: 'Aprofunda o fim do confronto entre blocos.',
+      },
+      {
+        slug: 'eurasianismo',
+        relation: 'contraste',
+        question: 'Como o colapso alimentou ideologias de restauração imperial?',
+        reason: 'Contrasta a dissolução com as reações nacionalistas que ela provocou.',
+      },
+    ],
+  },
+  {
+    slug: 'estado-novo',
+    label: 'Estado Novo',
+    metaDescription:
+      'Estado Novo: do golpe de 1937 e da Constituição Polaca ao DIP, à CLT, à entrada do Brasil na Segunda Guerra e à deposição de Getúlio Vargas em 1945.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'era-vargas',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o Estado Novo se encaixa nos quinze anos de Vargas?',
+        reason: 'Situa a ditadura no período mais amplo da Era Vargas.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'contraste',
+        question: 'O Estado Novo foi um regime fascista?',
+        reason: 'Contrasta o autoritarismo varguista com os fascismos europeus contemporâneos.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'aprofundamento',
+        question: 'Por que a legislação trabalhista nasceu numa ditadura?',
+        reason: 'Aprofunda a origem autoritária dos direitos trabalhistas brasileiros.',
+      },
+    ],
+  },
+  {
+    slug: 'plano-real',
+    label: 'Plano Real',
+    metaDescription:
+      'Plano Real: da hiperinflação e dos planos fracassados à URV, ao lançamento do real em 1994, às crises cambiais e ao tripé macroeconômico.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a inflação desafiou os primeiros governos democráticos?',
+        reason: 'Liga a estabilização à história da Nova República.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        question: 'O Plano Real foi neoliberal?',
+        reason: 'Aprofunda o debate sobre as reformas econômicas dos anos 1990.',
+      },
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'contraste',
+        question: 'Por que a estabilização substituiu o crescimento como prioridade?',
+        reason: 'Contrasta a agenda da estabilidade com o projeto desenvolvimentista anterior.',
+      },
+    ],
+  },
+  {
+    slug: 'lei-da-anistia',
+    label: 'Lei da Anistia',
+    metaDescription:
+      'Lei da Anistia: da campanha de 1978 à lei de 1979, à volta dos exilados, ao debate sobre punição de torturadores, ao STF e à Comissão Nacional da Verdade.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o regime concedeu anistia durante a abertura?',
+        reason: 'Liga a lei ao processo de abertura conduzido pelos militares.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'Graves violações de direitos humanos podem ser anistiadas?',
+        reason: 'Aprofunda o debate jurídico internacional sobre impunidade.',
+      },
+      {
+        slug: 'diretas-ja',
+        relation: 'contraste',
+        question: 'Anistia negociada e mobilização popular: dois caminhos da transição?',
+        reason: 'Contrasta a transição pelo alto com a pressão das ruas.',
+      },
+    ],
+  },
+  {
+    slug: 'golpe-no-chile-1973',
+    label: 'Golpe no Chile de 1973',
+    metaDescription:
+      'Golpe no Chile de 1973: do governo de Salvador Allende ao bombardeio do La Moneda, à ditadura de Pinochet, aos Chicago Boys e ao plebiscito de 1988.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Guerra Fria chegou ao Chile?',
+        reason: 'Situa o golpe no confronto entre blocos na América Latina.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        question: 'Por que o Chile de Pinochet foi laboratório do neoliberalismo?',
+        reason: 'Aprofunda as reformas de mercado aplicadas sob a ditadura.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        question: 'O que separa as ditaduras do Brasil e do Chile?',
+        reason: 'Compara duas ditaduras militares do Cone Sul.',
+      },
+    ],
+  },
+  {
+    slug: 'primavera-de-praga',
+    label: 'Primavera de Praga',
+    metaDescription:
+      'Primavera de Praga: das reformas de Dubček e do socialismo com rosto humano à invasão do Pacto de Varsóvia em 1968 e à normalização.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'uniao-sovietica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que Moscou não tolerou um socialismo reformado?',
+        reason: 'Liga a invasão à lógica de controle soviético sobre o bloco.',
+      },
+      {
+        slug: 'revolucao-hungara-de-1956',
+        relation: 'aprofundamento',
+        question: 'O que mudou entre Budapeste em 1956 e Praga em 1968?',
+        reason: 'Compara duas intervenções soviéticas contra reformas no Leste.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'O socialismo com rosto humano era uma social-democracia?',
+        reason: 'Contrasta as reformas tchecas com a social-democracia ocidental.',
+      },
+    ],
+  },
+  {
+    slug: 'revolucao-hungara-de-1956',
+    label: 'Revolução Húngara de 1956',
+    metaDescription:
+      'Revolução Húngara de 1956: da manifestação estudantil aos conselhos operários, ao governo de Imre Nagy, à invasão soviética e ao impacto sobre a esquerda mundial.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Como a desestalinização provocou a revolta?',
+        reason: 'Contrasta a revolução com o regime stalinista que ela combateu.',
+      },
+      {
+        slug: 'comunismo-de-conselhos',
+        relation: 'aprofundamento',
+        question: 'Os conselhos operários húngaros realizaram o ideal conselhista?',
+        reason: 'Aprofunda a experiência dos conselhos durante a revolução.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        question: 'Por que o Ocidente não interveio?',
+        reason: 'Situa a revolução no equilíbrio entre os blocos.',
+      },
+    ],
+  },
+  {
+    slug: 'bretton-woods',
+    label: 'Bretton Woods',
+    metaDescription:
+      'Bretton Woods: a conferência de 1944, Keynes e White, o FMI e o Banco Mundial, o câmbio fixo ancorado no dólar e o fim do sistema em 1971.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escola-keynesiana',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que papel Keynes teve na ordem do pós-guerra?',
+        reason: 'Liga o sistema às ideias de Keynes, um de seus arquitetos.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'aprofundamento',
+        question: 'Como Bretton Woods preparou a globalização?',
+        reason: 'Aprofunda as instituições que organizaram a economia mundial.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'O fim de Bretton Woods abriu caminho ao neoliberalismo?',
+        reason: 'Contrasta a ordem regulada do pós-guerra com a liberalização posterior.',
+      },
+    ],
+  },
+  {
+    slug: 'plano-marshall',
+    label: 'Plano Marshall',
+    metaDescription:
+      'Plano Marshall: do discurso de George Marshall em 1947 à reconstrução da Europa, à recusa soviética, à integração europeia e ao debate sobre seus efeitos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O Plano Marshall foi ajuda econômica ou arma da Guerra Fria?',
+        reason: 'Situa o plano na divisão da Europa entre blocos.',
+      },
+      {
+        slug: 'uniao-europeia',
+        relation: 'aprofundamento',
+        question: 'Como o Plano Marshall preparou a integração europeia?',
+        reason: 'Aprofunda a cooperação econômica que antecedeu a Comunidade Europeia.',
+      },
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'contraste',
+        question: 'Por que a América Latina não teve um Plano Marshall?',
+        reason: 'Contrasta a ajuda à Europa com as demandas de desenvolvimento latino-americanas.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-civil-chinesa',
+    label: 'Guerra Civil Chinesa',
+    metaDescription:
+      'Guerra Civil Chinesa: da ruptura entre comunistas e nacionalistas em 1927 à Longa Marcha, à guerra contra o Japão, à vitória de Mao em 1949 e à questão de Taiwan.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'maoismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a guerra moldou o maoísmo?',
+        reason: 'Liga a guerra à formação das ideias e da liderança de Mao.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Por que a vitória comunista na China assustou o Ocidente?',
+        reason: 'Aprofunda o impacto de 1949 sobre a Guerra Fria na Ásia.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'contraste',
+        question: 'Comunistas e nacionalistas disputavam a mesma nação?',
+        reason: 'Contrasta os projetos nacionais rivais do Kuomintang e do Partido Comunista.',
+      },
+    ],
+  },
+  {
+    slug: 'constituinte-de-1987',
+    label: 'Assembleia Nacional Constituinte de 1987',
+    metaDescription:
+      'Constituinte de 1987: da convocação às emendas populares, à Carta das Mulheres, ao discurso de Ailton Krenak, ao Centrão e à Constituição Cidadã de 1988.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Constituinte produziu a Constituição de 1988?',
+        reason: 'Liga a assembleia ao texto que ela elaborou.',
+      },
+      {
+        slug: 'diretas-ja',
+        relation: 'aprofundamento',
+        question: 'O que a mobilização das Diretas deixou para a Constituinte?',
+        reason: 'Aprofunda a participação popular que marcou a elaboração da Carta.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'contraste',
+        question: 'O que a Constituinte quis desfazer da ditadura?',
+        reason: 'Contrasta a nova ordem democrática com o regime anterior.',
+      },
+    ],
+  },
+  {
+    slug: 'republica-de-weimar',
+    label: 'República de Weimar',
+    metaDescription:
+      'República de Weimar: da revolução de 1918 e da Constituição de 1919 à hiperinflação, aos anos dourados, à Grande Depressão e à chegada de Hitler ao poder.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que a democracia de Weimar não resistiu ao nazismo?',
+        reason: 'Contrasta a república com o regime que a destruiu.',
+      },
+      {
+        slug: 'luxemburguismo',
+        relation: 'continuidade',
+        question: 'Como a revolução de 1918 moldou a república?',
+        reason: 'Liga Weimar à revolução e à divisão da esquerda alemã.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'O que Weimar ensina sobre a fragilidade das democracias?',
+        reason: 'Aprofunda o debate sobre como democracias morrem.',
+      },
+    ],
+  },
+  {
+    slug: 'partido-comunista-brasileiro',
+    label: 'Partido Comunista Brasileiro',
+    metaDescription:
+      'Partido Comunista Brasileiro: da fundação em 1922 e de Prestes à Intentona, à legalidade de 1945, às cisões, à ditadura e à transformação de 1992.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'leninismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o modelo leninista de partido chegou ao Brasil?',
+        reason: 'Liga o PCB à matriz leninista e à Internacional Comunista.',
+      },
+      {
+        slug: 'anarcossindicalismo',
+        relation: 'contraste',
+        question: 'Por que anarquistas fundaram um partido comunista?',
+        reason: 'Contrasta o sindicalismo libertário com o partido de vanguarda.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como a ditadura dividiu os comunistas?',
+        reason: 'Aprofunda a resistência e as cisões do partido depois de 1964.',
+      },
+    ],
+  },
+  {
+    slug: 'nao-alinhados',
+    label: 'Movimento dos Países Não Alinhados',
+    metaDescription:
+      'Movimento dos Países Não Alinhados: de Bandung e Brijuni a Nehru, Nasser e Tito, à nova ordem econômica internacional e aos dilemas do movimento depois da Guerra Fria.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'descolonizacao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como os novos Estados buscaram voz própria na política mundial?',
+        reason: 'Liga o movimento às independências que multiplicaram os Estados do Sul.',
+      },
+      {
+        slug: 'titoismo',
+        relation: 'aprofundamento',
+        question: 'Por que a Iugoslávia liderou um movimento de países pobres?',
+        reason: 'Aprofunda o papel de Tito na fundação do não alinhamento.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'contraste',
+        question: 'É possível ficar fora de uma guerra fria?',
+        reason: 'Contrasta o não alinhamento com a lógica dos blocos.',
+      },
+    ],
+  },
+  {
+    slug: 'imperio-otomano',
+    label: 'Império Otomano',
+    metaDescription:
+      'Império Otomano: de Osmã I e da conquista de Constantinopla a Solimão, às reformas do século XIX, aos Jovens Turcos, à Primeira Guerra Mundial e ao fim do império.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'kemalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Turquia republicana nasceu das ruínas otomanas?',
+        reason: 'Liga o fim do império à fundação da república de Atatürk.',
+      },
+      {
+        slug: 'pan-islamismo',
+        relation: 'aprofundamento',
+        question: 'Que papel o califado otomano teve no mundo muçulmano?',
+        reason: 'Aprofunda o vínculo entre o sultão-califa e o pan-islamismo.',
+      },
+      {
+        slug: 'nacionalismo',
+        relation: 'contraste',
+        question: 'Por que os nacionalismos dissolveram um império multiétnico?',
+        reason: 'Contrasta o império plural com os Estados-nação que o sucederam.',
+      },
+    ],
+  },
+  {
+    slug: 'ai-5',
+    label: 'Ato Institucional nº 5',
+    metaDescription:
+      'AI-5: do ano de 1968 ao decreto de 13 de dezembro, ao fechamento do Congresso, à censura, à tortura nos anos de chumbo e à revogação em 1978.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o AI-5 é chamado de golpe dentro do golpe?',
+        reason: 'Situa o ato na trajetória da ditadura iniciada em 1964.',
+      },
+      {
+        slug: 'lei-da-anistia',
+        relation: 'aprofundamento',
+        question: 'Como os crimes cometidos sob o AI-5 foram tratados depois?',
+        reason: 'Aprofunda a ligação entre a repressão e a anistia de 1979.',
+      },
+      {
+        slug: 'direitos-civis',
+        relation: 'contraste',
+        question: 'O que acontece quando o habeas corpus é suspenso?',
+        reason: 'Contrasta o regime de exceção com as garantias civis.',
+      },
+    ],
+  },
+  {
+    slug: 'guerra-do-iraque',
+    label: 'Guerra do Iraque',
+    metaDescription:
+      'Guerra do Iraque: da justificativa das armas de destruição em massa à invasão de 2003, à ocupação, à guerra civil, à retirada de 2011 e ao surgimento do Estado Islâmico.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoconservadorismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como as ideias neoconservadoras levaram à invasão?',
+        reason: 'Liga a guerra à corrente que a promoveu em Washington.',
+      },
+      {
+        slug: 'islamismo',
+        relation: 'aprofundamento',
+        question: 'Como a guerra alimentou o jihadismo?',
+        reason: 'Aprofunda o surgimento de grupos islamistas armados depois da invasão.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'contraste',
+        question: 'O Iraque foi o novo Vietnã?',
+        reason: 'Compara duas guerras americanas que dividiram o país e o mundo.',
+      },
+    ],
+  },
+  {
+    slug: 'estado-de-direito',
+    label: 'Estado de direito',
+    metaDescription:
+      'Estado de direito: da contenção do poder absoluto à separação de poderes, ao rule of law de Dicey, ao Rechtsstaat e aos debates sobre democracia e legalidade.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o Estado de direito é central para o liberalismo?',
+        reason: 'Liga o conceito à tradição liberal de limitação do poder.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'Pode haver democracia sem Estado de direito?',
+        reason: 'Aprofunda a relação entre governo da maioria e limites legais ao poder.',
+      },
+      {
+        slug: 'ai-5',
+        relation: 'contraste',
+        question: 'O que acontece quando o governo se coloca acima da lei?',
+        reason: 'Contrasta o Estado de direito com o regime de exceção da ditadura.',
+      },
+    ],
+  },
+  {
+    slug: 'sociedade-das-nacoes',
+    label: 'Sociedade das Nações',
+    metaDescription:
+      'Sociedade das Nações: dos Quatorze Pontos de Wilson ao Pacto de 1919, à segurança coletiva, aos fracassos diante do Japão e da Itália, à saída do Brasil e à herança para a ONU.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-guerra-mundial',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Grande Guerra levou à primeira organização de paz?',
+        reason: 'Liga a criação da Sociedade ao trauma da guerra de 1914 a 1918.',
+      },
+      {
+        slug: 'internacionalismo',
+        relation: 'aprofundamento',
+        question: 'O que a Sociedade revela sobre os limites do internacionalismo liberal?',
+        reason: 'Aprofunda a ideia de cooperação entre nações que inspirou a organização.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'contraste',
+        question: 'Por que a Sociedade não deteve Mussolini?',
+        reason: 'Contrasta a segurança coletiva com as agressões fascistas dos anos 1930.',
+      },
+    ],
+  },
+  {
+    slug: 'otan',
+    label: 'OTAN',
+    metaDescription:
+      'OTAN: do Tratado de 1949 e do artigo 5º à Guerra Fria, à expansão para o leste depois de 1991, às intervenções fora da Europa e à guerra na Ucrânia.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a OTAN nasceu com a Guerra Fria?',
+        reason: 'Liga a aliança ao confronto entre blocos.',
+      },
+      {
+        slug: 'dissolucao-da-uniao-sovietica',
+        relation: 'aprofundamento',
+        question: 'Por que a OTAN sobreviveu ao fim do inimigo?',
+        reason: 'Aprofunda a transformação da aliança depois de 1991.',
+      },
+      {
+        slug: 'nao-alinhados',
+        relation: 'contraste',
+        question: 'Alianças ou não alinhamento: dois caminhos na Guerra Fria?',
+        reason: 'Contrasta a aliança militar com a recusa dos blocos.',
+      },
+    ],
+  },
+  {
+    slug: 'oea',
+    label: 'Organização dos Estados Americanos',
+    metaDescription:
+      'OEA: da Conferência de Bogotá de 1948 à Guerra Fria, à suspensão de Cuba, ao sistema interamericano de direitos humanos, à Carta Democrática e às crises recentes.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a Guerra Fria moldou a OEA?',
+        reason: 'Situa a organização no confronto entre blocos nas Américas.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'Que papel o sistema interamericano teve contra as ditaduras?',
+        reason: 'Aprofunda a atuação da Comissão e da Corte Interamericana.',
+      },
+      {
+        slug: 'revolucao-cubana',
+        relation: 'contraste',
+        question: 'Por que Cuba foi suspensa da OEA?',
+        reason: 'Contrasta a organização com a revolução que ela excluiu.',
+      },
+    ],
+  },
+  {
+    slug: 'sociedade-fabiana',
+    label: 'Sociedade Fabiana',
+    metaDescription:
+      'Sociedade Fabiana: do socialismo gradual de 1884 ao Partido Trabalhista, à London School of Economics, ao Estado de bem-estar britânico e às críticas ao reformismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O fabianismo foi a versão britânica da social-democracia?',
+        reason: 'Liga o reformismo fabiano à tradição social-democrata europeia.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'aprofundamento',
+        question: 'Como o planejamento fabiano encontrou a economia de Keynes?',
+        reason: 'Aprofunda as bases econômicas do Estado de bem-estar britânico.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Reforma gradual ou revolução?',
+        reason: 'Contrasta o gradualismo fabiano com a teoria revolucionária marxista.',
+      },
+    ],
+  },
+  {
+    slug: 'reforma-protestante',
+    label: 'Reforma Protestante',
+    metaDescription:
+      'Reforma Protestante: das 95 teses de Lutero à divisão da cristandade, à Contrarreforma, às guerras de religião, à tese de Weber e ao protestantismo no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como as guerras de religião ajudaram a formar o Estado moderno?',
+        reason: 'Liga a Reforma à formação do sistema de Estados soberanos.',
+      },
+      {
+        slug: 'capitalismo',
+        relation: 'aprofundamento',
+        question: 'A ética protestante ajudou a criar o capitalismo?',
+        reason: 'Aprofunda a tese de Weber sobre religião e economia.',
+      },
+      {
+        slug: 'iluminismo',
+        relation: 'contraste',
+        question: 'Da fé reformada à razão ilustrada: continuidade ou ruptura?',
+        reason: 'Contrasta a renovação religiosa com a crítica secular do século XVIII.',
+      },
+    ],
+  },
+  {
+    slug: 'colonizacao-espanhola-da-america',
+    label: 'Colonização espanhola da América',
+    metaDescription:
+      'Colonização espanhola da América: de Colombo à conquista dos astecas e incas, ao colapso demográfico, aos vice-reinos, à prata de Potosí e às independências.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que a colonização espanhola revela sobre o colonialismo europeu?',
+        reason: 'Liga a experiência espanhola ao colonialismo em escala mundial.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'aprofundamento',
+        question: 'Como o trabalho forçado sustentou a economia colonial?',
+        reason: 'Aprofunda as formas de trabalho forçado indígena e africano.',
+      },
+      {
+        slug: 'independencia-do-brasil',
+        relation: 'contraste',
+        question: 'Por que a América espanhola se fragmentou e o Brasil não?',
+        reason: 'Contrasta as independências hispânicas com a brasileira.',
+      },
+    ],
+  },
+  {
+    slug: 'internacional-comunista',
+    label: 'Internacional Comunista',
+    metaDescription:
+      'Internacional Comunista: da fundação em 1919 às 21 condições, às mudanças de linha, ao controle de Stalin, à Frente Popular, à Intentona de 1935 no Brasil e à dissolução em 1943.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'leninismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que Lenin quis uma nova Internacional?',
+        reason: 'Liga a organização ao projeto leninista de revolução mundial.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'aprofundamento',
+        question: 'Como Stalin transformou a Internacional?',
+        reason: 'Aprofunda a subordinação dos partidos comunistas à política soviética.',
+      },
+      {
+        slug: 'trotskismo',
+        relation: 'contraste',
+        question: 'Por que Trotsky fundou uma Quarta Internacional?',
+        reason: 'Contrasta o Comintern com a oposição de esquerda.',
+      },
+    ],
+  },
+  {
+    slug: 'antissemitismo',
+    label: 'Antissemitismo',
+    metaDescription:
+      'Antissemitismo: do antijudaísmo religioso às Cruzadas, ao antissemitismo racial do século XIX, ao nazismo e ao Holocausto, ao Brasil do Estado Novo e aos debates atuais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'holocausto',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o preconceito levou ao extermínio?',
+        reason: 'Liga a história do antissemitismo ao genocídio dos judeus europeus.',
+      },
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        question: 'Por que o antissemitismo era central para o nazismo?',
+        reason: 'Aprofunda o antissemitismo racial como núcleo da ideologia nazista.',
+      },
+      {
+        slug: 'sionismo',
+        relation: 'contraste',
+        question: 'O sionismo foi uma resposta ao antissemitismo?',
+        reason: 'Contrasta o preconceito com o projeto nacional judaico que reagiu a ele.',
+      },
+    ],
+  },
+  {
+    slug: 'pandemia-de-covid-19',
+    label: 'Pandemia de covid-19',
+    metaDescription:
+      'Pandemia de covid-19: do surto em Wuhan à declaração da OMS, às quarentenas, às vacinas e à recessão global, à crise no Brasil, à CPI e aos debates sobre a resposta dos governos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'globalizacao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que um vírus se espalhou tão rápido pelo mundo?',
+        reason: 'Liga a pandemia à intensa circulação de pessoas e mercadorias.',
+      },
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        question: 'O que a pandemia revelou sobre o papel do Estado?',
+        reason: 'Aprofunda a discussão sobre saúde pública, quarentenas e capacidade estatal.',
+      },
+      {
+        slug: 'populismo-de-direita',
+        relation: 'contraste',
+        question: 'Por que a pandemia foi politizada?',
+        reason: 'Contrasta as recomendações científicas com a resposta de líderes populistas.',
+      },
+    ],
+  },
+  {
+    slug: 'escandalo-do-mensalao',
+    label: 'Escândalo do mensalão',
+    metaDescription:
+      'Escândalo do mensalão: da entrevista de Roberto Jefferson em 2005 às cassações, à denúncia ao STF, ao julgamento de 2012 e aos debates sobre corrupção e financiamento de campanhas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que o mensalão revelou sobre a Nova República?',
+        reason: 'Liga o escândalo às práticas políticas do Brasil redemocratizado.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'aprofundamento',
+        question: 'Como as instituições de 1988 reagiram ao escândalo?',
+        reason:
+          'Aprofunda o papel do Ministério Público e do STF criados ou fortalecidos pela Constituição.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'contraste',
+        question: 'Comprar votos no Congresso corrompe a democracia?',
+        reason: 'Contrasta a representação democrática com a compra de apoio parlamentar.',
+      },
+    ],
+  },
+  {
+    slug: 'partido-comunista-da-china',
+    label: 'Partido Comunista da China',
+    metaDescription:
+      'Partido Comunista da China: da fundação em 1921 à vitória de 1949, ao maoismo, às reformas de Deng Xiaoping, a Tiananmen e ao poder de Xi Jinping.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'maoismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que restou do maoismo no partido atual?',
+        reason: 'Liga o partido à doutrina de seu principal fundador.',
+      },
+      {
+        slug: 'guerra-civil-chinesa',
+        relation: 'aprofundamento',
+        question: 'Como o partido chegou ao poder?',
+        reason: 'Aprofunda a guerra contra o Kuomintang que levou à vitória de 1949.',
+      },
+      {
+        slug: 'dissolucao-da-uniao-sovietica',
+        relation: 'contraste',
+        question: 'Por que o partido chinês sobreviveu e o soviético não?',
+        reason: 'Contrasta a permanência do PCC com o colapso do comunismo soviético.',
+      },
+    ],
+  },
+  {
+    slug: 'salario-minimo',
+    label: 'Salário mínimo',
+    metaDescription:
+      'Salário mínimo: das primeiras leis na Oceania ao New Deal, à criação no Brasil por Vargas, à Constituição de 1988, à política de valorização e ao debate sobre emprego e pobreza.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'trabalhismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o salário mínimo é símbolo do trabalhismo?',
+        reason: 'Liga o piso salarial à legislação trabalhista da era Vargas.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'aprofundamento',
+        question: 'O salário mínimo estimula a economia?',
+        reason: 'Aprofunda a defesa keynesiana da demanda e da estabilidade.',
+      },
+      {
+        slug: 'escola-austriaca',
+        relation: 'contraste',
+        question: 'O salário mínimo causa desemprego?',
+        reason: 'Contrasta a regulação salarial com a crítica liberal à intervenção nos preços.',
+      },
+    ],
+  },
+  {
+    slug: 'mahatma-gandhi',
+    label: 'Mahatma Gandhi',
+    metaDescription:
+      'Mahatma Gandhi: da desobediência civil na África do Sul à Marcha do Sal, à independência e à partilha da Índia, ao assassinato em 1948 e à herança da não violência.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'descolonizacao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a independência indiana inspirou a descolonização?',
+        reason: 'Liga Gandhi ao fim dos impérios coloniais depois de 1945.',
+      },
+      {
+        slug: 'direitos-civis',
+        relation: 'aprofundamento',
+        question: 'Como a não violência chegou aos Estados Unidos?',
+        reason: 'Aprofunda a influência de Gandhi sobre Martin Luther King.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'contraste',
+        question: 'A mudança social exige violência?',
+        reason: 'Contrasta a não violência com as tradições revolucionárias armadas.',
+      },
+    ],
+  },
+  {
+    slug: 'margaret-thatcher',
+    label: 'Margaret Thatcher',
+    metaDescription:
+      'Margaret Thatcher: da eleição de 1979 às privatizações, ao confronto com os sindicatos, à Guerra das Malvinas, à aliança com Reagan e aos debates sobre o thatcherismo e o neoliberalismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que Thatcher se tornou símbolo do neoliberalismo?',
+        reason: 'Liga o thatcherismo à virada liberal das décadas de 1980 e 1990.',
+      },
+      {
+        slug: 'neoconservadorismo',
+        relation: 'aprofundamento',
+        question: 'Como Thatcher e Reagan uniram mercado e Guerra Fria?',
+        reason: 'Aprofunda a aliança anglo-americana contra a União Soviética.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'O que Thatcher desmontou do consenso do pós-guerra?',
+        reason: 'Contrasta o thatcherismo com o Estado de bem-estar social-democrata.',
+      },
+    ],
+  },
+  {
+    slug: 'democracia-direta',
+    label: 'Democracia direta',
+    metaDescription:
+      'Democracia direta: da assembleia ateniense a Rousseau, aos referendos suíços, aos plebiscitos e à iniciativa popular no Brasil e aos debates sobre participação e tirania da maioria.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que a democracia direta ensina sobre a democracia em geral?',
+        reason: 'Liga a participação direta à história mais ampla da democracia.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'aprofundamento',
+        question: 'Por que anarquistas defendem assembleias?',
+        reason: 'Aprofunda a tradição de autogoverno sem representantes.',
+      },
+      {
+        slug: 'republicanismo',
+        relation: 'contraste',
+        question: 'Representação ou participação direta?',
+        reason: 'Contrasta o governo do povo com o governo por representantes.',
+      },
+    ],
+  },
+  {
+    slug: 'nikita-khrushchov',
+    label: 'Nikita Khrushchov',
+    metaDescription:
+      'Nikita Khrushchov: da carreira sob Stalin ao Discurso Secreto de 1956, ao degelo, à repressão na Hungria, à crise dos mísseis de Cuba e à deposição em 1964.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Khrushchov mudou a Guerra Fria?',
+        reason: 'Liga o dirigente ao período mais tenso do confronto entre blocos.',
+      },
+      {
+        slug: 'revolucao-hungara-de-1956',
+        relation: 'aprofundamento',
+        question: 'Por que o degelo não chegou à Hungria?',
+        reason: 'Aprofunda os limites da desestalinização no bloco soviético.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        question: 'Khrushchov rompeu com o stalinismo ou apenas com Stalin?',
+        reason: 'Contrasta a desestalinização com o sistema que ela manteve.',
+      },
+    ],
+  },
+  {
+    slug: 'ronald-reagan',
+    label: 'Ronald Reagan',
+    metaDescription:
+      'Ronald Reagan: de Hollywood à presidência dos Estados Unidos, aos cortes de impostos, à corrida armamentista, aos Contras, à negociação com Gorbachev e à herança conservadora.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'margaret-thatcher',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que unia Reagan e Thatcher?',
+        reason: 'Liga os dois governos da virada liberal e anticomunista dos anos 1980.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Reagan apressou o fim da Guerra Fria?',
+        reason: 'Aprofunda o confronto e a negociação com a União Soviética.',
+      },
+      {
+        slug: 'nova-esquerda',
+        relation: 'contraste',
+        question: 'Por que o reaganismo reagiu aos anos 1960?',
+        reason: 'Contrasta o conservadorismo de Reagan com os movimentos contestatórios.',
+      },
+    ],
+  },
+  {
+    slug: 'janio-quadros',
+    label: 'Jânio Quadros',
+    metaDescription:
+      'Jânio Quadros: da vassoura contra a corrupção à presidência em 1961, à política externa independente, à renúncia, à crise da legalidade e à volta à prefeitura de São Paulo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'populismos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Jânio foi um populista?',
+        reason: 'Liga seu estilo político ao debate sobre populismo no Brasil.',
+      },
+      {
+        slug: 'golpe-de-1964',
+        relation: 'aprofundamento',
+        question: 'Como a renúncia de 1961 levou a 1964?',
+        reason: 'Aprofunda a crise que desestabilizou a democracia de 1946.',
+      },
+      {
+        slug: 'trabalhismo',
+        relation: 'contraste',
+        question: 'Por que Jânio e Jango representavam projetos diferentes?',
+        reason: 'Contrasta o moralismo janista com o trabalhismo de Goulart.',
+      },
+    ],
+  },
+  {
+    slug: 'raul-prebisch',
+    label: 'Raúl Prebisch',
+    metaDescription:
+      'Raúl Prebisch: do Banco Central argentino à CEPAL, ao manifesto de 1949, à teoria centro-periferia, à substituição de importações, à UNCTAD e à influência no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como as ideias da CEPAL chegaram ao Brasil?',
+        reason: 'Liga Prebisch ao projeto desenvolvimentista latino-americano.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'aprofundamento',
+        question: 'O que Prebisch partilhava com Keynes?',
+        reason: 'Aprofunda o papel do Estado na economia defendido por ambos.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'Por que os neoliberais criticaram a substituição de importações?',
+        reason: 'Contrasta o estruturalismo com a abertura econômica dos anos 1990.',
+      },
+    ],
+  },
+  {
+    slug: 'milton-friedman',
+    label: 'Milton Friedman',
+    metaDescription:
+      'Milton Friedman: da escola de Chicago ao monetarismo, a Capitalismo e liberdade, à crítica da curva de Phillips, ao Nobel de 1976, ao Chile de Pinochet e ao debate com os keynesianos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Friedman foi o principal economista do neoliberalismo?',
+        reason: 'Liga sua obra à virada liberal das décadas de 1970 e 1980.',
+      },
+      {
+        slug: 'golpe-no-chile-1973',
+        relation: 'aprofundamento',
+        question: 'Qual foi o papel de Chicago no Chile de Pinochet?',
+        reason: 'Aprofunda a relação entre a escola de Chicago e a ditadura chilena.',
+      },
+      {
+        slug: 'escola-keynesiana',
+        relation: 'contraste',
+        question: 'Moeda ou demanda: quem explica a economia?',
+        reason: 'Contrasta o monetarismo com a economia keynesiana.',
+      },
+    ],
+  },
+  {
+    slug: 'aquecimento-global',
+    label: 'Aquecimento global',
+    metaDescription:
+      'Aquecimento global: da descoberta do efeito estufa ao consenso científico, ao IPCC, aos acordos de Quioto e Paris, aos impactos, ao negacionismo e ao papel do Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Quem paga o preço do aquecimento global?',
+        reason: 'Liga a ciência do clima ao debate sobre justiça climática.',
+      },
+      {
+        slug: 'ambientalismo',
+        relation: 'aprofundamento',
+        question: 'Como o clima se tornou a principal causa ambiental?',
+        reason: 'Aprofunda a trajetória do movimento ambientalista.',
+      },
+      {
+        slug: 'revolucao-industrial',
+        relation: 'contraste',
+        question: 'O progresso movido a carvão criou o problema?',
+        reason:
+          'Contrasta o crescimento baseado em combustíveis fósseis com seus custos climáticos.',
+      },
+    ],
+  },
+  {
+    slug: 'eurico-gaspar-dutra',
+    label: 'Eurico Gaspar Dutra',
+    metaDescription:
+      'Eurico Gaspar Dutra: do Estado Novo à deposição de Vargas, à eleição de 1945, à Constituição de 1946, à cassação do PCB e ao alinhamento com os Estados Unidos na Guerra Fria.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'estado-novo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como um ministro do Estado Novo se tornou presidente democrático?',
+        reason: 'Liga Dutra à ditadura de que foi um dos pilares.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Por que o Brasil rompeu com a União Soviética em 1947?',
+        reason: 'Aprofunda o alinhamento brasileiro aos Estados Unidos.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'contraste',
+        question: 'Dutra continuou ou rompeu com Vargas?',
+        reason: 'Contrasta o governo conservador de Dutra com o varguismo.',
+      },
+    ],
+  },
+  {
+    slug: 'norberto-bobbio',
+    label: 'Norberto Bobbio',
+    metaDescription:
+      'Norberto Bobbio: do antifascismo em Turim à teoria da democracia como regras do jogo, ao socialismo liberal, aos direitos humanos, a Direita e esquerda e à influência no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que são as regras do jogo democrático?',
+        reason: 'Liga Bobbio à teoria contemporânea da democracia.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'Os direitos humanos são históricos ou naturais?',
+        reason: 'Aprofunda a tese de Bobbio sobre a era dos direitos.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'contraste',
+        question: 'Como Bobbio passou da adesão formal ao antifascismo?',
+        reason: 'Contrasta sua obra democrática com o regime sob o qual se formou.',
+      },
+    ],
+  },
+  {
+    slug: 'thomas-paine',
+    label: 'Thomas Paine',
+    metaDescription:
+      'Thomas Paine: de Senso comum e da independência americana aos Direitos do homem, à Revolução Francesa, à crítica religiosa de A idade da razão e à proposta de renda mínima de Justiça agrária.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Paine levou o Iluminismo às ruas?',
+        reason: 'Liga o panfletário à difusão popular das ideias ilustradas.',
+      },
+      {
+        slug: 'revolucao-francesa',
+        relation: 'aprofundamento',
+        question: 'Por que Paine foi preso pela revolução que defendia?',
+        reason: 'Aprofunda sua participação na Convenção e no Terror.',
+      },
+      {
+        slug: 'tradicionalismo',
+        relation: 'contraste',
+        question: 'Paine ou Burke: razão ou tradição?',
+        reason: 'Contrasta sua defesa dos direitos com a crítica conservadora da revolução.',
+      },
+    ],
+  },
+  {
+    slug: 'joseph-schumpeter',
+    label: 'Joseph Schumpeter',
+    metaDescription:
+      'Joseph Schumpeter: da inovação e do empreendedor à destruição criadora, aos ciclos econômicos, a Capitalismo, socialismo e democracia e à economia da inovação.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'capitalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que move o capitalismo?',
+        reason: 'Liga Schumpeter à análise da dinâmica capitalista.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'A democracia é só a escolha de quem governa?',
+        reason: 'Aprofunda a concepção competitiva e elitista da democracia.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'contraste',
+        question: 'Por que Schumpeter previu o fim do capitalismo sem ser marxista?',
+        reason: 'Contrasta sua teoria com a de Marx, que admirava e criticava.',
+      },
+    ],
+  },
+  {
+    slug: 'robert-owen',
+    label: 'Robert Owen',
+    metaDescription:
+      'Robert Owen: da fábrica-modelo de New Lanark às comunidades cooperativas de New Harmony, ao sindicalismo, ao cooperativismo e à crítica do socialismo utópico.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'socialismo-utopico',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que torna Owen um socialista utópico?',
+        reason: 'Liga Owen à primeira geração do socialismo.',
+      },
+      {
+        slug: 'sindicalismo',
+        relation: 'aprofundamento',
+        question: 'Como Owen se aproximou do movimento operário?',
+        reason: 'Aprofunda sua participação no sindicalismo britânico dos anos 1830.',
+      },
+      {
+        slug: 'revolucao-industrial',
+        relation: 'contraste',
+        question: 'Pode haver uma fábrica humana?',
+        reason: 'Contrasta a fábrica-modelo de Owen com as condições da Revolução Industrial.',
+      },
+    ],
+  },
+  {
+    slug: 'charles-fourier',
+    label: 'Charles Fourier',
+    metaDescription:
+      'Charles Fourier: da crítica da civilização comercial à teoria das paixões, aos falanstérios, à defesa da igualdade das mulheres e às comunidades fourieristas, inclusive no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'socialismo-utopico',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que Fourier acrescentou ao socialismo utópico?',
+        reason: 'Liga Fourier à primeira geração socialista.',
+      },
+      {
+        slug: 'feminismo',
+        relation: 'aprofundamento',
+        question: 'Por que Fourier defendeu a igualdade das mulheres em 1808?',
+        reason: 'Aprofunda sua crítica da família e da condição feminina.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'contraste',
+        question: 'Falanstério ou associação livre?',
+        reason: 'Contrasta o plano detalhado de Fourier com a recusa anarquista de modelos.',
+      },
+    ],
+  },
+  {
+    slug: 'george-washington',
+    label: 'George Washington',
+    metaDescription:
+      'George Washington: da guerra de independência dos Estados Unidos à Convenção Constitucional, à presidência, ao discurso de despedida e à contradição entre república e escravidão.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'republicanismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que renunciar ao poder fez de Washington um símbolo republicano?',
+        reason: 'Liga Washington à tradição republicana da virtude cívica.',
+      },
+      {
+        slug: 'federalismo',
+        relation: 'aprofundamento',
+        question: 'Como a Constituição americana organizou o poder entre União e estados?',
+        reason: 'Aprofunda o federalismo que Washington ajudou a instituir.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'contraste',
+        question: 'Como conciliar liberdade e escravidão na fundação dos Estados Unidos?',
+        reason: 'Contrasta o ideal republicano com a escravidão que Washington manteve.',
+      },
+    ],
+  },
+  {
+    slug: 'partido-da-social-democracia-brasileira',
+    label: 'Partido da Social Democracia Brasileira',
+    metaDescription:
+      'PSDB: da fundação por dissidentes do PMDB em 1988 ao Plano Real, aos governos Fernando Henrique, às privatizações, à polarização com o PT e ao declínio depois de 2016.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o PSDB nasceu da redemocratização?',
+        reason: 'Liga o partido à transição democrática e à Constituinte.',
+      },
+      {
+        slug: 'plano-real',
+        relation: 'aprofundamento',
+        question: 'Como o Plano Real levou o PSDB ao poder?',
+        reason: 'Aprofunda a estabilização que elegeu Fernando Henrique.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'contraste',
+        question: 'O PSDB foi de fato social-democrata?',
+        reason: 'Contrasta o nome do partido com as políticas que adotou.',
+      },
+    ],
+  },
+  {
+    slug: 'movimento-democratico-brasileiro',
+    label: 'Movimento Democrático Brasileiro',
+    metaDescription:
+      'MDB: da oposição legal à ditadura em 1966 às vitórias de 1974, às Diretas Já, à Constituinte de Ulysses Guimarães, ao PMDB da Nova República e ao governo Temer.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como fazer oposição dentro de uma ditadura?',
+        reason: 'Liga o MDB à oposição legal ao regime militar.',
+      },
+      {
+        slug: 'diretas-ja',
+        relation: 'aprofundamento',
+        question: 'Qual foi o papel do PMDB nas Diretas Já?',
+        reason: 'Aprofunda a liderança do partido na campanha pelas eleições diretas.',
+      },
+      {
+        slug: 'ai-5',
+        relation: 'contraste',
+        question: 'Por que o regime fechou o Congresso para conter o MDB?',
+        reason: 'Contrasta a oposição parlamentar com o arbítrio do regime.',
+      },
+    ],
+  },
+  {
+    slug: 'congresso-nacional-do-brasil',
+    label: 'Congresso Nacional do Brasil',
+    metaDescription:
+      'Congresso Nacional do Brasil: da Assembleia Geral do Império aos fechamentos da Primeira República, do Estado Novo e da ditadura, à Constituição de 1988, aos impeachments e às CPIs.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que poderes a Constituição de 1988 deu ao Congresso?',
+        reason: 'Liga o Congresso atual à Constituição que o redefiniu.',
+      },
+      {
+        slug: 'imperio-do-brasil',
+        relation: 'aprofundamento',
+        question: 'Como funcionava o parlamento do Império?',
+        reason: 'Aprofunda as origens do Legislativo brasileiro.',
+      },
+      {
+        slug: 'ai-5',
+        relation: 'contraste',
+        question: 'Por que regimes autoritários fecham o parlamento?',
+        reason: 'Contrasta o Legislativo com os fechamentos impostos pela ditadura.',
+      },
+    ],
+  },
+  {
+    slug: 'luiz-inacio-lula-da-silva',
+    label: 'Luiz Inácio Lula da Silva',
+    metaDescription:
+      'Lula: do sindicato dos metalúrgicos à fundação do PT, aos governos de 2003 a 2010, ao Bolsa Família, à prisão na Lava Jato, à anulação das condenações e ao terceiro mandato.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'sindicalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o novo sindicalismo levou um operário à presidência?',
+        reason: 'Liga Lula às greves do ABC e ao sindicalismo dos anos 1970.',
+      },
+      {
+        slug: 'escandalo-do-mensalao',
+        relation: 'aprofundamento',
+        question: 'Como o mensalão afetou o governo Lula?',
+        reason: 'Aprofunda a principal crise política de seu primeiro mandato.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'O governo Lula rompeu com a política econômica anterior?',
+        reason: 'Contrasta seus programas sociais com a agenda liberal dos anos 1990.',
+      },
+    ],
+  },
+  {
+    slug: 'joao-goulart',
+    label: 'João Goulart',
+    metaDescription:
+      'João Goulart: do trabalhismo de Vargas à posse sob o parlamentarismo, ao plebiscito de 1963, às Reformas de Base, ao golpe de 1964, ao exílio e às suspeitas sobre sua morte.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'trabalhismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Jango foi o herdeiro do trabalhismo de Vargas?',
+        reason: 'Liga Goulart à tradição trabalhista do PTB.',
+      },
+      {
+        slug: 'golpe-de-1964',
+        relation: 'aprofundamento',
+        question: 'Por que Jango foi deposto?',
+        reason: 'Aprofunda a crise que levou ao golpe militar.',
+      },
+      {
+        slug: 'janio-quadros',
+        relation: 'contraste',
+        question: 'Por que Jânio e Jango representavam projetos opostos?',
+        reason: 'Contrasta o trabalhismo de Goulart com o moralismo janista.',
+      },
+    ],
+  },
+  {
+    slug: 'fernando-henrique-cardoso',
+    label: 'Fernando Henrique Cardoso',
+    metaDescription:
+      'Fernando Henrique Cardoso: da sociologia e da teoria da dependência ao exílio, ao PSDB, ao Plano Real, aos dois mandatos presidenciais, às privatizações e à transição para Lula.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'plano-real',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Qual foi o papel de Fernando Henrique no Plano Real?',
+        reason: 'Liga sua trajetória ao plano que o levou à presidência.',
+      },
+      {
+        slug: 'partido-da-social-democracia-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como Fernando Henrique moldou o PSDB?',
+        reason: 'Aprofunda sua liderança no partido que fundou.',
+      },
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'contraste',
+        question: 'Por que o teórico da dependência abandonou o desenvolvimentismo?',
+        reason: 'Contrasta suas reformas com o modelo de Estado desenvolvimentista.',
+      },
+    ],
+  },
+  {
+    slug: 'jose-marti',
+    label: 'José Martí',
+    metaDescription:
+      'José Martí: da prisão e do exílio à poesia modernista, ao ensaio Nossa América, ao Partido Revolucionário Cubano, à morte em Dos Ríos e às disputas por sua memória.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-cubana',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a Revolução Cubana se disse herdeira de Martí?',
+        reason: 'Liga Martí à revolução que o reivindicou como precursor.',
+      },
+      {
+        slug: 'colonizacao-espanhola-da-america',
+        relation: 'aprofundamento',
+        question: 'Por que Cuba foi uma das últimas colônias espanholas?',
+        reason: 'Aprofunda o fim do império espanhol nas Américas.',
+      },
+      {
+        slug: 'colonialismo-e-imperialismo',
+        relation: 'contraste',
+        question: 'Martí temia mais a Espanha ou os Estados Unidos?',
+        reason: 'Contrasta a luta anticolonial com o novo imperialismo americano.',
+      },
+    ],
+  },
+  {
+    slug: 'juan-domingo-peron',
+    label: 'Juan Domingo Perón',
+    metaDescription:
+      'Juan Domingo Perón: da Secretaria do Trabalho ao 17 de outubro de 1945, aos governos de 1946 a 1955, a Eva Perón, ao exílio, à volta ao poder em 1973 e à herança do peronismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'peronismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O peronismo sobreviveu a Perón?',
+        reason: 'Liga o líder ao movimento que leva seu nome.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'aprofundamento',
+        question: 'O que Perón e Vargas tinham em comum?',
+        reason: 'Aprofunda a comparação entre os dois líderes trabalhistas sul-americanos.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'contraste',
+        question: 'O peronismo foi um fascismo?',
+        reason: 'Contrasta o justicialismo com o fascismo italiano que Perón conheceu.',
+      },
+    ],
+  },
+  {
+    slug: 'tortura',
+    label: 'Tortura',
+    metaDescription:
+      'Tortura: das penas cruéis e da tortura judicial à crítica iluminista, à proibição internacional, ao uso pelas ditaduras, ao caso brasileiro e aos debates sobre segurança e direitos humanos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'direitos-humanos',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a proibição da tortura é absoluta?',
+        reason: 'Liga a tortura ao núcleo dos direitos humanos.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como a tortura funcionou na ditadura brasileira?',
+        reason: 'Aprofunda a repressão política no Brasil entre 1964 e 1985.',
+      },
+      {
+        slug: 'estado-de-direito',
+        relation: 'contraste',
+        question: 'Pode um Estado de direito torturar?',
+        reason: 'Contrasta a legalidade com a violência estatal clandestina.',
+      },
+    ],
+  },
+  {
+    slug: 'partido-comunista-da-uniao-sovietica',
+    label: 'Partido Comunista da União Soviética',
+    metaDescription:
+      'Partido Comunista da União Soviética: dos bolcheviques à revolução de 1917, a Stalin e aos expurgos, à desestalinização, à estagnação, a Gorbachev e ao fim do partido em 1991.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'leninismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o modelo de partido de Lenin moldou a União Soviética?',
+        reason: 'Liga o partido à teoria leninista da vanguarda.',
+      },
+      {
+        slug: 'nikita-khrushchov',
+        relation: 'aprofundamento',
+        question: 'O que mudou no partido depois do Discurso Secreto?',
+        reason: 'Aprofunda a desestalinização dentro do partido.',
+      },
+      {
+        slug: 'partido-comunista-da-china',
+        relation: 'contraste',
+        question: 'Por que o partido chinês sobreviveu e o soviético não?',
+        reason: 'Contrasta os destinos dos dois grandes partidos comunistas.',
+      },
+    ],
+  },
+  {
+    slug: 'joseph-de-maistre',
+    label: 'Joseph de Maistre',
+    metaDescription:
+      'Joseph de Maistre: da Saboia ao exílio, às Considerações sobre a França, à defesa da monarquia e do papa, às Noites de São Petersburgo e à herança do pensamento contrarrevolucionário.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'tradicionalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que Maistre é um fundador do tradicionalismo?',
+        reason: 'Liga Maistre à tradição contrarrevolucionária.',
+      },
+      {
+        slug: 'revolucao-francesa',
+        relation: 'aprofundamento',
+        question: 'Como Maistre interpretou a Revolução Francesa?',
+        reason: 'Aprofunda a leitura providencialista da revolução.',
+      },
+      {
+        slug: 'thomas-paine',
+        relation: 'contraste',
+        question: 'Direitos do homem ou ordem divina?',
+        reason: 'Contrasta Maistre com o defensor dos direitos universais.',
+      },
+    ],
+  },
+  {
+    slug: 'deodoro-da-fonseca',
+    label: 'Deodoro da Fonseca',
+    metaDescription:
+      'Deodoro da Fonseca: o militar que proclamou a República em 1889, chefiou o Governo Provisório, foi eleito pelo Congresso Constituinte, fechou o Congresso e renunciou em 1891.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-republica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Que República nasceu do golpe de 1889?',
+        reason: 'Acompanha o regime inaugurado por Deodoro até 1930.',
+      },
+      {
+        slug: 'positivismo',
+        relation: 'aprofundamento',
+        question: 'Qual foi o peso do positivismo entre os militares republicanos?',
+        reason: 'Aprofunda a doutrina de Benjamin Constant e dos jovens oficiais.',
+      },
+      {
+        slug: 'imperio-do-brasil',
+        relation: 'contraste',
+        question: 'Por que a monarquia caiu sem resistência?',
+        reason: 'Contrasta o regime derrubado com a República proclamada.',
+      },
+    ],
+  },
+  {
+    slug: 'dilma-rousseff',
+    label: 'Dilma Rousseff',
+    metaDescription:
+      'Dilma Rousseff: militância contra a ditadura, prisão e tortura, ministérios no governo Lula, primeira presidenta do Brasil, crise econômica, impeachment de 2016 e o debate sobre golpe.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'luiz-inacio-lula-da-silva',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Dilma foi continuidade ou ruptura em relação a Lula?',
+        reason: 'Liga a presidenta ao líder que a escolheu como sucessora.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Como a ditadura marcou a geração de Dilma?',
+        reason: 'Aprofunda o regime contra o qual ela militou e que a prendeu.',
+      },
+      {
+        slug: 'tortura',
+        relation: 'aprofundamento',
+        question: 'Como o Estado brasileiro reconheceu a tortura?',
+        reason: 'Aprofunda a experiência de presa política e a Comissão Nacional da Verdade.',
+      },
+    ],
+  },
+  {
+    slug: 'evo-morales',
+    label: 'Evo Morales',
+    metaDescription:
+      'Evo Morales: o líder cocalero que se tornou o primeiro presidente indígena da Bolívia, nacionalizou o gás, criou o Estado Plurinacional e renunciou em 2019 entre acusações de fraude e de golpe.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Evo fez parte da onda rosa latino-americana?',
+        reason: 'Situa seu governo entre as esquerdas sul-americanas dos anos 2000.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'contraste',
+        question: 'Por que a Bolívia rejeitou as privatizações dos anos 1990?',
+        reason: 'Contrasta as nacionalizações com as reformas de mercado anteriores.',
+      },
+      {
+        slug: 'colonizacao-espanhola-da-america',
+        relation: 'aprofundamento',
+        question: 'Como a herança colonial marcou os povos indígenas andinos?',
+        reason: 'Aprofunda a exclusão histórica que seu governo pretendeu reparar.',
+      },
+    ],
+  },
+  {
+    slug: 'greve',
+    label: 'Greve',
+    metaDescription:
+      'Greve: a paralisação coletiva do trabalho, da criminalização à legalização, a greve geral, os grandes movimentos da história mundial e brasileira e o debate sobre serviços essenciais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'sindicalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que a greve é a principal arma dos sindicatos?',
+        reason: 'Liga a greve à organização sindical que a convoca.',
+      },
+      {
+        slug: 'sindicalismo-revolucionario',
+        relation: 'aprofundamento',
+        question: 'A greve geral pode derrubar o capitalismo?',
+        reason: 'Aprofunda a teoria da greve geral revolucionária.',
+      },
+      {
+        slug: 'corporativismo',
+        relation: 'contraste',
+        question: 'Por que os regimes corporativos proibiram a greve?',
+        reason: 'Contrasta o conflito aberto com a conciliação imposta pelo Estado.',
+      },
+    ],
+  },
+  {
+    slug: 'jean-jaures',
+    label: 'Jean Jaurès',
+    metaDescription:
+      'Jean Jaurès: o filósofo que se tornou líder socialista francês, defendeu Dreyfus, fundou L’Humanité, unificou os socialistas e foi assassinado às vésperas da Primeira Guerra Mundial.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Jaurès antecipou a social-democracia do século XX?',
+        reason: 'Liga seu socialismo democrático às tradições reformistas.',
+      },
+      {
+        slug: 'primeira-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Por que o socialismo não conseguiu impedir a guerra?',
+        reason: 'Aprofunda o conflito que ele tentou evitar até a morte.',
+      },
+      {
+        slug: 'internacionalismo',
+        relation: 'aprofundamento',
+        question: 'O internacionalismo operário resistiu ao nacionalismo?',
+        reason: 'Aprofunda sua aposta na solidariedade entre os trabalhadores europeus.',
+      },
+    ],
+  },
+  {
+    slug: 'henri-de-saint-simon',
+    label: 'Henri de Saint-Simon',
+    metaDescription:
+      'Henri de Saint-Simon: o pensador francês da sociedade industrial, da meritocracia e do governo dos produtores, fundador do sansimonismo e precursor do socialismo e do positivismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'socialismo-utopico',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Saint-Simon foi mesmo um socialista utópico?',
+        reason: 'Situa-o entre os pioneiros do socialismo, ao lado de Fourier e Owen.',
+      },
+      {
+        slug: 'positivismo',
+        relation: 'aprofundamento',
+        question: 'Quanto Comte deve a Saint-Simon?',
+        reason: 'Aprofunda a parceria e a ruptura com seu antigo secretário.',
+      },
+      {
+        slug: 'tecnocracia',
+        relation: 'aprofundamento',
+        question: 'O governo dos especialistas começa com Saint-Simon?',
+        reason: 'Aprofunda a ideia de uma sociedade administrada por cientistas e industriais.',
+      },
+    ],
+  },
+  {
+    slug: 'paul-von-hindenburg',
+    label: 'Paul von Hindenburg',
+    metaDescription:
+      'Paul von Hindenburg: o marechal da Primeira Guerra Mundial que presidiu a República de Weimar, governou por decretos de emergência e nomeou Adolf Hitler chanceler em 1933.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'republica-de-weimar',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como um monarquista presidiu uma república?',
+        reason: 'Liga Hindenburg ao regime que presidiu de 1925 a 1934.',
+      },
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        question: 'Por que as elites conservadoras entregaram o poder a Hitler?',
+        reason: 'Aprofunda a decisão de 30 de janeiro de 1933.',
+      },
+      {
+        slug: 'militarismo',
+        relation: 'aprofundamento',
+        question: 'O Alto Comando governou a Alemanha durante a guerra?',
+        reason: 'Aprofunda o peso do Exército na política alemã.',
+      },
+    ],
+  },
+  {
+    slug: 'ferdinand-lassalle',
+    label: 'Ferdinand Lassalle',
+    metaDescription:
+      'Ferdinand Lassalle: o pensador e agitador que fundou o primeiro partido operário alemão, defendeu o sufrágio universal e cooperativas estatais, negociou com Bismarck e rivalizou com Marx.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Lassalle foi o pai da social-democracia alemã?',
+        reason: 'Liga a ADAV ao partido social-democrata nascido em Gotha.',
+      },
+      {
+        slug: 'karl-marx',
+        relation: 'divergencia',
+        question: 'Por que Marx desconfiava de Lassalle?',
+        reason: 'Contrapõe o socialismo de Estado lassalliano à crítica marxista.',
+      },
+      {
+        slug: 'estado',
+        relation: 'aprofundamento',
+        question: 'O Estado pode ser instrumento da emancipação operária?',
+        reason: 'Aprofunda sua visão do Estado como agente do progresso social.',
+      },
+    ],
+  },
+  {
+    slug: 'juscelino-kubitschek',
+    label: 'Juscelino Kubitschek',
+    metaDescription:
+      'Juscelino Kubitschek: o presidente do Plano de Metas e de Brasília, do desenvolvimentismo e da indústria automobilística, cassado pela ditadura em 1964 e morto num acidente em 1976.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O Plano de Metas foi o auge do desenvolvimentismo?',
+        reason: 'Liga JK à doutrina da industrialização planejada.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'continuidade',
+        question: 'JK foi herdeiro político de Vargas?',
+        reason: 'Situa seu governo na aliança entre PSD e PTB criada por Vargas.',
+      },
+      {
+        slug: 'janio-quadros',
+        relation: 'contraste',
+        question: 'Por que o sucessor de JK fez campanha contra ele?',
+        reason: 'Contrasta o otimismo de JK com a vassoura moralizadora de Jânio.',
+      },
+    ],
+  },
+  {
+    slug: 'fernando-collor',
+    label: 'Fernando Collor',
+    metaDescription:
+      'Fernando Collor: o primeiro presidente eleito diretamente após a ditadura, o confisco da poupança, a abertura comercial, o impeachment e a renúncia de 1992 e a condenação de 2023.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Collor inaugurou o neoliberalismo no Brasil?',
+        reason: 'Liga a abertura e as privatizações às reformas de mercado dos anos 1990.',
+      },
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'aprofundamento',
+        question: 'O impeachment testou a nova democracia?',
+        reason: 'Aprofunda a primeira crise presidencial da Nova República.',
+      },
+      {
+        slug: 'plano-real',
+        relation: 'contraste',
+        question: 'Por que o Plano Real deu certo onde o Plano Collor falhou?',
+        reason: 'Contrasta o choque de 1990 com a estabilização de 1994.',
+      },
+    ],
+  },
+  {
+    slug: 'chico-mendes',
+    label: 'Chico Mendes',
+    metaDescription:
+      'Chico Mendes: o seringueiro e sindicalista do Acre que liderou os empates, defendeu as reservas extrativistas e se tornou símbolo mundial da defesa da Amazônia, assassinado em 1988.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'ambientalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Chico Mendes foi ambientalista ou sindicalista?',
+        reason: 'Liga sua luta ao movimento ambiental internacional.',
+      },
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'aprofundamento',
+        question: 'Quem defende a floresta são os que vivem dela?',
+        reason: 'Aprofunda a relação entre justiça social e proteção ambiental.',
+      },
+      {
+        slug: 'sindicalismo',
+        relation: 'continuidade',
+        question: 'Como o sindicalismo rural chegou à Amazônia?',
+        reason: 'Situa os sindicatos de seringueiros no movimento operário brasileiro.',
+      },
+    ],
+  },
+  {
+    slug: 'abdias-do-nascimento',
+    label: 'Abdias do Nascimento',
+    metaDescription:
+      'Abdias do Nascimento: fundador do Teatro Experimental do Negro, formulador do quilombismo, exilado pela ditadura, deputado e senador, uma das principais referências do movimento negro no Brasil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'quilombismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'O que é o quilombismo de Abdias?',
+        reason: 'Aprofunda a proposta política formulada por ele em 1980.',
+      },
+      {
+        slug: 'pan-africanismo',
+        relation: 'continuidade',
+        question: 'Como o movimento negro brasileiro se ligou à diáspora africana?',
+        reason: 'Liga sua trajetória ao pan-africanismo e à negritude.',
+      },
+      {
+        slug: 'integralismo-brasileiro',
+        relation: 'contraste',
+        question: 'Por que um jovem negro deixou o integralismo?',
+        reason: 'Contrasta sua militância antirracista com o movimento que abandonou.',
+      },
+    ],
+  },
+  {
+    slug: 'daniel-ortega',
+    label: 'Daniel Ortega',
+    metaDescription:
+      'Daniel Ortega: o guerrilheiro sandinista que derrubou Somoza, governou a Nicarágua nos anos 1980, voltou ao poder em 2007 e chefia um regime acusado de ditadura e de violações de direitos humanos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-cubana',
+        relation: 'continuidade',
+        lead: true,
+        question: 'A Revolução Sandinista seguiu o modelo cubano?',
+        reason: 'Liga os sandinistas à inspiração e ao apoio de Cuba.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Por que a Nicarágua virou campo de batalha da Guerra Fria?',
+        reason: 'Aprofunda a guerra dos Contras e a intervenção dos Estados Unidos.',
+      },
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'divergencia',
+        question: 'Um governo de esquerda pode se tornar ditadura?',
+        reason: 'Contrapõe a origem revolucionária ao autoritarismo do regime atual.',
+      },
+    ],
+  },
+  {
+    slug: 'noam-chomsky',
+    label: 'Noam Chomsky',
+    metaDescription:
+      'Noam Chomsky: o linguista da gramática gerativa e da faculdade inata da linguagem, crítico da política externa americana e da mídia, socialista libertário e personagem de grandes polêmicas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'socialismo-libertario',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que é ser socialista libertário?',
+        reason: 'Liga Chomsky à tradição que ele reivindica.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'aprofundamento',
+        question: 'Como a Guerra do Vietnã transformou um linguista em dissidente?',
+        reason: 'Aprofunda o conflito que o levou à militância.',
+      },
+      {
+        slug: 'anarquismo',
+        relation: 'aprofundamento',
+        question: 'Chomsky é anarquista?',
+        reason: 'Aprofunda sua simpatia pelo anarcossindicalismo e pela crítica às hierarquias.',
+      },
+    ],
+  },
+  {
+    slug: 'oswald-mosley',
+    label: 'Oswald Mosley',
+    metaDescription:
+      'Oswald Mosley: o político britânico que deixou o trabalhismo para fundar a União Britânica de Fascistas, com camisas negras e antissemitismo, foi internado na guerra e morreu exilado na França.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'fascismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que o fascismo atraiu um aristocrata britânico?',
+        reason: 'Liga Mosley ao modelo italiano que ele imitou.',
+      },
+      {
+        slug: 'antissemitismo',
+        relation: 'aprofundamento',
+        question: 'Como o antissemitismo se tornou bandeira dos camisas negras?',
+        reason: 'Aprofunda a campanha contra os judeus do East End.',
+      },
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        question: 'Qual era a relação entre Mosley e o regime de Hitler?',
+        reason: 'Aprofunda a aproximação da UBF com a Alemanha nazista.',
+      },
+    ],
+  },
+  {
+    slug: 'papa-francisco',
+    label: 'Papa Francisco',
+    metaDescription:
+      'Papa Francisco: o jesuíta argentino que se tornou o primeiro papa das Américas, defendeu os pobres e o meio ambiente com a Laudato si’, enfrentou conservadores e morreu em 2025.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'democracia-crista',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a doutrina social da Igreja chegou a Francisco?',
+        reason: 'Liga seu pontificado à tradição social católica.',
+      },
+      {
+        slug: 'meio-ambiente-e-justica-climatica',
+        relation: 'aprofundamento',
+        question: 'Por que um papa escreveu sobre o clima?',
+        reason: 'Aprofunda a ecologia integral da Laudato si’.',
+      },
+      {
+        slug: 'tradicionalismo',
+        relation: 'contraste',
+        question: 'Por que conservadores católicos se opuseram a Francisco?',
+        reason: 'Contrasta suas reformas com a resistência tradicionalista.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));
@@ -1476,20 +5460,38 @@ export function readingPalette(slug: string): MosaicPalette {
   return readingBySlug.get(slug)?.palette ?? 'atlas';
 }
 
-/** Resolves only listed published targets, keeps the curated order and caps the list at five. */
+/**
+ * Resolves only listed published targets: the curated paths in their order (at most five), then
+ * derived paths from the graph and chapters only while the reading has fewer than three.
+ */
 export function connectionsOf(
   slug: string,
   isUnlisted: (targetSlug: string) => boolean = isUnlistedReading,
 ): ResolvedReadingConnection[] {
   const reading = readingBySlug.get(slug);
   if (!reading) return [];
-  return reading.connections
-    .flatMap((connection) => {
-      if (isUnlisted(connection.slug)) return [];
-      const target = readingBySlug.get(connection.slug);
-      return target && target.slug !== slug ? [{ ...connection, label: target.label }] : [];
-    })
-    .slice(0, 5);
+  const seen = new Set<string>([slug]);
+  const derived: ReadingConnection[] = (DERIVED_READING_CONNECTIONS[slug] ?? []).map((c) => ({
+    ...c,
+  }));
+  const resolve = (connection: ReadingConnection): ResolvedReadingConnection | null => {
+    if (seen.has(connection.slug) || isUnlisted(connection.slug)) return null;
+    const target = readingBySlug.get(connection.slug);
+    if (!target) return null;
+    seen.add(connection.slug);
+    return { ...connection, label: target.label };
+  };
+  const curated = reading.connections
+    .map(resolve)
+    .filter((c): c is ResolvedReadingConnection => c !== null)
+    .slice(0, MAX_READING_CONNECTIONS);
+  const topUp: ResolvedReadingConnection[] = [];
+  for (const connection of derived) {
+    if (curated.length + topUp.length >= MIN_READING_CONNECTIONS) break;
+    const resolved = resolve(connection);
+    if (resolved) topUp.push({ ...resolved, derived: true });
+  }
+  return [...curated, ...topUp];
 }
 
 /** Palette of snapshots released before `identity.palette` existed. */

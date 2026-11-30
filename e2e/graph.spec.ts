@@ -159,6 +159,8 @@ test('keyboard and mouse shortcuts: search, legend, zoom, shortcuts list and dou
   await expect(page.getByRole('region', { name: 'Atalhos' })).toHaveCount(0);
   await page.locator('[data-node]').first().focus();
   await page.keyboard.press('Enter');
+  // A larger graph takes longer to settle the selection; wait for it before opening the record.
+  await expect(page).toHaveURL(/[?&]no=/);
   await page.keyboard.press('o');
   await expect(page).toHaveURL(/\/verbete\//);
 });

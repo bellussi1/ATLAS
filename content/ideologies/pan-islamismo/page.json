@@ -3,16 +3,20 @@
   "id": "ideology-page-pan-islamismo",
   "slug": "pan-islamismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 32 ([conferência de IA]). Pan-islamismo do século XIX à atualidade, entre reformismo, califado, Estados nacionais e islamismo político; sem revisão humana.",
   "title": "Pan-islamismo",
-  "kicker": "Ideologia política",
-  "summary": "Pan-islamismo é um movimento político que busca a unidade dos Estados islâmicos. Suas raízes estão em Jamal al-Din al-Afghani, que o defendeu na era moderna para resistir à ocupação colonial. No pós-colonialismo, esteve ligado ao islamismo, com líderes que defendiam o retorno à xaria. Após a Guerra dos Seis Dias, recuperou popularidade frente ao nacionalismo árabe, e a conferência de Rabat de 1969 levou à criação da Organização para a Cooperação Islâmica. O tema importa por ligar a unidade muçulmana a debates sobre nacionalismo e identidade.",
+  "kicker": "Movimento de unidade muçulmana",
+  "summary": "Nascido no século XIX como resposta ao avanço colonial europeu sobre o mundo muçulmano, o pan-islamismo defendeu a unidade política dos muçulmanos, passou pela defesa do califado otomano e pela Organização para a Cooperação Islâmica, e se entrelaçou com o islamismo político do pós-guerra.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 32 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,51 +26,55 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Pan-islamismo é um movimento político que busca a unidade dos Estados islâmicos. Suas raízes estão em Jamal al-Din al-Afghani, que o defendeu na era moderna para resistir à ocupação colonial. No pós-colonialismo, esteve ligado ao islamismo, com líderes que defendiam o retorno à xaria. Após a Guerra dos Seis Dias, recuperou popularidade frente ao nacionalismo árabe, e a conferência de Rabat de 1969 levou à criação da Organização para a Cooperação Islâmica. O tema importa por ligar a unidade muçulmana a debates sobre nacionalismo e identidade."
+        "Pan-islamismo é o movimento político que defende a unidade dos muçulmanos de diferentes países em torno da identidade religiosa comum, seja sob uma autoridade única, como o califado, seja por meio da cooperação entre Estados. Sua referência é a umma, a comunidade dos crentes, que na tradição islâmica ultrapassa fronteiras de língua, etnia e Estado.",
+        "O movimento tem raízes em Jamal al-Din al-Afghani, divulgador de ideais pan-islâmicos no mundo árabe e muçulmano no fim do século XIX, que via na unidade a resposta ao avanço colonial europeu.",
+        "No mundo pós-colonial, o pan-islamismo esteve fortemente associado ao islamismo político, mas também se expressou em organizações intergovernamentais de Estados de maioria muçulmana."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-pan-islamismo"],
+      "question": "Identidade religiosa comum pode fundar uma comunidade política?",
+      "bridge": "O capítulo seguinte volta ao século XIX e ao choque com os impérios europeus.",
+      "sourceIds": ["src-wiki-topic-pan-islamismo", "src-wiki-topic-mundo-islamico"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-mundo-islamico"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "origens",
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O movimento tem raízes em Jamal al-Din al-Afghani, divulgador de ideais pan-islâmicos no mundo árabe."
+        "No século XIX, a Grã-Bretanha, a França, a Rússia e os Países Baixos estenderam seu domínio sobre a Índia, o Norte da África, a Ásia Central e o Sudeste Asiático, onde viviam grandes populações muçulmanas. O Império Otomano, último grande Estado muçulmano independente, perdia territórios nos Bálcãs e no Oriente Médio.",
+        "Jamal al-Din al-Afghani, que viveu no Irã, no Afeganistão, na Índia, no Egito e na Europa, defendeu que os muçulmanos superassem divisões entre sunitas e xiitas e entre povos para enfrentar o imperialismo, e que se modernizassem pela ciência sem abandonar a religião. Com seu discípulo egípcio Muhammad Abduh, publicou em Paris, em 1884, o jornal Al-Urwa al-Wuthqa.",
+        "Ao mesmo tempo, o sultão otomano Abdul Hamid II, que governou de 1876 a 1909, valorizou o título de califa para reforçar sua autoridade sobre muçulmanos de dentro e de fora do império.",
+        "A construção da ferrovia do Hejaz, inaugurada em 1908 para ligar Damasco a Medina, foi financiada em parte por doações de muçulmanos de vários países e tornou-se símbolo dessa política de unidade sob o califa."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-pan-islamismo"],
+      "question": "Por que o reformismo de Al-Afghani e o poder do sultão convergiram no pan-islamismo?",
+      "bridge": "Os princípios mostram o que o movimento propunha.",
+      "sourceIds": [
+        "src-wiki-topic-pan-islamismo",
+        "src-wiki-topic-imperio-otomano",
+        "src-wiki-topic-imperialismo"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "O movimento tem raízes em Jamal al-Din al-Afghani, divulgador de ideais pan-islâmicos no mundo árabe.",
-              "paragraphs": [
-                "O movimento tem raízes em Jamal al-Din al-Afghani, divulgador de ideais pan-islâmicos no mundo árabe."
-              ],
-              "sourceIds": ["src-wiki-topic-pan-islamismo"],
-              "entityIds": ["wiki-topic-pan-islamismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-imperio-otomano"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,35 +83,58 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo descreve as ideias centrais desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é a unidade da umma acima das divisões nacionais, étnicas e sectárias. O segundo é a resistência ao domínio estrangeiro: a fraqueza dos muçulmanos diante da Europa seria fruto da desunião e do afastamento dos princípios do islã.",
+        "Essa unidade era pensada de formas diversas: para alguns, como um único Estado; para outros, como uma confederação de povos muçulmanos ou apenas como solidariedade moral e cooperação diplomática entre governos independentes.",
+        "O terceiro, nas versões reformistas, é a renovação religiosa e intelectual: o islã seria compatível com a razão e a ciência, e a decadência se devia ao conservadorismo dos ulemás e ao despotismo dos governantes.",
+        "Nas versões ligadas ao Império Otomano, o princípio central era a lealdade ao califa como líder político e religioso de todos os muçulmanos sunitas, o que dava ao sultão uma influência que ultrapassava suas fronteiras."
+      ],
+      "question": "Unidade religiosa e modernização eram objetivos compatíveis?",
+      "bridge": "O capítulo seguinte esclarece os conceitos do debate.",
+      "sourceIds": ["src-wiki-topic-pan-islamismo", "src-wiki-topic-islamismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-islamismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de pan-islã."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-pan-islamismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Umma é a comunidade dos muçulmanos. Califado é a instituição de sucessão política do profeta Maomé à frente da comunidade, reivindicada ao longo da história por diferentes dinastias, a última delas a otomana. Ulemás são os especialistas em ciências religiosas.",
+        "Pan-arabismo é o movimento pela unidade dos povos de língua árabe, em geral secular, que rivalizou com o pan-islamismo no século XX. Islamismo político é a corrente que defende um Estado organizado segundo princípios islâmicos.",
+        "República islâmica é a forma de Estado que combina instituições republicanas com fundamentos religiosos, adotada por países como o Irã e o Paquistão em suas constituições."
+      ],
+      "question": "Qual a diferença entre unir os árabes e unir os muçulmanos?",
+      "bridge": "A cronologia acompanha as transformações do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-pan-islamismo",
+        "src-wiki-pessoa-maome",
+        "src-wiki-topic-republica-islamica",
+        "src-wiki-topic-islamismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-pan-islamismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-pan-islamismo": "Nomes alternativos: pan-islã." }
+          "notes": {
+            "wiki-topic-pan-islamismo": "Nomes alternativos: pan-islã."
+          }
         }
       ]
     },
@@ -112,28 +143,49 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo traz datas ou contexto histórico.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Em 1914, o Império Otomano entrou na Primeira Guerra Mundial ao lado das Potências Centrais, e o sultão-califa conclamou os muçulmanos à guerra santa contra os Aliados, com resultados limitados. Depois da derrota, muçulmanos da Índia britânica criaram o movimento Khilafat, em defesa do califa, que se aliou ao movimento de não cooperação de Gandhi.",
+        "A abolição da monarquia otomana em 1922 e do califado em 1924 pela república de Mustafa Kemal deixou o pan-islamismo sem centro. Conferências realizadas no Cairo, em Meca e em Jerusalém nos anos 1920 e 1930 tentaram, sem sucesso, restaurar a instituição.",
+        "Depois da Segunda Guerra Mundial, a descolonização criou dezenas de Estados de maioria muçulmana. O Paquistão, fundado em 1947 como pátria dos muçulmanos do subcontinente, buscou papel de liderança, mas muitos países suspeitavam dessa aspiração. Em 1969, foi criada a Organização da Conferência Islâmica, rebatizada em 2011 como Organização para a Cooperação Islâmica."
+      ],
+      "question": "Por que a abolição do califado não foi revertida?",
+      "bridge": "O capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": [
+        "src-wiki-topic-imperio-otomano",
+        "src-wiki-topic-kemalismo",
+        "src-wiki-topic-pan-islamismo",
+        "src-wiki-topic-mahatma-gandhi",
+        "src-wiki-topic-descolonizacao"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-kemalismo", "wiki-topic-mahatma-gandhi"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Jamal al-Din al-Afghani foi o principal propagandista do pan-islamismo moderno. Muhammad Abduh, seu discípulo, tornou-se grande reformador religioso no Egito, mais voltado à educação que à política. Rashid Rida, discípulo de Abduh, defendeu a restauração do califado e aproximou o reformismo de posições mais conservadoras.",
+        "Muhammad Iqbal, poeta e filósofo do subcontinente indiano, combinou pan-islamismo e defesa de um território próprio para os muçulmanos da Índia, ideia que contribuiu para a criação do Paquistão.",
+        "Hasan al-Banna, fundador da Irmandade Muçulmana no Egito em 1928, e outros pensadores do islamismo político deram ao ideal de unidade uma forma militante, associada à islamização do Estado e da sociedade."
+      ],
+      "question": "O que separa o reformismo de Abduh do islamismo de Al-Banna?",
+      "bridge": "As vertentes mostram como o movimento se dividiu.",
+      "sourceIds": ["src-wiki-topic-pan-islamismo", "src-wiki-topic-islamismo"],
+      "gap": "Verbetes dedicados de Jamal al-Din al-Afghani, Muhammad Abduh, Rashid Rida, Muhammad Iqbal e Hasan al-Banna aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -142,13 +194,17 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O pan-islamismo reformista buscou conciliar islã, ciência e instituições modernas. O pan-islamismo otomano usou o califado como instrumento de política imperial. O pan-islamismo de Estado, no pós-guerra, expressou-se na cooperação entre governos, como na Organização para a Cooperação Islâmica e na Liga Mundial Muçulmana, apoiada pela Arábia Saudita.",
+        "O islamismo político transnacional, a partir da Irmandade Muçulmana, defendeu a islamização de baixo para cima e a unidade dos muçulmanos contra regimes considerados laicos ou subordinados ao Ocidente.",
+        "No fim do século XX e no início do XXI, grupos jihadistas reivindicaram a restauração do califado pela força; em 2014, o autodenominado Estado Islâmico proclamou um califado no Iraque e na Síria, rejeitado pela imensa maioria dos muçulmanos e de suas autoridades religiosas."
+      ],
+      "question": "Por que a ideia de califado continua mobilizando movimentos tão diferentes?",
+      "bridge": "As experiências mostram os resultados concretos.",
+      "sourceIds": ["src-wiki-topic-pan-islamismo", "src-wiki-topic-islamismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -157,13 +213,18 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O movimento Khilafat mobilizou milhões de muçulmanos da Índia e foi um dos primeiros movimentos de massa contra o domínio britânico, ao lado do nacionalismo de Gandhi; a abolição do califado pela própria Turquia o esvaziou.",
+        "Na Indonésia, na Ásia Central e na África Ocidental, redes de peregrinos que se encontravam em Meca, estudantes de centros religiosos como a Universidade de Al-Azhar, no Cairo, e jornais em árabe e outras línguas difundiram ideias pan-islâmicas entre elites locais.",
+        "No pós-guerra, as organizações pan-islâmicas de Estados tiveram papel diplomático na defesa da causa palestina, na mediação de conflitos e na cooperação econômica e cultural, mas pouca capacidade de unificar políticas externas divergentes.",
+        "A rivalidade entre o pan-arabismo secular, liderado por Gamal Abdel Nasser no Egito, e o pan-islamismo apoiado pela Arábia Saudita marcou a política do Oriente Médio nos anos 1950 e 1960, numa disputa que alguns historiadores chamaram de Guerra Fria árabe."
+      ],
+      "question": "A unidade muçulmana alguma vez se realizou politicamente?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-pan-islamismo", "src-wiki-topic-mahatma-gandhi"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -172,64 +233,65 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Segundo o verbete, muitos países muçulmanos suspeitavam que o Paquistão aspirava à liderança do mundo muçulmano."
+        "Para alguns historiadores, o pan-islamismo foi sobretudo uma forma de nacionalismo anticolonial em linguagem religiosa; para outros, expressou uma identidade transnacional genuína, anterior aos Estados nacionais e irredutível a eles.",
+        "Também se discute o papel das potências coloniais, que temiam o pan-islamismo como ameaça a seus impérios e por vezes exageraram sua força, usando-o para justificar vigilância e repressão sobre súditos muçulmanos.",
+        "Outro debate trata da relação com a violência: o pan-islamismo reformista e o de Estado foram pacíficos, enquanto correntes jihadistas usaram o mesmo vocabulário para justificar terrorismo, o que leva estudiosos a insistir na distinção entre essas vertentes.",
+        "Há ainda a discussão sobre a compatibilidade entre unidade religiosa transnacional, Estados nacionais e democracia, presente nas sociedades de maioria muçulmana e nas comunidades muçulmanas da Europa e das Américas."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-pan-islamismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Como distinguir solidariedade religiosa de projeto político?",
+      "bridge": "O capítulo seguinte liga o pan-islamismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-pan-islamismo", "src-wiki-topic-nacionalismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Segundo o verbete, muitos países muçulmanos suspeitavam que o Paquistão aspirava à liderança do mundo muçulmano.",
-              "paragraphs": [
-                "Segundo o verbete, muitos países muçulmanos suspeitavam que o Paquistão aspirava à liderança do mundo muçulmano."
-              ],
-              "sourceIds": ["src-wiki-topic-pan-islamismo"],
-              "entityIds": ["wiki-topic-pan-islamismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O pan-islamismo dialoga com o islamismo político, com o colonialismo e a descolonização, com o kemalismo, que aboliu o califado, com o nacionalismo e com o pan-africanismo, outro movimento de unidade transnacional diante do domínio europeu.",
+        "Liga-se ainda à história do Império Otomano, da Primeira Guerra Mundial e do Oriente Médio contemporâneo."
+      ],
+      "question": "O que o pan-islamismo e o pan-africanismo compartilham como respostas ao colonialismo?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-pan-africanismo", "src-wiki-topic-colonialismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pan-africanismo"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-pan-islamismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Os escritos de Al-Afghani e de Abduh, disponíveis em antologias, mostram o reformismo do século XIX. Estudos sobre o movimento Khilafat ajudam a entender o vínculo entre pan-islamismo e anticolonialismo na Índia.",
+        "Histórias gerais do Oriente Médio contemporâneo permitem acompanhar a rivalidade entre pan-arabismo, pan-islamismo e Estados nacionais."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-pan-islamismo"],
+      "gap": "Edições traduzidas de Al-Afghani e Abduh aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -238,9 +300,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 4 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre pan-islamismo, islamismo, mundo islâmico, república islâmica, Maomé, Império Otomano, kemalismo, Gandhi, descolonização e pan-africanismo.",
+        "A distinção entre vertentes pacíficas e violentas segue a separação feita pelos estudiosos citados."
       ],
       "question": null,
       "bridge": null,
@@ -248,7 +311,29 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-pan-islamismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-pan-islamismo",
+            "src-wiki-topic-mundo-islamico",
+            "src-wiki-topic-imperio-otomano",
+            "src-wiki-topic-imperialismo",
+            "src-wiki-topic-islamismo",
+            "src-wiki-pessoa-maome",
+            "src-wiki-topic-republica-islamica",
+            "src-wiki-topic-kemalismo",
+            "src-wiki-topic-mahatma-gandhi",
+            "src-wiki-topic-descolonizacao",
+            "src-wiki-topic-nacionalismo",
+            "src-wiki-topic-pan-africanismo",
+            "src-wiki-topic-colonialismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

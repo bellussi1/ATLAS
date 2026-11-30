@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-evo-morales",
+  "slug": "evo-morales",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 44 ([conferência de IA]). Evo Morales, do sindicato cocalero à crise de 2019; sem revisão humana.",
+  "title": "Evo Morales",
+  "kicker": "O cocalero no Palácio Quemado",
+  "summary": "Evo Morales, líder sindical dos produtores de coca, tornou-se em 2006 o primeiro presidente de origem indígena da Bolívia, nacionalizou os hidrocarbonetos, refundou o país como Estado Plurinacional e governou até a renúncia de 2019, em meio a acusações de fraude e de golpe.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-29"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 44 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Juan Evo Morales Ayma é um político boliviano, nascido em Orinoca em 26 de outubro de 1959, líder sindical dos produtores de folha de coca e fundador do Movimento ao Socialismo. Em 2005, venceu a eleição presidencial com maioria absoluta e tornou-se o primeiro presidente de origem indígena do país.",
+        "Seu governo teve orientação socialista, com foco na reforma agrária e na nacionalização de setores-chave da economia, em contraposição à influência dos Estados Unidos e de grandes corporações.",
+        "Governou de 2006 a 2019, período em que a pobreza extrema caiu de forma expressiva, mas também foi alvo de acusações de corrupção, de abuso de poder e de desrespeito aos limites constitucionais de reeleição.",
+        "Renunciou em novembro de 2019, depois de uma eleição contestada. Seu governo e parte da comunidade internacional classificaram a renúncia como golpe de Estado; seus adversários falam em fraude eleitoral e em revolta popular."
+      ],
+      "question": "Como um líder cocalero chegou à presidência de um país de maioria indígena?",
+      "bridge": "O capítulo seguinte acompanha sua origem.",
+      "sourceIds": ["src-wiki-topic-evo-morales"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Evo nasceu numa família aimará pobre de Orinoca, no departamento de Oruro, no altiplano boliviano, região de agricultura e criação de lhamas em condições muito duras. Vários de seus irmãos morreram ainda crianças.",
+        "Na infância, migrou temporariamente com a família para o norte da Argentina, onde o pai trabalhou na colheita da cana-de-açúcar. Fez apenas parte do ensino secundário e trabalhou como pastor, padeiro e trompetista de banda.",
+        "No início dos anos 1980, uma seca devastou o altiplano, e a família migrou para o Chapare, região tropical do departamento de Cochabamba, onde muitos camponeses e mineiros desempregados passaram a cultivar folha de coca.",
+        "Em 1981, foi nomeado secretário de esportes do sindicato dos cocaleros de San Francisco, primeiro passo de uma carreira sindical que o levaria à liderança das federações de produtores de coca do Chapare.",
+        "A coca tem usos tradicionais nos Andes, mascada ou em infusão, mas também é matéria-prima da cocaína. Nos anos 1980 e 1990, programas de erradicação apoiados pelos Estados Unidos provocaram conflitos violentos entre cocaleros, polícia e militares."
+      ],
+      "question": "Por que a folha de coca virou questão política na Bolívia?",
+      "bridge": "Os princípios mostram suas ideias políticas.",
+      "sourceIds": ["src-wiki-topic-evo-morales", "src-wiki-topic-bolivia"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-bolivia"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O projeto de Evo combinava socialismo, nacionalismo econômico e indigenismo. Seus apoiadores o descreviam como representante dos povos originários excluídos desde a colonização espanhola.",
+        "Defendia o controle estatal dos recursos naturais, sobretudo gás e minérios, como forma de financiar políticas sociais e de reduzir a dependência em relação às empresas estrangeiras.",
+        "Defendia também a legalização do cultivo tradicional da coca, sob o lema coca não é cocaína, e criticava a política antidrogas dos Estados Unidos, que considerava uma forma de ingerência nos assuntos bolivianos.",
+        "Seu discurso valorizava a Pachamama, a mãe terra dos povos andinos, e o ideal do bem viver, que propunha uma relação de equilíbrio entre sociedade e natureza, ainda que seu governo dependesse da exploração de hidrocarbonetos e minérios.",
+        "Na política externa, aproximou-se de Cuba, da Venezuela de Hugo Chávez e de outros governos de esquerda da região, e expulsou o embaixador americano e a agência antidrogas dos Estados Unidos em 2008."
+      ],
+      "question": "O bem viver é compatível com uma economia baseada no gás?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-evo-morales", "src-wiki-topic-hugo-chavez"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-hugo-chavez"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Cocalero é o camponês produtor de folha de coca. Os sindicatos cocaleros do Chapare tornaram-se, nos anos 1990, uma das organizações sociais mais combativas da Bolívia e a base do Movimento ao Socialismo.",
+        "Estado Plurinacional é a forma de organização adotada pela Constituição de 2009, que reconheceu as nações e os povos indígenas, suas línguas, autonomias territoriais e formas próprias de justiça.",
+        "Nacionalização dos hidrocarbonetos designa o decreto de 1º de maio de 2006, que obrigou as empresas estrangeiras de petróleo e gás, inclusive a Petrobras, a renegociar contratos e ampliou a participação do Estado na renda do setor.",
+        "Referendo revogatório é a consulta em que os eleitores decidem se um governante deve continuar no cargo. Em 10 de agosto de 2008, o povo boliviano votou num referendo que incluía o presidente, e Evo foi confirmado com ampla maioria.",
+        "Guerra do gás é o nome dado aos protestos de 2003 contra a exportação de gás pelo Chile, reprimidos com dezenas de mortos, que derrubaram o presidente Gonzalo Sánchez de Lozada e abriram caminho para a ascensão de Evo."
+      ],
+      "question": "O que muda quando um Estado se declara plurinacional?",
+      "bridge": "A cronologia acompanha sua trajetória.",
+      "sourceIds": ["src-wiki-topic-evo-morales", "src-wiki-topic-bolivia"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Nos anos 1990, Evo liderou as federações cocaleras em bloqueios e marchas contra a erradicação forçada. Em 1997, foi eleito deputado e, em 2002, expulso do Congresso, acusado de incitar a violência, o que aumentou sua popularidade.",
+        "Na eleição de 2002, ficou em segundo lugar, muito perto do vencedor. A crise que se seguiu, com a guerra do gás e a queda de dois presidentes, tornou o Movimento ao Socialismo a principal força política do país.",
+        "Em dezembro de 2005, venceu as eleições presidenciais com maioria absoluta, algo inédito desde a redemocratização, e assumiu o poder em 22 de janeiro de 2006, numa cerimônia que incluiu rituais indígenas em Tiwanaku.",
+        "Os primeiros anos foram marcados por um forte conflito com os departamentos do oriente, mais ricos e governados pela oposição, que defendiam a autonomia regional. Em 2008, a crise chegou a confrontos violentos.",
+        "A nova Constituição foi aprovada em referendo em 2009, e em 6 de dezembro daquele ano Evo foi reeleito. Venceu novamente em 2014, graças a uma interpretação judicial que não contou seu primeiro mandato, anterior à nova Constituição.",
+        "Em 2016, os eleitores rejeitaram em referendo uma emenda que permitiria nova reeleição. Em 2017, o Tribunal Constitucional autorizou mesmo assim sua candidatura, considerando a reeleição um direito humano, decisão muito contestada.",
+        "Na eleição de outubro de 2019, a interrupção da contagem rápida e a vitória de Evo no primeiro turno provocaram protestos. A OEA apontou irregularidades na votação, a polícia amotinou-se, os militares sugeriram sua saída, e em 10 de novembro de 2019 ele renunciou ao cargo."
+      ],
+      "question": "Por que Evo insistiu em disputar um quarto mandato?",
+      "bridge": "O capítulo seguinte apresenta aliados e adversários.",
+      "sourceIds": ["src-wiki-topic-evo-morales"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Álvaro García Linera, sociólogo e ex-militante de um grupo guerrilheiro indigenista, foi vice-presidente durante todo o governo e seu principal formulador teórico, combinando marxismo e reflexão sobre os movimentos indígenas.",
+        "Hugo Chávez, presidente da Venezuela, foi aliado próximo e apoiou o governo boliviano com recursos e cooperação, no quadro da Aliança Bolivariana para os Povos da Nossa América.",
+        "Luis Arce, ministro da Economia durante a maior parte do governo, foi eleito presidente em 2020 pelo Movimento ao Socialismo. A relação entre os dois degenerou em ruptura, e Evo acusou o governo de Arce de promover o ataque sofrido em 2024.",
+        "Jeanine Áñez, senadora de oposição, assumiu a presidência interina depois da renúncia, num governo marcado por massacres de manifestantes em Sacaba e Senkata. Foi depois condenada pela justiça boliviana.",
+        "Entre os adversários, líderes regionais de Santa Cruz, como Luis Fernando Camacho, e o ex-presidente Carlos Mesa encabeçaram a oposição em 2019, denunciando fraude e exigindo a saída do presidente."
+      ],
+      "question": "Por que o partido de Evo se dividiu depois de voltar ao poder?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": ["src-wiki-topic-hugo-chavez", "src-wiki-topic-evo-morales"],
+      "review": null,
+      "gap": "Verbetes dedicados de Álvaro García Linera, Luis Arce e Jeanine Áñez aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para seus apoiadores, o governo de Evo foi uma revolução democrática que incluiu na cidadania a maioria indígena, reduziu a pobreza e recuperou para o país o controle de suas riquezas naturais.",
+        "Para seus críticos, foi um projeto de poder pessoal que concentrou instituições, desrespeitou o resultado do referendo de 2016, perseguiu opositores e tolerou a corrupção e a expansão do cultivo de coca.",
+        "Sobre 2019, há duas narrativas opostas: a de um golpe de Estado, apoiada pelo próprio Evo, por governos de esquerda e por parte da academia, e a de uma insurreição cidadã contra a fraude, defendida pela oposição boliviana e por outros governos.",
+        "Estudos estatísticos independentes contestaram parte das conclusões da OEA sobre a fraude, enquanto outras auditorias reafirmaram irregularidades graves, o que mantém o episódio em disputa.",
+        "Pesquisadores do indigenismo discutem ainda a distância entre o discurso de defesa da natureza e dos povos originários e a prática de um modelo extrativista, que gerou conflitos com comunidades indígenas, como no caso da estrada pelo território do Tipnis."
+      ],
+      "question": "A crise de 2019 foi golpe, fraude ou as duas coisas?",
+      "bridge": "As experiências mostram o governo em ação.",
+      "sourceIds": ["src-wiki-topic-evo-morales"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A pobreza extrema na Bolívia foi reduzida de 36,7% para 16,8% entre 2005 e 2015. A renda do gás, ampliada pela nacionalização e pelos preços altos das commodities, financiou bônus para crianças, idosos e gestantes.",
+        "A economia cresceu a taxas elevadas durante boa parte do governo, com inflação controlada e acúmulo de reservas internacionais, resultado elogiado inclusive por organismos financeiros que criticavam sua orientação política.",
+        "A presença de indígenas em ministérios, no Congresso e no Judiciário aumentou, e símbolos como a wiphala, bandeira dos povos andinos, foram adotados oficialmente, mudando a imagem pública do Estado boliviano.",
+        "O conflito do Tipnis, em 2011, opôs o governo a comunidades indígenas da Amazônia que rejeitavam a construção de uma estrada em seu território, e a repressão a uma marcha desgastou sua imagem de defensor dos povos originários.",
+        "Depois da renúncia, Evo exilou-se no México e na Argentina e voltou à Bolívia em 2020. Em 2024, o ministro da Justiça afirmou que ele é investigado pelo estupro de uma adolescente, acusação que ele nega e atribui a perseguição política."
+      ],
+      "question": "O crescimento dos anos de Evo dependeu do boom das commodities?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-evo-morales"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata dos resultados econômicos: para defensores, prova de que um Estado forte pode distribuir renda e crescer; para críticos, efeito passageiro de preços altos do gás, que não diversificou a economia.",
+        "O segundo trata da democracia: a insistência na reeleição, contra o resultado do referendo de 2016, é vista por muitos como o erro que abriu caminho para a crise de 2019, inclusive entre antigos aliados.",
+        "O terceiro trata da renúncia: golpe de Estado ou revolta contra fraude, a disputa sobre os fatos de 2019 divide bolivianos, governos estrangeiros e pesquisadores, e influenciou as eleições seguintes.",
+        "O quarto trata da questão indígena: para alguns, Evo foi o símbolo da descolonização do Estado; para outros, usou a identidade indígena como recurso político, enquanto seu governo entrava em conflito com comunidades que resistiam a projetos extrativos.",
+        "Há também o debate sobre a coca: a política de controle social da produção, sem erradicação forçada, reduziu a violência no Chapare, mas críticos afirmam que permitiu o desvio da produção para o narcotráfico."
+      ],
+      "question": "A reeleição indefinida enfraquece a democracia?",
+      "bridge": "O capítulo seguinte liga Evo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-evo-morales"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "Evo dialoga com o populismo de esquerda e o socialismo latino-americano, com o neoliberalismo e o desenvolvimentismo, com a colonização espanhola da América e com o ambientalismo.",
+        "Liga-se também à Revolução Cubana e à OEA, protagonista da crise eleitoral de 2019."
+      ],
+      "question": "O que a Bolívia ensina sobre a onda rosa sul-americana?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-bolivia", "src-wiki-topic-hugo-chavez"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-evo-morales"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Obras de Álvaro García Linera e estudos sobre os movimentos indígenas bolivianos apresentam o projeto plurinacional. Perfis jornalísticos, como o da BBC, acompanham sua trajetória.",
+        "Relatórios e auditorias sobre a eleição de 2019 permitem comparar perspectivas sobre a crise."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-evo-morales"],
+      "review": null,
+      "gap": "Referências completas de García Linera e dos estudos sobre 2019 aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Evo Morales, a Bolívia e Hugo Chávez.",
+        "As avaliações de seu governo e da crise de 2019 são atribuídas a apoiadores, críticos, organismos internacionais e pesquisadores."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-evo-morales",
+            "src-wiki-topic-bolivia",
+            "src-wiki-topic-hugo-chavez"
+          ]
+        }
+      ]
+    }
+  ]
+}

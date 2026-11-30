@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-schumpeter-capitalismo-e-democracia",
+  "slug": "schumpeter-capitalismo-e-democracia",
+  "kind": "conceitual",
+  "title": "Schumpeter: inovação, capitalismo e democracia",
+  "question": "O capitalismo é movido pela inovação que destrói o velho, e a democracia é apenas a competição entre elites pelo voto?",
+  "deck": "De Joseph Schumpeter ao capitalismo, à Escola Austríaca, à escola keynesiana e à democracia, seis paradas discutem as teses de um dos economistas mais influentes do século XX.",
+  "summary": "O percurso parte de Schumpeter, que pôs a inovação e o empreendedor no centro da dinâmica capitalista e cunhou a ideia de destruição criadora, compara suas teses com as da Escola Austríaca e de Keynes e termina em sua definição de democracia como competição entre lideranças pelo voto popular.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-schumpeter",
+      "title": "Joseph Schumpeter: o empreendedor e a destruição criadora",
+      "reason": "Apresenta o economista austríaco que colocou a inovação e o empreendedor no centro da dinâmica capitalista e cunhou a ideia de destruição criadora.",
+      "question": "Por que Schumpeter via a inovação, e não a concorrência de preços, como motor do capitalismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "joseph-schumpeter"
+      },
+      "justification": "Abre pelo autor que organiza o percurso.",
+      "sourceIds": [
+        "src-sch-britannica-schumpeter",
+        "src-sch-britannica-creative-destruction"
+      ]
+    },
+    {
+      "id": "leitura-capitalismo",
+      "title": "Capitalismo: o sistema em transformação",
+      "reason": "Situa o sistema econômico baseado na propriedade privada, no mercado e no trabalho assalariado, e os debates sobre sua dinâmica e suas crises.",
+      "question": "A destruição criadora explica as crises do capitalismo ou apenas seu crescimento?",
+      "destination": {
+        "type": "leitura",
+        "slug": "capitalismo"
+      },
+      "justification": "Mostra o objeto da teoria schumpeteriana.",
+      "sourceIds": [
+        "src-sch-britannica-capitalism"
+      ]
+    },
+    {
+      "id": "aprofundar-inovacao",
+      "title": "Inovação e deslocamento econômico",
+      "reason": "Explore no grafo o contexto intelectual de Schumpeter antes de comparar sua explicação da inovação com a tradição austríaca.",
+      "question": "Quem se beneficia da mudança e quem perde espaço com ela?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-joseph-schumpeter"
+      },
+      "sourceIds": [
+        "src-sch-britannica-creative-destruction"
+      ]
+    },
+    {
+      "id": "leitura-escola-austriaca",
+      "title": "Escola Austríaca: a origem comum",
+      "reason": "Retoma a escola vienense em que Schumpeter se formou, centrada no valor subjetivo e nos limites do planejamento, e da qual ele se afastou em pontos importantes.",
+      "question": "Em que Schumpeter se aproximava e em que se afastava de Mises e Hayek?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escola-austriaca"
+      },
+      "justification": "Mostra a tradição de origem do autor.",
+      "sourceIds": [
+        "src-sch-britannica-austrian"
+      ]
+    },
+    {
+      "id": "aprofundar-liberalismo",
+      "title": "Mercado e governo representativo",
+      "reason": "A leitura de Liberalismo oferece um contraponto para examinar a comparação entre competição econômica e disputa política.",
+      "question": "Em que ponto a analogia entre consumidores e eleitores deixa de esclarecer a democracia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo"
+      }
+    },
+    {
+      "id": "leitura-democracia",
+      "title": "Democracia: competição pelo voto",
+      "reason": "Fecha com a definição de democracia proposta por Schumpeter, como método de competição entre lideranças pelo voto, e com as críticas de quem a considera estreita demais.",
+      "question": "A definição procedimental de Schumpeter é suficiente para descrever uma democracia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia"
+      },
+      "justification": "Mostra a contribuição do autor à teoria política.",
+      "sourceIds": [
+        "src-sch-sep-democracy"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-keynes",
+      "fromStop": "leitura-capitalismo",
+      "title": "Escola keynesiana",
+      "reason": "Abre a comparação com Keynes, contemporâneo de Schumpeter, que explicou as crises pela insuficiência de demanda, e não pelos ciclos de inovação.",
+      "question": "Por que as ideias de Keynes, e não as de Schumpeter, dominaram a política econômica do pós-guerra?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escola-keynesiana"
+      },
+      "convergesAt": "leitura-democracia"
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-escola-austriaca",
+      "title": "Rede: economistas e escolas",
+      "reason": "Mostra no grafo as relações entre economistas austríacos, keynesianos e liberais.",
+      "question": "Que influências o grafo revela entre as escolas econômicas?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-escola-keynesiana"
+      },
+      "exit": "Saída para o grafo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne os economistas citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar as escolas econômicas registradas."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
+      "reason": "Dá acesso a conceitos como inovação, ciclo econômico e democracia."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sch-britannica-schumpeter",
+      "title": "Encyclopædia Britannica — Joseph Schumpeter",
+      "url": "https://www.britannica.com/biography/Joseph-Schumpeter"
+    },
+    {
+      "id": "src-sch-britannica-creative-destruction",
+      "title": "Encyclopædia Britannica — Creative destruction",
+      "url": "https://www.britannica.com/money/creative-destruction"
+    },
+    {
+      "id": "src-sch-britannica-capitalism",
+      "title": "Encyclopædia Britannica — Capitalism",
+      "url": "https://www.britannica.com/topic/capitalism"
+    },
+    {
+      "id": "src-sch-britannica-austrian",
+      "title": "Encyclopædia Britannica — Austrian school of economics",
+      "url": "https://www.britannica.com/topic/Austrian-school-of-economics"
+    },
+    {
+      "id": "src-sch-sep-democracy",
+      "title": "Tom Christiano e Sameer Bajaj — Democracy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/democracy/"
+    }
+  ]
+}

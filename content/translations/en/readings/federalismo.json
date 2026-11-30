@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 2,
+  "locale": "en",
+  "domain": "readings",
+  "slug": "federalismo",
+  "readingId": "ideology-page-federalismo",
+  "sourceLocale": "pt-BR",
+  "sourceUpdatedAt": "2026-11-28",
+  "sourceDigest": "fd1271a1e55a6cbaec5d9311ddb0a51bdcc230d3035ebc0e7a28a0f4aa302e81",
+  "preparedBy": "atlas-dev (IA) · Ollama Hy-MT2-7B",
+  "preparedAt": "2026-11-28",
+  "text": {
+    "title": "Federalism",
+    "kicker": "Constitutional theory and territorial organization",
+    "summary": "Derived from the Latin word foedus, which means “pact” or “alliance,” and systematized in the United States Constitution of 1787 and in The Federalist Papers, federalism combines regional self-governance with a shared central government under a rigid Constitution, structuring nations such as the United States, Germany, and republican Brazil from 1891 through the cooperative federalism established in 1988.",
+    "classificationNote": "A reading prepared at Wave 28 ([AI conference]). A constitutional and political principle governing the territorial organization of the state, based on the allocation of powers between the central government and autonomous federal entities; without human review.",
+    "identitySignature": "Draft for publication · Wave 28 [AI conference]",
+    "chapters": [
+      {
+        "id": "introducao",
+        "title": "What is it?",
+        "kicker": "What is it?",
+        "narrative": [
+          "Federalism is a form of political-constitutional organization that distributes state authority between a central government authority and regional or local authorities, each possessing its own competencies protected by the Constitution.",
+          "Derived from the Latin word foedus, which denotes a pact or alliance, this model historically falls between a centralized unitary state — in which subordinate units perform only delegated functions that may be revoked by the central authority — and a confederation of sovereign states bound by an international treaty that can be dissolved.",
+          "In a federation, external sovereignty remains concentrated in the Union, but the exercise of internal power is divided among entities with distinct electoral legitimacy and regulatory autonomy."
+        ],
+        "question": "How does the constitutional allocation of internal sovereignty distinguish a federation from both a unitary state and a confederation?",
+        "bridge": "Having defined the concept, the following chapter traces its development from Althusius to the Philadelphia Convention in 1787.",
+        "blocks": []
+      },
+      {
+        "id": "origens",
+        "title": "Origins and formation",
+        "kicker": "Origins and formation",
+        "narrative": [
+          "Modern federalism, which found its origins in political leagues of ancient times, in the association of Swiss cantons, and in Johannes Althusius’s systematic treatment of the subject in Politica Methodice Digesta (1603), was solidified by the Philadelphia Convention and the Constitution of the United States of 1787.",
+          "The American framers sought to address the fiscal and military weaknesses of the Articles of Confederation without reinstating a monarchy or a centralized administrative authority. In the essays collected in The Federalist (1787–1788), Alexander Hamilton, James Madison, and John Jay advocated for a national government capable of enacting laws and imposing taxes directly on citizens.",
+          "This framework preserved the legislative and judicial autonomy of the states by combining a territorial upper chamber—the Senate—with a Supreme Court that acted as an arbiter in disputes between these governmental levels.",
+          "To advocate for the ratification of the Constitution of 1787 in the state of New York, Alexander Hamilton, James Madison, and John Jay published 85 articles under the pseudonym Publius. These articles were later compiled together as The Federalist Papers. The texts argued that a large republic, with powers divided among different levels of government and branches of state power, would better protect freedom from the influence of factions."
+        ],
+        "question": "Why did the framers of 1787 replace the confederation with a federation featuring a dual jurisdictional structure?",
+        "bridge": "Having established the modern origins, the following chapter summarizes the institutional pillars of federations.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "federalismo-althusius-1787",
+                "title": "From the European treaties to the United States Constitution of 1787",
+                "kicker": "1603–1787",
+                "summary": "Between Althusius’s associative synthesis (1603) and the Philadelphia Convention (1787), federation evolved into a constitutional framework for achieving territorial balance in large republics.",
+                "paragraphs": [
+                  "The establishment of a parity-based upper house representing the states (the Senate) and a supreme court to resolve federal conflicts became a lasting model."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "principios",
+        "title": "Constitutional Principles and Structure",
+        "kicker": "Constitutional Principles and Structure",
+        "narrative": [
+          "Federal arrangements are based on five recurring institutional elements: a written and rigid Constitution that cannot be unilaterally altered by the central government, a clear division of legislative and fiscal powers, bicameralism with a chamber representing territorial units, a constitutional court that resolves disputes, and the participation of federal entities in the amendment process.",
+          "These arrangements prevent both the absorption of regional units by the central government and the disintegration of the national political entity. Federal systems vary depending on the symmetry or asymmetry of powers assigned to the regions, as well as on the level of fiscal cooperation or competition.",
+          "In the 1988 Brazilian case, this framework acquired a distinct characteristic by elevating municipalities to the status of autonomous federal entities alongside the Union, the states, and the Federal District."
+        ],
+        "question": "What safeguards prevent the central government from suppressing the autonomy of federal entities or from causing the country to disintegrate?",
+        "bridge": "Having established the institutional principles, the following chapter presents the core concepts of federalist terminology.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "explorations",
+            "items": [
+              {
+                "id": "federalismo-brasil-1891-1988",
+                "title": "From the oligarchic pact of 1891 to the cooperative federalism of 1988",
+                "kicker": "1891–1988",
+                "summary": "In Brazil, federalism originated as a centrifugal force in 1891 as a reaction to the Empire’s unitarism. It underwent significant centralization under Vargas (1930–1945) and the military regime (1964–1985), and was restructured into three distinct entities under the Constitution of 1988.",
+                "paragraphs": [
+                  "The 1988 Constitution elevated municipalities to autonomous federal entities alongside the Union, the states, and the Federal District."
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conceitos",
+        "title": "Concepts and keywords",
+        "kicker": "Concepts and keywords",
+        "narrative": [
+          "The conceptual framework of federalism encompasses concepts such as decentralization, shared sovereignty, unitary state, confederation, territorial bicameralism, and subsidiarity. While administrative decentralization can be revoked by a unilateral decision from the central authority, constitutional federalism ensures the autonomy of constituent entities through higher-level legal provisions.",
+          "In comparative political science and constitutional law, dual federalism — characterized by strictly separated spheres of competence — is typically distinguished from contemporary cooperative federalism, in which the federal government and subnational entities share concurrent responsibilities in areas such as health, education, social welfare, and tax collection."
+        ],
+        "question": "What is the legal and administrative difference between constitutional federalism and simple administrative decentralization?",
+        "bridge": "After establishing the vocabulary, the following chapter covers the historical milestones from 1603 through the 20th century.",
+        "blocks": []
+      },
+      {
+        "id": "epocas",
+        "title": "History and Periods",
+        "kicker": "History and Periods",
+        "narrative": [
+          "From Johannes Althusius’s theoretical formulation in 1603 to the American constitutional synthesis of 1787 and the consolidation of the Swiss federation in 1848, the federal model expanded throughout the Americas during the 19th century as an institutional response to the administration of large or regionally diverse territories.",
+          "In Brazil, the Proclamation of the Republic in 1889 and the Constitution of 1891 ended the unitary state structure of the Empire and established a national federal system, which was later strained by periods of strong authoritarian centralization from 1930–1945 and 1964–1985.",
+          "Following World War II, Germany’s 1949 Basic Law established federalism as an anti-totalitarian cornerstone provision, whereas the principle of subsidiarity led to multi-level arrangements within the European Union and to cooperative federalism in Brazil beginning in 1988."
+        ],
+        "question": "How did crises of fragmentation or authoritarian centralization drive waves of federal constitutionalism from the 18th to the 20th centuries?",
+        "bridge": "After establishing a chronological outline, the following chapter highlights key thinkers who were instrumental to the theory of territorial power.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "chronology",
+            "markerNotes": {
+              "wiki-topic-estados-unidos": "The Constitution of 1787 established the first modern republican federation on a continental scale.",
+              "wiki-topic-constituicao-brasileira-de-1988": "It established a cooperative federalism with three tiers in Brazil following its redemocratization."
+            }
+          }
+        ]
+      },
+      {
+        "id": "pensadores",
+        "title": "Constitutional thinkers and theorists",
+        "kicker": "Constitutional thinkers and theorists",
+        "narrative": [
+          "In the history of political thought, Montesquieu examined in The Spirit of the Laws (1748) the “federal republic” as an institutional solution capable of combining civic virtue and the proximity of small republics with the external defensive strength of large states, linking the territorial division of power to the prevention of despotism.",
+          "In the 19th century, Alexis de Tocqueville observed in Democracy in America (1835–1840) the practical operation of the North American system, emphasizing the role of municipal self-governance, civic associations, and the judiciary in curbing both the tyranny of the majority and administrative centralization.",
+          "These formulations relate to Althusius’s earlier associative theory and to the practical constitutional engineering of Hamilton, Madison, and Jay."
+        ],
+        "question": "How did Montesquieu and Tocqueville link the territorial division of power to the preservation of political liberties?",
+        "bridge": "After introducing these thinkers, the following chapter distinguishes historical and doctrinal models of federation.",
+        "gap": "It is pending inclusion in the glossary of articles dedicated to Johannes Althusius, James Madison, and Tavares Bastos.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "entities",
+            "notes": {
+              "person-montesquieu": "He formulated the theory of the separation of powers and analyzed federal leagues as a means of protection against despotism.",
+              "person-alexis-de-tocqueville": "He observed in the North American system the creative tension between municipal decentralization and constitutional unity."
+            }
+          }
+        ]
+      },
+      {
+        "id": "vertentes",
+        "title": "Models: dual federalism, cooperative federalism, and asymmetric federalism",
+        "kicker": "Models: dual federalism, cooperative federalism, and asymmetric federalism",
+        "narrative": [
+          "Comparative political science classifies federations based on their historical origins and the allocation of competencies among their constituent units. Centripetal federalism arises from the union of previously independent or confederated states that choose to share sovereignty, as in the cases of the United States and Switzerland.",
+          "Centrifugal federalism, in turn, results from the decentralization of former unitary states that transfer powers to regional units, a pattern observed in Brazil beginning in 1891 and in Belgium.",
+          "Symmetric and asymmetric arrangements can also be distinguished — in which certain regions are granted distinct status to accommodate national minorities — as well as the contrast between classical dual federalism and contemporary cooperative federalism, the latter being supported by conditional transfers and decentralized national policies."
+        ],
+        "question": "In what ways does centrifugal and cooperative federalism differ from the classical American model of centripetal and dual federalism?",
+        "bridge": "After comparing these models, the following chapter examines specific examples from Brazil, the United States, Germany, and Europe.",
+        "gap": "It is pending inclusion in the glossary along with entries specific to Canada, Switzerland, and comparative fiscal federalism.",
+        "blocks": []
+      },
+      {
+        "id": "experiencias",
+        "title": "Comparative Studies and the Brazilian Experience",
+        "kicker": "Comparative Studies and the Brazilian Experience",
+        "narrative": [
+          "In the United States and West Germany after 1949, federal institutions established lasting checks and balances among regional parliaments, state governments, constitutional courts, and the federal executive branch. In the European Union established after 1992, although member states retain sovereignty, the principle of subsidiarity brings community governance closer to supranational federal dynamics.",
+          "In Brazil, following the long period of unity under the Empire (1824–1889), the republican Constitution of 1891 established substantial state autonomy, which was quickly seized by regional oligarchies through the policies of governors during the First Republic.",
+          "Throughout the 20th century, the country experienced alternating periods of authoritarian centralization — during the Estado Novo in 1937 and the military dictatorship beginning in 1964 — with a reemphasis on federalism for states and municipalities as established in the 1988 Constitution.",
+          "In Switzerland, the Constitution of 1848, adopted after the brief Civil War of the Sonderbund, transformed the former confederation of cantons into a federal state. In Brazil, the Constitution of 1988 established participation funds that allocate part of federal revenues to states and municipalities. Meanwhile, the competition among states for investments through ICMS benefits became known as the “fiscal war.”"
+        ],
+        "question": "Why has Brazilian federalism historically fluctuated between state oligarchies, authoritarian centralization, and redistributive cooperation?",
+        "bridge": "Having examined these trajectories, the following chapter outlines the principal regulatory and fiscal controversies.",
+        "gap": "It is pending inclusion in the article outline dedicated to the Governors’ Policy and the Additional Act of 1834.",
+        "blocks": []
+      },
+      {
+        "id": "debates",
+        "title": "Debates and controversies",
+        "kicker": "Debates and controversies",
+        "narrative": [
+          "Advocates of federalism argue that a vertical division of power limits abuses by the central government, makes it more difficult for the state to be seized in an authoritarian manner, brings public services closer to the electorate, and allows for the testing of administrative innovations in subnational entities, which are often described as laboratories of democracy.",
+          "Critics of political sociology and constitutional law argue that regional autonomy has historically protected local oligarchies from civil rights — ranging from slavery and racial segregation in the United States to coronelismo during Brazil’s First Republic — while also fostering fiscal conflicts, uneven coordination during crises, and distortions in Senate representation.",
+          "Recent comparative studies indicate that equitable federations rely on combining subnational autonomy with national minimum standards for fundamental rights and tax equalization funds."
+        ],
+        "question": "Does federal autonomy protect democratic freedoms or it exacerbates regional inequalities and coordination barriers?",
+        "bridge": "After examining the controversy, the following chapter examines the connections of federalism within the graph.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "debate",
+            "topics": [
+              {
+                "id": "debate-federalismo-autonomia-vs-desigualdade",
+                "title": "Protection against centralism or regional veto, and fiscal inequality?",
+                "scope": "Debates within political science and constitutional law regarding the democratic, social, and fiscal effects of the federal structure.",
+                "defence": {
+                  "id": "debate-federalismo-defesa",
+                  "title": "Theory of power containment and respect for regional diversity",
+                  "kicker": "Federalist constitutionalism",
+                  "summary": "He argues that dividing power vertically prevents the totalitarian seizure of the state, accommodates regional identities, and makes local rulers more responsive to the immediate needs of citizens.",
+                  "paragraphs": [
+                    "It emphasizes the role of upper houses and constitutional courts as institutional safeguards against potential majorities."
+                  ]
+                },
+                "criticism": {
+                  "id": "debate-federalismo-critica",
+                  "title": "Theory of subnational oligarchies and inequality of rights",
+                  "kicker": "Critical democracy and comparative political sociology",
+                  "summary": "It documents that autonomous federal entities frequently protected local agricultural elites from civil rights — ranging from slavery and Jim Crow in the United States to coronelismo in Brazil — and thereby caused fiscal warfare and disparities in social services.",
+                  "paragraphs": [
+                    "It also notes that the overrepresentation of less populous states in the Senate distorts the principle of “one person, one vote.”"
+                  ]
+                },
+                "response": {
+                  "id": "debate-federalismo-resposta",
+                  "title": "Equilibrium depends on a national baseline of rights and fiscal equalization.",
+                  "kicker": "Contemporary Comparative Synthesis",
+                  "summary": "Recent studies indicate that equitable federations combine subnational autonomy in governance with minimum national standards for fundamental rights, as well as fiscal equalization funds among different regions.",
+                  "paragraphs": [
+                    "It is this unstable balance that characterizes cooperative federalism in Germany and Brazil after 1988."
+                  ]
+                },
+                "limits": {
+                  "id": "debate-federalismo-limites",
+                  "title": "It is pending inclusion in the article outline dedicated to tax reform and federalism.",
+                  "kicker": "Editorial constraints",
+                  "summary": "The graph does not yet contain a specific entry regarding fiscal warfare and the allocation of revenues among federal entities.",
+                  "paragraphs": [
+                    "Its inclusion will link legal-constitutional debate to contemporary budgetary disputes."
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "conexoes",
+        "title": "Connections to other traditions",
+        "kicker": "Connections to other traditions",
+        "narrative": [
+          "Federalism is directly connected to key historical concepts and experiences such as Republicanism, Decentralization, the State, Sovereignty, Democracy, the United States, Germany, the European Union, the Empire of Brazil, the First Brazilian Republic, and the 1988 Constitution.",
+          "These relationships connect modern constitutional theory to the debates over centralization and autonomy in the formation of the Brazilian republic, as well as to contemporary multi-level governance arrangements."
+        ],
+        "question": "How does federalism connect modern constitutionalism, Brazil’s republican history, and supranational governance within this network?",
+        "bridge": "After mapping the connections in the graph, the following chapter recommends classic works with verified Brazilian editions.",
+        "gap": "A graph anchored in constitutional relations, both Brazilian and European, expanded in Waves 20 and 21.",
+        "blocks": []
+      },
+      {
+        "id": "leituras",
+        "title": "Reading guide",
+        "kicker": "Reading guide",
+        "narrative": [
+          "Three significant Brazilian works provide insight into the persistent tension between state centralization and federalism in the country: José Afonso da Silva’s constitutional analysis of the 1988 Constitution, José Murilo de Carvalho’s historical examination of the imperial unitary state, and Raymundo Faoro’s interpretation of the centralized bureaucratic elite.",
+          "When considered together, they assist in situating the current legal framework within the long-standing institutional legacies of Brazil’s historical development."
+        ],
+        "question": "Which studies should one begin with in order to understand Brazil’s federal constitutional organization and state centralization?",
+        "bridge": "Designated as study materials, the final chapter summarizes the cataloged sources.",
+        "blocks": [
+          {
+            "index": 0,
+            "type": "reading-path",
+            "works": [
+              {
+                "title": "Course in Positive Constitutional Law",
+                "author": "José Afonso da Silva",
+                "edition": "São Paulo, Malheiros / Juspodivm Publishing",
+                "theme": "Constitutional allocation of powers in Brazil",
+                "why": "The 1988 Constitution establishes the structure of the Brazilian federal state, encompassing municipal autonomy and constitutional safeguards."
+              },
+              {
+                "title": "The establishment of order",
+                "author": "José Murilo de Carvalho",
+                "edition": "Rio de Janeiro, Campus, 1980",
+                "theme": "Unitary centralization versus provincial demands",
+                "why": "It explains the political reasons behind the unitary imperial approach that preceded and shaped the republican federalism of 1891."
+              },
+              {
+                "title": "Those in positions of power",
+                "author": "Raymundo Faoro",
+                "edition": "Porto Alegre, Globo, 1958",
+                "theme": "Bureaucratic centralization in Brazilian history",
+                "why": "It presents a classic thesis regarding the lasting influence of the state administrative center over regional forces."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fontes",
+        "title": "Sources and methodology",
+        "kicker": "Sources and methodology",
+        "narrative": [
+          "The cataloged documentation includes references on the theory of the state, sovereignty, decentralization, republicanism, and democracy, along with historical records concerning the United States, Germany, the European Union, the Empire of Brazil, the First Republic, and the 1988 Constitution.",
+          "The normative elements, historical chronology, and controversies associated with comparative political science remain distinct based on their respective sources, with the documented gaps clearly identified for potential future expansions."
+        ],
+        "question": "Which cataloged sources underpin this interpretation?",
+        "gap": "Enriched draft ([AI conference]); it awaits the inclusion of complete primary sources from The Federalist and studies on federalism before human review.",
+        "blocks": []
+      }
+    ]
+  },
+  "review": {
+    "status": "approved",
+    "method": "assistant",
+    "reviewer": "atlas-dev (IA)",
+    "reviewedAt": "2026-11-28",
+    "reference": "ATLAS-TR-2026-11-27-EN-LOTE5",
+    "note": "Tradução assistida por IA [conferência de IA]: glossário canônico, estrutura e anos conferidos automaticamente. Sem revisão humana registrada. Parágrafos acrescidos em 2026-11-28 traduzidos com Hy-MT2-7B:Q6_K [conferência de IA]."
+  }
+}

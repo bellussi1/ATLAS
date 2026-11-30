@@ -3,16 +3,20 @@
   "id": "ideology-page-sionismo",
   "slug": "sionismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 30 ([conferência de IA]). Movimento sionista, do Congresso de Basileia à criação de Israel e aos debates contemporâneos; sem revisão humana.",
   "title": "Sionismo",
-  "kicker": "Ideologia política",
-  "summary": "O sionismo é um movimento político nacionalista que defende o direito à autodeterminação do povo judeu e a existência de um Estado nacional judaico na região onde historicamente existiu o antigo Reino de Israel. Surgiu no final do século XIX na Europa Central e Oriental, com o uso do termo cunhado em Viena em 1892. Seu marco organizacional foi o Primeiro Congresso Sionista, realizado em Basileia em 1897, que fundou a Organização Sionista Mundial sob a presidência de Theodor Herzl.",
+  "kicker": "Movimento nacional judaico",
+  "summary": "Nascido na Europa do fim do século XIX como resposta ao antissemitismo, o sionismo defendeu um lar nacional judaico na Palestina, levou à criação de Israel em 1948 e permanece no centro de uma das controvérsias mais intensas da política internacional.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 30 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,13 +26,15 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O sionismo é um movimento político nacionalista que defende o direito à autodeterminação do povo judeu e a existência de um Estado nacional judaico na região onde historicamente existiu o antigo Reino de Israel. Surgiu no final do século XIX na Europa Central e Oriental, com o uso do termo cunhado em Viena em 1892. Seu marco organizacional foi o Primeiro Congresso Sionista, realizado em Basileia em 1897, que fundou a Organização Sionista Mundial sob a presidência de Theodor Herzl."
+        "Sionismo é o movimento político que defendeu, a partir do fim do século XIX, a criação de um lar nacional para o povo judeu na Terra de Israel, então parte da Palestina otomana. O nome vem de Sião, colina de Jerusalém que, na tradição judaica, simboliza a cidade e a terra.",
+        "O movimento defende a manutenção da identidade judaica e se opôs à assimilação dos judeus pelas sociedades em que viviam. Seu objetivo central foi alcançado em 1948, com a proclamação do Estado de Israel, mas o sionismo continuou a existir como corrente de apoio e de definição da identidade desse Estado.",
+        "O tema é profundamente controverso. Críticos consideram o sionismo um movimento colonialista ou racista, sobretudo pelos efeitos sobre a população árabe palestina; os sionistas rebatem essas críticas e o descrevem como movimento de libertação de um povo perseguido."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-sionismo"],
+      "question": "Como o mesmo movimento pode ser lido como libertação nacional e como colonização?",
+      "bridge": "O capítulo seguinte volta à Europa do século XIX, onde o movimento surgiu.",
+      "sourceIds": ["src-wiki-topic-sionismo", "src-wiki-topic-israel"],
       "gap": null,
       "coverage": "complete",
       "layout": "introduction",
@@ -39,49 +45,60 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo trata da origem desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Na segunda metade do século XIX, o antissemitismo ganhou formas modernas, raciais e políticas. Na Alemanha e na Áustria-Hungria surgiu o movimento völkisch, que tratava os judeus como raça; no Império Russo, ondas de pogroms a partir de 1881 levaram milhões de judeus a emigrar, sobretudo para as Américas.",
+        "Grupos como os Amantes de Sião promoveram as primeiras imigrações para a Palestina otomana. O jornalista Theodor Herzl, que acompanhara em Paris o Caso Dreyfus, concluiu que a assimilação não protegeria os judeus e escreveu O Estado judeu, publicado em 1896.",
+        "Em 29 de agosto de 1897, Herzl reuniu em Basileia o Primeiro Congresso Sionista, que aprovou como meta um lar para o povo judeu na Palestina garantido pelo direito público e criou a Organização Sionista.",
+        "Nos anos seguintes, o movimento criou instrumentos financeiros e agrários, como o Fundo Nacional Judaico, destinado à compra de terras, e organizou congressos periódicos que reuniam delegados de comunidades de toda a Europa e das Américas."
+      ],
+      "question": "Por que o Caso Dreyfus, na França republicana, teve tanto peso para Herzl?",
+      "bridge": "Os princípios mostram como o movimento justificava sua proposta.",
+      "sourceIds": [
+        "src-wiki-topic-sionismo",
+        "src-wiki-topic-holocausto",
+        "src-wiki-topic-antissemitismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-antissemitismo"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O movimento defende a manutenção da identidade judaica e se opõe à assimilação dos judeus pelas sociedades dos países em que viviam."
+        "O ponto de partida sionista é que os judeus formam um povo, e não apenas uma comunidade religiosa, e que, como outros povos, teriam direito à autodeterminação em um território próprio.",
+        "O segundo princípio é a centralidade da Terra de Israel, ligada à história bíblica, à liturgia e à memória do exílio. Outros destinos chegaram a ser discutidos, como a proposta britânica de um território na África Oriental, mas foram rejeitados pela maioria do movimento.",
+        "O terceiro é a renovação da vida judaica: o renascimento do hebraico como língua cotidiana, o trabalho agrícola e a criação de instituições próprias de educação, defesa e governo.",
+        "Esses princípios foram lidos de modos muito diferentes: para uns, o Estado era um refúgio necessário; para outros, um meio de renovação cultural e espiritual; para outros ainda, o cumprimento de promessas religiosas."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-sionismo"],
+      "question": "A ideia de povo judeu é étnica, religiosa, cultural ou política?",
+      "bridge": "O capítulo seguinte esclarece os conceitos usados no debate.",
+      "sourceIds": [
+        "src-wiki-topic-sionismo",
+        "src-wiki-topic-nacionalismo",
+        "src-wiki-topic-judaismo"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "O movimento defende a manutenção da identidade judaica e se opõe à assimilação dos judeus pelas sociedades dos países em que viviam.",
-              "paragraphs": [
-                "O movimento defende a manutenção da identidade judaica e se opõe à assimilação dos judeus pelas sociedades dos países em que viviam."
-              ],
-              "sourceIds": ["src-wiki-topic-sionismo"],
-              "entityIds": ["wiki-topic-sionismo"],
-              "classification": "tese atribuída"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-nacionalismo"],
+          "mode": "concepts",
+          "notes": {}
         }
       ]
     },
@@ -90,13 +107,21 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Movimento sionista, Zionism, Nacionalismo judaico."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-sionismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Aliá, subida em hebraico, designa a imigração judaica para a Terra de Israel; o período anterior a 1948 é dividido em várias aliás sucessivas. Yishuv é o nome da comunidade judaica da Palestina antes da independência.",
+        "Lei do Retorno, aprovada em 1950, garante a judeus de qualquer país o direito de imigrar para Israel e obter cidadania. Nakba, catástrofe em árabe, é o termo com que os palestinos designam a perda de suas terras e o deslocamento em massa durante a guerra de 1948.",
+        "Antissionismo é a oposição ao sionismo como projeto político; a relação entre antissionismo e antissemitismo é, ela mesma, objeto de intenso debate público e acadêmico."
+      ],
+      "question": "Onde passa a fronteira entre crítica ao sionismo e antissemitismo?",
+      "bridge": "A cronologia mostra como esses conceitos surgiram.",
+      "sourceIds": [
+        "src-wiki-topic-sionismo",
+        "src-wiki-topic-israel",
+        "src-wiki-topic-antissemitismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -114,11 +139,21 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Herzl escreve Der Judenstaat.", "Surgimento dos sionistas revisionistas."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-sionismo"],
+      "minutes": 2,
+      "narrative": [
+        "Durante a Primeira Guerra Mundial, a Declaração Balfour, de 1917, expressou o apoio britânico a um lar nacional judaico na Palestina, ressalvando os direitos das comunidades não judaicas. Com o fim do Império Otomano, a Liga das Nações confiou a região ao Mandato Britânico, e a imigração judaica cresceu, assim como o conflito com a população árabe.",
+        "O Holocausto, genocídio de cerca de seis milhões de judeus pela Alemanha nazista, transformou a questão. Em 29 de novembro de 1947, a Assembleia Geral da ONU aprovou o plano de partilha em um Estado judeu e um árabe. Em 14 de maio de 1948, a liderança judaica proclamou a independência de Israel.",
+        "A guerra que se seguiu envolveu Estados árabes vizinhos; centenas de milhares de árabes palestinos fugiram ou foram expulsos. Israel foi admitido na ONU em 11 de maio de 1949. Novas guerras, como a de 1967, levaram à ocupação da Cisjordânia, de Gaza e de Jerusalém Oriental, enquanto tratados de paz foram firmados com o Egito, em 1979, e com a Jordânia, em 1994."
+      ],
+      "question": "Por que a partilha de 1947 não produziu dois Estados?",
+      "bridge": "O capítulo seguinte apresenta as figuras centrais do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-sionismo",
+        "src-wiki-topic-primeira-guerra-mundial",
+        "src-wiki-topic-holocausto",
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-israel"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "timeline",
@@ -152,11 +187,25 @@
         {
           "type": "chronology",
           "epochs": [
-            { "itemId": "marco-1", "start": 1895, "end": 1895 },
-            { "itemId": "marco-2", "start": 1925, "end": 1925 }
+            {
+              "itemId": "marco-1",
+              "start": 1895,
+              "end": 1895
+            },
+            {
+              "itemId": "marco-2",
+              "start": 1925,
+              "end": 1925
+            }
           ],
           "entityIds": ["wiki-topic-sionismo"],
           "markerIds": []
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-holocausto", "wiki-topic-israel", "wiki-topic-imperio-otomano"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -165,13 +214,17 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Theodor Herzl é considerado o fundador do sionismo político, por ter transformado aspirações dispersas em organização internacional e diplomacia. Ahad Ha’am defendeu um sionismo cultural, centrado na renovação espiritual e não apenas no Estado.",
+        "David Ben-Gurion, líder do sionismo trabalhista, conduziu a proclamação da independência e foi o primeiro chefe de governo de Israel. Zeev Jabotinsky fundou em 1925 o sionismo revisionista, que exigia soberania em território mais amplo e defendia força militar própria.",
+        "Entre os críticos, o intelectual palestino Edward Said escreveu A questão da Palestina, de 1979, e historiadores israelenses revisaram, a partir dos anos 1980, as narrativas oficiais sobre 1948."
+      ],
+      "question": "Que diferenças separavam o sionismo trabalhista do revisionista?",
+      "bridge": "As vertentes desenvolvem essas divisões.",
+      "sourceIds": ["src-wiki-topic-sionismo"],
+      "gap": "Verbetes dedicados de Theodor Herzl, David Ben-Gurion, Zeev Jabotinsky e Edward Said aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -180,64 +233,81 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O sionismo trabalhista, majoritário até os anos 1970, combinou nacionalismo e socialismo, com cooperativas agrícolas como os kibutzim e uma central sindical forte. O sionismo revisionista, de direita, deu origem ao partido Likud. O sionismo religioso viu no retorno à terra uma etapa da redenção e ganhou peso nos assentamentos após 1967.",
+        "Houve também oposições judaicas ao sionismo: socialistas do Bund, fundado em 1897, defendiam autonomia cultural judaica na Europa; setores ultraortodoxos rejeitavam um Estado judeu antes da era messiânica.",
+        "Fora do judaísmo, o sionismo cristão, forte entre evangélicos dos Estados Unidos, apoia Israel por razões teológicas."
+      ],
+      "question": "Por que tantos judeus europeus recusaram o sionismo antes de 1939?",
+      "bridge": "As experiências mostram o que o movimento efetivamente construiu.",
+      "sourceIds": ["src-wiki-topic-sionismo", "src-wiki-topic-judaismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-judaismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Antes de 1948, o Yishuv construiu instituições que funcionaram como proto-Estado: agência de governo, central sindical, escolas, universidades, imprensa e organizações de defesa. O hebraico renasceu como língua cotidiana.",
+        "Depois da independência, Israel recebeu grandes ondas de imigrantes, entre eles sobreviventes do Holocausto e judeus vindos de países árabes e muçulmanos. Define-se em suas Leis Básicas como Estado judeu e democrático e é uma democracia parlamentar, com o Knesset como parlamento unicameral.",
+        "Para os palestinos, a mesma história é a da Nakba, do exílio de refugiados e de décadas de ocupação militar, questão que segue sem solução e que a ONU acompanha por meio de resoluções e agências próprias."
+      ],
+      "question": "É possível escrever uma história única de 1948 para israelenses e palestinos?",
+      "bridge": "O capítulo de debates organiza as principais controvérsias.",
+      "sourceIds": ["src-wiki-topic-israel", "src-wiki-topic-organizacao-das-nacoes-unidas"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-organizacao-das-nacoes-unidas"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os críticos do sionismo o consideram um movimento colonialista ou racista, enquanto os sionistas rebatem essas críticas."
+        "O primeiro debate é sobre a natureza do movimento: para críticos, o sionismo reproduziu a lógica do colonialismo europeu ao estabelecer uma população imigrante em território habitado; para defensores, tratou-se do retorno de um povo à sua terra ancestral e da busca de refúgio diante da perseguição.",
+        "Em 1975, a Assembleia Geral da ONU aprovou uma resolução que equiparava o sionismo a uma forma de racismo; ela foi revogada em 1991. A disputa sobre o termo permanece em universidades, parlamentos e organismos internacionais.",
+        "Há ainda o debate interno israelense sobre a relação entre caráter judaico e democrático do Estado, sobre os assentamentos e sobre a solução de dois Estados.",
+        "Na historiografia, os chamados novos historiadores israelenses, a partir dos anos 1980, usaram arquivos abertos para discutir as responsabilidades pela fuga e expulsão de palestinos em 1948, revisão contestada por outros pesquisadores."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-sionismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Que critérios distinguem uma crítica política de um preconceito contra um povo?",
+      "bridge": "O capítulo seguinte liga o tema a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-sionismo",
+        "src-wiki-topic-colonialismo",
+        "src-wiki-topic-organizacao-das-nacoes-unidas"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Os críticos do sionismo o consideram um movimento colonialista ou racista, enquanto os sionistas rebatem essas críticas.",
-              "paragraphs": [
-                "Os críticos do sionismo o consideram um movimento colonialista ou racista, enquanto os sionistas rebatem essas críticas."
-              ],
-              "sourceIds": ["src-wiki-topic-sionismo"],
-              "entityIds": ["wiki-topic-sionismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-colonialismo"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -246,28 +316,39 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O sionismo dialoga com o nacionalismo europeu do século XIX, com a história do antissemitismo e do Holocausto, com o colonialismo e a descolonização e com a Guerra Fria, que fez do Oriente Médio uma área de disputa entre blocos.",
+        "Há também uma conexão brasileira: o diplomata Oswaldo Aranha presidiu a sessão da Assembleia Geral da ONU que aprovou a partilha de 1947."
+      ],
+      "question": "Como a descolonização do pós-guerra se cruzou com a criação de Israel?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-descolonizacao", "src-wiki-topic-guerra-fria"],
+      "gap": "Verbetes dedicados da questão palestina, da Nakba e de Oswaldo Aranha aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-sionismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "O Estado judeu, de Herzl, é o texto fundador. A questão da Palestina, de Edward Said, apresenta a perspectiva palestina. Ler os dois em sequência ajuda a entender por que o mesmo território carrega narrativas tão diferentes.",
+        "Para o Holocausto e seu impacto, a historiografia sobre o genocídio nazista oferece o contexto indispensável para 1947 e 1948."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-sionismo", "src-wiki-topic-holocausto"],
+      "gap": "Edições brasileiras de Herzl e Said aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -276,9 +357,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 6 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre sionismo, Israel, Holocausto, antissemitismo, judaísmo, Império Otomano e Nações Unidas.",
+        "Por se tratar de tema em disputa, posições sobre colonialismo, racismo e libertação nacional são atribuídas a quem as sustenta, sem que a leitura adote uma delas como fato."
       ],
       "question": null,
       "bridge": null,
@@ -286,7 +368,27 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-sionismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-sionismo",
+            "src-wiki-topic-israel",
+            "src-wiki-topic-holocausto",
+            "src-wiki-topic-antissemitismo",
+            "src-wiki-topic-nacionalismo",
+            "src-wiki-topic-judaismo",
+            "src-wiki-topic-primeira-guerra-mundial",
+            "src-wiki-topic-organizacao-das-nacoes-unidas",
+            "src-wiki-topic-colonialismo",
+            "src-wiki-topic-descolonizacao",
+            "src-wiki-topic-guerra-fria"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

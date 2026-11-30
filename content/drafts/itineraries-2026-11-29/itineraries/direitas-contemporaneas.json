@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-direitas-contemporaneas",
+  "slug": "direitas-contemporaneas",
+  "kind": "comparativo",
+  "title": "Direitas contemporâneas: conservadorismo, neoliberalismo e populismo",
+  "question": "O que une e o que separa as correntes que, desde os anos 1970, disputam o campo da direita política?",
+  "deck": "Do conservadorismo clássico ao neoconservadorismo estadunidense, à economia neoliberal e ao populismo de direita, seis paradas comparam diagnósticos, alianças e tensões internas da direita contemporânea.",
+  "summary": "O percurso distingue quatro famílias que costumam ser reunidas sob o mesmo rótulo: a defesa conservadora da tradição e das instituições, o neoconservadorismo com sua política externa intervencionista, o neoliberalismo centrado no mercado e o populismo de direita que opõe o povo às elites, e mostra onde essas correntes se aliaram e onde entraram em conflito.",
+  "updatedAt": "2026-11-29",
+  "version": "1.2.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "verbete-conservadorismo",
+      "title": "Conservadorismo: tradição, ordem e mudança gradual",
+      "reason": "Apresenta a tradição que, desde a reação de Edmund Burke à Revolução Francesa, desconfia de projetos de reforma radical e valoriza instituições herdadas, costumes e mudança gradual.",
+      "question": "O conservadorismo é uma doutrina com conteúdo próprio ou uma atitude diante da mudança?",
+      "destination": {
+        "type": "verbete",
+        "slug": "conservadorismo"
+      },
+      "justification": "Abre pela tradição mais antiga do campo, como referência para as demais.",
+      "contextEntityId": "wiki-topic-conservadorismo",
+      "sourceIds": ["src-dir-sep-conservatism"]
+    },
+    {
+      "id": "leitura-neoconservadorismo",
+      "title": "Neoconservadorismo: democracia exportada",
+      "reason": "Examina a corrente surgida nos Estados Unidos entre intelectuais vindos da esquerda que rejeitaram a contracultura e a Nova Esquerda, e que defendeu a promoção ativa da democracia e o intervencionismo na política externa.",
+      "question": "Por que antigos liberais e socialistas estadunidenses passaram a defender posições conservadoras e uma política externa intervencionista?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoconservadorismo"
+      },
+      "justification": "Mostra uma vertente que nasce de dissidência, e não da tradição conservadora clássica.",
+      "contextEntityId": "wiki-topic-neoconservadorismo",
+      "sourceIds": ["src-dir-britannica-neoconservatism"]
+    },
+    {
+      "id": "leitura-milton-friedman",
+      "title": "A defesa econômica dos mercados",
+      "reason": "Individualiza a defesa da coordenação por mercados e das restrições ao papel econômico do Estado antes da comparação com outras direitas.",
+      "question": "Em que medida uma agenda econômica explica as coalizões políticas da direita contemporânea?",
+      "destination": {
+        "type": "leitura",
+        "slug": "milton-friedman"
+      },
+      "sourceIds": ["src-dir-britannica-neoliberalism"]
+    },
+    {
+      "id": "leitura-neoliberalismo",
+      "title": "Neoliberalismo: mercado, Estado e reformas",
+      "reason": "Acompanha o pensamento formado entre o Colóquio Walter Lippmann (1938) e a Sociedade Mont Pèlerin (1947), que ganhou governos a partir do fim dos anos 1970 com privatizações, desregulamentação e controle da inflação.",
+      "question": "Por que o neoliberalismo se aliou ao conservadorismo moral em governos como os de Thatcher e Reagan, se suas premissas são diferentes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      },
+      "justification": "Traz a dimensão econômica da direita contemporânea.",
+      "sourceIds": ["src-dir-britannica-neoliberalism"]
+    },
+    {
+      "id": "leitura-populismo-de-direita",
+      "title": "Populismo de direita: o povo contra as elites",
+      "reason": "Analisa a combinação de retórica populista com temas da direita, como nacionalismo, controle da imigração e crítica às instituições, que o cientista político Cas Mudde descreve pela oposição entre povo puro e elite corrupta.",
+      "question": "O populismo de direita prolonga o conservadorismo ou entra em conflito com ele?",
+      "destination": {
+        "type": "leitura",
+        "slug": "populismo-de-direita"
+      },
+      "justification": "Corrente mais recente e mais disputada do campo.",
+      "contextEntityId": "wiki-topic-populismo-de-direita",
+      "sourceIds": ["src-dir-britannica-populism"]
+    },
+    {
+      "id": "leitura-progressismo",
+      "title": "Contraponto: o progressismo",
+      "reason": "Apresenta a corrente que associa progresso científico, reformas sociais e ampliação de direitos, e que serve de adversário comum às diferentes direitas.",
+      "question": "Que ideia de progresso as direitas contemporâneas rejeitam, e em que medida?",
+      "destination": {
+        "type": "leitura",
+        "slug": "progressismo"
+      },
+      "justification": "Fecha o percurso pelo campo adversário, para delimitar o que as direitas têm em comum.",
+      "contextEntityId": "wiki-topic-progressismo",
+      "sourceIds": ["src-dir-britannica-progressivism"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-thatcher",
+      "fromStop": "leitura-neoliberalismo",
+      "title": "Margaret Thatcher",
+      "reason": "Acompanha a primeira-ministra britânica de 1979 a 1990, cujo governo combinou privatizações, confronto com os sindicatos e defesa de valores tradicionais.",
+      "question": "O que o thatcherismo mostra sobre a aliança entre mercado livre e Estado forte?",
+      "destination": {
+        "type": "leitura",
+        "slug": "margaret-thatcher"
+      },
+      "convergesAt": "leitura-populismo-de-direita"
+    },
+    {
+      "id": "ramo-reagan",
+      "fromStop": "leitura-neoconservadorismo",
+      "title": "Ronald Reagan",
+      "reason": "Reúne o presidente dos Estados Unidos de 1981 a 1989, que juntou cortes de impostos, retórica anticomunista e apoio de neoconservadores e da direita religiosa.",
+      "question": "Como a coalizão de Reagan reuniu correntes da direita com prioridades diferentes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ronald-reagan"
+      },
+      "convergesAt": "leitura-neoliberalismo"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar as quatro famílias da direita com outras correntes do acervo."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Reúne partidos conservadores, liberais e populistas citados nas leituras."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso a intelectuais e governantes associados a essas correntes."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-dir-sep-conservatism",
+      "title": "Andy Hamilton — Conservatism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/conservatism/"
+    },
+    {
+      "id": "src-dir-britannica-neoconservatism",
+      "title": "Encyclopædia Britannica — Neoconservatism",
+      "url": "https://www.britannica.com/topic/neoconservatism"
+    },
+    {
+      "id": "src-dir-britannica-neoliberalism",
+      "title": "Encyclopædia Britannica — Neoliberalism",
+      "url": "https://www.britannica.com/topic/neoliberalism"
+    },
+    {
+      "id": "src-dir-britannica-populism",
+      "title": "Encyclopædia Britannica — Populism",
+      "url": "https://www.britannica.com/topic/populism"
+    },
+    {
+      "id": "src-dir-britannica-progressivism",
+      "title": "Encyclopædia Britannica — Progressivism",
+      "url": "https://www.britannica.com/topic/progressivism"
+    }
+  ]
+}

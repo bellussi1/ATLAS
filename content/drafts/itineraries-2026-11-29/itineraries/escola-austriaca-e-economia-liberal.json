@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-escola-austriaca-e-economia-liberal",
+  "slug": "escola-austriaca-e-economia-liberal",
+  "kind": "conceitual",
+  "title": "Escola Austríaca e economia liberal: de Menger ao anarcocapitalismo",
+  "question": "Como uma escola de teoria econômica nascida em Viena se tornou a principal crítica intelectual ao socialismo e ao planejamento?",
+  "deck": "Da Escola Austríaca ao neoliberalismo, ao anarcocapitalismo e ao objetivismo, seis paradas acompanham a defesa teórica do mercado e suas consequências políticas.",
+  "summary": "O percurso parte da teoria do valor subjetivo de Carl Menger e da crítica de Mises e Hayek ao cálculo econômico socialista, acompanha a passagem dessas ideias ao programa neoliberal do pós-guerra e termina em duas radicalizações estadunidenses: o anarcocapitalismo de Rothbard e o objetivismo de Ayn Rand.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "parada-liberalismo",
+      "title": "Liberalismo: o problema da coordenação",
+      "reason": "Parte da relação entre liberdade individual, propriedade e regras comuns para situar o debate econômico que vem a seguir.",
+      "question": "Quais instituições uma economia liberal pressupõe para que a troca seja possível?",
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo"
+      },
+      "sourceIds": ["src-lib-sep-liberalism"]
+    },
+    {
+      "id": "leitura-escola-austriaca",
+      "title": "Escola Austríaca: valor subjetivo e limites do conhecimento",
+      "reason": "Apresenta a escola fundada por Carl Menger em Viena em 1871, que enfatizou o valor subjetivo, o papel dos preços como transmissores de informação e os limites do conhecimento de qualquer planejador central.",
+      "question": "Por que os austríacos sustentaram que o socialismo não consegue calcular racionalmente?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escola-austriaca"
+      },
+      "justification": "Abre pela matriz teórica das demais paradas.",
+      "sourceIds": ["src-aus-britannica-austrian-school", "src-aus-britannica-menger"]
+    },
+    {
+      "id": "leitura-neoliberalismo",
+      "title": "Neoliberalismo: da teoria ao programa",
+      "reason": "Acompanha a passagem das ideias de Hayek e de outros economistas à Sociedade Mont Pèlerin, fundada em 1947, e aos governos que, a partir do fim dos anos 1970, adotaram privatizações e desregulamentação.",
+      "question": "Que distância existe entre a teoria austríaca e as políticas neoliberais efetivamente adotadas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      },
+      "justification": "Mostra a tradução política da crítica austríaca.",
+      "sourceIds": ["src-aus-britannica-hayek"]
+    },
+    {
+      "id": "parada-milton-friedman",
+      "title": "Monetarismo: outra tradição pró-mercado",
+      "reason": "Oferece um contraste com a tradição austríaca pelas perguntas que Friedman faz sobre moeda, política monetária e inflação.",
+      "question": "Como distinguir a defesa de mercados da teoria econômica usada para sustentá-la?",
+      "destination": {
+        "type": "leitura",
+        "slug": "milton-friedman"
+      },
+      "sourceIds": ["src-ed-britannica-friedman"]
+    },
+    {
+      "id": "leitura-anarcocapitalismo",
+      "title": "Anarcocapitalismo: a radicalização de Rothbard",
+      "reason": "Examina a proposta de Murray Rothbard, aluno de Mises, de abolir o Estado e entregar ao mercado até tribunais, polícia e defesa.",
+      "question": "Por que a maioria dos economistas austríacos não acompanhou Rothbard até a abolição do Estado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarcocapitalismo"
+      },
+      "justification": "Representa a vertente mais radical derivada da escola.",
+      "contextEntityId": "wiki-topic-anarcocapitalismo",
+      "sourceIds": ["src-aus-mises-human-action"]
+    },
+    {
+      "id": "leitura-objetivismo",
+      "title": "Objetivismo: a defesa moral do capitalismo",
+      "reason": "Apresenta a filosofia de Ayn Rand, que defendeu o capitalismo laissez-faire não por sua eficiência, mas como único sistema compatível com o egoísmo racional e os direitos individuais.",
+      "question": "Em que a defesa moral do mercado de Rand difere da defesa epistemológica dos austríacos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "objetivismo"
+      },
+      "justification": "Fecha com uma justificativa filosófica, e não econômica, do mercado livre.",
+      "sourceIds": ["src-aus-britannica-objectivism"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-mises",
+      "fromStop": "leitura-escola-austriaca",
+      "title": "Ludwig von Mises",
+      "reason": "Acompanha o economista que formulou o argumento do cálculo econômico contra o socialismo em 1920 e escreveu Ação humana (1949).",
+      "question": "Qual era o argumento central de Mises contra o planejamento socialista?",
+      "destination": {
+        "type": "verbete",
+        "slug": "ludwig-von-mises"
+      },
+      "convergesAt": "leitura-neoliberalismo"
+    },
+    {
+      "id": "ramo-hayek",
+      "fromStop": "leitura-neoliberalismo",
+      "title": "Friedrich Hayek",
+      "reason": "Reúne o economista austríaco, autor de O caminho da servidão (1944), fundador da Sociedade Mont Pèlerin e Nobel de Economia em 1974.",
+      "question": "Por que Hayek via no planejamento central uma ameaça à liberdade política?",
+      "destination": {
+        "type": "verbete",
+        "slug": "friedrich-hayek"
+      },
+      "exit": "Saída biográfica para Hayek."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne os economistas e filósofos citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
+      "reason": "Dá acesso às obras de referência da escola registradas no acervo."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar a tradição austríaca com o keynesianismo e o socialismo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-aus-britannica-austrian-school",
+      "title": "Encyclopædia Britannica — Austrian school of economics",
+      "url": "https://www.britannica.com/topic/Austrian-school-of-economics"
+    },
+    {
+      "id": "src-aus-britannica-menger",
+      "title": "Encyclopædia Britannica — Carl Menger",
+      "url": "https://www.britannica.com/biography/Carl-Menger"
+    },
+    {
+      "id": "src-aus-britannica-hayek",
+      "title": "Encyclopædia Britannica — F. A. Hayek",
+      "url": "https://www.britannica.com/biography/F-A-Hayek"
+    },
+    {
+      "id": "src-aus-mises-human-action",
+      "title": "Ludwig von Mises — Human Action (1949), Mises Institute",
+      "url": "https://mises.org/library/human-action-0"
+    },
+    {
+      "id": "src-aus-britannica-objectivism",
+      "title": "Encyclopædia Britannica — Objectivism (philosophy)",
+      "url": "https://www.britannica.com/topic/Objectivism-philosophy"
+    },
+    {
+      "id": "src-lib-sep-liberalism",
+      "title": "Shane D. Courtland, Gerald Gaus e David Schmidtz — Liberalism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/liberalism/"
+    },
+    {
+      "id": "src-ed-britannica-friedman",
+      "title": "Encyclopædia Britannica — Milton Friedman",
+      "url": "https://www.britannica.com/biography/Milton-Friedman"
+    }
+  ]
+}

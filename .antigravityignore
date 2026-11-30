@@ -1,0 +1,29 @@
+# Build, dependencies, and caches
+node_modules/
+dist/
+out-tsc/
+tmp/
+.angular/
+.wrangler/
+.sass-cache/
+coverage/
+
+# Generated heavy caches (keep generated/release-summary.json readable)
+generated/content-cache/
+
+# Test & browser artifacts
+test-results/
+playwright-report/
+__screenshots__/
+.playwright-mcp/
+.playwright-cli/
+
+# Heavy local ingestion & RAG data
+scripts/ingestion/wiki-extract/raw/**/blobs/
+experiments/rag/.venv/
+experiments/rag/data/
+experiments/rag/.pytest_cache/
+experiments/rag/eval/queues/
+experiments/rag/eval/runs/
+__pycache__/
+*.pyc

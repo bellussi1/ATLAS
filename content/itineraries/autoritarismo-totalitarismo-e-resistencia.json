@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Onda 6: incorporadas fontes abertas primárias e referenciais (SEP/Hannah Arendt, Constituição de Weimar e Estatuto do Tribunal de Nuremberg/Avalon, Treccani/Fascismo, AI-5/Planalto, Memórias da Ditadura e DUDH/OHCHR); aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -72,6 +72,19 @@
       "sourceIds": [
         "src-planalto-ai5",
         "src-memorias-ditadura"
+      ]
+    },
+    {
+      "id": "leitura-direitos-humanos",
+      "title": "Direitos diante do poder de exceção",
+      "reason": "Põe a Declaração Universal de 1948 em diálogo com as restrições de direitos observadas nas ditaduras do percurso.",
+      "question": "Que garantias do texto de 1948 permitem avaliar a repressão política?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-humanos"
+      },
+      "sourceIds": [
+        "src-ohchr-dudh"
       ]
     },
     {
@@ -164,6 +177,6 @@
       "url": "https://www.ohchr.org/en/human-rights/universal-declaration/translations/portuguese?LangID=por"
     }
   ],
-  "updatedAt": "2026-11-24",
-  "version": "1.1.0"
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1"
 }

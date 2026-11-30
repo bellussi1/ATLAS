@@ -1283,6 +1283,17 @@
   }
 }
 
+.itinerary-index__item.is-read .itinerary-index__marker,
+.roadmap-overview__node.is-read .roadmap-overview__pin,
+.roadmap-item.is-read .roadmap-node__pin {
+  border-color: var(--color-moss);
+  background: var(--color-moss);
+  color: var(--color-on-strong-surface);
+}
+.roadmap-item.is-read .stop__stamp {
+  --stamp-shadow-color: var(--color-moss);
+}
+
 @media (prefers-reduced-motion: reduce) {
   .itinerary__start,
   .itinerary-index__marker,

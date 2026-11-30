@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 1,
+  "kind": "wikipedia-capture",
+  "tradition": "verbetes-citados",
+  "capturedAt": "2026-11-28T15:33:58.802Z",
+  "requests": [
+    {
+      "url": "https://pt.wikipedia.org/api/rest_v1/page/html/Boicote_aos_%C3%B4nibus_de_Montgomery",
+      "kind": "html",
+      "contentType": "text/html; charset=utf-8; profile=\"https://www.mediawiki.org/wiki/Specs/HTML/2.8.0\"",
+      "etag": "W/\"72882182/d78e77a1-e751-11f1-98e9-991de61e01ed/view\"",
+      "sha256": "6ff68e5f06b1cb503d0bd99cf4f2eb8b5e9eada2045296d99cdc91e1f8b8cb50",
+      "license": "Texto da Wikipedia (CC BY-SA 4.0); origem e atribuição preservadas; não publicado"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Boicote%7CN%C3%A3o+viol%C3%AAncia%7CSegrega%C3%A7%C3%A3o+racial+nos+Estados+Unidos%7CMontgomery+%28Alabama%29%7CAlabama%7CRosa+Parks%7CClaudette+Colvin%7CMartin+Luther+King+Jr.%7CD%C3%A9cima+Quarta+Emenda+%C3%A0+Constitui%C3%A7%C3%A3o+dos+Estados+Unidos%7CSuprema+Corte+dos+Estados+Unidos%7CBoicote+aos+%C3%B4nibus+de+Baton+Rouge%7CNAACP%7CE.+D.+Nixon%7CIgreja+Batista+da+Avenida+Dexter%7CBiblioteca+do+Congresso%7CJohnnie+Carr%7CGeorgia+Gilmore%7CBayard+Rustin%7CCoretta+Scott+King%7CFred+Gray%7CThurgood+Marshall%7CDevido+processo+legal%7CBrown+v.+Board+of+Education%7CPlessy+v.+Ferguson%7CRalph+Abernathy%7CLeis+de+Jim+Crow%7CInternational+Standard+Book+Number%7CEspecial%3AFontes+de+livros%2F0-671-46097-8%7CEspecial%3AFontes+de+livros%2F978-0-8078-2360-6%7CDigital+object+identifier%7CEspecial%3AFontes+de+livros%2F0-926019-03-1%7CEspecial%3AFontes+de+livros%2F978-0-307-26906-5%7CEspecial%3AFontes+de+livros%2F978-0-02-922120-4%7CEspecial%3AFontes+de+livros%2F978-0-87049-527-4%7CEspecial%3AFontes+de+livros%2F978-0-8070-5047-7&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8120a5374ad2f57ecd6269c2352a37038ee8e748f737151435dbe6b63f811f0e",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://pt.wikipedia.org/w/api.php?action=query&titles=Boicote+aos+%C3%B4nibus+de+Montgomery&redirects=1&prop=pageprops&ppprop=wikibase_item&format=json&formatversion=2",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "ccb0befeaef8e54b7d1ac03648a05f952ebdfe2e889185dd2527402d71d67380",
+      "license": "Metadados Wikimedia; origem e atribuição preservadas"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q142077035%7CQ112234259%7CQ18603648%7CQ31464082&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "dab59bfd7634cc9444e9b4e3302b80349cf27baf3895e4409a3b7318ed5635e7",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q155076%7CQ55983715%7CQ2250224%7CQ164509%7CQ154954%7CQ5891007%7CQ215627%7CQ53463%7CQ680655%7CQ4959031%7CQ41487%7CQ4656150%7CQ118555179%7CQ17379835%7CQ79913%7CQ874405%7CQ2504350%7CQ43229%7CQ15911314%7CQ10541491%7CQ17197366%7CQ811102%7CQ16970%7CQ25397890%7CQ65768782%7CQ327333%7CQ16693585%7CQ636033%7CQ27030921%7CQ27031009%7CQ20857065%7CQ137429456%7CQ327000%7CQ180684%7CQ327197%7CQ386724%7CQ2447975%7CQ627436%7CQ1151067%7CQ1334738%7CQ47461344%7CQ2680559%7CQ6545185%7CQ36989556%7CQ521568%7CQ57446692%7CQ774901%7CQ61694%7CQ1773882%7CQ853614&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "663d5593e42bc386cf8d444fdb953a72c7651ae283ed2f58f2a2af6b126fa2c5",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q179366%7CQ76611%7CQ2652357%7CQ29364%7CQ173%7CQ41921%7CQ468897%7CQ8027%7CQ188116%7CQ11201%7CQ22906654%7CQ502044%7CQ651926%7CQ5268379%7CQ131454%7CQ187930%7CQ230969%7CQ312348%7CQ1068288%7CQ875738%7CQ656660%7CQ545488%7CQ865365%7CQ33057%7CQ25670&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "616ddbe86d6d1295d4c84d3ed03191255f091a573e2d748e91cf049e582f987b",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q1799072%7CQ21146257%7CQ116505632%7CQ3249551%7CQ483247%7CQ921513%7CQ5193493%7CQ125542526%7CQ1914636%7CQ141131708%7CQ134601727%7CQ134261520%7CQ140639962%7CQ33104279%7CQ1724915%7CQ12778120%7CQ131362181%7CQ96634632%7CQ2083958%7CQ11024%7CQ1434121%7CQ451967%7CQ67518978%7CQ8018506%7CQ130804054%7CQ1387659%7CQ12558574%7CQ71966963%7CQ141344358%7CQ11042%7CQ23958852%7CQ96251598%7CQ56369191%7CQ7048977%7CQ141756718%7CQ110402867%7CQ1920219%7CQ115667577%7CQ118984715%7CQ33104069%7CQ19868531%7CQ115490628%7CQ16889133%7CQ4897819%7CQ110403031%7CQ105948247%7CQ26256810%7CQ116250089%7CQ4817637%7CQ1184244&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "8f3b1bfdaf8b9407f00524a729a34fce63d89c2f247afefc27fde3b259b3355f",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2000344%7CQ110401282%7CQ2305441%7CQ2548752%7CQ1510761%7CQ24902509%7CQ16334295%7CQ3769299%7CQ12888920%7CQ29028649%7CQ9332%7CQ1066689%7CQ1920566%7CQ12765852%7CQ49447%7CQ769620%7CQ646293%7CQ264965%7CQ96116695%7CQ58778%7CQ151885%7CQ96251375%7CQ11862829%7CQ1156854%7CQ169207%7CQ12142141%7CQ19478619%7CQ21040055%7CQ1047113%7CQ173462%7CQ74817647%7CQ1996993%7CQ96442197%7CQ3182649%7CQ515%7CQ15617994%7CQ3327870%7CQ5951278%7CQ11271835%7CQ852446%7CQ470540%7CQ486972%7CQ1306755%7CQ98966309%7CQ28872924%7CQ135236673%7CQ107390%7CQ106458883%7CQ192611%7CQ10864048&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "7570ac4338a7831452bab4ff09133af6cd63c67d643ab10aa060a4036e62839c",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q216200%7CQ49848%7CQ11775750%7CQ1412224%7CQ895526%7CQ14204246%7CQ17442446%7CQ51728742%7CQ15474042%7CQ58494026%7CQ33104129%7CQ9261468%7CQ106668099%7CQ854457%7CQ131085629%7CQ16887380%7CQ24229398%7CQ141403457%7CQ141444839%7CQ131733833%7CQ24398318%7CQ44539%7CQ17350442%7CQ385994%7CQ2659904%7CQ7075%7CQ166118%7CQ294163%7CQ1005416%7CQ141445193%7CQ13427241%7CQ123345464%7CQ839578%7CQ86923152%7CQ1864008%7CQ609298%7CQ16686448%7CQ286583%7CQ1991663%7CQ628523%7CQ138012087%7CQ317623%7CQ133449656%7CQ15621286%7CQ142065159%7CQ141750218%7CQ142090925%7CQ856%7CQ1752667%7CQ80071&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "cb525021777ecd8d0d2318946531904e46fd1343dd0283a8b19f64e91b89a1c8",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q249367&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "787bb269585aaff5d58001aeccd934d4b2021aec472c7f70d609dedc8190b511",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q2927094%7CQ11632323%7CQ96441150%7CQ971119%7CQ2245405%7CQ137018865%7CQ124250988%7CQ7930989%7CQ56061%7CQ24017414%7CQ104098715%7CQ117023459%7CQ15284%7CQ2097994%7CQ702492%7CQ7604380%7CQ5119%7CQ3268571%7CQ2221906%7CQ27096235%7CQ123964505%7CQ18247357%7CQ121344523%7CQ5962346%7CQ99469810%7CQ4025884%7CQ7275%7CQ96196009%7CQ1048835%7CQ1799794%7CQ931483%7CQ1269299%7CQ3778211%7CQ61964280%7CQ21871294%7CQ795052%7CQ141164427%7CQ72638%7CQ729%7CQ134601860%7CQ111360549%7CQ134264207%7CQ15978631%7CQ134602570%7CQ55597235%7CQ106559804%7CQ141148364%7CQ1269627%7CQ820655%7CQ421829&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "97faa0a45658da39d015b704ce2404ee0e4127f41d886f049bdc41034f2d0e98",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q32602941%7CQ49773%7CQ210978%7CQ301468%7CQ19358049%7CQ2915955%7CQ3533467%7CQ188976%7CQ1639378%7CQ546113%7CQ12332701%7CQ17524420%7CQ617800%7CQ17164849%7CQ59816%7CQ1093829%7CQ21518270%7CQ62049%7CQ1549591%7CQ35657%7CQ5%7CQ102410240%7CQ190752%7CQ119173073%7CQ4663903%7CQ431603%7CQ163740%7CQ56242063%7CQ22806%7CQ11422631%7CQ53251146%7CQ115456878%7CQ2386606%7CQ2135465%7CQ19692072%7CQ2334719%7CQ7748%7CQ15087423%7CQ36646373%7CQ357404%7CQ76497%7CQ83378208%7CQ420330%7CQ1781028&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "87b18e677c578f086d762717054cfdcfe1f39ce57bbc477b9633620914b1f29a",
+      "license": "CC0 1.0"
+    },
+    {
+      "url": "https://www.wikidata.org/w/api.php?action=wbgetentities&ids=Q424583%7CQ138303935%7CQ11028%7CQ141445231%7CQ141152439&props=claims&format=json",
+      "kind": "json",
+      "contentType": "application/json; charset=utf-8",
+      "etag": null,
+      "sha256": "4e563ad96a495220fce9b426665733b30a882c7b32ddecc04a942d6826c2f6de",
+      "license": "CC0 1.0"
+    }
+  ]
+}

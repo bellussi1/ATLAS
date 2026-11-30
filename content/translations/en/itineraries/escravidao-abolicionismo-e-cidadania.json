@@ -5,10 +5,10 @@
   "slug": "escravidao-abolicionismo-e-cidadania",
   "itineraryId": "itinerary-escravidao-abolicionismo-e-cidadania",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.1.0",
-  "sourceDigest": "7f51ee126c1f6fd116d566cbc2b1bf5d6f7c6c46fe03433e9078e3585091804b",
-  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
-  "preparedAt": "2026-11-23",
+  "sourceVersion": "1.1.1",
+  "sourceDigest": "bb395b017f1b3eea38287842095be070a597d66e8b7bc569d202635ba88f7b8d",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
   "text": {
     "title": "Slavery, Abolitionism, and Citizenship in Brazil",
     "question": "How did the slave system shape the Empire, and why did the abolition of 1888 leave profound challenges in republican citizenship?",
@@ -65,6 +65,12 @@
         "reason": "Passing the Golden Law without compensation accelerated the distance between agricultural sectors and the monarchy, paving the way for the proclamation of the Republic.",
         "question": "How was the crisis of slavery linked to the fall of the Empire in 1889?",
         "justification": "It provides deeper insight into the institutional transition from 1888 to 1889."
+      },
+      {
+        "id": "ramo-escravidao-e-abolicao",
+        "title": "Emancipation laws in sequence",
+        "reason": "Revisits the measures that preceded the Golden Law to distinguish the abolition of the slave trade, gradual emancipation, and the legal abolition of slavery.",
+        "question": "What did each of these measures change, and what remained contested after 1888?"
       }
     ],
     "connections": [
@@ -76,9 +82,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-23",
-    "reference": "ATLAS-TR-2026-11-23-EN-F1A",
-    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+    "reviewer": "AI assistant",
+    "reviewedAt": "2026-11-29",
+    "reference": "itineraries-2026-11-29 batch",
+    "note": "[conferência de IA] Tradução assistida por IA, alinhada à estrutura; sem revisão humana."
   }
 }

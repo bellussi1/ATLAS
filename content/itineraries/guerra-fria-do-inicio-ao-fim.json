@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-guerra-fria-do-inicio-ao-fim",
+  "slug": "guerra-fria-do-inicio-ao-fim",
+  "kind": "historico",
+  "title": "Guerra Fria do início ao fim: Coreia, Vietnã, Irã e o colapso soviético",
+  "question": "Como um confronto que evitou a guerra direta entre as superpotências produziu guerras sangrentas na periferia e terminou sem batalha decisiva?",
+  "deck": "Da Guerra da Coreia ao Vietnã, à Revolução Iraniana e à dissolução da União Soviética, seis paradas acompanham as quatro décadas da ordem bipolar.",
+  "summary": "O percurso segue a Guerra Fria por seus momentos de maior tensão fora da Europa e por seu desfecho: a guerra que fixou a divisão da Coreia, o conflito que levou os Estados Unidos à sua derrota mais longa, a revolução que derrubou em 1979 um aliado ocidental no Irã sem aderir ao bloco soviético, e o colapso dos regimes comunistas entre 1989 e 1991.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-guerra-fria",
+      "title": "Guerra Fria: a ordem bipolar",
+      "reason": "Apresenta a disputa entre Estados Unidos e União Soviética de 1947 a 1991, com a contenção, os blocos militares e a dissuasão nuclear que evitaram o confronto direto entre as superpotências.",
+      "question": "Por que a rivalidade entre as superpotências nunca virou guerra direta?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Abre pelo quadro geral do período.",
+      "contextEntityId": "wiki-topic-guerra-fria",
+      "sourceIds": [
+        "src-gf-britannica-cold-war"
+      ]
+    },
+    {
+      "id": "parada-plano-marshall",
+      "title": "Plano Marshall: a reconstrução no início da Guerra Fria",
+      "reason": "Examina a ajuda econômica na Europa antes de observar como a rivalidade assumiu forma militar na península coreana.",
+      "question": "Por que a reconstrução europeia também fazia parte da disputa entre os blocos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "plano-marshall"
+      },
+      "sourceIds": [
+        "src-oe-britannica-marshall-plan"
+      ]
+    },
+    {
+      "id": "leitura-guerra-da-coreia",
+      "title": "Guerra da Coreia: a primeira guerra quente",
+      "reason": "Acompanha a guerra de 1950 a 1953, que envolveu os Estados Unidos sob bandeira da ONU, a China e a União Soviética e terminou num armistício sem tratado de paz.",
+      "question": "Por que a Coreia continua dividida mais de setenta anos depois do armistício?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-da-coreia"
+      },
+      "justification": "Primeiro grande conflito armado da Guerra Fria.",
+      "contextEntityId": "wiki-topic-guerra-da-coreia",
+      "sourceIds": [
+        "src-gf-britannica-korean-war"
+      ]
+    },
+    {
+      "id": "leitura-guerra-do-vietna",
+      "title": "Guerra do Vietnã: a derrota da contenção",
+      "reason": "Examina a guerra que, herdeira da luta anticolonial contra a França, levou os Estados Unidos a uma intervenção prolongada e terminou em 1975 com a reunificação do país sob o governo comunista.",
+      "question": "Que consequências a derrota no Vietnã teve para a política externa dos Estados Unidos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-do-vietna"
+      },
+      "justification": "Conflito mais longo e de maior impacto interno nos Estados Unidos.",
+      "contextEntityId": "wiki-topic-guerra-do-vietna",
+      "sourceIds": [
+        "src-gf-britannica-vietnam-war"
+      ]
+    },
+    {
+      "id": "leitura-revolucao-iraniana",
+      "title": "Revolução Iraniana: nem Leste nem Oeste",
+      "reason": "Analisa a revolução de 1979, em que uma ampla coalizão derrubou o xá, aliado dos Estados Unidos, e o aiatolá Khomeini fundou uma república islâmica que recusou alinhar-se a qualquer dos dois blocos.",
+      "question": "Por que a Revolução Iraniana desafiou a lógica bipolar da Guerra Fria?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-iraniana"
+      },
+      "justification": "Mostra um terceiro polo que escapou à disputa entre capitalismo e comunismo.",
+      "sourceIds": [
+        "src-gf-britannica-iranian-revolution",
+        "src-gf-britannica-khomeini"
+      ]
+    },
+    {
+      "id": "leitura-dissolucao-urss",
+      "title": "Dissolução da União Soviética",
+      "reason": "Acompanha as reformas de Gorbatchov, a queda do Muro de Berlim em 1989, o colapso dos regimes do Leste Europeu e a dissolução da União Soviética em quinze Estados em dezembro de 1991.",
+      "question": "Que peso tiveram a crise econômica, as reformas e os nacionalismos no fim da União Soviética?",
+      "destination": {
+        "type": "leitura",
+        "slug": "dissolucao-da-uniao-sovietica"
+      },
+      "justification": "Fecha com o desfecho da Guerra Fria.",
+      "sourceIds": [
+        "src-gf-britannica-gorbachev",
+        "src-gf-britannica-berlin-wall"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-muro",
+      "fromStop": "leitura-dissolucao-urss",
+      "title": "Queda do Muro de Berlim",
+      "reason": "Apresenta a abertura da fronteira entre Berlim Oriental e Ocidental em novembro de 1989, símbolo do fim dos regimes comunistas europeus.",
+      "question": "Por que a abertura do Muro se tornou o símbolo do fim da Guerra Fria?",
+      "destination": {
+        "type": "verbete",
+        "slug": "queda-do-muro-de-berlim"
+      },
+      "exit": "Saída para o acontecimento de 1989."
+    },
+    {
+      "id": "ramo-nao-alinhados",
+      "fromStop": "leitura-guerra-do-vietna",
+      "title": "O não alinhamento como alternativa",
+      "reason": "Inclui a perspectiva dos Estados que procuraram margem de ação diante das duas potências antes de passar à mudança de regime no Irã.",
+      "question": "Que possibilidades o não alinhamento abria para governos sob pressão das potências?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nao-alinhados"
+      },
+      "convergesAt": "leitura-revolucao-iraniana"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo as guerras, as revoluções e as crises do período."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
+      "reason": "Reúne os países envolvidos nos conflitos da Guerra Fria."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso aos governantes e líderes citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-gf-britannica-cold-war",
+      "title": "Encyclopædia Britannica — Cold War",
+      "url": "https://www.britannica.com/event/Cold-War"
+    },
+    {
+      "id": "src-gf-britannica-korean-war",
+      "title": "Encyclopædia Britannica — Korean War",
+      "url": "https://www.britannica.com/event/Korean-War"
+    },
+    {
+      "id": "src-gf-britannica-vietnam-war",
+      "title": "Encyclopædia Britannica — Vietnam War",
+      "url": "https://www.britannica.com/event/Vietnam-War"
+    },
+    {
+      "id": "src-gf-britannica-iranian-revolution",
+      "title": "Encyclopædia Britannica — Iranian Revolution of 1978–79",
+      "url": "https://www.britannica.com/event/Iranian-Revolution-of-1978-1979"
+    },
+    {
+      "id": "src-gf-britannica-khomeini",
+      "title": "Encyclopædia Britannica — Ruhollah Khomeini",
+      "url": "https://www.britannica.com/biography/Ruhollah-Khomeini"
+    },
+    {
+      "id": "src-gf-britannica-gorbachev",
+      "title": "Encyclopædia Britannica — Mikhail Gorbachev",
+      "url": "https://www.britannica.com/biography/Mikhail-Gorbachev"
+    },
+    {
+      "id": "src-gf-britannica-berlin-wall",
+      "title": "Encyclopædia Britannica — Berlin Wall",
+      "url": "https://www.britannica.com/event/Berlin-Wall"
+    },
+    {
+      "id": "src-oe-britannica-marshall-plan",
+      "title": "Encyclopædia Britannica — Marshall Plan",
+      "url": "https://www.britannica.com/event/Marshall-Plan"
+    }
+  ]
+}

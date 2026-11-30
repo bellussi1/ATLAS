@@ -12,7 +12,7 @@
   "review": {
     "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-11-28"
   },
   "identity": {
     "accent": "teal",
@@ -112,7 +112,8 @@
       "narrative": [
         "O Tratado de Maastricht, assinado em 1992 e em vigor desde novembro de 1993, instituiu formalmente a União Europeia, a cidadania europeia e o cronograma da moeda única — o euro, adotado em formato escritural em 1999 e em circulação física em 2002 —, consolidando as quatro liberdades de circulação de bens, serviços, capitais e pessoas.",
         "O equilíbrio decisório distribui atribuições entre a Comissão Europeia (iniciativa legislativa e guarda dos tratados), o Parlamento Europeu (eleito por sufrágio direto desde 1979), o Conselho da União Europeia, o Conselho Europeu de chefes de Estado e governo, o Banco Central Europeu e o Tribunal de Justiça.",
-        "Posteriormente, o Tratado de Lisboa (assinado em 2007 e em vigor desde 2009) reformou regras de votação, incorporou a Carta dos Direitos Fundamentais e regulamentou o procedimento de retirada de Estados-membros."
+        "Posteriormente, o Tratado de Lisboa (assinado em 2007 e em vigor desde 2009) reformou regras de votação, incorporou a Carta dos Direitos Fundamentais e regulamentou o procedimento de retirada de Estados-membros.",
+        "A moeda única foi introduzida em 1999 como moeda escritural em onze países e passou a circular em cédulas e moedas em janeiro de 2002. O Acordo de Schengen, de 1985, aplicado a partir de 1995, eliminou o controle de passaportes nas fronteiras internas entre os países participantes, que incluem alguns Estados de fora da União, como Noruega e Suíça."
       ],
       "question": "Quais instituições dividem o poder executivo, legislativo, monetário e jurisdicional dentro da União Europeia?",
       "bridge": "Descrita a engrenagem institucional, o capítulo seguinte sintetiza os conceitos fundamentais dessa ordem jurídica.",
@@ -202,7 +203,8 @@
       "narrative": [
         "Entre 1950 e 1986 consolidou-se a fase comunitária: da CECA e da Comunidade Econômica Europeia ao primeiro alargamento setentrional em 1973, às eleições diretas do Parlamento Europeu em 1979, à adesão mediterrânea de Grécia (1981), Portugal e Espanha (1986) e à assinatura do Ato Único Europeu.",
         "Com o fim da Guerra Fria, o ciclo de 1992 a 2020 combinou o aprofundamento monetário de Maastricht com a grande ampliação ao Leste Europeu ex-socialista entre 2004 e 2013, redefinindo a escala demográfica e produtiva do bloco.",
-        "Esse período foi igualmente marcado pela crise da dívida soberana na eurozona entre 2010 e 2015, pela retirada britânica concluída em 2020 após o referendo de 2016 (Brexit) e por programas conjuntos de recuperação fiscal lançados em 2020."
+        "Esse período foi igualmente marcado pela crise da dívida soberana na eurozona entre 2010 e 2015, pela retirada britânica concluída em 2020 após o referendo de 2016 (Brexit) e por programas conjuntos de recuperação fiscal lançados em 2020.",
+        "A maior ampliação ocorreu em 2004, com a entrada de dez países, oito deles antigos integrantes do bloco soviético ou da própria União Soviética, além de Malta e Chipre. Em junho de 2016, um referendo no Reino Unido aprovou a saída do país por 51,9% dos votos; a retirada formal ocorreu em 31 de janeiro de 2020."
       ],
       "question": "Quais crises e tratados redefiniram o equilíbrio entre alargamento territorial e aprofundamento institucional da União?",
       "bridge": "Estabelecida a linha do tempo, o capítulo seguinte focaliza figuras políticas decisivas da integração.",
@@ -386,10 +388,7 @@
                   "src-wiki-topic-parlamento-europeu",
                   "src-wiki-topic-segunda-guerra-mundial"
                 ],
-                "entityIds": [
-                  "wiki-topic-parlamento-europeu",
-                  "wiki-topic-segunda-guerra-mundial"
-                ],
+                "entityIds": ["wiki-topic-parlamento-europeu", "wiki-topic-segunda-guerra-mundial"],
                 "classification": "interpretação"
               },
               "criticism": {
@@ -416,10 +415,7 @@
                   "src-wiki-topic-estado-de-bem-estar-social",
                   "src-wiki-topic-globalizacao"
                 ],
-                "entityIds": [
-                  "wiki-topic-estado-de-bem-estar-social",
-                  "wiki-topic-globalizacao"
-                ],
+                "entityIds": ["wiki-topic-estado-de-bem-estar-social", "wiki-topic-globalizacao"],
                 "classification": "interpretação"
               },
               "limits": {

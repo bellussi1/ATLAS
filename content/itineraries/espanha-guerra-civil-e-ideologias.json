@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-espanha-guerra-civil-e-ideologias",
+  "slug": "espanha-guerra-civil-e-ideologias",
+  "kind": "historico",
+  "title": "Espanha em guerra: república, revolução e franquismo",
+  "question": "Que correntes políticas se enfrentaram na Guerra Civil Espanhola e por que o conflito foi visto como prelúdio da Segunda Guerra Mundial?",
+  "deck": "Da Guerra Civil de 1936 ao anarcossindicalismo, ao carlismo e à Falange, seis paradas mostram as forças que dividiram a Espanha e o regime que saiu vitorioso.",
+  "summary": "O percurso parte do golpe militar de 1936 contra a Segunda República e examina os dois campos: de um lado, a coalizão republicana em que anarcossindicalistas promoveram coletivizações; de outro, os nacionalistas que reuniram carlistas tradicionalistas e falangistas sob o comando de Francisco Franco, cuja ditadura durou até 1975.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "parada-democracia",
+      "title": "A Segunda República como experiência democrática",
+      "reason": "Usa os critérios da leitura sobre democracia para examinar o regime republicano apresentado na fonte da rota.",
+      "question": "Por que a legitimidade das instituições republicanas é central para entender a ruptura espanhola?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia"
+      },
+      "sourceIds": [
+        "src-esp-britannica-second-republic"
+      ]
+    },
+    {
+      "id": "leitura-guerra-civil-espanhola",
+      "title": "Guerra Civil Espanhola (1936–1939)",
+      "reason": "Apresenta o golpe militar contra a Segunda República, a guerra que se seguiu, a intervenção da Alemanha, da Itália e da União Soviética e a vitória de Franco em 1939.",
+      "question": "Por que a não intervenção das democracias ocidentais favoreceu os nacionalistas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-civil-espanhola"
+      },
+      "justification": "Abre pelo conflito que organiza as demais paradas.",
+      "sourceIds": [
+        "src-esp-britannica-civil-war",
+        "src-esp-britannica-second-republic"
+      ]
+    },
+    {
+      "id": "leitura-anarcossindicalismo",
+      "title": "Anarcossindicalismo: a revolução no campo republicano",
+      "reason": "Retoma a CNT e o movimento anarcossindicalista, que em 1936 promoveram coletivizações de terras e fábricas na Catalunha e em Aragão e entraram em conflito com outras forças republicanas.",
+      "question": "As coletivizações fortaleceram ou enfraqueceram o esforço de guerra republicano?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarcossindicalismo"
+      },
+      "justification": "Mostra a corrente revolucionária mais forte do lado republicano.",
+      "contextEntityId": "wiki-topic-anarcossindicalismo",
+      "sourceIds": [
+        "src-esp-rocker"
+      ]
+    },
+    {
+      "id": "leitura-carlismo",
+      "title": "Carlismo: os tradicionalistas em armas",
+      "reason": "Examina o movimento legitimista e católico que forneceu milícias, os requetés, ao levante de 1936 e foi integrado ao partido único franquista em 1937.",
+      "question": "Por que o carlismo, de tradição antiliberal e regionalista, apoiou um regime centralizador?",
+      "destination": {
+        "type": "leitura",
+        "slug": "carlismo"
+      },
+      "justification": "Primeira força do campo nacionalista.",
+      "contextEntityId": "wiki-topic-carlismo",
+      "sourceIds": [
+        "src-esp-britannica-carlism"
+      ]
+    },
+    {
+      "id": "leitura-falangismo",
+      "title": "Falangismo e o partido único de Franco",
+      "reason": "Acompanha a Falange fundada em 1933, sua doutrina nacional-sindicalista e sua fusão com os carlistas no partido único do regime de Franco, que governou a Espanha até 1975.",
+      "question": "Que papel a Falange teve na ditadura depois de 1939?",
+      "destination": {
+        "type": "leitura",
+        "slug": "falangismo"
+      },
+      "justification": "Fecha com a força que deu ao franquismo sua doutrina oficial.",
+      "contextEntityId": "wiki-topic-falangismo",
+      "sourceIds": [
+        "src-esp-britannica-falange",
+        "src-esp-britannica-franco"
+      ]
+    },
+    {
+      "id": "parada-segunda-guerra-mundial",
+      "title": "Da guerra espanhola ao conflito europeu",
+      "reason": "Muda a escala da comparação após a vitória franquista, examinando a passagem da crise dos anos 1930 para a guerra mundial.",
+      "question": "Quais relações com a crise europeia a guerra espanhola ajuda a explicar, e onde a comparação deixa de funcionar?",
+      "destination": {
+        "type": "leitura",
+        "slug": "segunda-guerra-mundial"
+      },
+      "sourceIds": [
+        "src-esp-britannica-civil-war",
+        "src-esp-britannica-franco"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-franco",
+      "fromStop": "leitura-falangismo",
+      "title": "Francisco Franco",
+      "reason": "Acompanha o general que comandou os nacionalistas e chefiou o Estado espanhol de 1939 a sua morte, em 1975.",
+      "question": "Como Franco manteve o poder por quase quatro décadas?",
+      "destination": {
+        "type": "verbete",
+        "slug": "francisco-franco"
+      },
+      "exit": "Saída biográfica para o franquismo."
+    },
+    {
+      "id": "ramo-fascismo",
+      "fromStop": "leitura-falangismo",
+      "title": "A Falange em perspectiva comparada",
+      "reason": "Recupera os critérios da leitura de Fascismo para situar a Falange antes de voltar à guerra espanhola.",
+      "question": "Que critérios permitem comparar a Falange a esses movimentos sem igualar suas trajetórias?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fascismo"
+      },
+      "convergesAt": "parada-segunda-guerra-mundial"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Reúne os partidos e as organizações dos dois campos."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo a Segunda República, o golpe de 1936 e o fim da guerra."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso a militares, políticos e militantes citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-esp-britannica-civil-war",
+      "title": "Encyclopædia Britannica — Spanish Civil War",
+      "url": "https://www.britannica.com/event/Spanish-Civil-War"
+    },
+    {
+      "id": "src-esp-britannica-second-republic",
+      "title": "Encyclopædia Britannica — Spain: The Second Republic",
+      "url": "https://www.britannica.com/place/Spain/The-Second-Republic"
+    },
+    {
+      "id": "src-esp-rocker",
+      "title": "Rudolf Rocker — Anarcho-Syndicalism (1938)",
+      "url": "https://theanarchistlibrary.org/library/rudolf-rocker-anarchosyndicalism"
+    },
+    {
+      "id": "src-esp-britannica-carlism",
+      "title": "Encyclopædia Britannica — Carlism",
+      "url": "https://www.britannica.com/topic/Carlism"
+    },
+    {
+      "id": "src-esp-britannica-falange",
+      "title": "Encyclopædia Britannica — Falange",
+      "url": "https://www.britannica.com/topic/Falange"
+    },
+    {
+      "id": "src-esp-britannica-franco",
+      "title": "Encyclopædia Britannica — Francisco Franco",
+      "url": "https://www.britannica.com/biography/Francisco-Franco"
+    }
+  ]
+}

@@ -3,21 +3,21 @@
   "id": "ideology-page-guerra-civil-americana",
   "slug": "guerra-civil-americana",
   "kind": "acontecimento",
-  "classificationNote": "Conflito de 1861–1865 nos Estados Unidos em torno da escravidão, da secessão e da reconstrução federal; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Leitura preparada na Onda 32 ([conferência de IA]). Causas, desenvolvimento e consequências da Guerra Civil Americana, da secessão à Reconstrução; sem revisão humana.",
   "title": "Guerra Civil Americana",
-  "kicker": "Versão preliminar",
-  "summary": "Guerra Civil Americana: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Guerra de secessão nos Estados Unidos",
+  "summary": "Entre 1861 e 1865, os Estados Unidos travaram sua guerra mais mortal, provocada pela defesa da escravidão pelos estados do Sul; a vitória da União aboliu a escravidão, mas a Reconstrução inacabada deixou um século de segregação.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-28"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Leitura preparada para publicação · Onda 32 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,18 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A Guerra Civil Americana, também chamada Guerra de Secessão, opôs entre 1861 e 1865 o governo federal dos Estados Unidos, a União, aos estados do Sul que haviam declarado separação e formado os Estados Confederados da América.",
+        "As origens da guerra estavam ligadas ao desejo dos estados do Sul de preservar a escravidão. Um painel de historiadores afirmou em 2011 que a escravidão foi a principal causa da desunião, e que a desunião desencadeou a guerra.",
+        "O conflito deixou cerca de 700 mil soldados mortos, o mais mortal da história americana, aboliu a escravidão no país e redefiniu a relação entre os estados e o governo federal. Sua memória continua sendo disputada, entre quem a vê como guerra de libertação e quem defende a tese da Causa Perdida, que nega o peso da escravidão."
+      ],
+      "question": "Por que uma república fundada na liberdade precisou de uma guerra para abolir a escravidão?",
+      "bridge": "O capítulo seguinte mostra como a escravidão dividiu o país antes de 1861.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,30 +50,46 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Desde a independência, o Norte, que aboliu gradualmente a escravidão e se industrializou, e o Sul, cuja economia dependia do algodão produzido por milhões de pessoas escravizadas, conviveram sob a mesma Constituição, que protegia indiretamente a escravidão.",
+        "A expansão para o Oeste tornou o conflito inevitável: cada novo território reabria a disputa sobre se seria livre ou escravista. Compromissos legislativos tentaram manter o equilíbrio, mas a decisão da Suprema Corte no caso Dred Scott, de 1857, ao negar cidadania aos negros, e os confrontos armados no Kansas radicalizaram as posições.",
+        "O romance A cabana do Pai Tomás, de Harriet Beecher Stowe, publicado em 1852, popularizou a causa abolicionista no Norte, e o ataque do abolicionista John Brown ao arsenal de Harpers Ferry, em 1859, aterrorizou os proprietários do Sul, que passaram a ver no Norte uma ameaça direta.",
+        "Em 1860, a eleição de Abraham Lincoln, do Partido Republicano, contrário à expansão da escravidão, levou a Carolina do Sul a declarar secessão em dezembro. Outros estados a seguiram e formaram a Confederação, presidida por Jefferson Davis."
+      ],
+      "question": "A secessão foi uma reação à eleição de Lincoln ou a um conflito mais antigo?",
+      "bridge": "Os princípios em disputa explicam por que nenhum lado recuou.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana", "src-wiki-topic-confederacao"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-confederacao"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Para os confederados, a secessão era direito dos estados soberanos, e a escravidão, uma instituição a ser protegida; discursos e documentos de secessão da época declararam isso abertamente. Para a União, a república era indivisível, e nenhum estado poderia deixá-la por não aceitar o resultado de uma eleição.",
+        "No início da guerra, Lincoln afirmou que seu objetivo era preservar a União, não abolir a escravidão onde ela já existia. Abolicionistas negros e brancos, como Frederick Douglass, pressionaram para que a guerra se tornasse uma guerra de libertação.",
+        "Ao longo do conflito, a emancipação passou a ser também estratégia militar: libertar os escravizados enfraquecia a economia do Sul e permitia recrutar soldados negros para o Exército da União."
+      ],
+      "question": "Direitos dos estados ou escravidão: qual era de fato o princípio em jogo?",
+      "bridge": "O capítulo seguinte esclarece os conceitos dessa história.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -78,14 +98,18 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Secessão é a separação unilateral de parte de um Estado. União designa o governo federal e os estados que permaneceram leais. Confederação é a associação de estados soberanos, forma que os separatistas adotaram em seu novo país.",
+        "Reconstrução é o período de 1865 a 1877 em que o governo federal ocupou militarmente o Sul e tentou garantir direitos aos libertos. Causa Perdida é a interpretação, surgida no próprio Sul, que apresenta a Confederação como defensora heroica de um modo de vida e nega que a escravidão tenha sido a causa principal da secessão.",
+        "Jim Crow é o nome do sistema de leis segregacionistas imposto no Sul após o fim da Reconstrução."
+      ],
+      "question": "Por que a Causa Perdida sobreviveu tanto tempo na memória americana?",
+      "bridge": "A cronologia acompanha os quatro anos de guerra e seus desdobramentos.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana", "src-wiki-topic-confederacao"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -94,14 +118,18 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A guerra começou em 12 de abril de 1861, com o ataque confederado ao Forte Sumter, na Carolina do Sul. Nos primeiros anos, generais confederados como Robert E. Lee obtiveram vitórias importantes, enquanto a União bloqueava os portos do Sul e avançava pelo vale do Mississippi.",
+        "Em 1º de janeiro de 1863, a Proclamação de Emancipação declarou livres os escravizados nos territórios rebeldes. Em julho do mesmo ano, as vitórias da União em Gettysburg e Vicksburg mudaram o rumo do conflito; em novembro, Lincoln pronunciou em Gettysburg o discurso sobre um governo do povo, pelo povo e para o povo.",
+        "Em 1864, as tropas do general William Sherman devastaram a Geórgia. Em 9 de abril de 1865, Lee rendeu-se a Ulysses Grant em Appomattox Court House, o que deu início ao fim da guerra. Dias depois, Lincoln foi assassinado. No fim do ano, a 13ª Emenda aboliu a escravidão em todo o país."
+      ],
+      "question": "Por que a Proclamação de Emancipação foi um ponto de virada político, e não apenas militar?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -110,14 +138,18 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Abraham Lincoln conduziu a União durante a guerra e tornou-se, depois de assassinado, símbolo da preservação nacional e da emancipação. Frederick Douglass, que fugira da escravidão, foi o principal orador abolicionista e defendeu o alistamento de soldados negros.",
+        "Jefferson Davis presidiu a Confederação, e Robert E. Lee comandou seu principal exército, tornando-se depois figura central da memória da Causa Perdida. Ulysses Grant, comandante vitorioso da União, foi presidente durante parte da Reconstrução.",
+        "Harriet Tubman, que conduziu fugas de escravizados pela rede clandestina conhecida como Ferrovia Subterrânea, atuou como espiã e guia para o Exército da União."
+      ],
+      "question": "Por que figuras como Lee continuaram homenageadas por mais de um século?",
+      "bridge": "As vertentes mostram as diferentes interpretações da guerra.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Verbetes dedicados de Abraham Lincoln, Frederick Douglass, Robert E. Lee, Ulysses Grant e Harriet Tubman aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -126,14 +158,18 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A interpretação nacionalista, dominante no Norte, viu a guerra como luta pela preservação da União. A interpretação da Causa Perdida, construída no Sul a partir de 1865, apresentou a Confederação como vítima de uma agressão e minimizou a escravidão.",
+        "No início do século XX, historiadores econômicos interpretaram o conflito como choque entre um Norte industrial e um Sul agrário. A historiografia posterior, apoiada em documentos de secessão e na experiência dos escravizados, recolocou a escravidão no centro da explicação.",
+        "Historiadores mais recentes também destacam a ação dos próprios escravizados, que fugiram em massa para as linhas da União e cerca de 180 mil dos quais serviram como soldados, como agentes da emancipação."
+      ],
+      "question": "Quem libertou os escravizados: Lincoln, o Exército ou eles mesmos?",
+      "bridge": "As experiências mostram as consequências da guerra.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -142,30 +178,46 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A guerra foi uma das primeiras guerras industriais, com ferrovias, telégrafo, armas de repetição, trincheiras e mobilização de toda a economia. As epidemias nos acampamentos mataram tantos soldados quanto os combates.",
+        "A economia do Norte, com mais população, fábricas e ferrovias, sustentou um esforço de guerra muito maior. No Sul, o bloqueio naval provocou escassez, inflação e fome, e a destruição material deixou a região empobrecida por décadas.",
+        "Durante a Reconstrução, a 14ª Emenda garantiu cidadania e igual proteção das leis, e a 15ª proibiu negar o voto por raça. Homens negros votaram e foram eleitos para cargos estaduais e federais no Sul. Grupos como a Ku Klux Klan responderam com terror, e em 1877 o governo federal retirou as tropas do Sul.",
+        "Alguns milhares de sulistas derrotados emigraram para o Brasil, ainda escravista, atraídos por incentivos do governo imperial, e fundaram núcleos no interior de São Paulo, de onde vêm os confederados de Americana e Santa Bárbara d’Oeste."
+      ],
+      "question": "Por que a Reconstrução foi abandonada?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana", "src-wiki-topic-direitos-civis"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-direitos-civis"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "debates",
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é sobre as causas: a tese da Causa Perdida nega que a escravidão tenha sido a principal razão da secessão, enquanto a grande maioria dos historiadores, com base nos documentos da época, a considera central.",
+        "O segundo é sobre o fracasso da Reconstrução: para uns, faltou vontade política do Norte; para outros, a resistência violenta do Sul e o racismo nacional tornaram impossível uma igualdade efetiva naquele momento.",
+        "O terceiro é sobre a memória pública: estátuas e símbolos confederados, muitos erguidos décadas depois da guerra, durante a segregação, foram removidos em várias cidades no século XXI, o que reacendeu disputas sobre história e identidade."
+      ],
+      "question": "Monumentos contam a história do evento ou da época em que foram erguidos?",
+      "bridge": "O capítulo seguinte liga a guerra a outras leituras.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -174,30 +226,41 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A Guerra Civil Americana dialoga com a história da escravidão e da abolição nas Américas, com os direitos civis do século XX, com o federalismo, pela disputa entre estados e União, e com a Revolução Industrial, que definiu a economia do Norte.",
+        "No Brasil, conecta-se à abolição de 1888, à imigração confederada para São Paulo e à Guerra do Paraguai, travada na mesma década."
+      ],
+      "question": "Como a abolição americana pressionou o Império do Brasil?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana", "src-wiki-topic-confederacao"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-guerra-civil-americana"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
+      "minutes": 2,
+      "narrative": [
+        "A narrativa da vida de Frederick Douglass, escrita por ele mesmo, mostra a escravidão por dentro. O discurso de Gettysburg e o segundo discurso de posse de Lincoln, ambos curtos, resumem a interpretação da União.",
+        "Para a Reconstrução, a obra de W. E. B. Du Bois Black Reconstruction, de 1935, foi pioneira ao contestar a historiografia racista de sua época."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Edições brasileiras de Douglass e Du Bois aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -206,19 +269,26 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre a Guerra Civil Americana, confederação e direitos civis.",
+        "A interpretação das causas é apresentada com a posição majoritária da historiografia e a tese divergente da Causa Perdida, atribuídas a seus defensores."
+      ],
       "question": null,
       "bridge": null,
       "sourceIds": [],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-guerra-civil-americana"]
+          "sourceIds": [
+            "src-wiki-topic-guerra-civil-americana",
+            "src-wiki-topic-confederacao",
+            "src-wiki-topic-direitos-civis"
+          ]
         }
       ]
     }

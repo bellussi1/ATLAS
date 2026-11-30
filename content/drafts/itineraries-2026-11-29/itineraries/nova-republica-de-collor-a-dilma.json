@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-nova-republica-de-collor-a-dilma",
+  "slug": "nova-republica-de-collor-a-dilma",
+  "kind": "historico",
+  "title": "Nova República: de Collor a Dilma",
+  "question": "Como os presidentes eleitos depois de 1989 enfrentaram inflação, crises políticas e dois processos de impeachment?",
+  "deck": "De Fernando Collor ao Plano Real, a Fernando Henrique Cardoso, a Lula e a Dilma Rousseff, seis paradas acompanham os governos da Nova República até 2016.",
+  "summary": "O percurso segue o primeiro presidente eleito pelo voto direto depois da ditadura, que confiscou a poupança e deixou o cargo em 1992 durante o processo de impeachment, a estabilização do Plano Real, os governos de FHC e de Lula e o afastamento de Dilma Rousseff em 2016.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-collor",
+      "title": "Fernando Collor: o primeiro eleito",
+      "reason": "Apresenta o presidente eleito em 1989, o mais jovem da história do país, que confiscou a poupança no Plano Collor, iniciou a abertura comercial e as privatizações e renunciou em 1992 durante o processo de impeachment.",
+      "question": "Por que o primeiro presidente eleito depois da ditadura não completou o mandato?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fernando-collor"
+      },
+      "justification": "Abre pelo primeiro governo eleito da Nova República.",
+      "sourceIds": ["src-nrc-britannica-collor", "src-nrc-lei-8024"]
+    },
+    {
+      "id": "leitura-plano-real",
+      "title": "Plano Real: o fim da hiperinflação",
+      "reason": "Retoma o plano lançado em 1994 no governo Itamar Franco, que acabou com a inflação descontrolada.",
+      "question": "O que o Plano Real fez de diferente dos planos anteriores, inclusive o de Collor?",
+      "destination": {
+        "type": "leitura",
+        "slug": "plano-real"
+      },
+      "justification": "Mostra a virada econômica da década.",
+      "sourceIds": ["src-nrc-lei-9069"]
+    },
+    {
+      "id": "leitura-fhc",
+      "title": "Fernando Henrique Cardoso",
+      "reason": "Acompanha o governo de 1995 a 2002, com privatizações, reforma do Estado e a aprovação da reeleição.",
+      "question": "Que reformas marcaram os governos de FHC?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fernando-henrique-cardoso"
+      },
+      "justification": "Mostra o primeiro governo de dois mandatos.",
+      "sourceIds": ["src-nrc-britannica-fhc"]
+    },
+    {
+      "id": "leitura-lula",
+      "title": "Luiz Inácio Lula da Silva",
+      "reason": "Situa os governos de 2003 a 2010, com crescimento, programas sociais e a crise do mensalão.",
+      "question": "O que mudou na política social durante os governos Lula?",
+      "destination": {
+        "type": "leitura",
+        "slug": "luiz-inacio-lula-da-silva"
+      },
+      "justification": "Mostra o segundo governo de dois mandatos.",
+      "sourceIds": ["src-nrc-britannica-lula"]
+    },
+    {
+      "id": "leitura-dilma",
+      "title": "Dilma Rousseff: o segundo impeachment",
+      "reason": "Fecha com a primeira mulher a presidir o país, reeleita em 2014 e afastada em 2016 em processo de impeachment cuja legitimidade segue em disputa.",
+      "question": "Que semelhanças e diferenças há entre os processos de 1992 e de 2016?",
+      "destination": {
+        "type": "leitura",
+        "slug": "dilma-rousseff"
+      },
+      "justification": "Desfecho do ciclo estudado.",
+      "sourceIds": ["src-nrc-britannica-dilma"]
+    },
+    {
+      "id": "impeachment-dilma",
+      "title": "Impeachment de Dilma Rousseff: a ruptura de 2016",
+      "reason": "Distingue o desfecho jurídico-político da trajetória de governo examinada na parada anterior.",
+      "question": "Que decisões institucionais transformaram a crise do governo em perda do mandato?",
+      "destination": {
+        "type": "verbete",
+        "slug": "impeachment-de-dilma-rousseff"
+      },
+      "justification": "Fecha a sequência presidencial com o procedimento que encerrou o mandato.",
+      "sourceIds": ["src-nrc-britannica-dilma"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-fhc",
+      "title": "Rede: partidos da Nova República",
+      "reason": "Mostra no grafo as relações entre os presidentes do período, seus partidos e o Congresso.",
+      "question": "Que alianças partidárias o grafo registra entre 1990 e 2016?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-congresso-nacional-do-brasil"
+      },
+      "convergesAt": "leitura-dilma"
+    },
+    {
+      "id": "ramo-estabilizacao",
+      "fromStop": "leitura-plano-real",
+      "convergesAt": "leitura-fhc",
+      "title": "Estabilização e reformas de mercado",
+      "reason": "Abre o debate sobre reformas de mercado para distinguir estabilização da moeda de outras escolhas econômicas.",
+      "question": "Quais medidas do período dizem respeito à moeda e quais mudam o papel do Estado na economia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      }
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Reúne os partidos dos governos e das oposições do período."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1989, 1990, 1992, 1994, 2002 e 2016."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso aos presidentes e ministros citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-nrc-britannica-collor",
+      "title": "Encyclopædia Britannica — Fernando Collor de Mello",
+      "url": "https://www.britannica.com/biography/Fernando-Collor-de-Mello"
+    },
+    {
+      "id": "src-nrc-lei-8024",
+      "title": "Brasil — Lei nº 8.024, de 12 de abril de 1990 (institui o cruzeiro e dispõe sobre a liquidez dos ativos financeiros, Plano Collor — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l8024.htm"
+    },
+    {
+      "id": "src-nrc-lei-9069",
+      "title": "Brasil — Lei nº 9.069, de 29 de junho de 1995 (dispõe sobre o Plano Real — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9069.htm"
+    },
+    {
+      "id": "src-nrc-britannica-fhc",
+      "title": "Encyclopædia Britannica — Fernando Henrique Cardoso",
+      "url": "https://www.britannica.com/biography/Fernando-Henrique-Cardoso"
+    },
+    {
+      "id": "src-nrc-britannica-lula",
+      "title": "Encyclopædia Britannica — Luiz Inácio Lula da Silva",
+      "url": "https://www.britannica.com/biography/Luiz-Inacio-Lula-da-Silva"
+    },
+    {
+      "id": "src-nrc-britannica-dilma",
+      "title": "Encyclopædia Britannica — Dilma Rousseff",
+      "url": "https://www.britannica.com/biography/Dilma-Rousseff"
+    }
+  ]
+}

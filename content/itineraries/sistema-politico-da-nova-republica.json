@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-sistema-politico-da-nova-republica",
+  "slug": "sistema-politico-da-nova-republica",
+  "kind": "institucional",
+  "title": "O sistema político da Nova República: Congresso, MDB e PSDB",
+  "question": "Que instituições e partidos organizaram a política brasileira depois da ditadura?",
+  "deck": "Do MDB de oposição ao regime militar à Constituinte, ao Congresso Nacional, ao PSDB e ao Plano Real, seis paradas acompanham a formação do sistema político da Nova República.",
+  "summary": "O percurso segue o MDB, criado em 1966 como oposição legal à ditadura e protagonista das Diretas e da Constituinte, o Congresso Nacional que redigiu a Constituição de 1988 e passou a dividir o poder com o Executivo, e o PSDB, fundado em 1988 por dissidentes do PMDB, que governou o país entre 1995 e 2003 depois do Plano Real.",
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-mdb",
+      "title": "MDB: da oposição consentida ao centro do poder",
+      "reason": "Apresenta o partido criado em 1966 como oposição legal à ditadura, símbolo da resistência democrática, que liderou as Diretas e a Constituinte e, como PMDB, tornou-se peça central das coalizões de governo.",
+      "question": "Como um partido de oposição consentida se tornou o principal fiador dos governos da Nova República?",
+      "destination": {
+        "type": "leitura",
+        "slug": "movimento-democratico-brasileiro"
+      },
+      "justification": "Abre pelo partido que atravessa a transição.",
+      "sourceIds": [
+        "src-npr-britannica-civilian"
+      ]
+    },
+    {
+      "id": "leitura-constituinte",
+      "title": "Constituinte de 1987",
+      "reason": "Retoma a Assembleia Nacional Constituinte, convocada pela Emenda Constitucional nº 26 de 1985, que definiu as regras do novo sistema político.",
+      "question": "Que regras do sistema político foram definidas na Constituinte?",
+      "destination": {
+        "type": "leitura",
+        "slug": "constituinte-de-1987"
+      },
+      "justification": "Mostra a origem das regras do sistema.",
+      "sourceIds": [
+        "src-npr-ec26"
+      ]
+    },
+    {
+      "id": "aprofundar-constituicao-de-1988",
+      "title": "A Constituição e os poderes da República",
+      "reason": "O texto constitucional permite examinar o resultado da Constituinte e a distribuição de competências entre os poderes.",
+      "question": "Que decisões dependem da atuação conjunta do Executivo e do Legislativo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "constituicao-federal-1988"
+      },
+      "sourceIds": [
+        "src-npr-constituicao-1988"
+      ]
+    },
+    {
+      "id": "leitura-congresso",
+      "title": "Congresso Nacional: o Legislativo",
+      "reason": "Examina o Poder Legislativo formado pela Câmara dos Deputados e pelo Senado Federal, responsável por fazer leis e fiscalizar o governo, e seu papel nas coalizões depois de 1988.",
+      "question": "Por que os presidentes da Nova República dependeram de amplas coalizões no Congresso?",
+      "destination": {
+        "type": "leitura",
+        "slug": "congresso-nacional-do-brasil"
+      },
+      "justification": "Mostra a instituição central do sistema.",
+      "sourceIds": [
+        "src-npr-camara",
+        "src-npr-senado",
+        "src-npr-constituicao-1988"
+      ]
+    },
+    {
+      "id": "leitura-psdb",
+      "title": "PSDB: social-democracia e reformas",
+      "reason": "Acompanha o partido fundado em 1988 por dissidentes do PMDB, que governou o país com Fernando Henrique Cardoso entre 1995 e 2003, associado ao Plano Real e às privatizações.",
+      "question": "Em que o PSDB no governo se aproximou e em que se afastou da social-democracia europeia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "partido-da-social-democracia-brasileira"
+      },
+      "justification": "Mostra o partido que governou a primeira fase de estabilidade.",
+      "sourceIds": [
+        "src-npr-britannica-fhc"
+      ]
+    },
+    {
+      "id": "leitura-plano-real",
+      "title": "Plano Real: a base do governo tucano",
+      "reason": "Fecha com o plano de estabilização de 1994, que acabou com a hiperinflação e deu sustentação eleitoral ao PSDB.",
+      "question": "Que peso a estabilização teve na política brasileira dos anos 1990?",
+      "destination": {
+        "type": "leitura",
+        "slug": "plano-real"
+      },
+      "justification": "Mostra a política que marcou o período.",
+      "sourceIds": [
+        "src-npr-lei-9069"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-fhc",
+      "fromStop": "leitura-psdb",
+      "title": "Fernando Henrique Cardoso",
+      "reason": "Acompanha o sociólogo, ministro da Fazenda do Plano Real e presidente de 1995 a 2002.",
+      "question": "Como FHC aprovou a reeleição e as reformas no Congresso?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fernando-henrique-cardoso"
+      },
+      "convergesAt": "leitura-plano-real"
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-congresso",
+      "title": "Rede: partidos e instituições",
+      "reason": "Mostra no grafo as relações entre os partidos, o Congresso e os governos da Nova República.",
+      "question": "Que relações entre partidos e governos o grafo registra?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-congresso-nacional-do-brasil"
+      },
+      "convergesAt": "leitura-plano-real"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Reúne os partidos da Nova República registrados no acervo."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
+      "reason": "Dá acesso ao Congresso, ao Supremo e às demais instituições."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1966, 1985, 1988 e 1994."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-npr-britannica-civilian",
+      "title": "Encyclopædia Britannica — Brazil: Return to civilian government",
+      "url": "https://www.britannica.com/place/Brazil/Return-to-civilian-government"
+    },
+    {
+      "id": "src-npr-ec26",
+      "title": "Brasil — Emenda Constitucional nº 26, de 27 de novembro de 1985 (Convocação da Assembleia Nacional Constituinte)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc_anterior1988/emc26-85.htm"
+    },
+    {
+      "id": "src-npr-camara",
+      "title": "Câmara dos Deputados — portal oficial",
+      "url": "https://www.camara.leg.br/"
+    },
+    {
+      "id": "src-npr-senado",
+      "title": "Senado Federal — portal oficial",
+      "url": "https://www12.senado.leg.br/hpsenado"
+    },
+    {
+      "id": "src-npr-constituicao-1988",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "id": "src-npr-britannica-fhc",
+      "title": "Encyclopædia Britannica — Fernando Henrique Cardoso",
+      "url": "https://www.britannica.com/biography/Fernando-Henrique-Cardoso"
+    },
+    {
+      "id": "src-npr-lei-9069",
+      "title": "Brasil — Lei nº 9.069, de 29 de junho de 1995 (dispõe sobre o Plano Real — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l9069.htm"
+    }
+  ]
+}

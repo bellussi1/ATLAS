@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-ditaduras-do-cone-sul-e-justica-de-transicao",
+  "slug": "ditaduras-do-cone-sul-e-justica-de-transicao",
+  "kind": "comparativo",
+  "title": "Ditaduras do Cone Sul e justiça de transição",
+  "question": "Como Brasil e Chile lidaram, depois das ditaduras, com os crimes cometidos por agentes do Estado?",
+  "deck": "Da ditadura militar brasileira ao golpe chileno de 1973, à Lei da Anistia de 1979 e aos direitos humanos, seis paradas comparam regimes militares e as escolhas de memória, verdade e justiça que vieram depois.",
+  "summary": "O percurso compara duas ditaduras militares do Cone Sul e o modo como cada transição tratou a repressão: a anistia brasileira de 1979, que beneficiou também agentes acusados de tortura e foi revisitada pela Comissão Nacional da Verdade, e a experiência chilena depois de Pinochet, à luz das normas internacionais de direitos humanos.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-ditadura-militar",
+      "title": "Ditadura militar brasileira (1964–1985)",
+      "reason": "Retoma o regime instaurado pelo golpe de 1964, os atos institucionais, a censura, a tortura e os desaparecimentos praticados por órgãos de repressão, sobretudo depois do AI-5 de 1968.",
+      "question": "Como a repressão foi organizada como política de Estado no Brasil?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ditadura-militar-brasileira"
+      },
+      "justification": "Abre pelo caso brasileiro.",
+      "contextEntityId": "wiki-topic-ditadura-militar-brasileira",
+      "sourceIds": [
+        "src-cs-ai5"
+      ]
+    },
+    {
+      "id": "leitura-golpe-chile",
+      "title": "Golpe no Chile (1973)",
+      "reason": "Examina a derrubada do presidente socialista Salvador Allende em 11 de setembro de 1973 pelas Forças Armadas, com apoio dos Estados Unidos, e a ditadura de Augusto Pinochet, que durou até 1990.",
+      "question": "Em que a ditadura chilena se diferenciou da brasileira na repressão e na política econômica?",
+      "destination": {
+        "type": "leitura",
+        "slug": "golpe-no-chile-1973"
+      },
+      "justification": "Segundo caso, para comparação.",
+      "sourceIds": [
+        "src-cs-britannica-allende-government",
+        "src-cs-britannica-pinochet"
+      ]
+    },
+    {
+      "id": "leitura-tortura",
+      "title": "Repressão de Estado e proibição da tortura",
+      "reason": "Situa a tortura como prática de repressão e introduz a proibição expressa no artigo 5 da Declaração Universal.",
+      "question": "Como documentar práticas clandestinas de repressão ajuda a aplicar uma proibição jurídica?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tortura"
+      },
+      "sourceIds": [
+        "src-cs-dudh"
+      ]
+    },
+    {
+      "id": "leitura-lei-da-anistia",
+      "title": "Lei da Anistia (1979)",
+      "reason": "Acompanha a lei sancionada durante a abertura, que permitiu a volta de exilados e a libertação de presos políticos, mas também protegeu agentes do Estado acusados de tortura e assassinato.",
+      "question": "A anistia de 1979 foi um acordo de reconciliação ou uma garantia de impunidade?",
+      "destination": {
+        "type": "leitura",
+        "slug": "lei-da-anistia"
+      },
+      "justification": "Mostra a escolha brasileira sobre os crimes da ditadura.",
+      "sourceIds": [
+        "src-cs-lei-anistia"
+      ]
+    },
+    {
+      "id": "leitura-constituinte",
+      "title": "Reconstrução de garantias constitucionais",
+      "reason": "Acompanha a inserção de garantias e direitos na ordem constitucional posterior à ditadura brasileira.",
+      "question": "Que garantias constitucionais respondem a experiências de repressão política?",
+      "destination": {
+        "type": "leitura",
+        "slug": "constituinte-de-1987"
+      },
+      "sourceIds": [
+        "src-dc-constituicao-1988"
+      ]
+    },
+    {
+      "id": "leitura-direitos-humanos",
+      "title": "Direitos humanos e o dever de memória",
+      "reason": "Situa as transições diante das normas internacionais de direitos humanos e dos sistemas interamericano e da ONU, que passaram a exigir investigação de graves violações.",
+      "question": "Que obrigações o direito internacional impõe aos Estados que saem de ditaduras?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-humanos"
+      },
+      "justification": "Fecha com o referencial normativo que pressionou as duas transições.",
+      "contextEntityId": "wiki-topic-direitos-humanos",
+      "sourceIds": [
+        "src-cs-dudh"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-cnv",
+      "fromStop": "leitura-lei-da-anistia",
+      "title": "Comissão Nacional da Verdade",
+      "reason": "Apresenta a comissão criada em 2011, que entregou em 2014 o relatório sobre graves violações de direitos humanos e apontou agentes responsáveis.",
+      "question": "O que a Comissão Nacional da Verdade revelou e o que deixou de alcançar?",
+      "destination": {
+        "type": "verbete",
+        "slug": "comissao-nacional-da-verdade"
+      },
+      "convergesAt": "leitura-direitos-humanos"
+    },
+    {
+      "id": "ramo-allende",
+      "fromStop": "leitura-golpe-chile",
+      "title": "Salvador Allende",
+      "reason": "Acompanha o médico e político socialista eleito presidente do Chile em 1970, que morreu no Palácio de La Moneda durante o golpe.",
+      "question": "Que projeto a Unidade Popular de Allende tentava executar?",
+      "destination": {
+        "type": "verbete",
+        "slug": "salvador-allende"
+      },
+      "exit": "Saída biográfica para o governo da Unidade Popular."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
+      "reason": "Reúne os regimes militares sul-americanos registrados no acervo."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo os golpes de 1964 e 1973, a anistia e as transições."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
+      "reason": "Dá acesso a órgãos de repressão e a comissões de verdade."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-cs-ai5",
+      "title": "Brasil — Ato Institucional nº 5, de 13 de dezembro de 1968 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/ait/ait-05-68.htm"
+    },
+    {
+      "id": "src-cs-britannica-allende-government",
+      "title": "Encyclopædia Britannica — Chile: The Allende government",
+      "url": "https://www.britannica.com/place/Chile/The-Allende-government"
+    },
+    {
+      "id": "src-cs-britannica-pinochet",
+      "title": "Encyclopædia Britannica — Augusto Pinochet",
+      "url": "https://www.britannica.com/biography/Augusto-Pinochet"
+    },
+    {
+      "id": "src-cs-lei-anistia",
+      "title": "Brasil — Lei nº 6.683, de 28 de agosto de 1979 (Lei da Anistia — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6683.htm"
+    },
+    {
+      "id": "src-cs-dudh",
+      "title": "Nações Unidas — Declaração Universal dos Direitos Humanos (1948)",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights"
+    },
+    {
+      "id": "src-dc-constituicao-1988",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    }
+  ]
+}

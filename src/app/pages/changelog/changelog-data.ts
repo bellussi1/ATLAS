@@ -23,6 +23,208 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.24.0',
+    date: '29/11/2026',
+    isoDate: '2026-11-29',
+    title: 'Guia de uso, progresso nos itinerários, acervo reorganizado e páginas mais leves',
+    summary:
+      'Fichas e itinerários passam a apontar para as leituras que os citam, e leituras com poucas conexões ganham conexões derivadas do próprio conteúdo; o acervo ganha 275 relações ancoradas em afirmações com fonte; os itinerários guardam as paradas lidas durante a sessão e ganham cartões compactos; o acervo tem grade fixa e ordenações; um guia de uso passa a ter página própria; a paginação aparece no topo e no fim das listas; e as páginas de itinerários ficam até três vezes mais leves.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.24.0',
+    sections: [
+      {
+        title: 'Conexões e acervo',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Ligação de 813 fichas às leituras que as citam e de 107 itinerários às suas leituras; leituras com menos de três conexões curadas são completadas por conexões derivadas de relações documentadas.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Acervo',
+            text: 'Inclusão de 275 relações entre fichas, cada uma ancorada em afirmação com fonte e marcada para conferência.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Itinerários e navegação',
+        items: [
+          {
+            scope: 'Revisão',
+            text: 'Ampliação de 76 itinerários com novas paradas, ramos e complementos em inglês, após revisão editorial com conferência de IA.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Progresso',
+            text: 'As paradas visitadas ficam marcadas como lidas durante a sessão, no itinerário e no cartão da listagem.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Paginação',
+            text: 'Paginador repetido no topo das listas, com transições e rolagem suave, grade de duas por duas ajustada à altura da tela e cartões de itinerário com trilha de paradas e rodapé de bilhete.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Guia e acervo',
+        items: [
+          {
+            scope: 'Como usar',
+            text: 'Guia detalhado em página própria, ligado no menu, e chamada curta na página inicial no lugar da antiga seção de ligações.',
+            route: '/como-usar',
+          },
+          {
+            scope: 'Acervo',
+            text: 'Grade fixa, paginador no topo e no fim, ordenações úteis e posição de rolagem preservada na troca de página.',
+            route: '/acervo',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e qualidade',
+        items: [
+          {
+            scope: 'Desempenho',
+            text: 'As páginas de itinerários deixam de embutir os 110 percursos completos: a listagem cai de 978 KB para 309 KB e a maior página de itinerário de 1,24 MB para 391 KB.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Testes',
+            text: 'Testes de ponta a ponta ajustados ao catálogo maior e testes unitários do CI com número de processos limitado à memória disponível.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    version: 'v0.23.0',
+    date: '29/11/2026',
+    isoDate: '2026-11-29',
+    title: '186 leituras, 110 itinerários e mais registros situados no mapa',
+    summary:
+      'Expansão do catálogo de 57 para 186 leituras listadas com as Ondas 30 a 45, todas com pelo menos 1.300 palavras narrativas e temas mistos do mundo e do Brasil; itinerários públicos passam de 37 para 110 e cobrem todas as leituras listadas; o acervo ganha 47 pessoas, eventos e documentos citados pelas leituras e o mapa ancora mais de 150 registros a países e cidades.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.23.0',
+    sections: [
+      {
+        title: 'Catálogo de leituras (57 → 186 listadas)',
+        items: [
+          {
+            scope: 'Ondas 30 a 34',
+            text: 'Promoção de 41 leituras com fontes e pelo menos 1.300 palavras narrativas, a partir dos temas preparados no acervo.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Ondas 35 a 45',
+            text: 'Criação de 88 leituras de temas novos, como Lula, João Goulart, Fernando Collor, Juscelino Kubitschek, Dilma Rousseff, Deodoro da Fonseca, Chico Mendes, Abdias do Nascimento, Perón, José Martí, Evo Morales, Jean Jaurès, Saint-Simon, Hindenburg, greve e tortura, com conferência de IA indicada em cada leitura.',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Itinerários (37 → 110)',
+        items: [
+          {
+            scope: 'Percursos',
+            text: 'Criação de 73 itinerários e reorganização de paradas existentes para que cada leitura listada apareça em pelo menos um percurso, combinando leituras e registros do grafo.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'i18n',
+            text: 'Tradução para o inglês de seis itinerários novos e correção do autor de uma referência da Stanford Encyclopedia of Philosophy.',
+            route: '/itinerarios',
+          },
+        ],
+      },
+      {
+        title: 'Acervo, grafo e mapa',
+        items: [
+          {
+            scope: 'Acervo',
+            text: 'Inclusão de 31 pessoas e 16 eventos e documentos citados pelas leituras, com 100 relações de citação literal, e ligação das 97 fichas da Onda 8 ao grafo com 115 relações.',
+            route: '/acervo',
+          },
+          {
+            scope: 'Mapa',
+            text: 'Ancoragem de mais de 150 registros a países e cidades com declarações do Wikidata, remoção de cinco âncoras sem apoio na evidência e datação de 25 acontecimentos que estavam sem ano.',
+            route: '/mapa',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho e correções',
+        items: [
+          {
+            scope: 'Desempenho',
+            text: 'Reserva da altura do conteúdo principal, preconexão com a origem do conteúdo, carregamento antecipado das fontes e redirecionamentos normalizados.',
+          },
+          {
+            scope: 'Correções',
+            text: 'Tour guiado passa a ser um convite e preserva a rolagem, arrasto mais estável no grafo e linha do tempo do mapa mantida na coluna central com a legenda fechada.',
+          },
+        ],
+      },
+    ],
+  },
+  {
+    version: 'v0.22.0',
+    date: '28/11/2026',
+    isoDate: '2026-11-28',
+    title: '57 leituras com pelo menos 1.300 palavras, 1.449 registros e 47 leituras em inglês',
+    summary:
+      'Expansão do catálogo de 46 para 57 leituras listadas com a Onda 29, aprofundamento de todas as leituras anteriores para no mínimo 1.300 palavras narrativas, 112 registros novos no acervo (97 da Onda 8 e 15 pessoas e eventos citados pelas novas leituras), tradução para o inglês das 47 leituras anteriores e cards de /leituras em inglês a partir do pacote sob demanda.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.22.0',
+    sections: [
+      {
+        title: 'Catálogo de leituras (46 → 57 listadas)',
+        items: [
+          {
+            scope: 'Onda 29',
+            text: 'Promoção de 11 leituras com fontes: Descolonização, Republicanismo, Anarcossindicalismo, Tecnocracia, Escola keynesiana, Quilombismo, Socialismo libertário, Ambientalismo, Ecossocialismo, Ecologia profunda e Islamismo, que passam a ligar paradas de 12 itinerários.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Aprofundamento',
+            text: 'Ampliação de 42 leituras anteriores para no mínimo 1.300 palavras narrativas, com fatos ancorados em fontes do grafo e traduções em inglês regeneradas.',
+            route: '/leituras',
+          },
+        ],
+      },
+      {
+        title: 'Acervo e grafo',
+        items: [
+          {
+            scope: 'Onda 8',
+            text: 'Integração de 97 registros sobre nazismo, ONU, Constituinte, Era Vargas, ditadura militar, revoluções, stalinismo e Guerra Fria, com artigos de referência preenchidos em 18 registros.',
+            route: '/acervo',
+          },
+          {
+            scope: 'Grafo',
+            text: 'Inclusão de 15 pessoas e eventos citados pelas novas leituras, como Frantz Fanon, Aimé Césaire, Kwame Nkrumah, Abdias Nascimento, Zumbi dos Palmares, Rachel Carson, Chico Mendes e a Revolução Iraniana, com 30 relações de citação literal.',
+            route: '/grafos',
+          },
+        ],
+      },
+      {
+        title: 'Inglês e qualidade',
+        items: [
+          {
+            scope: 'i18n',
+            text: 'Tradução para o inglês das 47 leituras anteriores à Onda 29 e exibição dos cards de /leituras em inglês a partir do pacote sob demanda.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Testes',
+            text: 'Checagens de ponta a ponta para zoom de 200%, INP e mídia, e ampliação da memória dos testes unitários no CI.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.21.0',
     date: '27/11/2026',
     isoDate: '2026-11-27',

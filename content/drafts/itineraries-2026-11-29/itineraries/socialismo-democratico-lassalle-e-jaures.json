@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-socialismo-democratico-lassalle-e-jaures",
+  "slug": "socialismo-democratico-lassalle-e-jaures",
+  "kind": "comparativo",
+  "title": "Socialismo pela via democrática: Saint-Simon, Lassalle e Jaurès",
+  "question": "Como pensadores e líderes socialistas do século XIX e do início do XX defenderam chegar ao socialismo pelo voto e pelo Estado, e não pela insurreição?",
+  "deck": "De Saint-Simon a Ferdinand Lassalle, a Jean Jaurès e à social-democracia, seis paradas acompanham a formação da via democrática ao socialismo.",
+  "summary": "O percurso parte de Saint-Simon, que imaginou uma sociedade governada pelos produtores, passa por Lassalle, que fundou em 1863 a Associação Geral dos Trabalhadores Alemães e defendeu o sufrágio universal e cooperativas apoiadas pelo Estado, e por Jaurès, que unificou os socialistas franceses e defendeu uma revolução social democrática, até a social-democracia do século XX.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-saint-simon",
+      "title": "Henri de Saint-Simon: a sociedade dos produtores",
+      "reason": "Apresenta o aristocrata francês que renunciou ao título e defendeu uma sociedade governada por produtores, cientistas e industriais, considerado precursor tanto do socialismo quanto da tecnocracia.",
+      "question": "Por que Saint-Simon é reivindicado por correntes tão diferentes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "henri-de-saint-simon"
+      },
+      "justification": "Abre pelo precursor da reforma social organizada.",
+      "sourceIds": ["src-sd-britannica-saint-simon"]
+    },
+    {
+      "id": "aprofundar-socialismo-utopico",
+      "title": "Comunidades e reformas antes dos partidos de massa",
+      "reason": "O socialismo utópico oferece outro modo de pensar a transformação social, a partir da organização de comunidades e do trabalho.",
+      "question": "Quais mudanças podiam ser experimentadas em pequena escala?",
+      "destination": {
+        "type": "leitura",
+        "slug": "socialismo-utopico"
+      },
+      "sourceIds": ["src-sd-britannica-saint-simon"]
+    },
+    {
+      "id": "leitura-lassalle",
+      "title": "Ferdinand Lassalle: o partido operário e o Estado",
+      "reason": "Acompanha o jurista que fundou em 1863 a Associação Geral dos Trabalhadores Alemães, defendeu o sufrágio universal e cooperativas apoiadas pelo Estado e polemizou com Marx.",
+      "question": "Por que Lassalle apostou no Estado como aliado dos trabalhadores?",
+      "destination": {
+        "type": "leitura",
+        "slug": "ferdinand-lassalle"
+      },
+      "justification": "Mostra a origem alemã do partido operário de massas.",
+      "sourceIds": ["src-sd-britannica-lassalle"]
+    },
+    {
+      "id": "leitura-jaures",
+      "title": "Jean Jaurès: socialismo e república",
+      "reason": "Examina o filósofo e deputado que fundou o jornal L'Humanité, unificou os socialistas franceses, defendeu Dreyfus e combateu a guerra, até ser assassinado em julho de 1914.",
+      "question": "Como Jaurès conciliava socialismo, república e pacifismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "jean-jaures"
+      },
+      "justification": "Mostra a via democrática no socialismo francês.",
+      "sourceIds": ["src-sd-britannica-jaures", "src-sd-britannica-dreyfus"]
+    },
+    {
+      "id": "aprofundar-sindicalismo",
+      "title": "Sindicato e partido",
+      "reason": "A leitura de Sindicalismo ajuda a distinguir organização no local de trabalho e disputa por representação política.",
+      "question": "Em que questões sindicato e partido podem agir juntos ou seguir caminhos distintos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sindicalismo"
+      }
+    },
+    {
+      "id": "leitura-social-democracia",
+      "title": "Social-democracia: a herança",
+      "reason": "Fecha com os partidos social-democratas que, no século XX, adotaram a via parlamentar e construíram o Estado de bem-estar.",
+      "question": "O que a social-democracia herdou de Lassalle e de Jaurès?",
+      "destination": {
+        "type": "leitura",
+        "slug": "social-democracia"
+      },
+      "justification": "Mostra o desdobramento institucional dessas ideias.",
+      "contextEntityId": "wiki-topic-social-democracia",
+      "sourceIds": ["src-sd-sep-socialism"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-social-democracia",
+      "title": "Rede: socialistas e partidos",
+      "reason": "Mostra no grafo as relações entre os socialistas citados, os partidos social-democratas e as Internacionais.",
+      "question": "Que conexões o grafo registra entre esses autores e os partidos do século XX?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-social-democracia"
+      },
+      "exit": "Saída para o grafo."
+    },
+    {
+      "id": "ramo-sociedade-fabiana",
+      "fromStop": "leitura-jaures",
+      "title": "Sociedade Fabiana",
+      "reason": "Abre a comparação com a versão britânica do socialismo gradual, contemporânea de Jaurès.",
+      "question": "Em que os fabianos se aproximam e se afastam de Jaurès?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sociedade-fabiana"
+      },
+      "convergesAt": "leitura-social-democracia"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne os pensadores e líderes socialistas citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Dá acesso aos partidos socialistas e social-democratas registrados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar a via democrática com o marxismo revolucionário e o anarquismo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sd-britannica-saint-simon",
+      "title": "Encyclopædia Britannica — Henri de Saint-Simon",
+      "url": "https://www.britannica.com/biography/Henri-de-Saint-Simon"
+    },
+    {
+      "id": "src-sd-britannica-lassalle",
+      "title": "Encyclopædia Britannica — Ferdinand Lassalle",
+      "url": "https://www.britannica.com/biography/Ferdinand-Lassalle"
+    },
+    {
+      "id": "src-sd-britannica-jaures",
+      "title": "Encyclopædia Britannica — Jean Jaurès",
+      "url": "https://www.britannica.com/biography/Jean-Jaures"
+    },
+    {
+      "id": "src-sd-britannica-dreyfus",
+      "title": "Encyclopædia Britannica — Dreyfus affair",
+      "url": "https://www.britannica.com/event/Dreyfus-affair"
+    },
+    {
+      "id": "src-sd-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    }
+  ]
+}

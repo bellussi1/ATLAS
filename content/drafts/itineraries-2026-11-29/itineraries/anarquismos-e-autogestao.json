@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-anarquismos-e-autogestao",
+  "slug": "anarquismos-e-autogestao",
+  "kind": "conceitual",
+  "title": "Anarquismos e autogestão: do comunismo libertário aos conselhos operários",
+  "question": "Como organizar a produção e a distribuição sem patrões, sem mercado capitalista e sem Estado central?",
+  "deck": "Do anarcocomunismo de Kropotkin ao comunismo de conselhos, ao anarcossindicalismo e ao socialismo libertário, seis paradas comparam modelos de autogestão e as experiências históricas que os testaram.",
+  "summary": "O percurso reúne correntes que apostaram na gestão direta da economia pelos próprios trabalhadores e comunidades: a distribuição segundo as necessidades do anarcocomunismo, os conselhos eleitos nos locais de trabalho, o sindicato como base da nova sociedade e as propostas libertárias do século XX, com atenção às diferenças entre elas e aos limites que encontraram.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-anarcocomunismo",
+      "title": "Anarcocomunismo: a cada um segundo suas necessidades",
+      "reason": "Apresenta a corrente formulada nos anos 1870 e sistematizada por Piotr Kropotkin, que propõe abolir o Estado, a propriedade privada dos meios de produção e o salário, e distribuir os bens segundo as necessidades, com experiências na Ucrânia revolucionária e na Espanha de 1936.",
+      "question": "Como os anarcocomunistas imaginavam distribuir os bens sem dinheiro nem salário?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarcocomunismo"
+      },
+      "justification": "Abre pela corrente com o programa econômico mais completo da tradição anarquista.",
+      "contextEntityId": "wiki-topic-anarcocomunismo",
+      "sourceIds": ["src-auto-britannica-anarchist-communism", "src-auto-britannica-kropotkin"]
+    },
+    {
+      "id": "leitura-comunismo-de-conselhos",
+      "title": "Comunismo de conselhos: o poder nos locais de trabalho",
+      "reason": "Examina a corrente marxista surgida na Alemanha e nos Países Baixos depois de 1918, que defendeu o governo dos trabalhadores por conselhos eleitos nas fábricas, rejeitou partidos de vanguarda, sindicatos e parlamentos e criticou a União Soviética como capitalismo de Estado.",
+      "question": "Por que os comunistas de conselhos acusaram a União Soviética de manter a exploração do trabalho?",
+      "destination": {
+        "type": "leitura",
+        "slug": "comunismo-de-conselhos"
+      },
+      "justification": "Mostra uma versão marxista da autogestão, crítica tanto do reformismo quanto do bolchevismo.",
+      "contextEntityId": "wiki-topic-comunismo-de-conselhos",
+      "sourceIds": ["src-auto-sep-socialism"]
+    },
+    {
+      "id": "leitura-anarcossindicalismo",
+      "title": "Anarcossindicalismo: o sindicato como célula da nova sociedade",
+      "reason": "Retoma a estratégia que fez do sindicato o instrumento da revolução e a base da gestão econômica futura, aplicada em larga escala nas coletivizações espanholas de 1936.",
+      "question": "Em que a autogestão sindical difere da autogestão por conselhos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "anarcossindicalismo"
+      },
+      "justification": "Compara a forma sindical de autogestão com a forma conselhista.",
+      "contextEntityId": "wiki-topic-anarcossindicalismo",
+      "sourceIds": ["src-auto-rocker"]
+    },
+    {
+      "id": "leitura-sindicalismo-revolucionario",
+      "title": "A ação direta e o local de trabalho",
+      "reason": "Testa a autogestão na prática sindical ao ligar ação direta, organização no trabalho e capacidade de decisão dos trabalhadores.",
+      "question": "Que instituições coletivas poderiam sustentar a autonomia conquistada numa greve?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sindicalismo-revolucionario"
+      },
+      "sourceIds": ["src-auto-rocker"]
+    },
+    {
+      "id": "leitura-socialismo-libertario",
+      "title": "Socialismo libertário: a família ampla",
+      "reason": "Situa as correntes anteriores no campo mais amplo que recusa tanto o capitalismo quanto o socialismo de Estado, incluindo o autonomismo e o municipalismo do fim do século XX.",
+      "question": "O que une correntes tão diferentes sob o nome de socialismo libertário?",
+      "destination": {
+        "type": "leitura",
+        "slug": "socialismo-libertario"
+      },
+      "justification": "Fecha o eixo central com o quadro de conjunto das correntes autogestionárias.",
+      "contextEntityId": "wiki-topic-socialismo-libertario",
+      "sourceIds": ["src-auto-sep-anarchism", "src-auto-sep-socialism"]
+    },
+    {
+      "id": "rede-anarcocomunismo",
+      "title": "Rede: pensadores, organizações e experiências",
+      "reason": "Mostra no grafo as relações entre anarcocomunismo, comunismo de conselhos, anarcossindicalismo, pensadores como Kropotkin e Pannekoek e organizações como a CNT.",
+      "question": "Onde essas correntes se cruzaram e onde se separaram?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-anarcocomunismo"
+      },
+      "justification": "Visão de conjunto das conexões documentadas.",
+      "contextEntityId": "wiki-topic-anarcocomunismo",
+      "sourceIds": ["src-auto-sep-anarchism"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-kropotkin",
+      "fromStop": "leitura-anarcocomunismo",
+      "title": "Piotr Kropotkin",
+      "reason": "Acompanha o geógrafo e príncipe russo que defendeu a ajuda mútua como fator da evolução e escreveu A conquista do pão.",
+      "question": "Como a teoria da ajuda mútua sustentava a proposta anarcocomunista?",
+      "destination": {
+        "type": "verbete",
+        "slug": "piotr-kropotkin"
+      },
+      "convergesAt": "leitura-comunismo-de-conselhos"
+    },
+    {
+      "id": "ramo-pannekoek",
+      "fromStop": "leitura-comunismo-de-conselhos",
+      "title": "Anton Pannekoek",
+      "reason": "Apresenta o astrônomo e teórico neerlandês, um dos principais formuladores do comunismo de conselhos.",
+      "question": "Que papel Pannekoek atribuía aos conselhos operários na transformação social?",
+      "destination": {
+        "type": "verbete",
+        "slug": "anton-pannekoek"
+      },
+      "exit": "Saída biográfica para o principal teórico conselhista."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar as correntes autogestionárias com o marxismo-leninismo e a social-democracia."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne pensadores e militantes da tradição libertária."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo as revoluções de 1917 a 1919 e a Guerra Civil Espanhola."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-auto-britannica-anarchist-communism",
+      "title": "Encyclopædia Britannica — Anarchist communism",
+      "url": "https://www.britannica.com/topic/anarchist-communism"
+    },
+    {
+      "id": "src-auto-britannica-kropotkin",
+      "title": "Encyclopædia Britannica — Peter Kropotkin",
+      "url": "https://www.britannica.com/biography/Peter-Alekseyevich-Kropotkin"
+    },
+    {
+      "id": "src-auto-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    {
+      "id": "src-auto-rocker",
+      "title": "Rudolf Rocker — Anarcho-Syndicalism (1938)",
+      "url": "https://theanarchistlibrary.org/library/rudolf-rocker-anarchosyndicalism"
+    },
+    {
+      "id": "src-auto-sep-anarchism",
+      "title": "Andrew Fiala — Anarchism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/anarchism/"
+    }
+  ]
+}

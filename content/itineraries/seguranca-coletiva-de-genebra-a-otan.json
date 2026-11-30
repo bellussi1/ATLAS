@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-seguranca-coletiva-de-genebra-a-otan",
+  "slug": "seguranca-coletiva-de-genebra-a-otan",
+  "kind": "institucional",
+  "title": "Segurança coletiva: da Sociedade das Nações à OTAN e à OEA",
+  "question": "Por que as tentativas de organizar a paz depois das guerras mundiais seguiram caminhos tão diferentes, do universalismo de 1919 às alianças regionais da Guerra Fria?",
+  "deck": "Da Primeira Guerra Mundial à Sociedade das Nações, à Segunda Guerra, à OTAN e à OEA, seis paradas comparam modelos de segurança coletiva no século XX.",
+  "summary": "O percurso parte da guerra de 1914 a 1918 e da Sociedade das Nações, criada em 1920 para evitar novos conflitos pela segurança coletiva e pelo desarmamento, acompanha seu fracasso diante das agressões dos anos 1930 e chega às organizações do pós-1945: a aliança militar do Atlântico Norte, de 1949, e a organização regional das Américas, fundada em Bogotá em 1948.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-primeira-guerra",
+      "title": "Primeira Guerra Mundial: o choque que exigiu nova ordem",
+      "reason": "Retoma a guerra de 1914 a 1918, a queda de quatro impérios e a convicção, entre os vencedores, de que era preciso uma instituição permanente para prevenir novos conflitos.",
+      "question": "Que lições os vencedores tiraram da guerra para a organização da paz?",
+      "destination": {
+        "type": "leitura",
+        "slug": "primeira-guerra-mundial"
+      },
+      "justification": "Abre pelo conflito que motivou a primeira organização universal.",
+      "contextEntityId": "wiki-topic-primeira-guerra-mundial",
+      "sourceIds": [
+        "src-sc-britannica-wwi"
+      ]
+    },
+    {
+      "id": "leitura-sociedade-das-nacoes",
+      "title": "Sociedade das Nações: segurança coletiva sem força própria",
+      "reason": "Apresenta a organização criada em 1920, que buscou evitar guerras pela segurança coletiva e pelo desarmamento e fracassou, sem os Estados Unidos e sem meios militares, diante das agressões dos anos 1930.",
+      "question": "Por que a Sociedade das Nações não impediu a Segunda Guerra Mundial?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sociedade-das-nacoes"
+      },
+      "justification": "Primeiro modelo: segurança coletiva universal.",
+      "sourceIds": [
+        "src-sc-pacto-sdn",
+        "src-sc-britannica-league"
+      ]
+    },
+    {
+      "id": "leitura-segunda-guerra",
+      "title": "Segunda Guerra Mundial: o fracasso da ordem de 1919",
+      "reason": "Situa a guerra de 1939 a 1945 como colapso do sistema anterior e ponto de partida da ONU e das alianças da Guerra Fria.",
+      "question": "Que mudanças a experiência da Segunda Guerra impôs às novas instituições?",
+      "destination": {
+        "type": "leitura",
+        "slug": "segunda-guerra-mundial"
+      },
+      "justification": "Liga o fracasso de 1919 às soluções de 1945 em diante.",
+      "sourceIds": [
+        "src-sc-britannica-un"
+      ]
+    },
+    {
+      "id": "aprofundar-organizacao-das-nacoes-unidas",
+      "title": "A Carta da ONU e a segurança coletiva",
+      "reason": "A ONU permite distinguir a segurança coletiva de alcance mundial da defesa mútua prevista numa aliança regional.",
+      "question": "Que diferença existe entre uma decisão do Conselho de Segurança e a defesa mútua entre aliados?",
+      "destination": {
+        "type": "verbete",
+        "slug": "carta-das-nacoes-unidas"
+      },
+      "sourceIds": [
+        "src-sc-britannica-un",
+        "src-sc-tratado-otan"
+      ]
+    },
+    {
+      "id": "leitura-otan",
+      "title": "OTAN: a aliança militar do Atlântico Norte",
+      "reason": "Acompanha a aliança criada em 1949 para conter a União Soviética, com o compromisso de defesa mútua do artigo 5 do tratado, sua sobrevivência ao fim da Guerra Fria e sua expansão para o leste.",
+      "question": "Por que uma aliança regional substituiu, na prática, a segurança coletiva universal para os países ocidentais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "otan"
+      },
+      "justification": "Segundo modelo: aliança militar regional.",
+      "sourceIds": [
+        "src-sc-tratado-otan",
+        "src-sc-britannica-nato"
+      ]
+    },
+    {
+      "id": "leitura-oea",
+      "title": "OEA: cooperação e democracia nas Américas",
+      "reason": "Examina a organização fundada em Bogotá em 1948, sua atuação durante a Guerra Fria, criticada pela proximidade com os interesses dos Estados Unidos, e o compromisso com a defesa da democracia a partir dos anos 1990.",
+      "question": "A OEA serviu mais à cooperação entre iguais ou à hegemonia dos Estados Unidos no continente?",
+      "destination": {
+        "type": "leitura",
+        "slug": "oea"
+      },
+      "justification": "Terceiro modelo: organização regional política.",
+      "sourceIds": [
+        "src-sc-britannica-oas"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-onu",
+      "fromStop": "leitura-segunda-guerra",
+      "title": "Organização das Nações Unidas",
+      "reason": "Apresenta a organização criada em 1945, que retomou o projeto universal com um Conselho de Segurança dotado de poder de decisão.",
+      "question": "Em que a ONU tentou corrigir as falhas da Sociedade das Nações?",
+      "destination": {
+        "type": "verbete",
+        "slug": "organizacao-das-nacoes-unidas"
+      },
+      "convergesAt": "leitura-otan"
+    },
+    {
+      "id": "ramo-pacto-de-varsovia",
+      "fromStop": "leitura-otan",
+      "title": "Pacto de Varsóvia",
+      "reason": "Acompanha a aliança militar criada em 1955 pela União Soviética e seus aliados do Leste Europeu, dissolvida em 1991.",
+      "question": "Como o Pacto de Varsóvia serviu também para controlar os próprios aliados soviéticos?",
+      "destination": {
+        "type": "verbete",
+        "slug": "pacto-de-varsovia"
+      },
+      "exit": "Saída para a aliança do bloco soviético."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "instituicoes"
+      },
+      "reason": "Reúne as organizações internacionais e alianças registradas."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1919, 1945, 1948, 1949 e 1955."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
+      "reason": "Dá acesso aos países membros e às potências citadas."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sc-britannica-wwi",
+      "title": "Encyclopædia Britannica — World War I",
+      "url": "https://www.britannica.com/event/World-War-I"
+    },
+    {
+      "id": "src-sc-pacto-sdn",
+      "title": "Pacto da Sociedade das Nações (1919), Avalon Project, Yale Law School",
+      "url": "https://avalon.law.yale.edu/20th_century/leagcov.asp"
+    },
+    {
+      "id": "src-sc-britannica-league",
+      "title": "Encyclopædia Britannica — League of Nations",
+      "url": "https://www.britannica.com/topic/League-of-Nations"
+    },
+    {
+      "id": "src-sc-britannica-un",
+      "title": "Encyclopædia Britannica — United Nations",
+      "url": "https://www.britannica.com/topic/United-Nations"
+    },
+    {
+      "id": "src-sc-tratado-otan",
+      "title": "OTAN — The North Atlantic Treaty (1949), texto oficial",
+      "url": "https://www.nato.int/cps/en/natohq/official_texts_17120.htm"
+    },
+    {
+      "id": "src-sc-britannica-nato",
+      "title": "Encyclopædia Britannica — North Atlantic Treaty Organization",
+      "url": "https://www.britannica.com/topic/North-Atlantic-Treaty-Organization"
+    },
+    {
+      "id": "src-sc-britannica-oas",
+      "title": "Encyclopædia Britannica — Organization of American States",
+      "url": "https://www.britannica.com/topic/Organization-of-American-States"
+    }
+  ]
+}

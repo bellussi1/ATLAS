@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-dilma-rousseff",
+  "slug": "dilma-rousseff",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 44 ([conferência de IA]). Dilma Rousseff, da militância à presidência e ao impeachment de 2016; sem revisão humana.",
+  "title": "Dilma Rousseff",
+  "kicker": "Da luta armada ao impeachment",
+  "summary": "Dilma Rousseff, economista mineira, militou em organizações armadas contra a ditadura, foi presa e torturada, tornou-se ministra de Lula e a primeira mulher a presidir o Brasil, de 2011 a 2016, quando foi afastada por impeachment num processo que ela e seus aliados chamam de golpe.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-29"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 44 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Dilma Vana Rousseff é uma economista e política brasileira, nascida em Belo Horizonte em 1947, que exerceu a presidência do Brasil de 2011 até seu afastamento por impeachment em 2016. Foi a primeira mulher a ocupar o cargo.",
+        "Na juventude, interessou-se pelo socialismo e militou em organizações que combatiam a ditadura militar, inclusive pela luta armada. Foi presa e torturada no início dos anos 1970.",
+        "Depois da redemocratização, fez carreira como gestora pública no Rio Grande do Sul, tornou-se ministra de Minas e Energia e chefe da Casa Civil no governo Lula e foi escolhida por ele como candidata à sucessão.",
+        "Seu segundo mandato foi interrompido por um processo de impeachment baseado em acusações de crime de responsabilidade fiscal. Dilma afirmou que era vítima de um golpe de Estado e que não cometeu crimes, posição contestada por seus adversários."
+      ],
+      "question": "Como uma ex-presa política chegou à presidência e foi afastada dela?",
+      "bridge": "O capítulo seguinte acompanha sua origem.",
+      "sourceIds": ["src-wiki-topic-dilma-rousseff"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Dilma nasceu em 14 de dezembro de 1947, em Belo Horizonte, filha de Pedro Rousseff, advogado e empresário de origem búlgara que emigrou para o Brasil, e de Dilma Jane da Silva, professora mineira. Cresceu numa família de classe média.",
+        "Estudou em colégios tradicionais da capital mineira e, no movimento estudantil dos anos 1960, entrou em contato com o marxismo e com as organizações de esquerda que se formaram depois do golpe de 1964.",
+        "Militou na Política Operária e depois no Comando de Libertação Nacional e na Vanguarda Armada Revolucionária Palmares, grupos que defendiam a luta armada contra a ditadura. Dilma contesta a atribuição de ações armadas a ela, dizendo não lembrar de todas as ações que lhe atribuíram.",
+        "Em janeiro de 1970, foi presa em São Paulo. Passou por interrogatórios na Operação Bandeirantes e no Departamento de Ordem Política e Social, onde foi submetida a torturas, e permaneceu quase três anos na prisão.",
+        "Ao ser libertada, mudou-se para Porto Alegre, concluiu o curso de economia na Universidade Federal do Rio Grande do Sul e viveu com o advogado Carlos Araújo, também ex-militante, com quem teve uma filha."
+      ],
+      "question": "O que levou jovens de classe média à luta armada?",
+      "bridge": "Os princípios mostram suas ideias políticas.",
+      "sourceIds": ["src-wiki-topic-dilma-rousseff", "src-wiki-topic-ditadura-militar-brasileira"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-ditadura-militar-brasileira"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "Na juventude, Dilma defendeu uma revolução socialista e a derrubada da ditadura pela força. Com a redemocratização, aderiu ao trabalhismo de Leonel Brizola, no Partido Democrático Trabalhista, e depois ao Partido dos Trabalhadores.",
+        "Como gestora e presidenta, defendeu um Estado ativo no planejamento econômico, investimentos em infraestrutura e energia, o fortalecimento dos bancos públicos e a política de valorização do salário mínimo.",
+        "Sua visão econômica, de inspiração desenvolvimentista, apostava em juros mais baixos, desonerações tributárias para empresas e controle de preços administrados, como os da energia e dos combustíveis, para estimular o crescimento.",
+        "Manteve e ampliou os programas sociais do governo Lula, como o Bolsa Família, e lançou o Plano Brasil sem Miséria e o programa Minha Casa, Minha Vida em escala ampliada.",
+        "No campo dos direitos humanos, defendeu a apuração das violações da ditadura, sem propor a revisão da Lei da Anistia, posição que desagradou tanto militares quanto movimentos que exigiam punição dos torturadores."
+      ],
+      "question": "O desenvolvimentismo do século XXI repetiu o do século XX?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-dilma-rousseff", "src-wiki-topic-partido-dos-trabalhadores"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-partido-dos-trabalhadores"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Impeachment é o processo pelo qual o Congresso pode afastar o presidente da República por crime de responsabilidade. No Brasil, a Câmara dos Deputados autoriza a abertura do processo, e o Senado julga, sob a presidência do presidente do Supremo Tribunal Federal.",
+        "Pedaladas fiscais foi o nome dado ao atraso nos repasses do Tesouro a bancos públicos que pagavam programas do governo, o que, segundo a acusação, funcionava como empréstimo proibido pela Lei de Responsabilidade Fiscal.",
+        "Decretos de crédito suplementar foram atos que abriram despesas sem autorização do Congresso, segundo a acusação, num momento em que a meta fiscal não estava sendo cumprida. Junto com as pedaladas, formaram a base jurídica do impeachment.",
+        "Nova matriz econômica foi o nome dado ao conjunto de políticas do primeiro mandato, com redução de juros, desonerações, crédito subsidiado e intervenção em preços, que seus críticos responsabilizam pela recessão de 2015 e 2016.",
+        "Fatiamento foi a decisão do Senado de votar separadamente a perda do cargo e a perda dos direitos políticos, o que permitiu a Dilma manter o direito de disputar eleições e gerou controvérsia no meio político e jurídico."
+      ],
+      "question": "Pedaladas fiscais configuram crime de responsabilidade?",
+      "bridge": "A cronologia acompanha sua trajetória.",
+      "sourceIds": [
+        "src-wiki-topic-dilma-rousseff",
+        "src-wiki-topic-impeachment-de-dilma-rousseff"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-impeachment-de-dilma-rousseff"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Nos anos 1980 e 1990, Dilma foi secretária da Fazenda de Porto Alegre e secretária de Minas, Energia e Comunicação do Rio Grande do Sul. Em março de 2001, filiou-se ao Partido dos Trabalhadores.",
+        "Em 2003, tornou-se ministra de Minas e Energia do governo Lula. Em 2005, depois da queda de José Dirceu no escândalo do mensalão, assumiu a Casa Civil e passou a coordenar o Programa de Aceleração do Crescimento.",
+        "Eleita em 2010, tomou posse em 1º de janeiro de 2011. No primeiro mandato, sancionou a Lei de Acesso à Informação, instalou a Comissão Nacional da Verdade e enfrentou, em 2013, as jornadas de junho, uma onda de protestos que começou contra o aumento das tarifas de transporte.",
+        "Em 2014, foi reeleita numa disputa apertada contra Aécio Neves, do PSDB. No início do segundo mandato, adotou um ajuste fiscal, a economia entrou em recessão e a Operação Lava Jato atingiu políticos de sua base.",
+        "Em 15 de outubro de 2015, os autores do pedido apresentaram à Câmara a denúncia por crime de responsabilidade. Em 2 de dezembro, o presidente da Câmara, Eduardo Cunha, aceitou a denúncia, dando início ao processo.",
+        "A Câmara autorizou o processo em abril de 2016, e o Senado afastou Dilma provisoriamente em maio. Em 31 de agosto de 2016, o plenário do Senado votou por 61 a 20 pela perda do cargo, e o vice Michel Temer assumiu a presidência.",
+        "Em 2018, candidatou-se ao Senado por Minas Gerais e não foi eleita. Em 24 de março de 2023, foi eleita presidente do Novo Banco de Desenvolvimento, instituição criada pelos países do Brics, com sede em Xangai."
+      ],
+      "question": "O que explica a queda de um governo reeleito poucos meses antes?",
+      "bridge": "O capítulo seguinte apresenta aliados e adversários.",
+      "sourceIds": [
+        "src-wiki-topic-dilma-rousseff",
+        "src-wiki-topic-impeachment-de-dilma-rousseff",
+        "src-wiki-topic-operacao-lava-jato"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-operacao-lava-jato"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Luiz Inácio Lula da Silva escolheu Dilma como sucessora, apesar de ela nunca ter disputado uma eleição, e participou ativamente de suas campanhas. A relação entre os dois oscilou entre a lealdade e divergências sobre a condução do governo.",
+        "Michel Temer, vice-presidente do PMDB, rompeu com o governo em 2015 e assumiu a presidência depois do impeachment, adotando uma agenda econômica oposta, com teto de gastos e reforma trabalhista.",
+        "Eduardo Cunha, presidente da Câmara, aceitou o pedido de impeachment depois de o PT anunciar voto contra ele no Conselho de Ética. Foi depois cassado e preso por corrupção.",
+        "Os autores do pedido foram os juristas Hélio Bicudo, Miguel Reale Júnior e Janaína Paschoal, que sustentaram a existência de crime de responsabilidade nas operações fiscais do governo.",
+        "Entre os analistas, cientistas políticos como Marcos Nobre e André Singer discutiram a crise do governo, a desagregação de sua base parlamentar e o conflito entre o projeto econômico do governo e os interesses do empresariado."
+      ],
+      "question": "O impeachment foi obra do Congresso, da economia ou das ruas?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-luiz-inacio-lula-da-silva",
+        "src-wiki-topic-michel-temer",
+        "src-wiki-topic-impeachment-de-dilma-rousseff"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Eduardo Cunha, Aécio Neves e Janaína Paschoal aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-luiz-inacio-lula-da-silva", "wiki-topic-michel-temer"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para Dilma, o PT e parte da esquerda, o impeachment foi um golpe parlamentar: sem crime de responsabilidade comprovado, o Congresso teria usado um instrumento jurídico para derrubar uma presidenta eleita por razões políticas.",
+        "Para os defensores do processo, o impeachment seguiu o rito previsto na Constituição, foi supervisionado pelo Supremo Tribunal Federal e puniu violações reais da Lei de Responsabilidade Fiscal.",
+        "Uma terceira interpretação, comum entre cientistas políticos, afirma que o processo foi formalmente legal, mas politicamente motivado: o crime de responsabilidade serviu de pretexto para remover um governo que havia perdido apoio no Congresso e na opinião pública.",
+        "Sobre a economia, críticos atribuem a recessão aos erros da nova matriz econômica e ao descontrole fiscal; defensores do governo destacam a queda dos preços das commodities, a crise política e a paralisação de setores atingidos pela Lava Jato.",
+        "Estudos sobre gênero destacam ainda os ataques misóginos sofridos pela primeira presidenta, presentes em campanhas, protestos e debates parlamentares."
+      ],
+      "question": "Um processo pode ser legal e ainda assim ser chamado de golpe?",
+      "bridge": "As experiências mostram o governo em ação.",
+      "sourceIds": [
+        "src-wiki-topic-impeachment-de-dilma-rousseff",
+        "src-wiki-topic-dilma-rousseff"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "A Comissão Nacional da Verdade, instalada em 2012, investigou as graves violações de direitos humanos cometidas entre 1946 e 1988 e entregou seu relatório final em dezembro de 2014, numa cerimônia em que a presidenta, ex-presa política, chorou ao discursar.",
+        "Um general da reserva recordou o relato de Dilma sobre as torturas com ironia e descrédito, exemplo das resistências que o tema ainda provocava entre militares.",
+        "O programa Mais Médicos, de 2013, levou profissionais, inclusive cubanos, a municípios sem atendimento, e a Lei de Cotas, de 2012, reservou vagas nas universidades federais para estudantes de escolas públicas, negros e indígenas.",
+        "As jornadas de junho de 2013 reuniram milhões de pessoas nas ruas, com pautas difusas sobre transporte, serviços públicos e corrupção, e marcaram o início do desgaste do governo e de uma nova fase de mobilização política no país.",
+        "Entre 2015 e 2016, o país viveu uma das piores recessões de sua história, com aumento do desemprego, queda da arrecadação e grandes manifestações a favor e contra o impeachment."
+      ],
+      "question": "As jornadas de junho anunciaram a crise de 2016?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-comissao-nacional-da-verdade", "src-wiki-topic-dilma-rousseff"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-comissao-nacional-da-verdade"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata da legitimidade do impeachment, que divide juristas, cientistas políticos e eleitores até hoje e marcou a polarização política brasileira nos anos seguintes.",
+        "O segundo trata do fatiamento da condenação, que manteve os direitos políticos de Dilma: para alguns, uma interpretação possível da Constituição; para outros, uma contradição jurídica criada por acordo político no Senado.",
+        "O terceiro trata da política econômica: economistas discutem até que ponto a recessão foi causada pelas escolhas do governo, pelo cenário internacional ou pela própria crise política que paralisou investimentos.",
+        "O quarto trata de sua juventude: adversários usaram sua militância armada como acusação, enquanto apoiadores a apresentam como resistência a um regime ditatorial que torturava e matava opositores.",
+        "Há também o debate sobre a relação com o Congresso: críticos apontam pouca habilidade de negociação e um estilo centralizador; defensores dizem que ela se recusou a ceder a chantagens de parlamentares investigados por corrupção."
+      ],
+      "question": "O estilo de governo pesou tanto quanto a economia?",
+      "bridge": "O capítulo seguinte liga Dilma a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-impeachment-de-dilma-rousseff",
+        "src-wiki-topic-dilma-rousseff"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "Dilma dialoga com Lula e o Partido dos Trabalhadores, com a ditadura militar e a tortura, com a Lei da Anistia, com o desenvolvimentismo e o trabalhismo e com o escândalo do mensalão.",
+        "Liga-se também à Constituição de 1988, que definiu o rito do impeachment, e à redemocratização."
+      ],
+      "question": "Que democracia saiu da crise de 2016?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-partido-dos-trabalhadores",
+        "src-wiki-topic-ditadura-militar-brasileira"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-dilma-rousseff"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "O relatório final da Comissão Nacional da Verdade documenta as violações da ditadura. Estudos de André Singer e Marcos Nobre analisam a crise de seu governo.",
+        "Biografias e obras jurídicas sobre o impeachment permitem comparar perspectivas sobre o processo."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-dilma-rousseff"],
+      "review": null,
+      "gap": "Referências completas de Singer, Nobre e das biografias aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Dilma Rousseff, o impeachment de 2016, a ditadura militar, o PT, Lula, Michel Temer, a Lava Jato e a Comissão Nacional da Verdade.",
+        "As interpretações sobre o impeachment e a política econômica são atribuídas a apoiadores, críticos e analistas identificados."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-dilma-rousseff",
+            "src-wiki-topic-ditadura-militar-brasileira",
+            "src-wiki-topic-partido-dos-trabalhadores",
+            "src-wiki-topic-impeachment-de-dilma-rousseff",
+            "src-wiki-topic-operacao-lava-jato",
+            "src-wiki-topic-luiz-inacio-lula-da-silva",
+            "src-wiki-topic-michel-temer",
+            "src-wiki-topic-comissao-nacional-da-verdade"
+          ]
+        }
+      ]
+    }
+  ]
+}

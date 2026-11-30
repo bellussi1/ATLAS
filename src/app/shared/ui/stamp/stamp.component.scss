@@ -68,6 +68,8 @@
   /* Wider than focus width + offset, so inner focus rings never reach the perforation. */
   display: block;
   flex: 1;
+  /* Lets a stamp in a fixed-height grid row shrink to the row instead of spilling out of it. */
+  min-block-size: 0;
   padding: var(--stamp-padding, calc(var(--perforation-size) + var(--space-3)));
   background: var(--stamp-paper);
   /* One layer per edge, each opaque except its holes; intersecting them leaves a perforated sheet. */

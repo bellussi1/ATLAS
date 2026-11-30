@@ -37,6 +37,10 @@ const ASSETS = {
   leituraTop: asset('leitura-top.jpg'),
   leitura: asset('leitura.jpg'),
   leituraFicha: asset('leitura-ficha.jpg'),
+  homeHero: asset('home-hero.jpg'),
+  apresentacaoGrafo: asset('apresentacao-grafo.jpg'),
+  apresentacaoGrafoCapa: asset('apresentacao-grafo-capa.jpg'),
+  apresentacaoMapa: asset('apresentacao-mapa.jpg'),
   roteiroEdicao: asset('roteiro-edicao.jpg'),
   grafoLocal: asset('grafo-local.jpg'),
   grafoDetalhe: asset('grafo-detalhe.jpg'),
@@ -114,6 +118,8 @@ const BASE_CSS = `
     --ochre: #eec35a;
     --teal: #7fbdb5;
     --indigo: #363a5f;
+    --green: #1e6b44;
+    --green-light: #339a65;
     --sans: 'Archivo', 'Segoe UI', sans-serif;
     --serif: 'Zilla Slab', Georgia, serif;
     --mono: 'IBM Plex Mono', Consolas, monospace;
@@ -154,6 +160,7 @@ const BASE_CSS = `
   .slide--ink { background: var(--ink); color: var(--paper); }
   .slide--red { background: var(--red); color: var(--paper); }
   .slide--indigo { background: var(--indigo); color: var(--paper); }
+  .slide--green { background: var(--green); color: var(--paper); }
 
   .hdr {
     flex-shrink: 0;
@@ -165,7 +172,7 @@ const BASE_CSS = `
   }
   .slide--paper .hdr { border-bottom-color: var(--border); }
   .slide--ink .hdr { border-bottom-color: rgba(251, 248, 241, 0.2); }
-  .slide--red .hdr, .slide--indigo .hdr { border-bottom-color: rgba(251, 248, 241, 0.28); }
+  .slide--red .hdr, .slide--indigo .hdr, .slide--green .hdr { border-bottom-color: rgba(251, 248, 241, 0.28); }
 
   .logo {
     height: 36px;
@@ -225,7 +232,7 @@ const BASE_CSS = `
     color: var(--muted);
   }
   .slide--ink .lead { color: rgba(251, 248, 241, 0.84); }
-  .slide--red .lead, .slide--indigo .lead { color: rgba(251, 248, 241, 0.92); }
+  .slide--red .lead, .slide--indigo .lead, .slide--green .lead { color: rgba(251, 248, 241, 0.92); }
 
   .cover-headline {
     flex-shrink: 0;
@@ -485,6 +492,16 @@ const BASE_CSS = `
     border-color: rgba(251, 248, 241, 0.35);
     color: var(--paper);
   }
+  .slide--green .callout-strip {
+    background: #17543a;
+    border-color: rgba(251, 248, 241, 0.4);
+    color: var(--paper);
+  }
+  .slide--green .callout-strip__kicker { color: var(--ochre); }
+  .slide--green .accent-red { color: var(--ochre); }
+  .stamp--green { background: var(--green); }
+  .accent-green { color: var(--green); }
+  .close-pill.close-pill--green { background: var(--green); }
   .callout-strip__kicker {
     font-family: var(--mono);
     font-size: 15px;
@@ -641,7 +658,7 @@ const BASE_CSS = `
   }
   .slide--paper .ftr { border-top-color: var(--border); color: var(--muted); }
   .slide--ink .ftr { border-top-color: rgba(251, 248, 241, 0.22); color: rgba(251, 248, 241, 0.8); }
-  .slide--red .ftr, .slide--indigo .ftr { border-top-color: rgba(251, 248, 241, 0.3); color: rgba(251, 248, 241, 0.92); }
+  .slide--red .ftr, .slide--indigo .ftr, .slide--green .ftr { border-top-color: rgba(251, 248, 241, 0.3); color: rgba(251, 248, 241, 0.92); }
 
   .ftr__right {
     display: inline-flex;
@@ -747,7 +764,7 @@ function renderCoverVisual(post) {
         <img src="${c.insetImage}" alt="" />
       </div>`
     : '';
-  const stamp = c.stamp ? `<div class="stamp">${c.stamp.map(esc).join('<br>')}</div>` : '';
+  const stamp = c.stamp ? `<div class="stamp${c.stampTone ? ` stamp--${c.stampTone}` : ''}">${c.stamp.map(esc).join('<br>')}</div>` : '';
 
   return `
     <div class="shot-frame">
@@ -872,7 +889,7 @@ function renderSlide2(post) {
   `;
 
   return slideShell({
-    theme: 'paper',
+    theme: e.theme ?? 'paper',
     headerLabel: post.headerLabel,
     headerBadge: post.headerBadge,
     footerLeft: e.footer,
@@ -886,7 +903,7 @@ function renderSlide3(post) {
   const bodyHtml = `
     <div style="flex-shrink: 0;">
       <h2 class="display display--lg">
-        ${esc(m.titleBefore)}<span class="accent-ochre">${esc(m.titleOchre)}</span>
+        ${esc(m.titleBefore)}<span class="accent-${m.accent ?? 'ochre'}">${esc(m.titleOchre)}</span>
       </h2>
     </div>
     ${m.image ? `<div class="shot-frame"><img class="shot" src="${m.image}" style="object-position: ${m.pos ?? 'center top'};" alt="" /></div>` : `    <div class="paper-card">
@@ -923,7 +940,7 @@ function renderSlide3(post) {
   `;
 
   return slideShell({
-    theme: 'ink',
+    theme: m.theme ?? 'ink',
     headerLabel: post.headerLabel,
     headerBadge: post.headerBadge,
     footerLeft: m.footer,
@@ -944,7 +961,7 @@ function renderSlide4(post) {
     </div>
 
     <div class="scope-box">
-      <div class="scope-box__label">TRANSPARÊNCIA E ESCOPO</div>
+      <div class="scope-box__label">${esc(c.scopeLabel ?? 'TRANSPARÊNCIA E ESCOPO')}</div>
       <div class="scope-box__text">${esc(c.scope)}</div>
     </div>
 
@@ -957,17 +974,21 @@ function renderSlide4(post) {
       <p class="close-body">${esc(c.cardBody)}</p>
       <div class="close-links">
         <div class="close-link-row">
-          <span class="close-pill close-pill--red">PRODUÇÃO</span>
+          <span class="close-pill close-pill--${theme === 'green' ? 'green' : 'red'}">PRODUÇÃO</span>
           <span>${esc(c.prodUrl)}</span>
         </div>
         <div class="close-link-row">
           <span class="close-pill">GITHUB</span>
           <span>${esc(c.githubUrl)}</span>
         </div>
-        <div class="close-link-row">
+        ${
+          c.hidePortfolio
+            ? ''
+            : `<div class="close-link-row">
           <span class="close-pill close-pill--indigo">PORTFÓLIO</span>
           <span>bellussi.dev</span>
-        </div>
+        </div>`
+        }
       </div>
     </div>
   `;
@@ -1692,6 +1713,58 @@ const POSTS = [
         'Arraste a linha do tempo, clique num país e conte nos comentários qual ano você escolheria para ver o mundo.',
       prodUrl: 'atlas.bellussi.dev/mapa/',
       githubUrl: 'github.com/bellussi1/ATLAS',
+      footer: 'ATLAS · código aberto',
+    },
+  },
+  {
+    dir: '18-apresentacao',
+    headerLabel: 'APRESENTAÇÃO · ATLAS',
+    footerCover: 'atlas.bellussi.dev',
+    ctaTheme: 'green',
+    cover: {
+      image: ASSETS.homeHero,
+      pos: 'center top',
+      stamp: ['GRÁTIS', 'SEM CADASTRO'],
+      stampTone: 'green',
+      heroSize: 'display--xl',
+      titleBefore: 'História com ',
+      titleRed: 'fonte.',
+      subtitle:
+        'Uma enciclopédia visual de história e política em que as conexões aparecem.',
+    },
+    evidence: {
+      kind: 'screenshot',
+      theme: 'green',
+      titleBefore: 'Cada nó é um ',
+      titleRed: 'verbete.',
+      image: ASSETS.apresentacaoGrafo,
+      pos: 'center center',
+      noteKicker: 'GRAFO DO ACERVO · CLIQUE EM UM NÓ',
+      noteText: 'Veja as conexões, abra o verbete e trace o caminho entre dois temas.',
+      footer: 'atlas.bellussi.dev/grafos',
+    },
+    mechanics: {
+      image: ASSETS.apresentacaoMapa,
+      pos: 'center top',
+      theme: 'paper',
+      accent: 'green',
+      titleBefore: 'O mundo em ',
+      titleOchre: 'qualquer ano.',
+      takeawayKicker: 'MAPA-MÚNDI · LINHA DO TEMPO',
+      takeaway: 'Arraste o período e veja países, impérios e cidades conectados.',
+      footer: 'atlas.bellussi.dev/mapa',
+    },
+    cta: {
+      titleBefore: 'Por onde você ',
+      titleOchre: 'começaria?',
+      subtitle: 'Grafo, mapa, leituras e itinerários de estudo, com a fonte ao lado.',
+      scopeLabel: 'CÓDIGO ABERTO',
+      scope: 'Grátis, sem cadastro. Estrela no GitHub e contribuições são bem-vindas.',
+      cardTitle: 'Explore o ATLAS',
+      cardBody: 'Abra o grafo, arraste o mapa ou comece por uma leitura.',
+      prodUrl: 'atlas.bellussi.dev',
+      githubUrl: 'github.com/bellussi1/ATLAS',
+      hidePortfolio: true,
       footer: 'ATLAS · código aberto',
     },
   },

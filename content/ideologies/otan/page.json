@@ -1,0 +1,366 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-otan",
+  "slug": "otan",
+  "kind": "instituicao",
+  "classificationNote": "Leitura preparada na Onda 39 ([conferência de IA]). OTAN, da fundação em 1949 à expansão e aos debates contemporâneos; sem revisão humana.",
+  "title": "OTAN",
+  "kicker": "Aliança militar do Atlântico Norte",
+  "summary": "Criada em 1949 para conter a União Soviética, a OTAN uniu Estados Unidos, Canadá e países europeus num compromisso de defesa mútua; sobreviveu ao fim da Guerra Fria, expandiu-se para o leste e voltou ao centro da política internacional com a guerra na Ucrânia.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 39 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "A Organização do Tratado do Atlântico Norte, a OTAN, é a aliança militar criada pelo Tratado de Washington, assinado em 4 de abril de 1949. Seus membros acordaram tratar um ataque armado contra qualquer um deles como ataque contra todos.",
+        "A criação da OTAN pode ser vista como a principal consequência institucional do atlantismo, a ideia de cooperação estreita entre América do Norte e Europa ocidental. Hoje conta com 32 membros, principalmente na Europa e na América do Norte.",
+        "Criada para conter a União Soviética, a aliança sobreviveu ao fim da Guerra Fria, expandiu-se para o leste e voltou ao centro da política internacional com a guerra na Ucrânia.",
+        "Sua trajetória acompanha as grandes mudanças da política internacional desde 1945: a divisão da Europa, a corrida nuclear, o fim do bloco soviético, a guerra ao terrorismo e o retorno das disputas entre grandes potências."
+      ],
+      "question": "Por que uma aliança criada contra a União Soviética continua existindo?",
+      "bridge": "O capítulo seguinte volta à Europa do pós-guerra.",
+      "sourceIds": ["src-wiki-topic-organizacao-do-tratado-do-atlantico-norte"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Depois da Segunda Guerra Mundial, a União Soviética consolidou seu domínio sobre o Leste Europeu, e governos da Europa ocidental temiam a expansão comunista. A Doutrina Truman, de 1947, e o Plano Marshall marcaram o compromisso americano com a Europa.",
+        "O golpe comunista na Tchecoslováquia, em 1948, e o bloqueio soviético de Berlim, entre 1948 e 1949, aceleraram as negociações. Em 1948, Grã-Bretanha, França e países do Benelux já haviam assinado o Tratado de Bruxelas.",
+        "Em abril de 1949, doze países assinaram o Tratado do Atlântico Norte em Washington, rompendo a tradição americana de evitar alianças permanentes em tempo de paz.",
+        "Os membros fundadores foram Estados Unidos, Canadá, Reino Unido, França, Bélgica, Países Baixos, Luxemburgo, Itália, Portugal, Dinamarca, Noruega e Islândia. Portugal, então sob a ditadura de Salazar, foi admitido por razões estratégicas, o que mostra que a aliança não exigia democracia de todos os membros."
+      ],
+      "question": "Por que os Estados Unidos abandonaram o isolacionismo?",
+      "bridge": "Os princípios mostram o compromisso da aliança.",
+      "sourceIds": [
+        "src-wiki-ideologia-doutrina-truman",
+        "src-wiki-conceito-plano-marshall",
+        "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-ideologia-doutrina-truman", "wiki-conceito-plano-marshall"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O artigo 5º requer que os Estados-membros auxiliem qualquer membro sujeito a um ataque armado, com as medidas que cada um julgar necessárias, inclusive o uso da força. É o coração da aliança.",
+        "O princípio da dissuasão sustenta que a certeza de uma resposta conjunta, apoiada no arsenal nuclear americano, desencoraja agressões. A aliança também afirmou valores de democracia, liberdade individual e Estado de direito.",
+        "As decisões são tomadas por consenso, e cada membro mantém soberania sobre suas forças, embora exista uma estrutura militar integrada com comando comum.",
+        "O artigo 4º prevê consultas quando um membro considera ameaçada sua integridade territorial, independência política ou segurança, e foi invocado várias vezes, sobretudo pela Turquia e por países do leste europeu."
+      ],
+      "question": "A dissuasão nuclear manteve a paz ou arriscou a destruição?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": [
+        "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte",
+        "src-wiki-topic-estado-de-direito"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Defesa coletiva é o compromisso de defesa mútua entre aliados. Dissuasão é a estratégia de evitar ataques pela ameaça de resposta. Atlantismo é a defesa da cooperação política e militar entre Estados Unidos, Canadá e Europa.",
+        "Pacto de Varsóvia foi a aliança militar soviética criada em 1955, depois da entrada da Alemanha Ocidental na OTAN. Guarda-chuva nuclear designa a proteção que o arsenal americano oferece aos aliados.",
+        "Expansão para o leste é a entrada de antigos países do bloco soviético na aliança depois de 1991.",
+        "Política de portas abertas designa o princípio, previsto no artigo 10 do tratado, de que outros Estados europeus podem ser convidados a aderir, desde que haja acordo unânime dos membros."
+      ],
+      "question": "O Pacto de Varsóvia foi resposta à OTAN ou o contrário?",
+      "bridge": "A cronologia acompanha a aliança.",
+      "sourceIds": [
+        "src-wiki-topic-pacto-de-varsovia",
+        "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pacto-de-varsovia"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "A Guerra da Coreia, iniciada em 1950, levou a aliança a desenvolver planos militares concretos e um comando integrado. Grécia e Turquia aderiram em 1952, a Alemanha Ocidental em 1955 e a Espanha em 1982.",
+        "Em 1966, a França, sob Charles de Gaulle, retirou suas forças do comando militar integrado, mantendo-se na aliança política, e só voltou plenamente em 2009. Ao longo da Guerra Fria, a OTAN e o Pacto de Varsóvia se enfrentaram sem guerra direta.",
+        "Depois de 1991, a aliança redefiniu sua missão. Interveio na Bósnia e, em 1999, bombardeou a Iugoslávia na guerra do Kosovo, sem autorização do Conselho de Segurança. Depois do 11 de setembro, invocou pela primeira vez o artigo 5º e liderou forças no Afeganistão até 2021.",
+        "A retirada das forças ocidentais do Afeganistão, em 2021, seguida da volta do Talibã ao poder, levou a questionamentos sobre a capacidade da aliança de conduzir operações longas fora da Europa."
+      ],
+      "question": "Por que o artigo 5º foi invocado pela primeira vez em defesa dos Estados Unidos?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": [
+        "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte",
+        "src-wiki-topic-guerra-da-coreia",
+        "src-wiki-topic-ataques-de-11-de-setembro-de-2001"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-guerra-da-coreia",
+            "wiki-topic-ataques-de-11-de-setembro-de-2001"
+          ],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Harry Truman e o secretário de Estado Dean Acheson conduziram a criação da aliança do lado americano; o britânico Ernest Bevin foi seu principal defensor na Europa. O general Dwight Eisenhower foi o primeiro comandante supremo.",
+        "Charles de Gaulle contestou a hegemonia americana e retirou a França do comando integrado. George Kennan, formulador da contenção, criticou mais tarde a expansão da OTAN para o leste como erro estratégico.",
+        "Lorde Ismay, primeiro secretário-geral, teria resumido o propósito da aliança como manter os russos fora, os americanos dentro e os alemães contidos.",
+        "Entre os secretários-gerais mais recentes, o norueguês Jens Stoltenberg conduziu a aliança durante a invasão russa da Ucrânia e a adesão de Finlândia e Suécia."
+      ],
+      "question": "A frase atribuída a Ismay ainda descreve a OTAN?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-harry-s-truman",
+        "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Dean Acheson, Ernest Bevin, Dwight Eisenhower, Charles de Gaulle e George Kennan aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-harry-s-truman"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para defensores, a OTAN garantiu a paz na Europa ocidental, a democracia e a reconciliação franco-alemã, e depois de 1991 consolidou democracias no Leste Europeu. Para críticos de esquerda, foi instrumento de hegemonia americana e de militarização.",
+        "Realistas, como Kennan e John Mearsheimer, argumentaram que a expansão para o leste provocou a Rússia e contribuiu para conflitos posteriores. Defensores da expansão respondem que países soberanos tinham o direito de escolher suas alianças diante de uma Rússia vista como ameaça.",
+        "Há divergência sobre se houve compromissos informais de não expandir a aliança para o leste depois da reunificação alemã, tema disputado entre historiadores e governos.",
+        "Também há debate sobre o equilíbrio interno: países europeus dependem da proteção americana, e governos dos Estados Unidos de diferentes partidos cobraram que os aliados assumissem mais custos de sua própria defesa."
+      ],
+      "question": "A expansão para o leste foi escolha legítima ou provocação?",
+      "bridge": "As experiências mostram os efeitos recentes.",
+      "sourceIds": [
+        "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte",
+        "src-wiki-topic-dissolucao-da-uniao-sovietica"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-dissolucao-da-uniao-sovietica"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "Polônia, Hungria e República Tcheca aderiram em 1999, e os países bálticos, entre outros, em 2004. Para esses países, a entrada na OTAN e na União Europeia simbolizou o retorno ao Ocidente.",
+        "Depois da anexação russa da Crimeia, em 2014, e da invasão da Ucrânia, em 2022, a aliança reforçou suas forças no leste europeu, e Finlândia e Suécia, tradicionalmente neutras, aderiram em 2023 e 2024.",
+        "Também houve tensões internas: governos americanos cobraram dos europeus maiores gastos militares, e líderes de alguns países questionaram o compromisso com a defesa coletiva.",
+        "A Ucrânia não é membro da aliança, mas recebeu apoio militar e financeiro de vários de seus integrantes, e sua possível adesão tornou-se um dos temas mais sensíveis das negociações sobre o fim da guerra."
+      ],
+      "question": "Por que Finlândia e Suécia abandonaram a neutralidade?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": [
+        "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte",
+        "src-wiki-topic-uniao-europeia"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-uniao-europeia"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é sobre a razão de ser da OTAN depois da Guerra Fria: segurança europeia, combate ao terrorismo, contenção da Rússia ou instrumento da política americana.",
+        "O segundo é sobre a legitimidade das intervenções fora do território dos membros, como no Kosovo, sem autorização da ONU, e na Líbia, em 2011, com autorização para proteger civis interpretada de forma ampla.",
+        "O terceiro é sobre a relação com o Sul Global: países da América Latina, da África e da Ásia, inclusive o Brasil, mantêm distância da aliança e defendem soluções negociadas e o papel da ONU.",
+        "Há ainda o debate sobre armas nucleares: a estratégia da aliança depende da dissuasão nuclear, enquanto movimentos pacifistas e alguns governos defendem o desarmamento e criticaram a presença de armas americanas em território europeu."
+      ],
+      "question": "Qual deve ser o papel de uma aliança militar regional no mundo?",
+      "bridge": "O capítulo seguinte liga a OTAN a outras leituras.",
+      "sourceIds": ["src-wiki-topic-organizacao-do-tratado-do-atlantico-norte"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "A OTAN dialoga com a Guerra Fria, a Doutrina Truman e o Plano Marshall, com o Pacto de Varsóvia e a dissolução da União Soviética, com a União Europeia, com o não alinhamento e com o eurasianismo russo, que a vê como ameaça.",
+        "Liga-se também ao debate sobre militarismo e segurança coletiva."
+      ],
+      "question": "Segurança coletiva da OTAN e da Sociedade das Nações: o que muda?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-guerra-fria", "src-wiki-topic-eurasianismo"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-organizacao-do-tratado-do-atlantico-norte"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Histórias da Guerra Fria, como as de John Lewis Gaddis, situam a criação da aliança. Not One Inch, de Mary Elise Sarotte, analisa a disputa sobre a expansão para o leste.",
+        "O texto do Tratado do Atlântico Norte, curto, mostra o compromisso original."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-organizacao-do-tratado-do-atlantico-norte"],
+      "review": null,
+      "gap": "Edições brasileiras de Gaddis e Sarotte aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre a OTAN, a Doutrina Truman, o Plano Marshall, o Pacto de Varsóvia, a Guerra da Coreia, os ataques de 11 de setembro, Harry Truman, a dissolução da União Soviética, a União Europeia e o eurasianismo.",
+        "As avaliações sobre a expansão e as intervenções são apresentadas como debate."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-organizacao-do-tratado-do-atlantico-norte",
+            "src-wiki-ideologia-doutrina-truman",
+            "src-wiki-conceito-plano-marshall",
+            "src-wiki-topic-estado-de-direito",
+            "src-wiki-topic-pacto-de-varsovia",
+            "src-wiki-topic-guerra-da-coreia",
+            "src-wiki-topic-ataques-de-11-de-setembro-de-2001",
+            "src-wiki-topic-harry-s-truman",
+            "src-wiki-topic-dissolucao-da-uniao-sovietica",
+            "src-wiki-topic-uniao-europeia",
+            "src-wiki-topic-guerra-fria",
+            "src-wiki-topic-eurasianismo"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-do-lulismo-ao-impeachment",
+  "slug": "do-lulismo-ao-impeachment",
+  "kind": "historico",
+  "title": "Do lulismo ao impeachment de 2016",
+  "question": "Como o ciclo de governos do PT, iniciado em 2003, terminou no impeachment de Dilma Rousseff em 2016?",
+  "deck": "De Lula a Dilma Rousseff, ao Congresso e ao debate sobre a democracia, seis paradas acompanham a ascensão e a crise dos governos do Partido dos Trabalhadores.",
+  "summary": "O percurso segue os governos de Lula, a eleição de sua sucessora em 2010, a primeira mulher a presidir o país, a crise econômica e política do segundo mandato e o processo de impeachment conduzido pelo Congresso, que afastou Dilma Rousseff em 2016 sob acusação de crime de responsabilidade fiscal, num julgamento cuja legitimidade segue em disputa.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "pending",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Ampliação de paradas e ramos com destinos do ATLAS. Aguarda revisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-fhc",
+      "title": "A alternância presidencial de 2002",
+      "reason": "Recua ao governo anterior para situar a passagem de poder ao PT na Nova República.",
+      "question": "Que indicações uma alternância entre partidos oferece sobre a competição eleitoral?",
+      "destination": {
+        "type": "leitura",
+        "slug": "fernando-henrique-cardoso"
+      },
+      "sourceIds": ["src-li-britannica-lula"]
+    },
+    {
+      "id": "leitura-lula",
+      "title": "Lula: o ciclo petista",
+      "reason": "Retoma os governos de 2003 a 2010, com crescimento, ampliação de programas sociais e a crise do mensalão.",
+      "question": "Que base social e que coalizão sustentaram os governos de Lula?",
+      "destination": {
+        "type": "leitura",
+        "slug": "luiz-inacio-lula-da-silva"
+      },
+      "justification": "Abre pelo início do ciclo.",
+      "sourceIds": ["src-li-britannica-lula"]
+    },
+    {
+      "id": "leitura-dilma",
+      "title": "Dilma Rousseff: da guerrilha à presidência",
+      "reason": "Apresenta a economista que militou em organizações armadas contra a ditadura, foi presa e torturada, tornou-se ministra de Lula e foi eleita em 2010 a primeira presidente do Brasil.",
+      "question": "Que mudanças de política econômica marcaram o governo Dilma?",
+      "destination": {
+        "type": "leitura",
+        "slug": "dilma-rousseff"
+      },
+      "justification": "Mostra a sucessora e o segundo momento do ciclo.",
+      "sourceIds": ["src-li-britannica-dilma"]
+    },
+    {
+      "id": "leitura-congresso",
+      "title": "Congresso Nacional: o julgamento político",
+      "reason": "Situa o papel da Câmara, que autorizou o processo, e do Senado, que julgou e afastou a presidente em agosto de 2016, segundo o rito previsto na Constituição de 1988 para crimes de responsabilidade.",
+      "question": "Que regras constitucionais regem o impeachment no Brasil?",
+      "destination": {
+        "type": "leitura",
+        "slug": "congresso-nacional-do-brasil"
+      },
+      "justification": "Mostra a instituição que conduziu o processo.",
+      "sourceIds": ["src-li-constituicao-1988"]
+    },
+    {
+      "id": "leitura-constituicao",
+      "title": "Regras constitucionais do impedimento",
+      "reason": "Vincula o papel do Congresso às regras constitucionais para acusação e julgamento do presidente.",
+      "question": "Quais atribuições a Constituição distribui entre a Câmara dos Deputados e o Senado no processo de impedimento?",
+      "destination": {
+        "type": "leitura",
+        "slug": "constituicao-brasileira-de-1988"
+      },
+      "sourceIds": ["src-li-constituicao-1988"]
+    },
+    {
+      "id": "leitura-democracia",
+      "title": "Democracia: o debate sobre 2016",
+      "reason": "Fecha com o debate sobre a qualidade da democracia brasileira e as interpretações concorrentes do impeachment, visto por uns como aplicação regular da Constituição e por outros como ruptura.",
+      "question": "Que critérios permitem avaliar se um impeachment respeitou as regras democráticas?",
+      "destination": {
+        "type": "leitura",
+        "slug": "democracia"
+      },
+      "justification": "Mostra a controvérsia sem tomar partido.",
+      "sourceIds": ["src-li-sep-democracy"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-pt",
+      "fromStop": "leitura-lula",
+      "title": "Partido dos Trabalhadores",
+      "reason": "Apresenta o partido fundado em 1980 que governou o país de 2003 a 2016.",
+      "question": "Como o PT mudou depois de chegar ao governo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "partido-dos-trabalhadores"
+      },
+      "convergesAt": "leitura-dilma"
+    },
+    {
+      "id": "ramo-mensalao",
+      "fromStop": "leitura-lula",
+      "title": "Escândalo do mensalão",
+      "reason": "Abre a leitura sobre a crise de 2005 e o julgamento de 2012.",
+      "question": "Que efeitos o mensalão teve sobre a relação entre governo e Congresso?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escandalo-do-mensalao"
+      },
+      "convergesAt": "leitura-congresso"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Reúne o PT, o MDB, o PSDB e os partidos das coalizões do período."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 2003, 2010, 2013, 2014 e 2016."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso aos presidentes e parlamentares citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-li-britannica-lula",
+      "title": "Encyclopædia Britannica — Luiz Inácio Lula da Silva",
+      "url": "https://www.britannica.com/biography/Luiz-Inacio-Lula-da-Silva"
+    },
+    {
+      "id": "src-li-britannica-dilma",
+      "title": "Encyclopædia Britannica — Dilma Rousseff",
+      "url": "https://www.britannica.com/biography/Dilma-Rousseff"
+    },
+    {
+      "id": "src-li-constituicao-1988",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "id": "src-li-sep-democracy",
+      "title": "Tom Christiano e Sameer Bajaj — Democracy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/democracy/"
+    }
+  ]
+}

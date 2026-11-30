@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-aquecimento-global",
+  "slug": "aquecimento-global",
+  "kind": "conceito",
+  "classificationNote": "Leitura preparada na Onda 41 ([conferência de IA]). Aquecimento global, da ciência do efeito estufa aos acordos internacionais e ao Brasil; sem revisão humana.",
+  "title": "Aquecimento global",
+  "kicker": "Crise climática",
+  "summary": "O aquecimento global é o aumento da temperatura média da atmosfera e dos oceanos causado sobretudo pelas emissões humanas de gases de efeito estufa; reconhecido por consenso científico, ele provoca eventos extremos, elevação do mar e perda de ecossistemas e tornou-se um dos grandes temas políticos do século XXI.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 41 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Aquecimento global é o aumento da temperatura média dos oceanos e da atmosfera terrestre causado por emissões de gases que intensificam o efeito estufa. Os principais gases emitidos pela atividade humana são o dióxido de carbono e o metano.",
+        "O aumento de temperatura vem ocorrendo desde meados do século XIX e deverá continuar enquanto as emissões permanecerem elevadas. Entre 1850 e 2021, a temperatura global aumentou em média 1,09 °C.",
+        "O consenso científico afirma que o aquecimento global está acontecendo inequivocamente e que a atividade humana é sua causa principal. O tema tornou-se central para a política, a economia e as relações internacionais.",
+        "Seus efeitos incluem ondas de calor mais frequentes, mudanças no regime de chuvas, secas, elevação do nível do mar, derretimento de geleiras, acidificação dos oceanos e ameaças à biodiversidade, à produção de alimentos e à saúde humana."
+      ],
+      "question": "Por que um aumento de pouco mais de um grau importa tanto?",
+      "bridge": "O capítulo seguinte volta à história da ciência do clima.",
+      "sourceIds": ["src-wiki-topic-aquecimento-global", "src-wiki-topic-mudanca-do-clima"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-mudanca-do-clima"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "No século XIX, cientistas descobriram que certos gases da atmosfera retêm calor. Em 1896, o químico sueco Svante Arrhenius fez o primeiro estudo sobre a sensibilidade climática, estimando quanto a temperatura subiria se a concentração de gás carbônico dobrasse.",
+        "Em 1938, o engenheiro britânico Guy Stewart Callendar associou a elevação das temperaturas às emissões da queima de carvão. Em 1975, a expressão aquecimento global foi cunhada num artigo do geoquímico Wallace Broecker.",
+        "Em 1979, o relatório Charney, da Academia Nacional de Ciências dos Estados Unidos, confirmou o risco de aquecimento significativo. Em 1988, o climatologista James Hansen apresentou seus resultados ao Congresso americano, levando o tema ao debate público."
+      ],
+      "question": "Por que a ciência levou um século para chegar à política?",
+      "bridge": "Os princípios mostram como o clima funciona.",
+      "sourceIds": ["src-wiki-topic-aquecimento-global"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "O efeito estufa é um fenômeno natural: gases como o vapor de água, o gás carbônico e o metano retêm parte do calor que a Terra irradia, mantendo o planeta habitável. O problema é a intensificação desse efeito pelas emissões humanas.",
+        "A queima de combustíveis fósseis, como carvão, petróleo e gás, o desmatamento e a agropecuária são as principais fontes de emissão. O metano é de 20 a 30 vezes mais potente que o gás carbônico para reter calor.",
+        "O sistema climático reage com atraso e com mecanismos de retroalimentação, como o derretimento do gelo, que reduz o reflexo da luz solar, e o descongelamento de solos que liberam mais gases.",
+        "Por isso, mesmo que as emissões parassem hoje, parte do aquecimento continuaria por décadas, e o nível do mar seguiria subindo por séculos, o que torna as decisões atuais especialmente importantes para as gerações futuras."
+      ],
+      "question": "Por que o desmatamento contribui para o aquecimento?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-aquecimento-global", "src-wiki-topic-petroleo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-petroleo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Mitigação é a redução das emissões de gases de efeito estufa. Adaptação é a preparação das sociedades para os impactos inevitáveis. Neutralidade de carbono é o equilíbrio entre emissões e remoções de gases da atmosfera.",
+        "Sensibilidade climática é o aumento de temperatura esperado com a duplicação do gás carbônico na atmosfera. Pontos de inflexão são limites a partir dos quais mudanças no sistema climático se tornam autossustentadas e difíceis de reverter.",
+        "Justiça climática é a perspectiva que destaca que os países e grupos que menos emitiram são frequentemente os mais afetados pelos impactos do aquecimento.",
+        "Orçamento de carbono é a quantidade total de gás carbônico que ainda pode ser emitida para que o aquecimento fique abaixo de determinado limite, conceito usado para calcular a velocidade necessária da transição."
+      ],
+      "question": "Mitigar ou adaptar: qual deve ser a prioridade?",
+      "bridge": "A cronologia acompanha a resposta internacional.",
+      "sourceIds": ["src-wiki-topic-aquecimento-global", "src-wiki-topic-mudanca-do-clima"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em 1988, foi criado o Painel Intergovernamental sobre Mudanças Climáticas, o IPCC, para avaliar a ciência do clima. Na Conferência do Rio, em 1992, foi assinada a Convenção-Quadro das Nações Unidas sobre Mudança do Clima.",
+        "Em 1997, o Protocolo de Quioto estabeleceu metas de redução para países desenvolvidos, mas os Estados Unidos não o ratificaram. Em 2007, o IPCC publicou seu Quarto Relatório e recebeu, com Al Gore, o Nobel da Paz.",
+        "Em 2015, o Acordo de Paris definiu internacionalmente a meta de limitar o aquecimento a bem menos de 2 °C, buscando 1,5 °C, com compromissos nacionais voluntários. Em 2018, o IPCC publicou o relatório especial sobre o aquecimento global de 1,5 °C, mostrando a diferença de impactos entre esse limite e 2 °C.",
+        "Nos anos seguintes, sucessivos recordes de temperatura, ondas de calor, secas e enchentes tornaram os impactos cada vez mais visíveis em várias regiões do mundo."
+      ],
+      "question": "Por que os acordos climáticos avançam tão devagar?",
+      "bridge": "O capítulo seguinte apresenta cientistas e críticos.",
+      "sourceIds": [
+        "src-wiki-topic-aquecimento-global",
+        "src-wiki-topic-organizacao-das-nacoes-unidas"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-organizacao-das-nacoes-unidas"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Svante Arrhenius, Guy Callendar, Charles Keeling, que mediu o aumento do gás carbônico a partir de 1958, Wallace Broecker e James Hansen foram pioneiros da ciência do clima.",
+        "Ativistas como Greta Thunberg, que iniciou greves escolares pelo clima em 2018, mobilizaram jovens no mundo inteiro. Lideranças indígenas da Amazônia destacaram o papel dos povos da floresta na proteção do clima.",
+        "O cientista da computação John Cook publicou em 2010 um guia sobre o ceticismo em relação ao aquecimento global, analisando os argumentos negacionistas. Historiadores da ciência mostraram como empresas de combustíveis fósseis financiaram campanhas para semear dúvida sobre o consenso."
+      ],
+      "question": "Por que tantas pessoas duvidam do consenso científico?",
+      "bridge": "As vertentes mostram as respostas políticas.",
+      "sourceIds": ["src-wiki-topic-aquecimento-global"],
+      "review": null,
+      "gap": "Verbetes dedicados de Svante Arrhenius, James Hansen, Charles Keeling, Greta Thunberg e do IPCC aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Uma vertente defende o crescimento verde: tecnologias limpas, preço sobre o carbono e investimentos permitiriam reduzir emissões sem abandonar o crescimento econômico.",
+        "Mecanismos de mercado, como impostos sobre o carbono e mercados de créditos de emissão, foram adotados por vários países e blocos, como a União Europeia, e são defendidos como forma eficiente de reduzir emissões, embora critiquem seu alcance e seus efeitos sobre os mais pobres.",
+        "Outra, ligada ao ecossocialismo e ao decrescimento, sustenta que o problema está no modelo de produção e consumo capitalista, e que soluções de mercado são insuficientes.",
+        "Há ainda posições que, sem negar o aquecimento, priorizam a adaptação e o desenvolvimento econômico dos países pobres, e correntes negacionistas, rejeitadas pela comunidade científica, que contestam a existência ou a causa humana do fenômeno."
+      ],
+      "question": "O capitalismo pode resolver a crise climática?",
+      "bridge": "As experiências mostram o caso brasileiro.",
+      "sourceIds": ["src-wiki-topic-aquecimento-global", "src-wiki-topic-ecossocialismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-ecossocialismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "No Brasil, a principal fonte de emissões de gases de efeito estufa é a mudança no uso da terra, sobretudo o desmatamento da Amazônia e do Cerrado, seguida da agropecuária. A matriz elétrica, baseada em hidrelétricas, é relativamente limpa.",
+        "O país sediou a Conferência do Rio, em 1992, e reduziu fortemente o desmatamento amazônico entre 2004 e 2012, mas viu as taxas voltarem a subir em anos seguintes, com forte debate político sobre fiscalização e direitos indígenas.",
+        "Eventos extremos, como as enchentes no Rio Grande do Sul em 2024 e secas severas na Amazônia, foram associados por cientistas ao aquecimento global. Em 2025, Belém sediou a COP30, conferência climática das Nações Unidas.",
+        "O agronegócio brasileiro é ao mesmo tempo fonte de emissões e vulnerável às mudanças do clima, que afetam chuvas e safras, o que torna o tema central para a economia do país e para suas negociações internacionais."
+      ],
+      "question": "Proteger a Amazônia é a principal contribuição climática do Brasil?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-mudanca-do-clima", "src-wiki-topic-aquecimento-global"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é sobre responsabilidade: países ricos emitiram a maior parte dos gases acumulados desde a Revolução Industrial, enquanto países emergentes, como China e Índia, são hoje grandes emissores. Quem deve reduzir mais e financiar a transição?",
+        "O segundo trata das soluções: energias renováveis, energia nuclear, captura de carbono, mudança de hábitos de consumo e até geoengenharia dividem cientistas, governos e movimentos.",
+        "Também se discute o papel dos indivíduos e das empresas: mudanças de hábitos de consumo são importantes, mas boa parte das emissões depende de decisões de governos e de grandes empresas sobre energia, transporte e produção.",
+        "O terceiro é científico: há ainda incertezas sobre aspectos regionais, como a causa do menor aquecimento observado na Antártida, e sobre a velocidade de alguns processos, embora não sobre o fenômeno em si."
+      ],
+      "question": "Quem deve pagar a transição energética?",
+      "bridge": "O capítulo seguinte liga o tema a outras leituras.",
+      "sourceIds": ["src-wiki-topic-aquecimento-global", "src-wiki-topic-revolucao-industrial"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-revolucao-industrial"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O aquecimento global dialoga com o meio ambiente e a justiça climática, com o ambientalismo e o ecossocialismo, com a Revolução Industrial e o capitalismo fóssil, com a globalização e com o debate sobre desenvolvimento e desigualdade entre países.",
+        "Liga-se também à ecologia profunda e aos direitos dos povos indígenas."
+      ],
+      "question": "O que os povos indígenas têm a ver com o clima?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-ecologia-profunda", "src-wiki-topic-globalizacao"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-aquecimento-global"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Os relatórios do IPCC, especialmente os sumários para formuladores de políticas, são a principal síntese científica. O guia de John Cook sobre o ceticismo climático, de 2010, responde a argumentos negacionistas.",
+        "Livros de divulgação e de história da ciência, como Mercadores da dúvida, de Naomi Oreskes e Erik Conway, mostram como o consenso foi contestado."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-aquecimento-global"],
+      "review": null,
+      "gap": "Referências completas dos relatórios do IPCC e de Oreskes e Conway aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre aquecimento global, mudança do clima, petróleo, ONU, ecossocialismo, Revolução Industrial, ecologia profunda e globalização.",
+        "Os números de temperatura e as datas seguem as fontes indicadas, e as respostas políticas são apresentadas como debate."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-aquecimento-global",
+            "src-wiki-topic-mudanca-do-clima",
+            "src-wiki-topic-petroleo",
+            "src-wiki-topic-organizacao-das-nacoes-unidas",
+            "src-wiki-topic-ecossocialismo",
+            "src-wiki-topic-revolucao-industrial",
+            "src-wiki-topic-ecologia-profunda",
+            "src-wiki-topic-globalizacao"
+          ]
+        }
+      ]
+    }
+  ]
+}

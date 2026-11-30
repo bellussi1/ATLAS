@@ -3,21 +3,21 @@
   "id": "ideology-page-direitos-civis",
   "slug": "direitos-civis",
   "kind": "conceito",
-  "classificationNote": "Garantias fundamentais de igualdade perante a lei, liberdades públicas e lutas contra discriminação; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Leitura preparada na Onda 30 ([conferência de IA]). Direitos civis como conceito, de Locke ao Pacto de 1966, e as lutas por sua efetivação nos Estados Unidos e no Brasil; sem revisão humana.",
   "title": "Direitos civis",
-  "kicker": "Versão preliminar",
-  "summary": "Direitos civis: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Conceito jurídico e movimento histórico",
+  "summary": "Direitos civis são as liberdades individuais garantidas por lei a todos os cidadãos; sua conquista efetiva, do movimento negro nos Estados Unidos às leis antirracismo no Brasil, mostrou que igualdade escrita e igualdade vivida podem estar muito distantes.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-28"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Leitura preparada para publicação · Onda 30 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,18 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Direitos civis são direitos dados por lei a todos os cidadãos, garantindo as liberdades individuais: igualdade perante a lei, liberdade de expressão, de consciência e de religião, direito de ir e vir, de propriedade, de contratar, de casar e de não ser preso arbitrariamente.",
+        "As leis que garantem esses direitos podem ser escritas ou derivadas do costume; nos Estados Unidos e na maioria dos países da Europa continental, são em sua maior parte escritas.",
+        "A expressão também designa os movimentos que lutaram pela extensão efetiva desses direitos a grupos excluídos, especialmente o movimento negro norte-americano das décadas de 1950 e 1960. Esta leitura percorre os dois sentidos: o conceito e a luta."
+      ],
+      "question": "Um direito existe quando está escrito na lei ou quando pode ser exercido?",
+      "bridge": "O capítulo seguinte volta às origens filosóficas do conceito.",
+      "sourceIds": ["src-wiki-topic-direitos-civis"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,110 +50,199 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No século XVII, John Locke argumentou que os direitos naturais à vida, à liberdade e à propriedade deveriam ser convertidos em direitos civis e protegidos pelo Estado soberano como parte do contrato social. A ideia inspirou as revoluções inglesa, americana e francesa.",
+        "As declarações de direitos do fim do século XVIII proclamaram liberdades universais, mas conviveram com a escravidão, com a exclusão das mulheres e com o voto restrito aos proprietários. A distância entre o princípio e sua aplicação marcou toda a história dos direitos civis.",
+        "Em 1849, Henry David Thoreau publicou A desobediência civil, defendendo a recusa a cumprir leis injustas, texto que mais tarde inspirou Gandhi e o movimento negro norte-americano."
+      ],
+      "question": "Por que declarações universais conviveram tanto tempo com exclusões?",
+      "bridge": "Os princípios mostram como o conceito foi sistematizado.",
+      "sourceIds": [
+        "src-wiki-topic-direitos-civis",
+        "src-wiki-topic-john-locke",
+        "src-wiki-topic-a-desobediencia-civil"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-john-locke", "wiki-topic-a-desobediencia-civil"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "O princípio central é a igualdade perante a lei: ninguém pode ser privado de direitos por raça, sexo, religião ou origem. O segundo é a proteção contra o arbítrio do Estado, com garantias como habeas corpus e devido processo legal.",
+        "Esses princípios supõem um Judiciário independente capaz de garanti-los: sem tribunais acessíveis e decisões cumpridas, direitos civis tornam-se promessas sem efeito, como mostra a experiência de regimes autoritários que mantiveram constituições liberais no papel.",
+        "Em 1950, o sociólogo britânico T. H. Marshall distinguiu três dimensões da cidadania: direitos civis, conquistados primeiro, direitos políticos e direitos sociais. Seu esquema tornou-se referência para comparar trajetórias nacionais.",
+        "Os direitos civis também têm dimensão horizontal: proíbem discriminação não apenas pelo Estado, mas também por empregadores, escolas, comércios e serviços abertos ao público."
+      ],
+      "question": "A ordem civil, política e social de Marshall vale para todos os países?",
+      "bridge": "O capítulo seguinte define os conceitos usados no debate.",
+      "sourceIds": ["src-wiki-topic-direitos-civis", "src-wiki-topic-cidadania"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-cidadania"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Direitos civis distinguem-se das liberdades civis, que limitam o poder do Estado sobre o indivíduo, embora os termos sejam frequentemente usados como sinônimos. Distinguem-se também dos direitos políticos, como votar e ser votado, e dos sociais, como saúde e educação.",
+        "Igual proteção das leis, cláusula da Décima Quarta Emenda norte-americana, de 1868, foi o fundamento jurídico das principais vitórias judiciais do movimento negro no século XX e se tornou referência para tribunais de outros países.",
+        "Segregação é a separação legal ou de fato de grupos em espaços e serviços distintos. Desobediência civil é a violação pública e não violenta de uma lei considerada injusta, aceitando suas consequências. Ação afirmativa é a política que reserva oportunidades a grupos historicamente discriminados.",
+        "O Pacto Internacional sobre Direitos Civis e Políticos, adotado pela ONU em 16 de dezembro de 1966, transformou essas garantias em obrigações jurídicas dos Estados."
+      ],
+      "question": "Ações afirmativas ampliam ou contrariam o princípio da igualdade?",
+      "bridge": "A cronologia acompanha as principais lutas.",
+      "sourceIds": [
+        "src-wiki-topic-direitos-civis",
+        "src-primary-acervo-pidcp",
+        "src-wiki-topic-liberdade-de-expressao"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["work-pacto-internacional-direitos-civis-politicos"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Nos Estados Unidos, a Guerra Civil, cujas origens estavam ligadas ao desejo dos estados do Sul de preservar a escravidão, terminou em 1865. As emendas da Reconstrução aboliram a escravidão, garantiram igual proteção das leis e proibiram negar o voto por raça.",
+        "Com o fim da Reconstrução, os estados do Sul impuseram as leis Jim Crow, e a Suprema Corte aceitou em 1896 a doutrina de separados, mas iguais. Só em 1954, no caso Brown contra o Conselho de Educação, a corte declarou inconstitucional a segregação nas escolas públicas.",
+        "Testes de alfabetização, impostos de votação e a violência de grupos como a Ku Klux Klan afastaram os negros das urnas no Sul durante décadas, enquanto linchamentos ficavam impunes.",
+        "O boicote aos ônibus de Montgomery, iniciado em 1955 após a prisão de Rosa Parks, a Marcha sobre Washington de 1963 e a marcha de Selma levaram à Lei dos Direitos Civis de 1964 e à Lei do Direito de Voto de 1965."
+      ],
+      "question": "Por que foram necessários cem anos entre a abolição e a lei de 1964?",
+      "bridge": "O capítulo seguinte apresenta as principais lideranças.",
+      "sourceIds": ["src-wiki-topic-guerra-civil-americana", "src-wiki-topic-direitos-civis"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerra-civil-americana"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Martin Luther King Jr., pastor batista, tornou-se a principal liderança do movimento com a estratégia de desobediência civil não violenta inspirada em Thoreau e em Gandhi. Em 1963, discursou na Marcha sobre Washington e, em 1968, foi assassinado em Memphis.",
+        "Rosa Parks, militante da associação nacional pelo progresso das pessoas de cor, recusou-se a ceder seu lugar no ônibus a um passageiro branco e virou símbolo do boicote de Montgomery. Malcolm X criticou a integração como meta e defendeu autodefesa e orgulho negro, ideias retomadas pelo movimento Black Power.",
+        "Mahatma Gandhi, que formulou a resistência não violenta na África do Sul e na Índia, foi referência direta para o movimento norte-americano."
+      ],
+      "question": "Não violência e autodefesa foram estratégias opostas ou complementares?",
+      "bridge": "As vertentes mostram como o conceito se expandiu.",
+      "sourceIds": ["src-wiki-topic-mahatma-gandhi", "src-wiki-topic-a-desobediencia-civil"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Verbetes dedicados de Martin Luther King Jr., Rosa Parks e Malcolm X aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-mahatma-gandhi"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "O modelo do movimento negro foi adotado por outras lutas: o feminismo da segunda onda reivindicou igualdade no trabalho e na família; movimentos de pessoas com deficiência, de povos indígenas e de homossexuais passaram a falar a linguagem dos direitos civis.",
+        "Na política internacional, o Pacto de 1966 e a Declaração Universal dos Direitos Humanos deram dimensão global ao conceito. Na Irlanda do Norte, um movimento pelos direitos civis da minoria católica, no fim dos anos 1960, inspirou-se diretamente no exemplo norte-americano.",
+        "Correntes liberais enfatizam a igualdade formal perante a lei; correntes igualitárias argumentam que ela é insuficiente sem políticas de reparação das desigualdades acumuladas."
+      ],
+      "question": "Igualdade formal basta para corrigir discriminações históricas?",
+      "bridge": "As experiências brasileiras ajudam a responder.",
+      "sourceIds": [
+        "src-wiki-topic-feminismo",
+        "src-wiki-topic-declaracao-universal-dos-direitos-humanos"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-declaracao-universal-dos-direitos-humanos"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No Brasil não houve segregação legal depois da abolição, mas a ausência de lei explícita conviveu com exclusão de fato. A Lei Afonso Arinos, de 1951, foi a primeira a tratar a discriminação racial como contravenção penal.",
+        "Movimentos como a Frente Negra Brasileira, nos anos 1930, e o Teatro Experimental do Negro, fundado por Abdias do Nascimento em 1944, denunciaram essa exclusão e reivindicaram cidadania plena para a população negra.",
+        "Durante a ditadura militar, o Ato Institucional nº 5, de 1968, suspendeu o habeas corpus para crimes políticos, exemplo de como direitos civis podem ser revogados por regimes autoritários.",
+        "A Constituição de 1988 tornou o racismo crime inafiançável e imprescritível e ampliou garantias individuais, e a Lei Caó, de 1989, definiu os crimes de preconceito de raça ou de cor. O historiador José Murilo de Carvalho observou que, no Brasil, a ordem de Marshall se inverteu: direitos sociais vieram antes dos civis e políticos."
+      ],
+      "question": "O que significa para a cidadania brasileira ter recebido direitos sociais antes dos civis?",
+      "bridge": "O capítulo de debates organiza as controvérsias atuais.",
+      "sourceIds": [
+        "src-wiki-topic-ditadura-militar-brasileira",
+        "src-wiki-topic-constituicao-brasileira-de-1988",
+        "src-wiki-topic-cidadania"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -158,46 +251,73 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate é sobre os limites das liberdades: até onde vai a liberdade de expressão diante do discurso de ódio, e até onde a liberdade de religião permite recusar serviços a determinados grupos.",
+        "Nos Estados Unidos, a Suprema Corte tende a proteger amplamente a expressão; na Alemanha e no Brasil, a legislação admite punir manifestações racistas, diferença que revela tradições jurídicas distintas sobre o mesmo direito.",
+        "O segundo é sobre as ações afirmativas, como cotas raciais em universidades: defensores as veem como meio de tornar real a igualdade; críticos, como discriminação às avessas. Tribunais de diferentes países chegaram a conclusões opostas.",
+        "O terceiro é sobre a efetividade: abordagens policiais, encarceramento e acesso à justiça seguem marcados por desigualdades raciais e de classe, o que leva movimentos contemporâneos a falar de uma luta por direitos civis ainda inacabada."
+      ],
+      "question": "Como equilibrar liberdade de expressão e proteção contra discriminação?",
+      "bridge": "O capítulo seguinte liga o tema a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-liberdade-de-expressao",
+        "src-wiki-topic-direitos-humanos",
+        "src-wiki-topic-racismo"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-racismo"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Os direitos civis dialogam com os direitos humanos, com o liberalismo clássico de Locke, com a história da escravidão e da abolição, com o apartheid e com o feminismo.",
+        "No Brasil, conectam-se ao quilombismo e ao pensamento negro, à ditadura militar, que suspendeu garantias, e à Constituição de 1988, que as restaurou e ampliou."
+      ],
+      "question": "Por que a Constituição de 1988 é chamada de Constituição Cidadã?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-quilombismo", "src-wiki-topic-constituicao-brasileira-de-1988"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-direitos-civis"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
+      "minutes": 2,
+      "narrative": [
+        "A Carta da prisão de Birmingham, de Martin Luther King Jr., escrita em 1963, é a melhor síntese da filosofia da desobediência civil do movimento. A desobediência civil, de Thoreau, mostra suas raízes.",
+        "Para o Brasil, Cidadania no Brasil: o longo caminho, de José Murilo de Carvalho, aplica e discute o esquema de Marshall."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": ["src-wiki-topic-a-desobediencia-civil", "src-wiki-topic-cidadania"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Edições brasileiras de King e Marshall aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -206,19 +326,38 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre direitos civis, John Locke, A desobediência civil, cidadania, Guerra Civil Americana, Mahatma Gandhi, o Pacto Internacional sobre Direitos Civis e Políticos e a Constituição de 1988.",
+        "Posições sobre ações afirmativas e limites das liberdades são apresentadas como debate, atribuídas a seus defensores."
+      ],
       "question": null,
       "bridge": null,
       "sourceIds": [],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-direitos-civis"]
+          "sourceIds": [
+            "src-wiki-topic-direitos-civis",
+            "src-wiki-topic-john-locke",
+            "src-wiki-topic-a-desobediencia-civil",
+            "src-wiki-topic-cidadania",
+            "src-primary-acervo-pidcp",
+            "src-wiki-topic-liberdade-de-expressao",
+            "src-wiki-topic-guerra-civil-americana",
+            "src-wiki-topic-mahatma-gandhi",
+            "src-wiki-topic-feminismo",
+            "src-wiki-topic-declaracao-universal-dos-direitos-humanos",
+            "src-wiki-topic-ditadura-militar-brasileira",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-direitos-humanos",
+            "src-wiki-topic-racismo",
+            "src-wiki-topic-quilombismo"
+          ]
         }
       ]
     }

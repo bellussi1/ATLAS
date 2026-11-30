@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-escravidao-e-guerra-nas-americas",
+  "slug": "escravidao-e-guerra-nas-americas",
+  "kind": "historico",
+  "title": "Escravidão e guerra nas Américas do século XIX",
+  "question": "Que papel as guerras dos anos 1860 tiveram no fim da escravidão nos Estados Unidos e no Brasil, e por que a liberdade não trouxe igualdade?",
+  "deck": "Da Guerra Civil Americana à Guerra do Paraguai, à abolição brasileira e às lutas por direitos civis do século XX, seis paradas comparam escravidão, guerra e cidadania nas duas maiores sociedades escravistas das Américas.",
+  "summary": "O percurso põe lado a lado as duas maiores sociedades escravistas das Américas na mesma década: nos Estados Unidos, a guerra de 1861 a 1865 levou à abolição pela Décima Terceira Emenda; no Brasil, a Guerra do Paraguai, de 1864 a 1870, precedeu leis graduais e a abolição de 1888. Termina nas lutas do século XX contra a segregação e a desigualdade que se seguiram.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "parada-escravatura",
+      "title": "A escravidão como ponto de partida",
+      "reason": "Apresenta a instituição em torno da qual giram os conflitos e as medidas de emancipação examinados no percurso.",
+      "question": "Que diferença faz distinguir trabalho compulsório, tráfico e propriedade sobre pessoas antes de comparar as guerras?",
+      "destination": {
+        "type": "verbete",
+        "slug": "escravatura"
+      },
+      "sourceIds": [
+        "src-esc-13th"
+      ]
+    },
+    {
+      "id": "leitura-guerra-civil-americana",
+      "title": "Guerra Civil Americana: a guerra que aboliu a escravidão",
+      "reason": "Acompanha a guerra de 1861 a 1865, provocada pela defesa da escravidão pelos estados do Sul, a Proclamação de Emancipação de 1863, a Décima Terceira Emenda de 1865 e a Reconstrução interrompida, que abriu caminho a um século de segregação.",
+      "question": "Por que a vitória da União aboliu a escravidão sem garantir igualdade aos libertos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-civil-americana"
+      },
+      "justification": "Abre pelo caso em que a abolição resultou diretamente de uma guerra.",
+      "contextEntityId": "wiki-topic-guerra-civil-americana",
+      "sourceIds": [
+        "src-esc-britannica-civil-war",
+        "src-esc-emancipation",
+        "src-esc-13th"
+      ]
+    },
+    {
+      "id": "leitura-guerra-do-paraguai",
+      "title": "Guerra do Paraguai: o Império escravista em guerra",
+      "reason": "Examina o conflito de 1864 a 1870 entre o Paraguai e a Tríplice Aliança de Brasil, Argentina e Uruguai, que provocou colapso demográfico no Paraguai e expôs no Brasil a contradição de um exército formado em parte por escravizados e libertos.",
+      "question": "Como a guerra contribuiu para o desgaste da escravidão e da monarquia no Brasil?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-do-paraguai"
+      },
+      "justification": "Segundo caso: guerra que não aboliu a escravidão, mas acelerou sua crise.",
+      "contextEntityId": "wiki-topic-guerra-do-paraguai",
+      "sourceIds": [
+        "src-esc-britannica-triple-alliance"
+      ]
+    },
+    {
+      "id": "leitura-escravidao-e-abolicao",
+      "title": "Escravidão e abolição no Brasil",
+      "reason": "Retoma as leis graduais, como a do Ventre Livre de 1871, a campanha abolicionista e a Lei Áurea de 1888, que extinguiu a escravidão sem políticas de integração dos libertos.",
+      "question": "Por que o Brasil foi o último país das Américas a abolir a escravidão?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escravidao-e-abolicao"
+      },
+      "justification": "Completa o caso brasileiro com a abolição gradual e tardia.",
+      "sourceIds": [
+        "src-esc-ventre-livre",
+        "src-esc-lei-aurea"
+      ]
+    },
+    {
+      "id": "parada-cidadania",
+      "title": "Da emancipação ao exercício da cidadania",
+      "reason": "Distingue a supressão do estatuto jurídico da escravidão da disputa subsequente por direitos civis.",
+      "question": "Que direitos precisam ser defendidos mesmo depois de abolida a escravidão?",
+      "destination": {
+        "type": "verbete",
+        "slug": "cidadania"
+      },
+      "sourceIds": [
+        "src-esc-13th",
+        "src-esc-civil-rights-act"
+      ]
+    },
+    {
+      "id": "leitura-direitos-civis",
+      "title": "Direitos civis: a segunda luta pela igualdade",
+      "reason": "Mostra como, quase um século depois das abolições, movimentos negros nos Estados Unidos e no Brasil voltaram a reivindicar igualdade jurídica e efetiva, com a Lei dos Direitos Civis de 1964 nos Estados Unidos e as leis antirracismo no Brasil.",
+      "question": "O que as lutas por direitos civis revelam sobre os limites das abolições do século XIX?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-civis"
+      },
+      "justification": "Fecha o percurso com as consequências de longo prazo das abolições.",
+      "contextEntityId": "wiki-topic-direitos-civis",
+      "sourceIds": [
+        "src-esc-civil-rights-act"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-nabuco",
+      "fromStop": "leitura-escravidao-e-abolicao",
+      "title": "Joaquim Nabuco",
+      "reason": "Acompanha o político e escritor pernambucano cujo livro O Abolicionismo (1883) defendeu que a abolição viesse acompanhada de reformas sociais.",
+      "question": "Que programa Nabuco propunha para depois da abolição e por que ele não foi adotado?",
+      "destination": {
+        "type": "verbete",
+        "slug": "joaquim-nabuco"
+      },
+      "convergesAt": "leitura-direitos-civis"
+    },
+    {
+      "id": "ramo-imperio-do-brasil",
+      "fromStop": "leitura-escravidao-e-abolicao",
+      "title": "O Império e a sociedade escravista",
+      "reason": "Volta à formação do Estado imperial para situar o alcance das mudanças jurídicas antes de passar ao caso dos Estados Unidos.",
+      "question": "O que muda quando uma sociedade construída sobre escravidão extingue juridicamente essa instituição?",
+      "destination": {
+        "type": "leitura",
+        "slug": "imperio-do-brasil"
+      },
+      "convergesAt": "leitura-direitos-civis"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo as duas guerras, as leis de emancipação e a abolição de 1888."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne governantes, abolicionistas e lideranças dos direitos civis."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "paises"
+      },
+      "reason": "Dá acesso aos registros de Estados Unidos, Brasil, Paraguai, Argentina e Uruguai."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-esc-britannica-civil-war",
+      "title": "Encyclopædia Britannica — American Civil War",
+      "url": "https://www.britannica.com/event/American-Civil-War"
+    },
+    {
+      "id": "src-esc-emancipation",
+      "title": "National Archives (EUA) — Emancipation Proclamation (1863)",
+      "url": "https://www.archives.gov/milestone-documents/emancipation-proclamation"
+    },
+    {
+      "id": "src-esc-13th",
+      "title": "National Archives (EUA) — 13th Amendment to the U.S. Constitution: Abolition of Slavery (1865)",
+      "url": "https://www.archives.gov/milestone-documents/13th-amendment"
+    },
+    {
+      "id": "src-esc-britannica-triple-alliance",
+      "title": "Encyclopædia Britannica — War of the Triple Alliance",
+      "url": "https://www.britannica.com/event/War-of-the-Triple-Alliance"
+    },
+    {
+      "id": "src-esc-ventre-livre",
+      "title": "Império do Brasil — Lei nº 2.040, de 28 de setembro de 1871 (Lei do Ventre Livre)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim2040.htm"
+    },
+    {
+      "id": "src-esc-lei-aurea",
+      "title": "Império do Brasil — Lei nº 3.353, de 13 de maio de 1888 (Lei Áurea)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/lim/lim3353.htm"
+    },
+    {
+      "id": "src-esc-civil-rights-act",
+      "title": "National Archives (EUA) — Civil Rights Act (1964)",
+      "url": "https://www.archives.gov/milestone-documents/civil-rights-act"
+    }
+  ]
+}

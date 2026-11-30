@@ -5,10 +5,10 @@
   "slug": "meio-ambiente-crise-climatica-e-justica",
   "itineraryId": "itinerary-meio-ambiente-crise-climatica-e-justica",
   "sourceLocale": "pt-BR",
-  "sourceVersion": "1.0.0",
-  "sourceDigest": "b95f8968e94150257a2ef32107b04903b4805d25d817848ae619e3fe30aa3b50",
-  "preparedBy": "Ollama Hy-MT2-7B:Q4_K_M (IA)",
-  "preparedAt": "2026-11-25",
+  "sourceVersion": "1.0.1",
+  "sourceDigest": "f381f7efd6f4d77a8d72769ca8493b7e304d3546803290a7fd5097d2f356650e",
+  "preparedBy": "Conferência editorial assistida por IA",
+  "preparedAt": "2026-11-29",
   "text": {
     "title": "Environment, climate crisis, and socioenvironmental justice",
     "question": "How does modern political thought respond to the ecological limits of growth and the inequalities of the global climate crisis?",
@@ -42,6 +42,13 @@
         "reason": "In the Global South and Latin America, thinkers such as Joan Martínez Alier and Ailton Krenak show that rural populations, riverine communities, and indigenous peoples defend their territories against extractivism and bear the uneven costs of environmental degradation.",
         "question": "Who bears the immediate costs of the ecological crisis, and what knowledge provides alternatives to developmentalism?",
         "justification": "It integrates distributive justice, Brazilian territorial conflicts, and criticism of conventional development."
+      },
+      {
+        "id": "justica-do-acordo-de-paris",
+        "title": "The Paris Agreement: who can do more?",
+        "reason": "Revisits climate governance through differences in national responsibilities, capacities, and resources for dealing with climate impacts.",
+        "question": "How should the costs of mitigation and adaptation be shared among countries with different capacities?",
+        "justification": "Applies debates about environmental justice to the design of an international agreement."
       },
       {
         "id": "grafo-ecologia-politica",
@@ -80,9 +87,9 @@
   "review": {
     "status": "approved",
     "method": "assistant",
-    "reviewer": "Ollama Hy-MT2-7B (IA)",
-    "reviewedAt": "2026-11-25",
-    "reference": "ATLAS-TR-2026-11-25-EN-ITIN-W1",
-    "note": "Tradução assistida por IA (Hy-MT2-7B:Q4_K_M) [conferência de IA]: glossário canônico, estrutura, datas e vínculos conferidos automaticamente. Sem revisão humana registrada."
+    "reviewer": "AI assistant",
+    "reviewedAt": "2026-11-29",
+    "reference": "itineraries-2026-11-29 batch",
+    "note": "[conferência de IA] Tradução assistida por IA, alinhada à estrutura; sem revisão humana."
   }
 }

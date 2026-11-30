@@ -3,16 +3,20 @@
   "id": "ideology-page-falangismo",
   "slug": "falangismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 31 ([conferência de IA]). Falange Espanhola, da fundação em 1933 ao partido único franquista e à dissolução em 1977; sem revisão humana.",
   "title": "Falangismo",
-  "kicker": "Ideologia política",
-  "summary": "O Falangismo é a ideologia política da Falange Española de las JONS, depois Falange Española Tradicionalista y de las Juntas de Ofensiva Nacional Sindicalista, e de seus derivados em outros países. Em sua forma original é amplamente considerado fascista. Sob Francisco Franco, muitos elementos radicais foram diluídos, e a ideologia tornou-se autoritária e conservadora ligada à Espanha franquista. O texto destaca a ênfase católica, a defesa de autoridade e hierarquia, o anticapitalismo original, o antiliberalismo e a alegada terceira posição.",
+  "kicker": "Fascismo espanhol",
+  "summary": "Fundado por José Antonio Primo de Rivera em 1933, o falangismo foi a versão espanhola do fascismo; absorvido por Franco como partido único durante e depois da Guerra Civil, perdeu o radicalismo original e terminou como burocracia de um regime católico e conservador.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 31 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O Falangismo é a ideologia política da Falange Española de las JONS, depois Falange Española Tradicionalista y de las Juntas de Ofensiva Nacional Sindicalista, e de seus derivados em outros países. Em sua forma original é amplamente considerado fascista. Sob Francisco Franco, muitos elementos radicais foram diluídos, e a ideologia tornou-se autoritária e conservadora ligada à Espanha franquista. O texto destaca a ênfase católica, a defesa de autoridade e hierarquia, o anticapitalismo original, o antiliberalismo e a alegada terceira posição."
+        "Falangismo é a ideologia da Falange Espanhola, movimento político fundado em 1933. O falangismo é amplamente considerado uma ideologia fascista em sua forma original: defendia um Estado nacional autoritário, sindicalista e imperial, mobilização de massas, milícia e culto à juventude e à violência redentora.",
+        "O movimento declarava não ser de esquerda nem de direita, mas fontes acadêmicas o situam na direita política. Sua retórica incluía críticas ao capitalismo financeiro e propostas de reforma agrária, ao lado do anticomunismo e da exaltação do catolicismo como essência nacional.",
+        "Durante a Guerra Civil Espanhola, a Falange foi incorporada por Francisco Franco ao partido único do regime. Sob Franco, abandonou suas tendências anticapitalistas originais e declarou a ideologia totalmente compatível com o capitalismo."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "O que sobra de um movimento revolucionário quando ele vira partido oficial de uma ditadura conservadora?",
+      "bridge": "O capítulo seguinte volta à Espanha da Segunda República.",
       "sourceIds": ["src-wiki-topic-falangismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,43 +45,78 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo trata da origem desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A Segunda República Espanhola, proclamada em 1931, abriu um período de reformas agrárias, laicas e regionais e de intensa polarização entre esquerda e direita. Franco, conservador e monarquista, lamentou a abolição da monarquia e o estabelecimento da república.",
+        "Em outubro de 1933, José Antonio Primo de Rivera, filho do general que governara a Espanha como ditador entre 1923 e 1930, fundou a Falange Espanhola. Em 1934, ela se uniu às Juntas de Ofensiva Nacional-Sindicalista, de Ramiro Ledesma Ramos e Onésimo Redondo, formando a FE de las JONS.",
+        "O movimento teve votação pequena nas eleições de 1936, vencidas pela Frente Popular, mas cresceu rapidamente depois delas, em meio a confrontos de rua com a esquerda.",
+        "Muitos de seus novos militantes vinham de setores da juventude católica e conservadora frustrados com a derrota eleitoral da direita, e a organização passou a participar de atentados e confrontos armados que aprofundaram o clima de violência às vésperas da guerra."
+      ],
+      "question": "Por que a Falange cresceu justamente depois de perder as eleições?",
+      "bridge": "Os princípios mostram o programa do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-francisco-franco",
+        "src-wiki-topic-falangismo",
+        "src-wiki-topic-guerra-civil-espanhola"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-francisco-franco"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo descreve as ideias centrais desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O programa falangista, conhecido como os 26 pontos, defendia a unidade da Espanha contra os separatismos regionais, um Estado totalitário a serviço da pátria, a supressão dos partidos políticos e a organização da economia em sindicatos verticais que reuniriam patrões e trabalhadores.",
+        "Defendia também uma vocação imperial espanhola, a nacionalização dos bancos, a reforma agrária e a valorização do catolicismo como parte da identidade nacional, ainda que separado do Estado em sua formulação original.",
+        "A violência era apresentada como instrumento legítimo: José Antonio falava da dialética dos punhos e das pistolas diante de ofensas à justiça e à pátria."
+      ],
+      "question": "Como um programa anticapitalista se tornou compatível com o capitalismo sob Franco?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-falangismo", "src-wiki-topic-corporativismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-corporativismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Falangism, Falange Española de las JONS, Falange."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-falangismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Nacional-sindicalismo é o nome da doutrina econômica falangista, baseada em sindicatos únicos por ramo de produção controlados pelo Estado. Sindicato vertical é a organização que reúne empregadores e empregados sob a mesma estrutura hierárquica, em oposição aos sindicatos horizontais de classe.",
+        "Movimento Nacional foi o nome dado ao conjunto de instituições políticas do franquismo, incluindo o partido único. Camisas azuis eram os uniformes dos falangistas, e o jugo e as flechas, emblema dos Reis Católicos, tornaram-se seu símbolo.",
+        "Fascismo é o regime de partido único, culto ao líder e mobilização de massas criado por Mussolini, e totalitarismo é o regime que pretende controlar todas as esferas da vida."
+      ],
+      "question": "O franquismo foi totalitário ou autoritário?",
+      "bridge": "A cronologia mostra a trajetória do movimento.",
+      "sourceIds": [
+        "src-wiki-topic-falangismo",
+        "src-wiki-topic-fascismo",
+        "src-wiki-topic-totalitarismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
@@ -93,15 +134,22 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Sob Franco, a Falange abandonou suas tendências anticapitalistas originais e declarou a ideologia totalmente compatível com o capitalismo."
+        "Em 17 de julho de 1936, o fracasso parcial de um golpe militar contra o governo eleito da Segunda República deu início à Guerra Civil Espanhola. A rebelião teve apoio aéreo e militar da Alemanha nazista e da Itália fascista. Em 1º de outubro de 1936, Franco foi proclamado generalíssimo e chefe de Estado em Burgos.",
+        "José Antonio, preso pela República desde antes da guerra, foi julgado e fuzilado em Alicante em novembro de 1936. Em abril de 1937, Franco decretou a unificação da Falange com os carlistas em um partido único, a Falange Espanhola Tradicionalista e das JONS, sob sua chefia.",
+        "A guerra terminou em 1º de abril de 1939 com a vitória nacionalista. Na Segunda Guerra Mundial, a Espanha não entrou oficialmente no conflito, mas enviou à frente soviética a Divisão Azul, formada em grande parte por voluntários falangistas. Depois de 1945, o peso da Falange no regime diminuiu, e a morte de Franco, em 20 de novembro de 1975, abriu a transição democrática; o Movimento Nacional foi dissolvido em 1977."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-falangismo"],
-      "gap": "Há contexto histórico, mas nenhuma data verificada para montar a cronologia.",
-      "coverage": "partial",
+      "question": "Por que Franco precisou da Falange e depois a domesticou?",
+      "bridge": "O capítulo seguinte apresenta os principais personagens.",
+      "sourceIds": [
+        "src-wiki-topic-falangismo",
+        "src-wiki-topic-guerra-civil-espanhola",
+        "src-wiki-topic-francisco-franco",
+        "src-wiki-topic-segunda-guerra-mundial"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
       "blocks": [
         {
@@ -121,6 +169,12 @@
               "classification": "alegação empírica"
             }
           ]
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerra-civil-espanhola"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -129,43 +183,70 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "José Antonio Primo de Rivera foi o fundador e principal doutrinador; morto aos 33 anos, tornou-se mártir oficial do regime, com seu nome inscrito em igrejas e praças de toda a Espanha. Ramiro Ledesma Ramos formulou o nacional-sindicalismo com influência mais direta do fascismo italiano.",
+        "Francisco Franco, nascido em Ferrol em 1892, não era falangista de origem, mas soube usar o partido como instrumento de mobilização e de controle, equilibrando-o com militares, monarquistas, carlistas e a Igreja.",
+        "Dentro do regime, falangistas como Manuel Hedilla, que resistiu à unificação e foi condenado, e Dionisio Ridruejo, que rompeu com Franco, representaram a frustração dos camisas-velhas diante da domesticação do movimento."
+      ],
+      "question": "O que José Antonio pensaria do regime que o transformou em mártir?",
+      "bridge": "As vertentes mostram as divisões internas.",
+      "sourceIds": ["src-wiki-topic-francisco-franco", "src-wiki-topic-falangismo"],
+      "gap": "Verbetes dedicados de José Antonio Primo de Rivera, Ramiro Ledesma Ramos, Manuel Hedilla e Dionisio Ridruejo aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-francisco-franco"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "A Falange original, ou dos camisas-velhas, defendia uma revolução nacional-sindicalista. A Falange franquista, depois de 1937, tornou-se partido do Estado, encarregado de sindicatos, juventude, organização feminina e propaganda.",
+        "O carlismo, outra força tradicionalista espanhola, foi fundido à Falange em 1937, mas manteve identidade própria, monarquista e católica, e muitas vezes conflitou com os falangistas.",
+        "Fora da Espanha, movimentos inspirados na Falange surgiram na América Latina, como a Falange Socialista Boliviana, fundada em 1937. No Líbano, um partido de nome semelhante, a Falange Libanesa, teve trajetória própria. Na Espanha democrática, pequenos grupos falangistas sobreviveram com votação residual."
+      ],
+      "question": "O que distinguia falangistas e carlistas dentro do mesmo partido?",
+      "bridge": "As experiências mostram o funcionamento do regime.",
+      "sourceIds": ["src-wiki-topic-carlismo", "src-wiki-topic-falangismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-carlismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O regime franquista combinou repressão brutal com, nas décadas finais, prosperidade econômica. Na guerra e no pós-guerra, execuções, prisões e campos de trabalho atingiram republicanos, sindicalistas e nacionalistas regionais; o número de mortes do chamado Terror Branco é estimado pelos historiadores em faixas diferentes.",
+        "A Falange administrou os sindicatos verticais, a Seção Feminina, que difundiu um modelo tradicional de mulher, e organizações de juventude. Nos anos 1950, o regime aproximou-se dos Estados Unidos, e a partir de 1957 ministros tecnocratas ligados ao catolicismo conservador assumiram a economia, reduzindo ainda mais a influência falangista.",
+        "O Foro do Trabalho, de 1938, inspirado na Carta del Lavoro italiana, definiu as bases da organização econômica do regime, proibindo greves e sindicatos livres e atribuindo ao Estado a arbitragem entre capital e trabalho.",
+        "As consequências da guerra foram excepcionalmente dramáticas e duradouras, demográficas, materiais, intelectuais e políticas, e centenas de milhares de espanhóis partiram para o exílio."
+      ],
+      "question": "Como um regime nascido de uma guerra civil durou quase quarenta anos?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-francisco-franco", "src-wiki-topic-guerra-civil-espanhola"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -174,64 +255,63 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O Falangismo se declarava nem de esquerda nem de direita, mas fontes acadêmicas o colocam na direita política."
+        "Historiadores discutem se o franquismo foi um regime fascista, dado o papel da Falange, ou uma ditadura militar, católica e conservadora que usou o fascismo apenas como instrumento. A maioria vê uma fase mais fascista até 1945 e uma progressiva desfascistização depois.",
+        "A comparação com a Itália e a Alemanha mostra diferenças importantes: na Espanha, a Igreja e o Exército mantiveram poder próprio, e o partido nunca controlou o Estado da forma como os partidos fascista e nazista pretenderam controlar.",
+        "O legado de Franco é controverso. Alguns historiadores e juristas defendem que os rebeldes tentaram exterminar a oposição política e que os delitos dos vencedores nunca foram investigados nem julgados; a Espanha democrática aprovou leis de memória histórica e retirou os restos de Franco, em 2019, e de José Antonio, em 2023, do monumento do Vale dos Caídos.",
+        "Ambos os lados cometeram graves crimes durante a guerra, e o debate sobre memória, reparação e reconciliação continua dividindo a sociedade espanhola."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-falangismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Como uma democracia deve lidar com os símbolos de uma ditadura?",
+      "bridge": "O capítulo seguinte liga o falangismo a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-falangismo",
+        "src-wiki-topic-guerra-civil-espanhola",
+        "src-wiki-topic-francisco-franco"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "O Falangismo se declarava nem de esquerda nem de direita, mas fontes acadêmicas o colocam na direita política.",
-              "paragraphs": [
-                "O Falangismo se declarava nem de esquerda nem de direita, mas fontes acadêmicas o colocam na direita política."
-              ],
-              "sourceIds": ["src-wiki-topic-falangismo"],
-              "entityIds": ["wiki-topic-falangismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O falangismo dialoga com o fascismo italiano e o nazismo, que apoiaram Franco na guerra, com o corporativismo, que inspirou os sindicatos verticais, com o carlismo e o tradicionalismo católico e com o integralismo brasileiro, movimento contemporâneo de inspiração semelhante.",
+        "Liga-se ainda à Segunda Guerra Mundial, à Guerra Fria, que reabilitou Franco como aliado ocidental, e à história das transições democráticas."
+      ],
+      "question": "Por que a Guerra Fria permitiu que Franco sobrevivesse à derrota do fascismo?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-fascismo", "src-wiki-topic-carlismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-falangismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Os estudos de Stanley Payne sobre a Falange e o franquismo e A Guerra Civil Espanhola, de Hugh Thomas, são referências clássicas. Os discursos de José Antonio Primo de Rivera mostram a retórica original do movimento.",
+        "Lutas pela memória, como a exumação de Franco, ajudam a entender como a Espanha ainda discute esse passado."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-guerra-civil-espanhola"],
+      "gap": "Edições brasileiras de Payne e Thomas aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -240,9 +320,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 4 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre falangismo, Francisco Franco, Guerra Civil Espanhola, carlismo, corporativismo, fascismo e totalitarismo.",
+        "A classificação do franquismo e a contagem de vítimas são apresentadas como debates historiográficos, com as divergências registradas."
       ],
       "question": null,
       "bridge": null,
@@ -250,7 +331,24 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-falangismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-falangismo",
+            "src-wiki-topic-francisco-franco",
+            "src-wiki-topic-guerra-civil-espanhola",
+            "src-wiki-topic-corporativismo",
+            "src-wiki-topic-fascismo",
+            "src-wiki-topic-totalitarismo",
+            "src-wiki-topic-segunda-guerra-mundial",
+            "src-wiki-topic-carlismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

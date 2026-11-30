@@ -3,21 +3,21 @@
   "id": "ideology-page-apartheid",
   "slug": "apartheid",
   "kind": "periodo",
-  "classificationNote": "Regime institucionalizado de segregação racial na África do Sul (1948–1994) e a luta antiapartheid; rascunho derivado do grafo sem revisão humana [conferência de IA].",
+  "classificationNote": "Leitura preparada na Onda 30 ([conferência de IA]). Regime sul-africano de segregação racial, da legislação de 1948 às eleições de 1994 e à Comissão da Verdade; sem revisão humana.",
   "title": "Apartheid",
-  "kicker": "Versão preliminar",
-  "summary": "Apartheid: estrutura de leitura sem conteúdo verificado.",
+  "kicker": "Regime de segregação racial",
+  "summary": "Implantado na África do Sul a partir de 1948, o apartheid transformou a segregação colonial em sistema legal de classificação racial, separação territorial e exclusão política, até ser desmontado entre 1990 e as eleições multirraciais de 1994.",
   "published": false,
   "atlasId": "atlas-verbetes-citados",
   "review": {
-    "status": "rascunho",
+    "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-22"
+    "updatedAt": "2026-11-28"
   },
   "identity": {
     "accent": "teal",
     "palette": "atlas",
-    "signature": "Estrutura preliminar",
+    "signature": "Leitura preparada para publicação · Onda 30 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -30,14 +30,18 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Apartheid, palavra africâner que significa separação, foi o sistema de segregação racial imposto por lei na África do Sul entre 1948 e o início dos anos 1990. A população foi dividida legalmente em grupos raciais, e direitos de moradia, trabalho, educação, casamento, circulação e voto passaram a depender dessa classificação.",
+        "Pessoas não brancas eram excluídas do governo nacional e não podiam votar, exceto em eleições para instituições segregadas sem poder real. A minoria branca controlava o Estado, a terra e a economia.",
+        "O apartheid tornou-se, na segunda metade do século XX, o símbolo internacional do racismo de Estado e motivo de uma das mais amplas campanhas de sanções e boicotes da história."
+      ],
+      "question": "Como um regime abertamente racial sobreviveu por mais de quatro décadas depois de 1945?",
+      "bridge": "O capítulo seguinte mostra que a segregação começou muito antes de 1948.",
+      "sourceIds": ["src-wiki-topic-apartheid"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "introduction",
       "blocks": []
     },
@@ -46,46 +50,74 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A colonização europeia da região começou em 1652, quando a Companhia Holandesa das Índias Orientais fundou uma estação de abastecimento no Cabo. Os descendentes desses colonos, os africâneres, e os colonos britânicos que chegaram depois disputaram o território entre si e com reinos africanos.",
+        "A segregação racial já existia no período colonial. Em 1913, a Lei das Terras dos Nativos restringiu severamente a propriedade de terra por negros a uma pequena parcela do país. A palavra apartheid aparece em discurso de Jan Smuts em 1917 e tem primeiro uso registrado como programa em 1929.",
+        "Nas eleições gerais de 1948, o Partido Nacional, apoiado sobretudo por africâneres, venceu com a promessa de transformar essas práticas em sistema coerente. A partir daí, o apartheid foi introduzido como política oficial.",
+        "A vitória ocorreu em um sistema eleitoral em que a maioria negra já não votava, e foi apertada: a aliança liderada pelo Partido Nacional teve menos votos que a oposição, mas mais cadeiras, o que mostra como o próprio regime nasceu de uma representação restrita e desigual."
+      ],
+      "question": "Que diferença faz quando a segregação passa do costume para a lei?",
+      "bridge": "Os princípios mostram como o regime justificava a separação.",
+      "sourceIds": ["src-wiki-topic-africa-do-sul", "src-wiki-topic-apartheid"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-africa-do-sul"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "principios",
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Segundo as obras de seus principais teóricos, a nação teria fundamento na raça, na cultura e na etnia, e cada grupo deveria se desenvolver separadamente. A base ideológica do apartheid nasceu do conceito romântico de nação, reelaborado a partir do pensamento fascista do entreguerras.",
+        "O regime apresentava-se como desenvolvimento separado, e não como dominação. Documentos de organizações africâneres, como o Afrikanerbond, reuniram ideias que influenciaram essas políticas.",
+        "Na prática, o princípio garantia à minoria branca as melhores terras, os empregos qualificados e o poder político, enquanto a maioria negra era tratada como mão de obra temporária em áreas brancas e como cidadã de territórios étnicos sem viabilidade econômica."
+      ],
+      "question": "O discurso de desenvolvimento separado disfarçava ou justificava a hierarquia racial?",
+      "bridge": "O capítulo seguinte define os conceitos jurídicos do regime.",
+      "sourceIds": ["src-wiki-topic-apartheid", "src-wiki-topic-racismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-racismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Classificação racial era a atribuição oficial de cada pessoa a um grupo: brancos, negros africanos, mestiços, chamados coloured, e indianos. A Lei de Registro Populacional, de 1950, foi a primeira grande legislação do apartheid e tornou essa classificação obrigatória.",
+        "Leis do passe obrigavam homens e mulheres negros a carregar documentos para circular em áreas brancas. Bantustões eram territórios étnicos declarados pátrias dos negros, alguns dos quais receberam independência formal nunca reconhecida internacionalmente.",
+        "Pequeno apartheid designava a separação em bancos, ônibus, praias e banheiros; grande apartheid, a separação territorial e política que retirava dos negros a cidadania sul-africana.",
+        "Áreas de grupo eram as zonas urbanas reservadas por lei a cada grupo racial, definidas a partir de 1950; sua aplicação levou à demolição de bairros mistos inteiros, como o Distrito Seis, na Cidade do Cabo, e Sophiatown, em Joanesburgo."
+      ],
+      "question": "Por que a classificação racial exigiu tanta burocracia para funcionar?",
+      "bridge": "A cronologia mostra o endurecimento e a queda do regime.",
+      "sourceIds": ["src-wiki-topic-apartheid"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -94,62 +126,108 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Nos anos 1950, o regime ampliou a legislação e enfrentou a resistência organizada. Em 1952, a Campanha do Desafio levou negros a infringir deliberadamente as leis racistas; em 1955, o Congresso do Povo aprovou a Carta da Liberdade. Em março de 1960, a polícia matou dezenas de manifestantes em Sharpeville, e os principais movimentos de libertação foram proibidos.",
+        "Em 6 de novembro de 1962, a Assembleia Geral da ONU aprovou a Resolução 1761, que condenou as práticas racistas do regime. Em 1964, Nelson Mandela e outros dirigentes foram condenados à prisão perpétua. Em 1976, o levante estudantil de Soweto, contra o ensino obrigatório em africâner, foi reprimido com violência.",
+        "Nos anos 1980, reformas parciais, de 1984, não contiveram a crise. Em 2 de fevereiro de 1990, o presidente F. W. de Klerk declarou na abertura do parlamento que o apartheid fracassara, anunciou a legalização dos movimentos proibidos e, dias depois, Mandela foi libertado. As primeiras eleições multirraciais ocorreram em abril de 1994."
+      ],
+      "question": "O fim do apartheid resultou mais da pressão interna ou da externa?",
+      "bridge": "O capítulo seguinte apresenta as figuras centrais do regime e da resistência.",
+      "sourceIds": [
+        "src-wiki-topic-apartheid",
+        "src-wiki-topic-africa-do-sul",
+        "src-wiki-topic-organizacao-das-nacoes-unidas"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-organizacao-das-nacoes-unidas"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "pensadores",
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Do lado do regime, Hendrik Verwoerd, ministro e depois primeiro-ministro, é considerado o arquiteto do grande apartheid e dos bantustões. F. W. de Klerk, último presidente do sistema, conduziu sua desmontagem negociada.",
+        "Na resistência, Nelson Mandela, dirigente do Congresso Nacional Africano, passou 27 anos preso e tornou-se o primeiro presidente eleito em eleições multirraciais. Steve Biko formulou a Consciência Negra e morreu sob custódia policial em 1977. O arcebispo Desmond Tutu presidiu a Comissão da Verdade e Reconciliação.",
+        "A crítica anticolonial de autores como Frantz Fanon e Aimé Césaire ofereceu vocabulário para entender o apartheid como caso extremo de dominação colonial e racial."
+      ],
+      "question": "Por que Mandela escolheu a negociação depois de ter defendido a luta armada?",
+      "bridge": "As vertentes mostram as divisões dentro da resistência.",
+      "sourceIds": [
+        "src-wiki-topic-apartheid",
+        "src-wiki-pessoa-frantz-fanon",
+        "src-wiki-pessoa-aime-cesaire"
+      ],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
-      "layout": "documents",
-      "blocks": []
+      "gap": "Verbetes dedicados de Nelson Mandela, Hendrik Verwoerd, Steve Biko e Desmond Tutu aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-pessoa-frantz-fanon", "wiki-pessoa-aime-cesaire"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "A resistência ao apartheid não foi homogênea. O Congresso Nacional Africano defendeu uma África do Sul não racial, aberta a todos os grupos, e aliou-se ao Partido Comunista e aos sindicatos. O Congresso Pan-Africanista, mais próximo do pan-africanismo, enfatizou a liderança africana.",
+        "O movimento da Consciência Negra, nos anos 1970, apostou na autoestima e na organização autônoma dos negros. Igrejas, sindicatos e associações comunitárias formaram, nos anos 1980, uma ampla frente democrática interna.",
+        "Entre os brancos, houve liberais que se opuseram ao regime no parlamento e minorias radicais que se juntaram à luta clandestina, ao lado de uma maioria que apoiou o Partido Nacional por décadas."
+      ],
+      "question": "Não racialismo e pan-africanismo eram estratégias complementares ou rivais?",
+      "bridge": "As experiências mostram os efeitos concretos do regime.",
+      "sourceIds": ["src-wiki-topic-apartheid", "src-wiki-topic-pan-africanismo"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-pan-africanismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "experiencias",
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Milhões de pessoas foram removidas à força de bairros declarados brancos e reassentadas em townships periféricas ou bantustões. Famílias foram separadas pelo sistema de trabalho migrante, e casamentos inter-raciais foram proibidos.",
+        "O regime também censurou a imprensa, proibiu organizações, prendeu sem julgamento e usou a tortura contra opositores, enquanto as forças de segurança atuavam em países vizinhos contra bases dos movimentos de libertação.",
+        "A educação destinada aos negros foi deliberadamente limitada para formar mão de obra subalterna, e o acesso a saúde, moradia e empregos qualificados seguiu a hierarquia racial.",
+        "Depois de 1994, a África do Sul tornou-se uma democracia constitucional organizada como república parlamentar. A desigualdade herdada, porém, persistiu, e a queda do Índice de Desenvolvimento Humano nos anos seguintes é atribuída por alguns à epidemia de HIV/AIDS e à demora inicial do governo em enfrentá-la."
+      ],
+      "question": "Por que a igualdade jurídica não eliminou a desigualdade econômica?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-apartheid", "src-wiki-topic-africa-do-sul"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -158,14 +236,19 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "Historiadores discutem a relação entre apartheid e capitalismo: para uns, o regime serviu à acumulação ao garantir mão de obra barata; para outros, suas rigidezes acabaram prejudicando a economia e levando empresários a apoiar reformas.",
+        "A pressão externa também é avaliada de modos diferentes: sanções econômicas, boicotes esportivos e culturais e o desinvestimento de empresas estrangeiras são vistos por uns como decisivos e por outros como secundários diante da resistência interna e da crise econômica.",
+        "Outro debate trata da transição negociada. A Comissão da Verdade e Reconciliação trocou anistia por confissão pública dos crimes, solução elogiada como modelo de justiça de transição e criticada por deixar sem punição muitos responsáveis.",
+        "Há ainda o uso contemporâneo do termo: organizações e juristas aplicam a categoria jurídica de apartheid, definida pelo direito internacional, a outras situações, uso que é contestado pelos governos acusados."
+      ],
+      "question": "Reconciliação sem punição é justiça?",
+      "bridge": "O capítulo seguinte liga o apartheid a outras leituras.",
+      "sourceIds": ["src-wiki-topic-apartheid", "src-wiki-topic-direitos-humanos"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -174,30 +257,47 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "O apartheid dialoga com o colonialismo e com a descolonização africana, com a história do racismo científico e do fascismo, com os direitos humanos e com a luta pelos direitos civis nos Estados Unidos, contemporânea da resistência sul-africana.",
+        "No Brasil, o contraste com a ideia de democracia racial foi explorado por intelectuais negros como Abdias do Nascimento, que denunciaram o racismo sem segregação legal."
+      ],
+      "question": "O racismo sem lei explícita é menos ou mais difícil de combater?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-descolonizacao", "src-wiki-pessoa-abdias-do-nascimento"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "documents",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-pessoa-abdias-do-nascimento"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-apartheid"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
+      "minutes": 2,
+      "narrative": [
+        "Longo caminho para a liberdade, autobiografia de Nelson Mandela, é a porta de entrada mais conhecida. Os escritos de Steve Biko, reunidos em Escrevo o que eu quero, mostram a perspectiva da Consciência Negra.",
+        "O relatório da Comissão da Verdade e Reconciliação permite estudar a transição a partir dos testemunhos de vítimas e perpetradores."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
+      "sourceIds": ["src-wiki-topic-apartheid"],
       "review": null,
-      "gap": "Pesquisa pendente: nenhuma afirmação foi verificada para este capítulo.",
-      "coverage": "pending",
+      "gap": "Edições brasileiras de Mandela e Biko aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -206,19 +306,33 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
-      "narrative": ["Capítulo reservado; o conteúdo depende de pesquisa com fontes."],
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre apartheid, África do Sul, racismo, pan-africanismo, Nações Unidas, Frantz Fanon, Aimé Césaire e Abdias do Nascimento.",
+        "Interpretações sobre causas do fim do regime e sobre a transição são atribuídas às correntes que as defendem."
+      ],
       "question": null,
       "bridge": null,
       "sourceIds": [],
       "review": null,
-      "gap": "Texto pendente: os registros ainda não têm revisão editorial.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
           "type": "sources",
-          "sourceIds": ["src-wiki-topic-apartheid"]
+          "sourceIds": [
+            "src-wiki-topic-apartheid",
+            "src-wiki-topic-africa-do-sul",
+            "src-wiki-topic-racismo",
+            "src-wiki-topic-organizacao-das-nacoes-unidas",
+            "src-wiki-pessoa-frantz-fanon",
+            "src-wiki-pessoa-aime-cesaire",
+            "src-wiki-topic-pan-africanismo",
+            "src-wiki-topic-direitos-humanos",
+            "src-wiki-topic-descolonizacao",
+            "src-wiki-pessoa-abdias-do-nascimento"
+          ]
         }
       ]
     }

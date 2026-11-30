@@ -3,16 +3,20 @@
   "id": "ideology-page-populismo-de-direita",
   "slug": "populismo-de-direita",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 31 ([conferência de IA]). Populismo de direita como conceito e fenômeno nas democracias da Europa e das Américas; sem revisão humana.",
   "title": "Populismo de direita",
-  "kicker": "Ideologia política",
-  "summary": "Populismo de direita é uma ideologia que combina ideais da direita política com retórica populista, opondo o povo às elites. Segundo Cas Mudde, na perspectiva de direita as elites políticas e o Estado são corruptos e burocráticos. A partir dos anos 1990, partidos desse tipo se estabeleceram em legislaturas de várias democracias. O verbete também distingue o movimento do conservadorismo e trata do nacional-populismo, variante europeia centrada na identidade nacional.",
+  "kicker": "Corrente política contemporânea",
+  "summary": "Unindo a oposição entre povo e elite a temas da direita, como nacionalismo, imigração e valores tradicionais, o populismo de direita passou da margem ao governo em várias democracias desde os anos 1990 e está no centro do debate sobre erosão democrática.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 31 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,13 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Populismo de direita é uma ideologia que combina ideais da direita política com retórica populista, opondo o povo às elites. Segundo Cas Mudde, na perspectiva de direita as elites políticas e o Estado são corruptos e burocráticos. A partir dos anos 1990, partidos desse tipo se estabeleceram em legislaturas de várias democracias. O verbete também distingue o movimento do conservadorismo e trata do nacional-populismo, variante europeia centrada na identidade nacional.",
-        "Posição política descrita na fonte: direita."
+        "O populismo de direita combina ideais da direita política com retórica e temas populistas. Como todo populismo, na definição de Cas Mudde, divide a sociedade em dois grupos homogêneos e antagônicos, o povo e as elites; na versão de direita, o povo é definido em termos nacionais, culturais ou religiosos.",
+        "Na perspectiva da direita populista, as elites políticas e o Estado são intrinsecamente corruptos e burocráticos, e as ameaças ao povo vêm tanto de cima, das elites, quanto de fora, de imigrantes, minorias ou organismos internacionais.",
+        "A partir dos anos 1990, partidos populistas de direita se estabeleceram nos parlamentos de várias democracias e, nas décadas seguintes, chegaram ao governo em países da Europa e das Américas."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Por que o populismo de direita cresceu justamente em democracias consolidadas?",
+      "bridge": "O capítulo seguinte reconstitui as origens do fenômeno.",
       "sourceIds": ["src-wiki-topic-populismo-de-direita"],
       "gap": null,
       "coverage": "complete",
@@ -40,34 +45,28 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O conceito de populismo, segundo Cas Mudde, divide a sociedade em dois grupos homogêneos e antagônicos: o povo e as elites."
+        "Os antecedentes vão de movimentos agrários e antielitistas do século XIX a partidos de protesto antifiscais da Europa dos anos 1970. A virada veio com a globalização, a integração europeia, o aumento da imigração e o enfraquecimento dos partidos tradicionais de massa.",
+        "Partidos que começaram na margem do sistema, alguns com raízes na extrema-direita do pós-guerra, reformularam o discurso a partir dos anos 1980 e 1990, passando a enfatizar imigração, segurança, identidade nacional e críticas às instituições europeias.",
+        "A crise financeira de 2007 e 2008, a crise dos refugiados de 2015 e a polarização das redes sociais ampliaram sua audiência e abriram caminho para vitórias eleitorais em grandes democracias."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-populismo-de-direita"],
+      "question": "Que mudanças sociais tornaram o discurso nativista mais atraente?",
+      "bridge": "Os princípios mostram como esse discurso é organizado.",
+      "sourceIds": [
+        "src-wiki-topic-populismo-de-direita",
+        "src-wiki-topic-imigracao",
+        "src-wiki-topic-crise-financeira-de-2007-2008"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "O conceito de populismo, segundo Cas Mudde, divide a sociedade em dois grupos homogêneos e antagônicos: o povo e as elites.",
-              "paragraphs": [
-                "O conceito de populismo, segundo Cas Mudde, divide a sociedade em dois grupos homogêneos e antagônicos: o povo e as elites."
-              ],
-              "sourceIds": ["src-wiki-topic-populismo-de-direita"],
-              "entityIds": ["wiki-topic-populismo-de-direita"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-imigracao"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -76,34 +75,29 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O populismo de direita combina ideais da direita política com retórica e temas populistas."
+        "Mudde identifica três elementos centrais na direita populista radical: populismo, nativismo e autoritarismo. Nativismo é a ideia de que o Estado deve ser habitado exclusivamente por membros do grupo nativo e de que elementos estrangeiros ameaçam a nação; autoritarismo, aqui, significa ênfase na ordem, na lei e na punição.",
+        "A retórica da direita populista costuma opor o povo trabalhador e honesto a uma elite cosmopolita, formada por políticos tradicionais, intelectuais, jornalistas, juízes e organismos internacionais, acusada de impor valores e políticas contrários à vontade da maioria.",
+        "Os populistas de direita concentram-se geralmente em questões culturais, enquanto os de esquerda empregam mais argumentos econômicos. Na economia, a direita populista oscila entre liberalismo de mercado, protecionismo e defesa do Estado de bem-estar restrito aos nacionais.",
+        "Outro traço comum é a desconfiança de instituições contramajoritárias, como tribunais constitucionais, imprensa e agências independentes, apresentadas como obstáculos à vontade popular."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-populismo-de-direita"],
+      "question": "O que separa o populismo de direita da extrema-direita?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": [
+        "src-wiki-topic-populismo-de-direita",
+        "src-wiki-topic-extrema-direita",
+        "src-wiki-topic-nacionalismo"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "O populismo de direita combina ideais da direita política com retórica e temas populistas.",
-              "paragraphs": [
-                "O populismo de direita combina ideais da direita política com retórica e temas populistas."
-              ],
-              "sourceIds": ["src-wiki-topic-populismo-de-direita"],
-              "entityIds": ["wiki-topic-populismo-de-direita"],
-              "classification": "tese atribuída"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-nacionalismo"],
+          "mode": "concepts",
+          "notes": {}
         }
       ]
     },
@@ -112,20 +106,30 @@
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de Nacional-populismo."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-populismo-de-direita"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Direita radical populista é o termo usado por Mudde para partidos que aceitam formalmente a democracia, mas contestam aspectos da democracia liberal, como direitos de minorias e separação de poderes. Extrema-direita, em sentido estrito, rejeita a própria democracia.",
+        "Democracia iliberal é a expressão usada por alguns líderes e analistas para governos eleitos que limitam liberdades e controles institucionais. Retrocesso democrático designa a erosão gradual dessas garantias por governos eleitos.",
+        "Euroceticismo é a oposição à integração europeia, e guerra cultural é a expressão usada para disputas políticas sobre religião, família, gênero, educação e identidade nacional."
+      ],
+      "question": "Um governo eleito pode ser antidemocrático?",
+      "bridge": "A cronologia acompanha a expansão do fenômeno.",
+      "sourceIds": [
+        "src-wiki-topic-populismo-de-direita",
+        "src-wiki-topic-extrema-direita",
+        "src-wiki-topic-democracia-liberal"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-populismo-de-direita"],
           "mode": "concepts",
-          "notes": { "wiki-topic-populismo-de-direita": "Nomes alternativos: Nacional-populismo." }
+          "notes": {
+            "wiki-topic-populismo-de-direita": "Nomes alternativos: Nacional-populismo."
+          }
         }
       ]
     },
@@ -134,15 +138,21 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A partir dos anos 1990, partidos populistas de direita se estabeleceram nas legislaturas de várias democracias."
+        "Nos anos 1990 e 2000, partidos populistas de direita entraram em parlamentos e governos de coalizão na Europa ocidental e central. Na década de 2010, a pauta da imigração, a crise do euro e o referendo britânico de 2016 sobre a saída da União Europeia mostraram sua força.",
+        "Nos Estados Unidos, Donald Trump venceu a eleição de 2016 com retórica antissistema, protecionismo e defesa do isolacionismo e do não intervencionismo, dando origem ao trumpismo, que remodelou a identidade do Partido Republicano. Voltou a ser eleito em 2024.",
+        "No Brasil, Jair Bolsonaro, ex-capitão do Exército formado na Academia Militar das Agulhas Negras em 1977 e deputado federal desde 1991, venceu a eleição de 2018 apresentando-se como candidato antissistema, pró-mercado e defensor de valores familiares. Em 2022, tornou-se o primeiro presidente a não conseguir a reeleição desde que ela foi instituída, em 1997."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-populismo-de-direita"],
-      "gap": "Há contexto histórico, mas nenhuma data verificada para montar a cronologia.",
-      "coverage": "partial",
+      "question": "O que as trajetórias de Trump e Bolsonaro têm em comum e o que as distingue?",
+      "bridge": "O capítulo seguinte apresenta os principais estudiosos do fenômeno.",
+      "sourceIds": [
+        "src-wiki-topic-populismo-de-direita",
+        "src-wiki-topic-donald-trump",
+        "src-wiki-topic-jair-bolsonaro"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
       "blocks": [
         {
@@ -162,6 +172,12 @@
               "classification": "alegação empírica"
             }
           ]
+        },
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-donald-trump", "wiki-topic-jair-bolsonaro"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -170,13 +186,17 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O cientista político Cas Mudde formulou a definição mais citada de populismo e estudou a direita radical populista europeia. Com Cristóbal Rovira Kaltwasser, argumentou que líderes populistas podem revigorar a democracia na oposição, mas tendem a colocá-la em risco no poder.",
+        "Pesquisadores do retrocesso democrático, como Steven Levitsky e Daniel Ziblatt, em Como as democracias morrem, de 2018, analisaram a erosão de normas por governos eleitos. No Brasil, Leonardo Avritzer interpretou a emergência de lideranças populistas pelo conceito de pêndulo democrático, alternância entre ampliação de direitos e reação a ela.",
+        "Intelectuais ligados ao próprio campo, por sua vez, rejeitam o rótulo de populista e preferem falar em conservadorismo nacional ou em defesa da soberania."
+      ],
+      "question": "O rótulo populista ajuda a entender ou serve para desqualificar?",
+      "bridge": "As vertentes mostram as diferenças internas.",
+      "sourceIds": ["src-wiki-topic-populismo", "src-wiki-topic-populismo-de-direita"],
+      "gap": "Verbetes dedicados de Cas Mudde, Steven Levitsky e Leonardo Avritzer aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -185,13 +205,18 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Na Europa ocidental, a direita populista concentra-se em imigração, islã e soberania nacional diante da União Europeia, e em alguns países defende o Estado de bem-estar para os nacionais. Na Europa central, governos conservadores enfatizaram família, religião e controle sobre a mídia e o Judiciário.",
+        "Na França, o partido fundado em 1972 como Frente Nacional e rebatizado em 2018 como Reagrupamento Nacional tornou-se um dos casos mais estudados de transição de uma legenda de extrema-direita para uma força eleitoral de massa.",
+        "Nas Américas, a direita populista combinou pautas morais, segurança pública, críticas à imprensa e às instituições eleitorais e, em alguns casos, liberalismo econômico.",
+        "Há também diferenças de atitude perante a democracia: alguns partidos se moderaram ao governar em coalizões, enquanto outros radicalizaram a contestação de resultados eleitorais e de decisões judiciais."
+      ],
+      "question": "Por que a direita populista europeia e a americana divergem tanto na economia?",
+      "bridge": "As experiências de governo permitem medir efeitos concretos.",
+      "sourceIds": ["src-wiki-topic-populismo-de-direita", "src-wiki-topic-democracia-liberal"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -200,13 +225,18 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Nos governos, a direita populista restringiu a imigração, ampliou o discurso de segurança e entrou em conflito com cortes, agências independentes e a imprensa. Pesquisadores descreveram ações de Trump como autoritárias e como contribuições para o retrocesso democrático nos Estados Unidos.",
+        "Em alguns países europeus, governos de direita populista alteraram a composição de tribunais constitucionais, reformaram leis eleitorais e de imprensa e foram alvo de procedimentos da União Europeia por violação de princípios do Estado de direito.",
+        "No Brasil, a política ambiental do governo Bolsonaro foi intensamente criticada por cientistas e especialistas, e sua resposta à pandemia de covid-19 foi reprovada em todo o espectro político e apontada como negacionista. O crescimento médio do PIB no período foi de cerca de 1,5% ao ano.",
+        "Seus apoiadores, por outro lado, destacam a defesa de valores tradicionais, a crítica a elites distantes do eleitorado e a agenda de liberalização econômica e de segurança."
+      ],
+      "question": "Como separar avaliação de políticas públicas e avaliação do regime político?",
+      "bridge": "O capítulo de debates organiza as interpretações.",
+      "sourceIds": ["src-wiki-topic-donald-trump", "src-wiki-topic-jair-bolsonaro"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -215,13 +245,23 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma controvérsia ou crítica consta no grafo para esta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "As explicações para o crescimento do populismo de direita se dividem entre econômicas, que enfatizam a perda de empregos industriais, a desigualdade e a crise de 2008, e culturais, que enfatizam a reação a mudanças de valores, à imigração e à diversidade.",
+        "Estudos eleitorais mostram que o eleitorado desses partidos é heterogêneo: inclui trabalhadores de regiões desindustrializadas, moradores de pequenas cidades e áreas rurais, setores religiosos e parcelas das classes médias preocupadas com segurança e impostos.",
+        "Outro debate trata do comportamento das instituições: se tribunais, imprensa e partidos tradicionais conseguem conter líderes populistas ou se acabam fortalecendo sua narrativa de perseguição.",
+        "Também se discute o papel das redes sociais e das plataformas digitais, que permitiram comunicação direta entre líderes e eleitores, contornando a mediação de partidos e imprensa, mas também facilitaram a circulação de desinformação.",
+        "Há ainda a discussão conceitual sobre os limites entre populismo de direita, conservadorismo e extrema-direita, e sobre o risco de que o termo populismo dilua diferenças importantes entre esses fenômenos."
+      ],
+      "question": "Economia ou cultura: qual explica melhor a ascensão do populismo de direita?",
+      "bridge": "O capítulo seguinte liga o tema a outras leituras.",
+      "sourceIds": [
+        "src-wiki-topic-populismo",
+        "src-wiki-topic-crise-financeira-de-2007-2008",
+        "src-wiki-topic-conservadorismo"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": []
     },
@@ -230,28 +270,39 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O populismo de direita dialoga com o nacionalismo, com o conservadorismo e o neoconservadorismo, com o fascismo, de que a maior parte desses partidos se distancia formalmente, e com o populismo de esquerda, seu espelho conceitual.",
+        "Também se conecta aos debates sobre democracia, imigração, globalização e integração europeia."
+      ],
+      "question": "Por que tantos partidos fazem questão de se distanciar do fascismo histórico?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-fascismo", "src-wiki-topic-conservadorismo"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-populismo-de-direita"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "Os estudos de Cas Mudde sobre a direita radical populista e Como as democracias morrem, de Levitsky e Ziblatt, são boas portas de entrada. O conceito de pêndulo democrático de Leonardo Avritzer aplica o debate ao Brasil.",
+        "Ler esses autores ao lado de textos de intelectuais do próprio campo ajuda a entender como o fenômeno se descreve a si mesmo."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-populismo"],
+      "gap": "Edições brasileiras de Mudde e Levitsky aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -260,9 +311,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 6 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre populismo, populismo de direita, extrema-direita, imigração, nacionalismo, democracia liberal, Donald Trump e Jair Bolsonaro.",
+        "Avaliações sobre governos e líderes são atribuídas a pesquisadores e críticos, e as posições de apoiadores também são registradas."
       ],
       "question": null,
       "bridge": null,
@@ -270,7 +322,27 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-populismo-de-direita"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-populismo-de-direita",
+            "src-wiki-topic-imigracao",
+            "src-wiki-topic-crise-financeira-de-2007-2008",
+            "src-wiki-topic-extrema-direita",
+            "src-wiki-topic-nacionalismo",
+            "src-wiki-topic-democracia-liberal",
+            "src-wiki-topic-donald-trump",
+            "src-wiki-topic-jair-bolsonaro",
+            "src-wiki-topic-populismo",
+            "src-wiki-topic-conservadorismo",
+            "src-wiki-topic-fascismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

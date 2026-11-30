@@ -11,7 +11,7 @@
   "coverage": "complete",
   "review": {
     "status": "assistant",
-    "notes": "[conferência de IA] Onda 6: fontes primárias institucionais e documentais abertas incorporadas às paradas (Constituição do Chile/BCN, Constituição de Cuba, Discurso de Fidel Castro 1953/MIA, AI-5/Planalto, Memórias da Ditadura e DUDH/OHCHR); aguarda revisão humana para promoção a verified."
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
   },
   "stops": [
     {
@@ -60,6 +60,19 @@
       "sourceIds": [
         "src-castro-1953",
         "src-gaceta-cuba-const"
+      ]
+    },
+    {
+      "id": "leitura-sandinismo",
+      "title": "A revolução sandinista na Nicarágua",
+      "reason": "Acrescenta um caso centro-americano para comparar a derrubada de uma ditadura e a formação de um governo revolucionário.",
+      "question": "Que problemas surgem na passagem de uma coalizão de oposição para o exercício do governo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "daniel-ortega"
+      },
+      "sourceIds": [
+        "src-ac-britannica-sandinista"
       ]
     },
     {
@@ -166,8 +179,13 @@
       "id": "src-ohchr-dudh",
       "title": "ONU / OHCHR — Declaração Universal dos Direitos Humanos (Resolução 217 A (III), 1948)",
       "url": "https://www.ohchr.org/en/human-rights/universal-declaration/translations/portuguese?LangID=por"
+    },
+    {
+      "id": "src-ac-britannica-sandinista",
+      "title": "Encyclopædia Britannica — Sandinista",
+      "url": "https://www.britannica.com/topic/Sandinista"
     }
   ],
-  "updatedAt": "2026-11-24",
-  "version": "1.1.0"
+  "updatedAt": "2026-11-29",
+  "version": "1.1.1"
 }

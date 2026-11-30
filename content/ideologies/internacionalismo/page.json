@@ -3,16 +3,20 @@
   "id": "ideology-page-internacionalismo",
   "slug": "internacionalismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 32 ([conferência de IA]). Internacionalismo liberal e socialista, das Internacionais operárias à ONU e ao não alinhamento; sem revisão humana.",
   "title": "Internacionalismo",
-  "kicker": "Ideologia política",
-  "summary": "O internacionalismo é um princípio político que defende maior cooperação política ou económica entre Estados e nações. No verbete, aparece também como doutrina, sistema de crenças ou movimento, frequentemente associado à esquerda. Na teoria socialista, liga-se à união dos trabalhadores além das fronteiras e à oposição ao nacionalismo e à guerra. O texto cita a formulação de 1848 no Manifesto do Partido Comunista e a posição bolchevique durante a Primeira Guerra Mundial.",
+  "kicker": "Princípio político",
+  "summary": "Do sonho kantiano de paz perpétua às Internacionais operárias e às Nações Unidas, o internacionalismo defende cooperação entre povos e Estados acima das fronteiras, em versões liberais, socialistas e anticoloniais que muitas vezes se opuseram entre si.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 32 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,13 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O internacionalismo é um princípio político que defende maior cooperação política ou económica entre Estados e nações. No verbete, aparece também como doutrina, sistema de crenças ou movimento, frequentemente associado à esquerda. Na teoria socialista, liga-se à união dos trabalhadores além das fronteiras e à oposição ao nacionalismo e à guerra. O texto cita a formulação de 1848 no Manifesto do Partido Comunista e a posição bolchevique durante a Primeira Guerra Mundial.",
-        "Posição política descrita na fonte: esquerda."
+        "Internacionalismo é o princípio que defende maior cooperação política ou econômica entre Estados e nações, e a solidariedade entre povos acima das fronteiras. É frequentemente associado à esquerda política, mas tem também uma vertente liberal, ligada ao livre-comércio, ao direito internacional e às organizações multilaterais.",
+        "Desde o século XIX, organizações socialistas e sindicatos radicais promovem o internacionalismo e buscam organizar trabalhadores além das fronteiras. O internacionalismo socialista se opõe ao imperialismo e apoia a libertação dos povos do colonialismo e da dominação estrangeira.",
+        "Na perspectiva socialista, as ideologias liberais que promovem o comércio livre estão enraizadas nas forças econômicas que levam ao conflito mundial, e a paz só pode surgir quando a competição econômica terminar e as divisões de classe deixarem de existir. Liberais, por sua vez, veem no comércio e nas instituições internacionais o caminho da paz."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "A paz entre nações depende de comércio, de instituições ou do fim das classes?",
+      "bridge": "O capítulo seguinte rastreia as origens das duas tradições.",
       "sourceIds": ["src-wiki-topic-internacionalismo"],
       "gap": null,
       "coverage": "complete",
@@ -40,34 +45,34 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Desde o século XIX, organizações socialistas e sindicatos radicais promovem ideologias internacionalistas e buscam organizar trabalhadores além das fronteiras."
+        "O internacionalismo liberal tem raízes no Iluminismo. Em À paz perpétua, de 1795, Immanuel Kant propôs uma federação de Estados livres e um direito cosmopolita como condições para encerrar as guerras. Economistas liberais argumentaram que o comércio criaria interdependência e tornaria a guerra irracional.",
+        "O internacionalismo socialista nasceu com o movimento operário. O Manifesto Comunista, de 1848, terminava com o apelo proletários de todos os países, uni-vos, e afirmava que os trabalhadores não têm pátria. Em 1864, fundou-se em Londres a Associação Internacional dos Trabalhadores, a Primeira Internacional.",
+        "Divergências entre Marx e Bakunin sobre o papel do Estado e dos partidos dividiram a Primeira Internacional depois da Comuna de Paris, de 1871, e a organização se dissolveu na década seguinte.",
+        "Em 1889, por iniciativa de Friedrich Engels, formou-se em Paris a Segunda Internacional, com 384 delegados de vinte países, representando cerca de trezentas organizações sindicais e socialistas."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-internacionalismo"],
+      "question": "Os trabalhadores de fato não têm pátria?",
+      "bridge": "Os princípios mostram o que distinguia as diferentes versões.",
+      "sourceIds": [
+        "src-wiki-topic-internacionalismo",
+        "src-wiki-person-immanuel-kant",
+        "src-wiki-topic-manifesto-comunista",
+        "src-fc-associacao-internacional-dos-trabalhadores-1e21347e"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "Desde o século XIX, organizações socialistas e sindicatos radicais promovem ideologias internacionalistas e buscam organizar trabalhadores além das fronteiras.",
-              "paragraphs": [
-                "Desde o século XIX, organizações socialistas e sindicatos radicais promovem ideologias internacionalistas e buscam organizar trabalhadores além das fronteiras."
-              ],
-              "sourceIds": ["src-wiki-topic-internacionalismo"],
-              "entityIds": ["wiki-topic-internacionalismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": [
+            "person-immanuel-kant",
+            "work-communist-manifesto",
+            "institution-second-international"
+          ],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -76,64 +81,75 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "O internacionalismo é descrito como princípio que defende maior cooperação política ou económica entre Estados e nações."
+        "O internacionalismo socialista parte da ideia de que os trabalhadores de todos os países compartilham interesses contra os capitalistas, e de que guerras entre nações servem às classes dominantes. Por isso, defende solidariedade operária, apoio a lutas de outros povos e oposição às guerras imperialistas.",
+        "Nos congressos da Segunda Internacional, os partidos aprovaram resoluções prometendo responder a uma guerra europeia com greves e mobilização contra os governos, e celebraram o 1º de Maio como dia internacional dos trabalhadores, instituído em 1889.",
+        "O internacionalismo liberal parte da soberania dos Estados e propõe regras comuns, tribunais, organizações multilaterais e comércio aberto para reduzir conflitos e proteger direitos.",
+        "Instituições como a Cruz Vermelha, fundada em 1863, as convenções de Genebra e Haia sobre o direito da guerra e as uniões postais e telegráficas internacionais mostraram, ainda no século XIX, que a cooperação entre Estados podia criar regras comuns.",
+        "O internacionalismo anticolonial, desenvolvido no século XX, combinou solidariedade entre povos colonizados, direito à autodeterminação e cooperação entre os novos Estados do Sul."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-internacionalismo"],
+      "question": "Solidariedade entre classes e cooperação entre Estados podem andar juntas?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-internacionalismo", "src-wiki-topic-imperialismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "O internacionalismo é descrito como princípio que defende maior cooperação política ou económica entre Estados e nações.",
-              "paragraphs": [
-                "O internacionalismo é descrito como princípio que defende maior cooperação política ou económica entre Estados e nações."
-              ],
-              "sourceIds": ["src-wiki-topic-internacionalismo"],
-              "entityIds": ["wiki-topic-internacionalismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "O grafo não registra nomes alternativos nem termos-chave desta ideologia.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Internacionalismo proletário é a solidariedade entre trabalhadores de diferentes países. Internacional, no vocabulário socialista, é a federação mundial de partidos e sindicatos. Multilateralismo é a cooperação entre vários Estados por meio de regras e instituições comuns.",
+        "Socialismo em um só país foi a tese de Stálin de que a União Soviética poderia construir o socialismo isoladamente, oposta à revolução permanente de Trótski, para quem a revolução precisava se internacionalizar.",
+        "Não alinhamento é a política de recusar os blocos da Guerra Fria, base de uma forma de internacionalismo entre países do Sul."
+      ],
+      "question": "O socialismo em um só país abandonou o internacionalismo?",
+      "bridge": "A cronologia acompanha os grandes momentos do internacionalismo.",
+      "sourceIds": [
+        "src-wiki-topic-internacional-comunista",
+        "src-wiki-topic-trotskismo",
+        "src-wiki-topic-movimento-dos-paises-nao-alinhados"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["ideology-trotskyism"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "epocas",
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["O internacionalismo é frequentemente associado à esquerda política."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-internacionalismo"],
-      "gap": "Há contexto histórico, mas nenhuma data verificada para montar a cronologia.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Em agosto de 1914, a maioria dos partidos da Segunda Internacional votou pelo esforço de guerra de seus países, e a organização entrou em colapso, dissolvendo-se de fato durante a guerra. Uma minoria contrária à guerra reuniu-se em Zimmerwald, na Suíça, em 1915.",
+        "O assassinato do socialista francês Jean Jaurès, em 31 de julho de 1914, dias antes da guerra, por um nacionalista, tornou-se símbolo do fim de uma época em que muitos acreditavam que a solidariedade operária poderia impedir o conflito.",
+        "Em março de 1919, em Petrogrado, durante a Guerra Civil Russa, os bolcheviques fundaram a Internacional Comunista, a Terceira Internacional, para romper com os elementos reformistas e organizar a revolução mundial. Ela exigia condições rigorosas de filiação e foi liderada e controlada pelo Partido Comunista soviético; depois de 1927, ficou amplamente sob a direção de Stálin, que a dissolveu em 1943 para não antagonizar seus aliados de guerra.",
+        "No campo liberal, Woodrow Wilson propôs nos Quatorze Pontos uma associação de nações, que deu origem à Liga das Nações, e em 1945 foi criada a Organização das Nações Unidas. Nos anos 1950 e 1960, o Movimento dos Países Não Alinhados reuniu Estados recém-independentes."
+      ],
+      "question": "Por que a Internacional Comunista acabou subordinada à política externa soviética?",
+      "bridge": "O capítulo seguinte apresenta os principais pensadores.",
+      "sourceIds": [
+        "src-wiki-topic-internacionalismo",
+        "src-wiki-topic-internacional-comunista",
+        "src-wiki-topic-woodrow-wilson",
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-primeira-guerra-mundial"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
       "blocks": [
         {
@@ -151,6 +167,16 @@
               "classification": "alegação empírica"
             }
           ]
+        },
+        {
+          "type": "entities",
+          "entityIds": [
+            "wiki-topic-internacional-comunista",
+            "wiki-topic-woodrow-wilson",
+            "wiki-topic-organizacao-das-nacoes-unidas"
+          ],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -159,28 +185,52 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Immanuel Kant formulou a base filosófica do internacionalismo liberal. Karl Marx e Friedrich Engels deram ao internacionalismo socialista sua formulação clássica e participaram da Primeira Internacional.",
+        "Rosa Luxemburgo e Lênin, por caminhos diferentes, opuseram-se à guerra de 1914 em nome do internacionalismo. Leon Trótski, expulso do partido soviético em 1927, fundou em 1938 a Quarta Internacional, que reivindicava o internacionalismo traído pelo stalinismo.",
+        "Woodrow Wilson foi o principal formulador do internacionalismo liberal do século XX, e líderes como Nehru, Nasser e Tito formularam o internacionalismo do não alinhamento."
+      ],
+      "question": "O que Wilson e Lênin, adversários, tinham em comum em 1918?",
+      "bridge": "As vertentes mostram as diferenças internas.",
+      "sourceIds": [
+        "src-wiki-topic-leon-trotski",
+        "src-wiki-topic-woodrow-wilson",
+        "src-wiki-topic-jawaharlal-nehru"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "thinkers",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["person-leon-trotsky", "wiki-topic-jawaharlal-nehru"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
     },
     {
       "id": "vertentes",
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O internacionalismo social-democrata, depois de 1945, refundou a Internacional Socialista e apoiou a integração europeia e as organizações multilaterais. O internacionalismo comunista, ligado a Moscou, defendeu a solidariedade com a União Soviética e com movimentos de libertação nacional.",
+        "Na esfera sindical, confederações internacionais de trabalhadores, de orientação social-democrata, cristã ou comunista, disputaram a representação do movimento operário mundial durante a Guerra Fria e participaram da Organização Internacional do Trabalho, criada em 1919.",
+        "O internacionalismo cubano enviou médicos, professores e tropas a vários países, inclusive Angola. O internacionalismo das Brigadas Internacionais, voluntários de dezenas de países, combateu o franquismo na Guerra Civil Espanhola.",
+        "No fim do século XX, o altermundialismo, com o lema de que outro mundo é possível, deu nova forma ao internacionalismo, reunindo movimentos sociais contra a globalização neoliberal."
+      ],
+      "question": "O altermundialismo é herdeiro das Internacionais operárias?",
+      "bridge": "As experiências brasileiras mostram o internacionalismo em ação.",
+      "sourceIds": [
+        "src-wiki-topic-internacionalismo",
+        "src-wiki-topic-guerra-civil-espanhola",
+        "src-wiki-topic-globalizacao"
+      ],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -189,11 +239,19 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Registros ligados à ideologia: Organização das Nações Unidas."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
+      "minutes": 2,
+      "narrative": [
+        "No Brasil, a Internacional Comunista orientou o Partido Comunista e participou da preparação do levante de novembro de 1935, a Intentona Comunista, dirigida por Luís Carlos Prestes em nome da Aliança Nacional Libertadora. Militantes estrangeiros enviados pela Internacional atuaram no país, e a derrota levou a prisões, deportações e ao fortalecimento do anticomunismo.",
+        "O Brasil também participou do internacionalismo liberal: foi membro fundador da Liga das Nações, da qual se retirou em 1926, e da ONU, em 1945, cuja Assembleia Geral é tradicionalmente aberta por um representante brasileiro.",
+        "Organizações sindicais e movimentos sociais brasileiros participaram de redes internacionais, e Porto Alegre sediou em 2001 o primeiro Fórum Social Mundial."
+      ],
+      "question": "Que peso teve a Internacional Comunista na história da esquerda brasileira?",
+      "bridge": "O capítulo de debates organiza as avaliações.",
+      "sourceIds": [
+        "src-wiki-topic-intentona-comunista",
+        "src-wiki-topic-organizacao-das-nacoes-unidas",
+        "src-wiki-topic-internacional-comunista"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
@@ -202,7 +260,9 @@
           "type": "entities",
           "entityIds": ["wiki-topic-organizacao-das-nacoes-unidas"],
           "mode": "concepts",
-          "notes": { "wiki-topic-organizacao-das-nacoes-unidas": "Não é influência documentada." }
+          "notes": {
+            "wiki-topic-organizacao-das-nacoes-unidas": "Não é influência documentada."
+          }
         }
       ]
     },
@@ -211,34 +271,25 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Segundo a perspectiva socialista, ideologias liberais que promovem o capitalismo internacional e o comércio livre estão enraizadas nas forças económicas que levam ao conflito mundial."
+        "A experiência de 1914 é o grande argumento dos céticos: quando a guerra chegou, a lealdade nacional prevaleceu sobre a solidariedade de classe na maioria dos partidos operários.",
+        "Historiadores lembram, porém, que a guerra também produziu motins, greves e revoluções, de Petrogrado a Berlim e Turim, e que a onda revolucionária de 1917 a 1920 foi alimentada justamente pela rejeição internacionalista à carnificina.",
+        "Críticos do internacionalismo comunista apontam que ele serviu à política externa soviética; defensores lembram seu papel no antifascismo e nas lutas anticoloniais. Críticos do internacionalismo liberal apontam que instituições multilaterais refletiram a hierarquia entre potências; defensores lembram a redução de guerras entre grandes potências desde 1945.",
+        "Hoje, o debate opõe internacionalistas, que defendem cooperação diante de mudanças climáticas, pandemias e migrações, e soberanistas, que veem nas instituições internacionais uma ameaça à autodeterminação nacional."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-internacionalismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "question": "Problemas globais exigem governança global?",
+      "bridge": "O capítulo seguinte liga o internacionalismo a outras leituras.",
+      "sourceIds": ["src-wiki-topic-internacionalismo", "src-wiki-topic-nacionalismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia",
-              "kicker": "Argumentos e críticas",
-              "summary": "Segundo a perspectiva socialista, ideologias liberais que promovem o capitalismo internacional e o comércio livre estão enraizadas nas forças económicas que levam ao conflito mundial.",
-              "paragraphs": [
-                "Segundo a perspectiva socialista, ideologias liberais que promovem o capitalismo internacional e o comércio livre estão enraizadas nas forças económicas que levam ao conflito mundial."
-              ],
-              "sourceIds": ["src-wiki-topic-internacionalismo"],
-              "entityIds": ["wiki-topic-internacionalismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-nacionalismo"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -247,28 +298,48 @@
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O internacionalismo dialoga com o marxismo e a social-democracia, com o nacionalismo, seu contraponto, com a Revolução Russa e a Guerra Fria, com a ONU e os direitos humanos e com a descolonização e o não alinhamento.",
+        "Liga-se também à globalização e à União Europeia, formas contemporâneas de integração além do Estado nacional."
+      ],
+      "question": "A União Europeia realiza o projeto kantiano de federação de Estados livres?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-movimento-dos-paises-nao-alinhados",
+        "src-wiki-topic-globalizacao"
+      ],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-movimento-dos-paises-nao-alinhados"],
+          "mode": "documents",
+          "notes": {}
+        },
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-internacionalismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
+      "minutes": 2,
+      "narrative": [
+        "À paz perpétua, de Kant, e o Manifesto Comunista, de Marx e Engels, são os textos fundadores das duas tradições. A história da Internacional Comunista de 1919 a 1943, de Pierre Broué, é obra de referência.",
+        "Os Quatorze Pontos de Wilson e a Carta das Nações Unidas mostram o internacionalismo liberal em forma de programa."
+      ],
       "question": null,
       "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma obra citada como leitura consta no grafo.",
-      "coverage": "pending",
+      "sourceIds": ["src-wiki-topic-internacional-comunista", "src-wiki-topic-manifesto-comunista"],
+      "gap": "Edições brasileiras de Broué aguardam conferência bibliográfica.",
+      "coverage": "partial",
       "layout": "documents",
       "blocks": []
     },
@@ -277,9 +348,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 8 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre internacionalismo, Immanuel Kant, Manifesto Comunista, Associação Internacional dos Trabalhadores, Segunda Internacional, Internacional Comunista, Woodrow Wilson, ONU, Trótski, não alinhamento e Intentona Comunista.",
+        "Avaliações sobre as Internacionais e o multilateralismo são apresentadas como debate entre correntes."
       ],
       "question": null,
       "bridge": null,
@@ -287,7 +359,33 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-internacionalismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-internacionalismo",
+            "src-wiki-person-immanuel-kant",
+            "src-wiki-topic-manifesto-comunista",
+            "src-fc-associacao-internacional-dos-trabalhadores-1e21347e",
+            "src-wiki-topic-imperialismo",
+            "src-wiki-topic-internacional-comunista",
+            "src-wiki-topic-trotskismo",
+            "src-wiki-topic-movimento-dos-paises-nao-alinhados",
+            "src-wiki-topic-woodrow-wilson",
+            "src-wiki-topic-organizacao-das-nacoes-unidas",
+            "src-wiki-topic-primeira-guerra-mundial",
+            "src-wiki-topic-leon-trotski",
+            "src-wiki-topic-jawaharlal-nehru",
+            "src-wiki-topic-guerra-civil-espanhola",
+            "src-wiki-topic-globalizacao",
+            "src-wiki-topic-intentona-comunista",
+            "src-wiki-topic-nacionalismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

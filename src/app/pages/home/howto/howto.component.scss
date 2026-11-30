@@ -3,319 +3,96 @@
 }
 
 .howto {
-  padding: clamp(2.5rem, 6vw, 5rem) var(--home-inline);
+  padding: clamp(2.5rem, 6vw, 4.5rem) var(--home-inline);
 }
 
-/* Non-clickable legend: flat hairline strip on the page paper, never card-like. */
-.howto-purpose {
+/* Section shortcuts: pigment swatch + paper label, the door pattern of the hero. */
+.howto-body {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  margin: clamp(1.25rem, 3vw, 2rem) 0 0;
-  border-block: 2px solid var(--color-ink);
-}
-
-.howto-purpose__item {
-  display: grid;
-  align-content: start;
-  gap: 0.3rem;
-  padding: 0.9rem 1.25rem 1rem 0;
-
-  & + & {
-    padding-inline-start: 1.25rem;
-    border-inline-start: 1px solid var(--color-border-strong);
-  }
-}
-
-.howto-purpose dt {
-  display: flex;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 1.25rem 2rem;
   align-items: center;
-  gap: 0.5rem;
-  font: 800 var(--text-body) / 1.2 var(--font-display-contrast);
+  margin-block-start: clamp(1.25rem, 3vw, 2rem);
 }
-
-.howto-purpose dd {
-  margin: 0;
-  color: var(--color-ink-muted);
-  font: var(--text-compact) / 1.45 var(--font-serif);
-}
-
-.howto-purpose__mark {
-  flex: none;
-  inline-size: 0.9rem;
-  block-size: 0.9rem;
-
-  &[data-shape='quarter'] {
-    border-start-end-radius: 100%;
-    background: var(--surface-stamp-vermelho);
-  }
-
-  &[data-shape='circle'] {
-    border-radius: var(--radius-circle);
-    background: var(--surface-stamp-jenipapo);
-  }
-
-  &[data-shape='square'] {
-    background: var(--surface-stamp-mata);
-    border: 1.5px solid var(--color-ink);
-  }
-}
-
-.howto-subtitle {
-  margin: clamp(1.75rem, 4vw, 2.5rem) 0 0;
-  font: 700 var(--text-caption) / 1.3 var(--font-display-contrast);
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-  color: var(--color-ink-muted);
-}
-
-/* Clickable paths: tactile lead card and three bordered rows. */
-.howto-paths {
+.howto-jumps {
   display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1rem;
-  margin-block-start: 1rem;
-}
-
-.howto-lead,
-.howto-row {
-  --path-bg: var(--surface-stamp-vermelho);
-  --path-ink: var(--text-on-stamp);
-  position: relative;
-  display: grid;
-  grid-template-columns: 2.75rem minmax(0, 1fr) auto;
-  column-gap: 0.9rem;
-  align-items: start;
-
-  &[data-tone='vermelho'] {
-    --path-bg: var(--surface-stamp-vermelho);
-    --path-ink: var(--text-on-stamp-vermelho);
-  }
-
-  &[data-tone='jenipapo'] {
-    --path-bg: var(--surface-stamp-jenipapo);
-    --path-ink: var(--text-on-stamp-jenipapo);
-  }
-
-  &[data-tone='ocre'] {
-    --path-bg: var(--surface-stamp-ocre);
-  }
-
-  &[data-tone='rosa'] {
-    --path-bg: var(--surface-stamp-rosa);
-  }
-
-  h4 {
-    grid-column: 2;
-    margin: 0;
-    font: 800 var(--text-lead) / 1.18 var(--font-display-contrast);
-  }
-
-  h4 a {
-    color: inherit;
-    text-decoration: none;
-
-    /* The whole block is the target; the heading carries the accessible name. */
-    &::after {
-      content: '';
-      position: absolute;
-      inset: 0;
-    }
-
-    &:focus-visible {
-      outline: none;
-    }
-  }
-
-  &:has(h4 a:focus-visible) {
-    outline: var(--focus-width) solid var(--color-focus);
-    outline-offset: var(--focus-offset);
-  }
-
-  p {
-    grid-column: 2;
-    margin: 0.3rem 0 0;
-    font: var(--text-compact) / 1.5 var(--font-serif);
-  }
-}
-
-.howto-mark {
-  grid-column: 1;
-  grid-row: 1 / span 3;
-  display: grid;
-  place-items: center;
-  align-self: start;
-  inline-size: 2.75rem;
-  block-size: 2.75rem;
-  border: 2px solid var(--color-ink);
-  background: var(--path-bg);
-  color: var(--path-ink);
-}
-
-.howto-glyph {
-  inline-size: 1rem;
-  block-size: 1rem;
-  transition:
-    rotate var(--motion-standard) var(--ease-out),
-    scale var(--motion-fast) var(--ease-out);
-
-  &[data-shape='square'] {
-    border: 2.5px solid currentcolor;
-  }
-
-  &[data-shape='circle'] {
-    border-radius: var(--radius-circle);
-    background: currentcolor;
-  }
-
-  &[data-shape='ring'] {
-    border: 3.5px solid currentcolor;
-    border-radius: var(--radius-circle);
-  }
-
-  &[data-shape='half'] {
-    block-size: 0.5rem;
-    border-radius: 1rem 1rem 0 0;
-    background: currentcolor;
-  }
-}
-
-.howto-example {
-  padding-inline-start: var(--space-3);
-  border-inline-start: 2px solid var(--color-border-strong);
-  color: var(--color-ink-muted);
-  font-variant-numeric: tabular-nums;
-
-  span {
-    display: block;
-    margin-block-end: 0.1rem;
-    font: 700 var(--text-caption) / 1.2 var(--font-display-contrast);
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-  }
-}
-
-.howto-go {
-  grid-column: 3;
-  grid-row: 1;
-  display: inline-flex;
-  align-items: center;
-  font-size: 1.25rem;
-  transition: translate var(--motion-fast) var(--ease-out);
-}
-
-.howto-lead {
-  padding: 1.5rem 1.25rem 1.25rem;
-  border: 2px solid var(--color-ink);
-  border-block-start: 0.75rem solid var(--path-bg);
-  background: var(--color-surface-raised);
-  color: var(--color-ink);
-  box-shadow: var(--shadow-offset-md) var(--color-ink);
-  transition:
-    transform var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out),
-    background-color var(--motion-fast) var(--ease-out);
-
-  h4 {
-    font-weight: 900;
-    font-size: clamp(1.5rem, 3.4vw, 2.25rem);
-    letter-spacing: -0.025em;
-  }
-
-  p {
-    font-size: var(--text-body);
-  }
-
-  .howto-example {
-    border-inline-start-color: var(--path-bg);
-  }
-}
-
-.howto-others {
-  display: grid;
-  gap: var(--space-3);
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
   margin: 0;
   padding: 0;
   list-style: none;
 }
+.howto-jump {
+  --tone: var(--surface-stamp-vermelho);
+  --tone-ink: var(--text-on-stamp-vermelho);
 
-.howto-row {
-  padding: 1.05rem 1.1rem;
+  display: flex;
+  align-items: stretch;
+  block-size: 100%;
+  min-block-size: var(--control-min-size);
   border: 2px solid var(--color-ink);
-  border-inline-start: 0.45rem solid var(--path-bg);
   background: var(--color-surface-raised);
   box-shadow: var(--shadow-offset-sm) var(--color-ink);
   color: var(--color-ink);
+  text-decoration: none;
   transition:
     transform var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out),
-    background-color var(--motion-fast) var(--ease-out);
-}
+    box-shadow var(--motion-fast) var(--ease-out);
 
-@media (hover: hover) and (pointer: fine) {
-  .howto-lead:hover {
-    transform: translate(-2px, -2px);
-    box-shadow: var(--shadow-offset-lg) var(--color-ink);
-    background: var(--color-desk-card);
+  &[data-tone='mata'] {
+    --tone: var(--surface-stamp-mata);
+    --tone-ink: var(--text-on-stamp);
   }
-
-  .howto-row:hover {
-    transform: translate(-2px, -2px);
-    box-shadow: var(--shadow-offset-md) var(--color-ink);
-    background: var(--color-desk-card);
+  &[data-tone='ocre'] {
+    --tone: var(--surface-stamp-ocre);
+    --tone-ink: var(--text-on-stamp);
   }
-
-  .howto-lead:hover .howto-go,
-  .howto-row:hover .howto-go {
-    translate: 5px 0;
-  }
-
-  .howto-lead:hover .howto-glyph[data-shape='square'],
-  .howto-row:hover .howto-glyph[data-shape='square'] {
-    rotate: 90deg;
-  }
-
-  .howto-lead:hover .howto-glyph[data-shape='circle'],
-  .howto-row:hover .howto-glyph[data-shape='circle'] {
-    scale: 1.18;
-  }
-
-  .howto-lead:hover .howto-glyph[data-shape='ring'],
-  .howto-row:hover .howto-glyph[data-shape='ring'] {
-    scale: 1.15;
-  }
-
-  .howto-lead:hover .howto-glyph[data-shape='half'],
-  .howto-row:hover .howto-glyph[data-shape='half'] {
-    rotate: 180deg;
+  &[data-tone='rosa'] {
+    --tone: var(--surface-stamp-rosa);
+    --tone-ink: var(--text-on-stamp);
   }
 }
+.howto-jump__swatch {
+  display: grid;
+  flex: none;
+  place-items: center;
+  inline-size: 2.75rem;
+  border-inline-end: 2px solid var(--color-ink);
+  background: var(--tone);
+  color: var(--tone-ink);
+}
+.howto-jump__glyph {
+  display: block;
+  inline-size: 0.9rem;
+  block-size: 0.9rem;
+  transition:
+    rotate var(--motion-standard) var(--ease-out),
+    scale var(--motion-fast) var(--ease-out);
 
-.howto-archive {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--space-3) var(--space-4);
-  margin: var(--space-6) 0 0;
-  padding-top: var(--space-4);
-  border-top: 2px solid var(--color-ink);
-  font: 600 var(--text-body) / 1.4 var(--font-primary);
+  &[data-glyph='square'] {
+    border: 2px solid currentcolor;
+  }
+  &[data-glyph='circle'] {
+    border-radius: var(--radius-circle);
+    background: currentcolor;
+  }
+  &[data-glyph='ring'] {
+    border: 3px solid currentcolor;
+    border-radius: var(--radius-circle);
+  }
+  &[data-glyph='half'] {
+    block-size: 0.45rem;
+    border-radius: 0.9rem 0.9rem 0 0;
+    background: currentcolor;
+  }
+}
+.howto-jump__label {
+  align-self: center;
+  padding: 0.6rem 0.8rem;
+  font: 700 var(--text-small) / 1.25 var(--font-sans);
 }
 
-.howto-archive__copy {
-  display: inline-flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.25rem 0.65rem;
-}
-
-.howto-archive__stats {
-  color: var(--color-ink-muted);
-  font: 500 var(--text-small) / 1.4 var(--font-numeric);
-  font-variant-numeric: tabular-nums;
-}
-
-.howto-archive__cta {
+.howto-cta {
   display: inline-flex;
   align-items: center;
   gap: 0.45rem;
@@ -327,100 +104,56 @@
   box-shadow: var(--shadow-offset-sm) var(--color-indigo);
   font: 700 var(--text-small) / 1.2 var(--font-display-contrast);
   text-decoration: none;
+  white-space: nowrap;
   transition:
     transform var(--motion-fast) var(--ease-out),
-    box-shadow var(--motion-fast) var(--ease-out),
-    background-color var(--motion-fast) var(--ease-out);
+    box-shadow var(--motion-fast) var(--ease-out);
 
   app-icon {
     transition: translate var(--motion-fast) var(--ease-out);
   }
+}
 
-  &:hover,
-  &:focus-visible {
+@media (hover: hover) and (pointer: fine) {
+  .howto-jump:hover,
+  .howto-cta:hover {
     transform: translate(-2px, -2px);
     box-shadow: var(--shadow-offset-md) var(--color-ink);
-    background: var(--surface-stamp-vermelho);
-    color: var(--text-on-stamp-vermelho);
-
-    app-icon {
-      translate: 4px 0;
-    }
+  }
+  .howto-jump:hover .howto-jump__glyph[data-glyph='square'],
+  .howto-jump:hover .howto-jump__glyph[data-glyph='half'] {
+    rotate: 90deg;
+  }
+  .howto-jump:hover .howto-jump__glyph[data-glyph='circle'],
+  .howto-jump:hover .howto-jump__glyph[data-glyph='ring'] {
+    scale: 1.2;
+  }
+  .howto-cta:hover app-icon {
+    translate: 3px 0;
   }
 }
 
-@media (min-width: 64rem) {
-  .howto-paths {
-    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
-    gap: clamp(1.5rem, 4vw, 3.5rem);
-    align-items: stretch;
+@media (max-width: 63.99rem) {
+  .howto-body {
+    grid-template-columns: minmax(0, 1fr);
   }
-
-  .howto-lead {
-    align-content: start;
-    padding: 1.75rem;
+  .howto-jumps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
-  .howto-others {
-    align-content: start;
+  .howto-cta {
+    justify-self: start;
   }
 }
-
-@media (max-width: 48rem) {
-  .howto-purpose {
-    grid-template-columns: repeat(3, auto);
-    justify-content: start;
-    gap: 0 1.25rem;
-    border-block-start: 0;
-  }
-
-  .howto-purpose__item {
-    padding: 0.75rem 0;
-
-    & + & {
-      padding-inline-start: 0;
-      border-inline-start: 0;
-    }
-  }
-
-  .howto-purpose dd {
-    display: none;
-  }
-
-  .howto-lead,
-  .howto-row {
-    grid-template-columns: 2.5rem minmax(0, 1fr) auto;
-    column-gap: 0.75rem;
-    align-items: center;
-
-    h4 {
-      grid-row: 1;
-    }
-
-    p {
-      grid-column: 1 / -1;
-    }
-  }
-
-  .howto-mark {
-    grid-row: 1;
-    inline-size: 2.5rem;
-    block-size: 2.5rem;
-    align-self: center;
-  }
-
-  .howto-row {
-    padding: 0.9rem;
+@media (max-width: 29.99rem) {
+  .howto-jumps {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
-
 @media (prefers-reduced-motion: reduce) {
-  .howto-lead,
-  .howto-row,
-  .howto-glyph,
-  .howto-go,
-  .howto-archive__cta,
-  .howto-archive__cta app-icon {
+  .howto-jump,
+  .howto-jump__glyph,
+  .howto-cta,
+  .howto-cta app-icon {
     transition: none;
   }
 }

@@ -194,8 +194,31 @@ export function buildReadingPackage({
       atlases.push(atlas);
       continue;
     }
+    // A source cited by the reading can live in a collection none of whose entities the reading
+    // names; keep one entity of that collection (lean, without claims), preferably the one whose
+    // claims cite the source, so the collection stays valid and the bibliography resolves.
+    const sourceOwnerIds = new Set();
+    if (
+      !atlas.entities.some((entity) => allEntityIds.has(entity.id)) &&
+      atlas.sources.some((source) => referencedSourceIds.has(source.id))
+    ) {
+      const evidenceSource = new Map(
+        (atlas.evidences ?? []).map((evidence) => [evidence.id, evidence.sourceId]),
+      );
+      const atlasEntityIds = new Set(atlas.entities.map((entity) => entity.id));
+      const owner = atlas.claims.find(
+        (claim) =>
+          atlasEntityIds.has(claim.entityId) &&
+          [
+            ...(claim.sourceIds ?? []),
+            ...(claim.evidenceIds ?? []).map((id) => evidenceSource.get(id)),
+          ].some((id) => referencedSourceIds.has(id)),
+      );
+      const ownerId = owner?.entityId ?? atlas.entities[0]?.id;
+      if (ownerId) sourceOwnerIds.add(ownerId);
+    }
     const entities = atlas.entities
-      .filter((entity) => allEntityIds.has(entity.id))
+      .filter((entity) => allEntityIds.has(entity.id) || sourceOwnerIds.has(entity.id))
       .map((entity) => ({
         ...entity,
         sections: entity.sections.slice(0, 1).map((section) => ({
@@ -247,13 +270,8 @@ export function buildReadingPackage({
         (asset.entityId ? referencedEntityIds.has(asset.entityId) : false),
     );
     const atlasRelations = usesSharedLargeAtlas && atlas.id === page.atlasId ? scopedRelations : [];
-    if (
-      entities.length ||
-      evidences.length ||
-      sources.length ||
-      assetLicenses.length ||
-      atlasRelations.length
-    ) {
+    // Without entities a collection is invalid; its cited sources are duplicated in another one.
+    if (entities.length) {
       atlases.push({
         ...atlas,
         entities,

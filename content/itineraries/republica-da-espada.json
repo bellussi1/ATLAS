@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-republica-da-espada",
+  "slug": "republica-da-espada",
+  "kind": "historico",
+  "title": "República da Espada: os militares e o nascimento da República",
+  "question": "Por que a República brasileira nasceu de um movimento militar e como os primeiros governos fardados moldaram o novo regime?",
+  "deck": "De Deodoro da Fonseca ao positivismo, ao republicanismo e à Primeira República, seis paradas acompanham a proclamação de 1889 e os primeiros anos do regime.",
+  "summary": "O percurso parte do marechal que chefiou o movimento de 15 de novembro de 1889 e se tornou o primeiro presidente, passa pela influência positivista entre os militares, pelas ideias republicanas que circulavam desde os anos 1870 e chega à Constituição de 1891 e à república oligárquica que sucedeu os governos militares.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-deodoro",
+      "title": "Deodoro da Fonseca: o marechal da proclamação",
+      "reason": "Apresenta o militar veterano da Guerra do Paraguai que chefiou o movimento que derrubou a monarquia em 15 de novembro de 1889, presidiu o governo provisório e renunciou em 1891 depois de tentar fechar o Congresso.",
+      "question": "Por que um amigo do imperador chefiou a derrubada da monarquia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "deodoro-da-fonseca"
+      },
+      "justification": "Abre pelo chefe do movimento de 1889.",
+      "sourceIds": [
+        "src-re-britannica-deodoro",
+        "src-re-decreto-1"
+      ]
+    },
+    {
+      "id": "aprofundar-proclamacao-da-republica",
+      "title": "A ruptura de 1889",
+      "reason": "A proclamação situa o governo de Deodoro na queda da monarquia e na formação do regime republicano.",
+      "question": "Quem participou da ruptura e que espaço houve para a participação popular?",
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos",
+        "query": "Proclamação da República"
+      },
+      "sourceIds": [
+        "src-re-decreto-1"
+      ]
+    },
+    {
+      "id": "leitura-positivismo",
+      "title": "Positivismo: a doutrina dos jovens oficiais",
+      "reason": "Retoma a influência das ideias de Comte entre os alunos da Escola Militar, que defendiam uma república de ordem e progresso conduzida por uma elite esclarecida.",
+      "question": "Que papel o positivismo teve na adesão dos militares à república?",
+      "destination": {
+        "type": "leitura",
+        "slug": "positivismo"
+      },
+      "justification": "Mostra a doutrina que circulava no Exército.",
+      "contextEntityId": "wiki-topic-positivismo",
+      "sourceIds": [
+        "src-re-sep-comte"
+      ]
+    },
+    {
+      "id": "leitura-republicanismo",
+      "title": "Republicanismo: a propaganda civil",
+      "reason": "Situa o movimento republicano civil, que desde o Manifesto de 1870 defendia o fim da monarquia, e sua aliança com os militares em 1889.",
+      "question": "Por que os republicanos civis precisaram dos militares para derrubar a monarquia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "republicanismo"
+      },
+      "justification": "Mostra a outra força do movimento de 1889.",
+      "contextEntityId": "wiki-topic-republicanismo",
+      "sourceIds": [
+        "src-re-sep-republicanism"
+      ]
+    },
+    {
+      "id": "aprofundar-constituicao-de-1891",
+      "title": "A organização constitucional da República",
+      "reason": "A Constituição de 1891 permite examinar a distribuição de competências entre União e estados.",
+      "question": "Como o federalismo alterou a distribuição territorial do poder?",
+      "destination": {
+        "type": "verbete",
+        "slug": "constituicao-brasileira-de-1891"
+      },
+      "sourceIds": [
+        "src-re-constituicao-1891"
+      ]
+    },
+    {
+      "id": "leitura-primeira-republica",
+      "title": "Primeira República: do governo militar às oligarquias",
+      "reason": "Fecha com a Constituição de 1891, os governos de Deodoro e Floriano Peixoto e a passagem do poder às oligarquias civis a partir de 1894.",
+      "question": "Por que o poder passou dos militares às oligarquias estaduais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "primeira-republica"
+      },
+      "justification": "Mostra o regime que sucedeu a República da Espada.",
+      "sourceIds": [
+        "src-re-constituicao-1891",
+        "src-re-atlas-primeira-republica"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-imperio",
+      "fromStop": "leitura-deodoro",
+      "title": "Império do Brasil",
+      "reason": "Abre a leitura sobre o regime derrubado em 1889, suas instituições e as crises que o enfraqueceram.",
+      "question": "Que crises enfraqueceram a monarquia nos anos 1880?",
+      "destination": {
+        "type": "leitura",
+        "slug": "imperio-do-brasil"
+      },
+      "exit": "Saída para a leitura sobre o Império."
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-primeira-republica",
+      "title": "Rede: a república e suas forças",
+      "reason": "Mostra no grafo as relações entre militares, republicanos e positivistas do período.",
+      "question": "Que alianças o grafo revela entre os fundadores da república?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-positivismo"
+      },
+      "exit": "Saída para o grafo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1870, 1889, 1891 e 1894."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne militares e políticos republicanos."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "regimes"
+      },
+      "reason": "Dá acesso aos registros da monarquia e da república."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-re-britannica-deodoro",
+      "title": "Encyclopædia Britannica — Manuel Deodoro da Fonseca",
+      "url": "https://www.britannica.com/biography/Manuel-Deodoro-da-Fonseca"
+    },
+    {
+      "id": "src-re-decreto-1",
+      "title": "Brasil — Decreto nº 1, de 15 de novembro de 1889 (proclama a República — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/decreto/1851-1899/D0001.htm"
+    },
+    {
+      "id": "src-re-sep-comte",
+      "title": "Michel Bourdeau — Auguste Comte (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/comte/"
+    },
+    {
+      "id": "src-re-sep-republicanism",
+      "title": "Frank Lovett — Republicanism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/republicanism/"
+    },
+    {
+      "id": "src-re-constituicao-1891",
+      "title": "Brasil — Constituição da República dos Estados Unidos do Brasil (24 de fevereiro de 1891)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao91.htm"
+    },
+    {
+      "id": "src-re-atlas-primeira-republica",
+      "title": "FGV CPDOC — Atlas Histórico do Brasil: Primeira República (1889–1930)",
+      "url": "https://atlas.fgv.br/capitulos/primeira-republica-1889-1930"
+    }
+  ]
+}

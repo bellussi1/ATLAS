@@ -12,7 +12,7 @@
   "review": {
     "status": "com-fontes",
     "reviewer": null,
-    "updatedAt": "2026-11-27"
+    "updatedAt": "2026-11-28"
   },
   "identity": {
     "accent": "teal",
@@ -199,7 +199,8 @@
       "narrative": [
         "A cronologia do conflito costuma ser dividida em duas grandes fases. Entre 1864 e 1866 sucederam-se a intervenção brasileira no Uruguai, a ofensiva paraguaia sobre Mato Grosso, Corrientes e Rio Grande do Sul, a assinatura do Tratado da Tríplice Aliança, a batalha naval do Riachuelo, a retomada de Uruguaiana e a invasão aliada do sul do Paraguai até o impasse de Curupaiti.",
         "De 1867 a 1870, a reorganização logística sob Caxias, a passagem de Humaitá (1868), a campanha da Dezembrada e a ocupação de Assunção em janeiro de 1869 precederam a Campanha das Cordilheiras e o desfecho em Cerro Corá, em 1º de março de 1870.",
-        "O pós-guerra abriu décadas de reconstrução paraguaia e aprofundou a crise política da monarquia no Brasil."
+        "O pós-guerra abriu décadas de reconstrução paraguaia e aprofundou a crise política da monarquia no Brasil.",
+        "Na batalha naval do Riachuelo, em 11 de junho de 1865, a esquadra brasileira comandada pelo almirante Barroso destruiu a maior parte da frota paraguaia no rio Paraná, garantindo aos aliados o controle da navegação fluvial."
       ],
       "question": "Como a guerra passou de ofensiva relâmpago paraguaia em 1864–1865 a conflito prolongado de exaustão até 1870?",
       "bridge": "Estabelecida a sequência de eventos, o capítulo seguinte focaliza lideranças políticas e militares centrais.",
@@ -399,10 +400,7 @@
                 "paragraphs": [
                   "O impacto demográfico paraguaio e a desestabilização do escravismo brasileiro permanecem consensuais como grandes efeitos estruturais."
                 ],
-                "sourceIds": [
-                  "src-wiki-topic-imperio-do-brasil",
-                  "src-wiki-topic-escravatura"
-                ],
+                "sourceIds": ["src-wiki-topic-imperio-do-brasil", "src-wiki-topic-escravatura"],
                 "entityIds": ["wiki-topic-imperio-do-brasil", "wiki-topic-escravatura"],
                 "classification": "interpretação"
               },

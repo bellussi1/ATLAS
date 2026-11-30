@@ -3,16 +3,20 @@
   "id": "ideology-page-anarcoprimitivismo",
   "slug": "anarcoprimitivismo",
   "kind": "ideologia",
-  "classificationNote": "Recorte e classificação seguem o texto da fonte citada, sem revisão editorial. A posição política, quando aparece, é a descrita pela fonte.",
+  "classificationNote": "Leitura preparada na Onda 34 ([conferência de IA]). Anarcoprimitivismo, de suas fontes antropológicas a Zerzan e às críticas do campo anarquista; sem revisão humana.",
   "title": "Anarcoprimitivismo",
-  "kicker": "Ideologia política",
-  "summary": "Corrente política que defende a desindustrialização, a abolição da divisão do trabalho e o abandono das tecnologias de organização em grande escala, com retorno a modos de vida não civilizados. Segundo o verbete, seus adeptos criticam as origens da civilização, apontando a Revolução Neolítica como marco da coerção, da alienação e da estratificação sociais, e criticam também a Revolução Industrial. O texto trata de temas como domesticação, reprimitização, cultura simbólica e hipocrisia, além de críticas de anarquistas como Murray Bookchin e Ted Kaczynski.",
+  "kicker": "Crítica radical da civilização",
+  "summary": "O anarcoprimitivismo atribui à agricultura e à domesticação a origem da coerção, da hierarquia e da guerra, e propõe abandonar a civilização industrial em favor de modos de vida próximos aos dos caçadores-coletores, posição contestada por antropólogos e por outros anarquistas.",
   "published": false,
   "atlasId": "atlas-ideologias-principais",
-  "review": { "status": "rascunho", "reviewer": null, "updatedAt": "2026-11-05" },
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-28"
+  },
   "identity": {
     "accent": "teal",
-    "signature": "Leitura montada do grafo",
+    "signature": "Leitura preparada para publicação · Onda 34 [conferência de IA]",
     "keyVisualization": "timeline"
   },
   "portrait": null,
@@ -22,12 +26,14 @@
       "anchor": "introducao",
       "title": "O que é?",
       "kicker": "O que é?",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Corrente política que defende a desindustrialização, a abolição da divisão do trabalho e o abandono das tecnologias de organização em grande escala, com retorno a modos de vida não civilizados. Segundo o verbete, seus adeptos criticam as origens da civilização, apontando a Revolução Neolítica como marco da coerção, da alienação e da estratificação sociais, e criticam também a Revolução Industrial. O texto trata de temas como domesticação, reprimitização, cultura simbólica e hipocrisia, além de críticas de anarquistas como Murray Bookchin e Ted Kaczynski."
+        "Anarcoprimitivismo é a corrente que critica a própria civilização como origem da dominação. Os anarcoprimitivistas atribuem à Revolução Neolítica, a passagem para a agricultura e a domesticação de plantas e animais há cerca de dez mil anos, a origem da coerção, da alienação e da estratificação social.",
+        "Para eles, a civilização inaugurou a guerra de massas, o patriarcado, o trabalho forçado e a destruição ambiental, e a tecnologia moderna aprofundou esses processos. A proposta é abandonar a sociedade industrial em favor de formas de vida próximas às dos caçadores-coletores, numa reconexão com a natureza chamada de renaturalização.",
+        "A corrente é minoritária e muito controversa: Brian Sheppard e outros autores afirmam que o anarcoprimitivismo não é uma forma de anarquismo, e antropólogos contestam sua imagem das sociedades pré-agrícolas."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "A civilização é a solução ou o problema?",
+      "bridge": "O capítulo seguinte rastreia as fontes intelectuais da corrente.",
       "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
       "gap": null,
       "coverage": "complete",
@@ -39,34 +45,29 @@
       "anchor": "origens",
       "title": "Origens e formação",
       "kicker": "Origens e formação",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Os anarcoprimitivistas atribuem à Revolução Neolítica a origem da coerção, da alienação e da estratificação sociais."
+        "A crítica da civilização tem antecedentes antigos. No século XVIII, Jean-Jacques Rousseau argumentou que a propriedade e a sociedade civil haviam corrompido a igualdade natural dos seres humanos. No século XIX, Henry David Thoreau viveu dois anos à beira do lago Walden para experimentar uma vida simples e próxima da natureza.",
+        "Na tradição clássica, mitos de uma idade de ouro anterior ao trabalho e à propriedade, como os narrados por Hesíodo, e relatos europeus sobre os povos indígenas das Américas a partir do século XVI alimentaram a imagem de uma humanidade feliz antes da civilização.",
+        "Nos anos 1960, o antropólogo Marshall Sahlins descreveu os caçadores-coletores como a sociedade da abundância original, que trabalhava poucas horas por dia para satisfazer necessidades limitadas, contrariando a imagem de uma vida miserável antes da agricultura.",
+        "Nos anos 1970 e 1980, a revista Fifth Estate, de Detroit, e autores como Fredy Perlman, em Contra a his-tória, contra o Leviatã, de 1983, transformaram essas ideias em crítica anarquista da civilização e da tecnologia."
       ],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
+      "question": "A imagem dos caçadores-coletores como sociedade da abundância resiste às evidências?",
+      "bridge": "Os princípios mostram o núcleo da corrente.",
+      "sourceIds": [
+        "src-wiki-topic-anarcoprimitivismo",
+        "src-wiki-topic-jean-jacques-rousseau",
+        "src-wiki-topic-henry-david-thoreau"
+      ],
       "gap": null,
       "coverage": "complete",
       "layout": "documents",
       "blocks": [
         {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "origem-1",
-              "title": "Origem",
-              "kicker": "Origens e formação",
-              "summary": "Os anarcoprimitivistas atribuem à Revolução Neolítica a origem da coerção, da alienação e da estratificação sociais.",
-              "paragraphs": [
-                "Os anarcoprimitivistas atribuem à Revolução Neolítica a origem da coerção, da alienação e da estratificação sociais."
-              ],
-              "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
-              "entityIds": ["wiki-topic-anarcoprimitivismo"],
-              "classification": "alegação empírica"
-            }
-          ]
+          "type": "entities",
+          "entityIds": ["wiki-topic-jean-jacques-rousseau", "wiki-topic-henry-david-thoreau"],
+          "mode": "documents",
+          "notes": {}
         }
       ]
     },
@@ -75,54 +76,47 @@
       "anchor": "principios",
       "title": "Pilares e princípios",
       "kicker": "Pilares e princípios",
-      "minutes": 1,
-      "narrative": ["John Zerzan define domesticação como a vontade de dominar animais e plantas."],
-      "question": null,
-      "bridge": null,
+      "minutes": 2,
+      "narrative": [
+        "O primeiro princípio é a crítica da domesticação: John Zerzan define domesticação como a vontade de dominar animais e plantas, que teria se estendido à dominação de seres humanos. O segundo é a crítica da divisão do trabalho e da especialização, que criariam hierarquias e dependência.",
+        "Zerzan sustenta que a domesticação de plantas e animais exigiu controle do território, armazenamento de excedentes e defesa da propriedade, o que teria dado origem a desigualdades, chefias, exércitos e, mais tarde, ao Estado.",
+        "O terceiro é a crítica da tecnologia: as técnicas não seriam neutras, mas carregariam relações de poder, e a sociedade industrial exigiria disciplina, burocracia e controle. O quarto é a crítica da cultura simbólica: Zerzan chega a questionar a linguagem, o número e o tempo medido como formas de alienação.",
+        "Nesse ponto, os primitivistas dialogam com críticos da técnica de outras tradições, como o sociólogo francês Jacques Ellul, que descreveu a técnica moderna como sistema autônomo que submete a sociedade a suas exigências de eficiência.",
+        "O quinto é a renaturalização, a recuperação de habilidades e relações com o mundo natural perdidas com a civilização."
+      ],
+      "question": "Se a linguagem já é alienação, como seria uma vida não alienada?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
       "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
       "gap": null,
       "coverage": "complete",
       "layout": "concepts",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "ideia-1",
-              "title": "Ideia central",
-              "kicker": "Pilares e princípios",
-              "summary": "John Zerzan define domesticação como a vontade de dominar animais e plantas.",
-              "paragraphs": [
-                "John Zerzan define domesticação como a vontade de dominar animais e plantas."
-              ],
-              "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
-              "entityIds": ["wiki-topic-anarcoprimitivismo"],
-              "classification": "tese atribuída"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conceitos",
       "anchor": "conceitos",
       "title": "Conceitos e palavras-chave",
       "kicker": "Conceitos e palavras-chave",
-      "minutes": 1,
-      "narrative": ["Também chamada de anarcho-primitivism."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
-      "gap": "Só há nomes alternativos; termos do glossário ainda sem passagem verificada.",
-      "coverage": "partial",
+      "minutes": 2,
+      "narrative": [
+        "Revolução Neolítica é a transição da caça e coleta para a agricultura e a criação de animais. Domesticação, para os primitivistas, é a lógica de controle sobre seres vivos. Renaturalização é o processo de reaprender modos de vida não domesticados.",
+        "Anticivilização é a posição que recusa a civilização como um todo, e não apenas o capitalismo ou o Estado. Tecnologia apropriada, conceito de outros críticos, propõe técnicas simples e locais sem abandonar a vida civilizada, e serve de contraponto mais moderado.",
+        "Ecologia profunda é a corrente filosófica que atribui valor intrínseco à natureza, com a qual o anarcoprimitivismo compartilha parte da crítica ao antropocentrismo."
+      ],
+      "question": "Qual a diferença entre criticar o capitalismo e criticar a civilização?",
+      "bridge": "A cronologia acompanha a trajetória da corrente.",
+      "sourceIds": ["src-wiki-topic-anarcoprimitivismo", "src-wiki-topic-ecologia-profunda"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "concepts",
       "blocks": [
         {
           "type": "entities",
           "entityIds": ["wiki-topic-anarcoprimitivismo"],
           "mode": "concepts",
-          "notes": { "wiki-topic-anarcoprimitivismo": "Nomes alternativos: anarcho-primitivism." }
+          "notes": {
+            "wiki-topic-anarcoprimitivismo": "Nomes alternativos: anarcho-primitivism."
+          }
         }
       ]
     },
@@ -131,13 +125,17 @@
       "anchor": "epocas",
       "title": "História e épocas",
       "kicker": "História e épocas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma passagem do grafo traz datas ou contexto histórico.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Nos anos 1980 e 1990, John Zerzan publicou Elementos de recusa e Futuro primitivo, que se tornaram as obras de referência da corrente. Zerzan, que vive em Eugene, no Oregon, participou de grupos ativistas locais e de publicações como Green Anarchy.",
+        "Em 1995, o terrorista Theodore Kaczynski, conhecido como Unabomber, que havia enviado bombas que mataram três pessoas e feriram dezenas ao longo de quase vinte anos, conseguiu a publicação de seu manifesto contra a sociedade industrial em grandes jornais americanos. Kaczynski não se dizia anarcoprimitivista e criticava a corrente, mas seu manifesto passou a ser associado a ela.",
+        "A partir de 1999, ativistas anarquistas verdes participaram de protestos contra a globalização, como os de Seattle, e de ações de defesa de florestas."
+      ],
+      "question": "Por que é preciso separar a crítica teórica da violência de Kaczynski?",
+      "bridge": "O capítulo seguinte apresenta os principais autores.",
+      "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "timeline",
       "blocks": []
     },
@@ -146,13 +144,17 @@
       "anchor": "pensadores",
       "title": "Pensadores e obras",
       "kicker": "Pensadores e obras",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma pessoa ou obra ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "John Zerzan é o principal teórico da corrente. Fredy Perlman, escritor e editor, ofereceu uma releitura mítica e poética da história como expansão do Leviatã civilizatório. Marshall Sahlins, embora antropólogo sem vínculo político com o movimento, forneceu a imagem da sociedade da abundância original.",
+        "Theodore Kaczynski, condenado por assassinato e terrorismo, é citado na bibliografia sobre o tema, mas sua violência é rejeitada pela maioria dos críticos da civilização, que o tratam como criminoso e não como referência.",
+        "Murray Bookchin, teórico da ecologia social, foi um dos críticos mais duros do primitivismo, que via como fuga individualista da política."
+      ],
+      "question": "O que separava a ecologia social de Bookchin do primitivismo de Zerzan?",
+      "bridge": "As vertentes mostram as divisões.",
+      "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
+      "gap": "Verbetes dedicados de John Zerzan, Fredy Perlman, Marshall Sahlins e Murray Bookchin aguardam ingestão no grafo.",
+      "coverage": "partial",
       "layout": "thinkers",
       "blocks": []
     },
@@ -161,13 +163,18 @@
       "anchor": "vertentes",
       "title": "Correntes e vertentes",
       "kicker": "Correntes e vertentes",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma corrente ou vertente ligada a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O anarcoprimitivismo estrito defende o abandono total da civilização. O anarquismo verde, mais amplo, reúne críticos da tecnologia e da sociedade industrial que não necessariamente propõem a volta à caça e coleta.",
+        "Alguns primitivistas defendem uma transição gradual, com redução do consumo, recuperação de terras e aprendizado de habilidades, enquanto outros consideram inevitável o colapso da civilização industrial e propõem apenas preparar-se para ele.",
+        "Correntes próximas incluem o movimento de decrescimento, que propõe reduzir produção e consumo sem rejeitar a civilização, e grupos de vida comunitária rural autossuficiente.",
+        "Há ainda tendências niilistas e insurrecionalistas que usam o vocabulário anticivilização para justificar ações diretas, rejeitadas por grande parte do campo ecológico."
+      ],
+      "question": "Decrescimento e primitivismo são parentes ou rivais?",
+      "bridge": "As experiências mostram o alcance real da corrente.",
+      "sourceIds": ["src-wiki-topic-anarcoprimitivismo", "src-wiki-topic-ambientalismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -176,13 +183,18 @@
       "anchor": "experiencias",
       "title": "Experiências históricas",
       "kicker": "Experiências históricas",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhum acontecimento, partido ou instituição ligado a esta ideologia consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "Não houve experiência coletiva de abandono da civilização em larga escala. Grupos e indivíduos praticaram formas de vida em florestas, ocupações rurais e comunidades autossuficientes, com resultados variados e geralmente de curta duração.",
+        "Escolas de sobrevivência na natureza, cursos de habilidades primitivas e movimentos de reaprendizado de técnicas ancestrais, como fazer fogo, caçar e coletar, ganharam adeptos em vários países, nem sempre com motivação política.",
+        "A maior influência do anarcoprimitivismo foi cultural: suas críticas à tecnologia, ao consumo e à alienação foram lidas por ambientalistas, artistas e movimentos de contracultura, e alimentaram debates sobre o impacto ambiental da civilização industrial.",
+        "Ao mesmo tempo, povos indígenas criticaram a idealização romântica de seus modos de vida por autores urbanos ocidentais, lembrando que suas lutas envolvem direitos territoriais e políticos concretos, e não um retorno abstrato ao passado."
+      ],
+      "question": "Idealizar sociedades indígenas ajuda ou atrapalha suas lutas?",
+      "bridge": "O capítulo de debates organiza as críticas.",
+      "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
+      "gap": null,
+      "coverage": "complete",
       "layout": "documents",
       "blocks": []
     },
@@ -191,78 +203,58 @@
       "anchor": "debates",
       "title": "Argumentos, críticas e respostas",
       "kicker": "Argumentos, críticas e respostas",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Lawrence Keely contesta a visão de que as sociedades de caçadores-coletores são menos violentas, citando que muitas pessoas baseadas em tribos são mais propensas à violência do que estados desenvolvidos.",
-        "Brian Sheppard afirma que o anarcoprimitivismo não é uma forma de anarquismo."
+        "Antropólogos contestam a imagem pacífica das sociedades de caçadores-coletores: Lawrence Keeley, em A guerra antes da civilização, argumentou que muitas sociedades tribais eram mais propensas à violência letal que sociedades estatais, proporcionalmente à população.",
+        "A arqueologia e a antropologia recentes também mostram grande diversidade entre sociedades de caçadores-coletores, algumas igualitárias, outras com hierarquias, armazenamento de alimentos e desigualdades, o que dificulta generalizações em qualquer direção.",
+        "Outros críticos apontam a impossibilidade prática de sustentar bilhões de pessoas sem agricultura e indústria: o abandono da civilização implicaria uma catástrofe demográfica, ponto que os primitivistas tratam de formas diversas.",
+        "No campo anarquista, Bookchin e outros acusaram o primitivismo de abandonar a luta política coletiva por uma rejeição individualista da modernidade. Defensores respondem que só uma crítica radical da civilização enfrenta a profundidade da crise ecológica."
       ],
-      "question": null,
-      "bridge": null,
+      "question": "Uma crítica impraticável pode ser útil para pensar?",
+      "bridge": "O capítulo seguinte liga o anarcoprimitivismo a outras leituras.",
       "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
-      "gap": "Só há críticas e alegações contestadas; defesa e resposta ainda não têm passagem no grafo.",
-      "coverage": "partial",
+      "gap": null,
+      "coverage": "complete",
       "layout": "debate",
-      "blocks": [
-        {
-          "type": "explorations",
-          "mode": "principles",
-          "items": [
-            {
-              "id": "critica-1",
-              "title": "Crítica ou controvérsia 1",
-              "kicker": "Argumentos e críticas",
-              "summary": "Lawrence Keely contesta a visão de que as sociedades de caçadores-coletores são menos violentas, citando que muitas pessoas baseadas em tribos são mais propensas à violência do que estados desenvolvidos.",
-              "paragraphs": [
-                "Lawrence Keely contesta a visão de que as sociedades de caçadores-coletores são menos violentas, citando que muitas pessoas baseadas em tribos são mais propensas à violência do que estados desenvolvidos."
-              ],
-              "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
-              "entityIds": ["wiki-topic-anarcoprimitivismo"],
-              "classification": "alegação empírica"
-            },
-            {
-              "id": "critica-2",
-              "title": "Crítica ou controvérsia 2",
-              "kicker": "Argumentos e críticas",
-              "summary": "Brian Sheppard afirma que o anarcoprimitivismo não é uma forma de anarquismo.",
-              "paragraphs": [
-                "Brian Sheppard afirma que o anarcoprimitivismo não é uma forma de anarquismo."
-              ],
-              "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
-              "entityIds": ["wiki-topic-anarcoprimitivismo"],
-              "classification": "alegação empírica"
-            }
-          ]
-        }
-      ]
+      "blocks": []
     },
     {
       "id": "conexoes",
       "anchor": "conexoes",
       "title": "Conexões com outras tradições",
       "kicker": "Conexões com outras tradições",
-      "minutes": 1,
-      "narrative": ["Capítulo sem conteúdo verificado."],
-      "question": null,
-      "bridge": null,
-      "sourceIds": [],
-      "gap": "Nenhuma ligação com outras tradições consta no grafo.",
-      "coverage": "pending",
+      "minutes": 2,
+      "narrative": [
+        "O anarcoprimitivismo dialoga com o anarquismo, de que reivindica pertencimento, com a ecologia profunda e o ambientalismo, com a crítica de Rousseau à civilização e com a Revolução Industrial, que considera catástrofe.",
+        "Liga-se também, por oposição, ao aceleracionismo, que aposta na intensificação da técnica."
+      ],
+      "question": "Por que primitivistas e aceleracionistas concordam que o presente é insustentável?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-anarquismo", "src-wiki-topic-ecologia-profunda"],
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
       "layout": "graph",
-      "blocks": []
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-anarcoprimitivismo"
+        }
+      ]
     },
     {
       "id": "leituras",
       "anchor": "leituras",
       "title": "Roteiro de leitura",
       "kicker": "Roteiro de leitura",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "A bibliografia do verbete lista The Unabomber Manifesto, de Theodore Kaczynski."
+        "Futuro primitivo, de John Zerzan, e Contra a his-tória, contra o Leviatã, de Fredy Perlman, apresentam a corrente. O ensaio de Marshall Sahlins sobre a sociedade da abundância original mostra a fonte antropológica.",
+        "Para a crítica, A guerra antes da civilização, de Keeley, e os textos de Bookchin oferecem objeções empíricas e políticas."
       ],
       "question": null,
       "bridge": null,
       "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
-      "gap": "A bibliografia citada não traz edição nem nível de leitura; o roteiro estruturado fica pendente.",
+      "gap": "Edições brasileiras de Zerzan, Perlman e Keeley aguardam conferência bibliográfica.",
       "coverage": "partial",
       "layout": "documents",
       "blocks": [
@@ -274,9 +266,9 @@
               "id": "leitura-1",
               "title": "Leitura citada",
               "kicker": "Roteiro de leitura",
-              "summary": "A bibliografia do verbete lista The Unabomber Manifesto, de Theodore Kaczynski.",
+              "summary": "A bibliografia lista The Unabomber Manifesto, de Theodore Kaczynski.",
               "paragraphs": [
-                "A bibliografia do verbete lista The Unabomber Manifesto, de Theodore Kaczynski."
+                "A bibliografia lista The Unabomber Manifesto, de Theodore Kaczynski."
               ],
               "sourceIds": ["src-wiki-topic-anarcoprimitivismo"],
               "entityIds": ["wiki-topic-anarcoprimitivismo"],
@@ -291,9 +283,10 @@
       "anchor": "fontes",
       "title": "Fontes e metodologia",
       "kicker": "Fontes e metodologia",
-      "minutes": 1,
+      "minutes": 2,
       "narrative": [
-        "Reúne 6 afirmações de uma fonte enciclopédica, cada uma ligada à passagem original. Inclui síntese por IA · revisão humana não registrada."
+        "Esta leitura cruza os registros do grafo sobre anarcoprimitivismo, Jean-Jacques Rousseau, Henry David Thoreau, ecologia profunda, ambientalismo e anarquismo.",
+        "A violência de Kaczynski é registrada como crime, e sua relação com a corrente é apresentada conforme as fontes e as críticas."
       ],
       "question": null,
       "bridge": null,
@@ -301,7 +294,22 @@
       "gap": null,
       "coverage": "complete",
       "layout": "sources",
-      "blocks": [{ "type": "sources", "sourceIds": ["src-wiki-topic-anarcoprimitivismo"] }]
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-anarcoprimitivismo",
+            "src-wiki-topic-jean-jacques-rousseau",
+            "src-wiki-topic-henry-david-thoreau",
+            "src-wiki-topic-ecologia-profunda",
+            "src-wiki-topic-ambientalismo",
+            "src-wiki-topic-anarquismo"
+          ]
+        }
+      ]
     }
-  ]
+  ],
+  "poster": {
+    "figures": []
+  }
 }

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-revolucoes-atlanticas-paine-e-washington",
+  "slug": "revolucoes-atlanticas-paine-e-washington",
+  "kind": "historico",
+  "title": "Revoluções atlânticas: Paine, Washington e 1789",
+  "question": "Como as ideias iluministas viraram independência, república e direitos nos dois lados do Atlântico no fim do século XVIII?",
+  "deck": "Do Iluminismo a Thomas Paine, a George Washington, ao republicanismo e à Revolução Francesa, seis paradas acompanham a era das revoluções atlânticas.",
+  "summary": "O percurso parte das ideias iluministas sobre direitos naturais e soberania popular, acompanha Thomas Paine, que defendeu a independência americana em Senso comum e os direitos do homem diante dos críticos da Revolução Francesa, George Washington, comandante da guerra de independência e primeiro presidente dos Estados Unidos, e termina na república e na Revolução Francesa.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-iluminismo",
+      "title": "Iluminismo: as ideias por trás das revoluções",
+      "reason": "Retoma os pensadores que defenderam direitos naturais, contrato social e limites ao poder absoluto.",
+      "question": "Que ideias iluministas os revolucionários americanos e franceses usaram para justificar a ruptura?",
+      "destination": {
+        "type": "leitura",
+        "slug": "iluminismo"
+      },
+      "justification": "Abre pela matriz intelectual comum das revoluções.",
+      "sourceIds": [
+        "src-ra-sep-republicanism"
+      ]
+    },
+    {
+      "id": "leitura-thomas-paine",
+      "title": "Thomas Paine: o panfletário de duas revoluções",
+      "reason": "Apresenta o inglês que escreveu Senso comum, em 1776, em defesa da independência dos Estados Unidos, e Os direitos do homem, em resposta aos críticos da Revolução Francesa.",
+      "question": "Por que os textos de Paine tiveram tanta influência sobre o público comum?",
+      "destination": {
+        "type": "leitura",
+        "slug": "thomas-paine"
+      },
+      "justification": "Liga as duas revoluções por meio de um mesmo autor.",
+      "sourceIds": [
+        "src-ra-britannica-paine",
+        "src-ra-declaracao"
+      ]
+    },
+    {
+      "id": "leitura-george-washington",
+      "title": "George Washington: da guerra à presidência",
+      "reason": "Acompanha o comandante do Exército Continental na guerra de independência, presidente da convenção que redigiu a Constituição de 1787 e primeiro presidente dos Estados Unidos.",
+      "question": "Por que a decisão de Washington de deixar o poder depois de dois mandatos se tornou um precedente?",
+      "destination": {
+        "type": "leitura",
+        "slug": "george-washington"
+      },
+      "justification": "Mostra a passagem da revolução à construção institucional.",
+      "sourceIds": [
+        "src-ra-britannica-washington",
+        "src-ra-constituicao-eua"
+      ]
+    },
+    {
+      "id": "aprofundar-revolucao-americana",
+      "title": "Da ruptura colonial à fundação política",
+      "reason": "A Revolução Americana liga a declaração de independência à criação de instituições comuns.",
+      "question": "Que problemas surgiram quando as antigas colônias precisaram governar em conjunto?",
+      "destination": {
+        "type": "leitura",
+        "slug": "federalismo"
+      },
+      "sourceIds": [
+        "src-ra-declaracao",
+        "src-ra-constituicao-eua"
+      ]
+    },
+    {
+      "id": "leitura-republicanismo",
+      "title": "Republicanismo: liberdade sem rei",
+      "reason": "Examina a tradição que inspirou as repúblicas americana e francesa, centrada na liberdade como ausência de dominação e na virtude cívica.",
+      "question": "Que concepção de liberdade unia os republicanos dos dois lados do Atlântico?",
+      "destination": {
+        "type": "leitura",
+        "slug": "republicanismo"
+      },
+      "justification": "Mostra a doutrina política das novas repúblicas.",
+      "contextEntityId": "wiki-topic-republicanismo",
+      "sourceIds": [
+        "src-ra-sep-republicanism"
+      ]
+    },
+    {
+      "id": "leitura-revolucao-francesa",
+      "title": "Revolução Francesa",
+      "reason": "Fecha com a ruptura de 1789 a 1799 na França, a Declaração dos Direitos do Homem e do Cidadão e a radicalização que dividiu antigos aliados, inclusive Paine.",
+      "question": "Por que a Revolução Francesa seguiu um caminho mais radical do que a americana?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-francesa"
+      },
+      "justification": "Mostra a segunda grande revolução atlântica.",
+      "sourceIds": [
+        "src-ra-britannica-french-revolution"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-revolucao-francesa",
+      "title": "Rede: revoluções e influências",
+      "reason": "Mostra no grafo as relações entre Iluminismo, Revolução Francesa e as correntes políticas que dela derivaram.",
+      "question": "Que correntes políticas o grafo liga à Revolução Francesa?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "event-french-revolution"
+      },
+      "exit": "Saída para o grafo."
+    },
+    {
+      "id": "ramo-federalismo-comparacao",
+      "fromStop": "leitura-george-washington",
+      "title": "A Constituição dos Estados Unidos",
+      "reason": "O federalismo permite examinar como o novo governo distribuiu poderes com os estados.",
+      "question": "Quais poderes passaram a ser compartilhados em escala federal?",
+      "destination": {
+        "type": "catalogo",
+        "path": "fontes",
+        "query": "Constituição dos Estados Unidos"
+      },
+      "convergesAt": "leitura-republicanismo"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1776, 1787 e 1789."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "obras"
+      },
+      "reason": "Reúne declarações, constituições e panfletos do período."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Dá acesso aos revolucionários e pensadores citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ra-sep-republicanism",
+      "title": "Frank Lovett — Republicanism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/republicanism/"
+    },
+    {
+      "id": "src-ra-britannica-paine",
+      "title": "Encyclopædia Britannica — Thomas Paine",
+      "url": "https://www.britannica.com/biography/Thomas-Paine"
+    },
+    {
+      "id": "src-ra-declaracao",
+      "title": "National Archives (EUA) — Declaration of Independence: A Transcription (1776)",
+      "url": "https://www.archives.gov/founding-docs/declaration-transcript"
+    },
+    {
+      "id": "src-ra-britannica-washington",
+      "title": "Encyclopædia Britannica — George Washington",
+      "url": "https://www.britannica.com/biography/George-Washington"
+    },
+    {
+      "id": "src-ra-constituicao-eua",
+      "title": "National Archives (EUA) — The Constitution of the United States: A Transcription (1787)",
+      "url": "https://www.archives.gov/founding-docs/constitution-transcript"
+    },
+    {
+      "id": "src-ra-britannica-french-revolution",
+      "title": "Encyclopædia Britannica — French Revolution",
+      "url": "https://www.britannica.com/event/French-Revolution"
+    }
+  ]
+}

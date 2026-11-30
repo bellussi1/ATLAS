@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-antissemitismo-do-preconceito-ao-genocidio",
+  "slug": "antissemitismo-do-preconceito-ao-genocidio",
+  "kind": "historico",
+  "title": "Antissemitismo: do preconceito religioso ao genocídio",
+  "question": "Como a hostilidade aos judeus mudou de forma ao longo dos séculos até se tornar política de extermínio, e por que persiste?",
+  "deck": "Do antissemitismo religioso ao racial, à República de Weimar, ao nazismo e ao Holocausto, seis paradas acompanham a transformação de um preconceito antigo em genocídio.",
+  "summary": "O percurso segue as formas do antissemitismo, do antijudaísmo religioso medieval ao antissemitismo racial moderno, e mostra como, na crise da República de Weimar, ele se tornou eixo da ideologia nazista e da política de Estado que levou ao assassinato de cerca de seis milhões de judeus. Termina nas respostas jurídicas e na persistência do preconceito.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-antissemitismo",
+      "title": "Antissemitismo: as formas de um preconceito",
+      "reason": "Apresenta a hostilidade contra judeus, do antijudaísmo religioso medieval ao antissemitismo racial do século XIX, que deixou de tratar o judaísmo como crença e passou a tratá-lo como raça.",
+      "question": "Que mudança a passagem do antijudaísmo religioso ao antissemitismo racial produziu?",
+      "destination": {
+        "type": "leitura",
+        "slug": "antissemitismo"
+      },
+      "justification": "Abre pelo conceito que atravessa o percurso.",
+      "sourceIds": [
+        "src-as-ushmm-antisemitism",
+        "src-as-britannica-antisemitism"
+      ]
+    },
+    {
+      "id": "leitura-weimar",
+      "title": "República de Weimar: a crise que deu espaço ao ódio",
+      "reason": "Situa a democracia alemã de 1918 a 1933, em que derrota militar, hiperinflação e a Grande Depressão alimentaram a busca de culpados e a propaganda antissemita.",
+      "question": "Por que a crise de Weimar favoreceu a difusão do antissemitismo político?",
+      "destination": {
+        "type": "leitura",
+        "slug": "republica-de-weimar"
+      },
+      "justification": "Mostra o contexto em que o preconceito ganhou força eleitoral.",
+      "sourceIds": [
+        "src-as-ushmm-weimar"
+      ]
+    },
+    {
+      "id": "leitura-nazismo",
+      "title": "Nazismo: o antissemitismo como doutrina de Estado",
+      "reason": "Examina a ideologia que pôs o antissemitismo racial no centro de seu programa e o transformou em leis de exclusão a partir de 1933.",
+      "question": "Como a exclusão legal preparou o caminho para a violência em massa?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nazismo"
+      },
+      "justification": "Mostra o antissemitismo tornado política de Estado.",
+      "contextEntityId": "wiki-topic-nazismo",
+      "sourceIds": [
+        "src-as-ushmm-antisemitism"
+      ]
+    },
+    {
+      "id": "leitura-segunda-guerra",
+      "title": "Guerra e ocupação",
+      "reason": "Examina a ocupação de territórios europeus como contexto para entender a ampliação da perseguição e do assassinato de judeus.",
+      "question": "Como a expansão territorial do regime nazista alterou o alcance da perseguição?",
+      "destination": {
+        "type": "leitura",
+        "slug": "segunda-guerra-mundial"
+      },
+      "sourceIds": [
+        "src-as-ushmm-intro"
+      ]
+    },
+    {
+      "id": "leitura-holocausto",
+      "title": "Holocausto: o genocídio",
+      "reason": "Acompanha o assassinato sistemático de cerca de seis milhões de judeus europeus entre 1941 e 1945.",
+      "question": "Que fatores transformaram um preconceito antigo em extermínio organizado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "holocausto"
+      },
+      "justification": "Mostra o desfecho extremo do percurso.",
+      "contextEntityId": "wiki-topic-holocausto",
+      "sourceIds": [
+        "src-as-ushmm-intro"
+      ]
+    },
+    {
+      "id": "leitura-direitos-humanos",
+      "title": "Direitos humanos e a prevenção do genocídio",
+      "reason": "Fecha com a Convenção sobre o Genocídio e a Declaração Universal de 1948, respostas ao Holocausto, e com o debate sobre a persistência do antissemitismo.",
+      "question": "As normas de 1948 bastam para combater o antissemitismo contemporâneo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-humanos"
+      },
+      "justification": "Mostra as respostas normativas ao genocídio.",
+      "contextEntityId": "wiki-topic-direitos-humanos",
+      "sourceIds": [
+        "src-as-convencao-genocidio"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-nazismo",
+      "title": "Rede: o nazismo e suas instituições",
+      "reason": "Mostra no grafo as relações entre o Partido Nazista, as SS, as leis raciais e os acontecimentos do período.",
+      "question": "Que instituições o grafo liga à perseguição antissemita?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-nazismo"
+      },
+      "convergesAt": "leitura-holocausto"
+    },
+    {
+      "id": "ramo-sionismo",
+      "fromStop": "leitura-antissemitismo",
+      "title": "Sionismo e respostas políticas à perseguição",
+      "reason": "Apresenta o sionismo como uma das respostas políticas judaicas ao antissemitismo europeu, com origens anteriores ao nazismo.",
+      "question": "Que alternativas à situação das comunidades judaicas europeias o sionismo formulou?",
+      "destination": {
+        "type": "leitura",
+        "slug": "sionismo"
+      },
+      "convergesAt": "leitura-weimar"
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo as Leis de Nuremberg, o pogrom de 1938 e a Conferência de Wannsee."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "conceitos"
+      },
+      "reason": "Dá acesso a conceitos como racismo, genocídio e direitos humanos."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne perpetradores, vítimas e testemunhas registrados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-as-ushmm-antisemitism",
+      "title": "United States Holocaust Memorial Museum — Antisemitism (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/antisemitism"
+    },
+    {
+      "id": "src-as-britannica-antisemitism",
+      "title": "Encyclopædia Britannica — Anti-Semitism",
+      "url": "https://www.britannica.com/topic/anti-Semitism"
+    },
+    {
+      "id": "src-as-ushmm-weimar",
+      "title": "United States Holocaust Memorial Museum — The Weimar Republic (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-weimar-republic"
+    },
+    {
+      "id": "src-as-ushmm-intro",
+      "title": "United States Holocaust Memorial Museum — Introduction to the Holocaust (Holocaust Encyclopedia)",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust"
+    },
+    {
+      "id": "src-as-convencao-genocidio",
+      "title": "Nações Unidas / OHCHR — Convenção para a Prevenção e a Repressão do Crime de Genocídio (1948)",
+      "url": "https://www.ohchr.org/en/instruments-mechanisms/instruments/convention-prevention-and-punishment-crime-genocide"
+    }
+  ]
+}

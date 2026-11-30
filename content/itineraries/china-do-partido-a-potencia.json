@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-china-do-partido-a-potencia",
+  "slug": "china-do-partido-a-potencia",
+  "kind": "historico",
+  "title": "China: do partido revolucionário à potência global",
+  "question": "Como um partido fundado por poucas dezenas de militantes em 1921 passou a governar sozinho a segunda maior economia do mundo?",
+  "deck": "Do Partido Comunista da China à guerra civil, ao maoismo, à abertura econômica e à pandemia de covid-19, seis paradas acompanham um século de história chinesa.",
+  "summary": "O percurso segue o Partido Comunista da China desde a fundação em 1921, passa pela vitória na guerra civil em 1949, pelo maoismo do Grande Salto Adiante e da Revolução Cultural, pelas reformas de mercado iniciadas no fim dos anos 1970 e pela integração do país à globalização, e termina na pandemia identificada em Wuhan no fim de 2019.",
+  "updatedAt": "2026-11-29",
+  "version": "1.0.1",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Revisão assistida do lote itineraries-2026-11-29; destinos conferidos contra o acervo. Sem revisão humana; publicação sujeita a decisão editorial."
+  },
+  "stops": [
+    {
+      "id": "leitura-pcc",
+      "title": "Partido Comunista da China",
+      "reason": "Apresenta o partido fundado em 1921, que governa sozinho a República Popular desde 1949 e passou do maoismo às reformas de mercado sem abrir mão do monopólio do poder.",
+      "question": "Como o partido conciliou economia de mercado e partido único?",
+      "destination": {
+        "type": "leitura",
+        "slug": "partido-comunista-da-china"
+      },
+      "justification": "Abre pela organização que atravessa todo o percurso.",
+      "sourceIds": [
+        "src-ch-britannica-ccp"
+      ]
+    },
+    {
+      "id": "leitura-guerra-civil-chinesa",
+      "title": "Guerra Civil Chinesa: a conquista do poder",
+      "reason": "Retoma a disputa com o Kuomintang, a trégua diante da invasão japonesa e a vitória comunista de 1949.",
+      "question": "Por que os comunistas venceram uma guerra que pareciam destinados a perder nos anos 1930?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-civil-chinesa"
+      },
+      "justification": "Mostra como o partido chegou ao poder.",
+      "sourceIds": [
+        "src-ch-britannica-chinese-civil-war"
+      ]
+    },
+    {
+      "id": "leitura-maoismo",
+      "title": "Maoismo: o Grande Salto e a Revolução Cultural",
+      "reason": "Examina o período de Mao Zedong no poder, com o Grande Salto Adiante, que provocou uma fome de enormes proporções, e a Revolução Cultural de 1966 a 1976.",
+      "question": "Que custos humanos e políticos o maoismo impôs à China?",
+      "destination": {
+        "type": "leitura",
+        "slug": "maoismo"
+      },
+      "justification": "Mostra o primeiro modelo de governo do partido.",
+      "contextEntityId": "wiki-topic-maoismo",
+      "sourceIds": [
+        "src-ch-britannica-great-leap"
+      ]
+    },
+    {
+      "id": "leitura-economia-global",
+      "title": "A abertura chinesa em perspectiva",
+      "reason": "Oferece um contraponto teórico para comparar o papel dos mercados na abertura chinesa com programas de liberalização econômica em outros países.",
+      "question": "Que diferenças aparecem quando se compara a abertura chinesa com políticas de privatização e desregulamentação?",
+      "destination": {
+        "type": "leitura",
+        "slug": "neoliberalismo"
+      },
+      "sourceIds": [
+        "src-ch-britannica-deng",
+        "src-dir-britannica-neoliberalism"
+      ]
+    },
+    {
+      "id": "leitura-globalizacao",
+      "title": "Globalização: a China como fábrica do mundo",
+      "reason": "Situa as reformas iniciadas sob Deng Xiaoping, a abertura ao investimento estrangeiro e a entrada da China nos fluxos globais de comércio.",
+      "question": "Como a integração à economia mundial transformou a China e o próprio comércio global?",
+      "destination": {
+        "type": "leitura",
+        "slug": "globalizacao"
+      },
+      "justification": "Mostra a virada econômica que tornou o país uma potência.",
+      "sourceIds": [
+        "src-ch-britannica-deng"
+      ]
+    },
+    {
+      "id": "leitura-covid",
+      "title": "Pandemia de covid-19",
+      "reason": "Fecha com a doença identificada em Wuhan no fim de 2019, declarada pandemia em março de 2020, que testou governos, sistemas de saúde e a cooperação internacional.",
+      "question": "O que a pandemia revelou sobre a interdependência criada pela globalização?",
+      "destination": {
+        "type": "leitura",
+        "slug": "pandemia-de-covid-19"
+      },
+      "justification": "Mostra um teste global recente com origem na China.",
+      "sourceIds": [
+        "src-ch-who-covid",
+        "src-ch-britannica-covid"
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-deng",
+      "fromStop": "leitura-maoismo",
+      "title": "Deng Xiaoping",
+      "reason": "Acompanha o dirigente que, depois da morte de Mao, conduziu as reformas de mercado e a abertura econômica.",
+      "question": "Como Deng justificou as reformas dentro da ideologia do partido?",
+      "destination": {
+        "type": "verbete",
+        "slug": "deng-xiaoping"
+      },
+      "convergesAt": "leitura-globalizacao"
+    },
+    {
+      "id": "ramo-oms",
+      "fromStop": "leitura-covid",
+      "title": "Organização Mundial da Saúde",
+      "reason": "Apresenta a agência da ONU que declarou a pandemia e coordenou a resposta internacional.",
+      "question": "Que limites a OMS enfrentou para coordenar a resposta à pandemia?",
+      "destination": {
+        "type": "verbete",
+        "slug": "organizacao-mundial-da-saude"
+      },
+      "exit": "Saída institucional para a saúde global."
+    }
+  ],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza na linha do tempo 1921, 1949, 1958, 1966, 1978 e 2020."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne os dirigentes chineses citados."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "partidos"
+      },
+      "reason": "Dá acesso ao Partido Comunista da China e ao Kuomintang."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ch-britannica-ccp",
+      "title": "Encyclopædia Britannica — Chinese Communist Party",
+      "url": "https://www.britannica.com/topic/Chinese-Communist-Party"
+    },
+    {
+      "id": "src-ch-britannica-chinese-civil-war",
+      "title": "Encyclopædia Britannica — Chinese Civil War",
+      "url": "https://www.britannica.com/event/Chinese-Civil-War"
+    },
+    {
+      "id": "src-ch-britannica-great-leap",
+      "title": "Encyclopædia Britannica — Great Leap Forward",
+      "url": "https://www.britannica.com/event/Great-Leap-Forward"
+    },
+    {
+      "id": "src-ch-britannica-deng",
+      "title": "Encyclopædia Britannica — Deng Xiaoping",
+      "url": "https://www.britannica.com/biography/Deng-Xiaoping"
+    },
+    {
+      "id": "src-ch-who-covid",
+      "title": "Organização Mundial da Saúde — Coronavirus disease (COVID-19) pandemic",
+      "url": "https://www.who.int/emergencies/diseases/novel-coronavirus-2019"
+    },
+    {
+      "id": "src-ch-britannica-covid",
+      "title": "Encyclopædia Britannica — COVID-19 pandemic",
+      "url": "https://www.britannica.com/event/COVID-19-pandemic"
+    },
+    {
+      "id": "src-dir-britannica-neoliberalism",
+      "title": "Encyclopædia Britannica — Neoliberalism",
+      "url": "https://www.britannica.com/topic/neoliberalism"
+    }
+  ]
+}
