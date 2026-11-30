@@ -204,6 +204,19 @@ export async function fetchArticle(lang, title, http = liveHttp) {
 }
 
 /** One record per canonical target: its Wikidata item, its type, and the titles that reached it. */
+/**
+ * The article, or null when the title does not exist (a candidate named by its English label, for
+ * one): that skips only the candidate, while any other failure still stops the run.
+ */
+export async function fetchArticleIfExists(lang, title, http = liveHttp, fetch = fetchArticle) {
+  try {
+    return await fetch(lang, title, http);
+  } catch (error) {
+    if (String(error?.message).startsWith('Artigo inexistente')) return null;
+    throw error;
+  }
+}
+
 export function targetRecords(resolvedTargets, kinds = new Map()) {
   const records = new Map();
   for (const [written, target] of resolvedTargets) {

@@ -80,4 +80,14 @@ describe('ThemeService', () => {
     expect(service.theme()).toBe('light');
     expect(attrs['data-theme']).toBe('light');
   });
+  // 49754b24: o Samsung Internet força escurecimento próprio; o tema escuro evita contraste quebrado.
+  it('starts dark on Samsung Internet without a stored preference', () => {
+    const spy = vi
+      .spyOn(navigator, 'userAgent', 'get')
+      .mockReturnValue('Mozilla/5.0 (Linux; Android 14) SamsungBrowser/25.0 Chrome/121.0');
+    TestBed.configureTestingModule({ providers: [ThemeService] });
+
+    expect(TestBed.inject(ThemeService).theme()).toBe('dark');
+    spy.mockRestore();
+  });
 });

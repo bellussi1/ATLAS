@@ -9,6 +9,7 @@ import { readdir, stat } from 'node:fs/promises';
 import { join, relative } from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
+import { npxInvocation } from './pages-deploy-command.mjs';
 
 const root = fileURLToPath(new URL('../../dist/atlas/browser/', import.meta.url));
 const project =
@@ -79,13 +80,7 @@ if (dryRun) {
   console.log(`Plano apenas: npx ${command.join(' ')}`);
   process.exitCode = 0;
 } else {
-  const npx = process.platform === 'win32' ? 'npx.cmd' : 'npx';
-  // Windows cannot spawn a .cmd without a shell; quote arguments so paths with spaces survive.
-  const quote = (value) => (/[\s"&|<>^]/.test(value) ? `"${value.replaceAll('"', '""')}"` : value);
-  const result =
-    process.platform === 'win32'
-      ? spawnSync(`${npx} ${command.map(quote).join(' ')}`, { stdio: 'inherit', shell: true })
-      : spawnSync(npx, command, { stdio: 'inherit' });
+  const result = spawnSync(...npxInvocation(command));
   if (result.error) throw result.error;
   if (result.status !== 0) process.exitCode = result.status ?? 1;
 }

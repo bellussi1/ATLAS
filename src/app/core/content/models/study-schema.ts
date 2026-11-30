@@ -49,4 +49,3 @@ export const progressVersionSchema = z.object({
 });
 export type Lesson = z.infer<typeof lessonSchema>;
 export type Exercise = z.infer<typeof exerciseSchema>;
-export type ProgressVersion = z.infer<typeof progressVersionSchema>;

@@ -610,6 +610,7 @@ export async function buildContent({
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(resolve(process.argv[1])).href) {
+  // Direct run always rebuilds; `content:build` goes through build-content-cli.mjs (sha256 cache).
   const manifest = await buildContent({ fixture: true });
   console.log(
     `Conteúdo compilado: ${manifest.collections.length} coleções; release ${manifest.release}`,

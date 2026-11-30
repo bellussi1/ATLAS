@@ -5,9 +5,10 @@
 import { readFile } from 'node:fs/promises';
 import { join } from 'node:path';
 
-import { listR2Objects, loadR2Config, putImmutable, sha256Hex } from '../content/r2-content.mjs';
+import { listR2Objects, loadR2Config, putImmutable } from '../content/r2-content.mjs';
 import { DEFAULT_MAX_GB, DEFAULT_WARN_GB, evaluateBudget } from '../infra/r2-budget.mjs';
-import { listJsonResponses, rawKey } from './wikimedia/raw-store.mjs';
+import { publishResponses } from './raw-publish.mjs';
+import { listJsonResponses } from './wikimedia/raw-store.mjs';
 
 const args = process.argv.slice(2);
 const dryRun = args.includes('--dry-run');
@@ -38,67 +39,23 @@ if (!dryRun) {
 const rawObjects = bucketObjects.filter((item) => item.key.startsWith('raw/'));
 const existingKeys = new Set(rawObjects.map((item) => item.key));
 
-const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-/** R2 answers 429 under bursts; retry those and transient server errors with backoff. */
-async function withRetry(label, run) {
-  for (let attempt = 0; ; attempt++) {
-    try {
-      return await run();
-    } catch (error) {
-      const message = String(error);
-      if (!/HTTP (429|5\d\d)/.test(message) || attempt >= 5) throw error;
-      const pause = 1000 * 2 ** attempt;
-      console.warn(`${label}: ${message}; nova tentativa em ${pause} ms`);
-      await wait(pause);
-    }
-  }
-}
-
-let processed = 0;
-let alreadyPublished = 0;
-let uploaded = 0;
-let missing = 0;
-const pending = responses.entries();
-
-async function processEntry([sha256, response]) {
-  const key = rawKey(sha256);
-  if (existingKeys.has(key)) {
-    alreadyPublished += 1;
-    processed += 1;
-    return;
-  }
-  let body;
-  try {
-    body = await readFile(join(response.directory, 'blobs', `${sha256}.bin`));
-  } catch (error) {
-    if (error.code !== 'ENOENT') throw error;
-    missing += 1;
-    processed += 1;
-    console.warn(`corpo ausente e não publicado: ${key} (${response.url})`);
-    return;
-  }
-  if (sha256Hex(body) !== sha256) throw new Error(`Falha de integridade: ${response.url}`);
-  await withRetry(key, () =>
+const { uploaded, alreadyPublished, missing } = await publishResponses({
+  responses,
+  existingKeys,
+  readBody: (response, sha256) => readFile(join(response.directory, 'blobs', `${sha256}.bin`)),
+  put: (key, body) =>
     putImmutable(
       config,
       { key, body, contentType: 'application/json; charset=utf-8', compress: true },
       { dryRun, quiet: dryRun || responses.size > 100, skipHead: !dryRun },
     ),
-  );
-  uploaded += 1;
-  processed += 1;
-  if (processed % 1000 === 0 || processed === responses.size) {
-    console.log(
-      `Progresso raw/: ${processed}/${responses.size} (${uploaded} publicados, ${alreadyPublished} já no R2)`,
-    );
-  }
-}
-
-async function worker() {
-  for (const entry of pending) await processEntry(entry);
-}
-
-await Promise.all(Array.from({ length: 8 }, worker));
+  onProgress: ({ processed, uploaded: done, alreadyPublished: skipped }) => {
+    if (processed % 1000 === 0 || processed === responses.size)
+      console.log(
+        `Progresso raw/: ${processed}/${responses.size} (${done} publicados, ${skipped} já no R2)`,
+      );
+  },
+});
 console.log(
   `${responses.size} respostas JSON verificadas para raw/ (${uploaded} publicados, ${alreadyPublished} já no R2, ${missing} ausentes).`,
 );

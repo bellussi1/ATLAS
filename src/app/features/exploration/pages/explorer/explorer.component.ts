@@ -55,6 +55,8 @@ import { AtlasPaginationComponent } from '@shared/ui/pagination/pagination.compo
 import { RecordCardComponent } from '@shared/ui/record-card/record-card.component';
 import { AtlasStampComponent } from '@shared/ui/stamp/stamp.component';
 
+import { currentSearch } from './explorer-location';
+
 @Component({
   selector: 'app-explorer',
   imports: [
@@ -497,9 +499,7 @@ export class ExplorerComponent {
   }
   /** The browser URL is the source of truth after hydration and trailing-slash redirects. */
   private syncFromLocation(): void {
-    // The address bar wins (hydration may start the router without it); the router fills in when
-    // there is no real location, as in tests.
-    const search = this.document.location.search || this.router.url.split('?')[1] || '';
+    const search = currentSearch(this.document.location.search, this.router.url);
     const params = Object.fromEntries(new URLSearchParams(search));
     this.params.set(convertToParamMap(params));
   }

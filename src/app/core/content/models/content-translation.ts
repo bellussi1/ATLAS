@@ -350,19 +350,13 @@ export const localeReadingPackSchema = z.object({
   entry: readingTranslationSchema,
 });
 
-export type TranslationReview = z.infer<typeof translationReviewSchema>;
 export type ContentTranslation = z.infer<typeof contentTranslationSchema>;
 export type TranslatedText = z.infer<typeof translatedTextSchema>;
-export type TranslationGlossary = z.infer<typeof translationGlossarySchema>;
-export type TranslationGlossaryEntry = z.infer<typeof translationGlossaryEntrySchema>;
-export type TranslationManifest = z.infer<typeof translationManifestSchema>;
-export type TranslationEntityShard = z.infer<typeof translationEntityShardSchema>;
 export type LocaleEntitiesPack = z.infer<typeof localeEntitiesPackSchema>;
 export type ItineraryTranslatedText = z.infer<typeof itineraryTranslatedTextSchema>;
 export type ItineraryTranslation = z.infer<typeof itineraryTranslationSchema>;
 export type LocaleItinerariesPack = z.infer<typeof localeItinerariesPackSchema>;
 export type ReadingTranslatedBlock = z.infer<typeof readingTranslatedBlockSchema>;
-export type ReadingTranslatedChapter = z.infer<typeof readingTranslatedChapterSchema>;
 export type ReadingTranslatedText = z.infer<typeof readingTranslatedTextSchema>;
 export type ReadingTranslation = z.infer<typeof readingTranslationSchema>;
 export type LocaleReadingPack = z.infer<typeof localeReadingPackSchema>;

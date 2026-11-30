@@ -496,6 +496,38 @@ describe('KnowledgeNetworkComponent', () => {
     expect(element?.getAttribute('aria-label')).toContain(hidden!.node.title);
   });
 
+  const pointer = (type: string, x: number, y: number) =>
+    ({
+      pointerId: 7,
+      pointerType: type,
+      button: 0,
+      clientX: x,
+      clientY: y,
+      currentTarget: { setPointerCapture: () => undefined },
+    }) as unknown as PointerEvent;
+
+  // a37c90c4: the drag state outlives pointerup by a beat, so the HUD does not jump on release.
+  it('keeps the drag state until the frame after a drag ends', async () => {
+    const component = (await render()).componentInstance;
+    component.pointerDown(pointer('mouse', 50, 50));
+    component.pointerMove(pointer('mouse', 120, 120));
+    expect(component.dragging()).toBe(true);
+    component.pointerUp(pointer('mouse', 120, 120));
+    expect(component.dragging()).toBe(true);
+    await vi.waitFor(() => expect(component.dragging()).toBe(false));
+  });
+
+  // 3c36b88a: inside a chapter, one finger scrolls the reading instead of panning the map.
+  it('leaves single-finger touch to the page scroll when embedded', async () => {
+    const fixture = TestBed.createComponent(KnowledgeNetworkComponent);
+    fixture.componentRef.setInput('embedded', true);
+    fixture.detectChanges();
+    const component = fixture.componentInstance;
+    component.pointerDown(pointer('touch', 50, 50));
+    component.pointerMove(pointer('touch', 50, 200));
+    expect(component.dragging()).toBe(false);
+  });
+
   it('opens at the whole graph and calls that framing 100%', async () => {
     const fixture = await render();
     const component = fixture.componentInstance;

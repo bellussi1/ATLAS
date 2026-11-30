@@ -61,7 +61,6 @@ export const chapterReviewSchema = z.object({
     .max(3)
     .default([]),
 });
-export type ChapterReviewData = z.infer<typeof chapterReviewSchema>;
 export const pageBlockSchema = z.discriminatedUnion('type', [
   z.object({
     type: z.literal('explorations'),
@@ -171,7 +170,6 @@ export const posterFigureSchema = z.object({
   note: z.string().min(1),
   frame: z.enum(['disc', 'arch', 'quarter', 'square']).optional(),
 });
-export type PosterFigure = z.infer<typeof posterFigureSchema>;
 /** Page identity; keep in step with `MosaicPalette`, which the page component type-checks. */
 export const ideologyPaletteSchema = z.enum([
   'atlas',

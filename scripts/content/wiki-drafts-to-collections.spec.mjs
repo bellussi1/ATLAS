@@ -208,6 +208,8 @@ test('mantém toda afirmação, revisão e entidade pendentes sem revisor humano
     assert.equal(review.reviewer, null);
     assert.equal(review.reviewedAt, null);
     assert.equal(review.note, REVIEW_NOTE);
+    // bcd2cd56: revisão gerada por IA precisa carregar o marcador exigido pelo AGENTS.md.
+    assert.match(review.note, /^\[conferência de IA\]/);
   }
   for (const entity of atlases.flatMap((atlas) => atlas.entities)) {
     assert.equal(entity.editorialStatus, 'pending');
@@ -1025,4 +1027,26 @@ test('desempate por conteúdo escolhe o rascunho com seções, não o com mais c
     false,
   );
   assert.match(report.dropped[0].reason, /Com seções/);
+});
+
+// cc1233dc: a coleção ampliada não perde registros `*-wiki-*` que já tinha e uma nova rodada
+// sobre ela não duplica IDs.
+test('nova rodada sobre coleção já ampliada mantém os registros e não duplica IDs', () => {
+  const [first] = convertDrafts(fixtureItems(), {
+    existingAtlases: [existingAtlasFixture()],
+  }).augmentedAtlases;
+  const kept = {
+    ...first,
+    sources: [...first.sources, { ...first.sources[0], id: 'src-wiki-anterior' }],
+  };
+  const [second] = convertDrafts(fixtureItems(), { existingAtlases: [kept] }).augmentedAtlases;
+  for (const key of ['sources', 'evidences', 'citations', 'claims', 'reviews', 'relations']) {
+    const ids = second[key].map((record) => record.id);
+    assert.equal(new Set(ids).size, ids.length, `${key} sem IDs repetidos`);
+    assert.deepEqual(
+      ids,
+      kept[key].map((record) => record.id),
+      key,
+    );
+  }
 });
