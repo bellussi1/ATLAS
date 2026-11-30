@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import { sha256Hex } from '../content/r2-content.mjs';
-import { publishResponses, withRetry } from './raw-publish.mjs';
+import { gzipIfSmaller, publishResponses, withRetry } from './raw-publish.mjs';
 import { rawKey } from './wikimedia/raw-store.mjs';
 
 const quiet = { log: () => {} };
@@ -109,4 +109,25 @@ test('a body that does not match its sha256 is refused', async () => {
     publishResponses({ ...input, readBody: async () => Buffer.from('x'), put: async () => {} }),
     /integridade/,
   );
+});
+
+test('gzip is kept only when it makes the body smaller, and always round-trips (e09a43f6)', async () => {
+  const { gunzipSync } = await import('node:zlib');
+  const { randomBytes } = await import('node:crypto');
+  const bodies = [
+    Buffer.from(''),
+    Buffer.from('{}'),
+    Buffer.from('{"a":1}'),
+    randomBytes(64),
+    randomBytes(4096),
+  ];
+  for (let size = 1; size <= 2048; size *= 2) bodies.push(Buffer.from('{"x":"y"}'.repeat(size)));
+  for (const body of bodies) {
+    const packed = gzipIfSmaller(body);
+    if (packed === null) continue;
+    assert.ok(packed.byteLength < body.byteLength, `${body.byteLength} bytes`);
+    assert.deepEqual(gunzipSync(packed), body);
+  }
+  assert.equal(gzipIfSmaller(randomBytes(4096)), null);
+  assert.notEqual(gzipIfSmaller(Buffer.from('{"x":"y"}'.repeat(512))), null);
 });

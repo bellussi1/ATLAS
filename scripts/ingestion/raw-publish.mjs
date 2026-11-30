@@ -1,8 +1,16 @@
 // Publishing loop of `publish-raw.mjs`, kept apart from the CLI so it can be tested without R2.
+import { gzipSync } from 'node:zlib';
+
 import { sha256Hex } from '../content/r2-content.mjs';
 import { rawKey } from './wikimedia/raw-store.mjs';
 
 const sleep = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
+
+/** Gzip at level 9, or null when that would not make the body strictly smaller. */
+export function gzipIfSmaller(body) {
+  const packed = gzipSync(body, { level: 9 });
+  return packed.byteLength < body.byteLength ? packed : null;
+}
 
 /** R2 answers 429 under bursts; retry those and transient server errors with backoff. */
 export async function withRetry(

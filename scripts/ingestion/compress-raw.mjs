@@ -3,10 +3,10 @@
 //   node scripts/ingestion/compress-raw.mjs --active-only --apply
 //   node scripts/ingestion/compress-raw.mjs --bucket drafts --prefix wiki/ --apply
 //   node scripts/ingestion/compress-raw.mjs --bucket drafts --prefix backup/objects/ --apply
-import { gzipSync } from 'node:zlib';
 
 import { listR2Objects, loadR2Config, loadR2DraftsConfig, r2 } from '../content/r2-content.mjs';
 import { listJsonResponses, rawKey } from './wikimedia/raw-store.mjs';
+import { gzipIfSmaller, withRetry } from './raw-publish.mjs';
 
 const args = process.argv.slice(2);
 const apply = args.includes('--apply');
@@ -36,20 +36,6 @@ let changed = 0;
 let before = 0;
 let after = 0;
 
-const wait = (ms) => new Promise((resolve) => setTimeout(resolve, ms));
-async function withRetry(label, run) {
-  for (let attempt = 0; ; attempt++) {
-    try {
-      return await run();
-    } catch (error) {
-      if (!/HTTP (429|5\d\d)/.test(String(error)) || attempt >= 5) throw error;
-      const pause = 1000 * 2 ** attempt;
-      console.warn(`${label}: ${error.message}; nova tentativa em ${pause} ms`);
-      await wait(pause);
-    }
-  }
-}
-
 function contentTypeFor(key) {
   if (prefix === 'raw/' || key.endsWith('.json')) return 'application/json; charset=utf-8';
   return 'application/octet-stream';
@@ -66,8 +52,8 @@ async function compress(object) {
     throw new Error(`GET: HTTP ${response.status}`);
   if (!response.ok) throw new Error(`Falha ao ler ${object.key}: HTTP ${response.status}`);
   const body = Buffer.from(await response.arrayBuffer());
-  const packed = gzipSync(body, { level: 9 });
-  if (packed.byteLength >= body.byteLength) return;
+  const packed = gzipIfSmaller(body);
+  if (!packed) return;
   before += body.byteLength;
   after += packed.byteLength;
   if (apply)
