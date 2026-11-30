@@ -5447,6 +5447,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'bernie-sanders',
+    label: 'Bernie Sanders',
+    metaDescription:
+      'Bernie Sanders: o senador independente que se declara socialista democrático, defende o modelo nórdico e disputou as primárias democratas de 2016 e 2020 nos Estados Unidos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Sanders é socialista ou social-democrata?',
+        reason: 'Liga suas propostas ao modelo nórdico de Estado social.',
+      },
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'aprofundamento',
+        question: 'Por que a imprensa americana chamou Sanders de populista?',
+        reason: 'Aprofunda o discurso contra a elite econômica e o comparativo com o New Deal.',
+      },
+      {
+        slug: 'ronald-reagan',
+        relation: 'contraste',
+        question: 'Sanders é a resposta à era Reagan?',
+        reason: 'Contrasta seu programa com a agenda de mercado dos anos 1980.',
+      },
+    ],
+  },
+  {
+    slug: 'jeremy-corbyn',
+    label: 'Jeremy Corbyn',
+    metaDescription:
+      'Jeremy Corbyn: o socialista que liderou o Partido Trabalhista britânico entre 2015 e 2020, com renacionalizações, 40% dos votos em 2017, derrota em 2019 e a crise do antissemitismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'divergencia',
+        lead: true,
+        question: 'Corbyn rompeu com a Terceira Via?',
+        reason: 'Contrapõe seu socialismo à social-democracia de Tony Blair.',
+      },
+      {
+        slug: 'margaret-thatcher',
+        relation: 'contraste',
+        question: 'Corbyn queria desfazer o legado de Thatcher?',
+        reason: 'Contrasta as renacionalizações com as privatizações dos anos 1980.',
+      },
+      {
+        slug: 'antissemitismo',
+        relation: 'aprofundamento',
+        question: 'Como o antissemitismo virou crise no trabalhismo?',
+        reason: 'Aprofunda a controvérsia que levou à sua suspensão.',
+      },
+    ],
+  },
+  {
+    slug: 'carlos-andres-perez',
+    label: 'Carlos Andrés Pérez',
+    metaDescription:
+      'Carlos Andrés Pérez: o presidente venezuelano das nacionalizações do petróleo nos anos 1970 e do ajuste neoliberal de 1989, que levou ao Caracazo, aos golpes de 1992 e à sua destituição.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Por que o ajuste de 1989 provocou uma revolta?',
+        reason: 'Aprofunda o programa do FMI aplicado por Pérez.',
+      },
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'contraste',
+        question: 'O Caracazo abriu caminho para Chávez?',
+        reason: 'Contrasta a democracia pactuada com o chavismo que a sucedeu.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        question: 'O que era a social-democracia na Venezuela?',
+        reason: 'Situa a Ação Democrática na tradição social-democrata latino-americana.',
+      },
+    ],
+  },
+  {
+    slug: 'zumbi-dos-palmares',
+    label: 'Zumbi dos Palmares',
+    metaDescription:
+      'Zumbi dos Palmares: o líder do maior quilombo da América portuguesa, morto em 20 de novembro de 1695, e a construção de sua memória pelo movimento negro até o feriado nacional.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'quilombismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Palmares inspirou um projeto político?',
+        reason: 'Liga o quilombo histórico ao quilombismo de Abdias do Nascimento.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'aprofundamento',
+        question: 'Como os escravizados resistiram ao sistema?',
+        reason: 'Aprofunda a resistência quilombola dentro da história da escravidão.',
+      },
+      {
+        slug: 'abdias-do-nascimento',
+        relation: 'continuidade',
+        question: 'Quem transformou Zumbi em herói nacional?',
+        reason: 'Liga a memória de Zumbi à militância do movimento negro.',
+      },
+    ],
+  },
+  {
+    slug: 'divorcio',
+    label: 'Divórcio',
+    metaDescription:
+      'Divórcio: o rompimento legal do casamento civil, a proibição religiosa, as conquistas legais no Brasil de 1977 a 2010, os casos de Portugal, Itália, Irlanda e Malta e os debates atuais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'feminismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'O divórcio foi uma conquista feminista?',
+        reason: 'Aprofunda a relação entre autonomia das mulheres e direito ao divórcio.',
+      },
+      {
+        slug: 'reforma-protestante',
+        relation: 'continuidade',
+        question: 'Por que os protestantes aceitaram o divórcio?',
+        reason: 'Liga a negação do casamento como sacramento à sua dissolução legal.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'aprofundamento',
+        question: 'O que a Constituição de 1988 mudou na família?',
+        reason: 'Aprofunda a simplificação do divórcio e o reconhecimento de novas famílias.',
+      },
+    ],
+  },
+  {
+    slug: 'jose-ortega-y-gasset',
+    label: 'José Ortega y Gasset',
+    metaDescription:
+      'José Ortega y Gasset: o filósofo espanhol do raciovitalismo e de A rebelião das massas, fundador da Revista de Occidente, deputado na Segunda República e exilado durante a Guerra Civil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Ortega era liberal?',
+        reason: 'Liga seu pensamento ao liberalismo europeu e à defesa das minorias qualificadas.',
+      },
+      {
+        slug: 'guerra-civil-espanhola',
+        relation: 'aprofundamento',
+        question: 'Por que Ortega se calou durante a Guerra Civil?',
+        reason: 'Aprofunda o conflito que o levou ao exílio.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'divergencia',
+        question: 'A crítica ao homem-massa é antidemocrática?',
+        reason: 'Contrapõe seu elitismo à defesa da democracia de massas.',
+      },
+    ],
+  },
+  {
+    slug: 'louis-blanc',
+    label: 'Louis Blanc',
+    metaDescription:
+      'Louis Blanc: o socialista francês das oficinas sociais e da economia da fraternidade, membro do governo de 1848, exilado no Segundo Império e deputado da Terceira República.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'socialismo-utopico',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Louis Blanc foi um socialista utópico?',
+        reason: 'Situa suas oficinas sociais entre os primeiros projetos socialistas.',
+      },
+      {
+        slug: 'revolucao-francesa',
+        relation: 'aprofundamento',
+        question: 'Como a Revolução de 1789 inspirou os socialistas?',
+        reason: 'Aprofunda sua história da Revolução e a herança republicana.',
+      },
+      {
+        slug: 'ferdinand-lassalle',
+        relation: 'continuidade',
+        question: 'De onde vem a ideia de cooperativas apoiadas pelo Estado?',
+        reason: 'Liga as oficinas sociais às cooperativas propostas por Lassalle.',
+      },
+    ],
+  },
+  {
+    slug: 'internacional-socialista',
+    label: 'Internacional Socialista',
+    metaDescription:
+      'Internacional Socialista: a organização mundial de partidos social-democratas fundada em 1951, seu papel na Guerra Fria, nas transições democráticas e na América Latina e sua crise recente.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que une os partidos da Internacional Socialista?',
+        reason: 'Liga a organização à tradição social-democrata que ela representa.',
+      },
+      {
+        slug: 'internacional-comunista',
+        relation: 'contraste',
+        question: 'Por que socialistas e comunistas tiveram internacionais rivais?',
+        reason: 'Contrasta a internacional democrática com a criada por Lenin.',
+      },
+      {
+        slug: 'internacionalismo',
+        relation: 'aprofundamento',
+        question: 'O internacionalismo operário sobreviveu ao século XX?',
+        reason: 'Aprofunda a organização transnacional dos partidos de trabalhadores.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

@@ -1126,6 +1126,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Família de imigrantes italianos, Companhia de Jesus, provincial durante a ditadura argentina, arcebispo de Buenos Aires, cardeal, eleição de 2013, Evangelii gaudium, Laudato si’, Amoris laetitia, Fratelli tutti, sínodo da Amazônia, abusos sexuais, acordo com a China, bênçãos a casais do mesmo sexo e morte em 2025.',
   },
+  {
+    slug: 'bernie-sanders',
+    title: 'Bernie Sanders',
+    summary:
+      'Infância no Brooklyn, militância estudantil pelos direitos civis, Partido da União pela Liberdade, prefeitura de Burlington, Câmara e Caucus Progressista, Senado, campanhas de 2016 e 2020, saúde universal e salário mínimo, e o debate entre socialismo democrático e social-democracia.',
+  },
+  {
+    slug: 'jeremy-corbyn',
+    title: 'Jeremy Corbyn',
+    summary:
+      'Infância em Wiltshire, sindicalismo e conselho de Haringey, deputado por Islington North, oposição à Guerra do Iraque, eleição para líder em 2015, desafio de 2016, eleições de 2017 e 2019, renacionalizações, Brexit, acusações de antissemitismo, suspensão e reeleição como independente.',
+  },
+  {
+    slug: 'carlos-andres-perez',
+    title: 'Carlos Andrés Pérez',
+    summary:
+      'Origem em Rubio, Ação Democrática e Rómulo Betancourt, ministério do Interior, primeiro mandato e nacionalizações, Grande Venezuela, segundo mandato, ajuste do FMI, Caracazo, golpes de 1992, destituição em 1993, exílio, morte em Miami e a ascensão de Hugo Chávez.',
+  },
+  {
+    slug: 'zumbi-dos-palmares',
+    title: 'Zumbi dos Palmares',
+    summary:
+      'Palmares na serra da Barriga, Ganga Zumba e o acordo de 1678, liderança de Zumbi, expedições de Domingos Jorge Velho, queda de 1694, morte em 1695, lacunas das fontes, Grupo Palmares, Movimento Negro Unificado, 20 de novembro e feriado nacional.',
+  },
+  {
+    slug: 'divorcio',
+    title: 'Divórcio',
+    summary:
+      'Origem latina, casamento como sacramento, Reforma Protestante, Revolução Francesa, casamento civil, desquite, emenda de 1977 e Lei do Divórcio, Constituição de 1988, divórcio em cartório, emenda de 2010, Portugal, Itália, Espanha, Irlanda, Malta, divórcio sem culpa e o período de reflexão na China.',
+  },
+  {
+    slug: 'jose-ortega-y-gasset',
+    title: 'José Ortega y Gasset',
+    summary:
+      'Família de jornalistas em Madri, estudos na Alemanha, cátedra de metafísica, Meditações do Quixote, Liga de Educação Política, El Sol, Espanha invertebrada, Revista de Occidente, A rebelião das massas, Agrupamento ao Serviço da República, deputado constituinte, exílio, Instituto de Humanidades e morte em 1955.',
+  },
+  {
+    slug: 'louis-blanc',
+    title: 'Louis Blanc',
+    summary:
+      'Nascimento em Madri, ruína familiar em 1830, A organização do trabalho, História de dez anos, jornal A Reforma, governo provisório de 1848, Comissão do Luxemburgo, oficinas nacionais, jornadas de junho, exílio na Inglaterra, História da Revolução Francesa, deputado em 1871 e anistia da Comuna.',
+  },
+  {
+    slug: 'internacional-socialista',
+    title: 'Internacional Socialista',
+    summary:
+      'Antecedentes na Segunda Internacional e na Internacional Operária e Socialista, fundação em 1951, Declaração de Frankfurt, Guerra Fria, presidência de Willy Brandt, apoio às transições de Portugal e Espanha, sandinistas, América Latina, expulsões de 2011, Aliança Progressista e debates sobre sua coerência.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

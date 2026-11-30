@@ -207,4 +207,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'noam-chomsky': readingSource('noam-chomsky'),
   'oswald-mosley': readingSource('oswald-mosley'),
   'papa-francisco': readingSource('papa-francisco'),
+  'bernie-sanders': readingSource('bernie-sanders'),
+  'jeremy-corbyn': readingSource('jeremy-corbyn'),
+  'carlos-andres-perez': readingSource('carlos-andres-perez'),
+  'zumbi-dos-palmares': readingSource('zumbi-dos-palmares'),
+  divorcio: readingSource('divorcio'),
+  'jose-ortega-y-gasset': readingSource('jose-ortega-y-gasset'),
+  'louis-blanc': readingSource('louis-blanc'),
+  'internacional-socialista': readingSource('internacional-socialista'),
 };

@@ -14,6 +14,13 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
 > = {
   'abdias-do-nascimento': [
     {
+      slug: 'zumbi-dos-palmares',
+      relation: 'aprofundamento',
+      question: 'Que contexto Zumbi dos Palmares acrescenta ao que se leu em Abdias do Nascimento?',
+      reason:
+        'A leitura de Abdias do Nascimento trata de Zumbi dos Palmares no capítulo “Pensadores e obras”.',
+    },
+    {
       slug: 'ditadura-militar-brasileira',
       relation: 'aprofundamento',
       question:
@@ -165,13 +172,6 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   antissemitismo: [
     {
-      slug: 'reforma-protestante',
-      relation: 'aprofundamento',
-      question: 'Que contexto Reforma Protestante acrescenta ao que se leu em Antissemitismo?',
-      reason:
-        'A leitura de Antissemitismo trata de Reforma Protestante no capítulo “Origens e formação”.',
-    },
-    {
       slug: 'estado-novo',
       relation: 'aprofundamento',
       question: 'Que contexto Estado Novo acrescenta ao que se leu em Antissemitismo?',
@@ -179,27 +179,34 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Antissemitismo trata de Estado Novo no capítulo “Experiências históricas”.',
     },
     {
-      slug: 'integralismo-brasileiro',
+      slug: 'jeremy-corbyn',
       relation: 'aprofundamento',
-      question: 'Que contexto Integralismo brasileiro acrescenta ao que se leu em Antissemitismo?',
+      question: 'Que contexto Jeremy Corbyn acrescenta ao que se leu em Antissemitismo?',
       reason:
-        'A leitura de Antissemitismo trata de Integralismo brasileiro no capítulo “Experiências históricas”.',
+        'A leitura de Jeremy Corbyn retoma Antissemitismo no capítulo “Conceitos e palavras-chave”.',
+    },
+    {
+      slug: 'reforma-protestante',
+      relation: 'aprofundamento',
+      question: 'Que contexto Reforma Protestante acrescenta ao que se leu em Antissemitismo?',
+      reason:
+        'A leitura de Antissemitismo trata de Reforma Protestante no capítulo “Origens e formação”.',
     },
   ],
   apartheid: [
-    {
-      slug: 'abdias-do-nascimento',
-      relation: 'aprofundamento',
-      question: 'Que contexto Abdias do Nascimento acrescenta ao que se leu em Apartheid?',
-      reason:
-        'A leitura de Apartheid trata de Abdias do Nascimento no capítulo “Conexões com outras tradições”.',
-    },
     {
       slug: 'pan-africanismo',
       relation: 'aprofundamento',
       question: 'Que contexto Pan-africanismo acrescenta ao que se leu em Apartheid?',
       reason:
         'A leitura de Apartheid trata de Pan-africanismo no capítulo “Correntes e vertentes”.',
+    },
+    {
+      slug: 'abdias-do-nascimento',
+      relation: 'aprofundamento',
+      question: 'Que contexto Abdias do Nascimento acrescenta ao que se leu em Apartheid?',
+      reason:
+        'A leitura de Apartheid trata de Abdias do Nascimento no capítulo “Conexões com outras tradições”.',
     },
     {
       slug: 'mahatma-gandhi',
@@ -229,6 +236,15 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       question: 'Que contexto Guerra Fria acrescenta ao que se leu em Aquecimento global?',
       reason:
         'A leitura de Aquecimento global trata de Guerra Fria no capítulo “História e épocas”.',
+    },
+  ],
+  'bernie-sanders': [
+    {
+      slug: 'direitos-civis',
+      relation: 'aprofundamento',
+      question: 'Que contexto Direitos civis acrescenta ao que se leu em Bernie Sanders?',
+      reason:
+        'A leitura de Bernie Sanders trata de Direitos civis no capítulo “Origens e formação”.',
     },
   ],
   bonapartismo: [
@@ -463,16 +479,16 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Daniel Ortega influenciou Revolução.',
     },
     {
-      slug: 'ronald-reagan',
-      relation: 'aprofundamento',
-      question: 'Que contexto Ronald Reagan acrescenta ao que se leu em Daniel Ortega?',
-      reason: 'A leitura de Daniel Ortega trata de Ronald Reagan no capítulo “Pensadores e obras”.',
-    },
-    {
       slug: 'uniao-europeia',
       relation: 'divergencia',
       question: 'Em que ponto União Europeia e Daniel Ortega se separam?',
       reason: 'No acervo, Daniel Ortega sancionou União Europeia.',
+    },
+    {
+      slug: 'direitos-humanos',
+      relation: 'continuidade',
+      question: 'O que passa de Daniel Ortega para Direitos humanos, e o que muda no caminho?',
+      reason: 'No acervo, Daniel Ortega influenciou Direitos humanos.',
     },
   ],
   democracia: [
@@ -594,18 +610,17 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Direitos civis trata de Guerra Civil Americana no capítulo “História e épocas”.',
     },
     {
+      slug: 'bernie-sanders',
+      relation: 'aprofundamento',
+      question: 'Que contexto Bernie Sanders acrescenta ao que se leu em Direitos civis?',
+      reason: 'A leitura de Bernie Sanders retoma Direitos civis no capítulo “Origens e formação”.',
+    },
+    {
       slug: 'mahatma-gandhi',
       relation: 'aprofundamento',
       question: 'Que contexto Mahatma Gandhi acrescenta ao que se leu em Direitos civis?',
       reason:
         'A leitura de Direitos civis trata de Mahatma Gandhi no capítulo “Pensadores e obras”.',
-    },
-    {
-      slug: 'nova-esquerda',
-      relation: 'aprofundamento',
-      question: 'Que contexto Nova Esquerda acrescenta ao que se leu em Direitos civis?',
-      reason:
-        'A leitura de Nova Esquerda retoma Direitos civis no capítulo “Conceitos e palavras-chave”.',
     },
   ],
   'direitos-humanos': [
@@ -834,16 +849,16 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Evo Morales influenciou Estado.',
     },
     {
-      slug: 'ferdinand-lassalle',
-      relation: 'aprofundamento',
-      question: 'Que contexto Ferdinand Lassalle acrescenta ao que se leu em Estado?',
-      reason: 'No acervo, Ferdinand Lassalle associado a Estado.',
-    },
-    {
       slug: 'paul-von-hindenburg',
       relation: 'aprofundamento',
       question: 'Que contexto Paul von Hindenburg acrescenta ao que se leu em Estado?',
       reason: 'No acervo, Paul von Hindenburg associado a Estado.',
+    },
+    {
+      slug: 'era-vargas',
+      relation: 'continuidade',
+      question: 'O que passa de Estado para Era Vargas, e o que muda no caminho?',
+      reason: 'No acervo, Era Vargas influenciou Estado.',
     },
   ],
   'estado-de-direito': [
@@ -1018,11 +1033,10 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Progressismo defende Feminismo.',
     },
     {
-      slug: 'direitos-humanos',
+      slug: 'divorcio',
       relation: 'aprofundamento',
-      question: 'Que contexto Direitos humanos acrescenta ao que se leu em Feminismo?',
-      reason:
-        'A leitura de Feminismo trata de Direitos humanos no capítulo “Conceitos e palavras-chave”.',
+      question: 'Que contexto Divórcio acrescenta ao que se leu em Feminismo?',
+      reason: 'A leitura de Divórcio retoma Feminismo no capítulo “Pilares e princípios”.',
     },
   ],
   'fernando-collor': [
@@ -1232,12 +1246,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, União Soviética participou de Guerra Civil Espanhola.',
     },
     {
-      slug: 'internacional-comunista',
+      slug: 'jose-ortega-y-gasset',
       relation: 'aprofundamento',
       question:
-        'Que contexto Internacional Comunista acrescenta ao que se leu em Guerra Civil Espanhola?',
+        'Que contexto José Ortega y Gasset acrescenta ao que se leu em Guerra Civil Espanhola?',
       reason:
-        'A leitura de Internacional Comunista retoma Guerra Civil Espanhola no capítulo “História e épocas”.',
+        'A leitura de José Ortega y Gasset retoma Guerra Civil Espanhola no capítulo “História e épocas”.',
     },
   ],
   'guerra-da-coreia': [
@@ -1516,6 +1530,15 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Partido Comunista Brasileiro retoma Internacional Comunista no capítulo “Conexões com outras tradições”.',
     },
   ],
+  'internacional-socialista': [
+    {
+      slug: 'jean-jaures',
+      relation: 'aprofundamento',
+      question: 'Que contexto Jean Jaurès acrescenta ao que se leu em Internacional Socialista?',
+      reason:
+        'A leitura de Internacional Socialista trata de Jean Jaurès no capítulo “Origens e formação”.',
+    },
+  ],
   internacionalismo: [
     {
       slug: 'guerra-fria',
@@ -1574,6 +1597,13 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       relation: 'continuidade',
       question: 'O que passa de Jean Jaurès para Revolução, e o que muda no caminho?',
       reason: 'No acervo, Jean Jaurès influenciou Revolução.',
+    },
+    {
+      slug: 'internacional-socialista',
+      relation: 'aprofundamento',
+      question: 'Que contexto Internacional Socialista acrescenta ao que se leu em Jean Jaurès?',
+      reason:
+        'A leitura de Internacional Socialista retoma Jean Jaurès no capítulo “Origens e formação”.',
     },
     {
       slug: 'karl-marx',
@@ -1792,6 +1822,14 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       relation: 'divergencia',
       question: 'Em que ponto Karl Marx e Liberalismo se separam?',
       reason: 'No acervo, Karl Marx criticou Liberalismo.',
+    },
+  ],
+  'louis-blanc': [
+    {
+      slug: 'karl-marx',
+      relation: 'aprofundamento',
+      question: 'Que contexto Karl Marx acrescenta ao que se leu em Louis Blanc?',
+      reason: 'A leitura de Louis Blanc trata de Karl Marx no capítulo “Pensadores e obras”.',
     },
   ],
   'luiz-inacio-lula-da-silva': [
@@ -2079,10 +2117,10 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'No acervo, Fascismo compartilha matriz ultranacionalista e antidemocrática entre guerras com o Nazismo.',
     },
     {
-      slug: 'antissemitismo',
+      slug: 'paul-von-hindenburg',
       relation: 'aprofundamento',
-      question: 'Que contexto Antissemitismo acrescenta ao que se leu em Nazismo?',
-      reason: 'A leitura de Nazismo trata de Antissemitismo no capítulo “Correntes e vertentes”.',
+      question: 'Que contexto Paul von Hindenburg acrescenta ao que se leu em Nazismo?',
+      reason: 'A leitura de Nazismo trata de Paul von Hindenburg no capítulo “Pensadores e obras”.',
     },
   ],
   neoconservadorismo: [
@@ -2110,18 +2148,18 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   neoliberalismo: [
     {
-      slug: 'margaret-thatcher',
-      relation: 'aprofundamento',
-      question: 'Que contexto Margaret Thatcher acrescenta ao que se leu em Neoliberalismo?',
-      reason:
-        'No acervo, Margaret Thatcher implementou privatizações, corte de gastos e enfraquecimento sindical inspirados no Neoliberalismo.',
-    },
-    {
       slug: 'escola-keynesiana',
       relation: 'divergencia',
       question: 'Em que ponto Escola keynesiana e Neoliberalismo se separam?',
       reason:
         'No acervo, Escola keynesiana foi alvo da ofensiva monetarista e desregulamentadora nos anos 1970 do Neoliberalismo.',
+    },
+    {
+      slug: 'margaret-thatcher',
+      relation: 'aprofundamento',
+      question: 'Que contexto Margaret Thatcher acrescenta ao que se leu em Neoliberalismo?',
+      reason:
+        'No acervo, Margaret Thatcher implementou privatizações, corte de gastos e enfraquecimento sindical inspirados no Neoliberalismo.',
     },
     {
       slug: 'milton-friedman',
@@ -2509,6 +2547,13 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason:
         'A leitura de Populismo de esquerda trata de Luiz Inácio Lula da Silva no capítulo “Pensadores e obras”.',
     },
+    {
+      slug: 'bernie-sanders',
+      relation: 'aprofundamento',
+      question: 'Que contexto Bernie Sanders acrescenta ao que se leu em Populismo de esquerda?',
+      reason:
+        'A leitura de Bernie Sanders retoma Populismo de esquerda no capítulo “Correntes e vertentes”.',
+    },
   ],
   populismos: [
     {
@@ -2644,11 +2689,11 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Pan-africanismo influenciou Quilombismo.',
     },
     {
-      slug: 'independencia-do-brasil',
+      slug: 'zumbi-dos-palmares',
       relation: 'aprofundamento',
-      question: 'Que contexto Independência do Brasil acrescenta ao que se leu em Quilombismo?',
+      question: 'Que contexto Zumbi dos Palmares acrescenta ao que se leu em Quilombismo?',
       reason:
-        'A leitura de Independência do Brasil retoma Quilombismo no capítulo “Impactos sociais e herança republicana”.',
+        'A leitura de Zumbi dos Palmares retoma Quilombismo no capítulo “Correntes e vertentes”.',
     },
   ],
   'raul-prebisch': [
@@ -2753,12 +2798,6 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   revolucao: [
     {
-      slug: 'jean-jaures',
-      relation: 'continuidade',
-      question: 'O que passa de Revolução para Jean Jaurès, e o que muda no caminho?',
-      reason: 'No acervo, Jean Jaurès influenciou Revolução.',
-    },
-    {
       slug: 'jose-marti',
       relation: 'continuidade',
       question: 'O que passa de Revolução para José Martí, e o que muda no caminho?',
@@ -2769,6 +2808,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       relation: 'continuidade',
       question: 'O que passa de Revolução para Era Vargas, e o que muda no caminho?',
       reason: 'No acervo, Era Vargas influenciou Revolução.',
+    },
+    {
+      slug: 'daniel-ortega',
+      relation: 'continuidade',
+      question: 'O que passa de Revolução para Daniel Ortega, e o que muda no caminho?',
+      reason: 'No acervo, Daniel Ortega influenciou Revolução.',
     },
   ],
   'revolucao-constitucionalista-de-1932': [
@@ -3046,16 +3091,18 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Ferdinand Lassalle influenciou Social-democracia.',
     },
     {
+      slug: 'internacional-socialista',
+      relation: 'aprofundamento',
+      question:
+        'Que contexto Internacional Socialista acrescenta ao que se leu em Social-democracia?',
+      reason:
+        'No acervo, Internacional Socialista é classificado com a ideologia Social-democracia.',
+    },
+    {
       slug: 'karl-marx',
       relation: 'continuidade',
       question: 'O que passa de Social-democracia para Karl Marx, e o que muda no caminho?',
       reason: 'No acervo, Karl Marx influenciou Social-democracia.',
-    },
-    {
-      slug: 'nazismo',
-      relation: 'continuidade',
-      question: 'O que passa de Social-democracia para Nazismo, e o que muda no caminho?',
-      reason: 'No acervo, Social-democracia considerou culpada Nazismo.',
     },
   ],
   'socialismo-libertario': [
