@@ -23,7 +23,7 @@ Levantamento de 29/11/2026 sobre `git log --grep='^fix'` (184 commits). Para cad
 
 ## Pendências
 
-- Verificação de 29/11 (sessão principal): 34 dos 42 "não verificado" rodaram contra o commit pai, com worktree no commit do fix, código de volta ao pai e specs mantidos. 29 falham no pai (22 por asserção, 7 por compilação porque o teste usa API criada pelo fix), 3 passam no pai (`33ceaaf6`, `55366315`, `51ef6871`) e 2 falham no próprio fix por deriva do acervo (`cc50469e`, `e9b0bdf6`).
+- Verificação de 29/11 (sessão principal): 34 dos 42 "não verificado" rodaram contra o commit pai, com worktree no commit do fix, código de volta ao pai e specs mantidos. 29 falham no pai (22 na execução do teste, 7 na compilação porque o teste usa API criada pelo fix), 3 passam no pai (`33ceaaf6`, `55366315`, `51ef6871`) e 2 falham no próprio fix por deriva do acervo (`cc50469e`, `e9b0bdf6`).
 - Restam 8 só com e2e (Playwright), não verificados: `2b31ef6e`, `8d4773ad`, `8858efc8`, `8d4a20b4`, `71b4c8b1`, `0a49efdc`, `3e82f167`, `50fcd128`.
 - 69 sem teste: a maioria são CLIs (`fetch-raw`, `publish-raw`, `check-links`, `sync-changelog`) com efeito no topo do módulo. Testar exige extrair funções puras antes.
 - `373b2cfd`: o teste novo só pega a regressão em POSIX. No Windows, `readdir` de arquivo devolve ENOENT, não ENOTDIR.
