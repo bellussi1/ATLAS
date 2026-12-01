@@ -54,13 +54,13 @@ Known gaps are declared at chapter level instead of being filled with generic te
 
 From the published `v0.24.0` release ([changelog](https://atlas.bellussi.dev/changelog)):
 
-|                                       |                                                                            |
-| ------------------------------------- | -------------------------------------------------------------------------- |
-| **1,510** entities                    | people, works, concepts, events, institutions, parties, places, ideologies |
-| **13,350** claims                     | every one with a citation                                                  |
-| **2,016** sources                     |                                                                            |
-| **4,339** typed relations             | `4,196` backed by evidence                                                 |
-| **187** readings, **110** itineraries | across `26` collections                                                    |
+|                                              |                                                                            |
+| -------------------------------------------- | -------------------------------------------------------------------------- |
+| **1,510** entities                           | people, works, concepts, events, institutions, parties, places, ideologies |
+| **13,350** claims                            | every one with a citation                                                  |
+| **2,016** sources                            |                                                                            |
+| **4,339** typed relations                    | `4,196` backed by evidence                                                 |
+| **186** listed readings, **110** itineraries | across `26` collections                                                    |
 
 ## Four views of the same graph
 

@@ -69,13 +69,13 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 
 Do release publicado `v0.24.0` ([changelog](https://atlas.bellussi.dev/changelog)):
 
-|                                       |                                                                                        |
-| ------------------------------------- | -------------------------------------------------------------------------------------- |
-| **1.510** entidades                   | pessoas, obras, conceitos, acontecimentos, instituições, partidos, lugares, ideologias |
-| **13.350** afirmações                 | todas com citação                                                                      |
-| **2.016** fontes                      |                                                                                        |
-| **4.339** relações tipadas            | `4.196` com evidência                                                                  |
-| **187** leituras, **110** itinerários | em `26` coleções                                                                       |
+|                                                |                                                                                        |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------- |
+| **1.510** entidades                            | pessoas, obras, conceitos, acontecimentos, instituições, partidos, lugares, ideologias |
+| **13.350** afirmações                          | todas com citação                                                                      |
+| **2.016** fontes                               |                                                                                        |
+| **4.339** relações tipadas                     | `4.196` com evidência                                                                  |
+| **186** leituras listadas, **110** itinerários | em `26` coleções                                                                       |
 
 ## Rotas
 
