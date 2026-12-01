@@ -212,7 +212,7 @@ test('contextual exploration opens the matching permanent entity page', async ({
 
 test('book records offer a direct Amazon link and other works do not', async ({ page }) => {
   await page.goto('/verbete/o-capital/');
-  const buy = page.locator('a.book-recommendation-card');
+  const buy = page.locator('a.book-recommendation-card').first();
   await expect(buy).toHaveAttribute('href', /^https:\/\/www\.amazon\.com\.br\/s\?/);
   await expect(buy).toHaveAttribute('href', /i=stripbooks/);
   await expect(buy).toHaveAttribute('target', '_blank');
