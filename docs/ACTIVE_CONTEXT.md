@@ -1,32 +1,24 @@
 Status: atual
-Última verificação: 29/11/2026
+Última verificação: 30/11/2026
 
 # Contexto vivo do ATLAS
 
-Estado da frente atual, não histórico (≤ 3 KB). Histórico: [`archive/2026-11/active-context-history.md`](archive/2026-11/active-context-history.md) · Decisões: [`DECISIONS.md`](DECISIONS.md) · Métricas: [`../generated/release-summary.json`](../generated/release-summary.json) · Toda entrega também vai para o Obsidian (`Projetos/ATLAS/Histórico, Releases e Pendências.md`).
+Estado atual (≤ 3 KB). [Histórico](archive/2026-11/active-context-history.md) · [Decisões](DECISIONS.md) · [Métricas](../generated/release-summary.json). Entregas também registradas no Obsidian em Projetos/ATLAS.
 
 ## Estado
 
-- **Branch:** `develop` à frente de `master` (`v0.22.0`, `c09e1f7`), enviado ao GitHub até `9c3f6fcb`; itinerários da onda 44 (`c9a33195`) e onda 45 (`95dc5cb3`) só locais. Site público ainda em `v0.21.0`.
-- **GitHub:** `git push` de `develop` voltou a funcionar em 28/11 (`4ff8950b`); workflows e `gh` não reconferidos. Próximo: conferir a Verificação no CI e só então `content:publish` (atualiza `baseUrl` para `cdn.bellussi.dev`), com aprovação.
-- **Acervo em `develop`:** 25 coleções, 1.469 entidades, 3.968 relações, 1.937 fontes, 186 leituras listadas (+ `stalinismo` unlisted; Ondas 30–45), 104 itinerários (onda 45 pendente na sessão do mapa). Leituras novas só em PT-BR (EN suspenso pelo Enzo).
-- **Não commitado:** coleção `atlas-verbetes-citados` regenerada e raws em `scripts/ingestion/wiki-extract/raw/`.
-- **Conteúdo IA:** tudo `pending` / `ok: null` com `[conferência de IA]`; publicação é decisão humana.
-- **Itinerários:** ampliação de 76 dos 110 em [revisão editorial](../content/drafts/itineraries-2026-11-29/manifest.json), com 109 paradas, 31 ramos e 11 complementos em inglês. Cobertura validada: 6–7 paradas e 2–3 ramos em todos. Descolonização e Sul Global conciliado com o dossiê da ONU.
-- **Conexões e roadmap (29/11, local):** `75910ba2`…`4e6d6c63`. `npm run content:links` regenera conexões derivadas de leituras, ficha→leituras e leitura→itinerários; rode após mudar grafo, leituras ou itinerários. Itinerário marca paradas lidas (`sessionStorage`); paginador duplo e grade 2x2 em altura de tela. `ng` exige Node ≥ 24.15: use o nvm (24.21), config `atlas-node24` em `.claude/launch.json`.
-
-- **Frentes 29/11 (local, sem push):** cache sha256 do `content:build` (`c7e9f989`; 35 s → 1,3 s sem mudança, frio ~24 s; [perf-baseline](archive/2026-11/perf-baseline.md)); invariantes (`936e1202`…`7e996175`, 15 provados em `test:content`, [invariantes](archive/2026-11/invariantes.md)); regressões dos fixes (`4761e58b`…`921fa0a8`: 80/184 com teste que falha no pai ou por mutação, 0 sem teste, 85 não testáveis/obsoletos, 8 só e2e; [fix-regressions](archive/2026-11/fix-regressions.md)); subtração (`2b143fcb`…`61d32f2e`: -4,2% de código, piso documentado em [subtracao](archive/2026-11/subtracao.md)). `npm test` exige `NODE_OPTIONS=--max-old-space-size=8192`; `generated/content/` acumula 15 GB sem poda. Ao remover worktree com junção de `node_modules`, apague a junção antes (o `git worktree remove` a segue).
+- **Branch:** `develop` local em `8250a009` (onda 49), oito commits à frente da referência local `origin/develop` (`3bc2e761`).
+- **Itinerários:** a ampliação de 76 dos 110 percursos entrou no remoto em `c3bc3059`, com 109 paradas, 31 ramos e 11 complementos EN. A cobertura de 6–7 paradas e 2–3 ramos foi validada nesse lote, antes das ondas seguintes.
+- **Firecrawl (30/11):** 115 fontes, 90 pendentes, zero problemas de metadados. Quatro capturas via MediaWiki indexadas fora do repositório em `firecrawl-2026-11-30/index/firecrawl_corpus`, na pasta do agente. 124 trechos indexados, um filtrado pelo detector de instruções embutidas. A fila tem 18 rascunhos (71 afirmações e 55 relações propostas).
+- **Editorial:** manter rascunhos com `ok: null` e `[conferência de IA]`. Priorizar revisão das fontes dos dossiês (#9) e rascunhos de leituras (#140), com i18n sob demanda (#149).
+- **Verificações locais:** [cache do build](archive/2026-11/perf-baseline.md), [invariantes](archive/2026-11/invariantes.md), [regressões](archive/2026-11/fix-regressions.md) e [subtração](archive/2026-11/subtracao.md). Angular exige Node ≥ 24.15. Para `npm test`, usar `NODE_OPTIONS=--max-old-space-size=8192`. Antes de remover worktree, desvincular a junção de `node_modules`.
 
 ## Pendências
 
-1. Infra (`#83`): deploy de `v0.22.0`, `content:publish`, revisar `#83`.
-2. Revisão humana (`#6`, `#8`, `#9`, `#10`, `#32`, `#92`, `#94`, `#95`, `#119`, `#123`): rascunhos, Android real (`#93`), filas RAG e promoção de `conservadorismo`. Rascunhos de socialismo e ONU aguardam decisão.
-3. Produto e a11y: leitor de tela (`#13`), INP/zoom 200% (`#31`), crop/lightbox mobile (`#33`).
+- Infra (#83): conferir CI e estado do deploy antes de publicar. Observabilidade dos Workers (#117) fechada.
+- Revisão humana: dossiês (#6, #8, #9, #10, #32), filas e promoções (#92, #94, #95, #119, #123), socialismo e ONU.
+- Produto e acessibilidade: leitor de tela (#13), INP/zoom (#31), crop/lightbox (#33), Android real (#93).
 
 ## Próxima ação
 
-Seguir com ondas de temas novos em PT-BR (sessão principal), lacunas do grafo e itinerários (sessões paralelas); rodar `npm run lint`, `typecheck` e `test`; push e publicação só com aprovação.
-
-## Mapa rápido
-
-[`../AGENTS.md`](../AGENTS.md) · [`agents/PROMPT-SYSTEM.md`](agents/PROMPT-SYSTEM.md) · [`operations/PRODUCAO.md`](operations/PRODUCAO.md) · [`architecture/ARCHITECTURE.md`](architecture/ARCHITECTURE.md) · [`design/PAGE_STANDARD.md`](design/PAGE_STANDARD.md) · [`design/GUIA-DE-VOZ.md`](design/GUIA-DE-VOZ.md)
+Conferir evidência de cada proposta antes de promover. Rodar `npm run content:links` após mudar grafo, leituras ou itinerários. Push e publicação exigem aprovação.
