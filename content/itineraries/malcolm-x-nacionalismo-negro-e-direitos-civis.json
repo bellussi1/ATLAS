@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-malcolm-x-nacionalismo-negro-e-direitos-civis",
+  "slug": "malcolm-x-nacionalismo-negro-e-direitos-civis",
+  "kind": "comparativo",
+  "title": "Malcolm X: nacionalismo negro e direitos civis",
+  "question": "Como a crítica de Malcolm X ao integracionismo alargou o debate sobre racismo, autodefesa e internacionalismo negro?",
+  "deck": "De Malcolm X a Martin Luther King Jr. e às lutas antirracistas do século XX, três paradas comparam estratégias diante da supremacia branca.",
+  "summary": "O percurso acompanha a trajetória de Malcolm X — da Nação do Islã à ruptura de 1964 e à criação da Organização da Unidade Afro-Americana — em diálogo tenso com a estratégia não violenta de Martin Luther King Jr., situando o debate norte-americano no quadro mais amplo das lutas contra o racismo.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Malcolm X e Martin Luther King Jr. no grafo canônico; fontes da Britannica e do Martin Luther King Jr. Research and Education Institute verificadas. Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-malcolm-x",
+      "title": "Malcolm X: da Nação do Islã ao internacionalismo",
+      "reason": "Apresenta o orador e organizador que defendeu a autodefesa, a autonomia negra e a denúncia do racismo nos Estados Unidos como questão de direitos humanos.",
+      "question": "O que mudou no pensamento de Malcolm X após sua saída da Nação do Islã e sua viagem a Meca e à África em 1964?",
+      "destination": {
+        "type": "leitura",
+        "slug": "malcolm-x"
+      },
+      "justification": "Abre pelo protagonista e suas duas fases políticas.",
+      "sourceIds": [
+        "src-mx-britannica"
+      ]
+    },
+    {
+      "id": "leitura-mlk",
+      "title": "Martin Luther King Jr.: o contraponto da não violência",
+      "reason": "Compara a estratégia de desobediência civil pacífica e pressão legislativa de King com a crítica de Malcolm X aos limites da integração.",
+      "question": "Onde as agendas de Malcolm X e Martin Luther King Jr. divergiam e onde passaram a convergir em 1964–1965?",
+      "destination": {
+        "type": "leitura",
+        "slug": "martin-luther-king-jr"
+      },
+      "justification": "Estabelece o contraste central do movimento negro nos Estados Unidos.",
+      "sourceIds": [
+        "src-mx-britannica",
+        "src-mx-stanford"
+      ]
+    },
+    {
+      "id": "leitura-nacionalismo",
+      "title": "Nacionalismo negro e autodeterminação",
+      "reason": "Fecha situando a proposta de autonomia política e cultural negra no debate mais amplo sobre nacionalismo e descolonização.",
+      "question": "Por que o nacionalismo negro dos anos 1960 dialogava com os movimentos anticoloniais africanos?",
+      "destination": {
+        "type": "verbete",
+        "slug": "nacionalismo"
+      },
+      "justification": "Conecta o caso norte-americano ao conceito político mais amplo.",
+      "sourceIds": [
+        "src-mx-britannica"
+      ]
+    },
+    {
+      "id": "leitura-nelson-mandela",
+      "title": "Nelson Mandela e o internacionalismo antirracista",
+      "reason": "Fecha conectando a crítica de Malcolm X ao racismo nos Estados Unidos com a luta contra o apartheid na África do Sul.",
+      "question": "Como a solidariedade afro-asiática e africana aproximou as pautas de direitos civis e descolonização?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nelson-mandela"
+      },
+      "justification": "Amplia o horizonte para a dimensão global defendida por Malcolm X em 1964–1965.",
+      "sourceIds": [
+        "src-mx-britannica"
+      ]
+    }
+  ],
+  "branches": [],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne lideranças do movimento pelos direitos civis e das lutas anticoloniais."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar nacionalismo, pan-africanismo e direitos civis."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-mx-britannica",
+      "title": "Encyclopædia Britannica — Malcolm X",
+      "url": "https://www.britannica.com/biography/Malcolm-X"
+    },
+    {
+      "id": "src-mx-stanford",
+      "title": "The Martin Luther King, Jr. Research and Education Institute — Malcolm X",
+      "url": "https://kinginstitute.stanford.edu/malcolm-x"
+    }
+  ]
+}

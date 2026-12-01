@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-o-papado-na-politica-contemporanea",
+  "slug": "o-papado-na-politica-contemporanea",
+  "kind": "institucional",
+  "title": "O papado na política contemporânea",
+  "question": "Como a Santa Sé passou de potência territorial europeia a ator diplomático e moral em escala global?",
+  "deck": "Do papado à democracia cristã e à Guerra Fria, três paradas acompanham a doutrina social católica, o Concílio Vaticano II e a diplomacia vaticana.",
+  "summary": "O percurso examina a transformação do papado após a perda dos Estados Pontifícios e os Pactos de Latrão de 1929, a emergência dos partidos democrata-cristãos no pós-guerra, a abertura do Concílio Vaticano II e o papel diplomático da Santa Sé durante a Guerra Fria e o mundo contemporâneo.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de papado, democracia cristã e Guerra Fria no grafo canônico; fontes da Britannica e da Santa Sé verificadas. Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-papado",
+      "title": "Papado: da Questão Romana à diplomacia global",
+      "reason": "Apresenta a instituição do bispo de Roma, a criação do Estado da Cidade do Vaticano em 1929 e as encíclicas sociais desde a Rerum Novarum.",
+      "question": "Como a perda do poder temporal redefiniu a influência política do papado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "papado"
+      },
+      "justification": "Abre pela instituição e sua virada histórica.",
+      "sourceIds": [
+        "src-pap-britannica",
+        "src-pap-vatican"
+      ]
+    },
+    {
+      "id": "leitura-democracia-crista",
+      "title": "Democracia cristã e reconstrução europeia",
+      "reason": "Mostra como a doutrina social católica inspirou partidos democrata-cristãos centrais na Europa Ocidental e na América Latina após 1945.",
+      "question": "Qual foi a relação entre a hierarquia católica e a autonomia dos partidos democrata-cristãos?",
+      "destination": {
+        "type": "verbete",
+        "slug": "democracia-crista"
+      },
+      "justification": "Conecta o magistério social à política partidária do pós-guerra.",
+      "sourceIds": [
+        "src-pap-britannica"
+      ]
+    },
+    {
+      "id": "leitura-guerra-fria",
+      "title": "Guerra Fria: Ostpolitik vaticana e Polônia",
+      "reason": "Fecha com a atuação diplomática da Santa Sé entre os dois blocos, do Concílio Vaticano II ao pontificado de João Paulo II e à crise do bloco soviético.",
+      "question": "De que modo o papado influenciou o desfecho da Guerra Fria no Leste Europeu?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Situa o papado como ator geopolítico no século XX.",
+      "sourceIds": [
+        "src-pap-vatican"
+      ]
+    },
+    {
+      "id": "leitura-conservadorismo",
+      "title": "Conservadorismo e tradição institucional",
+      "reason": "Fecha comparando a defesa da continuidade moral e institucional pela Santa Sé com o pensamento conservador moderno.",
+      "question": "Onde a doutrina social católica converge com o conservadorismo e onde se distancia dele na questão econômica?",
+      "destination": {
+        "type": "verbete",
+        "slug": "conservadorismo"
+      },
+      "justification": "Situa o diálogo e a tensão com outra grande tradição política.",
+      "sourceIds": [
+        "src-pap-britannica"
+      ]
+    }
+  ],
+  "branches": [],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar democracia cristã, conservadorismo e social-democracia."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza 1929, o Concílio Vaticano II e 1989 na linha do tempo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-pap-britannica",
+      "title": "Encyclopædia Britannica — Papacy",
+      "url": "https://www.britannica.com/topic/papacy"
+    },
+    {
+      "id": "src-pap-vatican",
+      "title": "The Holy See — Vatican.va",
+      "url": "https://www.vatican.va/"
+    }
+  ]
+}
