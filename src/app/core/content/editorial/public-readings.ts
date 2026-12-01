@@ -1366,6 +1366,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Dirigente chinês que conduziu a política de Reforma e Abertura a partir de 1978, combinando abertura econômica e controle político do Partido Comunista da China.',
   },
+  {
+    slug: 'dom-pedro-ii',
+    title: 'Dom Pedro II',
+    summary:
+      'Segundo e último imperador do Brasil (1840–1889): parlamentarismo às avessas, Poder Moderador, Guerra do Paraguai, abolição gradual e crise da monarquia.',
+  },
+  {
+    slug: 'florestan-fernandes',
+    title: 'Florestan Fernandes',
+    summary:
+      'Sociólogo e deputado constituinte brasileiro, fundador da sociologia crítica na USP e referência nos estudos sobre relações raciais e revolução burguesa no Brasil.',
+  },
+  {
+    slug: 'milton-santos',
+    title: 'Milton Santos',
+    summary:
+      'Geógrafo brasileiro vencedor do Prêmio Vautrin Lud, teórico do espaço geográfico, da urbanização desigual e crítico da globalização neoliberal.',
+  },
+  {
+    slug: 'paulo-freire',
+    title: 'Paulo Freire',
+    summary:
+      'Educador e filósofo brasileiro, patrono da educação nacional e autor de Pedagogia do Oprimido, referência mundial em alfabetização crítica e educação popular.',
+  },
+  {
+    slug: 'jean-jacques-rousseau',
+    title: 'Jean-Jacques Rousseau',
+    summary:
+      'Filósofo iluminista genebrino, autor de O Contrato Social (1762) e formulador dos conceitos de vontade geral e soberania popular.',
+  },
+  {
+    slug: 'montesquieu',
+    title: 'Montesquieu',
+    summary:
+      'Filósofo político francês do Iluminismo, autor de O Espírito das Leis (1748) e principal formulador da teoria da separação dos poderes.',
+  },
+  {
+    slug: 'mikhail-gorbachev',
+    title: 'Mikhail Gorbachev',
+    summary:
+      'Último dirigente da União Soviética (1985–1991), artífice da perestroika e da glasnost, cujo mandato marcou o fim da Guerra Fria e a dissolução da URSS.',
+  },
+  {
+    slug: 'vladimir-lenin',
+    title: 'Vladimir Lenin',
+    summary:
+      'Líder bolchevique da Revolução Russa de 1917, formulador do partido de vanguarda e fundador do Estado soviético.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

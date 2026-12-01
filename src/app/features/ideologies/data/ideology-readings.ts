@@ -6568,6 +6568,233 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'dom-pedro-ii',
+    label: 'Dom Pedro II',
+    metaDescription:
+      'Dom Pedro II: Segundo Reinado, Poder Moderador, parlamentarismo às avessas, Guerra do Paraguai, abolição e Proclamação da República.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'imperio-do-brasil',
+        relation: 'origem',
+        lead: true,
+        question: 'Como o Segundo Reinado estruturou a monarquia constitucional brasileira?',
+        reason: 'Situa o governo de Dom Pedro II no quadro institucional do Império.',
+      },
+      {
+        slug: 'guerra-do-paraguai',
+        relation: 'desdobramento',
+        question: 'De que modo a Guerra do Paraguai alterou o equilíbrio político do Império?',
+        reason: 'Mostra como o conflito fortaleceu o Exército e desgastou a monarquia.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'contraste',
+        question: 'Por que o Segundo Reinado manteve a escravidão até 1888?',
+        reason: 'Explica a tensão entre modernização cultural e base escravista.',
+      },
+    ],
+  },
+  {
+    slug: 'florestan-fernandes',
+    label: 'Florestan Fernandes',
+    metaDescription:
+      'Florestan Fernandes: sociologia crítica, mito da democracia racial, revolução burguesa no Brasil e defesa da escola pública.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'origem',
+        lead: true,
+        question: 'Como a abolição sem reparação estruturou a desigualdade racial no Brasil?',
+        reason: 'Retoma a tese central de A Integração do Negro na Sociedade de Classes.',
+      },
+      {
+        slug: 'abdias-do-nascimento',
+        relation: 'afinidade',
+        question:
+          'Como Florestan Fernandes e Abdias do Nascimento contestaram a democracia racial?',
+        reason: 'Aproxima a sociologia crítica uspiana da militância e do pensamento negro.',
+      },
+      {
+        slug: 'constituinte-de-1987',
+        relation: 'desdobramento',
+        question: 'Qual foi a atuação de Florestan Fernandes na Constituinte de 1987–1988?',
+        reason: 'Conecta sua obra acadêmica à defesa constitucional da escola pública.',
+      },
+    ],
+  },
+  {
+    slug: 'milton-santos',
+    label: 'Milton Santos',
+    metaDescription:
+      'Milton Santos: geografia crítica, espaço geográfico, urbanização desigual, circuitos da economia urbana e crítica à globalização.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'globalizacao',
+        relation: 'contraste',
+        lead: true,
+        question:
+          'Por que Milton Santos distinguia globalização como fábula, perversidade e possibilidade?',
+        reason: 'Apresenta sua crítica territorial ao modelo neoliberal de integração global.',
+      },
+      {
+        slug: 'celso-furtado',
+        relation: 'afinidade',
+        question:
+          'Como o pensamento espacial de Milton Santos dialoga com o estruturalismo de Celso Furtado?',
+        reason: 'Relaciona desigualdade regional, subdesenvolvimento e soberania nacional.',
+      },
+      {
+        slug: 'tecnologia-e-poder',
+        relation: 'desdobramento',
+        question: 'O que caracteriza o meio técnico-científico-informacional?',
+        reason: 'Explica como técnica e informação reorganizam o território e o trabalho.',
+      },
+    ],
+  },
+  {
+    slug: 'paulo-freire',
+    label: 'Paulo Freire',
+    metaDescription:
+      'Paulo Freire: pedagogia do oprimido, alfabetização de adultos, crítica à educação bancária e educação popular.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'golpe-de-1964',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que o Plano Nacional de Alfabetização foi interrompido pelo golpe de 1964?',
+        reason: 'Situa a perseguição a Paulo Freire no contexto da ruptura democrática.',
+      },
+      {
+        slug: 'darcy-ribeiro',
+        relation: 'afinidade',
+        question: 'O que aproxima os projetos educacionais de Paulo Freire e Darcy Ribeiro?',
+        reason: 'Conecta a pedagogia dialógica à defesa da escola pública universal.',
+      },
+      {
+        slug: 'frantz-fanon',
+        relation: 'afinidade',
+        question: 'Como a leitura de Frantz Fanon dialoga com Pedagogia do Oprimido?',
+        reason: 'Mostra a convergência entre descolonização e emancipação pedagógica.',
+      },
+    ],
+  },
+  {
+    slug: 'jean-jacques-rousseau',
+    label: 'Jean-Jacques Rousseau',
+    metaDescription:
+      'Jean-Jacques Rousseau: Iluminismo, Contrato Social, vontade geral, soberania popular e crítica à desigualdade.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'origem',
+        lead: true,
+        question: 'Qual foi o lugar singular de Rousseau dentro do Iluminismo europeu?',
+        reason: 'Situa sua crítica à desigualdade e ao progresso técnico no século XVIII.',
+      },
+      {
+        slug: 'revolucao-francesa',
+        relation: 'desdobramento',
+        question: 'Como o conceito de soberania popular de Rousseau inspirou a Revolução Francesa?',
+        reason: 'Conecta O Contrato Social ao ideário republicano e jacobino.',
+      },
+      {
+        slug: 'john-locke',
+        relation: 'contraste',
+        question: 'Em que o contrato social de Rousseau diverge do liberalismo de Locke?',
+        reason: 'Contrasta propriedade privada e governo limitado com vontade geral.',
+      },
+    ],
+  },
+  {
+    slug: 'montesquieu',
+    label: 'Montesquieu',
+    metaDescription:
+      'Montesquieu: O Espírito das Leis, separação dos poderes, freios e contrapesos e constitucionalismo moderno.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'origem',
+        lead: true,
+        question: 'Como Montesquieu aplicou o método iluminista ao estudo comparado das leis?',
+        reason: 'Situa O Espírito das Leis na filosofia política do século XVIII.',
+      },
+      {
+        slug: 'estado-de-direito',
+        relation: 'desdobramento',
+        question: 'Por que a tripartição dos poderes é pilar do Estado de Direito?',
+        reason: 'Explica o princípio de que o poder deve conter o poder.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'desdobramento',
+        question: 'Como a separação dos poderes aparece na Constituição de 1988?',
+        reason: 'Conecta a teoria clássica à arquitetura institucional brasileira.',
+      },
+    ],
+  },
+  {
+    slug: 'mikhail-gorbachev',
+    label: 'Mikhail Gorbachev',
+    metaDescription:
+      'Mikhail Gorbachev: perestroika, glasnost, fim da Guerra Fria e dissolução da União Soviética.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'dissolucao-da-uniao-sovietica',
+        relation: 'desdobramento',
+        lead: true,
+        question: 'Como a perestroika e a glasnost aceleraram a dissolução da URSS?',
+        reason: 'Analisa a crise terminal do sistema soviético entre 1985 e 1991.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'desdobramento',
+        question: 'Qual foi o papel de Gorbachev no encerramento da Guerra Fria?',
+        reason: 'Destaca os tratados de desarmamento e a não intervenção no Leste Europeu.',
+      },
+      {
+        slug: 'ronald-reagan',
+        relation: 'contraste',
+        question: 'Como as negociações entre Gorbachev e Reagan redefiniram a ordem mundial?',
+        reason: 'Situa a diplomacia bilateral que reduziu a tensão nuclear nos anos 1980.',
+      },
+    ],
+  },
+  {
+    slug: 'vladimir-lenin',
+    label: 'Vladimir Lenin',
+    metaDescription:
+      'Vladimir Lenin: Revolução Russa de 1917, partido de vanguarda, imperialismo, NEP e fundação da União Soviética.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-russa',
+        relation: 'origem',
+        lead: true,
+        question: 'Como Lenin conduziu os bolcheviques ao poder em outubro de 1917?',
+        reason: 'Relaciona as Teses de Abril à tomada do poder pelos sovietes.',
+      },
+      {
+        slug: 'leninismo',
+        relation: 'desdobramento',
+        question: 'Quais são os princípios organizativos do partido de vanguarda leninista?',
+        reason: 'Conecta a atuação histórica de Lenin à codificação do leninismo.',
+      },
+      {
+        slug: 'rosa-luxemburgo',
+        relation: 'contraste',
+        question: 'Quais críticas Rosa Luxemburgo fez à concepção bolchevique de partido e poder?',
+        reason: 'Contrasta centralismo democrático e democracia dos conselhos operários.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

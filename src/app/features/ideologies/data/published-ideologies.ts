@@ -247,4 +247,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'thomas-hobbes': readingSource('thomas-hobbes'),
   'john-locke': readingSource('john-locke'),
   'deng-xiaoping': readingSource('deng-xiaoping'),
+  'dom-pedro-ii': readingSource('dom-pedro-ii'),
+  'florestan-fernandes': readingSource('florestan-fernandes'),
+  'milton-santos': readingSource('milton-santos'),
+  'paulo-freire': readingSource('paulo-freire'),
+  'jean-jacques-rousseau': readingSource('jean-jacques-rousseau'),
+  montesquieu: readingSource('montesquieu'),
+  'mikhail-gorbachev': readingSource('mikhail-gorbachev'),
+  'vladimir-lenin': readingSource('vladimir-lenin'),
 };

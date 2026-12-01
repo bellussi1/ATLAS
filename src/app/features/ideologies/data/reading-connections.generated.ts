@@ -82,12 +82,11 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Ato Institucional n.º 5 endureceu Golpe de Estado no Brasil em 1964.',
     },
     {
-      slug: 'estado-de-direito',
+      slug: 'nova-esquerda',
       relation: 'aprofundamento',
-      question:
-        'Que contexto Estado de direito acrescenta ao que se leu em Ato Institucional nº 5?',
+      question: 'Que contexto Nova Esquerda acrescenta ao que se leu em Ato Institucional nº 5?',
       reason:
-        'A leitura de Estado de direito retoma Ato Institucional nº 5 no capítulo “Experiências históricas”.',
+        'A leitura de Nova Esquerda retoma Ato Institucional nº 5 no capítulo “História e épocas”.',
     },
   ],
   ambientalismo: [
@@ -973,11 +972,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Sociedade das Nações retoma Estado de direito no capítulo “Correntes e vertentes”.',
     },
     {
-      slug: 'tecnologia-e-poder',
+      slug: 'constituicao-brasileira-de-1988',
       relation: 'aprofundamento',
-      question: 'Que contexto Tecnologia e poder acrescenta ao que se leu em Estado de direito?',
+      question:
+        'Que contexto Constituição Brasileira de 1988 acrescenta ao que se leu em Estado de direito?',
       reason:
-        'A leitura de Tecnologia e poder retoma Estado de direito no capítulo “Brasil, trabalho em plataformas e soberania”.',
+        'A leitura de Constituição Brasileira de 1988 retoma Estado de direito no capítulo “Conceitos e palavras-chave”.',
     },
   ],
   'estado-novo': [
