@@ -1,7 +1,7 @@
 import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import { computed, inject, Injectable, PLATFORM_ID, signal } from '@angular/core';
 
-export type CookieConsentDecision = 'unset' | 'essential' | 'all';
+type CookieConsentDecision = 'unset' | 'essential' | 'all';
 
 const CONSENT_COOKIE = 'atlas_consent';
 const SEEN_ROUTES_COOKIE = 'atlas_seen_routes';

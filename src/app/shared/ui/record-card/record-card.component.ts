@@ -25,7 +25,7 @@ import {
 import { AtlasStampComponent, type StampTone } from '@shared/ui/stamp/stamp.component';
 
 /** Colour families shared with the context sheet, so a card and the sheet it opens match. */
-export type RecordTone = 'person' | 'work' | 'concept' | 'event' | 'idea' | 'reading';
+type RecordTone = 'person' | 'work' | 'concept' | 'event' | 'idea' | 'reading';
 
 const toneByIcon: Record<IconKind, RecordTone> = {
   person: 'person',

@@ -1,11 +1,11 @@
 import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import { computed, inject, Injectable, PLATFORM_ID, signal } from '@angular/core';
 
-export type AtlasTheme = 'light' | 'dark';
+type AtlasTheme = 'light' | 'dark';
 
 export const THEME_STORAGE_KEY = 'atlas.theme';
 
-export function normalizeTheme(raw: string | null | undefined): AtlasTheme | null {
+function normalizeTheme(raw: string | null | undefined): AtlasTheme | null {
   if (raw === 'light' || raw === 'dark') return raw;
   return null;
 }

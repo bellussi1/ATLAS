@@ -1,4 +1,4 @@
-export interface RoutePopularity {
+interface RoutePopularity {
   visitors?: number;
   views?: number;
   clicks?: number;
