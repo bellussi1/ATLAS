@@ -7,10 +7,11 @@ Estado atual (≤ 3 KB). [Histórico](archive/2026-11/active-context-history.md)
 
 ## Estado
 
-- **Branch:** `develop` sincronizada com `origin/develop` em `5a035425` (após Ondas 50–52, enriquecimento profundo do grafo com grau mínimo 6 em todos os 1.510 nós, e fechamento de `#10`, `#31`, `#33`).
-- **Acervo e grafo em `develop`:** 235 leituras (234 listadas; 202 com conexões derivadas), 143 itinerários com leituras, e todos os 1.510 nós do grafo com ≥ 6 conexões (média 8,46).
-- **CI e Release (`v0.25.0`):** `content:publish` concluído (`content/content-pointer.json` em `92c2c256...`); PR `#166` (`develop` → `master`) aberto com `quality`, `build`, `unit-tests`, `e2e (2/6, 3/6, 5/6, 6/6)` passando e `e2e (4/6)` falho (não mergeado).
-- **Verificações locais:** `content:build`, `content:links`, `typecheck`, `lint:architecture` (6/6), `format:check` e `test:content` (304/304) passaram. `ng lint` / `ng test` exigem Node ≥ 24.15 (24.21.0 está no nvm, sombreado por `C:\Program Files\nodejs\node.exe` v24.13.0).
+- **Branch:** `develop` em `63c8f0b9`, mergeada em `master` (`41e3a728`) via PR `#166`.
+- **Release `v0.25.0`:** publicada no R2 (`content/content-pointer.json` em `98f2a907...`), tag `v0.25.0` enviada e GitHub Release criada em `https://github.com/bellussi1/ATLAS/releases/tag/v0.25.0` (espelhada com `/changelog`).
+- **Acervo e grafo:** 235 leituras (234 listadas; 202 com conexões derivadas), 143 itinerários com leituras, e todos os 1.510 nós do grafo com ≥ 6 conexões (média 8,46).
+- **Issues fechadas:** `#10`, `#31` e `#33` (além dos PRs de README `#156` e `#165`).
+- **Verificações:** CI do PR `#166` verde (`quality`, `build`, `unit-tests`, `e2e (1/6..6/6)`, `verify`, `CodeQL`, `secrets`). `test:content` 304/304.
 
 ## Pendências
 
