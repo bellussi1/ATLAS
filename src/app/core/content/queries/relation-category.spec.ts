@@ -21,6 +21,9 @@ describe('classifyRelation', () => {
       'participation',
     );
     expect(classifyRelation(relation('documented-association', 'fundou'))?.family).toBe('creation');
+    expect(classifyRelation(relation('documented-association', 'articula-se com'))?.family).toBe(
+      'affiliation',
+    );
     expect(classifyRelation(relation('documented-association', 'sucedeu'))?.family).toBe(
       'continuity',
     );

@@ -23,6 +23,28 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.25.5',
+    date: '01/12/2026',
+    isoDate: '2026-12-01',
+    title: 'Classificação das relações contextuais no grafo do acervo',
+    summary:
+      'As relações contextuais adicionadas no enriquecimento do grafo passam a ser classificadas na família de afiliação, garantindo a exibição das novas ligações na página de grafos.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.25.5',
+    sections: [
+      {
+        title: 'Grafo do acervo',
+        items: [
+          {
+            scope: 'Grafos',
+            text: 'Classificação das relações contextuais (articula-se com) em classifyRelation para exibição na rede do acervo.',
+            route: '/grafos',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.25.4',
     date: '01/12/2026',
     isoDate: '2026-12-01',

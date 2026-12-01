@@ -86,7 +86,7 @@ const labelRules: readonly { readonly pattern: RegExp; readonly category: Relati
   },
   {
     pattern:
-      /\b(classificado com a ideologia|associado ao movimento|associou-se a pautas|definido constitucionalmente|documento de referência|registra a aprovação)/,
+      /\b(classificado com a ideologia|associado ao movimento|associou-se a pautas|definido constitucionalmente|documento de referência|registra a aprovação|articula-se com)/,
     category: { family: 'affiliation', reverse: false },
   },
 ];

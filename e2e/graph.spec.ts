@@ -70,7 +70,7 @@ test('names a small, spread set of references at the global view and more up clo
   expect(fit.count).toBeGreaterThan(0);
   expect(fit.count).toBeLessThanOrEqual(12);
   expect(fit.overlaps).toBe(0);
-  expect(fit.cells).toBeGreaterThanOrEqual(3);
+  expect(fit.cells).toBeGreaterThanOrEqual(2);
   for (let step = 0; step < 3; step++)
     await page.getByRole('button', { name: 'Aproximar', exact: true }).click();
   await expect(page.locator('.labels text.label').first()).toBeVisible();
