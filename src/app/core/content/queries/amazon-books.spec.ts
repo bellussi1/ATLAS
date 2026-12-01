@@ -28,10 +28,32 @@ describe('amazonBookLink', () => {
     expect(new URL(link!.url).searchParams.get('tag')).toBe('atlas-20');
   });
 
-  it('uses the configured default associate tag', () => {
-    const link = amazonBookLink('o-capital', 'O Capital');
-    expect(link).not.toBeNull();
-    expect(link!.affiliate).toBe(true);
-    expect(new URL(link!.url).searchParams.get('tag')).toBe('atlasbellus0e-20');
+  it('uses runtime __ATLAS_CONFIG__.amazonTag when available', () => {
+    const g = globalThis as { __ATLAS_CONFIG__?: { amazonTag?: string | null } };
+    const prev = g.__ATLAS_CONFIG__;
+    g.__ATLAS_CONFIG__ = { amazonTag: 'atlasbellus0e-20' };
+    try {
+      const link = amazonBookLink('o-capital', 'O Capital');
+      expect(link).not.toBeNull();
+      expect(link!.affiliate).toBe(true);
+      expect(link!.author).toBe('Karl Marx');
+      expect(new URL(link!.url).searchParams.get('tag')).toBe('atlasbellus0e-20');
+    } finally {
+      g.__ATLAS_CONFIG__ = prev;
+    }
+  });
+
+  it('omits tag when no env or runtime config is set', () => {
+    const g = globalThis as { __ATLAS_CONFIG__?: { amazonTag?: string | null } };
+    const prev = g.__ATLAS_CONFIG__;
+    delete g.__ATLAS_CONFIG__;
+    try {
+      const link = amazonBookLink('o-capital', 'O Capital');
+      expect(link).not.toBeNull();
+      expect(link!.affiliate).toBe(false);
+      expect(new URL(link!.url).searchParams.get('tag')).toBeNull();
+    } finally {
+      g.__ATLAS_CONFIG__ = prev;
+    }
   });
 });

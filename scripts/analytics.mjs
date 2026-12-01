@@ -5,6 +5,10 @@ const root = resolve('dist/atlas/browser');
 const config = {
   cloudflare: process.env.CLOUDFLARE_ANALYTICS_TOKEN?.trim() || null,
 };
+const runtimeConfig = {
+  amazonTag:
+    process.env.ATLAS_AMAZON_TAG?.trim() || process.env.AMAZON_ASSOCIATE_TAG?.trim() || null,
+};
 
 async function collect(directory) {
   const entries = await readdir(directory, { withFileTypes: true });
@@ -23,7 +27,7 @@ async function collect(directory) {
 
 await writeFile(
   join(root, 'analytics-config.js'),
-  `window.__ATLAS_ANALYTICS__ = ${JSON.stringify(config)};\n`,
+  `window.__ATLAS_ANALYTICS__ = ${JSON.stringify(config)};\nwindow.__ATLAS_CONFIG__ = ${JSON.stringify(runtimeConfig)};\n`,
 );
 
 const tag = '<script src="/analytics-config.js"></script>';
@@ -47,3 +51,6 @@ console.log(
     ? `Analytics: Cloudflare em ${pages} páginas.`
     : `Analytics: desligado (nenhuma credencial); config em ${pages} páginas.`,
 );
+if (runtimeConfig.amazonTag) {
+  console.log(`Amazon Associates: tag configurada no build (${runtimeConfig.amazonTag}).`);
+}

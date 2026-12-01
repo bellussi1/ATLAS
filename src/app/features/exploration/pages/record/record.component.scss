@@ -741,3 +741,114 @@ small {
   margin-inline-start: var(--space-2);
   vertical-align: middle;
 }
+
+.book-recommendation-card {
+  display: grid;
+  grid-template-columns: 4.75rem minmax(0, 1fr);
+  gap: var(--space-4);
+  align-items: center;
+  margin-block-start: var(--space-4);
+  padding: var(--space-3);
+  border: 2px solid var(--color-ink);
+  background: var(--color-surface-raised);
+  box-shadow: var(--shadow-offset-md);
+  color: var(--color-ink);
+  text-decoration: none;
+  transition:
+    transform 0.14s ease,
+    box-shadow 0.14s ease;
+
+  &:hover,
+  &:focus-visible {
+    transform: translate(-2px, -2px);
+    box-shadow: var(--shadow-offset-lg, var(--shadow-offset-md));
+    outline: 3px solid var(--color-accent);
+    outline-offset: 2px;
+  }
+
+  &__cover {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    aspect-ratio: 2 / 3;
+    padding: 0.45rem 0.45rem 0.45rem 0.7rem;
+    border: 1.5px solid var(--color-ink);
+    background: var(--color-surface-paper, var(--color-surface));
+    overflow: hidden;
+
+    ::ng-deep img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  &__spine {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 0;
+    width: 0.3rem;
+    background: var(--color-accent);
+  }
+
+  &__cover-title {
+    font-family: var(--font-display, var(--font-serif));
+    font-size: 0.72rem;
+    line-height: 1.15;
+    font-weight: 700;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+
+  &__cover-author {
+    font-size: 0.62rem;
+    line-height: 1.15;
+    color: var(--color-ink-muted);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    min-width: 0;
+  }
+
+  &__title {
+    font-weight: 700;
+    font-size: 0.95rem;
+    line-height: 1.25;
+  }
+
+  &__author {
+    font-size: 0.82rem;
+    color: var(--color-ink-muted);
+  }
+
+  &__cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-block-start: 0.2rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--color-accent);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .book-recommendation-card {
+    transition: none;
+
+    &:hover,
+    &:focus-visible {
+      transform: none;
+    }
+  }
+}

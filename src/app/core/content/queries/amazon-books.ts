@@ -1,8 +1,18 @@
 /**
- * Amazon Associates tag for the Brazilian marketplace. The tag is public because it travels in
- * every URL; configured with the approved tag for qualifying book purchases.
+ * Resolves the Amazon Associates tag from build-time runtime config (`window.__ATLAS_CONFIG__`)
+ * or Node environment variables (`ATLAS_AMAZON_TAG` / `AMAZON_ASSOCIATE_TAG`).
  */
-export const AMAZON_ASSOCIATE_TAG = 'atlasbellus0e-20';
+export function resolveAmazonAssociateTag(): string {
+  const runtimeTag = (
+    globalThis as { __ATLAS_CONFIG__?: { amazonTag?: string | null } }
+  ).__ATLAS_CONFIG__?.amazonTag?.trim();
+  if (runtimeTag) return runtimeTag;
+
+  const env = (globalThis as { process?: { env?: Record<string, string | undefined> } }).process
+    ?.env;
+  const envTag = env?.['ATLAS_AMAZON_TAG']?.trim() || env?.['AMAZON_ASSOCIATE_TAG']?.trim();
+  return envTag ?? '';
+}
 
 /**
  * Works that are books with a known author. The catalogue also holds topics, periodicals and a
@@ -37,17 +47,18 @@ const bookAuthors: Readonly<Record<string, string>> = {
 export interface AmazonBookLink {
   readonly url: string;
   readonly affiliate: boolean;
+  readonly author: string;
 }
 
 /**
  * Direct Amazon search restricted to books. Amazon requires direct links instead of redirects or
  * shorteners. The link exists without a tag so readers can still find the work; the commission
- * only applies after an approved tag is set.
+ * only applies after an approved tag is set via build env.
  */
 export function amazonBookLink(
   slug: string,
   title: string,
-  tag: string = AMAZON_ASSOCIATE_TAG,
+  tag: string = resolveAmazonAssociateTag(),
 ): AmazonBookLink | null {
   const author = bookAuthors[slug];
   if (!author) return null;
@@ -57,5 +68,6 @@ export function amazonBookLink(
   return {
     url: `https://www.amazon.com.br/s?${query.toString()}`,
     affiliate: Boolean(affiliate),
+    author,
   };
 }
