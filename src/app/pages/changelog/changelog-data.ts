@@ -23,6 +23,28 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.25.4',
+    date: '01/12/2026',
+    isoDate: '2026-12-01',
+    title: 'Exibição integral das 9.100 relações no recorte padrão do grafo',
+    summary:
+      'O recorte padrão da página de grafos passa a incluir as relações contextuais adicionadas no enriquecimento do acervo, refletindo todas as 9.100 ligações e a conectividade mínima de 6 conexões por nó.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.25.4',
+    sections: [
+      {
+        title: 'Grafo do acervo',
+        items: [
+          {
+            scope: 'Grafos',
+            text: 'Inclusão das relações contextuais (articula-se com) no peso action para exibição imediata no recorte padrão de /grafos.',
+            route: '/grafos',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.25.3',
     date: '01/12/2026',
     isoDate: '2026-12-01',

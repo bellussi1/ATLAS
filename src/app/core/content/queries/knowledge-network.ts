@@ -484,7 +484,10 @@ export function relationWeightOf(relation: Pick<Relation, 'type' | 'label'>): Re
   )
     return 'historical';
   if (['participated_in', 'wrote', 'authored'].includes(relation.type)) return 'action';
-  if (relation.type === 'documented-association' && actionDocumentedLabel.test(relation.label))
+  if (
+    relation.type === 'documented-association' &&
+    (actionDocumentedLabel.test(relation.label) || relation.label === 'articula-se com')
+  )
     return 'action';
   return 'administrative';
 }
