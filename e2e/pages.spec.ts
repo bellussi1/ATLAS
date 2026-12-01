@@ -284,6 +284,7 @@ test('the reading ends with curated cards, one wide lead and no repeated next li
     await expect(page.getByRole('link', { name: /^A seguir/ })).toHaveCount(0);
     await expect(page.locator('.editorial-strip summary')).toContainText('Conteúdo com fontes');
 
+    await page.evaluate(() => window.scrollTo(0, document.body.scrollHeight));
     const connections = page.getByRole('navigation', { name: 'Conexões desta leitura' });
     await expect(connections).toBeVisible();
     const cards = connections.locator('.end-card');
