@@ -7,11 +7,11 @@ Estado atual (≤ 3 KB). [Histórico](archive/2026-11/active-context-history.md)
 
 ## Estado
 
-- **Branch:** `develop` em `63c8f0b9`, mergeada em `master` (`41e3a728`) via PR `#166`.
-- **Release `v0.25.0`:** publicada no R2 (`content/content-pointer.json` em `98f2a907...`), tag `v0.25.0` enviada e GitHub Release criada em `https://github.com/bellussi1/ATLAS/releases/tag/v0.25.0` (espelhada com `/changelog`).
-- **Acervo e grafo:** 235 leituras (234 listadas; 202 com conexões derivadas), 143 itinerários com leituras, e todos os 1.510 nós do grafo com ≥ 6 conexões (média 8,46).
+- **Branch:** `develop` em `f8cad909` (grafo com 9.100 relações e 100% dos 1.510 nós com ≥ 6 conexões); `master` em `41e3a728` (`v0.25.0`).
+- **Release `v0.25.0`:** publicada no R2 (`98f2a907...`), tag `v0.25.0` e GitHub Release em `https://github.com/bellussi1/ATLAS/releases/tag/v0.25.0` (espelhada com `/changelog`).
+- **Acervo e grafo:** 235 leituras (234 listadas; 207 com conexões derivadas), 143 itinerários com leituras, **9.100 relações** no grafo e **1.510/1.510 nós** com ≥ 6 conexões (mínimo 6, média 12,05).
 - **Issues fechadas:** `#10`, `#31` e `#33` (além dos PRs de README `#156` e `#165`).
-- **Verificações:** CI do PR `#166` verde (`quality`, `build`, `unit-tests`, `e2e (1/6..6/6)`, `verify`, `CodeQL`, `secrets`). `test:content` 304/304.
+- **Verificações:** `content:build`, `content:links`, `typecheck`, `lint:architecture` (6/6), `format:check` e `test:content` (304/304) passaram.
 
 ## Pendências
 
