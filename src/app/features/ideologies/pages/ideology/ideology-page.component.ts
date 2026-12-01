@@ -1,4 +1,12 @@
-import { Component, computed, effect, inject, Injector, signal } from '@angular/core';
+import {
+  ChangeDetectionStrategy,
+  Component,
+  computed,
+  effect,
+  inject,
+  Injector,
+  signal,
+} from '@angular/core';
 import { pendingUntilEvent, takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Meta, Title } from '@angular/platform-browser';
 import { ActivatedRoute, RouterLink } from '@angular/router';
@@ -114,6 +122,7 @@ interface PageState {
   ],
   templateUrl: './ideology-page.component.html',
   styleUrl: './ideology-page.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class IdeologyPageComponent {
   private readonly route = inject(ActivatedRoute);

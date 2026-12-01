@@ -1,6 +1,7 @@
 import { DOCUMENT, NgTemplateOutlet } from '@angular/common';
 import {
   afterNextRender,
+  ChangeDetectionStrategy,
   Component,
   computed,
   DestroyRef,
@@ -24,6 +25,7 @@ const sheetStateKey = 'atlasReadingSheet';
   imports: [AtlasIconComponent, NgTemplateOutlet, TranslatePipe],
   templateUrl: './reading-index.component.html',
   styleUrl: './reading-index.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class IdeologyReadingIndexComponent {
   readonly sections = input<readonly IdeologyReadingSection[]>([]);

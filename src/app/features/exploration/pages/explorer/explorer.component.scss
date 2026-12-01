@@ -10,11 +10,13 @@
 
 .explorer-heading {
   display: grid;
-  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
-  align-items: end;
-  gap: 2rem;
-  padding-block: 0.5rem 1.5rem;
-  border-bottom: 2px solid var(--color-ink);
+  grid-template-columns: minmax(0, 1.45fr) minmax(14rem, 0.85fr);
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+  align-items: center;
+  padding: clamp(1.25rem, 3vw, 2rem);
+  border: 3px solid var(--color-ink);
+  background: var(--tint-1);
+  box-shadow: var(--shadow-offset-lg) var(--color-ink);
 }
 
 .explorer-heading__copy {
@@ -24,24 +26,23 @@
 
 h1 {
   margin: 0;
-  font-size: clamp(2.4rem, 5vw, 4.5rem);
-  font-weight: 600;
-  line-height: 0.95;
-  letter-spacing: -0.05em;
+  font-size: clamp(2.4rem, 5.5vw, 4.4rem);
+  line-height: 0.94;
+  letter-spacing: var(--tracking-display);
   overflow-wrap: anywhere;
 }
 
 .explorer-heading p {
-  max-width: 48ch;
-  margin: 0;
-  font: var(--text-body) / 1.5 var(--font-serif);
+  max-width: 58ch;
+  margin: 0.35rem 0 0;
+  color: var(--color-ink-muted);
+  font: var(--text-lead) / 1.55 var(--font-serif);
 }
 
 .explorer-heading__mosaic {
-  display: block;
-  aspect-ratio: 6 / 1;
+  inline-size: 100%;
   border: 3px solid var(--color-ink);
-  box-shadow: 6px 6px 0 var(--color-ink);
+  box-shadow: var(--shadow-offset-lg) var(--color-ink);
 }
 
 .graph-entry {

@@ -10,6 +10,16 @@
 
 @if (navigating()) {
   <div class="nav-progress" aria-hidden="true"></div>
+} @else if (isReadingRoute() && readingProgress() > 0) {
+  <div
+    class="reading-progress"
+    role="progressbar"
+    aria-label="Progresso da leitura"
+    aria-valuemin="0"
+    aria-valuemax="100"
+    [attr.aria-valuenow]="readingProgress()"
+    [style.--reading-progress]="readingProgress() + '%'"
+  ></div>
 }
 
 @if (!fullscreen()) {
@@ -50,6 +60,85 @@
 
 @if (!fullscreen()) {
   <app-site-footer />
+
+  <nav class="mobile-thumb-dock" aria-label="Navegação rápida mobile">
+    <a
+      class="mobile-thumb-dock__item"
+      routerLink="/leituras"
+      [class.is-active]="activePath().startsWith('/leituras')"
+      [attr.aria-current]="activePath() === '/leituras' ? 'page' : null"
+    >
+      <span
+        class="mobile-thumb-dock__glyph mobile-thumb-dock__glyph--square"
+        aria-hidden="true"
+      ></span>
+      <span>Leituras</span>
+    </a>
+    <a
+      class="mobile-thumb-dock__item"
+      routerLink="/acervo"
+      [queryParams]="{ camada: 'registros' }"
+      [class.is-active]="activePath().startsWith('/acervo')"
+      [attr.aria-current]="activePath().startsWith('/acervo') ? 'page' : null"
+    >
+      <span
+        class="mobile-thumb-dock__glyph mobile-thumb-dock__glyph--half"
+        aria-hidden="true"
+      ></span>
+      <span>Acervo</span>
+    </a>
+    <a
+      class="mobile-thumb-dock__item"
+      routerLink="/itinerarios"
+      [class.is-active]="activePath().startsWith('/itinerarios')"
+      [attr.aria-current]="activePath().startsWith('/itinerarios') ? 'page' : null"
+    >
+      <span
+        class="mobile-thumb-dock__glyph mobile-thumb-dock__glyph--circle"
+        aria-hidden="true"
+      ></span>
+      <span>Itinerários</span>
+    </a>
+    @if (lastReading(); as saved) {
+      @if (saved.path !== activePath()) {
+        <a
+          class="mobile-thumb-dock__item mobile-thumb-dock__item--resume"
+          [routerLink]="saved.path"
+          [attr.aria-label]="'Retomar leitura: ' + saved.title"
+        >
+          <span
+            class="mobile-thumb-dock__glyph mobile-thumb-dock__glyph--diamond"
+            aria-hidden="true"
+          ></span>
+          <span>Retomar</span>
+        </a>
+      } @else {
+        <a
+          class="mobile-thumb-dock__item"
+          routerLink="/grafos"
+          [class.is-active]="activePath().startsWith('/grafos')"
+        >
+          <span
+            class="mobile-thumb-dock__glyph mobile-thumb-dock__glyph--diamond"
+            aria-hidden="true"
+          ></span>
+          <span>Grafos</span>
+        </a>
+      }
+    } @else {
+      <a
+        class="mobile-thumb-dock__item"
+        routerLink="/grafos"
+        [class.is-active]="activePath().startsWith('/grafos')"
+      >
+        <span
+          class="mobile-thumb-dock__glyph mobile-thumb-dock__glyph--diamond"
+          aria-hidden="true"
+        ></span>
+        <span>Grafos</span>
+      </a>
+    }
+  </nav>
 }
 
 <app-cookie-banner />

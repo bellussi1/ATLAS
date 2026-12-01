@@ -1686,6 +1686,96 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-populismo-006"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e8a6f4eaf991",
+      "fromEntityId": "wiki-topic-populismo",
+      "toEntityId": "wiki-topic-nacionalismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Populismo e Nacionalismo no acervo Outras ideologias (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-populismo-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7be0517c3e4f",
+      "fromEntityId": "wiki-topic-nacionalismo",
+      "toEntityId": "wiki-topic-conservadorismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Nacionalismo e Conservadorismo no acervo Outras ideologias (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-populismo-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bff37e149f93",
+      "fromEntityId": "wiki-topic-conservadorismo",
+      "toEntityId": "wiki-topic-fascismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Conservadorismo e Fascismo no acervo Outras ideologias (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-populismo-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1f8a7fb35b4a",
+      "fromEntityId": "wiki-topic-populismo",
+      "toEntityId": "wiki-topic-conservadorismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Populismo e Conservadorismo no acervo Outras ideologias (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacionalismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4a54bac41dd8",
+      "fromEntityId": "wiki-topic-nacionalismo",
+      "toEntityId": "wiki-topic-fascismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Nacionalismo e Fascismo no acervo Outras ideologias (rascunhos da Wikipédia).",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacionalismo-002"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

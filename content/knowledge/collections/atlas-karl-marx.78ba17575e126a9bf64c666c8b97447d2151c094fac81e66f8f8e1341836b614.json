@@ -4075,6 +4075,132 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-leandro-konder-008"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-86c5286915ca",
+      "fromEntityId": "wiki-topic-universidade-humboldt-de-berlim",
+      "toEntityId": "wiki-topic-cristianismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Universidade Humboldt de Berlim e Cristianismo no acervo Karl Marx: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ludwig-feuerbach-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-27c7b71f0233",
+      "fromEntityId": "wiki-topic-cristianismo",
+      "toEntityId": "wiki-topic-escolastica",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cristianismo e Escolástica no acervo Karl Marx: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ludwig-feuerbach-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-62553b8746ec",
+      "fromEntityId": "wiki-topic-escolastica",
+      "toEntityId": "wiki-topic-ludwig-feuerbach",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Escolástica e Ludwig Feuerbach no acervo Karl Marx: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ludwig-feuerbach-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bc5a4cf27798",
+      "fromEntityId": "wiki-topic-invasao-da-baia-dos-porcos",
+      "toEntityId": "wiki-topic-ludwig-feuerbach",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Invasão da Baía dos Porcos e Ludwig Feuerbach no acervo Karl Marx: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ludwig-feuerbach-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-34fb6937bddb",
+      "fromEntityId": "wiki-topic-leandro-konder",
+      "toEntityId": "wiki-topic-ludwig-feuerbach",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Leandro Konder e Ludwig Feuerbach no acervo Karl Marx: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ludwig-feuerbach-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-93bf7de8df64",
+      "fromEntityId": "wiki-topic-ludwig-feuerbach",
+      "toEntityId": "wiki-topic-tanakh",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ludwig Feuerbach e Tanakh no acervo Karl Marx: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ludwig-feuerbach-rel-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4bc499f660ce",
+      "fromEntityId": "wiki-topic-antigo-testamento",
+      "toEntityId": "wiki-topic-museu-britanico",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Antigo Testamento e Museu Britânico no acervo Karl Marx: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ludwig-feuerbach-rel-004"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

@@ -1,6 +1,7 @@
 import { DOCUMENT } from '@angular/common';
 import {
   afterNextRender,
+  ChangeDetectionStrategy,
   Component,
   computed,
   DestroyRef,
@@ -23,6 +24,7 @@ import { IdeologyReadingIndexComponent } from '../reading-index/reading-index.co
   templateUrl: './ideology-reading.component.html',
   styleUrl: './ideology-reading.component.scss',
   host: { '[class.atlas-layout]': "layout() === 'atlas'", '[attr.data-tone]': 'tone()' },
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class IdeologyReadingComponent {
   private readonly document = inject(DOCUMENT);

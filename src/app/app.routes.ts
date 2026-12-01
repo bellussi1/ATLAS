@@ -37,6 +37,7 @@ export const routes: Routes = [
       import('./pages/howto/howto-page.component').then((m) => m.HowtoPageComponent),
     title: 'Como usar — ATLAS',
     data: {
+      breadcrumb: 'Como usar',
       metaDescription:
         'Guia do ATLAS: leituras contínuas, itinerários com progresso, acervo com busca e ordenação, grafo, mapa e selos de revisão.',
     },

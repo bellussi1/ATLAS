@@ -15349,6 +15349,1464 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-manifesto-comunista-002"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3434aa2f5ebf",
+      "fromEntityId": "concept-trabalho-socialmente-necessario",
+      "toEntityId": "concept-scientific-socialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tempo de trabalho socialmente necessário e Socialismo científico no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d92f62d3c3f4",
+      "fromEntityId": "person-caio-prado-junior",
+      "toEntityId": "concept-scientific-socialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Caio Prado Júnior e Socialismo científico no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5756866ee5bf",
+      "fromEntityId": "concept-scientific-socialism",
+      "toEntityId": "concept-historical-materialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Socialismo científico e Materialismo histórico no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-008534a32a94",
+      "fromEntityId": "concept-historical-materialism",
+      "toEntityId": "institution-second-international",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Materialismo histórico e Segunda Internacional no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-baafe94439cd",
+      "fromEntityId": "institution-second-international",
+      "toEntityId": "ideology-analytical-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Segunda Internacional e Marxismo analítico no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-58c657b7bbfb",
+      "fromEntityId": "ideology-analytical-marxism",
+      "toEntityId": "ideology-marxist-leninist-atheism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Marxismo analítico e Ateísmo marxista-leninista no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-191a0e343f74",
+      "fromEntityId": "ideology-marxist-leninist-atheism",
+      "toEntityId": "ideology-post-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ateísmo marxista-leninista e Pós-marxismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a4b8c823747f",
+      "fromEntityId": "ideology-post-marxism",
+      "toEntityId": "ideology-revisionism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Pós-marxismo e Revisionismo (marxismo) no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-420ca01f350b",
+      "fromEntityId": "ideology-revisionism",
+      "toEntityId": "ideology-western-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revisionismo (marxismo) e Marxismo ocidental no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-aa25f9f6a978",
+      "fromEntityId": "ideology-western-marxism",
+      "toEntityId": "work-materialism-and-empirio-criticism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Marxismo ocidental e Materialismo e Empiriocriticismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-011"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5574fd3608bd",
+      "fromEntityId": "work-materialism-and-empirio-criticism",
+      "toEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Materialismo e Empiriocriticismo e A Obra de Arte na Era de Sua Reprodutibilidade Técnica no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8c24bdf49aa9",
+      "fromEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "toEntityId": "person-astrogildo-pereira",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre A Obra de Arte na Era de Sua Reprodutibilidade Técnica e Astrogildo Pereira no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-anton-pannekoek-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-96c4c6a4718e",
+      "fromEntityId": "person-astrogildo-pereira",
+      "toEntityId": "ideology-trotskyism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Astrogildo Pereira e Trotskismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-anton-pannekoek-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4aaac41d4a52",
+      "fromEntityId": "person-luiz-carlos-prestes",
+      "toEntityId": "ideology-trotskyism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Luís Carlos Prestes e Trotskismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-anton-pannekoek-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2b79d23bca08",
+      "fromEntityId": "ideology-trotskyism",
+      "toEntityId": "person-rosa-luxemburg",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Trotskismo e Rosa Luxemburgo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-anton-pannekoek-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9d5738e41031",
+      "fromEntityId": "person-rosa-luxemburg",
+      "toEntityId": "person-florestan-fernandes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Rosa Luxemburgo e Florestan Fernandes no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-anton-pannekoek-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6d231ea460a2",
+      "fromEntityId": "person-florestan-fernandes",
+      "toEntityId": "ideology-neo-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Florestan Fernandes e Neomarxismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-anton-pannekoek-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c39c255071c6",
+      "fromEntityId": "person-jose-carlos-mariategui",
+      "toEntityId": "ideology-neo-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José Carlos Mariátegui e Neomarxismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-anton-pannekoek-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8be10827e7b2",
+      "fromEntityId": "ideology-neo-marxism",
+      "toEntityId": "work-imperialism-the-highest-stage-of-capitalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Neomarxismo e Imperialismo: Fase Superior do Capitalismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-anton-pannekoek-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ede75a5dc51e",
+      "fromEntityId": "work-imperialism-the-highest-stage-of-capitalism",
+      "toEntityId": "event-paris-commune",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Imperialismo: Fase Superior do Capitalismo e Comuna de Paris no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-person-anton-pannekoek-rel-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b5caa8b317e2",
+      "fromEntityId": "work-capital-volume-i",
+      "toEntityId": "event-paris-commune",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre O capital: volume I e Comuna de Paris no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-friedrich-engels-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8d002f245af8",
+      "fromEntityId": "event-paris-commune",
+      "toEntityId": "event-russian-revolution",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Comuna de Paris e Revolução Russa de 1917 no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-friedrich-engels-011"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7220e163d69d",
+      "fromEntityId": "event-russian-revolution",
+      "toEntityId": "person-anton-pannekoek",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Russa de 1917 e Anton Pannekoek no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-friedrich-engels-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-417fcbfeaec2",
+      "fromEntityId": "person-anton-pannekoek",
+      "toEntityId": "person-mao-zedong",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anton Pannekoek e Mao Tsé-Tung no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-661f7d04fe68",
+      "fromEntityId": "person-mao-zedong",
+      "toEntityId": "work-communist-manifesto",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mao Tsé-Tung e Manifesto Comunista no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3b2520102342",
+      "fromEntityId": "work-communist-manifesto",
+      "toEntityId": "work-wealth-of-nations",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Manifesto Comunista e A riqueza das nações no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fc6b50047084",
+      "fromEntityId": "work-anti-duhring",
+      "toEntityId": "work-wealth-of-nations",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anti-Dühring e A riqueza das nações no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-541f73e21063",
+      "fromEntityId": "work-wealth-of-nations",
+      "toEntityId": "person-karl-kautsky",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre A riqueza das nações e Karl Kautsky no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8b7c5221a0d3",
+      "fromEntityId": "person-karl-kautsky",
+      "toEntityId": "work-critique-of-the-gotha-program",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Karl Kautsky e Crítica ao Programa de Gotha no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c4f9c126cffe",
+      "fromEntityId": "work-critique-of-the-gotha-program",
+      "toEntityId": "person-leon-trotsky",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Crítica ao Programa de Gotha e Leon Trótski no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-78617e695633",
+      "fromEntityId": "person-leon-trotsky",
+      "toEntityId": "person-eduard-bernstein",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Leon Trótski e Eduard Bernstein no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-859871bdfc8e",
+      "fromEntityId": "person-eduard-bernstein",
+      "toEntityId": "person-joseph-stalin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Eduard Bernstein e Josef Stalin no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2c0a096b8dfc",
+      "fromEntityId": "person-joseph-stalin",
+      "toEntityId": "ideology-leninism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Josef Stalin e Leninismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3539ebfeca45",
+      "fromEntityId": "ideology-leninism",
+      "toEntityId": "person-friedrich-engels",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Leninismo e Friedrich Engels no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e59af9a50f00",
+      "fromEntityId": "ideology-marxism-leninism",
+      "toEntityId": "person-friedrich-engels",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Marxismo-leninismo e Friedrich Engels no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f0c2ef7d7b25",
+      "fromEntityId": "person-friedrich-engels",
+      "toEntityId": "ideology-socialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Friedrich Engels e Socialismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-rel-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-47d937beb5a1",
+      "fromEntityId": "person-vladimir-lenin",
+      "toEntityId": "ideology-socialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Lenin e Socialismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mao-tse-tung-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-755f9295c5f2",
+      "fromEntityId": "person-antonio-gramsci",
+      "toEntityId": "ideology-socialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Antonio Gramsci e Socialismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mao-tse-tung-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-35d44c2c1c6b",
+      "fromEntityId": "ideology-socialism",
+      "toEntityId": "person-adam-smith",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Socialismo e Adam Smith no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mao-tse-tung-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-250d2f2a43a2",
+      "fromEntityId": "person-adam-smith",
+      "toEntityId": "ideology-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adam Smith e Marxismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mao-tse-tung-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-90dac54353c7",
+      "fromEntityId": "ideology-marxism",
+      "toEntityId": "person-karl-marx",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Marxismo e Karl Marx no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mao-tse-tung-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9178930ebf2f",
+      "fromEntityId": "ideology-communism",
+      "toEntityId": "person-karl-marx",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Comunismo e Karl Marx no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mao-tse-tung-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8c0dfb3cabcd",
+      "fromEntityId": "concept-trabalho-socialmente-necessario",
+      "toEntityId": "person-luiz-carlos-prestes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tempo de trabalho socialmente necessário e Luís Carlos Prestes no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-critique-of-the-gotha-program-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b953642567f6",
+      "fromEntityId": "person-caio-prado-junior",
+      "toEntityId": "person-luiz-carlos-prestes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Caio Prado Júnior e Luís Carlos Prestes no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-critique-of-the-gotha-program-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-dec61848a289",
+      "fromEntityId": "person-luiz-carlos-prestes",
+      "toEntityId": "concept-historical-materialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Luís Carlos Prestes e Materialismo histórico no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-critique-of-the-gotha-program-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7c4a1b474b73",
+      "fromEntityId": "concept-historical-materialism",
+      "toEntityId": "ideology-analytical-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Materialismo histórico e Marxismo analítico no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-critique-of-the-gotha-program-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-48fba4e5a82b",
+      "fromEntityId": "institution-second-international",
+      "toEntityId": "ideology-marxist-leninist-atheism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Segunda Internacional e Ateísmo marxista-leninista no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-critique-of-the-gotha-program-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6666fc59cbfd",
+      "fromEntityId": "ideology-analytical-marxism",
+      "toEntityId": "ideology-post-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Marxismo analítico e Pós-marxismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4d11e8865793",
+      "fromEntityId": "ideology-marxist-leninist-atheism",
+      "toEntityId": "ideology-revisionism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ateísmo marxista-leninista e Revisionismo (marxismo) no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-930a3a11cc80",
+      "fromEntityId": "ideology-post-marxism",
+      "toEntityId": "ideology-western-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Pós-marxismo e Marxismo ocidental no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c9edbd8836d0",
+      "fromEntityId": "ideology-revisionism",
+      "toEntityId": "work-materialism-and-empirio-criticism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revisionismo (marxismo) e Materialismo e Empiriocriticismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1aa99a54e9fb",
+      "fromEntityId": "ideology-western-marxism",
+      "toEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Marxismo ocidental e A Obra de Arte na Era de Sua Reprodutibilidade Técnica no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-eddbd9faa5f3",
+      "fromEntityId": "work-materialism-and-empirio-criticism",
+      "toEntityId": "person-astrogildo-pereira",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Materialismo e Empiriocriticismo e Astrogildo Pereira no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cee8cc257eb3",
+      "fromEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "toEntityId": "concept-scientific-socialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre A Obra de Arte na Era de Sua Reprodutibilidade Técnica e Socialismo científico no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cb0deea37827",
+      "fromEntityId": "person-astrogildo-pereira",
+      "toEntityId": "person-jose-carlos-mariategui",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Astrogildo Pereira e José Carlos Mariátegui no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-da7f750c0567",
+      "fromEntityId": "person-jose-carlos-mariategui",
+      "toEntityId": "concept-scientific-socialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José Carlos Mariátegui e Socialismo científico no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-accac8496966",
+      "fromEntityId": "concept-scientific-socialism",
+      "toEntityId": "work-capital-volume-i",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Socialismo científico e O capital: volume I no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8f3351518414",
+      "fromEntityId": "work-capital-volume-i",
+      "toEntityId": "person-rosa-luxemburg",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre O capital: volume I e Rosa Luxemburgo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9448563d0963",
+      "fromEntityId": "person-rosa-luxemburg",
+      "toEntityId": "work-imperialism-the-highest-stage-of-capitalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Rosa Luxemburgo e Imperialismo: Fase Superior do Capitalismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-541792dc4aaf",
+      "fromEntityId": "person-florestan-fernandes",
+      "toEntityId": "ideology-trotskyism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Florestan Fernandes e Trotskismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7f7cf5da1166",
+      "fromEntityId": "ideology-trotskyism",
+      "toEntityId": "work-imperialism-the-highest-stage-of-capitalism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Trotskismo e Imperialismo: Fase Superior do Capitalismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1334a3f48693",
+      "fromEntityId": "work-imperialism-the-highest-stage-of-capitalism",
+      "toEntityId": "event-russian-revolution",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Imperialismo: Fase Superior do Capitalismo e Revolução Russa de 1917 no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-81a803fa7226",
+      "fromEntityId": "event-russian-revolution",
+      "toEntityId": "ideology-neo-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Russa de 1917 e Neomarxismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ed1fef12fd8b",
+      "fromEntityId": "ideology-neo-marxism",
+      "toEntityId": "person-anton-pannekoek",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Neomarxismo e Anton Pannekoek no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-65a224df52d8",
+      "fromEntityId": "person-anton-pannekoek",
+      "toEntityId": "work-communist-manifesto",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anton Pannekoek e Manifesto Comunista no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-de81a7487eb8",
+      "fromEntityId": "person-mao-zedong",
+      "toEntityId": "event-paris-commune",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mao Tsé-Tung e Comuna de Paris no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-011"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ee1181e123dd",
+      "fromEntityId": "event-paris-commune",
+      "toEntityId": "work-anti-duhring",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Comuna de Paris e Anti-Dühring no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-obra-a-riqueza-das-nacoes-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bf3d29624899",
+      "fromEntityId": "work-communist-manifesto",
+      "toEntityId": "person-karl-kautsky",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Manifesto Comunista e Karl Kautsky no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-lenin-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2fc157fd1200",
+      "fromEntityId": "work-anti-duhring",
+      "toEntityId": "person-leon-trotsky",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anti-Dühring e Leon Trótski no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mao-tse-tung-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-38471f4182ab",
+      "fromEntityId": "work-wealth-of-nations",
+      "toEntityId": "work-critique-of-the-gotha-program",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre A riqueza das nações e Crítica ao Programa de Gotha no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-work-imperialism-the-highest-stage-of-capitalism-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-02daa44b6a35",
+      "fromEntityId": "person-karl-kautsky",
+      "toEntityId": "person-leon-trotsky",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Karl Kautsky e Leon Trótski no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a75a3be6390c",
+      "fromEntityId": "work-critique-of-the-gotha-program",
+      "toEntityId": "person-joseph-stalin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Crítica ao Programa de Gotha e Josef Stalin no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adam-smith-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fc9949f2e067",
+      "fromEntityId": "person-leon-trotsky",
+      "toEntityId": "ideology-leninism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Leon Trótski e Leninismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-reading-edge-lenin-kautsky"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-db314785b7da",
+      "fromEntityId": "person-eduard-bernstein",
+      "toEntityId": "ideology-leninism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Eduard Bernstein e Leninismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-antonio-gramsci-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e7c012f97fde",
+      "fromEntityId": "person-joseph-stalin",
+      "toEntityId": "ideology-marxism-leninism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Josef Stalin e Marxismo-leninismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-antonio-gramsci-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a67ae7268955",
+      "fromEntityId": "ideology-leninism",
+      "toEntityId": "person-vladimir-lenin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Leninismo e Lenin no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-antonio-gramsci-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3d1ef8b1cc5d",
+      "fromEntityId": "ideology-marxism-leninism",
+      "toEntityId": "person-vladimir-lenin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Marxismo-leninismo e Lenin no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-antonio-gramsci-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d7b9ba2d28b8",
+      "fromEntityId": "person-friedrich-engels",
+      "toEntityId": "ideology-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Friedrich Engels e Marxismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-antonio-gramsci-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-951a13fa033c",
+      "fromEntityId": "person-vladimir-lenin",
+      "toEntityId": "person-adam-smith",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Lenin e Adam Smith no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-antonio-gramsci-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2683cefdea9c",
+      "fromEntityId": "person-antonio-gramsci",
+      "toEntityId": "person-adam-smith",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Antonio Gramsci e Adam Smith no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-antonio-gramsci-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f3039e6a9d83",
+      "fromEntityId": "person-adam-smith",
+      "toEntityId": "ideology-communism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adam Smith e Comunismo no acervo Atlas de Marxismo e Comunismo.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-antonio-gramsci-008"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

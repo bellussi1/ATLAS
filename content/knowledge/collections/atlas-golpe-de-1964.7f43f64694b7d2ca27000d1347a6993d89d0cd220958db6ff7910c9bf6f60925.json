@@ -2367,6 +2367,60 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-lei-da-anistia-002"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-10e49cce149b",
+      "fromEntityId": "wiki-topic-comicio-da-central",
+      "toEntityId": "wiki-topic-lei-da-anistia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Comício da Central e Lei da Anistia no acervo Golpe de 1964: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-los-angeles-times-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-91319418998d",
+      "fromEntityId": "wiki-topic-oscar-niemeyer",
+      "toEntityId": "wiki-topic-ato-institucional-n-1",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Oscar Niemeyer e Ato Institucional n.º 1 no acervo Golpe de 1964: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-los-angeles-times-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ed725543c6f0",
+      "fromEntityId": "wiki-topic-ato-institucional-n-1",
+      "toEntityId": "wiki-topic-ato-institucional-n-5",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ato Institucional n.º 1 e Ato Institucional n.º 5 no acervo Golpe de 1964: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-los-angeles-times-008"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

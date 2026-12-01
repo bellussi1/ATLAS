@@ -79,22 +79,40 @@
               'record.actions.viewMap' | t
             }}</a>
           }
-          @if (amazon(); as buy) {
-            <a
-              class="purchase-link"
-              [href]="buy.url"
-              target="_blank"
-              [attr.rel]="buy.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer'"
-              >{{ 'record.actions.buyAmazon' | t }} <app-icon name="external"
-            /></a>
-          }
         </p>
         @if (amazon(); as buy) {
-          @if (buy.affiliate) {
-            <p class="affiliate-note">
-              {{ 'record.amazon.affiliate' | t }}
-            </p>
-          }
+          <a
+            class="book-recommendation-card"
+            [href]="buy.url"
+            target="_blank"
+            [attr.rel]="buy.affiliate ? 'sponsored noopener noreferrer' : 'noopener noreferrer'"
+          >
+            <span class="book-recommendation-card__cover" aria-hidden="true">
+              @if (context()?.media; as media) {
+                @if (atlas(); as atlas) {
+                  <app-licensed-asset
+                    [atlas]="atlas"
+                    [assetPath]="media.assetPath"
+                    [alt]="entity.title"
+                  />
+                }
+              } @else {
+                <span class="book-recommendation-card__spine"></span>
+                <span class="book-recommendation-card__cover-title">{{ entity.title }}</span>
+                <span class="book-recommendation-card__cover-author">{{ buy.author }}</span>
+              }
+            </span>
+            <span class="book-recommendation-card__body">
+              <span class="book-recommendation-card__title">{{ entity.title }}</span>
+              <span class="book-recommendation-card__author">{{ buy.author }}</span>
+              <span class="book-recommendation-card__cta">
+                {{ 'record.actions.buyAmazon' | t }} <app-icon name="external" />
+              </span>
+              @if (buy.affiliate) {
+                <span class="affiliate-note">{{ 'record.amazon.affiliate' | t }}</span>
+              }
+            </span>
+          </a>
         }
       </div>
       @if (recipe()?.heroMedia; as heroMedia) {

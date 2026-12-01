@@ -1,5 +1,5 @@
 Status: atual
-Última verificação: 25/11/2026
+Última verificação: 01/12/2026
 
 # Sistema de prompt do ATLAS
 
@@ -22,6 +22,7 @@ Este documento é o mapa das instruções que orientam agentes no repositório. 
 | Histórico             | `docs/archive/2026-11/README.md`          | Só quando precisar de decisão ou evidência antiga |
 | Skills                | `.agents/skills/`                         | Sob demanda, pelo `skill`                         |
 | Agentes               | Claude / OpenBot (globais / isolados)     | Conforme a tarefa                                 |
+| Orquestração          | `docs/agents/SWARM.md`                    | Ao usar `/swarm`, `/boost` ou `/teamwork`         |
 
 ## Regras de carregamento
 

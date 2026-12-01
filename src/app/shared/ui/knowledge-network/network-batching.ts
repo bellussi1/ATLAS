@@ -8,7 +8,7 @@ export interface EdgeSegment {
   fade: number;
 }
 
-export interface EdgeBatch {
+interface EdgeBatch {
   key: string;
   d: string;
   opacity: number;

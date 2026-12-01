@@ -24,6 +24,26 @@
     </h2>
     <p>{{ 'home.readings.lead' | t }}</p>
   </header>
+  @if (lastReading(); as saved) {
+    <div class="resume-reading" appReveal>
+      <a
+        class="resume-reading__card atlas-press"
+        [routerLink]="saved.path"
+        [attr.aria-label]="'Retomar última leitura: ' + saved.title"
+      >
+        <span class="resume-reading__kicker">Retomar última leitura</span>
+        <strong class="resume-reading__title">{{ saved.title }}</strong>
+        <span class="resume-reading__meta">
+          @if (saved.progress > 0) {
+            <span>{{ saved.progress }}% lido</span>
+          } @else {
+            <span>Abrir leitura</span>
+          }
+          <span class="atlas-arrow atlas-arrow--right" aria-hidden="true"><app-chevron /></span>
+        </span>
+      </a>
+    </div>
+  }
   <div class="readings-brief" appReveal>
     <ol class="readings-anatomy" [attr.aria-label]="'home.readings.anatomyAria' | t">
       <li data-stagger style="--stagger: 0">

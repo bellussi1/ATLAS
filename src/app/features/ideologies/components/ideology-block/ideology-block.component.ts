@@ -1,4 +1,4 @@
-import { Component, computed, inject, input, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, inject, input, signal } from '@angular/core';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { ActivatedRoute, Router, RouterLink } from '@angular/router';
 import { readerProse, type RelationEvidence } from '@core/content/editorial/reader-voice';
@@ -80,6 +80,7 @@ export type GalleryCardEntry =
     './ideology-media.scss',
     './ideology-relations.scss',
   ],
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class IdeologyBlockComponent {
   readonly block = input.required<PageBlock>();

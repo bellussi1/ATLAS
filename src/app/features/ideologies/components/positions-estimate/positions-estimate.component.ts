@@ -1,4 +1,4 @@
-import { Component, computed, input, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input, signal } from '@angular/core';
 import type { PositionClaim } from '@ideologies/models/ideology-page.schema';
 import { positionAxes, type PositionAxisId } from '@ideologies/models/position-axes';
 import {
@@ -71,6 +71,7 @@ function format(value: number): string {
   imports: [AtlasIconComponent, KnowledgeContextDirective],
   templateUrl: './positions-estimate.component.html',
   styleUrl: './positions-estimate.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class PositionsEstimateComponent {
   readonly entities = input.required<readonly { id: string; title: string }[]>();

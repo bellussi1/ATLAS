@@ -5390,6 +5390,294 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-topic-muculmano-002"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0ae0018ab715",
+      "fromEntityId": "wiki-topic-governador",
+      "toEntityId": "wiki-topic-poder-judiciario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Governador e Poder judiciário no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governador-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-564fe9631548",
+      "fromEntityId": "wiki-topic-poder-judiciario",
+      "toEntityId": "wiki-topic-republica-romana",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Poder judiciário e República Romana no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governador-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-760226de89cb",
+      "fromEntityId": "wiki-topic-republica-romana",
+      "toEntityId": "wiki-topic-sergio-buarque-de-holanda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre República Romana e Sérgio Buarque de Holanda no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governador-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fbd42afb8b3b",
+      "fromEntityId": "wiki-topic-sergio-buarque-de-holanda",
+      "toEntityId": "wiki-topic-alejandro-jodorowsky",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Sérgio Buarque de Holanda e Alejandro Jodorowsky no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governador-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6ad4ceac50a6",
+      "fromEntityId": "wiki-topic-tenochtitlan",
+      "toEntityId": "wiki-topic-alejandro-jodorowsky",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tenochtitlán e Alejandro Jodorowsky no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governador-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e975f9833062",
+      "fromEntityId": "wiki-topic-alejandro-jodorowsky",
+      "toEntityId": "wiki-topic-hernan-cortes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alejandro Jodorowsky e Hernán Cortés no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governador-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b39db31c4c6f",
+      "fromEntityId": "wiki-topic-cidade-estado",
+      "toEntityId": "wiki-topic-jesse-souza",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cidade-estado e Jessé Souza no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4c73fbdd738f",
+      "fromEntityId": "wiki-topic-hernan-cortes",
+      "toEntityId": "wiki-topic-cicero",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Hernán Cortés e Cícero no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2eec4e48143c",
+      "fromEntityId": "wiki-topic-huguenotes",
+      "toEntityId": "wiki-topic-jesse-souza",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Huguenotes e Jessé Souza no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e273ea009430",
+      "fromEntityId": "wiki-topic-jesse-souza",
+      "toEntityId": "wiki-topic-cicero",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Jessé Souza e Cícero no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cc6a8ee8aae2",
+      "fromEntityId": "wiki-topic-cicero",
+      "toEntityId": "wiki-topic-estado-unitario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cícero e Estado unitário no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-11c2ef02a7bb",
+      "fromEntityId": "wiki-topic-estado-unitario",
+      "toEntityId": "wiki-topic-idade-antiga",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Estado unitário e Idade Antiga no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-107bb6f7df9b",
+      "fromEntityId": "wiki-topic-idade-antiga",
+      "toEntityId": "wiki-topic-luis-xiv-de-franca",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Idade Antiga e Luís XIV de França no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-733461a64dae",
+      "fromEntityId": "wiki-topic-luis-xiv-de-franca",
+      "toEntityId": "wiki-topic-muculmano",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Luís XIV de França e Muçulmano no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7642d47de12c",
+      "fromEntityId": "wiki-topic-muculmano",
+      "toEntityId": "wiki-topic-poder-executivo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Muçulmano e Poder executivo no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4c525059f932",
+      "fromEntityId": "wiki-topic-teocracia",
+      "toEntityId": "wiki-topic-poder-executivo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Teocracia e Poder executivo no acervo Estado: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-003"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

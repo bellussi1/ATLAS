@@ -42,7 +42,7 @@ const WIDE = '(min-width: 64rem)';
 /** Sources shown before the reader asks for the whole record bibliography. */
 const SOURCE_PREVIEW = 5;
 
-export interface ContextPanelData {
+interface ContextPanelData {
   record: KnowledgeContext;
   /** Reading order the previous and next buttons step through. */
   stops: ContextStop[];

@@ -6,6 +6,50 @@
   transition: background-color var(--motion-slow) var(--ease-out);
 }
 
+.resume-reading {
+  margin-block-end: var(--space-5);
+}
+
+.resume-reading__card {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.25rem;
+  min-block-size: 48px;
+  padding: 0.85rem 1.15rem;
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-tight);
+  background: var(--color-surface-raised);
+  color: var(--color-ink);
+  text-decoration: none;
+  box-shadow: var(--shadow-offset-md) var(--color-ink);
+
+  &:focus-visible {
+    outline: 3px solid var(--color-ink);
+    outline-offset: 2px;
+  }
+}
+
+.resume-reading__kicker {
+  font: 700 var(--text-caption) / 1.2 var(--font-sans);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-accent);
+}
+
+.resume-reading__title {
+  flex: 1 1 12rem;
+  font: 700 var(--text-lead) / 1.25 var(--font-serif);
+}
+
+.resume-reading__meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font: 600 var(--text-small) / 1.2 var(--font-sans);
+}
+
 .readings {
   content-visibility: auto;
   contain-intrinsic-size: auto 600px;

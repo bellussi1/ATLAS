@@ -1,6 +1,6 @@
 import type { ContextTerm } from '@core/content/queries/context-vocabulary';
 
-export interface ContextTextPart {
+interface ContextTextPart {
   text: string;
   term?: ContextTerm;
 }

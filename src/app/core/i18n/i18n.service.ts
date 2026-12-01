@@ -13,7 +13,7 @@ import {
 } from './ui-catalogue';
 
 export const LOCALE_STORAGE_KEY = 'atlas.locale';
-export const LOCALE_QUERY_PARAM = 'idioma';
+const LOCALE_QUERY_PARAM = 'idioma';
 
 @Injectable({ providedIn: 'root' })
 export class I18nService {

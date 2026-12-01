@@ -1,4 +1,4 @@
-import { Component, computed, input, signal } from '@angular/core';
+import { ChangeDetectionStrategy, Component, computed, input, signal } from '@angular/core';
 import type { PageBlock } from '@ideologies/models/ideology-page.schema';
 import { KnowledgeContextDirective } from '@shared/directives/knowledge-context/knowledge-context.directive';
 import { AtlasRevealDirective } from '@shared/directives/reveal/reveal.directive';
@@ -23,6 +23,7 @@ const QUICK_THEME_LIMIT = 6;
   imports: [RecordCardComponent, KnowledgeContextDirective, AtlasRevealDirective],
   templateUrl: './reading-path.component.html',
   styleUrl: './reading-path.component.scss',
+  changeDetection: ChangeDetectionStrategy.OnPush,
 })
 export class ReadingPathComponent {
   readonly works = input.required<Work[]>();

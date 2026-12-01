@@ -5523,6 +5523,222 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-wiki-acontecimento-guerra-civil-da-grecia-002"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-759bb474837f",
+      "fromEntityId": "wiki-topic-batalha-de-stalingrado",
+      "toEntityId": "wiki-topic-conferencia-de-ialta",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Batalha de Stalingrado e Conferência de Ialta no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bombardeamentos-atomicos-de-hiroshima-e-nagasaki-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e796296b81c7",
+      "fromEntityId": "wiki-topic-conferencia-de-ialta",
+      "toEntityId": "wiki-topic-operacao-barbarossa",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Conferência de Ialta e Operação Barbarossa no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bombardeamentos-atomicos-de-hiroshima-e-nagasaki-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bef4bb00094e",
+      "fromEntityId": "wiki-topic-operacao-barbarossa",
+      "toEntityId": "wiki-acontecimento-queda-do-muro-de-berlim",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Operação Barbarossa e Queda do Muro de Berlim no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-bombardeamentos-atomicos-de-hiroshima-e-nagasaki-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-84dbcf4b4a2a",
+      "fromEntityId": "wiki-acontecimento-guerra-civil-da-grecia",
+      "toEntityId": "wiki-acontecimento-queda-do-muro-de-berlim",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Guerra Civil da Grécia e Queda do Muro de Berlim no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conferencia-de-ialta-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3f681d1a09c7",
+      "fromEntityId": "wiki-acontecimento-queda-do-muro-de-berlim",
+      "toEntityId": "wiki-ideologia-doutrina-truman",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Queda do Muro de Berlim e Doutrina Truman no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conferencia-de-ialta-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ae3d46188d9e",
+      "fromEntityId": "wiki-conceito-plano-marshall",
+      "toEntityId": "wiki-topic-g7",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Plano Marshall e G7 no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conferencia-de-ialta-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2dbdddb23d61",
+      "fromEntityId": "wiki-ideologia-doutrina-truman",
+      "toEntityId": "wiki-topic-g7",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Doutrina Truman e G7 no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conferencia-de-ialta-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9fd9497ef62c",
+      "fromEntityId": "wiki-topic-g7",
+      "toEntityId": "wiki-topic-sismo-do-haiti-de-2010",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre G7 e Sismo do Haiti de 2010 no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conferencia-de-ialta-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-dc42404a9ccc",
+      "fromEntityId": "wiki-topic-sismo-do-haiti-de-2010",
+      "toEntityId": "wiki-topic-potencias-centrais",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Sismo do Haiti de 2010 e Potências Centrais no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conferencia-de-ialta-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-04bd49c1764c",
+      "fromEntityId": "wiki-topic-sismo",
+      "toEntityId": "wiki-topic-potencias-centrais",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Sismo e Potências Centrais no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-conferencia-de-ialta-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-629ac3b6185f",
+      "fromEntityId": "wiki-topic-giuseppe-garibaldi",
+      "toEntityId": "wiki-topic-bombardeamentos-atomicos-de-hiroshima-e-nagasaki",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Giuseppe Garibaldi e Bombardeamentos atômicos de Hiroshima e Nagasaki no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-operacao-barbarossa-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-75ecc7f261c4",
+      "fromEntityId": "wiki-topic-potencias-centrais",
+      "toEntityId": "wiki-topic-risorgimento",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Potências Centrais e Risorgimento no acervo Segunda Guerra Mundial: registros em revisão.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-operacao-barbarossa-002"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

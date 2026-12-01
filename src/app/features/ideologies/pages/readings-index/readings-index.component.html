@@ -1,13 +1,19 @@
 <section class="readings-index" aria-labelledby="readings-index-title">
   <header class="readings-index__head">
     <div>
-      <h1 appHeading="page" id="readings-index-title">{{ 'readingsIndex.title' | t }}</h1>
+      <h1 id="readings-index-title">{{ 'readingsIndex.title' | t }}</h1>
       <p class="readings-index__deck">
         {{ 'readingsIndex.deck' | t }}
         <a routerLink="/itinerarios">{{ 'readingsIndex.exploreItineraries' | t }}</a>.
       </p>
     </div>
-    <app-geometric-mosaic class="readings-index__mosaic" [columns]="6" [rows]="2" [seed]="42" />
+    <app-geometric-mosaic
+      class="readings-index__mosaic"
+      [columns]="4"
+      [rows]="2"
+      palette="atlas"
+      [seed]="42"
+    />
   </header>
 
   <div

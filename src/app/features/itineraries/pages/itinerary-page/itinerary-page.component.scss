@@ -101,20 +101,8 @@
 .itinerary__kind-pill {
   padding: 0.25rem 0.6rem;
   border: 1.5px solid var(--color-ink);
-  background: var(--color-accent);
+  background: var(--itinerary-accent);
   color: var(--color-on-strong-surface);
-}
-
-.itinerary[data-kind='comparativo'] .itinerary__kind-pill {
-  background: var(--color-indigo);
-}
-
-.itinerary[data-kind='conceitual'] .itinerary__kind-pill {
-  background: var(--color-cartographic);
-}
-
-.itinerary[data-kind='institucional'] .itinerary__kind-pill {
-  background: var(--color-archive);
 }
 
 .itinerary__count-pill {
@@ -298,6 +286,26 @@
   }
 }
 
+:is(.itinerary-index__marker, .roadmap-overview__pin, .roadmap-node__pin) {
+  &[data-shape='circle'] {
+    border-radius: var(--radius-circle);
+  }
+
+  &[data-shape='half'] {
+    border-radius: var(--radius-pill) var(--radius-pill) var(--radius-tight) var(--radius-tight);
+  }
+
+  &[data-shape='quarter'] {
+    border-start-end-radius: 100%;
+  }
+}
+
+.is-past :is(.itinerary-index__marker, .roadmap-overview__pin, .roadmap-node__pin) {
+  border-color: var(--color-ink);
+  background: var(--color-ink);
+  color: var(--color-canvas);
+}
+
 .itinerary-index__marker {
   position: relative;
   display: grid;
@@ -312,24 +320,6 @@
     background-color var(--motion-selection) var(--ease-out),
     color var(--motion-selection) var(--ease-out),
     border-color var(--motion-selection) var(--ease-out);
-
-  &[data-shape='circle'] {
-    border-radius: var(--radius-circle);
-  }
-
-  &[data-shape='half'] {
-    border-radius: var(--radius-pill) var(--radius-pill) var(--radius-tight) var(--radius-tight);
-  }
-
-  &[data-shape='quarter'] {
-    border-start-end-radius: 100%;
-  }
-}
-
-.is-past .itinerary-index__marker {
-  border-color: var(--color-ink);
-  background: var(--color-ink);
-  color: var(--color-canvas);
 }
 
 .is-active .itinerary-index__marker {
@@ -454,24 +444,6 @@
     background-color var(--motion-selection) var(--ease-out),
     color var(--motion-selection) var(--ease-out),
     border-color var(--motion-selection) var(--ease-out);
-
-  &[data-shape='circle'] {
-    border-radius: var(--radius-circle);
-  }
-
-  &[data-shape='half'] {
-    border-radius: var(--radius-pill) var(--radius-pill) var(--radius-tight) var(--radius-tight);
-  }
-
-  &[data-shape='quarter'] {
-    border-start-end-radius: 100%;
-  }
-}
-
-.roadmap-overview__node.is-past .roadmap-overview__pin {
-  border-color: var(--color-ink);
-  background: var(--color-ink);
-  color: var(--color-canvas);
 }
 
 .roadmap-overview__node.is-active .roadmap-overview__pin {
@@ -543,18 +515,6 @@
     color var(--motion-selection) var(--ease-out),
     border-color var(--motion-selection) var(--ease-out);
 
-  &[data-shape='circle'] {
-    border-radius: var(--radius-circle);
-  }
-
-  &[data-shape='half'] {
-    border-radius: var(--radius-pill) var(--radius-pill) var(--radius-tight) var(--radius-tight);
-  }
-
-  &[data-shape='quarter'] {
-    border-start-end-radius: 100%;
-  }
-
   &::after {
     content: '';
     position: absolute;
@@ -565,12 +525,6 @@
     background: var(--stop-accent, var(--color-border-strong));
     transform: translateY(-50%);
   }
-}
-
-.roadmap-item.is-past .roadmap-node__pin {
-  border-color: var(--color-ink);
-  background: var(--color-ink);
-  color: var(--color-canvas);
 }
 
 .roadmap-item.is-active .roadmap-node__pin {
