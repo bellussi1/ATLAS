@@ -7,18 +7,18 @@ Estado atual (≤ 3 KB). [Histórico](archive/2026-11/active-context-history.md)
 
 ## Estado
 
-- **Branch:** `develop` local em `16f808ea` (12 commits à frente de `origin/develop` `3bc2e761`), incluindo commits de contexto (`6f1b78dd`), a11y/INP (`4d13b107`), crop mobile (`0b4c146d`) e 7 itinerários da onda 49 (`16f808ea`; 125 itinerários com leituras, 211 leituras).
-- **CI e PRs:** `develop` verde nos últimos 5 runs. PRs `#165` e `#156` bloqueados apenas por `e2e/quality.spec.ts` (INP < 250ms em `/leitura/liberalismo/` e `/leitura/marxismo/`).
-- **Firecrawl (30/11):** 115 fontes, 90 pendentes, zero problemas de metadados; 18 rascunhos na fila (71 afirmações e 55 relações propostas).
-- **Editorial:** manter rascunhos com `ok: null` e `[conferência de IA]`. `test:content` passou 304/304. `#92` sem referências quebradas; `#95` com 17 `human_ok: null` restantes; `#9` com 211/214 `com-fontes`.
-- **Verificações locais:** `typecheck`, `lint:architecture`, `format:check`, `content:links` e `test:content` passaram. `ng lint` / `ng test` exigem Node ≥ 24.15 (ambiente atual em v24.13.0). Para `npm test`, usar `NODE_OPTIONS=--max-old-space-size=8192`.
+- **Branch:** `develop` sincronizada com `origin/develop` em `d70f24d7` (após Ondas 50, 51 e 52 + correções de `#10`, `#31` e `#33`).
+- **Acervo atual em `develop`:** 235 leituras (234 listadas; +24 leituras novas nas Ondas 50–52, 12 capítulos cada, PT-BR, `[conferência de IA]`) e 143 itinerários com leituras (+18 itinerários novos nas Ondas 50–52).
+- **Issues tratadas:** `#10` (coordenadas verificadas para `place-palau`), `#31` (`content-visibility: auto` em `ideology-block`), `#33` (`object-position` no `record-card`).
+- **CI e Release:** não foi gerado run de CI para os pushes diretos em `develop` (último run registrado é `release v0.24.0` de 29/11); por segurança, `content:publish` e release em `master` não foram executados.
+- **Verificações locais:** `typecheck`, `lint:architecture` (6/6), `format:check`, `content:links` e `test:content` (304/304) passaram. `ng lint` / `ng test` exigem Node ≥ 24.15 (ambiente atual em v24.13.0).
 
 ## Pendências
 
-- Infra (#83): decisão humana sobre `ingest:publish-raw` (estágio 12) ou descarte formal do raw; `git push` e `content:publish` aguardam aprovação.
-- Revisão humana: dossiês (#6, #8, #9, #10, #32), filas e promoções (#92, #94, #95, #119, #123), socialismo e ONU.
-- Produto e acessibilidade: validação manual com leitor de tela (#13), re-medição de INP e zoom 200% (#31), inspeção visual de crop (#33). Android real (#93) dispensado.
+- **Release / CI:** abrir PR `develop` → `master` (ou disparar CI) para validar os novos commits antes de rodar `content:publish` e taggear release.
+- **Fora de escopo desta sessão:** `#83` (raw no R2), PRs `#165`/`#156` (README/INP) e `#93` (Android real).
+- **Revisão humana:** dossiês (`#6`, `#8`, `#9`, `#10`, `#32`), filas e promoções (`#92`, `#94`, `#95`, `#119`, `#123`), leitura com leitor de tela (`#13`) e Ondas 50–52 (`ok: null`).
 
 ## Próxima ação
 
-Aguardar aprovação para `git push` de `develop` (e eventual `content:publish`), além da revisão humana das filas/issues abertas.
+Abrir PR/rodar CI para validar `develop` e então executar `content:publish` e release em `master`.
