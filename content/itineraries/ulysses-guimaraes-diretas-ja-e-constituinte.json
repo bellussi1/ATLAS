@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-ulysses-guimaraes-diretas-ja-e-constituinte",
+  "slug": "ulysses-guimaraes-diretas-ja-e-constituinte",
+  "kind": "historico",
+  "title": "Ulysses Guimarães: Diretas Já e Constituinte",
+  "question": "Como a oposição institucional no MDB conduziu a campanha das Diretas Já até a Constituição de 1988?",
+  "deck": "Do Movimento Democrático Brasileiro às Diretas Já, a Ulysses Guimarães e à Constituição Brasileira de 1988, quatro paradas reconstroem a redemocratização.",
+  "summary": "O percurso examina o papel do MDB como frente de oposição na ditadura militar, acompanha a mobilização das Diretas Já, destaca a liderança de Ulysses Guimarães e chega à promulgação da Constituição de 1988.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Ulysses Guimarães, Movimento Democrático Brasileiro, Diretas Já e Constituição Brasileira de 1988. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-democracia",
+      "title": "Democracia e Estado de direito",
+      "reason": "Situa os fundamentos democráticos que orientaram a transição pós-ditadura.",
+      "question": "O que caracteriza a consolidação de um regime democrático?",
+      "destination": { "type": "verbete", "slug": "democracia" },
+      "justification": "Dá o enquadramento conceitual à transição.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-diretas",
+      "title": "Diretas Já",
+      "reason": "Acompanha os comícios de 1983–1984 pela eleição direta para presidente.",
+      "question": "Por que a derrota da Emenda Dante de Oliveira não encerrou a transição?",
+      "destination": { "type": "leitura", "slug": "diretas-ja" },
+      "justification": "Situa a maior mobilização popular da redemocratização.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-ulysses",
+      "title": "Ulysses Guimarães",
+      "reason": "Examina a liderança do 'Senhor Diretas' na Câmara e na Constituinte.",
+      "question": "Como Ulysses conduziu a mediação política na Assembleia Constituinte?",
+      "destination": { "type": "leitura", "slug": "ulysses-guimaraes" },
+      "justification": "Centraliza o articulador institucional da transição.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-cf88",
+      "title": "Constituição Brasileira de 1988",
+      "reason": "Apresenta o pacto democrático e social da 'Constituição Cidadã'.",
+      "question": "Quais direitos e instituições foram consolidados em 1988?",
+      "destination": { "type": "leitura", "slug": "constituicao-brasileira-de-1988" },
+      "justification": "Fecha com o marco jurídico da Nova República.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

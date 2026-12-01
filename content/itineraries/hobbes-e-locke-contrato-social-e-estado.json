@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-hobbes-e-locke-contrato-social-e-estado",
+  "slug": "hobbes-e-locke-contrato-social-e-estado",
+  "kind": "conceitual",
+  "title": "Hobbes e Locke: contrato social e Estado",
+  "question": "Como Thomas Hobbes e John Locke partiram do contrato social para defender modelos opostos de poder político?",
+  "deck": "De Thomas Hobbes a John Locke, ao Estado e ao liberalismo, quatro paradas comparam soberania absoluta e governo limitado.",
+  "summary": "O percurso contrasta o Leviatã de Thomas Hobbes com os Dois Tratados sobre o Governo de John Locke, situando a formação do conceito moderno de Estado e as origens do liberalismo político.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Thomas Hobbes, John Locke, Estado e liberalismo. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-hobbes",
+      "title": "Thomas Hobbes",
+      "reason": "Apresenta o estado de natureza e a justificativa da soberania forte em Leviatã.",
+      "question": "Por que Hobbes via a concentração de poder como garantia da paz civil?",
+      "destination": { "type": "leitura", "slug": "thomas-hobbes" },
+      "justification": "Abre pela fundação contratualista moderna.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-locke",
+      "title": "John Locke",
+      "reason": "Examina os direitos naturais, o consentimento e o direito de resistência.",
+      "question": "Como Locke limitou o poder do Estado diante da vida, liberdade e propriedade?",
+      "destination": { "type": "leitura", "slug": "john-locke" },
+      "justification": "Contrasta diretamente com o modelo hobbesiano.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-estado",
+      "title": "Estado",
+      "reason": "Situa a evolução institucional do Estado moderno e do monopólio da força.",
+      "question": "O que define a legitimidade estatal na teoria política?",
+      "destination": { "type": "verbete", "slug": "estado" },
+      "justification": "Dá o enquadramento conceitual.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-liberalismo",
+      "title": "Liberalismo",
+      "reason": "Acompanha o desdobramento das ideias lockeanas no constitucionalismo.",
+      "question": "Como o liberalismo transformou o governo limitado em programa político?",
+      "destination": { "type": "leitura", "slug": "liberalismo" },
+      "justification": "Fecha com a tradição política herdada de Locke.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

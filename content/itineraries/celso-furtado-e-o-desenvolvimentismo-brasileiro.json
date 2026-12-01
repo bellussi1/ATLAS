@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-celso-furtado-e-o-desenvolvimentismo-brasileiro",
+  "slug": "celso-furtado-e-o-desenvolvimentismo-brasileiro",
+  "kind": "conceitual",
+  "title": "Celso Furtado e o desenvolvimentismo brasileiro",
+  "question": "Como o estruturalismo da CEPAL e a obra de Celso Furtado moldaram o planejamento econômico no Brasil?",
+  "deck": "De Raúl Prebisch a Celso Furtado, ao desenvolvimentismo e a João Goulart, quatro paradas ligam teoria periférica e política de Estado.",
+  "summary": "O percurso parte da formulação centro-periferia de Raúl Prebisch na CEPAL, acompanha a obra e a atuação de Celso Furtado na SUDENE, examina o desenvolvimentismo e chega ao Plano Trienal no governo João Goulart.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Celso Furtado, Raúl Prebisch, desenvolvimentismo e João Goulart. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-prebisch",
+      "title": "Raúl Prebisch e a CEPAL",
+      "reason": "Apresenta a crítica à deterioração dos termos de troca entre centro e periferia.",
+      "question": "Por que Prebisch defendia a industrialização na América Latina?",
+      "destination": { "type": "verbete", "slug": "raul-prebisch" },
+      "justification": "Abre pela base teórica cepalina.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-furtado",
+      "title": "Celso Furtado",
+      "reason": "Examina Formação Econômica do Brasil e a criação da SUDENE.",
+      "question": "Como Furtado explicou o subdesenvolvimento como processo histórico?",
+      "destination": { "type": "leitura", "slug": "celso-furtado" },
+      "justification": "Centraliza o principal economista desenvolvimentista brasileiro.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-desenvolvimentismo",
+      "title": "Desenvolvimentismo",
+      "reason": "Situa a estratégia de substituição de importações e planejamento estatal.",
+      "question": "Quais foram os avanços e limites do modelo desenvolvimentista?",
+      "destination": { "type": "verbete", "slug": "desenvolvimentismo" },
+      "justification": "Dá o enquadramento econômico e político.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-goulart",
+      "title": "João Goulart e as reformas de base",
+      "reason": "Acompanha o Plano Trienal e a crise política que levou ao golpe de 1964.",
+      "question": "Por que o projeto reformista enfrentou resistência antes de 1964?",
+      "destination": { "type": "verbete", "slug": "joao-goulart" },
+      "justification": "Fecha com o teste político do planejamento econômico.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}
