@@ -1614,6 +1614,78 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda15a-fascismo-nazismo"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d8a14a10fd5c",
+      "fromEntityId": "wiki-topic-ecologismo",
+      "toEntityId": "wiki-topic-populismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ecologismo e Populismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacionalismo-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2be23bb16828",
+      "fromEntityId": "wiki-topic-ecologismo",
+      "toEntityId": "wiki-topic-nacionalismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ecologismo e Nacionalismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-populismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-14f6cc328686",
+      "fromEntityId": "wiki-topic-ecologismo",
+      "toEntityId": "wiki-topic-conservadorismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ecologismo e Conservadorismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-populismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a68f23b1e185",
+      "fromEntityId": "wiki-topic-ecologismo",
+      "toEntityId": "wiki-topic-fascismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ecologismo e Fascismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-populismo-006"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

@@ -24368,6 +24368,384 @@
         "url": "https://pt.wikipedia.org/wiki/Willy_Brandt",
         "retrievedAt": "2026-11-04"
       }
+    },
+    {
+      "id": "rel-graph-enrich-dd87841366e9",
+      "fromEntityId": "wiki-topic-alfredo-palacio",
+      "toEntityId": "wiki-topic-bernardo-arevalo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alfredo Palacio e Bernardo Arévalo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-esquerda-politica-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c18ad1ebe28a",
+      "fromEntityId": "wiki-topic-alfredo-palacio",
+      "toEntityId": "wiki-topic-valparaiso-chile",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alfredo Palacio e Valparaíso (Chile) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-esquerda-politica-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-88f664cabcd9",
+      "fromEntityId": "wiki-topic-alfredo-palacio",
+      "toEntityId": "wiki-topic-vanguarda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alfredo Palacio e Vanguarda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-esquerda-politica-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1b650444f78d",
+      "fromEntityId": "wiki-topic-alfredo-palacio",
+      "toEntityId": "wiki-topic-willy-brandt",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alfredo Palacio e Willy Brandt no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-esquerda-politica-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7d01aff675cc",
+      "fromEntityId": "wiki-topic-august-bebel",
+      "toEntityId": "wiki-topic-bernardo-arevalo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre August Bebel e Bernardo Arévalo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-esquerda-politica-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1cd3900c7089",
+      "fromEntityId": "wiki-topic-august-bebel",
+      "toEntityId": "wiki-topic-valparaiso-chile",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre August Bebel e Valparaíso (Chile) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-esquerda-politica-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-86993904bf3b",
+      "fromEntityId": "wiki-topic-august-bebel",
+      "toEntityId": "wiki-topic-vanguarda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre August Bebel e Vanguarda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f9515b3ce94f",
+      "fromEntityId": "wiki-topic-august-bebel",
+      "toEntityId": "wiki-topic-clarin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre August Bebel e Clarín no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-53d0369e6bd0",
+      "fromEntityId": "wiki-topic-bernardo-arevalo",
+      "toEntityId": "wiki-topic-crise-de-suez",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bernardo Arévalo e Crise de Suez no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7077237646ff",
+      "fromEntityId": "wiki-topic-bernardo-arevalo",
+      "toEntityId": "wiki-topic-valparaiso-chile",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bernardo Arévalo e Valparaíso (Chile) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a39c832b0d71",
+      "fromEntityId": "wiki-topic-bernardo-arevalo",
+      "toEntityId": "wiki-topic-vanguarda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bernardo Arévalo e Vanguarda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-03a1ae7d92bb",
+      "fromEntityId": "wiki-topic-bruno-kreisky",
+      "toEntityId": "wiki-topic-wilhelm-liebknecht",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bruno Kreisky e Wilhelm Liebknecht no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3b97cef8077a",
+      "fromEntityId": "wiki-topic-clarin",
+      "toEntityId": "wiki-topic-willy-brandt",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Clarín e Willy Brandt no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7984a832cb25",
+      "fromEntityId": "wiki-topic-clarin",
+      "toEntityId": "wiki-topic-cooperativismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Clarín e Cooperativismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1ed47579e61a",
+      "fromEntityId": "wiki-topic-clarin",
+      "toEntityId": "wiki-topic-crise-de-suez",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Clarín e Crise de Suez no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a8ae4b7ba4fd",
+      "fromEntityId": "wiki-topic-crise-dos-misseis-de-cuba",
+      "toEntityId": "wiki-topic-democracia-representativa",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Crise dos mísseis de Cuba e Democracia representativa no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c6e8ae1829c0",
+      "fromEntityId": "wiki-topic-huber-matos",
+      "toEntityId": "wiki-topic-leis-antissocialistas",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Huber Matos e Leis Antissocialistas no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9c84a0c413ca",
+      "fromEntityId": "wiki-topic-huber-matos",
+      "toEntityId": "wiki-topic-valparaiso-chile",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Huber Matos e Valparaíso (Chile) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-63d6739faf6f",
+      "fromEntityId": "wiki-topic-vanguarda",
+      "toEntityId": "wiki-topic-wilhelm-liebknecht",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Vanguarda e Wilhelm Liebknecht no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9697e77c7388",
+      "fromEntityId": "wiki-topic-vanguarda",
+      "toEntityId": "wiki-topic-willy-brandt",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Vanguarda e Willy Brandt no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-014"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0ca7ac7ac8db",
+      "fromEntityId": "wiki-topic-vanguarda",
+      "toEntityId": "wiki-topic-augusto-pinochet",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Vanguarda e Augusto Pinochet no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-ferdinand-lassalle-rel-001"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

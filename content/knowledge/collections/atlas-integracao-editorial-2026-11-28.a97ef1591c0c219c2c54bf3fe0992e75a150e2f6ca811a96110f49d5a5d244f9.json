@@ -1143,6 +1143,672 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-integracao-petroleo-rio-1"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-290eb3115792",
+      "fromEntityId": "work-resolucao-956-conselho-seguranca-onu",
+      "toEntityId": "work-histoire-des-bourses-du-travail",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Resolução 956 do Conselho de Segurança e História das Bolsas do Trabalho no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-land-ethic-autor-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7f1a20047d65",
+      "fromEntityId": "work-resolucao-956-conselho-seguranca-onu",
+      "toEntityId": "work-the-land-ethic-leopold",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Resolução 956 do Conselho de Segurança e The Land Ethic no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-shack-leopold-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ed06a9187c80",
+      "fromEntityId": "work-resolucao-956-conselho-seguranca-onu",
+      "toEntityId": "place-annandale-on-hudson",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Resolução 956 do Conselho de Segurança e Annandale-on-Hudson no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-petroleo-rio-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-dde6ff13ecc4",
+      "fromEntityId": "work-resolucao-956-conselho-seguranca-onu",
+      "toEntityId": "place-aldo-leopold-shack",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Resolução 956 do Conselho de Segurança e Aldo Leopold Shack no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-palau-admissao"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f593ec48f123",
+      "fromEntityId": "work-resolucao-956-conselho-seguranca-onu",
+      "toEntityId": "work-carta-de-amiens",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Resolução 956 do Conselho de Segurança e Carta de Amiens no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-obra-pell"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-11db8809b234",
+      "fromEntityId": "work-resolucao-956-conselho-seguranca-onu",
+      "toEntityId": "work-coon-valley-cooperative-conservation",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Resolução 956 do Conselho de Segurança e Coon Valley: An Adventure in Cooperative Conservation no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-obra-hicks"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6b62a75e6821",
+      "fromEntityId": "work-histoire-des-bourses-du-travail",
+      "toEntityId": "place-palau",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre História das Bolsas do Trabalho e Palau no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-palau-admissao"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cd8316c207ad",
+      "fromEntityId": "work-histoire-des-bourses-du-travail",
+      "toEntityId": "work-the-land-ethic-leopold",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre História das Bolsas do Trabalho e The Land Ethic no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-obra-pell"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-96080e16fe00",
+      "fromEntityId": "work-histoire-des-bourses-du-travail",
+      "toEntityId": "place-amiens-franca",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre História das Bolsas do Trabalho e Amiens no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-obra-hicks"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1652aeca1d40",
+      "fromEntityId": "work-histoire-des-bourses-du-travail",
+      "toEntityId": "place-annandale-on-hudson",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre História das Bolsas do Trabalho e Annandale-on-Hudson no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-obra-coon"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0a848a2baa71",
+      "fromEntityId": "work-carta-de-amiens",
+      "toEntityId": "place-coon-valley-wisconsin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carta de Amiens e Coon Valley no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-obra-hicks"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-02925704f09e",
+      "fromEntityId": "work-carta-de-amiens",
+      "toEntityId": "place-aldo-leopold-shack",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carta de Amiens e Aldo Leopold Shack no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-obra-coon"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c5307db66141",
+      "fromEntityId": "work-carta-de-amiens",
+      "toEntityId": "place-palau",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carta de Amiens e Palau no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-sf-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b92dc681e11c",
+      "fromEntityId": "work-carta-de-amiens",
+      "toEntityId": "work-mr-keynes-and-the-classics",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carta de Amiens e Mr. Keynes and the ‘Classics’ no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-1514-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-768049b1100f",
+      "fromEntityId": "work-carta-de-amiens",
+      "toEntityId": "work-the-financial-instability-hypothesis-1992",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carta de Amiens e The Financial Instability Hypothesis no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-petroleo-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0052463ec0a8",
+      "fromEntityId": "work-mr-keynes-and-the-classics",
+      "toEntityId": "work-coon-valley-cooperative-conservation",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mr. Keynes and the ‘Classics’ e Coon Valley: An Adventure in Cooperative Conservation no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-paris-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-db097e459a8b",
+      "fromEntityId": "work-mr-keynes-and-the-classics",
+      "toEntityId": "work-the-land-ethic-leopold",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mr. Keynes and the ‘Classics’ e The Land Ethic no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-956-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0c08471342bb",
+      "fromEntityId": "work-mr-keynes-and-the-classics",
+      "toEntityId": "place-sao-francisco-california",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mr. Keynes and the ‘Classics’ e São Francisco no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-petroleo-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d3a10673a2db",
+      "fromEntityId": "work-the-financial-instability-hypothesis-1992",
+      "toEntityId": "place-amiens-franca",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre The Financial Instability Hypothesis e Amiens no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-petroleo-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c0326b5f7eb7",
+      "fromEntityId": "work-the-financial-instability-hypothesis-1992",
+      "toEntityId": "place-oxford-inglaterra",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre The Financial Instability Hypothesis e Oxford no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-pell-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-aa92be1809ab",
+      "fromEntityId": "work-the-financial-instability-hypothesis-1992",
+      "toEntityId": "place-coon-valley-wisconsin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre The Financial Instability Hypothesis e Coon Valley no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-amiens-lugar-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a0ab5f407ddb",
+      "fromEntityId": "work-coon-valley-cooperative-conservation",
+      "toEntityId": "place-annandale-on-hudson",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Coon Valley: An Adventure in Cooperative Conservation e Annandale-on-Hudson no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-amiens-tradicao-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a6f3a8146a8c",
+      "fromEntityId": "work-coon-valley-cooperative-conservation",
+      "toEntityId": "place-aldo-leopold-shack",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Coon Valley: An Adventure in Cooperative Conservation e Aldo Leopold Shack no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-hicks-autor-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-aa4f57c7d8d2",
+      "fromEntityId": "work-coon-valley-cooperative-conservation",
+      "toEntityId": "place-palau",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Coon Valley: An Adventure in Cooperative Conservation e Palau no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-hicks-keynes-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c5c18ecfce4e",
+      "fromEntityId": "work-coon-valley-cooperative-conservation",
+      "toEntityId": "work-the-land-ethic-leopold",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Coon Valley: An Adventure in Cooperative Conservation e The Land Ethic no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-oxford-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f5f8acd6cc2f",
+      "fromEntityId": "work-the-land-ethic-leopold",
+      "toEntityId": "place-sao-francisco-california",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre The Land Ethic e São Francisco no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-hicks-keynes-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6f62815466ea",
+      "fromEntityId": "place-sao-francisco-california",
+      "toEntityId": "place-amiens-franca",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre São Francisco e Amiens no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-minsky-tradicao-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4c15392c3bb6",
+      "fromEntityId": "place-amiens-franca",
+      "toEntityId": "place-oxford-inglaterra",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Amiens e Oxford no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-oxford-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a83d5a4ac314",
+      "fromEntityId": "place-amiens-franca",
+      "toEntityId": "place-annandale-on-hudson",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Amiens e Annandale-on-Hudson no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-annandale-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-20aff24f8fb4",
+      "fromEntityId": "place-oxford-inglaterra",
+      "toEntityId": "place-coon-valley-wisconsin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Oxford e Coon Valley no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-annandale-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1429dc5cc44e",
+      "fromEntityId": "place-oxford-inglaterra",
+      "toEntityId": "place-aldo-leopold-shack",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Oxford e Aldo Leopold Shack no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-land-ethic-autor-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-10280ca2a8a4",
+      "fromEntityId": "place-oxford-inglaterra",
+      "toEntityId": "place-palau",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Oxford e Palau no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-shack-leopold-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-04e3f1f2f6b6",
+      "fromEntityId": "place-annandale-on-hudson",
+      "toEntityId": "place-coon-valley-wisconsin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Annandale-on-Hudson e Coon Valley no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-coon-lugar-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ef1bd890911e",
+      "fromEntityId": "place-annandale-on-hudson",
+      "toEntityId": "place-aldo-leopold-shack",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Annandale-on-Hudson e Aldo Leopold Shack no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-palau-956-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f4847c091712",
+      "fromEntityId": "place-palau",
+      "toEntityId": "work-the-land-ethic-leopold",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Palau e The Land Ethic no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-palau-956-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-503ec3661e31",
+      "fromEntityId": "place-palau",
+      "toEntityId": "place-sao-francisco-california",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Palau e São Francisco no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-palau-identidade"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-96a18522c285",
+      "fromEntityId": "place-palau",
+      "toEntityId": "place-coon-valley-wisconsin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Palau e Coon Valley no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-integracao-obra-956"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

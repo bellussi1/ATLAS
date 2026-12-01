@@ -8138,6 +8138,474 @@
         "url": "https://pt.wikipedia.org/wiki/Plano_Cohen",
         "retrievedAt": "2026-11-27"
       }
+    },
+    {
+      "id": "rel-graph-enrich-eb9663f466aa",
+      "fromEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
+      "toEntityId": "wiki-topic-mauricio-macri",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de Valores de Nova Iorque e Mauricio Macri no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f4214cae4d79",
+      "fromEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
+      "toEntityId": "wiki-topic-obelisco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de Valores de Nova Iorque e Obelisco no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f063801f6133",
+      "fromEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
+      "toEntityId": "wiki-topic-santos-dumont",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de Valores de Nova Iorque e Santos Dumont no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-74b8b44723b4",
+      "fromEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
+      "toEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de Valores de Nova Iorque e Sociedade Esportiva Palmeiras no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-administrativo-do-servico-publico-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6d660886ebcc",
+      "fromEntityId": "wiki-topic-bolsa-de-valores",
+      "toEntityId": "wiki-topic-mauricio-macri",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de valores e Mauricio Macri no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-constituicao-brasileira-de-1937-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9babe62bf4c9",
+      "fromEntityId": "wiki-topic-bolsa-de-valores",
+      "toEntityId": "wiki-topic-obelisco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de valores e Obelisco no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-administrativo-do-servico-publico-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-47fb4ab1bcff",
+      "fromEntityId": "wiki-topic-bolsa-de-valores",
+      "toEntityId": "wiki-topic-santos-dumont",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de valores e Santos Dumont no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-administrativo-do-servico-publico-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b63642067f57",
+      "fromEntityId": "wiki-topic-bolsa-de-valores",
+      "toEntityId": "wiki-topic-selecao-brasileira-de-futebol",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de valores e Seleção Brasileira de Futebol no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-administrativo-do-servico-publico-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a648662eb23a",
+      "fromEntityId": "wiki-topic-bolsa-de-valores",
+      "toEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bolsa de valores e Sociedade Esportiva Palmeiras no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e05f5858ae9e",
+      "fromEntityId": "wiki-topic-julio-prestes",
+      "toEntityId": "wiki-topic-departamento-administrativo-do-servico-publico",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Júlio Prestes e Departamento Administrativo do Serviço Público no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-administrativo-do-servico-publico-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-38ead4392f23",
+      "fromEntityId": "wiki-topic-mauricio-macri",
+      "toEntityId": "wiki-topic-obelisco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mauricio Macri e Obelisco no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-administrativo-do-servico-publico-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a131e9641ba0",
+      "fromEntityId": "wiki-topic-mauricio-macri",
+      "toEntityId": "wiki-topic-santos-dumont",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mauricio Macri e Santos Dumont no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fc44b762b90c",
+      "fromEntityId": "wiki-topic-mauricio-macri",
+      "toEntityId": "wiki-topic-selecao-brasileira-de-futebol",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mauricio Macri e Seleção Brasileira de Futebol no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-27dddc62c43c",
+      "fromEntityId": "wiki-topic-mauricio-macri",
+      "toEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mauricio Macri e Sociedade Esportiva Palmeiras no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d10236f6d41f",
+      "fromEntityId": "wiki-topic-obelisco",
+      "toEntityId": "wiki-topic-departamento-administrativo-do-servico-publico",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Obelisco e Departamento Administrativo do Serviço Público no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-08b5d4a63521",
+      "fromEntityId": "wiki-topic-obelisco",
+      "toEntityId": "wiki-topic-revolucao-constitucionalista-de-1932",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Obelisco e Revolução Constitucionalista de 1932 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-31220f58097b",
+      "fromEntityId": "wiki-topic-obelisco",
+      "toEntityId": "wiki-topic-santos-dumont",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Obelisco e Santos Dumont no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-54b6bf5455ce",
+      "fromEntityId": "wiki-topic-santos-dumont",
+      "toEntityId": "wiki-topic-selecao-brasileira-de-futebol",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Santos Dumont e Seleção Brasileira de Futebol no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0ae27d842fcd",
+      "fromEntityId": "wiki-topic-selecao-brasileira-de-futebol",
+      "toEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Seleção Brasileira de Futebol e Sociedade Esportiva Palmeiras no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bcff89543bb7",
+      "fromEntityId": "wiki-topic-selecao-brasileira-de-futebol",
+      "toEntityId": "wiki-topic-departamento-administrativo-do-servico-publico",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Seleção Brasileira de Futebol e Departamento Administrativo do Serviço Público no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-524da8a1d670",
+      "fromEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
+      "toEntityId": "wiki-topic-filinto-muller",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Sociedade Esportiva Palmeiras e Filinto Müller no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-departamento-de-imprensa-e-propaganda-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6fb9b8fe9a28",
+      "fromEntityId": "wiki-topic-sociedade-esportiva-palmeiras",
+      "toEntityId": "wiki-topic-revolucao-constitucionalista-de-1932",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Sociedade Esportiva Palmeiras e Revolução Constitucionalista de 1932 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-filinto-muller-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f3bfdfe656a3",
+      "fromEntityId": "wiki-topic-departamento-administrativo-do-servico-publico",
+      "toEntityId": "wiki-topic-departamento-de-imprensa-e-propaganda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Departamento Administrativo do Serviço Público e Departamento de Imprensa e Propaganda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-filinto-muller-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-904e9aa37cf7",
+      "fromEntityId": "wiki-topic-filinto-muller",
+      "toEntityId": "wiki-topic-plano-cohen",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Filinto Müller e Plano Cohen no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-filinto-muller-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7b59e4a6ccd7",
+      "fromEntityId": "wiki-topic-filinto-muller",
+      "toEntityId": "wiki-topic-revolucao-constitucionalista-de-1932",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Filinto Müller e Revolução Constitucionalista de 1932 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-filinto-muller-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3ddce66481f4",
+      "fromEntityId": "wiki-topic-intentona-comunista",
+      "toEntityId": "wiki-topic-bolsa-de-valores-de-nova-iorque",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Intentona Comunista e Bolsa de Valores de Nova Iorque no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-filinto-muller-005"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

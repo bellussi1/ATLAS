@@ -4616,6 +4616,780 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda6b-teocracia-vaticano"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c7743d0bc64e",
+      "fromEntityId": "wiki-topic-alejandro-jodorowsky",
+      "toEntityId": "wiki-topic-cicero",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alejandro Jodorowsky e Cícero no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fbe26479873d",
+      "fromEntityId": "wiki-topic-alejandro-jodorowsky",
+      "toEntityId": "wiki-topic-cidade-estado",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alejandro Jodorowsky e Cidade-estado no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bb16a7cb888e",
+      "fromEntityId": "wiki-topic-alejandro-jodorowsky",
+      "toEntityId": "wiki-topic-huguenotes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alejandro Jodorowsky e Huguenotes no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0fc627dde47e",
+      "fromEntityId": "wiki-topic-alejandro-jodorowsky",
+      "toEntityId": "wiki-topic-luis-xiv-de-franca",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alejandro Jodorowsky e Luís XIV de França no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d2f57cabbf5d",
+      "fromEntityId": "wiki-topic-alejandro-jodorowsky",
+      "toEntityId": "wiki-topic-muculmano",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Alejandro Jodorowsky e Muçulmano no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3ac882f056d3",
+      "fromEntityId": "wiki-topic-cicero",
+      "toEntityId": "wiki-topic-poder-judiciario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cícero e Poder judiciário no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-hernan-cortes-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6c36deee152e",
+      "fromEntityId": "wiki-topic-cicero",
+      "toEntityId": "wiki-topic-sergio-buarque-de-holanda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cícero e Sérgio Buarque de Holanda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-16e6a135ebd7",
+      "fromEntityId": "wiki-topic-cicero",
+      "toEntityId": "wiki-topic-tenochtitlan",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cícero e Tenochtitlán no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cf3b8abae339",
+      "fromEntityId": "wiki-topic-cicero",
+      "toEntityId": "wiki-topic-teocracia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cícero e Teocracia no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-88d1226a1488",
+      "fromEntityId": "wiki-topic-cicero",
+      "toEntityId": "wiki-topic-cidade-estado",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cícero e Cidade-estado no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9ba3325c7a2e",
+      "fromEntityId": "wiki-topic-cicero",
+      "toEntityId": "wiki-topic-governador",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cícero e Governador no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-45e3ed14fb4a",
+      "fromEntityId": "wiki-topic-cidade-estado",
+      "toEntityId": "wiki-topic-hernan-cortes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cidade-estado e Hernán Cortés no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-dc2cf675761a",
+      "fromEntityId": "wiki-topic-cidade-estado",
+      "toEntityId": "wiki-topic-huguenotes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cidade-estado e Huguenotes no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-71bc380c6e65",
+      "fromEntityId": "wiki-topic-cidade-estado",
+      "toEntityId": "wiki-topic-idade-antiga",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cidade-estado e Idade Antiga no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-036f3516ca1f",
+      "fromEntityId": "wiki-topic-estado-unitario",
+      "toEntityId": "wiki-topic-jesse-souza",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Estado unitário e Jessé Souza no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-huguenotes-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-28a6a5b2b4a3",
+      "fromEntityId": "wiki-topic-estado-unitario",
+      "toEntityId": "wiki-topic-luis-xiv-de-franca",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Estado unitário e Luís XIV de França no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-idade-antiga-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-48cc28b316ef",
+      "fromEntityId": "wiki-topic-estado-unitario",
+      "toEntityId": "wiki-topic-muculmano",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Estado unitário e Muçulmano no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-idade-antiga-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5f1f333438bc",
+      "fromEntityId": "wiki-topic-estado-unitario",
+      "toEntityId": "wiki-topic-poder-judiciario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Estado unitário e Poder judiciário no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-idade-antiga-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ab9705d13a66",
+      "fromEntityId": "wiki-topic-governador",
+      "toEntityId": "wiki-topic-sergio-buarque-de-holanda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Governador e Sérgio Buarque de Holanda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-idade-antiga-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d215c78a1585",
+      "fromEntityId": "wiki-topic-governador",
+      "toEntityId": "wiki-topic-tenochtitlan",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Governador e Tenochtitlán no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-idade-antiga-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-04421f2a5adf",
+      "fromEntityId": "wiki-topic-governador",
+      "toEntityId": "wiki-topic-teocracia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Governador e Teocracia no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6a721e281ee2",
+      "fromEntityId": "wiki-topic-hernan-cortes",
+      "toEntityId": "wiki-topic-huguenotes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Hernán Cortés e Huguenotes no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4ce4b9d20ef7",
+      "fromEntityId": "wiki-topic-hernan-cortes",
+      "toEntityId": "wiki-topic-idade-antiga",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Hernán Cortés e Idade Antiga no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f5eab3800b70",
+      "fromEntityId": "wiki-topic-hernan-cortes",
+      "toEntityId": "wiki-topic-jesse-souza",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Hernán Cortés e Jessé Souza no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-842a59b93194",
+      "fromEntityId": "wiki-topic-huguenotes",
+      "toEntityId": "wiki-topic-luis-xiv-de-franca",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Huguenotes e Luís XIV de França no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-42960685939d",
+      "fromEntityId": "wiki-topic-huguenotes",
+      "toEntityId": "wiki-topic-muculmano",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Huguenotes e Muçulmano no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-439706e7e571",
+      "fromEntityId": "wiki-topic-idade-antiga",
+      "toEntityId": "wiki-topic-poder-judiciario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Idade Antiga e Poder judiciário no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-686510669dcd",
+      "fromEntityId": "wiki-topic-idade-antiga",
+      "toEntityId": "wiki-topic-sergio-buarque-de-holanda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Idade Antiga e Sérgio Buarque de Holanda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8c03c870cd8e",
+      "fromEntityId": "wiki-topic-idade-antiga",
+      "toEntityId": "wiki-topic-tenochtitlan",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Idade Antiga e Tenochtitlán no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-280b1e1116e3",
+      "fromEntityId": "wiki-topic-idade-antiga",
+      "toEntityId": "wiki-topic-teocracia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Idade Antiga e Teocracia no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bbf32a3f12d5",
+      "fromEntityId": "wiki-topic-jesse-souza",
+      "toEntityId": "wiki-topic-luis-xiv-de-franca",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Jessé Souza e Luís XIV de França no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-585c77fc3377",
+      "fromEntityId": "wiki-topic-jesse-souza",
+      "toEntityId": "wiki-topic-muculmano",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Jessé Souza e Muçulmano no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jesse-souza-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fa465262f531",
+      "fromEntityId": "wiki-topic-jesse-souza",
+      "toEntityId": "wiki-topic-poder-judiciario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Jessé Souza e Poder judiciário no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a601d087f727",
+      "fromEntityId": "wiki-topic-luis-xiv-de-franca",
+      "toEntityId": "wiki-topic-republica-romana",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Luís XIV de França e República Romana no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9c8e51cda01d",
+      "fromEntityId": "wiki-topic-luis-xiv-de-franca",
+      "toEntityId": "wiki-topic-sergio-buarque-de-holanda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Luís XIV de França e Sérgio Buarque de Holanda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-426bbd2819b5",
+      "fromEntityId": "wiki-topic-luis-xiv-de-franca",
+      "toEntityId": "wiki-topic-tenochtitlan",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Luís XIV de França e Tenochtitlán no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6f3073bfaa73",
+      "fromEntityId": "wiki-topic-muculmano",
+      "toEntityId": "wiki-topic-teocracia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Muçulmano e Teocracia no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7bfb45b30e0e",
+      "fromEntityId": "wiki-topic-muculmano",
+      "toEntityId": "wiki-topic-poder-judiciario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Muçulmano e Poder judiciário no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-39bb3dae834f",
+      "fromEntityId": "wiki-topic-muculmano",
+      "toEntityId": "wiki-topic-republica-romana",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Muçulmano e República Romana no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6081ea506e4f",
+      "fromEntityId": "wiki-topic-sergio-buarque-de-holanda",
+      "toEntityId": "wiki-topic-tenochtitlan",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Sérgio Buarque de Holanda e Tenochtitlán no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-815d7d94c9e9",
+      "fromEntityId": "wiki-topic-teocracia",
+      "toEntityId": "wiki-topic-cidade-estado",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Teocracia e Cidade-estado no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2d38a871e19f",
+      "fromEntityId": "wiki-topic-teocracia",
+      "toEntityId": "wiki-topic-hernan-cortes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Teocracia e Hernán Cortés no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luis-xiv-de-franca-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5c5a797705c2",
+      "fromEntityId": "wiki-topic-teocracia",
+      "toEntityId": "wiki-topic-huguenotes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Teocracia e Huguenotes no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-muculmano-002"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

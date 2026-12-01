@@ -13611,6 +13611,240 @@
         "url": "https://pt.wikipedia.org/wiki/Alexis_de_Tocqueville",
         "retrievedAt": "2026-11-24"
       }
+    },
+    {
+      "id": "rel-graph-enrich-b959ba7435aa",
+      "fromEntityId": "event-glorious-revolution",
+      "toEntityId": "person-ion-i-c-bratianu",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Gloriosa e Ion I. C. Brătianu no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-conservative-liberalism-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3d44c0b85641",
+      "fromEntityId": "event-glorious-revolution",
+      "toEntityId": "person-ion-c-bratianu",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Revolução Gloriosa e Ion C. Brătianu no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-cultural-liberalism-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-16d576ced57c",
+      "fromEntityId": "ideology-cultural-liberalism",
+      "toEntityId": "person-ion-i-c-bratianu",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo cultural e Ion I. C. Brătianu no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-cultural-liberalism-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cbb171b28b5f",
+      "fromEntityId": "ideology-cultural-liberalism",
+      "toEntityId": "person-ion-c-bratianu",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Liberalismo cultural e Ion C. Brătianu no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-cultural-liberalism-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c3600d9954cc",
+      "fromEntityId": "person-ion-c-bratianu",
+      "toEntityId": "person-ion-i-c-bratianu",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ion C. Brătianu e Ion I. C. Brătianu no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-cultural-liberalism-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-dc7a54d1ac02",
+      "fromEntityId": "person-ion-i-c-bratianu",
+      "toEntityId": "work-leviata",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ion I. C. Brătianu e Leviatã no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-cultural-liberalism-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f4bdff61a529",
+      "fromEntityId": "person-ion-i-c-bratianu",
+      "toEntityId": "work-segundo-tratado-sobre-o-governo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ion I. C. Brătianu e Segundo Tratado sobre o Governo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-economic-liberalism-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3e74df286d36",
+      "fromEntityId": "person-ion-i-c-bratianu",
+      "toEntityId": "work-do-contrato-social",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ion I. C. Brătianu e Do Contrato Social no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-economic-liberalism-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a99d2a55730f",
+      "fromEntityId": "work-leviata",
+      "toEntityId": "work-o-espirito-das-leis",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Leviatã e O Espírito das Leis no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-economic-liberalism-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2589afb10bb1",
+      "fromEntityId": "work-segundo-tratado-sobre-o-governo",
+      "toEntityId": "work-sobre-a-liberdade",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Segundo Tratado sobre o Governo e Sobre a Liberdade no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-economic-liberalism-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8b28e7831cfe",
+      "fromEntityId": "work-do-contrato-social",
+      "toEntityId": "work-o-espirito-das-leis",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Do Contrato Social e O Espírito das Leis no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-economic-liberalism-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8859ffd202b6",
+      "fromEntityId": "work-do-contrato-social",
+      "toEntityId": "work-sobre-a-liberdade",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Do Contrato Social e Sobre a Liberdade no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-green-liberalism-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fd9094eacef4",
+      "fromEntityId": "work-do-contrato-social",
+      "toEntityId": "person-rui-barbosa",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Do Contrato Social e Rui Barbosa no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-ideology-green-liberalism-004"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

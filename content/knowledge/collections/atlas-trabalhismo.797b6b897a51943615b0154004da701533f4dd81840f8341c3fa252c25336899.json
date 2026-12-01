@@ -9046,6 +9046,78 @@
       "uncertainty": "low",
       "evidenceIds": ["ev-onda19-justica-trabalho-classe-trabalhadora"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6ef4435fc427",
+      "fromEntityId": "wiki-topic-cultura-politica",
+      "toEntityId": "wiki-topic-solidarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Cultura política e Solidarismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-neomercantilismo-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3faf93e2acda",
+      "fromEntityId": "wiki-topic-neomercantilismo",
+      "toEntityId": "wiki-topic-politica-do-brasil",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Neomercantilismo e Política do Brasil no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-996fdc52de7e",
+      "fromEntityId": "wiki-topic-solidarismo",
+      "toEntityId": "wiki-topic-greve-geral-de-1917",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Solidarismo e Greve geral de 1917 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f1970858ba78",
+      "fromEntityId": "wiki-topic-solidarismo",
+      "toEntityId": "wiki-topic-neomercantilismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Solidarismo e Neomercantilismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-partido-trabalhista-brasileiro-1945-004"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

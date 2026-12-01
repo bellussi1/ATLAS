@@ -6354,6 +6354,294 @@
         "url": "https://www.wikidata.org/wiki/Q153081#P17",
         "retrievedAt": "2026-11-28"
       }
+    },
+    {
+      "id": "rel-graph-enrich-af055e12c19a",
+      "fromEntityId": "regime-brazil-constitution-1988",
+      "toEntityId": "event-portugal-constitution-approval-1976",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Brasil: recorte constitucional de 1988 e Aprovação da Constituição portuguesa de 1976 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q51882536-p17-q155"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0d8e2bc73db6",
+      "fromEntityId": "regime-brazil-constitution-1988",
+      "toEntityId": "party-ps-portugal",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Brasil: recorte constitucional de 1988 e Partido Socialista (Portugal) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q732852-p159-q2844"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1c98fe5cfbf9",
+      "fromEntityId": "regime-brazil-constitution-1988",
+      "toEntityId": "institution-assembly-portugal",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Brasil: recorte constitucional de 1988 e Assembleia da República (Portugal) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q2634783-p17-q155"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6133e76a540d",
+      "fromEntityId": "regime-brazil-constitution-1988",
+      "toEntityId": "work-constitution-portugal-1976",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Brasil: recorte constitucional de 1988 e Constituição da República Portuguesa de 1976 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q918396-p17-q145"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2961a786a758",
+      "fromEntityId": "regime-portugal-constitution-1976",
+      "toEntityId": "event-portugal-constitution-approval-1976",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Portugal: recorte constitucional de 1976 e Aprovação da Constituição portuguesa de 1976 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q2634783-p17-q155"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-af27c6cb3dc5",
+      "fromEntityId": "regime-portugal-constitution-1976",
+      "toEntityId": "party-ps-portugal",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Portugal: recorte constitucional de 1976 e Partido Socialista (Portugal) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q918396-p17-q145"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d78d0498aa0b",
+      "fromEntityId": "regime-portugal-constitution-1976",
+      "toEntityId": "institution-assembly-portugal",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Portugal: recorte constitucional de 1976 e Assembleia da República (Portugal) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q1282089-p17-q30"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d1f272be7d23",
+      "fromEntityId": "party-ps-portugal",
+      "toEntityId": "event-portugal-constitution-approval-1976",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Partido Socialista (Portugal) e Aprovação da Constituição portuguesa de 1976 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q1631419-p159-q90"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2b5b8792cbcc",
+      "fromEntityId": "party-ps-portugal",
+      "toEntityId": "institution-assembly-portugal",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Partido Socialista (Portugal) e Assembleia da República (Portugal) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q192186-p159-q84"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9a902ac8e3c8",
+      "fromEntityId": "party-ps-portugal",
+      "toEntityId": "work-constitution-portugal-1976",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Partido Socialista (Portugal) e Constituição da República Portuguesa de 1976 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q180089-p159-q84"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cc333d8e12f0",
+      "fromEntityId": "party-ps-portugal",
+      "toEntityId": "country-brazil",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Partido Socialista (Portugal) e Brasil no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q9684-p17-q30"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4f9885c71a77",
+      "fromEntityId": "institution-assembly-portugal",
+      "toEntityId": "event-portugal-constitution-approval-1976",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Assembleia da República (Portugal) e Aprovação da Constituição portuguesa de 1976 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q180089-p159-q84"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-59243be173fa",
+      "fromEntityId": "institution-assembly-portugal",
+      "toEntityId": "work-constitution-portugal-1976",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Assembleia da República (Portugal) e Constituição da República Portuguesa de 1976 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q9684-p17-q30"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7da9374e6c46",
+      "fromEntityId": "institution-assembly-portugal",
+      "toEntityId": "country-brazil",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Assembleia da República (Portugal) e Brasil no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q3587-p159-q8678"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f6cac23a9ba2",
+      "fromEntityId": "event-portugal-constitution-approval-1976",
+      "toEntityId": "country-portugal",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Aprovação da Constituição portuguesa de 1976 e Portugal no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q499956-p159-q84"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-aec67e7e1f66",
+      "fromEntityId": "event-portugal-constitution-approval-1976",
+      "toEntityId": "country-brazil",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Aprovação da Constituição portuguesa de 1976 e Brasil no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wd-map-q862603-p159-q1726"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

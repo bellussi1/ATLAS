@@ -22111,6 +22111,330 @@
         "url": "https://pt.wikipedia.org/wiki/Daniel_Ortega",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-graph-enrich-53514fc79f71",
+      "fromEntityId": "wiki-topic-ciencia-politica",
+      "toEntityId": "wiki-topic-tribo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ciência política e Tribo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-francois-rabelais-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-70d84fafd0d1",
+      "fromEntityId": "wiki-topic-ciencia-politica",
+      "toEntityId": "wiki-topic-diogenes-de-sinope",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ciência política e Diógenes de Sinope no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-francois-rabelais-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-02b3f15dfbfd",
+      "fromEntityId": "wiki-topic-diogenes-de-sinope",
+      "toEntityId": "wiki-topic-francois-rabelais",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e François Rabelais no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-francois-rabelais-012"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-19e83245ce78",
+      "fromEntityId": "wiki-topic-diogenes-de-sinope",
+      "toEntityId": "wiki-topic-tribo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e Tribo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-getulio-vargas-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-738c4f9a9a2a",
+      "fromEntityId": "wiki-topic-diogenes-de-sinope",
+      "toEntityId": "wiki-topic-porto-alegre",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e Porto Alegre no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-getulio-vargas-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6247c1f016c1",
+      "fromEntityId": "wiki-topic-diogenes-de-sinope",
+      "toEntityId": "wiki-topic-renascimento",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e Renascimento no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-getulio-vargas-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8d7b4d22952d",
+      "fromEntityId": "wiki-topic-diogenes-de-sinope",
+      "toEntityId": "wiki-topic-emma-goldman",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Diógenes de Sinope e Emma Goldman no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-844b8cb67f9c",
+      "fromEntityId": "wiki-topic-emma-goldman",
+      "toEntityId": "wiki-topic-francois-rabelais",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emma Goldman e François Rabelais no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-getulio-vargas-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-85c486e1f4be",
+      "fromEntityId": "wiki-topic-emma-goldman",
+      "toEntityId": "wiki-topic-tribo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emma Goldman e Tribo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-getulio-vargas-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e09d4d66c529",
+      "fromEntityId": "wiki-topic-emma-goldman",
+      "toEntityId": "wiki-topic-porto-alegre",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emma Goldman e Porto Alegre no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3fd3291d6a44",
+      "fromEntityId": "wiki-topic-francois-rabelais",
+      "toEntityId": "wiki-topic-renascimento",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre François Rabelais e Renascimento no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2f3d2f395a54",
+      "fromEntityId": "wiki-topic-francois-rabelais",
+      "toEntityId": "wiki-topic-rio-da-prata",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre François Rabelais e Rio da Prata no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governo-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3909764bd40b",
+      "fromEntityId": "wiki-topic-francois-rabelais",
+      "toEntityId": "wiki-topic-tribo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre François Rabelais e Tribo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-afdb3a1e0b75",
+      "fromEntityId": "wiki-topic-guerra-da-coreia",
+      "toEntityId": "wiki-topic-porto-alegre",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Guerra da Coreia e Porto Alegre no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-governo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d89165409073",
+      "fromEntityId": "wiki-topic-porto-rico",
+      "toEntityId": "wiki-topic-renascimento",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Porto Rico e Renascimento no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7f46861d82e5",
+      "fromEntityId": "wiki-topic-rio-da-prata",
+      "toEntityId": "wiki-topic-tribo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Rio da Prata e Tribo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d5c9749949d6",
+      "fromEntityId": "wiki-topic-rio-da-prata",
+      "toEntityId": "wiki-topic-venezuela",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Rio da Prata e Venezuela no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c42d328f29be",
+      "fromEntityId": "wiki-topic-rio-da-prata",
+      "toEntityId": "wiki-topic-ciencia-politica",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Rio da Prata e Ciência política no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-guerra-da-coreia-006"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

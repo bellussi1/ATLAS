@@ -15025,6 +15025,330 @@
         "url": "https://pt.wikipedia.org/wiki/Leninismo",
         "retrievedAt": "2026-11-09"
       }
+    },
+    {
+      "id": "rel-graph-enrich-36d3b5e5fcea",
+      "fromEntityId": "concept-trabalho-socialmente-necessario",
+      "toEntityId": "person-jose-carlos-mariategui",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tempo de trabalho socialmente necessário e José Carlos Mariátegui no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-kautsky-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-95d715cf6200",
+      "fromEntityId": "concept-trabalho-socialmente-necessario",
+      "toEntityId": "person-caio-prado-junior",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tempo de trabalho socialmente necessário e Caio Prado Júnior no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-kautsky-rel-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-26aedacb56ae",
+      "fromEntityId": "concept-trabalho-socialmente-necessario",
+      "toEntityId": "person-florestan-fernandes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tempo de trabalho socialmente necessário e Florestan Fernandes no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d02bf6c9645f",
+      "fromEntityId": "concept-trabalho-socialmente-necessario",
+      "toEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tempo de trabalho socialmente necessário e A Obra de Arte na Era de Sua Reprodutibilidade Técnica no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4f915a6d597b",
+      "fromEntityId": "person-caio-prado-junior",
+      "toEntityId": "person-jose-carlos-mariategui",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Caio Prado Júnior e José Carlos Mariátegui no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1b1baa7b4ad1",
+      "fromEntityId": "person-caio-prado-junior",
+      "toEntityId": "person-florestan-fernandes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Caio Prado Júnior e Florestan Fernandes no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1e3bd61252f0",
+      "fromEntityId": "person-caio-prado-junior",
+      "toEntityId": "concept-historical-materialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Caio Prado Júnior e Materialismo histórico no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-142c8c159247",
+      "fromEntityId": "person-florestan-fernandes",
+      "toEntityId": "person-jose-carlos-mariategui",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Florestan Fernandes e José Carlos Mariátegui no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2b1883a0bf3a",
+      "fromEntityId": "person-florestan-fernandes",
+      "toEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Florestan Fernandes e A Obra de Arte na Era de Sua Reprodutibilidade Técnica no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-65f79cc826d1",
+      "fromEntityId": "person-florestan-fernandes",
+      "toEntityId": "concept-historical-materialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Florestan Fernandes e Materialismo histórico no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-842af8874a21",
+      "fromEntityId": "person-florestan-fernandes",
+      "toEntityId": "concept-scientific-socialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Florestan Fernandes e Socialismo científico no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6daef5f45e9d",
+      "fromEntityId": "person-jose-carlos-mariategui",
+      "toEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José Carlos Mariátegui e A Obra de Arte na Era de Sua Reprodutibilidade Técnica no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-46adc8aae86b",
+      "fromEntityId": "person-jose-carlos-mariategui",
+      "toEntityId": "concept-historical-materialism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José Carlos Mariátegui e Materialismo histórico no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-karl-marx-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c9213c6c6712",
+      "fromEntityId": "person-jose-carlos-mariategui",
+      "toEntityId": "ideology-analytical-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José Carlos Mariátegui e Marxismo analítico no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-leninismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9c4fbd5a71dc",
+      "fromEntityId": "person-jose-carlos-mariategui",
+      "toEntityId": "ideology-marxist-leninist-atheism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José Carlos Mariátegui e Ateísmo marxista-leninista no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-leninismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-48d76310378d",
+      "fromEntityId": "ideology-neo-marxism",
+      "toEntityId": "ideology-western-marxism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Neomarxismo e Marxismo ocidental no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-leninismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-19f8a1f65df9",
+      "fromEntityId": "ideology-neo-marxism",
+      "toEntityId": "work-materialism-and-empirio-criticism",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Neomarxismo e Materialismo e Empiriocriticismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-leninismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c2c97d351b0e",
+      "fromEntityId": "ideology-neo-marxism",
+      "toEntityId": "work-the-work-of-art-in-the-age-of-mechanical-reproduction",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Neomarxismo e A Obra de Arte na Era de Sua Reprodutibilidade Técnica no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-manifesto-comunista-002"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

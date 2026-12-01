@@ -2928,6 +2928,348 @@
         "url": "https://pt.wikipedia.org/wiki/Eurocomunismo",
         "retrievedAt": "2026-11-06"
       }
+    },
+    {
+      "id": "rel-graph-enrich-67f90306956a",
+      "fromEntityId": "wiki-topic-burguesia",
+      "toEntityId": "wiki-topic-capital-economia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Burguesia e Capital (economia) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-burguesia-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5d6fe6784a96",
+      "fromEntityId": "wiki-topic-burguesia",
+      "toEntityId": "wiki-topic-livre-associacao-conceito",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Burguesia e Livre associação (conceito) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-burguesia-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-823128911fa1",
+      "fromEntityId": "wiki-topic-burguesia",
+      "toEntityId": "wiki-topic-internacionalismo-proletario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Burguesia e Internacionalismo proletário no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-mais-valia-capital-ch07"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6fb618880bbe",
+      "fromEntityId": "wiki-topic-burguesia",
+      "toEntityId": "wiki-topic-economia-marxiana",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Burguesia e Economia marxiana no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-economia-marxiana-capital-ch01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fc39a2a3aa4c",
+      "fromEntityId": "wiki-topic-capital-economia",
+      "toEntityId": "wiki-topic-livre-associacao-conceito",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Capital (economia) e Livre associação (conceito) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-mais-valia-capital-ch07"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7881adee57ab",
+      "fromEntityId": "wiki-topic-capital-economia",
+      "toEntityId": "wiki-topic-filosofia-marxista",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Capital (economia) e Filosofia marxista no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-economia-marxiana-capital-ch01"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-173817edc818",
+      "fromEntityId": "wiki-topic-capital-economia",
+      "toEntityId": "wiki-topic-internacionalismo-proletario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Capital (economia) e Internacionalismo proletário no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-filosofia-marxista-theses"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-69e4f4d09d68",
+      "fromEntityId": "wiki-topic-capital-economia",
+      "toEntityId": "wiki-topic-mais-valia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Capital (economia) e Mais-valia no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-mlm-mao-contradiction"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c54a23fb9e8e",
+      "fromEntityId": "wiki-topic-economia-marxiana",
+      "toEntityId": "wiki-topic-livre-associacao-conceito",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Economia marxiana e Livre associação (conceito) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-filosofia-marxista-theses"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bace57dff555",
+      "fromEntityId": "wiki-topic-economia-marxiana",
+      "toEntityId": "wiki-topic-marxismo-leninismo-maoismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Economia marxiana e Marxismo-leninismo-maoismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-mlm-mao-contradiction"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-09fdf620f95f",
+      "fromEntityId": "wiki-topic-economia-marxiana",
+      "toEntityId": "wiki-topic-filosofia-marxista",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Economia marxiana e Filosofia marxista no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda6b-capital-ocapital"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1e085ec6c956",
+      "fromEntityId": "wiki-topic-filosofia-marxista",
+      "toEntityId": "wiki-topic-internacionalismo-proletario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Filosofia marxista e Internacionalismo proletário no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda1b-mlm-cvr-peru"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d76029fb4027",
+      "fromEntityId": "wiki-topic-filosofia-marxista",
+      "toEntityId": "wiki-topic-livre-associacao-conceito",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Filosofia marxista e Livre associação (conceito) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-onda6b-livre-associacao-marxismo"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d97c248ab9f7",
+      "fromEntityId": "wiki-topic-filosofia-marxista",
+      "toEntityId": "wiki-topic-mais-valia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Filosofia marxista e Mais-valia no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eurocomunismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-96df2ad52e22",
+      "fromEntityId": "wiki-topic-internacionalismo-proletario",
+      "toEntityId": "wiki-topic-marxismo-leninismo-maoismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Internacionalismo proletário e Marxismo-leninismo-maoismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-be7441e1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2387c1bab353",
+      "fromEntityId": "wiki-topic-livre-associacao-conceito",
+      "toEntityId": "wiki-topic-meios-de-producao",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Livre associação (conceito) e Meios de produção no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eurocomunismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d19b6cc43bd5",
+      "fromEntityId": "wiki-topic-mais-valia",
+      "toEntityId": "wiki-topic-marxismo-leninismo-maoismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mais-valia e Marxismo-leninismo-maoismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eurocomunismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e7606791a6dd",
+      "fromEntityId": "wiki-topic-meios-de-producao",
+      "toEntityId": "wiki-topic-capital-economia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Meios de produção e Capital (economia) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eurocomunismo-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5ce7d14c7c42",
+      "fromEntityId": "wiki-topic-meios-de-producao",
+      "toEntityId": "wiki-topic-internacionalismo-proletario",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Meios de produção e Internacionalismo proletário no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-eurocomunismo-005"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

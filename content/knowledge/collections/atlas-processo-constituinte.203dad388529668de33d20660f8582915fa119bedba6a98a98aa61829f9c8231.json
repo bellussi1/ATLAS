@@ -1940,6 +1940,618 @@
       "uncertainty": "moderate",
       "evidenceIds": ["ev-lote2-07"],
       "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ed8e1ce78dd8",
+      "fromEntityId": "event-promulgacao-constituicao-1988",
+      "toEntityId": "work-emenda-constitucional-26-de-1985",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Promulgação da Constituição Federal de 1988 e Emenda Constitucional nº 26 de 1985 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-216dc36a"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ec6cdccd7416",
+      "fromEntityId": "event-promulgacao-constituicao-1988",
+      "toEntityId": "work-regimento-interno-da-constituinte-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Promulgação da Constituição Federal de 1988 e Regimento Interno da Assembleia Nacional Constituinte no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-ee745704"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4a5f81ffd512",
+      "fromEntityId": "event-promulgacao-constituicao-1988",
+      "toEntityId": "work-carta-das-mulheres-aos-constituintes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Promulgação da Constituição Federal de 1988 e Carta das Mulheres aos Constituintes no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-7c6f8aa2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f760bb9cf45a",
+      "fromEntityId": "event-promulgacao-constituicao-1988",
+      "toEntityId": "work-emenda-popular-020-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Promulgação da Constituição Federal de 1988 e Emenda Popular 020 — Direitos e garantias da mulher no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-emenda-constitucional-26-de-1985-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e0e95157bdf2",
+      "fromEntityId": "place-plenario-camara",
+      "toEntityId": "work-emenda-popular-021-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Plenário da Câmara dos Deputados e Emenda Popular 021 — Participação Popular no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-7c6f8aa2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d0611c391446",
+      "fromEntityId": "place-plenario-camara",
+      "toEntityId": "event-discurso-de-ailton-krenak-na-constituinte",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Plenário da Câmara dos Deputados e Discurso de Ailton Krenak na Constituinte no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-emenda-constitucional-26-de-1985-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-572bfb323f1c",
+      "fromEntityId": "place-plenario-camara",
+      "toEntityId": "person-bernardo-cabral",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Plenário da Câmara dos Deputados e Bernardo Cabral no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-anteprojeto-afonso-arinos-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-61024de00dfa",
+      "fromEntityId": "work-constituicao-brasileira-de-1934",
+      "toEntityId": "person-afonso-arinos-de-melo-franco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Constituição da República dos Estados Unidos do Brasil (1934) e Afonso Arinos de Melo Franco (1905–1990) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-decreto-91450-de-1985-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6eb6a9912b79",
+      "fromEntityId": "work-constituicao-brasileira-de-1934",
+      "toEntityId": "work-emenda-constitucional-26-de-1985",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Constituição da República dos Estados Unidos do Brasil (1934) e Emenda Constitucional nº 26 de 1985 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-anteprojeto-afonso-arinos-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1bcf5b532964",
+      "fromEntityId": "work-constituicao-brasileira-de-1934",
+      "toEntityId": "work-decreto-91450-de-1985",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Constituição da República dos Estados Unidos do Brasil (1934) e Decreto nº 91.450 de 1985 no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-carta-das-mulheres-aos-constituintes-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-02c6129d0d96",
+      "fromEntityId": "work-emenda-constitucional-26-de-1985",
+      "toEntityId": "work-anteprojeto-afonso-arinos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emenda Constitucional nº 26 de 1985 e Anteprojeto constitucional da Comissão Afonso Arinos no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-regimento-interno-da-constituinte-de-1987-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6fea1d0b524f",
+      "fromEntityId": "work-emenda-constitucional-26-de-1985",
+      "toEntityId": "work-regimento-interno-da-constituinte-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emenda Constitucional nº 26 de 1985 e Regimento Interno da Assembleia Nacional Constituinte no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-carta-das-mulheres-aos-constituintes-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-104b94f7ce10",
+      "fromEntityId": "work-emenda-constitucional-26-de-1985",
+      "toEntityId": "work-carta-das-mulheres-aos-constituintes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emenda Constitucional nº 26 de 1985 e Carta das Mulheres aos Constituintes no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-emenda-popular-020-de-1987-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6f8045f5057e",
+      "fromEntityId": "work-emenda-constitucional-26-de-1985",
+      "toEntityId": "work-emenda-popular-020-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emenda Constitucional nº 26 de 1985 e Emenda Popular 020 — Direitos e garantias da mulher no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-event-discurso-de-ailton-krenak-na-constituinte-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e1647913f787",
+      "fromEntityId": "work-decreto-91450-de-1985",
+      "toEntityId": "work-emenda-popular-021-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Decreto nº 91.450 de 1985 e Emenda Popular 021 — Participação Popular no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-work-emenda-popular-020-de-1987-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-98d9886b5e8a",
+      "fromEntityId": "work-decreto-91450-de-1985",
+      "toEntityId": "event-discurso-de-ailton-krenak-na-constituinte",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Decreto nº 91.450 de 1985 e Discurso de Ailton Krenak na Constituinte no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-event-discurso-de-ailton-krenak-na-constituinte-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1b8f2cb55ad1",
+      "fromEntityId": "work-decreto-91450-de-1985",
+      "toEntityId": "person-bernardo-cabral",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Decreto nº 91.450 de 1985 e Bernardo Cabral no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-person-bernardo-cabral-2"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-75f951280cd6",
+      "fromEntityId": "work-decreto-91450-de-1985",
+      "toEntityId": "person-afonso-arinos-de-melo-franco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Decreto nº 91.450 de 1985 e Afonso Arinos de Melo Franco (1905–1990) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["evidence-ulysses-presidency"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2568e52da657",
+      "fromEntityId": "work-decreto-91450-de-1985",
+      "toEntityId": "work-regimento-interno-da-constituinte-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Decreto nº 91.450 de 1985 e Regimento Interno da Assembleia Nacional Constituinte no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["evidence-promulgation-diary"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8e483fc3e4cf",
+      "fromEntityId": "work-anteprojeto-afonso-arinos",
+      "toEntityId": "work-carta-das-mulheres-aos-constituintes",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anteprojeto constitucional da Comissão Afonso Arinos e Carta das Mulheres aos Constituintes no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-acervo-br-person-afonso-arinos-de-melo-franco-1"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0b0c72e5d1f8",
+      "fromEntityId": "work-anteprojeto-afonso-arinos",
+      "toEntityId": "work-emenda-popular-020-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anteprojeto constitucional da Comissão Afonso Arinos e Emenda Popular 020 — Direitos e garantias da mulher no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["evidence-anc-period"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-35c677d3effc",
+      "fromEntityId": "work-anteprojeto-afonso-arinos",
+      "toEntityId": "work-emenda-popular-021-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anteprojeto constitucional da Comissão Afonso Arinos e Emenda Popular 021 — Participação Popular no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["evidence-plenary-location"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-85becd125f2f",
+      "fromEntityId": "work-regimento-interno-da-constituinte-de-1987",
+      "toEntityId": "event-discurso-de-ailton-krenak-na-constituinte",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Regimento Interno da Assembleia Nacional Constituinte e Discurso de Ailton Krenak na Constituinte no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["evidence-promulgation-diary"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-64c8f041a1c8",
+      "fromEntityId": "work-regimento-interno-da-constituinte-de-1987",
+      "toEntityId": "person-bernardo-cabral",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Regimento Interno da Assembleia Nacional Constituinte e Bernardo Cabral no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-04"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-090637711a66",
+      "fromEntityId": "work-regimento-interno-da-constituinte-de-1987",
+      "toEntityId": "person-afonso-arinos-de-melo-franco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Regimento Interno da Assembleia Nacional Constituinte e Afonso Arinos de Melo Franco (1905–1990) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-06"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ea8ad6958784",
+      "fromEntityId": "work-carta-das-mulheres-aos-constituintes",
+      "toEntityId": "work-emenda-popular-020-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carta das Mulheres aos Constituintes e Emenda Popular 020 — Direitos e garantias da mulher no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-05"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d88a00a88bbc",
+      "fromEntityId": "work-carta-das-mulheres-aos-constituintes",
+      "toEntityId": "work-emenda-popular-021-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carta das Mulheres aos Constituintes e Emenda Popular 021 — Participação Popular no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-lote2-07"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-95d6db0dba17",
+      "fromEntityId": "work-carta-das-mulheres-aos-constituintes",
+      "toEntityId": "event-discurso-de-ailton-krenak-na-constituinte",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carta das Mulheres aos Constituintes e Discurso de Ailton Krenak na Constituinte no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-2e690c52"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0c4f9b94933b",
+      "fromEntityId": "work-carta-das-mulheres-aos-constituintes",
+      "toEntityId": "person-bernardo-cabral",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carta das Mulheres aos Constituintes e Bernardo Cabral no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-5ff4e5a8"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d6b27e634136",
+      "fromEntityId": "work-emenda-popular-020-de-1987",
+      "toEntityId": "person-afonso-arinos-de-melo-franco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emenda Popular 020 — Direitos e garantias da mulher e Afonso Arinos de Melo Franco (1905–1990) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-2e690c52"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-934268d97d6b",
+      "fromEntityId": "work-emenda-popular-020-de-1987",
+      "toEntityId": "work-emenda-popular-021-de-1987",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Emenda Popular 020 — Direitos e garantias da mulher e Emenda Popular 021 — Participação Popular no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-5ff4e5a8"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b68d6de17695",
+      "fromEntityId": "event-discurso-de-ailton-krenak-na-constituinte",
+      "toEntityId": "person-bernardo-cabral",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Discurso de Ailton Krenak na Constituinte e Bernardo Cabral no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-5ff4e5a8"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c4fc3b22eab4",
+      "fromEntityId": "event-discurso-de-ailton-krenak-na-constituinte",
+      "toEntityId": "person-afonso-arinos-de-melo-franco",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Discurso de Ailton Krenak na Constituinte e Afonso Arinos de Melo Franco (1905–1990) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-1c6f6b2f"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d3b113a49982",
+      "fromEntityId": "event-discurso-de-ailton-krenak-na-constituinte",
+      "toEntityId": "work-constituicao-brasileira-de-1824",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Discurso de Ailton Krenak na Constituinte e Constituição Política do Império do Brazil no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-fc-1f0f07e0"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

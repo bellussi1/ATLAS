@@ -3842,6 +3842,420 @@
         "url": "https://pt.wikipedia.org/wiki/Grande_Expurgo",
         "retrievedAt": "2026-11-09"
       }
+    },
+    {
+      "id": "rel-graph-enrich-bdb2a1948ff0",
+      "fromEntityId": "wiki-topic-grande-expurgo",
+      "toEntityId": "wiki-topic-holodomor",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Grande Expurgo e Holodomor no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-kgb-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-741a5e71d7cc",
+      "fromEntityId": "wiki-topic-grande-expurgo",
+      "toEntityId": "wiki-obra-arquipelago-gulag",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Grande Expurgo e Arquipélago Gulag no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-kgb-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-72a4cb038781",
+      "fromEntityId": "wiki-topic-grande-expurgo",
+      "toEntityId": "wiki-organizacao-kgb",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Grande Expurgo e KGB no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-nkvd-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-bbaee1bd6535",
+      "fromEntityId": "wiki-topic-gulag",
+      "toEntityId": "wiki-topic-holodomor",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Gulag e Holodomor no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-nkvd-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ccaf75b066d4",
+      "fromEntityId": "wiki-topic-gulag",
+      "toEntityId": "wiki-organizacao-kgb",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Gulag e KGB no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-nkvd-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9e42d6fccb66",
+      "fromEntityId": "wiki-topic-gulag",
+      "toEntityId": "wiki-organizacao-tcheka",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Gulag e Tcheka no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-nkvd-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-919658e7b8af",
+      "fromEntityId": "wiki-topic-gulag",
+      "toEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Gulag e Coletivização forçada na União Soviética no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-nkvd-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a0622175f1b9",
+      "fromEntityId": "wiki-topic-gulag",
+      "toEntityId": "wiki-acontecimento-ruptura-tito-stalin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Gulag e Ruptura Tito–Stalin no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-nkvd-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fc8c005b14c9",
+      "fromEntityId": "wiki-topic-holodomor",
+      "toEntityId": "wiki-obra-arquipelago-gulag",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Holodomor e Arquipélago Gulag no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-nkvd-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a39831ce5412",
+      "fromEntityId": "wiki-topic-holodomor",
+      "toEntityId": "wiki-organizacao-kgb",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Holodomor e KGB no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-nkvd-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3194f3aed7fd",
+      "fromEntityId": "wiki-topic-holodomor",
+      "toEntityId": "wiki-organizacao-tcheka",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Holodomor e Tcheka no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-tcheka-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b2e4fd31263c",
+      "fromEntityId": "wiki-topic-holodomor",
+      "toEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Holodomor e Coletivização forçada na União Soviética no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-tcheka-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7088f719125a",
+      "fromEntityId": "wiki-topic-holodomor",
+      "toEntityId": "wiki-acontecimento-ruptura-tito-stalin",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Holodomor e Ruptura Tito–Stalin no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-tcheka-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3bd37cf3bb46",
+      "fromEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
+      "toEntityId": "wiki-obra-arquipelago-gulag",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Coletivização forçada na União Soviética e Arquipélago Gulag no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-tcheka-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-68029b9206e6",
+      "fromEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
+      "toEntityId": "wiki-organizacao-kgb",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Coletivização forçada na União Soviética e KGB no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-tcheka-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fd198dc56c05",
+      "fromEntityId": "wiki-acontecimento-coletivizacao-forcada-na-uniao-sovietica",
+      "toEntityId": "wiki-organizacao-tcheka",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Coletivização forçada na União Soviética e Tcheka no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-tcheka-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d833aedde31c",
+      "fromEntityId": "wiki-acontecimento-ruptura-tito-stalin",
+      "toEntityId": "wiki-obra-arquipelago-gulag",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ruptura Tito–Stalin e Arquipélago Gulag no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-tcheka-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-329e9ebc8da6",
+      "fromEntityId": "wiki-acontecimento-ruptura-tito-stalin",
+      "toEntityId": "wiki-organizacao-nkvd",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ruptura Tito–Stalin e NKVD no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-tcheka-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-01ef8a5eea82",
+      "fromEntityId": "wiki-acontecimento-ruptura-tito-stalin",
+      "toEntityId": "wiki-pessoa-viatcheslav-molotov",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ruptura Tito–Stalin e Viatcheslav Molotov no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-outro-pacto-molotov-ribbentrop-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-de5066ae6ad7",
+      "fromEntityId": "wiki-obra-arquipelago-gulag",
+      "toEntityId": "wiki-organizacao-kgb",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Arquipélago Gulag e KGB no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-organizacao-tcheka-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d09241ae74b6",
+      "fromEntityId": "wiki-organizacao-nkvd",
+      "toEntityId": "wiki-organizacao-tcheka",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre NKVD e Tcheka no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-outro-pacto-molotov-ribbentrop-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9f76dda2586b",
+      "fromEntityId": "wiki-pessoa-viatcheslav-molotov",
+      "toEntityId": "wiki-obra-arquipelago-gulag",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Viatcheslav Molotov e Arquipélago Gulag no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-outro-pacto-molotov-ribbentrop-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8be9ff1a3373",
+      "fromEntityId": "wiki-pessoa-viatcheslav-molotov",
+      "toEntityId": "wiki-organizacao-kgb",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Viatcheslav Molotov e KGB no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-outro-pacto-molotov-ribbentrop-004"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

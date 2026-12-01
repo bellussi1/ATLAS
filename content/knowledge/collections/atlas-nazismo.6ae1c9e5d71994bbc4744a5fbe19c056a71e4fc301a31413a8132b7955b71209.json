@@ -10217,6 +10217,636 @@
         "url": "https://pt.wikipedia.org/wiki/Neonazismo",
         "retrievedAt": "2026-11-27"
       }
+    },
+    {
+      "id": "rel-graph-enrich-2dbf91d55f53",
+      "fromEntityId": "wiki-topic-eugenia",
+      "toEntityId": "wiki-topic-atentado-de-20-de-julho",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Eugenia e Atentado de 20 de Julho no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-noite-dos-cristais-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8099f2f41590",
+      "fromEntityId": "wiki-topic-eugenia",
+      "toEntityId": "wiki-topic-campos-de-concentracao-nazistas",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Eugenia e Campos de concentração nazistas no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-noite-dos-cristais-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7b6d8c9d0af8",
+      "fromEntityId": "wiki-topic-guilherme-ii-da-alemanha",
+      "toEntityId": "wiki-topic-atentado-de-20-de-julho",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Guilherme II da Alemanha e Atentado de 20 de Julho no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-noite-dos-cristais-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-504fb049d6e5",
+      "fromEntityId": "wiki-topic-guilherme-ii-da-alemanha",
+      "toEntityId": "wiki-topic-estado-policial",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Guilherme II da Alemanha e Estado policial no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-noite-dos-cristais-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-84ce42c2d6da",
+      "fromEntityId": "wiki-topic-guilherme-ii-da-alemanha",
+      "toEntityId": "wiki-topic-incendio-do-reichstag",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Guilherme II da Alemanha e Incêndio do Reichstag no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-849ca95edd4d",
+      "fromEntityId": "wiki-topic-mein-kampf",
+      "toEntityId": "wiki-topic-schutzstaffel",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mein Kampf e Schutzstaffel no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3894139ae00b",
+      "fromEntityId": "wiki-topic-mein-kampf",
+      "toEntityId": "wiki-topic-atentado-de-20-de-julho",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mein Kampf e Atentado de 20 de Julho no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f930cd31de78",
+      "fromEntityId": "wiki-topic-mein-kampf",
+      "toEntityId": "wiki-topic-campos-de-concentracao-nazistas",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Mein Kampf e Campos de concentração nazistas no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-69b5d5aee4c8",
+      "fromEntityId": "wiki-topic-atentado-de-20-de-julho",
+      "toEntityId": "wiki-topic-desnazificacao",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Atentado de 20 de Julho e Desnazificação no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3bb5733e45a3",
+      "fromEntityId": "wiki-topic-atentado-de-20-de-julho",
+      "toEntityId": "wiki-topic-estado-policial",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Atentado de 20 de Julho e Estado policial no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-03c6b6887ead",
+      "fromEntityId": "wiki-topic-atentado-de-20-de-julho",
+      "toEntityId": "wiki-topic-incendio-do-reichstag",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Atentado de 20 de Julho e Incêndio do Reichstag no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-59ddcd1ffeba",
+      "fromEntityId": "wiki-topic-campos-de-concentracao-nazistas",
+      "toEntityId": "wiki-topic-marcha-sobre-roma",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Campos de concentração nazistas e Marcha sobre Roma no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-331fd590885e",
+      "fromEntityId": "wiki-topic-campos-de-concentracao-nazistas",
+      "toEntityId": "wiki-topic-putsch-da-cervejaria",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Campos de concentração nazistas e Putsch da Cervejaria no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-19e2693e1e74",
+      "fromEntityId": "wiki-topic-desnazificacao",
+      "toEntityId": "wiki-topic-schutzstaffel",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Desnazificação e Schutzstaffel no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-putsch-da-cervejaria-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e9fd60f11f0f",
+      "fromEntityId": "wiki-topic-desnazificacao",
+      "toEntityId": "wiki-topic-adolf-eichmann",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Desnazificação e Adolf Eichmann no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a4afc3c99ac6",
+      "fromEntityId": "wiki-topic-desnazificacao",
+      "toEntityId": "wiki-topic-estado-policial",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Desnazificação e Estado policial no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8d550f6ce14b",
+      "fromEntityId": "wiki-topic-estado-policial",
+      "toEntityId": "wiki-topic-incendio-do-reichstag",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Estado policial e Incêndio do Reichstag no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b68d8f1ca92f",
+      "fromEntityId": "wiki-topic-estado-policial",
+      "toEntityId": "wiki-topic-marcha-sobre-roma",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Estado policial e Marcha sobre Roma no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8091f97b9948",
+      "fromEntityId": "wiki-topic-estado-policial",
+      "toEntityId": "wiki-topic-gestapo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Estado policial e Gestapo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ec683f6dfe86",
+      "fromEntityId": "wiki-topic-incendio-do-reichstag",
+      "toEntityId": "wiki-topic-leis-de-nuremberg",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Incêndio do Reichstag e Leis de Nuremberg no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a8f4ecb6150d",
+      "fromEntityId": "wiki-topic-incendio-do-reichstag",
+      "toEntityId": "wiki-topic-noite-das-facas-longas",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Incêndio do Reichstag e Noite das Facas Longas no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-76d018c167cb",
+      "fromEntityId": "wiki-topic-incendio-do-reichstag",
+      "toEntityId": "wiki-topic-noite-dos-cristais",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Incêndio do Reichstag e Noite dos Cristais no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5f3c9036f0de",
+      "fromEntityId": "wiki-topic-marcha-sobre-roma",
+      "toEntityId": "wiki-topic-schutzstaffel",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Marcha sobre Roma e Schutzstaffel no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-reinhard-heydrich-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cf7409933edd",
+      "fromEntityId": "wiki-topic-marcha-sobre-roma",
+      "toEntityId": "wiki-topic-adolf-eichmann",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Marcha sobre Roma e Adolf Eichmann no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-schutzstaffel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c6342bb6aeff",
+      "fromEntityId": "wiki-topic-gestapo",
+      "toEntityId": "wiki-topic-putsch-da-cervejaria",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Gestapo e Putsch da Cervejaria no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-schutzstaffel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-078e3da64238",
+      "fromEntityId": "wiki-topic-leis-de-nuremberg",
+      "toEntityId": "wiki-topic-neonazismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Leis de Nuremberg e Neonazismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-schutzstaffel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f4083bbe1ce9",
+      "fromEntityId": "wiki-topic-leis-de-nuremberg",
+      "toEntityId": "wiki-topic-sturmabteilung",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Leis de Nuremberg e Sturmabteilung no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-schutzstaffel-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f428444d4d6c",
+      "fromEntityId": "wiki-topic-noite-das-facas-longas",
+      "toEntityId": "wiki-topic-noite-dos-cristais",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Noite das Facas Longas e Noite dos Cristais no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-schutzstaffel-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-388c19a3dbf1",
+      "fromEntityId": "wiki-topic-putsch-da-cervejaria",
+      "toEntityId": "wiki-topic-reinhard-heydrich",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Putsch da Cervejaria e Reinhard Heydrich no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-schutzstaffel-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2bc3ab583700",
+      "fromEntityId": "wiki-topic-putsch-da-cervejaria",
+      "toEntityId": "wiki-topic-schutzstaffel",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Putsch da Cervejaria e Schutzstaffel no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-schutzstaffel-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c44caf581842",
+      "fromEntityId": "wiki-topic-adolf-eichmann",
+      "toEntityId": "wiki-topic-julgamentos-de-nuremberga",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adolf Eichmann e Julgamentos de Nuremberga no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-schutzstaffel-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-043851b7b5c6",
+      "fromEntityId": "wiki-topic-adolf-eichmann",
+      "toEntityId": "wiki-topic-neonazismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adolf Eichmann e Neonazismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-schutzstaffel-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-44a0cfa920e4",
+      "fromEntityId": "wiki-topic-conferencia-de-wannsee",
+      "toEntityId": "wiki-topic-rudolf-hess",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Conferência de Wannsee e Rudolf Hess no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-schutzstaffel-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ebd7dbab9a72",
+      "fromEntityId": "wiki-topic-sturmabteilung",
+      "toEntityId": "wiki-topic-eugenia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Sturmabteilung e Eugenia no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adolf-eichmann-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-db8e6c4d0940",
+      "fromEntityId": "wiki-topic-sturmabteilung",
+      "toEntityId": "wiki-topic-hermann-goring",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Sturmabteilung e Hermann Göring no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-adolf-eichmann-003"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

@@ -3376,6 +3376,312 @@
         "url": "https://pt.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Bastiat",
         "retrievedAt": "2026-11-06"
       }
+    },
+    {
+      "id": "rel-graph-enrich-7a9096b125c1",
+      "fromEntityId": "wiki-topic-adam-ferguson",
+      "toEntityId": "wiki-topic-ali-latifiyan",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adam Ferguson e Ali Latifiyan no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-a12311f71314",
+      "fromEntityId": "wiki-topic-adamantios-korais",
+      "toEntityId": "wiki-topic-mary-wollstonecraft",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adamántios Koraís e Mary Wollstonecraft no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7ac247469aa0",
+      "fromEntityId": "wiki-topic-adamantios-korais",
+      "toEntityId": "wiki-topic-ali-latifiyan",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adamántios Koraís e Ali Latifiyan no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b49d67a2d5cc",
+      "fromEntityId": "wiki-topic-adamantios-korais",
+      "toEntityId": "wiki-topic-jose-ortega-y-gasset",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adamántios Koraís e José Ortega y Gasset no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6c080fc5bdd1",
+      "fromEntityId": "wiki-topic-adamantios-korais",
+      "toEntityId": "wiki-topic-frederic-bastiat",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adamántios Koraís e Frédéric Bastiat no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fd0bfeb6bc81",
+      "fromEntityId": "wiki-topic-adamantios-korais",
+      "toEntityId": "wiki-topic-mercado-livre",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Adamántios Koraís e Mercado livre no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-867d14ccc2d4",
+      "fromEntityId": "wiki-topic-ali-latifiyan",
+      "toEntityId": "wiki-topic-mary-wollstonecraft",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ali Latifiyan e Mary Wollstonecraft no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-frederic-bastiat-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c4826f3cb83f",
+      "fromEntityId": "wiki-topic-ali-latifiyan",
+      "toEntityId": "wiki-topic-jose-ortega-y-gasset",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ali Latifiyan e José Ortega y Gasset no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-559c09c9fc58",
+      "fromEntityId": "wiki-topic-ali-latifiyan",
+      "toEntityId": "wiki-topic-frederic-bastiat",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ali Latifiyan e Frédéric Bastiat no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-767b5e0a69c8",
+      "fromEntityId": "wiki-topic-frederic-bastiat",
+      "toEntityId": "wiki-topic-mary-wollstonecraft",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Frédéric Bastiat e Mary Wollstonecraft no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d44eb520b7e9",
+      "fromEntityId": "wiki-topic-igualitarismo",
+      "toEntityId": "wiki-topic-jose-ortega-y-gasset",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Igualitarismo e José Ortega y Gasset no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-77143252b56f",
+      "fromEntityId": "wiki-topic-igualitarismo",
+      "toEntityId": "wiki-topic-mary-wollstonecraft",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Igualitarismo e Mary Wollstonecraft no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-48ca306a61ba",
+      "fromEntityId": "wiki-topic-jeremy-bentham",
+      "toEntityId": "wiki-topic-mercado-livre",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Jeremy Bentham e Mercado livre no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-11625be11022",
+      "fromEntityId": "wiki-topic-jeremy-bentham",
+      "toEntityId": "wiki-topic-robert-nozick",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Jeremy Bentham e Robert Nozick no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-57bbd0e04ab0",
+      "fromEntityId": "wiki-topic-jose-ortega-y-gasset",
+      "toEntityId": "wiki-topic-mary-wollstonecraft",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José Ortega y Gasset e Mary Wollstonecraft no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-82aaa279b575",
+      "fromEntityId": "wiki-topic-jose-ortega-y-gasset",
+      "toEntityId": "wiki-topic-mercado-livre",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre José Ortega y Gasset e Mercado livre no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-010"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8a4a6296a307",
+      "fromEntityId": "wiki-topic-robert-nozick",
+      "toEntityId": "wiki-topic-adam-ferguson",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Robert Nozick e Adam Ferguson no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-jeremy-bentham-010"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []

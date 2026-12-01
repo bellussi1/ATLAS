@@ -17542,6 +17542,888 @@
         "url": "https://pt.wikipedia.org/wiki/Escola_keynesiana",
         "retrievedAt": "2026-11-05"
       }
+    },
+    {
+      "id": "rel-graph-enrich-05129fdef365",
+      "fromEntityId": "wiki-topic-aceleracionismo",
+      "toEntityId": "wiki-topic-falangismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Aceleracionismo e Falangismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-internacionalismo-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-162e7907bdeb",
+      "fromEntityId": "wiki-topic-aceleracionismo",
+      "toEntityId": "wiki-topic-mutualismo-movimento",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Aceleracionismo e Mutualismo (movimento) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-internacionalismo-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-44f5da9218fa",
+      "fromEntityId": "wiki-topic-aceleracionismo",
+      "toEntityId": "wiki-topic-objetivismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Aceleracionismo e Objetivismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-islamismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3f05ead315bf",
+      "fromEntityId": "wiki-topic-aceleracionismo",
+      "toEntityId": "wiki-topic-carlismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Aceleracionismo e Carlismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-islamismo-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b4d2ba1ade49",
+      "fromEntityId": "wiki-topic-aceleracionismo",
+      "toEntityId": "wiki-topic-comunitarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Aceleracionismo e Comunitarismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-islamismo-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-3689516147c5",
+      "fromEntityId": "wiki-topic-aceleracionismo",
+      "toEntityId": "wiki-topic-militarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Aceleracionismo e Militarismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-juche-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6f5525c16a28",
+      "fromEntityId": "wiki-topic-ambientalismo",
+      "toEntityId": "wiki-topic-falangismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ambientalismo e Falangismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-islamismo-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4ae91541e5fe",
+      "fromEntityId": "wiki-topic-anarcoprimitivismo",
+      "toEntityId": "wiki-topic-mutualismo-movimento",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anarcoprimitivismo e Mutualismo (movimento) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-islamismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2d9a4768d320",
+      "fromEntityId": "wiki-topic-anarcoprimitivismo",
+      "toEntityId": "wiki-topic-objetivismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anarcoprimitivismo e Objetivismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-juche-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cdddeba718b8",
+      "fromEntityId": "wiki-topic-anarcoprimitivismo",
+      "toEntityId": "wiki-topic-pan-islamismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anarcoprimitivismo e Pan-islamismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-juche-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-11af93933e27",
+      "fromEntityId": "wiki-topic-anarcoprimitivismo",
+      "toEntityId": "wiki-topic-austrofascismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anarcoprimitivismo e Austrofascismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-juche-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7a333544502c",
+      "fromEntityId": "wiki-topic-anarcoprimitivismo",
+      "toEntityId": "wiki-topic-carlismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Anarcoprimitivismo e Carlismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-kemalismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-4e7814861ad3",
+      "fromEntityId": "wiki-topic-austrofascismo",
+      "toEntityId": "wiki-topic-comunismo-de-conselhos",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Austrofascismo e Comunismo de conselhos no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-juche-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9598213bda4b",
+      "fromEntityId": "wiki-topic-austrofascismo",
+      "toEntityId": "wiki-topic-comunitarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Austrofascismo e Comunitarismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-kemalismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-0c185ff48af9",
+      "fromEntityId": "wiki-topic-austrofascismo",
+      "toEntityId": "wiki-topic-ecologia-profunda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Austrofascismo e Ecologia profunda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luxemburguismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5197eddb9434",
+      "fromEntityId": "wiki-topic-bonapartismo",
+      "toEntityId": "wiki-topic-falangismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bonapartismo e Falangismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-kemalismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-33ef25505b6a",
+      "fromEntityId": "wiki-topic-bonapartismo",
+      "toEntityId": "wiki-topic-kemalismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bonapartismo e Kemalismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luxemburguismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b11cdd9f6563",
+      "fromEntityId": "wiki-topic-bonapartismo",
+      "toEntityId": "wiki-topic-militarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Bonapartismo e Militarismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luxemburguismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5c806206ccdd",
+      "fromEntityId": "wiki-topic-carlismo",
+      "toEntityId": "wiki-topic-mutualismo-movimento",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carlismo e Mutualismo (movimento) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luxemburguismo-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-fdc66eac5009",
+      "fromEntityId": "wiki-topic-carlismo",
+      "toEntityId": "wiki-topic-objetivismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carlismo e Objetivismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luxemburguismo-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-d7719ebd6867",
+      "fromEntityId": "wiki-topic-carlismo",
+      "toEntityId": "wiki-topic-pan-islamismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Carlismo e Pan-islamismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luxemburguismo-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-af43ef4c3114",
+      "fromEntityId": "wiki-topic-comunismo-de-conselhos",
+      "toEntityId": "wiki-topic-populismo-de-direita",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Comunismo de conselhos e Populismo de direita no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-luxemburguismo-rel-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-23198987bed7",
+      "fromEntityId": "wiki-topic-comunismo-de-conselhos",
+      "toEntityId": "wiki-topic-quilombismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Comunismo de conselhos e Quilombismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-militarismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-38f1c1256552",
+      "fromEntityId": "wiki-topic-comunitarismo",
+      "toEntityId": "wiki-topic-distributismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Comunitarismo e Distributismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-militarismo-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-c71bf4db3e4c",
+      "fromEntityId": "wiki-topic-comunitarismo",
+      "toEntityId": "wiki-topic-ecologia-profunda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Comunitarismo e Ecologia profunda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-militarismo-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1927dfa12486",
+      "fromEntityId": "wiki-topic-distributismo",
+      "toEntityId": "wiki-topic-falangismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Distributismo e Falangismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-militarismo-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-10dc6eedfb77",
+      "fromEntityId": "wiki-topic-ecologia-profunda",
+      "toEntityId": "wiki-topic-georgismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ecologia profunda e Georgismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-militarismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9155c628b1c4",
+      "fromEntityId": "wiki-topic-ecologia-profunda",
+      "toEntityId": "wiki-topic-kemalismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ecologia profunda e Kemalismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-zapatista-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-190e5e67a080",
+      "fromEntityId": "wiki-topic-ecossocialismo",
+      "toEntityId": "wiki-topic-luxemburguismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ecossocialismo e Luxemburguismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-zapatista-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-cae78244c6bf",
+      "fromEntityId": "wiki-topic-ecossocialismo",
+      "toEntityId": "wiki-topic-militarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Ecossocialismo e Militarismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-zapatista-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-41858c9a845b",
+      "fromEntityId": "wiki-topic-eurasianismo",
+      "toEntityId": "wiki-topic-mutualismo-movimento",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Eurasianismo e Mutualismo (movimento) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-zapatista-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f5c6c03dfa40",
+      "fromEntityId": "wiki-topic-eurasianismo",
+      "toEntityId": "wiki-topic-neoconservadorismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Eurasianismo e Neoconservadorismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-zapatista-006"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-9ae8be9e5648",
+      "fromEntityId": "wiki-topic-eurasianismo",
+      "toEntityId": "wiki-topic-objetivismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Eurasianismo e Objetivismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-zapatista-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5c77c6a6b1ab",
+      "fromEntityId": "wiki-topic-falangismo",
+      "toEntityId": "wiki-topic-pan-islamismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Falangismo e Pan-islamismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-zapatista-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e56ea3e3e691",
+      "fromEntityId": "wiki-topic-georgismo",
+      "toEntityId": "wiki-topic-populismo-de-direita",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Georgismo e Populismo de direita no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-zapatista-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b5f3ae51fad4",
+      "fromEntityId": "wiki-topic-georgismo",
+      "toEntityId": "wiki-topic-populismo-de-esquerda",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Georgismo e Populismo de esquerda no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-movimento-zapatista-rel-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6cc0b6478c07",
+      "fromEntityId": "wiki-topic-georgismo",
+      "toEntityId": "wiki-topic-quilombismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Georgismo e Quilombismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mutualismo-movimento-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-5a0b0c6a9954",
+      "fromEntityId": "wiki-topic-juche",
+      "toEntityId": "wiki-topic-tecnocracia",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Juche e Tecnocracia no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mutualismo-movimento-001"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-454348c66cad",
+      "fromEntityId": "wiki-topic-juche",
+      "toEntityId": "wiki-topic-kemalismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Juche e Kemalismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mutualismo-movimento-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-1bc3b9ee72a5",
+      "fromEntityId": "wiki-topic-luxemburguismo",
+      "toEntityId": "wiki-topic-militarismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Luxemburguismo e Militarismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-mutualismo-movimento-003"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-ef20ab1537ee",
+      "fromEntityId": "wiki-topic-luxemburguismo",
+      "toEntityId": "wiki-topic-mutualismo-movimento",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Luxemburguismo e Mutualismo (movimento) no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f5f78e518e6d",
+      "fromEntityId": "wiki-topic-nacional-bolchevismo",
+      "toEntityId": "wiki-topic-neoconservadorismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Nacional-bolchevismo e Neoconservadorismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-002"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-b3bdbd13c1b8",
+      "fromEntityId": "wiki-topic-nacional-bolchevismo",
+      "toEntityId": "wiki-topic-objetivismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Nacional-bolchevismo e Objetivismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-f8fa9a1b2b12",
+      "fromEntityId": "wiki-topic-pan-islamismo",
+      "toEntityId": "wiki-topic-populismo-de-direita",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Pan-islamismo e Populismo de direita no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-004"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-e4a2458f4377",
+      "fromEntityId": "wiki-topic-populismo-de-esquerda",
+      "toEntityId": "wiki-topic-quilombismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Populismo de esquerda e Quilombismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-005"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-8c072c7dedbe",
+      "fromEntityId": "wiki-topic-populismo-de-esquerda",
+      "toEntityId": "wiki-topic-sionismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Populismo de esquerda e Sionismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-007"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-6a1887da2cb3",
+      "fromEntityId": "wiki-topic-populismo-de-esquerda",
+      "toEntityId": "wiki-topic-socialismo-utopico",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Populismo de esquerda e Socialismo utópico no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-009"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-7e0409a18251",
+      "fromEntityId": "wiki-topic-tecnocracia",
+      "toEntityId": "wiki-topic-ambientalismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tecnocracia e Ambientalismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-008"],
+      "editorialStatus": "pending"
+    },
+    {
+      "id": "rel-graph-enrich-2158e8adf65b",
+      "fromEntityId": "wiki-topic-tecnocracia",
+      "toEntityId": "wiki-topic-anarcocapitalismo",
+      "type": "documented-association",
+      "label": "articula-se com",
+      "reverseLabel": "articula-se com",
+      "context": "[conferência de IA] Associação contextual entre Tecnocracia e Anarcocapitalismo no acervo undefined.",
+      "temporalExtent": {
+        "startYear": null,
+        "endYear": null,
+        "precision": "unknown",
+        "label": null
+      },
+      "uncertainty": "moderate",
+      "evidenceIds": ["ev-wiki-topic-nacional-bolchevismo-010"],
+      "editorialStatus": "pending"
     }
   ],
   "learningPaths": []
