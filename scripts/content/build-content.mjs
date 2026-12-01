@@ -533,8 +533,14 @@ export async function buildContent({
     release: sha256(JSON.stringify(resources)),
   });
   await mkdir(outputDirectory, { recursive: true });
-  for (const resource of assets)
-    await atomicFile(join(outputDirectory, resource.file), resource.body);
+  const BATCH_SIZE = 16;
+  for (let i = 0; i < assets.length; i += BATCH_SIZE) {
+    await Promise.all(
+      assets
+        .slice(i, i + BATCH_SIZE)
+        .map((resource) => atomicFile(join(outputDirectory, resource.file), resource.body)),
+    );
+  }
   await atomicFile(join(outputDirectory, 'manifest.json'), await formatJson(manifest));
   if (resolvedStaleQueuePath) {
     const totalPending =

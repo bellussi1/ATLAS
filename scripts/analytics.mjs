@@ -28,12 +28,18 @@ await writeFile(
 
 const tag = '<script src="/analytics-config.js"></script>';
 let pages = 0;
-for (const file of await collect(root)) {
-  const html = await readFile(file, 'utf8');
-  if (html.includes('/analytics-config.js')) continue;
-  if (!html.includes('</head>')) continue;
-  await writeFile(file, html.replace('</head>', `  ${tag}\n  </head>`));
-  pages += 1;
+const files = await collect(root);
+const BATCH_SIZE = 32;
+for (let i = 0; i < files.length; i += BATCH_SIZE) {
+  await Promise.all(
+    files.slice(i, i + BATCH_SIZE).map(async (file) => {
+      const html = await readFile(file, 'utf8');
+      if (html.includes('/analytics-config.js')) return;
+      if (!html.includes('</head>')) return;
+      await writeFile(file, html.replace('</head>', `  ${tag}\n  </head>`));
+      pages += 1;
+    }),
+  );
 }
 
 console.log(

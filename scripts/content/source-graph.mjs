@@ -31,11 +31,17 @@ const manifestSchema = z.object({
     .min(1),
 });
 
+let cachedPrettierOptions;
+
 export async function formatJson(value) {
-  const options = await prettier.resolveConfig(
+  cachedPrettierOptions ??= await prettier.resolveConfig(
     fileURLToPath(new URL('../../package.json', import.meta.url)),
   );
-  return prettier.format(JSON.stringify(value), { ...options, parser: 'json', endOfLine: 'lf' });
+  return prettier.format(JSON.stringify(value), {
+    ...cachedPrettierOptions,
+    parser: 'json',
+    endOfLine: 'lf',
+  });
 }
 
 export async function readSourceGraph(directory = sourceDirectory) {

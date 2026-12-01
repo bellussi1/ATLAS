@@ -23,19 +23,28 @@ async function collect(directory) {
   ).flat();
 }
 const hashes = new Set();
-for (const file of await collect(root)) {
-  const rawHtml = await readFile(file, 'utf8');
-  const html = normalizeBundleAssetUrls(rawHtml);
-  if (html !== rawHtml) await writeFile(file, html);
-  if (html.includes('onload="this.media=\'all\'"')) {
-    hashes.add(`'sha256-${createHash('sha256').update("this.media='all'").digest('base64')}'`);
-  }
-  // Browsers accept `</script >` and `</script foo="bar">`; match those end tags too.
-  for (const match of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\b[^>]*>/gi)) {
-    if (/\bsrc\s*=|type\s*=\s*["']application\/(?:ld\+)?json/i.test(match[1]) || !match[2].trim())
-      continue;
-    hashes.add(`'sha256-${createHash('sha256').update(match[2]).digest('base64')}'`);
-  }
+const files = await collect(root);
+const BATCH_SIZE = 32;
+for (let i = 0; i < files.length; i += BATCH_SIZE) {
+  await Promise.all(
+    files.slice(i, i + BATCH_SIZE).map(async (file) => {
+      const rawHtml = await readFile(file, 'utf8');
+      const html = normalizeBundleAssetUrls(rawHtml);
+      if (html !== rawHtml) await writeFile(file, html);
+      if (html.includes('onload="this.media=\'all\'"')) {
+        hashes.add(`'sha256-${createHash('sha256').update("this.media='all'").digest('base64')}'`);
+      }
+      // Browsers accept `</script >` and `</script foo="bar">`; match those end tags too.
+      for (const match of html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script\b[^>]*>/gi)) {
+        if (
+          /\bsrc\s*=|type\s*=\s*["']application\/(?:ld\+)?json/i.test(match[1]) ||
+          !match[2].trim()
+        )
+          continue;
+        hashes.add(`'sha256-${createHash('sha256').update(match[2]).digest('base64')}'`);
+      }
+    }),
+  );
 }
 const target = join(root, '_headers');
 const template = await readFile(target, 'utf8');
