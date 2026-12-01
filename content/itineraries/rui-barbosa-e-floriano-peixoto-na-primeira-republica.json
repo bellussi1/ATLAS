@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-rui-barbosa-e-floriano-peixoto-na-primeira-republica",
+  "slug": "rui-barbosa-e-floriano-peixoto-na-primeira-republica",
+  "kind": "historico",
+  "title": "Rui Barbosa e Floriano Peixoto na Primeira República",
+  "question": "Como o choque entre civilismo constitucional e centralização militar moldou os primeiros anos da República no Brasil?",
+  "deck": "De Deodoro da Fonseca a Floriano Peixoto, Rui Barbosa e a Primeira República, quatro paradas examinam a República da Espada e a disputa pela Constituição de 1891.",
+  "summary": "O percurso acompanha a transição da Proclamação da República com Deodoro da Fonseca, a consolidação autoritária de Floriano Peixoto diante da Revolta da Armada e da Revolução Federalista, a defesa do habeas corpus e do civilismo por Rui Barbosa e a estabilização oligárquica da Primeira República.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Rui Barbosa, Floriano Peixoto, Deodoro da Fonseca e Primeira República no acervo. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-deodoro",
+      "title": "Deodoro da Fonseca: proclamação e renúncia",
+      "reason": "Situa o Governo Provisório de 1889 e a crise política que levou à renúncia de novembro de 1891.",
+      "question": "Por que o primeiro governo republicano entrou em crise tão rapidamente?",
+      "destination": { "type": "leitura", "slug": "deodoro-da-fonseca" },
+      "justification": "Abre pela ruptura institucional de 1889–1891.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-floriano",
+      "title": "Floriano Peixoto: consolidação pela força",
+      "reason": "Examina o mandato do Marechal de Ferro, o estado de sítio e a derrota das revoltas armada e federalista.",
+      "question": "Como Floriano garantiu a continuidade do regime republicano?",
+      "destination": { "type": "leitura", "slug": "floriano-peixoto" },
+      "justification": "Mostra a face autoritária da República da Espada.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-rui",
+      "title": "Rui Barbosa: Constituição e civilismo",
+      "reason": "Apresenta o redator da Constituição de 1891, o Encilhamento e a oposição jurídica ao estado de sítio.",
+      "question": "Qual foi o alcance da Campanha Civilista na Primeira República?",
+      "destination": { "type": "leitura", "slug": "rui-barbosa" },
+      "justification": "Contrasta o projeto liberal-constitucional com o militarismo.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-primeira-republica",
+      "title": "Primeira República: o pacto oligárquico",
+      "reason": "Integra o período de 1889 a 1930 e a hegemonia dos estados cafeeiros após 1894.",
+      "question": "Como a política dos governadores sucedeu a República da Espada?",
+      "destination": { "type": "leitura", "slug": "primeira-republica" },
+      "justification": "Fecha o arco institucional do período.",
+      "sourceIds": []
+    },
+    {
+      "id": "verbete-republicanismo",
+      "title": "Republicanismo: cidadania e forma de governo",
+      "reason": "Compara a prática da Primeira República com a tradição republicana.",
+      "question": "Que elementos do republicanismo faltaram ao pacto oligárquico?",
+      "destination": { "type": "verbete", "slug": "republicanismo" },
+      "justification": "Fecha com o conceito de fundo.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

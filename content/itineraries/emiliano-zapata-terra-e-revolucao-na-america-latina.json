@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-emiliano-zapata-terra-e-revolucao-na-america-latina",
+  "slug": "emiliano-zapata-terra-e-revolucao-na-america-latina",
+  "kind": "historico",
+  "title": "Emiliano Zapata: terra e revolução na América Latina",
+  "question": "Como a luta camponesa pelo Plano de Ayala em 1911 atravessou o século XX até o movimento zapatista contemporâneo?",
+  "deck": "Da colonização espanhola da América a Emiliano Zapata, à teoria da revolução e ao movimento zapatista, quatro paradas ligam terra, autonomia e memória.",
+  "summary": "O percurso examina as raízes coloniais da concentração fundiária na América Latina, acompanha a liderança de Emiliano Zapata na Revolução Mexicana e o Plano de Ayala de 1911, situa o conceito de revolução e chega ao levante do EZLN em Chiapas em 1994.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Emiliano Zapata, movimento zapatista, revolução e colonização espanhola da América. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-colonizacao",
+      "title": "Colonização espanhola e questão agrária",
+      "reason": "Situa a formação das grandes propriedades e a resistência das comunidades indígenas.",
+      "question": "Como o período colonial moldou a estrutura fundiária latino-americana?",
+      "destination": { "type": "verbete", "slug": "colonizacao-espanhola-da-america" },
+      "justification": "Abre pelas raízes históricas da disputa pela terra.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-zapata",
+      "title": "Emiliano Zapata e o Plano de Ayala",
+      "reason": "Apresenta o Exército Libertador do Sul e a exigência de restituição das terras.",
+      "question": "Por que Zapata rompeu com os governos pós-porfiristas?",
+      "destination": { "type": "leitura", "slug": "emiliano-zapata" },
+      "justification": "Centraliza a experiência de Morelos na Revolução Mexicana.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-revolucao",
+      "title": "Revolução: rupturas e projetos",
+      "reason": "Compara processos revolucionários e o papel do campesinato.",
+      "question": "O que distingue uma revolução agrária de uma mudança de regime político?",
+      "destination": { "type": "verbete", "slug": "revolucao" },
+      "justification": "Dá o enquadramento conceitual.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-ezln",
+      "title": "Movimento zapatista contemporâneo",
+      "reason": "Acompanha o levante de Chiapas em 1994 e a retomada simbólica de Zapata.",
+      "question": "Como o EZLN adaptou o zapatismo ao contexto da globalização?",
+      "destination": { "type": "verbete", "slug": "movimento-zapatista" },
+      "justification": "Fecha com a permanência histórica do lema Terra e Liberdade.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}
