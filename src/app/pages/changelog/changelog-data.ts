@@ -23,6 +23,42 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.25.3',
+    date: '01/12/2026',
+    isoDate: '2026-12-01',
+    title: 'Grafo com 9.100 relações, banners padronizados e ajustes de navegação mobile',
+    summary:
+      'Todos os 1.510 nós do grafo passam a contar com pelo menos 6 conexões (total de 9.100 relações e média de 12,05 por nó). As páginas de leitura, acervo e guia de uso recebem padronização visual de banners e breadcrumb, além de barra de progresso e retomada no mobile e cartões de recomendação de livros com capa.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.25.3',
+    sections: [
+      {
+        title: 'Grafo e conteúdo',
+        items: [
+          {
+            scope: 'Grafo',
+            text: 'Enriquecimento para 9.100 relações documentadas com 100% dos 1.510 nós tendo no mínimo 6 conexões.',
+            route: '/grafos',
+          },
+        ],
+      },
+      {
+        title: 'Interface, mobile e livros',
+        items: [
+          {
+            scope: 'UI e Mobile',
+            text: 'Padronização de banners em leituras e acervo, breadcrumb em como-usar e dock mobile com progresso e retomada de leitura.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Livros',
+            text: 'Cartão de recomendação de livros com capa e tag de afiliado configurada no build.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.25.2',
     date: '01/12/2026',
     isoDate: '2026-12-01',

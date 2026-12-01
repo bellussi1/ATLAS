@@ -161,15 +161,11 @@
           }
         </section>
       }
-      @defer (on viewport) {
-        <app-ideology-reading-end
-          [connections]="connections()"
-          [lead]="companion()"
-          [readingSlug]="page.slug"
-        />
-      } @placeholder {
-        <div class="reading-end-placeholder" aria-hidden="true"></div>
-      }
+      <app-ideology-reading-end
+        [connections]="connections()"
+        [lead]="companion()"
+        [readingSlug]="page.slug"
+      />
     </app-ideology-reading>
   </article>
 } @else {
