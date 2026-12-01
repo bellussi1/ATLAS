@@ -6343,6 +6343,231 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'luis-carlos-prestes',
+    label: 'Luís Carlos Prestes',
+    metaDescription:
+      'Luís Carlos Prestes: Coluna Prestes, tenentismo, Partido Comunista Brasileiro, Estado Novo e anistia de 1979.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'tenentismo',
+        relation: 'origem',
+        lead: true,
+        question: 'Como a rebeldia dos jovens oficiais nos anos 1920 originou a Coluna Prestes?',
+        reason: 'Conecta o início da trajetória militar de Prestes ao movimento tenentista.',
+      },
+      {
+        slug: 'partido-comunista-brasileiro',
+        relation: 'desdobramento',
+        question: 'Qual foi o papel de Prestes como secretário-geral do PCB?',
+        reason: 'Explica a condução partidária do comunismo brasileiro sob sua liderança.',
+      },
+      {
+        slug: 'estado-novo',
+        relation: 'contraste',
+        question: 'Como o levante de 1935 e a prisão de Prestes se ligam ao Estado Novo?',
+        reason: 'Situa a repressão anticomunista no fechamento do regime varguista.',
+      },
+    ],
+  },
+  {
+    slug: 'joaquim-nabuco',
+    label: 'Joaquim Nabuco',
+    metaDescription:
+      'Joaquim Nabuco: O Abolicionismo (1883), campanha pela Lei Áurea, monarquia constitucional e diplomacia republicana.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'contexto',
+        lead: true,
+        question: 'Qual foi o lugar de Joaquim Nabuco na campanha abolicionista?',
+        reason: 'Conecta sua atuação parlamentar e ensaística ao fim jurídico da escravidão.',
+      },
+      {
+        slug: 'imperio-do-brasil',
+        relation: 'origem',
+        question: 'Por que Nabuco defendia a monarquia parlamentar como via de reforma?',
+        reason: 'Situa seu pensamento político nas instituições do Segundo Reinado.',
+      },
+      {
+        slug: 'rui-barbosa',
+        relation: 'afinidade',
+        question: 'O que aproximava e distinguia Nabuco e Rui Barbosa na geração reformista?',
+        reason:
+          'Compara duas trajetórias liberais e abolicionistas na passagem do Império à República.',
+      },
+    ],
+  },
+  {
+    slug: 'celso-furtado',
+    label: 'Celso Furtado',
+    metaDescription:
+      'Celso Furtado: Formação Econômica do Brasil, CEPAL, criação da SUDENE e pensamento desenvolvimentista.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'origem',
+        lead: true,
+        question: 'Como Celso Furtado formulou as bases do desenvolvimentismo brasileiro?',
+        reason: 'Conecta sua obra teórica e atuação na SUDENE ao projeto industrializante.',
+      },
+      {
+        slug: 'raul-prebisch',
+        relation: 'afinidade',
+        question: 'Como o trabalho na CEPAL aproximou Furtado e Raúl Prebisch?',
+        reason: 'Explica a escola estruturalista latino-americana de centro e periferia.',
+      },
+      {
+        slug: 'joao-goulart',
+        relation: 'contexto',
+        question: 'Qual foi o papel do Plano Trienal de Furtado no governo Goulart?',
+        reason: 'Situa sua passagem pelo Ministério do Planejamento antes de 1964.',
+      },
+    ],
+  },
+  {
+    slug: 'ulysses-guimaraes',
+    label: 'Ulysses Guimarães',
+    metaDescription:
+      'Ulysses Guimarães: presidência do MDB, Diretas Já, Assembleia Nacional Constituinte de 1987–1988 e Constituição Cidadã.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'diretas-ja',
+        relation: 'desdobramento',
+        lead: true,
+        question: 'Como Ulysses Guimarães liderou a campanha das Diretas Já?',
+        reason: 'Conecta o ' + "'Senhor Diretas'" + ' à mobilização popular pelo voto direto.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'desdobramento',
+        question: 'Qual foi o papel de Ulysses na promulgação da Constituição de 1988?',
+        reason: 'Explica sua presidência na Assembleia Nacional Constituinte.',
+      },
+      {
+        slug: 'movimento-democratico-brasileiro',
+        relation: 'contexto',
+        question: 'Como o MDB funcionou como frente de oposição sob sua presidência?',
+        reason: 'Situa a resistência institucional durante a ditadura militar.',
+      },
+    ],
+  },
+  {
+    slug: 'rosa-luxemburgo',
+    label: 'Rosa Luxemburgo',
+    metaDescription:
+      'Rosa Luxemburgo: Reforma ou Revolução, greve de massas, Liga Espartaquista e defesa da democracia socialista.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'luxemburguismo',
+        relation: 'origem',
+        lead: true,
+        question: 'Quais são os pilares teóricos do luxemburguismo?',
+        reason: 'Conecta a obra de Rosa Luxemburgo à corrente que leva seu nome.',
+      },
+      {
+        slug: 'republica-de-weimar',
+        relation: 'contexto',
+        question: 'Como a Revolução Alemã de 1918–1919 marcou o início de Weimar?',
+        reason: 'Situa o Levante Espartaquista e o assassinato de Luxemburgo em 1919.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'desdobramento',
+        question: 'Como Rosa Luxemburgo debateu imperialismo e democracia dentro do marxismo?',
+        reason: 'Explica sua contribuição original à economia política e à teoria revolucionária.',
+      },
+    ],
+  },
+  {
+    slug: 'thomas-hobbes',
+    label: 'Thomas Hobbes',
+    metaDescription:
+      'Thomas Hobbes: Leviatã (1651), estado de natureza, contrato social e teoria moderna da soberania.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'origem',
+        lead: true,
+        question: 'Como Hobbes fundamentou o conceito moderno de Estado soberano?',
+        reason: 'Conecta Leviatã à teoria da legitimidade e do monopólio da força.',
+      },
+      {
+        slug: 'john-locke',
+        relation: 'contraste',
+        question: 'Em que o contrato social de Hobbes diverge do de John Locke?',
+        reason: 'Contrasta soberania absoluta e governo limitado por direitos naturais.',
+      },
+      {
+        slug: 'iluminismo',
+        relation: 'origem',
+        question: 'De que modo o racionalismo hobbesiano antecipou debates iluministas?',
+        reason: 'Situa a ruptura com a política teológica no século XVII.',
+      },
+    ],
+  },
+  {
+    slug: 'john-locke',
+    label: 'John Locke',
+    metaDescription:
+      'John Locke: Dois Tratados sobre o Governo (1689), direitos naturais, separação de poderes e liberalismo político.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'origem',
+        lead: true,
+        question: 'Por que John Locke é considerado fundador do liberalismo político?',
+        reason: 'Conecta sua teoria do consentimento e da propriedade à tradição liberal.',
+      },
+      {
+        slug: 'thomas-hobbes',
+        relation: 'contraste',
+        question: 'Como Locke respondeu ao absolutismo contratualista de Hobbes?',
+        reason: 'Contrasta o direito de resistência com a obediência ao Leviatã.',
+      },
+      {
+        slug: 'estado-de-direito',
+        relation: 'desdobramento',
+        question: 'Como a separação de poderes em Locke moldou o Estado de direito?',
+        reason: 'Explica os limites constitucionais ao poder Executivo.',
+      },
+    ],
+  },
+  {
+    slug: 'deng-xiaoping',
+    label: 'Deng Xiaoping',
+    metaDescription:
+      'Deng Xiaoping: Reforma e Abertura na China (1978), Zonas Econômicas Especiais e socialismo com características chinesas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'partido-comunista-da-china',
+        relation: 'contexto',
+        lead: true,
+        question: 'Como Deng Xiaoping reorientou o PCC após a era Mao?',
+        reason: 'Situa a Reforma e Abertura dentro da continuidade do partido-Estado.',
+      },
+      {
+        slug: 'maoismo',
+        relation: 'contraste',
+        question: 'O que mudou na economia chinesa entre Mao Tsé-Tung e Deng Xiaoping?',
+        reason: 'Contrasta as comunas populares com a abertura ao mercado e ao capital externo.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'desdobramento',
+        question: 'Como a abertura chinesa reconfigurou a globalização industrial?',
+        reason: 'Explica a inserção da China nas cadeias globais de produção.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

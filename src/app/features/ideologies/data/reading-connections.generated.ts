@@ -563,10 +563,10 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Austrofascismo retoma Corporativismo no capítulo “Pilares e princípios”.',
     },
     {
-      slug: 'estado-novo',
+      slug: 'falangismo',
       relation: 'aprofundamento',
-      question: 'Que contexto Estado Novo acrescenta ao que se leu em Corporativismo?',
-      reason: 'A leitura de Estado Novo retoma Corporativismo no capítulo “Pilares e princípios”.',
+      question: 'Que contexto Falangismo acrescenta ao que se leu em Corporativismo?',
+      reason: 'A leitura de Falangismo retoma Corporativismo no capítulo “Pilares e princípios”.',
     },
   ],
   'daniel-ortega': [
@@ -670,18 +670,18 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   desenvolvimentismo: [
     {
-      slug: 'raul-prebisch',
-      relation: 'aprofundamento',
-      question: 'Que contexto Raúl Prebisch acrescenta ao que se leu em Desenvolvimentismo?',
-      reason:
-        'A leitura de Desenvolvimentismo trata de Raúl Prebisch no capítulo “Origens e formação”.',
-    },
-    {
       slug: 'juscelino-kubitschek',
       relation: 'aprofundamento',
       question: 'Que contexto Juscelino Kubitschek acrescenta ao que se leu em Desenvolvimentismo?',
       reason:
         'A leitura de Desenvolvimentismo trata de Juscelino Kubitschek no capítulo “História e épocas”.',
+    },
+    {
+      slug: 'raul-prebisch',
+      relation: 'aprofundamento',
+      question: 'Que contexto Raúl Prebisch acrescenta ao que se leu em Desenvolvimentismo?',
+      reason:
+        'A leitura de Desenvolvimentismo trata de Raúl Prebisch no capítulo “Origens e formação”.',
     },
     {
       slug: 'fernando-henrique-cardoso',
@@ -1034,19 +1034,19 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Eurico Gaspar Dutra participou de Segunda Guerra Mundial.',
     },
     {
+      slug: 'oswaldo-aranha',
+      relation: 'aprofundamento',
+      question: 'Que contexto Oswaldo Aranha acrescenta ao que se leu em Eurico Gaspar Dutra?',
+      reason:
+        'A leitura de Oswaldo Aranha retoma Eurico Gaspar Dutra no capítulo “Pensadores e obras”.',
+    },
+    {
       slug: 'partido-comunista-brasileiro',
       relation: 'aprofundamento',
       question:
         'Que contexto Partido Comunista Brasileiro acrescenta ao que se leu em Eurico Gaspar Dutra?',
       reason:
         'A leitura de Eurico Gaspar Dutra trata de Partido Comunista Brasileiro no capítulo “História e épocas”.',
-    },
-    {
-      slug: 'oswaldo-aranha',
-      relation: 'aprofundamento',
-      question: 'Que contexto Oswaldo Aranha acrescenta ao que se leu em Eurico Gaspar Dutra?',
-      reason:
-        'A leitura de Oswaldo Aranha retoma Eurico Gaspar Dutra no capítulo “Pensadores e obras”.',
     },
   ],
   'evo-morales': [
@@ -2047,17 +2047,17 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Karl Marx influenciou Luxemburguismo.',
     },
     {
+      slug: 'leninismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Leninismo acrescenta ao que se leu em Luxemburguismo?',
+      reason: 'A leitura de Luxemburguismo trata de Leninismo no capítulo “Correntes e vertentes”.',
+    },
+    {
       slug: 'republica-de-weimar',
       relation: 'aprofundamento',
       question: 'Que contexto República de Weimar acrescenta ao que se leu em Luxemburguismo?',
       reason:
         'A leitura de Luxemburguismo trata de República de Weimar no capítulo “História e épocas”.',
-    },
-    {
-      slug: 'leninismo',
-      relation: 'aprofundamento',
-      question: 'Que contexto Leninismo acrescenta ao que se leu em Luxemburguismo?',
-      reason: 'A leitura de Luxemburguismo trata de Leninismo no capítulo “Correntes e vertentes”.',
     },
   ],
   'mahatma-gandhi': [
@@ -2150,10 +2150,10 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
       reason: 'No acervo, Che Guevara foi influenciado por Marxismo.',
     },
     {
-      slug: 'partido-comunista-brasileiro',
-      relation: 'aprofundamento',
-      question: 'Que contexto Partido Comunista Brasileiro acrescenta ao que se leu em Marxismo?',
-      reason: 'No acervo, Partido Comunista Brasileiro baseia-se Marxismo.',
+      slug: 'juche',
+      relation: 'divergencia',
+      question: 'Em que ponto Juche e Marxismo se separam?',
+      reason: 'No acervo, Juche substituiu Marxismo.',
     },
   ],
   'meio-ambiente-e-justica-climatica': [
@@ -2183,17 +2183,17 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   militarismo: [
     {
-      slug: 'tenentismo',
-      relation: 'aprofundamento',
-      question: 'Que contexto Tenentismo acrescenta ao que se leu em Militarismo?',
-      reason: 'A leitura de Militarismo trata de Tenentismo no capítulo “Experiências históricas”.',
-    },
-    {
       slug: 'golpe-de-1964',
       relation: 'aprofundamento',
       question: 'Que contexto Golpe de 1964 acrescenta ao que se leu em Militarismo?',
       reason:
         'A leitura de Militarismo trata de Golpe de 1964 no capítulo “Conexões com outras tradições”.',
+    },
+    {
+      slug: 'tenentismo',
+      relation: 'aprofundamento',
+      question: 'Que contexto Tenentismo acrescenta ao que se leu em Militarismo?',
+      reason: 'A leitura de Militarismo trata de Tenentismo no capítulo “Experiências históricas”.',
     },
   ],
   'milton-friedman': [

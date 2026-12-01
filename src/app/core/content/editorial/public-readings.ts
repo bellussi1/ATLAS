@@ -1318,6 +1318,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Líder camponês da Revolução Mexicana, comandante do Exército Libertador do Sul e autor do Plano de Ayala de 1911.',
   },
+  {
+    slug: 'luis-carlos-prestes',
+    title: 'Luís Carlos Prestes',
+    summary:
+      'Militar e dirigente comunista brasileiro: comandou a Coluna Prestes nos anos 1920, foi secretário-geral do PCB e atravessou prisões e exílios até a anistia de 1979.',
+  },
+  {
+    slug: 'joaquim-nabuco',
+    title: 'Joaquim Nabuco',
+    summary:
+      'Jurista, escritor, diplomata e parlamentar brasileiro, autor de O Abolicionismo (1883) e uma das principais lideranças da campanha pelo fim da escravidão.',
+  },
+  {
+    slug: 'celso-furtado',
+    title: 'Celso Furtado',
+    summary:
+      'Economista brasileiro, autor de Formação Econômica do Brasil, idealizador da SUDENE e formulador do pensamento desenvolvimentista na CEPAL.',
+  },
+  {
+    slug: 'ulysses-guimaraes',
+    title: 'Ulysses Guimarães',
+    summary:
+      'Líder da oposição democrática no MDB durante a ditadura militar, protagonista das Diretas Já e presidente da Assembleia Nacional Constituinte de 1987–1988.',
+  },
+  {
+    slug: 'rosa-luxemburgo',
+    title: 'Rosa Luxemburgo',
+    summary:
+      'Teórica marxista e militante revolucionária polonesa-alemã, autora de Reforma ou Revolução e fundadora da Liga Espartaquista.',
+  },
+  {
+    slug: 'thomas-hobbes',
+    title: 'Thomas Hobbes',
+    summary:
+      'Filósofo inglês do século XVII, autor de Leviatã (1651) e formulador da teoria moderna do contrato social e da soberania estatal.',
+  },
+  {
+    slug: 'john-locke',
+    title: 'John Locke',
+    summary:
+      'Filósofo inglês do século XVII, autor de Dois Tratados sobre o Governo (1689) e referência fundadora do liberalismo político e dos direitos naturais.',
+  },
+  {
+    slug: 'deng-xiaoping',
+    title: 'Deng Xiaoping',
+    summary:
+      'Dirigente chinês que conduziu a política de Reforma e Abertura a partir de 1978, combinando abertura econômica e controle político do Partido Comunista da China.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

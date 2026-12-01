@@ -239,4 +239,12 @@ export const publishedIdeologies: Readonly<Record<string, PublishedIdeologySourc
   'hannah-arendt': readingSource('hannah-arendt'),
   'frantz-fanon': readingSource('frantz-fanon'),
   'emiliano-zapata': readingSource('emiliano-zapata'),
+  'luis-carlos-prestes': readingSource('luis-carlos-prestes'),
+  'joaquim-nabuco': readingSource('joaquim-nabuco'),
+  'celso-furtado': readingSource('celso-furtado'),
+  'ulysses-guimaraes': readingSource('ulysses-guimaraes'),
+  'rosa-luxemburgo': readingSource('rosa-luxemburgo'),
+  'thomas-hobbes': readingSource('thomas-hobbes'),
+  'john-locke': readingSource('john-locke'),
+  'deng-xiaoping': readingSource('deng-xiaoping'),
 };
