@@ -44,6 +44,7 @@ export const READING_TITLES: Readonly<Record<string, string>> = {
   'constituinte-de-1987': 'Assembleia Nacional Constituinte de 1987',
   corporativismo: 'Corporativismo',
   'daniel-ortega': 'Daniel Ortega',
+  'darcy-ribeiro': 'Darcy Ribeiro',
   democracia: 'Democracia',
   'democracia-crista': 'Democracia cristã',
   'democracia-direta': 'Democracia direta',
@@ -60,6 +61,7 @@ export const READING_TITLES: Readonly<Record<string, string>> = {
   divorcio: 'Divórcio',
   'ecologia-profunda': 'Ecologia profunda',
   ecossocialismo: 'Ecossocialismo',
+  'emiliano-zapata': 'Emiliano Zapata',
   'era-vargas': 'Era Vargas',
   'escandalo-do-mensalao': 'Escândalo do mensalão',
   'escola-austriaca': 'Escola Austríaca',
@@ -79,6 +81,8 @@ export const READING_TITLES: Readonly<Record<string, string>> = {
   'fernando-collor': 'Fernando Collor',
   'fernando-henrique-cardoso': 'Fernando Henrique Cardoso',
   'fidel-castro': 'Fidel Castro',
+  'floriano-peixoto': 'Floriano Peixoto',
+  'frantz-fanon': 'Frantz Fanon',
   'george-washington': 'George Washington',
   georgismo: 'Georgismo',
   'getulio-vargas': 'Getúlio Vargas',
@@ -94,6 +98,7 @@ export const READING_TITLES: Readonly<Record<string, string>> = {
   'guerra-do-paraguai': 'Guerra do Paraguai',
   'guerra-do-vietna': 'Guerra do Vietnã',
   'guerra-fria': 'Guerra Fria',
+  'hannah-arendt': 'Hannah Arendt',
   'henri-de-saint-simon': 'Henri de Saint-Simon',
   holocausto: 'Holocausto',
   iluminismo: 'Iluminismo',
@@ -109,6 +114,7 @@ export const READING_TITLES: Readonly<Record<string, string>> = {
   'jean-jaures': 'Jean Jaurès',
   'jeremy-corbyn': 'Jeremy Corbyn',
   'joao-goulart': 'João Goulart',
+  'john-maynard-keynes': 'John Maynard Keynes',
   'jose-marti': 'José Martí',
   'jose-ortega-y-gasset': 'José Ortega y Gasset',
   'joseph-de-maistre': 'Joseph de Maistre',
@@ -121,6 +127,7 @@ export const READING_TITLES: Readonly<Record<string, string>> = {
   kemalismo: 'Kemalismo',
   'lei-da-anistia': 'Lei da Anistia',
   leninismo: 'Leninismo',
+  'leonel-brizola': 'Leonel Brizola',
   liberalismo: 'Liberalismo',
   'louis-blanc': 'Louis Blanc',
   'luiz-inacio-lula-da-silva': 'Luiz Inácio Lula da Silva',
@@ -193,6 +200,7 @@ export const READING_TITLES: Readonly<Record<string, string>> = {
   'revolucao-russa': 'Revolução Russa',
   'robert-owen': 'Robert Owen',
   'ronald-reagan': 'Ronald Reagan',
+  'rui-barbosa': 'Rui Barbosa',
   'salario-minimo': 'Salário mínimo',
   'salvador-allende': 'Salvador Allende',
   'segunda-guerra-mundial': 'Segunda Guerra Mundial',
@@ -2955,6 +2963,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
     ],
   },
   {
+    slug: 'antonio-gramsci-hegemonia-e-marxismo-ocidental',
+    title: 'Antonio Gramsci: hegemonia e marxismo ocidental',
+    kindLabel: 'Itinerário conceitual',
+    readingSlugs: ['antonio-gramsci', 'marxismo', 'social-democracia'],
+  },
+  {
     slug: 'autonomia-e-movimentos-de-base',
     title: 'Autonomia e movimentos de base: do anarquismo ao zapatismo',
     kindLabel: 'Itinerário conceitual',
@@ -3326,6 +3340,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
     ],
   },
   {
+    slug: 'emiliano-zapata-terra-e-revolucao-na-america-latina',
+    title: 'Emiliano Zapata: terra e revolução na América Latina',
+    kindLabel: 'Itinerário histórico',
+    readingSlugs: ['emiliano-zapata'],
+  },
+  {
     slug: 'escola-austriaca-e-economia-liberal',
     title: 'Escola Austríaca e economia liberal: de Menger ao anarcocapitalismo',
     kindLabel: 'Itinerário conceitual',
@@ -3456,6 +3476,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
     ],
   },
   {
+    slug: 'frantz-fanon-descolonizacao-e-pan-africanismo',
+    title: 'Frantz Fanon, descolonização e pan-africanismo',
+    kindLabel: 'Itinerário conceitual',
+    readingSlugs: ['frantz-fanon', 'abdias-do-nascimento'],
+  },
+  {
     slug: 'genocidio-e-memoria',
     title: 'Genocídio e memória: do Holocausto aos direitos humanos',
     kindLabel: 'Itinerário histórico',
@@ -3508,6 +3534,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
       'Guerras Mundiais e a Ordem Internacional: Da Sociedade das Nações à ONU e à Guerra Fria',
     kindLabel: 'Itinerário histórico',
     readingSlugs: ['segunda-guerra-mundial'],
+  },
+  {
+    slug: 'hannah-arendt-e-o-totalitarismo-no-seculo-xx',
+    title: 'Hannah Arendt e o totalitarismo no século XX',
+    kindLabel: 'Itinerário conceitual',
+    readingSlugs: ['hannah-arendt'],
   },
   {
     slug: 'igreja-catolica-e-politica',
@@ -3580,6 +3612,18 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
     ],
   },
   {
+    slug: 'julio-prestes-e-oswaldo-aranha-em-1930',
+    title: 'Júlio Prestes e Oswaldo Aranha: a ruptura de 1930',
+    kindLabel: 'Itinerário histórico',
+    readingSlugs: ['julio-prestes', 'oswaldo-aranha', 'era-vargas'],
+  },
+  {
+    slug: 'keynes-bretton-woods-e-o-estado-economico',
+    title: 'Keynes, Bretton Woods e o Estado econômico',
+    kindLabel: 'Itinerário conceitual',
+    readingSlugs: ['john-maynard-keynes', 'bretton-woods', 'milton-friedman'],
+  },
+  {
     slug: 'lacerda-e-a-republica-de-1946-em-crise',
     title: 'Carlos Lacerda e a República de 1946 em crise',
     kindLabel: 'Itinerário histórico',
@@ -3590,6 +3634,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
       'joao-goulart',
       'golpe-de-1964',
     ],
+  },
+  {
+    slug: 'leonel-brizola-darcy-ribeiro-e-o-trabalhismo',
+    title: 'Leonel Brizola, Darcy Ribeiro e o trabalhismo',
+    kindLabel: 'Itinerário histórico',
+    readingSlugs: ['joao-goulart', 'leonel-brizola', 'darcy-ribeiro'],
   },
   {
     slug: 'liberdade-economica-e-estado',
@@ -3630,6 +3680,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
       'nelson-mandela',
       'apartheid',
     ],
+  },
+  {
+    slug: 'malcolm-x-nacionalismo-negro-e-direitos-civis',
+    title: 'Malcolm X: nacionalismo negro e direitos civis',
+    kindLabel: 'Itinerário comparativo',
+    readingSlugs: ['malcolm-x', 'martin-luther-king-jr', 'nelson-mandela'],
   },
   {
     slug: 'meio-ambiente-crise-climatica-e-justica',
@@ -3703,6 +3759,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
     ],
   },
   {
+    slug: 'o-papado-na-politica-contemporanea',
+    title: 'O papado na política contemporânea',
+    kindLabel: 'Itinerário institucional',
+    readingSlugs: ['papado', 'guerra-fria'],
+  },
+  {
     slug: 'o-partido-que-governou-a-urss',
     title: 'O partido que governou a União Soviética',
     kindLabel: 'Itinerário institucional',
@@ -3714,6 +3776,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
       'dissolucao-da-uniao-sovietica',
       'guerra-fria',
     ],
+  },
+  {
+    slug: 'olof-palme-e-o-modelo-nordico',
+    title: 'Olof Palme: modelo nórdico e política externa independente',
+    kindLabel: 'Itinerário histórico',
+    readingSlugs: ['olof-palme', 'willy-brandt', 'internacional-socialista'],
   },
   {
     slug: 'ordem-economica-do-pos-guerra',
@@ -3939,6 +4007,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
     readingSlugs: ['revolucao', 'revolucao-cubana', 'estado'],
   },
   {
+    slug: 'rui-barbosa-e-floriano-peixoto-na-primeira-republica',
+    title: 'Rui Barbosa e Floriano Peixoto na Primeira República',
+    kindLabel: 'Itinerário histórico',
+    readingSlugs: ['deodoro-da-fonseca', 'floriano-peixoto', 'rui-barbosa', 'primeira-republica'],
+  },
+  {
     slug: 'salario-minimo-e-estado-social',
     title: 'Salário mínimo e Estado social: quem define o piso',
     kindLabel: 'Itinerário conceitual',
@@ -3975,6 +4049,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
       'otan',
       'oea',
     ],
+  },
+  {
+    slug: 'simon-bolivar-e-a-independencia-hispano-americana',
+    title: 'Simón Bolívar e a independência hispano-americana',
+    kindLabel: 'Itinerário histórico',
+    readingSlugs: ['simon-bolivar', 'republicanismo', 'liberalismo'],
   },
   {
     slug: 'sindicalismo-trabalho-e-direitos-sociais',
@@ -4058,6 +4138,12 @@ export const ITINERARY_LINKS: readonly GeneratedItineraryLink[] = [
       'nao-alinhados',
       'guerra-fria',
     ],
+  },
+  {
+    slug: 'tancredo-neves-e-a-redemocratizacao-brasileira',
+    title: 'Tancredo Neves e a redemocratização brasileira',
+    kindLabel: 'Itinerário histórico',
+    readingSlugs: ['tancredo-neves', 'juscelino-kubitschek', 'joao-goulart'],
   },
   {
     slug: 'tecnologia-futuro-e-critica-da-civilizacao',

@@ -1270,6 +1270,54 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Sucessão de Pedro e debate histórico, primado de Roma, Estados Pontifícios, reforma gregoriana e eleição pelos cardeais em 1059, cisma do Oriente, papado de Avinhão, Grande Cisma, Reforma, infalibilidade de 1870, Rerum Novarum, Tratado de Latrão, Pio XI e o nazismo, Vaticano II, João Paulo II, Francisco e Leão XIV.',
   },
+  {
+    slug: 'rui-barbosa',
+    title: 'Rui Barbosa',
+    summary:
+      'Jurista, jornalista, abolicionista e estadista brasileiro: Constituição de 1891, Encilhamento, Conferência de Haia de 1907 e Campanha Civilista.',
+  },
+  {
+    slug: 'floriano-peixoto',
+    title: 'Floriano Peixoto',
+    summary:
+      'Marechal do Exército e segundo presidente da República do Brasil (1891–1894), marcou a consolidação autoritária do regime republicano diante da Revolta da Armada e da Revolução Federalista.',
+  },
+  {
+    slug: 'leonel-brizola',
+    title: 'Leonel Brizola',
+    summary:
+      'Governador do Rio Grande do Sul e do Rio de Janeiro, liderou a Campanha da Legalidade em 1961, fundou o PDT e implantou os CIEPs.',
+  },
+  {
+    slug: 'darcy-ribeiro',
+    title: 'Darcy Ribeiro',
+    summary:
+      'Antropólogo, educador e político brasileiro: fundou a UnB, idealizou os CIEPs e escreveu O Povo Brasileiro.',
+  },
+  {
+    slug: 'john-maynard-keynes',
+    title: 'John Maynard Keynes',
+    summary:
+      'Economista britânico, autor de A Teoria Geral do Emprego, do Juro e da Moeda (1936) e protagonista da Conferência de Bretton Woods (1944).',
+  },
+  {
+    slug: 'hannah-arendt',
+    title: 'Hannah Arendt',
+    summary:
+      'Teórica política alemã naturalizada norte-americana, autora de As Origens do Totalitarismo, A Condição Humana e Eichmann em Jerusalém.',
+  },
+  {
+    slug: 'frantz-fanon',
+    title: 'Frantz Fanon',
+    summary:
+      'Psiquiatra e pensador martinicano, autor de Pele Negra, Máscaras Brancas e Os Condenados da Terra, militante da libertação argelina.',
+  },
+  {
+    slug: 'emiliano-zapata',
+    title: 'Emiliano Zapata',
+    summary:
+      'Líder camponês da Revolução Mexicana, comandante do Exército Libertador do Sul e autor do Plano de Ayala de 1911.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

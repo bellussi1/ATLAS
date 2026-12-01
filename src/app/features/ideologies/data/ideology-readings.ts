@@ -6119,6 +6119,230 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'rui-barbosa',
+    label: 'Rui Barbosa',
+    metaDescription:
+      'Rui Barbosa: abolicionismo, Constituição de 1891, Encilhamento, Conferência de Haia de 1907 e Campanha Civilista na Primeira República.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-republica',
+        relation: 'contexto',
+        lead: true,
+        question: 'Em que sistema político atuou o civilismo de Rui Barbosa?',
+        reason: 'Situa a Campanha Civilista e a Constituição de 1891 na Primeira República.',
+      },
+      {
+        slug: 'floriano-peixoto',
+        relation: 'contraste',
+        question: 'Por que Rui Barbosa se opôs ao governo de Floriano Peixoto?',
+        reason: 'Contrasta o liberalismo constitucional com a centralização militar.',
+      },
+      {
+        slug: 'deodoro-da-fonseca',
+        relation: 'origem',
+        question: 'Qual foi o papel de Rui Barbosa no Governo Provisório de 1889?',
+        reason: 'Conecta o ministro da Fazenda ao primeiro presidente da República.',
+      },
+    ],
+  },
+  {
+    slug: 'floriano-peixoto',
+    label: 'Floriano Peixoto',
+    metaDescription:
+      'Floriano Peixoto: o Marechal de Ferro, consolidação da República, Revolta da Armada e Revolução Federalista.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'deodoro-da-fonseca',
+        relation: 'origem',
+        lead: true,
+        question: 'Como Floriano assumiu a Presidência após a renúncia de Deodoro?',
+        reason: 'Explica a transição na República da Espada.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'contexto',
+        question: 'Como a vitória florianista abriu caminho para a política dos governadores?',
+        reason: 'Situa o mandato de 1891–1894 na consolidação republicana.',
+      },
+      {
+        slug: 'rui-barbosa',
+        relation: 'contraste',
+        question: 'Quais foram as críticas constitucionais ao governo de Floriano?',
+        reason: 'Contrasta o estado de sítio com a defesa do habeas corpus.',
+      },
+    ],
+  },
+  {
+    slug: 'leonel-brizola',
+    label: 'Leonel Brizola',
+    metaDescription:
+      'Leonel Brizola: trabalhismo, Campanha da Legalidade de 1961, exílio, fundação do PDT e os CIEPs no Rio de Janeiro.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'trabalhismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Brizola manteve o trabalhismo vivo após 1964?',
+        reason: 'Liga o PDT e a Campanha da Legalidade à tradição trabalhista.',
+      },
+      {
+        slug: 'joao-goulart',
+        relation: 'aprofundamento',
+        question: 'Qual foi a relação política entre Brizola e João Goulart?',
+        reason: 'Aprofunda a crise de 1961 e as reformas de base.',
+      },
+      {
+        slug: 'darcy-ribeiro',
+        relation: 'continuidade',
+        question: 'Como Brizola e Darcy Ribeiro conceberam os CIEPs?',
+        reason: 'Conecta o projeto educacional de tempo integral no Rio de Janeiro.',
+      },
+    ],
+  },
+  {
+    slug: 'darcy-ribeiro',
+    label: 'Darcy Ribeiro',
+    metaDescription:
+      'Darcy Ribeiro: antropologia, fundação da UnB, exílio, CIEPs, LDB de 1996 e O Povo Brasileiro.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'leonel-brizola',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a parceria com Brizola resultou nos CIEPs?',
+        reason: 'Conecta a política educacional à gestão no Rio de Janeiro.',
+      },
+      {
+        slug: 'joao-goulart',
+        relation: 'contexto',
+        question: 'Qual foi o papel de Darcy Ribeiro no governo João Goulart?',
+        reason: 'Situa sua passagem pelo Ministério da Educação e pela Casa Civil.',
+      },
+      {
+        slug: 'golpe-de-1964',
+        relation: 'ruptura',
+        question: 'Como o golpe de 1964 interrompeu o projeto original da UnB?',
+        reason: 'Mostra o impacto da cassação e do exílio latino-americano.',
+      },
+    ],
+  },
+  {
+    slug: 'john-maynard-keynes',
+    label: 'John Maynard Keynes',
+    metaDescription:
+      'John Maynard Keynes: A Teoria Geral, demanda agregada, política anticíclica e Conferência de Bretton Woods.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escola-keynesiana',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como as ideias de Keynes se desdobraram na escola keynesiana?',
+        reason: 'Aprofunda a teoria macroeconômica e suas correntes.',
+      },
+      {
+        slug: 'bretton-woods',
+        relation: 'contexto',
+        question: 'O que Keynes propôs na Conferência de Bretton Woods?',
+        reason: 'Situa o debate sobre o sistema monetário do pós-guerra.',
+      },
+      {
+        slug: 'milton-friedman',
+        relation: 'contraste',
+        question: 'Por que o monetarismo contestou o consenso keynesiano nos anos 1970?',
+        reason: 'Contrasta intervenção fiscal e controle monetário.',
+      },
+    ],
+  },
+  {
+    slug: 'hannah-arendt',
+    label: 'Hannah Arendt',
+    metaDescription:
+      'Hannah Arendt: As Origens do Totalitarismo, A Condição Humana, espaço público e banalidade do mal.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'contexto',
+        lead: true,
+        question: 'Como a perseguição nazista moldou a análise de Arendt sobre o totalitarismo?',
+        reason: 'Situa a experiência do refúgio e o estudo do regime nazista.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        question: 'Por que Arendt comparou nazismo e stalinismo como regimes totalitários?',
+        reason: 'Examina o conceito de totalitarismo em sua obra de 1951.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'O que significa o direito a ter direitos na teoria arendtiana?',
+        reason: 'Aprofunda a crítica aos limites dos direitos sem cidadania.',
+      },
+    ],
+  },
+  {
+    slug: 'frantz-fanon',
+    label: 'Frantz Fanon',
+    metaDescription:
+      'Frantz Fanon: Pele Negra, Máscaras Brancas, Os Condenados da Terra, psiquiatria e descolonização na Argélia.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como Fanon analisou as contradições da descolonização?',
+        reason: 'Aprofunda o papel da cultura, da classe e do Estado pós-colonial.',
+      },
+      {
+        slug: 'pan-africanismo',
+        relation: 'continuidade',
+        question: 'Qual foi o diálogo de Fanon com os movimentos pan-africanos?',
+        reason: 'Conecta sua atuação diplomática em Gana às lutas africanas.',
+      },
+      {
+        slug: 'abdias-do-nascimento',
+        relation: 'continuidade',
+        question: 'Como a crítica ao racismo estrutural aproxima Fanon e Abdias do Nascimento?',
+        reason: 'Liga a diáspora africana no Caribe ao pensamento negro brasileiro.',
+      },
+    ],
+  },
+  {
+    slug: 'emiliano-zapata',
+    label: 'Emiliano Zapata',
+    metaDescription:
+      'Emiliano Zapata: Revolução Mexicana, Plano de Ayala de 1911, Exército Libertador do Sul e reforma agrária.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'movimento-zapatista',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o legado de 1911 inspirou o EZLN em Chiapas em 1994?',
+        reason: 'Conecta o zapatismo histórico ao movimento contemporâneo.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'contexto',
+        question: 'Qual foi o lugar da questão agrária na Revolução Mexicana?',
+        reason: 'Situa o Exército Libertador do Sul no ciclo revolucionário.',
+      },
+      {
+        slug: 'colonizacao-espanhola-da-america',
+        relation: 'origem',
+        question: 'Como a disputa pelas terras comunais remonta ao período colonial?',
+        reason: 'Explica as raízes históricas da expropriação camponesa e indígena.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

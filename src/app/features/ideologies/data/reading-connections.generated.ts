@@ -496,12 +496,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'A leitura de Congresso Nacional do Brasil trata de Carlos Lacerda no capítulo “Pensadores e obras”.',
     },
     {
-      slug: 'deodoro-da-fonseca',
+      slug: 'fernando-collor',
       relation: 'aprofundamento',
       question:
-        'Que contexto Deodoro da Fonseca acrescenta ao que se leu em Congresso Nacional do Brasil?',
+        'Que contexto Fernando Collor acrescenta ao que se leu em Congresso Nacional do Brasil?',
       reason:
-        'A leitura de Congresso Nacional do Brasil trata de Deodoro da Fonseca no capítulo “História e épocas”.',
+        'A leitura de Congresso Nacional do Brasil trata de Fernando Collor no capítulo “História e épocas”.',
     },
   ],
   'constituicao-brasileira-de-1988': [
@@ -788,17 +788,17 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
   ],
   'ditadura-militar-brasileira': [
     {
-      slug: 'joao-goulart',
-      relation: 'divergencia',
-      question: 'Em que ponto João Goulart e Ditadura militar brasileira se separam?',
-      reason: 'No acervo, Ditadura militar brasileira depôs João Goulart.',
-    },
-    {
       slug: 'juscelino-kubitschek',
       relation: 'divergencia',
       question: 'Em que ponto Juscelino Kubitschek e Ditadura militar brasileira se separam?',
       reason:
         'No acervo, Juscelino Kubitschek sofreu perseguição e teve morte apurada sob a Ditadura militar brasileira.',
+    },
+    {
+      slug: 'joao-goulart',
+      relation: 'divergencia',
+      question: 'Em que ponto João Goulart e Ditadura militar brasileira se separam?',
+      reason: 'No acervo, Ditadura militar brasileira depôs João Goulart.',
     },
     {
       slug: 'lei-da-anistia',
@@ -1278,11 +1278,11 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'No acervo, Globalização acelerou a formação de mercados comuns e blocos regionais como a União Europeia.',
     },
     {
-      slug: 'movimento-zapatista',
+      slug: 'milton-friedman',
       relation: 'aprofundamento',
-      question: 'Que contexto Movimento zapatista acrescenta ao que se leu em Globalização?',
+      question: 'Que contexto Milton Friedman acrescenta ao que se leu em Globalização?',
       reason:
-        'A leitura de Movimento zapatista retoma Globalização no capítulo “Conceitos e palavras-chave”.',
+        'A leitura de Globalização trata de Milton Friedman no capítulo “Intérpretes econômicos e formuladores”.',
     },
   ],
   'golpe-de-1964': [
@@ -1571,11 +1571,12 @@ export const DERIVED_READING_CONNECTIONS: Readonly<
         'No acervo, Império do Brasil conteve aspirações provinciais descentralizadoras ao rejeitar o Federalismo.',
     },
     {
-      slug: 'deodoro-da-fonseca',
+      slug: 'congresso-nacional-do-brasil',
       relation: 'aprofundamento',
-      question: 'Que contexto Deodoro da Fonseca acrescenta ao que se leu em Império do Brasil?',
+      question:
+        'Que contexto Congresso Nacional do Brasil acrescenta ao que se leu em Império do Brasil?',
       reason:
-        'A leitura de Deodoro da Fonseca retoma Império do Brasil no capítulo “História e épocas”.',
+        'A leitura de Congresso Nacional do Brasil retoma Império do Brasil no capítulo “Origens e formação”.',
     },
   ],
   'imperio-otomano': [
