@@ -23,6 +23,33 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.25.2',
+    date: '01/12/2026',
+    isoDate: '2026-12-01',
+    title: 'Padronização de banners em leituras e acervo e breadcrumb em como usar',
+    summary:
+      'As páginas de leituras e acervo passam a compartilhar o mesmo banner editorial de como usar e itinerários, com tipografia, bordas, sombra e mosaico unificados. A página como usar também ganha breadcrumb para navegação direta.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.25.2',
+    sections: [
+      {
+        title: 'Navegação e identidade visual',
+        items: [
+          {
+            scope: 'Leituras e Acervo',
+            text: 'Padronização do banner de abertura com a mesma família tipográfica, tamanho de título, bordas, sombra e mosaico geométrico de como usar e itinerários.',
+            route: '/leituras',
+          },
+          {
+            scope: 'Como usar',
+            text: 'Inclusão de breadcrumb na rota para manter a navegação consistente com o restante do aplicativo.',
+            route: '/como-usar',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.25.1',
     date: '01/12/2026',
     isoDate: '2026-12-01',
