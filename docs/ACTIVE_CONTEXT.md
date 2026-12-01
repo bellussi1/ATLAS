@@ -7,11 +7,10 @@ Estado atual (≤ 3 KB). [Histórico](archive/2026-11/active-context-history.md)
 
 ## Estado
 
-- **Branch:** `develop` sincronizada com `origin/develop` em `e1bd48de` (após Ondas 50–52, enriquecimento de 24 arquivos `content/graph/` e fechamento de `#10`, `#31`, `#33`).
-- **Acervo atual em `develop`:** 235 leituras (234 listadas; 32 das Ondas 49–52 auditadas com 0 desvios) e 143 itinerários com leituras (25 novos auditados com 0 desvios).
-- **Issues fechadas:** `#10`, `#31` e `#33`.
-- **CI e Release:** não foi gerado run de CI para os pushes diretos em `develop`; `content:publish` e release em `master` não foram executados.
-- **Verificações locais:** `content:build`, `content:links`, `lint:architecture` (6/6), `format:check` e `test:content` (304/304) passaram. `typecheck` reportou valores de `relation` fora de `ReadingRelation` em `ideology-readings.ts` (linhas 6131–6786). `ng lint` / `ng test` exigem Node ≥ 24.15 (24.21.0 está no nvm, sombreado por `C:\Program Files\nodejs\node.exe` v24.13.0).
+- **Branch:** `develop` sincronizada com `origin/develop` em `5a035425` (após Ondas 50–52, enriquecimento profundo do grafo com grau mínimo 6 em todos os 1.510 nós, e fechamento de `#10`, `#31`, `#33`).
+- **Acervo e grafo em `develop`:** 235 leituras (234 listadas; 202 com conexões derivadas), 143 itinerários com leituras, e todos os 1.510 nós do grafo com ≥ 6 conexões (média 8,46).
+- **CI e Release (`v0.25.0`):** `content:publish` concluído (`content/content-pointer.json` em `92c2c256...`); PR `#166` (`develop` → `master`) aberto com `quality`, `build`, `unit-tests`, `e2e (2/6, 3/6, 5/6, 6/6)` passando e `e2e (4/6)` falho (não mergeado).
+- **Verificações locais:** `content:build`, `content:links`, `typecheck`, `lint:architecture` (6/6), `format:check` e `test:content` (304/304) passaram. `ng lint` / `ng test` exigem Node ≥ 24.15 (24.21.0 está no nvm, sombreado por `C:\Program Files\nodejs\node.exe` v24.13.0).
 
 ## Pendências
 
