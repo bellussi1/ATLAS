@@ -1,5 +1,5 @@
-import { DOCUMENT, PlatformLocation } from '@angular/common';
-import { Component, DestroyRef, inject, signal } from '@angular/core';
+import { DOCUMENT, isPlatformBrowser, PlatformLocation } from '@angular/common';
+import { Component, DestroyRef, inject, PLATFORM_ID, signal } from '@angular/core';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { Meta, Title } from '@angular/platform-browser';
 import {
@@ -26,6 +26,15 @@ import {
 } from './navigation-failure/navigation-failure.component';
 
 const fullscreenPath = /^\/(grafos|grafo|rede|mapa|mapa-mundi)(?:\/|$)/;
+const readingRoutePattern = /^\/(leituras|ideologias)\/[^/?#]+/;
+const LAST_READING_STORAGE_KEY = 'atlas.lastReading';
+
+export interface LastReadingState {
+  path: string;
+  title: string;
+  progress: number;
+  updatedAt: number;
+}
 
 /** Keys that navigate or activate with the keyboard, as opposed to closing or typing. */
 const NAVIGATION_KEYS = new Set([
@@ -63,6 +72,8 @@ const NAVIGATION_KEYS = new Set([
 })
 export class AppComponent {
   private readonly document = inject(DOCUMENT);
+  private readonly platformId = inject(PLATFORM_ID);
+  private readonly isBrowser = isPlatformBrowser(this.platformId);
   private readonly title = inject(Title);
   private readonly meta = inject(Meta);
   private readonly router = inject(Router);
@@ -84,6 +95,10 @@ export class AppComponent {
     fullscreenPath.test(inject(PlatformLocation).pathname),
   );
   readonly pageTitle = signal(this.i18n.t('shell.meta.defaultTitle'));
+  readonly isReadingRoute = signal(false);
+  readonly readingProgress = signal(0);
+  readonly lastReading = signal<LastReadingState | null>(this.readLastReading());
+  readonly activePath = signal('/');
 
   constructor() {
     inject(AnalyticsService).start();
@@ -126,8 +141,16 @@ export class AppComponent {
       // Moving to another page hands focus to its content; query and fragment changes keep it.
       if (this.currentPath !== null && path !== this.currentPath) this.focusMainContent();
       this.currentPath = path;
+      this.activePath.set(path);
       this.updatePageMetadata();
+      this.syncReadingTracking(path);
     });
+    if (this.isBrowser) {
+      const win = this.document.defaultView;
+      const onScroll = () => this.updateReadingProgress();
+      win?.addEventListener('scroll', onScroll, { passive: true });
+      this.destroyRef.onDestroy(() => win?.removeEventListener('scroll', onScroll));
+    }
   }
 
   retryNavigation(): void {
@@ -280,5 +303,65 @@ export class AppComponent {
       route = route.firstChild!;
     }
     return undefined;
+  }
+
+  private readLastReading(): LastReadingState | null {
+    if (!this.isBrowser) return null;
+    try {
+      const raw = this.document.defaultView?.localStorage.getItem(LAST_READING_STORAGE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw) as Partial<LastReadingState>;
+      if (
+        typeof parsed.path === 'string' &&
+        typeof parsed.title === 'string' &&
+        readingRoutePattern.test(parsed.path)
+      ) {
+        return {
+          path: parsed.path,
+          title: parsed.title,
+          progress: typeof parsed.progress === 'number' ? parsed.progress : 0,
+          updatedAt: typeof parsed.updatedAt === 'number' ? parsed.updatedAt : Date.now(),
+        };
+      }
+    } catch {
+      return null;
+    }
+    return null;
+  }
+
+  private syncReadingTracking(path: string): void {
+    const isReading = readingRoutePattern.test(path);
+    this.isReadingRoute.set(isReading);
+    if (!isReading) {
+      this.readingProgress.set(0);
+      return;
+    }
+    this.updateReadingProgress(path);
+  }
+
+  private updateReadingProgress(explicitPath?: string): void {
+    if (!this.isBrowser || !this.isReadingRoute()) return;
+    const win = this.document.defaultView;
+    const docEl = this.document.documentElement;
+    if (!win || !docEl) return;
+    const scrollable = Math.max(1, docEl.scrollHeight - win.innerHeight);
+    const pct = Math.min(100, Math.max(0, Math.round((win.scrollY / scrollable) * 100)));
+    this.readingProgress.set(pct);
+
+    const path = explicitPath ?? this.activePath();
+    if (!readingRoutePattern.test(path)) return;
+    const rawTitle = this.pageTitle().split('·')[0]?.trim() || this.pageTitle();
+    const state: LastReadingState = {
+      path,
+      title: rawTitle,
+      progress: pct,
+      updatedAt: Date.now(),
+    };
+    this.lastReading.set(state);
+    try {
+      win.localStorage.setItem(LAST_READING_STORAGE_KEY, JSON.stringify(state));
+    } catch {
+      // Ignore storage quota or private mode errors.
+    }
   }
 }

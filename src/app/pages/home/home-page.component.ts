@@ -1,4 +1,4 @@
-import { DOCUMENT } from '@angular/common';
+import { DOCUMENT, isPlatformBrowser } from '@angular/common';
 import {
   afterNextRender,
   Component,
@@ -6,6 +6,7 @@ import {
   DestroyRef,
   ElementRef,
   inject,
+  PLATFORM_ID,
   signal,
 } from '@angular/core';
 import { RouterLink } from '@angular/router';
@@ -15,6 +16,7 @@ import { WORLD_MAP_ERA_PRESETS } from '@core/content/queries/world-map-eras';
 import { TranslatePipe } from '@core/i18n/translate.pipe';
 import type { UiTranslationKey } from '@core/i18n/ui-catalogue';
 import { readingPath } from '@core/routing/reading-routes';
+import type { LastReadingState } from '@layouts/app-shell/app-shell.component';
 import popularity from '@metrics/popularity.json';
 import { AtlasRevealDirective } from '@shared/directives/reveal/reveal.directive';
 import { AtlasChevronComponent } from '@shared/ui/chevron/chevron.component';
@@ -128,7 +130,9 @@ const catalogueStamps: Record<string, StampTone> = {
 })
 export class HomePage {
   private readonly document = inject(DOCUMENT);
+  private readonly isBrowser = isPlatformBrowser(inject(PLATFORM_ID));
   private readonly host = inject<ElementRef<HTMLElement>>(ElementRef);
+  readonly lastReading = signal<LastReadingState | null>(this.readLastReading());
   private readonly destroyRef = inject(DestroyRef);
   /** The poster keeps the base colour; each later section tints the page, as in the readings. */
   readonly tone = signal(0);
@@ -231,5 +235,25 @@ export class HomePage {
   /** Stamp paper per catalogue, matching the record card families. */
   doorTone(path: string): StampTone {
     return catalogueStamps[path] ?? 'cal';
+  }
+
+  private readLastReading(): LastReadingState | null {
+    if (!this.isBrowser) return null;
+    try {
+      const raw = this.document.defaultView?.localStorage.getItem('atlas.lastReading');
+      if (!raw) return null;
+      const parsed = JSON.parse(raw) as Partial<LastReadingState>;
+      if (typeof parsed.path === 'string' && typeof parsed.title === 'string') {
+        return {
+          path: parsed.path,
+          title: parsed.title,
+          progress: typeof parsed.progress === 'number' ? parsed.progress : 0,
+          updatedAt: typeof parsed.updatedAt === 'number' ? parsed.updatedAt : Date.now(),
+        };
+      }
+    } catch {
+      return null;
+    }
+    return null;
   }
 }
