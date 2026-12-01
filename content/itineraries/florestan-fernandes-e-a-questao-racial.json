@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-florestan-fernandes-e-a-questao-racial",
+  "slug": "florestan-fernandes-e-a-questao-racial",
+  "kind": "conceitual",
+  "title": "Florestan Fernandes e a questão racial",
+  "question": "Como a sociologia crítica de Florestan Fernandes desmontou o mito da democracia racial no Brasil?",
+  "deck": "Da abolição inconclusa a Florestan Fernandes, a Abdias do Nascimento e à Constituinte de 1987, quatro paradas ligam pesquisa e luta antirracista.",
+  "summary": "O percurso parte da transição escravista, examina a obra de Florestan Fernandes, dialoga com o quilombismo de Abdias do Nascimento e chega à Constituinte de 1987–1988.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Escravidão e Abolição, Florestan Fernandes, Abdias do Nascimento e Constituinte de 1987. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-escravidao",
+      "title": "Escravidão e Abolição",
+      "reason": "Situa a abolição sem políticas de integração social e econômica.",
+      "question": "Que herança a escravidão deixou para a sociedade brasileira pós-1888?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escravidao-e-abolicao"
+      },
+      "justification": "Abre pelo processo histórico analisado por Florestan.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-florestan",
+      "title": "Florestan Fernandes",
+      "reason": "Apresenta a crítica ao mito da democracia racial e à autocracia burguesa.",
+      "question": "Como Florestan explicou a marginalização do negro na sociedade de classes?",
+      "destination": {
+        "type": "leitura",
+        "slug": "florestan-fernandes"
+      },
+      "justification": "Centraliza o fundador da sociologia crítica brasileira.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-abdias",
+      "title": "Abdias do Nascimento",
+      "reason": "Conecta a pesquisa acadêmica à militância negra e ao Teatro Experimental do Negro.",
+      "question": "Como Abdias do Nascimento articulou cultura, política e denúncia do racismo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "abdias-do-nascimento"
+      },
+      "justification": "Amplia o diálogo com o pensamento negro brasileiro.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-constituinte",
+      "title": "Constituinte de 1987",
+      "reason": "Acompanha a atuação de Florestan na defesa da escola pública e dos direitos sociais.",
+      "question": "Quais avanços educacionais e antirracistas entraram na Constituição de 1988?",
+      "destination": {
+        "type": "leitura",
+        "slug": "constituinte-de-1987"
+      },
+      "justification": "Fecha com a institucionalização democrática.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-paulo-freire-e-a-educacao-como-liberdade",
+  "slug": "paulo-freire-e-a-educacao-como-liberdade",
+  "kind": "conceitual",
+  "title": "Paulo Freire e a educação como liberdade",
+  "question": "Por que a pedagogia crítica de Paulo Freire transformou a educação em prática política de emancipação?",
+  "deck": "De Paulo Freire ao golpe de 1964, a Darcy Ribeiro e a Frantz Fanon, quatro paradas ligam alfabetização, democracia e descolonização.",
+  "summary": "O percurso apresenta a pedagogia do oprimido de Paulo Freire, acompanha a interrupção de seu projeto pelo golpe de 1964, dialoga com Darcy Ribeiro e conecta educação e descolonização em Frantz Fanon.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Paulo Freire, Golpe de 1964, Darcy Ribeiro e Frantz Fanon. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-paulo-freire",
+      "title": "Paulo Freire",
+      "reason": "Apresenta a crítica à educação bancária e o método de palavras geradoras.",
+      "question": "O que significa ler o mundo antes de ler a palavra?",
+      "destination": {
+        "type": "leitura",
+        "slug": "paulo-freire"
+      },
+      "justification": "Abre pela formulação pedagógica central.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-golpe-1964",
+      "title": "Golpe de 1964",
+      "reason": "Explica a prisão e o exílio de Freire após o fim do Plano Nacional de Alfabetização.",
+      "question": "Por que o regime militar considerou a alfabetização crítica subversiva?",
+      "destination": {
+        "type": "leitura",
+        "slug": "golpe-de-1964"
+      },
+      "justification": "Situa a ruptura política que levou Freire ao exílio.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-darcy-ribeiro",
+      "title": "Darcy Ribeiro",
+      "reason": "Aproxima a pedagogia dialógica dos projetos de escola pública integral.",
+      "question": "Como Freire e Darcy Ribeiro pensaram a democratização do ensino no Brasil?",
+      "destination": {
+        "type": "leitura",
+        "slug": "darcy-ribeiro"
+      },
+      "justification": "Conecta dois grandes projetos educacionais brasileiros.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-fanon",
+      "title": "Frantz Fanon",
+      "reason": "Mostra a influência da crítica anticolonial na escrita de Pedagogia do Oprimido.",
+      "question": "Como a descolonização dialoga com a pedagogia da libertação?",
+      "destination": {
+        "type": "verbete",
+        "slug": "frantz-fanon"
+      },
+      "justification": "Fecha com a dimensão internacional e anticolonial.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

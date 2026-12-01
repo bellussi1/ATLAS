@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-dom-pedro-ii-e-o-segundo-reinado",
+  "slug": "dom-pedro-ii-e-o-segundo-reinado",
+  "kind": "historico",
+  "title": "Dom Pedro II e o Segundo Reinado",
+  "question": "Como Dom Pedro II manteve a estabilidade do Império por quase cinquenta anos até a crise republicana de 1889?",
+  "deck": "Do Império do Brasil a Dom Pedro II, à Guerra do Paraguai e à abolição, quatro paradas explicam o apogeu e a queda da monarquia.",
+  "summary": "O percurso parte da estrutura institucional do Império do Brasil, acompanha o reinado de Dom Pedro II, examina o impacto da Guerra do Paraguai e chega à abolição tardia em 1888.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Império do Brasil, Dom Pedro II, Guerra do Paraguai e Escravidão e Abolição. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-imperio",
+      "title": "Império do Brasil",
+      "reason": "Apresenta a Constituição de 1824, o Poder Moderador e a unidade territorial.",
+      "question": "Como o Estado imperial se organizou após a independência?",
+      "destination": {
+        "type": "verbete",
+        "slug": "imperio-do-brasil"
+      },
+      "justification": "Abre pela moldura institucional da monarquia.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-dom-pedro-ii",
+      "title": "Dom Pedro II",
+      "reason": "Examina o parlamentarismo às avessas e a alternância entre conservadores e liberais.",
+      "question": "Como o imperador equilibrava os partidos sob o Poder Moderador?",
+      "destination": {
+        "type": "leitura",
+        "slug": "dom-pedro-ii"
+      },
+      "justification": "Centraliza o protagonista político do Segundo Reinado.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-guerra-paraguai",
+      "title": "Guerra do Paraguai",
+      "reason": "Mostra o conflito que fortaleceu politicamente o Exército e desgastou o trono.",
+      "question": "Por que a Guerra do Paraguai alterou a correlação de forças no Império?",
+      "destination": {
+        "type": "verbete",
+        "slug": "guerra-do-paraguai"
+      },
+      "justification": "Explica o ponto de inflexão militar e fiscal do regime.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-abolicao",
+      "title": "Escravidão e Abolição",
+      "reason": "Acompanha a resistência ao fim do trabalho escravo até a Lei Áurea de 1888.",
+      "question": "Por que a abolição acelerou a ruptura entre a elite agrária e a monarquia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "escravidao-e-abolicao"
+      },
+      "justification": "Fecha com a crise final do Segundo Reinado.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

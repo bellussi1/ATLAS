@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-milton-santos-territorio-e-globalizacao",
+  "slug": "milton-santos-territorio-e-globalizacao",
+  "kind": "conceitual",
+  "title": "Milton Santos: território e globalização",
+  "question": "Como a geografia crítica de Milton Santos interpretou o espaço, as cidades e a globalização?",
+  "deck": "Da globalização a Milton Santos, a Celso Furtado e à tecnologia e poder, quatro paradas mostram como o poder se inscreve no território.",
+  "summary": "O percurso parte do fenômeno da globalização, apresenta a teoria do espaço de Milton Santos, dialoga com Celso Furtado sobre subdesenvolvimento e examina o meio técnico-científico-informacional.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Globalização, Milton Santos, Celso Furtado e Tecnologia e Poder. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-globalizacao",
+      "title": "Globalização",
+      "reason": "Situa a integração financeira e produtiva que redefiniu fronteiras e economias.",
+      "question": "Quais forças impulsionaram a globalização contemporânea?",
+      "destination": {
+        "type": "verbete",
+        "slug": "globalizacao"
+      },
+      "justification": "Abre pelo contexto global criticado por Milton Santos.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-milton-santos",
+      "title": "Milton Santos",
+      "reason": "Examina o espaço como sistema de objetos e ações e a ideia de outra globalização.",
+      "question": "Por que Milton Santos falava em globalização como fábula e perversidade?",
+      "destination": {
+        "type": "leitura",
+        "slug": "milton-santos"
+      },
+      "justification": "Centraliza o principal geógrafo crítico brasileiro.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-celso-furtado",
+      "title": "Celso Furtado",
+      "reason": "Relaciona desigualdade territorial e subdesenvolvimento estrutural.",
+      "question": "Como território e economia política se encontram em Santos e Furtado?",
+      "destination": {
+        "type": "leitura",
+        "slug": "celso-furtado"
+      },
+      "justification": "Conecta geografia crítica e estruturalismo econômico.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-tecnologia",
+      "title": "Tecnologia e Poder",
+      "reason": "Analisa o papel da informação e das redes no meio técnico-científico-informacional.",
+      "question": "Quem controla as infraestruturas digitais e informacionais no século XXI?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tecnologia-e-poder"
+      },
+      "justification": "Fecha com a dimensão tecnológica do território.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

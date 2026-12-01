@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-lenin-e-gorbachev-da-revolucao-ao-fim-da-urss",
+  "slug": "lenin-e-gorbachev-da-revolucao-ao-fim-da-urss",
+  "kind": "historico",
+  "title": "Lenin e Gorbachev: da revolução ao fim da URSS",
+  "question": "Como a trajetória soviética foi da tomada do poder por Lenin em 1917 à dissolução conduzida na era Gorbachev?",
+  "deck": "Da Revolução Russa a Vladimir Lenin, a Mikhail Gorbachev e à dissolução da URSS, quatro paradas percorrem o arco completo do Estado soviético.",
+  "summary": "O percurso parte da Revolução Russa de 1917, examina a fundação do Estado soviético por Vladimir Lenin, salta para as reformas da perestroika e glasnost com Mikhail Gorbachev e fecha na dissolução da União Soviética em 1991.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Revolução Russa, Vladimir Lenin, Mikhail Gorbachev e Dissolução da União Soviética. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-urss",
+      "title": "União Soviética",
+      "reason": "Situa a formação do Estado soviético após a Revolução de 1917.",
+      "question": "Como a União Soviética se estruturou após a Guerra Civil Russa?",
+      "destination": {
+        "type": "verbete",
+        "slug": "uniao-sovietica"
+      },
+      "justification": "Abre pelo Estado que Lenin fundou e Gorbachev reformou.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-lenin",
+      "title": "Vladimir Lenin",
+      "reason": "Examina o partido bolchevique, a Guerra Civil e a NEP na fundação da URSS.",
+      "question": "Como Lenin estruturou o primeiro Estado socialista?",
+      "destination": {
+        "type": "leitura",
+        "slug": "vladimir-lenin"
+      },
+      "justification": "Apresenta o arquiteto político da União Soviética.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-gorbachev",
+      "title": "Mikhail Gorbachev",
+      "reason": "Acompanha a perestroika, a glasnost e o fim da Guerra Fria.",
+      "question": "Por que as reformas de Gorbachev fugiram ao controle do PCUS?",
+      "destination": {
+        "type": "leitura",
+        "slug": "mikhail-gorbachev"
+      },
+      "justification": "Mostra a tentativa tardia de reformar o sistema.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-dissolucao-urss",
+      "title": "Dissolução da União Soviética",
+      "reason": "Fecha com o golpe fracassado de agosto de 1991 e o fim formal da URSS.",
+      "question": "Quais foram as consequências geopolíticas do fim da União Soviética?",
+      "destination": {
+        "type": "leitura",
+        "slug": "dissolucao-da-uniao-sovietica"
+      },
+      "justification": "Encerra o arco histórico de 1917 a 1991.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-rousseau-e-montesquieu-luzes-e-constituicao",
+  "slug": "rousseau-e-montesquieu-luzes-e-constituicao",
+  "kind": "conceitual",
+  "title": "Rousseau e Montesquieu: Luzes e constituição",
+  "question": "Como Montesquieu e Rousseau formularam os pilares da separação dos poderes e da soberania popular?",
+  "deck": "Do Iluminismo a Montesquieu, a Rousseau e à Revolução Francesa, quatro paradas mostram as bases do constitucionalismo e da democracia.",
+  "summary": "O percurso parte do Iluminismo, examina a tripartição dos poderes em Montesquieu, contrapõe a soberania popular de Jean-Jacques Rousseau e chega ao impacto de ambos na Revolução Francesa.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Iluminismo, Montesquieu, Jean-Jacques Rousseau e Revolução Francesa. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-iluminismo",
+      "title": "Iluminismo",
+      "reason": "Apresenta a crítica racionalista ao absolutismo e ao direito divino dos reis.",
+      "question": "Por que o século XVIII questionou a legitimidade das monarquias absolutas?",
+      "destination": {
+        "type": "verbete",
+        "slug": "iluminismo"
+      },
+      "justification": "Abre pelo movimento intelectual comum aos dois autores.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-montesquieu",
+      "title": "Montesquieu",
+      "reason": "Examina a teoria da separação dos poderes em O Espírito das Leis.",
+      "question": "Por que Montesquieu defendia que só o poder freia o poder?",
+      "destination": {
+        "type": "leitura",
+        "slug": "montesquieu"
+      },
+      "justification": "Apresenta a arquitetura institucional do governo limitado.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-rousseau",
+      "title": "Jean-Jacques Rousseau",
+      "reason": "Analisa o contrato social, a vontade geral e a soberania popular.",
+      "question": "Como Rousseau conciliava obediência à lei e liberdade cidadã?",
+      "destination": {
+        "type": "leitura",
+        "slug": "jean-jacques-rousseau"
+      },
+      "justification": "Contrasta o radicalismo democrático com o equilíbrio institucional.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-rev-francesa",
+      "title": "Revolução Francesa",
+      "reason": "Mostra como as duas tradições disputaram os rumos da República a partir de 1789.",
+      "question": "Como as ideias de Montesquieu e Rousseau se chocaram na Revolução Francesa?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-francesa"
+      },
+      "justification": "Fecha com o teste histórico das teorias iluministas.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}
