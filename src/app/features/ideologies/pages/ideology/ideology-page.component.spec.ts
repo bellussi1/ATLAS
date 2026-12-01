@@ -14,7 +14,7 @@ import socialDemocraciaGraph from '../../../../../../content/graph/social-democr
 import socialDemocraciaPage from '../../../../../../content/ideologies/social-democracia/page.json';
 import { IdeologyPageComponent } from './ideology-page.component';
 
-describe('Ideology reading states', () => {
+describe('Ideology reading states', async () => {
   afterEach(() => {
     localStorage.removeItem('atlas.study.v1.social-democracia');
   });
@@ -39,6 +39,7 @@ describe('Ideology reading states', () => {
         },
       ],
     });
+    await TestBed.compileComponents();
     const fixture = TestBed.createComponent(IdeologyPageComponent);
     fixture.detectChanges();
     const root = fixture.nativeElement as HTMLElement;
@@ -53,7 +54,7 @@ describe('Ideology reading states', () => {
     expect(root.querySelector('a[href="/"]')).not.toBeNull();
   });
 
-  it('explains when epochs lack structured dates instead of rendering an empty chart', () => {
+  it('explains when epochs lack structured dates instead of rendering an empty chart', async () => {
     const parsed = validateIdeologyDossier(
       socialDemocraciaPage,
       socialDemocraciaGraph,
@@ -78,6 +79,7 @@ describe('Ideology reading states', () => {
         },
       ],
     });
+    await TestBed.compileComponents();
     const fixture = TestBed.createComponent(IdeologyPageComponent);
     fixture.detectChanges();
     const root = fixture.nativeElement as HTMLElement;
@@ -87,7 +89,7 @@ describe('Ideology reading states', () => {
     expect(root.querySelector('#epocas .era-chart')).toBeNull();
   });
 
-  it('merges consecutive entity and exploration blocks in a chapter into a single entity-gallery without duplicates', () => {
+  it('merges consecutive entity and exploration blocks in a chapter into a single entity-gallery without duplicates', async () => {
     const parsed = validateIdeologyDossier(
       socialDemocraciaPage,
       socialDemocraciaGraph,
@@ -140,6 +142,7 @@ describe('Ideology reading states', () => {
         },
       ],
     });
+    await TestBed.compileComponents();
     const fixture = TestBed.createComponent(IdeologyPageComponent);
     fixture.detectChanges();
     const root = fixture.nativeElement as HTMLElement;
