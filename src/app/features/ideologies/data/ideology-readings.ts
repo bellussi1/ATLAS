@@ -6128,7 +6128,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'primeira-republica',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         lead: true,
         question: 'Em que sistema político atuou o civilismo de Rui Barbosa?',
         reason: 'Situa a Campanha Civilista e a Constituição de 1891 na Primeira República.',
@@ -6141,7 +6141,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
       {
         slug: 'deodoro-da-fonseca',
-        relation: 'origem',
+        relation: 'continuidade',
         question: 'Qual foi o papel de Rui Barbosa no Governo Provisório de 1889?',
         reason: 'Conecta o ministro da Fazenda ao primeiro presidente da República.',
       },
@@ -6156,14 +6156,14 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'deodoro-da-fonseca',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Como Floriano assumiu a Presidência após a renúncia de Deodoro?',
         reason: 'Explica a transição na República da Espada.',
       },
       {
         slug: 'primeira-republica',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         question: 'Como a vitória florianista abriu caminho para a política dos governadores?',
         reason: 'Situa o mandato de 1891–1894 na consolidação republicana.',
       },
@@ -6219,13 +6219,13 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
       {
         slug: 'joao-goulart',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         question: 'Qual foi o papel de Darcy Ribeiro no governo João Goulart?',
         reason: 'Situa sua passagem pelo Ministério da Educação e pela Casa Civil.',
       },
       {
         slug: 'golpe-de-1964',
-        relation: 'ruptura',
+        relation: 'divergencia',
         question: 'Como o golpe de 1964 interrompeu o projeto original da UnB?',
         reason: 'Mostra o impacto da cassação e do exílio latino-americano.',
       },
@@ -6247,7 +6247,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
       {
         slug: 'bretton-woods',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         question: 'O que Keynes propôs na Conferência de Bretton Woods?',
         reason: 'Situa o debate sobre o sistema monetário do pós-guerra.',
       },
@@ -6268,7 +6268,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'nazismo',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         lead: true,
         question: 'Como a perseguição nazista moldou a análise de Arendt sobre o totalitarismo?',
         reason: 'Situa a experiência do refúgio e o estudo do regime nazista.',
@@ -6331,13 +6331,13 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
       {
         slug: 'revolucao',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         question: 'Qual foi o lugar da questão agrária na Revolução Mexicana?',
         reason: 'Situa o Exército Libertador do Sul no ciclo revolucionário.',
       },
       {
         slug: 'colonizacao-espanhola-da-america',
-        relation: 'origem',
+        relation: 'continuidade',
         question: 'Como a disputa pelas terras comunais remonta ao período colonial?',
         reason: 'Explica as raízes históricas da expropriação camponesa e indígena.',
       },
@@ -6352,14 +6352,14 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'tenentismo',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Como a rebeldia dos jovens oficiais nos anos 1920 originou a Coluna Prestes?',
         reason: 'Conecta o início da trajetória militar de Prestes ao movimento tenentista.',
       },
       {
         slug: 'partido-comunista-brasileiro',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Qual foi o papel de Prestes como secretário-geral do PCB?',
         reason: 'Explica a condução partidária do comunismo brasileiro sob sua liderança.',
       },
@@ -6380,20 +6380,20 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'escravidao-e-abolicao',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         lead: true,
         question: 'Qual foi o lugar de Joaquim Nabuco na campanha abolicionista?',
         reason: 'Conecta sua atuação parlamentar e ensaística ao fim jurídico da escravidão.',
       },
       {
         slug: 'imperio-do-brasil',
-        relation: 'origem',
+        relation: 'continuidade',
         question: 'Por que Nabuco defendia a monarquia parlamentar como via de reforma?',
         reason: 'Situa seu pensamento político nas instituições do Segundo Reinado.',
       },
       {
         slug: 'rui-barbosa',
-        relation: 'afinidade',
+        relation: 'continuidade',
         question: 'O que aproximava e distinguia Nabuco e Rui Barbosa na geração reformista?',
         reason:
           'Compara duas trajetórias liberais e abolicionistas na passagem do Império à República.',
@@ -6409,20 +6409,20 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'desenvolvimentismo',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Como Celso Furtado formulou as bases do desenvolvimentismo brasileiro?',
         reason: 'Conecta sua obra teórica e atuação na SUDENE ao projeto industrializante.',
       },
       {
         slug: 'raul-prebisch',
-        relation: 'afinidade',
+        relation: 'continuidade',
         question: 'Como o trabalho na CEPAL aproximou Furtado e Raúl Prebisch?',
         reason: 'Explica a escola estruturalista latino-americana de centro e periferia.',
       },
       {
         slug: 'joao-goulart',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         question: 'Qual foi o papel do Plano Trienal de Furtado no governo Goulart?',
         reason: 'Situa sua passagem pelo Ministério do Planejamento antes de 1964.',
       },
@@ -6437,20 +6437,20 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'diretas-ja',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         lead: true,
         question: 'Como Ulysses Guimarães liderou a campanha das Diretas Já?',
         reason: 'Conecta o ' + "'Senhor Diretas'" + ' à mobilização popular pelo voto direto.',
       },
       {
         slug: 'constituicao-brasileira-de-1988',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Qual foi o papel de Ulysses na promulgação da Constituição de 1988?',
         reason: 'Explica sua presidência na Assembleia Nacional Constituinte.',
       },
       {
         slug: 'movimento-democratico-brasileiro',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         question: 'Como o MDB funcionou como frente de oposição sob sua presidência?',
         reason: 'Situa a resistência institucional durante a ditadura militar.',
       },
@@ -6465,20 +6465,20 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'luxemburguismo',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Quais são os pilares teóricos do luxemburguismo?',
         reason: 'Conecta a obra de Rosa Luxemburgo à corrente que leva seu nome.',
       },
       {
         slug: 'republica-de-weimar',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         question: 'Como a Revolução Alemã de 1918–1919 marcou o início de Weimar?',
         reason: 'Situa o Levante Espartaquista e o assassinato de Luxemburgo em 1919.',
       },
       {
         slug: 'marxismo',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Como Rosa Luxemburgo debateu imperialismo e democracia dentro do marxismo?',
         reason: 'Explica sua contribuição original à economia política e à teoria revolucionária.',
       },
@@ -6493,7 +6493,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'estado',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Como Hobbes fundamentou o conceito moderno de Estado soberano?',
         reason: 'Conecta Leviatã à teoria da legitimidade e do monopólio da força.',
@@ -6506,7 +6506,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
       {
         slug: 'iluminismo',
-        relation: 'origem',
+        relation: 'continuidade',
         question: 'De que modo o racionalismo hobbesiano antecipou debates iluministas?',
         reason: 'Situa a ruptura com a política teológica no século XVII.',
       },
@@ -6521,7 +6521,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'liberalismo',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Por que John Locke é considerado fundador do liberalismo político?',
         reason: 'Conecta sua teoria do consentimento e da propriedade à tradição liberal.',
@@ -6534,7 +6534,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
       {
         slug: 'estado-de-direito',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Como a separação de poderes em Locke moldou o Estado de direito?',
         reason: 'Explica os limites constitucionais ao poder Executivo.',
       },
@@ -6549,7 +6549,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'partido-comunista-da-china',
-        relation: 'contexto',
+        relation: 'aprofundamento',
         lead: true,
         question: 'Como Deng Xiaoping reorientou o PCC após a era Mao?',
         reason: 'Situa a Reforma e Abertura dentro da continuidade do partido-Estado.',
@@ -6562,7 +6562,7 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
       {
         slug: 'globalizacao',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Como a abertura chinesa reconfigurou a globalização industrial?',
         reason: 'Explica a inserção da China nas cadeias globais de produção.',
       },
@@ -6577,14 +6577,14 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'imperio-do-brasil',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Como o Segundo Reinado estruturou a monarquia constitucional brasileira?',
         reason: 'Situa o governo de Dom Pedro II no quadro institucional do Império.',
       },
       {
         slug: 'guerra-do-paraguai',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'De que modo a Guerra do Paraguai alterou o equilíbrio político do Império?',
         reason: 'Mostra como o conflito fortaleceu o Exército e desgastou a monarquia.',
       },
@@ -6605,21 +6605,21 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'escravidao-e-abolicao',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Como a abolição sem reparação estruturou a desigualdade racial no Brasil?',
         reason: 'Retoma a tese central de A Integração do Negro na Sociedade de Classes.',
       },
       {
         slug: 'abdias-do-nascimento',
-        relation: 'afinidade',
+        relation: 'continuidade',
         question:
           'Como Florestan Fernandes e Abdias do Nascimento contestaram a democracia racial?',
         reason: 'Aproxima a sociologia crítica uspiana da militância e do pensamento negro.',
       },
       {
         slug: 'constituinte-de-1987',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Qual foi a atuação de Florestan Fernandes na Constituinte de 1987–1988?',
         reason: 'Conecta sua obra acadêmica à defesa constitucional da escola pública.',
       },
@@ -6642,14 +6642,14 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
       {
         slug: 'celso-furtado',
-        relation: 'afinidade',
+        relation: 'continuidade',
         question:
           'Como o pensamento espacial de Milton Santos dialoga com o estruturalismo de Celso Furtado?',
         reason: 'Relaciona desigualdade regional, subdesenvolvimento e soberania nacional.',
       },
       {
         slug: 'tecnologia-e-poder',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'O que caracteriza o meio técnico-científico-informacional?',
         reason: 'Explica como técnica e informação reorganizam o território e o trabalho.',
       },
@@ -6671,13 +6671,13 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
       {
         slug: 'darcy-ribeiro',
-        relation: 'afinidade',
+        relation: 'continuidade',
         question: 'O que aproxima os projetos educacionais de Paulo Freire e Darcy Ribeiro?',
         reason: 'Conecta a pedagogia dialógica à defesa da escola pública universal.',
       },
       {
         slug: 'frantz-fanon',
-        relation: 'afinidade',
+        relation: 'continuidade',
         question: 'Como a leitura de Frantz Fanon dialoga com Pedagogia do Oprimido?',
         reason: 'Mostra a convergência entre descolonização e emancipação pedagógica.',
       },
@@ -6692,14 +6692,14 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'iluminismo',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Qual foi o lugar singular de Rousseau dentro do Iluminismo europeu?',
         reason: 'Situa sua crítica à desigualdade e ao progresso técnico no século XVIII.',
       },
       {
         slug: 'revolucao-francesa',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Como o conceito de soberania popular de Rousseau inspirou a Revolução Francesa?',
         reason: 'Conecta O Contrato Social ao ideário republicano e jacobino.',
       },
@@ -6720,20 +6720,20 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'iluminismo',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Como Montesquieu aplicou o método iluminista ao estudo comparado das leis?',
         reason: 'Situa O Espírito das Leis na filosofia política do século XVIII.',
       },
       {
         slug: 'estado-de-direito',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Por que a tripartição dos poderes é pilar do Estado de Direito?',
         reason: 'Explica o princípio de que o poder deve conter o poder.',
       },
       {
         slug: 'constituicao-brasileira-de-1988',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Como a separação dos poderes aparece na Constituição de 1988?',
         reason: 'Conecta a teoria clássica à arquitetura institucional brasileira.',
       },
@@ -6748,14 +6748,14 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'dissolucao-da-uniao-sovietica',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         lead: true,
         question: 'Como a perestroika e a glasnost aceleraram a dissolução da URSS?',
         reason: 'Analisa a crise terminal do sistema soviético entre 1985 e 1991.',
       },
       {
         slug: 'guerra-fria',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Qual foi o papel de Gorbachev no encerramento da Guerra Fria?',
         reason: 'Destaca os tratados de desarmamento e a não intervenção no Leste Europeu.',
       },
@@ -6776,14 +6776,14 @@ export const ideologyReadings: readonly IdeologyReading[] = [
     connections: [
       {
         slug: 'revolucao-russa',
-        relation: 'origem',
+        relation: 'continuidade',
         lead: true,
         question: 'Como Lenin conduziu os bolcheviques ao poder em outubro de 1917?',
         reason: 'Relaciona as Teses de Abril à tomada do poder pelos sovietes.',
       },
       {
         slug: 'leninismo',
-        relation: 'desdobramento',
+        relation: 'continuidade',
         question: 'Quais são os princípios organizativos do partido de vanguarda leninista?',
         reason: 'Conecta a atuação histórica de Lenin à codificação do leninismo.',
       },
