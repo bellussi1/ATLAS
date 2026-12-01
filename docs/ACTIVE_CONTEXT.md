@@ -7,11 +7,11 @@ Estado atual (≤ 3 KB). [Histórico](archive/2026-11/active-context-history.md)
 
 ## Estado
 
-- **Branch:** `develop` sincronizada com `origin/develop` em `d70f24d7` (após Ondas 50, 51 e 52 + correções de `#10`, `#31` e `#33`).
-- **Acervo atual em `develop`:** 235 leituras (234 listadas; +24 leituras novas nas Ondas 50–52, 12 capítulos cada, PT-BR, `[conferência de IA]`) e 143 itinerários com leituras (+18 itinerários novos nas Ondas 50–52).
-- **Issues tratadas:** `#10` (coordenadas verificadas para `place-palau`), `#31` (`content-visibility: auto` em `ideology-block`), `#33` (`object-position` no `record-card`).
-- **CI e Release:** não foi gerado run de CI para os pushes diretos em `develop` (último run registrado é `release v0.24.0` de 29/11); por segurança, `content:publish` e release em `master` não foram executados.
-- **Verificações locais:** `typecheck`, `lint:architecture` (6/6), `format:check`, `content:links` e `test:content` (304/304) passaram. `ng lint` / `ng test` exigem Node ≥ 24.15 (ambiente atual em v24.13.0).
+- **Branch:** `develop` sincronizada com `origin/develop` em `e1bd48de` (após Ondas 50–52, enriquecimento de 24 arquivos `content/graph/` e fechamento de `#10`, `#31`, `#33`).
+- **Acervo atual em `develop`:** 235 leituras (234 listadas; 32 das Ondas 49–52 auditadas com 0 desvios) e 143 itinerários com leituras (25 novos auditados com 0 desvios).
+- **Issues fechadas:** `#10`, `#31` e `#33`.
+- **CI e Release:** não foi gerado run de CI para os pushes diretos em `develop`; `content:publish` e release em `master` não foram executados.
+- **Verificações locais:** `content:build`, `content:links`, `lint:architecture` (6/6), `format:check` e `test:content` (304/304) passaram. `typecheck` reportou valores de `relation` fora de `ReadingRelation` em `ideology-readings.ts` (linhas 6131–6786). `ng lint` / `ng test` exigem Node ≥ 24.15 (24.21.0 está no nvm, sombreado por `C:\Program Files\nodejs\node.exe` v24.13.0).
 
 ## Pendências
 
