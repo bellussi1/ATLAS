@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-olof-palme-e-o-modelo-nordico",
+  "slug": "olof-palme-e-o-modelo-nordico",
+  "kind": "historico",
+  "title": "Olof Palme: modelo nórdico e política externa independente",
+  "question": "Como Olof Palme combinou o Estado de bem-estar social sueco com uma diplomacia crítica às duas superpotências da Guerra Fria?",
+  "deck": "De Olof Palme à social-democracia, a Willy Brandt e à Internacional Socialista, quatro paradas examinam a via nórdica no pós-guerra.",
+  "summary": "O percurso segue o primeiro-ministro sueco Olof Palme (1969–1976 e 1982–1986), símbolo do modelo nórdico de bem-estar e voz ativa contra a Guerra do Vietnã, o apartheid e as armas nucleares, comparando sua atuação com a de Willy Brandt e com a articulação da Internacional Socialista.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Olof Palme, social-democracia, Willy Brandt e Internacional Socialista no grafo canônico; fontes da Britannica e da Fundação Olof Palme verificadas. Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-olof-palme",
+      "title": "Olof Palme: bem-estar e não alinhamento",
+      "reason": "Apresenta o líder do Partido Social-Democrata Sueco, seu projeto de igualdade social e sua defesa da neutralidade ativa até seu assassinato em 1986.",
+      "question": "Como a Suécia sustentou uma política externa autônoma em plena Guerra Fria?",
+      "destination": {
+        "type": "leitura",
+        "slug": "olof-palme"
+      },
+      "justification": "Abre pelo personagem central e suas duas frentes de atuação.",
+      "sourceIds": [
+        "src-op-britannica",
+        "src-op-palme-foundation"
+      ]
+    },
+    {
+      "id": "leitura-social-democracia",
+      "title": "Social-democracia: o modelo nórdico",
+      "reason": "Examina os pilares do Estado de bem-estar social escandinavo: negociação coletiva, serviços públicos universais e tributação progressiva.",
+      "question": "O que diferenciava o modelo nórdico de outras experiências social-democratas europeias?",
+      "destination": {
+        "type": "verbete",
+        "slug": "social-democracia"
+      },
+      "justification": "Mostra a base institucional do projeto de Palme.",
+      "sourceIds": [
+        "src-op-britannica"
+      ]
+    },
+    {
+      "id": "leitura-willy-brandt",
+      "title": "Willy Brandt: diálogo europeu e distensão",
+      "reason": "Compara a neutralidade sueca de Palme com a Ostpolitik do chanceler alemão Willy Brandt, parceiro próximo na esquerda democrática europeia.",
+      "question": "Como as estratégias de Palme e Brandt se complementavam diante da divisão europeia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "willy-brandt"
+      },
+      "justification": "Estabelece o paralelo contemporâneo mais direto.",
+      "sourceIds": [
+        "src-op-palme-foundation"
+      ]
+    },
+    {
+      "id": "leitura-internacional-socialista",
+      "title": "Internacional Socialista: Norte-Sul e desarmamento",
+      "reason": "Fecha com a atuação conjunta de Palme e Brandt na agenda de desarmamento nuclear e solidariedade com o Sul Global.",
+      "question": "Que papel a Internacional Socialista desempenhou na aproximação com movimentos do Terceiro Mundo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacional-socialista"
+      },
+      "justification": "Mostra a projeção global dessa geração social-democrata.",
+      "sourceIds": [
+        "src-op-palme-foundation"
+      ]
+    }
+  ],
+  "branches": [],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne lideranças social-democratas do século XX."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite explorar social-democracia e welfare state."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-op-britannica",
+      "title": "Encyclopædia Britannica — Olof Palme",
+      "url": "https://www.britannica.com/biography/Olof-Palme"
+    },
+    {
+      "id": "src-op-palme-foundation",
+      "title": "Olof Palmes Minnesfond — Olof Palme",
+      "url": "https://www.palmefonden.se/in-english/"
+    }
+  ]
+}

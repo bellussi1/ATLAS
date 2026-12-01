@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-divorcio",
+  "slug": "divorcio",
+  "kind": "conceito",
+  "classificationNote": "Leitura preparada na Onda 47 ([conferência de IA]). O divórcio, da indissolubilidade religiosa ao divórcio direto; sem revisão humana.",
+  "title": "Divórcio",
+  "kicker": "O fim legal do casamento",
+  "summary": "O divórcio, rompimento legal do vínculo do casamento civil, foi proibido por séculos sob a doutrina católica da indissolubilidade e conquistado aos poucos: no Brasil, só em 1977, depois de longa campanha, e simplificado pela Constituição de 1988, pela via administrativa de 2007 e pela emenda de 2010.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-30"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 47 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "O divórcio é o rompimento legal e definitivo do vínculo de casamento civil. A palavra vem do latim divortium, que significava separação de caminhos.",
+        "Na maioria das jurisdições, o divórcio precisa ser emitido ou certificado por um tribunal para produzir efeito, embora vários países, como o Brasil, permitam hoje divórcios consensuais por via administrativa.",
+        "Durante séculos, o divórcio foi proibido ou muito restrito em países católicos, onde o casamento era considerado sacramento indissolúvel. Sua legalização foi objeto de longas disputas entre Igreja, Estado, movimentos de mulheres e juristas.",
+        "No Brasil, o divórcio foi instituído oficialmente apenas em 1977, pela emenda constitucional número 9, depois de décadas de campanha, e só foi plenamente simplificado em 2010."
+      ],
+      "question": "Por que foi tão difícil legalizar o divórcio?",
+      "bridge": "O capítulo seguinte acompanha as origens.",
+      "sourceIds": ["src-wiki-topic-divorcio"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Na Roma antiga, o casamento podia ser dissolvido com relativa facilidade, por vontade de um ou de ambos os cônjuges, e o divórcio era uma prática conhecida, sobretudo entre as elites.",
+        "Com a difusão do cristianismo, a Igreja passou a considerar o casamento um sacramento indissolúvel, com base na frase evangélica segundo a qual o homem não deve separar o que Deus uniu. Admitia-se apenas a separação de corpos ou a anulação, quando o casamento era declarado inválido.",
+        "A Reforma Protestante, no século XVI, deixou de considerar o casamento um sacramento e admitiu o divórcio em casos como adultério e abandono, o que levou países protestantes a regulamentá-lo antes dos católicos.",
+        "A Revolução Francesa instituiu o casamento civil e o divórcio em 1792, numa das leis mais liberais da época, depois restringida pelo Código Napoleônico e abolida durante a Restauração, até ser restabelecida em 1884.",
+        "Na Inglaterra, o divórcio dependia de uma lei especial do Parlamento até 1857, quando passou aos tribunais, mas continuou caro e desigual entre homens e mulheres por muitas décadas."
+      ],
+      "question": "Como o cristianismo transformou o casamento em vínculo indissolúvel?",
+      "bridge": "Os princípios mostram as ideias em disputa.",
+      "sourceIds": ["src-wiki-topic-divorcio", "src-wiki-topic-igreja-catolica"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-igreja-catolica"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "A defesa da indissolubilidade parte da ideia de que o casamento é uma instituição sagrada e um compromisso vitalício, cuja estabilidade protege os filhos, a família e a sociedade.",
+        "A defesa do divórcio parte da liberdade individual: o casamento civil é um contrato entre pessoas livres, que devem poder desfazê-lo quando a vida em comum se torna impossível ou violenta.",
+        "Para os movimentos de mulheres, o divórcio era também questão de igualdade, já que as leis tradicionais submetiam a mulher à autoridade do marido e a impediam de sair de casamentos opressivos.",
+        "O Estado laico separou o casamento civil do religioso: a lei passou a regular apenas os efeitos civis, deixando a cada religião a decisão sobre seus próprios ritos e regras.",
+        "Nas últimas décadas, cresceu o princípio do divórcio sem culpa, em que não é preciso provar falta de um dos cônjuges, bastando a vontade de pôr fim ao casamento."
+      ],
+      "question": "O casamento é contrato ou sacramento?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-divorcio", "src-wiki-topic-feminismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-feminismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Separação de corpos, ou desquite, era a figura que permitia aos cônjuges viverem separados e dividirem bens, sem romper o vínculo: os desquitados não podiam casar de novo.",
+        "Divórcio litigioso é aquele em que há disputa entre os cônjuges sobre a separação, a partilha, a guarda ou a pensão. Divórcio consensual é aquele em que há acordo sobre todos esses pontos.",
+        "Divórcio sem culpa é o modelo em que o fim do casamento não depende da prova de falta de um dos cônjuges. Mesmo nesses sistemas, alguns tribunais ainda podem levar a culpa em consideração ao definir partilha, dívidas e pensão.",
+        "Divórcio direto é a possibilidade de pedir o divórcio sem passar antes por um período de separação judicial ou de fato, adotada no Brasil em 2010.",
+        "Período de reflexão é a exigência de um prazo entre o pedido e a concessão do divórcio. A regra chinesa de resfriamento, que exige um período de reflexão antes do divórcio, é controversa."
+      ],
+      "question": "Exigir culpa protege ou prende os cônjuges?",
+      "bridge": "A cronologia acompanha as mudanças legais.",
+      "sourceIds": ["src-wiki-topic-divorcio"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "No Brasil do Império, o casamento seguia as normas da Igreja Católica, cujo maior dogma era a sua indissolubilidade. A República instituiu o casamento civil em 1890, mas manteve o vínculo indissolúvel, permitindo apenas a separação.",
+        "Em Portugal, o divórcio foi legalizado em 1910, com o Decreto de 3 de novembro daquele ano, depois da proclamação da República. O Estado Novo de Salazar restringiu-o para casamentos católicos, situação mantida até 1975.",
+        "No Brasil, o senador Nelson Carneiro liderou por décadas a campanha pelo divórcio. O divórcio foi instituído oficialmente pela emenda constitucional número 9, de 28 de junho de 1977, regulamentada pela Lei do Divórcio, que inicialmente permitia apenas um divórcio por pessoa.",
+        "A Constituição de 1988 reduziu os prazos de conversão da separação em divórcio e de separação de fato, e a legislação seguinte retirou o limite de um único divórcio.",
+        "Em 4 de janeiro de 2007, divórcio e separação consensuais passaram a poder ser requeridos por via administrativa, em cartório, quando não há filhos menores ou incapazes. Em 2010, a Emenda Constitucional nº 66 alterou o parágrafo sexto do artigo 226 da Constituição e permitiu o divórcio direto.",
+        "Na Europa, a Itália legalizou o divórcio em 1970 e o confirmou em referendo em 1974; a Espanha o restabeleceu em 1981; a Irlanda o aprovou em referendo em 1995; e Malta votou a favor de sua inclusão na legislação em referendo não vinculante em 2011."
+      ],
+      "question": "Por que o Brasil demorou até 1977?",
+      "bridge": "O capítulo seguinte apresenta personagens do debate.",
+      "sourceIds": ["src-wiki-topic-divorcio", "src-wiki-topic-constituicao-brasileira-de-1988"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-constituicao-brasileira-de-1988"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Martinho Lutero e outros reformadores negaram que o casamento fosse sacramento e admitiram o divórcio em certos casos, abrindo caminho para sua regulamentação nos países protestantes.",
+        "John Milton, poeta inglês, escreveu no século XVII tratados em defesa do divórcio por incompatibilidade, argumento muito avançado para sua época.",
+        "Mary Wollstonecraft e depois as feministas do século XIX denunciaram a submissão legal da mulher casada e reivindicaram direitos iguais no casamento e na separação.",
+        "Nelson Carneiro, senador baiano radicado no Rio de Janeiro, apresentou durante quase trinta anos propostas de divórcio até conseguir aprovar a emenda de 1977, enfrentando a oposição da Igreja Católica.",
+        "A Igreja Católica, por meio de bispos e organizações leigas, liderou a oposição ao divórcio no Brasil, em Portugal, na Itália e na Irlanda, argumentando que a lei enfraqueceria a família."
+      ],
+      "question": "Por que a Igreja foi a principal adversária do divórcio?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-divorcio",
+        "src-wiki-topic-reforma-protestante",
+        "src-wiki-topic-igreja-catolica"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Nelson Carneiro e da Lei do Divórcio de 1977 aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Na tradição católica, o divórcio continua incompatível com a natureza do casamento sacramental, embora a Igreja tenha simplificado processos de nulidade e ampliado o acolhimento pastoral de divorciados.",
+        "Na tradição liberal, o divórcio é expressão da liberdade de contrato e da autonomia individual, e o Estado deve limitar-se a proteger os direitos dos cônjuges e dos filhos.",
+        "Na tradição feminista, o divórcio é instrumento de emancipação, mas também revela desigualdades: depois da separação, as mulheres costumam assumir a guarda dos filhos e sofrer queda de renda.",
+        "Na tradição conservadora secular, o divórcio fácil é criticado por enfraquecer o compromisso e a estabilidade familiar, e há propostas de prazos de reflexão ou de mediação obrigatória.",
+        "Nas ciências sociais, estudos sugerem que o divórcio de casais com alto nível de conflito pode reduzir o conflito no lar e beneficiar os filhos, enquanto separações de baixo conflito podem ter efeitos mais negativos para as crianças."
+      ],
+      "question": "O divórcio é bom ou ruim para os filhos?",
+      "bridge": "As experiências mostram o divórcio na prática.",
+      "sourceIds": ["src-wiki-topic-divorcio", "src-wiki-topic-feminismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "Depois da lei de 1977, o número de divórcios no Brasil cresceu gradualmente, e a simplificação de 2010 provocou um aumento imediato de pedidos, com muitos casais separados havia anos regularizando a situação.",
+        "O divórcio em cartório, criado em 2007, reduziu a fila do Judiciário e o custo para os casais, mas exige acordo e a presença de advogado.",
+        "Em Portugal, foram registrados 22.649 divórcios em 2016, num país em que a taxa de divórcio cresceu fortemente depois da democratização e das reformas de 2008, que acabaram com o divórcio por culpa.",
+        "O Superior Tribunal de Justiça decidiu, em 2020, pela impossibilidade de conceder o divórcio liminarmente, antes de ouvir a outra parte, mostrando que o tema continua sujeito a interpretações dos tribunais.",
+        "Nas Filipinas, o divórcio continua proibido para a maioria da população, situação rara no mundo, e o debate sobre sua legalização divide o Congresso e a Igreja no país."
+      ],
+      "question": "Facilitar o divórcio aumenta o número de separações?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-divorcio"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata do papel do Estado: até que ponto a lei deve dificultar o divórcio para proteger a família, ou facilitá-lo para respeitar a liberdade das pessoas.",
+        "O segundo trata da culpa: em sistemas sem culpa, a violência doméstica e o abandono continuam relevantes para guarda, pensão e partilha, e juristas discutem como considerá-los sem reintroduzir a culpa no divórcio.",
+        "O terceiro trata dos filhos: guarda compartilhada, alienação parental e pensão alimentícia são temas centrais das disputas judiciais e das reformas recentes.",
+        "O quarto trata da desigualdade econômica: a partilha de bens e a pensão entre cônjuges tentam compensar o trabalho doméstico e a renúncia profissional, geralmente das mulheres.",
+        "Há também o debate sobre prazos de reflexão, como o adotado na China em 2021: para defensores, protege contra decisões impulsivas; para críticos, dificulta a saída de relações violentas."
+      ],
+      "question": "Um prazo de reflexão protege ou expõe quem sofre violência?",
+      "bridge": "O capítulo seguinte liga o divórcio a outras leituras.",
+      "sourceIds": ["src-wiki-topic-divorcio"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "O divórcio dialoga com o feminismo e os direitos humanos, com a Reforma Protestante e a Revolução Francesa, com a Constituição de 1988 e com o Estado de direito.",
+        "Liga-se também ao papa Francisco, que ampliou o acolhimento de divorciados recasados na Igreja."
+      ],
+      "question": "Como a Igreja mudou sua relação com os divorciados?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-feminismo", "src-wiki-topic-constituicao-brasileira-de-1988"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-divorcio"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "Obras de direito de família sobre a Lei do Divórcio e a Emenda Constitucional nº 66 apresentam a evolução brasileira.",
+        "Estudos históricos sobre o casamento e a família permitem comparar perspectivas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-divorcio"],
+      "review": null,
+      "gap": "Referências completas das obras jurídicas e históricas aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre o divórcio, a Igreja Católica, o feminismo, a Reforma Protestante e a Constituição de 1988.",
+        "As interpretações sobre o divórcio são atribuídas a tradições religiosas, jurídicas e políticas identificadas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-divorcio",
+            "src-wiki-topic-igreja-catolica",
+            "src-wiki-topic-feminismo",
+            "src-wiki-topic-constituicao-brasileira-de-1988",
+            "src-wiki-topic-reforma-protestante"
+          ]
+        }
+      ]
+    }
+  ]
+}

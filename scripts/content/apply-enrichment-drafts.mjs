@@ -25,6 +25,7 @@ import { fileURLToPath } from 'node:url';
 import { namesEntity, normalizeText } from './enrichment-grounding.mjs';
 import { guardDecision, isWeakLabel } from './relation-guard.mjs';
 import { readSourceGraph, writeSourceGraph } from './source-graph.mjs';
+import { writesFor } from './enrichment-apply.mjs';
 
 const { relationCategoryDecisions } =
   await import('../../src/app/core/content/editorial/relation-categories.ts');
@@ -397,10 +398,11 @@ console.log(
 );
 if (dryRun) process.exit(0);
 
-if (tally.relations || tally.claims) {
+const writes = writesFor(tally);
+if (writes.sourceGraph) {
   await writeSourceGraph(graph);
 }
-if (tally.relations > 0) {
+if (writes.relationDecisions) {
   const sorted = Object.entries(decisions).sort(([a], [b]) => a.localeCompare(b));
   await writeFile(
     decisionsPath,

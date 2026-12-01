@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-simon-bolivar",
+  "slug": "simon-bolivar",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 49 ([conferência de IA]). Simón Bolívar e as independências da América do Sul; sem revisão humana.",
+  "title": "Simón Bolívar",
+  "kicker": "O Libertador",
+  "summary": "Simón Bolívar, aristocrata criollo de Caracas, liderou as guerras de independência que libertaram a Venezuela, a Colômbia, o Equador, o Peru e a Bolívia do domínio espanhol, sonhou com a união dos novos países, viu a Grã-Colômbia se desfazer e morreu em 1830, tornando-se herói continental e símbolo disputado até hoje.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-30"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 49 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Simón Bolívar foi um militar e político venezuelano, líder das guerras de independência que libertaram do domínio espanhol os territórios da atual Venezuela, Colômbia, Equador, Peru, Panamá e Bolívia.",
+        "Bolívar defendia nações livres e independentes, unidas por um corpo de leis comum que regulasse suas relações externas, e sonhou com uma confederação dos países hispano-americanos.",
+        "Presidiu a Grã-Colômbia e deu nome à Bolívia, mas viu seu projeto de unidade se desfazer em guerras civis e disputas regionais antes de morrer, em 1830.",
+        "É considerado pelos países da América como herói, visionário, revolucionário e libertador, e sua figura é reivindicada por correntes políticas muito diferentes."
+      ],
+      "question": "Por que o sonho de unidade de Bolívar fracassou?",
+      "bridge": "O capítulo seguinte acompanha sua formação.",
+      "sourceIds": ["src-wiki-topic-simon-bolivar"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "Bolívar nasceu em Caracas, em 24 de julho de 1783, numa das famílias criollas mais ricas e prestigiadas das Américas espanholas, proprietária de fazendas, minas e pessoas escravizadas.",
+        "Órfão de pai e mãe ainda criança, foi educado por tutores, entre eles Simón Rodríguez, pedagogo influenciado por Rousseau, que despertou nele as ideias iluministas.",
+        "Viajou à Europa, casou-se em Madri e voltou à Venezuela, onde a esposa morreu pouco depois. De novo na Europa, viu a coroação de Napoleão e leu os pensadores da Ilustração.",
+        "Em 1805, segundo a tradição, jurou em Roma, no Monte Sacro, diante de Simón Rodríguez, não descansar até libertar a América do domínio espanhol.",
+        "A invasão da Espanha por Napoleão, em 1808, e a prisão do rei Fernando VII abriram uma crise de legitimidade no império espanhol, que levou as elites coloniais a formar juntas de governo próprias."
+      ],
+      "question": "Por que a crise na Espanha abriu caminho às independências?",
+      "bridge": "Os princípios mostram suas ideias.",
+      "sourceIds": [
+        "src-wiki-topic-simon-bolivar",
+        "src-wiki-topic-colonizacao-espanhola-da-america"
+      ],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-colonizacao-espanhola-da-america"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "Bolívar defendia a independência total da América espanhola e a formação de repúblicas, rejeitando tanto a monarquia quanto o federalismo frouxo, que considerava fonte de anarquia.",
+        "Preferia governos centralizados e executivos fortes, e chegou a propor um presidente vitalício e um senado hereditário, argumentando que os novos países não estavam preparados para democracias plenas.",
+        "Defendia a união dos países libertados, numa confederação capaz de enfrentar a Europa e de equilibrar a influência dos Estados Unidos, ideia central da Carta da Jamaica.",
+        "Libertou parte das pessoas escravizadas que serviam no exército e propôs a abolição, compromisso assumido em troca do apoio do Haiti, mas as elites resistiram, e a escravidão sobreviveu por décadas.",
+        "Seus textos combinam o republicanismo ilustrado, a admiração pela Grã-Bretanha e um pessimismo crescente sobre a capacidade dos povos da região de se governarem em paz."
+      ],
+      "question": "Bolívar foi democrata ou autoritário?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-topic-simon-bolivar", "src-wiki-topic-republicanismo"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-republicanismo"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Criollos eram os descendentes de espanhóis nascidos na América, que controlavam terras e comércio, mas eram excluídos dos altos cargos, reservados aos nascidos na Espanha.",
+        "Carta da Jamaica é o texto de 1815 em que Bolívar, exilado, analisou a situação da América espanhola e defendeu sua independência e união.",
+        "Grã-Colômbia foi o Estado criado em 1819 e consolidado em 1821, reunindo os territórios das atuais Venezuela, Colômbia, Equador e Panamá, dissolvido em 1830.",
+        "Guerra de morte foi o decreto de 1813 em que Bolívar declarou que espanhóis que não apoiassem a independência seriam executados, medida que marcou a violência das guerras.",
+        "Bolivarianismo designa as ideologias que reivindicam Bolívar, da unidade latino-americana ao nacionalismo militar, e, no século XXI, o projeto político de Hugo Chávez."
+      ],
+      "question": "O que pedia a Carta da Jamaica?",
+      "bridge": "A cronologia acompanha sua trajetória.",
+      "sourceIds": ["src-wiki-topic-simon-bolivar"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "A primeira república venezuelana, proclamada em 1811, caiu em 1812. Bolívar refugiou-se em Nova Granada e, em 1813, liderou a Campanha Admirável, que retomou Caracas e lhe valeu o título de Libertador.",
+        "A segunda república caiu em 1814 diante das tropas realistas e dos lhaneros de José Tomás Boves. Exilado na Jamaica e no Haiti, Bolívar recebeu ajuda do presidente haitiano Alexandre Pétion.",
+        "Em 1819, no Congresso de Angostura, propôs uma constituição e, no mesmo ano, cruzou os Andes e venceu a batalha de Boyacá, libertando Nova Granada. Pouco depois, foi criada a Grã-Colômbia.",
+        "Em 1821, a vitória de Carabobo libertou a Venezuela. Em 1822, Antonio José de Sucre venceu em Pichincha, e Bolívar encontrou José de San Martín em Guayaquil, num encontro cujo conteúdo permanece discutido.",
+        "Em 1824, as vitórias de Junín e de Ayacucho, esta comandada por Sucre, encerraram o domínio espanhol no Peru. Em 1825, o Alto Peru tornou-se independente com o nome de Bolívia.",
+        "Em 1826, convocou o Congresso do Panamá. Nos anos seguintes, enfrentou revoltas, assumiu poderes ditatoriais em 1828 e sofreu um atentado. A Grã-Colômbia se desfez, e Bolívar morreu em Santa Marta, em 17 de dezembro de 1830."
+      ],
+      "question": "O que aconteceu no encontro de Guayaquil?",
+      "bridge": "O capítulo seguinte apresenta aliados e adversários.",
+      "sourceIds": ["src-wiki-topic-simon-bolivar"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Simón Rodríguez, seu tutor, foi o educador iluminista que o formou e que defendeu depois projetos de educação popular nas novas repúblicas.",
+        "Antonio José de Sucre, seu general mais leal, venceu as batalhas de Pichincha e Ayacucho e foi o primeiro presidente da Bolívia, assassinado em 1830.",
+        "José de San Martín, libertador da Argentina, do Chile e parte do Peru, encontrou Bolívar em Guayaquil e retirou-se da luta, deixando a ele a conclusão da independência.",
+        "Francisco de Paula Santander, vice-presidente da Grã-Colômbia, defendia o federalismo e a legalidade constitucional e tornou-se seu adversário, acusado de envolvimento no atentado de 1828.",
+        "Manuela Sáenz, sua companheira, salvou-o no atentado de 1828 e tornou-se figura importante das independências, recuperada pela historiografia recente."
+      ],
+      "question": "Bolívar ou San Martín: quem foi o verdadeiro Libertador?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": ["src-wiki-topic-simon-bolivar"],
+      "review": null,
+      "gap": "Verbetes dedicados de Sucre, San Martín, Santander e Manuela Sáenz aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Para as histórias nacionais da Venezuela, da Colômbia, do Equador, do Peru e da Bolívia, Bolívar é o pai da pátria e herói fundador, objeto de culto cívico.",
+        "Para críticos, foi um aristocrata autoritário, que desconfiava do povo, defendia presidências vitalícias e conduziu guerras de grande violência.",
+        "Karl Marx escreveu em 1858 um artigo muito crítico sobre Bolívar, retratando-o como ditador vaidoso, texto que incomodou depois a esquerda latino-americana.",
+        "Para a esquerda latino-americana do século XX e XXI, especialmente o chavismo, Bolívar é símbolo de anti-imperialismo e de unidade continental, apropriação que historiadores consideram seletiva.",
+        "Historiadores recentes destacam o papel de pardos, negros, indígenas e mulheres nas guerras de independência e a persistência das desigualdades depois delas."
+      ],
+      "question": "Bolívar era de esquerda?",
+      "bridge": "As experiências mostram seu legado em ação.",
+      "sourceIds": ["src-wiki-topic-simon-bolivar", "src-wiki-topic-hugo-chavez"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-hugo-chavez"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "As guerras de independência deixaram centenas de milhares de mortos, devastaram economias e fortaleceram líderes militares regionais, os caudilhos, que dominaram a política do século XIX.",
+        "O Congresso do Panamá, de 1826, reuniu poucos países e não conseguiu criar a confederação desejada, mas é lembrado como precursor da integração latino-americana.",
+        "A Constituição da Bolívia, redigida por Bolívar, previa um presidente vitalício com direito de indicar o sucessor, modelo que provocou resistência e foi logo abandonado.",
+        "Depois de sua morte, os restos de Bolívar foram levados a Caracas, e sua figura tornou-se centro do culto cívico venezuelano, com praças e estátuas em toda a América Latina.",
+        "Na Venezuela do século XXI, o país passou a se chamar República Bolivariana, e o governo de Hugo Chávez promoveu até a exumação de seus restos para investigar a causa da morte."
+      ],
+      "question": "Por que tantas praças têm uma estátua de Bolívar?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-topic-simon-bolivar"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata de seu caráter político: republicano liberal, autoritário ilustrado ou caudilho militar, as leituras variam conforme a época e a corrente política.",
+        "O segundo trata da escravidão: suas promessas de abolição e a libertação de soldados contrastam com sua origem senhorial e com a lentidão da abolição nos novos países.",
+        "O terceiro trata da violência: o decreto de guerra de morte e as execuções são lembrados por críticos, enquanto defensores os situam no contexto de uma guerra brutal dos dois lados.",
+        "O quarto trata do fracasso da unidade: a dissolução da Grã-Colômbia é atribuída às elites regionais, às distâncias e à economia, ou ao centralismo autoritário de Bolívar.",
+        "Há também o debate sobre a apropriação política: o uso de Bolívar por ditadores, militares e pelo chavismo levanta a questão de como heróis nacionais são reinventados."
+      ],
+      "question": "A quem pertence Bolívar?",
+      "bridge": "O capítulo seguinte liga Bolívar a outras leituras.",
+      "sourceIds": ["src-wiki-topic-simon-bolivar"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "Bolívar dialoga com a colonização espanhola da América, com o republicanismo e o Iluminismo, com a independência do Brasil, ocorrida no mesmo período, e com o populismo de esquerda e Hugo Chávez.",
+        "Liga-se também a José Martí e à Organização dos Estados Americanos, herdeira distante do pan-americanismo."
+      ],
+      "question": "Por que o Brasil seguiu outro caminho na independência?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": [
+        "src-wiki-topic-colonizacao-espanhola-da-america",
+        "src-wiki-topic-republicanismo"
+      ],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-topic-simon-bolivar"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "A Carta da Jamaica e o discurso de Angostura são seus textos principais. Biografias de Bolívar, como a de John Lynch, apresentam sua trajetória.",
+        "Estudos sobre as independências hispano-americanas permitem comparar perspectivas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-topic-simon-bolivar"],
+      "review": null,
+      "gap": "Referências completas dos textos e da biografia aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Simón Bolívar, a colonização espanhola da América, o republicanismo e Hugo Chávez.",
+        "As interpretações de sua trajetória são atribuídas a historiadores e correntes identificados."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-topic-simon-bolivar",
+            "src-wiki-topic-colonizacao-espanhola-da-america",
+            "src-wiki-topic-republicanismo",
+            "src-wiki-topic-hugo-chavez"
+          ]
+        }
+      ]
+    }
+  ]
+}

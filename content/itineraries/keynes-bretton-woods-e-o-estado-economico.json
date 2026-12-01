@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-keynes-bretton-woods-e-o-estado-economico",
+  "slug": "keynes-bretton-woods-e-o-estado-economico",
+  "kind": "conceitual",
+  "title": "Keynes, Bretton Woods e o Estado econômico",
+  "question": "Como a teoria de John Maynard Keynes redefiniu o papel do Estado na economia e por que esse consenso entrou em crise nos anos 1970?",
+  "deck": "De John Maynard Keynes e da escola keynesiana a Bretton Woods e Milton Friedman, quatro paradas percorrem o ciclo da macroeconomia do século XX.",
+  "summary": "O percurso parte da ruptura teórica de John Maynard Keynes diante da Grande Depressão, examina o desenvolvimento da escola keynesiana, acompanha a arquitetura financeira de Bretton Woods em 1944 e confronta a crítica monetarista de Milton Friedman durante a estagflação dos anos 1970.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de John Maynard Keynes, escola keynesiana, Bretton Woods e Milton Friedman. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-keynes",
+      "title": "John Maynard Keynes: demanda agregada",
+      "reason": "Apresenta A Teoria Geral (1936) e a defesa da política fiscal anticíclica.",
+      "question": "Por que Keynes contestou o equilíbrio automático dos mercados?",
+      "destination": { "type": "leitura", "slug": "john-maynard-keynes" },
+      "justification": "Abre pelo autor da virada macroeconômica.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-escola-keynesiana",
+      "title": "Escola keynesiana e suas correntes",
+      "reason": "Diferencia a síntese neoclássica, os pós-keynesianos e os novos keynesianos.",
+      "question": "Como o pensamento de Keynes foi reinterpretado após 1946?",
+      "destination": { "type": "verbete", "slug": "escola-keynesiana" },
+      "justification": "Mostra os desdobramentos teóricos.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-bretton-woods",
+      "title": "Bretton Woods: FMI e Banco Mundial",
+      "reason": "Situa a conferência de 1944 e o sistema de câmbio fixo do pós-guerra.",
+      "question": "Que instituições nasceram da conferência de 1944?",
+      "destination": { "type": "leitura", "slug": "bretton-woods" },
+      "justification": "Conecta teoria econômica e ordem internacional.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-friedman",
+      "title": "Milton Friedman e a virada monetarista",
+      "reason": "Examina a crítica ao gasto público e a ascensão do monetarismo nos anos 1970.",
+      "question": "Como a estagflação abriu espaço para a resposta monetarista?",
+      "destination": { "type": "leitura", "slug": "milton-friedman" },
+      "justification": "Fecha pelo contraponto teórico e político.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

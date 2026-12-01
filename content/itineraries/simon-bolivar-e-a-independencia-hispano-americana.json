@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-simon-bolivar-e-a-independencia-hispano-americana",
+  "slug": "simon-bolivar-e-a-independencia-hispano-americana",
+  "kind": "historico",
+  "title": "Simón Bolívar e a independência hispano-americana",
+  "question": "Por que o projeto de unidade continental de Bolívar fracassou diante das repúblicas nacionais após a derrota espanhola?",
+  "deck": "De Simón Bolívar ao nacionalismo, duas paradas examinam as guerras de independência, a Grã-Colômbia e a fragmentação da América Hispânica.",
+  "summary": "O percurso acompanha a trajetória militar e política de Simón Bolívar — da Carta da Jamaica à libertação da Venezuela, Colômbia, Equador, Peru e Bolívia e ao Congresso do Panamá de 1826 — e analisa por que seu ideal confederativo cedeu lugar a Estados nacionais separados.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Simón Bolívar e nacionalismo no grafo canônico; fontes da Britannica e da Biblioteca Virtual Miguel de Cervantes verificadas. Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-bolivar",
+      "title": "Simón Bolívar: o Libertador e a Grã-Colômbia",
+      "reason": "Apresenta o líder venezuelano que conduziu as campanhas de independência nos Andes e tentou unir as antigas colônias espanholas em uma confederação.",
+      "question": "Quais tensões entre centralismo, federalismo e caudilhismo minaram a Grã-Colômbia?",
+      "destination": {
+        "type": "leitura",
+        "slug": "simon-bolivar"
+      },
+      "justification": "Abre pelo protagonista e seu projeto político-militar.",
+      "sourceIds": [
+        "src-sb-britannica",
+        "src-sb-cervantes"
+      ]
+    },
+    {
+      "id": "leitura-nacionalismo",
+      "title": "Nacionalismo e formação dos Estados americanos",
+      "reason": "Fecha situando a fragmentação da América Hispânica no processo mais amplo de construção de identidades nacionais e fronteiras estatais no século XIX.",
+      "question": "Como as elites criollas locais consolidaram Estados nacionais distintos em vez de uma única república continental?",
+      "destination": {
+        "type": "verbete",
+        "slug": "nacionalismo"
+      },
+      "justification": "Explica a força centrífuga que derrotou o projeto bolivariano.",
+      "sourceIds": [
+        "src-sb-britannica"
+      ]
+    },
+    {
+      "id": "leitura-republicanismo",
+      "title": "Republicanismo nas novas repúblicas",
+      "reason": "Examina o ideário republicano adotado por Bolívar e pelas constituições hispano-americanas após a ruptura com a monarquia espanhola.",
+      "question": "Como Bolívar tentou equilibrar instituições republicanas com um Executivo forte?",
+      "destination": {
+        "type": "leitura",
+        "slug": "republicanismo"
+      },
+      "justification": "Mostra a matriz institucional do projeto constitucional bolivariano.",
+      "sourceIds": [
+        "src-sb-cervantes"
+      ]
+    },
+    {
+      "id": "leitura-liberalismo",
+      "title": "Liberalismo e constituições americanas",
+      "reason": "Fecha com a circulação de ideias liberais de soberania popular, divisão de poderes e constitucionalismo na América Latina.",
+      "question": "Que limites o liberalismo constitucional enfrentou em sociedades marcadas por escravidão e caudilhismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "liberalismo"
+      },
+      "justification": "Completa o quadro ideológico das independências.",
+      "sourceIds": [
+        "src-sb-britannica"
+      ]
+    }
+  ],
+  "branches": [],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne lideranças das independências americanas."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar nacionalismo, republicanismo e liberalismo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sb-britannica",
+      "title": "Encyclopædia Britannica — Simón Bolívar",
+      "url": "https://www.britannica.com/biography/Simon-Bolivar"
+    },
+    {
+      "id": "src-sb-cervantes",
+      "title": "Biblioteca Virtual Miguel de Cervantes — Simón Bolívar",
+      "url": "https://www.cervantesvirtual.com/portales/simon_bolivar/"
+    }
+  ]
+}

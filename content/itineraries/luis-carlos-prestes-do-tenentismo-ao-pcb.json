@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-luis-carlos-prestes-do-tenentismo-ao-pcb",
+  "slug": "luis-carlos-prestes-do-tenentismo-ao-pcb",
+  "kind": "historico",
+  "title": "Luís Carlos Prestes: do tenentismo ao PCB",
+  "question": "Como a rebeldia militar da Coluna Prestes se transformou em direção comunista e atravessou o Estado Novo?",
+  "deck": "Do tenentismo a Luís Carlos Prestes, ao Partido Comunista Brasileiro e ao Estado Novo, quatro paradas acompanham seis décadas de política brasileira.",
+  "summary": "O percurso parte do movimento tenentista nos anos 1920, acompanha a trajetória de Luís Carlos Prestes da Coluna Prestes ao exílio, examina o Partido Comunista Brasileiro (PCB) e analisa o impacto do levante de 1935 no Estado Novo.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Luís Carlos Prestes, tenentismo, Partido Comunista Brasileiro e Estado Novo. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-tenentismo",
+      "title": "Tenentismo e crise da Primeira República",
+      "reason": "Situa a rebeldia dos jovens oficiais contra o domínio oligárquico.",
+      "question": "Por que os tenentes romperam com a ordem política da Primeira República?",
+      "destination": { "type": "verbete", "slug": "tenentismo" },
+      "justification": "Abre pelo contexto militar e político dos anos 1920.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-prestes",
+      "title": "Luís Carlos Prestes",
+      "reason": "Acompanha a marcha da Coluna Prestes, a adesão ao marxismo e os ciclos de prisão e exílio.",
+      "question": "Como Prestes passou de oficial rebelde a secretário-geral do PCB?",
+      "destination": { "type": "leitura", "slug": "luis-carlos-prestes" },
+      "justification": "Centraliza a biografia política do dirigente.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-pcb",
+      "title": "Partido Comunista Brasileiro",
+      "reason": "Examina a organização partidária, a legalidade breve e a clandestinidade.",
+      "question": "Como o PCB se estruturou entre diretrizes internacionais e disputas nacionais?",
+      "destination": { "type": "verbete", "slug": "partido-comunista-brasileiro" },
+      "justification": "Contextualiza o partido dirigido por Prestes.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-estado-novo",
+      "title": "Estado Novo e repressão",
+      "reason": "Mostra como o levante de 1935 foi usado para justificar o fechamento autoritário de 1937.",
+      "question": "De que modo o anticomunismo legitimou a ditadura do Estado Novo?",
+      "destination": { "type": "leitura", "slug": "estado-novo" },
+      "justification": "Fecha com o desfecho institucional dos anos 1930.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-willy-brandt-distensao-e-social-democracia",
+  "slug": "willy-brandt-distensao-e-social-democracia",
+  "kind": "historico",
+  "title": "Willy Brandt: distensão e social-democracia",
+  "question": "Como um chanceler social-democrata buscou aproximar as duas Alemanhas em plena Guerra Fria?",
+  "deck": "De Willy Brandt à Ostpolitik, à Guerra Fria, à social-democracia e à Internacional Socialista, quatro paradas acompanham a política de distensão alemã.",
+  "summary": "O percurso segue o social-democrata exilado durante o nazismo, prefeito de Berlim Ocidental quando o Muro foi construído e chanceler da Alemanha Ocidental de 1969 a 1974, cuja política de aproximação com o Leste lhe valeu o Nobel da Paz de 1971, e sua atuação posterior como presidente da Internacional Socialista.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Willy Brandt, Guerra Fria, social-democracia e Internacional Socialista; fontes verificadas por acesso direto em 30/11/2026 (ficha do Prêmio Nobel da Paz, portal da Internacional Socialista e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-brandt",
+      "title": "Willy Brandt: do exílio à chancelaria",
+      "reason": "Apresenta o social-democrata exilado durante o nazismo, prefeito de Berlim Ocidental quando o Muro foi erguido em 1961 e chanceler de 1969 a 1974, que se ajoelhou diante do memorial do gueto de Varsóvia em 1970.",
+      "question": "O que a trajetória pessoal de Brandt trouxe para sua política externa?",
+      "destination": {
+        "type": "leitura",
+        "slug": "willy-brandt"
+      },
+      "justification": "Abre pelo personagem central.",
+      "sourceIds": ["src-wb-britannica-brandt", "src-wb-nobel"]
+    },
+    {
+      "id": "leitura-guerra-fria",
+      "title": "Guerra Fria: a Ostpolitik",
+      "reason": "Situa a política de aproximação com a União Soviética, a Polônia e a Alemanha Oriental, que reconheceu as fronteiras do pós-guerra e preparou a distensão dos anos 1970.",
+      "question": "A Ostpolitik enfraqueceu ou estabilizou os regimes do Leste?",
+      "destination": {
+        "type": "leitura",
+        "slug": "guerra-fria"
+      },
+      "justification": "Mostra o contexto da distensão.",
+      "contextEntityId": "wiki-topic-guerra-fria",
+      "sourceIds": ["src-wb-britannica-ostpolitik"]
+    },
+    {
+      "id": "leitura-social-democracia",
+      "title": "Social-democracia alemã",
+      "reason": "Examina o Partido Social-Democrata alemão, que abandonou o marxismo no programa de Bad Godesberg, de 1959, e chegou ao governo com Brandt.",
+      "question": "Como a renovação programática do SPD abriu caminho para a chancelaria?",
+      "destination": {
+        "type": "leitura",
+        "slug": "social-democracia"
+      },
+      "justification": "Mostra a força partidária de Brandt.",
+      "contextEntityId": "wiki-topic-social-democracia",
+      "sourceIds": ["src-wb-britannica-brandt"]
+    },
+    {
+      "id": "leitura-internacional-socialista",
+      "title": "Internacional Socialista",
+      "reason": "Fecha com a organização que Brandt presidiu de 1976 a 1992, ampliando sua presença na América Latina, na África e na Ásia.",
+      "question": "Que papel a Internacional Socialista teve nas transições democráticas dos anos 1970 e 1980?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacional-socialista"
+      },
+      "justification": "Mostra a atuação internacional depois da chancelaria.",
+      "sourceIds": ["src-wb-si"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-muro",
+      "fromStop": "leitura-brandt",
+      "title": "Queda do Muro de Berlim",
+      "reason": "Apresenta a abertura da fronteira em 1989, que Brandt viveu como desfecho da divisão que enfrentara como prefeito.",
+      "question": "Que relação existe entre a distensão dos anos 1970 e a reunificação de 1990?",
+      "destination": {
+        "type": "verbete",
+        "slug": "queda-do-muro-de-berlim"
+      },
+      "convergesAt": "leitura-guerra-fria"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Reúne o SPD e os partidos social-democratas registrados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1961, 1969, 1970, 1971 e 1989."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Dá acesso aos líderes europeus citados."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-wb-britannica-brandt",
+      "title": "Encyclopædia Britannica — Willy Brandt",
+      "url": "https://www.britannica.com/biography/Willy-Brandt"
+    },
+    {
+      "id": "src-wb-nobel",
+      "title": "The Nobel Prize — Willy Brandt, Nobel Peace Prize 1971 (facts)",
+      "url": "https://www.nobelprize.org/prizes/peace/1971/brandt/facts/"
+    },
+    {
+      "id": "src-wb-britannica-ostpolitik",
+      "title": "Encyclopædia Britannica — Ostpolitik",
+      "url": "https://www.britannica.com/topic/Ostpolitik"
+    },
+    {
+      "id": "src-wb-si",
+      "title": "Internacional Socialista — portal oficial",
+      "url": "https://www.socialistinternational.org/"
+    }
+  ]
+}

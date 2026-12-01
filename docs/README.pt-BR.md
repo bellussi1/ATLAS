@@ -67,15 +67,15 @@ O ATLAS não organiza o conhecimento em artigos isolados. Cada grande tema é um
 
 ## O conteúdo, em números
 
-Do release publicado `v0.9.0` ([changelog](https://atlas.bellussi.dev/changelog)):
+Do release publicado `v0.24.0` ([changelog](https://atlas.bellussi.dev/changelog)):
 
-|                                              |                                                                                                                        |
-| -------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------- |
-| **1.318** entidades                          | pessoas, obras, conceitos, acontecimentos, instituições, partidos, lugares, ideologias (`1.316` nós visíveis no grafo) |
-| **12.146** afirmações                        | todas com citação                                                                                                      |
-| **1.482** fontes                             |                                                                                                                        |
-| **3.138** relações tipadas                   | `2.955` documentadas, `2.630` ligações visíveis em `/grafos`                                                           |
-| **14** leituras listadas, **21** itinerários | 168 capítulos (12 por leitura)                                                                                         |
+|                                                |                                                                                        |
+| ---------------------------------------------- | -------------------------------------------------------------------------------------- |
+| **1.510** entidades                            | pessoas, obras, conceitos, acontecimentos, instituições, partidos, lugares, ideologias |
+| **13.350** afirmações                          | todas com citação                                                                      |
+| **2.016** fontes                               |                                                                                        |
+| **4.339** relações tipadas                     | `4.196` com evidência                                                                  |
+| **186** leituras listadas, **110** itinerários | em `26` coleções                                                                       |
 
 ## Rotas
 
@@ -138,30 +138,46 @@ Abra `http://localhost:4200`. Para apenas inspecionar o ambiente sem alterar arq
 
 ```mermaid
 flowchart TB
-  subgraph fontes["1 · Fontes e Curadoria"]
+  subgraph ingest["1 · Ingestão (reproduzível, nunca publica)"]
     direction LR
-    W["Wikipedia · Wikidata · Commons"] -->|"ingestão reproduzível"| S["Snapshots versionados"]
-    E["Curadoria editorial<br/>JSON + fontes"]
+    WM["Wikipedia · Wikidata · Commons"] -->|"ingest:* · wiki:extract"| SN["Snapshots versionados<br/>raw/ no R2"]
+    FC["Firecrawl<br/>sites permitidos"] -->|"firecrawl:extract"| SN
+    SN --> TP["Pipeline de tradições<br/>npm run tradicao · estágios com portas"]
+    SN --> RAG["RAG local · Ollama<br/>bge-m3 + reranker"]
   end
 
-  subgraph pipeline["2 · Validação e Compilação"]
+  subgraph review["2 · Rascunhos e Revisão"]
     direction LR
-    V{"Validação Zod<br/>IDs, slugs, refs, licenças"} -->|"content:build"| G["Artefatos compilados<br/>manifesto, busca, grafo"]
-    G -->|"content:publish"| R[("Cloudflare R2<br/>objetos por hash")]
+    TP --> DR[("atlas-drafts<br/>bucket privado")]
+    RAG -->|"relações · afirmações · lacunas"| DR
+    DR --> HR{"Revisão<br/>humana ou IA rotulada"}
+    HR -->|"aprovado"| CT["content/<br/>JSON + traduções"]
+    ED["Curadoria editorial"] --> CT
   end
 
-  subgraph entrega["3 · Build Estático e Entrega"]
+  subgraph build["3 · Validação e Compilação"]
     direction LR
-    C["Cache local<br/>validado por SHA-256"] --> A["Angular 21<br/>Signals · standalone"]
-    A -->|"prerender"| H["Site estático<br/>sem API na leitura"]
+    CT --> ZV{"Zod + invariantes<br/>IDs, refs, licenças"}
+    ZV -->|"content:build · cache SHA-256"| GA["Artefatos compilados<br/>manifesto, busca, grafo, pacotes de leitura"]
+    GA -.->|"content:links"| CT
   end
 
-  S --> V
-  E --> V
-  R -->|"content:fetch"| C
+  subgraph publish["4 · Publicação (decisão humana)"]
+    direction LR
+    GA -->|"content:publish"| R2[("atlas-public R2<br/>c/&lt;sha256&gt; · m/&lt;sha256&gt;")]
+    R2 --- PT["pointer.json<br/>único objeto mutável"]
+    R2 --> WK["Worker de conteúdo<br/>CDN à frente do R2"]
+  end
+
+  subgraph deliver["5 · Build Estático e Entrega"]
+    direction LR
+    WK -->|"prebuild: content:fetch"| CC["Cache local<br/>tamanho + SHA-256 conferidos"]
+    CC --> NG["Build Angular 21<br/>prerender + cabeçalhos + SEO"]
+    NG -->|"CI na master · deploy-pages"| CP["Cloudflare Pages<br/>atlas.bellussi.dev"]
+  end
 ```
 
-- O conteúdo compilado é publicado no R2 como objetos imutáveis (`c/<sha256>.json`, `m/<sha256>.<ext>`), incluindo pacotes autocontidos por leitura (`readingPackages`) e `1.078` imagens Wikimedia espelhadas. Só `pointer.json` é mutável.
+- O conteúdo compilado é publicado no R2 como objetos imutáveis (`c/<sha256>.json`, `m/<sha256>.<ext>`), incluindo pacotes autocontidos por leitura (`readingPackages`) e as imagens Wikimedia espelhadas. Só `pointer.json` é mutável.
 - `content/content-pointer.json` fixa a versão publicada. O build (`content:fetch`) a baixa, verificando tamanho e SHA-256.
 - O app lê o ponteiro e os objetos por hash, com integridade preservada na hidratação. Não há API em tempo de leitura.
 - Publicar (`npm run content:publish`) exige credenciais do R2 fora do repositório. Quem só lê ou contribui com código não precisa delas.
@@ -193,18 +209,18 @@ docs/                 arquitetura, design, editorial, pesquisa e qualidade
 
 ### Mapa da raiz
 
-| Entrada                                                                                           | Papel                                                            | Versionada?                                                       |
-| ------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------- |
-| `src/`, `content/`, `public/`, `scripts/`, `e2e/`                                                 | Código, conteúdo-fonte, marca e pipeline                         | sim                                                               |
-| `docs/`                                                                                           | Arquitetura, design, operação, pesquisas e histórico             | sim                                                               |
-| `AGENTS.md`, `README.md`, `LICENSE*`, `CITATION.cff`                                                | Contrato, apresentação, licenças e citação                       | sim                                                               |
-| `.github/`                                                                                        | Governança (`CONTRIBUTING`, `CODE_OF_CONDUCT`, `SECURITY`), CI   | sim                                                               |
-| `angular.json`, `package*.json`, `tsconfig*.json`, `eslint.config.js`, `*.config.*`               | Configuração de build, tipos e qualidade                         | sim                                                               |
-| `generated/`                                                                                      | Cache de conteúdo, respostas pagas, avaliações e capturas locais | não; recriável                                                    |
-| `dist/`, `.angular/`, `node_modules/`                                                             | Saída de build, cache do Angular e dependências                  | não; recriável                                                    |
-| `tmp/`, `output/`                                                                                 | Rascunhos de sessão e mídia de lançamento                        | não; local                                                        |
-| `.claude/worktrees/`                                                                              | Worktrees de sessões paralelas                                   | não; podem ser removidos após o merge                             |
-| `prompts/`, `templates/`, `animation-plans/`                                                      | Antigos artefatos de trabalho                                    | agora em `docs/archive/2026-11/` e `docs/design/animation-plans/` |
+| Entrada                                                                             | Papel                                                            | Versionada?                                                       |
+| ----------------------------------------------------------------------------------- | ---------------------------------------------------------------- | ----------------------------------------------------------------- |
+| `src/`, `content/`, `public/`, `scripts/`, `e2e/`                                   | Código, conteúdo-fonte, marca e pipeline                         | sim                                                               |
+| `docs/`                                                                             | Arquitetura, design, operação, pesquisas e histórico             | sim                                                               |
+| `AGENTS.md`, `README.md`, `LICENSE*`, `CITATION.cff`                                | Contrato, apresentação, licenças e citação                       | sim                                                               |
+| `.github/`                                                                          | Governança (`CONTRIBUTING`, `CODE_OF_CONDUCT`, `SECURITY`), CI   | sim                                                               |
+| `angular.json`, `package*.json`, `tsconfig*.json`, `eslint.config.js`, `*.config.*` | Configuração de build, tipos e qualidade                         | sim                                                               |
+| `generated/`                                                                        | Cache de conteúdo, respostas pagas, avaliações e capturas locais | não; recriável                                                    |
+| `dist/`, `.angular/`, `node_modules/`                                               | Saída de build, cache do Angular e dependências                  | não; recriável                                                    |
+| `tmp/`, `output/`                                                                   | Rascunhos de sessão e mídia de lançamento                        | não; local                                                        |
+| `.claude/worktrees/`                                                                | Worktrees de sessões paralelas                                   | não; podem ser removidos após o merge                             |
+| `prompts/`, `templates/`, `animation-plans/`                                        | Antigos artefatos de trabalho                                    | agora em `docs/archive/2026-11/` e `docs/design/animation-plans/` |
 
 Limpeza segura de build e testes: `npm run clean` mostra o que sairia; `npm run clean -- --yes` remove. O comando não toca em `content/`, `docs/` nem em `output/`.
 

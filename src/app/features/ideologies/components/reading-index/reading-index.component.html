@@ -15,7 +15,7 @@
         [attr.aria-current]="active() === item.section.anchor ? 'location' : null"
         (click)="followChapter($event, item.section.anchor)"
       >
-        <span class="chapter-number" [attr.data-shape]="item.index % 4"
+        <span class="chapter-number" [attr.data-shape]="item.index % 4" aria-hidden="true"
           >{{ item.index + 1 < 10 ? '0' : '' }}{{ item.index + 1 }}</span
         >
         <span class="chapter-title">

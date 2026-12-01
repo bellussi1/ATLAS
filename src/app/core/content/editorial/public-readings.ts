@@ -1126,6 +1126,294 @@ export const readingRegistry: readonly ReadingRegistryEntry[] = [
     summary:
       'Família de imigrantes italianos, Companhia de Jesus, provincial durante a ditadura argentina, arcebispo de Buenos Aires, cardeal, eleição de 2013, Evangelii gaudium, Laudato si’, Amoris laetitia, Fratelli tutti, sínodo da Amazônia, abusos sexuais, acordo com a China, bênçãos a casais do mesmo sexo e morte em 2025.',
   },
+  {
+    slug: 'bernie-sanders',
+    title: 'Bernie Sanders',
+    summary:
+      'Infância no Brooklyn, militância estudantil pelos direitos civis, Partido da União pela Liberdade, prefeitura de Burlington, Câmara e Caucus Progressista, Senado, campanhas de 2016 e 2020, saúde universal e salário mínimo, e o debate entre socialismo democrático e social-democracia.',
+  },
+  {
+    slug: 'jeremy-corbyn',
+    title: 'Jeremy Corbyn',
+    summary:
+      'Infância em Wiltshire, sindicalismo e conselho de Haringey, deputado por Islington North, oposição à Guerra do Iraque, eleição para líder em 2015, desafio de 2016, eleições de 2017 e 2019, renacionalizações, Brexit, acusações de antissemitismo, suspensão e reeleição como independente.',
+  },
+  {
+    slug: 'carlos-andres-perez',
+    title: 'Carlos Andrés Pérez',
+    summary:
+      'Origem em Rubio, Ação Democrática e Rómulo Betancourt, ministério do Interior, primeiro mandato e nacionalizações, Grande Venezuela, segundo mandato, ajuste do FMI, Caracazo, golpes de 1992, destituição em 1993, exílio, morte em Miami e a ascensão de Hugo Chávez.',
+  },
+  {
+    slug: 'zumbi-dos-palmares',
+    title: 'Zumbi dos Palmares',
+    summary:
+      'Palmares na serra da Barriga, Ganga Zumba e o acordo de 1678, liderança de Zumbi, expedições de Domingos Jorge Velho, queda de 1694, morte em 1695, lacunas das fontes, Grupo Palmares, Movimento Negro Unificado, 20 de novembro e feriado nacional.',
+  },
+  {
+    slug: 'divorcio',
+    title: 'Divórcio',
+    summary:
+      'Origem latina, casamento como sacramento, Reforma Protestante, Revolução Francesa, casamento civil, desquite, emenda de 1977 e Lei do Divórcio, Constituição de 1988, divórcio em cartório, emenda de 2010, Portugal, Itália, Espanha, Irlanda, Malta, divórcio sem culpa e o período de reflexão na China.',
+  },
+  {
+    slug: 'jose-ortega-y-gasset',
+    title: 'José Ortega y Gasset',
+    summary:
+      'Família de jornalistas em Madri, estudos na Alemanha, cátedra de metafísica, Meditações do Quixote, Liga de Educação Política, El Sol, Espanha invertebrada, Revista de Occidente, A rebelião das massas, Agrupamento ao Serviço da República, deputado constituinte, exílio, Instituto de Humanidades e morte em 1955.',
+  },
+  {
+    slug: 'louis-blanc',
+    title: 'Louis Blanc',
+    summary:
+      'Nascimento em Madri, ruína familiar em 1830, A organização do trabalho, História de dez anos, jornal A Reforma, governo provisório de 1848, Comissão do Luxemburgo, oficinas nacionais, jornadas de junho, exílio na Inglaterra, História da Revolução Francesa, deputado em 1871 e anistia da Comuna.',
+  },
+  {
+    slug: 'internacional-socialista',
+    title: 'Internacional Socialista',
+    summary:
+      'Antecedentes na Segunda Internacional e na Internacional Operária e Socialista, fundação em 1951, Declaração de Frankfurt, Guerra Fria, presidência de Willy Brandt, apoio às transições de Portugal e Espanha, sandinistas, América Latina, expulsões de 2011, Aliança Progressista e debates sobre sua coerência.',
+  },
+  {
+    slug: 'salvador-allende',
+    title: 'Salvador Allende',
+    summary:
+      'Família de Valparaíso, medicina, fundação do Partido Socialista, ministério da Saúde, Senado, quatro candidaturas, eleição de 1970, Unidade Popular, nacionalização do cobre, reforma agrária, crise econômica, oposição dos Estados Unidos, greves, golpe de 1973 e a perícia de 2011.',
+  },
+  {
+    slug: 'che-guevara',
+    title: 'Che Guevara',
+    summary:
+      'Infância em Rosário e Córdoba, medicina, viagens pela América Latina, Guatemala, encontro com os Castro, Granma e Sierra Maestra, Santa Clara, La Cabaña, reforma agrária, Banco Nacional e Ministério da Indústria, homem novo, Congo, Bolívia, execução em La Higuera e o mito.',
+  },
+  {
+    slug: 'fidel-castro',
+    title: 'Fidel Castro',
+    summary:
+      'Infância em Birán, direito em Havana, assalto ao Moncada, A história me absolverá, exílio no México, Granma, Sierra Maestra, queda de Batista, reforma agrária, Baía dos Porcos, Crise dos Mísseis, Partido Comunista, Angola, Mariel, Período Especial, transição para Raúl e morte em 2016.',
+  },
+  {
+    slug: 'augusto-pinochet',
+    title: 'Augusto Pinochet',
+    summary:
+      'Carreira militar, nomeação por Allende, golpe de 11 de setembro, junta militar, DINA e repressão, assassinato de Letelier, Chicago Boys, Constituição de 1980, crise de 1982, atentado de 1986, plebiscito de 1988, transição, prisão em Londres, contas secretas e o legado controverso.',
+  },
+  {
+    slug: 'carlos-lacerda',
+    title: 'Carlos Lacerda',
+    summary:
+      'Família política do Rio, juventude comunista, leitura do manifesto da ANL, ruptura em 1939, Tribuna da Imprensa, UDN, campanha contra Vargas, atentado da Rua Tonelero, crise de 1955, governo da Guanabara, apoio ao golpe de 1964, Frente Ampla, cassação em 1968 e morte em 1977.',
+  },
+  {
+    slug: 'nelson-mandela',
+    title: 'Nelson Mandela',
+    summary:
+      'Infância em Mvezo e Qunu, Fort Hare e Joanesburgo, Liga Jovem do CNA, Campanha de Desafio, Carta da Liberdade, julgamento por traição, Sharpeville, Umkhonto we Sizwe, prisão de 1962, julgamento de Rivonia, Robben Island, libertação em 1990, Nobel, presidência, Comissão da Verdade e Reconciliação e controvérsias.',
+  },
+  {
+    slug: 'martin-luther-king-jr',
+    title: 'Martin Luther King Jr.',
+    summary:
+      'Infância em Atlanta, formação teológica, boicote de Montgomery, Conferência da Liderança Cristã do Sul, Birmingham e a Carta da prisão, Marcha sobre Washington, Nobel, leis de direitos civis e de voto, Selma, Chicago, oposição à Guerra do Vietnã, Campanha dos Pobres, vigilância do FBI e assassinato.',
+  },
+  {
+    slug: 'willy-brandt',
+    title: 'Willy Brandt',
+    summary:
+      'Nascimento em Lübeck como Herbert Frahm, militância socialista, exílio na Noruega e na Suécia, retorno, prefeitura de Berlim e o Muro, grande coalizão, chancelaria, Ostpolitik, genuflexão de Varsóvia, Nobel, reformas internas, caso Guillaume, Internacional Socialista e Comissão Norte-Sul.',
+  },
+  {
+    slug: 'olof-palme',
+    title: 'Olof Palme',
+    summary:
+      'Família aristocrática em Estocolmo, estudos nos Estados Unidos, juventude social-democrata, assessor de Tage Erlander, primeiro-ministro em 1969, reforma constitucional, Vietnã e o discurso de 1972, visita a Cuba, derrota de 1976, fundos dos assalariados, volta em 1982, Comissão Palme e assassinato de 1986.',
+  },
+  {
+    slug: 'antonio-gramsci',
+    title: 'Antonio Gramsci',
+    summary:
+      'Infância na Sardenha, Universidade de Turim, Partido Socialista, L’Ordine Nuovo e conselhos de fábrica, fundação do Partido Comunista em 1921, Moscou e a Internacional, prisão em 1926, julgamento, Cadernos do cárcere, hegemonia, intelectual orgânico, guerra de posição, morte em 1937 e recepção no Brasil.',
+  },
+  {
+    slug: 'malcolm-x',
+    title: 'Malcolm X',
+    summary:
+      'Infância em Omaha e Michigan, morte do pai, juventude em Boston e no Harlem, prisão e conversão, Nação do Islã, ministro no Harlem, crítica à integração, ruptura em 1964, peregrinação a Meca, Organização para a Unidade Afro-Americana, assassinato em 1965 e a autobiografia.',
+  },
+  {
+    slug: 'simon-bolivar',
+    title: 'Simón Bolívar',
+    summary:
+      'Família criolla em Caracas, formação com Simón Rodríguez, juramento de Roma, primeira república venezuelana, Campanha Admirável, guerra de morte, Carta da Jamaica, apoio do Haiti, Angostura, Boyacá, Grã-Colômbia, Carabobo, Ayacucho, Bolívia, Congresso do Panamá, ditadura, dissolução e morte em 1830.',
+  },
+  {
+    slug: 'oswaldo-aranha',
+    title: 'Oswaldo Aranha',
+    summary:
+      'Origem em Alegrete, advocacia e política gaúcha, Aliança Liberal, Revolução de 1930, ministérios da Justiça e da Fazenda, embaixada em Washington, chancelaria, disputa com os militares germanófilos, Conferência do Rio de 1942, presidência da Assembleia Geral da ONU, partilha da Palestina e volta à Fazenda em 1953.',
+  },
+  {
+    slug: 'julio-prestes',
+    title: 'Júlio Prestes',
+    summary:
+      'Nascimento em Itapetininga, direito em São Paulo, Partido Republicano Paulista, deputado estadual e federal, governo de São Paulo, indicação de Washington Luís, ruptura do café com leite, eleição de 1930, acusações de fraude, Revolução de 1930, exílio, volta e morte em 1946.',
+  },
+  {
+    slug: 'tancredo-neves',
+    title: 'Tancredo Neves',
+    summary:
+      'Nascimento em São João del-Rei, vereador em 1935, PSD, ministério da Justiça de Vargas, crise de 1954, primeiro-ministro em 1961, oposição moderada à ditadura no MDB, Partido Popular e PMDB, governo de Minas, Diretas Já, Aliança Democrática, Colégio Eleitoral, doença, morte em 1985 e a versão sobre a causa da morte.',
+  },
+  {
+    slug: 'papado',
+    title: 'Papado',
+    summary:
+      'Sucessão de Pedro e debate histórico, primado de Roma, Estados Pontifícios, reforma gregoriana e eleição pelos cardeais em 1059, cisma do Oriente, papado de Avinhão, Grande Cisma, Reforma, infalibilidade de 1870, Rerum Novarum, Tratado de Latrão, Pio XI e o nazismo, Vaticano II, João Paulo II, Francisco e Leão XIV.',
+  },
+  {
+    slug: 'rui-barbosa',
+    title: 'Rui Barbosa',
+    summary:
+      'Jurista, jornalista, abolicionista e estadista brasileiro: Constituição de 1891, Encilhamento, Conferência de Haia de 1907 e Campanha Civilista.',
+  },
+  {
+    slug: 'floriano-peixoto',
+    title: 'Floriano Peixoto',
+    summary:
+      'Marechal do Exército e segundo presidente da República do Brasil (1891–1894), marcou a consolidação autoritária do regime republicano diante da Revolta da Armada e da Revolução Federalista.',
+  },
+  {
+    slug: 'leonel-brizola',
+    title: 'Leonel Brizola',
+    summary:
+      'Governador do Rio Grande do Sul e do Rio de Janeiro, liderou a Campanha da Legalidade em 1961, fundou o PDT e implantou os CIEPs.',
+  },
+  {
+    slug: 'darcy-ribeiro',
+    title: 'Darcy Ribeiro',
+    summary:
+      'Antropólogo, educador e político brasileiro: fundou a UnB, idealizou os CIEPs e escreveu O Povo Brasileiro.',
+  },
+  {
+    slug: 'john-maynard-keynes',
+    title: 'John Maynard Keynes',
+    summary:
+      'Economista britânico, autor de A Teoria Geral do Emprego, do Juro e da Moeda (1936) e protagonista da Conferência de Bretton Woods (1944).',
+  },
+  {
+    slug: 'hannah-arendt',
+    title: 'Hannah Arendt',
+    summary:
+      'Teórica política alemã naturalizada norte-americana, autora de As Origens do Totalitarismo, A Condição Humana e Eichmann em Jerusalém.',
+  },
+  {
+    slug: 'frantz-fanon',
+    title: 'Frantz Fanon',
+    summary:
+      'Psiquiatra e pensador martinicano, autor de Pele Negra, Máscaras Brancas e Os Condenados da Terra, militante da libertação argelina.',
+  },
+  {
+    slug: 'emiliano-zapata',
+    title: 'Emiliano Zapata',
+    summary:
+      'Líder camponês da Revolução Mexicana, comandante do Exército Libertador do Sul e autor do Plano de Ayala de 1911.',
+  },
+  {
+    slug: 'luis-carlos-prestes',
+    title: 'Luís Carlos Prestes',
+    summary:
+      'Militar e dirigente comunista brasileiro: comandou a Coluna Prestes nos anos 1920, foi secretário-geral do PCB e atravessou prisões e exílios até a anistia de 1979.',
+  },
+  {
+    slug: 'joaquim-nabuco',
+    title: 'Joaquim Nabuco',
+    summary:
+      'Jurista, escritor, diplomata e parlamentar brasileiro, autor de O Abolicionismo (1883) e uma das principais lideranças da campanha pelo fim da escravidão.',
+  },
+  {
+    slug: 'celso-furtado',
+    title: 'Celso Furtado',
+    summary:
+      'Economista brasileiro, autor de Formação Econômica do Brasil, idealizador da SUDENE e formulador do pensamento desenvolvimentista na CEPAL.',
+  },
+  {
+    slug: 'ulysses-guimaraes',
+    title: 'Ulysses Guimarães',
+    summary:
+      'Líder da oposição democrática no MDB durante a ditadura militar, protagonista das Diretas Já e presidente da Assembleia Nacional Constituinte de 1987–1988.',
+  },
+  {
+    slug: 'rosa-luxemburgo',
+    title: 'Rosa Luxemburgo',
+    summary:
+      'Teórica marxista e militante revolucionária polonesa-alemã, autora de Reforma ou Revolução e fundadora da Liga Espartaquista.',
+  },
+  {
+    slug: 'thomas-hobbes',
+    title: 'Thomas Hobbes',
+    summary:
+      'Filósofo inglês do século XVII, autor de Leviatã (1651) e formulador da teoria moderna do contrato social e da soberania estatal.',
+  },
+  {
+    slug: 'john-locke',
+    title: 'John Locke',
+    summary:
+      'Filósofo inglês do século XVII, autor de Dois Tratados sobre o Governo (1689) e referência fundadora do liberalismo político e dos direitos naturais.',
+  },
+  {
+    slug: 'deng-xiaoping',
+    title: 'Deng Xiaoping',
+    summary:
+      'Dirigente chinês que conduziu a política de Reforma e Abertura a partir de 1978, combinando abertura econômica e controle político do Partido Comunista da China.',
+  },
+  {
+    slug: 'dom-pedro-ii',
+    title: 'Dom Pedro II',
+    summary:
+      'Segundo e último imperador do Brasil (1840–1889): parlamentarismo às avessas, Poder Moderador, Guerra do Paraguai, abolição gradual e crise da monarquia.',
+  },
+  {
+    slug: 'florestan-fernandes',
+    title: 'Florestan Fernandes',
+    summary:
+      'Sociólogo e deputado constituinte brasileiro, fundador da sociologia crítica na USP e referência nos estudos sobre relações raciais e revolução burguesa no Brasil.',
+  },
+  {
+    slug: 'milton-santos',
+    title: 'Milton Santos',
+    summary:
+      'Geógrafo brasileiro vencedor do Prêmio Vautrin Lud, teórico do espaço geográfico, da urbanização desigual e crítico da globalização neoliberal.',
+  },
+  {
+    slug: 'paulo-freire',
+    title: 'Paulo Freire',
+    summary:
+      'Educador e filósofo brasileiro, patrono da educação nacional e autor de Pedagogia do Oprimido, referência mundial em alfabetização crítica e educação popular.',
+  },
+  {
+    slug: 'jean-jacques-rousseau',
+    title: 'Jean-Jacques Rousseau',
+    summary:
+      'Filósofo iluminista genebrino, autor de O Contrato Social (1762) e formulador dos conceitos de vontade geral e soberania popular.',
+  },
+  {
+    slug: 'montesquieu',
+    title: 'Montesquieu',
+    summary:
+      'Filósofo político francês do Iluminismo, autor de O Espírito das Leis (1748) e principal formulador da teoria da separação dos poderes.',
+  },
+  {
+    slug: 'mikhail-gorbachev',
+    title: 'Mikhail Gorbachev',
+    summary:
+      'Último dirigente da União Soviética (1985–1991), artífice da perestroika e da glasnost, cujo mandato marcou o fim da Guerra Fria e a dissolução da URSS.',
+  },
+  {
+    slug: 'vladimir-lenin',
+    title: 'Vladimir Lenin',
+    summary:
+      'Líder bolchevique da Revolução Russa de 1917, formulador do partido de vanguarda e fundador do Estado soviético.',
+  },
 ];
 
 export const unlistedReadingSlugs: ReadonlySet<string> = new Set(

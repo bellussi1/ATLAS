@@ -24,4 +24,3 @@ export const mirrorIndexSchema = z.object({
   /** slot → `<sha256>.<ext>`; the object lives at `m/<value>`. */
   entries: z.record(z.string().regex(/^[a-z0-9]+$/), z.string().regex(/^[a-f0-9]{64}\.[a-z0-9]+$/)),
 });
-export type MirrorIndex = z.infer<typeof mirrorIndexSchema>;

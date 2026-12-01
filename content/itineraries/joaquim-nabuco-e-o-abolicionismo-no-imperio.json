@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-joaquim-nabuco-e-o-abolicionismo-no-imperio",
+  "slug": "joaquim-nabuco-e-o-abolicionismo-no-imperio",
+  "kind": "historico",
+  "title": "Joaquim Nabuco e o abolicionismo no Império",
+  "question": "Como a campanha abolicionista articulou imprensa, parlamento e mobilização social na crise do Império do Brasil?",
+  "deck": "De escravidão e abolição a Joaquim Nabuco, ao Império do Brasil e a Rui Barbosa, quatro paradas examinam a transição de 1888–1889.",
+  "summary": "O percurso analisa o sistema escravista brasileiro, acompanha a atuação parlamentar e a obra O Abolicionismo de Joaquim Nabuco, situa o parlamentarismo do Império do Brasil e compara sua trajetória com a de Rui Barbosa.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Joaquim Nabuco, escravidão e abolição, Império do Brasil e Rui Barbosa. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-escravidao",
+      "title": "Escravidão e abolição",
+      "reason": "Apresenta a estrutura do escravismo e as resistências que levaram à Lei Áurea.",
+      "question": "Por que o Brasil foi o último país das Américas a abolir a escravidão?",
+      "destination": { "type": "leitura", "slug": "escravidao-e-abolicao" },
+      "justification": "Dá o quadro histórico geral do cativeiro e da emancipação.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-nabuco",
+      "title": "Joaquim Nabuco",
+      "reason": "Examina O Abolicionismo (1883) e a estratégia reformista no Parlamento.",
+      "question": "Por que Nabuco via a abolição sem reformas agrárias como incompleta?",
+      "destination": { "type": "leitura", "slug": "joaquim-nabuco" },
+      "justification": "Centraliza o pensamento abolicionista e monarquista.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-imperio",
+      "title": "Império do Brasil",
+      "reason": "Situa o parlamentarismo imperial e a perda de sustentação após 1888.",
+      "question": "Como a questão servil acelerou a crise da monarquia?",
+      "destination": { "type": "verbete", "slug": "imperio-do-brasil" },
+      "justification": "Contextualiza as instituições do Segundo Reinado.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-rui",
+      "title": "Rui Barbosa",
+      "reason": "Compara o monarquista Nabuco ao republicano liberal Rui Barbosa.",
+      "question": "O que dividiu os reformistas abolicionistas diante da República de 1889?",
+      "destination": { "type": "leitura", "slug": "rui-barbosa" },
+      "justification": "Fecha com o contraste entre dois protagonistas da geração.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

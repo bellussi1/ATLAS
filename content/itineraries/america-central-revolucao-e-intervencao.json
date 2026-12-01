@@ -7,8 +7,8 @@
   "question": "Como a Revolução Cubana e a Revolução Sandinista se tornaram frentes da Guerra Fria, e como a política dos Estados Unidos na região foi criticada?",
   "deck": "Da Revolução Cubana a Daniel Ortega, à Guerra Fria e à crítica de Noam Chomsky, seis paradas acompanham revoluções e intervenções no Caribe e na América Central.",
   "summary": "O percurso parte da revolução de 1959 em Cuba, acompanha a Frente Sandinista, que derrubou Somoza em 1979 na Nicarágua e enfrentou nos anos 1980 a guerra dos Contras, apoiados pelos Estados Unidos, situa esses conflitos na Guerra Fria e termina na crítica de Chomsky à política externa estadunidense, além do retorno de Ortega ao poder e de seu governo cada vez mais autoritário.",
-  "updatedAt": "2026-11-29",
-  "version": "1.0.1",
+  "updatedAt": "2026-11-30",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -109,7 +109,7 @@
       "reason": "Acompanha o líder cubano que apoiou os movimentos revolucionários da região.",
       "question": "Que papel Cuba teve na vitória sandinista?",
       "destination": {
-        "type": "verbete",
+        "type": "leitura",
         "slug": "fidel-castro"
       },
       "convergesAt": "leitura-daniel-ortega"
@@ -123,6 +123,18 @@
       "destination": {
         "type": "leitura",
         "slug": "guerra-do-vietna"
+      },
+      "convergesAt": "leitura-chomsky"
+    },
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-guerra-fria",
+      "title": "Rede: Guerra Fria nas Américas",
+      "reason": "Mostra no grafo as relações documentadas em torno da Guerra Fria, ligando governos, revoluções e intervenções no continente.",
+      "question": "Que governos e movimentos o grafo liga à Guerra Fria nas Américas?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-guerra-fria"
       },
       "convergesAt": "leitura-chomsky"
     }

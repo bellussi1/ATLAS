@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-socialismo-frances-do-seculo-xix",
+  "slug": "socialismo-frances-do-seculo-xix",
+  "kind": "historico",
+  "title": "Socialismo francês do século XIX: de Saint-Simon a Jaurès",
+  "question": "Como a França, laboratório das revoluções, produziu tantas versões do socialismo entre 1800 e 1914?",
+  "deck": "De Saint-Simon a Fourier, a Louis Blanc, à revolução de 1848 e a Jean Jaurès, cinco paradas acompanham um século de socialismo francês.",
+  "summary": "O percurso segue os reformadores do início do século XIX, Saint-Simon e Fourier, o jornalista Louis Blanc, que propôs oficinas sociais apoiadas pelo Estado e integrou o governo provisório da revolução de 1848, e Jean Jaurès, que unificou os socialistas franceses no início do século XX, mostrando a passagem das utopias à política parlamentar.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Henri de Saint-Simon, Charles Fourier, Louis Blanc, Revolução Francesa e Jean Jaurès; fontes verificadas por acesso direto em 30/11/2026 (verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-saint-simon",
+      "title": "Henri de Saint-Simon: a sociedade industrial",
+      "reason": "Apresenta o aristocrata que defendeu uma sociedade governada por produtores, cientistas e industriais.",
+      "question": "Que papel Saint-Simon atribuía à indústria e à ciência na reforma social?",
+      "destination": {
+        "type": "leitura",
+        "slug": "henri-de-saint-simon"
+      },
+      "justification": "Abre pelo primeiro grande reformador do século.",
+      "sourceIds": ["src-sf-britannica-saint-simon"]
+    },
+    {
+      "id": "leitura-fourier",
+      "title": "Charles Fourier: os falanstérios",
+      "reason": "Acompanha o crítico da civilização comercial que propôs comunidades cooperativas organizadas segundo as paixões humanas.",
+      "question": "Em que Fourier se distinguia de Saint-Simon?",
+      "destination": {
+        "type": "leitura",
+        "slug": "charles-fourier"
+      },
+      "justification": "Mostra a vertente comunitária.",
+      "sourceIds": ["src-sf-britannica-fourier"]
+    },
+    {
+      "id": "leitura-louis-blanc",
+      "title": "Louis Blanc: o direito ao trabalho",
+      "reason": "Examina o jornalista e historiador que propôs em A organização do trabalho oficinas sociais apoiadas pelo Estado e integrou o governo provisório da revolução de 1848, antes de partir para o exílio.",
+      "question": "Por que a experiência das oficinas de 1848 terminou em conflito?",
+      "destination": {
+        "type": "leitura",
+        "slug": "louis-blanc"
+      },
+      "justification": "Mostra o socialismo no governo pela primeira vez.",
+      "sourceIds": ["src-sf-britannica-blanc"]
+    },
+    {
+      "id": "leitura-revolucao-francesa",
+      "title": "A herança revolucionária",
+      "reason": "Situa os socialistas franceses diante da herança de 1789, invocada para reivindicar a igualdade social além da igualdade civil.",
+      "question": "Como os socialistas reinterpretaram os ideais de 1789?",
+      "destination": {
+        "type": "leitura",
+        "slug": "revolucao-francesa"
+      },
+      "justification": "Liga o socialismo francês à tradição revolucionária.",
+      "sourceIds": ["src-sf-britannica-french-revolution"]
+    },
+    {
+      "id": "leitura-jaures",
+      "title": "Jean Jaurès: a unificação socialista",
+      "reason": "Fecha com o deputado que unificou os socialistas franceses em 1905, defendeu uma revolução social democrática e foi assassinado às vésperas da Primeira Guerra.",
+      "question": "O que Jaurès herdou dos socialistas anteriores?",
+      "destination": {
+        "type": "leitura",
+        "slug": "jean-jaures"
+      },
+      "justification": "Mostra a chegada à política parlamentar de massas.",
+      "sourceIds": ["src-sf-britannica-jaures"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-louis-blanc",
+      "title": "Rede: socialismos franceses",
+      "reason": "Mostra no grafo as relações entre os socialistas franceses e as correntes que deles derivaram.",
+      "question": "Que correntes o grafo liga ao socialismo utópico francês?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-socialismo-utopico"
+      },
+      "convergesAt": "leitura-jaures"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne os socialistas franceses citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1789, 1830, 1848, 1871 e 1905."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "ideologias" },
+      "reason": "Permite comparar socialismo utópico, socialismo democrático e marxismo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-sf-britannica-saint-simon",
+      "title": "Encyclopædia Britannica — Henri de Saint-Simon",
+      "url": "https://www.britannica.com/biography/Henri-de-Saint-Simon"
+    },
+    {
+      "id": "src-sf-britannica-fourier",
+      "title": "Encyclopædia Britannica — Charles Fourier",
+      "url": "https://www.britannica.com/biography/Charles-Fourier"
+    },
+    {
+      "id": "src-sf-britannica-blanc",
+      "title": "Encyclopædia Britannica — Louis Blanc",
+      "url": "https://www.britannica.com/biography/Louis-Blanc"
+    },
+    {
+      "id": "src-sf-britannica-french-revolution",
+      "title": "Encyclopædia Britannica — French Revolution",
+      "url": "https://www.britannica.com/event/French-Revolution"
+    },
+    {
+      "id": "src-sf-britannica-jaures",
+      "title": "Encyclopædia Britannica — Jean Jaurès",
+      "url": "https://www.britannica.com/biography/Jean-Jaures"
+    }
+  ]
+}

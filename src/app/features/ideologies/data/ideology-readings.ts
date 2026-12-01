@@ -5447,6 +5447,1354 @@ export const ideologyReadings: readonly IdeologyReading[] = [
       },
     ],
   },
+  {
+    slug: 'bernie-sanders',
+    label: 'Bernie Sanders',
+    metaDescription:
+      'Bernie Sanders: o senador independente que se declara socialista democrático, defende o modelo nórdico e disputou as primárias democratas de 2016 e 2020 nos Estados Unidos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Sanders é socialista ou social-democrata?',
+        reason: 'Liga suas propostas ao modelo nórdico de Estado social.',
+      },
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'aprofundamento',
+        question: 'Por que a imprensa americana chamou Sanders de populista?',
+        reason: 'Aprofunda o discurso contra a elite econômica e o comparativo com o New Deal.',
+      },
+      {
+        slug: 'ronald-reagan',
+        relation: 'contraste',
+        question: 'Sanders é a resposta à era Reagan?',
+        reason: 'Contrasta seu programa com a agenda de mercado dos anos 1980.',
+      },
+    ],
+  },
+  {
+    slug: 'jeremy-corbyn',
+    label: 'Jeremy Corbyn',
+    metaDescription:
+      'Jeremy Corbyn: o socialista que liderou o Partido Trabalhista britânico entre 2015 e 2020, com renacionalizações, 40% dos votos em 2017, derrota em 2019 e a crise do antissemitismo.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'divergencia',
+        lead: true,
+        question: 'Corbyn rompeu com a Terceira Via?',
+        reason: 'Contrapõe seu socialismo à social-democracia de Tony Blair.',
+      },
+      {
+        slug: 'margaret-thatcher',
+        relation: 'contraste',
+        question: 'Corbyn queria desfazer o legado de Thatcher?',
+        reason: 'Contrasta as renacionalizações com as privatizações dos anos 1980.',
+      },
+      {
+        slug: 'antissemitismo',
+        relation: 'aprofundamento',
+        question: 'Como o antissemitismo virou crise no trabalhismo?',
+        reason: 'Aprofunda a controvérsia que levou à sua suspensão.',
+      },
+    ],
+  },
+  {
+    slug: 'carlos-andres-perez',
+    label: 'Carlos Andrés Pérez',
+    metaDescription:
+      'Carlos Andrés Pérez: o presidente venezuelano das nacionalizações do petróleo nos anos 1970 e do ajuste neoliberal de 1989, que levou ao Caracazo, aos golpes de 1992 e à sua destituição.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Por que o ajuste de 1989 provocou uma revolta?',
+        reason: 'Aprofunda o programa do FMI aplicado por Pérez.',
+      },
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'contraste',
+        question: 'O Caracazo abriu caminho para Chávez?',
+        reason: 'Contrasta a democracia pactuada com o chavismo que a sucedeu.',
+      },
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        question: 'O que era a social-democracia na Venezuela?',
+        reason: 'Situa a Ação Democrática na tradição social-democrata latino-americana.',
+      },
+    ],
+  },
+  {
+    slug: 'zumbi-dos-palmares',
+    label: 'Zumbi dos Palmares',
+    metaDescription:
+      'Zumbi dos Palmares: o líder do maior quilombo da América portuguesa, morto em 20 de novembro de 1695, e a construção de sua memória pelo movimento negro até o feriado nacional.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'quilombismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Palmares inspirou um projeto político?',
+        reason: 'Liga o quilombo histórico ao quilombismo de Abdias do Nascimento.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'aprofundamento',
+        question: 'Como os escravizados resistiram ao sistema?',
+        reason: 'Aprofunda a resistência quilombola dentro da história da escravidão.',
+      },
+      {
+        slug: 'abdias-do-nascimento',
+        relation: 'continuidade',
+        question: 'Quem transformou Zumbi em herói nacional?',
+        reason: 'Liga a memória de Zumbi à militância do movimento negro.',
+      },
+    ],
+  },
+  {
+    slug: 'divorcio',
+    label: 'Divórcio',
+    metaDescription:
+      'Divórcio: o rompimento legal do casamento civil, a proibição religiosa, as conquistas legais no Brasil de 1977 a 2010, os casos de Portugal, Itália, Irlanda e Malta e os debates atuais.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'feminismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'O divórcio foi uma conquista feminista?',
+        reason: 'Aprofunda a relação entre autonomia das mulheres e direito ao divórcio.',
+      },
+      {
+        slug: 'reforma-protestante',
+        relation: 'continuidade',
+        question: 'Por que os protestantes aceitaram o divórcio?',
+        reason: 'Liga a negação do casamento como sacramento à sua dissolução legal.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'aprofundamento',
+        question: 'O que a Constituição de 1988 mudou na família?',
+        reason: 'Aprofunda a simplificação do divórcio e o reconhecimento de novas famílias.',
+      },
+    ],
+  },
+  {
+    slug: 'jose-ortega-y-gasset',
+    label: 'José Ortega y Gasset',
+    metaDescription:
+      'José Ortega y Gasset: o filósofo espanhol do raciovitalismo e de A rebelião das massas, fundador da Revista de Occidente, deputado na Segunda República e exilado durante a Guerra Civil.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Ortega era liberal?',
+        reason: 'Liga seu pensamento ao liberalismo europeu e à defesa das minorias qualificadas.',
+      },
+      {
+        slug: 'guerra-civil-espanhola',
+        relation: 'aprofundamento',
+        question: 'Por que Ortega se calou durante a Guerra Civil?',
+        reason: 'Aprofunda o conflito que o levou ao exílio.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'divergencia',
+        question: 'A crítica ao homem-massa é antidemocrática?',
+        reason: 'Contrapõe seu elitismo à defesa da democracia de massas.',
+      },
+    ],
+  },
+  {
+    slug: 'louis-blanc',
+    label: 'Louis Blanc',
+    metaDescription:
+      'Louis Blanc: o socialista francês das oficinas sociais e da economia da fraternidade, membro do governo de 1848, exilado no Segundo Império e deputado da Terceira República.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'socialismo-utopico',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Louis Blanc foi um socialista utópico?',
+        reason: 'Situa suas oficinas sociais entre os primeiros projetos socialistas.',
+      },
+      {
+        slug: 'revolucao-francesa',
+        relation: 'aprofundamento',
+        question: 'Como a Revolução de 1789 inspirou os socialistas?',
+        reason: 'Aprofunda sua história da Revolução e a herança republicana.',
+      },
+      {
+        slug: 'ferdinand-lassalle',
+        relation: 'continuidade',
+        question: 'De onde vem a ideia de cooperativas apoiadas pelo Estado?',
+        reason: 'Liga as oficinas sociais às cooperativas propostas por Lassalle.',
+      },
+    ],
+  },
+  {
+    slug: 'internacional-socialista',
+    label: 'Internacional Socialista',
+    metaDescription:
+      'Internacional Socialista: a organização mundial de partidos social-democratas fundada em 1951, seu papel na Guerra Fria, nas transições democráticas e na América Latina e sua crise recente.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que une os partidos da Internacional Socialista?',
+        reason: 'Liga a organização à tradição social-democrata que ela representa.',
+      },
+      {
+        slug: 'internacional-comunista',
+        relation: 'contraste',
+        question: 'Por que socialistas e comunistas tiveram internacionais rivais?',
+        reason: 'Contrasta a internacional democrática com a criada por Lenin.',
+      },
+      {
+        slug: 'internacionalismo',
+        relation: 'aprofundamento',
+        question: 'O internacionalismo operário sobreviveu ao século XX?',
+        reason: 'Aprofunda a organização transnacional dos partidos de trabalhadores.',
+      },
+    ],
+  },
+  {
+    slug: 'salvador-allende',
+    label: 'Salvador Allende',
+    metaDescription:
+      'Salvador Allende: o primeiro socialista marxista eleito presidente nas Américas, a Unidade Popular, a nacionalização do cobre, a crise de 1972 e o golpe militar de 11 de setembro de 1973.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'golpe-no-chile-1973',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como caiu o governo de Allende?',
+        reason: 'Liga a Unidade Popular ao golpe que a encerrou.',
+      },
+      {
+        slug: 'revolucao-cubana',
+        relation: 'contraste',
+        question: 'Via eleitoral ou luta armada?',
+        reason: 'Contrasta a via chilena com a revolução cubana.',
+      },
+      {
+        slug: 'democracia',
+        relation: 'aprofundamento',
+        question: 'É possível construir o socialismo pela democracia representativa?',
+        reason: 'Aprofunda a aposta de Allende nas instituições.',
+      },
+    ],
+  },
+  {
+    slug: 'che-guevara',
+    label: 'Che Guevara',
+    metaDescription:
+      'Che Guevara: o médico argentino que se tornou comandante da Revolução Cubana, ministro em Cuba, teórico do foco guerrilheiro e ícone mundial, executado na Bolívia em 1967.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-cubana',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Qual foi o papel de Che na Revolução Cubana?',
+        reason: 'Liga Guevara à revolução que ajudou a vencer e a governar.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Como a Guerra Fria moldou a revolução latino-americana?',
+        reason: 'Aprofunda o contexto da Baía dos Porcos e da exportação da revolução.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'aprofundamento',
+        question: 'Que marxismo Guevara defendia?',
+        reason: 'Aprofunda sua leitura do marxismo e do homem novo.',
+      },
+    ],
+  },
+  {
+    slug: 'fidel-castro',
+    label: 'Fidel Castro',
+    metaDescription:
+      'Fidel Castro: o líder da Revolução Cubana que governou Cuba de 1959 a 2008, aliado da União Soviética, defensor do socialismo e do anti-imperialismo e acusado de violações de direitos humanos.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-cubana',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a revolução se tornou regime?',
+        reason: 'Liga Fidel à revolução que liderou e governou.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'Por que Cuba esteve no centro da Guerra Fria?',
+        reason: 'Aprofunda a Baía dos Porcos e a Crise dos Mísseis.',
+      },
+      {
+        slug: 'uniao-sovietica',
+        relation: 'aprofundamento',
+        question: 'Cuba dependia da União Soviética?',
+        reason: 'Aprofunda a aliança com Moscou e o Período Especial.',
+      },
+    ],
+  },
+  {
+    slug: 'augusto-pinochet',
+    label: 'Augusto Pinochet',
+    metaDescription:
+      'Augusto Pinochet: o general que liderou o golpe de 1973, a ditadura chilena e suas violações de direitos humanos, as reformas dos Chicago Boys, o plebiscito de 1988 e a prisão em Londres.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'golpe-no-chile-1973',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o golpe se tornou uma ditadura de dezessete anos?',
+        reason: 'Liga Pinochet ao golpe que liderou.',
+      },
+      {
+        slug: 'neoliberalismo',
+        relation: 'aprofundamento',
+        question: 'O Chile foi o laboratório do neoliberalismo?',
+        reason: 'Aprofunda as reformas dos Chicago Boys.',
+      },
+      {
+        slug: 'milton-friedman',
+        relation: 'aprofundamento',
+        question: 'Qual foi a relação de Friedman com o Chile?',
+        reason: 'Aprofunda a influência da Escola de Chicago sobre a ditadura.',
+      },
+    ],
+  },
+  {
+    slug: 'carlos-lacerda',
+    label: 'Carlos Lacerda',
+    metaDescription:
+      'Carlos Lacerda: o jornalista e governador da Guanabara que liderou a oposição a Vargas, sobreviveu ao atentado da Tonelero, apoiou o golpe de 1964 e foi cassado pela ditadura em 1968.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'getulio-vargas',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que Lacerda foi o maior inimigo de Vargas?',
+        reason: 'Contrasta o udenismo com o varguismo que ele combateu.',
+      },
+      {
+        slug: 'juscelino-kubitschek',
+        relation: 'contraste',
+        question: 'Por que Lacerda tentou impedir a posse de JK?',
+        reason: 'Contrasta o golpismo de 1955 com o governo que se seguiu.',
+      },
+      {
+        slug: 'ditadura-militar-brasileira',
+        relation: 'aprofundamento',
+        question: 'Por que a ditadura cassou um de seus apoiadores?',
+        reason: 'Aprofunda a relação de Lacerda com o regime que ajudou a instalar.',
+      },
+    ],
+  },
+  {
+    slug: 'nelson-mandela',
+    label: 'Nelson Mandela',
+    metaDescription:
+      'Nelson Mandela: o líder do Congresso Nacional Africano que passou 27 anos preso, negociou o fim do apartheid, recebeu o Nobel da Paz e presidiu a África do Sul de 1994 a 1999.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'apartheid',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Mandela derrotou o apartheid?',
+        reason: 'Liga Mandela ao regime de segregação que combateu.',
+      },
+      {
+        slug: 'mahatma-gandhi',
+        relation: 'divergencia',
+        question: 'Por que Mandela abandonou a não violência?',
+        reason: 'Contrapõe a luta armada à resistência pacífica de Gandhi na África do Sul.',
+      },
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        question: 'O fim do apartheid foi o último capítulo da descolonização?',
+        reason: 'Aprofunda a luta africana contra a dominação branca.',
+      },
+    ],
+  },
+  {
+    slug: 'martin-luther-king-jr',
+    label: 'Martin Luther King Jr.',
+    metaDescription:
+      'Martin Luther King Jr.: o pastor que liderou o movimento pelos direitos civis com não violência, discursou na Marcha sobre Washington, recebeu o Nobel da Paz e foi assassinado em 1968.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'direitos-civis',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o movimento dos direitos civis derrubou a segregação legal?',
+        reason: 'Liga King ao movimento que liderou.',
+      },
+      {
+        slug: 'mahatma-gandhi',
+        relation: 'continuidade',
+        question: 'O que King aprendeu com Gandhi?',
+        reason: 'Liga a não violência americana à indiana.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'aprofundamento',
+        question: 'Por que King se opôs à Guerra do Vietnã?',
+        reason: 'Aprofunda a ligação entre racismo, pobreza e guerra em seus últimos anos.',
+      },
+    ],
+  },
+  {
+    slug: 'willy-brandt',
+    label: 'Willy Brandt',
+    metaDescription:
+      'Willy Brandt: o chanceler social-democrata da Ostpolitik, Nobel da Paz de 1971, prefeito de Berlim na época do Muro, presidente da Internacional Socialista e autor do relatório Norte-Sul.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que Brandt representou para a social-democracia?',
+        reason: 'Liga Brandt à tradição social-democrata alemã.',
+      },
+      {
+        slug: 'internacional-socialista',
+        relation: 'continuidade',
+        question: 'Como Brandt abriu a Internacional Socialista ao Sul?',
+        reason: 'Liga sua presidência da organização à agenda Norte-Sul.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'aprofundamento',
+        question: 'A Ostpolitik ajudou a acabar com a Guerra Fria?',
+        reason: 'Aprofunda a política de distensão com o bloco soviético.',
+      },
+    ],
+  },
+  {
+    slug: 'olof-palme',
+    label: 'Olof Palme',
+    metaDescription:
+      'Olof Palme: o primeiro-ministro sueco da social-democracia escandinava, crítico da Guerra do Vietnã e do apartheid, assassinado em Estocolmo em 1986 num crime até hoje discutido.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'social-democracia',
+        relation: 'continuidade',
+        lead: true,
+        question: 'O que era o modelo sueco?',
+        reason: 'Liga Palme ao Estado social escandinavo.',
+      },
+      {
+        slug: 'guerra-do-vietna',
+        relation: 'aprofundamento',
+        question: 'Por que a Suécia rompeu com Washington por causa do Vietnã?',
+        reason: 'Aprofunda o discurso de 1972 e o congelamento das relações.',
+      },
+      {
+        slug: 'internacional-socialista',
+        relation: 'continuidade',
+        question: 'Como os social-democratas nórdicos agiam no mundo?',
+        reason: 'Liga Palme à rede social-democrata internacional.',
+      },
+    ],
+  },
+  {
+    slug: 'antonio-gramsci',
+    label: 'Antonio Gramsci',
+    metaDescription:
+      'Antonio Gramsci: o fundador do Partido Comunista Italiano preso pelo fascismo, autor dos Cadernos do cárcere e da teoria da hegemonia cultural, do intelectual orgânico e da guerra de posição.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'marxismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'O que Gramsci acrescentou ao marxismo?',
+        reason: 'Aprofunda a teoria marxista da cultura e do Estado.',
+      },
+      {
+        slug: 'fascismo',
+        relation: 'contraste',
+        question: 'Por que o fascismo quis calar Gramsci?',
+        reason: 'Contrasta o pensador preso com o regime que o prendeu.',
+      },
+      {
+        slug: 'internacional-comunista',
+        relation: 'continuidade',
+        question: 'Qual era a relação de Gramsci com Moscou?',
+        reason: 'Liga Gramsci ao movimento comunista internacional.',
+      },
+    ],
+  },
+  {
+    slug: 'malcolm-x',
+    label: 'Malcolm X',
+    metaDescription:
+      'Malcolm X: o ministro muçulmano e nacionalista negro que defendeu a autodefesa contra o racismo, divergiu de Martin Luther King, rompeu com a Nação do Islã e foi assassinado em 1965.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'martin-luther-king-jr',
+        relation: 'divergencia',
+        lead: true,
+        question: 'Malcolm X e King eram opostos?',
+        reason: 'Contrapõe a autodefesa à não violência.',
+      },
+      {
+        slug: 'pan-africanismo',
+        relation: 'continuidade',
+        question: 'Como Malcolm X ligou a luta americana à África?',
+        reason: 'Liga seu nacionalismo negro ao pan-africanismo.',
+      },
+      {
+        slug: 'islamismo',
+        relation: 'aprofundamento',
+        question: 'Qual o lugar do islã no movimento negro americano?',
+        reason: 'Aprofunda a conversão e a trajetória religiosa de Malcolm X.',
+      },
+    ],
+  },
+  {
+    slug: 'simon-bolivar',
+    label: 'Simón Bolívar',
+    metaDescription:
+      'Simón Bolívar: o Libertador das independências sul-americanas, a Carta da Jamaica, a Grã-Colômbia, o Congresso do Panamá, sua morte em 1830 e o bolivarianismo como símbolo disputado.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'colonizacao-espanhola-da-america',
+        relation: 'contraste',
+        lead: true,
+        question: 'Contra que ordem colonial Bolívar lutou?',
+        reason: 'Contrasta as independências com o domínio espanhol.',
+      },
+      {
+        slug: 'republicanismo',
+        relation: 'continuidade',
+        question: 'Que república Bolívar queria?',
+        reason: 'Liga suas constituições ao republicanismo do século XIX.',
+      },
+      {
+        slug: 'populismo-de-esquerda',
+        relation: 'aprofundamento',
+        question: 'Por que Chávez se dizia bolivariano?',
+        reason: 'Aprofunda o uso político da figura de Bolívar no século XXI.',
+      },
+    ],
+  },
+  {
+    slug: 'oswaldo-aranha',
+    label: 'Oswaldo Aranha',
+    metaDescription:
+      'Oswaldo Aranha: o articulador da Revolução de 1930 e chanceler de Vargas que levou o Brasil ao lado dos Aliados na Segunda Guerra e presidiu a Assembleia da ONU que votou a partilha da Palestina.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'getulio-vargas',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Qual foi o papel de Aranha ao lado de Vargas?',
+        reason: 'Liga Aranha ao líder que acompanhou por duas décadas.',
+      },
+      {
+        slug: 'segunda-guerra-mundial',
+        relation: 'aprofundamento',
+        question: 'Como o Brasil escolheu o lado dos Aliados?',
+        reason: 'Aprofunda a ruptura com o Eixo em 1942.',
+      },
+      {
+        slug: 'revolucao-de-1930',
+        relation: 'aprofundamento',
+        question: 'Quem organizou a Revolução de 1930?',
+        reason: 'Aprofunda o papel de Aranha na conspiração.',
+      },
+    ],
+  },
+  {
+    slug: 'julio-prestes',
+    label: 'Júlio Prestes',
+    metaDescription:
+      'Júlio Prestes: o paulista eleito presidente em 1930 e impedido de tomar posse pela Revolução de 1930, último presidente eleito da Primeira República.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-republica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como funcionava a política dos governadores?',
+        reason: 'Liga Prestes ao sistema que representava.',
+      },
+      {
+        slug: 'revolucao-de-1930',
+        relation: 'contraste',
+        question: 'A Revolução de 1930 derrubou um presidente eleito?',
+        reason: 'Contrasta o resultado das urnas com o movimento armado.',
+      },
+      {
+        slug: 'getulio-vargas',
+        relation: 'contraste',
+        question: 'Por que Vargas perdeu a eleição e ganhou o poder?',
+        reason: 'Contrasta os dois candidatos de 1930.',
+      },
+    ],
+  },
+  {
+    slug: 'tancredo-neves',
+    label: 'Tancredo Neves',
+    metaDescription:
+      'Tancredo Neves: o político mineiro que foi ministro de Vargas, primeiro-ministro em 1961, líder da oposição moderada e presidente eleito em 1985, morto antes de tomar posse.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'redemocratizacao-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a transição foi negociada?',
+        reason: 'Liga Tancredo à saída negociada da ditadura.',
+      },
+      {
+        slug: 'diretas-ja',
+        relation: 'aprofundamento',
+        question: 'Por que as Diretas Já não venceram?',
+        reason: 'Aprofunda a campanha derrotada que levou à eleição indireta.',
+      },
+      {
+        slug: 'movimento-democratico-brasileiro',
+        relation: 'continuidade',
+        question: 'Qual foi o papel do MDB na abertura?',
+        reason: 'Liga Tancredo ao partido da oposição consentida.',
+      },
+    ],
+  },
+  {
+    slug: 'papado',
+    label: 'Papado',
+    metaDescription:
+      'Papado: o ofício do bispo de Roma, sua história da Antiguidade ao Vaticano II, o poder temporal, a infalibilidade, a doutrina social, os conclaves e a eleição de Leão XIV em 2025.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'papa-francisco',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'O que Francisco mudou no papado?',
+        reason: 'Aprofunda o pontificado recente mais estudado.',
+      },
+      {
+        slug: 'reforma-protestante',
+        relation: 'contraste',
+        question: 'Por que os reformadores rejeitaram o papa?',
+        reason: 'Contrasta o primado romano com a ruptura protestante.',
+      },
+      {
+        slug: 'democracia-crista',
+        relation: 'continuidade',
+        question: 'Como a doutrina social da Igreja inspirou partidos?',
+        reason: 'Liga as encíclicas sociais à democracia cristã.',
+      },
+    ],
+  },
+  {
+    slug: 'rui-barbosa',
+    label: 'Rui Barbosa',
+    metaDescription:
+      'Rui Barbosa: abolicionismo, Constituição de 1891, Encilhamento, Conferência de Haia de 1907 e Campanha Civilista na Primeira República.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'primeira-republica',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Em que sistema político atuou o civilismo de Rui Barbosa?',
+        reason: 'Situa a Campanha Civilista e a Constituição de 1891 na Primeira República.',
+      },
+      {
+        slug: 'floriano-peixoto',
+        relation: 'contraste',
+        question: 'Por que Rui Barbosa se opôs ao governo de Floriano Peixoto?',
+        reason: 'Contrasta o liberalismo constitucional com a centralização militar.',
+      },
+      {
+        slug: 'deodoro-da-fonseca',
+        relation: 'continuidade',
+        question: 'Qual foi o papel de Rui Barbosa no Governo Provisório de 1889?',
+        reason: 'Conecta o ministro da Fazenda ao primeiro presidente da República.',
+      },
+    ],
+  },
+  {
+    slug: 'floriano-peixoto',
+    label: 'Floriano Peixoto',
+    metaDescription:
+      'Floriano Peixoto: o Marechal de Ferro, consolidação da República, Revolta da Armada e Revolução Federalista.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'deodoro-da-fonseca',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Floriano assumiu a Presidência após a renúncia de Deodoro?',
+        reason: 'Explica a transição na República da Espada.',
+      },
+      {
+        slug: 'primeira-republica',
+        relation: 'aprofundamento',
+        question: 'Como a vitória florianista abriu caminho para a política dos governadores?',
+        reason: 'Situa o mandato de 1891–1894 na consolidação republicana.',
+      },
+      {
+        slug: 'rui-barbosa',
+        relation: 'contraste',
+        question: 'Quais foram as críticas constitucionais ao governo de Floriano?',
+        reason: 'Contrasta o estado de sítio com a defesa do habeas corpus.',
+      },
+    ],
+  },
+  {
+    slug: 'leonel-brizola',
+    label: 'Leonel Brizola',
+    metaDescription:
+      'Leonel Brizola: trabalhismo, Campanha da Legalidade de 1961, exílio, fundação do PDT e os CIEPs no Rio de Janeiro.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'trabalhismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Brizola manteve o trabalhismo vivo após 1964?',
+        reason: 'Liga o PDT e a Campanha da Legalidade à tradição trabalhista.',
+      },
+      {
+        slug: 'joao-goulart',
+        relation: 'aprofundamento',
+        question: 'Qual foi a relação política entre Brizola e João Goulart?',
+        reason: 'Aprofunda a crise de 1961 e as reformas de base.',
+      },
+      {
+        slug: 'darcy-ribeiro',
+        relation: 'continuidade',
+        question: 'Como Brizola e Darcy Ribeiro conceberam os CIEPs?',
+        reason: 'Conecta o projeto educacional de tempo integral no Rio de Janeiro.',
+      },
+    ],
+  },
+  {
+    slug: 'darcy-ribeiro',
+    label: 'Darcy Ribeiro',
+    metaDescription:
+      'Darcy Ribeiro: antropologia, fundação da UnB, exílio, CIEPs, LDB de 1996 e O Povo Brasileiro.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'leonel-brizola',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a parceria com Brizola resultou nos CIEPs?',
+        reason: 'Conecta a política educacional à gestão no Rio de Janeiro.',
+      },
+      {
+        slug: 'joao-goulart',
+        relation: 'aprofundamento',
+        question: 'Qual foi o papel de Darcy Ribeiro no governo João Goulart?',
+        reason: 'Situa sua passagem pelo Ministério da Educação e pela Casa Civil.',
+      },
+      {
+        slug: 'golpe-de-1964',
+        relation: 'divergencia',
+        question: 'Como o golpe de 1964 interrompeu o projeto original da UnB?',
+        reason: 'Mostra o impacto da cassação e do exílio latino-americano.',
+      },
+    ],
+  },
+  {
+    slug: 'john-maynard-keynes',
+    label: 'John Maynard Keynes',
+    metaDescription:
+      'John Maynard Keynes: A Teoria Geral, demanda agregada, política anticíclica e Conferência de Bretton Woods.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escola-keynesiana',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como as ideias de Keynes se desdobraram na escola keynesiana?',
+        reason: 'Aprofunda a teoria macroeconômica e suas correntes.',
+      },
+      {
+        slug: 'bretton-woods',
+        relation: 'aprofundamento',
+        question: 'O que Keynes propôs na Conferência de Bretton Woods?',
+        reason: 'Situa o debate sobre o sistema monetário do pós-guerra.',
+      },
+      {
+        slug: 'milton-friedman',
+        relation: 'contraste',
+        question: 'Por que o monetarismo contestou o consenso keynesiano nos anos 1970?',
+        reason: 'Contrasta intervenção fiscal e controle monetário.',
+      },
+    ],
+  },
+  {
+    slug: 'hannah-arendt',
+    label: 'Hannah Arendt',
+    metaDescription:
+      'Hannah Arendt: As Origens do Totalitarismo, A Condição Humana, espaço público e banalidade do mal.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'nazismo',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como a perseguição nazista moldou a análise de Arendt sobre o totalitarismo?',
+        reason: 'Situa a experiência do refúgio e o estudo do regime nazista.',
+      },
+      {
+        slug: 'stalinismo',
+        relation: 'contraste',
+        question: 'Por que Arendt comparou nazismo e stalinismo como regimes totalitários?',
+        reason: 'Examina o conceito de totalitarismo em sua obra de 1951.',
+      },
+      {
+        slug: 'direitos-humanos',
+        relation: 'aprofundamento',
+        question: 'O que significa o direito a ter direitos na teoria arendtiana?',
+        reason: 'Aprofunda a crítica aos limites dos direitos sem cidadania.',
+      },
+    ],
+  },
+  {
+    slug: 'frantz-fanon',
+    label: 'Frantz Fanon',
+    metaDescription:
+      'Frantz Fanon: Pele Negra, Máscaras Brancas, Os Condenados da Terra, psiquiatria e descolonização na Argélia.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'descolonizacao',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como Fanon analisou as contradições da descolonização?',
+        reason: 'Aprofunda o papel da cultura, da classe e do Estado pós-colonial.',
+      },
+      {
+        slug: 'pan-africanismo',
+        relation: 'continuidade',
+        question: 'Qual foi o diálogo de Fanon com os movimentos pan-africanos?',
+        reason: 'Conecta sua atuação diplomática em Gana às lutas africanas.',
+      },
+      {
+        slug: 'abdias-do-nascimento',
+        relation: 'continuidade',
+        question: 'Como a crítica ao racismo estrutural aproxima Fanon e Abdias do Nascimento?',
+        reason: 'Liga a diáspora africana no Caribe ao pensamento negro brasileiro.',
+      },
+    ],
+  },
+  {
+    slug: 'emiliano-zapata',
+    label: 'Emiliano Zapata',
+    metaDescription:
+      'Emiliano Zapata: Revolução Mexicana, Plano de Ayala de 1911, Exército Libertador do Sul e reforma agrária.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'movimento-zapatista',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o legado de 1911 inspirou o EZLN em Chiapas em 1994?',
+        reason: 'Conecta o zapatismo histórico ao movimento contemporâneo.',
+      },
+      {
+        slug: 'revolucao',
+        relation: 'aprofundamento',
+        question: 'Qual foi o lugar da questão agrária na Revolução Mexicana?',
+        reason: 'Situa o Exército Libertador do Sul no ciclo revolucionário.',
+      },
+      {
+        slug: 'colonizacao-espanhola-da-america',
+        relation: 'continuidade',
+        question: 'Como a disputa pelas terras comunais remonta ao período colonial?',
+        reason: 'Explica as raízes históricas da expropriação camponesa e indígena.',
+      },
+    ],
+  },
+  {
+    slug: 'luis-carlos-prestes',
+    label: 'Luís Carlos Prestes',
+    metaDescription:
+      'Luís Carlos Prestes: Coluna Prestes, tenentismo, Partido Comunista Brasileiro, Estado Novo e anistia de 1979.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'tenentismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a rebeldia dos jovens oficiais nos anos 1920 originou a Coluna Prestes?',
+        reason: 'Conecta o início da trajetória militar de Prestes ao movimento tenentista.',
+      },
+      {
+        slug: 'partido-comunista-brasileiro',
+        relation: 'continuidade',
+        question: 'Qual foi o papel de Prestes como secretário-geral do PCB?',
+        reason: 'Explica a condução partidária do comunismo brasileiro sob sua liderança.',
+      },
+      {
+        slug: 'estado-novo',
+        relation: 'contraste',
+        question: 'Como o levante de 1935 e a prisão de Prestes se ligam ao Estado Novo?',
+        reason: 'Situa a repressão anticomunista no fechamento do regime varguista.',
+      },
+    ],
+  },
+  {
+    slug: 'joaquim-nabuco',
+    label: 'Joaquim Nabuco',
+    metaDescription:
+      'Joaquim Nabuco: O Abolicionismo (1883), campanha pela Lei Áurea, monarquia constitucional e diplomacia republicana.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Qual foi o lugar de Joaquim Nabuco na campanha abolicionista?',
+        reason: 'Conecta sua atuação parlamentar e ensaística ao fim jurídico da escravidão.',
+      },
+      {
+        slug: 'imperio-do-brasil',
+        relation: 'continuidade',
+        question: 'Por que Nabuco defendia a monarquia parlamentar como via de reforma?',
+        reason: 'Situa seu pensamento político nas instituições do Segundo Reinado.',
+      },
+      {
+        slug: 'rui-barbosa',
+        relation: 'continuidade',
+        question: 'O que aproximava e distinguia Nabuco e Rui Barbosa na geração reformista?',
+        reason:
+          'Compara duas trajetórias liberais e abolicionistas na passagem do Império à República.',
+      },
+    ],
+  },
+  {
+    slug: 'celso-furtado',
+    label: 'Celso Furtado',
+    metaDescription:
+      'Celso Furtado: Formação Econômica do Brasil, CEPAL, criação da SUDENE e pensamento desenvolvimentista.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'desenvolvimentismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Celso Furtado formulou as bases do desenvolvimentismo brasileiro?',
+        reason: 'Conecta sua obra teórica e atuação na SUDENE ao projeto industrializante.',
+      },
+      {
+        slug: 'raul-prebisch',
+        relation: 'continuidade',
+        question: 'Como o trabalho na CEPAL aproximou Furtado e Raúl Prebisch?',
+        reason: 'Explica a escola estruturalista latino-americana de centro e periferia.',
+      },
+      {
+        slug: 'joao-goulart',
+        relation: 'aprofundamento',
+        question: 'Qual foi o papel do Plano Trienal de Furtado no governo Goulart?',
+        reason: 'Situa sua passagem pelo Ministério do Planejamento antes de 1964.',
+      },
+    ],
+  },
+  {
+    slug: 'ulysses-guimaraes',
+    label: 'Ulysses Guimarães',
+    metaDescription:
+      'Ulysses Guimarães: presidência do MDB, Diretas Já, Assembleia Nacional Constituinte de 1987–1988 e Constituição Cidadã.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'diretas-ja',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Ulysses Guimarães liderou a campanha das Diretas Já?',
+        reason: 'Conecta o ' + "'Senhor Diretas'" + ' à mobilização popular pelo voto direto.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question: 'Qual foi o papel de Ulysses na promulgação da Constituição de 1988?',
+        reason: 'Explica sua presidência na Assembleia Nacional Constituinte.',
+      },
+      {
+        slug: 'movimento-democratico-brasileiro',
+        relation: 'aprofundamento',
+        question: 'Como o MDB funcionou como frente de oposição sob sua presidência?',
+        reason: 'Situa a resistência institucional durante a ditadura militar.',
+      },
+    ],
+  },
+  {
+    slug: 'rosa-luxemburgo',
+    label: 'Rosa Luxemburgo',
+    metaDescription:
+      'Rosa Luxemburgo: Reforma ou Revolução, greve de massas, Liga Espartaquista e defesa da democracia socialista.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'luxemburguismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Quais são os pilares teóricos do luxemburguismo?',
+        reason: 'Conecta a obra de Rosa Luxemburgo à corrente que leva seu nome.',
+      },
+      {
+        slug: 'republica-de-weimar',
+        relation: 'aprofundamento',
+        question: 'Como a Revolução Alemã de 1918–1919 marcou o início de Weimar?',
+        reason: 'Situa o Levante Espartaquista e o assassinato de Luxemburgo em 1919.',
+      },
+      {
+        slug: 'marxismo',
+        relation: 'continuidade',
+        question: 'Como Rosa Luxemburgo debateu imperialismo e democracia dentro do marxismo?',
+        reason: 'Explica sua contribuição original à economia política e à teoria revolucionária.',
+      },
+    ],
+  },
+  {
+    slug: 'thomas-hobbes',
+    label: 'Thomas Hobbes',
+    metaDescription:
+      'Thomas Hobbes: Leviatã (1651), estado de natureza, contrato social e teoria moderna da soberania.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'estado',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Hobbes fundamentou o conceito moderno de Estado soberano?',
+        reason: 'Conecta Leviatã à teoria da legitimidade e do monopólio da força.',
+      },
+      {
+        slug: 'john-locke',
+        relation: 'contraste',
+        question: 'Em que o contrato social de Hobbes diverge do de John Locke?',
+        reason: 'Contrasta soberania absoluta e governo limitado por direitos naturais.',
+      },
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        question: 'De que modo o racionalismo hobbesiano antecipou debates iluministas?',
+        reason: 'Situa a ruptura com a política teológica no século XVII.',
+      },
+    ],
+  },
+  {
+    slug: 'john-locke',
+    label: 'John Locke',
+    metaDescription:
+      'John Locke: Dois Tratados sobre o Governo (1689), direitos naturais, separação de poderes e liberalismo político.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'liberalismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Por que John Locke é considerado fundador do liberalismo político?',
+        reason: 'Conecta sua teoria do consentimento e da propriedade à tradição liberal.',
+      },
+      {
+        slug: 'thomas-hobbes',
+        relation: 'contraste',
+        question: 'Como Locke respondeu ao absolutismo contratualista de Hobbes?',
+        reason: 'Contrasta o direito de resistência com a obediência ao Leviatã.',
+      },
+      {
+        slug: 'estado-de-direito',
+        relation: 'continuidade',
+        question: 'Como a separação de poderes em Locke moldou o Estado de direito?',
+        reason: 'Explica os limites constitucionais ao poder Executivo.',
+      },
+    ],
+  },
+  {
+    slug: 'deng-xiaoping',
+    label: 'Deng Xiaoping',
+    metaDescription:
+      'Deng Xiaoping: Reforma e Abertura na China (1978), Zonas Econômicas Especiais e socialismo com características chinesas.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'partido-comunista-da-china',
+        relation: 'aprofundamento',
+        lead: true,
+        question: 'Como Deng Xiaoping reorientou o PCC após a era Mao?',
+        reason: 'Situa a Reforma e Abertura dentro da continuidade do partido-Estado.',
+      },
+      {
+        slug: 'maoismo',
+        relation: 'contraste',
+        question: 'O que mudou na economia chinesa entre Mao Tsé-Tung e Deng Xiaoping?',
+        reason: 'Contrasta as comunas populares com a abertura ao mercado e ao capital externo.',
+      },
+      {
+        slug: 'globalizacao',
+        relation: 'continuidade',
+        question: 'Como a abertura chinesa reconfigurou a globalização industrial?',
+        reason: 'Explica a inserção da China nas cadeias globais de produção.',
+      },
+    ],
+  },
+  {
+    slug: 'dom-pedro-ii',
+    label: 'Dom Pedro II',
+    metaDescription:
+      'Dom Pedro II: Segundo Reinado, Poder Moderador, parlamentarismo às avessas, Guerra do Paraguai, abolição e Proclamação da República.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'imperio-do-brasil',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como o Segundo Reinado estruturou a monarquia constitucional brasileira?',
+        reason: 'Situa o governo de Dom Pedro II no quadro institucional do Império.',
+      },
+      {
+        slug: 'guerra-do-paraguai',
+        relation: 'continuidade',
+        question: 'De que modo a Guerra do Paraguai alterou o equilíbrio político do Império?',
+        reason: 'Mostra como o conflito fortaleceu o Exército e desgastou a monarquia.',
+      },
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'contraste',
+        question: 'Por que o Segundo Reinado manteve a escravidão até 1888?',
+        reason: 'Explica a tensão entre modernização cultural e base escravista.',
+      },
+    ],
+  },
+  {
+    slug: 'florestan-fernandes',
+    label: 'Florestan Fernandes',
+    metaDescription:
+      'Florestan Fernandes: sociologia crítica, mito da democracia racial, revolução burguesa no Brasil e defesa da escola pública.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'escravidao-e-abolicao',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a abolição sem reparação estruturou a desigualdade racial no Brasil?',
+        reason: 'Retoma a tese central de A Integração do Negro na Sociedade de Classes.',
+      },
+      {
+        slug: 'abdias-do-nascimento',
+        relation: 'continuidade',
+        question:
+          'Como Florestan Fernandes e Abdias do Nascimento contestaram a democracia racial?',
+        reason: 'Aproxima a sociologia crítica uspiana da militância e do pensamento negro.',
+      },
+      {
+        slug: 'constituinte-de-1987',
+        relation: 'continuidade',
+        question: 'Qual foi a atuação de Florestan Fernandes na Constituinte de 1987–1988?',
+        reason: 'Conecta sua obra acadêmica à defesa constitucional da escola pública.',
+      },
+    ],
+  },
+  {
+    slug: 'milton-santos',
+    label: 'Milton Santos',
+    metaDescription:
+      'Milton Santos: geografia crítica, espaço geográfico, urbanização desigual, circuitos da economia urbana e crítica à globalização.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'globalizacao',
+        relation: 'contraste',
+        lead: true,
+        question:
+          'Por que Milton Santos distinguia globalização como fábula, perversidade e possibilidade?',
+        reason: 'Apresenta sua crítica territorial ao modelo neoliberal de integração global.',
+      },
+      {
+        slug: 'celso-furtado',
+        relation: 'continuidade',
+        question:
+          'Como o pensamento espacial de Milton Santos dialoga com o estruturalismo de Celso Furtado?',
+        reason: 'Relaciona desigualdade regional, subdesenvolvimento e soberania nacional.',
+      },
+      {
+        slug: 'tecnologia-e-poder',
+        relation: 'continuidade',
+        question: 'O que caracteriza o meio técnico-científico-informacional?',
+        reason: 'Explica como técnica e informação reorganizam o território e o trabalho.',
+      },
+    ],
+  },
+  {
+    slug: 'paulo-freire',
+    label: 'Paulo Freire',
+    metaDescription:
+      'Paulo Freire: pedagogia do oprimido, alfabetização de adultos, crítica à educação bancária e educação popular.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'golpe-de-1964',
+        relation: 'contraste',
+        lead: true,
+        question: 'Por que o Plano Nacional de Alfabetização foi interrompido pelo golpe de 1964?',
+        reason: 'Situa a perseguição a Paulo Freire no contexto da ruptura democrática.',
+      },
+      {
+        slug: 'darcy-ribeiro',
+        relation: 'continuidade',
+        question: 'O que aproxima os projetos educacionais de Paulo Freire e Darcy Ribeiro?',
+        reason: 'Conecta a pedagogia dialógica à defesa da escola pública universal.',
+      },
+      {
+        slug: 'frantz-fanon',
+        relation: 'continuidade',
+        question: 'Como a leitura de Frantz Fanon dialoga com Pedagogia do Oprimido?',
+        reason: 'Mostra a convergência entre descolonização e emancipação pedagógica.',
+      },
+    ],
+  },
+  {
+    slug: 'jean-jacques-rousseau',
+    label: 'Jean-Jacques Rousseau',
+    metaDescription:
+      'Jean-Jacques Rousseau: Iluminismo, Contrato Social, vontade geral, soberania popular e crítica à desigualdade.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Qual foi o lugar singular de Rousseau dentro do Iluminismo europeu?',
+        reason: 'Situa sua crítica à desigualdade e ao progresso técnico no século XVIII.',
+      },
+      {
+        slug: 'revolucao-francesa',
+        relation: 'continuidade',
+        question: 'Como o conceito de soberania popular de Rousseau inspirou a Revolução Francesa?',
+        reason: 'Conecta O Contrato Social ao ideário republicano e jacobino.',
+      },
+      {
+        slug: 'john-locke',
+        relation: 'contraste',
+        question: 'Em que o contrato social de Rousseau diverge do liberalismo de Locke?',
+        reason: 'Contrasta propriedade privada e governo limitado com vontade geral.',
+      },
+    ],
+  },
+  {
+    slug: 'montesquieu',
+    label: 'Montesquieu',
+    metaDescription:
+      'Montesquieu: O Espírito das Leis, separação dos poderes, freios e contrapesos e constitucionalismo moderno.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'iluminismo',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Montesquieu aplicou o método iluminista ao estudo comparado das leis?',
+        reason: 'Situa O Espírito das Leis na filosofia política do século XVIII.',
+      },
+      {
+        slug: 'estado-de-direito',
+        relation: 'continuidade',
+        question: 'Por que a tripartição dos poderes é pilar do Estado de Direito?',
+        reason: 'Explica o princípio de que o poder deve conter o poder.',
+      },
+      {
+        slug: 'constituicao-brasileira-de-1988',
+        relation: 'continuidade',
+        question: 'Como a separação dos poderes aparece na Constituição de 1988?',
+        reason: 'Conecta a teoria clássica à arquitetura institucional brasileira.',
+      },
+    ],
+  },
+  {
+    slug: 'mikhail-gorbachev',
+    label: 'Mikhail Gorbachev',
+    metaDescription:
+      'Mikhail Gorbachev: perestroika, glasnost, fim da Guerra Fria e dissolução da União Soviética.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'dissolucao-da-uniao-sovietica',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como a perestroika e a glasnost aceleraram a dissolução da URSS?',
+        reason: 'Analisa a crise terminal do sistema soviético entre 1985 e 1991.',
+      },
+      {
+        slug: 'guerra-fria',
+        relation: 'continuidade',
+        question: 'Qual foi o papel de Gorbachev no encerramento da Guerra Fria?',
+        reason: 'Destaca os tratados de desarmamento e a não intervenção no Leste Europeu.',
+      },
+      {
+        slug: 'ronald-reagan',
+        relation: 'contraste',
+        question: 'Como as negociações entre Gorbachev e Reagan redefiniram a ordem mundial?',
+        reason: 'Situa a diplomacia bilateral que reduziu a tensão nuclear nos anos 1980.',
+      },
+    ],
+  },
+  {
+    slug: 'vladimir-lenin',
+    label: 'Vladimir Lenin',
+    metaDescription:
+      'Vladimir Lenin: Revolução Russa de 1917, partido de vanguarda, imperialismo, NEP e fundação da União Soviética.',
+    palette: 'atlas',
+    connections: [
+      {
+        slug: 'revolucao-russa',
+        relation: 'continuidade',
+        lead: true,
+        question: 'Como Lenin conduziu os bolcheviques ao poder em outubro de 1917?',
+        reason: 'Relaciona as Teses de Abril à tomada do poder pelos sovietes.',
+      },
+      {
+        slug: 'leninismo',
+        relation: 'continuidade',
+        question: 'Quais são os princípios organizativos do partido de vanguarda leninista?',
+        reason: 'Conecta a atuação histórica de Lenin à codificação do leninismo.',
+      },
+      {
+        slug: 'rosa-luxemburgo',
+        relation: 'contraste',
+        question: 'Quais críticas Rosa Luxemburgo fez à concepção bolchevique de partido e poder?',
+        reason: 'Contrasta centralismo democrático e democracia dos conselhos operários.',
+      },
+    ],
+  },
 ];
 
 const readingBySlug = new Map(ideologyReadings.map((reading) => [reading.slug, reading]));

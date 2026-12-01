@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-familia-religiao-e-estado",
+  "slug": "familia-religiao-e-estado",
+  "kind": "conceitual",
+  "title": "Família, religião e Estado: o divórcio e a autonomia das mulheres",
+  "question": "Como o Estado passou a regular o casamento independentemente da Igreja, e que papel o feminismo teve nessa mudança?",
+  "deck": "Do divórcio ao feminismo, à Igreja católica e à Constituição de 1988, quatro paradas acompanham a disputa sobre família, religião e direitos.",
+  "summary": "O percurso parte do divórcio, proibido por séculos sob a doutrina católica da indissolubilidade e legalizado no Brasil apenas em 1977, acompanha as reivindicações feministas por autonomia, a posição da Igreja católica e a igualdade entre cônjuges reconhecida pela Constituição de 1988, até a emenda de 2010 que simplificou o divórcio.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de divórcio, feminismo, papa Francisco e Constituição de 1988; fontes verificadas por acesso direto em 30/11/2026 (Lei 6.515/1977, Emenda Constitucional nº 66/2010 e Constituição de 1988 no Planalto, Stanford Encyclopedia of Philosophy e verbete da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-divorcio",
+      "title": "Divórcio: o fim da indissolubilidade",
+      "reason": "Apresenta o rompimento legal do vínculo do casamento civil, proibido por séculos sob a doutrina católica e conquistado aos poucos; no Brasil, só regulado pela Lei 6.515 de 1977.",
+      "question": "Por que o divórcio demorou tanto a ser aceito no Brasil?",
+      "destination": {
+        "type": "leitura",
+        "slug": "divorcio"
+      },
+      "justification": "Abre pelo tema central do percurso.",
+      "sourceIds": ["src-fr-lei-6515", "src-fr-britannica-divorce"]
+    },
+    {
+      "id": "leitura-feminismo",
+      "title": "Feminismo: autonomia e igualdade",
+      "reason": "Situa as reivindicações feministas por igualdade no casamento, autonomia e direitos civis das mulheres.",
+      "question": "Que papel o movimento feminista teve na mudança das leis de família?",
+      "destination": {
+        "type": "leitura",
+        "slug": "feminismo"
+      },
+      "justification": "Mostra o movimento que pressionou pela mudança.",
+      "sourceIds": ["src-fr-sep-feminism"]
+    },
+    {
+      "id": "leitura-papa-francisco",
+      "title": "A Igreja católica e a família",
+      "reason": "Examina a posição da Igreja sobre o casamento e as discussões recentes, no pontificado de Francisco, sobre o acolhimento de divorciados recasados.",
+      "question": "Como a Igreja conciliou a doutrina da indissolubilidade com a realidade das famílias?",
+      "destination": {
+        "type": "leitura",
+        "slug": "papa-francisco"
+      },
+      "justification": "Mostra a instituição religiosa no debate.",
+      "sourceIds": ["src-fr-britannica-divorce"]
+    },
+    {
+      "id": "leitura-constituicao-1988",
+      "title": "Constituição de 1988: igualdade entre cônjuges",
+      "reason": "Fecha com a Constituição que reconheceu a igualdade de direitos entre homens e mulheres na sociedade conjugal e com a Emenda 66 de 2010, que eliminou o requisito de separação prévia para o divórcio.",
+      "question": "Que mudanças a Constituição de 1988 trouxe para o direito de família?",
+      "destination": {
+        "type": "leitura",
+        "slug": "constituicao-brasileira-de-1988"
+      },
+      "justification": "Mostra o quadro jurídico atual.",
+      "sourceIds": ["src-fr-constituicao-1988", "src-fr-ec66"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-papa-francisco",
+      "title": "Rede: Igreja católica",
+      "reason": "Mostra no grafo as relações documentadas em torno da Igreja católica.",
+      "question": "Que instituições e debates o grafo liga à Igreja católica?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-igreja-catolica"
+      },
+      "convergesAt": "leitura-constituicao-1988"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "conceitos" },
+      "reason": "Dá acesso a conceitos como casamento civil, laicidade e igualdade de gênero."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "obras" },
+      "reason": "Reúne leis e documentos citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1890, 1977, 1988 e 2010."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-fr-lei-6515",
+      "title": "Brasil — Lei nº 6.515, de 26 de dezembro de 1977 (Lei do Divórcio — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/leis/l6515.htm"
+    },
+    {
+      "id": "src-fr-britannica-divorce",
+      "title": "Encyclopædia Britannica — Divorce",
+      "url": "https://www.britannica.com/topic/divorce"
+    },
+    {
+      "id": "src-fr-sep-feminism",
+      "title": "Noëlle McAfee e Katie B. Howard — Feminist Political Philosophy (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/feminism-political/"
+    },
+    {
+      "id": "src-fr-constituicao-1988",
+      "title": "Brasil — Constituição da República Federativa do Brasil de 1988 (Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"
+    },
+    {
+      "id": "src-fr-ec66",
+      "title": "Brasil — Emenda Constitucional nº 66, de 13 de julho de 2010 (dissolubilidade do casamento civil pelo divórcio — Planalto)",
+      "url": "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc66.htm"
+    }
+  ]
+}

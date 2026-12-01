@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-lutas-contra-o-racismo-king-e-mandela",
+  "slug": "lutas-contra-o-racismo-king-e-mandela",
+  "kind": "comparativo",
+  "title": "Lutas contra o racismo: Gandhi, King e Mandela",
+  "question": "Como três líderes enfrentaram regimes de dominação racial e colonial com estratégias diferentes, e o que cada estratégia conseguiu?",
+  "deck": "De Mahatma Gandhi a Martin Luther King Jr., aos direitos civis, a Nelson Mandela e ao apartheid, cinco paradas comparam lutas contra a dominação racial no século XX.",
+  "summary": "O percurso compara a não violência de Gandhi na Índia, sua adaptação por King no movimento pelos direitos civis dos Estados Unidos, que levou às leis de 1964 e 1965, e a trajetória de Mandela, que aderiu à luta armada contra o apartheid, passou 27 anos preso e negociou a transição democrática sul-africana.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Mahatma Gandhi, Martin Luther King Jr., direitos civis, Nelson Mandela e apartheid; fontes verificadas por acesso direto em 30/11/2026 (Voting Rights Act nos National Archives dos Estados Unidos, fichas do Prêmio Nobel da Paz e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-gandhi",
+      "title": "Mahatma Gandhi: a origem da estratégia",
+      "reason": "Retoma a desobediência civil não violenta contra o domínio britânico, que inspirou movimentos em outros continentes.",
+      "question": "Que princípios de Gandhi foram adotados por outros movimentos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "mahatma-gandhi"
+      },
+      "justification": "Abre pela matriz da não violência.",
+      "sourceIds": ["src-lr-britannica-gandhi"]
+    },
+    {
+      "id": "leitura-king",
+      "title": "Martin Luther King Jr.: a não violência nos Estados Unidos",
+      "reason": "Apresenta o pastor batista que liderou o boicote aos ônibus de Montgomery, a Marcha sobre Washington de 1963, recebeu o Nobel da Paz em 1964 e foi assassinado em 1968.",
+      "question": "Como King adaptou a não violência ao sul segregado dos Estados Unidos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "martin-luther-king-jr"
+      },
+      "justification": "Primeiro caso comparado.",
+      "sourceIds": ["src-lr-britannica-king", "src-lr-nobel-king"]
+    },
+    {
+      "id": "leitura-direitos-civis",
+      "title": "Direitos civis: as conquistas legais",
+      "reason": "Situa a Lei dos Direitos Civis de 1964 e a Lei do Direito de Voto de 1965, resultados da mobilização liderada por King e outros.",
+      "question": "O que as leis de 1964 e 1965 mudaram e o que deixaram sem resolver?",
+      "destination": {
+        "type": "leitura",
+        "slug": "direitos-civis"
+      },
+      "justification": "Mostra os resultados do caso estadunidense.",
+      "contextEntityId": "wiki-topic-direitos-civis",
+      "sourceIds": ["src-lr-voting-rights-act"]
+    },
+    {
+      "id": "leitura-mandela",
+      "title": "Nelson Mandela: da luta armada à reconciliação",
+      "reason": "Acompanha o advogado e líder do Congresso Nacional Africano que aderiu à luta armada, passou 27 anos na prisão, negociou o fim do apartheid, recebeu o Nobel da Paz em 1993 e foi eleito presidente em 1994.",
+      "question": "Por que Mandela abandonou a não violência e depois apostou na reconciliação?",
+      "destination": {
+        "type": "leitura",
+        "slug": "nelson-mandela"
+      },
+      "justification": "Segundo caso comparado.",
+      "sourceIds": ["src-lr-britannica-mandela", "src-lr-nobel-mandela"]
+    },
+    {
+      "id": "leitura-apartheid",
+      "title": "Apartheid: o regime enfrentado",
+      "reason": "Fecha com o regime de segregação racial sul-africano de 1948 a 1994 e as negociações que levaram às eleições multirraciais.",
+      "question": "Que fatores internos e externos levaram ao fim do apartheid?",
+      "destination": {
+        "type": "leitura",
+        "slug": "apartheid"
+      },
+      "justification": "Mostra o regime contra o qual Mandela lutou.",
+      "contextEntityId": "wiki-topic-apartheid",
+      "sourceIds": ["src-lr-britannica-apartheid"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-apartheid",
+      "title": "Rede: lutas antirracistas",
+      "reason": "Mostra no grafo as relações entre o apartheid, os movimentos de resistência e seus líderes.",
+      "question": "Que movimentos e pessoas o grafo liga ao fim do apartheid?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-apartheid"
+      },
+      "exit": "Saída para o grafo."
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Reúne os líderes e militantes citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 1955, 1963, 1964, 1965, 1990 e 1994."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "paises" },
+      "reason": "Dá acesso aos registros da Índia, dos Estados Unidos e da África do Sul."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-lr-britannica-gandhi",
+      "title": "Encyclopædia Britannica — Mahatma Gandhi",
+      "url": "https://www.britannica.com/biography/Mahatma-Gandhi"
+    },
+    {
+      "id": "src-lr-britannica-king",
+      "title": "Encyclopædia Britannica — Martin Luther King, Jr.",
+      "url": "https://www.britannica.com/biography/Martin-Luther-King-Jr"
+    },
+    {
+      "id": "src-lr-nobel-king",
+      "title": "The Nobel Prize — Martin Luther King Jr., Nobel Peace Prize 1964 (facts)",
+      "url": "https://www.nobelprize.org/prizes/peace/1964/king/facts/"
+    },
+    {
+      "id": "src-lr-voting-rights-act",
+      "title": "National Archives (EUA) — Voting Rights Act (1965)",
+      "url": "https://www.archives.gov/milestone-documents/voting-rights-act"
+    },
+    {
+      "id": "src-lr-britannica-mandela",
+      "title": "Encyclopædia Britannica — Nelson Mandela",
+      "url": "https://www.britannica.com/biography/Nelson-Mandela"
+    },
+    {
+      "id": "src-lr-nobel-mandela",
+      "title": "The Nobel Prize — Nelson Mandela, Nobel Peace Prize 1993 (facts)",
+      "url": "https://www.nobelprize.org/prizes/peace/1993/mandela/facts/"
+    },
+    {
+      "id": "src-lr-britannica-apartheid",
+      "title": "Encyclopædia Britannica — Apartheid",
+      "url": "https://www.britannica.com/topic/apartheid"
+    }
+  ]
+}

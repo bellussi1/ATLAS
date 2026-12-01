@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-esquerdas-depois-de-2008",
+  "slug": "esquerdas-depois-de-2008",
+  "kind": "comparativo",
+  "title": "Esquerdas depois de 2008: Sanders, Corbyn e a volta do socialismo",
+  "question": "Por que, depois da crise financeira de 2008, políticos que se diziam socialistas ganharam força nos Estados Unidos e no Reino Unido?",
+  "deck": "De Bernie Sanders a Jeremy Corbyn, à social-democracia, ao populismo de esquerda e à Internacional Socialista, cinco paradas comparam a renovação da esquerda no mundo anglo-saxão.",
+  "summary": "O percurso compara dois políticos veteranos que ganharam projeção depois da crise de 2008: Sanders, senador independente que disputou as primárias democratas de 2016 e 2020 como socialista democrático, e Corbyn, que liderou o Partido Trabalhista de 2015 a 2020 com um programa de renacionalizações. Discute também sua relação com a social-democracia e com o populismo de esquerda.",
+  "updatedAt": "2026-11-30",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra o grafo canônico e as leituras de Bernie Sanders, Jeremy Corbyn, social-democracia, populismo de esquerda e Internacional Socialista; fontes verificadas por acesso direto em 30/11/2026 (portal da Internacional Socialista, Stanford Encyclopedia of Philosophy e verbetes da Britannica). Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-sanders",
+      "title": "Bernie Sanders: o socialista democrático",
+      "reason": "Apresenta o senador independente por Vermont, ex-prefeito de Burlington, que disputou as primárias democratas de 2016 e 2020 defendendo saúde pública universal e ensino superior gratuito.",
+      "question": "Por que a candidatura de um autodeclarado socialista mobilizou tantos jovens eleitores nos Estados Unidos?",
+      "destination": {
+        "type": "leitura",
+        "slug": "bernie-sanders"
+      },
+      "justification": "Abre pelo caso estadunidense.",
+      "sourceIds": ["src-e8-britannica-sanders"]
+    },
+    {
+      "id": "leitura-corbyn",
+      "title": "Jeremy Corbyn: a virada trabalhista",
+      "reason": "Acompanha o deputado de Islington North que liderou o Partido Trabalhista de 2015 a 2020 com um programa de renacionalizações, obteve 40% dos votos em 2017 e sofreu uma derrota ampla em 2019.",
+      "question": "O que explica o resultado de 2017 e a derrota de 2019?",
+      "destination": {
+        "type": "leitura",
+        "slug": "jeremy-corbyn"
+      },
+      "justification": "Caso britânico, dentro de um partido tradicional.",
+      "sourceIds": ["src-e8-britannica-corbyn"]
+    },
+    {
+      "id": "leitura-social-democracia",
+      "title": "Social-democracia: a tradição revisitada",
+      "reason": "Situa os dois casos diante da tradição social-democrata e da guinada ao centro de muitos partidos de esquerda nos anos 1990.",
+      "question": "Sanders e Corbyn representam a volta da social-democracia clássica ou algo novo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "social-democracia"
+      },
+      "justification": "Fornece o referencial para a comparação.",
+      "contextEntityId": "wiki-topic-social-democracia",
+      "sourceIds": ["src-e8-sep-socialism"]
+    },
+    {
+      "id": "leitura-populismo-de-esquerda",
+      "title": "Populismo de esquerda: o povo contra o 1%",
+      "reason": "Examina o debate sobre classificar como populistas campanhas que opõem a maioria às elites econômicas.",
+      "question": "Faz sentido chamar Sanders e Corbyn de populistas de esquerda?",
+      "destination": {
+        "type": "leitura",
+        "slug": "populismo-de-esquerda"
+      },
+      "justification": "Discute a classificação dos dois casos.",
+      "contextEntityId": "wiki-topic-populismo-de-esquerda",
+      "sourceIds": ["src-e8-britannica-populism"]
+    },
+    {
+      "id": "leitura-internacional-socialista",
+      "title": "Internacional Socialista: a rede dos partidos",
+      "reason": "Fecha com a organização fundada em 1951 que reúne partidos social-democratas, socialistas e trabalhistas, e com as tensões entre seus membros.",
+      "question": "Que papel as redes internacionais ainda têm para os partidos de esquerda?",
+      "destination": {
+        "type": "leitura",
+        "slug": "internacional-socialista"
+      },
+      "justification": "Mostra a dimensão internacional da social-democracia.",
+      "sourceIds": ["src-e8-si"]
+    }
+  ],
+  "branches": [
+    {
+      "id": "ramo-rede",
+      "fromStop": "leitura-social-democracia",
+      "title": "Rede: partidos social-democratas",
+      "reason": "Mostra no grafo as relações entre os partidos social-democratas e trabalhistas e suas lideranças.",
+      "question": "Que partidos e lideranças o grafo liga à social-democracia?",
+      "destination": {
+        "type": "grafo",
+        "nodeId": "wiki-topic-social-democracia"
+      },
+      "convergesAt": "leitura-internacional-socialista"
+    }
+  ],
+  "connections": [
+    {
+      "destination": { "type": "catalogo", "path": "partidos" },
+      "reason": "Reúne o Partido Trabalhista, o Partido Democrata e outros partidos citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "pessoas" },
+      "reason": "Dá acesso aos políticos citados."
+    },
+    {
+      "destination": { "type": "catalogo", "path": "acontecimentos" },
+      "reason": "Localiza na linha do tempo 2008, 2015, 2016, 2017, 2019 e 2020."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-e8-britannica-sanders",
+      "title": "Encyclopædia Britannica — Bernie Sanders",
+      "url": "https://www.britannica.com/biography/Bernie-Sanders"
+    },
+    {
+      "id": "src-e8-britannica-corbyn",
+      "title": "Encyclopædia Britannica — Jeremy Corbyn",
+      "url": "https://www.britannica.com/biography/Jeremy-Corbyn"
+    },
+    {
+      "id": "src-e8-sep-socialism",
+      "title": "Pablo Gilabert e Martin O'Neill — Socialism (Stanford Encyclopedia of Philosophy)",
+      "url": "https://plato.stanford.edu/entries/socialism/"
+    },
+    {
+      "id": "src-e8-britannica-populism",
+      "title": "Encyclopædia Britannica — Populism",
+      "url": "https://www.britannica.com/topic/populism"
+    },
+    {
+      "id": "src-e8-si",
+      "title": "Internacional Socialista — portal oficial",
+      "url": "https://www.socialistinternational.org/"
+    }
+  ]
+}

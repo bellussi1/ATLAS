@@ -23,6 +23,51 @@ export interface ChangelogRelease {
 
 export const CHANGELOG_RELEASES: readonly ChangelogRelease[] = [
   {
+    version: 'v0.25.0',
+    date: '01/12/2026',
+    isoDate: '2026-12-01',
+    title: 'Ondas 49 a 52 de leituras e itinerários, grafo enriquecido e melhorias de INP e mídia',
+    summary:
+      'O acervo ganha 32 novas leituras de 12 capítulos em português e 25 novos itinerários nas ondas 49 a 52, com relações enriquecidas no grafo e coordenadas verificadas no mapa. Nas páginas de leitura e cartões, melhorias de isolamento de layout, content-visibility e enquadramento de retratos reduzem o custo de interação e aprimoram a exibição em telas menores.',
+    curated: true,
+    githubUrl: 'https://github.com/bellussi1/ATLAS/releases/tag/v0.25.0',
+    sections: [
+      {
+        title: 'Leituras, itinerários e grafo',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Inclusão das ondas 49, 50, 51 e 52 com 32 novas leituras temáticas em português (12 capítulos cada, com fontes e conferência de IA).',
+            route: '/leituras',
+          },
+          {
+            scope: 'Itinerários',
+            text: 'Adição de 25 novos itinerários temáticos conectando as leituras das ondas 49 a 52, totalizando 143 itinerários com leituras.',
+            route: '/itinerarios',
+          },
+          {
+            scope: 'Grafo e mapa',
+            text: 'Enriquecimento profundo do grafo (todos os 1.510 nós com pelo menos 6 conexões, média 8,46) e inclusão das coordenadas verificadas para Palau.',
+            route: '/rede',
+          },
+        ],
+      },
+      {
+        title: 'Desempenho, mídia e acessibilidade',
+        items: [
+          {
+            scope: 'Leituras',
+            text: 'Aplicação de content-visibility, contain: layout style e touch-action: manipulation nos blocos de capítulo para reduzir latência de interação (INP).',
+          },
+          {
+            scope: 'Mídia e a11y',
+            text: 'Preservação do enquadramento de retratos nos cartões (object-position), ajuste de altura no mobile e ocultação de numeração decorativa para leitores de tela.',
+          },
+        ],
+      },
+    ],
+  },
+  {
     version: 'v0.24.0',
     date: '29/11/2026',
     isoDate: '2026-11-29',

@@ -1,13 +1,13 @@
 {
   "name": "atlas",
-  "version": "0.24.0",
+  "version": "0.25.0",
   "license": "MIT",
   "type": "module",
   "scripts": {
     "setup": "node scripts/setup.mjs",
     "setup:check": "node scripts/setup.mjs --check",
     "dev": "npm start",
-    "content:build": "node scripts/content/build-content.mjs",
+    "content:build": "node scripts/content/build-content-cli.mjs",
     "content:links": "node scripts/content/build-reading-links.mjs",
     "content:local": "node scripts/content/build-local-release.mjs",
     "content:prune": "node scripts/content/prune-cache.mjs",
@@ -52,7 +52,7 @@
     "ingest:fetch-raw": "node scripts/ingestion/fetch-raw.mjs",
     "ingest:publish-raw": "node scripts/ingestion/publish-raw.mjs",
     "ingest:compress-raw": "node scripts/ingestion/compress-raw.mjs",
-    "test:ingestion": "node --test scripts/ingestion/wikimedia/*.spec.mjs scripts/ingestion/wiki-extract/*.spec.mjs scripts/ingestion/firecrawl/*.spec.mjs",
+    "test:ingestion": "node --test scripts/ingestion/*.spec.mjs scripts/ingestion/wikimedia/*.spec.mjs scripts/ingestion/wiki-extract/*.spec.mjs scripts/ingestion/firecrawl/*.spec.mjs",
     "firecrawl:extract": "node scripts/ingestion/firecrawl/extract.mjs",
     "firecrawl:discover": "node scripts/ingestion/firecrawl/discover.mjs",
     "wiki:extract": "node scripts/wiki-extract.mjs",
@@ -147,10 +147,8 @@
     "postcss": "^8.5.33",
     "prettier": "^3.10.1",
     "tailwindcss": "^3.4.19",
-    "topojson-client": "^3.1.0",
     "typescript": "~5.9.2",
     "typescript-eslint": "8.74.0",
-    "vitest": "^4.0.8",
-    "world-atlas": "^2.0.2"
+    "vitest": "^4.0.8"
   }
 }

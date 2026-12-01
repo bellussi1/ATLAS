@@ -7,8 +7,8 @@
   "question": "Quando os cidadãos desconfiam dos representantes, a saída é decidir diretamente, punir os desvios ou confiar num líder que fale pelo povo?",
   "deck": "Da democracia representativa à democracia direta, ao escândalo do mensalão e aos populismos, seis paradas examinam respostas à crise de confiança nas instituições representativas.",
   "summary": "O percurso compara três respostas à desconfiança nos representantes: ampliar a decisão direta dos cidadãos, como em referendos e plebiscitos; investigar e punir a corrupção, como no julgamento do mensalão pelo Supremo Tribunal Federal em 2012; e apostar em lideranças que se apresentam como voz do povo contra as elites.",
-  "updatedAt": "2026-11-29",
-  "version": "1.0.1",
+  "updatedAt": "2026-11-30",
+  "version": "1.1.0",
   "status": "reviewed-ai",
   "coverage": "complete",
   "review": {
@@ -121,6 +121,18 @@
         "slug": "congresso-nacional-do-brasil"
       },
       "convergesAt": "leitura-populismos"
+    },
+    {
+      "id": "ramo-ortega",
+      "fromStop": "leitura-populismos",
+      "title": "José Ortega y Gasset e a rebelião das massas",
+      "reason": "Abre a leitura sobre o filósofo espanhol que, em A rebelião das massas, de 1930, diagnosticou a ascensão do homem-massa e a crise das minorias dirigentes.",
+      "question": "Em que o diagnóstico de Ortega sobre as massas antecipa ou se afasta do debate atual sobre populismo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "jose-ortega-y-gasset"
+      },
+      "exit": "Saída para a leitura sobre Ortega y Gasset."
     }
   ],
   "connections": [

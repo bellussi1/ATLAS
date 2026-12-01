@@ -48,6 +48,18 @@ describe('ATLAS navigation', () => {
     expect(root.querySelector('header a[href="/acervo?camada=registros"]')).not.toBeNull();
     expect(root.querySelector('footer a[href="/acervo/pessoas"]')).not.toBeNull();
   });
+  it('switches to keyboard mode only on navigation keys and writes the mode only on change', () => {
+    const fixture = TestBed.createComponent(AppComponent);
+    fixture.detectChanges();
+    const root = document.documentElement;
+    document.dispatchEvent(new PointerEvent('pointerdown'));
+    expect(root.dataset['input']).toBe('pointer');
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Escape' }));
+    expect(root.dataset['input']).toBe('pointer');
+    document.dispatchEvent(new KeyboardEvent('keydown', { key: 'Tab' }));
+    expect(root.dataset['input']).toBe('keyboard');
+  });
+
   it('keeps an unknown address and says it was not found', async () => {
     const h = await RouterTestingHarness.create('/sobre');
     expect(TestBed.inject(Router).url).toBe('/sobre');

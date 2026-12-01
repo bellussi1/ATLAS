@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-hannah-arendt-e-o-totalitarismo-no-seculo-xx",
+  "slug": "hannah-arendt-e-o-totalitarismo-no-seculo-xx",
+  "kind": "conceitual",
+  "title": "Hannah Arendt e o totalitarismo no século XX",
+  "question": "Como Hannah Arendt analisou o nazismo, o stalinismo e a fragilidade dos direitos humanos diante dos regimes totalitários?",
+  "deck": "De Hannah Arendt ao nazismo, ao stalinismo e aos direitos humanos, quatro paradas examinam a política, o terror e o direito a ter direitos.",
+  "summary": "O percurso parte da trajetória de Hannah Arendt como refugiada do nazismo, analisa os regimes nazista e stalinista que fundamentaram As Origens do Totalitarismo (1951) e desemboca no debate sobre cidadania e direitos humanos.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Hannah Arendt, nazismo, stalinismo e direitos humanos. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-arendt",
+      "title": "Hannah Arendt: política e pluralidade",
+      "reason": "Apresenta As Origens do Totalitarismo, A Condição Humana e Eichmann em Jerusalém.",
+      "question": "O que Arendt quis dizer com a expressão 'banalidade do mal'?",
+      "destination": { "type": "leitura", "slug": "hannah-arendt" },
+      "justification": "Abre pela pensadora e seus conceitos centrais.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-nazismo",
+      "title": "Nazismo: terror racial e Estado",
+      "reason": "Examina o regime alemão do qual Arendt fugiu em 1933.",
+      "question": "Como o antissemitismo e a burocracia operaram no regime nazista?",
+      "destination": { "type": "verbete", "slug": "nazismo" },
+      "justification": "Situa um dos dois objetos centrais de As Origens do Totalitarismo.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-stalinismo",
+      "title": "Stalinismo: partido único e expurgos",
+      "reason": "Analisa o regime soviético sob Stalin e sua comparação com o nazismo.",
+      "question": "Quais semelhanças e diferenças marcam a comparação entre stalinismo e nazismo?",
+      "destination": { "type": "verbete", "slug": "stalinismo" },
+      "justification": "Completa o estudo comparativo do totalitarismo.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-direitos-humanos",
+      "title": "Direitos humanos e cidadania",
+      "reason": "Retoma a tese arendtiana do 'direito a ter direitos' diante dos apátridas.",
+      "question": "Por que os direitos humanos se mostram frágeis sem proteção estatal?",
+      "destination": { "type": "verbete", "slug": "direitos-humanos" },
+      "justification": "Fecha com a dimensão normativa contemporânea.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-leonel-brizola-darcy-ribeiro-e-o-trabalhismo",
+  "slug": "leonel-brizola-darcy-ribeiro-e-o-trabalhismo",
+  "kind": "historico",
+  "title": "Leonel Brizola, Darcy Ribeiro e o trabalhismo",
+  "question": "Como o trabalhismo brasileiro atravessou a crise de 1961–1964 e se reinventou na redemocratização com foco na escola pública?",
+  "deck": "De João Goulart e do trabalhismo a Leonel Brizola e Darcy Ribeiro, quatro paradas ligam a Campanha da Legalidade ao projeto dos CIEPs.",
+  "summary": "O percurso examina a tradição trabalhista desde as reformas de base de João Goulart, passa pela Campanha da Legalidade liderada por Leonel Brizola em 1961 e pelo exílio após 1964, e acompanha a retomada democrática no Rio de Janeiro com a parceria entre Brizola e Darcy Ribeiro na criação dos CIEPs.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de trabalhismo, João Goulart, Leonel Brizola e Darcy Ribeiro. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-trabalhismo",
+      "title": "Trabalhismo: Estado, trabalho e nação",
+      "reason": "Apresenta as bases programáticas do trabalhismo desde a Era Vargas.",
+      "question": "Quais ideias estruturam a tradição trabalhista no Brasil?",
+      "destination": { "type": "verbete", "slug": "trabalhismo" },
+      "justification": "Abre pela matriz ideológica do campo trabalhista.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-goulart",
+      "title": "João Goulart e as reformas de base",
+      "reason": "Situa a crise de 1961 e o governo deposto pelo golpe de 1964.",
+      "question": "Por que as reformas de base polarizaram o país?",
+      "destination": { "type": "leitura", "slug": "joao-goulart" },
+      "justification": "Mostra o contexto imediato da Legalidade e do exílio.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-brizola",
+      "title": "Leonel Brizola: Legalidade e PDT",
+      "reason": "Acompanha a liderança de Brizola em 1961, o exílio e a fundação do PDT em 1980.",
+      "question": "Como Brizola manteve a identidade trabalhista na redemocratização?",
+      "destination": { "type": "leitura", "slug": "leonel-brizola" },
+      "justification": "Conecta o pré-1964 ao pós-1979.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-darcy",
+      "title": "Darcy Ribeiro: UnB, CIEPs e LDB",
+      "reason": "Examina a proposta de educação pública em tempo integral e a obra sobre o povo brasileiro.",
+      "question": "Por que a educação ocupou o centro do projeto trabalhista fluminense?",
+      "destination": { "type": "leitura", "slug": "darcy-ribeiro" },
+      "justification": "Fecha com a dimensão educacional e cultural do projeto.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

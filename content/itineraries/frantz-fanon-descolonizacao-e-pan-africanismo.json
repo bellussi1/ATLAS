@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-frantz-fanon-descolonizacao-e-pan-africanismo",
+  "slug": "frantz-fanon-descolonizacao-e-pan-africanismo",
+  "kind": "conceitual",
+  "title": "Frantz Fanon, descolonização e pan-africanismo",
+  "question": "Como a crítica psiquiátrica e política de Frantz Fanon se articula às lutas de descolonização e ao pensamento negro na diáspora?",
+  "deck": "De Frantz Fanon à descolonização, ao pan-africanismo e a Abdias do Nascimento, quatro paradas ligam a Argélia ao Atlântico Negro.",
+  "summary": "O percurso acompanha a obra e a militância de Frantz Fanon na Guerra da Argélia, situa os processos de descolonização do pós-1945, examina o movimento pan-africanista e estabelece pontes com a trajetória antirracista de Abdias do Nascimento no Brasil.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Frantz Fanon, descolonização, pan-africanismo e Abdias do Nascimento. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-fanon",
+      "title": "Frantz Fanon: clínica e libertação",
+      "reason": "Apresenta Pele Negra, Máscaras Brancas e Os Condenados da Terra.",
+      "question": "Como Fanon relacionou alienação psíquica e dominação colonial?",
+      "destination": { "type": "leitura", "slug": "frantz-fanon" },
+      "justification": "Abre pelo autor e sua experiência na Argélia.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-descolonizacao",
+      "title": "Descolonização na África e na Ásia",
+      "reason": "Situa o processo histórico das independências após a Segunda Guerra Mundial.",
+      "question": "Quais dilemas econômicos e políticos enfrentaram os novos Estados independentes?",
+      "destination": { "type": "verbete", "slug": "descolonizacao" },
+      "justification": "Dá o enquadramento histórico global.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-pan-africanismo",
+      "title": "Pan-africanismo e solidariedade",
+      "reason": "Examina a articulação política entre África e diáspora.",
+      "question": "Como o pan-africanismo conectou lutas anticoloniais e antirracistas?",
+      "destination": { "type": "verbete", "slug": "pan-africanismo" },
+      "justification": "Mostra a rede transnacional em que Fanon atuou.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-abdias",
+      "title": "Abdias do Nascimento e o quilombismo",
+      "reason": "Aproxima a crítica ao racismo estrutural no Brasil das formulações de Fanon.",
+      "question": "Como o pensamento negro brasileiro dialoga com a crítica pós-colonial?",
+      "destination": { "type": "leitura", "slug": "abdias-do-nascimento" },
+      "justification": "Fecha com a ponte brasileira.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

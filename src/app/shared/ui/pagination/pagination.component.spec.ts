@@ -1,6 +1,7 @@
 import { TestBed } from '@angular/core/testing';
+import { vi } from 'vitest';
 
-import { AtlasPaginationComponent, pageWindow } from './pagination.component';
+import { AtlasPaginationComponent, pageWindow, scrollToListTop } from './pagination.component';
 
 describe('pageWindow', () => {
   it('keeps first, last, current and neighbours, with gaps for skipped ranges', () => {
@@ -31,5 +32,39 @@ describe('AtlasPaginationComponent', () => {
     fixture.componentRef.setInput('pageCount', 1);
     fixture.detectChanges();
     expect((fixture.nativeElement as HTMLElement).querySelector('nav')).toBeNull();
+  });
+});
+
+// 66ebc939: a page change scrolls smoothly to the top of the list, below the fixed header.
+describe('scrollToListTop', () => {
+  function listAt(top: number, { scrollY = 100, reduced = false } = {}) {
+    const scrollTo = vi.fn();
+    const view = {
+      scrollY,
+      scrollTo,
+      getComputedStyle: () => ({ scrollPaddingTop: '80px' }),
+      matchMedia: () => ({ matches: reduced }),
+    };
+    const element = {
+      ownerDocument: { defaultView: view, documentElement: {} },
+      getBoundingClientRect: () => ({ top }),
+    } as unknown as HTMLElement;
+    return { element, scrollTo };
+  }
+
+  it('scrolls smoothly to the list top minus the scroll padding', () => {
+    const { element, scrollTo } = listAt(500);
+    scrollToListTop(element);
+    expect(scrollTo).toHaveBeenCalledWith({ top: 520, behavior: 'smooth' });
+  });
+
+  it('jumps without animation under reduced motion and stays put when already there', () => {
+    const reduced = listAt(500, { reduced: true });
+    scrollToListTop(reduced.element);
+    expect(reduced.scrollTo).toHaveBeenCalledWith({ top: 520, behavior: 'auto' });
+    const there = listAt(80);
+    scrollToListTop(there.element);
+    expect(there.scrollTo).not.toHaveBeenCalled();
+    expect(() => scrollToListTop(null)).not.toThrow();
   });
 });

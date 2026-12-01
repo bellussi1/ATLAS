@@ -1,0 +1,332 @@
+{
+  "schemaVersion": 1,
+  "id": "ideology-page-martin-luther-king-jr",
+  "slug": "martin-luther-king-jr",
+  "kind": "pessoa",
+  "classificationNote": "Leitura preparada na Onda 48 ([conferência de IA]). Martin Luther King Jr. e o movimento pelos direitos civis; sem revisão humana.",
+  "title": "Martin Luther King Jr.",
+  "kicker": "Eu tenho um sonho",
+  "summary": "Martin Luther King Jr., pastor batista e líder do movimento pelos direitos civis nos Estados Unidos, aplicou a desobediência civil e a não violência contra a segregação racial, do boicote aos ônibus de Montgomery à Marcha sobre Washington, recebeu o Nobel da Paz em 1964, opôs-se à Guerra do Vietnã e foi assassinado em Memphis em 1968.",
+  "published": false,
+  "atlasId": "atlas-verbetes-citados",
+  "review": {
+    "status": "com-fontes",
+    "reviewer": null,
+    "updatedAt": "2026-11-30"
+  },
+  "identity": {
+    "accent": "teal",
+    "palette": "atlas",
+    "signature": "Leitura preparada para publicação · Onda 48 [conferência de IA]",
+    "keyVisualization": "timeline"
+  },
+  "portrait": null,
+  "poster": {
+    "figures": []
+  },
+  "chapters": [
+    {
+      "id": "introducao",
+      "anchor": "introducao",
+      "title": "O que é?",
+      "kicker": "O que é?",
+      "minutes": 2,
+      "narrative": [
+        "Martin Luther King Jr. foi um pastor batista e ativista americano que liderou o movimento dos direitos civis de 1955 até 1968, ano de seu assassinato.",
+        "É conhecido pela aplicação da desobediência civil e da não violência na luta contra a segregação racial e a discriminação dos afro-americanos, influenciado por Mahatma Gandhi.",
+        "Recebeu o Prêmio Nobel da Paz em 1964, ajudou a aprovar as leis federais de direitos civis e de direito de voto e, nos últimos anos, opôs-se à Guerra do Vietnã e lutou contra a pobreza.",
+        "O FBI o tomou como alvo de contrainteligência a partir de 1963. Foi assassinado em Memphis, em 4 de abril de 1968, e persistiram alegações de que seu assassino agiu em conjunto com agentes do governo."
+      ],
+      "question": "Como a não violência derrotou a segregação legal?",
+      "bridge": "O capítulo seguinte acompanha sua formação.",
+      "sourceIds": ["src-wiki-pessoa-martin-luther-king-jr"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "introduction",
+      "blocks": []
+    },
+    {
+      "id": "origens",
+      "anchor": "origens",
+      "title": "Origens e formação",
+      "kicker": "Origens e formação",
+      "minutes": 2,
+      "narrative": [
+        "King nasceu em Atlanta, na Geórgia, em 15 de janeiro de 1929, filho e neto de pastores batistas, numa família de classe média negra que vivia sob as leis de segregação do Sul.",
+        "Cresceu numa sociedade em que negros eram separados de brancos em escolas, transportes, restaurantes e igrejas, e impedidos de votar por testes e intimidação.",
+        "Formou-se em sociologia no Morehouse College, estudou teologia na Pensilvânia e obteve o doutorado na Universidade de Boston, em 1955, onde leu Gandhi, Thoreau e teólogos do evangelho social.",
+        "Em 1954, tornou-se pastor da igreja batista da Avenida Dexter, em Montgomery, no Alabama, no mesmo ano em que a Suprema Corte declarou inconstitucional a segregação nas escolas públicas.",
+        "Casou-se com Coretta Scott, cantora e ativista, que teve papel importante no movimento e preservou seu legado depois de sua morte."
+      ],
+      "question": "O que eram as leis de Jim Crow?",
+      "bridge": "Os princípios mostram suas ideias.",
+      "sourceIds": ["src-wiki-pessoa-martin-luther-king-jr", "src-wiki-topic-direitos-civis"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-direitos-civis"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "principios",
+      "anchor": "principios",
+      "title": "Pilares e princípios",
+      "kicker": "Pilares e princípios",
+      "minutes": 2,
+      "narrative": [
+        "King defendia a não violência como método e como princípio moral: resistir à injustiça sem usar a força, aceitando o sofrimento para despertar a consciência do adversário e da sociedade.",
+        "A desobediência civil consistia em violar abertamente leis injustas, aceitando as consequências legais, para expor sua injustiça e forçar mudanças.",
+        "Sua pregação unia a fé cristã, a tradição democrática americana e a ideia de uma comunidade amada, em que negros e brancos viveriam como iguais.",
+        "Nos últimos anos, ampliou sua crítica ao que chamou de três males: racismo, pobreza e militarismo, e passou a defender uma redistribuição econômica radical.",
+        "Opunha-se tanto ao separatismo negro quanto à moderação de quem pedia paciência aos negros, e defendia a ação direta imediata contra a injustiça."
+      ],
+      "question": "Por que esperar é injusto, segundo King?",
+      "bridge": "O capítulo seguinte esclarece os conceitos.",
+      "sourceIds": ["src-wiki-pessoa-martin-luther-king-jr", "src-wiki-topic-mahatma-gandhi"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-mahatma-gandhi"],
+          "mode": "concepts",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "conceitos",
+      "anchor": "conceitos",
+      "title": "Conceitos e palavras-chave",
+      "kicker": "Conceitos e palavras-chave",
+      "minutes": 2,
+      "narrative": [
+        "Segregação designava o sistema legal do Sul dos Estados Unidos, conhecido como leis de Jim Crow, que separava negros e brancos em espaços públicos e privava os negros de direitos.",
+        "Não violência é o método de luta que recusa a agressão física mesmo diante da violência do adversário, buscando vencer pela força moral e pela mobilização de massas.",
+        "Conferência da Liderança Cristã do Sul foi a organização de pastores e igrejas negras fundada em 1957 para coordenar a luta pelos direitos civis. King foi o primeiro presidente.",
+        "COINTELPRO foi o programa de contrainteligência do FBI que vigiou, infiltrou e tentou desacreditar movimentos políticos, inclusive o de King, com escutas e cartas anônimas.",
+        "Campanha dos Pobres foi o movimento que King organizava em 1968 para levar a Washington pessoas pobres de todas as raças e exigir emprego, renda e moradia."
+      ],
+      "question": "O que o FBI fez contra King?",
+      "bridge": "A cronologia acompanha sua trajetória.",
+      "sourceIds": ["src-wiki-pessoa-martin-luther-king-jr"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "epocas",
+      "anchor": "epocas",
+      "title": "História e épocas",
+      "kicker": "História e épocas",
+      "minutes": 2,
+      "narrative": [
+        "Em dezembro de 1955, depois da prisão de Rosa Parks por se recusar a ceder o lugar a um branco num ônibus, King liderou o boicote aos ônibus de Montgomery, que durou mais de um ano e terminou com decisão da Suprema Corte contra a segregação.",
+        "Em 1957, foi o primeiro presidente da Conferência da Liderança Cristã do Sul. Em 1963, liderou protestos em Birmingham, no Alabama, onde foi preso e escreveu a Carta da prisão de Birmingham.",
+        "Em agosto de 1963, a Marcha sobre Washington reuniu cerca de 250 mil pessoas, e King fez o discurso Eu tenho um sonho. Em 14 de outubro de 1964, recebeu o Prêmio Nobel da Paz.",
+        "As campanhas pressionaram o Congresso a aprovar a Lei dos Direitos Civis, de 1964, e, depois das marchas de Selma, a Lei do Direito de Voto, de 1965.",
+        "Em 1966, levou a luta a Chicago, contra a discriminação na moradia. Em abril de 1967, no discurso Além do Vietnã, opôs-se à guerra, rompendo com o presidente Lyndon Johnson.",
+        "Em 4 de abril de 1968, em Memphis, onde apoiava uma greve de trabalhadores da limpeza urbana, foi assassinado por James Earl Ray. Sua morte provocou revoltas em dezenas de cidades americanas."
+      ],
+      "question": "Por que King estava em Memphis?",
+      "bridge": "O capítulo seguinte apresenta aliados e adversários.",
+      "sourceIds": ["src-wiki-pessoa-martin-luther-king-jr", "src-wiki-topic-guerra-do-vietna"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-topic-guerra-do-vietna"],
+          "mode": "documents",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "pensadores",
+      "anchor": "pensadores",
+      "title": "Pensadores e obras",
+      "kicker": "Pensadores e obras",
+      "minutes": 2,
+      "narrative": [
+        "Mahatma Gandhi foi sua principal influência para a não violência. King visitou a Índia em 1959 e passou a chamar Gandhi de a luz que guiava seu método.",
+        "Rosa Parks, costureira e militante, desencadeou o boicote de Montgomery e tornou-se símbolo do movimento.",
+        "Malcolm X, líder muçulmano negro, criticava a não violência e a integração, defendendo a autodefesa e o orgulho negro. Os dois representavam caminhos diferentes, mas se aproximaram pouco antes da morte de Malcolm, em 1965.",
+        "Lyndon Johnson, presidente americano, aprovou as leis de direitos civis e de voto em parceria com o movimento, mas rompeu com King por causa do Vietnã.",
+        "J. Edgar Hoover, diretor do FBI, considerava King perigoso e ordenou vigilância e campanhas para desacreditá-lo, inclusive uma carta anônima que o incitava ao suicídio."
+      ],
+      "question": "King e Malcolm X eram opostos?",
+      "bridge": "As vertentes mostram as interpretações.",
+      "sourceIds": [
+        "src-wiki-topic-mahatma-gandhi",
+        "src-wiki-pessoa-malcolm-x",
+        "src-wiki-pessoa-martin-luther-king-jr"
+      ],
+      "review": null,
+      "gap": "Verbetes dedicados de Rosa Parks, Lyndon Johnson e J. Edgar Hoover aguardam ingestão no grafo.",
+      "coverage": "partial",
+      "layout": "thinkers",
+      "blocks": [
+        {
+          "type": "entities",
+          "entityIds": ["wiki-pessoa-malcolm-x"],
+          "mode": "thinkers",
+          "notes": {}
+        }
+      ]
+    },
+    {
+      "id": "vertentes",
+      "anchor": "vertentes",
+      "title": "Correntes e vertentes",
+      "kicker": "Correntes e vertentes",
+      "minutes": 2,
+      "narrative": [
+        "Na memória oficial americana, King é celebrado como herói nacional da reconciliação, com feriado federal e monumento em Washington, imagem centrada no discurso de 1963.",
+        "Historiadores e ativistas criticam essa memória por apagar o King radical dos últimos anos, crítico do capitalismo, do militarismo e da complacência dos brancos moderados.",
+        "Para o movimento negro radical dos anos 1960, sua estratégia de não violência e integração era insuficiente diante da violência racista, e Malcolm X e os Panteras Negras propuseram outros caminhos.",
+        "Para estudiosos da ação política, o movimento liderado por King é um caso clássico de como a desobediência civil organizada pode mudar leis e a opinião pública.",
+        "Estudos recentes destacam o papel coletivo de mulheres, jovens e organizações locais, que a centralidade de King às vezes deixa na sombra."
+      ],
+      "question": "A memória oficial domesticou King?",
+      "bridge": "As experiências mostram o movimento em ação.",
+      "sourceIds": ["src-wiki-pessoa-martin-luther-king-jr", "src-wiki-topic-direitos-civis"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "experiencias",
+      "anchor": "experiencias",
+      "title": "Experiências históricas",
+      "kicker": "Experiências históricas",
+      "minutes": 2,
+      "narrative": [
+        "O boicote de Montgomery mostrou a força da organização comunitária: a população negra caminhou, organizou caronas e manteve o boicote por 381 dias.",
+        "A Carta da prisão de Birmingham, escrita em 1963 em resposta a pastores brancos que pediam paciência, tornou-se um dos textos mais importantes sobre a desobediência civil.",
+        "Em Birmingham, as imagens de crianças e jovens atacados por cães e jatos de água da polícia comoveram o país e pressionaram o governo federal.",
+        "As marchas de Selma a Montgomery, em 1965, depois da violência policial no chamado Domingo Sangrento, levaram à aprovação da Lei do Direito de Voto.",
+        "Em 1999, um júri civil em Memphis, numa ação movida pela família, concluiu que houve conspiração no assassinato, decisão contestada pelo Departamento de Justiça, que não encontrou provas suficientes."
+      ],
+      "question": "Houve conspiração no assassinato de King?",
+      "bridge": "O capítulo de debates organiza as controvérsias.",
+      "sourceIds": ["src-wiki-pessoa-martin-luther-king-jr"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "debates",
+      "anchor": "debates",
+      "title": "Argumentos, críticas e respostas",
+      "kicker": "Argumentos, críticas e respostas",
+      "minutes": 2,
+      "narrative": [
+        "O primeiro debate trata da não violência: método eficaz e moralmente superior ou estratégia que dependeu de condições específicas, como a cobertura da imprensa e o apoio federal.",
+        "O segundo trata do assassinato: James Earl Ray confessou e depois se retratou, e as alegações de envolvimento de agentes do governo persistem, sem prova conclusiva.",
+        "O terceiro trata do legado: a aprovação das leis de direitos civis convive com a persistência da desigualdade racial, da segregação residencial e da violência policial nos Estados Unidos.",
+        "O quarto trata do radicalismo tardio: a oposição à guerra e a crítica ao capitalismo são vistas como evolução coerente de seu pensamento ou como afastamento da estratégia que dava certo.",
+        "Há também o debate sobre a vigilância estatal: o caso King tornou-se exemplo dos abusos dos serviços de inteligência contra movimentos políticos legítimos."
+      ],
+      "question": "A luta de King está terminada?",
+      "bridge": "O capítulo seguinte liga King a outras leituras.",
+      "sourceIds": ["src-wiki-pessoa-martin-luther-king-jr"],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "conexoes",
+      "anchor": "conexoes",
+      "title": "Conexões com outras tradições",
+      "kicker": "Conexões com outras tradições",
+      "minutes": 2,
+      "narrative": [
+        "King dialoga com os direitos civis e Mahatma Gandhi, com a Guerra do Vietnã e a nova esquerda, com o apartheid e Nelson Mandela e com o pan-africanismo.",
+        "Liga-se também a Abdias do Nascimento, que levou ao Brasil a inspiração do movimento negro americano."
+      ],
+      "question": "Como o movimento americano influenciou o movimento negro brasileiro?",
+      "bridge": "O roteiro a seguir indica caminhos de leitura.",
+      "sourceIds": ["src-wiki-topic-direitos-civis", "src-wiki-topic-mahatma-gandhi"],
+      "review": null,
+      "gap": "Rede local apoiada nas entidades já publicadas no grafo canônico.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "atlas",
+          "rootEntityId": "wiki-pessoa-martin-luther-king-jr"
+        }
+      ]
+    },
+    {
+      "id": "leituras",
+      "anchor": "leituras",
+      "title": "Roteiro de leitura",
+      "kicker": "Roteiro de leitura",
+      "minutes": 2,
+      "narrative": [
+        "A Carta da prisão de Birmingham, o discurso Eu tenho um sonho e o discurso Além do Vietnã são seus textos mais conhecidos.",
+        "Biografias de King e estudos sobre o movimento dos direitos civis permitem comparar perspectivas."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": ["src-wiki-pessoa-martin-luther-king-jr"],
+      "review": null,
+      "gap": "Referências completas dos textos e biografias aguardam conferência bibliográfica.",
+      "coverage": "partial",
+      "layout": "documents",
+      "blocks": []
+    },
+    {
+      "id": "fontes",
+      "anchor": "fontes",
+      "title": "Fontes e metodologia",
+      "kicker": "Fontes e metodologia",
+      "minutes": 2,
+      "narrative": [
+        "Esta leitura cruza os registros do grafo sobre Martin Luther King Jr., os direitos civis, Mahatma Gandhi, Malcolm X e a Guerra do Vietnã.",
+        "As interpretações de sua trajetória são atribuídas a historiadores, ativistas e órgãos identificados."
+      ],
+      "question": null,
+      "bridge": null,
+      "sourceIds": [],
+      "review": null,
+      "gap": null,
+      "coverage": "complete",
+      "layout": "documents",
+      "blocks": [
+        {
+          "type": "sources",
+          "sourceIds": [
+            "src-wiki-pessoa-martin-luther-king-jr",
+            "src-wiki-topic-direitos-civis",
+            "src-wiki-topic-mahatma-gandhi",
+            "src-wiki-topic-guerra-do-vietna",
+            "src-wiki-pessoa-malcolm-x"
+          ]
+        }
+      ]
+    }
+  ]
+}

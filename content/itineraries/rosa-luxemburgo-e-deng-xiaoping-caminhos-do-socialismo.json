@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-rosa-luxemburgo-e-deng-xiaoping-caminhos-do-socialismo",
+  "slug": "rosa-luxemburgo-e-deng-xiaoping-caminhos-do-socialismo",
+  "kind": "comparativo",
+  "title": "Rosa Luxemburgo e Deng Xiaoping: caminhos do socialismo",
+  "question": "Que respostas distintas a tradição socialista deu à relação entre partido, democracia e economia no século XX?",
+  "deck": "De Rosa Luxemburgo ao luxemburguismo, a Deng Xiaoping e ao Partido Comunista da China, quatro paradas comparam conselhos operários e socialismo de mercado.",
+  "summary": "O percurso coloca em perspectiva histórica a defesa da democracia operária e da greve de massas em Rosa Luxemburgo e a estratégia de Reforma e Abertura conduzida por Deng Xiaoping na China pós-1978.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Rosa Luxemburgo, luxemburguismo, Deng Xiaoping e Partido Comunista da China. Aguarda revisão humana."
+  },
+  "stops": [
+    {
+      "id": "leitura-rosa",
+      "title": "Rosa Luxemburgo",
+      "reason": "Apresenta a crítica ao reformismo e a defesa da democracia socialista.",
+      "question": "Por que Luxemburgo rejeitou a substituição da iniciativa popular pelo partido?",
+      "destination": { "type": "leitura", "slug": "rosa-luxemburgo" },
+      "justification": "Abre pelo marxismo democrático europeu.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-luxemburguismo",
+      "title": "Luxemburguismo",
+      "reason": "Situa os desdobramentos teóricos da espontaneidade e dos conselhos.",
+      "question": "O que caracteriza o luxemburguismo diante do leninismo?",
+      "destination": { "type": "verbete", "slug": "luxemburguismo" },
+      "justification": "Consolida a corrente teórica.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-deng",
+      "title": "Deng Xiaoping",
+      "reason": "Examina a Reforma e Abertura de 1978 e as Zonas Econômicas Especiais.",
+      "question": "Como Deng justificou mecanismos de mercado sob direção comunista?",
+      "destination": { "type": "leitura", "slug": "deng-xiaoping" },
+      "justification": "Apresenta o contraste com o modelo chinês.",
+      "sourceIds": []
+    },
+    {
+      "id": "leitura-pcc",
+      "title": "Partido Comunista da China",
+      "reason": "Analisa a continuidade do partido-Estado na transformação econômica chinesa.",
+      "question": "Como o PCC manteve o monopólio político durante a abertura econômica?",
+      "destination": { "type": "verbete", "slug": "partido-comunista-da-china" },
+      "justification": "Fecha com a estrutura institucional chinesa.",
+      "sourceIds": []
+    }
+  ],
+  "branches": [],
+  "connections": [],
+  "sources": []
+}

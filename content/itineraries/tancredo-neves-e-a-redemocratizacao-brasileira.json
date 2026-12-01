@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-tancredo-neves-e-a-redemocratizacao-brasileira",
+  "slug": "tancredo-neves-e-a-redemocratizacao-brasileira",
+  "kind": "historico",
+  "title": "Tancredo Neves e a redemocratização brasileira",
+  "question": "Como um político formado na Era Vargas e na República de 1946 articulou a transição negociada que encerrou o regime militar em 1985?",
+  "deck": "De Tancredo Neves à Era Vargas, duas paradas acompanham a continuidade institucional entre o trabalhismo de 1946, o parlamentarismo de 1961 e a Nova República.",
+  "summary": "O percurso segue a trajetória de Tancredo Neves — ministro da Justiça de Vargas em 1953, primeiro-ministro na crise de 1961, líder da oposição moderada no MDB e governador de Minas Gerais — até sua eleição indireta no Colégio Eleitoral de 1985 e a morte antes da posse, que levou José Sarney à Presidência.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Tancredo Neves e Era Vargas no grafo canônico; fontes do CPDOC/FGV e da Câmara dos Deputados verificadas. Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-tancredo",
+      "title": "Tancredo Neves: conciliação e transição",
+      "reason": "Apresenta o político mineiro que atravessou a Era Vargas, a crise de 1961, a oposição consentida no MDB e a Aliança Democrática de 1985.",
+      "question": "Por que Tancredo Neves se tornou o nome de consenso para a transição pactuada em 1985?",
+      "destination": {
+        "type": "leitura",
+        "slug": "tancredo-neves"
+      },
+      "justification": "Abre pelo protagonista e seu papel na transição.",
+      "sourceIds": [
+        "src-tn-cpdoc",
+        "src-tn-camara"
+      ]
+    },
+    {
+      "id": "leitura-era-vargas",
+      "title": "Era Vargas: a origem da escola política de Tancredo",
+      "reason": "Retoma o período em que Tancredo serviu como ministro da Justiça de Getúlio Vargas em 1953–1954, explicando sua cultura de negociação institucional.",
+      "question": "Que heranças do varguismo e do PSD permaneceram na atuação de Tancredo durante a redemocratização?",
+      "destination": {
+        "type": "verbete",
+        "slug": "era-vargas"
+      },
+      "justification": "Mostra a raiz histórica de sua formação partidária.",
+      "sourceIds": [
+        "src-tn-cpdoc"
+      ]
+    },
+    {
+      "id": "leitura-juscelino-kubitschek",
+      "title": "Juscelino Kubitschek e o pacto de 1946",
+      "reason": "Acompanha a experiência democrática de 1946–1964, na qual Tancredo atuou como aliado pessedista e primeiro-ministro.",
+      "question": "Que lições da crise de 1954 a 1964 moldaram a estratégia moderada de Tancredo?",
+      "destination": {
+        "type": "leitura",
+        "slug": "juscelino-kubitschek"
+      },
+      "justification": "Liga a formação varguista à experiência democrática interrompida em 1964.",
+      "sourceIds": [
+        "src-tn-cpdoc"
+      ]
+    },
+    {
+      "id": "leitura-joao-goulart",
+      "title": "João Goulart e a crise de 1961–1964",
+      "reason": "Fecha com o período em que Tancredo chefiou o gabinete parlamentarista sob Goulart antes do golpe de 1964 e do longo ciclo autoritário.",
+      "question": "Como a memória da ruptura de 1964 influenciou a condução da transição de 1985?",
+      "destination": {
+        "type": "leitura",
+        "slug": "joao-goulart"
+      },
+      "justification": "Explica o ponto de inflexão que antecedeu os 21 anos de regime militar.",
+      "sourceIds": [
+        "src-tn-cpdoc",
+        "src-tn-camara"
+      ]
+    }
+  ],
+  "branches": [],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne lideranças da República de 1946 e da redemocratização."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza 1954, 1961, 1964, 1984 e 1985 na linha do tempo."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-tn-cpdoc",
+      "title": "CPDOC/FGV — Tancredo Neves",
+      "url": "https://cpdoc.fgv.br/producao/dossies/Jango/biografias/tancredo_neves"
+    },
+    {
+      "id": "src-tn-camara",
+      "title": "Câmara dos Deputados — Biografia de Tancredo Neves",
+      "url": "https://www.camara.leg.br/deputados/131426/biografia"
+    }
+  ]
+}

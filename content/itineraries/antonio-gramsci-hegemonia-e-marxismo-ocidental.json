@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-antonio-gramsci-hegemonia-e-marxismo-ocidental",
+  "slug": "antonio-gramsci-hegemonia-e-marxismo-ocidental",
+  "kind": "conceitual",
+  "title": "Antonio Gramsci: hegemonia e marxismo ocidental",
+  "question": "Como a experiência dos conselhos de Turim e o cárcere fascista levaram Gramsci a repensar Estado, cultura e poder?",
+  "deck": "De Antonio Gramsci ao marxismo, ao fascismo e à social-democracia, quatro paradas examinam o conceito de hegemonia e a disputa pela sociedade civil.",
+  "summary": "O percurso parte da trajetória de Antonio Gramsci, fundador do Partido Comunista Italiano preso pelo regime de Mussolini em 1926, examina sua releitura da tradição marxista diante do fracasso revolucionário no Ocidente, confronta a ascensão do fascismo italiano que motivou os Cadernos do Cárcere e compara a estratégia de guerra de posição com os debates da social-democracia europeia.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Antonio Gramsci, marxismo, fascismo e social-democracia no grafo canônico; fontes bibliográficas de referência verificadas. Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-gramsci",
+      "title": "Antonio Gramsci: dos conselhos ao cárcere",
+      "reason": "Apresenta o militante sardo, dirigente do L'Ordine Nuovo em Turim, fundador do Partido Comunista Italiano e autor dos Cadernos do Cárcere.",
+      "question": "Que problemas práticos da Itália do pós-guerra motivaram as anotações de Gramsci na prisão?",
+      "destination": {
+        "type": "leitura",
+        "slug": "antonio-gramsci"
+      },
+      "justification": "Abre pelo pensador e sua experiência política concreta.",
+      "sourceIds": [
+        "src-ag-britannica",
+        "src-ag-treccani"
+      ]
+    },
+    {
+      "id": "leitura-marxismo",
+      "title": "Marxismo: Estado e sociedade civil",
+      "reason": "Situa a distinção gramsciana entre Oriente e Ocidente e a ampliação do conceito de Estado para incluir consenso, intelectuais e hegemonia.",
+      "question": "Por que Gramsci considerou insuficiente explicar o poder apenas pela coerção econômica ou policial?",
+      "destination": {
+        "type": "leitura",
+        "slug": "marxismo"
+      },
+      "justification": "Conecta a inovação teórica à tradição marxista.",
+      "sourceIds": [
+        "src-ag-britannica"
+      ]
+    },
+    {
+      "id": "leitura-fascismo",
+      "title": "Fascismo italiano e revolução passiva",
+      "reason": "Examina o regime de Benito Mussolini, que prendeu Gramsci em 1926 e inspirou sua análise sobre consenso fabricado e crise orgânica.",
+      "question": "Como o conceito de revolução passiva ajuda a interpretar a consolidação do fascismo?",
+      "destination": {
+        "type": "verbete",
+        "slug": "fascismo"
+      },
+      "justification": "Mostra o adversário histórico que moldou os Cadernos do Cárcere.",
+      "sourceIds": [
+        "src-ag-treccani"
+      ]
+    },
+    {
+      "id": "leitura-social-democracia",
+      "title": "Social-democracia e guerra de posição",
+      "reason": "Fecha comparando a disputa gradual de instituições na democracia representativa com o debate sobre reforma e transformação social.",
+      "question": "Em que a guerra de posição gramsciana se aproxima e se distingue da estratégia social-democrata?",
+      "destination": {
+        "type": "leitura",
+        "slug": "social-democracia"
+      },
+      "justification": "Estabelece o contraponto estratégico no século XX.",
+      "sourceIds": [
+        "src-ag-britannica"
+      ]
+    }
+  ],
+  "branches": [],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne pensadores e dirigentes ligados ao marxismo e ao antifascismo."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "ideologias"
+      },
+      "reason": "Permite comparar marxismo, fascismo e social-democracia."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-ag-britannica",
+      "title": "Encyclopædia Britannica — Antonio Gramsci",
+      "url": "https://www.britannica.com/biography/Antonio-Gramsci"
+    },
+    {
+      "id": "src-ag-treccani",
+      "title": "Treccani — Gramsci, Antonio",
+      "url": "https://www.treccani.it/enciclopedia/antonio-gramsci/"
+    }
+  ]
+}

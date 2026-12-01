@@ -171,6 +171,8 @@ describe('Knowledge Explorer', () => {
       '/acervo/pessoas?q=marx&estado=pending',
     );
     expect(safeExplorerReturn('/acervo?q=marx&pagina=2')).toBe('/acervo?q=marx&pagina=2');
+    // 590e851e: the return link keeps the reader's language.
+    expect(safeExplorerReturn('/acervo?q=marx&idioma=en')).toBe('/acervo?q=marx&idioma=en');
     for (const value of [
       'https://evil.test/pessoas',
       '//evil.test/pessoas',

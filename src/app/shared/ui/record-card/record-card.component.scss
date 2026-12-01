@@ -127,6 +127,7 @@ strong {
   height: 3.2rem;
   border-radius: var(--radius-circle);
   object-fit: cover;
+  object-position: var(--card-image-position, 50% 20%);
   filter: grayscale(1);
   transition:
     filter var(--motion-standard),

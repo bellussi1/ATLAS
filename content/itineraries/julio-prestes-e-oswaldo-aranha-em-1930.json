@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 1,
+  "id": "itinerary-julio-prestes-e-oswaldo-aranha-em-1930",
+  "slug": "julio-prestes-e-oswaldo-aranha-em-1930",
+  "kind": "historico",
+  "title": "Júlio Prestes e Oswaldo Aranha: a ruptura de 1930",
+  "question": "Como a eleição presidencial de 1930 dividiu as oligarquias estaduais e abriu caminho para a Era Vargas?",
+  "deck": "De Júlio Prestes à Revolução de 1930, a Oswaldo Aranha e à Era Vargas, quatro paradas acompanham a queda da Primeira República.",
+  "summary": "O percurso contrapõe o governador paulista Júlio Prestes, eleito presidente em março de 1930 mas impedido de tomar posse, ao articulador gaúcho Oswaldo Aranha, peça central da Aliança Liberal e do movimento armado de outubro, situando ambos no colapso da política dos governadores e na consolidação da Era Vargas.",
+  "updatedAt": "2026-12-01",
+  "version": "1.0.0",
+  "status": "reviewed-ai",
+  "coverage": "complete",
+  "review": {
+    "status": "assistant",
+    "notes": "[conferência de IA] Paradas conferidas contra as leituras de Júlio Prestes, Revolução de 1930, Oswaldo Aranha e Era Vargas no grafo canônico; fontes do CPDOC/FGV e Senado Federal verificadas. Aguarda revisão humana para promoção a verified."
+  },
+  "stops": [
+    {
+      "id": "leitura-julio-prestes",
+      "title": "Júlio Prestes: o último eleito da Primeira República",
+      "reason": "Apresenta o presidente de São Paulo indicado por Washington Luís para a sucessão de 1930, vencedor nas urnas mas deposto antes da posse.",
+      "question": "Por que a indicação de Júlio Prestes rompeu o equilíbrio entre São Paulo e Minas Gerais?",
+      "destination": {
+        "type": "leitura",
+        "slug": "julio-prestes"
+      },
+      "justification": "Abre pelo candidato situacionista que simboliza o fim do pacto oligárquico.",
+      "sourceIds": [
+        "src-jp-cpdoc"
+      ]
+    },
+    {
+      "id": "leitura-revolucao-1930",
+      "title": "Revolução de 1930: da eleição ao levante",
+      "reason": "Acompanha a formação da Aliança Liberal, o impacto da crise de 1929 e o movimento armado que depôs Washington Luís em outubro de 1930.",
+      "question": "Que fatores transformaram uma disputa eleitoral regional em ruptura institucional nacional?",
+      "destination": {
+        "type": "verbete",
+        "slug": "revolucao-de-1930"
+      },
+      "justification": "Explica o evento que separou os dois lados da disputa.",
+      "sourceIds": [
+        "src-jp-cpdoc",
+        "src-oa-cpdoc"
+      ]
+    },
+    {
+      "id": "leitura-oswaldo-aranha",
+      "title": "Oswaldo Aranha: articulação e diplomacia",
+      "reason": "Mostra o líder gaúcho que coordenou a conspiração de 1930, ocupou os ministérios da Justiça e da Fazenda e depois chefiou o Itamaraty e a Assembleia da ONU.",
+      "question": "Como Oswaldo Aranha transitou da articulação revolucionária para a inserção internacional do Brasil?",
+      "destination": {
+        "type": "leitura",
+        "slug": "oswaldo-aranha"
+      },
+      "justification": "Apresenta o principal operador político e diplomático do novo regime.",
+      "sourceIds": [
+        "src-oa-cpdoc"
+      ]
+    },
+    {
+      "id": "leitura-era-vargas",
+      "title": "Era Vargas: o novo Estado brasileiro",
+      "reason": "Fecha com a reorganização centralizadora do Estado após 1930, entre a Constituinte de 1934 e o Estado Novo.",
+      "question": "O que mudou de forma duradoura na relação entre União, estados e trabalhadores após 1930?",
+      "destination": {
+        "type": "leitura",
+        "slug": "era-vargas"
+      },
+      "justification": "Situa o desfecho institucional da ruptura de 1930.",
+      "sourceIds": [
+        "src-oa-cpdoc"
+      ]
+    }
+  ],
+  "branches": [],
+  "connections": [
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "pessoas"
+      },
+      "reason": "Reúne lideranças da Primeira República e da Era Vargas."
+    },
+    {
+      "destination": {
+        "type": "catalogo",
+        "path": "acontecimentos"
+      },
+      "reason": "Localiza 1929, 1930 e 1932 na linha do tempo brasileira."
+    }
+  ],
+  "sources": [
+    {
+      "id": "src-jp-cpdoc",
+      "title": "CPDOC/FGV — Júlio Prestes",
+      "url": "https://cpdoc.fgv.br/producao/dossies/AEraVargas1/biografias/julio_prestes"
+    },
+    {
+      "id": "src-oa-cpdoc",
+      "title": "CPDOC/FGV — Oswaldo Aranha",
+      "url": "https://cpdoc.fgv.br/producao/dossies/AEraVargas1/biografias/oswaldo_aranha"
+    }
+  ]
+}

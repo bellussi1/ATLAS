@@ -1,30 +1,23 @@
 Status: atual
-Última verificação: 29/11/2026
+Última verificação: 01/12/2026
 
 # Contexto vivo do ATLAS
 
-Estado da frente atual, não histórico (≤ 3 KB). Histórico: [`archive/2026-11/active-context-history.md`](archive/2026-11/active-context-history.md) · Decisões: [`DECISIONS.md`](DECISIONS.md) · Métricas: [`../generated/release-summary.json`](../generated/release-summary.json) · Toda entrega também vai para o Obsidian (`Projetos/ATLAS/Histórico, Releases e Pendências.md`).
+Estado atual (≤ 3 KB). [Histórico](archive/2026-11/active-context-history.md) · [Decisões](DECISIONS.md) · [Métricas](../generated/release-summary.json). Entregas também registradas no Obsidian em Projetos/ATLAS.
 
 ## Estado
 
-- **Branch:** `develop` à frente de `master` (`v0.22.0`, `c09e1f7`), enviado ao GitHub até `9c3f6fcb`; itinerários da onda 44 (`c9a33195`) e onda 45 (`95dc5cb3`) só locais. Site público ainda em `v0.21.0`.
-- **GitHub:** `git push` de `develop` voltou a funcionar em 28/11 (`4ff8950b`); workflows e `gh` não reconferidos. Próximo: conferir a Verificação no CI e só então `content:publish` (atualiza `baseUrl` para `cdn.bellussi.dev`), com aprovação.
-- **Acervo em `develop`:** 25 coleções, 1.469 entidades, 3.968 relações, 1.937 fontes, 186 leituras listadas (+ `stalinismo` unlisted; Ondas 30–45), 104 itinerários (onda 45 pendente na sessão do mapa). Leituras novas só em PT-BR (EN suspenso pelo Enzo).
-- **Não commitado:** coleção `atlas-verbetes-citados` regenerada e raws em `scripts/ingestion/wiki-extract/raw/`.
-- **Conteúdo IA:** tudo `pending` / `ok: null` com `[conferência de IA]`; publicação é decisão humana.
-- **Itinerários:** ampliação de 76 dos 110 em [revisão editorial](../content/drafts/itineraries-2026-11-29/manifest.json), com 109 paradas, 31 ramos e 11 complementos em inglês. Cobertura validada: 6–7 paradas e 2–3 ramos em todos. Descolonização e Sul Global conciliado com o dossiê da ONU.
-- **Conexões e roadmap (29/11, local):** `75910ba2`…`4e6d6c63`. `npm run content:links` regenera conexões derivadas de leituras, ficha→leituras e leitura→itinerários; rode após mudar grafo, leituras ou itinerários. Itinerário marca paradas lidas (`sessionStorage`); paginador duplo e grade 2x2 em altura de tela. `ng` exige Node ≥ 24.15: use o nvm (24.21), config `atlas-node24` em `.claude/launch.json`.
+- **Branch:** `develop` sincronizada com `origin/develop` em `5a035425` (após Ondas 50–52, enriquecimento profundo do grafo com grau mínimo 6 em todos os 1.510 nós, e fechamento de `#10`, `#31`, `#33`).
+- **Acervo e grafo em `develop`:** 235 leituras (234 listadas; 202 com conexões derivadas), 143 itinerários com leituras, e todos os 1.510 nós do grafo com ≥ 6 conexões (média 8,46).
+- **CI e Release (`v0.25.0`):** `content:publish` concluído (`content/content-pointer.json` em `92c2c256...`); PR `#166` (`develop` → `master`) aberto com `quality`, `build`, `unit-tests`, `e2e (2/6, 3/6, 5/6, 6/6)` passando e `e2e (4/6)` falho (não mergeado).
+- **Verificações locais:** `content:build`, `content:links`, `typecheck`, `lint:architecture` (6/6), `format:check` e `test:content` (304/304) passaram. `ng lint` / `ng test` exigem Node ≥ 24.15 (24.21.0 está no nvm, sombreado por `C:\Program Files\nodejs\node.exe` v24.13.0).
 
 ## Pendências
 
-1. Infra (`#83`): deploy de `v0.22.0`, `content:publish`, revisar `#83`.
-2. Revisão humana (`#6`, `#8`, `#9`, `#10`, `#32`, `#92`, `#94`, `#95`, `#119`, `#123`): rascunhos, Android real (`#93`), filas RAG e promoção de `conservadorismo`. Rascunhos de socialismo e ONU aguardam decisão.
-3. Produto e a11y: leitor de tela (`#13`), INP/zoom 200% (`#31`), crop/lightbox mobile (`#33`).
+- **Release / CI:** abrir PR `develop` → `master` (ou disparar CI) para validar os novos commits antes de rodar `content:publish` e taggear release.
+- **Fora de escopo desta sessão:** `#83` (raw no R2), PRs `#165`/`#156` (README/INP) e `#93` (Android real).
+- **Revisão humana:** dossiês (`#6`, `#8`, `#9`, `#10`, `#32`), filas e promoções (`#92`, `#94`, `#95`, `#119`, `#123`), leitura com leitor de tela (`#13`) e Ondas 50–52 (`ok: null`).
 
 ## Próxima ação
 
-Seguir com ondas de temas novos em PT-BR (sessão principal), lacunas do grafo e itinerários (sessões paralelas); rodar `npm run lint`, `typecheck` e `test`; push e publicação só com aprovação.
-
-## Mapa rápido
-
-[`../AGENTS.md`](../AGENTS.md) · [`agents/PROMPT-SYSTEM.md`](agents/PROMPT-SYSTEM.md) · [`operations/PRODUCAO.md`](operations/PRODUCAO.md) · [`architecture/ARCHITECTURE.md`](architecture/ARCHITECTURE.md) · [`design/PAGE_STANDARD.md`](design/PAGE_STANDARD.md) · [`design/GUIA-DE-VOZ.md`](design/GUIA-DE-VOZ.md)
+Abrir PR/rodar CI para validar `develop` e então executar `content:publish` e release em `master`.

@@ -1,6 +1,7 @@
 :host {
   display: block;
   min-width: 0;
+  contain: layout style;
 }
 a {
   color: var(--color-accent);
@@ -17,6 +18,7 @@ summary {
 button,
 summary {
   cursor: pointer;
+  touch-action: manipulation;
 }
 button {
   color: var(--color-ink);
