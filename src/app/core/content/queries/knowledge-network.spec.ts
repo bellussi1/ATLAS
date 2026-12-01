@@ -109,6 +109,7 @@ describe('knowledge network', () => {
     expect(weigh('wrote', 'escreveu')).toBe('action');
     expect(weigh('documented-association', 'fundou')).toBe('action');
     expect(weigh('documented-association', 'governou')).toBe('action');
+    expect(weigh('documented-association', 'articula-se com')).toBe('action');
     expect(weigh('documented-association', 'foi membro de')).toBe('administrative');
     expect(weigh('documented-association', 'está sediado em')).toBe('administrative');
     expect(weigh('associated_with', 'é classificado com a ideologia')).toBe('catalog');
